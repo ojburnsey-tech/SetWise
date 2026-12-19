@@ -3,14 +3,21 @@ import { GlassRoot } from "@/components/glass/glass-root";
 import { SITE, appUrl } from "@/lib/site";
 import "./globals.css";
 
+const googleVerification = process.env.GOOGLE_SITE_VERIFICATION;
+const bingVerification = process.env.BING_SITE_VERIFICATION;
+
 export const metadata: Metadata = {
   metadataBase: new URL(appUrl()),
   title: { default: `${SITE.name}: ${SITE.tagline}`, template: `%s · ${SITE.name}` },
-  description: SITE.description,
+  description: SITE.shortDescription,
   applicationName: SITE.name,
   openGraph: { type: "website", siteName: SITE.name, locale: SITE.locale },
   twitter: { card: "summary_large_image" },
   formatDetection: { telephone: false },
+  verification: {
+    ...(googleVerification ? { google: googleVerification } : {}),
+    ...(bingVerification ? { other: { "msvalidate.01": bingVerification } } : {}),
+  },
 };
 
 export const viewport: Viewport = {

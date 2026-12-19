@@ -32,6 +32,8 @@ export default function MarketingLayout({ children }: { children: React.ReactNod
         <p className="m-0">Original exam-style papers for teachers in Northern Ireland.</p>
         <div className="flex-1" />
         <nav aria-label="Footer" className="flex flex-wrap gap-4">
+          <Link href="/about">About</Link>
+          <Link href="/ccea-business">CCEA Business</Link>
           <Link href="/pricing">Pricing</Link>
           <Link href="/help">Help</Link>
           <Link href="/privacy">Privacy</Link>

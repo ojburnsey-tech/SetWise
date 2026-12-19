@@ -1,50 +1,114 @@
-import type { Metadata } from "next";
+import Link from "next/link";
 import { JsonLd } from "@/components/json-ld";
 import { ButtonLink } from "@/components/ui/button";
-import { Panel, PageTitle } from "@/components/ui/panel";
-import { getSubject } from "@/lib/curriculum";
-import { appUrl } from "@/lib/site";
+import { Panel } from "@/components/ui/panel";
+import { getSubject, unitSlug } from "@/lib/curriculum";
+import { SITE, appUrl, authorLd, breadcrumbLd, ORG_ID, pageMeta } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "CCEA A-level Business class tests and mark schemes",
-  description:
-    "Make CCEA GCE Business Studies class tests for AS 1, AS 2, A2 1 and A2 2 with levels-based mark schemes. Original case studies in the style of the real exam.",
-  alternates: { canonical: "/ccea-business" },
-};
+const TITLE = "CCEA A-level Business class tests and mark schemes";
+
+export const metadata = pageMeta(
+  "/ccea-business",
+  TITLE,
+  "Original practice papers for CCEA GCE Business Studies AS 1, AS 2, A2 1 and A2 2, in each unit's exam format, with levels-based mark schemes.",
+);
 
 export default function CceaBusiness() {
   const s = getSubject("ccea-business")!;
+  const topicCount = s.units.reduce((n, u) => n + u.topics.length, 0);
   return (
     <main className="pt-14">
       <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "WebPage",
-          name: "CCEA A-level Business class tests and mark schemes",
-          url: `${appUrl()}/ccea-business`,
-          about: { "@type": "Course", name: "CCEA GCE Business Studies", provider: { "@type": "Organization", name: "CCEA" } },
-        }}
+        data={[
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            name: TITLE,
+            url: `${appUrl()}/ccea-business`,
+            dateModified: SITE.updated,
+            author: authorLd(),
+            publisher: { "@id": ORG_ID() },
+            about: { "@type": "Course", name: "CCEA GCE Business Studies", provider: { "@type": "Organization", name: "CCEA", url: "https://ccea.org.uk" } },
+            hasPart: s.units.map((u) => ({ "@type": "WebPage", name: `${u.code} ${u.name}`, url: `${appUrl()}/ccea-business/${unitSlug(u.code)}` })),
+          },
+          breadcrumbLd([
+            ["Home", "/"],
+            ["CCEA Business", "/ccea-business"],
+          ]),
+        ]}
       />
-      <PageTitle
-        kicker="CCEA GCE Business Studies"
-        title="Every unit, every topic, in the exam's own style"
-        lede="Setwise writes new case studies and questions that match the format of each CCEA unit, with mark schemes that follow the levels approach used for longer answers."
-      />
-      <div className="grid gap-4 md:grid-cols-2">
+      <header className="mb-8 px-1">
+        <p className="text-sm font-semibold text-ink">CCEA GCE Business Studies</p>
+        <h1 className="tracking-display mt-1 max-w-[20ch] text-[34px] leading-[1.1] font-[680] sm:text-[40px]">Every unit, every topic, in the exam's own style</h1>
+        <p className="mt-3 max-w-[64ch] text-[17px] text-text-2">
+          Setwise writes original class tests, mock papers and revision booklets for all four units of CCEA GCE Business Studies, with mark schemes that use the levels
+          approach for longer answers. It covers {s.units.length} units and {topicCount} topics, and each mock matches the length and marks of the real unit exam.
+        </p>
+        <p className="mt-2 text-sm text-text-3">Last updated {SITE.updatedLabel}</p>
+      </header>
+
+      <Panel className="mb-8">
+        <h2 className="m-0 text-[21px] font-[680]">How the CCEA Business A level is examined</h2>
+        <p className="mt-2 mb-0 max-w-[70ch] text-text-2">
+          CCEA GCE Business Studies has four units, two at AS and two at A2, and every unit is assessed by an external exam. AS counts for 40% of the full A level and A2
+          for 60%. The AS units use short case studies with four-part questions; the A2 units use one longer case study with linked questions and data, and include
+          synoptic assessment across the course.
+        </p>
+        <div className="mt-4 overflow-x-auto">
+          <table className="w-full min-w-[560px] border-collapse text-left">
+            <thead>
+              <tr className="border-b border-line text-sm text-text-3">
+                <th className="py-2 pr-4 font-semibold">Unit</th>
+                <th className="py-2 pr-4 font-semibold">Level</th>
+                <th className="py-2 pr-4 font-semibold">Exam</th>
+                <th className="py-2 font-semibold">Format</th>
+              </tr>
+            </thead>
+            <tbody>
+              {s.units.map((u) => (
+                <tr key={u.code} className="border-b border-line align-top">
+                  <td className="py-2.5 pr-4 font-semibold">
+                    <Link href={`/ccea-business/${unitSlug(u.code)}`}>
+                      {u.code} {u.name}
+                    </Link>
+                  </td>
+                  <td className="py-2.5 pr-4">{u.level}</td>
+                  <td className="py-2.5 pr-4 whitespace-nowrap">
+                    {u.examMinutes} min, {u.examMarks} marks
+                  </td>
+                  <td className="py-2.5 text-text-2">{u.format}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-3 mb-0 text-sm text-text-3">
+          Source:{" "}
+          <a href={SITE.cceaSpecUrl} rel="noopener">
+            CCEA GCE Business Studies (2016) specification
+          </a>
+          .
+        </p>
+      </Panel>
+
+      <h2 className="tracking-display px-1 text-[28px] font-[680]">Topics by unit</h2>
+      <div className="mt-4 grid gap-4 md:grid-cols-2">
         {s.units.map((u) => (
           <Panel key={u.code}>
             <p className="m-0 text-sm font-semibold text-ink">
               {u.level} · Unit {u.code}
             </p>
-            <h2 className="mt-1 mb-2 text-[21px] font-[680]">{u.name}</h2>
-            <p className="m-0 text-text-2">
-              Real exam: {u.examMinutes} minutes, {u.examMarks} marks. {u.format}
-            </p>
-            <ul className="mt-3 mb-0 grid gap-1 pl-5 text-text-2">
+            <h3 className="mt-1 mb-2 text-[20px] font-[680]">{u.name}</h3>
+            <ul className="mt-3 mb-0 grid list-disc gap-1 pl-5 text-text-2">
               {u.topics.map((t) => (
                 <li key={t}>{t}</li>
               ))}
             </ul>
+            <p className="mt-4 mb-0">
+              <Link href={`/ccea-business/${unitSlug(u.code)}`}>
+                {u.code} papers, format and an example question
+              </Link>
+            </p>
           </Panel>
         ))}
       </div>

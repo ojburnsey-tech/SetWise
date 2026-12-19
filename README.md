@@ -58,6 +58,8 @@ Copy `.env.example` to `.env.local` and fill in what you need.
 | --- | --- |
 | `BETTER_AUTH_SECRET` | A long random string. Generate one with `openssl rand -hex 32`. |
 | `BETTER_AUTH_URL`, `NEXT_PUBLIC_APP_URL` | The site address, such as `https://setwise.co.uk` |
+| `NEXT_PUBLIC_SUPPORT_EMAIL`, `NEXT_PUBLIC_SCHOOLS_EMAIL` | Shown on the help, about and plans pages, and in the organisation schema. Leave blank to hide |
+| `GOOGLE_SITE_VERIFICATION`, `BING_SITE_VERIFICATION` | Codes from Google Search Console and Bing Webmaster Tools, added as meta tags |
 | `DATABASE_URL` | A Postgres connection string. Leave it empty locally to use PGlite. Production needs it. |
 | `ANTHROPIC_API_KEY` | A real key turns off demo mode. |
 | `ANTHROPIC_MODEL` | Defaults to `claude-sonnet-5-5` |

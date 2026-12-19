@@ -1,8 +1,14 @@
 import { JsonLd } from "@/components/json-ld";
 import { ButtonLink } from "@/components/ui/button";
 import { Panel } from "@/components/ui/panel";
-import { SITE, appUrl } from "@/lib/site";
+import Link from "next/link";
+import { getSubject, unitSlug } from "@/lib/curriculum";
 import { FAQ } from "@/lib/faq";
+import { SITE, appUrl, ORG_ID, SITE_ID, organizationLd, pageMeta } from "@/lib/site";
+
+export const metadata = pageMeta("/", `${SITE.name}: ${SITE.tagline}`, SITE.shortDescription, {
+  title: { absolute: `${SITE.name}: ${SITE.tagline}` },
+});
 
 const steps = [
   { n: "1", t: "Pick the class", d: "Year group, unit and the topics you've taught. Setwise only tests what they know." },
@@ -20,21 +26,35 @@ const features = [
 ];
 
 export default function Home() {
+  const units = getSubject("ccea-business")!.units;
   return (
     <main>
       <JsonLd
         data={[
-          { "@context": "https://schema.org", "@type": "Organization", name: SITE.name, url: appUrl(), logo: `${appUrl()}/icon.svg` },
+          organizationLd(),
+          {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "@id": SITE_ID(),
+            name: SITE.name,
+            url: `${appUrl()}/`,
+            inLanguage: "en-GB",
+            publisher: { "@id": ORG_ID() },
+          },
           {
             "@context": "https://schema.org",
             "@type": "SoftwareApplication",
             name: SITE.name,
+            url: `${appUrl()}/`,
             applicationCategory: "EducationalApplication",
             operatingSystem: "Web",
             description: SITE.description,
+            author: { "@id": ORG_ID() },
+            publisher: { "@id": ORG_ID() },
             offers: [
               { "@type": "Offer", name: "Free", price: "0", priceCurrency: "GBP" },
               { "@type": "Offer", name: "Pro", price: "7.99", priceCurrency: "GBP" },
+              { "@type": "Offer", name: "School", price: "5", priceCurrency: "GBP", description: "Per teacher a month" },
             ],
             audience: { "@type": "EducationalAudience", educationalRole: "teacher" },
           },
@@ -83,6 +103,29 @@ export default function Home() {
           </div>
         </div>
         <p className="mt-3 text-center text-sm text-text-3">A sample question. Every paper Setwise writes uses its own fictional businesses and figures.</p>
+      </section>
+
+      <section aria-labelledby="what" className="mx-auto mt-24 max-w-[760px] px-1">
+        <h2 id="what" className="tracking-display text-[32px] font-[680]">
+          What is Setwise?
+        </h2>
+        <p className="mt-3 text-[17px] text-text-2">
+          Setwise is a web app that writes practice papers for teachers of CCEA GCE Business Studies in Northern Ireland. You choose a class, the topics you've taught
+          and the length of the paper. About two minutes later you have an original paper in the CCEA exam style, with a mark scheme, ready to print, edit in Word or
+          post to Google Classroom.
+        </p>
+        <p className="mt-3 text-[17px] text-text-2">
+          It covers all four units of the A level:{" "}
+          {units.map((u, i) => (
+            <span key={u.code}>
+              <Link href={`/ccea-business/${unitSlug(u.code)}`}>
+                {u.code} {u.name}
+              </Link>
+              {i < units.length - 2 ? ", " : i === units.length - 2 ? " and " : "."}
+            </span>
+          ))}{" "}
+          Mock papers match the real exam: 90 minutes and 80 marks at AS, 120 minutes and 90 marks at A2.
+        </p>
       </section>
 
       <section aria-labelledby="how" className="mt-24">

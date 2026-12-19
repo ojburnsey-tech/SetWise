@@ -7,6 +7,7 @@ import { Meter, Panel, PageTitle, Pill } from "@/components/ui/panel";
 import { PLANS, getPlan, getUsage } from "@/lib/credits";
 import { stripeConfigured } from "@/lib/stripe";
 import { isDepartmentAdmin, requireTeacher } from "@/lib/session";
+import { schoolsEmail } from "@/lib/site";
 
 export const metadata: Metadata = { title: "Plans and credits" };
 
@@ -131,9 +132,11 @@ export default async function Plans({ searchParams }: { searchParams: Promise<{ 
                 <Button type="submit" className="w-full" disabled={!ready}>
                   Pay by card
                 </Button>
-                <a href="mailto:schools@example.com?subject=Setwise%20school%20invoice" className="text-center text-sm">
-                  Need an invoice instead?
-                </a>
+                {schoolsEmail() ? (
+                  <a href={`mailto:${schoolsEmail()}?subject=Setwise%20school%20invoice`} className="text-center text-sm">
+                    Need an invoice instead?
+                  </a>
+                ) : null}
               </form>
             ) : (
               <Link href="/department" className="text-sm font-semibold">

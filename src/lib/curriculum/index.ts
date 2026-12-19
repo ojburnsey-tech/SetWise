@@ -118,3 +118,11 @@ export function unitsForLevel(subjectId: string, level: string) {
 export function allTopics(subjectId: string, level: string) {
   return unitsForLevel(subjectId, level).flatMap((u) => u.topics.map((t) => ({ unit: u.code, topic: t })));
 }
+
+export function unitSlug(code: string) {
+  return code.toLowerCase().replace(/\s+/g, "-");
+}
+
+export function unitBySlug(subjectId: string, slug: string) {
+  return getSubject(subjectId)?.units.find((u) => unitSlug(u.code) === slug);
+}

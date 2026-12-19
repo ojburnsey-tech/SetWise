@@ -1,12 +1,17 @@
-import type { Metadata } from "next";
 import { Panel, PageTitle } from "@/components/ui/panel";
+import { SITE, pageMeta } from "@/lib/site";
 
-export const metadata: Metadata = { title: "Terms of use", alternates: { canonical: "/terms" } };
+export const metadata = pageMeta(
+  "/terms",
+  "Terms of use",
+  "The terms for using Setwise: checking papers before use, who owns the papers you make, plans, cancelling and fair use.",
+);
 
 export default function Terms() {
   return (
     <main className="pt-14">
       <PageTitle title="Terms of use" lede="Draft for review by a solicitor before launch." />
+      <p className="-mt-3 mb-5 px-1 text-sm text-text-3">Last updated {SITE.updatedLabel}</p>
       <Panel className="flex max-w-3xl flex-col gap-4 text-text-2">
         <h2 className="m-0 text-[19px] font-[650] text-text">Using Setwise</h2>
         <p className="m-0">Setwise makes practice material for teachers. You should check every paper before you use it with pupils. Papers are not official CCEA material and are not endorsed by CCEA.</p>

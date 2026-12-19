@@ -2,14 +2,9 @@ import "server-only";
 import { and, eq, gte, sql } from "drizzle-orm";
 import { db } from "@/lib/db";
 import { creditEvent, departmentSettings, subscription } from "@/lib/db/app-schema";
+import { PLANS, type PlanName } from "@/lib/credits-plans";
 
-export type PlanName = "free" | "pro" | "school";
-
-export const PLANS: Record<PlanName, { label: string; weekly: number; window: number; price: string }> = {
-  free: { label: "Free", weekly: 20, window: 8, price: "£0" },
-  pro: { label: "Pro", weekly: 120, window: 40, price: "£7.99 a month" },
-  school: { label: "School", weekly: 0, window: 40, price: "£5 per teacher a month" },
-};
+export { PLANS, type PlanName };
 
 const FIVE_HOURS = 5 * 60 * 60 * 1000;
 

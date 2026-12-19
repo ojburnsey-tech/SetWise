@@ -1,12 +1,17 @@
-import type { Metadata } from "next";
 import { Panel, PageTitle } from "@/components/ui/panel";
+import { SITE, pageMeta } from "@/lib/site";
 
-export const metadata: Metadata = { title: "Privacy notice", alternates: { canonical: "/privacy" } };
+export const metadata = pageMeta(
+  "/privacy",
+  "Privacy notice",
+  "What Setwise collects, why, who it is shared with and how long it is kept. Setwise never asks for pupils' names and does not train AI on your papers.",
+);
 
 export default function Privacy() {
   return (
     <main className="pt-14">
       <PageTitle title="Privacy notice" lede="Draft for review by a solicitor before launch." />
+      <p className="-mt-3 mb-5 px-1 text-sm text-text-3">Last updated {SITE.updatedLabel}</p>
       <Panel className="flex max-w-3xl flex-col gap-4 text-text-2">
         <h2 className="m-0 text-[19px] font-[650] text-text">What we collect</h2>
         <p className="m-0">Your name and email address, the classes you set up (year group, level, pupil count and topics only), the papers you make, and records of payments. We never ask for pupils' names.</p>
