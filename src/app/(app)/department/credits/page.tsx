@@ -1,0 +1,138 @@
+import type { Metadata } from "next";
+import { and, eq, gte, sql } from "drizzle-orm";
+import { redirect } from "next/navigation";
+import { answerRequest, setMemberLimit } from "@/app/actions/department";
+import { Button } from "@/components/ui/button";
+import { Meter, Panel, PageTitle } from "@/components/ui/panel";
+import { currentTerm } from "@/lib/credits";
+import { db } from "@/lib/db";
+import { creditEvent, creditRequest, departmentSettings } from "@/lib/db/app-schema";
+import { member, user as userTable } from "@/lib/db/auth-schema";
+import { isDepartmentAdmin, requireTeacher } from "@/lib/session";
+import { RequestForm } from "../forms";
+
+export const metadata: Metadata = { title: "Department credits" };
+
+const COLOURS = ["#23439A", "#4A6BC4", "#8BA2DE", "#C3D0EF", "#6B7FB8", "#A9B8E3"];
+
+export default async function DepartmentCredits() {
+  const { user, dept } = await requireTeacher();
+  if (!dept) redirect("/department");
+  const admin = await isDepartmentAdmin(user.id, dept.org.id);
+  const term = currentTerm();
+  const settings = (await db.select().from(departmentSettings).where(eq(departmentSettings.organizationId, dept.org.id)).limit(1))[0];
+  const pool = settings?.creditsPerTerm ?? 1200;
+  const limits = settings?.memberLimits ?? {};
+  const members = await db
+    .select({ userId: member.userId, name: userTable.name, email: userTable.email })
+    .from(member)
+    .innerJoin(userTable, eq(member.userId, userTable.id))
+    .where(eq(member.organizationId, dept.org.id));
+  const used = await db
+    .select({ userId: creditEvent.userId, total: sql<number>`coalesce(sum(${creditEvent.amount}),0)::int`, papers: sql<number>`count(distinct ${creditEvent.paperId})::int` })
+    .from(creditEvent)
+    .where(and(eq(creditEvent.organizationId, dept.org.id), gte(creditEvent.createdAt, term.start)))
+    .groupBy(creditEvent.userId);
+  const byUser = new Map(used.map((u) => [u.userId, { total: Number(u.total), papers: Number(u.papers) }]));
+  const totalUsed = used.reduce((a, u) => a + Number(u.total), 0);
+  const requests = admin
+    ? await db
+        .select({ id: creditRequest.id, amount: creditRequest.amount, reason: creditRequest.reason, name: userTable.name, email: userTable.email })
+        .from(creditRequest)
+        .innerJoin(userTable, eq(creditRequest.userId, userTable.id))
+        .where(and(eq(creditRequest.organizationId, dept.org.id), eq(creditRequest.status, "open")))
+    : [];
+  return (
+    <>
+      <PageTitle title="Department credits" lede={`${dept.org.name} · ${term.name} ends ${term.end.toLocaleDateString("en-GB", { day: "numeric", month: "long" })} · unused credits don't carry over`} />
+      <Panel className="mb-4">
+        <div className="flex flex-wrap items-baseline justify-between gap-2">
+          <h2 className="m-0 text-[19px] font-[650]">
+            {totalUsed.toLocaleString("en-GB")} of {pool.toLocaleString("en-GB")} credits used this term
+          </h2>
+        </div>
+        <div role="img" aria-label={`Credits used by each teacher: ${members.map((m) => `${m.name || m.email} ${byUser.get(m.userId)?.total ?? 0}`).join(", ")}`} className="mt-3 flex h-2.5 overflow-hidden rounded-full bg-[rgb(35_67_154/0.12)]">
+          {members.map((m, i) => (
+            <div key={m.userId} style={{ width: `${((byUser.get(m.userId)?.total ?? 0) / pool) * 100}%`, background: COLOURS[i % COLOURS.length] }} />
+          ))}
+        </div>
+        <div className="mt-2 flex flex-wrap gap-4 text-[13px] text-text-2">
+          {members.map((m, i) => (
+            <span key={m.userId} className="flex items-center gap-1.5">
+              <span aria-hidden="true" className="size-2.5 rounded-[3px]" style={{ background: COLOURS[i % COLOURS.length] }} />
+              {m.name || m.email}
+            </span>
+          ))}
+        </div>
+      </Panel>
+      <div className="grid items-start gap-4 lg:grid-cols-[1fr_340px]">
+        <Panel>
+          <h2 className="m-0 mb-1 text-[19px] font-[650]">Each teacher</h2>
+          <ul className="m-0 flex list-none flex-col p-0">
+            {members.map((m) => {
+              const u = byUser.get(m.userId) ?? { total: 0, papers: 0 };
+              const lim = limits[m.userId] ?? pool;
+              return (
+                <li key={m.userId} className="flex flex-wrap items-center gap-3 border-t border-line py-3 first:border-t-0">
+                  <span className="min-w-40 flex-1">
+                    <span className="block font-semibold">{m.name || m.email}</span>
+                    <span className="block text-[13px] text-text-3">
+                      {u.total} used · {u.papers} papers
+                    </span>
+                  </span>
+                  <div className="w-32">
+                    <Meter value={u.total} max={lim} label={`${m.name || m.email} credits used`} />
+                  </div>
+                  <span className="flex items-center gap-1">
+                    {admin ? (
+                      <form action={setMemberLimit.bind(null, m.userId, -50)}>
+                        <Button type="submit" variant="ghost" size="sm" aria-label={`Lower ${m.name || m.email}'s limit`}>
+                          −
+                        </Button>
+                      </form>
+                    ) : null}
+                    <span className="min-w-16 text-center tabular-nums">{lim}</span>
+                    {admin ? (
+                      <form action={setMemberLimit.bind(null, m.userId, 50)}>
+                        <Button type="submit" variant="ghost" size="sm" aria-label={`Raise ${m.name || m.email}'s limit`}>
+                          +
+                        </Button>
+                      </form>
+                    ) : null}
+                  </span>
+                </li>
+              );
+            })}
+          </ul>
+        </Panel>
+        <div className="flex flex-col gap-4">
+          {requests.map((r) => (
+            <Panel key={r.id} className="flex flex-col gap-2">
+              <p className="m-0">
+                <strong>{r.name || r.email}</strong> asked for {r.amount} more credits{r.reason ? ` for ${r.reason}` : ""}.
+              </p>
+              <div className="flex gap-2">
+                <form action={answerRequest.bind(null, r.id, true)}>
+                  <Button type="submit" size="sm">
+                    Give {r.amount}
+                  </Button>
+                </form>
+                <form action={answerRequest.bind(null, r.id, false)}>
+                  <Button type="submit" size="sm" variant="ghost">
+                    Not now
+                  </Button>
+                </form>
+              </div>
+            </Panel>
+          ))}
+          {!admin ? (
+            <Panel>
+              <h2 className="m-0 mb-3 text-[17px] font-[650]">Need more?</h2>
+              <RequestForm />
+            </Panel>
+          ) : null}
+        </div>
+      </div>
+    </>
+  );
+}

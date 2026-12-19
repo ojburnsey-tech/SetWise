@@ -1,0 +1,30 @@
+import type { Metadata, Viewport } from "next";
+import { GlassRoot } from "@/components/glass/glass-root";
+import { SITE, appUrl } from "@/lib/site";
+import "./globals.css";
+
+export const metadata: Metadata = {
+  metadataBase: new URL(appUrl()),
+  title: { default: `${SITE.name}: ${SITE.tagline}`, template: `%s · ${SITE.name}` },
+  description: SITE.description,
+  applicationName: SITE.name,
+  openGraph: { type: "website", siteName: SITE.name, locale: SITE.locale },
+  twitter: { card: "summary_large_image" },
+  formatDetection: { telephone: false },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#F7F7F8",
+  width: "device-width",
+  initialScale: 1,
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en-GB">
+      <body>
+        <GlassRoot>{children}</GlassRoot>
+      </body>
+    </html>
+  );
+}

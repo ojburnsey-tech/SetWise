@@ -1,0 +1,64 @@
+"use client";
+
+import { useActionState } from "react";
+import { completeOnboarding } from "@/app/actions/profile";
+import { Button } from "@/components/ui/button";
+import { Check, Field, Input, Notice } from "@/components/ui/field";
+import { Popup } from "@/components/ui/popup";
+import { subjectLevelOptions } from "@/lib/subject-options";
+
+export function OnboardingForm({ defaultName }: { defaultName: string }) {
+  const [state, action, pending] = useActionState(completeOnboarding, undefined);
+  const surname = defaultName.split(/\s+/).slice(-1)[0] ?? "";
+  return (
+    <form action={action} className="mt-6 flex flex-col gap-5">
+      {state?.error ? <Notice tone="danger">{state.error}</Notice> : null}
+      <div className="flex gap-3">
+        <div className="w-32">
+          <Popup
+            label="Title"
+            name="title"
+            defaultValue="none"
+            options={[{ value: "none", label: "None" }, "-", ...["Mr", "Mrs", "Ms", "Miss", "Mx", "Dr"].map((t) => ({ value: t, label: t }))]}
+          />
+        </div>
+        <div className="flex-1">
+          <Field label="Name pupils use" htmlFor="displayName">
+            <Input id="displayName" name="displayName" defaultValue={surname} placeholder="Quinn" required />
+          </Field>
+        </div>
+      </div>
+      <Popup
+        label="Your role"
+        name="role"
+        defaultValue="teacher"
+        options={[
+          { value: "teacher", label: "Teacher" },
+          { value: "head", label: "Head of department" },
+          { value: "other", label: "Something else" },
+        ]}
+      />
+      <fieldset className="m-0 flex flex-col gap-2.5 border-0 p-0">
+        <legend className="mb-2 text-sm font-semibold">Subjects and levels</legend>
+        {subjectLevelOptions().map((o) => (
+          <Check
+            key={o.value}
+            name="subjects"
+            value={o.value}
+            disabled={!o.available}
+            defaultChecked={o.value === "ccea-business:A2"}
+            label={
+              <>
+                {o.label} {o.available ? null : <span className="text-sm text-text-3">· coming soon</span>}
+              </>
+            }
+          />
+        ))}
+      </fieldset>
+      <Check name="emailWhenReady" defaultChecked label="Email me when a paper finishes while I'm away" />
+      <Button type="submit" size="lg" disabled={pending}>
+        {pending ? "Saving…" : "Continue"}
+      </Button>
+    </form>
+  );
+}

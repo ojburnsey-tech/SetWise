@@ -1,0 +1,46 @@
+"use server";
+
+import { revalidatePath } from "next/cache";
+import * as z from "zod/v4";
+import { db } from "@/lib/db";
+import { branding, departmentSettings } from "@/lib/db/app-schema";
+import { isDepartmentAdmin, requireTeacher } from "@/lib/session";
+import type { FormState } from "./profile";
+
+const MAX = 300 * 1024;
+
+const schema = z.object({
+  schoolName: z.string().trim().max(120).optional(),
+  crestOnPapers: z.boolean(),
+  headingColour: z.string().regex(/^#[0-9a-fA-F]{6}$/).optional(),
+  removeCrest: z.boolean(),
+});
+
+export async function saveBranding(_: FormState, form: FormData): Promise<FormState> {
+  const { user, dept } = await requireTeacher();
+  const p = schema.safeParse({
+    schoolName: (form.get("schoolName") as string) || undefined,
+    crestOnPapers: form.get("crestOnPapers") === "on",
+    headingColour: (form.get("headingColour") as string) || undefined,
+    removeCrest: form.get("removeCrest") === "on",
+  });
+  if (!p.success) return { error: "Check the form" };
+  let crest: string | null | undefined = undefined;
+  const file = form.get("crest");
+  if (file instanceof File && file.size > 0) {
+    if (file.size > MAX) return { error: "The crest must be under 300 KB. Try a smaller PNG." };
+    if (!["image/png", "image/jpeg"].includes(file.type)) return { error: "Use a PNG or JPEG image for the crest." };
+    crest = `data:${file.type};base64,${Buffer.from(await file.arrayBuffer()).toString("base64")}`;
+  }
+  if (p.data.removeCrest) crest = null;
+  const values = { schoolName: p.data.schoolName ?? null, crestOnPapers: p.data.crestOnPapers, headingColour: p.data.headingColour ?? null, ...(crest !== undefined ? { crest } : {}) };
+  const scope = form.get("scope");
+  if (scope === "department" && dept) {
+    if (!(await isDepartmentAdmin(user.id, dept.org.id))) return { error: "Only department admins can change the school's branding." };
+    await db.insert(departmentSettings).values({ organizationId: dept.org.id, ...values }).onConflictDoUpdate({ target: departmentSettings.organizationId, set: values });
+  } else {
+    await db.insert(branding).values({ userId: user.id, ...values }).onConflictDoUpdate({ target: branding.userId, set: values });
+  }
+  revalidatePath("/school");
+  return { ok: true };
+}

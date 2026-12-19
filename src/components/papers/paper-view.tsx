@@ -1,0 +1,112 @@
+import type { PaperContent, Question } from "@/lib/papers/types";
+
+type Branding = { schoolName?: string | null; crest?: string | null; crestOnPapers?: boolean } | null;
+
+export function PaperHeader({ c, levelLabel, branding, heading }: { c: PaperContent; levelLabel: string; branding?: Branding; heading?: string }) {
+  const crest = branding?.crestOnPapers !== false ? branding?.crest : null;
+  return (
+    <div>
+      <div className="flex items-start justify-between gap-4">
+        <div>
+          <p className="m-0 text-[11px] tracking-[0.06em]">{`${levelLabel} BUSINESS STUDIES`}</p>
+          <p className="m-0 mt-1 text-[15px] font-bold">{c.unitLabel}</p>
+          <p className="m-0 mt-1 text-[22px] leading-tight font-bold">{heading ?? c.title}</p>
+          <p className="m-0 mt-1 text-[13px]">
+            Time: {c.minutes} minutes · Total marks: {c.totalMarks}
+          </p>
+          {branding?.schoolName ? <p className="m-0 mt-1 text-[13px]">{branding.schoolName}</p> : null}
+        </div>
+        {crest ? <img src={crest} alt="" className="size-14 object-contain" /> : null}
+      </div>
+      <div className="my-4 h-0.5 bg-[#111]" />
+    </div>
+  );
+}
+
+export function CaseStudies({ c }: { c: PaperContent }) {
+  return (
+    <>
+      {c.caseStudies.map((cs, i) => (
+        <section key={i} className="mt-5">
+          <h3 className="m-0 mb-2 text-[16px] font-bold">{cs.title}</h3>
+          {cs.body.map((p, j) => (
+            <p key={j} className="m-0 mb-2.5">
+              {p}
+            </p>
+          ))}
+          {cs.data ? (
+            <figure className="m-0 mt-3">
+              <figcaption className="text-[13px] font-bold">{cs.data.caption}</figcaption>
+              <table className="mt-1 w-full border-collapse text-[13px]">
+                <thead>
+                  <tr>
+                    {cs.data.columns.map((h, k) => (
+                      <th key={k} scope="col" className="border border-[#111] px-2 py-1 text-left">
+                        {h}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {cs.data.rows.map((r, k) => (
+                    <tr key={k}>
+                      {r.map((cell, m) => (
+                        <td key={m} className="border border-[#111] px-2 py-1">
+                          {cell}
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </figure>
+          ) : null}
+        </section>
+      ))}
+    </>
+  );
+}
+
+export function QuestionView({ q, lines = true }: { q: Question; lines?: boolean }) {
+  const single = q.parts.length === 1 && !q.stem;
+  return (
+    <div>
+      {single ? (
+        <div className="flex gap-3">
+          <b className="w-5">{q.number}</b>
+          <span className="flex-1">{q.parts[0].text}</span>
+          <b>[{q.parts[0].marks}]</b>
+        </div>
+      ) : (
+        <div className="flex gap-3">
+          <b className="w-5">{q.number}</b>
+          <span className="flex-1">{q.stem}</span>
+        </div>
+      )}
+      {single
+        ? lines && (
+            <div className="mt-2 ml-8 flex flex-col">
+              {Array.from({ length: Math.min(q.parts[0].answerLines, 6) }, (_, i) => (
+                <div key={i} className="answer-line" />
+              ))}
+            </div>
+          )
+        : q.parts.map((p) => (
+            <div key={p.label} className="mt-3">
+              <div className="flex gap-3 pl-8">
+                <span className="w-7">{p.label}</span>
+                <span className="flex-1">{p.text}</span>
+                <b>[{p.marks}]</b>
+              </div>
+              {lines ? (
+                <div className="mt-2 ml-[4.5rem] flex flex-col">
+                  {Array.from({ length: Math.min(p.answerLines, 6) }, (_, i) => (
+                    <div key={i} className="answer-line" />
+                  ))}
+                </div>
+              ) : null}
+            </div>
+          ))}
+    </div>
+  );
+}

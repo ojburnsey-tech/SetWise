@@ -1,0 +1,44 @@
+import { and, desc, eq, ilike, isNull } from "drizzle-orm";
+import { headers } from "next/headers";
+import { auth } from "@/lib/auth";
+import { db } from "@/lib/db";
+import { paper, schoolClass, template } from "@/lib/db/app-schema";
+import { KIND_LABEL } from "@/lib/papers/types";
+
+type Hit = { group: string; title: string; sub: string; href: string };
+
+export async function GET(req: Request) {
+  const s = await auth.api.getSession({ headers: await headers() });
+  if (!s) return Response.json([], { status: 401 });
+  const q = (new URL(req.url).searchParams.get("q") ?? "").trim().slice(0, 80);
+  const like = `%${q}%`;
+  const [papers, classes, templates] = await Promise.all([
+    db
+      .select({ id: paper.id, title: paper.title, request: paper.request, createdAt: paper.createdAt })
+      .from(paper)
+      .where(q ? and(eq(paper.userId, s.user.id), ilike(paper.title, like)) : eq(paper.userId, s.user.id))
+      .orderBy(desc(paper.createdAt))
+      .limit(6),
+    db
+      .select()
+      .from(schoolClass)
+      .where(q ? and(eq(schoolClass.userId, s.user.id), isNull(schoolClass.archivedAt), ilike(schoolClass.name, like)) : and(eq(schoolClass.userId, s.user.id), isNull(schoolClass.archivedAt)))
+      .limit(5),
+    db.select().from(template).where(q ? and(eq(template.userId, s.user.id), ilike(template.name, like)) : eq(template.userId, s.user.id)).limit(3),
+  ]);
+  const hits: Hit[] = [];
+  if (q) hits.push({ group: "Actions", title: `Make a paper on “${q}”`, sub: "New quiz, class test or booklet", href: "/papers/new" });
+  for (const p of papers)
+    hits.push({ group: "Papers", title: p.title, sub: [p.request.className, KIND_LABEL[p.request.kind], `${p.request.marks} marks`].filter(Boolean).join(" · "), href: `/papers/${p.id}` });
+  for (const c of classes) hits.push({ group: "Classes", title: c.name, sub: `${c.level} · ${c.topicsCovered.length} topics covered`, href: `/classes/${c.id}` });
+  if (!q || "minimal".includes(q.toLowerCase())) hits.push({ group: "Templates", title: "Minimal", sub: "Built in", href: "/templates" });
+  for (const t of templates) hits.push({ group: "Templates", title: t.name, sub: "Yours", href: "/templates" });
+  const pages: [string, string, string][] = [
+    ["Your data", "Download or delete your account", "/settings/data"],
+    ["Plans and credits", "Upgrade, cancel or see your allowance", "/plans"],
+    ["Department", "Colleagues, invites and credits", "/department"],
+    ["New school year", "Move classes up a year", "/classes/new-year"],
+  ];
+  for (const [t, sub, href] of pages) if (!q || t.toLowerCase().includes(q.toLowerCase())) hits.push({ group: "Settings", title: t, sub, href });
+  return Response.json(hits, { headers: { "cache-control": "no-store" } });
+}

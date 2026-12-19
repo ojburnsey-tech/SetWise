@@ -1,0 +1,41 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { Panel, PageTitle } from "@/components/ui/panel";
+import { providers } from "@/lib/auth";
+import { classroomStatus } from "@/lib/google";
+import { requireTeacher } from "@/lib/session";
+import { SettingsForm, SignOutButton } from "./form";
+
+export const metadata: Metadata = { title: "Settings" };
+
+export default async function Settings() {
+  const { user, profile } = await requireTeacher();
+  const classroom = providers.google ? await classroomStatus(user.id) : { connected: false };
+  return (
+    <div className="max-w-3xl">
+      <PageTitle title="Settings" lede={user.email} />
+      <div className="flex flex-col gap-4">
+        <Panel>
+          <SettingsForm initial={{ title: profile.title ?? "none", displayName: profile.displayName ?? "", emailWhenReady: profile.emailWhenReady, subjects: profile.subjects }} />
+        </Panel>
+        <Panel className="flex flex-col gap-2">
+          <h2 className="m-0 text-[19px] font-[650]">Connections</h2>
+          <p className="m-0 text-text-2">Google Classroom: {classroom.connected ? "connected" : "not connected"}. Connect it from any paper's Share page.</p>
+        </Panel>
+        <Panel className="flex flex-col gap-2">
+          <h2 className="m-0 text-[19px] font-[650]">Your data</h2>
+          <p className="m-0 text-text-2">Download everything you've made, or delete your account.</p>
+          <div className="flex gap-4">
+            <Link href="/settings/data" className="font-semibold">
+              Download or delete
+            </Link>
+            <Link href="/privacy" className="font-semibold">
+              Privacy notice
+            </Link>
+          </div>
+        </Panel>
+        <SignOutButton />
+      </div>
+    </div>
+  );
+}

@@ -1,0 +1,169 @@
+"use client";
+
+import { useRouter } from "next/navigation";
+import { useEffect, useRef, useState } from "react";
+import { GlassMenuSurface } from "@/components/glass/glass-root";
+
+type Hit = { group: string; title: string; sub: string; href: string };
+
+const OPEN = "sw-open-search";
+
+export function SearchButton() {
+  return (
+    <button
+      type="button"
+      onClick={() => window.dispatchEvent(new Event(OPEN))}
+      className="flex h-10 items-center gap-2 rounded-xl px-3 text-sm text-text-2 hover:bg-ink-soft"
+      aria-label="Search, shortcut Command K"
+    >
+      <svg width="17" height="17" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+        <circle cx="8" cy="8" r="5.5" stroke="currentColor" strokeWidth="1.8" />
+        <path d="M12.2 12.2L16 16" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+      </svg>
+      <kbd className="hidden rounded-md px-1.5 text-[11px] text-text-3 shadow-[inset_0_0_0_1px_rgb(21_23_28/0.16)] lg:inline">⌘K</kbd>
+    </button>
+  );
+}
+
+export function CommandPalette() {
+  const router = useRouter();
+  const [open, setOpen] = useState(false);
+  const [q, setQ] = useState("");
+  const [hits, setHits] = useState<Hit[]>([]);
+  const [sel, setSel] = useState(0);
+  const input = useRef<HTMLInputElement>(null);
+  const back = useRef<HTMLElement | null>(null);
+
+  useEffect(() => {
+    const show = () => {
+      back.current = document.activeElement as HTMLElement;
+      setOpen(true);
+    };
+    const key = (e: KeyboardEvent) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        show();
+      }
+    };
+    window.addEventListener(OPEN, show);
+    window.addEventListener("keydown", key);
+    return () => {
+      window.removeEventListener(OPEN, show);
+      window.removeEventListener("keydown", key);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!open) return;
+    input.current?.focus();
+    const ctrl = new AbortController();
+    const t = setTimeout(() => {
+      fetch(`/api/search?q=${encodeURIComponent(q)}`, { signal: ctrl.signal })
+        .then((r) => (r.ok ? r.json() : []))
+        .then((h: Hit[]) => {
+          setHits(h);
+          setSel(0);
+        })
+        .catch(() => {});
+    }, 120);
+    return () => {
+      clearTimeout(t);
+      ctrl.abort();
+    };
+  }, [q, open]);
+
+  function close() {
+    setOpen(false);
+    setQ("");
+    back.current?.focus();
+  }
+
+  function go(h: Hit | undefined) {
+    if (!h) return;
+    close();
+    router.push(h.href);
+  }
+
+  if (!open) return null;
+  const groups = [...new Set(hits.map((h) => h.group))];
+  let i = -1;
+  return (
+    <div className="fixed inset-0 z-[60]" role="presentation">
+      <div aria-hidden="true" className="absolute inset-0 bg-[rgb(21_23_28/0.18)]" onClick={close} />
+      <GlassMenuSurface className="sw-pop absolute top-[12vh] left-1/2 w-[min(640px,calc(100vw-24px))] -translate-x-1/2 rounded-[22px]" style={{ ["--sw-origin" as string]: "top center" }}>
+        <div role="dialog" aria-modal="true" aria-label="Search">
+          <div className="flex h-15 items-center gap-3 border-b border-line px-4">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+              <circle cx="8" cy="8" r="5.5" stroke="#4A5160" strokeWidth="1.8" />
+              <path d="M12.2 12.2L16 16" stroke="#4A5160" strokeWidth="1.8" strokeLinecap="round" />
+            </svg>
+            <input
+              ref={input}
+              value={q}
+              onChange={(e) => setQ(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === "Escape") close();
+                if (e.key === "ArrowDown") {
+                  e.preventDefault();
+                  setSel((s) => Math.min(s + 1, hits.length - 1));
+                }
+                if (e.key === "ArrowUp") {
+                  e.preventDefault();
+                  setSel((s) => Math.max(s - 1, 0));
+                }
+                if (e.key === "Enter") go(hits[sel]);
+              }}
+              placeholder="Search papers, classes and templates"
+              aria-label="Search papers, classes and templates"
+              role="combobox"
+              aria-expanded="true"
+              aria-controls="sw-search-results"
+              aria-activedescendant={hits.length ? `sw-hit-${sel}` : undefined}
+              className="h-full flex-1 bg-transparent text-[18px] outline-none"
+            />
+            <kbd className="rounded-md px-1.5 text-xs text-text-3 shadow-[inset_0_0_0_1px_rgb(21_23_28/0.16)]">esc</kbd>
+          </div>
+          <div id="sw-search-results" role="listbox" aria-label="Results" className="max-h-[60vh] overflow-auto p-2">
+            {groups.map((g) => (
+              <div key={g} role="group" aria-label={g}>
+                <div className="px-3 pt-2.5 pb-1 text-xs font-semibold text-text-3">{g}</div>
+                {hits
+                  .filter((h) => h.group === g)
+                  .map((h) => {
+                    i++;
+                    const idx = i;
+                    const on = idx === sel;
+                    return (
+                      <div
+                        key={`${h.href}-${idx}`}
+                        id={`sw-hit-${idx}`}
+                        role="option"
+                        aria-selected={on}
+                        onMouseEnter={() => setSel(idx)}
+                        onClick={() => go(h)}
+                        className={`flex cursor-pointer items-center justify-between gap-3 rounded-xl px-3 py-2 ${on ? "bg-ink text-white" : ""}`}
+                      >
+                        <span className="flex min-w-0 flex-col">
+                          <span className="truncate font-semibold">{h.title}</span>
+                          <span className={`text-[13px] ${on ? "text-white/80" : "text-text-3"}`}>{h.sub}</span>
+                        </span>
+                        <span aria-hidden="true" className={on ? "" : "invisible"}>
+                          ↵
+                        </span>
+                      </div>
+                    );
+                  })}
+              </div>
+            ))}
+            {!hits.length ? <p className="m-0 px-4 py-7 text-center text-text-2">Nothing matches yet.</p> : null}
+          </div>
+          <div className="flex gap-4 border-t border-line px-4 py-2.5 text-xs text-text-3">
+            <span>↑ ↓ to move</span>
+            <span>↵ to open</span>
+            <span>⌘K from anywhere</span>
+          </div>
+        </div>
+      </GlassMenuSurface>
+    </div>
+  );
+}

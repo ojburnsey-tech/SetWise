@@ -1,0 +1,78 @@
+import type { Metadata } from "next";
+import { count, eq } from "drizzle-orm";
+import { ButtonLink } from "@/components/ui/button";
+import { Notice } from "@/components/ui/field";
+import { Panel, PageTitle } from "@/components/ui/panel";
+import { db } from "@/lib/db";
+import { paper, schoolClass, template } from "@/lib/db/app-schema";
+import { isDepartmentAdmin, requireTeacher } from "@/lib/session";
+import { DeleteAccount } from "./delete";
+
+export const metadata: Metadata = { title: "Your data" };
+
+export default async function YourData() {
+  const { user, dept } = await requireTeacher();
+  const [[papers], [classes], [templates]] = await Promise.all([
+    db.select({ n: count() }).from(paper).where(eq(paper.userId, user.id)),
+    db.select({ n: count() }).from(schoolClass).where(eq(schoolClass.userId, user.id)),
+    db.select({ n: count() }).from(template).where(eq(template.userId, user.id)),
+  ]);
+  const head = dept ? await isDepartmentAdmin(user.id, dept.org.id) : false;
+  return (
+    <div className="max-w-3xl">
+      <PageTitle title="Your data" lede="What Setwise keeps, how to take it with you, and how to delete it." />
+      <div className="flex flex-col gap-4">
+        <Panel className="p-0">
+          <table className="w-full border-separate border-spacing-0 text-[15px]">
+            <thead>
+              <tr>
+                <th scope="col" className="w-[34%] px-5 pt-4 pb-2 text-left text-[13px] font-semibold text-text-3">
+                  What
+                </th>
+                <th scope="col" className="w-[66%] px-5 pt-4 pb-2 text-left text-[13px] font-semibold text-text-3">
+                  How long
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              {[
+                ["Your papers and templates", "Until you delete them"],
+                ["Your classes", "Year group, level and topics only. We never ask for pupils' names."],
+                ["Your name and email", "While you have an account"],
+                ["Receipts", "Six years, as UK tax law requires (kept by Stripe)"],
+              ].map(([a, b]) => (
+                <tr key={a}>
+                  <th scope="row" className="border-t border-line px-5 py-3 text-left font-semibold">
+                    {a}
+                  </th>
+                  <td className="border-t border-line px-5 py-3 text-text-2">{b}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </Panel>
+        <Panel className="flex flex-wrap items-center gap-4">
+          <div className="min-w-60 flex-1">
+            <h2 className="m-0 text-[19px] font-[650]">Download everything</h2>
+            <p className="m-0 mt-1 text-text-2">A zip with every paper as PDF and Word, plus your classes and templates as a spreadsheet-friendly file.</p>
+          </div>
+          <ButtonLink href="/api/export" variant="quiet" prefetch={false}>
+            Download my data
+          </ButtonLink>
+        </Panel>
+        <Panel className="flex flex-col gap-4">
+          <h2 className="m-0 text-[19px] font-[650]">Delete your account</h2>
+          <ul className="m-0 flex flex-col gap-1 pl-5 text-text-2">
+            <li>
+              Your {papers.n} papers, {templates.n} templates and {classes.n} classes are deleted straight away.
+            </li>
+            <li>Papers you shared with your department are deleted too.</li>
+            <li>Cancel any paid plan first from Plans, so you aren't charged again.</li>
+          </ul>
+          {head ? <Notice>You run a department. Make someone else an admin first, or the department loses its head.</Notice> : null}
+          <DeleteAccount email={user.email} />
+        </Panel>
+      </div>
+    </div>
+  );
+}

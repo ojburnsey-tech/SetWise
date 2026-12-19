@@ -1,0 +1,221 @@
+import { relations } from "drizzle-orm";
+import {
+  boolean,
+  index,
+  integer,
+  jsonb,
+  pgTable,
+  text,
+  timestamp,
+  uniqueIndex,
+} from "drizzle-orm/pg-core";
+import { organization, user } from "./auth-schema";
+import type { PaperContent, PaperRequest, ProgressState } from "@/lib/papers/types";
+
+const id = () =>
+  text("id")
+    .primaryKey()
+    .$defaultFn(() => crypto.randomUUID());
+
+const created = () => timestamp("created_at").notNull().defaultNow();
+
+export const profile = pgTable("profile", {
+  userId: text("user_id")
+    .primaryKey()
+    .references(() => user.id, { onDelete: "cascade" }),
+  title: text("title"),
+  displayName: text("display_name"),
+  role: text("role"),
+  subjects: jsonb("subjects").$type<string[]>().notNull().default([]),
+  onboarded: boolean("onboarded").notNull().default(false),
+  defaultTemplateId: text("default_template_id"),
+  emailWhenReady: boolean("email_when_ready").notNull().default(true),
+  lastSeenWhatsNew: timestamp("last_seen_whats_new"),
+  createdAt: created(),
+});
+
+export const schoolClass = pgTable(
+  "school_class",
+  {
+    id: id(),
+    userId: text("user_id")
+      .notNull()
+      .references(() => user.id, { onDelete: "cascade" }),
+    name: text("name").notNull(),
+    board: text("board").notNull(),
+    subject: text("subject").notNull(),
+    level: text("level").notNull(),
+    yearGroup: text("year_group"),
+    pupils: integer("pupils"),
+    topicsCovered: jsonb("topics_covered").$type<string[]>().notNull().default([]),
+    nextAssessment: text("next_assessment"),
+    archivedAt: timestamp("archived_at"),
+    createdAt: created(),
+  },
+  (t) => [index("school_class_user_idx").on(t.userId)],
+);
+
+export const template = pgTable(
+  "template",
+  {
+    id: id(),
+    userId: text("user_id").references(() => user.id, { onDelete: "cascade" }),
+    name: text("name").notNull(),
+    headingFont: text("heading_font").notNull().default("Helvetica"),
+    bodyFont: text("body_font").notNull().default("Helvetica"),
+    headingWeight: text("heading_weight").notNull().default("bold"),
+    accent: text("accent").notNull().default("#111111"),
+    createdAt: created(),
+  },
+  (t) => [index("template_user_idx").on(t.userId)],
+);
+
+export const paper = pgTable(
+  "paper",
+  {
+    id: id(),
+    userId: text("user_id")
+      .notNull()
+      .references(() => user.id, { onDelete: "cascade" }),
+    organizationId: text("organization_id").references(() => organization.id, {
+      onDelete: "set null",
+    }),
+    classId: text("class_id").references(() => schoolClass.id, { onDelete: "set null" }),
+    parentId: text("parent_id"),
+    variant: text("variant").notNull().default("A"),
+    title: text("title").notNull(),
+    kind: text("kind").notNull(),
+    status: text("status").notNull().default("queued"),
+    request: jsonb("request").$type<PaperRequest>().notNull(),
+    content: jsonb("content").$type<PaperContent>(),
+    progress: jsonb("progress").$type<ProgressState>(),
+    error: text("error"),
+    templateId: text("template_id"),
+    sharedWithDepartment: boolean("shared_with_department").notNull().default(false),
+    hideMarkSchemeUntil: timestamp("hide_mark_scheme_until"),
+    demo: boolean("demo").notNull().default(false),
+    createdAt: created(),
+    updatedAt: timestamp("updated_at").notNull().defaultNow(),
+  },
+  (t) => [index("paper_user_idx").on(t.userId), index("paper_org_idx").on(t.organizationId)],
+);
+
+export const paperVersion = pgTable(
+  "paper_version",
+  {
+    id: id(),
+    paperId: text("paper_id")
+      .notNull()
+      .references(() => paper.id, { onDelete: "cascade" }),
+    label: text("label").notNull(),
+    content: jsonb("content").$type<PaperContent>().notNull(),
+    byUser: boolean("by_user").notNull().default(true),
+    createdAt: created(),
+  },
+  (t) => [index("paper_version_paper_idx").on(t.paperId)],
+);
+
+export const questionReport = pgTable("question_report", {
+  id: id(),
+  paperId: text("paper_id")
+    .notNull()
+    .references(() => paper.id, { onDelete: "cascade" }),
+  userId: text("user_id")
+    .notNull()
+    .references(() => user.id, { onDelete: "cascade" }),
+  questionNumber: integer("question_number").notNull(),
+  reasons: jsonb("reasons").$type<string[]>().notNull().default([]),
+  note: text("note"),
+  resolved: boolean("resolved").notNull().default(false),
+  createdAt: created(),
+});
+
+export const creditEvent = pgTable(
+  "credit_event",
+  {
+    id: id(),
+    userId: text("user_id")
+      .notNull()
+      .references(() => user.id, { onDelete: "cascade" }),
+    organizationId: text("organization_id"),
+    paperId: text("paper_id"),
+    amount: integer("amount").notNull(),
+    reason: text("reason").notNull(),
+    costPence: integer("cost_pence"),
+    createdAt: created(),
+  },
+  (t) => [
+    index("credit_event_user_time_idx").on(t.userId, t.createdAt),
+    index("credit_event_org_time_idx").on(t.organizationId, t.createdAt),
+  ],
+);
+
+export const subscription = pgTable(
+  "subscription",
+  {
+    id: id(),
+    referenceId: text("reference_id").notNull(),
+    referenceType: text("reference_type").notNull(),
+    plan: text("plan").notNull(),
+    status: text("status").notNull(),
+    stripeCustomerId: text("stripe_customer_id"),
+    stripeSubscriptionId: text("stripe_subscription_id"),
+    seats: integer("seats"),
+    periodEnd: timestamp("period_end"),
+    cancelAtPeriodEnd: boolean("cancel_at_period_end").notNull().default(false),
+    pausedUntil: timestamp("paused_until"),
+    createdAt: created(),
+    updatedAt: timestamp("updated_at").notNull().defaultNow(),
+  },
+  (t) => [uniqueIndex("subscription_reference_idx").on(t.referenceType, t.referenceId)],
+);
+
+export const departmentSettings = pgTable("department_settings", {
+  organizationId: text("organization_id")
+    .primaryKey()
+    .references(() => organization.id, { onDelete: "cascade" }),
+  schoolName: text("school_name"),
+  creditsPerTerm: integer("credits_per_term").notNull().default(1200),
+  termEndsOn: text("term_ends_on"),
+  memberLimits: jsonb("member_limits").$type<Record<string, number>>().notNull().default({}),
+  crest: text("crest"),
+  crestOnPapers: boolean("crest_on_papers").notNull().default(true),
+  headingColour: text("heading_colour"),
+});
+
+export const creditRequest = pgTable("credit_request", {
+  id: id(),
+  organizationId: text("organization_id")
+    .notNull()
+    .references(() => organization.id, { onDelete: "cascade" }),
+  userId: text("user_id")
+    .notNull()
+    .references(() => user.id, { onDelete: "cascade" }),
+  amount: integer("amount").notNull(),
+  reason: text("reason"),
+  status: text("status").notNull().default("open"),
+  createdAt: created(),
+});
+
+export const branding = pgTable("branding", {
+  userId: text("user_id")
+    .primaryKey()
+    .references(() => user.id, { onDelete: "cascade" }),
+  schoolName: text("school_name"),
+  crest: text("crest"),
+  crestOnPapers: boolean("crest_on_papers").notNull().default(true),
+  headingColour: text("heading_colour"),
+});
+
+export const paperRelations = relations(paper, ({ one, many }) => ({
+  schoolClass: one(schoolClass, { fields: [paper.classId], references: [schoolClass.id] }),
+  versions: many(paperVersion),
+}));
+
+export const paperVersionRelations = relations(paperVersion, ({ one }) => ({
+  paper: one(paper, { fields: [paperVersion.paperId], references: [paper.id] }),
+}));
+
+export const schoolClassRelations = relations(schoolClass, ({ many }) => ({
+  papers: many(paper),
+}));
