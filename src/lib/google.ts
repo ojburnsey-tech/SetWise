@@ -1,0 +1,125 @@
+import "server-only";
+import { and, eq } from "drizzle-orm";
+import { headers } from "next/headers";
+import { auth } from "@/lib/auth";
+import { db } from "@/lib/db";
+import { account } from "@/lib/db/auth-schema";
+
+export const CLASSROOM_SCOPES = [
+  "https://www.googleapis.com/auth/classroom.courses.readonly",
+  "https://www.googleapis.com/auth/classroom.coursework.students",
+  "https://www.googleapis.com/auth/classroom.courseworkmaterials",
+  "https://www.googleapis.com/auth/drive.file",
+];
+
+export async function googleAccount(userId: string) {
+  const rows = await db.select().from(account).where(and(eq(account.userId, userId), eq(account.providerId, "google"))).limit(1);
+  return rows[0] ?? null;
+}
+
+export async function classroomStatus(userId: string) {
+  const acc = await googleAccount(userId);
+  if (!acc) return { connected: false as const };
+  const granted = (acc.scope ?? "").split(/[ ,]+/);
+  const ok = CLASSROOM_SCOPES.every((s) => granted.includes(s));
+  return ok ? { connected: true as const, accountId: acc.id } : { connected: false as const, partial: true };
+}
+
+export async function googleToken(userId: string) {
+  const acc = await googleAccount(userId);
+  if (!acc) throw new Error("Google isn't connected");
+  const res = await auth.api.getAccessToken({ body: { accountId: acc.id, userId }, headers: await headers() });
+  if (!res?.accessToken) throw new Error("Google sign-in has expired. Connect again.");
+  return res.accessToken;
+}
+
+async function g<T>(token: string, url: string, init: RequestInit = {}): Promise<T> {
+  const r = await fetch(url, { ...init, headers: { authorization: `Bearer ${token}`, ...(init.headers ?? {}) } });
+  if (!r.ok) {
+    const body = await r.text();
+    throw new Error(`Google said no (${r.status}): ${body.slice(0, 300)}`);
+  }
+  return r.json() as Promise<T>;
+}
+
+export type Course = { id: string; name: string; section?: string };
+
+export async function listCourses(token: string) {
+  const data = await g<{ courses?: Course[] }>(token, "https://classroom.googleapis.com/v1/courses?teacherId=me&courseStates=ACTIVE&pageSize=50");
+  return data.courses ?? [];
+}
+
+export async function uploadPdf(token: string, name: string, pdf: Uint8Array) {
+  const boundary = `sw${crypto.randomUUID()}`;
+  const meta = JSON.stringify({ name, mimeType: "application/pdf" });
+  const head = `--${boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n${meta}\r\n--${boundary}\r\nContent-Type: application/pdf\r\n\r\n`;
+  const tail = `\r\n--${boundary}--`;
+  const body = new Uint8Array([...new TextEncoder().encode(head), ...pdf, ...new TextEncoder().encode(tail)]);
+  const file = await g<{ id: string }>(token, "https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart&fields=id", {
+    method: "POST",
+    headers: { "content-type": `multipart/related; boundary=${boundary}` },
+    body,
+  });
+  return file.id;
+}
+
+type Due = { date: string; time: string } | null;
+
+export function londonToUtc(date: string, time: string) {
+  const guess = new Date(`${date}T${time}:00Z`);
+  const parts = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", hour: "2-digit", minute: "2-digit", hour12: false }).formatToParts(guess);
+  const h = Number(parts.find((p) => p.type === "hour")?.value ?? 0);
+  const m = Number(parts.find((p) => p.type === "minute")?.value ?? 0);
+  const offsetMin = (h * 60 + m - (guess.getUTCHours() * 60 + guess.getUTCMinutes()) + 1440) % 1440;
+  return new Date(guess.getTime() - (offsetMin > 720 ? offsetMin - 1440 : offsetMin) * 60000);
+}
+
+function dueParts(due: Due) {
+  if (!due) return {};
+  const d = londonToUtc(due.date, due.time);
+  return {
+    dueDate: { year: d.getUTCFullYear(), month: d.getUTCMonth() + 1, day: d.getUTCDate() },
+    dueTime: { hours: d.getUTCHours(), minutes: d.getUTCMinutes() },
+  };
+}
+
+export async function postAssignment(
+  token: string,
+  courseId: string,
+  opts: { title: string; description: string; fileId: string; kind: "assignment" | "material"; due: Due; draft: boolean; maxPoints: number },
+) {
+  const materials = [{ driveFile: { driveFile: { id: opts.fileId }, shareMode: "VIEW" } }];
+  if (opts.kind === "material") {
+    return g<{ alternateLink: string }>(token, `https://classroom.googleapis.com/v1/courses/${courseId}/courseWorkMaterials`, {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ title: opts.title, description: opts.description, materials, state: opts.draft ? "DRAFT" : "PUBLISHED" }),
+    });
+  }
+  return g<{ alternateLink: string }>(token, `https://classroom.googleapis.com/v1/courses/${courseId}/courseWork`, {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({
+      title: opts.title,
+      description: opts.description,
+      materials,
+      workType: "ASSIGNMENT",
+      state: opts.draft ? "DRAFT" : "PUBLISHED",
+      maxPoints: opts.maxPoints,
+      ...dueParts(opts.due),
+    }),
+  });
+}
+
+export async function scheduleMaterial(token: string, courseId: string, opts: { title: string; fileId: string; at: Date }) {
+  return g(token, `https://classroom.googleapis.com/v1/courses/${courseId}/courseWorkMaterials`, {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({
+      title: opts.title,
+      materials: [{ driveFile: { driveFile: { id: opts.fileId }, shareMode: "VIEW" } }],
+      state: "DRAFT",
+      scheduledTime: opts.at.toISOString(),
+    }),
+  });
+}

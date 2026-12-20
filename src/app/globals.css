@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #23439a;
+  --color-ink-hover: #1b3680;
+  --color-ink-soft: rgb(35 67 154 / 0.08);
+  --color-text: #15171c;
+  --color-text-2: #3d4452;
+  --color-text-3: #4a5160;
+  --color-muted: #5e6573;
+  --color-line: rgb(21 23 28 / 0.1);
+  --color-danger: #b42318;
+  --color-danger-ink: #8a1c13;
+  --color-warn-bg: #fff4e5;
+  --color-warn-ink: #6b3a00;
+  --color-page: #f7f7f8;
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+  --font-paper: Arial, Helvetica, sans-serif;
+  --radius-panel: 24px;
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-page);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 2px;
+  }
+
+  a {
+    color: var(--color-ink-hover);
+  }
+}
+
+.sw-root {
+  background:
+    radial-gradient(circle at 12px 12px, #c7cbd5 1.05px, transparent 1.55px) 0 0 / 24px 24px,
+    var(--color-page);
+}
+
+.sw-root.has-webgl {
+  background: transparent;
+}
+
+[data-glass] {
+  background: rgb(255 255 255 / 0.94);
+  box-shadow:
+    0 0 0 0.5px rgb(21 23 28 / 0.08),
+    0 1px 2px rgb(20 30 60 / 0.06),
+    0 10px 28px rgb(20 30 60 / 0.08);
+}
+
+.has-webgl [data-glass],
+.sw-menu.has-webgl [data-glass] {
+  background: transparent;
+  box-shadow: none;
+}
+
+.sw-menu {
+  background: rgb(248 249 251 / 0.97);
+  box-shadow:
+    0 0 0 0.5px rgb(21 23 28 / 0.16),
+    0 16px 40px rgb(20 30 60 / 0.22),
+    0 2px 6px rgb(20 30 60 / 0.08);
+}
+
+.sw-menu.has-webgl {
+  background: transparent;
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  [data-glass] {
+    background: #fff !important;
+  }
+}
+
+@media (prefers-contrast: more) {
+  [data-glass] {
+    background: #fff !important;
+    box-shadow: 0 0 0 1px rgb(21 23 28 / 0.5) !important;
+  }
+}
+
+.tracking-display {
+  letter-spacing: -0.03em;
+}
+
+.sw-press {
+  transition: transform 100ms ease-out, background-color 120ms ease-out;
+}
+
+.sw-press:active {
+  transform: scale(0.97);
+}
+
+@keyframes sw-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.sw-pop {
+  animation: sw-in 160ms cubic-bezier(0.2, 0.9, 0.3, 1);
+  transform-origin: var(--sw-origin, top left);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sw-pop {
+    animation: none;
+  }
+  .sw-press:active {
+    transform: none;
+  }
+}
+
+.paper-sheet {
+  font-family: var(--font-paper);
+  color: #111;
+  background: #fff;
+  border-radius: 4px;
+  box-shadow:
+    0 2px 6px rgb(20 30 60 / 0.08),
+    0 24px 60px rgb(20 30 60 / 0.14);
+}
+
+.answer-line {
+  border-bottom: 1px dotted #888;
+  height: 26px;
+}

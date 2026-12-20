@@ -1,0 +1,122 @@
+"use server";
+
+import { and, eq } from "drizzle-orm";
+import { revalidatePath } from "next/cache";
+import { headers } from "next/headers";
+import { redirect } from "next/navigation";
+import * as z from "zod/v4";
+import { auth } from "@/lib/auth";
+import { db } from "@/lib/db";
+import { creditRequest, departmentSettings, paper } from "@/lib/db/app-schema";
+import { invitation, member } from "@/lib/db/auth-schema";
+import { isDepartmentAdmin, requireTeacher, requireUser } from "@/lib/session";
+import type { FormState } from "./profile";
+
+function slugify(s: string) {
+  return `${s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40) || "dept"}-${crypto.randomUUID().slice(0, 6)}`;
+}
+
+export async function createDepartment(_: FormState, form: FormData): Promise<FormState> {
+  const { dept } = await requireTeacher();
+  if (dept) return { error: "You're already in a department." };
+  const p = z
+    .object({ name: z.string().trim().min(2, "Name the department, for example Business").max(60), schoolName: z.string().trim().max(120).optional() })
+    .safeParse({ name: form.get("name"), schoolName: (form.get("schoolName") as string) || undefined });
+  if (!p.success) return { error: p.error.issues[0]?.message ?? "Check the form" };
+  const org = await auth.api.createOrganization({ body: { name: p.data.name, slug: slugify(p.data.name) }, headers: await headers() });
+  if (!org) return { error: "We couldn't create the department." };
+  await db.insert(departmentSettings).values({ organizationId: org.id, schoolName: p.data.schoolName ?? null }).onConflictDoNothing();
+  revalidatePath("/department");
+  redirect("/department");
+}
+
+export async function inviteTeacher(_: FormState, form: FormData): Promise<FormState> {
+  const { user, dept } = await requireTeacher();
+  if (!dept) return { error: "Set up a department first." };
+  if (!(await isDepartmentAdmin(user.id, dept.org.id))) return { error: "Only department admins can invite colleagues." };
+  const emails = String(form.get("emails") ?? "")
+    .split(/[\s,;]+/)
+    .map((e) => e.trim().toLowerCase())
+    .filter((e) => /^\S+@\S+\.\S+$/.test(e))
+    .slice(0, 20);
+  if (!emails.length) return { error: "Enter at least one email address." };
+  const h = await headers();
+  const failed: string[] = [];
+  for (const email of emails) {
+    try {
+      await auth.api.createInvitation({ body: { email, role: "member", organizationId: dept.org.id, resend: true }, headers: h });
+    } catch {
+      failed.push(email);
+    }
+  }
+  revalidatePath("/department");
+  if (failed.length) return { error: `Couldn't invite ${failed.join(", ")}. They may already be in a department.` };
+  return { ok: true };
+}
+
+export async function cancelInvite(invitationId: string) {
+  await requireTeacher();
+  await auth.api.cancelInvitation({ body: { invitationId }, headers: await headers() });
+  revalidatePath("/department");
+}
+
+export async function removeTeacher(memberId: string) {
+  const { user, dept } = await requireTeacher();
+  if (!dept || !(await isDepartmentAdmin(user.id, dept.org.id))) return;
+  await auth.api.removeMember({ body: { memberIdOrEmail: memberId, organizationId: dept.org.id }, headers: await headers() });
+  revalidatePath("/department");
+}
+
+export async function makeAdmin(memberId: string) {
+  const { user, dept } = await requireTeacher();
+  if (!dept || !(await isDepartmentAdmin(user.id, dept.org.id))) return;
+  await db.update(member).set({ role: "admin" }).where(and(eq(member.id, memberId), eq(member.organizationId, dept.org.id)));
+  revalidatePath("/department");
+}
+
+export async function leaveDepartment() {
+  const { dept } = await requireTeacher();
+  if (!dept) return;
+  await auth.api.leaveOrganization({ body: { organizationId: dept.org.id }, headers: await headers() });
+  revalidatePath("/department");
+  redirect("/dashboard");
+}
+
+export async function acceptInvite(invitationId: string) {
+  const s = await requireUser();
+  const inv = (await db.select().from(invitation).where(eq(invitation.id, invitationId)).limit(1))[0];
+  if (!inv) redirect("/dashboard");
+  await auth.api.acceptInvitation({ body: { invitationId }, headers: await headers() });
+  await db.update(paper).set({ organizationId: inv.organizationId }).where(eq(paper.userId, s.user.id));
+  redirect("/dashboard");
+}
+
+export async function setMemberLimit(userId: string, delta: number) {
+  const { user, dept } = await requireTeacher();
+  if (!dept || !(await isDepartmentAdmin(user.id, dept.org.id))) return;
+  const s = (await db.select().from(departmentSettings).where(eq(departmentSettings.organizationId, dept.org.id)).limit(1))[0];
+  const pool = s?.creditsPerTerm ?? 1200;
+  const limits = { ...(s?.memberLimits ?? {}) };
+  limits[userId] = Math.max(0, Math.min(pool, (limits[userId] ?? pool) + delta));
+  await db.insert(departmentSettings).values({ organizationId: dept.org.id, memberLimits: limits }).onConflictDoUpdate({ target: departmentSettings.organizationId, set: { memberLimits: limits } });
+  revalidatePath("/department/credits");
+}
+
+export async function requestCredits(_: FormState, form: FormData): Promise<FormState> {
+  const { user, dept } = await requireTeacher();
+  if (!dept) return { error: "You're not in a department." };
+  const amount = Math.max(10, Math.min(500, Number(form.get("amount") ?? 50)));
+  await db.insert(creditRequest).values({ organizationId: dept.org.id, userId: user.id, amount, reason: String(form.get("reason") ?? "").slice(0, 300) || null });
+  revalidatePath("/department/credits");
+  return { ok: true };
+}
+
+export async function answerRequest(id: string, approve: boolean) {
+  const { user, dept } = await requireTeacher();
+  if (!dept || !(await isDepartmentAdmin(user.id, dept.org.id))) return;
+  const r = (await db.select().from(creditRequest).where(and(eq(creditRequest.id, id), eq(creditRequest.organizationId, dept.org.id))).limit(1))[0];
+  if (!r || r.status !== "open") return;
+  await db.update(creditRequest).set({ status: approve ? "approved" : "declined" }).where(eq(creditRequest.id, id));
+  if (approve) await setMemberLimit(r.userId, r.amount);
+  revalidatePath("/department/credits");
+}

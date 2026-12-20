@@ -1,0 +1,79 @@
+import type { Metadata } from "next";
+import { redirect } from "next/navigation";
+import { cancelPro, pauseForSummer, undoCancel } from "@/app/actions/billing";
+import { Button, ButtonLink } from "@/components/ui/button";
+import { Panel } from "@/components/ui/panel";
+import { Popup } from "@/components/ui/popup";
+import { getPlan } from "@/lib/credits";
+import { requireTeacher } from "@/lib/session";
+
+export const metadata: Metadata = { title: "Cancel Pro" };
+
+export default async function CancelPage({ searchParams }: { searchParams: Promise<{ done?: string }> }) {
+  const { done } = await searchParams;
+  const { user, dept } = await requireTeacher();
+  const plan = await getPlan(user.id, dept?.org.id);
+  if (plan.plan !== "pro" && !done) redirect("/plans");
+  const until = plan.periodEnd?.toLocaleDateString("en-GB", { day: "numeric", month: "long" }) ?? "the end of this period";
+  if (done) {
+    return (
+      <Panel as="main" role="status" className="mx-auto flex max-w-[560px] flex-col gap-4 p-8">
+        <h1 className="m-0 text-[30px] font-[680] tracking-[-0.03em]">Pro is cancelled</h1>
+        <p className="m-0 text-text-2">You keep Pro until {until}. Stripe will email you a confirmation.</p>
+        <div className="flex gap-2">
+          <ButtonLink href="/dashboard">Back to your classes</ButtonLink>
+          <form action={undoCancel}>
+            <Button type="submit" variant="ghost">
+              Undo
+            </Button>
+          </form>
+        </div>
+      </Panel>
+    );
+  }
+  return (
+    <Panel as="main" className="mx-auto flex max-w-[560px] flex-col gap-5 p-8">
+      <div>
+        <h1 className="m-0 text-[30px] font-[680] tracking-[-0.03em]">Cancel Setwise Pro</h1>
+        <p className="m-0 mt-2 text-text-2">Pro stays on until {until}. After that you move to the free plan and you won't be charged again.</p>
+      </div>
+      <ul className="m-0 flex list-none flex-col gap-2 p-0">
+        <li>✓ Your papers, classes and templates stay. You can open, edit and download them on Free.</li>
+        <li>✓ You'll make fewer new papers each week.</li>
+        <li>✓ You can come back to Pro whenever you like.</li>
+      </ul>
+      <div className="flex flex-wrap items-center gap-3 rounded-2xl p-4 shadow-[inset_0_0_0_1px_rgb(21_23_28/0.12)]">
+        <span className="min-w-60 flex-1 text-sm text-text-2">Only need a break? Pause Pro over the summer holidays instead, until September.</span>
+        <form action={pauseForSummer}>
+          <Button type="submit" variant="quiet" size="sm">
+            Pause instead
+          </Button>
+        </form>
+      </div>
+      <form action={cancelPro} className="flex flex-col gap-4">
+        <Popup
+          label="Why are you leaving? Optional"
+          name="reason"
+          defaultValue=""
+          placeholder="Choose a reason"
+          options={[
+            { value: "too_expensive", label: "Too expensive" },
+            { value: "unused", label: "Not using it enough" },
+            { value: "switched_service", label: "Moving to another tool" },
+            { value: "low_quality", label: "Papers needed too much fixing" },
+            { value: "missing_features", label: "Missing something I need" },
+            { value: "other", label: "Something else" },
+          ]}
+        />
+        <div className="flex flex-wrap justify-end gap-2">
+          <ButtonLink href="/plans" variant="ghost">
+            Keep Pro
+          </ButtonLink>
+          <Button type="submit" variant="danger">
+            Cancel Pro
+          </Button>
+        </div>
+      </form>
+    </Panel>
+  );
+}

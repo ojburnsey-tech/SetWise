@@ -1,0 +1,212 @@
+"use client";
+
+import Link from "next/link";
+import { useActionState, useState } from "react";
+import { createPaper } from "@/app/actions/papers";
+import { Button, ButtonLink } from "@/components/ui/button";
+import { Check, Field, Input, Notice, Textarea } from "@/components/ui/field";
+import { Popup } from "@/components/ui/popup";
+import { Segmented } from "@/components/ui/segmented";
+import { KIND_CREDITS, type PaperKind } from "@/lib/papers/types";
+
+type UnitLite = { code: string; name: string; level: string; topics: string[]; examMarks: number; examMinutes: number };
+type Props = {
+  classes: { id: string; name: string; subjectLevel: string; topics: string[] }[];
+  templates: { id: string; name: string }[];
+  subjects: { id: string; board: string; name: string; units: UnitLite[] }[];
+  initialClass?: string;
+  defaultSubjectLevel: string;
+  welcome: boolean;
+  remaining: number;
+  defaultTemplate: string;
+};
+
+const PRESETS: Record<PaperKind, { marks: number; minutes: number }> = {
+  quiz: { marks: 10, minutes: 10 },
+  "class-test": { marks: 40, minutes: 30 },
+  booklet: { marks: 60, minutes: 60 },
+  mock: { marks: 80, minutes: 90 },
+};
+
+function fmt(iso: string) {
+  const d = new Date(iso);
+  return d.toLocaleString("en-GB", { weekday: "long", hour: "numeric", minute: "2-digit" });
+}
+
+export function CreateForm(p: Props) {
+  const [state, action, pending] = useActionState(createPaper, undefined);
+  const startClass = p.classes.find((c) => c.id === p.initialClass);
+  const [classId, setClassId] = useState(startClass?.id ?? "none");
+  const cls = p.classes.find((c) => c.id === classId);
+  const [sl, setSl] = useState(cls?.subjectLevel ?? p.defaultSubjectLevel);
+  const [subjectId, level] = sl.split(":");
+  const units = p.subjects.find((s) => s.id === subjectId)?.units.filter((u) => u.level === level) ?? [];
+  const coveredUnit = cls ? units.find((u) => u.topics.some((t) => cls.topics.includes(t))) : undefined;
+  const [unitCode, setUnitCode] = useState(coveredUnit?.code ?? units[0]?.code ?? "");
+  const unit = units.find((u) => u.code === unitCode) ?? units[0];
+  const [topics, setTopics] = useState<Set<string>>(() => {
+    const fromClass = cls ? unit?.topics.filter((t) => cls.topics.includes(t)) : [];
+    return new Set(fromClass?.length ? fromClass : (unit?.topics.slice(0, 2) ?? []));
+  });
+  const [kind, setKind] = useState<PaperKind>(p.welcome ? "quiz" : "class-test");
+  const preset = kind === "mock" && unit ? { marks: unit.examMarks, minutes: unit.examMinutes } : PRESETS[kind];
+  const [marks, setMarks] = useState(preset.marks);
+  const [minutes, setMinutes] = useState(preset.minutes);
+  const cost = KIND_CREDITS[kind];
+
+  function chooseClass(id: string) {
+    setClassId(id);
+    const c = p.classes.find((x) => x.id === id);
+    if (c) {
+      setSl(c.subjectLevel);
+      const [s, l] = c.subjectLevel.split(":");
+      const us = p.subjects.find((x) => x.id === s)?.units.filter((u) => u.level === l) ?? [];
+      const u = us.find((x) => x.topics.some((t) => c.topics.includes(t))) ?? us[0];
+      setUnitCode(u?.code ?? "");
+      const t = u?.topics.filter((x) => c.topics.includes(x)) ?? [];
+      setTopics(new Set(t.length ? t : u?.topics.slice(0, 2)));
+    }
+  }
+
+  function chooseUnit(code: string) {
+    setUnitCode(code);
+    const u = units.find((x) => x.code === code);
+    const t = cls ? u?.topics.filter((x) => cls.topics.includes(x)) ?? [] : [];
+    setTopics(new Set(t.length ? t : u?.topics.slice(0, 2)));
+  }
+
+  function chooseKind(k: string) {
+    const kk = k as PaperKind;
+    setKind(kk);
+    const pr = kk === "mock" && unit ? { marks: unit.examMarks, minutes: unit.examMinutes } : PRESETS[kk];
+    setMarks(pr.marks);
+    setMinutes(pr.minutes);
+  }
+
+  function toggle(t: string, on: boolean) {
+    const n = new Set(topics);
+    if (on) n.add(t);
+    else n.delete(t);
+    setTopics(n);
+  }
+
+  if (state?.limit) {
+    return (
+      <div className="flex flex-col gap-4">
+        <h2 className="m-0 text-[24px] font-[680] tracking-[-0.025em]">You've used your allowance for now</h2>
+        <p className="m-0 text-text-2">
+          This paper needs {state.limit.cost} credit{state.limit.cost === 1 ? "" : "s"} and you have {state.limit.remaining} left. More frees up on {fmt(state.limit.resetsAt)}.
+        </p>
+        <div className="flex flex-col gap-2">
+          {state.limit.remaining >= 1 ? (
+            <button type="button" onClick={() => chooseKind("quiz")} className="rounded-2xl p-4 text-left shadow-[inset_0_0_0_1px_rgb(21_23_28/0.12)] hover:bg-ink-soft">
+              <span className="block font-semibold">Make a shorter quiz now</span>
+              <span className="text-sm text-text-2">A 10-mark quiz on the same topics uses 1 credit.</span>
+            </button>
+          ) : null}
+          {state.limit.plan === "free" ? (
+            <Link href="/plans" className="rounded-2xl p-4 text-text no-underline shadow-[inset_0_0_0_1px_rgb(21_23_28/0.12)] hover:bg-ink-soft">
+              <span className="block font-semibold">Move to Pro for more each week</span>
+              <span className="text-sm text-text-2">£7.99 a month. Cancel in two clicks.</span>
+            </Link>
+          ) : null}
+        </div>
+        <p className="m-0 text-[13px] text-text-3">Opening, editing and downloading papers never counts towards your allowance.</p>
+        <div>
+          <ButtonLink href="/dashboard" variant="ghost">
+            Not now
+          </ButtonLink>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <form action={action} className="flex flex-col gap-6">
+      {state?.error ? <Notice tone="danger">{state.error}</Notice> : null}
+      <section className="grid gap-4 sm:grid-cols-2">
+        <Popup
+          label="Who it's for"
+          name="classId"
+          value={classId}
+          onChange={chooseClass}
+          options={[{ value: "none", label: "No particular class" }, ...(p.classes.length ? (["-"] as const) : []), ...p.classes.map((c) => ({ value: c.id, label: c.name }))]}
+        />
+        <Popup
+          label="Subject and level"
+          name="subjectLevel"
+          value={sl}
+          onChange={(v) => {
+            setSl(v);
+            const [s, l] = v.split(":");
+            const us = p.subjects.find((x) => x.id === s)?.units.filter((u) => u.level === l) ?? [];
+            setUnitCode(us[0]?.code ?? "");
+            setTopics(new Set(us[0]?.topics.slice(0, 2)));
+          }}
+          options={p.subjects.flatMap((s) => (["AS", "A2"] as const).map((l) => ({ value: `${s.id}:${l}`, label: `${s.board} ${s.name} ${l}` })))}
+        />
+      </section>
+
+      <section className="flex flex-col gap-3">
+        <Popup label="Unit" name="unit" value={unit?.code ?? ""} onChange={chooseUnit} options={units.map((u) => ({ value: u.code, label: `Unit ${u.code}: ${u.name}` }))} />
+        <fieldset className="m-0 border-0 p-0">
+          <legend className="mb-2 text-sm font-semibold">
+            Topics to test {cls ? <span className="font-normal text-text-3">· ticked from what {cls.name} has covered</span> : null}
+          </legend>
+          <div className="grid gap-2 sm:grid-cols-2">
+            {unit?.topics.map((t) => (
+              <Check key={t} name="topics" value={t} checked={topics.has(t)} onChange={(e) => toggle(t, e.target.checked)} label={t} />
+            ))}
+          </div>
+        </fieldset>
+      </section>
+
+      <section className="flex flex-col gap-3">
+        <span className="text-sm font-semibold">What to make</span>
+        <Segmented
+          label="What to make"
+          name="kind"
+          value={kind}
+          onChange={chooseKind}
+          options={[
+            { value: "quiz", label: "Quiz" },
+            { value: "class-test", label: "Class test" },
+            { value: "booklet", label: "Booklet" },
+            { value: "mock", label: "Full mock" },
+          ]}
+        />
+        <div className="grid gap-4 sm:grid-cols-2">
+          <Field label="Total marks" htmlFor="marks">
+            <Input id="marks" name="marks" type="number" min={5} max={120} value={marks} onChange={(e) => setMarks(Number(e.target.value))} />
+          </Field>
+          <Field label="Time in minutes" htmlFor="minutes">
+            <Input id="minutes" name="minutes" type="number" min={5} max={180} value={minutes} onChange={(e) => setMinutes(Number(e.target.value))} />
+          </Field>
+        </div>
+      </section>
+
+      <details className="rounded-2xl p-4 shadow-[inset_0_0_0_1px_rgb(21_23_28/0.1)]">
+        <summary className="cursor-pointer font-semibold">More options</summary>
+        <div className="mt-4 flex flex-col gap-4">
+          <Field label="Title" hint="Optional" htmlFor="title">
+            <Input id="title" name="title" placeholder="We'll name it from the topics" />
+          </Field>
+          <Popup label="Template" name="templateId" defaultValue={p.defaultTemplate} options={p.templates.map((t) => ({ value: t.id, label: t.name }))} />
+          <Field label="Anything else?" hint="Optional" htmlFor="focus">
+            <Textarea id="focus" name="focus" rows={3} placeholder="For example: include one break-even calculation, and keep the case study about a café" />
+          </Field>
+          <Check name="includeModelAnswers" defaultChecked label="Include model answers in the mark scheme" />
+        </div>
+      </details>
+
+      <div className="flex flex-wrap items-center justify-between gap-3 border-t border-line pt-5">
+        <span className="text-sm text-text-2">
+          Uses {cost} credit{cost === 1 ? "" : "s"} · you have {p.remaining} left
+        </span>
+        <Button type="submit" size="lg" disabled={pending || topics.size === 0}>
+          {pending ? "Starting…" : "Write my paper"}
+        </Button>
+      </div>
+    </form>
+  );
+}

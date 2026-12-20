@@ -1,1 +1,142 @@
-# SetWise
+# Setwise
+
+Class tests that look like the real exam. Setwise writes original CCEA-style class tests, quizzes, revision booklets and mock papers, with full mark schemes, for A-level Business teachers in Northern Ireland.
+
+## What works
+
+- **Sign in** with an email link, Google or Microsoft. New teachers go through a two-step onboarding.
+- **Classes**: year group, level, pupil count and topics covered, with no pupil names. Tick topics as you teach them. New school year: move classes up or archive them.
+- **Making papers** with Claude: honest progress (planning, each question, mark scheme, checking), then review. Remake one question easier, harder or reworded, edit wording, report a problem (remade free), version history, and Version B papers.
+- **Mark schemes** with levels for extended answers, plus optional model answers.
+- **Downloads**: exam-style PDF and editable Word files, for the paper, the mark scheme or both, with an enlarged copy for access arrangements.
+- **Templates**: 32 slots with Minimal built in, plus your own (fonts and colours).
+- **School branding**: name and crest on papers.
+- **Google Classroom**: post a paper as an assignment or material. The mark scheme can be scheduled to appear after the due date.
+- **Departments** (Better Auth organisations): invites, roles, a shared library, a shared credit pool for the term, per-teacher limits and requests for more.
+- **Payments** with Stripe: Free, Pro and School plans. Cancel in two clicks, pause over the summer, and a customer portal for cards and receipts.
+- **Limits**: a 5-hour window and a weekly allowance, or the department's term pool. Credits are refunded automatically if a paper fails.
+- **Account**: settings, download everything (zip of PDFs, Word files and CSVs) and delete your account.
+- **Search** (⌘K), What's new, error pages, an admin dashboard (AI cost per paper and question reports) and phone layouts.
+- **SEO and AI search**: static marketing pages, a sitemap, robots.txt, `llms.txt`, JSON-LD (Organization, SoftwareApplication, FAQPage) and a generated share image.
+
+## Stack
+
+| Part | Choice | Why |
+| --- | --- | --- |
+| Framework | Next.js 16 (App Router, Cache Components) | One codebase for the marketing site and the app. Marketing pages are pre-rendered static HTML, which is the best case for Google and AI search. |
+| Language | TypeScript | One language from database to UI. |
+| Database | Postgres with Drizzle ORM | Standard SQL that runs on any host (Neon, Supabase, RDS). Locally it uses PGlite, so you need no database to start. |
+| Sign-in | Better Auth | Open source, self-hosted, with email links, Google, Microsoft and departments built in. |
+| AI | Anthropic API (`claude-sonnet-5-5`) | Structured output for papers and prompt caching to keep costs down. |
+| Files | `@react-pdf/renderer` and `docx` | Pure JavaScript, so they run on serverless hosts. |
+| Payments | Stripe | Checkout, customer portal and webhooks. |
+| Email | Resend | Sign-in links, invites and "paper ready" emails. |
+| Styling | Tailwind CSS 4 and a WebGL glass engine | The real refractive glass from the design mock-up, with a moving dot background. It falls back to plain panels without WebGL and respects reduced motion. |
+
+## Run it locally
+
+Use Node 20.9 or later.
+
+```bash
+npm install
+cp .env.example .env.local
+npm run dev
+```
+
+Open http://localhost:3000. With no other settings:
+
+- **Database**: PGlite stores data in `.data/pglite`, and migrations run on start.
+- **Email**: nothing is sent. Sign-in links are printed in the terminal and shown on the "Check your email" page.
+- **AI**: with the dummy key, Setwise runs in **demo mode**. It writes realistic sample papers, without calling Claude, so you can try every screen. Each paper is labelled as a demo.
+- **Google, Microsoft and Stripe**: their buttons are hidden or disabled until you add keys.
+
+## Settings
+
+Copy `.env.example` to `.env.local` and fill in what you need.
+
+| Setting | What it's for |
+| --- | --- |
+| `BETTER_AUTH_SECRET` | A long random string. Generate one with `openssl rand -hex 32`. |
+| `BETTER_AUTH_URL`, `NEXT_PUBLIC_APP_URL` | The site address, such as `https://setwise.co.uk` |
+| `NEXT_PUBLIC_SUPPORT_EMAIL`, `NEXT_PUBLIC_SCHOOLS_EMAIL` | Shown on the help, about and plans pages, and in the organisation schema. Leave blank to hide |
+| `GOOGLE_SITE_VERIFICATION`, `BING_SITE_VERIFICATION` | Codes from Google Search Console and Bing Webmaster Tools, added as meta tags |
+| `DATABASE_URL` | A Postgres connection string. Leave it empty locally to use PGlite. Production needs it. |
+| `ANTHROPIC_API_KEY` | A real key turns off demo mode. |
+| `ANTHROPIC_MODEL` | Defaults to `claude-sonnet-5-5` |
+| `RESEND_API_KEY`, `EMAIL_FROM` | Real emails. The sending domain must be verified in Resend. |
+| `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` | Google sign-in and Google Classroom |
+| `MICROSOFT_CLIENT_ID`, `MICROSOFT_CLIENT_SECRET`, `MICROSOFT_TENANT_ID` | Microsoft sign-in (`common` allows any school) |
+| `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `STRIPE_PRICE_PRO`, `STRIPE_PRICE_SCHOOL_SEAT` | Payments |
+| `ADMIN_EMAILS` | Comma-separated emails that can open `/admin` |
+
+### Google (sign-in and Classroom)
+
+1. In Google Cloud Console, create a project and an OAuth client of type **Web application**.
+2. Add the redirect URI `https://YOUR-SITE/api/auth/callback/google`, and `http://localhost:3000/api/auth/callback/google` for local testing.
+3. Turn on the **Google Classroom API** and the **Google Drive API**.
+4. On the consent screen, add the scopes `classroom.courses.readonly`, `classroom.coursework.students`, `classroom.courseworkmaterials` and `drive.file`. The Classroom scopes are sensitive, so Google must verify the app before anyone outside your test users can connect Classroom. Start verification early.
+5. C2k schools may also need their Google admin to allow the app.
+
+### Microsoft
+
+Register an app in Microsoft Entra ID. Use a redirect URI of `https://YOUR-SITE/api/auth/callback/microsoft`, create a client secret, and allow accounts in any organisational directory.
+
+### Stripe
+
+1. Create two recurring prices: **Pro** at £7.99 a month, and **School seat** at £5 a month per teacher.
+2. Put their price IDs in `STRIPE_PRICE_PRO` and `STRIPE_PRICE_SCHOOL_SEAT`.
+3. Add a webhook to `https://YOUR-SITE/api/stripe/webhook` with these events: `checkout.session.completed` and `customer.subscription.created`, `updated`, `deleted`, `paused` and `resumed`.
+4. Turn on the customer portal, and Stripe's emailed receipts and renewal reminders.
+
+## Deploy
+
+Vercel is the simplest option, but any Node host works.
+
+1. Create a Postgres database (Neon has a free tier) and set `DATABASE_URL`.
+2. Run the migrations against it: `DATABASE_URL=... npm run db:migrate`.
+3. Import the repo into Vercel and add the settings above.
+4. Make sure function timeouts allow 300 seconds. Paper writing runs after the response and can take up to two minutes.
+
+## Database changes
+
+Change `src/lib/db/app-schema.ts`, then run:
+
+```bash
+npm run db:generate
+npm run db:migrate
+```
+
+Locally, PGlite applies new migrations when the server starts.
+
+## Checks
+
+```bash
+npm run typecheck
+npm run lint
+npm test
+npm run build
+```
+
+## Before launch
+
+- **Legal**: have a solicitor review the privacy notice and terms. Placeholders are marked in square brackets. Check the cancel flow against the UK subscription rules once the final guidance is out.
+- **Claims to confirm**: that papers aren't used to train AI (true of the Anthropic API by default), the School price, and VAT registration.
+- **Background jobs**: paper writing uses `after()`, which is best-effort. A paper that stops part-way is marked as failed after 4 minutes and its credits are returned. At scale, move generation to a durable queue.
+- **Google verification**: needed for the Classroom scopes, as above.
+- **Email deliverability**: verify your domain in Resend. School filters hold mail from new senders.
+
+## Project layout
+
+```
+src/app/(marketing)   public pages: home, pricing, help, CCEA Business, legal
+src/app/(auth)        sign-in, check email, onboarding, invites
+src/app/(app)         the signed-in app
+src/app/actions       server actions
+src/app/api           auth, paper status and files, search, export, Stripe webhook
+src/lib/ai            prompts, Claude calls, demo papers, the generation pipeline
+src/lib/export        PDF and Word rendering
+src/lib/glass         the WebGL glass engine
+src/lib/db            Drizzle schema (auth and app tables)
+drizzle/              SQL migrations
+assets/fonts          paper fonts (Inter, Atkinson Hyperlegible, Lora; SIL Open Font Licence)
+```

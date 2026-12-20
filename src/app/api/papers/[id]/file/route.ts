@@ -1,0 +1,45 @@
+import { headers } from "next/headers";
+import { auth } from "@/lib/auth";
+import { renderDocx } from "@/lib/export/docx";
+import { renderPdf } from "@/lib/export/pdf";
+import { getBranding, getPaperFor, resolveTemplate } from "@/lib/queries";
+import { getDepartment } from "@/lib/session";
+
+export const maxDuration = 60;
+
+function safeName(s: string) {
+  return s.replace(/[^A-Za-z0-9 ._-]+/g, "").trim().slice(0, 80) || "Setwise paper";
+}
+
+export async function GET(req: Request, ctx: { params: Promise<{ id: string }> }) {
+  const { id } = await ctx.params;
+  const s = await auth.api.getSession({ headers: await headers() });
+  if (!s) return new Response("Sign in first", { status: 401 });
+  const dept = await getDepartment(s.user.id);
+  const { paper: p, owner } = await getPaperFor(id, s.user.id, dept?.org.id);
+  if (!p.content) return new Response("Not ready", { status: 409 });
+  const url = new URL(req.url);
+  const format = url.searchParams.get("format") === "docx" ? "docx" : "pdf";
+  const whatParam = url.searchParams.get("what");
+  let what: "paper" | "markscheme" | "both" = whatParam === "markscheme" ? "markscheme" : whatParam === "both" ? "both" : "paper";
+  if (!owner && p.hideMarkSchemeUntil && p.hideMarkSchemeUntil > new Date()) what = "paper";
+  const enlarged = url.searchParams.get("large") === "1";
+  const style = await resolveTemplate(p.templateId, p.userId);
+  const branding = (await getBranding(p.userId, p.organizationId)) ?? undefined;
+  const opts = { content: { ...p.content, title: p.title }, style, branding, levelLabel: p.request.level, subjectLabel: "Business Studies", enlarged, what };
+  const base = `${safeName(p.title)}${p.variant !== "A" ? ` Version ${p.variant}` : ""}${what === "markscheme" ? " mark scheme" : what === "both" ? " with mark scheme" : ""}${enlarged ? " enlarged" : ""}`;
+  if (format === "docx") {
+    const buf = await renderDocx(opts);
+    return new Response(new Uint8Array(buf), {
+      headers: {
+        "content-type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "content-disposition": `attachment; filename="${base}.docx"`,
+        "cache-control": "private, no-store",
+      },
+    });
+  }
+  const buf = await renderPdf(opts);
+  return new Response(new Uint8Array(buf), {
+    headers: { "content-type": "application/pdf", "content-disposition": `attachment; filename="${base}.pdf"`, "cache-control": "private, no-store" },
+  });
+}
