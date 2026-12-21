@@ -9,6 +9,7 @@ import { auth } from "@/lib/auth";
 import { db } from "@/lib/db";
 import { creditRequest, departmentSettings, paper } from "@/lib/db/app-schema";
 import { invitation, member } from "@/lib/db/auth-schema";
+import { seatsFor, seatsMessage } from "@/lib/seats";
 import { isDepartmentAdmin, requireTeacher, requireUser } from "@/lib/session";
 import type { FormState } from "./profile";
 
@@ -40,6 +41,16 @@ export async function inviteTeacher(_: FormState, form: FormData): Promise<FormS
     .filter((e) => /^\S+@\S+\.\S+$/.test(e))
     .slice(0, 20);
   if (!emails.length) return { error: "Enter at least one email address." };
+  const seats = await seatsFor(dept.org.id);
+  if (seats) {
+    const open = await db
+      .select({ email: invitation.email })
+      .from(invitation)
+      .where(and(eq(invitation.organizationId, dept.org.id), eq(invitation.status, "pending")));
+    const reinvites = new Set(open.map((o) => o.email.toLowerCase()));
+    const needed = emails.filter((e) => !reinvites.has(e)).length;
+    if (needed > seats.free) return { error: seatsMessage(seats) };
+  }
   const h = await headers();
   const failed: string[] = [];
   for (const email of emails) {
@@ -86,6 +97,8 @@ export async function acceptInvite(invitationId: string) {
   const s = await requireUser();
   const inv = (await db.select().from(invitation).where(eq(invitation.id, invitationId)).limit(1))[0];
   if (!inv) redirect("/dashboard");
+  const seats = await seatsFor(inv.organizationId);
+  if (seats && seats.members >= seats.seats) redirect(`/invite/${invitationId}`);
   await auth.api.acceptInvitation({ body: { invitationId }, headers: await headers() });
   await db.update(paper).set({ organizationId: inv.organizationId }).where(eq(paper.userId, s.user.id));
   redirect("/dashboard");

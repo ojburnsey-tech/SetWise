@@ -1,3 +1,4 @@
+import { mkdirSync } from "node:fs";
 import { drizzle as drizzlePg } from "drizzle-orm/node-postgres";
 import { drizzle as drizzlePglite } from "drizzle-orm/pglite";
 import { PGlite } from "@electric-sql/pglite";
@@ -26,7 +27,9 @@ function create(): DB {
   if (process.env.NODE_ENV === "production" && process.env.SETWISE_ALLOW_PGLITE !== "1") {
     throw new Error("DATABASE_URL is not set");
   }
-  const client = new PGlite(process.env.PGLITE_DIR ?? ".data/pglite");
+  const dir = process.env.PGLITE_DIR ?? ".data/pglite";
+  mkdirSync(dir, { recursive: true });
+  const client = new PGlite(dir);
   const db = drizzlePglite(client, { schema });
   holder.usingPglite = true;
   holder.ready = (async () => {

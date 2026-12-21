@@ -68,6 +68,7 @@ Copy `.env.example` to `.env.local` and fill in what you need.
 | `MICROSOFT_CLIENT_ID`, `MICROSOFT_CLIENT_SECRET`, `MICROSOFT_TENANT_ID` | Microsoft sign-in (`common` allows any school) |
 | `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `STRIPE_PRICE_PRO`, `STRIPE_PRICE_SCHOOL_SEAT` | Payments |
 | `ADMIN_EMAILS` | Comma-separated emails that can open `/admin` |
+| `CRON_SECRET` | A long random string. Vercel sends it to `/api/cron/stalled`, which returns credits for papers that stopped part-way |
 
 ### Google (sign-in and Classroom)
 
@@ -84,7 +85,7 @@ Register an app in Microsoft Entra ID. Use a redirect URI of `https://YOUR-SITE/
 ### Stripe
 
 1. Create two recurring prices: **Pro** at £7.99 a month, and **School seat** at £5 a month per teacher.
-2. Put their price IDs in `STRIPE_PRICE_PRO` and `STRIPE_PRICE_SCHOOL_SEAT`.
+2. Put their price IDs in `STRIPE_PRICE_PRO` and `STRIPE_PRICE_SCHOOL_SEAT`. A department can't have more teachers, counting pending invites, than the seats it pays for.
 3. Add a webhook to `https://YOUR-SITE/api/stripe/webhook` with these events: `checkout.session.completed` and `customer.subscription.created`, `updated`, `deleted`, `paused` and `resumed`.
 4. Turn on the customer portal, and Stripe's emailed receipts and renewal reminders.
 
@@ -96,6 +97,7 @@ Vercel is the simplest option, but any Node host works.
 2. Run the migrations against it: `DATABASE_URL=... npm run db:migrate`.
 3. Import the repo into Vercel and add the settings above.
 4. Make sure function timeouts allow 300 seconds. Paper writing runs after the response and can take up to two minutes.
+5. Set `CRON_SECRET`. `vercel.json` runs the stalled-paper sweep once a day, which works on the Hobby plan. On Pro, change the schedule to every 10 minutes.
 
 ## Database changes
 
@@ -121,7 +123,7 @@ npm run build
 
 - **Legal**: have a solicitor review the privacy notice and terms. Placeholders are marked in square brackets. Check the cancel flow against the UK subscription rules once the final guidance is out.
 - **Claims to confirm**: that papers aren't used to train AI (true of the Anthropic API by default), the School price, and VAT registration.
-- **Background jobs**: paper writing uses `after()`, which is best-effort. A paper that stops part-way is marked as failed after 4 minutes and its credits are returned. At scale, move generation to a durable queue.
+- **Background jobs**: paper writing uses `after()`, which is best-effort. A paper that stops part-way is marked as failed after 4 minutes and its credits are returned, either when its page checks progress or when the daily sweep runs. At scale, move generation to a durable queue.
 - **Google verification**: needed for the Classroom scopes, as above.
 - **Email deliverability**: verify your domain in Resend. School filters hold mail from new senders.
 

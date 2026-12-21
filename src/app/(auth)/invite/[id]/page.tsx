@@ -10,6 +10,7 @@ import { db } from "@/lib/db";
 import { departmentSettings } from "@/lib/db/app-schema";
 import { invitation, organization, user as userTable } from "@/lib/db/auth-schema";
 import { getPlan } from "@/lib/credits";
+import { seatsFor } from "@/lib/seats";
 import { getDepartment, getSession } from "@/lib/session";
 
 export const metadata: Metadata = { title: "Join your department", robots: { index: false } };
@@ -95,6 +96,17 @@ async function Body({ params }: { params: Promise<{ id: string }> }) {
       <>
         {heading}
         <Notice>You're already in {already.org.name}. Leave it first from the Department page.</Notice>
+      </>
+    );
+  }
+  const seats = await seatsFor(row.org.id);
+  if (seats && seats.members >= seats.seats) {
+    return (
+      <>
+        {heading}
+        <Notice>
+          All {seats.seats} of the department's seats are in use. Ask {inviter} to add a seat from Plans, then open this invite again.
+        </Notice>
       </>
     );
   }
