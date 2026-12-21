@@ -59,6 +59,8 @@ export const CCEA_BUSINESS: ExamProfile = {
       content: {
         "Enterprise and entrepreneurship": "Business enterprise; factors of production; motives for becoming an entrepreneur; traits of successful entrepreneurs, such as determination, innovation and calculated risk-taking.",
         "Central purpose of business activity": "Adding value and how it is achieved; cost advantage and differentiation advantage; ways to gain competitive advantage.",
+        "Forms of business ownership": "Sole traders, partnerships, private and public limited companies, franchises and social enterprises, including charities and the voluntary sector; the issues, benefits and drawbacks of each.",
+        "Stakeholder groups": "Owners, staff, suppliers, customers, creditors, lenders, pressure groups, local communities and government; what each wants from a business; how businesses and stakeholders use social media.",
         "Markets and market forces": "Consumer, capital goods and labour markets; mass and niche markets; market share and product differentiation; demand and supply, and simple demand and supply curves.",
         "Quality management": "Meaning of quality; total quality management, quality assurance, quality control and ISO 9000; the case for a quality policy; benefits and drawbacks of each approach.",
         "Productivity and investment": "Job, batch, flow, cell and lean production; productivity and what affects it; investment, innovation and research and development; centralised and decentralised, tall and flat structures; outsourcing.",
@@ -88,6 +90,7 @@ export const CCEA_BUSINESS: ExamProfile = {
         "Break-even analysis": "Break-even point, margin of safety, contribution and output for a target profit; break-even charts; effects of changes in price or costs; how useful the technique is.",
         "Cash flow": "Cash and profit; cash flow forecasts; controlling and improving cash flow, with short-term and long-term consequences.",
         Budgeting: "Fixed and flexible budgets; the role of budgets in decisions; difficulties in preparing budgets; benefits and drawbacks.",
+        "Financial statements": "A sole trader's income statement and statement of financial position; assets and liabilities; ROCE, net profit margin, current ratio and gearing; judging performance from ratios; how useful final accounts are.",
       },
     },
     "A2 1": {
@@ -105,9 +108,11 @@ export const CCEA_BUSINESS: ExamProfile = {
       content: {
         "Business objectives": "Mission statements, aims and objectives; survival, growth, profitability and non-financial objectives; internal and external influences; short-term and long-term objectives, and conflicts between them.",
         "Organisational culture": "Why culture matters; Handy's model; Hofstede's Multi-Focus Model; what influences culture and how it changes.",
+        "Stakeholder objectives": "Conflicting stakeholder objectives; how stakeholders influence business objectives; strategies for dealing with conflict between them.",
         Communication: "Channels and how to choose them; barriers; the effect of technology on communication.",
         "Economies and diseconomies of scale": "Internal and external economies and diseconomies; what growth means for investment and productivity.",
         "Business strategy and planning": "Business plans; SWOT and PESTEL; Ansoff and Boston matrices; Porter's generic strategies; Bowman's Strategy Clock; Kaplan and Norton's Balanced Scorecard; Elkington's Triple Bottom Line; key performance indicators; decision trees; risk management and contingency planning.",
+        "Sources of finance": "Internal and external sources; the advantages, risks and suitability of each for a particular strategy or project.",
         "Company accounts": "Cash and profit; reading published accounts over time and against competitors; gross and net profit percentages, ROCE, current ratio, gearing, earnings per share and return on equity; limits of accounts and ratios.",
         "Investment appraisal": "Reasons for appraisal; payback and net present value; advantages and limits of each; qualitative factors. Supply discount factors for net present value.",
       },
@@ -130,6 +135,7 @@ export const CCEA_BUSINESS: ExamProfile = {
         "Government policies": "Objectives: growth, sustainable development, inflation, employment and the balance of payments; instruments: direct and indirect taxes, government spending, interest rates and exchange rates; effects on business and responses to them.",
         Globalisation: "Reasons for trading globally; global strategies; foreign direct investment and the Bartlett and Ghoshal model; franchising, joint ventures, licensing and direct investment; global marketing, regulation and support for exporters; global business data.",
         "Business ethics and organisational culture": "Ethical responsibilities; ethical codes; the effect of ethics on culture; ethics as a source of competitive advantage.",
+        Sustainability: "Sustainable business activities and their impact; corporate social responsibility and Carroll's CSR Pyramid; outcomes of sustainable decisions for the business and its stakeholders.",
         "Organisational design": "Organisational structures; chain of command; span of control; de-layering; problems with each.",
         "Monopolies, mergers, takeovers and restrictive practices": "Monopolies; horizontal and vertical mergers; hostile and friendly takeovers; market regulation and the Competition and Markets Authority, Ofcom and Ofwat; effects on business and consumers.",
         Change: "Types and causes of change; managing information; Lewin's Force Field Analysis; resistance to change and Kotter and Schlesinger's strategies for overcoming it.",

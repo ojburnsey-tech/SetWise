@@ -33,6 +33,8 @@ export const SUBJECTS: Subject[] = [
         topics: [
           "Enterprise and entrepreneurship",
           "Central purpose of business activity",
+          "Forms of business ownership",
+          "Stakeholder groups",
           "Markets and market forces",
           "Quality management",
           "Productivity and investment",
@@ -60,6 +62,7 @@ export const SUBJECTS: Subject[] = [
           "Break-even analysis",
           "Cash flow",
           "Budgeting",
+          "Financial statements",
         ],
       },
       {
@@ -72,9 +75,11 @@ export const SUBJECTS: Subject[] = [
         topics: [
           "Business objectives",
           "Organisational culture",
+          "Stakeholder objectives",
           "Communication",
           "Economies and diseconomies of scale",
           "Business strategy and planning",
+          "Sources of finance",
           "Company accounts",
           "Investment appraisal",
         ],
@@ -91,6 +96,7 @@ export const SUBJECTS: Subject[] = [
           "Government policies",
           "Globalisation",
           "Business ethics and organisational culture",
+          "Sustainability",
           "Organisational design",
           "Monopolies, mergers, takeovers and restrictive practices",
           "Change",

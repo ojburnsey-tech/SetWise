@@ -48,8 +48,8 @@ describe("curriculum", () => {
   });
 
   it("lists topics per level", () => {
-    expect(allTopics("ccea-business", "A2").length).toBe(14);
-    expect(allTopics("ccea-business", "AS").length).toBe(19);
+    expect(allTopics("ccea-business", "A2").length).toBe(17);
+    expect(allTopics("ccea-business", "AS").length).toBe(22);
   });
 });
 
