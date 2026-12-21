@@ -68,6 +68,8 @@ Copy `.env.example` to `.env.local` and fill in what you need.
 | `MICROSOFT_CLIENT_ID`, `MICROSOFT_CLIENT_SECRET`, `MICROSOFT_TENANT_ID` | Microsoft sign-in (`common` allows any school) |
 | `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `STRIPE_PRICE_PRO`, `STRIPE_PRICE_SCHOOL_SEAT` | Payments |
 | `ADMIN_EMAILS` | Comma-separated emails that can open `/admin` |
+| `NEXT_PUBLIC_SENTRY_DSN` | Error reports to Sentry. Leave blank to turn them off |
+| `NEXT_PUBLIC_PLAUSIBLE_DOMAIN`, `NEXT_PUBLIC_PLAUSIBLE_HOST` | Cookie-free analytics with Plausible, so no cookie banner is needed. The host defaults to `https://plausible.io` |
 | `CRON_SECRET` | A long random string. Vercel sends it to `/api/cron/stalled`, which returns credits for papers that stopped part-way |
 
 ### Google (sign-in and Classroom)

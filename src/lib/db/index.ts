@@ -28,7 +28,7 @@ function create(): DB {
     throw new Error("DATABASE_URL is not set");
   }
   const dir = process.env.PGLITE_DIR ?? ".data/pglite";
-  mkdirSync(dir, { recursive: true });
+  if (!dir.includes("://")) mkdirSync(dir, { recursive: true });
   const client = new PGlite(dir);
   const db = drizzlePglite(client, { schema });
   holder.usingPglite = true;

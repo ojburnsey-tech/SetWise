@@ -1,15 +1,37 @@
 import "server-only";
-import { betterAuth } from "better-auth";
+import { APIError, betterAuth } from "better-auth";
 import { drizzleAdapter } from "better-auth/adapters/drizzle";
 import { nextCookies } from "better-auth/next-js";
 import { magicLink, organization } from "better-auth/plugins";
+import { sql } from "drizzle-orm";
 import { db, schema } from "@/lib/db";
+import { rateLimit } from "@/lib/db/auth-schema";
 import { sendEmail } from "@/lib/email/send";
 import { inviteEmail, signInEmail } from "@/lib/email/templates";
 import { appUrl } from "@/lib/site";
 
 const googleOn = Boolean(process.env.GOOGLE_CLIENT_ID && process.env.GOOGLE_CLIENT_SECRET);
 const microsoftOn = Boolean(process.env.MICROSOFT_CLIENT_ID && process.env.MICROSOFT_CLIENT_SECRET);
+
+const LINKS_PER_EMAIL = 5;
+const LINK_WINDOW_MS = 60 * 60 * 1000;
+
+async function allowLinkTo(email: string) {
+  const now = Date.now();
+  const key = `magic-link:${email.trim().toLowerCase()}`;
+  const [row] = await db
+    .insert(rateLimit)
+    .values({ id: crypto.randomUUID(), key, count: 1, lastRequest: now })
+    .onConflictDoUpdate({
+      target: rateLimit.key,
+      set: {
+        count: sql`case when ${rateLimit.lastRequest} < ${now - LINK_WINDOW_MS} then 1 else ${rateLimit.count} + 1 end`,
+        lastRequest: sql`case when ${rateLimit.lastRequest} < ${now - LINK_WINDOW_MS} then ${now} else ${rateLimit.lastRequest} end`,
+      },
+    })
+    .returning({ count: rateLimit.count });
+  return (row?.count ?? 0) <= LINKS_PER_EMAIL;
+}
 
 export const providers = { google: googleOn, microsoft: microsoftOn };
 
@@ -25,6 +47,14 @@ export const auth = betterAuth({
   },
   account: {
     accountLinking: { enabled: true, trustedProviders: ["google", "microsoft"] },
+  },
+  rateLimit: {
+    enabled: process.env.NODE_ENV === "production",
+    storage: "database",
+    customRules: {
+      "/sign-in/magic-link": { window: 60, max: 20 },
+      "/magic-link/verify": { window: 60, max: 30 },
+    },
   },
   user: {
     deleteUser: { enabled: true },
@@ -54,6 +84,9 @@ export const auth = betterAuth({
     magicLink({
       expiresIn: 15 * 60,
       sendMagicLink: async ({ email, url }) => {
+        if (!(await allowLinkTo(email))) {
+          throw new APIError("TOO_MANY_REQUESTS", { message: "You've asked for a lot of sign-in links. Wait an hour, or use the newest link in your inbox." });
+        }
         const m = signInEmail(url, email);
         await sendEmail({ to: email, ...m, devLink: url });
       },
