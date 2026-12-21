@@ -119,34 +119,39 @@ function Cover({ o, s, heading }: { o: PdfOptions; s: S; heading: string }) {
 
 function QuestionBlock({ q, s }: { q: Question; s: S }) {
   const single = q.parts.length === 1 && !q.stem;
+  if (single) {
+    const p = q.parts[0];
+    return (
+      <View wrap={p.answerLines > 30}>
+        <View style={s.qRow} minPresenceAhead={80}>
+          <Text style={s.qNum}>{q.number}</Text>
+          <Text style={s.qBody}>{p.text}</Text>
+          <Text style={s.marks}>{`[${p.marks}]`}</Text>
+        </View>
+        {Array.from({ length: p.answerLines }, (_, i) => (
+          <View key={i} style={s.line} />
+        ))}
+      </View>
+    );
+  }
   return (
-    <View wrap={false}>
-      {single ? (
-        <View style={s.qRow}>
-          <Text style={s.qNum}>{q.number}</Text>
-          <Text style={s.qBody}>{q.parts[0].text}</Text>
-          <Text style={s.marks}>{`[${q.parts[0].marks}]`}</Text>
-        </View>
-      ) : (
-        <View style={s.qRow}>
-          <Text style={s.qNum}>{q.number}</Text>
-          <Text style={s.qBody}>{q.stem ?? ""}</Text>
-        </View>
-      )}
-      {single
-        ? Array.from({ length: q.parts[0].answerLines }, (_, i) => <View key={i} style={s.line} />)
-        : q.parts.map((p) => (
-            <View key={p.label}>
-              <View style={s.partRow}>
-                <Text style={s.partLabel}>{p.label}</Text>
-                <Text style={s.qBody}>{p.text}</Text>
-                <Text style={s.marks}>{`[${p.marks}]`}</Text>
-              </View>
-              {Array.from({ length: p.answerLines }, (_, i) => (
-                <View key={i} style={s.line} />
-              ))}
-            </View>
+    <View>
+      <View style={s.qRow} minPresenceAhead={120}>
+        <Text style={s.qNum}>{q.number}</Text>
+        <Text style={s.qBody}>{q.stem ?? ""}</Text>
+      </View>
+      {q.parts.map((p) => (
+        <View key={p.label} wrap={p.answerLines > 30}>
+          <View style={s.partRow} minPresenceAhead={60}>
+            <Text style={s.partLabel}>{p.label}</Text>
+            <Text style={s.qBody}>{p.text}</Text>
+            <Text style={s.marks}>{`[${p.marks}]`}</Text>
+          </View>
+          {Array.from({ length: p.answerLines }, (_, i) => (
+            <View key={i} style={s.line} />
           ))}
+        </View>
+      ))}
     </View>
   );
 }

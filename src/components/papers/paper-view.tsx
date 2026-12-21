@@ -28,7 +28,7 @@ export function CaseStudies({ c }: { c: PaperContent }) {
     <>
       {c.caseStudies.map((cs, i) => (
         <section key={i} className="mt-5">
-          <h3 className="m-0 mb-2 text-[16px] font-bold">{cs.title}</h3>
+          <h2 className="m-0 mb-2 text-[16px] font-bold">{cs.title}</h2>
           {cs.body.map((p, j) => (
             <p key={j} className="m-0 mb-2.5">
               {p}
@@ -42,7 +42,7 @@ export function CaseStudies({ c }: { c: PaperContent }) {
                   <tr>
                     {cs.data.columns.map((h, k) => (
                       <th key={k} scope="col" className="border border-[#111] px-2 py-1 text-left">
-                        {h}
+                        {h || <span className="sr-only">Item</span>}
                       </th>
                     ))}
                   </tr>

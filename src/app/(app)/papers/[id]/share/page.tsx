@@ -30,7 +30,7 @@ export default async function Share({ params, searchParams }: { params: Promise<
     }
   }
   return (
-    <Panel as="main" className="mx-auto flex max-w-[680px] flex-col gap-5 p-7">
+    <Panel as="section" className="mx-auto flex max-w-[680px] flex-col gap-5 p-7">
       <div className="flex items-start justify-between gap-3">
         <div>
           <h1 className="m-0 text-[26px] font-[680] tracking-[-0.025em]">Share</h1>

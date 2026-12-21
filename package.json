@@ -10,7 +10,8 @@
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
     "db:generate": "drizzle-kit generate",
-    "db:migrate": "drizzle-kit migrate"
+    "db:migrate": "drizzle-kit migrate",
+    "sample:pdf": "tsx --require ./scripts/allow-server-only.cjs scripts/render-sample.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.23.0",
