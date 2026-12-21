@@ -1,6 +1,6 @@
-export type FaqGroup = "Papers" | "Classes and Google Classroom" | "Plans and credits" | "Your data";
+export type FaqGroup = "Signing in" | "Papers" | "Classes and Google Classroom" | "Plans and credits" | "Your data";
 
-export const FAQ_GROUPS: FaqGroup[] = ["Papers", "Classes and Google Classroom", "Plans and credits", "Your data"];
+export const FAQ_GROUPS: FaqGroup[] = ["Signing in", "Papers", "Classes and Google Classroom", "Plans and credits", "Your data"];
 
 export const FAQ: { q: string; a: string; group: FaqGroup }[] = [
   {
@@ -57,5 +57,35 @@ export const FAQ: { q: string; a: string; group: FaqGroup }[] = [
     group: "Your data",
     q: "Is my data used to train AI?",
     a: "No. Your papers and classes are not used to train AI models. You can download everything or delete your account at any time.",
+  },
+  {
+    group: "Signing in",
+    q: "My sign-in email hasn't arrived. What should I do?",
+    a: "Check your junk or spam folder first. School email systems, including C2k, sometimes hold mail from new senders for a few minutes or quarantine it. Each link lasts 15 minutes and works once, so if it has expired, ask for a new one. If emails keep going missing, ask your IT team to allow mail from Setwise, or sign in with Google or Microsoft instead.",
+  },
+  {
+    group: "Signing in",
+    q: "Can I sign in with my C2k or school account?",
+    a: "Yes. If your school email runs on Microsoft 365 or Google Workspace, use Continue with Microsoft or Continue with Google. Some schools need their IT team to allow Setwise the first time. If you see a message about permissions, send it to your IT team, or use an email link in the meantime.",
+  },
+  {
+    group: "Signing in",
+    q: "Which email address should I use?",
+    a: "Use the same school email address each time, so your papers stay in one account. If a colleague invites you to a department, sign in with the address the invite was sent to.",
+  },
+  {
+    group: "Papers",
+    q: "What is a Version B paper for?",
+    a: "A Version B has the same topics, question types and mark split as the original, with a different business, figures or products. Use it to stop pupils copying from the person beside them, for a resit, or for a class that sits the test later. It uses 1 credit.",
+  },
+  {
+    group: "Papers",
+    q: "Can I get a paper in a larger print for access arrangements?",
+    a: "Yes. When you download a paper, choose the enlarged copy. It uses bigger text and more space, in both the PDF and the Word file.",
+  },
+  {
+    group: "Classes and Google Classroom",
+    q: "How do I connect Google Classroom?",
+    a: "Open a paper, choose Share, then Connect Google Classroom and sign in with your school Google account. After that you can pick a class and post the paper as an assignment or material. If Google says Setwise isn't allowed, your school's Google admin needs to allow it.",
   },
 ];

@@ -1,5 +1,7 @@
 import { getSubject, unitSlug } from "@/lib/curriculum";
 import { FAQ } from "@/lib/faq";
+import { AS1_GUIDES } from "@/lib/guides";
+import { SAMPLE_PDF } from "@/lib/sample-paper";
 import { SITE, appUrl } from "@/lib/site";
 
 export function GET() {
@@ -24,6 +26,12 @@ Setwise is a web app for teachers in Northern Ireland. It writes original class 
 ## CCEA GCE Business Studies coverage
 - [Overview of all four units](${base}/ccea-business)
 ${unitLinks}
+
+## Guides
+- [CCEA Business command words](${base}/ccea-business/command-words): what State, Explain, Calculate, Analyse and Evaluate ask for
+- [Levels-based marking](${base}/ccea-business/levels-marking): how longer answers are marked at AS and A2
+${AS1_GUIDES.map((g) => `- [${g.topic}](${base}/ccea-business/as-1/${g.slug}): AS 1 revision guide with key terms and practice questions`).join("\n")}
+- [Sample class test and mark scheme (PDF)](${base}${SAMPLE_PDF})
 
 ## FAQ
 ${FAQ.map((f) => `- ${f.q} ${f.a}`).join("\n")}

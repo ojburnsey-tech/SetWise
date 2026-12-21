@@ -28,11 +28,19 @@ export function SettingsForm({ initial }: { initial: { title: string; displayNam
       </div>
       <fieldset className="m-0 flex flex-col gap-2 border-0 p-0">
         <legend className="mb-2 text-sm font-semibold">Subjects</legend>
-        {subjectLevelOptions()
-          .filter((o) => o.available)
-          .map((o) => (
-            <Check key={o.value} name="subjects" value={o.value} defaultChecked={initial.subjects.includes(o.value)} label={o.label} />
-          ))}
+        {subjectLevelOptions().map((o) => (
+          <Check
+            key={o.value}
+            name="subjects"
+            value={o.value}
+            defaultChecked={initial.subjects.includes(o.value)}
+            label={
+              <>
+                {o.label} {o.available ? null : <span className="text-sm text-text-3">· coming soon, tick to hear when it's ready</span>}
+              </>
+            }
+          />
+        ))}
       </fieldset>
       <Check name="emailWhenReady" defaultChecked={initial.emailWhenReady} label="Email me when a paper finishes while I'm away" />
       <div>

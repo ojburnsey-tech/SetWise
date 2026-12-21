@@ -108,7 +108,7 @@ export default function Home() {
           <ButtonLink href={SAMPLE_PDF} variant="outline" download>
             Download a full sample paper and mark scheme (PDF)
           </ButtonLink>
-          <p className="m-0 text-[13px] text-text-3">An AS 1 class test on motivation and leadership: 40 marks, 45 minutes, with levels for the longer answers.</p>
+          <p className="m-0 text-[13px] text-text-3">An AS 1 class test on motivation and leadership: 40 marks, 45 minutes, with levels-based marking for the longer answers.</p>
         </div>
       </section>
 

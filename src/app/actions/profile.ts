@@ -7,7 +7,10 @@ import * as z from "zod/v4";
 import { db } from "@/lib/db";
 import { profile } from "@/lib/db/app-schema";
 import { user } from "@/lib/db/auth-schema";
+import { subjectLevelOptions } from "@/lib/subject-options";
 import { requireUser } from "@/lib/session";
+
+const SUBJECT_VALUES = new Set(subjectLevelOptions().map((o) => o.value));
 
 const onboardSchema = z.object({
   title: z.string().max(10).optional(),
@@ -25,7 +28,7 @@ export async function completeOnboarding(_: FormState, form: FormData): Promise<
     title: (form.get("title") as string) || undefined,
     displayName: form.get("displayName"),
     role: (form.get("role") as string) || undefined,
-    subjects: form.getAll("subjects").map(String),
+    subjects: form.getAll("subjects").map(String).filter((x) => SUBJECT_VALUES.has(x)),
     emailWhenReady: form.get("emailWhenReady") === "on",
   });
   if (!parsed.success) return { error: parsed.error.issues[0]?.message ?? "Check the form" };
@@ -54,7 +57,7 @@ export async function saveSettings(_: FormState, form: FormData): Promise<FormSt
     title: (form.get("title") as string) || undefined,
     displayName: form.get("displayName"),
     emailWhenReady: form.get("emailWhenReady") === "on",
-    subjects: form.getAll("subjects").map(String),
+    subjects: form.getAll("subjects").map(String).filter((x) => SUBJECT_VALUES.has(x)),
   });
   if (!parsed.success) return { error: "Your name can't be empty." };
   await db

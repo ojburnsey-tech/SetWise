@@ -45,11 +45,10 @@ export function OnboardingForm({ defaultName }: { defaultName: string }) {
             key={o.value}
             name="subjects"
             value={o.value}
-            disabled={!o.available}
             defaultChecked={o.value === "ccea-business:A2"}
             label={
               <>
-                {o.label} {o.available ? null : <span className="text-sm text-text-3">· coming soon</span>}
+                {o.label} {o.available ? null : <span className="text-sm text-text-3">· coming soon, tick to hear when it's ready</span>}
               </>
             }
           />

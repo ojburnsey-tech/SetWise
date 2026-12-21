@@ -5,6 +5,7 @@ import { JsonLd } from "@/components/json-ld";
 import { ButtonLink } from "@/components/ui/button";
 import { Panel } from "@/components/ui/panel";
 import { getSubject, unitBySlug, unitSlug } from "@/lib/curriculum";
+import { guideForTopic } from "@/lib/guides";
 import { KIND_CREDITS } from "@/lib/papers/types";
 import { SITE, appUrl, authorLd, breadcrumbLd, ORG_ID, pageMeta } from "@/lib/site";
 import { UNIT_PAGES } from "@/lib/unit-pages";
@@ -109,11 +110,14 @@ export default async function UnitPage({ params }: PageProps<"/ccea-business/[un
         <Panel>
           <h2 className="m-0 text-[21px] font-[680]">Topics in {u.code}</h2>
           <ul className="mt-3 mb-0 grid list-disc gap-1.5 pl-5 text-text-2">
-            {u.topics.map((t) => (
-              <li key={t}>{t}</li>
-            ))}
+            {u.topics.map((t) => {
+              const g = slug === "as-1" ? guideForTopic(t) : undefined;
+              return <li key={t}>{g ? <Link href={`/ccea-business/as-1/${g.slug}`}>{t}</Link> : t}</li>;
+            })}
           </ul>
-          <p className="mt-4 mb-0 text-sm text-text-3">Tick the topics you've taught and Setwise only tests those.</p>
+          <p className="mt-4 mb-0 text-sm text-text-3">
+            Tick the topics you've taught and Setwise only tests those.{slug === "as-1" ? " Each linked topic has a free revision guide." : ""}
+          </p>
         </Panel>
       </div>
 

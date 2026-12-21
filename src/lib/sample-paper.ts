@@ -38,7 +38,7 @@ export const SAMPLE_PAPER: PaperContent = {
     {
       number: 1,
       topic: "Motivation",
-      commandWord: "Explain",
+      commandWord: "Evaluate",
       parts: [
         {
           label: "(a)",
@@ -48,13 +48,13 @@ export const SAMPLE_PAPER: PaperContent = {
         },
         {
           label: "(b)",
-          text: "Explain two features of the leadership style Gráinne Shields uses.",
+          text: "Analyse two effects of Gráinne Shields' leadership style on staff at Ballyrowan Bakehouse Ltd.",
           marks: 8,
           answerLines: 14,
         },
         {
           label: "(c)",
-          text: "Using Herzberg's two-factor theory, analyse why output per worker may have fallen at Ballyrowan Bakehouse Ltd.",
+          text: "Using Herzberg's two-factor theory, analyse three reasons why output per worker may have fallen at Ballyrowan Bakehouse Ltd.",
           marks: 10,
           answerLines: 18,
         },
@@ -80,12 +80,29 @@ export const SAMPLE_PAPER: PaperContent = {
           label: "(b)",
           marks: 8,
           guidance: [
-            "Up to 4 marks for each feature: 1 mark for identifying the feature, 1 for describing it, and up to 2 for applying it to Ballyrowan Bakehouse.",
-            "Decisions are made by the leader alone: Gráinne sets each shift's targets herself and rarely asks supervisors for their views.",
-            "Close supervision and control: she checks the work and expects staff to follow instructions closely.",
-            "One-way communication: staff ideas are ignored, as the exit interviews show.",
-            "Accept a valid feature of an authoritarian (autocratic) style, such as clear lines of authority or quick decisions, if it is applied to the case.",
-            "Answers that only name the style without explaining features score a maximum of 2 marks.",
+            "Gráinne uses an authoritarian (autocratic) style: she sets targets herself, checks the work and rarely asks for views.",
+            "Lower motivation: staff have no say, so they feel undervalued and put in less effort, which fits the fall in trays per worker from 62 to 55.",
+            "Higher labour turnover: staff whose ideas are ignored look for work elsewhere, as the exit interviews show, so leavers rose from 4 to 11.",
+            "Rising absence: dissatisfied staff take more days off, up from 210 to 320, which disrupts shifts.",
+            "Possible benefit: clear instructions and quick decisions can keep a busy production line consistent. Credit this if it is applied to the bakery.",
+            "Exactly two effects are needed. Credit the best two if more are given.",
+          ],
+          levels: [
+            {
+              level: "Level 3",
+              marks: "7–8",
+              descriptor: "Good knowledge of the style, applied to the bakery, with two developed chains of analysis showing how it affects staff.",
+            },
+            {
+              level: "Level 2",
+              marks: "4–6",
+              descriptor: "Some knowledge with some application. Analysis is limited, or only one effect is developed.",
+            },
+            {
+              level: "Level 1",
+              marks: "1–3",
+              descriptor: "Limited knowledge of leadership styles with little or no application to the case.",
+            },
           ],
         },
         {
@@ -93,21 +110,22 @@ export const SAMPLE_PAPER: PaperContent = {
           marks: 10,
           guidance: [
             "Hygiene factors, such as pay and working conditions, prevent dissatisfaction but do not motivate. Staff say pay is fair, so pay is unlikely to be the cause.",
-            "Motivators, such as recognition, responsibility and the work itself, are missing: ideas are ignored and the work has become repetitive.",
-            "Without motivators, staff do the minimum, so trays per worker fell from 62 to 55.",
+            "Missing motivators, such as recognition and responsibility: ideas are ignored, so staff have no reason to do more than the minimum.",
+            "The work itself has become repetitive, another missing motivator, so effort and care fall and trays per worker drop from 62 to 55.",
             "Rising absence (210 to 320 days) and turnover suggest growing dissatisfaction, which disrupts shifts and lowers output.",
             "New staff replacing leavers need training and are slower at first, which also lowers output per worker.",
+            "Exactly three reasons are needed. Credit the best three if more are given.",
           ],
           levels: [
             {
               level: "Level 3",
-              marks: "7–10",
-              descriptor: "Good knowledge of Herzberg's theory, well applied to the bakery, with developed chains of analysis linking missing motivators to falling output. Uses the data.",
+              marks: "8–10",
+              descriptor: "Good knowledge of Herzberg's theory, well applied to the bakery, with three developed chains of analysis linking it to falling output. Uses the data.",
             },
             {
               level: "Level 2",
-              marks: "4–6",
-              descriptor: "Some knowledge of the theory with some application. Analysis is limited or one-sided, or the data is not used.",
+              marks: "4–7",
+              descriptor: "Some knowledge of the theory with some application. Analysis is limited, fewer than three reasons are developed, or the data is not used.",
             },
             {
               level: "Level 1",
@@ -123,23 +141,28 @@ export const SAMPLE_PAPER: PaperContent = {
             "Piece rate, for: links pay directly to output, so staff have a clear reason to produce more trays; easy to measure in a bakery; costs rise only when output rises.",
             "Piece rate, against: staff already say pay is fair, so money may not address the cause; staff may rush and quality may fall, which matters for a food business selling to cafés; it does nothing about repetitive work or ignored ideas.",
             "Team working, for: gives staff responsibility and variety (Herzberg's motivators), which addresses the reasons given in exit interviews; may cut absence and turnover; teams may suggest better ways of working.",
-            "Team working, against: Gráinne must change her leadership style and give up control; training and planning time cost money; benefits take longer to appear; some staff may prefer clear instructions.",
-            "A justified judgement is needed for Level 3, for example that team working better addresses the evidence in the case, possibly combined with a team-based bonus, or that piece rate gives a faster boost if quality checks are in place.",
+            "Team working, against: Gráinne must change her leadership style and give up some control; training and planning time cost money; benefits take longer to appear; some staff may prefer clear instructions.",
+            "A justified judgement is needed for Level 4, for example that team working better addresses the evidence in the case, perhaps with a team-based bonus, or that piece rate gives a faster boost if quality checks are in place.",
           ],
           levels: [
             {
-              level: "Level 3",
-              marks: "13–18",
+              level: "Level 4",
+              marks: "14–18",
               descriptor: "Good knowledge of both options, well applied to the bakery. Balanced analysis of each and a clear, justified judgement that follows from the argument. Quality of written communication is excellent.",
             },
             {
+              level: "Level 3",
+              marks: "10–13",
+              descriptor: "Good knowledge and application, with analysis of both options. A judgement is reached but is only partly supported. Quality of written communication is good.",
+            },
+            {
               level: "Level 2",
-              marks: "7–12",
-              descriptor: "Some knowledge and application. Analysis may favour one option, and any judgement is weakly supported. Quality of written communication is good.",
+              marks: "6–9",
+              descriptor: "Some knowledge and application. Analysis favours one option and any judgement is weak. Quality of written communication is satisfactory.",
             },
             {
               level: "Level 1",
-              marks: "1–6",
+              marks: "1–5",
               descriptor: "Limited knowledge with little application to the case and no real judgement. Quality of written communication is basic.",
             },
           ],
