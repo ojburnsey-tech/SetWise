@@ -1,0 +1,28 @@
+import type { CaseStudy, PaperRequest, Question } from "@/lib/papers/types";
+
+export type Snapshot = Pick<PaperRequest, "board" | "level" | "unit" | "subject"> & {
+  unitLabel: string;
+  question: Question;
+  source?: CaseStudy;
+  demo: boolean;
+};
+
+export type BankItem = Omit<Snapshot, "question" | "source"> & {
+  id: string;
+  tags: string[];
+  number: number;
+  texts: string[];
+  topics: string[];
+  marks: number;
+  context: string;
+};
+
+export type StudioState = { error?: string; message?: string } | undefined;
+
+export function searchBank(rows: BankItem[], query: string) {
+  const terms = query.trim().toLocaleLowerCase("en-GB").split(/\s+/).filter(Boolean);
+  return rows.filter(r => {
+    const text = [r.subject, r.unit, r.context, ...r.texts, ...r.tags, ...r.topics].join(" ").toLocaleLowerCase("en-GB");
+    return terms.every(term => text.includes(term));
+  });
+}

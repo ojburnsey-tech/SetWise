@@ -291,3 +291,15 @@ export const paperVersionRelations = relations(paperVersion, ({ one }) => ({
 export const schoolClassRelations = relations(schoolClass, ({ many }) => ({
   papers: many(paper),
 }));
+
+export const bankQuestion = pgTable("bank_question", {
+  id: id(),
+  userId: text("user_id").notNull().references(() => user.id, { onDelete: "cascade" }),
+  fingerprint: text("fingerprint").notNull(),
+  snapshot: jsonb("snapshot").$type<import("@/lib/studio/types").Snapshot>().notNull(),
+  tags: jsonb("tags").$type<string[]>().notNull().default([]),
+  createdAt: created(),
+}, (t) => [
+  uniqueIndex("bank_question_teacher_fingerprint").on(t.userId, t.fingerprint),
+  index("bank_question_teacher_time").on(t.userId, t.createdAt),
+]);
