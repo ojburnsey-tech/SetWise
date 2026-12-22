@@ -8,7 +8,7 @@ const f = vi.hoisted(() => {
   delete process.env.DATABASE_URL;
   process.env.STRIPE_WEBHOOK_SECRET = "test";
   process.env.STRIPE_PRICE_PRO = "price_pro";
-  return { id: "", call: vi.fn(), create: vi.fn(), stripeSub: vi.fn(), pause: vi.fn() };
+  return { post:vi.fn(),schedule:vi.fn(),token:vi.fn(),id: "", call: vi.fn(), create: vi.fn(), stripeSub: vi.fn(), pause: vi.fn() };
 });
 vi.mock("server-only", () => ({}));
 vi.mock("next/cache", () => ({revalidatePath:vi.fn()}));
@@ -17,6 +17,11 @@ vi.mock("@/lib/session", () => ({requireTeacher:async () => ({user:{id:f.id,emai
 vi.mock("@/lib/email/send", () => ({sendEmail:async () => {}}));
 vi.mock("@/lib/ai/demo", async importOriginal => ({ ...await importOriginal<typeof import("@/lib/ai/demo")>(), sleep:f.pause }));
 vi.mock("@anthropic-ai/sdk", () => ({default: class { messages = {parse:f.call,create:f.call}; }}));
+vi.mock("@/lib/export/pdf",()=>({renderPdf:async()=>new Uint8Array([1])}));
+vi.mock("@/lib/google",()=>({
+  googleToken:f.token,uploadPdf:async()=>"file",postAssignment:f.post,scheduleMaterial:f.schedule,
+  londonToUtc:()=>new Date(Date.now()+600000),
+}));
 vi.mock("@/lib/stripe", () => ({
   stripeConfigured: () => true,
   stripe: () => ({
@@ -205,4 +210,75 @@ it("rejects timeouts and rate limits without blind retries", async()=>{
     await expect(structured(z.object({ok:z.boolean()}),"system","prompt",100,{pence:0})).rejects.toMatchObject({kind});
   }
   expect(f.call).toHaveBeenCalledTimes(2);
+});
+
+it("repairs an invalid label once using the real generation and accounting path",async()=>{
+  const {id} = await setup();
+  await db.update(paper).set({request:{...request,marks:4,includeModelAnswers:false}}).where(eq(paper.id,id));
+  const plan = {
+    title:"Pay",instructions:["Answer the question."],
+    caseStudies:[{title:"Keldoran",body:["Keldoran pays a fixed hourly rate."],tables:[]}],
+    outline:[{number:1,caseStudyIndex:0,parts:[{label:"(a)",marks:4,commandWord:"Explain",topic:"Motivation",focus:"Pay",evidenceFor:null,evidenceAgainst:null}]}],
+  };
+  const q = {
+    stem:null, modelAnswer:null, parts:[{label:"(a)",text:"Explain one benefit of time rates for Keldoran.",marks:4,answerLines:8}],
+    markScheme:[{label:"(a)",marks:4,levels:null,guidance:["Explain predictable pay [2]","Relate to fixed hourly pay [2]"],calculation:null}],
+  };
+  const response = (data:unknown) => ({stop_reason:"end_turn",content:[{type:"text",text:JSON.stringify(data)}],usage:{input_tokens:500,output_tokens:1000}});
+  process.env.ANTHROPIC_API_KEY = "stub";
+  f.call.mockResolvedValueOnce(response(plan)).mockResolvedValueOnce(response({...q,parts:[{...q.parts[0],label:"(b)"}]})).mockResolvedValueOnce(response(q));
+  await runGeneration(id);
+  expect(f.call).toHaveBeenCalledTimes(3);
+  const row = await current(id);
+  expect(row.status).toBe("ready");
+  expect(row.content?.questions[0].parts[0].label).toBe("(a)");
+  expect(row.content?.questions[0].parts[0].topic).toBe("Motivation");
+});
+
+it("prevents duplicate Classroom posts and reports a failed second stage",async()=>{
+  const {postToClassroom} = await import("@/app/actions/classroom");
+  const {id} = await setup();
+  await runGeneration(id);
+  const form = new FormData();
+  form.set("kind","assignment");
+  form.set("title","Test");
+  form.set("courseId","12345");
+  form.set("dueDate","2030-01-10");
+  form.set("markSchemeAfterDue","on");
+  f.token.mockRejectedValueOnce(new Error("expired")).mockResolvedValue("test");
+  f.post.mockResolvedValue({alternateLink:"https://example.invalid"});
+  f.schedule.mockRejectedValueOnce(new Error("failed"));
+  expect((await postToClassroom(id,undefined,form))?.error).toContain("expired");
+  expect((await postToClassroom(id,undefined,form))?.error).toContain("Do not repost");
+  expect((await postToClassroom(id,undefined,form))?.error).toContain("may already exist");
+  expect(f.post).toHaveBeenCalledTimes(1);
+});
+
+it("blocks the shared pool when fewer seats than teachers remain",async()=>{
+  const {organization,member} = await import("@/lib/db/auth-schema");
+  const {spend} = await import("@/lib/credits");
+  const org = crypto.randomUUID();
+  const second = crypto.randomUUID();
+  await db.insert(user).values({id:second,name:"Teacher",email:second+"@example.invalid"});
+  await db.insert(organization).values({id:org,name:"Test",slug:org,createdAt:new Date()});
+  await db.insert(member).values([f.id,second].map(userId=>({id:crypto.randomUUID(),userId,organizationId:org,role:"member",createdAt:new Date()})));
+  await db.insert(subscription).values({referenceId:org,referenceType:"organization",plan:"school",status:"active",seats:1});
+  const result = await spend({userId:f.id,organizationId:org,amount:1,reason:"paper:quiz"},async()=>({result:null}));
+  expect(result.ok).toBe(false);
+});
+
+it("clears the payment failure on reconciliation and ignores duplicate cancellations",async()=>{
+  const post = () => POST(new Request("https://example.invalid",{method:"POST",headers:{"stripe-signature":"stub"}}));
+  const remote = (status:string) => ({id:"sub_old",status,created:1234,customer:"cus",metadata:{referenceId:f.id,referenceType:"user"},items:{data:[{price:{id:"price_pro"},quantity:1}]},cancel_at_period_end:false});
+  const {getPlan} = await import("@/lib/credits");
+  f.stripeSub.mockResolvedValue(remote("past_due"));
+  await post();
+  expect((await getPlan(f.id)).status).toBe("past_due");
+  f.stripeSub.mockResolvedValue(remote("active"));
+  await post();
+  expect((await getPlan(f.id)).status).toBe("active");
+  f.stripeSub.mockResolvedValue(remote("canceled"));
+  await Promise.all([post(),post()]);
+  expect((await getPlan(f.id)).plan).toBe("free");
+  expect(await db.select().from(subscription).where(eq(subscription.referenceId,f.id))).toHaveLength(1);
 });
