@@ -1,5 +1,5 @@
 import "server-only";
-import { and, eq } from "drizzle-orm";
+import { and, asc, eq } from "drizzle-orm";
 import { db } from "@/lib/db";
 import { creditEvent, paper, paperVersion, profile } from "@/lib/db/app-schema";
 import { user } from "@/lib/db/auth-schema";
@@ -112,9 +112,15 @@ async function writeQuestion(req: PaperRequest, plan: Plan, i: number, usage: Us
     return demoQuestion(plan, i, req.includeModelAnswers);
   }
   const prompt = questionPrompt(req, plan, i) + "\n" + extra;
-  const value = await checked(suffix => structured(questionSchema, systemPrompt(req.subject), prompt + suffix, MAX_TOKENS, usage), q => questionIssues(req,plan,i,q,avoid), budget);
-  avoid.push(...value.parts.map(p => p.text));
-  return value;
+  return checked(
+    suffix => structured(questionSchema, systemPrompt(req.subject), prompt + suffix, MAX_TOKENS, usage),
+    value => {
+      const issues = questionIssues(req, plan, i, value, avoid);
+      if (!issues.length) avoid.push(...value.parts.map(p => p.text));
+      return issues;
+    },
+    budget,
+  );
 }
 
 export async function runGeneration(paperId: string) {
