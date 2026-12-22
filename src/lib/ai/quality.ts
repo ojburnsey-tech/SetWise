@@ -3,6 +3,8 @@ import { WriterError } from "./writer-error";
 import { totalsAgree, validCalculation } from "./arithmetic";
 import { tablesFor, type PaperContent, type PaperRequest } from "@/lib/papers/types";
 import { getProfile, getUnitProfile, levelBands, usesLevels } from "./profiles";
+import { definition } from "@/lib/curriculum/catalogue";
+import { generalPlanIssues, generalQuestionIssues } from "./general/quality";
 import { partDetails, type GeneratedQuestion, type Plan } from "./schemas";
 import type { VersionBOptions } from "./prompts";
 
@@ -37,6 +39,7 @@ function validTariff(req: PaperRequest, command: string, marks: number) {
 }
 
 export function planIssues(req: PaperRequest, plan: Plan, original?: Original) {
+  if (definition(req.subject)) return generalPlanIssues(req, plan, original);
   const errors = new Set<string>();
   const { outline, caseStudies } = plan;
   if (!plan.title.trim() || !plan.instructions.length || !outline.length || outline.length > 6 || !caseStudies.length || caseStudies.length > 2) errors.add("Check title, instructions, case and question counts");
@@ -139,6 +142,7 @@ function answers(question: GeneratedQuestion) {
 }
 
 export function questionIssues(req: PaperRequest, plan: Plan, index: number, g: GeneratedQuestion, avoid: string[] = []) {
+  if (definition(req.subject)) return generalQuestionIssues(req, plan, index, g, avoid);
   const q = plan.outline[index];
   if (!q) return ["Unexpected question"];
   const cs = plan.caseStudies[q.caseStudyIndex];

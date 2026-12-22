@@ -3,9 +3,9 @@ import { and, count, desc, eq, gte, sql } from "drizzle-orm";
 import { Panel, PageTitle } from "@/components/ui/panel";
 import { db } from "@/lib/db";
 import { creditEvent, paper, profile, questionReport, subscription } from "@/lib/db/app-schema";
-import { SUBJECTS } from "@/lib/curriculum";
 import { user } from "@/lib/db/auth-schema";
 import { requireAdmin } from "@/lib/session";
+import { subjectLevelLabel } from "@/lib/subject-options";
 
 export const metadata: Metadata = { title: "Admin" };
 
@@ -28,13 +28,10 @@ export default async function Admin() {
     .from(creditEvent)
     .where(and(gte(creditEvent.createdAt, daysAgo(30)), sql`${creditEvent.amount} >= 0`))
     .groupBy(creditEvent.reason);
-  const soon = SUBJECTS.filter((x) => !x.available);
-  const waiting = await Promise.all(
-    soon.map(async (x) => {
-      const [r] = await db.select({ n: count() }).from(profile).where(sql`${profile.subjects} @> ${JSON.stringify([x.id])}::jsonb`);
-      return { name: `${x.board} ${x.name}`, n: Number(r?.n ?? 0) };
-    }),
-  );
+  const choices = await db.select({ subjects: profile.subjects }).from(profile);
+  const tally = new Map<string, number>();
+  for (const value of choices.flatMap((c) => c.subjects)) tally.set(value, (tally.get(value) ?? 0) + 1);
+  const picked = [...tally].map(([value, n]) => ({ value, n })).sort((x, y) => y.n - x.n).slice(0, 10);
   const reports = await db.select().from(questionReport).where(eq(questionReport.resolved, false)).orderBy(desc(questionReport.createdAt)).limit(20);
   const tiles = [
     ["Teachers signed up", users.n, `+${newUsers.n} this week`],
@@ -114,12 +111,12 @@ export default async function Admin() {
           )}
         </Panel>
         <Panel>
-          <h2 className="m-0 mb-2 text-[19px] font-[650]">Waiting for a subject</h2>
-          <p className="m-0 mb-2 text-sm text-text-2">Teachers who ticked a coming-soon subject when signing up or in settings.</p>
+          <h2 className="m-0 mb-2 text-[19px] font-[650]">Subjects teachers picked</h2>
+          <p className="m-0 mb-2 text-sm text-text-2">The ten most chosen when signing up or in settings.</p>
           <ul className="m-0 flex list-none flex-col p-0">
-            {waiting.map((w) => (
-              <li key={w.name} className="flex justify-between border-t border-line py-2.5 first:border-t-0">
-                <span>{w.name}</span>
+            {picked.map((w) => (
+              <li key={w.value} className="flex justify-between border-t border-line py-2.5 first:border-t-0">
+                <span>{subjectLevelLabel(w.value)}</span>
                 <span className="tabular-nums">{w.n}</span>
               </li>
             ))}

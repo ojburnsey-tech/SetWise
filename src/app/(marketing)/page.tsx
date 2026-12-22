@@ -5,6 +5,7 @@ import Link from "next/link";
 import { getSubject, unitSlug } from "@/lib/curriculum";
 import { FAQ } from "@/lib/faq";
 import { SAMPLE_PDF } from "@/lib/sample-paper";
+import { liveSubjects } from "@/lib/subject-pages";
 import { SITE, appUrl, ORG_ID, SITE_ID, organizationLd, pageMeta } from "@/lib/site";
 
 export const metadata = pageMeta("/", `${SITE.name}: ${SITE.tagline}`, SITE.shortDescription, {
@@ -18,8 +19,8 @@ const steps = [
 ];
 
 const features = [
-  { t: "Looks like the real exam", d: "Case studies, command words, mark splits and layout in the style of CCEA papers, so pupils practise the format they'll sit." },
-  { t: "Original questions, every time", d: "New businesses and new figures. Nothing is copied from past papers, so your class can't look the answers up." },
+  { t: "Looks like the real exam", d: "Sources, command words, mark splits and layout in the style of CCEA papers, so pupils practise the format they'll sit." },
+  { t: "Original questions, every time", d: "New contexts and new figures. Nothing is copied from past papers, so your class can't look the answers up." },
   { t: "Mark schemes you can use", d: "Levels-based schemes for the long answers, worked answers for calculations and optional model answers." },
   { t: "Fix one question, not the whole paper", d: "Remake a single question easier or harder, go back to any earlier version, or make a Version B for absent pupils." },
   { t: "Honest progress", d: "You see each real step while your paper is written: planning, each question, the mark scheme and the final check." },
@@ -28,6 +29,7 @@ const features = [
 
 export default function Home() {
   const units = getSubject("ccea-business")!.units;
+  const { gcse, aLevel } = liveSubjects();
   return (
     <main>
       <JsonLd
@@ -62,7 +64,7 @@ export default function Home() {
         ]}
       />
       <section className="px-1 pt-20 pb-12 text-center sm:pt-28">
-        <p className="text-sm font-semibold text-ink">For CCEA A-level Business teachers</p>
+        <p className="text-sm font-semibold text-ink">For CCEA GCSE and A level teachers</p>
         <h1 className="tracking-display mx-auto mt-3 max-w-[14ch] text-[44px] leading-[1.04] font-[700] sm:text-[68px]">
           Class tests that look like the real exam
         </h1>
@@ -73,7 +75,7 @@ export default function Home() {
           <ButtonLink href="/sign-in" size="lg">
             Make your first paper free
           </ButtonLink>
-          <ButtonLink href="/ccea-business" size="lg" variant="outline">
+          <ButtonLink href="/subjects" size="lg" variant="outline">
             See what's covered
           </ButtonLink>
         </div>
@@ -103,10 +105,10 @@ export default function Home() {
             <div className="answer-line" />
           </div>
         </div>
-        <p className="mt-3 text-center text-sm text-text-3">A sample question. Every paper Setwise writes uses its own fictional businesses and figures.</p>
+        <p className="mt-3 text-center text-sm text-text-3">A sample question. Every paper Setwise writes is new, with its own contexts and figures.</p>
         <div className="mt-5 flex flex-col items-center gap-2">
           <ButtonLink href={SAMPLE_PDF} variant="outline" download>
-            Download a full sample paper and mark scheme (PDF)
+            Download a full sample paper (PDF)
           </ButtonLink>
           <p className="m-0 text-[13px] text-text-3">An AS 1 class test on motivation and leadership: 40 marks, 45 minutes, with levels-based marking for the longer answers.</p>
         </div>
@@ -117,12 +119,16 @@ export default function Home() {
           What is Setwise?
         </h2>
         <p className="mt-3 text-[17px] text-text-2">
-          Setwise is a web app that writes practice papers for teachers of CCEA GCE Business Studies in Northern Ireland. You choose a class, the topics you've taught
+          Setwise is a web app that writes practice papers for teachers of CCEA GCSE and A level subjects in Northern Ireland. You choose a class, the topics you've taught
           and the length of the paper. About two minutes later you have an original paper in the CCEA exam style, with a mark scheme, ready to print, edit in Word or
           post to Google Classroom.
         </p>
         <p className="mt-3 text-[17px] text-text-2">
-          It covers all four units of the A level:{" "}
+          It covers {aLevel.length} subjects at AS and A2 and {gcse.length} at GCSE. <Link href="/subjects">See every subject and topic</Link>, from Business Studies and Software Systems
+          Development to Chemistry, History and French.
+        </p>
+        <p className="mt-3 text-[17px] text-text-2">
+          In A level Business Studies it covers all four units:{" "}
           {units.map((u, i) => (
             <span key={u.code}>
               <Link href={`/ccea-business/${unitSlug(u.code)}`}>
@@ -131,7 +137,7 @@ export default function Home() {
               {i < units.length - 2 ? ", " : i === units.length - 2 ? " and " : "."}
             </span>
           ))}{" "}
-          Mock papers match the real exam: 90 minutes and 80 marks at AS, 120 minutes and 90 marks at A2.
+          Business mock papers match the real exam: 90 minutes and 80 marks at AS, 120 minutes and 90 marks at A2.
         </p>
       </section>
 

@@ -1,8 +1,8 @@
 import "server-only";
 import path from "node:path";
 import { Document, Font, Image as PdfImage, Page, StyleSheet, Text, View, renderToBuffer } from "@react-pdf/renderer";
-import type { PaperContent, Question } from "@/lib/papers/types";
-import { partTotal, printTables } from "@/lib/papers/types";
+import type { DataTable, Listing, PaperContent, Question } from "@/lib/papers/types";
+import { codeLines, listingTitle, partTotal, printTables } from "@/lib/papers/types";
 import type { TemplateStyle } from "@/lib/templates";
 
 let registered = false;
@@ -21,6 +21,14 @@ function registerFonts() {
   fam("Inter", "inter");
   fam("Atkinson", "atkinson-hyperlegible");
   fam("Lora", "lora");
+  Font.register({
+    family: "Symbols",
+    fonts: [
+      { src: path.join(dir, "DejaVuSans.ttf"), fontWeight: "normal" },
+      { src: path.join(dir, "DejaVuSans-Bold.ttf"), fontWeight: "bold" },
+    ],
+  });
+  Font.register({ family: "Code", src: path.join(dir, "DejaVuSansMono.ttf") });
   Font.registerHyphenationCallback((w) => [w]);
   registered = true;
 }
@@ -45,43 +53,46 @@ export type PdfOptions = {
 
 function makeStyles(o: PdfOptions) {
   const s = o.enlarged ? 1.4 : 1;
+  const stack = (family: string) => [family, "Symbols"];
   const body = o.style.bodyFont;
   const head = o.style.headingWeight === "bold" ? boldFamily(o.style.headingFont) : o.style.headingFont;
   const headWeight = o.style.headingWeight === "bold" && !["Helvetica", "Times-Roman"].includes(o.style.headingFont) ? "bold" : "normal";
   const bodyBold = boldFamily(body);
   const bodyBoldWeight = ["Helvetica", "Times-Roman"].includes(body) ? "normal" : "bold";
   return StyleSheet.create({
-    page: { paddingTop: 48, paddingBottom: 56, paddingHorizontal: 54, fontFamily: body, fontSize: 11 * s, lineHeight: 1.45, color: "#111111" },
+    page: { paddingTop: 48, paddingBottom: 56, paddingHorizontal: 54, fontFamily: stack(body), fontSize: 11 * s, lineHeight: 1.45, color: "#111111" },
     kicker: { fontSize: 9 * s, letterSpacing: 0.6, color: o.style.accent },
-    title: { fontFamily: head, fontWeight: headWeight, fontSize: 20 * s, lineHeight: 1.2, marginTop: 4, color: o.style.accent },
-    unit: { fontFamily: head, fontWeight: headWeight, fontSize: 13 * s, marginTop: 2 },
+    title: { fontFamily: stack(head), fontWeight: headWeight, fontSize: 20 * s, lineHeight: 1.2, marginTop: 4, color: o.style.accent },
+    unit: { fontFamily: stack(head), fontWeight: headWeight, fontSize: 13 * s, marginTop: 2 },
     meta: { fontSize: 10 * s, marginTop: 6 },
     rule: { height: 1.5, backgroundColor: "#111111", marginVertical: 12 },
     box: { borderWidth: 1, borderColor: "#111111", padding: 10, marginTop: 10 },
-    boxHead: { fontFamily: bodyBold, fontWeight: bodyBoldWeight, marginBottom: 4 },
+    boxHead: { fontFamily: stack(bodyBold), fontWeight: bodyBoldWeight, marginBottom: 4 },
     bullet: { marginBottom: 2 },
-    csTitle: { fontFamily: head, fontWeight: headWeight, fontSize: 13 * s, marginBottom: 6, color: o.style.accent },
+    csTitle: { fontFamily: stack(head), fontWeight: headWeight, fontSize: 13 * s, marginBottom: 6, color: o.style.accent },
     para: { marginBottom: 7 },
     table: { borderTopWidth: 1, borderLeftWidth: 1, borderColor: "#111111", marginTop: 6, marginBottom: 10 },
     tr: { flexDirection: "row" },
     td: { flex: 1, borderRightWidth: 1, borderBottomWidth: 1, borderColor: "#111111", padding: 4, fontSize: 10 * s },
-    th: { flex: 1, borderRightWidth: 1, borderBottomWidth: 1, borderColor: "#111111", padding: 4, fontSize: 10 * s, fontFamily: bodyBold, fontWeight: bodyBoldWeight },
-    caption: { fontSize: 10 * s, fontFamily: bodyBold, fontWeight: bodyBoldWeight },
+    th: { flex: 1, borderRightWidth: 1, borderBottomWidth: 1, borderColor: "#111111", padding: 4, fontSize: 10 * s, fontFamily: stack(bodyBold), fontWeight: bodyBoldWeight },
+    caption: { fontSize: 10 * s, fontFamily: stack(bodyBold), fontWeight: bodyBoldWeight },
     qRow: { flexDirection: "row", marginTop: 12 },
-    qNum: { width: 22, fontFamily: bodyBold, fontWeight: bodyBoldWeight },
+    qNum: { width: 22, fontFamily: stack(bodyBold), fontWeight: bodyBoldWeight },
     qBody: { flex: 1 },
-    marks: { width: 34, textAlign: "right", fontFamily: bodyBold, fontWeight: bodyBoldWeight },
+    marks: { width: 34, textAlign: "right", fontFamily: stack(bodyBold), fontWeight: bodyBoldWeight },
     partRow: { flexDirection: "row", marginTop: 6, paddingLeft: 22 },
     partLabel: { width: 24 },
     line: { borderBottomWidth: 0.6, borderBottomColor: "#777777", borderBottomStyle: "dotted", height: 22 * s, marginLeft: 46 },
     footer: { position: "absolute", bottom: 26, left: 54, right: 54, flexDirection: "row", justifyContent: "space-between", fontSize: 8 * s, color: "#555555" },
     crest: { width: 44, height: 44, objectFit: "contain" },
     headerRow: { flexDirection: "row", justifyContent: "space-between", alignItems: "flex-start" },
-    msHead: { fontFamily: bodyBold, fontWeight: bodyBoldWeight, marginTop: 10 },
+    msHead: { fontFamily: stack(bodyBold), fontWeight: bodyBoldWeight, marginTop: 10 },
     level: { flexDirection: "row", borderBottomWidth: 0.5, borderColor: "#999999", paddingVertical: 3 },
-    levelName: { width: 60, fontFamily: bodyBold, fontWeight: bodyBoldWeight, fontSize: 10 * s },
+    levelName: { width: 60, fontFamily: stack(bodyBold), fontWeight: bodyBoldWeight, fontSize: 10 * s },
     levelMarks: { width: 50, fontSize: 10 * s },
     levelDesc: { flex: 1, fontSize: 10 * s },
+    listing: { borderWidth: 0.6, borderColor: "#999999", padding: 6, marginTop: 4, marginBottom: 8 },
+    code: { fontFamily: "Code", fontSize: 8.5 * s, lineHeight: 1.35 },
     model: { marginTop: 6, padding: 8, backgroundColor: "#F3F4F6", fontSize: 10 * s },
   });
 }
@@ -117,8 +128,44 @@ function Cover({ o, s, heading }: { o: PdfOptions; s: S; heading: string }) {
   );
 }
 
-function QuestionBlock({ q, s }: { q: Question; s: S }) {
-  const single = q.parts.length === 1 && !q.stem;
+function Tables({ of, s, columns }: { of: { data?: DataTable | null; tables?: DataTable[] }; s: S; columns: number }) {
+  return printTables(of, columns).map((table, index) => (
+    <View key={index}>
+      {table.caption ? <Text style={s.caption}>{table.caption}</Text> : null}
+      <View style={s.table}>
+        <View style={s.tr}>
+          {table.columns.map((h, k) => (
+            <Text key={k} style={s.th}>{h}</Text>
+          ))}
+        </View>
+        {table.rows.map((r, k) => (
+          <View key={k} wrap={false} style={s.tr}>
+            {r.map((cell, m) => (
+              <Text key={m} style={s.td}>{cell}</Text>
+            ))}
+          </View>
+        ))}
+      </View>
+    </View>
+  ));
+}
+
+function Listings({ of, s }: { of?: Listing[]; s: S }) {
+  return (of ?? []).map((listing, index) => (
+    <View key={index} wrap={codeLines(listing).length > 30} style={{ marginTop: 6 }}>
+      <Text style={s.caption} minPresenceAhead={40}>{listingTitle(listing)}</Text>
+      <View style={s.listing}>
+        {codeLines(listing).map((line, k) => (
+          <Text key={k} style={s.code}>{line}</Text>
+        ))}
+      </View>
+    </View>
+  ));
+}
+
+function QuestionBlock({ q, s, columns }: { q: Question; s: S; columns: number }) {
+  const extras = Boolean(q.tables?.length || q.listings?.length);
+  const single = q.parts.length === 1 && !q.stem && !extras;
   if (single) {
     const p = q.parts[0];
     return (
@@ -140,6 +187,12 @@ function QuestionBlock({ q, s }: { q: Question; s: S }) {
         <Text style={s.qNum}>{q.number}</Text>
         <Text style={s.qBody}>{q.stem ?? ""}</Text>
       </View>
+      {extras ? (
+        <View style={{ paddingLeft: 22, marginTop: 6 }}>
+          <Tables of={q} s={s} columns={columns} />
+          <Listings of={q.listings} s={s} />
+        </View>
+      ) : null}
       {q.parts.map((p) => (
         <View key={p.label}>
           <View style={s.partRow} minPresenceAhead={60}>
@@ -158,6 +211,15 @@ function QuestionBlock({ q, s }: { q: Question; s: S }) {
 
 function PaperPages({ o, s }: { o: PdfOptions; s: S }) {
   const c = o.content;
+  const columns = o.enlarged ? 4 : 5;
+  const questions = (
+    <>
+      {c.questions.map((q) => (
+        <QuestionBlock key={q.number} q={q} s={s} columns={columns} />
+      ))}
+      <Text style={{ marginTop: 24, textAlign: "center", fontSize: 10 }}>THIS IS THE END OF THE QUESTION PAPER</Text>
+    </>
+  );
   return (
     <>
       <Page size="A4" style={s.page}>
@@ -175,37 +237,19 @@ function PaperPages({ o, s }: { o: PdfOptions; s: S }) {
               {cs.body.map((p, j) => (
                 <Text key={j} style={s.para}>{p}</Text>
               ))}
-              {printTables(cs, o.enlarged ? 4 : 5).map((table, index) => (
-                <View key={index}>
-                  <Text style={s.caption}>{table.caption}</Text>
-                  <View style={s.table}>
-                    <View style={s.tr}>
-                      {table.columns.map((h, k) => (
-                        <Text key={k} style={s.th}>{h}</Text>
-                      ))}
-                    </View>
-                    {table.rows.map((r, k) => (
-                      <View key={k} wrap={false} style={s.tr}>
-                        {r.map((cell, m) => (
-                          <Text key={m} style={s.td}>{cell}</Text>
-                        ))}
-                      </View>
-                    ))}
-                  </View>
-                </View>
-              ))}
+              <Tables of={cs} s={s} columns={columns} />
             </View>
           ))}
         </View>
+        {c.caseStudies.length ? null : questions}
         <Footer s={s} label={c.title} />
       </Page>
-      <Page size="A4" style={s.page}>
-        {c.questions.map((q) => (
-          <QuestionBlock key={q.number} q={q} s={s} />
-        ))}
-        <Text style={{ marginTop: 24, textAlign: "center", fontSize: 10 }}>THIS IS THE END OF THE QUESTION PAPER</Text>
-        <Footer s={s} label={c.title} />
-      </Page>
+      {c.caseStudies.length ? (
+        <Page size="A4" style={s.page}>
+          {questions}
+          <Footer s={s} label={c.title} />
+        </Page>
+      ) : null}
     </>
   );
 }
@@ -234,6 +278,7 @@ function MarkSchemePages({ o, s }: { o: PdfOptions; s: S }) {
               {m.guidance.map((g, i) => (
                 <Text key={i} style={s.bullet}>{`• ${g}`}</Text>
               ))}
+              <Listings of={m.listings} s={s} />
             </View>
           ))}
           {q.modelAnswer ? (
@@ -251,11 +296,6 @@ function MarkSchemePages({ o, s }: { o: PdfOptions; s: S }) {
 }
 
 const SWAP: [RegExp, string][] = [
-  [/\u2212/g, "-"],
-  [/\u2264/g, "<="],
-  [/\u2265/g, ">="],
-  [/\u2192/g, "->"],
-  [/[\u2713\u2714]/g, "Yes"],
   [/\u2009|\u202f/g, " "],
   [/[\u200b-\u200d\ufeff]/g, ""],
 ];

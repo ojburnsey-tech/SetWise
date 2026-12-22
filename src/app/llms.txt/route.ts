@@ -3,10 +3,12 @@ import { FAQ } from "@/lib/faq";
 import { AS1_GUIDES } from "@/lib/guides";
 import { SAMPLE_PDF } from "@/lib/sample-paper";
 import { SITE, appUrl } from "@/lib/site";
+import { liveSubjects, qualification, subjectPath } from "@/lib/subject-pages";
 
 export function GET() {
   const base = appUrl();
   const subject = getSubject("ccea-business")!;
+  const { gcse, aLevel } = liveSubjects();
   const unitLinks = subject.units
     .map((u) => `- [${u.code} ${u.name}](${base}/ccea-business/${unitSlug(u.code)}): ${u.level}, ${u.examMinutes}-minute ${u.examMarks}-mark exam. ${u.format} Topics: ${u.topics.join(", ")}`)
     .join("\n");
@@ -14,7 +16,7 @@ export function GET() {
 
 > ${SITE.description}
 
-Setwise is a web app for teachers in Northern Ireland. It writes original class tests, quizzes, revision booklets and mock papers in the style of CCEA exams, with mark schemes and optional model answers. Questions are new, never copied from past papers, and every business in a paper is fictional. Papers download as PDF or Word, or post to Google Classroom. Setwise is independent and not endorsed by CCEA.
+Setwise is a web app for teachers in Northern Ireland. It writes original class tests, quizzes, revision booklets and mock papers in the style of CCEA exams, with mark schemes and optional model answers. Questions are new, never copied from past papers, and the contexts and sources are invented for each paper. Papers download as PDF or Word, or post to Google Classroom. Setwise is independent and not endorsed by CCEA.
 
 ## Product
 - [Home](${base}/): what Setwise does and how it works
@@ -22,6 +24,10 @@ Setwise is a web app for teachers in Northern Ireland. It writes original class 
 - [Pricing](${base}/pricing): Free (20 credits a week), Pro (£7.99 a month, 120 credits a week), School (£5 per teacher a month, 1,200 credits a term)
 - [Pricing in plain text](${base}/pricing.md): plans, limits and what each paper costs in credits
 - [Help and FAQs](${base}/help): answers about papers, Google Classroom, credits and data
+
+## Subjects
+- [All subjects](${base}/subjects): ${aLevel.length} at AS and A2, ${gcse.length} at GCSE. Written papers only, with no listening, speaking, practical or coursework tasks
+${[...aLevel, ...gcse].map((s) => `- [${qualification(s)}](${base}${subjectPath(s)})`).join("\n")}
 
 ## CCEA GCE Business Studies coverage
 - [Overview of all four units](${base}/ccea-business)

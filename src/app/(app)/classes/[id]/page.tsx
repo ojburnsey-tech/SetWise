@@ -3,7 +3,8 @@ import { archiveClass } from "@/app/actions/classes";
 import { Button, ButtonLink } from "@/components/ui/button";
 import { Meter, Panel, Pill } from "@/components/ui/panel";
 import { PaperRow } from "@/components/app/paper-row";
-import { getSubject, unitsForLevel } from "@/lib/curriculum";
+import { allTopics, getSubject, unitsForLevel } from "@/lib/curriculum";
+import { unitTitle } from "@/lib/curriculum/levels";
 import { getClass, papersForClass } from "@/lib/queries";
 import { requireTeacher } from "@/lib/session";
 import { TopicToggle } from "./topic-toggle";
@@ -16,7 +17,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
   const c = await getClass(id, user.id);
   const papers = await papersForClass(c.id, user.id);
   const units = unitsForLevel(c.subject, c.level);
-  const total = units.reduce((a, u) => a + u.topics.length, 0);
+  const total = allTopics(c.subject, c.level).length;
   const archive = archiveClass.bind(null, c.id);
   return (
     <>
@@ -46,10 +47,8 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
           <Meter value={c.topicsCovered.length} max={total} label="Topics covered" />
           <div className="mt-5 grid gap-5 sm:grid-cols-2">
             {units.map((u) => (
-              <div key={u.code}>
-                <p className="m-0 mb-2 text-[13px] font-semibold text-ink">
-                  Unit {u.code}: {u.name}
-                </p>
+              <details key={u.code} open={units.length <= 4 || u.topics.some((t) => c.topicsCovered.includes(t))}>
+                <summary className="mb-2 cursor-pointer text-[13px] font-semibold text-ink">{unitTitle(u)}</summary>
                 <ul className="m-0 flex list-none flex-col gap-1.5 p-0">
                   {u.topics.map((t) => (
                     <li key={t}>
@@ -57,7 +56,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
                     </li>
                   ))}
                 </ul>
-              </div>
+              </details>
             ))}
           </div>
         </Panel>

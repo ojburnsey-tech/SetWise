@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Segmented } from "@/components/ui/segmented";
-import { PaperHeader } from "@/components/papers/paper-view";
+import { Listings, PaperHeader } from "@/components/papers/paper-view";
 import type { PaperContent } from "@/lib/papers/types";
 
 export function MarkSchemeTabs({ content, levelLabel, branding }: { content: PaperContent; levelLabel: string; branding: { schoolName?: string | null; crest?: string | null; crestOnPapers?: boolean } | null }) {
@@ -37,7 +37,7 @@ export function MarkSchemeTabs({ content, levelLabel, branding }: { content: Pap
                           {q.number}
                           {q.parts.length > 1 ? ` ${m.label}` : ""}
                         </span>
-                        <span className="flex-1 font-normal">{part?.text}</span>
+                        <span className="flex-1 font-normal whitespace-pre-line">{part?.text}</span>
                         <span>[{m.marks}]</span>
                       </div>
                       {m.levels?.length ? (
@@ -70,16 +70,19 @@ export function MarkSchemeTabs({ content, levelLabel, branding }: { content: Pap
                       ) : null}
                       <ul className="mt-2 mb-0 ml-10 pl-4">
                         {m.guidance.map((g, i) => (
-                          <li key={i}>{g}</li>
+                          <li key={i} className="whitespace-pre-line">{g}</li>
                         ))}
                       </ul>
+                      <div className="ml-10">
+                        <Listings of={m.listings} />
+                      </div>
                     </div>
                   );
                 })
               : (
                 <div className="mb-4">
                   <p className="m-0 font-bold">Question {q.number}</p>
-                  <p className="m-0 mt-1 rounded bg-[#F3F4F6] p-3">{q.modelAnswer ?? "No model answer for this question."}</p>
+                  <p className="m-0 mt-1 whitespace-pre-line rounded bg-[#F3F4F6] p-3">{q.modelAnswer ?? "No model answer for this question."}</p>
                 </div>
               )}
           </section>

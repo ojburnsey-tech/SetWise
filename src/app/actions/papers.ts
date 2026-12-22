@@ -11,18 +11,19 @@ import { creditEvent, paper, paperVersion, questionReport, schoolClass, template
 import { failRemake, spend } from "@/lib/credits";
 import { preference } from "@/lib/ai/prompts";
 import { WriterError } from "@/lib/ai/claude";
-import { getUnit } from "@/lib/curriculum";
+import { getSubject, getUnit } from "@/lib/curriculum";
+import { SUBJECT_LEVEL } from "@/lib/curriculum/levels";
 import { remakeQuestion, runGeneration } from "@/lib/ai/generate";
 import { KIND_CREDITS, KIND_LABEL, type PaperKind, type PaperRequest } from "@/lib/papers/types";
 import { requireTeacher } from "@/lib/session";
 
 const createSchema = z.object({
   classId: z.string().optional(),
-  subjectLevel: z.string().regex(/^[a-z-]+:(AS|A2)$/),
+  subjectLevel: z.string().regex(SUBJECT_LEVEL),
   unit: z.string().min(1, "Choose a unit"),
   topics: z.array(z.string()).min(1, "Pick at least one topic"),
   kind: z.enum(["quiz", "class-test", "booklet", "mock"]),
-  marks: z.coerce.number().int().min(5).max(120),
+  marks: z.coerce.number().int().min(5).max(160),
   minutes: z.coerce.number().int().min(5).max(180),
   focus: z.string().max(400).optional(),
   includeModelAnswers: z.boolean(),
@@ -51,8 +52,10 @@ export async function createPaper(_: CreateState, form: FormData): Promise<Creat
   if (!p.success) return { error: p.error.issues[0]?.message ?? "Check your choices" };
   const v = p.data;
   const [subject, level] = v.subjectLevel.split(":");
+  const board = getSubject(subject)?.board;
   const unit = getUnit(subject, v.unit);
-  if (!unit || unit.level !== level) return { error: "That unit isn't available" };
+  if (!board || !unit || unit.level !== level) return { error: "That unit isn't available" };
+  if (v.kind === "mock" && !unit.mock) return { error: "There's no full mock for this unit. Choose a quiz, class test or booklet." };
   const topics = v.topics.filter((t) => unit.topics.includes(t));
   if (topics.length !== v.topics.length || new Set(topics).size !== topics.length) return { error:"Choose each topic once from this unit." };
   if (v.templateId && !(await validTemplate(v.templateId,user.id))) return {error:"Choose one of your templates."};
@@ -72,7 +75,7 @@ export async function createPaper(_: CreateState, form: FormData): Promise<Creat
   const kind = v.kind as PaperKind;
   const cost = KIND_CREDITS[kind];
   const request: PaperRequest = {
-    board: "CCEA",
+    board,
     subject,
     level,
     unit: unit.code,

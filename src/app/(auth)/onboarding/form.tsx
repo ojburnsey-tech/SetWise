@@ -2,12 +2,13 @@
 
 import { useActionState } from "react";
 import { completeOnboarding } from "@/app/actions/profile";
+import { SubjectPicker } from "@/components/app/subject-picker";
 import { Button } from "@/components/ui/button";
 import { Check, Field, Input, Notice } from "@/components/ui/field";
 import { Popup } from "@/components/ui/popup";
-import { subjectLevelOptions } from "@/lib/subject-options";
+import type { SubjectOption } from "@/lib/subject-options";
 
-export function OnboardingForm({ defaultName }: { defaultName: string }) {
+export function OnboardingForm({ defaultName, options }: { defaultName: string; options: SubjectOption[] }) {
   const [state, action, pending] = useActionState(completeOnboarding, undefined);
   const surname = defaultName.split(/\s+/).slice(-1)[0] ?? "";
   return (
@@ -38,22 +39,7 @@ export function OnboardingForm({ defaultName }: { defaultName: string }) {
           { value: "other", label: "Something else" },
         ]}
       />
-      <fieldset className="m-0 flex flex-col gap-2.5 border-0 p-0">
-        <legend className="mb-2 text-sm font-semibold">Subjects and levels</legend>
-        {subjectLevelOptions().map((o) => (
-          <Check
-            key={o.value}
-            name="subjects"
-            value={o.value}
-            defaultChecked={o.value === "ccea-business:A2"}
-            label={
-              <>
-                {o.label} {o.available ? null : <span className="text-sm text-text-3">· coming soon, tick to hear when it's ready</span>}
-              </>
-            }
-          />
-        ))}
-      </fieldset>
+      <SubjectPicker name="subjects" legend="Subjects and levels" options={options} />
       <Check name="emailWhenReady" defaultChecked label="Email me when a paper finishes while I'm away" />
       <Button type="submit" size="lg" disabled={pending}>
         {pending ? "Saving…" : "Continue"}

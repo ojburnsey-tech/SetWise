@@ -7,12 +7,12 @@ import { SITE, appUrl, authorLd, breadcrumbLd, ORG_ID, organizationLd, pageMeta,
 export const metadata = pageMeta(
   "/about",
   "About Setwise",
-  "Setwise writes original CCEA-style practice papers and mark schemes for A-level Business teachers in Northern Ireland. How it works and what it won't do.",
+  "Setwise writes original CCEA-style practice papers and mark schemes for GCSE and A level teachers in Northern Ireland. How it works and what it won't do.",
 );
 
 const steps = [
   { t: "Plan", d: "Setwise reads the unit, the topics you've taught and the length you chose, then plans the paper: the case study, the command words and the marks for each part." },
-  { t: "Write", d: "Each question is written in the CCEA style, with a fictional business and its own figures, so answers can't be found online." },
+  { t: "Write", d: "Each question is written in the CCEA style, with its own context and figures, so answers can't be found online." },
   { t: "Mark", d: "It writes the mark scheme alongside the questions: levels for extended answers, worked answers for calculations, and optional model answers." },
   { t: "Check", d: "A final step makes sure the marks add up to the total you asked for, then lays the paper out ready to print." },
 ];
@@ -42,7 +42,7 @@ export default function About() {
       <header className="mb-8 px-1">
         <h1 className="tracking-display text-[34px] leading-[1.1] font-[680] sm:text-[40px]">About Setwise</h1>
         <p className="mt-3 max-w-[62ch] text-[17px] text-text-2">
-          Setwise makes original practice papers for teachers of CCEA GCE Business Studies in Northern Ireland. It exists so a good class test takes two minutes to make,
+          Setwise makes original practice papers for teachers of CCEA GCSE and A level subjects in Northern Ireland. It exists so a good class test takes two minutes to make,
           not an evening.
         </p>
         <p className="mt-2 text-sm text-text-3">Last updated {SITE.updatedLabel}</p>

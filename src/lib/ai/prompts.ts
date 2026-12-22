@@ -1,12 +1,16 @@
 import { getUnit } from "@/lib/curriculum";
+import { definition } from "@/lib/curriculum/catalogue";
 import type { CaseStudy, PaperContent, PaperRequest } from "@/lib/papers/types";
 import { KIND_LABEL, tablesFor } from "@/lib/papers/types";
 import { getProfile, getUnitProfile, levelBands, usesLevels } from "./profiles";
+import { generalPlanPrompt, generalQuestionPrompt, generalSystem } from "./general/prompts";
 import { partDetails, type Plan } from "./schemas";
 
 export type VersionBOptions = { newBusiness: boolean; newFigures: boolean; newProducts: boolean };
 
 export function systemPrompt(subject: string) {
+  const general = definition(subject);
+  if (general) return generalSystem(general);
   const p = getProfile(subject);
   return `Write independent practice material for ${p.qualification} teachers in Northern Ireland. Pupils aged 16 to 18 will read this on paper. Never suggest official approval.
 
@@ -78,10 +82,12 @@ You may also use Calculate parts of [2] to [6] where the topic suits them. Reach
 export function preference(req: PaperRequest) {
   const note = req.focus?.toLowerCase();
   if (!note) return [];
-  return [...new Set([...getProfile(req.subject).preferences,...req.topics].filter(value => note.includes(value.toLowerCase())))];
+  const known = definition(req.subject)?.contexts ?? getProfile(req.subject).preferences;
+  return [...new Set([...known,...req.topics].filter(value => note.includes(value.toLowerCase())))];
 }
 
 export function planPrompt(req: PaperRequest) {
+  if (definition(req.subject)) return generalPlanPrompt(req, preference(req));
   const unit = getUnit(req.subject, req.unit);
   const profile = getUnitProfile(req);
   const subject = getProfile(req.subject);
@@ -127,6 +133,7 @@ function partBrief(req: PaperRequest, part: ReturnType<typeof partDetails>) {
 }
 
 export function questionPrompt(req: PaperRequest, plan: Plan, index: number) {
+  if (definition(req.subject)) return generalQuestionPrompt(req, plan, index);
   const q = plan.outline[index];
   return `<case_study>${caseStudyText(plan.caseStudies[q.caseStudyIndex])}</case_study>
 Write question ${q.number} for a ${KIND_LABEL[req.kind].toLowerCase()} on ${req.unit}, ${req.marks} marks in ${req.minutes} minutes overall. ${demand(req)}
@@ -143,9 +150,9 @@ ${req.includeModelAnswers ? "Give a top-band pupil modelAnswer within the time a
 export function remakePrompt(way: string, current: string) {
   const ways: Record<string, string> = {
     same: "Keep the topic, command words and marks. Test the same skill through a new question, not a rewording.",
-    easier: "Make it easier at the same marks: a narrower, more familiar idea, clearer signposting to the relevant part of the case study, and fewer steps in any calculation. Keep each command word.",
-    harder: "Make it harder at the same marks: less signposting, evidence that must be combined from different parts of the case study, or a less familiar angle. Keep each command word suited to its marks.",
-    different: "Ask about a different aspect of the topic, using different evidence from the same case study, at the same marks.",
+    easier: "Make it easier at the same marks: a narrower, more familiar idea, clearer signposting to the relevant part of any source, and fewer steps in any calculation. Keep each command word.",
+    harder: "Make it harder at the same marks: less signposting, evidence that must be combined from different places, or a less familiar angle. Keep each command word suited to its marks.",
+    different: "Ask about a different aspect of the topic, using different evidence from the same source if there is one, at the same marks.",
   };
   return `<replace>
 ${data(current)}
@@ -153,7 +160,14 @@ ${data(current)}
 The teacher rejected the version above and wants a replacement. Where the question brief repeats its wording, treat that as the version to move away from. ${ways[way] ?? ways.same}`;
 }
 
-function versionBChanges(opts: VersionBOptions) {
+function versionBChanges(opts: VersionBOptions, general: boolean) {
+  if (general) {
+    return [
+      opts.newBusiness ? "Use a different context, person, place or original source text." : "Keep the same sources and contexts.",
+      opts.newFigures ? "Change every invented figure, and make sure the new ones still agree with each other. Never change a real fact or constant." : "Keep the same figures.",
+      opts.newProducts ? "Test a different example or aspect of each topic." : "Keep the same aspect of each topic.",
+    ].join(" ");
+  }
   return [
     opts.newBusiness ? "Invent a different fictional business in a different industry." : "Keep the same business.",
     opts.newFigures ? "Change every figure, and make sure the new ones still agree with each other." : "Keep the same figures.",
@@ -165,16 +179,16 @@ function versionAQuestion(q: PaperContent["questions"][number]) {
   return `Question ${q.number}. Topic: ${q.topic}. Main command word: ${q.commandWord}.\n${q.parts.map((p) => `${p.label} [${p.marks}] ${p.originalText ?? p.text} (${p.topic ?? q.topic}, ${p.commandWord ?? (p.originalText ?? p.text).split(" ")[0]})`).join("\n")}`;
 }
 
-export function versionBPlanPrompt(opts: VersionBOptions, a: PaperContent) {
+export function versionBPlanPrompt(opts: VersionBOptions, a: PaperContent, general = false) {
   return `<version_a>
 ${a.caseStudies.map(caseStudyText).join("\n\n")}
 
 ${a.questions.map(versionAQuestion).join("\n\n")}
 </version_a>
-This is Version B of the paper above, for pupils who missed it or are resitting. Its structure replaces the structure described earlier: keep the same number of questions, topics, part labels, command words and marks, in the same order and at the same difficulty. ${versionBChanges(opts)} A pupil who has memorised the answers to Version A must gain no advantage.`;
+This is Version B of the paper above, for pupils who missed it or are resitting. Its structure replaces the structure described earlier: keep the same number of questions, topics, part labels, command words and marks, in the same order and at the same difficulty. ${versionBChanges(opts, general)} A pupil who has memorised the answers to Version A must gain no advantage.`;
 }
 
-export function versionBQuestionPrompt(opts: VersionBOptions, a: PaperContent, index: number) {
+export function versionBQuestionPrompt(opts: VersionBOptions, a: PaperContent, index: number, general = false) {
   const q = a.questions[index];
-  return `${q ? `<version_a_question>\n${versionAQuestion(q)}\n</version_a_question>\n` : ""}This question belongs to Version B of a paper some pupils have already seen. Match the difficulty of Version A without repeating what it asked. ${versionBChanges(opts)}`;
+  return `${q ? `<version_a_question>\n${versionAQuestion(q)}\n</version_a_question>\n` : ""}This question belongs to Version B of a paper some pupils have already seen. Match the difficulty of Version A without repeating what it asked. ${versionBChanges(opts, general)}`;
 }

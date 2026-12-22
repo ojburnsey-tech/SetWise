@@ -12,7 +12,7 @@ const WAYS = [
   { id: "same", title: "Same topic, new wording", note: "Keeps the marks and the skill tested" },
   { id: "easier", title: "Easier", note: "Fewer steps, clearer prompt" },
   { id: "harder", title: "Harder", note: "Same marks, less help in the wording" },
-  { id: "different", title: "Different angle", note: "Same case study, new aspect" },
+  { id: "different", title: "Different angle", note: "Same source or topic, new aspect" },
 ];
 
 const REASONS = ["Wrong fact", "Marks don't add up", "Not on the specification", "Wording unclear", "Too close to a real paper", "Something else"];

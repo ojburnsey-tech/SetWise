@@ -1,0 +1,78 @@
+import { definition, unitDefinition } from "@/lib/curriculum/catalogue";
+import { KIND_LABEL, type PaperRequest } from "@/lib/papers/types";
+import { partDetails, type GeneratedQuestion, type Plan } from "../schemas";
+import { bandsFor, maxTariff, needsCheck, usesBands } from "./marking";
+
+const PROSE = ["Explain", "Describe", "Discuss", "Write", "Analyse", "Evaluate", "Scríobh"];
+
+function split(marks: number, max: number) {
+  const sizes = [2, 4, 6, 3, 8, 5].filter((n) => n <= max);
+  const parts: number[] = [];
+  let left = marks;
+  for (let i = 0; left > 0; i++) {
+    const size = parts.length >= 40 ? Math.min(left, max) : Math.min(left, sizes[i % sizes.length]);
+    parts.push(size);
+    left -= size;
+  }
+  const questions: number[][] = [];
+  const perQuestion = Math.max(3, Math.ceil(parts.length / 12));
+  for (let i = 0; i < parts.length; i += perQuestion) questions.push(parts.slice(i, i + perQuestion));
+  return questions;
+}
+
+export function generalDemoPlan(req: PaperRequest): Plan {
+  const subject = definition(req.subject);
+  const unit = unitDefinition(req.subject, req.unit);
+  if (!subject || !unit) throw new Error(`No exam profile for ${req.subject} ${req.unit}`);
+  const mock = req.kind === "mock" && unit.mock && req.marks === unit.marks;
+  const layout = mock ? unit.blueprint : split(req.marks, req.kind === "quiz" ? 4 : maxTariff(subject, unit.code));
+  const prose = PROSE.filter((word) => subject.commands.includes(word));
+  const words = prose.length ? prose : subject.commands.filter((word) => !needsCheck(word));
+  const sources = mock ? unit.sources[0] : Math.min(unit.sources[0], 1);
+  let n = 0;
+  return {
+    title: `${req.topics.slice(0, 2).join(" and ")} ${KIND_LABEL[req.kind].toLowerCase()}`,
+    instructions: ["Answer all questions.", "Write your answers in the spaces provided.", "The marks for each part are shown in brackets."],
+    caseStudies: Array.from({ length: sources }, (_, i) => ({
+      title: `Source ${"ABCDEFGH"[i]}: sample source`,
+      body: ["This is sample text shown because the paper writer is running in demo mode. A live paper prints an original source here, written for this paper."],
+      tables: [],
+    })),
+    outline: layout.map((parts, i) => ({
+      number: i + 1,
+      caseStudyIndex: Math.min(i, sources - 1),
+      parts: parts.map((marks, j) => {
+        const topic = req.topics[n % req.topics.length];
+        const commandWord = words[n % words.length];
+        n++;
+        return { label: `(${"abcdefghijklmn"[j]})`, marks, topic, commandWord, focus: `${commandWord} an idea from ${topic}, aspect ${n}` };
+      }),
+    })),
+  };
+}
+
+export function generalDemoQuestion(req: PaperRequest, plan: Plan, index: number): GeneratedQuestion {
+  const subject = definition(req.subject);
+  if (!subject) throw new Error(`No exam profile for ${req.subject}`);
+  const q = plan.outline[index];
+  const parts = q.parts.map((p) => ({ ...partDetails(q, p), text: `${partDetails(q, p).commandWord}: sample question ${q.number}${p.label} on ${partDetails(q, p).topic}.` }));
+  return {
+    stem: null,
+    tables: [],
+    listings: [],
+    parts: parts.map((p) => ({ label: p.label, text: p.text, marks: p.marks, answerLines: Math.min(60, Math.max(1, p.marks * 2)) })),
+    markScheme: parts.map((p) => {
+      const levelled = usesBands(subject, p.marks, p.commandWord);
+      const bands = levelled ? bandsFor(subject, p.marks) : [];
+      return {
+        label: p.label,
+        marks: p.marks,
+        guidance: levelled ? [`Credit accurate, relevant points on ${p.topic}.`] : Array.from({ length: p.marks }, (_, i) => `Creditworthy point ${i + 1} on ${p.topic} [1]`),
+        levels: levelled ? bands.map((b, i) => ({ ...b, descriptor: ["Thorough and well supported.", "Good with some support.", "Sound but limited.", "Basic with little support."][i] ?? `Limited response at step ${i + 1}.` })) : null,
+        listings: [],
+        checks: [],
+      };
+    }),
+    modelAnswer: req.includeModelAnswers ? parts.map((p) => `${p.label} Sample answer on ${p.topic}.`).join("\n") : null,
+  };
+}

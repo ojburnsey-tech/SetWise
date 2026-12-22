@@ -8,8 +8,8 @@ export default function MarketingLayout({ children }: { children: React.ReactNod
       <header data-glass className="sticky top-3 z-40 mt-3 flex items-center gap-3 rounded-[22px] py-2.5 pr-2.5 pl-5">
         <Logo />
         <nav aria-label="Site" className="ml-4 hidden gap-1 text-sm sm:flex">
-          <Link href="/ccea-business" className="rounded-lg px-3 py-1.5 text-text-2 no-underline hover:bg-ink-soft">
-            CCEA Business
+          <Link href="/subjects" className="rounded-lg px-3 py-1.5 text-text-2 no-underline hover:bg-ink-soft">
+            Subjects
           </Link>
           <Link href="/pricing" className="rounded-lg px-3 py-1.5 text-text-2 no-underline hover:bg-ink-soft">
             Pricing
@@ -33,6 +33,7 @@ export default function MarketingLayout({ children }: { children: React.ReactNod
         <div className="flex-1" />
         <nav aria-label="Footer" className="flex flex-wrap gap-4">
           <Link href="/about">About</Link>
+          <Link href="/subjects">Subjects</Link>
           <Link href="/ccea-business">CCEA Business</Link>
           <Link href="/pricing">Pricing</Link>
           <Link href="/help">Help</Link>

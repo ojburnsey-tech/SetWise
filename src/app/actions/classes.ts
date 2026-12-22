@@ -7,13 +7,14 @@ import { redirect } from "next/navigation";
 import * as z from "zod/v4";
 import { db } from "@/lib/db";
 import { schoolClass } from "@/lib/db/app-schema";
-import { getSubject } from "@/lib/curriculum";
+import { allTopics, getSubject } from "@/lib/curriculum";
+import { SUBJECT_LEVEL, moveUp } from "@/lib/curriculum/levels";
 import { requireTeacher } from "@/lib/session";
 import type { FormState } from "./profile";
 
 const classSchema = z.object({
   name: z.string().trim().min(1, "Give the class a name, like 13B Business").max(60),
-  subjectLevel: z.string().regex(/^[a-z-]+:(AS|A2)$/, "Choose a subject and level"),
+  subjectLevel: z.string().regex(SUBJECT_LEVEL, "Choose a subject and level"),
   yearGroup: z.string().max(20).optional(),
   pupils: z.coerce.number().int().min(0).max(60).optional(),
   topics: z.array(z.string()),
@@ -26,7 +27,7 @@ function parse(form: FormData) {
     subjectLevel: form.get("subjectLevel"),
     yearGroup: (form.get("yearGroup") as string) || undefined,
     pupils: (form.get("pupils") as string) || undefined,
-    topics: form.getAll("topics").map(String),
+    topics: [...new Set(form.getAll("topics").map(String))],
     nextAssessment: (form.get("nextAssessment") as string) || undefined,
   });
 }
@@ -39,6 +40,7 @@ export async function saveClass(_: FormState, form: FormData): Promise<FormState
   const [subject, level] = p.data.subjectLevel.split(":");
   const s = getSubject(subject);
   if (!s?.available) return { error: "That subject isn't available yet" };
+  if (!s.units.some((u) => u.level === level)) return { error: "Choose a level this subject is taught at" };
   if (p.data.topics.some(t => !s.units.some(u => u.level === level && u.topics.includes(t)))) return {error:"Choose topics from this level."};
   const values = {
     name: p.data.name,
@@ -97,11 +99,12 @@ export async function startNewYear(form: FormData) {
   for (const r of rows) {
     const c = choices[r.id];
     if (c === "archive") await db.update(schoolClass).set({ archivedAt: new Date() }).where(eq(schoolClass.id, r.id));
-    if (c === "up") {
+    const next = moveUp(r.level, r.yearGroup);
+    if (c === "up" && next) {
       const nextName = r.name.replace(/\b(\d{1,2})(?=[A-Za-z])/, (m) => String(Number(m) + 1));
-      const nextLevel = r.level === "AS" ? "A2" : r.level;
-      const nextYear = r.yearGroup ? r.yearGroup.replace(/\d+/, (m) => String(Number(m) + 1)) : r.yearGroup;
-      await db.update(schoolClass).set({ name: nextName, level: nextLevel, yearGroup: nextYear, nextAssessment: null }).where(eq(schoolClass.id, r.id));
+      const taught = allTopics(r.subject, next.level).map((t) => t.topic);
+      const topicsCovered = r.topicsCovered.filter((t) => taught.includes(t));
+      await db.update(schoolClass).set({ name: nextName, level: next.level, yearGroup: next.yearGroup, topicsCovered, nextAssessment: null }).where(eq(schoolClass.id, r.id));
     }
   }
   revalidatePath("/dashboard");

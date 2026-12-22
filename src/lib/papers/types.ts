@@ -25,6 +25,8 @@ export type QuestionPart = {
   answerLines: number;
 };
 
+export type Listing = { title: string; language: string; code: string };
+
 export type MarkPoint = {
   calculation?: import("@/lib/ai/arithmetic").Calculation;
   evidenceFor?: string;
@@ -32,6 +34,7 @@ export type MarkPoint = {
   label: string;
   marks: number;
   guidance: string[];
+  listings?: Listing[];
   levels?: { level: string; marks: string; descriptor: string }[];
 };
 
@@ -40,6 +43,8 @@ export type Question = {
   topic: string;
   commandWord: string;
   stem?: string;
+  tables?: DataTable[];
+  listings?: Listing[];
   parts: QuestionPart[];
   markScheme: MarkPoint[];
   modelAnswer?: string;
@@ -109,6 +114,7 @@ export function paperTotal(c: PaperContent) {
 
 export function caseStudyFor(c: Pick<PaperContent, "caseStudies">, q: Question) {
   if (q.caseStudyIndex !== undefined) return q.caseStudyIndex;
+  if (!c.caseStudies.length) return -1;
   const text = [q.stem ?? "", ...q.parts.map((p) => p.text)].join(" ");
   return Math.max(0, c.caseStudies.findIndex((cs) => text.includes(cs.title)));
 }
@@ -117,7 +123,7 @@ export function tablesFor(cs: { data?: DataTable | null; tables?: DataTable[] })
   return cs.tables?.length ? cs.tables : cs.data ? [cs.data] : [];
 }
 
-export function printTables(cs: CaseStudy, columns = 5) {
+export function printTables(cs: { data?: DataTable | null; tables?: DataTable[] }, columns = 5) {
   return tablesFor(cs).flatMap((table) => {
     if (table.columns.length <= columns) return [table];
     return Array.from({ length: Math.ceil((table.columns.length - 1) / (columns - 1)) }, (_, i) => {
@@ -126,4 +132,18 @@ export function printTables(cs: CaseStudy, columns = 5) {
       return { caption: table.caption + " (" + (i + 1) + ")", columns: slice(table.columns), rows: table.rows.map(slice) };
     });
   });
+}
+
+export function listingTitle(listing: Listing) {
+  const named = listing.language && !listing.title.toLowerCase().includes(listing.language.toLowerCase());
+  return named ? `${listing.title} (${listing.language})` : listing.title;
+}
+
+export function codeLines(listing: Listing) {
+  return listing.code
+    .replace(/\r/g, "")
+    .replace(/\t/g, "    ")
+    .replace(/\s+$/, "")
+    .split("\n")
+    .map((line) => line.replace(/^ +/, (spaces) => "\u00a0".repeat(spaces.length)) || "\u00a0");
 }

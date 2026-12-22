@@ -8,6 +8,16 @@ import { writerUsage } from "./budget";
 import { sendEmail } from "@/lib/email/send";
 import { paperReadyEmail } from "@/lib/email/templates";
 import { appUrl } from "@/lib/site";
+import type { CaseStudy, PaperContent, PaperRequest, ProgressState, Question, StageKey } from "@/lib/papers/types";
+import { KIND_LABEL, caseStudyFor, partTotal } from "@/lib/papers/types";
+import { getUnit, unitLabel } from "@/lib/curriculum";
+import { definition } from "@/lib/curriculum/catalogue";
+import { WriterError, isDemoMode, structured, type Usage } from "./claude";
+import { demoPlan, demoQuestion, sleep } from "./demo";
+import { generalDemoPlan, generalDemoQuestion } from "./general/demo";
+import { bandsFor, usesBands } from "./general/marking";
+import { generalPlanSchema, generalQuestionSchema } from "./general/schemas";
+import { applyBands, getProfile, levelBands, usesLevels } from "./profiles";
 import type { PaperContent, PaperRequest, ProgressState, StageKey } from "@/lib/papers/types";
 import { KIND_LABEL, caseStudyFor, paperTotal } from "@/lib/papers/types";
 import { WriterError, isDemoMode, structured, type Usage } from "./claude";
@@ -57,6 +67,58 @@ async function pool<T>(items: number[], limit: number, fn: (i: number) => Promis
   return out;
 }
 
+function levelsFor(subject: string, marks: number, command: string, levels: GeneratedQuestion["markScheme"][number]["levels"] | undefined) {
+  const general = definition(subject);
+  if (general) return usesBands(general, marks, command) ? applyBands(bandsFor(general, marks), levels) : undefined;
+  return usesLevels(marks, command) ? applyBands(levelBands(getProfile(subject), marks), levels) : (levels ?? undefined);
+}
+
+function toQuestion(subject: string, plan: Plan, index: number, g: GeneratedQuestion): Question {
+  const o = plan.outline[index];
+  const general = definition(subject);
+  const parts = o.parts.map((planned, i) => {
+    const got = g.parts.find((p) => p.label === planned.label) ?? g.parts[i];
+    return {
+      label: planned.label,
+      topic: partDetails(o, planned).topic,
+      commandWord: partDetails(o, planned).commandWord,
+      text: got?.text ?? planned.focus,
+      marks: planned.marks,
+      answerLines: Math.max(general ? 0 : 2, Math.round(got?.answerLines ?? planned.marks * 2)),
+    };
+  });
+  const markScheme = o.parts.map((planned, i) => {
+    const got = g.markScheme.find((m) => m.label === planned.label) ?? g.markScheme[i];
+    return {
+      label: planned.label,
+      marks: planned.marks,
+      guidance: got?.guidance ?? [],
+      listings: got?.listings?.length ? got.listings : undefined,
+      levels: levelsFor(subject, planned.marks, partDetails(o, planned).commandWord, got?.levels),
+    };
+  });
+  return {
+    number: o.number,
+    topic: parts[0].topic,
+    commandWord: parts.reduce((a,b) => a.marks >= b.marks ? a : b).commandWord,
+    stem: g.stem ?? undefined,
+    tables: g.tables?.length ? g.tables : undefined,
+    listings: g.listings?.length ? g.listings : undefined,
+    parts,
+    markScheme,
+    modelAnswer: g.modelAnswer ?? undefined,
+    caseStudyIndex: plan.caseStudies[o.caseStudyIndex] ? o.caseStudyIndex : general ? -1 : 0,
+  };
+}
+
+function caseStudies(plan: Plan): CaseStudy[] {
+  return plan.caseStudies.map((c) => ({ title: c.title, body: c.body, data: c.data ?? undefined, tables: c.tables }));
+}
+
+async function writePlan(req: PaperRequest, usage: Usage, budget: { repairs: number }, original?: Original) {
+  if (isDemoMode()) {
+    await sleep(1400);
+    return definition(req.subject) ? generalDemoPlan(req) : demoPlan(req, original ? 7 : 0);
 async function writePlan(req: PaperRequest, usage: Usage, budget: { repairs: number }, original?: Original) {
   if (isDemoMode()) {
     await sleep(1400);
@@ -65,20 +127,23 @@ async function writePlan(req: PaperRequest, usage: Usage, budget: { repairs: num
     return plan;
   }
   const system = systemPrompt(req.subject);
-  const prompt = planPrompt(req) + (original ? "\n" + versionBPlanPrompt(original.options, original.content) : "");
-  return checked<Plan>(suffix => structured(planSchema, system, prompt + suffix, MAX_TOKENS, usage), p => planIssues(req,p,original), budget);
+  const prompt = planPrompt(req) + (original ? "\n" + versionBPlanPrompt(original.options, original.content, Boolean(definition(req.subject))) : "");
+  const schema = definition(req.subject) ? generalPlanSchema : planSchema;
+  return checked<Plan>(suffix => structured(schema, system, prompt + suffix, MAX_TOKENS, usage), p => planIssues(req,p,original), budget);
 }
 
 async function writeQuestion(req: PaperRequest, plan: Plan, i: number, usage: Usage, extra: string, budget: { repairs: number }, avoid: string[]) {
   if (isDemoMode()) {
     await sleep(700 + (i % 3) * 300);
+    return definition(req.subject) ? generalDemoQuestion(req, plan, i) : demoQuestion(plan, i, req.includeModelAnswers);
     const result = checkedDemo(req, plan, i, avoid);
     avoid.push(...result.parts.map(p => p.text));
     return result;
   }
   const prompt = questionPrompt(req, plan, i) + "\n" + extra;
-  return checked(
-    suffix => structured(questionSchema, systemPrompt(req.subject), prompt + suffix, MAX_TOKENS, usage),
+  const schema = definition(req.subject) ? generalQuestionSchema : questionSchema;
+  return checked<GeneratedQuestion>(
+    suffix => structured(schema, systemPrompt(req.subject), prompt + suffix, MAX_TOKENS, usage),
     value => {
       const issues = questionIssues(req, plan, i, value, avoid);
       if (!issues.length) avoid.push(...value.parts.map(p => p.text));
@@ -129,16 +194,20 @@ export async function runGeneration(paperId: string) {
     const versionA = parent && row.parentId ? await writerContent(row.parentId, parent) : null;
     if (row.parentId && (!versionA || !opts.versionB)) throw new Error("Missing original");
     const budget = { repairs: 1 };
+    const avoid = versionA?.questions.flatMap(q => q.parts.map(p => p.text)) ?? [];
+    const questionExtra = (i: number) => (opts.versionB && versionA ? versionBQuestionPrompt(opts.versionB, versionA, i, Boolean(definition(req.subject))) : "");
+    const plan = await writePlan(req, usage, budget, opts.versionB && versionA ? { content: versionA, options: opts.versionB } : undefined);
     const avoid = versionA?.questions.flatMap(q => q.parts.map(p => p.originalText ?? p.text)) ?? [];
     const questionExtra = (i: number) => (opts.versionB && versionA ? versionBQuestionPrompt(opts.versionB, versionA, i) : "");
     const original = opts.versionB && versionA ? { content: versionA, options: opts.versionB } : undefined;
     const plan = await writePlan(req, usage, budget, original);
     const n = plan.outline.length;
+    if (definition(req.subject)) budget.repairs += Math.ceil(n / 3);
     await setProgress(paperId, workerId, "writing", 0, n);
     let done = 0;
     const generated = await pool(
       plan.outline.map((_, i) => i),
-      3,
+      n > 6 ? 6 : 3,
       async (i) => {
         const g = await writeQuestion(req, plan, i, usage, questionExtra(i), budget, avoid);
         done++;
@@ -149,6 +218,18 @@ export async function runGeneration(paperId: string) {
     await setProgress(paperId, workerId, "marking", n, n);
     const content = assemble(req, plan, generated);
     await setProgress(paperId, workerId, "checking", 0, 0);
+    const total = questions.reduce((a, q) => a + partTotal(q), 0);
+    const unit = getUnit(req.subject, req.unit);
+    const content: PaperContent = {
+      title: plan.title,
+      unitLabel: unit ? unitLabel(unit) : req.unit,
+      instructions: plan.instructions,
+      minutes: req.minutes,
+      totalMarks: total,
+      caseStudies: caseStudies(plan),
+      questions,
+    };
+    await sleep(300);
     if (publicationIssues(req, plan, generated, content, original).length) throw new QualityError();
     await setProgress(paperId, workerId, "layout");
     if (Date.now() >= deadline) throw new WriterError("timeout");
@@ -218,6 +299,13 @@ export async function remakeQuestion(paperId: string, number: number, way: strin
   let g: GeneratedQuestion;
   if (isDemoMode()) {
     await sleep(900);
+    const twists: Record<string, string> = {
+      same: " Use the case study to support your answer.",
+      easier: " Refer to one example from the case study.",
+      harder: " Weigh up at least two alternatives before reaching a judgement.",
+      different: " Focus on the effect on employees.",
+    };
+    g = definition(row.request.subject) ? generalDemoQuestion({ ...row.request, includeModelAnswers: Boolean(q.modelAnswer) }, plan, idx) : demoQuestion(plan, idx, Boolean(q.modelAnswer), twists[way] ?? twists.same);
     g = checkedDemo(row.request, plan, idx, content.questions.flatMap(x => x.parts.map(p => p.text)), way);
   } else {
     g = await writeQuestion(row.request, plan, idx, usage, remakePrompt(way,current), { repairs: 1 }, content.questions.flatMap(x => x.parts.map(p => p.text)));
