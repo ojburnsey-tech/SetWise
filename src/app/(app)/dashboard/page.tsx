@@ -147,7 +147,7 @@ export default async function Dashboard() {
             </>
           )}
           <div className="mt-4 flex justify-between text-sm">
-            <span>Next 5 hours</span>
+            <span>Last 5 hours</span>
             <span className="font-semibold">
               {usage.window.used} of {usage.window.limit} used
             </span>
@@ -156,7 +156,7 @@ export default async function Dashboard() {
             <Meter value={usage.window.used} max={usage.window.limit} label="5-hour credits used" />
           </div>
           {usage.window.used > 0 ? <p className="m-0 mt-1 text-[13px] text-text-3">Frees up from {time(usage.window.resetsAt)}</p> : null}
-          <p className="m-0 mt-4 text-[13px] text-text-2">A class test uses about 2 credits and a full booklet about 6. Opening, editing and downloading is free.</p>
+          <p className="m-0 mt-4 text-[13px] text-text-2">A class test uses 2 credits and a full booklet uses 6. Opening, editing and downloading is free.</p>
           <Link href="/plans" className="mt-3 inline-block text-sm font-semibold">
             Plans and credits
           </Link>

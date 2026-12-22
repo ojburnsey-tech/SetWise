@@ -25,6 +25,7 @@
   }
 
   html {
+    scroll-padding-block: 5.5rem;
     -webkit-text-size-adjust: 100%;
   }
 
@@ -64,7 +65,8 @@
   background: transparent;
 }
 
-[data-glass] {
+[data-glass],
+.sw-navigation {
   background: rgb(255 255 255 / 0.94);
   box-shadow:
     0 0 0 0.5px rgb(21 23 28 / 0.08),
@@ -153,4 +155,20 @@
 .answer-line {
   border-bottom: 1px dotted #888;
   height: 26px;
+}
+
+.sw-navigation {
+  background: white;
+}
+
+.sw-navigation :focus-visible {
+  outline-offset: 1px;
+}
+
+#main {
+  overflow-wrap: anywhere;
+}
+
+#main :is(fieldset, section, article) {
+  min-inline-size: 0;
 }

@@ -8,8 +8,8 @@ import { DownloadOptions } from "./options";
 export const metadata: Metadata = { title: "Download" };
 
 export default async function Download({ params }: { params: Promise<{ id: string }> }) {
-  const { id } = await params;
   const { user, dept } = await requireTeacher();
+  const { id } = await params;
   const { paper: p, owner } = await getPaperFor(id, user.id, dept?.org.id);
   return (
     <Panel as="section" className="mx-auto flex max-w-[640px] flex-col gap-5 p-7">

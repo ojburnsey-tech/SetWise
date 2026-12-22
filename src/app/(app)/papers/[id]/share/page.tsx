@@ -14,9 +14,9 @@ export const metadata: Metadata = { title: "Share" };
 export const maxDuration = 60;
 
 export default async function Share({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ saved?: string }> }) {
+  const { user, dept } = await requireTeacher();
   const { id } = await params;
   const { saved } = await searchParams;
-  const { user, dept } = await requireTeacher();
   const { paper: p, owner } = await getPaperFor(id, user.id, dept?.org.id);
   if (!owner || !p.content) notFound();
   const status = providers.google ? await classroomStatus(user.id) : { connected: false as const };

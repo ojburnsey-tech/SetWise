@@ -7,8 +7,8 @@ import { ClassForm } from "../../class-form";
 export const metadata: Metadata = { title: "Edit class" };
 
 export default async function EditClass({ params }: { params: Promise<{ id: string }> }) {
-  const { id } = await params;
   const { user } = await requireTeacher();
+  const { id } = await params;
   const c = await getClass(id, user.id);
   return (
     <div className="max-w-3xl">

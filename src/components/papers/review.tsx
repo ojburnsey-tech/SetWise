@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useTransition } from "react";
+import { useEffect, useRef, useState, useTransition } from "react";
 import { editWording, remake, report } from "@/app/actions/papers";
 import { Button } from "@/components/ui/button";
 import { Notice, Textarea } from "@/components/ui/field";
@@ -40,15 +40,36 @@ export function Review({
   const q = content.questions.find((x) => x.number === selected);
   const [draft, setDraft] = useState<Record<string, string>>({});
 
+  const editor = useRef<HTMLElement>(null);
+  const trigger = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    if (selected === null) return;
+    const active = editor.current?.querySelector<HTMLButtonElement>('[role="radio"][aria-checked="true"]');
+    active?.focus({ preventScroll: true });
+    editor.current?.scrollIntoView({ block: "nearest" });
+  }, [selected]);
+
+  function closeEditor() {
+    if (pending) return;
+    setSelected(null);
+    trigger.current?.focus();
+  }
+
   function pick(n: number) {
+    if (pending) return;
     setSelected(n);
     setMsg(null);
     setDraft({});
+    setReasons(new Set());
+    setNote("");
+    setWay("same");
+    setTab("remake");
   }
 
   return (
-    <div className="grid items-start gap-6 lg:grid-cols-[1fr_380px]">
-      <article aria-label="Question paper" className="paper-sheet px-6 py-8 text-[15px] leading-[1.55] sm:px-12 sm:py-11">
+    <div className="grid min-w-0 grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,1fr)_380px]">
+      <article aria-label="Question paper" className="paper-sheet min-w-0 [overflow-wrap:anywhere] px-6 py-8 text-[15px] leading-[1.55] sm:px-12 sm:py-11">
         <PaperHeader c={content} levelLabel={levelLabel} branding={branding} />
         <div className="rounded border border-[#111] p-3 text-[14px]">
           <p className="m-0 mb-1 font-bold">Instructions to candidates</p>
@@ -67,17 +88,20 @@ export function Review({
                 key={x.number}
                 className={`-mx-3 rounded-lg px-3 py-3 ${on ? "bg-ink-soft shadow-[inset_3px_0_0_#23439A]" : ""} ${canEdit ? "group relative" : ""}`}
               >
-                <QuestionView q={x} />
                 {canEdit ? (
                   <button
                     type="button"
-                    onClick={() => pick(x.number)}
-                    className="absolute top-2 right-2 rounded-lg bg-white px-2.5 py-1 font-sans text-[13px] font-semibold text-ink-hover opacity-100 shadow-[0_0_0_1px_rgb(35_67_154/0.3)] sm:opacity-0 sm:group-focus-within:opacity-100 sm:group-hover:opacity-100"
+                    disabled={pending}
+                    onClick={event => { trigger.current = event.currentTarget; pick(x.number); }}
+                    className="mb-2 ml-auto block rounded-xl bg-white px-3 py-2 font-sans text-[13px] font-semibold text-ink-hover shadow-[inset_0_0_0_1px_rgb(35_67_154/0.24)] hover:bg-ink-soft"
+                    aria-controls="question-editor"
+                    aria-expanded={on}
                     aria-label={`Fix question ${x.number}`}
                   >
-                    Fix
+                    Fix question {x.number}
                   </button>
                 ) : null}
+                <QuestionView q={x} />
               </div>
             );
           })}
@@ -85,7 +109,9 @@ export function Review({
       </article>
 
       {canEdit ? (
-        <aside data-glass aria-label="Fix a question" className="sticky top-24 flex flex-col gap-4 rounded-[26px] p-5">
+        <aside ref={editor} id="question-editor" aria-label="Fix a question" onKeyDown={event => {
+          if (event.key === "Escape" && !Object.keys(draft).length && !note) closeEditor();
+        }} className="flex min-w-0 scroll-mt-24 scroll-mb-24 flex-col gap-4 rounded-[26px] bg-white p-5 shadow-md lg:sticky lg:top-24 lg:max-h-[calc(100dvh-7rem)] lg:overflow-y-auto">
           {!q ? (
             <>
               <h2 className="m-0 text-[20px] font-[680] tracking-[-0.02em]">Check every question</h2>
@@ -95,7 +121,7 @@ export function Review({
             <>
               <div className="flex items-center justify-between">
                 <h2 className="m-0 text-[20px] font-[680] tracking-[-0.02em]">Question {q.number}</h2>
-                <Button variant="ghost" size="sm" onClick={() => setSelected(null)}>
+                <Button variant="ghost" size="sm" disabled={pending} onClick={closeEditor}>
                   Done
                 </Button>
               </div>
@@ -167,12 +193,12 @@ export function Review({
                   >
                     Save wording
                   </Button>
-                  <p className="m-0 text-[13px] text-text-3">Editing is free. Check the mark scheme still fits.</p>
+                  <p className="m-0 text-[13px] text-text-3">Editing is free. Leave out pupil details and check the mark scheme still fits.</p>
                 </div>
               ) : null}
               {tab === "report" ? (
                 <div className="flex flex-col gap-3">
-                  <p className="m-0 text-sm text-text-2">Tell us what's wrong. A person reads every report.</p>
+                  <p className="m-0 text-sm text-text-2">Tell us what needs checking.</p>
                   <p className="m-0 text-sm">One free attempt per question, up to three an hour. Leave out pupil details.</p>
                   <div role="group" aria-label="What's wrong" className="flex flex-wrap gap-2">
                     {REASONS.map((r) => {

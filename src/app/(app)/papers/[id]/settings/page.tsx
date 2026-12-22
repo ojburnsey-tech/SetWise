@@ -10,8 +10,8 @@ import { requireTeacher } from "@/lib/session";
 export const metadata: Metadata = { title: "Paper settings" };
 
 export default async function PaperSettings({ params }: { params: Promise<{ id: string }> }) {
-  const { id } = await params;
   const { user, dept } = await requireTeacher();
+  const { id } = await params;
   const { paper: p, owner } = await getPaperFor(id, user.id, dept?.org.id);
   if (!owner) notFound();
   const templates = await listTemplates(user.id);

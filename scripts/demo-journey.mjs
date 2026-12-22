@@ -9,9 +9,28 @@ if (process.env.CI !== "true" || process.env.DATABASE_URL || process.env.RESEND_
 const {chromium} = createRequire(import.meta.url)("playwright-core");
 const url = "http://localhost:3000";
 const server = spawn(process.execPath,["node_modules/next/dist/bin/next","dev","--hostname","127.0.0.1"],{
-  env:{...process.env,PGLITE_DIR:".data/demo-"+crypto.randomUUID()},stdio:"ignore",
+  env: { ...process.env, DATABASE_URL: "", RESEND_API_KEY: "", STRIPE_SECRET_KEY: "", GOOGLE_CLIENT_ID: "", MICROSOFT_CLIENT_ID: "",
+    NEXT_PUBLIC_PLAUSIBLE_DOMAIN: "", NEXT_PUBLIC_SENTRY_DSN: "", PGLITE_DIR: "memory://" },
+  stdio: ["ignore", "ignore", "pipe"],
 });
 let browser;
+let page;
+let navigationWarnings = 0;
+server.stderr.on("data", value => {
+  const lines = value.toString();
+  if (lines.includes("encountered uncached data")) {
+    navigationWarnings++;
+    console.error("Slow navigation", stage);
+  }
+  if (lines.includes("Error:") && !lines.includes("encountered uncached data")) console.error(lines.split("\n")[0].split("?")[0].slice(0, 120));
+});
+const capture = async name => {
+  if (process.env.DEMO_SCREENSHOTS) await page.screenshot({ path: process.env.DEMO_SCREENSHOTS + "/" + name + ".png" });
+};
+const fits = async name => {
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+  assert.equal(overflow, 0, name + " overflow " + overflow);
+};
 let stage = "server";
 const step = name => { stage = name; console.log("Demo:",name); };
 try {
@@ -19,8 +38,9 @@ try {
     if (await fetch(url+"/sign-in").then(r=>r.ok).catch(()=>false)) break;
     await delay(1000);
   }
-  browser = await chromium.launch({channel:"chrome",headless:true});
-  const page = await browser.newPage({viewport:{width:390,height:844},reducedMotion:"reduce"});
+  const executablePath = process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH;
+  browser = await chromium.launch(executablePath ? { executablePath, headless: true } : { channel: "chrome", headless: true });
+  page = await browser.newPage({viewport:{width:390,height:844},reducedMotion:"reduce"});
   page.setDefaultTimeout(35000);
   const button = name => page.getByRole("button",{name,exact:true});
   const radio = name => page.getByRole("radio",{name,exact:true});
@@ -30,21 +50,49 @@ try {
   await page.waitForLoadState("networkidle");
   await page.locator("#email").fill("demo@example.invalid");
   await page.locator('button[type="submit"]').click();
-  await page.getByRole("link",{name:/Open the sign-in link/}).click();
+  const signIn = page.getByRole("link",{name:/Open the sign-in link/});
+  await signIn.waitFor();
+  assert.equal(new URL(page.url()).search, "");
+  const isolated = await browser.newPage();
+  await isolated.goto(url + "/check-email");
+  assert.doesNotMatch(await isolated.content(), /demo@example.invalid|magic-link\/verify/);
+  await isolated.close();
+  await signIn.click();
   step("onboarding");
   await page.locator("#displayName").fill("Test Teacher");
   await button("Continue").click();
   step("write");
-  await button("Write my paper").click();
+  await button("Write my paper").waitFor();
+  await fits("paper form");
+  await button("Write my paper").press("Enter");
   await paper.waitFor();
   const first = page.url();
   assert.match(first,/\/papers\/[\w-]+$/);
   const overflow = await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth);
   console.log("Mobile overflow in pixels",overflow);
   assert.equal(overflow,0);
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await capture("review-phone");
+  for (const bar of [page.locator("header.sw-navigation:visible"), page.locator("nav.sw-navigation:visible")]) {
+    assert.equal(await bar.evaluate(el => getComputedStyle(el).backgroundColor), "rgb(255, 255, 255)");
+  }
+  await page.setViewportSize({width: 1440, height: 930});
+  await fits("desktop review");
+  await capture("review-desktop");
+  await page.setViewportSize({width: 390, height: 844});
   step("edit");
-  await button("Fix question 1").click();
-  await radio("Edit").click();
+  const fix = button("Fix question 1");
+  await fix.press("Enter");
+  await radio("Remake").waitFor();
+  assert.equal(await radio("Remake").evaluate(el => document.activeElement === el), true);
+  await radio("Remake").press("ArrowRight");
+  assert.equal(await radio("Edit").getAttribute("aria-checked"), "true");
+  await fits("editing");
+  await capture("editor-phone");
+  assert.equal(await page.evaluate(() => {
+    const rect = document.activeElement.getBoundingClientRect();
+    return rect.top >= 68 && rect.bottom <= innerHeight - 78;
+  }), true);
   await page.locator("aside textarea").first().fill("Explain one specific effect on the workshop.");
   await button("Save wording").click();
   await page.getByText(/Saved. Your change/).waitFor();
@@ -70,6 +118,13 @@ try {
   await page.locator("#name").fill("Demo team");
   await button("Set up the department").click();
   await page.locator("#emails").waitFor();
+  await page.getByText("Department members").waitFor();
+  await fits("department");
+  await capture("department-phone");
+  await page.setViewportSize({width: 1440, height: 930});
+  await fits("desktop department");
+  await capture("department-desktop");
+  await page.setViewportSize({width: 390, height: 844});
   step("share and hold back answers");
   await page.goto(first+"/share");
   await radio("Department").click();
@@ -96,9 +151,13 @@ try {
   assert.equal((await stranger.request.get(api+"/file?what=both")).status(),404);
   const hits = await (await stranger.request.get(url+"/api/search")).json();
   assert.equal(hits.some(hit => hit.href === new URL(first).pathname),false);
+  assert.equal((await stranger.request.get(url + "/api/auth/organization/list")).status(), 404);
   await stranger.close();
+  assert.equal(navigationWarnings, 0, "Unexpected navigation delays");
   step("complete");
 } catch (error) {
+  if (page) await capture("failure").catch(() => {});
+  if (process.env.DEMO_SCREENSHOTS) console.error(error.message?.slice(0, 450));
   console.error("Failure at",stage,error.name,error.stack?.split("\n").filter(s => s.includes("demo-journey.mjs:")).at(-1)?.match(/mjs:\d+/)?.[0]);
   process.exitCode = 1;
 } finally {
