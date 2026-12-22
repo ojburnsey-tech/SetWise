@@ -16,23 +16,24 @@ function d(x: Date) {
 }
 
 export default async function Plans({ searchParams }: { searchParams: Promise<{ done?: string; existing?: string; seats?: string; unavailable?: string; setup?: string; paused?: string }> }) {
-  const sp = await searchParams;
   const { user, dept } = await requireTeacher();
-  const [plan, usage] = await Promise.all([getPlan(user.id, dept?.org.id), getUsage(user.id, dept?.org.id)]);
+  const sp = await searchParams;
+  const [plan, usage, personal] = await Promise.all([getPlan(user.id, dept?.org.id), getUsage(user.id, dept?.org.id), getPlan(user.id)]);
+  const hasPersonal = Boolean(personal.status && !["canceled", "incomplete_expired"].includes(personal.status));
   const admin = dept ? await isDepartmentAdmin(user.id, dept.org.id) : false;
   const ready = stripeConfigured();
   return (
     <>
       <PageTitle title="Plans and credits" lede={`You're on ${PLANS[plan.plan].label}.`} />
       <div className="mb-4 flex flex-col gap-3">
-        {sp.done ? <Notice tone="info">Thanks. Your plan is active. It can take a few seconds to show here.</Notice> : null}
-        {sp.paused ? <Notice tone="info">Pro is paused until September. You won't be charged over the summer.</Notice> : null}
+        {sp.done ? <Notice tone="info">We’re checking your payment. Refresh to see your confirmed plan.</Notice> : null}
+        {sp.paused && personal.pausedUntil && personal.pausedUntil > new Date() ? <Notice tone="info">Pro is paused until September. You won't be charged over the summer.</Notice> : null}
         {plan.status === "past_due" ? <Notice>Payment is overdue. Check your payment method in billing.</Notice> : null}
         {sp.existing ? <Notice>A subscription or checkout is already open. Check your plan before trying again.</Notice> : null}
-        {sp.seats ? <Notice>Choose enough seats for your current team.</Notice> : null}
+        {sp.seats ? <Notice>Include your team and outstanding invitations in the seat count.</Notice> : null}
         {sp.unavailable ? <Notice>Payments are unavailable. Check your plan before trying again.</Notice> : null}
         {sp.setup || !ready ? <Notice>Payments aren't set up yet. Add the Stripe keys to the app's settings to turn on upgrades.</Notice> : null}
-        {plan.cancelAtPeriodEnd && plan.periodEnd ? <Notice>Pro is cancelled and stays on until {d(plan.periodEnd)}.</Notice> : null}
+        {personal.cancelAtPeriodEnd && personal.periodEnd ? <Notice>Pro is cancelled and stays on until {d(personal.periodEnd)}.</Notice> : null}
       </div>
       <Panel className="mb-6 grid gap-5 sm:grid-cols-2">
         {usage.department ? (
@@ -63,7 +64,7 @@ export default async function Plans({ searchParams }: { searchParams: Promise<{ 
         )}
         <div>
           <div className="flex justify-between text-sm">
-            <span>Next 5 hours</span>
+            <span>Last 5 hours</span>
             <span className="font-semibold">
               {usage.window.used} of {usage.window.limit} used
             </span>
@@ -86,14 +87,15 @@ export default async function Plans({ searchParams }: { searchParams: Promise<{ 
           </p>
           <p className="m-0 text-text-2">{PLANS.pro.weekly} credits a week, your own templates, Classroom posting.</p>
           <div className="mt-auto">
-            {plan.plan === "pro" ? (
+            {hasPersonal ? (
               <div className="flex flex-col gap-2">
-                <form action={openPortal}>
+                {plan.plan === "school" ? <Notice>You also have a personal Pro subscription. Manage it here.</Notice> : null}
+                <form action={openPortal.bind(null, "user")}>
                   <Button type="submit" variant="outline" className="w-full">
                     Card and receipts
                   </Button>
                 </form>
-                {!plan.cancelAtPeriodEnd ? (
+                {!personal.cancelAtPeriodEnd ? (
                   <Link href="/plans/cancel" className="text-center text-sm">
                     Cancel Pro
                   </Link>
@@ -118,7 +120,7 @@ export default async function Plans({ searchParams }: { searchParams: Promise<{ 
           <div className="mt-auto">
             {plan.plan === "school" ? (
               admin ? (
-                <form action={openPortal}>
+                <form action={openPortal.bind(null, "organization")}>
                   <Button type="submit" variant="outline" className="w-full">
                     Manage billing
                   </Button>

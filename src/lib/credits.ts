@@ -54,7 +54,7 @@ async function sumSince(where: ReturnType<typeof and>, exec: Exec = db) {
   return Number(r[0]?.total ?? 0);
 }
 
-export async function getPlan(userId: string, organizationId?: string | null, exec: Exec = db): Promise<{ plan: PlanName; status?: string; cancelAtPeriodEnd?: boolean; periodEnd?: Date | null }> {
+export async function getPlan(userId: string, organizationId?: string | null, exec: Exec = db): Promise<{ plan: PlanName; status?: string; cancelAtPeriodEnd?: boolean; periodEnd?: Date | null; pausedUntil?: Date | null }> {
   if (organizationId) {
     const org = await exec
       .select()
@@ -74,7 +74,7 @@ export async function getPlan(userId: string, organizationId?: string | null, ex
   if (s && ["active", "trialing", "past_due"].includes(s.status) && !(s.pausedUntil && s.pausedUntil > new Date())) {
     return { plan: "pro", status: s.status, cancelAtPeriodEnd: s.cancelAtPeriodEnd, periodEnd: s.periodEnd };
   }
-  return { plan: "free", status: s?.status, cancelAtPeriodEnd: s?.cancelAtPeriodEnd, periodEnd: s?.periodEnd };
+  return { plan: "free", status: s?.status, cancelAtPeriodEnd: s?.cancelAtPeriodEnd, periodEnd: s?.periodEnd, pausedUntil: s?.pausedUntil };
 }
 
 export type Usage = {

@@ -10,16 +10,16 @@ import { requireTeacher } from "@/lib/session";
 export const metadata: Metadata = { title: "Cancel Pro" };
 
 export default async function CancelPage({ searchParams }: { searchParams: Promise<{ done?: string }> }) {
+  const { user } = await requireTeacher();
   const { done } = await searchParams;
-  const { user, dept } = await requireTeacher();
-  const plan = await getPlan(user.id, dept?.org.id);
-  if (plan.plan !== "pro" && !done) redirect("/plans");
+  const plan = await getPlan(user.id);
+  if (!plan.status || ["canceled", "incomplete_expired"].includes(plan.status)) redirect("/plans");
   const until = plan.periodEnd?.toLocaleDateString("en-GB", { day: "numeric", month: "long" }) ?? "the end of this period";
-  if (done) {
+  if (done && plan.cancelAtPeriodEnd) {
     return (
       <Panel as="section" role="status" className="mx-auto flex max-w-[560px] flex-col gap-4 p-8">
         <h1 className="m-0 text-[30px] font-[680] tracking-[-0.03em]">Pro is cancelled</h1>
-        <p className="m-0 text-text-2">You keep Pro until {until}. Stripe will email you a confirmation.</p>
+        <p className="m-0 text-text-2">Your subscription ends at {until}. You can keep using your saved papers.</p>
         <div className="flex gap-2">
           <ButtonLink href="/dashboard">Back to your classes</ButtonLink>
           <form action={undoCancel}>

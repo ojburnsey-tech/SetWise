@@ -9,6 +9,6 @@ export function stripeConfigured() {
 
 export function stripe() {
   if (!process.env.STRIPE_SECRET_KEY) throw new Error("Stripe isn't set up");
-  if (!client) client = new Stripe(process.env.STRIPE_SECRET_KEY);
+  if (!client) client = new Stripe(process.env.STRIPE_SECRET_KEY, { timeout: 8000, maxNetworkRetries: 1 });
   return client;
 }
