@@ -15,17 +15,24 @@ import { seatsFor, seatsMessage } from "@/lib/seats";
 import { isDepartmentAdmin, requireTeacher, requireUser } from "@/lib/session";
 import type { FormState } from "./profile";
 
-async function withSeats<T>(id:string, work:()=>Promise<T>):Promise<T|null> {
-  const key = "seats:"+id;
-  const lease = { state:crypto.randomUUID(),expiresAt:new Date(Date.now()+180000) };
-  const [held] = await db.insert(operation).values({key,...lease}).onConflictDoUpdate({
-    target:operation.key,set:lease,setWhere:lt(operation.expiresAt,new Date()),
-  }).returning();
+async function withLease<T>(key: string, work: () => Promise<T>, joining?: string): Promise<T | null> {
+  const lease = { state: crypto.randomUUID(), expiresAt: new Date(Date.now() + 180000) };
+  const held = await db.transaction(async tx => {
+    if (joining) {
+      await tx.execute(sql`select pg_advisory_xact_lock(hashtext(${"credits:" + joining}))`);
+      const [existing] = await tx.select({ id: member.id }).from(member).where(eq(member.userId, joining));
+      if (existing || await closing(joining, tx)) return false;
+    }
+    const [reserved] = await tx.insert(operation).values({ key, userId: joining, ...lease }).onConflictDoUpdate({
+      target: operation.key, set: lease, setWhere: lt(operation.expiresAt, new Date()),
+    }).returning({ key: operation.key });
+    return Boolean(reserved);
+  });
   if (!held) return null;
   try {
     return await work();
   } finally {
-    await db.update(operation).set({expiresAt:new Date(0)}).where(and(eq(operation.key,key),eq(operation.state,lease.state)));
+    await db.update(operation).set({ expiresAt: new Date(0) }).where(and(eq(operation.key, key), eq(operation.state, lease.state)));
   }
 }
 
@@ -34,15 +41,17 @@ function slugify(s: string) {
 }
 
 export async function createDepartment(_: FormState, form: FormData): Promise<FormState> {
-  const { dept } = await requireTeacher();
+  const { dept, user } = await requireTeacher();
   checkAction([], form);
   if (dept) return { error: "You're already in a department." };
   const p = z
     .object({ name: z.string().trim().min(2, "Name the department, for example Business").max(60), schoolName: z.string().trim().max(120).optional() })
     .safeParse({ name: form.get("name"), schoolName: (form.get("schoolName") as string) || undefined });
   if (!p.success) return { error: p.error.issues[0]?.message ?? "Check the form" };
-  const org = await auth.api.createOrganization({ body: { name: p.data.name, slug: slugify(p.data.name) }, headers: await headers() });
-  if (!org) return { error: "We couldn't create the department." };
+  const org = await withLease("joining:" + user.id, async () =>
+    auth.api.createOrganization({ body: { name: p.data.name, slug: slugify(p.data.name) }, headers: await headers() }),
+  user.id).catch(() => null);
+  if (!org) return { error: "We couldn't confirm the department. Refresh this page before trying again." };
   await db.insert(departmentSettings).values({ organizationId: org.id, schoolName: p.data.schoolName ?? null }).onConflictDoNothing();
   revalidatePath("/department");
   redirect("/department");
@@ -53,13 +62,12 @@ export async function inviteTeacher(_: FormState, form: FormData): Promise<FormS
   checkAction([], form);
   if (!dept) return { error: "Set up a department first." };
   if (!(await isDepartmentAdmin(user.id, dept.org.id))) return { error: "Only department admins can invite colleagues." };
-  const emails = String(form.get("emails") ?? "")
-    .split(/[\s,;]+/)
-    .map((e) => e.trim().toLowerCase())
-    .filter((e) => /^\S+@\S+\.\S+$/.test(e))
-    .slice(0, 20);
-  if (!emails.length) return { error: "Enter at least one email address." };
-  return await withSeats(dept.org.id,async () => {
+  const emails = Array.from(new Set(String(form.get("emails") ?? "").toLowerCase().split(/[\s,;]+/).filter(Boolean)));
+  if (emails.length > 20) return { error: "Invite up to 20 people at a time." };
+  if (!emails.length || !emails.every(email => z.email().max(254).safeParse(email).success)) {
+    return { error: "Check each school email address before sending." };
+  }
+  return await withLease("seats:" + dept.org.id, async () => {
     const seats = await seatsFor(dept.org.id);
     if (seats) {
       const open = await db
@@ -141,14 +149,14 @@ export async function acceptInvite(invitationId: string) {
   checkAction([invitationId]);
   const inv = (await db.select().from(invitation).where(eq(invitation.id, invitationId)).limit(1))[0];
   if (!inv || inv.status !== "pending" || inv.expiresAt <= new Date() || inv.email.toLowerCase() !== s.user.email.toLowerCase()) redirect("/dashboard");
-  const accepted = await withSeats(inv.organizationId,async () => {
-    const seats = await seatsFor(inv.organizationId);
-    if (seats && seats.members >= seats.seats) return false;
-    const [existing] = await db.select().from(member).where(eq(member.userId,s.user.id));
-    if (existing) return false;
-    await auth.api.acceptInvitation({ body: { invitationId }, headers: await headers() });
-    return true;
-  });
+  const accepted = await withLease("joining:" + s.user.id, () =>
+    withLease("seats:" + inv.organizationId, async () => {
+      const seats = await seatsFor(inv.organizationId);
+      if (seats && seats.members >= seats.seats) return false;
+      await auth.api.acceptInvitation({ body: { invitationId }, headers: await headers() });
+      return true;
+    }),
+  s.user.id);
   if (!accepted) redirect("/invite/"+invitationId);
   redirect("/dashboard");
 }

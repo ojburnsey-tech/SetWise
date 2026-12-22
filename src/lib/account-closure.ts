@@ -1,5 +1,5 @@
 import "server-only";
-import { and, eq, gte, inArray, isNotNull, sql } from "drizzle-orm";
+import { and, eq, gt, gte, inArray, isNotNull, sql } from "drizzle-orm";
 import { APIError } from "better-auth";
 import { currentTerm } from "@/lib/credits";
 import { db } from "@/lib/db";
@@ -18,6 +18,8 @@ export async function prepareClosure(userId: string) {
     await tx.execute(sql`select pg_advisory_xact_lock(hashtext(${"credits:" + userId}))`);
     const [sub] = await tx.select().from(subscription).where(and(eq(subscription.referenceType, "user"), eq(subscription.referenceId, userId)));
     if (sub && !["canceled", "incomplete_expired"].includes(sub.status)) block("End your subscription before deleting your account.");
+    const [joining] = await tx.select().from(operation).where(and(eq(operation.key, "joining:" + userId), gt(operation.expiresAt, new Date())));
+    if (joining) block("Wait for your department change to finish before deleting your account.");
     const roles = await tx.select().from(member).where(eq(member.userId, userId)).for("update");
     if (roles.some(role => role.role === "owner")) block("Transfer ownership of your department before deleting your account.");
     const [writing] = await tx.select({ id: paper.id }).from(paper)
