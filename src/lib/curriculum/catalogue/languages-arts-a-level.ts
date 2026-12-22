@@ -72,7 +72,7 @@ export const MUSIC = subject({
   name: "Music",
   qualification: "CCEA GCE Music",
   style: "creative",
-  objectives: ["AO3: use analytical, evaluative and reflective skills to make critical judgements about music", "AO4: demonstrate knowledge and understanding of musical elements, contexts and language"],
+  objectives: ["AO3: analyse, evaluate and reflect to reach critical judgements about music", "AO4: know and understand musical elements, contexts and language"],
   commands: "Identify, Name, Describe, Comment, Explain, Discuss, Compare, Outline, Define, State, Evaluate, Analyse, How, What, Which, Why",
   bands: "3/7/11/15 5/10/15/20",
   units: [

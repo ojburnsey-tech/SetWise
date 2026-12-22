@@ -117,7 +117,7 @@ export async function renderDocx(o: Opts) {
   const questionBlocks = (q: Question) => {
     if (q.parts.length === 1 && !q.stem && !q.tables?.length && !q.listings?.length) return [markLine(`${q.number}`, q.parts[0].text, q.parts[0].marks), ...answerLines(q.parts[0].answerLines)];
     const out: (Paragraph | Table)[] = [
-      new Paragraph({ spacing: { before: 200 }, children: [text(`${q.number}\t`, { bold: true }), ...lines(q.stem ?? "")] }),
+      new Paragraph({ spacing: { before: 200 }, indent: { left: 400, hanging: 400 }, children: [text(`${q.number}\t`, { bold: true }), ...lines(q.stem ?? "")] }),
       ...tableBlocks(q),
       ...listingBlocks(q.listings),
     ];

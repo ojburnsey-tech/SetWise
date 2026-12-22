@@ -205,7 +205,7 @@ export const GCSE_AGRICULTURE = subject({
   objectives: [
     "AO1: recall and communicate knowledge and understanding of agriculture and land use",
     "AO2: apply skills, knowledge and understanding in land-based contexts",
-    "AO3: analyse and evaluate evidence, make reasoned judgements and present conclusions",
+    "AO3: weigh up evidence, reach reasoned judgements and present conclusions",
   ],
   commands: "Name, State, Give, Identify, Define, Describe, Explain, Suggest, Complete, Calculate, Discuss, Evaluate, Compare, What, Which, How, Why",
   bands: "3/6/9",

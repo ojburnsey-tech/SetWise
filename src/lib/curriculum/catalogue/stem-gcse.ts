@@ -129,7 +129,7 @@ export const GCSE_STATISTICS = subject({
   name: "Statistics",
   qualification: "CCEA GCSE Statistics",
   style: "maths",
-  objectives: ["AO1: demonstrate knowledge and understanding of statistical techniques and concepts", "AO2: interpret statistical information and results in context", "AO3: assess the strengths and weaknesses of enquiries and conclusions"],
+  objectives: ["AO1: know and understand statistical techniques and concepts", "AO2: interpret statistical information and results in context", "AO3: assess the strengths and weaknesses of enquiries and conclusions"],
   commands: MATHS_COMMANDS,
   contexts: "school travel, sports results, weather, shop sales, health survey, wildlife count",
   units: [1, 2].flatMap((n) => [

@@ -79,7 +79,11 @@ export function Popup({
   }
 
   function onKey(e: React.KeyboardEvent) {
-    if (e.key === "ArrowDown") {
+    const typing = typed.current.text && e.timeStamp - typed.current.at < 800;
+    if (e.key === " " && typing) {
+      e.preventDefault();
+      find(e.key, e.timeStamp);
+    } else if (e.key === "ArrowDown") {
       e.preventDefault();
       move(1);
     } else if (e.key === "ArrowUp") {

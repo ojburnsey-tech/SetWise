@@ -9,8 +9,6 @@ import { unitTitle } from "@/lib/curriculum/levels";
 import { SITE, ORG_ID, appUrl, authorLd, breadcrumbLd, pageMeta } from "@/lib/site";
 import { qualification, subjectBySlug, subjectPath, subjectSlug } from "@/lib/subject-pages";
 
-export const dynamicParams = false;
-
 export function generateStaticParams() {
   return SUBJECTS.filter((s) => s.available && subjectPath(s).startsWith("/subjects/")).map((s) => ({ subject: subjectSlug(s) }));
 }

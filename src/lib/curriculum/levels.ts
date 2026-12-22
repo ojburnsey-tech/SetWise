@@ -11,8 +11,12 @@ export const YEARS: Record<Level, string[]> = {
 
 export const FULL_LEVEL: Record<Level, string> = { GCSE: "GCSE", AS: "AS level", A2: "A2 level" };
 
+export function unitCode(code: string) {
+  return /^A[S2] \d/.test(code) ? `Unit ${code}` : code;
+}
+
 export function unitTitle(unit: { code: string; name: string }) {
-  return `${/^A[S2] \d/.test(unit.code) ? "Unit " : ""}${unit.code}: ${unit.name}`;
+  return `${unitCode(unit.code)}: ${unit.name}`;
 }
 
 export function moveUp(level: string, yearGroup: string | null) {

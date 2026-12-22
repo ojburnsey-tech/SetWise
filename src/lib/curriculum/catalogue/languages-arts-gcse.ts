@@ -85,7 +85,7 @@ export const GCSE_ENGLISH_LITERATURE = subject({
   name: "English Literature",
   qualification: "CCEA GCSE English Literature",
   style: "literature",
-  objectives: ["AO1: respond to texts critically and imaginatively, using evidence", "AO2: explain how language, structure and form present ideas, themes and settings", "AO3: make comparisons and explain links between texts", "AO4: relate texts to their social, cultural and historical contexts"],
+  objectives: ["AO1: respond to texts critically and imaginatively, using evidence", "AO2: explain how language, structure and form present ideas, themes and settings", "AO3: make comparisons and explain links between texts", "AO4: link texts to the society, culture and time they come from"],
   commands: "With, Look, Read, Show, Compare, Explain, Explore, How, Analyse, By, Discuss",
   bands: "5/9/13/17/20 10/18/26/34/40",
   rules: ["Name set texts only by title and author. Never print lines from a set text or poem still in copyright. Direct pupils to their own copy.", ORIGINAL],

@@ -183,7 +183,7 @@ export const GCSE_DRAMA = subject({
   name: "Drama",
   qualification: "CCEA GCSE Drama",
   style: "creative",
-  objectives: ["AO3: demonstrate knowledge and understanding of how drama is developed and performed", "AO4: analyse and evaluate own work and that of others"],
+  objectives: ["AO3: know and understand how drama is developed and performed", "AO4: analyse and evaluate own work and that of others"],
   commands: `${COMMANDS}, As, With, Briefly, Look, Refer`,
   bands: "2/4/6 3/6/9/12 3/5/7/10 3/7/11/14",
   rules: ["Name set plays only by title and writer. Never print or invent lines from a play. Direct pupils to an act and scene, or to an extract of their choice, in their own copy."],
@@ -199,7 +199,7 @@ export const GCSE_MUSIC = subject({
   name: "Music",
   qualification: "CCEA GCSE Music",
   style: "creative",
-  objectives: ["AO3: demonstrate and apply musical knowledge", "AO4: use appraising skills to make evaluative and critical judgements about music"],
+  objectives: ["AO3: demonstrate and apply musical knowledge", "AO4: appraise music and justify critical judgements about music"],
   commands: COMMANDS,
   bands: "3/6/9/12",
   units: [

@@ -108,7 +108,7 @@ export default function Home() {
         <p className="mt-3 text-center text-sm text-text-3">A sample question. Every paper Setwise writes is new, with its own contexts and figures.</p>
         <div className="mt-5 flex flex-col items-center gap-2">
           <ButtonLink href={SAMPLE_PDF} variant="outline" download>
-            Download a full sample paper and mark scheme (PDF)
+            Download a full sample paper (PDF)
           </ButtonLink>
           <p className="m-0 text-[13px] text-text-3">An AS 1 class test on motivation and leadership: 40 marks, 45 minutes, with levels-based marking for the longer answers.</p>
         </div>

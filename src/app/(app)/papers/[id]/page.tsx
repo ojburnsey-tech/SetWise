@@ -1,4 +1,5 @@
 import { getSubject } from "@/lib/curriculum";
+import { unitCode } from "@/lib/curriculum/levels";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ButtonLink } from "@/components/ui/button";
@@ -45,7 +46,7 @@ export default async function PaperPage({ params }: { params: Promise<{ id: stri
       <div className="mb-6 flex flex-wrap items-end justify-between gap-4 px-1">
         <div className="min-w-0">
           <p className="m-0 text-sm font-semibold text-ink">
-            {[r.className, KIND_LABEL[r.kind], `Unit ${r.unit}`].filter(Boolean).join(" · ")}
+            {[r.className, KIND_LABEL[r.kind], unitCode(r.unit)].filter(Boolean).join(" · ")}
           </p>
           <h1 className="tracking-display m-0 mt-1 text-[32px] leading-[1.1] font-[680]">
             {p.title} {p.variant !== "A" ? <Pill>Version {p.variant}</Pill> : null}

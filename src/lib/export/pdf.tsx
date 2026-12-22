@@ -152,7 +152,7 @@ function Tables({ of, s, columns }: { of: { data?: DataTable | null; tables?: Da
 
 function Listings({ of, s }: { of?: Listing[]; s: S }) {
   return (of ?? []).map((listing, index) => (
-    <View key={index} style={{ marginTop: 6 }}>
+    <View key={index} wrap={codeLines(listing).length > 30} style={{ marginTop: 6 }}>
       <Text style={s.caption} minPresenceAhead={40}>{listingTitle(listing)}</Text>
       <View style={s.listing}>
         {codeLines(listing).map((line, k) => (

@@ -144,9 +144,16 @@ src/app/(app)         the signed-in app
 src/app/actions       server actions
 src/app/api           auth, paper status and files, search, export, Stripe webhook
 src/lib/ai            prompts, Claude calls, demo papers, the generation pipeline
+src/lib/curriculum    subjects, units and topics; catalogue/ holds one definition per subject
 src/lib/export        PDF and Word rendering
 src/lib/glass         the WebGL glass engine
 src/lib/db            Drizzle schema (auth and app tables)
 drizzle/              SQL migrations
-assets/fonts          paper fonts (Inter, Atkinson Hyperlegible, Lora; SIL Open Font Licence)
+assets/fonts          paper fonts (Inter, Atkinson Hyperlegible, Lora; SIL Open Font Licence) and DejaVu for symbols and code
 ```
+
+## Adding a subject
+
+Each subject is one `subject({...})` entry in `src/lib/curriculum/catalogue`: its id, name, exam board, assessment objectives, permitted command words, level bands, rules, and a `unit(...)` for each exam paper. A unit gives the length, total marks, the marks for each part of the live paper, and a short description of what each topic covers in your own words. Add it to `CATALOGUE` in `catalogue/index.ts` and it appears in sign-up, classes, paper creation and the public subject pages.
+
+`npm test` checks that every unit's marks add up and that a quiz, class test and mock can be planned for it. Set `mock: false` for units without a written paper Setwise can match. A new board needs only a different `board` value and id prefix. A level Business Studies is the exception: it has its own hand-written profile in `src/lib/ai/profiles`.

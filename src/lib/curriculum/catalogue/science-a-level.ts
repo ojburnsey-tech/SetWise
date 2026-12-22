@@ -1,9 +1,9 @@
 import { subject, unit } from "../define";
 
 const OBJECTIVES = [
-  "AO1: demonstrate knowledge and understanding of scientific ideas, processes, techniques and procedures",
-  "AO2: apply that knowledge in theoretical and practical contexts and when handling qualitative and quantitative data",
-  "AO3: analyse, interpret and evaluate scientific information, ideas and evidence to reach conclusions and refine procedures",
+  "AO1: know and understand scientific ideas, processes, techniques and procedures",
+  "AO2: apply that knowledge to theory, practical work and numerical or descriptive data",
+  "AO3: interpret and judge scientific information, ideas and evidence to reach conclusions and refine procedures",
 ];
 const COMMANDS = "State, Name, Identify, Define, Describe, Explain, Suggest, Outline, Compare, Calculate, Deduce, Determine, Evaluate, Discuss, Write, Give, Show, Account, What, Which, How, Why";
 const PRACTICAL = { tasks: "Base every question on a described experiment, with results in tables. Ask about method, control of variables, sources of uncertainty, calculation from data, graphs that could be plotted, conclusions and improvements." };
@@ -287,7 +287,7 @@ export const ENVIRONMENTAL_TECHNOLOGY = subject({
   qualification: "CCEA GCE Environmental Technology",
   style: "applied",
   objectives: [
-    "AO1: demonstrate knowledge and understanding of environmental technology",
+    "AO1: know and understand environmental technology",
     "AO2: apply skills, knowledge and understanding in a range of environmental contexts",
     "AO3: investigate, analyse, evaluate and make reasoned judgements about environmental issues",
   ],

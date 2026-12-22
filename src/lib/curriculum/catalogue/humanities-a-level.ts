@@ -6,7 +6,7 @@ export const ECONOMICS = subject({
   qualification: "CCEA GCE Economics",
   style: "essay",
   objectives: [
-    "AO1: demonstrate knowledge and understanding of terms, concepts, theories and models",
+    "AO1: know and understand terms, concepts, theories and models",
     "AO2: apply knowledge and understanding to economic contexts to show how agents are affected and respond",
     "AO3: analyse issues within economics, showing understanding of their effect on agents",
     "AO4: evaluate economic arguments, using qualitative and quantitative evidence to support judgements",
@@ -70,7 +70,7 @@ export const GEOGRAPHY = subject({
   qualification: "CCEA GCE Geography",
   style: "essay",
   objectives: [
-    "AO1: demonstrate knowledge and understanding of places, environments, concepts, processes and change",
+    "AO1: know and understand places, environments, concepts, processes and change",
     "AO2: apply that knowledge to analyse, interpret and evaluate geographical information and issues",
     "AO3: use methods and techniques to investigate questions, evaluate data and resources, construct arguments and draw conclusions",
   ],
@@ -148,7 +148,7 @@ export const POLITICS = subject({
   qualification: "CCEA GCE Government and Politics",
   style: "essay",
   objectives: [
-    "AO1: demonstrate knowledge and understanding of political institutions, processes, concepts, theories and debates",
+    "AO1: know and understand political institutions, processes, concepts, theories and debates",
     "AO2: analyse and evaluate political information, arguments and theories, identifying connections, similarities and differences",
     "AO3: construct and communicate coherent arguments using political vocabulary",
   ],
@@ -277,8 +277,8 @@ export const RELIGIOUS_STUDIES = subject({
   qualification: "CCEA GCE Religious Studies",
   style: "essay",
   objectives: [
-    "AO1: demonstrate knowledge and understanding of religion, religious thought and belief, including sources, practices and influence",
-    "AO2: analyse and evaluate aspects of, and approaches to, religion and belief, including significance and influence",
+    "AO1: know and understand religion, religious thought and belief, including sources, practices and influence",
+    "AO2: examine and weigh up aspects of, and approaches to, religion and belief, including significance and influence",
   ],
   commands: "Explain, Outline, Discuss, Comment, Evaluate, Assess, Analyse, Examine, Critically, Give, With",
   bands: "4/8/12/16/20 5/10/15/20/25 6/12/18/24/30",
@@ -423,7 +423,7 @@ export const PROFESSIONAL_BUSINESS = subject({
   qualification: "CCEA GCE Professional Business Services",
   style: "applied",
   objectives: [
-    "AO1: demonstrate knowledge and understanding of professional business services",
+    "AO1: know and understand professional business services",
     "AO2: apply concepts, theories, methods and models used by firms and their clients",
     "AO3: investigate, analyse and evaluate those concepts, theories, methods and models",
   ],
