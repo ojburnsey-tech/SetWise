@@ -22,3 +22,16 @@ it("exports long questions, multiple wide tables, sterling, accents and levels i
   expect(pdf.slice(0,4).toString()).toBe("%PDF");
   expect(pdf.toString("latin1").match(/\/Type \/Page\b/g)?.length).toBeGreaterThan(2);
 },30000);
+
+it("keeps recomputed working in the teacher copy only", async () => {
+  const { control } = await import("../scripts/faults");
+  const { assemble } = await import("@/lib/ai/assembly");
+  const { req, plan, questions } = control();
+  const content = assemble(req, plan, questions);
+  for (const what of ["paper", "both"] as const) {
+    const options = { content, style: MINIMAL, levelLabel: req.level, subjectLabel: "Business Studies", what, enlarged: true };
+    const xml = strFromU8(unzipSync(await renderDocx(options))["word/document.xml"]);
+    expect(xml.match(/1500 − 900 = £600/g)?.length ?? 0).toEqual(what === "both" ? 2 : 0);
+    expect((await renderPdf(options)).slice(0, 4).toString()).toBe("%PDF");
+  }
+}, 30000);

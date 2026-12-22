@@ -28,6 +28,9 @@ export type QuestionPart = {
 export type Listing = { title: string; language: string; code: string };
 
 export type MarkPoint = {
+  calculation?: import("@/lib/ai/arithmetic").Calculation;
+  evidenceFor?: string;
+  evidenceAgainst?: string;
   label: string;
   marks: number;
   guidance: string[];

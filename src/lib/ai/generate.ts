@@ -18,6 +18,11 @@ import { generalDemoPlan, generalDemoQuestion } from "./general/demo";
 import { bandsFor, usesBands } from "./general/marking";
 import { generalPlanSchema, generalQuestionSchema } from "./general/schemas";
 import { applyBands, getProfile, levelBands, usesLevels } from "./profiles";
+import type { PaperContent, PaperRequest, ProgressState, StageKey } from "@/lib/papers/types";
+import { KIND_LABEL, caseStudyFor, paperTotal } from "@/lib/papers/types";
+import { WriterError, isDemoMode, structured, type Usage } from "./claude";
+import { checkedDemo, demoPlan, sleep } from "./demo";
+import { assemble, publicationIssues, toQuestion } from "./assembly";
 import {
   planPrompt,
   questionPrompt,
@@ -27,7 +32,7 @@ import {
   versionBQuestionPrompt,
 } from "./prompts";
 import { QualityError, checked, planIssues, questionIssues, type Original } from "./quality";
-import { partDetails, planSchema, questionSchema, type GeneratedQuestion, type Plan } from "./schemas";
+import { planSchema, questionSchema, type GeneratedQuestion, type Plan } from "./schemas";
 
 const MAX_TOKENS = 16_000;
 
@@ -114,6 +119,12 @@ async function writePlan(req: PaperRequest, usage: Usage, budget: { repairs: num
   if (isDemoMode()) {
     await sleep(1400);
     return definition(req.subject) ? generalDemoPlan(req) : demoPlan(req, original ? 7 : 0);
+async function writePlan(req: PaperRequest, usage: Usage, budget: { repairs: number }, original?: Original) {
+  if (isDemoMode()) {
+    await sleep(1400);
+    const plan = demoPlan(req, original ? 7 : 0, original);
+    if (planIssues(req, plan, original).length) throw new QualityError();
+    return plan;
   }
   const system = systemPrompt(req.subject);
   const prompt = planPrompt(req) + (original ? "\n" + versionBPlanPrompt(original.options, original.content, Boolean(definition(req.subject))) : "");
@@ -125,6 +136,9 @@ async function writeQuestion(req: PaperRequest, plan: Plan, i: number, usage: Us
   if (isDemoMode()) {
     await sleep(700 + (i % 3) * 300);
     return definition(req.subject) ? generalDemoQuestion(req, plan, i) : demoQuestion(plan, i, req.includeModelAnswers);
+    const result = checkedDemo(req, plan, i, avoid);
+    avoid.push(...result.parts.map(p => p.text));
+    return result;
   }
   const prompt = questionPrompt(req, plan, i) + "\n" + extra;
   const schema = definition(req.subject) ? generalQuestionSchema : questionSchema;
@@ -160,6 +174,7 @@ async function writerContent(id: string, content: PaperContent): Promise<PaperCo
 }
 
 export async function runGeneration(paperId: string) {
+  const deadline = Date.now() + 270000;
   const workerId = crypto.randomUUID();
   const row = await claim(paperId,workerId);
   if (!row) return;
@@ -171,8 +186,9 @@ export async function runGeneration(paperId: string) {
     const [refunded] = await db.select({id:creditEvent.id}).from(creditEvent).where(eq(creditEvent.id,"refund:"+charge.id));
     if (refunded) throw new Error("Charge already returned");
     const usage = writerUsage(charge.id);
+    usage.deadline = deadline;
     await setProgress(paperId, workerId, "reading");
-    await sleep(500);
+    if (isDemoMode()) await sleep(200);
     await setProgress(paperId, workerId, "planning");
     const parent = opts.versionB && row.parentId ? (await db.select({ c: paper.content }).from(paper).where(and(eq(paper.id, row.parentId),eq(paper.userId,row.userId))).limit(1))[0]?.c : null;
     const versionA = parent && row.parentId ? await writerContent(row.parentId, parent) : null;
@@ -181,6 +197,10 @@ export async function runGeneration(paperId: string) {
     const avoid = versionA?.questions.flatMap(q => q.parts.map(p => p.text)) ?? [];
     const questionExtra = (i: number) => (opts.versionB && versionA ? versionBQuestionPrompt(opts.versionB, versionA, i, Boolean(definition(req.subject))) : "");
     const plan = await writePlan(req, usage, budget, opts.versionB && versionA ? { content: versionA, options: opts.versionB } : undefined);
+    const avoid = versionA?.questions.flatMap(q => q.parts.map(p => p.originalText ?? p.text)) ?? [];
+    const questionExtra = (i: number) => (opts.versionB && versionA ? versionBQuestionPrompt(opts.versionB, versionA, i) : "");
+    const original = opts.versionB && versionA ? { content: versionA, options: opts.versionB } : undefined;
+    const plan = await writePlan(req, usage, budget, original);
     const n = plan.outline.length;
     if (definition(req.subject)) budget.repairs += Math.ceil(n / 3);
     await setProgress(paperId, workerId, "writing", 0, n);
@@ -196,8 +216,7 @@ export async function runGeneration(paperId: string) {
       },
     );
     await setProgress(paperId, workerId, "marking", n, n);
-    const questions = generated.map((g, i) => toQuestion(req.subject, plan, i, g));
-    await sleep(400);
+    const content = assemble(req, plan, generated);
     await setProgress(paperId, workerId, "checking", 0, 0);
     const total = questions.reduce((a, q) => a + partTotal(q), 0);
     const unit = getUnit(req.subject, req.unit);
@@ -211,12 +230,13 @@ export async function runGeneration(paperId: string) {
       questions,
     };
     await sleep(300);
+    if (publicationIssues(req, plan, generated, content, original).length) throw new QualityError();
     await setProgress(paperId, workerId, "layout");
-    await sleep(300);
-    if (total !== req.marks) throw new QualityError();
+    if (Date.now() >= deadline) throw new WriterError("timeout");
     await db.transaction(async (tx) => {
       const [returned] = await tx.select({id:creditEvent.id}).from(creditEvent).where(eq(creditEvent.id,"refund:"+charge.id));
       if (returned) throw new Error("Charge already returned");
+      if (Date.now() >= deadline) throw new WriterError("timeout");
       const [published] = await tx
         .update(paper)
         .set({ content, title: row.title || plan.title, status: "ready", workerId:null, updatedAt: new Date(), demo: isDemoMode() })
@@ -268,7 +288,10 @@ export async function remakeQuestion(paperId: string, number: number, way: strin
       topic: x.topic,
       commandWord: x.commandWord,
       caseStudyIndex: caseStudyFor(content, x),
-      parts: x.parts.map((p) => ({ label: p.label, marks: p.marks, focus: p.originalText ?? p.text, topic: p.topic ?? x.topic, commandWord: p.commandWord })),
+      parts: x.parts.map((p, j) => ({
+        label: p.label, marks: p.marks, focus: p.originalText ?? p.text, topic: p.topic ?? x.topic, commandWord: p.commandWord,
+        evidenceFor: x.markScheme[j]?.evidenceFor, evidenceAgainst: x.markScheme[j]?.evidenceAgainst,
+      })),
     })),
   };
   const current = source.questions[idx].parts.map((p) => `${p.label} ${p.originalText ?? p.text} [${p.marks}]`).join("\n");
@@ -283,19 +306,25 @@ export async function remakeQuestion(paperId: string, number: number, way: strin
       different: " Focus on the effect on employees.",
     };
     g = definition(row.request.subject) ? generalDemoQuestion({ ...row.request, includeModelAnswers: Boolean(q.modelAnswer) }, plan, idx) : demoQuestion(plan, idx, Boolean(q.modelAnswer), twists[way] ?? twists.same);
+    g = checkedDemo(row.request, plan, idx, content.questions.flatMap(x => x.parts.map(p => p.text)), way);
   } else {
     g = await writeQuestion(row.request, plan, idx, usage, remakePrompt(way,current), { repairs: 1 }, content.questions.flatMap(x => x.parts.map(p => p.text)));
   }
+  const otherTasks = (c: PaperContent) => c.questions.flatMap(x => x.parts.map(p => p.text));
+  if (questionIssues(row.request, plan, idx, g, otherTasks(content)).length) throw new QualityError();
   const next = toQuestion(row.request.subject, plan, idx, g);
   return db.transaction(async tx => {
     const [latest] = await tx.select().from(paper).where(and(eq(paper.id,paperId),eq(paper.status,"ready"))).for("update");
     const snapshot = latest?.content;
     if (!snapshot || JSON.stringify(snapshot.questions[idx]) !== JSON.stringify(q) ||
         JSON.stringify(snapshot.caseStudies) !== JSON.stringify(content.caseStudies)) throw new Error("Question changed");
+    if (questionIssues(row.request, plan, idx, g, otherTasks(snapshot)).length) throw new QualityError();
+    if (usage.deadline && Date.now() >= usage.deadline) throw new WriterError("timeout");
     const [held] = await tx.update(creditEvent).set({pending:false}).where(and(
       eq(creditEvent.id,chargeId),eq(creditEvent.paperId,paperId),eq(creditEvent.pending,true))).returning({id:creditEvent.id});
     if (!held) throw new Error("Remake expired");
     const updated = { ...snapshot, questions:snapshot.questions.map((item,i) => i === idx ? next : item) };
+    if (paperTotal(updated) !== snapshot.totalMarks) throw new QualityError();
     await tx.update(paper).set({content:updated,updatedAt:new Date()}).where(eq(paper.id,paperId));
     await tx.insert(paperVersion).values({paperId,label:"Remade question "+number,content:updated,byUser:true});
     return updated;

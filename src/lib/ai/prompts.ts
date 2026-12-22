@@ -21,16 +21,16 @@ ${p.subjectRules.join("\n")}
 
 <task>
 ${p.commandWords.map(c => c.word + ": " + c.use).join("\n")}
-Start each part with its single command. Ask one precise question in plain UK English. State the number of points if limited. Use words for counts and rounding. Avoid negatives, idioms, stereotypes and assumed local knowledge. Difficulty comes from reasoning, never from obscure wording.
+Start each part with its single command. In the question itself use the selected topic or at least two of its distinctive concepts. A correct label alone cannot put a question in scope. Ask one precise question in plain UK English. State the number of points if limited. Use words for counts and rounding. Avoid negatives, idioms, stereotypes and assumed local knowledge. Difficulty comes from reasoning, never from obscure wording.
 Except for pure recall, name the business and make a case fact change a good answer. If another business could be substituted unchanged, revise the task. Keep questions independent. No answer clues in other tasks, table captions or the source. No markdown, numbering, labels or mark totals in question text.
 </task>
 
 <marking>
 ${p.objectives.join("\n")}
-Give one matching entry per part in order. Where points are limited, credit only the requested number. Accept valid alternatives.
+Give one matching entry per part in order. Credit the requested number of points and accept valid alternatives. Limit each marking step to one testable idea.
 For short answers and calculations, use one creditworthy step per line ending in [n] with integer n. Add to the exact tariff. Leave levels empty by returning null.
 For levels, use best fit. Distinguish adjacent levels by observable performance on this decision. Show how a named fact becomes a causal link and then a developed consequence where analysis is tested. For evaluation distinguish a claim from a judgement that weighs competing evidence and explains what would change it. Never require one conclusion. Put possible case-linked points in guidance, separate from descriptors. Give both sides for Evaluate.
-For calculations give full credit for the right answer without working. Carry forward a pupil's own figure so a slip costs marks once. Check units and round only the result.
+Only Calculate parts may require arithmetic. Use printed facts. Invent no further quantities in the stem, task, guidance or model answer. Express counts in words. For calculations give full credit for the right answer without working. Carry forward a pupil's own figure so a slip costs marks once. Round only the result.
 </marking>`;
 }
 
@@ -68,7 +68,7 @@ What each mark size asks for:
 ${tariffs}`;
   }
   if (req.kind === "quiz") {
-    return "For ten minutes use 5 to 8 independent retrieval parts, grouped by theme. Scale the count to the time and marks. Mix topics. Prefer State or Identify for 1 or 2 marks, one applied Explain and optionally one simple Calculate for 2 to 4. No essays, trick wording or repeated cues. Keep answers short enough for rapid feedback.";
+    return "For ten minutes use 5 to 8 independent retrieval parts, grouped by theme. Scale the count to the time and marks. Use short cues that require pupils to retrieve information without reading the answer elsewhere. Mix selected topics and revisit different aspects when only one is chosen. Prefer State or Identify for 1 or 2 marks, one applied Explain and optionally one simple Calculate for 2 to 4. No essays, trick wording or repeated cues. Keep answers short enough for rapid feedback.";
   }
   const spread =
     req.kind === "booklet"
@@ -103,11 +103,11 @@ Group related parts into at most six questions, with up to eight parts each. Num
 </structure>
 ${preference(req).length ? "<preference>" + data(preference(req)) + "</preference>" : ""}
 Plan the outline first. For each part copy one exact topic name, select commandWord, and write a distinct focus naming the skill and relevant evidence. Change topic between AS parts while unused choices remain within the question. With one topic vary the aspect. Cover as many choices as the marks allow.
-For every Evaluate part plan two different short facts in evidenceFor and evidenceAgainst. Place both phrases verbatim in different parts of the final source without identifying their sides. Use those facts to ground the judgement. Otherwise set both fields to null.
-Use distinct fictional titles chosen exactly from ${subject.names.join(", ")} unless retaining the original business for Version B. Give a factual account with named people, a decision and conflicting priorities. Spread the facts across paragraphs. Leave the conclusions to pupils.
+For every Evaluate part choose two distinct phrases of at least three words each in evidenceFor and evidenceAgainst. One must support the decision, the other must create a genuine cost or risk. Place both phrases verbatim in different parts of the final source without identifying their sides. Use those facts to ground the judgement. Otherwise set both fields to null.
+Use no links, brands or additional named companies. Use distinct fictional titles chosen exactly from ${subject.names.join(", ")} unless retaining the original business for Version B. Give a factual account with named people, a decision and conflicting priorities. Spread the facts across paragraphs. Leave the conclusions to pupils.
 Length: ${req.kind === "quiz" ? "one shared scenario under 70 words" : caseStudyLength(req, profile.mockCaseWords)}. ${req.kind === "mock" ? profile.caseStudies : ""}
 ${profile.figures} ${subject.calculationRules}
-Use up to three labelled tables per case, normally one for AS mocks and two or three for A2 mocks. Include units in headings and rectangular rows. Give every input in a numeric cell. Use [] if no table is needed.
+Use up to three labelled tables per case, normally one for AS mocks and two or three for A2 mocks. Label every column including the first. Write rectangular rows with a label in column zero. Show units in headings, with no scaling. Give every input in a separate numeric cell. Use raw inputs without totals or equations. Label receipts and payments clearly. Use [] if no table is needed.
 Give a short descriptive title and two to four instructions including which extended answers assess written communication. Recheck the exact total.`;
 }
 
@@ -117,12 +117,12 @@ function partBrief(req: PaperRequest, part: ReturnType<typeof partDetails>) {
   const tariff = unit.tariffs.find(t => t.marks === part.marks && t.command === part.commandWord);
   const lines = [
     `${part.label} [${part.marks}] ${part.commandWord}. ${part.topic}: ${unit.content[part.topic] ?? ""}`,
-    `Focus: ${part.focus}`,
+    `Focus: ${data(part.focus)}`,
   ];
   if (tariff) lines.push(tariff.pattern, tariff.ao ? "Objective balance " + data(tariff.ao) : "");
-  if (part.evidenceFor) lines.push("Weigh " + part.evidenceFor + " against " + part.evidenceAgainst);
+  if (part.evidenceFor) lines.push("Weigh " + data(part.evidenceFor) + " against " + data(part.evidenceAgainst) + ". Include both exact phrases in the guidance and, if requested, the model answer. Explain why each bears on the decision.");
   if (part.commandWord === "Calculate") {
-    lines.push(unit.figures, profile.calculationRules, "Ask for working and specify rounding in words. In calculation give zero-based table, row and column indices (exclude headers, include row labels), decimals 0 to 3, numeric answer and unit (% for percentages). Make the result and unit the final figure in the calculation guidance and in that model answer part.");
+    lines.push(unit.figures, profile.calculationRules, "Ask pupils for working. If all inputs come from one row of a multi-row table, name that row exactly. Specify whole units, one decimal place, two decimal places or three decimal places. In calculation give zero-based table, row and column indices (exclude headers, include row labels). Use distinct numeric cells outside column zero, decimals 0 to 3, answer and unit. Use £ before money and % after percentages. Setwise inserts the working from these cells. In guidance give the method in words only, then a final line containing just the result with unit, required precision and [n]. In that model answer part give the labelled result with unit and no other digits. No equations or intermediate totals.");
   } else if (usesLevels(part.marks, part.commandWord)) {
     lines.push("Exact levels highest first: " + levelBands(profile, part.marks).map(b => b.level + " [" + b.marks + "]").join(", "));
     if (profile.communication[req.level]?.includes(part.marks)) lines.push("Assess the clarity and coherence of written communication here.");
@@ -144,7 +144,7 @@ ${q.parts.map(p => partBrief(req, partDetails(q, p))).join("\n\n")}
 ${plan.outline.filter(o => o !== q).map(o => "Question " + o.number + ": " + o.parts.map(p => p.focus).join(" / ")).join("\n")}
 </avoid>
 Keep labels and marks exact. Use only supplied figures and facts. Give a shared stem only if needed. Set calculation to null unless calculating. Allow about two answerLines per mark, at least two.
-${req.includeModelAnswers ? "Give a top-band pupil modelAnswer within the time available. Label each part in order. Show working, develop consequences and justify any judgement with evidence on both sides." : "Return null for modelAnswer."}`;
+${req.includeModelAnswers ? "Give a top-band pupil modelAnswer within the time available. Begin with (a) even for one part. Use each part label exactly once in sequence. Follow the calculation format above. Develop consequences and justify judgements with evidence on both sides." : "Return null for modelAnswer."}`;
 }
 
 export function remakePrompt(way: string, current: string) {
