@@ -301,3 +301,18 @@ it("uses generated wording instead of private edits in new and legacy remake cal
   expect(f.call).toHaveBeenCalledTimes(2);
   expect(JSON.stringify(f.call.mock.calls)).not.toContain("pupil Alpha");
 });
+
+it("blocks generation before a writer call and restores the debit when paused", async () => {
+  const { id } = await setup();
+  vi.stubEnv("ANTHROPIC_API_KEY", "stub");
+  vi.stubEnv("AI_DISABLED", "1");
+  try {
+    await runGeneration(id);
+    expect(f.call).not.toHaveBeenCalled();
+    expect(await current(id)).toMatchObject({ status: "failed", error: expect.stringMatching(/paused/) });
+    const events = await db.select().from(creditEvent).where(eq(creditEvent.paperId, id));
+    expect(events.map(event => event.amount).sort()).toEqual([-2, 2]);
+  } finally {
+    vi.unstubAllEnvs();
+  }
+});

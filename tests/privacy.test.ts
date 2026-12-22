@@ -124,3 +124,24 @@ it("isolates development links by browser and suppresses the outbox in productio
     vi.unstubAllEnvs();
   }
 });
+
+it("rejects stale or narrowed tokens even when a provider returns a token string", async () => {
+  const id = "connected";
+  await db.insert(user).values({ id, email: id + "@example.invalid", name: "Connected" });
+  await db.insert(account).values({ id, userId: id, accountId: "test", providerId: "google", scope: CLASSROOM_SCOPES.join(" "), updatedAt: new Date() });
+  f.google.mockResolvedValueOnce({ accessToken: "old", accessTokenExpiresAt: new Date(0) });
+  await expect(googleToken(id)).rejects.toThrow("expired");
+  f.google.mockResolvedValueOnce({ accessToken: "narrowed", scopes: CLASSROOM_SCOPES.slice(1) });
+  await expect(googleToken(id)).rejects.toThrow("expired");
+  f.google.mockResolvedValueOnce({ accessToken: "new", scopes: CLASSROOM_SCOPES, accessTokenExpiresAt: new Date(Date.now() + 3600000) });
+  await expect(googleToken(id)).resolves.toBe("new");
+});
+
+it("never schedules a mark scheme at a skipped or ambiguous local hour", async () => {
+  const { londonToUtc } = await import("@/lib/google");
+  expect(londonToUtc("2027-03-28", "01:30").getTime()).toBeNaN();
+  expect(londonToUtc("2027-10-31", "01:30").getTime()).toBeNaN();
+  expect(londonToUtc("2027-03-28", "09:00").toISOString()).toBe("2027-03-28T08:00:00.000Z");
+  expect(londonToUtc("2027-10-31", "09:00").toISOString()).toBe("2027-10-31T09:00:00.000Z");
+  expect(londonToUtc("2027-05-02", "00:15").toISOString()).toBe("2027-05-01T23:15:00.000Z");
+});
