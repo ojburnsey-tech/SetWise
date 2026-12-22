@@ -379,3 +379,22 @@ it("rejects a mixed invalid invitation list before sending and only invites each
   await inviteTeacher(undefined, form({ emails: "A@example.invalid, a@example.invalid" }));
   expect(f.invite).toHaveBeenCalledTimes(1);
 });
+
+it("does not report an earlier paper as the result of a different request in the same form", async () => {
+  const choicesA = choices();
+  await expect(createPaper(undefined, choicesA)).rejects.toThrow(/^\/papers\//);
+  choicesA.set("title", "Thursday practice");
+  await expect(createPaper(undefined, choicesA)).resolves.toMatchObject({ error: expect.stringMatching(/new form/) });
+  const [row] = await papers();
+  expect(row.title).not.toBe("Thursday practice");
+  expect((await getUsage(f.teacher)).window.used).toBe(2);
+});
+
+it("does not reopen the wrong Version B after its choices change", async () => {
+  const p = await ready();
+  const data = form({ requestId: crypto.randomUUID(), newBusiness: "on" });
+  await expect(makeVersionB(p.id, data)).rejects.toThrow(/^\/papers\/[\w-]+$/);
+  data.set("newFigures", "on");
+  await expect(makeVersionB(p.id, data)).rejects.toThrow(/limit=retry/);
+  expect(await papers()).toHaveLength(2);
+});
