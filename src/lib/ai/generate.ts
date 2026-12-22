@@ -12,7 +12,7 @@ import { appUrl } from "@/lib/site";
 import type { PaperContent, PaperRequest, ProgressState, StageKey } from "@/lib/papers/types";
 import { KIND_LABEL, caseStudyFor, paperTotal } from "@/lib/papers/types";
 import { WriterError, isDemoMode, structured, type Usage } from "./claude";
-import { checkedDemo, demoPlan, sleep } from "./demo";
+import { sleep } from "./demo";
 import { assemble, publicationIssues, toQuestion } from "./assembly";
 import {
   planPrompt,
@@ -24,7 +24,7 @@ import {
 } from "./prompts";
 import { QualityError, checked, planIssues, questionIssues, type Original } from "./quality";
 import { definition } from "@/lib/curriculum/catalogue";
-import { generalDemoPlan, generalDemoQuestion } from "./general/demo";
+import { samplePlan, sampleQuestion } from "./checked-samples";
 import { generalPlanSchema, generalQuestionSchema } from "./general/schemas";
 import { planSchema, questionSchema, type GeneratedQuestion, type Plan } from "./schemas";
 
@@ -64,9 +64,7 @@ async function pool<T>(items: number[], limit: number, fn: (i: number) => Promis
 async function writePlan(req: PaperRequest, usage: Usage, budget: { repairs: number }, original?: Original, templateId?: string | null) {
   if (isDemoMode()) {
     await sleep(1400);
-    const plan = definition(req.subject) ? generalDemoPlan(req, original) : demoPlan(req, original ? 7 : 0, original);
-    if (planIssues(req, plan, original).length) throw new QualityError();
-    return plan;
+    return samplePlan(req, original);
   }
   const system = systemPrompt(req.subject);
   const prompt = planPrompt(req) + (original ? "\n" + versionBPlanPrompt(original.options, original.content, Boolean(definition(req.subject))) : "") + layoutBrief(templateId, "plan");
@@ -77,7 +75,7 @@ async function writePlan(req: PaperRequest, usage: Usage, budget: { repairs: num
 async function writeQuestion(req: PaperRequest, plan: Plan, i: number, usage: Usage, extra: string, budget: { repairs: number }, avoid: string[], templateId?: string | null) {
   if (isDemoMode()) {
     await sleep(700 + (i % 3) * 300);
-    const result = definition(req.subject) ? generalDemoQuestion(req, plan, i, avoid) : checkedDemo(req, plan, i, avoid);
+    const result = sampleQuestion(req, plan, i, avoid);
     avoid.push(...result.parts.map(p => p.text));
     return result;
   }
@@ -226,7 +224,7 @@ export async function remakeQuestion(paperId: string, number: number, way: strin
   if (isDemoMode()) {
     await sleep(900);
     const avoid = content.questions.flatMap(x => x.parts.map(p => p.text));
-    g = definition(row.request.subject) ? generalDemoQuestion(row.request, plan, idx, avoid) : checkedDemo(row.request, plan, idx, avoid, way);
+    g = sampleQuestion(row.request, plan, idx, avoid, way);
   } else {
     g = await writeQuestion(row.request, plan, idx, usage, remakePrompt(way, current, Boolean(definition(row.request.subject))), { repairs: 1 }, content.questions.flatMap(x => x.parts.map(p => p.text)), row.templateId);
   }
