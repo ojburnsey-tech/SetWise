@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { and, eq, gte, sql } from "drizzle-orm";
+import { and, eq, gt, gte, sql } from "drizzle-orm";
 import { cancelInvite, leaveDepartment, makeAdmin, removeTeacher, transferDepartment } from "@/app/actions/department";
 import { Button, ButtonLink } from "@/components/ui/button";
 import { Panel, PageTitle, Pill } from "@/components/ui/panel";
 import { currentTerm } from "@/lib/credits";
 import { db } from "@/lib/db";
 import { creditEvent } from "@/lib/db/app-schema";
-import { invitation, member, user as userTable } from "@/lib/db/auth-schema";
+import { invitation, member, organization, user as userTable } from "@/lib/db/auth-schema";
 import { isDepartmentAdmin, requireTeacher } from "@/lib/session";
 import { CreateDepartmentForm, InviteForm } from "./forms";
 
@@ -16,9 +16,16 @@ export const metadata: Metadata = { title: "Department" };
 export default async function Department() {
   const { user, dept } = await requireTeacher();
   if (!dept) {
+    const invitations = user.emailVerified ? await db.select({ id:invitation.id, team:organization.name })
+      .from(invitation).innerJoin(organization,eq(invitation.organizationId,organization.id))
+      .where(and(eq(invitation.email,user.email.toLowerCase()),eq(invitation.status,"pending"),gt(invitation.expiresAt,new Date()))) : [];
     return (
       <div className="max-w-2xl">
         <PageTitle title="Set up your department" lede="Share papers and a school template, and let the school pay for everyone's credits." />
+        {invitations.length > 0 && <Panel className="mb-5 space-y-3">
+          <h2 className="text-xl font-semibold">Invitations</h2>
+          {invitations.map(i => <Link key={i.id} href={"/invite/" + i.id} className="block font-semibold underline underline-offset-4">View invitation from {i.team}</Link>)}
+        </Panel>}
         <Panel>
           <CreateDepartmentForm />
         </Panel>
