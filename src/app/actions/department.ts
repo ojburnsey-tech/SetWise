@@ -106,6 +106,20 @@ export async function makeAdmin(memberId: string) {
   revalidatePath("/department");
 }
 
+export async function transferDepartment(memberId:string,form:FormData) {
+  const {user,dept} = await requireTeacher();
+  if (!dept || dept.role !== "owner" || typeof memberId !== "string" || !(form instanceof FormData) || form.get("confirm") !== "on") return;
+  await db.transaction(async tx => {
+    const team = await tx.select().from(member).where(eq(member.organizationId,dept.org.id)).for("update");
+    const owner = team.find(m=>m.userId===user.id && m.role==="owner");
+    const target = team.find(m=>m.id===memberId && m.userId!==user.id && m.role==="admin");
+    if (!owner || !target) return;
+    await tx.update(member).set({role:"owner"}).where(eq(member.id,target.id));
+    await tx.update(member).set({role:"admin"}).where(eq(member.id,owner.id));
+  });
+  revalidatePath("/department");
+}
+
 export async function leaveDepartment() {
   const { dept } = await requireTeacher();
   if (!dept) return;
