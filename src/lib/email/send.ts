@@ -22,10 +22,10 @@ export function emailConfigured() {
 export async function sendEmail(email: OutgoingEmail) {
   const key = process.env.RESEND_API_KEY;
   if (!key) {
+    if (process.env.NODE_ENV === "production") throw new Error("Email is unavailable");
     const box = devOutbox();
     box.unshift(email);
     box.length = Math.min(box.length, 20);
-    console.info(`[email] to ${email.to}: ${email.subject}${email.devLink ? `\n  ${email.devLink}` : ""}`);
     return;
   }
   const resend = new Resend(key);
@@ -36,5 +36,5 @@ export async function sendEmail(email: OutgoingEmail) {
     html: email.html,
     text: email.text,
   });
-  if (error) throw new Error(`Email failed: ${error.message}`);
+  if (error) throw new Error("Email delivery failed");
 }

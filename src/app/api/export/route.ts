@@ -1,10 +1,11 @@
 import { getSubject } from "@/lib/curriculum";
-import { eq } from "drizzle-orm";
+import { and, eq, inArray } from "drizzle-orm";
 import { zipSync, strToU8 } from "fflate";
 import { headers } from "next/headers";
 import { auth } from "@/lib/auth";
 import { db } from "@/lib/db";
-import { paper, profile, schoolClass, template } from "@/lib/db/app-schema";
+import { member, account } from "@/lib/db/auth-schema";
+import { paper, profile, schoolClass, template, paperVersion, creditEvent, creditRequest, questionReport, subscription, operation } from "@/lib/db/app-schema";
 import { renderDocx } from "@/lib/export/docx";
 import { renderPdf } from "@/lib/export/pdf";
 import { getBranding, resolveTemplate } from "@/lib/queries";
@@ -16,7 +17,7 @@ function safe(s: string) {
 }
 
 function csv(rows: (string | number | null)[][]) {
-  return rows.map((r) => r.map((c) => `"${String(c ?? "").replace(/"/g, '""')}"`).join(",")).join("\n");
+  return rows.map((r) => r.map((c) => `"${String(c ?? "").replace(/^(?=\s*[=+@-])/,"'").replace(/"/g, '""')}"`).join(",")).join("\n");
 }
 
 export async function GET() {
@@ -28,6 +29,16 @@ export async function GET() {
     db.select().from(schoolClass).where(eq(schoolClass.userId, uid)),
     db.select().from(template).where(eq(template.userId, uid)),
     db.select().from(profile).where(eq(profile.userId, uid)),
+  ]);
+  const [memberships,providers,versions,credits,requests,reports,billing,receipts] = await Promise.all([
+    db.select().from(member).where(eq(member.userId,uid)),
+    db.select({provider:account.providerId,scope:account.scope,created:account.createdAt}).from(account).where(eq(account.userId,uid)),
+    db.select().from(paperVersion).where(inArray(paperVersion.paperId,papers.map(p=>p.id))),
+    db.select().from(creditEvent).where(eq(creditEvent.userId,uid)),
+    db.select().from(creditRequest).where(eq(creditRequest.userId,uid)),
+    db.select().from(questionReport).where(eq(questionReport.userId,uid)),
+    db.select().from(subscription).where(and(eq(subscription.referenceType,"user"),eq(subscription.referenceId,uid))),
+    db.select().from(operation).where(eq(operation.userId,uid)),
   ]);
   const files: Record<string, Uint8Array> = {};
   const branding = (await getBranding(uid, null)) ?? undefined;
@@ -44,7 +55,7 @@ export async function GET() {
   }
   files["classes.csv"] = strToU8(csv([["Name", "Board", "Level", "Year group", "Pupils", "Topics covered", "Archived"], ...classes.map((c) => [c.name, c.board, c.level, c.yearGroup, c.pupils, c.topicsCovered.join("; "), c.archivedAt ? "yes" : ""])]));
   files["templates.csv"] = strToU8(csv([["Name", "Heading font", "Text font", "Accent"], ...templates.map((t) => [t.name, t.headingFont, t.bodyFont, t.accent])]));
-  files["account.json"] = strToU8(JSON.stringify({ email: s.user.email, name: s.user.name, profile: prof[0] ?? null, papers: papers.map((p) => ({ id: p.id, title: p.title, createdAt: p.createdAt, request: p.request, content: p.content })) }, null, 2));
+  files["account.json"] = strToU8(JSON.stringify({ memberships,providers,versions,credits,requests,reports,billing,receipts,branding,classes,templates,email: s.user.email, name: s.user.name, profile: prof[0] ?? null, papers: papers.map((p) => ({ id: p.id, title: p.title, createdAt: p.createdAt, request: p.request, content: p.content })) }, null, 2));
   const zip = zipSync(files, { level: 6 });
   return new Response(new Uint8Array(zip), {
     headers: { "content-type": "application/zip", "content-disposition": `attachment; filename="Setwise data ${new Date().toISOString().slice(0, 10)}.zip"`, "cache-control": "private, no-store" },
