@@ -44,7 +44,7 @@ export default async function DepartmentCredits() {
     : [];
   return (
     <>
-      <PageTitle title="Department credits" lede={`${dept.org.name} · ${term.name} ends ${term.end.toLocaleDateString("en-GB", { day: "numeric", month: "long" })} · unused credits don't carry over`} />
+      <PageTitle title="Department credits" lede={`${dept.org.name} · ${term.name} ends ${new Date(term.end.getTime()-1).toLocaleDateString("en-GB", { day: "numeric", month: "long" })} · unused credits don't carry over`} />
       <Panel className="mb-4">
         <div className="flex flex-wrap items-baseline justify-between gap-2">
           <h2 className="m-0 text-[19px] font-[650]">

@@ -27,6 +27,7 @@ export default async function Plans({ searchParams }: { searchParams: Promise<{ 
       <div className="mb-4 flex flex-col gap-3">
         {sp.done ? <Notice tone="info">Thanks. Your plan is active. It can take a few seconds to show here.</Notice> : null}
         {sp.paused ? <Notice tone="info">Pro is paused until September. You won't be charged over the summer.</Notice> : null}
+        {plan.status === "past_due" ? <Notice>Payment is overdue. Check your payment method in billing.</Notice> : null}
         {sp.existing ? <Notice>A subscription or checkout is already open. Check your plan before trying again.</Notice> : null}
         {sp.seats ? <Notice>Choose enough seats for your current team.</Notice> : null}
         {sp.unavailable ? <Notice>Payments are unavailable. Check your plan before trying again.</Notice> : null}

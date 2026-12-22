@@ -129,7 +129,7 @@ export async function remake(id: string, number: number, way: string) {
   const {user,dept,row} = await ownPaper(id);
   if (!row.content?.questions.some(q=>q.number===number) || !z.enum(["same","easier","harder","different"]).safeParse(way).success) return {error:"Choose a valid question and change."};
   const paid = await spend({ userId: user.id, organizationId: dept?.org.id, amount: 1, reason: "remake" }, async () => ({ paperId: id, result: null }));
-  if (!paid.ok) return { error: "You've used your credits for now. Remaking a question needs 1 credit." };
+  if (!paid.ok) return { error: paid.error ?? "You've used your credits for now. Remaking a question needs 1 credit." };
   try {
     await remakeQuestion(id, number, way, paid.chargeId);
   } catch (e) {
@@ -238,7 +238,7 @@ export async function makeVersionB(id: string, form: FormData) {
       .returning({ id: paper.id });
     return { paperId: created.id, result: created };
   });
-  if (!res.ok) redirect(`/papers/${id}/version-b?limit=1`);
+  if (!res.ok) redirect("/papers/"+id+"/version-b?limit="+(res.error?.includes("seats") ? "seats" : res.error ? "busy" : "1"));
   const child = res.result;
   after(() => runGeneration(child.id));
   redirect(`/papers/${child.id}`);

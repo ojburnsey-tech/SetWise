@@ -1,5 +1,6 @@
 import "server-only";
 import { and, desc, eq, gte, inArray, sql } from "drizzle-orm";
+import { member } from "@/lib/db/auth-schema";
 import { db, type DB } from "@/lib/db";
 import { creditEvent, departmentSettings, paper, subscription } from "@/lib/db/app-schema";
 import { PLANS, type PlanName } from "@/lib/credits-plans";
@@ -138,6 +139,13 @@ export async function spend<T>(
     await tx.execute(sql`select pg_advisory_xact_lock(hashtext(${"credits:" + opts.userId}))`);
     if (opts.organizationId) await tx.execute(sql`select pg_advisory_xact_lock(hashtext(${"pool:" + opts.organizationId}))`);
     const usage = await getUsage(opts.userId, opts.organizationId, tx);
+    if (opts.organizationId && usage.plan === "school") {
+      const members = await tx.select({uid:member.userId}).from(member).where(eq(member.organizationId,opts.organizationId));
+      const [sub] = await tx.select().from(subscription).where(and(eq(subscription.referenceType,"organization"),eq(subscription.referenceId,opts.organizationId)));
+      if (!members.some(m=>m.uid===opts.userId) || !sub?.seats || members.length > sub.seats) {
+        return {ok:false as const,usage,error:"Your department needs to check its paid seats before using the shared pool."};
+      }
+    }
     if (usage.remaining < opts.amount) return { ok: false as const, usage };
     if (opts.reason.startsWith("paper:") || opts.reason === "version-b") {
       const active = await tx.select({ id:paper.id }).from(paper).where(and(eq(paper.userId,opts.userId),inArray(paper.status,["queued","generating"]))).limit(2);

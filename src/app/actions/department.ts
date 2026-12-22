@@ -1,17 +1,31 @@
 "use server";
 
-import { and, eq, gt } from "drizzle-orm";
+import { and, eq, gt, lt } from "drizzle-orm";
 import { revalidatePath } from "next/cache";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import * as z from "zod/v4";
 import { auth } from "@/lib/auth";
 import { db } from "@/lib/db";
-import { creditRequest, departmentSettings } from "@/lib/db/app-schema";
+import { creditRequest, departmentSettings, operation } from "@/lib/db/app-schema";
 import { invitation, member } from "@/lib/db/auth-schema";
 import { seatsFor, seatsMessage } from "@/lib/seats";
 import { isDepartmentAdmin, requireTeacher, requireUser } from "@/lib/session";
 import type { FormState } from "./profile";
+
+async function withSeats<T>(id:string, work:()=>Promise<T>):Promise<T|null> {
+  const key = "seats:"+id;
+  const lease = { state:crypto.randomUUID(),expiresAt:new Date(Date.now()+180000) };
+  const [held] = await db.insert(operation).values({key,...lease}).onConflictDoUpdate({
+    target:operation.key,set:lease,setWhere:lt(operation.expiresAt,new Date()),
+  }).returning();
+  if (!held) return null;
+  try {
+    return await work();
+  } finally {
+    await db.update(operation).set({expiresAt:new Date(0)}).where(and(eq(operation.key,key),eq(operation.state,lease.state)));
+  }
+}
 
 function slugify(s: string) {
   return `${s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40) || "dept"}-${crypto.randomUUID().slice(0, 6)}`;
@@ -41,28 +55,30 @@ export async function inviteTeacher(_: FormState, form: FormData): Promise<FormS
     .filter((e) => /^\S+@\S+\.\S+$/.test(e))
     .slice(0, 20);
   if (!emails.length) return { error: "Enter at least one email address." };
-  const seats = await seatsFor(dept.org.id);
-  if (seats) {
-    const open = await db
-      .select({ email: invitation.email })
-      .from(invitation)
-      .where(and(eq(invitation.organizationId, dept.org.id), eq(invitation.status, "pending"),gt(invitation.expiresAt,new Date())));
-    const reinvites = new Set(open.map((o) => o.email.toLowerCase()));
-    const needed = emails.filter((e) => !reinvites.has(e)).length;
-    if (needed > seats.free) return { error: seatsMessage(seats) };
-  }
-  const h = await headers();
-  const failed: string[] = [];
-  for (const email of emails) {
-    try {
-      await auth.api.createInvitation({ body: { email, role: "member", organizationId: dept.org.id, resend: true }, headers: h });
-    } catch {
-      failed.push(email);
+  return await withSeats(dept.org.id,async () => {
+    const seats = await seatsFor(dept.org.id);
+    if (seats) {
+      const open = await db
+        .select({ email: invitation.email })
+        .from(invitation)
+        .where(and(eq(invitation.organizationId, dept.org.id), eq(invitation.status, "pending"),gt(invitation.expiresAt,new Date())));
+      const reinvites = new Set(open.map((o) => o.email.toLowerCase()));
+      const needed = emails.filter((e) => !reinvites.has(e)).length;
+      if (needed > seats.free) return { error: seatsMessage(seats) };
     }
-  }
-  revalidatePath("/department");
-  if (failed.length) return { error: `Couldn't invite ${failed.join(", ")}. They may already be in a department.` };
-  return { ok: true };
+    const h = await headers();
+    const failed: string[] = [];
+    for (const email of emails) {
+      try {
+        await auth.api.createInvitation({ body: { email, role: "member", organizationId: dept.org.id, resend: true }, headers: h });
+      } catch {
+        failed.push(email);
+      }
+    }
+    revalidatePath("/department");
+    if (failed.length) return { error: `Couldn't invite ${failed.join(", ")}. They may already be in a department.` };
+    return { ok: true };
+  }) ?? {error:"Another invitation is being processed. Try again in a moment."};
 }
 
 export async function cancelInvite(invitationId: string) {
@@ -100,9 +116,15 @@ export async function acceptInvite(invitationId: string) {
   const s = await requireUser();
   const inv = (await db.select().from(invitation).where(eq(invitation.id, invitationId)).limit(1))[0];
   if (!inv || inv.status !== "pending" || inv.expiresAt <= new Date() || inv.email.toLowerCase() !== s.user.email.toLowerCase()) redirect("/dashboard");
-  const seats = await seatsFor(inv.organizationId);
-  if (seats && seats.members >= seats.seats) redirect(`/invite/${invitationId}`);
-  await auth.api.acceptInvitation({ body: { invitationId }, headers: await headers() });
+  const accepted = await withSeats(inv.organizationId,async () => {
+    const seats = await seatsFor(inv.organizationId);
+    if (seats && seats.members >= seats.seats) return false;
+    const [existing] = await db.select().from(member).where(eq(member.userId,s.user.id));
+    if (existing) return false;
+    await auth.api.acceptInvitation({ body: { invitationId }, headers: await headers() });
+    return true;
+  });
+  if (!accepted) redirect("/invite/"+invitationId);
   redirect("/dashboard");
 }
 

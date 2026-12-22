@@ -28,7 +28,7 @@ export default async function VersionB({ params, searchParams }: { params: Promi
           Cancel
         </ButtonLink>
       </div>
-      {limit ? <Notice tone="danger">You need 1 credit to make a Version B. More frees up soon, or see Plans.</Notice> : null}
+      {limit ? <Notice tone="danger">{limit === "seats" ? "Your department needs to check its paid seats." : limit === "busy" ? "Two papers are in progress. Wait for one to finish." : "You need 1 credit to make a Version B."}</Notice> : null}
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
           <p className="m-0 mb-2 text-[13px] font-semibold text-text-3">Stays the same</p>
