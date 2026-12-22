@@ -4,7 +4,6 @@ export type Tariff = {
   marks: number;
   command: string;
   pattern: string;
-  /** How marks are won and lost at this size. Used when the question and scheme are written. */
   credit?: string;
   ao?: AoSplit;
 };

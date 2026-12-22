@@ -40,7 +40,7 @@ async function Right() {
 
 export function TopBar() {
   return (
-    <header data-glass className="sticky top-3 z-40 mt-3 flex items-center gap-2 rounded-[22px] py-2 pr-2 pl-4">
+    <header className="sw-navigation sticky top-3 z-40 mt-3 flex items-center gap-2 rounded-[22px] py-2 pr-2 pl-4">
       <Link href="/dashboard" className="flex items-center gap-2 pr-2 text-text no-underline" aria-label="Setwise, your classes">
         <LogoMark />
         <span className="hidden text-[17px] font-[650] tracking-[-0.02em] sm:inline">Setwise</span>

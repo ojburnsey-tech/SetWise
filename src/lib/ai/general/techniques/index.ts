@@ -11,7 +11,6 @@ import type { Technique, Tip } from "./types";
 
 export type { Technique, Tip } from "./types";
 
-/** How marks are won and lost in each subject, in our own words. Keyed by subject id. */
 export const TECHNIQUES: Record<string, Technique> = {
   "ccea-software-systems-development": computing.SOFTWARE_SYSTEMS,
   "ccea-digital-technology": computing.DIGITAL_TECHNOLOGY,
@@ -88,7 +87,6 @@ function list(value: string) {
   return value.split(",").map((s) => s.trim());
 }
 
-/** "AS 1" covers "AS 1" and "AS 1 Option 2", but not "AS 10". */
 export function coversUnit(prefixes: string, code: string) {
   return list(prefixes).some((p) => code === p || code.startsWith(`${p} `));
 }
@@ -110,10 +108,6 @@ function applies(tip: Tip, unit: Pick<UnitDefinition, "code">, part: Part) {
   return !tip.about || tip.about.test(`${part.topic} ${part.focus}`);
 }
 
-/**
- * The advice that fits a part most closely. What the part is about comes first, then its command word, then its size.
- * Advice that fits only the wide topic gives way once some fits the planned focus itself.
- */
 export function tipsFor(subject: string, unit: Pick<UnitDefinition, "code">, part: Part) {
   const inFocus = (t: Tip) => Boolean(t.about?.test(part.focus));
   const weight = (t: Tip) => (inFocus(t) ? 4 : t.about ? 1 : 0) + (t.commands ? 2 : 0) + (t.marks ? 1 : 0);

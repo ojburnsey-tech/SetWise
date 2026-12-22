@@ -1,0 +1,93 @@
+# Setwise launch checks
+
+Read this first on resuming. Each active stage has its own draft pull request based on the latest main when the branch is created. The founder reassigned Stage 3 to a separate contributor. No curriculum or subject profile files are in scope here. A tick means there is evidence here or in the linked record. Live services, classroom quality and teacher approval need their own evidence. No merge or deployment is part of this work.
+
+## Starting point
+
+- [x] Read the six-stage mission, AGENTS.md, README, app, migrations, [previous review](../hardening.md), [writer comparison](../evaluation.md) and [recovery procedure](../recovery.md).
+- [x] Checked GitHub and all remote branches. Main at `1d18264` includes PRs 1–4. No open requests or unmerged remote branches at checkout. Build on those changes.
+- [x] Cross-checked the supplied setwise-chatgpt-prompt.md. The nine B1 items and B2 audit match PR #4. The later mission and branch instructions take precedence.
+- [x] Ran the demo on Chromium at 390 × 844 with a 1440 × 930 review check. Sign-in to sharing, denial checks and downloads completed. The sticky navigation overlapped the paper and route diagnostics reported delays.
+- [x] Created this checklist in the first review branch.
+
+## 1 · Reliability and safety
+
+- [x] B1.1 Limit free replacements.
+- [x] B1.2 Prevent publication after a refund.
+- [x] B1.3 Reverse each debit at most once.
+- [x] B1.4 Preserve concurrent edits.
+- [x] B1.5 Attribute costs to the correct attempt.
+- [x] B1.6 Prevent duplicate billing.
+- [x] B1.7 Recover interrupted jobs or document costed options.
+- [x] B1.8 Distinguish writer failures.
+- [x] B1.9 Derive the subject on every delivery path.
+- [x] B2 audit and no open critical or high findings in the reviewed code.
+- [x] Duplicate, delayed and simultaneous credit, refund and subscription events.
+- [x] Simulated Claude, Stripe, Resend and database failures preserve work and credit.
+- [x] Security, tired teacher and department head review, phone and desktop, typecheck, lint, tests, production build.
+
+[Stage 1 findings and evidence](reliability.md) · Base `1d18264`. [Original B1 tests](../../tests/recovery.test.ts), [access](../../tests/access.test.ts), [privacy](../../tests/privacy.test.ts) and [resilience](../../tests/resilience.test.ts). The 28 resilience cases passed on PGlite and local PostgreSQL. The [Chromium journey](../../scripts/demo-journey.mjs) covered 390 × 844 and 1440 × 930. Typecheck, lint, tests, production build, evaluation and migration drift are checked on the review commit. A release still requires the external checks in the report.
+
+## 2 · Paper quality
+
+- [x] Plan, write, validate, repair and check the assembled paper before publication.
+- [x] Recompute every supported calculation in code and reject unverifiable calculations.
+- [x] Detect wrong totals, levels, missing evidence, repeats and off-topic questions. Report the results for at least 30 faulty papers.
+- [x] One-command old and new prompt comparison.
+- [x] Time limits tested and cost estimates by paper type.
+- [x] Three reviews, phone and desktop, typecheck, lint, tests, production build.
+
+[Draft #8](https://github.com/ojburnsey-tech/SetWise/pull/8) · Base `1d18264`, checked `81b67dc`. [Research](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-2-paper-quality/docs/assessment-evidence.md), [prompts](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-2-paper-quality/docs/prompt-preview.md), [pipeline and three reviews](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-2-paper-quality/docs/launch/paper-quality.md), [faults, timings and estimates](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-2-paper-quality/docs/launch/quality-checks.md) and [teacher scoring](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-2-paper-quality/docs/evaluation.md). Typecheck, lint, 166 tests, production build, offline comparison and migration drift passed. All 45 seeded faults caught with zero findings on the control. Verified answers stayed out of printed pupil copies and completed Chromium at 390 × 844 and 1440 × 930. Deadline handling used stubs. Live latency and teacher quality remain unmeasured.
+
+## 3 · Five subjects · assigned elsewhere
+
+Excluded by the founder after the initial checklist. These are reference checks for the separate subject work only.
+
+- [ ] Register subject names and rules in profiles. Gate new subjects at every entry point and show Coming soon until approved.
+- [ ] Record opened sources, units, topics, timings, question types, bands and uncertainties. Keep converted paper material out of Git.
+- [ ] A level Business profile, curriculum, evaluation and demo.
+- [ ] A level Economics profile, curriculum, evaluation and demo.
+- [ ] A level Geography profile, curriculum, evaluation and demo.
+- [ ] A level Sociology profile, curriculum, evaluation and demo.
+- [ ] GCSE Business Studies profile, curriculum, evaluation and demo.
+- [ ] Data tables, charts, original source extracts and diagrams on screen, PDF and Word.
+- [ ] Three reviews, phone and desktop, typecheck, lint, tests, production build.
+
+## 4 · Teacher tools
+
+Verify each feature in order with automated tests, keyboard and phone checks, and Word and PDF where relevant.
+
+- [ ] Save, tag, search, reuse and assemble questions.
+- [ ] Adjust difficulty, topic or marks and keep totals consistent.
+- [ ] Large print, simpler language at the same standard and scaffolding.
+- [ ] Class coverage and next topics based on paper history.
+- [ ] Shared folders, comments, review before use and team usage.
+- [ ] Printable marking and feedback sheets without storing pupil records.
+- [ ] Ten-minute retrieval quiz in under one minute with a board answer slide.
+- [ ] Propose a plan for each feature. No plan or price changes.
+- [ ] Three reviews, phone and desktop, typecheck, lint, tests, production build.
+
+## 5 · Design, speed and growth
+
+- [ ] Address observed delays and confusing steps while keeping Setwise recognisable.
+- [ ] Measure sign-in to finished first paper in under three minutes excluding writing time.
+- [ ] Measure mobile Lighthouse performance ≥90, accessibility ≥95 and SEO ≥95 on main public pages.
+- [ ] Useful public guide and free original sample per subject.
+- [ ] Measure sign-up, first paper, download, return and upgrade privately.
+- [ ] Three reviews, phone and desktop, typecheck, lint, tests, production build.
+
+## 6 · Launch readiness
+
+- [ ] Alerts, daily AI limit and emergency off switch.
+- [ ] Backups and verified restore.
+- [ ] Click-by-click go-live guide covering database, host, keys, email, Stripe, Google sign-in, Classroom, cron, smoke checks and rollback.
+- [ ] Support guide for twenty common teacher problems.
+- [ ] Follow the documents alone to run a fresh demo checkout.
+- [ ] Three reviews, phone and desktop, typecheck, lint, tests, production build.
+
+## Needs Olly
+
+1. Coordinate the separately owned subject rollout and approvals.
+2. Decide separately on a paid writer pilot, live integrations, production releases and any commercial changes. Local tests use synthetic data and simulated services.
+3. Before enabling billing, rehearse checkout and reconciliation in test mode. Use a separate staging team to check email, Google, a sole head’s closure and backup retention.
+4. Coordinate the writer changes in #6 and subject work in #7. Confirm the chosen model, rate card and access before approving the pilot. Ask a local teacher to verify examiner guidance against an authorised report.

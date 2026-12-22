@@ -12,9 +12,9 @@ export const metadata: Metadata = { title: "Make a Version B" };
 export const maxDuration = 300;
 
 export default async function VersionB({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ limit?: string }> }) {
+  const { user, dept } = await requireTeacher();
   const { id } = await params;
   const { limit } = await searchParams;
-  const { user, dept } = await requireTeacher();
   const { paper: p, owner } = await getPaperFor(id, user.id, dept?.org.id);
   if (!owner || !p.content) notFound();
   const general = Boolean(definition(p.request.subject));
@@ -30,7 +30,7 @@ export default async function VersionB({ params, searchParams }: { params: Promi
           Cancel
         </ButtonLink>
       </div>
-      {limit ? <Notice tone="danger">{limit === "seats" ? "Your department needs to check its paid seats." : limit === "busy" ? "Two papers are in progress. Wait for one to finish." : "You need 1 credit to make a Version B."}</Notice> : null}
+      {limit ? <Notice tone="danger">{limit === "retry" ? "This form has changed. Check your library before making another version." : limit === "seats" ? "Your department needs to check its paid seats." : limit === "busy" ? "Two papers are in progress. Wait for one to finish." : "You need 1 credit to make a Version B."}</Notice> : null}
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
           <p className="m-0 mb-2 text-[13px] font-semibold text-text-3">Stays the same</p>
@@ -43,6 +43,7 @@ export default async function VersionB({ params, searchParams }: { params: Promi
           </ul>
         </div>
         <form id="vb" action={makeVersionB.bind(null, id)} className="flex flex-col gap-2">
+          <input type="hidden" name="requestId" value={crypto.randomUUID()} />
           <p className="m-0 mb-1 text-[13px] font-semibold text-text-3">Changes</p>
           <Check name="newBusiness" defaultChecked label={general ? "Use different sources and contexts" : "Use a different business"} />
           <Check name="newFigures" defaultChecked label="Change the figures" />

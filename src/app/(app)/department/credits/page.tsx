@@ -4,7 +4,7 @@ import { redirect } from "next/navigation";
 import { answerRequest, setMemberLimit } from "@/app/actions/department";
 import { Button } from "@/components/ui/button";
 import { Meter, Panel, PageTitle } from "@/components/ui/panel";
-import { currentTerm } from "@/lib/credits";
+import { currentTerm, teamSpend } from "@/lib/credits";
 import { db } from "@/lib/db";
 import { creditEvent, creditRequest, departmentSettings } from "@/lib/db/app-schema";
 import { member, user as userTable } from "@/lib/db/auth-schema";
@@ -27,14 +27,14 @@ export default async function DepartmentCredits() {
     .select({ userId: member.userId, name: userTable.name, email: userTable.email })
     .from(member)
     .innerJoin(userTable, eq(member.userId, userTable.id))
-    .where(eq(member.organizationId, dept.org.id));
+    .where(and(eq(member.organizationId, dept.org.id), admin ? undefined : eq(member.userId, user.id)));
   const used = await db
     .select({ userId: creditEvent.userId, total: sql<number>`coalesce(sum(${creditEvent.amount}),0)::int`, papers: sql<number>`count(distinct ${creditEvent.paperId})::int` })
     .from(creditEvent)
     .where(and(eq(creditEvent.organizationId, dept.org.id), gte(creditEvent.createdAt, term.start)))
     .groupBy(creditEvent.userId);
   const byUser = new Map(used.map((u) => [u.userId, { total: Number(u.total), papers: Number(u.papers) }]));
-  const totalUsed = used.reduce((a, u) => a + Number(u.total), 0);
+  const totalUsed = await teamSpend(dept.org.id, term);
   const requests = admin
     ? await db
         .select({ id: creditRequest.id, amount: creditRequest.amount, reason: creditRequest.reason, name: userTable.name, email: userTable.email })
@@ -67,7 +67,7 @@ export default async function DepartmentCredits() {
       </Panel>
       <div className="grid items-start gap-4 lg:grid-cols-[1fr_340px]">
         <Panel>
-          <h2 className="m-0 mb-1 text-[19px] font-[650]">Each teacher</h2>
+          <h2 className="m-0 mb-1 text-[19px] font-[650]">{admin ? "Each teacher" : "Your share"}</h2>
           <ul className="m-0 flex list-none flex-col p-0">
             {members.map((m) => {
               const u = byUser.get(m.userId) ?? { total: 0, papers: 0 };

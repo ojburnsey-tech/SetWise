@@ -13,9 +13,9 @@ import { requireTeacher } from "@/lib/session";
 export const metadata: Metadata = { title: "Version history" };
 
 export default async function History({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ v?: string }> }) {
+  const { user, dept } = await requireTeacher();
   const { id } = await params;
   const { v } = await searchParams;
-  const { user, dept } = await requireTeacher();
   const { paper: p, owner } = await getPaperFor(id, user.id, dept?.org.id);
   if (!owner) notFound();
   const versions = await db.select().from(paperVersion).where(eq(paperVersion.paperId, id)).orderBy(desc(paperVersion.createdAt));

@@ -15,8 +15,8 @@ export const maxDuration = 300;
 export const metadata: Metadata = { title: "Paper" };
 
 export default async function PaperPage({ params }: { params: Promise<{ id: string }> }) {
-  const { id } = await params;
   const { user, dept } = await requireTeacher();
+  const { id } = await params;
   const { paper: p, owner } = await getPaperFor(id, user.id, dept?.org.id);
   const r = p.request;
 

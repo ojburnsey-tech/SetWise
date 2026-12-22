@@ -6,9 +6,10 @@ import { magicLink, organization } from "better-auth/plugins";
 import { and, eq, inArray, sql } from "drizzle-orm";
 import { db, schema } from "@/lib/db";
 import { operation, subscription, departmentSettings } from "@/lib/db/app-schema";
-import { rateLimit, invitation, member } from "@/lib/db/auth-schema";
+import { rateLimit, invitation } from "@/lib/db/auth-schema";
 import { sendEmail } from "@/lib/email/send";
 import { inviteEmail, signInEmail } from "@/lib/email/templates";
+import { prepareClosure } from "@/lib/account-closure";
 import { appUrl } from "@/lib/site";
 
 const googleOn = Boolean(process.env.GOOGLE_CLIENT_ID && process.env.GOOGLE_CLIENT_SECRET);
@@ -60,12 +61,7 @@ export const auth = betterAuth({
   user: {
     deleteUser: {
       enabled:true,
-      beforeDelete:async u => {
-        const [sub] = await db.select().from(subscription).where(and(eq(subscription.referenceType,"user"),eq(subscription.referenceId,u.id)));
-        if (sub && !["canceled","incomplete_expired"].includes(sub.status)) throw new APIError("BAD_REQUEST",{message:"End your subscription before deleting your account."});
-        const [owned] = await db.select().from(member).where(and(eq(member.userId,u.id),eq(member.role,"owner")));
-        if (owned) throw new APIError("BAD_REQUEST",{message:"Transfer ownership of your department before deleting your account."});
-      },
+      beforeDelete: u => prepareClosure(u.id),
       afterDelete:async u => {
         await db.transaction(async tx => {
           await tx.delete(subscription).where(and(eq(subscription.referenceType,"user"),eq(subscription.referenceId,u.id),inArray(subscription.status,["canceled","incomplete_expired"])));
@@ -101,12 +97,13 @@ export const auth = betterAuth({
   plugins: [
     magicLink({
       expiresIn: 15 * 60,
+      storeToken: "hashed",
       sendMagicLink: async ({ email, url }) => {
         if (!(await allowLinkTo(email))) {
           throw new APIError("TOO_MANY_REQUESTS", { message: "You've asked for a lot of sign-in links. Wait an hour, or use the newest link in your inbox." });
         }
         const m = signInEmail(url, email);
-        await sendEmail({ to: email, ...m, devLink: url });
+        await sendEmail({ to: email, ...m, devLink: url }, true);
       },
     }),
     organization({

@@ -55,7 +55,7 @@ export async function libraryPapers(userId: string, orgId: string | null | undef
     .where(text ? and(who, text) : who)
     .orderBy(desc(paper.createdAt))
     .limit(200);
-  return rows.map(p => p.userId === userId ? p : { ...p,content:null,request:{...p.request,className:null,classId:null,focus:undefined} });
+  return rows.map(p => p.userId === userId ? p : { ...p,classId:null,content:null,request:{...p.request,className:null,classId:null,focus:undefined} });
 }
 
 export async function getPaperFor(id: string, userId: string, orgId?: string | null) {
@@ -66,11 +66,15 @@ export async function getPaperFor(id: string, userId: string, orgId?: string | n
   if (!owner && !viaDept) notFound();
   if (!owner) {
     const hidden = row.hideMarkSchemeUntil && row.hideMarkSchemeUntil > new Date();
-    const content = row.content && hidden ? {
+    const content = row.content ? {
       ...row.content,
-      questions:row.content.questions.map(q => ({ ...q,markScheme:[],modelAnswer:undefined })),
-    } : row.content;
-    return {paper:{...row,content,request:{...row.request,focus:undefined,className:null,classId:null}},owner};
+      questions: row.content.questions.map(q => ({
+        ...q,
+        parts: q.parts.map(part => ({ ...part, originalText: undefined })),
+        ...(hidden ? { markScheme: [], modelAnswer: undefined } : {}),
+      })),
+    } : null;
+    return {paper:{...row,classId:null,content,request:{...row.request,focus:undefined,className:null,classId:null}},owner};
   }
   return { paper: row, owner };
 }

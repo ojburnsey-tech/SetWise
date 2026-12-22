@@ -33,7 +33,7 @@ export function InviteForm() {
       {state?.error ? <Notice tone="danger">{state.error}</Notice> : null}
       {state?.ok ? <Notice tone="info">Invites sent. They last 14 days.</Notice> : null}
       <Field label="School emails" hint="Separate with commas" htmlFor="emails">
-        <Textarea id="emails" name="emails" rows={3} placeholder="m.doherty@c2ken.net, s.mckee@c2ken.net" />
+        <Textarea id="emails" name="emails" rows={3} placeholder="teacher@example.org" />
       </Field>
       <div>
         <Button type="submit" disabled={pending}>
@@ -46,7 +46,7 @@ export function InviteForm() {
 
 export function RequestForm() {
   const [state, action, pending] = useActionState(requestCredits, undefined);
-  if (state?.ok) return <Notice tone="info">Asked. Your department head will get an email.</Notice>;
+  if (state?.ok) return <Notice tone="info">Request saved. Your head can review it in Department credits.</Notice>;
   return (
     <form action={action} className="flex flex-col gap-3">
       <Field label="How many more credits?" htmlFor="amount">
