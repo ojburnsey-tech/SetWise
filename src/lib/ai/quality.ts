@@ -1,10 +1,16 @@
+import { getUnit } from "@/lib/curriculum";
+import { WriterError } from "./writer-error";
+import { totalsAgree, validCalculation } from "./arithmetic";
 import { tablesFor, type PaperContent, type PaperRequest } from "@/lib/papers/types";
 import { getProfile, getUnitProfile, levelBands, usesLevels } from "./profiles";
+import { definition } from "@/lib/curriculum/catalogue";
+import { generalPlanIssues, generalQuestionIssues } from "./general/quality";
 import { partDetails, type GeneratedQuestion, type Plan } from "./schemas";
 import type { VersionBOptions } from "./prompts";
 
+export { recompute } from "./arithmetic";
+
 type Source = Plan["caseStudies"][number];
-type Calculation = NonNullable<GeneratedQuestion["markScheme"][number]["calculation"]>;
 export type Original = { content: PaperContent; options: VersionBOptions };
 
 function normal(s: string) {
@@ -19,6 +25,10 @@ function sourceText(cs: Source) {
   return [cs.title, ...cs.body, ...tablesFor(cs).flatMap(t => [t.caption, ...t.columns, ...t.rows.flat()])].join(" ");
 }
 
+function containsWorking(text: string) {
+  return /\d\s*[%£]?\s*(?:=|[+−×÷*/]|-(?=\s*£))\s*[-−£]?\s*\d/.test(text);
+}
+
 function validTariff(req: PaperRequest, command: string, marks: number) {
   if (!Number.isInteger(marks) || marks < 1) return false;
   if (/^(Identify|State)$/.test(command)) return marks <= 2 && req.kind !== "mock";
@@ -29,11 +39,16 @@ function validTariff(req: PaperRequest, command: string, marks: number) {
 }
 
 export function planIssues(req: PaperRequest, plan: Plan, original?: Original) {
+  if (definition(req.subject)) return generalPlanIssues(req, plan, original);
   const errors = new Set<string>();
   const { outline, caseStudies } = plan;
   if (!plan.title.trim() || !plan.instructions.length || !outline.length || outline.length > 6 || !caseStudies.length || caseStudies.length > 2) errors.add("Check title, instructions, case and question counts");
   const profile = getProfile(req.subject);
   const unit = getUnitProfile(req);
+  const info = getUnit(req.subject, req.unit);
+  if (info?.level !== req.level) errors.add("Match the selected level to the unit");
+  if (plan.instructions.some(instruction => !instruction.trim())) errors.add("Supply complete instructions");
+  if (!Number.isInteger(req.minutes) || req.minutes <= 0 || !Number.isInteger(req.marks) || req.marks <= 0) errors.add("Use positive whole marks and minutes");
   const a = original?.content;
   const mock = req.kind === "mock" && unit.blueprint.flatMap(q => q.parts).reduce((s,n) => s+n,0) === req.marks;
   if (mock && !a && (outline.length !== unit.blueprint.length || caseStudies.length !== new Set(unit.blueprint.map(q => q.caseStudy)).size)) errors.add("Match the mock structure");
@@ -44,9 +59,13 @@ export function planIssues(req: PaperRequest, plan: Plan, original?: Original) {
     const keep = old && !original?.options.newBusiness;
     if ((keep ? old.title !== cs.title : !profile.names.includes(cs.title) || a?.caseStudies.some(x => x.title === cs.title)) || titles.has(cs.title)) errors.add("Use the permitted fictional business titles");
     titles.add(cs.title);
+    if (undeclaredFirm(sourceText(cs).replaceAll(cs.title, ""))) errors.add("Remove undeclared companies and links");
+    if (!totalsAgree(cs) || containsWorking(sourceText(cs))) errors.add("Use raw inputs and check table totals");
+    if (!outline.some(item => item.caseStudyIndex === i)) errors.add("Use every case");
+    if (!cs.body.join(" ").includes(cs.title)) errors.add("Name the fictional business in the case text");
     if (!cs.body.join("").trim() || tablesFor(cs).length > 3) errors.add("Check case text and table count");
     for (const table of tablesFor(cs)) {
-      if (!table.caption.trim() || table.columns.length < 2 || !table.rows.length || table.rows.some(r => r.length !== table.columns.length)) errors.add("Use rectangular labelled tables");
+      if (!table.caption.trim() || table.columns.length < 2 || table.columns.some(column => !column.trim()) || !table.rows.length || table.rows.some(r => r.length !== table.columns.length)) errors.add("Use rectangular labelled tables");
     }
     if (old) {
       const before = figures(sourceText(old)).sort().join("|");
@@ -78,7 +97,7 @@ export function planIssues(req: PaperRequest, plan: Plan, original?: Original) {
       if (!p.focus.trim() || seen.has(normal(p.focus))) errors.add("Give distinct focuses");
       seen.add(normal(p.focus));
       if (commandWord === "Calculate" && (!cs || !tablesFor(cs).length)) errors.add("Give calculation inputs in tables");
-      if (commandWord === "Evaluate" && (!p.evidenceFor?.trim() || !p.evidenceAgainst?.trim() || normal(p.evidenceFor) === normal(p.evidenceAgainst) || !cs?.body.join(" ").includes(p.evidenceFor) || !cs.body.join(" ").includes(p.evidenceAgainst))) errors.add("Include both distinct evaluation facts verbatim in the case");
+      if (commandWord === "Evaluate" && ((p.evidenceFor?.trim().split(/\s+/).length ?? 0) < 3 || (p.evidenceAgainst?.trim().split(/\s+/).length ?? 0) < 3 || !p.evidenceFor || !p.evidenceAgainst || normal(p.evidenceFor) === normal(p.evidenceAgainst) || !cs?.body.join(" ").includes(p.evidenceFor) || !cs.body.join(" ").includes(p.evidenceAgainst))) errors.add("Include both distinct evaluation facts verbatim in the case");
       const prev = old?.parts[j];
       if (prev && (prev.label !== p.label || prev.marks !== p.marks || (prev.topic ?? old?.topic) !== topic || (prev.commandWord ?? (prev.originalText ?? prev.text).split(" ")[0]) !== commandWord)) errors.add("Keep Version A labels, marks, topics and commands");
     }
@@ -88,48 +107,78 @@ export function planIssues(req: PaperRequest, plan: Plan, original?: Original) {
   return [...errors];
 }
 
-export function recompute(cs: Source, c: Calculation) {
-  if (!Number.isInteger(c.decimals) || c.decimals < 0 || c.decimals > 3 || !c.unit.trim()) return NaN;
-  const inputs = c.cells.map(({table,row,column}) => {
-    const value = tablesFor(cs)[table]?.rows[row]?.[column]?.trim().replace(/^[£]|%$/g, "") ?? "";
-    if (!/^-?(?:\d+|\d{1,3}(?:,\d{3})+)(?:\.\d+)?$/.test(value)) return NaN;
-    return Number(value.replaceAll(",", ""));
-  });
-  const [a,b,d] = inputs;
-  let raw: number;
-  if (c.formula === "netPresentValue") {
-    if (inputs.length < 3 || inputs.length % 2 === 0) return NaN;
-    raw = -a;
-    for (let i = 1; i < inputs.length; i += 2) raw += inputs[i] * inputs[i+1];
-  } else if (c.formula === "breakEven") {
-    raw = a / (b-d);
-    if (inputs.length !== 3 || b <= d || !Number.isInteger(raw)) return NaN;
-  } else {
-    if (inputs.length !== 2) return NaN;
-    raw = { difference: a-b, sum: a+b, product: a*b, ratio: a/b, percentage: 100*a/b, change: 100*(b-a)/a, margin: 100*(a-b)/a }[c.formula];
-  }
-  const factor = 10 ** c.decimals;
-  return Math.sign(raw) * Math.round((Math.abs(raw) + Number.EPSILON * Math.abs(raw)) * factor) / factor;
+const common = new Set("a an the from their had his her with and into are needs work they one two three four five six after used new based can ask factor effect benefit reason give should main risk business other about against more could help uses advantages disadvantage costs limited way identify explain analyse evaluate state calculate different using short long term such will have how what why this than about first decision".split(" "));
+
+function vocabulary(text: string) {
+  return (text.toLowerCase().match(/[\p{L}]+/gu) ?? [])
+    .filter(word => word.length >= 3 && !common.has(word))
+    .map(word => word.replace(/ies$/, "y").replace(/(?:ing|ed|s)$/, "").slice(0, 7))
+    .filter(word => word.length > 2 && !common.has(word));
+}
+
+function matchesTopic(topic: string, detail: string, text: string) {
+  const words = new Set(vocabulary(text));
+  if (normal(text).includes(normal(topic))) return true;
+  const keys = vocabulary(topic);
+  if (keys.length && keys.every(k => words.has(k))) return true;
+  return new Set(vocabulary(topic + " " + detail).filter(term => words.has(term))).size >= 2;
+}
+
+function undeclaredFirm(text: string) {
+  return /\b(?:[\p{Lu}][\p{L}&'-]+\s+){1,4}(?:Ltd|plc|PLC|Inc|Limited|Corporation|LLC)\b/u.test(text) || /https?:\/\/|www\./i.test(text);
+}
+
+function unsupported(text: string, allowed: Set<string>) {
+  const clean = text.replace(/\[\d+\]/g, "").replace(/\b(?:AO|AS|A)\d\b/gi, "");
+  return figures(clean).some(n => !allowed.has(n)) || containsWorking(clean);
+}
+
+function answers(question: GeneratedQuestion) {
+  const raw = question.modelAnswer?.trim() ?? "";
+  const labels = Array.from(raw.matchAll(/\([a-h]\)/g));
+  const ordered = labels.map(label => label[0]).join("") === question.parts.map(p => p.label).join("");
+  if (!ordered || labels[0]?.index !== 0) return [];
+  return labels.map((label, i) => raw.slice(label.index + 3, labels[i+1]?.index).trim());
 }
 
 export function questionIssues(req: PaperRequest, plan: Plan, index: number, g: GeneratedQuestion, avoid: string[] = []) {
+  if (definition(req.subject)) return generalQuestionIssues(req, plan, index, g, avoid);
   const q = plan.outline[index];
+  if (!q) return ["Unexpected question"];
   const cs = plan.caseStudies[q.caseStudyIndex];
   if (!cs || g.parts.length !== q.parts.length || g.markScheme.length !== q.parts.length) return ["Match case, part and scheme counts"];
   const errors = new Set<string>();
   if (req.includeModelAnswers !== Boolean(g.modelAnswer?.trim())) errors.add("Check model answer choice");
+  const sections = answers(g);
+  if (g.modelAnswer && (sections.length !== q.parts.length || sections.some(text => !text))) errors.add("Label every model answer part once and in order");
   const seen = new Set(avoid.map(normal));
   const allowed = new Set(figures(sourceText(cs)));
-  if (figures(g.stem ?? "").some(n => !allowed.has(n))) errors.add("Remove unsupported stem figures");
+  if (unsupported(g.stem ?? "", allowed)) errors.add("Remove unsupported stem figures");
   for (const [i,p] of q.parts.entries()) {
-    const { commandWord } = partDetails(q,p);
+    const { commandWord, topic } = partDetails(q,p);
     const part = g.parts[i];
     const scheme = g.markScheme[i];
     const fail = (why: string) => errors.add(p.label + " " + why);
     if ([part,scheme].some(x => x.label !== p.label || x.marks !== p.marks)) fail("match labels and marks");
     if (part.text.trim().split(/\s/)[0] !== commandWord || !Number.isInteger(part.answerLines) || part.answerLines < 2 || part.answerLines > 60) fail("check command or answer space");
     if (!["State","Identify"].includes(commandWord) && !part.text.includes(cs.title)) fail("name the business");
-    if (figures(part.text).some(n => !allowed.has(n))) fail("use only case figures");
+    if (unsupported(part.text, allowed)) fail("use only case figures");
+    const guidance = scheme.guidance.join(" ");
+    const descriptors = scheme.levels?.map(l => l.descriptor).join(" ") ?? "";
+    if (unsupported(descriptors, allowed) || undeclaredFirm(descriptors.replaceAll(cs.title, ""))) fail("use only case details in level descriptors");
+    const section = sections[i] ?? "";
+    if (!matchesTopic(topic, getUnitProfile(req).content[topic] ?? "", part.text.replaceAll(cs.title, ""))) fail("ask about the planned topic in the question itself");
+    if (undeclaredFirm([part.text, guidance, section, g.stem].join(" ").replaceAll(cs.title, ""))) fail("remove undeclared companies");
+    if (commandWord !== "Calculate") {
+      if (unsupported(guidance + " " + section, allowed)) fail("remove invented figures from guidance or the model answer");
+      if (/\b(?:calculate|work out|compute)\b/i.test(part.text) || /\d\s*(?:=|×|÷|\+|\*)\s*\d/.test(guidance + section)) fail("use a separate structured calculation");
+    }
+    if (commandWord === "Evaluate") {
+      const facts = [p.evidenceFor, p.evidenceAgainst].filter(Boolean) as string[];
+      if (facts.some(fact => !normal(guidance).includes(normal(fact)) || (g.modelAnswer && !normal(section).includes(normal(fact))))) {
+        fail("support both sides with the planned evidence in guidance and the model answer");
+      }
+    }
     if (seen.has(normal(part.text))) fail("replace repeated question");
     seen.add(normal(part.text));
     if (!scheme.guidance.some(x => x.trim())) fail("supply guidance");
@@ -140,19 +189,16 @@ export function questionIssues(req: PaperRequest, plan: Plan, index: number, g: 
         return !l?.descriptor.trim() || l.level !== b.level || l.marks.replace(/[-–]/g,"–") !== b.marks;
       }) || new Set(scheme.levels?.map(l => normal(l.descriptor))).size !== bands.length) fail("match bands and vary descriptors");
     } else {
+      if (scheme.guidance.some(line => !/^[^\[\]]+\[\d+\]$/.test(line.trim()))) fail("end each credit step with one mark allocation");
       const steps = scheme.guidance.flatMap(line => [...line.matchAll(/\[(\d+)\]/g)].map(m => Number(m[1])));
       if (scheme.levels !== null || steps.some(n => n <= 0) || steps.reduce((a,b) => a+b,0) !== p.marks) fail("correct step marks and remove levels");
       if (commandWord === "Explain" && p.marks === 4 && steps.join() !== "2,2") fail("use two steps worth two each");
     }
     if (commandWord === "Calculate") {
       const c = scheme.calculation;
-      const result = c && recompute(cs,c);
-      const printed = (s: string) => {
-        const last = figures(s.replace(/\[\d+\]/g, "").replace(/[-−]£/g,"-")).at(-1);
-        return last !== undefined && Number(last.replace("%","")) === result;
-      };
-      const section = g.modelAnswer?.split(p.label).at(-1)?.split(/\([a-h]\)/)[0];
-      if (!c || (["percentage","change","margin"].includes(c.formula) && c.unit !== "%") || !Number.isFinite(result) || result !== c.answer || !printed(scheme.guidance.join(" ")) || (g.modelAnswer && !printed(section ?? ""))) fail("correct cell references, arithmetic and printed result");
+      if (!c || !validCalculation(cs, c, part.text, scheme.guidance, g.modelAnswer ? section : undefined)) {
+        fail("correct arithmetic, cell references, precision, working and printed unit");
+      }
     } else if (scheme.calculation) fail("remove calculation");
   }
   return [...errors];
@@ -161,9 +207,15 @@ export function questionIssues(req: PaperRequest, plan: Plan, index: number, g: 
 export class QualityError extends Error {}
 
 export async function checked<T>(write: (suffix: string) => Promise<T>, check: (value: T) => string[], budget: { repairs: number }) {
-  const first = await write("");
-  const issues = check(first);
-  if (!issues.length) return first;
+  let issues: string[];
+  try {
+    const first = await write("");
+    issues = check(first);
+    if (!issues.length) return first;
+  } catch (error) {
+    if (!(error instanceof WriterError) || !error.malformed) throw error;
+    issues = ["The completed answer did not match the required structure. Supply every field exactly as requested."];
+  }
   if (budget.repairs < 1) throw new QualityError("Checks failed");
   budget.repairs--;
   const second = await write("\nReturn a complete replacement. Correct these faults: " + issues.join(". "));

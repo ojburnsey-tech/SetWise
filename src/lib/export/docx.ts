@@ -16,8 +16,8 @@ import {
   TextRun,
   WidthType,
 } from "docx";
-import type { PaperContent, Question } from "@/lib/papers/types";
-import { partTotal, printTables } from "@/lib/papers/types";
+import type { DataTable, Listing, PaperContent, Question } from "@/lib/papers/types";
+import { codeLines, listingTitle, partTotal, printTables } from "@/lib/papers/types";
 import { fontDocx, type TemplateStyle } from "@/lib/templates";
 import type { Branding } from "./pdf";
 
@@ -70,12 +70,36 @@ export async function renderDocx(o: Opts) {
   const text = (t: string, extra: Partial<{ bold: boolean; italics: boolean }> = {}) =>
     new TextRun({ text: t, size, font: bodyFont, ...extra });
 
+  const lines = (t: string) => t.split("\n").map((line, i) => new TextRun({ text: line, size, font: bodyFont, break: i ? 1 : 0 }));
+
+  const tableBlocks = (of: { data?: DataTable | null; tables?: DataTable[] }) =>
+    printTables(of, o.enlarged ? 4 : 5).flatMap((table) => [
+      ...(table.caption ? [new Paragraph({ keepNext: true, spacing: { before: 120 }, children: [text(table.caption, { bold: true })] })] : []),
+      new Table({
+        width: { size: 100, type: WidthType.PERCENTAGE },
+        rows: [
+          new TableRow({ tableHeader: true, children: table.columns.map((h) => new TableCell({ children: [new Paragraph({ children: [text(h, { bold: true })] })] })) }),
+          ...table.rows.map((r) => new TableRow({ cantSplit: true, children: r.map((cell) => new TableCell({ children: [new Paragraph({ children: lines(cell) })] })) })),
+        ],
+      }),
+    ]);
+
+  const listingBlocks = (listings?: Listing[]) =>
+    (listings ?? []).flatMap((listing) => [
+      new Paragraph({ keepNext: true, spacing: { before: 160, after: 60 }, children: [text(listingTitle(listing), { bold: true })] }),
+      new Paragraph({
+        indent: { left: 200 },
+        border: { left: { style: BorderStyle.SINGLE, size: 6, color: "999999", space: 8 } },
+        children: codeLines(listing).map((line, i) => new TextRun({ text: line, size: size - 4, font: "Courier New", break: i ? 1 : 0 })),
+      }),
+    ]);
+
   const markLine = (prefix: string, body: string, marks: number, indent = 0) =>
     new Paragraph({
       spacing: { before: 160 },
       indent: { left: indent + 400, hanging: 400 },
       tabStops: [{ type: TabStopType.RIGHT, position: RIGHT }],
-      children: [text(`${prefix}\t`, { bold: true }), text(body), text(`\t[${marks}]`, { bold: true })],
+      children: [text(`${prefix}\t`, { bold: true }), ...lines(body), text(`\t[${marks}]`, { bold: true })],
     });
 
   const answerLines = (n: number, indent = 400) =>
@@ -91,8 +115,12 @@ export async function renderDocx(o: Opts) {
     );
 
   const questionBlocks = (q: Question) => {
-    if (q.parts.length === 1 && !q.stem) return [markLine(`${q.number}`, q.parts[0].text, q.parts[0].marks), ...answerLines(q.parts[0].answerLines)];
-    const out: Paragraph[] = [new Paragraph({ spacing: { before: 200 }, children: [text(`${q.number}\t`, { bold: true }), text(q.stem ?? "")] })];
+    if (q.parts.length === 1 && !q.stem && !q.tables?.length && !q.listings?.length) return [markLine(`${q.number}`, q.parts[0].text, q.parts[0].marks), ...answerLines(q.parts[0].answerLines)];
+    const out: (Paragraph | Table)[] = [
+      new Paragraph({ spacing: { before: 200 }, indent: { left: 400, hanging: 400 }, children: [text(`${q.number}\t`, { bold: true }), ...lines(q.stem ?? "")] }),
+      ...tableBlocks(q),
+      ...listingBlocks(q.listings),
+    ];
     for (const p of q.parts) out.push(markLine(p.label, p.text, p.marks, 400), ...answerLines(p.answerLines, 800));
     return out;
   };
@@ -104,21 +132,10 @@ export async function renderDocx(o: Opts) {
   ];
   for (const cs of c.caseStudies) {
     paperChildren.push(new Paragraph({ spacing: { before: 240 }, children: [new TextRun({ text: cs.title, bold, size: 28, color: accent, font: headFont })] }));
-    for (const p of cs.body) paperChildren.push(new Paragraph({ spacing: { after: 120 }, children: [text(p)] }));
-    for (const table of printTables(cs, o.enlarged ? 4 : 5)) {
-      paperChildren.push(new Paragraph({ children: [text(table.caption, { bold: true })] }));
-      paperChildren.push(
-        new Table({
-          width: { size: 100, type: WidthType.PERCENTAGE },
-          rows: [
-            new TableRow({ tableHeader: true, children: table.columns.map((h) => new TableCell({ children: [new Paragraph({ children: [text(h, { bold: true })] })] })) }),
-            ...table.rows.map((r) => new TableRow({ children: r.map((cell) => new TableCell({ children: [new Paragraph({ children: [text(cell)] })] })) })),
-          ],
-        }),
-      );
-    }
+    for (const p of cs.body) paperChildren.push(new Paragraph({ spacing: { after: 120 }, children: lines(p) }));
+    paperChildren.push(...tableBlocks(cs));
   }
-  paperChildren.push(new Paragraph({ pageBreakBefore: true, children: [] }));
+  if (c.caseStudies.length) paperChildren.push(new Paragraph({ pageBreakBefore: true, children: [] }));
   for (const q of c.questions) paperChildren.push(...questionBlocks(q));
   paperChildren.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { before: 400 }, children: [text("THIS IS THE END OF THE QUESTION PAPER", { bold: true })] }));
 
@@ -144,10 +161,11 @@ export async function renderDocx(o: Opts) {
           }),
         );
       }
-      for (const g of m.guidance) msChildren.push(new Paragraph({ bullet: { level: 0 }, children: [text(g)] }));
+      for (const g of m.guidance) msChildren.push(new Paragraph({ bullet: { level: 0 }, children: lines(g) }));
+      msChildren.push(...listingBlocks(m.listings));
     }
     if (q.modelAnswer) {
-      msChildren.push(new Paragraph({ spacing: { before: 120 }, shading: { fill: "F3F4F6" }, children: [text("Model answer: ", { bold: true }), text(q.modelAnswer)] }));
+      msChildren.push(new Paragraph({ spacing: { before: 120 }, shading: { fill: "F3F4F6" }, children: [text("Model answer: ", { bold: true }), ...lines(q.modelAnswer)] }));
     }
   }
   msChildren.push(new Paragraph({ spacing: { before: 200 }, children: [text(`Total: ${c.questions.reduce((a, q) => a + partTotal(q), 0)} marks`, { bold: true })] }));

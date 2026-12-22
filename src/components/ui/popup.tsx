@@ -30,6 +30,7 @@ export function Popup({
   const [active, setActive] = useState(-1);
   const btn = useRef<HTMLButtonElement>(null);
   const list = useRef<HTMLDivElement>(null);
+  const typed = useRef({ text: "", at: 0 });
   const id = useId();
   const items = options.filter((o): o is Exclude<PopupOption, "-"> => o !== "-");
   const current = items.find((o) => o.value === value);
@@ -50,6 +51,17 @@ export function Popup({
     return () => document.removeEventListener("mousedown", close);
   }, [open]);
 
+  useEffect(() => {
+    if (open) list.current?.querySelector("[data-active]")?.scrollIntoView({ block: "nearest" });
+  }, [open, active]);
+
+  function find(key: string, now: number) {
+    const text = (now - typed.current.at < 800 ? typed.current.text : "") + key.toLowerCase();
+    typed.current = { text, at: now };
+    const i = items.findIndex((o) => !o.disabled && o.label.toLowerCase().startsWith(text));
+    if (i >= 0) setActive(i);
+  }
+
   function choose(v: string) {
     if (controlled === undefined) setInner(v);
     onChange?.(v);
@@ -67,7 +79,11 @@ export function Popup({
   }
 
   function onKey(e: React.KeyboardEvent) {
-    if (e.key === "ArrowDown") {
+    const typing = typed.current.text && e.timeStamp - typed.current.at < 800;
+    if (e.key === " " && typing) {
+      e.preventDefault();
+      find(e.key, e.timeStamp);
+    } else if (e.key === "ArrowDown") {
       e.preventDefault();
       move(1);
     } else if (e.key === "ArrowUp") {
@@ -86,6 +102,9 @@ export function Popup({
     } else if (e.key === "Escape" || e.key === "Tab") {
       setOpen(false);
       btn.current?.focus();
+    } else if (e.key.length === 1 && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      e.preventDefault();
+      find(e.key, e.timeStamp);
     }
   }
 
@@ -114,13 +133,13 @@ export function Popup({
         }}
         className="sw-press flex h-11 w-full items-center justify-between gap-2 rounded-xl bg-white/85 px-3.5 text-left text-[15px] shadow-[inset_0_0_0_1px_rgb(21_23_28/0.14)]"
       >
-        <span className={current ? "" : "text-muted"}>{current?.label ?? placeholder}</span>
+        <span className={`min-w-0 truncate ${current ? "" : "text-muted"}`}>{current?.label ?? placeholder}</span>
         <svg width="12" height="16" viewBox="0 0 12 16" aria-hidden="true" className="shrink-0 text-text-3">
           <path d="M3 6l3-3 3 3M3 10l3 3 3-3" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
       </button>
       {open ? (
-        <GlassMenuSurface className="sw-pop absolute top-full left-0 z-50 mt-1.5 min-w-full rounded-[14px] p-1.5" style={{ ["--sw-origin" as string]: "top left" }}>
+        <GlassMenuSurface className="sw-pop absolute top-full left-0 z-50 mt-1.5 max-w-[min(88vw,640px)] min-w-full rounded-[14px] p-1.5" style={{ ["--sw-origin" as string]: "top left" }}>
           <div
             ref={list}
             role="listbox"
@@ -141,12 +160,13 @@ export function Popup({
                   key={o.value}
                   id={`${id}-o${idx}`}
                   role="option"
+                  data-active={hot || undefined}
                   aria-selected={on}
                   aria-disabled={o.disabled || undefined}
                   onMouseEnter={() => setActive(idx)}
                   onMouseDown={(e) => e.preventDefault()}
                   onClick={() => !o.disabled && choose(o.value)}
-                  className={`flex cursor-default items-center gap-2 rounded-[9px] py-1.5 pr-3 pl-1.5 text-[14px] whitespace-nowrap select-none ${hot && !o.disabled ? "bg-ink text-white" : o.disabled ? "text-muted" : "text-text"}`}
+                  className={`flex cursor-default items-center gap-2 rounded-[9px] py-1.5 pr-3 pl-1.5 text-[14px] select-none sm:whitespace-nowrap ${hot && !o.disabled ? "bg-ink text-white" : o.disabled ? "text-muted" : "text-text"}`}
                 >
                   <span aria-hidden="true" className="w-4 text-center text-[13px]">
                     {on ? "✓" : ""}

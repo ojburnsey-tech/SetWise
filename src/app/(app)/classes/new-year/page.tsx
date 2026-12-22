@@ -23,7 +23,7 @@ export default async function NewYear() {
                 {c.level} · {c.topicsCovered.length} topics covered
               </p>
             </div>
-            <YearChoice id={c.id} name={c.name} level={c.level} />
+            <YearChoice id={c.id} name={c.name} level={c.level} yearGroup={c.yearGroup} />
           </Panel>
         ))}
         {!classes.length ? <p className="text-text-2">You don't have any classes yet.</p> : null}

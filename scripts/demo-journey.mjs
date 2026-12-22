@@ -33,6 +33,8 @@ try {
   await page.getByRole("link",{name:/Open the sign-in link/}).click();
   step("onboarding");
   await page.locator("#displayName").fill("Test Teacher");
+  await page.getByRole("searchbox",{name:"Search subjects"}).fill("software a2");
+  await page.getByRole("checkbox",{name:/Software Systems Development/}).check();
   await button("Continue").click();
   step("write");
   await button("Write my paper").click();
@@ -90,6 +92,8 @@ try {
   await stranger.locator('button[type="submit"]').click();
   await stranger.getByRole("link",{name:/Open the sign-in link/}).click();
   await stranger.locator("#displayName").fill("Other Teacher");
+  await stranger.getByRole("searchbox",{name:"Search subjects"}).fill("business studies a2");
+  await stranger.getByRole("checkbox",{name:/Business Studies/}).first().check();
   await stranger.getByRole("button",{name:"Continue",exact:true}).click();
   await stranger.getByRole("button",{name:"Write my paper"}).waitFor();
   assert.equal((await stranger.request.get(api+"/status")).status(),404);

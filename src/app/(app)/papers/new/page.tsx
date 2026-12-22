@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { Panel, PageTitle } from "@/components/ui/panel";
 import { getUsage } from "@/lib/credits";
-import { SUBJECTS } from "@/lib/curriculum";
+import { subjectsLite } from "@/lib/curriculum/lite";
 import { listClasses, listTemplates } from "@/lib/queries";
 import { requireTeacher } from "@/lib/session";
+import { subjectLevelOptions } from "@/lib/subject-options";
 import { CreateForm } from "./create-form";
 
 export const metadata: Metadata = { title: "Create a paper" };
@@ -14,7 +15,7 @@ export default async function NewPaper({ searchParams }: { searchParams: Promise
   const { user, profile, dept } = await requireTeacher();
   const [classes, templates, usage] = await Promise.all([listClasses(user.id), listTemplates(user.id), getUsage(user.id, dept?.org.id)]);
   const welcome = sp.welcome === "1";
-  const preferred = profile.subjects.find((s) => s.includes(":")) ?? "ccea-business:A2";
+  const preferred = subjectLevelOptions().find((o) => profile.subjects.includes(o.value))?.value ?? "ccea-business:A2";
   return (
     <div className="max-w-4xl">
       <PageTitle
@@ -26,7 +27,8 @@ export default async function NewPaper({ searchParams }: { searchParams: Promise
         <CreateForm
           classes={classes.map((c) => ({ id: c.id, name: c.name, subjectLevel: `${c.subject}:${c.level}`, topics: c.topicsCovered }))}
           templates={[{ id: "minimal", name: "Minimal" }, ...templates.map((t) => ({ id: t.id, name: t.name }))]}
-          subjects={SUBJECTS.filter((s) => s.available).map((s) => ({ id: s.id, board: s.board, name: s.name, units: s.units.map((u) => ({ code: u.code, name: u.name, level: u.level, topics: u.topics, examMarks: u.examMarks, examMinutes: u.examMinutes })) }))}
+          subjects={subjectsLite()}
+          mine={profile.subjects}
           initialClass={sp.class}
           defaultSubjectLevel={preferred}
           welcome={welcome}

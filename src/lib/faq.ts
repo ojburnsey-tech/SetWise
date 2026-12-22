@@ -6,12 +6,12 @@ export const FAQ: { q: string; a: string; group: FaqGroup }[] = [
   {
     group: "Papers",
     q: "Are the questions copied from CCEA past papers?",
-    a: "No. Setwise writes new questions in the style of CCEA papers, using the same command words, mark splits and case-study format, with its own fictional businesses and figures. Nothing is copied or reworded from real papers.",
+    a: "No. Setwise writes new questions in the style of CCEA papers, using the same command words, mark splits and layout, with its own contexts, sources and figures. Nothing is copied or reworded from real papers.",
   },
   {
     group: "Papers",
     q: "Which subjects and exam boards does Setwise cover?",
-    a: "CCEA GCE Business Studies at AS and A2, across all four units: AS 1, AS 2, A2 1 and A2 2. More CCEA subjects are being added. You can see every topic on the CCEA Business page.",
+    a: "CCEA subjects at GCSE, AS and A2, from Business Studies and Software Systems Development to the sciences, languages and humanities. The Subjects page lists every unit and topic. Papers are written work only, so listening tests, speaking tests, practicals and coursework aren't included.",
   },
   {
     group: "Papers",
@@ -26,7 +26,7 @@ export const FAQ: { q: string; a: string; group: FaqGroup }[] = [
   {
     group: "Papers",
     q: "What kinds of paper can Setwise make?",
-    a: "A 10-minute quiz, a class test, a full mock paper in the length and mark total of the real unit exam, and a revision booklet. Every paper comes with a mark scheme, and you can add model answers.",
+    a: "A 10-minute quiz, a class test, a revision booklet and, where the unit has a written exam Setwise can match, a full mock paper with the same length and mark total. Every paper comes with a mark scheme, and you can add model answers.",
   },
   {
     group: "Classes and Google Classroom",
@@ -76,7 +76,7 @@ export const FAQ: { q: string; a: string; group: FaqGroup }[] = [
   {
     group: "Papers",
     q: "What is a Version B paper for?",
-    a: "A Version B has the same topics, question types and mark split as the original, with a different business, figures or products. Use it to stop pupils copying from the person beside them, for a resit, or for a class that sits the test later. It uses 1 credit.",
+    a: "A Version B has the same topics, question types and mark split as the original, with different contexts, figures or examples. Use it to stop pupils copying from the person beside them, for a resit, or for a class that sits the test later. It uses 1 credit.",
   },
   {
     group: "Papers",
