@@ -56,7 +56,7 @@ export async function startCheckout(form: FormData) {
       if (!account) return "/sign-in";
     }
     const [receipt] = await tx.select().from(operation).where(eq(operation.key, key));
-    if (receipt?.state === "closing") return unavailable;
+    if (receipt?.state === "closing" && receipt.expiresAt && receipt.expiresAt > new Date()) return unavailable;
     if (receipt?.state === "creating") {
       if (!receipt.externalId || !receipt.expiresAt || receipt.expiresAt <= new Date() || receipt.units !== quantity) return existing;
       return { attempt: receipt.externalId };

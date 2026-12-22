@@ -13,11 +13,14 @@ import { requireUser } from "@/lib/session";
 
 const SUBJECT_VALUES = new Set(subjectLevelOptions().map((o) => o.value));
 
+const title = z.enum(["none", "Mr", "Mrs", "Ms", "Miss", "Mx", "Dr"]).optional();
+const subjects = z.array(z.string().refine(value => SUBJECT_VALUES.has(value))).max(SUBJECT_VALUES.size).refine(values => new Set(values).size === values.length);
+
 const onboardSchema = z.object({
-  title: z.string().max(10).optional(),
+  title,
   displayName: z.string().trim().min(1, "Tell us what pupils call you").max(60),
-  role: z.string().max(40).optional(),
-  subjects: z.array(z.string()).min(1, "Pick at least one subject and level"),
+  role: z.enum(["teacher", "head", "other"]).optional(),
+  subjects: subjects.refine(values => values.length > 0, "Pick at least one subject and level"),
   emailWhenReady: z.boolean(),
 });
 
@@ -30,7 +33,7 @@ export async function completeOnboarding(_: FormState, form: FormData): Promise<
     title: (form.get("title") as string) || undefined,
     displayName: form.get("displayName"),
     role: (form.get("role") as string) || undefined,
-    subjects: form.getAll("subjects").map(String).filter((x) => SUBJECT_VALUES.has(x)),
+    subjects: form.getAll("subjects").map(String),
     emailWhenReady: form.get("emailWhenReady") === "on",
   });
   if (!parsed.success) return { error: parsed.error.issues[0]?.message ?? "Check the form" };
@@ -47,10 +50,10 @@ export async function completeOnboarding(_: FormState, form: FormData): Promise<
 }
 
 const settingsSchema = z.object({
-  title: z.string().max(10).optional(),
+  title,
   displayName: z.string().trim().min(1).max(60),
   emailWhenReady: z.boolean(),
-  subjects: z.array(z.string()),
+  subjects,
 });
 
 export async function saveSettings(_: FormState, form: FormData): Promise<FormState> {
@@ -60,9 +63,9 @@ export async function saveSettings(_: FormState, form: FormData): Promise<FormSt
     title: (form.get("title") as string) || undefined,
     displayName: form.get("displayName"),
     emailWhenReady: form.get("emailWhenReady") === "on",
-    subjects: form.getAll("subjects").map(String).filter((x) => SUBJECT_VALUES.has(x)),
+    subjects: form.getAll("subjects").map(String),
   });
-  if (!parsed.success) return { error: "Your name can't be empty." };
+  if (!parsed.success) return { error: "Check your name, title and subjects." };
   await db
     .update(profile)
     .set({ title: parsed.data.title === "none" ? null : parsed.data.title, displayName: parsed.data.displayName, emailWhenReady: parsed.data.emailWhenReady, subjects: parsed.data.subjects })
