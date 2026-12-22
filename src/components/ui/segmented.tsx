@@ -22,7 +22,7 @@ export function Segmented({
   const [inner, setInner] = useState(defaultValue ?? options[0]?.value ?? "");
   const value = controlled ?? inner;
   return (
-    <div role="radiogroup" aria-label={label} className="flex gap-0.5 rounded-[13px] bg-[rgb(21_23_28/0.06)] p-[3px]">
+    <div role="radiogroup" aria-label={label} className="flex flex-wrap gap-0.5 rounded-[13px] bg-[rgb(21_23_28/0.06)] p-[3px]">
       {name ? <input type="hidden" name={name} value={value} /> : null}
       {options.map((o) => {
         const on = o.value === value;
@@ -32,6 +32,16 @@ export function Segmented({
             type="button"
             role="radio"
             aria-checked={on}
+            tabIndex={on ? 0 : -1}
+            onKeyDown={event => {
+              const step = ["ArrowRight","ArrowDown"].includes(event.key) ? 1 : ["ArrowLeft","ArrowUp"].includes(event.key) ? -1 : 0;
+              if (!step) return;
+              event.preventDefault();
+              const buttons = event.currentTarget.parentElement?.querySelectorAll("button");
+              const next = buttons?.[(options.indexOf(o)+step+options.length)%options.length];
+              next?.focus();
+              next?.click();
+            }
             onClick={() => {
               if (controlled === undefined) setInner(o.value);
               onChange?.(o.value);

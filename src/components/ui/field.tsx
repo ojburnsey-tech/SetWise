@@ -33,5 +33,5 @@ export function Check({ label, ...props }: ComponentProps<"input"> & { label: Re
 
 export function Notice({ tone = "warn", children }: { tone?: "warn" | "info" | "danger"; children: ReactNode }) {
   const t = tone === "warn" ? "bg-warn-bg text-warn-ink" : tone === "danger" ? "bg-[#FDECEA] text-danger-ink" : "bg-ink-soft text-ink-hover";
-  return <div className={`rounded-2xl px-4 py-3 text-sm ${t}`}>{children}</div>;
+  return <div role={tone === "info" ? "status" : "alert"} className={`rounded-2xl px-4 py-3 text-sm ${t}`}>{children}</div>;
 }

@@ -43,7 +43,8 @@ export function SignInForm({ google, microsoft }: { google: boolean; microsoft: 
   const router = useRouter();
   const params = useSearchParams();
   const err = params.get("error");
-  const next = params.get("next") || "/dashboard";
+  const target = params.get("next") ?? "";
+  const next = /^\/(?![\\/])[\w/?=&.-]*$/.test(target) ? target : "/dashboard";
   const [email, setEmail] = useState("");
   const [busy, setBusy] = useState<string | null>(null);
   const [problem, setProblem] = useState<string | null>(err ? (ERRORS[err] ?? "Sign-in didn't work. Please try again.") : null);
