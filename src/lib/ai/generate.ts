@@ -123,6 +123,26 @@ async function writeQuestion(req: PaperRequest, plan: Plan, i: number, usage: Us
   );
 }
 
+async function writerContent(id: string, content: PaperContent): Promise<PaperContent> {
+  const legacy = content.questions.some(q => q.parts.some(p => !p.commandWord || !p.topic));
+  if (!legacy) return content;
+  const [first] = await db.select({ content: paperVersion.content }).from(paperVersion)
+    .where(and(eq(paperVersion.paperId, id), eq(paperVersion.byUser, false)))
+    .orderBy(asc(paperVersion.createdAt)).limit(1);
+  return {
+    ...content,
+    questions: content.questions.map(q => ({
+      ...q,
+      parts: q.parts.map(p => {
+        if (p.commandWord && p.topic) return p;
+        const generated = first?.content.questions.find(item => item.number === q.number)?.parts.find(part => part.label === p.label);
+        const text = generated?.text ?? [q.commandWord, q.topic].join(" ");
+        return { ...p, text, originalText: text };
+      }),
+    })),
+  };
+}
+
 export async function runGeneration(paperId: string) {
   const workerId = crypto.randomUUID();
   const row = await claim(paperId,workerId);
@@ -138,7 +158,8 @@ export async function runGeneration(paperId: string) {
     await setProgress(paperId, workerId, "reading");
     await sleep(500);
     await setProgress(paperId, workerId, "planning");
-    const versionA = opts.versionB && row.parentId ? (await db.select({ c: paper.content }).from(paper).where(and(eq(paper.id, row.parentId),eq(paper.userId,row.userId))).limit(1))[0]?.c : null;
+    const parent = opts.versionB && row.parentId ? (await db.select({ c: paper.content }).from(paper).where(and(eq(paper.id, row.parentId),eq(paper.userId,row.userId))).limit(1))[0]?.c : null;
+    const versionA = parent && row.parentId ? await writerContent(row.parentId, parent) : null;
     if (row.parentId && (!versionA || !opts.versionB)) throw new Error("Missing original");
     const budget = { repairs: 1 };
     const avoid = versionA?.questions.flatMap(q => q.parts.map(p => p.text)) ?? [];
@@ -220,11 +241,12 @@ export async function remakeQuestion(paperId: string, number: number, way: strin
   const idx = content.questions.findIndex((q) => q.number === number);
   if (idx < 0) throw new Error("No such question");
   const q = content.questions[idx];
+  const source = await writerContent(paperId, content);
   const plan: Plan = {
     title: content.title,
     instructions: content.instructions,
     caseStudies: content.caseStudies.map((c) => ({ title: c.title, body: c.body, data: c.data ?? null, tables: c.tables })),
-    outline: content.questions.map((x) => ({
+    outline: source.questions.map((x) => ({
       number: x.number,
       topic: x.topic,
       commandWord: x.commandWord,
@@ -232,7 +254,7 @@ export async function remakeQuestion(paperId: string, number: number, way: strin
       parts: x.parts.map((p) => ({ label: p.label, marks: p.marks, focus: p.originalText ?? p.text, topic: p.topic ?? x.topic, commandWord: p.commandWord })),
     })),
   };
-  const current = q.parts.map((p) => `${p.label} ${p.originalText ?? p.text} [${p.marks}]`).join("\n");
+  const current = source.questions[idx].parts.map((p) => `${p.label} ${p.originalText ?? p.text} [${p.marks}]`).join("\n");
   const usage = writerUsage(chargeId);
   let g: GeneratedQuestion;
   if (isDemoMode()) {

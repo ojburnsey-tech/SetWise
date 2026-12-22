@@ -282,3 +282,22 @@ it("clears the payment failure on reconciliation and ignores duplicate cancellat
   expect((await getPlan(f.id)).plan).toBe("free");
   expect(await db.select().from(subscription).where(eq(subscription.referenceId,f.id))).toHaveLength(1);
 });
+
+it("uses generated wording instead of private edits in new and legacy remake calls", async () => {
+  const {id} = await setup();
+  await runGeneration(id);
+  await editPart(id, 1, "(a)", "Private edit for pupil Alpha.");
+  process.env.ANTHROPIC_API_KEY = "stub";
+  f.call.mockResolvedValue({stop_reason:"refusal",content:[],usage:{output_tokens:0}});
+  await remake(id,1,"harder");
+  const content = (await current(id)).content!;
+  const part = content.questions[0].parts[0];
+  expect(part.text).toContain("pupil Alpha");
+  delete part.originalText;
+  delete part.topic;
+  delete part.commandWord;
+  await db.update(paper).set({content}).where(eq(paper.id,id));
+  await remake(id,1,"easier");
+  expect(f.call).toHaveBeenCalledTimes(2);
+  expect(JSON.stringify(f.call.mock.calls)).not.toContain("pupil Alpha");
+});
