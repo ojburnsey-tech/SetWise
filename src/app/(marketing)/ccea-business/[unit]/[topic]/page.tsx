@@ -109,7 +109,7 @@ export default async function TopicGuide({ params }: PageProps<"/ccea-business/[
           ))}
         </div>
         <p className="mt-3 px-1 text-sm text-text-3">
-          Original questions with fictional businesses. Not sure what each question asks for? Read the <Link href="/ccea-business/command-words">command words guide</Link>.
+          New questions with fictional businesses. Not sure what each question asks for? Read the <Link href="/ccea-business/command-words">command words guide</Link>.
         </p>
       </section>
 

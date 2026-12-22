@@ -16,7 +16,7 @@ export function GET() {
 
 > ${SITE.description}
 
-Setwise is a web app for teachers in Northern Ireland. It writes original class tests, quizzes, revision booklets and mock papers in the style of CCEA exams, with mark schemes and optional model answers. Questions are new, never copied from past papers, and the contexts and sources are invented for each paper. Papers download as PDF or Word, or post to Google Classroom. Setwise is independent and not endorsed by CCEA.
+Setwise is a web app for teachers in Northern Ireland. It writes class tests, quizzes, revision booklets and mock papers in the style of CCEA exams, with mark schemes and optional model answers. It is told to write its own questions, contexts and sources and never to copy past papers. Teachers check each paper before use. Papers download as PDF or Word, or post to Google Classroom. Setwise is independent and not endorsed by CCEA.
 
 ## Product
 - [Home](${base}/): what Setwise does and how it works
@@ -45,6 +45,9 @@ ${FAQ.map((f) => `- ${f.q} ${f.a}`).join("\n")}
 ## Optional
 - [Privacy notice](${base}/privacy)
 - [Terms of use](${base}/terms)
+- [Cancelling and refunds](${base}/cancelling)
+- [School terms](${base}/school-terms)
+- [School data agreement](${base}/school-data-agreement)
 `;
   return new Response(body, { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=3600" } });
 }

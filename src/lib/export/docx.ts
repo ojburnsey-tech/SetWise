@@ -17,7 +17,7 @@ import {
   WidthType,
 } from "docx";
 import type { DataTable, Listing, PaperContent, Question } from "@/lib/papers/types";
-import { codeLines, listingTitle, partTotal, printTables } from "@/lib/papers/types";
+import { NOT_OFFICIAL, codeLines, listingTitle, partTotal, printTables } from "@/lib/papers/types";
 import { fontDocx, type TemplateStyle } from "@/lib/templates";
 import type { Branding } from "./pdf";
 
@@ -175,7 +175,7 @@ export async function renderDocx(o: Opts) {
       children: [
         new Paragraph({
           tabStops: [{ type: TabStopType.RIGHT, position: RIGHT }],
-          children: [new TextRun({ text: `${label}\tPage `, size: 16, color: "555555" }), new TextRun({ children: [PageNumber.CURRENT], size: 16, color: "555555" })],
+          children: [new TextRun({ text: `${label} · ${NOT_OFFICIAL}\tPage `, size: 16, color: "555555" }), new TextRun({ children: [PageNumber.CURRENT], size: 16, color: "555555" })],
         }),
       ],
     });

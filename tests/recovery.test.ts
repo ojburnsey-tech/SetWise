@@ -8,6 +8,10 @@ const f = vi.hoisted(() => {
   delete process.env.DATABASE_URL;
   process.env.STRIPE_WEBHOOK_SECRET = "test";
   process.env.STRIPE_PRICE_PRO = "price_pro";
+  Object.assign(process.env, {
+    LEGAL_NAME: "Example Trader", LEGAL_ADDRESS: "1 Example Street, Belfast", LEGAL_PHONE: "028 9000 0000", LEGAL_ICO_NUMBER: "ZA000000",
+    LEGAL_DATABASE_HOST: "Example Host", LEGAL_DATABASE_REGION: "United Kingdom", NEXT_PUBLIC_SUPPORT_EMAIL: "help@example.invalid",
+  });
   return { post:vi.fn(),schedule:vi.fn(),token:vi.fn(),id: "", call: vi.fn(), create: vi.fn(), stripeSub: vi.fn(), pause: vi.fn() };
 });
 vi.mock("server-only", () => ({}));
@@ -129,6 +133,7 @@ it("B1.6 prevents repeat checkout for active teachers", async () => {
   await active();
   const form = new FormData();
   form.set("plan","pro");
+  form.set("agree","on");
   await startCheckout(form).catch(()=>{});
   expect(f.create).not.toHaveBeenCalled();
 });
@@ -199,6 +204,7 @@ it("rejects a third paper before charging and stops parallel work over the budge
 it("persists only one checkout session on repeated submissions",async()=>{
   const form = new FormData();
   form.set("plan","pro");
+  form.set("agree","on");
   f.create.mockResolvedValue({id:"cs_demo",url:"https://example.invalid"});
   await Promise.all([startCheckout(form).catch(()=>{}),startCheckout(form).catch(()=>{})]);
   expect(f.create).toHaveBeenCalledTimes(1);

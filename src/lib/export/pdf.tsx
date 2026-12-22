@@ -2,7 +2,7 @@ import "server-only";
 import path from "node:path";
 import { Document, Font, Image as PdfImage, Page, StyleSheet, Text, View, renderToBuffer } from "@react-pdf/renderer";
 import type { DataTable, Listing, PaperContent, Question } from "@/lib/papers/types";
-import { codeLines, listingTitle, partTotal, printTables } from "@/lib/papers/types";
+import { NOT_OFFICIAL, codeLines, listingTitle, partTotal, printTables } from "@/lib/papers/types";
 import type { TemplateStyle } from "@/lib/templates";
 
 let registered = false;
@@ -102,7 +102,7 @@ type S = ReturnType<typeof makeStyles>;
 function Footer({ s, label }: { s: S; label: string }) {
   return (
     <View style={s.footer} fixed>
-      <Text>{label}</Text>
+      <Text style={{ flex: 1, paddingRight: 16 }}>{`${label} · ${NOT_OFFICIAL}`}</Text>
       <Text render={({ pageNumber, totalPages }) => `Page ${pageNumber} of ${totalPages}`} />
     </View>
   );

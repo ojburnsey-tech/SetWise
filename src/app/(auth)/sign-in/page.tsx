@@ -26,7 +26,7 @@ export default function SignInPage() {
         <SignInForm google={providers.google} microsoft={providers.microsoft} />
       </Suspense>
       <p className="m-0 mt-6 text-[13px] text-text-3">
-        By continuing you agree to the <a href="/terms">terms</a> and <a href="/privacy">privacy notice</a>.
+        New accounts are asked to agree to the <a href="/terms">terms of use</a>. The <a href="/privacy">privacy notice</a> explains how we use your data.
       </p>
     </Panel>
   );
