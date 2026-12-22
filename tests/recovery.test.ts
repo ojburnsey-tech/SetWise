@@ -20,7 +20,7 @@ vi.mock("@anthropic-ai/sdk", () => ({default: class { messages = {parse:f.call,c
 vi.mock("@/lib/stripe", () => ({
   stripeConfigured: () => true,
   stripe: () => ({
-    checkout: {sessions:{create:f.create}},
+    checkout: {sessions:{create:f.create,retrieve:async()=>({status:"open",url:"https://example.invalid"})}},
     subscriptions: {retrieve:f.stripeSub},
     webhooks: {constructEventAsync:async () => ({type:"customer.subscription.deleted",data:{object:{id:"sub_old"}}})},
   }),
@@ -151,4 +151,58 @@ it("B1.9 derives subject labels in each paper delivery path", () => {
   for (const file of ["components/papers/paper-view.tsx","app/api/export/route.ts","app/api/papers/[id]/file/route.ts","app/actions/classroom.ts"]) {
     expect(readFileSync("src/"+file,"utf8").toLowerCase().includes("business studies"),file).toBe(false);
   }
+});
+
+it("uses UK midnight across both clock changes and the April term boundary", async () => {
+  const {weekStart,nextWeekStart,currentTerm} = await import("@/lib/credits");
+  expect(weekStart(new Date("2026-03-29T23:10Z")).toISOString()).toBe("2026-03-29T23:00:00.000Z");
+  expect(nextWeekStart(new Date("2026-10-24T15:00Z")).toISOString()).toBe("2026-10-26T00:00:00.000Z");
+  expect(currentTerm(new Date("2026-04-15T22:59Z")).name).toBe("Spring term");
+  expect(currentTerm(new Date("2026-04-15T23:00Z")).name).toBe("Summer term");
+});
+
+it("redacts both keys and model answers before serialising a held paper",async()=>{
+  const {organization} = await import("@/lib/db/auth-schema");
+  const {getPaperFor} = await import("@/lib/queries");
+  const {id} = await setup();
+  await runGeneration(id);
+  const org = crypto.randomUUID();
+  await db.insert(organization).values({id:org,name:"Demo",slug:org,createdAt:new Date()});
+  await db.update(paper).set({organizationId:org,sharedWithDepartment:true,hideMarkSchemeUntil:new Date(Date.now()+86400000)}).where(eq(paper.id,id));
+  const owner = (await getPaperFor(id,f.id)).paper.content!;
+  expect(owner.questions[0].modelAnswer).toBeTruthy();
+  const colleague = (await getPaperFor(id,"colleague",org)).paper.content!;
+  expect(colleague.questions.every(q=>q.markScheme.length===0 && !q.modelAnswer)).toBe(true);
+  await expect(getPaperFor(id,"former",null)).rejects.toThrow();
+});
+
+it("rejects a third paper before charging and stops parallel work over the budget",async()=>{
+  await setup();
+  await setup();
+  const {spend} = await import("@/lib/credits");
+  const create = vi.fn(async()=>({result:null}));
+  expect((await spend({userId:f.id,amount:2,reason:"paper:class-test"},create)).ok).toBe(false);
+  expect(create).not.toHaveBeenCalled();
+  const {writerUsage} = await import("@/lib/ai/budget");
+  vi.stubEnv("AI_DAILY_LIMIT_PENCE","100");
+  const reserve = writerUsage("stub").reserve!;
+  const results = await Promise.allSettled([reserve(60),reserve(60)]);
+  vi.unstubAllEnvs();
+  expect(results.filter(r=>r.status==="fulfilled")).toHaveLength(1);
+});
+
+it("persists only one checkout session on repeated submissions",async()=>{
+  const form = new FormData();
+  form.set("plan","pro");
+  f.create.mockResolvedValue({id:"cs_demo",url:"https://example.invalid"});
+  await Promise.all([startCheckout(form).catch(()=>{}),startCheckout(form).catch(()=>{})]);
+  expect(f.create).toHaveBeenCalledTimes(1);
+});
+
+it("rejects timeouts and rate limits without blind retries", async()=>{
+  for (const [cause,kind] of [[{status:429},"rate"],[{name:"APIConnectionTimeoutError"},"timeout"]] as const) {
+    f.call.mockRejectedValueOnce(cause);
+    await expect(structured(z.object({ok:z.boolean()}),"system","prompt",100,{pence:0})).rejects.toMatchObject({kind});
+  }
+  expect(f.call).toHaveBeenCalledTimes(2);
 });
