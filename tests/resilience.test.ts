@@ -25,7 +25,7 @@ vi.mock("next/headers", () => ({ headers: async () => new Headers() }));
 vi.mock("next/server", () => ({ after: f.after }));
 vi.mock("next/navigation", () => ({ redirect: (url: string) => { throw new Error(url); } }));
 vi.mock("@/lib/session", () => ({
-  requireTeacher: async () => ({ user: { id: f.teacher, email: "teacher@example.invalid" }, dept: f.dept ? { org: { id: f.dept } } : null }),
+  requireTeacher: async () => ({ user: { id: f.teacher, email: "teacher@example.invalid" }, dept: f.dept ? { org: { id: f.dept }, role: "owner" } : null }),
   isDepartmentAdmin: async () => true,
 }));
 vi.mock("@/lib/email/send", () => ({ sendEmail: f.email }));
@@ -45,7 +45,7 @@ const { db, dbReady } = await import("@/lib/db");
 const { user, member, organization, invitation } = await import("@/lib/db/auth-schema");
 const { paper, paperVersion, creditEvent, creditRequest, departmentSettings, subscription } = await import("@/lib/db/app-schema");
 const { createPaper, makeVersionB, remake, editPart } = await import("@/app/actions/papers");
-const { getUsage, spend, failRemake, refund } = await import("@/lib/credits");
+const { getUsage, spend, failRemake, refund, currentTerm } = await import("@/lib/credits");
 const { runGeneration } = await import("@/lib/ai/generate");
 const { sweepStalled } = await import("@/lib/papers/stalled");
 const { startCheckout, openPortal, cancelPro } = await import("@/app/actions/billing");
@@ -254,7 +254,7 @@ it("shares the last two department credits among simultaneous requests without o
   await db.insert(user).values({ id: other, name: "Colleague", email: other + "@example.invalid" });
   await db.insert(member).values({ id: crypto.randomUUID(), userId: other, organizationId: f.dept, role: "member", createdAt: new Date() });
   await db.insert(subscription).values({ referenceId: f.dept, referenceType: "organization", plan: "school", status: "active", seats: 2 });
-  await db.insert(creditEvent).values({ userId: f.teacher, organizationId: f.dept, amount: 1198, reason: "fixture", createdAt: new Date(Date.now() - 6 * 3600000) });
+  await db.insert(creditEvent).values({ userId: f.teacher, organizationId: f.dept, amount: 1198, reason: "fixture", createdAt: currentTerm().start });
   const requests = Array.from({ length: 12 }, (_, i) => spend({
     userId: i % 2 ? other : f.teacher, organizationId: f.dept, amount: 1, reason: "test",
   }, async () => ({ result: "accepted" })));
@@ -295,4 +295,50 @@ it("does not issue a second checkout when the prior uncertain attempt is past th
   await db.insert(operation).values({ key: "checkout:user:" + f.teacher, state: "creating", externalId: crypto.randomUUID(), units: 1, expiresAt: new Date(0) });
   await expect(startCheckout(form({ plan: "pro" }))).rejects.toThrow("/plans?existing=1");
   expect(f.create).not.toHaveBeenCalled();
+});
+
+it("locks out new charges, free reports and ownership transfers during approved closure", async () => {
+  const { prepareClosure } = await import("@/lib/account-closure");
+  const { report } = await import("@/app/actions/papers");
+  const { transferDepartment } = await import("@/app/actions/department");
+  const p = await ready();
+  const retiring = f.teacher;
+  f.teacher = crypto.randomUUID();
+  await db.insert(user).values({ id: f.teacher, name: "Head", email: f.teacher + "@example.invalid" });
+  await team();
+  const id = crypto.randomUUID();
+  await db.insert(member).values({ id, organizationId: f.dept, userId: retiring, role: "admin", createdAt: new Date() });
+  await prepareClosure(retiring);
+  await transferDepartment(id, form({ confirm: "on" }));
+  expect((await db.select().from(member).where(eq(member.id, id)))[0].role).toBe("admin");
+  f.teacher = retiring;
+  const attempt = await spend({ userId: retiring, amount: 1, reason: "remake" }, async () => ({ result: "accepted" }));
+  expect(attempt.ok).toBe(false);
+  expect(await report(p.id, 1, ["Wrong fact"], "", true)).toMatchObject({ error: expect.stringMatching(/closing/) });
+});
+
+it("preserves only net team use on closure and never double counts a partial closure", async () => {
+  const { prepareClosure } = await import("@/lib/account-closure");
+  const { operation } = await import("@/lib/db/app-schema");
+  await team();
+  await db.insert(subscription).values({ referenceType: "organization", referenceId: f.dept, plan: "school", seats: 2, status: "active" });
+  const retiring = crypto.randomUUID();
+  await db.insert(user).values({ id: retiring, name: "Member", email: retiring + "@example.invalid" });
+  const now = currentTerm();
+  await db.insert(creditEvent).values([3, 2, -2].map(amount => ({ userId: retiring, amount, organizationId: f.dept, reason: "fixture" })));
+  await db.insert(creditEvent).values({ userId: retiring, amount: 4, reason: "personal" });
+  await db.insert(creditEvent).values({ userId: retiring, amount: 9, reason: "previous term", organizationId: f.dept, createdAt: new Date(now.start.getTime() - 1) });
+  await prepareClosure(retiring);
+  await prepareClosure(retiring);
+  const receipts = (await db.select().from(operation).where(eq(operation.externalId, f.dept))).filter(r => r.state === "closed-pool");
+  expect(receipts).toHaveLength(1);
+  expect(receipts[0]).toMatchObject({ userId: null, units: 3, expiresAt: now.end });
+  expect(JSON.stringify(receipts)).not.toContain(retiring);
+  expect((await getUsage(f.teacher, f.dept)).department?.used).toBe(3);
+  await db.transaction(async tx => {
+    await tx.update(creditEvent).set({ organizationId: null }).where(eq(creditEvent.userId, retiring));
+    await tx.update(operation).set({ key: sql`'detached:' || ${operation.key}` }).where(eq(operation.userId, retiring));
+    expect((await getUsage(f.teacher, f.dept, tx)).department?.used).toBe(3);
+    tx.rollback();
+  }).catch(error => { if (error.message !== "Rollback") throw error; });
 });
