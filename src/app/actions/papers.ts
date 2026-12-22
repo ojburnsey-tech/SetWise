@@ -1,13 +1,14 @@
 "use server";
 
-import { and, eq } from "drizzle-orm";
+import { and, eq, gte, sql } from "drizzle-orm";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { after } from "next/server";
 import * as z from "zod/v4";
 import { db } from "@/lib/db";
-import { paper, paperVersion, questionReport, schoolClass } from "@/lib/db/app-schema";
-import { charge, spend } from "@/lib/credits";
+import { creditEvent, paper, paperVersion, questionReport, schoolClass, template } from "@/lib/db/app-schema";
+import { failRemake, spend } from "@/lib/credits";
+import { WriterError } from "@/lib/ai/claude";
 import { getUnit } from "@/lib/curriculum";
 import { remakeQuestion, runGeneration } from "@/lib/ai/generate";
 import { KIND_CREDITS, KIND_LABEL, type PaperKind, type PaperRequest } from "@/lib/papers/types";
@@ -48,14 +49,17 @@ export async function createPaper(_: CreateState, form: FormData): Promise<Creat
   const v = p.data;
   const [subject, level] = v.subjectLevel.split(":");
   const unit = getUnit(subject, v.unit);
-  if (!unit) return { error: "That unit isn't available" };
+  if (!unit || unit.level !== level) return { error: "That unit isn't available" };
   const topics = v.topics.filter((t) => unit.topics.includes(t));
+  if (topics.length !== v.topics.length || new Set(topics).size !== topics.length) return { error:"Choose each topic once from this unit." };
+  if (v.templateId && !(await validTemplate(v.templateId,user.id))) return {error:"Choose one of your templates."};
   if (!topics.length) return { error: "Pick at least one topic from this unit" };
 
   let className: string | null = null;
   let classId: string | null = null;
   if (v.classId && v.classId !== "none") {
     const c = (await db.select().from(schoolClass).where(and(eq(schoolClass.id, v.classId), eq(schoolClass.userId, user.id))).limit(1))[0];
+    if (!c || c.subject !== subject || c.level !== level || c.archivedAt) return {error:"Choose a matching class."};
     if (c) {
       className = c.name;
       classId = c.id;
@@ -96,6 +100,7 @@ export async function createPaper(_: CreateState, form: FormData): Promise<Creat
     return { paperId: created.id, result: created };
   });
   if (!res.ok) {
+    if (res.error) return {error:res.error};
     const usage = res.usage;
     const resetsAt = usage.window.limit - usage.window.used < cost ? usage.window.resetsAt : usage.weekly.resetsAt;
     return { limit: { remaining: usage.remaining, cost, resetsAt: resetsAt.toISOString(), plan: usage.plan } };
@@ -106,6 +111,13 @@ export async function createPaper(_: CreateState, form: FormData): Promise<Creat
   redirect(`/papers/${row.id}`);
 }
 
+async function validTemplate(id: string, uid: string) {
+  if (id === "minimal") return true;
+  if (typeof id !== "string" || id.length > 100) return false;
+  const [row] = await db.select({id:template.id}).from(template).where(and(eq(template.userId,uid),eq(template.id,id)));
+  return Boolean(row);
+}
+
 async function ownPaper(id: string) {
   const { user, dept } = await requireTeacher();
   const row = (await db.select().from(paper).where(and(eq(paper.id, id), eq(paper.userId, user.id))).limit(1))[0];
@@ -114,27 +126,46 @@ async function ownPaper(id: string) {
 }
 
 export async function remake(id: string, number: number, way: string) {
-  const { user, dept } = await ownPaper(id);
+  const {user,dept,row} = await ownPaper(id);
+  if (!row.content?.questions.some(q=>q.number===number) || !z.enum(["same","easier","harder","different"]).safeParse(way).success) return {error:"Choose a valid question and change."};
   const paid = await spend({ userId: user.id, organizationId: dept?.org.id, amount: 1, reason: "remake" }, async () => ({ paperId: id, result: null }));
   if (!paid.ok) return { error: "You've used your credits for now. Remaking a question needs 1 credit." };
   try {
-    await remakeQuestion(id, number, way);
-  } catch {
-    await charge({ userId: user.id, organizationId: dept?.org.id, paperId: id, amount: -1, reason: "refund:remake" });
-    return { error: "That didn't work. Your credit has been returned. Try again in a moment." };
+    await remakeQuestion(id, number, way, paid.chargeId);
+  } catch (e) {
+    await failRemake(paid.chargeId);
+    return {error:(e instanceof WriterError ? e.message : "We couldn't remake this question. Refresh to see any edits.")+" Your credit has been returned."};
   }
   revalidatePath(`/papers/${id}`);
   return { ok: true };
 }
 
 export async function report(id: string, number: number, reasons: string[], note: string, remakeAfter: boolean) {
-  const { user } = await ownPaper(id);
-  await db.insert(questionReport).values({ paperId: id, userId: user.id, questionNumber: number, reasons: reasons.slice(0, 6), note: note.slice(0, 1000) || null });
-  if (remakeAfter) {
+  const { user,row } = await ownPaper(id);
+  if (!row.content?.questions.some(q=>q.number===number) || typeof remakeAfter !== "boolean" ||
+      !z.array(z.enum(["Wrong fact","Marks don't add up","Not on the specification","Wording unclear","Too close to a real paper","Something else"])).min(1).max(6).safeParse(reasons).success ||
+      !z.string().max(1000).safeParse(note).success) return {error:"Check the question and report details."};
+  const result: {error?:string;chargeId?:string} = await db.transaction(async tx => {
+    await tx.execute(sql`select pg_advisory_xact_lock(hashtext(${"reports:"+user.id}))`);
+    const recent = await tx.select({id:questionReport.id}).from(questionReport).where(and(
+      eq(questionReport.userId,user.id),gte(questionReport.createdAt,new Date(Date.now()-3600000)))).limit(10);
+    if (recent.length >= 10) return {error:"Please wait before sending more reports."};
+    await tx.insert(questionReport).values({paperId:id,userId:user.id,questionNumber:number,reasons,note:note || null});
+    if (!remakeAfter) return {};
+    const used = await tx.select({id:creditEvent.id}).from(creditEvent).where(and(
+      eq(creditEvent.userId,user.id),eq(creditEvent.reason,"reported-remake"),gte(creditEvent.createdAt,new Date(Date.now()-3600000)))).limit(3);
+    if (used.length >= 3) return {error:"Report saved. You can request three free replacements an hour."};
+    const [event] = await tx.insert(creditEvent).values({ id:"reported:"+id+":"+number, paperId:id,userId:user.id,
+      amount:0,reason:"reported-remake",pending:true }).onConflictDoNothing().returning({id:creditEvent.id});
+    return event ? {chargeId:event.id} : {error:"Report saved. This question has already had its free replacement."};
+  });
+  if (result.error) return {error:result.error};
+  if (result.chargeId) {
     try {
-      await remakeQuestion(id, number, "same");
+      await remakeQuestion(id,number,"same",result.chargeId);
     } catch {
-      return { error: "We saved your report but couldn't remake the question. Try remaking it again." };
+      await failRemake(result.chargeId);
+      return {error:"Report saved. The free attempt failed. Your paper is unchanged."};
     }
   }
   revalidatePath(`/papers/${id}`);
@@ -158,12 +189,13 @@ export async function editPart(id: string, number: number, label: string, text: 
   if (!row.content) return;
   const clean = text.trim().slice(0, 2000);
   if (!clean) return;
-  const content = structuredClone(row.content);
-  const q = content.questions.find((x) => x.number === number);
-  const part = q?.parts.find((x) => x.label === label);
-  if (!part || part.text === clean) return;
-  part.text = clean;
-  await db.transaction(async (tx) => {
+  await db.transaction(async tx => {
+    const [fresh] = await tx.select().from(paper).where(and(eq(paper.id,id),eq(paper.userId,row.userId))).for("update");
+    if (!fresh?.content) return;
+    const content = structuredClone(fresh.content);
+    const part = content.questions.find(x => x.number === number)?.parts.find(x => x.label === label);
+    if (!part || part.text === clean) return;
+    part.text = clean;
     await tx.update(paper).set({ content, updatedAt: new Date() }).where(eq(paper.id, id));
     await tx.insert(paperVersion).values({ paperId: id, label: `Edited question ${number} wording`, content, byUser: true });
   });
@@ -180,6 +212,8 @@ export async function renamePaper(id: string, title: string) {
 
 export async function makeVersionB(id: string, form: FormData) {
   const { user, dept, row } = await ownPaper(id);
+  if (!row.content || row.status !== "ready") redirect("/library");
+  const options = { newBusiness: form.get("newBusiness") === "on", newFigures: form.get("newFigures") === "on", newProducts: form.get("newProducts") === "on" };
   const res = await spend({ userId: user.id, organizationId: dept?.org.id, amount: 1, reason: "version-b" }, async (tx) => {
     const siblings = await tx.select({ v: paper.variant }).from(paper).where(eq(paper.parentId, row.parentId ?? row.id));
     const letters = new Set(["A", ...siblings.map((s) => s.v)]);
@@ -188,7 +222,8 @@ export async function makeVersionB(id: string, form: FormData) {
       .insert(paper)
       .values({
         userId: user.id,
-        organizationId: row.organizationId,
+        organizationId: dept?.org.id ?? null,
+        versionOptions:options,
         classId: row.classId,
         parentId: row.parentId ?? row.id,
         variant,
@@ -203,8 +238,7 @@ export async function makeVersionB(id: string, form: FormData) {
   });
   if (!res.ok) redirect(`/papers/${id}/version-b?limit=1`);
   const child = res.result;
-  const opts = { newBusiness: form.get("newBusiness") === "on", newFigures: form.get("newFigures") === "on", newProducts: form.get("newProducts") === "on" };
-  after(() => runGeneration(child.id, { versionB: opts }));
+  after(() => runGeneration(child.id));
   redirect(`/papers/${child.id}`);
 }
 
@@ -221,14 +255,16 @@ export async function setSharing(id: string, form: FormData) {
 }
 
 export async function deletePaper(id: string) {
-  await ownPaper(id);
+  const {row} = await ownPaper(id);
+  if (row.status === "generating" || row.status === "queued") return;
   await db.delete(paper).where(eq(paper.id, id));
   revalidatePath("/library");
   redirect("/library");
 }
 
 export async function setTemplate(id: string, templateId: string) {
-  await ownPaper(id);
+  const {user} = await ownPaper(id);
+  if (!await validTemplate(templateId,user.id)) return;
   await db.update(paper).set({ templateId: templateId === "minimal" ? null : templateId }).where(eq(paper.id, id));
   revalidatePath(`/papers/${id}`);
 }
