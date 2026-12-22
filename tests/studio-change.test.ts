@@ -98,3 +98,49 @@ it("returns the debit on two malformed writer results without changing the paper
   expect((await entries()).map(e => e.amount).sort()).toEqual([-1,1]);
   expect((await fresh()).content).toEqual(content);
 });
+
+it.each(["easier", "harder"] as const)("uses the existing %s remake with unchanged tariff and one charge", async way => {
+  const { changeDifficulty } = await import("@/lib/studio/change");
+  const data = { ...choice(), way };
+  await changeDifficulty(teacher, null, data);
+  const updated = await fresh();
+  expect(updated.content?.totalMarks).toBe(12);
+  expect(updated.content?.questions[0].parts[0].text).not.toBe(content.questions[0].parts[0].text);
+  expect(updated.content?.questions[1]).toEqual(content.questions[1]);
+  expect((await entries()).map(e => [e.amount, e.pending])).toEqual([[1,false]]);
+  await expect(changeDifficulty(teacher, null, data)).rejects.toThrow();
+});
+
+it("returns one debit and keeps an edit if it arrives while a replacement is being written", async () => {
+  process.env.ANTHROPIC_API_KEY = "stub";
+  const changed = structuredClone(content);
+  changed.questions[0].parts[0].text = "A later change";
+  writer.create.mockImplementation(async () => {
+    await db.update(paper).set({ content: changed }).where(eq(paper.id, id));
+    const value = { stem: null, parts: [{ label: "(a)", marks: 4, answerLines: 8, text: "Explain the benefit of quality management at Ballyrowan Bakehouse Ltd." }],
+      markScheme: [{ label: "(a)", marks: 4, calculation: null, guidance: ["Improvement in consistency [2]", "Fewer rejected trays [2]"], levels: null }], modelAnswer: "(a) Consistent output encourages shops to keep buying." };
+    return { stop_reason: "end_turn", usage: { input_tokens: 5, output_tokens: 5 }, content: [{ type: "text", text: JSON.stringify(value) }] };
+  });
+  await expect(changeQuestion(teacher, null, { ...choice(), marks: 4 })).rejects.toThrow();
+  expect(writer.create).toHaveBeenCalledTimes(1);
+  expect((await entries()).map(e => e.amount).sort()).toEqual([-1,1]);
+  expect((await fresh()).content).toEqual(changed);
+});
+
+it("ties a stakeholder example to two differing interests in the supplied case", async () => {
+  const update = structuredClone(source);
+  update.request = { ...req, unit: "A2 1", level: "A2", topics: ["Business objectives"] };
+  update.content.caseStudies[0].body = ["The owner wants to win a contract.", "Staff say that nobody consulted them about the changes."];
+  for (const q of update.content.questions) {
+    q.topic = "Business objectives";
+    q.parts[0].topic = q.topic;
+  }
+  const [created] = await db.insert(paper).values(update).returning();
+  await changeQuestion(teacher, null, { ...choice(), id: created.id, version: digest(created.content), marks: 9, topic: "Stakeholder objectives" });
+  const [row] = await db.select().from(paper).where(eq(paper.id, created.id));
+  const answer = row.content!.questions[0].modelAnswer!;
+  expect(answer).toMatch(/staff/i);
+  expect(answer).toMatch(/owner/i);
+  expect(answer).toMatch(/consult/i);
+  expect(answer).not.toMatch(/improving stakeholder objectives/i);
+});

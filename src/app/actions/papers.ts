@@ -1,5 +1,6 @@
 "use server";
 
+import { requestForContent } from "@/lib/studio/change";
 import { checkAction } from "@/lib/action-input";
 import { and, eq, gte, isNull, sql } from "drizzle-orm";
 import { revalidatePath } from "next/cache";
@@ -197,11 +198,15 @@ export async function report(id: string, number: number, reasons: string[], note
 
 export async function restoreVersion(id: string, versionId: string) {
   checkAction([id,versionId]);
-  await ownPaper(id);
-  const v = (await db.select().from(paperVersion).where(and(eq(paperVersion.id, versionId), eq(paperVersion.paperId, id))).limit(1))[0];
-  if (!v) return;
+  const { user } = await ownPaper(id);
   await db.transaction(async (tx) => {
-    await tx.update(paper).set({ content: v.content, updatedAt: new Date() }).where(eq(paper.id, id));
+    const [row] = await tx.select().from(paper).where(and(eq(paper.id, id), eq(paper.userId, user.id), eq(paper.status, "ready"))).for("update");
+    if (!row?.content) return;
+    const [v] = await tx.select().from(paperVersion).where(and(eq(paperVersion.id, versionId), eq(paperVersion.paperId, id))).limit(1);
+    if (!v) return;
+    const request = requestForContent(row.request, v.content);
+    if (request.marks !== v.content.totalMarks) throw new Error("Check the marks in this version.");
+    await tx.update(paper).set({ content: v.content, request, updatedAt: new Date() }).where(eq(paper.id, id));
     await tx.insert(paperVersion).values({ paperId: id, label: `Went back to "${v.label}"`, content: v.content, byUser: true });
   });
   revalidatePath(`/papers/${id}`);

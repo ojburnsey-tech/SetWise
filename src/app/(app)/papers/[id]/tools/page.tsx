@@ -20,6 +20,7 @@ export default async function Tools({ params }: { params: Promise<{ id: string }
       <Link href={"/papers/" + id} className="mb-4 inline-block font-semibold underline underline-offset-4">Back to paper</Link>
       <div className="flex flex-wrap items-start justify-between gap-x-3">
         <PageTitle title="Paper tools" lede={paper.title} />
+        <ButtonLink href={"/papers/" + id + "/change"} variant="outline" className="mb-5">Change a question</ButtonLink>
         <ButtonLink href="/library/questions" variant="outline" className="mb-5">Question bank</ButtonLink>
       </div>
       <Panel>
