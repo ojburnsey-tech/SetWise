@@ -97,3 +97,15 @@ it("plans in-range totals without impossible tariffs or repeated questions", () 
   }
   expect(errors).toEqual([]);
 });
+
+it("can issue Version B after replacing the first question of the starter quiz", () => {
+  const req = shorter[2];
+  const plan = demoPlan(req);
+  const qs = plan.outline.map((_, i) => demoQuestion(plan, i, req.includeModelAnswers, i ? "" : "same", req));
+  const content = assemble(req, plan, qs);
+  expect(publicationIssues(req, plan, qs, content)).toEqual([]);
+  const original = { content, options: { newBusiness: true, newProducts: true, newFigures: true } };
+  const b = demoPlan(req, 7, original);
+  const items = b.outline.map((_, i) => demoQuestion(b, i, req.includeModelAnswers));
+  expect(publicationIssues(req, b, items, assemble(req, b, items), original)).toEqual([]);
+});

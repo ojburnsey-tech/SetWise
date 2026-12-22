@@ -57,3 +57,29 @@ it("specifies only verifiable calculation output and grounds evaluation in both 
   expect(questionPrompt(req, plan, 2)).toContain("both exact phrases");
   expect(planPrompt(req)).toContain("at least three words");
 });
+
+it.each([
+  ["switch shops", 1, [1, 2], "£30", 30],
+  ["swap money in and out", 0, [2, 1], "−£600", -600],
+] as const)("rejects a consistent but wrong choice of input cells · %s", (_, row, columns, shown, answer) => {
+  const sample = control();
+  const q = sample.questions[0];
+  const point = q.markScheme[0];
+  point.calculation!.cells = columns.map(column => ({ table: 0, row, column }));
+  point.calculation!.answer = answer;
+  point.guidance[1] = shown + " [1]";
+  q.modelAnswer = q.modelAnswer!.replace("£600", shown);
+  expect(diagnose(sample)).toContainEqual(expect.stringContaining("arithmetic"));
+});
+
+it("rejects unverified totals or calculations smuggled into an extract or descriptor", () => {
+  const sample = control();
+  sample.plan.caseStudies[0].tables![0].rows.push(["Total", "9999", "9999"]);
+  expect(diagnose(sample)).not.toEqual([]);
+  const equation = control();
+  equation.plan.caseStudies[0].body.push("The cash reserve was £1500 − £900 = £500.");
+  expect(diagnose(equation)).not.toEqual([]);
+  const level = control();
+  level.questions[1].markScheme[0].levels![0].descriptor += " Receipts were £6007.";
+  expect(diagnose(level)).not.toEqual([]);
+});
