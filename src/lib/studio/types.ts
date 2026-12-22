@@ -27,3 +27,11 @@ export function searchBank(rows: BankItem[], query: string) {
     return terms.every(term => text.includes(term));
   });
 }
+
+export const reviewLabels = {
+  submitted: "Awaiting review",
+  changes: "Changes requested",
+  approved: "Approved for use",
+  withdrawn: "Withdrawn",
+  edited: "Edited since submission",
+};

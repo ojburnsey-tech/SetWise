@@ -22,6 +22,7 @@ export default async function Tools({ params }: { params: Promise<{ id: string }
       <nav aria-label="Tools for this paper" className="mb-5 flex flex-wrap gap-2">
         <ButtonLink href={"/papers/" + id + "/copies"} variant="outline">Pupil copies</ButtonLink>
         <ButtonLink href={"/papers/" + id + "/change"} variant="outline">Change a question</ButtonLink>
+        <ButtonLink href={"/papers/" + id + "/review"} variant="outline">Department review</ButtonLink>
         <ButtonLink href="/library/questions" variant="outline">Question bank</ButtonLink>
       </nav>
       <Panel>

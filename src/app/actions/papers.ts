@@ -1,5 +1,6 @@
 "use server";
 
+import { setPaperShare } from "@/lib/studio/reviews";
 import { requestForContent } from "@/lib/studio/change";
 import { checkAction } from "@/lib/action-input";
 import { and, eq, gte, isNull, sql } from "drizzle-orm";
@@ -308,13 +309,11 @@ export async function makeVersionB(id: string, form: FormData) {
 
 export async function setSharing(id: string, form: FormData) {
   checkAction([id], form);
-  const {dept} = await ownPaper(id);
+  const {user,dept} = await ownPaper(id);
   const shared = Boolean(dept) && form.get("shared") === "on";
   const hide = form.get("hideMarkScheme") === "on";
-  await db
-    .update(paper)
-    .set({ ...(shared ? {organizationId:dept!.org.id} : {}),sharedWithDepartment: shared, hideMarkSchemeUntil: hide ? new Date(Date.now() + 1000 * 60 * 60 * 24 * 14) : null })
-    .where(eq(paper.id, id));
+  const saved = await setPaperShare({ userId:user.id, organizationId:dept?.org.id },id,shared,hide ? new Date(Date.now()+14*86400000) : null);
+  if (!saved) redirect("/papers/" + id + "/review");
   revalidatePath(`/papers/${id}`);
   redirect(`/papers/${id}/share?saved=department`);
 }

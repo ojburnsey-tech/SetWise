@@ -26,6 +26,7 @@ type Props = {
   hasDepartment: boolean;
   departmentName: string | null;
   shared: boolean;
+  reviewing: boolean;
   hideMarkScheme: boolean;
   saved: boolean;
   post: (s: ClassroomState, f: FormData) => Promise<ClassroomState>;
@@ -128,9 +129,15 @@ export function ShareTabs(p: Props) {
             </ButtonLink>
           </div>
         </div>
+      ) : p.reviewing ? (
+        <div className="space-y-3">
+          <p>This paper is in a department folder. The approved version is shared there. Withdraw it first if you want to share directly.</p>
+          <ButtonLink href={"/papers/" + p.paperId + "/review"}>Department review</ButtonLink>
+        </div>
       ) : (
         <form action={p.share} className="flex flex-col gap-4">
           {p.saved ? <Notice tone="info">Saved.</Notice> : null}
+          <ButtonLink variant="outline" href={"/papers/" + p.paperId + "/review"}>Ask for review first</ButtonLink>
           <p className="m-0 text-text-2">Add it to the {p.departmentName} library so colleagues can find, print and make their own copy.</p>
           <Check name="shared" defaultChecked={p.shared || !p.saved} label={`Share with ${p.departmentName}`} />
           <Check name="hideMarkScheme" defaultChecked={p.hideMarkScheme || !p.saved} label="Hide the mark scheme from colleagues for two weeks, until my class has sat it" />
