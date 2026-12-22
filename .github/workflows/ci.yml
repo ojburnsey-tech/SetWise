@@ -31,3 +31,28 @@ jobs:
       - run: npm run lint
       - run: npm test
       - run: npm run build
+
+      - run: npm run evaluate
+      - run: npm run db:generate && git diff --exit-code -- drizzle && test -z "$(git ls-files --others --exclude-standard drizzle)"
+  demo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    env:
+      BETTER_AUTH_SECRET: ci-only-not-a-real-secret-0123456789abcdef
+      BETTER_AUTH_URL: http://localhost:3000
+      NEXT_PUBLIC_APP_URL: http://localhost:3000
+      ANTHROPIC_API_KEY: sk-ant-dummy-replace-me
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm install --prefix "$RUNNER_TEMP/journey" --ignore-scripts --no-audit --no-fund playwright-core@1.56.1
+      - run: NODE_PATH="$RUNNER_TEMP/journey/node_modules" node scripts/demo-journey.mjs

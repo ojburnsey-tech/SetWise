@@ -24,9 +24,9 @@ export default async function Admin() {
     db.select({ n: count() }).from(paper).where(and(gte(paper.createdAt, week), eq(paper.status, "failed"))),
   ]);
   const costs = await db
-    .select({ reason: creditEvent.reason, n: count(), pence: sql<number>`coalesce(sum(${creditEvent.costPence}),0)::int` })
+    .select({ reason: creditEvent.reason, n: count(), pence: sql<number>`round(coalesce(sum(coalesce(${creditEvent.costMicropence}/1000000.0,${creditEvent.costPence})),0))::int` })
     .from(creditEvent)
-    .where(and(gte(creditEvent.createdAt, daysAgo(30)), sql`${creditEvent.amount} > 0`))
+    .where(and(gte(creditEvent.createdAt, daysAgo(30)), sql`${creditEvent.amount} >= 0`))
     .groupBy(creditEvent.reason);
   const soon = SUBJECTS.filter((x) => !x.available);
   const waiting = await Promise.all(
@@ -56,7 +56,7 @@ export default async function Admin() {
       </div>
       <div className="mt-4 grid gap-4 lg:grid-cols-2">
         <Panel className="p-0">
-          <h2 className="m-0 px-5 pt-5 text-[19px] font-[650]">AI cost, last 30 days</h2>
+          <h2 className="m-0 px-5 pt-5 text-[19px] font-[650]">Estimated AI cost, last 30 days</h2>
           <table className="mt-2 w-full border-separate border-spacing-0 text-[15px]">
             <thead>
               <tr>

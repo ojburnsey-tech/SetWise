@@ -1,5 +1,6 @@
 "use server";
 
+import { checkAction } from "@/lib/action-input";
 import { and, eq, inArray } from "drizzle-orm";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
@@ -32,11 +33,13 @@ function parse(form: FormData) {
 
 export async function saveClass(_: FormState, form: FormData): Promise<FormState> {
   const { user } = await requireTeacher();
+  checkAction([], form);
   const p = parse(form);
   if (!p.success) return { error: p.error.issues[0]?.message ?? "Check the form" };
   const [subject, level] = p.data.subjectLevel.split(":");
   const s = getSubject(subject);
   if (!s?.available) return { error: "That subject isn't available yet" };
+  if (p.data.topics.some(t => !s.units.some(u => u.level === level && u.topics.includes(t)))) return {error:"Choose topics from this level."};
   const values = {
     name: p.data.name,
     board: s.board,
@@ -49,6 +52,7 @@ export async function saveClass(_: FormState, form: FormData): Promise<FormState
   };
   const id = form.get("id") as string | null;
   if (id) {
+    checkAction([id]);
     await db.update(schoolClass).set(values).where(and(eq(schoolClass.id, id), eq(schoolClass.userId, user.id)));
     revalidatePath(`/classes/${id}`);
     redirect(`/classes/${id}`);
@@ -60,6 +64,7 @@ export async function saveClass(_: FormState, form: FormData): Promise<FormState
 
 export async function archiveClass(id: string) {
   const { user } = await requireTeacher();
+  checkAction([id]);
   await db.update(schoolClass).set({ archivedAt: new Date() }).where(and(eq(schoolClass.id, id), eq(schoolClass.userId, user.id)));
   revalidatePath("/dashboard");
   redirect("/dashboard");
@@ -67,8 +72,9 @@ export async function archiveClass(id: string) {
 
 export async function toggleTopic(id: string, topic: string, on: boolean) {
   const { user } = await requireTeacher();
+  checkAction([id]);
   const row = (await db.select().from(schoolClass).where(and(eq(schoolClass.id, id), eq(schoolClass.userId, user.id))).limit(1))[0];
-  if (!row) return;
+  if (!row || typeof on !== "boolean" || !getSubject(row.subject)?.units.some(u => u.level===row.level && u.topics.includes(topic))) return;
   const set = new Set(row.topicsCovered);
   if (on) set.add(topic);
   else set.delete(topic);
@@ -80,10 +86,12 @@ const yearSchema = z.record(z.string(), z.enum(["up", "keep", "archive"]));
 
 export async function startNewYear(form: FormData) {
   const { user } = await requireTeacher();
+  checkAction([], form);
   const raw: Record<string, string> = {};
   for (const [k, v] of form.entries()) if (k.startsWith("c:")) raw[k.slice(2)] = String(v);
   const choices = yearSchema.parse(raw);
   const ids = Object.keys(choices);
+  checkAction(ids);
   if (!ids.length) redirect("/dashboard");
   const rows = await db.select().from(schoolClass).where(and(eq(schoolClass.userId, user.id), inArray(schoolClass.id, ids)));
   for (const r of rows) {

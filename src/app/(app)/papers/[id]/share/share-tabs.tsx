@@ -109,7 +109,7 @@ export function ShareTabs(p: Props) {
                 </Field>
               </div>
             ) : null}
-            <Check name="markSchemeAfterDue" defaultChecked label="Post the mark scheme automatically after the due date" />
+            <Check name="markSchemeAfterDue" defaultChecked label="Schedule the mark scheme for published assignments with a due date" />
             <Check name="draft" label="Save as a draft in Classroom instead of posting now" />
             <div className="flex flex-wrap items-center justify-between gap-3 border-t border-line pt-4">
               <span className="text-[13px] text-text-3">Connected as {p.email}</span>

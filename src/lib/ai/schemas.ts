@@ -1,30 +1,32 @@
 import * as z from "zod/v4";
+import type { DataTable } from "@/lib/papers/types";
 
-export const caseStudySchema = z.object({
-  title: z.string(),
-  body: z.array(z.string()),
-  data: z
-    .object({
-      caption: z.string(),
-      columns: z.array(z.string()),
-      rows: z.array(z.array(z.string())),
-    })
-    .nullable(),
+const table = z.object({ caption: z.string(), columns: z.array(z.string()), rows: z.array(z.array(z.string())) });
+export const caseStudySchema = z.object({ title: z.string(), body: z.array(z.string()), tables: z.array(table) });
+
+const plannedPart = z.object({
+  label: z.string(),
+  marks: z.number(),
+  topic: z.string(),
+  commandWord: z.enum(["Identify", "State", "Explain", "Calculate", "Analyse", "Evaluate"]),
+  focus: z.string(),
+  evidenceFor: z.string().nullable(),
+  evidenceAgainst: z.string().nullable(),
 });
 
 export const planSchema = z.object({
   title: z.string(),
   instructions: z.array(z.string()),
+  outline: z.array(z.object({ number: z.number(), caseStudyIndex: z.number(), parts: z.array(plannedPart) })),
   caseStudies: z.array(caseStudySchema),
-  outline: z.array(
-    z.object({
-      number: z.number(),
-      topic: z.string(),
-      commandWord: z.string(),
-      caseStudyIndex: z.number(),
-      parts: z.array(z.object({ label: z.string(), marks: z.number(), focus: z.string() })),
-    }),
-  ),
+});
+
+const calculation = z.object({
+  formula: z.enum(["difference", "sum", "product", "ratio", "percentage", "change", "margin", "breakEven", "netPresentValue"]),
+  cells: z.array(z.object({ table: z.number(), row: z.number(), column: z.number() })),
+  decimals: z.number(),
+  answer: z.number(),
+  unit: z.string(),
 });
 
 export const questionSchema = z.object({
@@ -41,6 +43,7 @@ export const questionSchema = z.object({
     z.object({
       label: z.string(),
       marks: z.number(),
+      calculation: calculation.nullable(),
       guidance: z.array(z.string()),
       levels: z
         .array(z.object({ level: z.string(), marks: z.string(), descriptor: z.string() }))
@@ -50,5 +53,16 @@ export const questionSchema = z.object({
   modelAnswer: z.string().nullable(),
 });
 
-export type Plan = z.infer<typeof planSchema>;
+type FreshPlan = z.infer<typeof planSchema>;
+type Part = z.infer<typeof plannedPart>;
+export type PlannedPart = Pick<Part, "label" | "marks" | "focus"> & Partial<Omit<Part, "commandWord">> & { commandWord?: string };
+export type Plan = Pick<FreshPlan, "title" | "instructions"> & {
+  caseStudies: { title: string; body: string[]; data?: DataTable | null; tables?: DataTable[] }[];
+  outline: { number: number; caseStudyIndex: number; topic?: string; commandWord?: string; parts: PlannedPart[] }[];
+};
 export type GeneratedQuestion = z.infer<typeof questionSchema>;
+
+export function partDetails(q: Plan["outline"][number], p: PlannedPart) {
+  const word = p.focus.match(/^(Explain|Calculate|Analyse|Evaluate|Identify|State)\b/i)?.[1];
+  return { ...p, topic: p.topic ?? q.topic ?? "", commandWord: p.commandWord ?? word ?? q.commandWord ?? "" };
+}

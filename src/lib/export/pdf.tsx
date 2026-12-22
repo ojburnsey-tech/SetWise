@@ -2,7 +2,7 @@ import "server-only";
 import path from "node:path";
 import { Document, Font, Image as PdfImage, Page, StyleSheet, Text, View, renderToBuffer } from "@react-pdf/renderer";
 import type { PaperContent, Question } from "@/lib/papers/types";
-import { partTotal } from "@/lib/papers/types";
+import { partTotal, printTables } from "@/lib/papers/types";
 import type { TemplateStyle } from "@/lib/templates";
 
 let registered = false;
@@ -122,7 +122,7 @@ function QuestionBlock({ q, s }: { q: Question; s: S }) {
   if (single) {
     const p = q.parts[0];
     return (
-      <View wrap={p.answerLines > 30}>
+      <View>
         <View style={s.qRow} minPresenceAhead={80}>
           <Text style={s.qNum}>{q.number}</Text>
           <Text style={s.qBody}>{p.text}</Text>
@@ -141,7 +141,7 @@ function QuestionBlock({ q, s }: { q: Question; s: S }) {
         <Text style={s.qBody}>{q.stem ?? ""}</Text>
       </View>
       {q.parts.map((p) => (
-        <View key={p.label} wrap={p.answerLines > 30}>
+        <View key={p.label}>
           <View style={s.partRow} minPresenceAhead={60}>
             <Text style={s.partLabel}>{p.label}</Text>
             <Text style={s.qBody}>{p.text}</Text>
@@ -175,17 +175,17 @@ function PaperPages({ o, s }: { o: PdfOptions; s: S }) {
               {cs.body.map((p, j) => (
                 <Text key={j} style={s.para}>{p}</Text>
               ))}
-              {cs.data ? (
-                <View wrap={false}>
-                  <Text style={s.caption}>{cs.data.caption}</Text>
+              {printTables(cs, o.enlarged ? 4 : 5).map((table, index) => (
+                <View key={index}>
+                  <Text style={s.caption}>{table.caption}</Text>
                   <View style={s.table}>
                     <View style={s.tr}>
-                      {cs.data.columns.map((h, k) => (
+                      {table.columns.map((h, k) => (
                         <Text key={k} style={s.th}>{h}</Text>
                       ))}
                     </View>
-                    {cs.data.rows.map((r, k) => (
-                      <View key={k} style={s.tr}>
+                    {table.rows.map((r, k) => (
+                      <View key={k} wrap={false} style={s.tr}>
                         {r.map((cell, m) => (
                           <Text key={m} style={s.td}>{cell}</Text>
                         ))}
@@ -193,7 +193,7 @@ function PaperPages({ o, s }: { o: PdfOptions; s: S }) {
                     ))}
                   </View>
                 </View>
-              ) : null}
+              ))}
             </View>
           ))}
         </View>
@@ -218,7 +218,7 @@ function MarkSchemePages({ o, s }: { o: PdfOptions; s: S }) {
       {c.questions.map((q) => (
         <View key={q.number} style={{ marginBottom: 12 }}>
           {q.markScheme.map((m) => (
-            <View key={m.label} wrap={false}>
+            <View key={m.label}>
               <Text style={s.msHead}>{`${q.number}${q.parts.length > 1 ? ` ${m.label}` : ""}   [${m.marks}]   ${q.parts.find((p) => p.label === m.label)?.text ?? ""}`}</Text>
               {m.levels?.length ? (
                 <View style={{ marginTop: 4 }}>

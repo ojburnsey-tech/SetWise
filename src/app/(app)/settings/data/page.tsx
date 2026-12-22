@@ -5,7 +5,7 @@ import { Notice } from "@/components/ui/field";
 import { Panel, PageTitle } from "@/components/ui/panel";
 import { db } from "@/lib/db";
 import { paper, schoolClass, template } from "@/lib/db/app-schema";
-import { isDepartmentAdmin, requireTeacher } from "@/lib/session";
+import { requireTeacher } from "@/lib/session";
 import { DeleteAccount } from "./delete";
 
 export const metadata: Metadata = { title: "Your data" };
@@ -17,7 +17,7 @@ export default async function YourData() {
     db.select({ n: count() }).from(schoolClass).where(eq(schoolClass.userId, user.id)),
     db.select({ n: count() }).from(template).where(eq(template.userId, user.id)),
   ]);
-  const head = dept ? await isDepartmentAdmin(user.id, dept.org.id) : false;
+  const head = dept?.role === "owner";
   return (
     <div className="max-w-3xl">
       <PageTitle title="Your data" lede="What Setwise keeps, how to take it with you, and how to delete it." />
@@ -69,7 +69,7 @@ export default async function YourData() {
             <li>Papers you shared with your department are deleted too.</li>
             <li>Cancel any paid plan first from Plans, so you aren't charged again.</li>
           </ul>
-          {head ? <Notice>You run a department. Make someone else an admin first, or the department loses its head.</Notice> : null}
+          {head ? <Notice>You run a department. Transfer ownership to another admin on the Department page before deleting your account.</Notice> : null}
           <DeleteAccount email={user.email} />
         </Panel>
       </div>

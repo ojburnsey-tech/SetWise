@@ -49,12 +49,13 @@ export async function libraryPapers(userId: string, orgId: string | null | undef
   const shared = orgId ? and(eq(paper.organizationId, orgId), eq(paper.sharedWithDepartment, true)) : undefined;
   const who = opts.scope === "department" && shared ? shared : opts.scope === "mine" || !shared ? mine : or(mine, shared);
   const text = opts.q ? ilike(paper.title, `%${opts.q}%`) : undefined;
-  return db
+  const rows = await db
     .select()
     .from(paper)
     .where(text ? and(who, text) : who)
     .orderBy(desc(paper.createdAt))
     .limit(200);
+  return rows.map(p => p.userId === userId ? p : { ...p,content:null,request:{...p.request,className:null,classId:null,focus:undefined} });
 }
 
 export async function getPaperFor(id: string, userId: string, orgId?: string | null) {
@@ -63,6 +64,14 @@ export async function getPaperFor(id: string, userId: string, orgId?: string | n
   const owner = row.userId === userId;
   const viaDept = Boolean(orgId && row.organizationId === orgId && row.sharedWithDepartment);
   if (!owner && !viaDept) notFound();
+  if (!owner) {
+    const hidden = row.hideMarkSchemeUntil && row.hideMarkSchemeUntil > new Date();
+    const content = row.content && hidden ? {
+      ...row.content,
+      questions:row.content.questions.map(q => ({ ...q,markScheme:[],modelAnswer:undefined })),
+    } : row.content;
+    return {paper:{...row,content,request:{...row.request,focus:undefined,className:null,classId:null}},owner};
+  }
   return { paper: row, owner };
 }
 

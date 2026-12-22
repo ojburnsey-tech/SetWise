@@ -1,34 +1,34 @@
 import "server-only";
-import { eq } from "drizzle-orm";
+import { and, asc, eq } from "drizzle-orm";
 import { db } from "@/lib/db";
-import { paper, paperVersion, profile } from "@/lib/db/app-schema";
+import { creditEvent, paper, paperVersion, profile } from "@/lib/db/app-schema";
 import { user } from "@/lib/db/auth-schema";
-import { recordCost, refund } from "@/lib/credits";
+import { claim, failPaper, owns, paperCharge } from "@/lib/papers/jobs";
+import { writerUsage } from "./budget";
 import { sendEmail } from "@/lib/email/send";
 import { paperReadyEmail } from "@/lib/email/templates";
 import { appUrl } from "@/lib/site";
 import type { CaseStudy, PaperContent, PaperRequest, ProgressState, Question, StageKey } from "@/lib/papers/types";
-import { KIND_CREDITS, KIND_LABEL, caseStudyFor, partTotal } from "@/lib/papers/types";
+import { KIND_LABEL, caseStudyFor, partTotal } from "@/lib/papers/types";
 import { getUnit } from "@/lib/curriculum";
-import { isDemoMode, structured, type Usage } from "./claude";
+import { WriterError, isDemoMode, structured, type Usage } from "./claude";
 import { demoPlan, demoQuestion, sleep } from "./demo";
 import { applyBands, getProfile, usesLevels } from "./profiles";
 import {
   planPrompt,
-  planTotalPrompt,
   questionPrompt,
   remakePrompt,
   systemPrompt,
   versionBPlanPrompt,
   versionBQuestionPrompt,
-  type VersionBOptions,
 } from "./prompts";
-import { planSchema, questionSchema, type GeneratedQuestion, type Plan } from "./schemas";
+import { QualityError, checked, planIssues, questionIssues, type Original } from "./quality";
+import { partDetails, planSchema, questionSchema, type GeneratedQuestion, type Plan } from "./schemas";
 
 const MAX_TOKENS = 16_000;
-const REPLAN_WITHIN_MS = 90_000;
 
-async function setProgress(id: string, stage: StageKey, done = 0, total = 0, message?: string) {
+
+async function setProgress(id: string, workerId: string, stage: StageKey, done = 0, total = 0, message?: string) {
   const current = (await db.select({ p: paper.progress }).from(paper).where(eq(paper.id, id)).limit(1))[0]?.p;
   const next: ProgressState = {
     stage,
@@ -38,20 +38,23 @@ async function setProgress(id: string, stage: StageKey, done = 0, total = 0, mes
     message,
     seenAt: current?.seenAt,
   };
-  await db.update(paper).set({ progress: next, status: "generating", updatedAt: new Date() }).where(eq(paper.id, id));
+  const [held] = await db.update(paper).set({progress:next,updatedAt:new Date()}).where(owns(id,workerId)).returning({id:paper.id});
+  if (!held) throw new Error("Lease ended");
 }
 
 async function pool<T>(items: number[], limit: number, fn: (i: number) => Promise<T>) {
   const out: T[] = new Array(items.length);
   let next = 0;
+  let error: unknown;
   await Promise.all(
     Array.from({ length: Math.min(limit, items.length) }, async () => {
-      while (next < items.length) {
+      while (!error && next < items.length) {
         const i = next++;
-        out[i] = await fn(items[i]);
+        try { out[i] = await fn(items[i]); } catch (e) { error = e; }
       }
     }),
   );
+  if (error) throw error;
   return out;
 }
 
@@ -61,6 +64,8 @@ function toQuestion(subject: string, plan: Plan, index: number, g: GeneratedQues
     const got = g.parts.find((p) => p.label === planned.label) ?? g.parts[i];
     return {
       label: planned.label,
+      topic: partDetails(o, planned).topic,
+      commandWord: partDetails(o, planned).commandWord,
       text: got?.text ?? planned.focus,
       marks: planned.marks,
       answerLines: Math.max(2, Math.round(got?.answerLines ?? planned.marks * 2)),
@@ -72,13 +77,13 @@ function toQuestion(subject: string, plan: Plan, index: number, g: GeneratedQues
       label: planned.label,
       marks: planned.marks,
       guidance: got?.guidance ?? [],
-      levels: usesLevels(planned.marks, planned.focus) ? applyBands(getProfile(subject), planned.marks, got?.levels) : (got?.levels ?? undefined),
+      levels: usesLevels(planned.marks, partDetails(o,planned).commandWord) ? applyBands(getProfile(subject), planned.marks, got?.levels) : (got?.levels ?? undefined),
     };
   });
   return {
     number: o.number,
-    topic: o.topic,
-    commandWord: o.commandWord,
+    topic: parts[0].topic,
+    commandWord: parts.reduce((a,b) => a.marks >= b.marks ? a : b).commandWord,
     stem: g.stem ?? undefined,
     parts,
     markScheme,
@@ -87,79 +92,96 @@ function toQuestion(subject: string, plan: Plan, index: number, g: GeneratedQues
   };
 }
 
-function planTotal(plan: Plan) {
-  return plan.outline.reduce((a, q) => a + q.parts.reduce((b, p) => b + p.marks, 0), 0);
-}
-
-function fixPlanTotals(plan: Plan, target: number) {
-  const sum = planTotal(plan);
-  if (sum === target || plan.outline.length === 0) return false;
-  const last = plan.outline[plan.outline.length - 1].parts.at(-1)!;
-  last.marks = Math.max(1, last.marks + (target - sum));
-  return true;
-}
-
 function caseStudies(plan: Plan): CaseStudy[] {
-  return plan.caseStudies.map((c) => ({ title: c.title, body: c.body, data: c.data ?? undefined }));
+  return plan.caseStudies.map((c) => ({ title: c.title, body: c.body, data: c.data ?? undefined, tables: c.tables }));
 }
 
-async function writePlan(req: PaperRequest, usage: Usage, extra = "", seed = 0) {
+async function writePlan(req: PaperRequest, usage: Usage, budget: { repairs: number }, original?: Original) {
   if (isDemoMode()) {
     await sleep(1400);
-    return demoPlan(req, seed);
+    return demoPlan(req, original ? 7 : 0);
   }
   const system = systemPrompt(req.subject);
-  const prompt = planPrompt(req) + (extra ? `\n\n${extra}` : "");
-  const started = Date.now();
-  const plan = await structured(planSchema, system, prompt, MAX_TOKENS, usage);
-  if (planTotal(plan) === req.marks || Date.now() - started > REPLAN_WITHIN_MS) return plan;
-  return structured(planSchema, system, `${prompt}\n\n${planTotalPrompt(plan, req.marks)}`, MAX_TOKENS, usage);
+  const prompt = planPrompt(req) + (original ? "\n" + versionBPlanPrompt(original.options, original.content) : "");
+  return checked<Plan>(suffix => structured(planSchema, system, prompt + suffix, MAX_TOKENS, usage), p => planIssues(req,p,original), budget);
 }
 
-async function writeQuestion(req: PaperRequest, plan: Plan, i: number, usage: Usage, extra = "") {
+async function writeQuestion(req: PaperRequest, plan: Plan, i: number, usage: Usage, extra: string, budget: { repairs: number }, avoid: string[]) {
   if (isDemoMode()) {
     await sleep(700 + (i % 3) * 300);
     return demoQuestion(plan, i, req.includeModelAnswers);
   }
-  return structured(questionSchema, systemPrompt(req.subject), questionPrompt(req, plan, i) + (extra ? `\n\n${extra}` : ""), MAX_TOKENS, usage);
+  const prompt = questionPrompt(req, plan, i) + "\n" + extra;
+  return checked(
+    suffix => structured(questionSchema, systemPrompt(req.subject), prompt + suffix, MAX_TOKENS, usage),
+    value => {
+      const issues = questionIssues(req, plan, i, value, avoid);
+      if (!issues.length) avoid.push(...value.parts.map(p => p.text));
+      return issues;
+    },
+    budget,
+  );
 }
 
-export async function runGeneration(paperId: string, opts: { versionB?: VersionBOptions } = {}) {
-  const row = (await db.select().from(paper).where(eq(paper.id, paperId)).limit(1))[0];
+async function writerContent(id: string, content: PaperContent): Promise<PaperContent> {
+  const legacy = content.questions.some(q => q.parts.some(p => !p.commandWord || !p.topic));
+  if (!legacy) return content;
+  const [first] = await db.select({ content: paperVersion.content }).from(paperVersion)
+    .where(and(eq(paperVersion.paperId, id), eq(paperVersion.byUser, false)))
+    .orderBy(asc(paperVersion.createdAt)).limit(1);
+  return {
+    ...content,
+    questions: content.questions.map(q => ({
+      ...q,
+      parts: q.parts.map(p => {
+        if (p.commandWord && p.topic) return p;
+        const generated = first?.content.questions.find(item => item.number === q.number)?.parts.find(part => part.label === p.label);
+        const text = generated?.text ?? [q.commandWord, q.topic].join(" ");
+        return { ...p, text, originalText: text };
+      }),
+    })),
+  };
+}
+
+export async function runGeneration(paperId: string) {
+  const workerId = crypto.randomUUID();
+  const row = await claim(paperId,workerId);
   if (!row) return;
   const req = row.request;
-  const usage: Usage = { pence: 0 };
+  const opts = { versionB:row.versionOptions };
   try {
-    await setProgress(paperId, "reading");
+    const charge = await paperCharge(row);
+    if (!charge) throw new Error("Missing charge");
+    const [refunded] = await db.select({id:creditEvent.id}).from(creditEvent).where(eq(creditEvent.id,"refund:"+charge.id));
+    if (refunded) throw new Error("Charge already returned");
+    const usage = writerUsage(charge.id);
+    await setProgress(paperId, workerId, "reading");
     await sleep(500);
-    await setProgress(paperId, "planning");
-    const versionA = opts.versionB && row.parentId ? (await db.select({ c: paper.content }).from(paper).where(eq(paper.id, row.parentId)).limit(1))[0]?.c : null;
-    const planExtra = opts.versionB && versionA ? versionBPlanPrompt(opts.versionB, versionA) : "";
+    await setProgress(paperId, workerId, "planning");
+    const parent = opts.versionB && row.parentId ? (await db.select({ c: paper.content }).from(paper).where(and(eq(paper.id, row.parentId),eq(paper.userId,row.userId))).limit(1))[0]?.c : null;
+    const versionA = parent && row.parentId ? await writerContent(row.parentId, parent) : null;
+    if (row.parentId && (!versionA || !opts.versionB)) throw new Error("Missing original");
+    const budget = { repairs: 1 };
+    const avoid = versionA?.questions.flatMap(q => q.parts.map(p => p.text)) ?? [];
     const questionExtra = (i: number) => (opts.versionB && versionA ? versionBQuestionPrompt(opts.versionB, versionA, i) : "");
-    const plan = await writePlan(req, usage, planExtra, opts.versionB ? 7 : 0);
-    const fixed = fixPlanTotals(plan, req.marks);
+    const plan = await writePlan(req, usage, budget, opts.versionB && versionA ? { content: versionA, options: opts.versionB } : undefined);
     const n = plan.outline.length;
-    await setProgress(paperId, "writing", 0, n);
+    await setProgress(paperId, workerId, "writing", 0, n);
     let done = 0;
     const generated = await pool(
       plan.outline.map((_, i) => i),
       3,
       async (i) => {
-        let g: GeneratedQuestion;
-        try {
-          g = await writeQuestion(req, plan, i, usage, questionExtra(i));
-        } catch {
-          g = await writeQuestion(req, plan, i, usage, questionExtra(i));
-        }
+        const g = await writeQuestion(req, plan, i, usage, questionExtra(i), budget, avoid);
         done++;
-        await setProgress(paperId, "writing", done, n);
+        await setProgress(paperId, workerId, "writing", done, n);
         return g;
       },
     );
-    await setProgress(paperId, "marking", n, n);
+    await setProgress(paperId, workerId, "marking", n, n);
     const questions = generated.map((g, i) => toQuestion(req.subject, plan, i, g));
     await sleep(400);
-    await setProgress(paperId, "checking", 0, 0, fixed ? "Adjusted one part so the marks add up" : undefined);
+    await setProgress(paperId, workerId, "checking", 0, 0);
     const total = questions.reduce((a, q) => a + partTotal(q), 0);
     const unit = getUnit(req.subject, req.unit);
     const content: PaperContent = {
@@ -172,32 +194,25 @@ export async function runGeneration(paperId: string, opts: { versionB?: VersionB
       questions,
     };
     await sleep(300);
-    await setProgress(paperId, "layout");
+    await setProgress(paperId, workerId, "layout");
     await sleep(300);
+    if (total !== req.marks) throw new QualityError();
     await db.transaction(async (tx) => {
-      await tx
+      const [returned] = await tx.select({id:creditEvent.id}).from(creditEvent).where(eq(creditEvent.id,"refund:"+charge.id));
+      if (returned) throw new Error("Charge already returned");
+      const [published] = await tx
         .update(paper)
-        .set({ content, title: row.title || plan.title, status: "ready", updatedAt: new Date(), demo: isDemoMode() })
-        .where(eq(paper.id, paperId));
+        .set({ content, title: row.title || plan.title, status: "ready", workerId:null, updatedAt: new Date(), demo: isDemoMode() })
+        .where(owns(paperId,workerId)).returning({id:paper.id});
+      if (!published) throw new Error("Lease ended");
       await tx.insert(paperVersion).values({ paperId, label: "Made by Setwise", content, byUser: false });
     });
-    if (usage.pence > 0) await recordCost(paperId, usage.pence);
-    await maybeEmail(paperId);
   } catch (e) {
-    const msg = e instanceof Error ? e.message : String(e);
-    console.error("[generate]", paperId, msg);
-    await db
-      .update(paper)
-      .set({ status: "failed", error: "Something went wrong while writing this paper. Your credits have been returned.", updatedAt: new Date() })
-      .where(eq(paper.id, paperId));
-    await refund({
-      userId: row.userId,
-      organizationId: row.organizationId,
-      paperId,
-      amount: opts.versionB ? 1 : KIND_CREDITS[req.kind],
-      reason: "refund:failed",
-    });
+    const message = e instanceof WriterError ? e.message : e instanceof QualityError ? "The paper did not pass its checks." : "We couldn't finish this paper.";
+    await failPaper(row,message+" Your credits have been returned.");
+    return;
   }
+  await maybeEmail(paperId).catch(() => console.warn("[email] Could not send a ready notification"));
 }
 
 async function maybeEmail(paperId: string) {
@@ -216,30 +231,31 @@ async function maybeEmail(paperId: string) {
     meta: `${row.request.className ? `${row.request.className} · ` : ""}${row.content?.totalMarks ?? row.request.marks} marks · ${row.request.minutes} minutes · ${KIND_LABEL[row.request.kind]}`,
     settingsUrl: `${appUrl()}/settings`,
   });
-  await sendEmail({ to: u.email, ...m, devLink: url }).catch((e) => console.error("[email]", e));
+  await sendEmail({ to: u.email, ...m, devLink: url });
 }
 
-export async function remakeQuestion(paperId: string, number: number, way: string) {
+export async function remakeQuestion(paperId: string, number: number, way: string, chargeId:string) {
   const row = (await db.select().from(paper).where(eq(paper.id, paperId)).limit(1))[0];
   if (!row?.content) throw new Error("Paper not ready");
   const content = row.content;
   const idx = content.questions.findIndex((q) => q.number === number);
   if (idx < 0) throw new Error("No such question");
   const q = content.questions[idx];
+  const source = await writerContent(paperId, content);
   const plan: Plan = {
     title: content.title,
     instructions: content.instructions,
-    caseStudies: content.caseStudies.map((c) => ({ title: c.title, body: c.body, data: c.data ?? null })),
-    outline: content.questions.map((x) => ({
+    caseStudies: content.caseStudies.map((c) => ({ title: c.title, body: c.body, data: c.data ?? null, tables: c.tables })),
+    outline: source.questions.map((x) => ({
       number: x.number,
       topic: x.topic,
       commandWord: x.commandWord,
       caseStudyIndex: caseStudyFor(content, x),
-      parts: x.parts.map((p) => ({ label: p.label, marks: p.marks, focus: p.text })),
+      parts: x.parts.map((p) => ({ label: p.label, marks: p.marks, focus: p.originalText ?? p.text, topic: p.topic ?? x.topic, commandWord: p.commandWord })),
     })),
   };
-  const current = q.parts.map((p) => `${p.label} ${p.text} [${p.marks}]`).join("\n");
-  const usage: Usage = { pence: 0 };
+  const current = source.questions[idx].parts.map((p) => `${p.label} ${p.originalText ?? p.text} [${p.marks}]`).join("\n");
+  const usage = writerUsage(chargeId);
   let g: GeneratedQuestion;
   if (isDemoMode()) {
     await sleep(900);
@@ -251,16 +267,20 @@ export async function remakeQuestion(paperId: string, number: number, way: strin
     };
     g = demoQuestion(plan, idx, Boolean(q.modelAnswer), twists[way] ?? twists.same);
   } else {
-    g = await structured(questionSchema, systemPrompt(row.request.subject), questionPrompt(row.request, plan, idx) + "\n\n" + remakePrompt(way, current), MAX_TOKENS, usage);
+    g = await writeQuestion(row.request, plan, idx, usage, remakePrompt(way,current), { repairs: 1 }, content.questions.flatMap(x => x.parts.map(p => p.text)));
   }
   const next = toQuestion(row.request.subject, plan, idx, g);
-  const questions = [...content.questions];
-  questions[idx] = next;
-  const updated: PaperContent = { ...content, questions };
-  await db.transaction(async (tx) => {
-    await tx.update(paper).set({ content: updated, updatedAt: new Date() }).where(eq(paper.id, paperId));
-    await tx.insert(paperVersion).values({ paperId, label: `Remade question ${number}`, content: updated, byUser: true });
+  return db.transaction(async tx => {
+    const [latest] = await tx.select().from(paper).where(and(eq(paper.id,paperId),eq(paper.status,"ready"))).for("update");
+    const snapshot = latest?.content;
+    if (!snapshot || JSON.stringify(snapshot.questions[idx]) !== JSON.stringify(q) ||
+        JSON.stringify(snapshot.caseStudies) !== JSON.stringify(content.caseStudies)) throw new Error("Question changed");
+    const [held] = await tx.update(creditEvent).set({pending:false}).where(and(
+      eq(creditEvent.id,chargeId),eq(creditEvent.paperId,paperId),eq(creditEvent.pending,true))).returning({id:creditEvent.id});
+    if (!held) throw new Error("Remake expired");
+    const updated = { ...snapshot, questions:snapshot.questions.map((item,i) => i === idx ? next : item) };
+    await tx.update(paper).set({content:updated,updatedAt:new Date()}).where(eq(paper.id,paperId));
+    await tx.insert(paperVersion).values({paperId,label:"Remade question "+number,content:updated,byUser:true});
+    return updated;
   });
-  if (usage.pence > 0) await recordCost(paperId, usage.pence);
-  return updated;
 }

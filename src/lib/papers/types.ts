@@ -16,6 +16,9 @@ export type PaperRequest = {
 };
 
 export type QuestionPart = {
+  originalText?: string;
+  topic?: string;
+  commandWord?: string;
   label: string;
   text: string;
   marks: number;
@@ -40,10 +43,13 @@ export type Question = {
   caseStudyIndex?: number;
 };
 
+export type DataTable = { caption: string; columns: string[]; rows: string[][] };
+
 export type CaseStudy = {
   title: string;
   body: string[];
-  data?: { caption: string; columns: string[]; rows: string[][] };
+  data?: DataTable;
+  tables?: DataTable[];
 };
 
 export type PaperContent = {
@@ -102,4 +108,19 @@ export function caseStudyFor(c: Pick<PaperContent, "caseStudies">, q: Question) 
   if (q.caseStudyIndex !== undefined) return q.caseStudyIndex;
   const text = [q.stem ?? "", ...q.parts.map((p) => p.text)].join(" ");
   return Math.max(0, c.caseStudies.findIndex((cs) => text.includes(cs.title)));
+}
+
+export function tablesFor(cs: { data?: DataTable | null; tables?: DataTable[] }) {
+  return cs.tables?.length ? cs.tables : cs.data ? [cs.data] : [];
+}
+
+export function printTables(cs: CaseStudy, columns = 5) {
+  return tablesFor(cs).flatMap((table) => {
+    if (table.columns.length <= columns) return [table];
+    return Array.from({ length: Math.ceil((table.columns.length - 1) / (columns - 1)) }, (_, i) => {
+      const start = 1 + i * (columns - 1);
+      const slice = (row: string[]) => [row[0], ...row.slice(start, start + columns - 1)];
+      return { caption: table.caption + " (" + (i + 1) + ")", columns: slice(table.columns), rows: table.rows.map(slice) };
+    });
+  });
 }

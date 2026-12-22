@@ -13,15 +13,23 @@ const A2_TARIFFS: Tariff[] = [
   { marks: 4, command: "Explain", pattern: "one term or effect, applied to the business", ao: { ao1: 2, ao2: 2, ao3: 0, ao4: 0 } },
   { marks: 6, command: "Explain", pattern: "two points, or the main issues, applied to the business", ao: { ao1: 3, ao2: 3, ao3: 0, ao4: 0 } },
   { marks: 9, command: "Analyse", pattern: "two or three outcomes, reasons or ways, with the number stated", ao: { ao1: 3, ao2: 3, ao3: 3, ao4: 0 } },
-  { marks: 15, command: "Evaluate", pattern: "one decision, source of finance or policy, ending in a judgement", ao: { ao1: 3, ao2: 4, ao3: 4, ao4: 4 } },
+  { marks: 15, command: "Evaluate", pattern: "a decision, funding choice or policy, weighing a specific advantage against a limitation before a judgement", ao: { ao1: 3, ao2: 4, ao3: 4, ao4: 4 } },
   { marks: 20, command: "Evaluate", pattern: "a strategy, model or external influence, with a supported judgement", ao: { ao1: 3, ao2: 4, ao3: 5, ao4: 8 } },
   { marks: 25, command: "Evaluate", pattern: "performance or a major decision, using the data given", ao: { ao1: 4, ao2: 6, ao3: 6, ao4: 9 } },
 ];
 
 export const CCEA_BUSINESS: ExamProfile = {
   qualification: "CCEA GCE Business Studies",
+  difficulty: {
+    AS: "Use familiar decisions about one business. A developed link from one fact to one operational consequence should usually be possible.",
+    A2: "Connect evidence across the source. Require strategic trade-offs, effects over time and consideration of a constraint or competing stakeholder when judging.",
+  },
+  names: ["Rillavern", "Bannowick", "Keldoran", "Brannivale", "Ternacraig", "Finnoweth", "Moylith", "Lurnevan", "Drumavell", "Clonareve", "Tullinor", "Verrowen"],
+  preferences: ["café","bakery","hotel","retail","tourism","technology","engineering","manufacturing","construction","healthcare","transport","charity","social enterprise","farm","services","factory","sports","textiles","sustainable","renewable energy","rural","family business","start-up","exporter","calculation","data table","percentages","decision trees","cash flow","break-even","payback","net present value","ratios","more challenging","harder","easier","short sentences","accessible language","extra practice","extended writing"],
+  calculationRules: "For Calculate use table cells in actual units. With inputs a,b use difference a-b, sum a+b, product a*b, ratio a/b, percentage 100*a/b, change 100*(b-a)/a or margin 100*(a-b)/a. For breakEven use fixed costs, selling price and variable cost per unit in order, with an exact whole result. For netPresentValue use initial cost then pairs of cash flow and discount factor. No other formula.",
+  communication: { AS: [18], A2: [15, 20, 25] },
   commandWords: [
-    { word: "State or Identify", use: "1 to 2 marks. Recall only. Use in quizzes, not in mock papers." },
+    { word: "State or Identify", use: "1 to 2 marks. Recall only. Use for quizzes and short retrieval tasks outside full mocks." },
     { word: "Explain", use: "2 to 6 marks. Show what something means or why it happens, then tie it to the business." },
     { word: "Calculate", use: "2 to 6 marks. Every figure needed is in the case study or its table. Ask for working and say how to round." },
     { word: "Analyse", use: "6 to 10 marks. Build chains of cause and effect. State how many points are wanted. Do not ask for a judgement." },
@@ -55,7 +63,7 @@ export const CCEA_BUSINESS: ExamProfile = {
         { caseStudy: 0, parts: [4, 8, 10, 18] },
         { caseStudy: 1, parts: [4, 8, 10, 18] },
       ],
-      variation: "When the topics suit it, one question may replace its [8] part with a Calculate [2] part followed by an Analyse [6] part, which gives it five parts.",
+      variation: "If suitable, one question may split [8] into Calculate [2] and Analyse [6], or [4] into two Explain [2] parts. Relabel in sequence. Assess written communication only in the final evaluated part of each question.",
       caseStudies: "Two separate businesses, one for each question.",
       mockCaseWords: "350 to 550 words each",
       figures: "Figures are light: percentages, percentage changes, productivity per worker and simple pay calculations.",
@@ -78,7 +86,7 @@ export const CCEA_BUSINESS: ExamProfile = {
         { caseStudy: 0, parts: [4, 8, 10, 18] },
         { caseStudy: 1, parts: [4, 8, 10, 18] },
       ],
-      variation: "When the topics suit it, one question may replace its [8] part with a Calculate [2] part followed by an Analyse [6] part, which gives it five parts.",
+      variation: "If suitable, one question may split [8] into Calculate [2] and Analyse [6], or [4] into two Explain [2] parts. Relabel in sequence. Assess written communication only in the final evaluated part of each question.",
       caseStudies: "Two separate businesses, one for each question.",
       mockCaseWords: "350 to 550 words each",
       figures: "Give the formula in the question when pupils must calculate a ratio. Break-even, contribution, margin of safety, elasticity, cash flow and budget figures suit this unit.",

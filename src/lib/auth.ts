@@ -3,9 +3,10 @@ import { APIError, betterAuth } from "better-auth";
 import { drizzleAdapter } from "better-auth/adapters/drizzle";
 import { nextCookies } from "better-auth/next-js";
 import { magicLink, organization } from "better-auth/plugins";
-import { sql } from "drizzle-orm";
+import { and, eq, inArray, sql } from "drizzle-orm";
 import { db, schema } from "@/lib/db";
-import { rateLimit } from "@/lib/db/auth-schema";
+import { operation, subscription, departmentSettings } from "@/lib/db/app-schema";
+import { rateLimit, invitation, member } from "@/lib/db/auth-schema";
 import { sendEmail } from "@/lib/email/send";
 import { inviteEmail, signInEmail } from "@/lib/email/templates";
 import { appUrl } from "@/lib/site";
@@ -43,7 +44,7 @@ export const auth = betterAuth({
   session: {
     expiresIn: 60 * 60 * 24 * 30,
     updateAge: 60 * 60 * 24,
-    cookieCache: { enabled: true, maxAge: 5 * 60 },
+    cookieCache: { enabled: false },
   },
   account: {
     accountLinking: { enabled: true, trustedProviders: ["google", "microsoft"] },
@@ -57,7 +58,24 @@ export const auth = betterAuth({
     },
   },
   user: {
-    deleteUser: { enabled: true },
+    deleteUser: {
+      enabled:true,
+      beforeDelete:async u => {
+        const [sub] = await db.select().from(subscription).where(and(eq(subscription.referenceType,"user"),eq(subscription.referenceId,u.id)));
+        if (sub && !["canceled","incomplete_expired"].includes(sub.status)) throw new APIError("BAD_REQUEST",{message:"End your subscription before deleting your account."});
+        const [owned] = await db.select().from(member).where(and(eq(member.userId,u.id),eq(member.role,"owner")));
+        if (owned) throw new APIError("BAD_REQUEST",{message:"Transfer ownership of your department before deleting your account."});
+      },
+      afterDelete:async u => {
+        await db.transaction(async tx => {
+          await tx.delete(subscription).where(and(eq(subscription.referenceType,"user"),eq(subscription.referenceId,u.id),inArray(subscription.status,["canceled","incomplete_expired"])));
+          await tx.delete(operation).where(inArray(operation.key,["checkout:user:"+u.id,"subscription:user:"+u.id]));
+          await tx.delete(rateLimit).where(eq(rateLimit.key,"magic-link:"+u.email.trim().toLowerCase()));
+          await tx.delete(invitation).where(eq(invitation.email,u.email.toLowerCase()));
+          await tx.update(departmentSettings).set({memberLimits:sql`${departmentSettings.memberLimits} - ${u.id}::text`}).where(sql`${departmentSettings.memberLimits} ? ${u.id}`);
+        });
+      },
+    },
   },
   socialProviders: {
     ...(googleOn

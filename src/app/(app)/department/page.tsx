@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { and, eq, gte, sql } from "drizzle-orm";
-import { cancelInvite, leaveDepartment, makeAdmin, removeTeacher } from "@/app/actions/department";
+import { cancelInvite, leaveDepartment, makeAdmin, removeTeacher, transferDepartment } from "@/app/actions/department";
 import { Button } from "@/components/ui/button";
 import { Panel, PageTitle, Pill } from "@/components/ui/panel";
 import { currentTerm } from "@/lib/credits";
@@ -76,6 +76,12 @@ export default async function Department() {
                   </td>
                   <td className="border-t border-line px-3 py-3 text-right tabular-nums">{usedBy.get(m.userId) ?? 0}</td>
                   <td className="border-t border-line px-5 py-3 text-right">
+                    {dept.role === "owner" && m.role === "admin" && user.id !== m.userId ? (
+                      <form action={transferDepartment.bind(null,m.id)}>
+                        <label className="text-sm"><input name="confirm" type="checkbox" required /> Make {m.name || m.email} head and keep me as admin</label>
+                        <Button type="submit" variant="ghost" size="sm">Transfer ownership</Button>
+                      </form>
+                    ) : null}
                     {admin && m.userId !== user.id && m.role === "member" ? (
                       <span className="flex justify-end gap-1">
                         <form action={makeAdmin.bind(null, m.id)}>

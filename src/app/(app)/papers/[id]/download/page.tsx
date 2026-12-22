@@ -10,7 +10,7 @@ export const metadata: Metadata = { title: "Download" };
 export default async function Download({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const { user, dept } = await requireTeacher();
-  const { paper: p } = await getPaperFor(id, user.id, dept?.org.id);
+  const { paper: p, owner } = await getPaperFor(id, user.id, dept?.org.id);
   return (
     <Panel as="section" className="mx-auto flex max-w-[640px] flex-col gap-5 p-7">
       <div className="flex items-start justify-between gap-3">
@@ -22,7 +22,7 @@ export default async function Download({ params }: { params: Promise<{ id: strin
           Back
         </ButtonLink>
       </div>
-      <DownloadOptions id={id} />
+      <DownloadOptions id={id} paperOnly={Boolean(!owner && p.hideMarkSchemeUntil && p.hideMarkSchemeUntil > new Date())} />
     </Panel>
   );
 }

@@ -9,6 +9,7 @@
     "lint": "eslint",
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
+    "evaluate": "tsx --require ./scripts/allow-server-only.ts scripts/evaluate.ts",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
     "sample:pdf": "tsx --require ./scripts/allow-server-only.ts scripts/render-sample.ts"

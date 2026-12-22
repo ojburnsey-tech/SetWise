@@ -72,23 +72,24 @@ export function demoPlan(req: PaperRequest, variantSeed = 0): Plan {
       topic: req.topics[i % req.topics.length],
       commandWord: COMMANDS[i % COMMANDS.length].word,
       caseStudyIndex: 0,
-      parts: p,
+      parts: p.map((part) => ({ ...part, topic: req.topics[i % req.topics.length], commandWord: COMMANDS[i % COMMANDS.length].word })),
     })),
   };
 }
 
 export function demoQuestion(plan: Plan, index: number, includeModel: boolean, twist = ""): GeneratedQuestion {
   const q = plan.outline[index];
-  const biz = plan.caseStudies[0]?.title ?? "the business";
+  const biz = plan.caseStudies[q.caseStudyIndex]?.title ?? "the business";
   const p = q.parts[0];
-  const word = q.commandWord;
+  const word = p.commandWord ?? q.commandWord ?? "Explain";
+  const topic = p.topic ?? q.topic ?? "";
   const texts: Record<string, string> = {
-    Explain: `Explain two ways ${q.topic.toLowerCase()} could affect ${biz}.`,
+    Explain: `Explain two ways ${topic.toLowerCase()} could affect ${biz}.`,
     Calculate: `Using the data, calculate ${biz}'s gross profit margin for this year. Show your working.`,
-    Analyse: `Analyse how ${q.topic.toLowerCase()} might help ${biz} launch its new product successfully.`,
-    Evaluate: `Evaluate whether ${biz} should prioritise ${q.topic.toLowerCase()} over cutting costs. Justify your answer.`,
+    Analyse: `Analyse how ${topic.toLowerCase()} might help ${biz} launch its new product successfully.`,
+    Evaluate: `Evaluate whether ${biz} should prioritise ${topic.toLowerCase()} over cutting costs. Justify your answer.`,
   };
-  const text = (texts[word] ?? `Discuss ${q.topic.toLowerCase()} at ${biz}.`) + twist;
+  const text = (texts[word] ?? `Discuss ${topic.toLowerCase()} at ${biz}.`) + twist;
   const extended = p.marks >= 8;
   return {
     stem: null,
@@ -97,10 +98,11 @@ export function demoQuestion(plan: Plan, index: number, includeModel: boolean, t
       {
         label: p.label,
         marks: p.marks,
+        calculation: null,
         guidance: word === "Calculate"
           ? ["Gross profit = 2,544 − 1,580 = £964,000 [1]", "Gross profit margin = 964 ÷ 2,544 × 100 [1]", "= 37.9% [2]", "Award full marks for the correct answer with no working."]
           : [
-              `Credit knowledge of ${q.topic.toLowerCase()}.`,
+              `Credit knowledge of ${topic.toLowerCase()}.`,
               `Answers must be applied to ${biz}, for example its growing sales or rising costs.`,
               extended ? "Reward balanced arguments and a justified conclusion." : "Award one mark for each valid point and one for developing it.",
             ],
@@ -116,7 +118,7 @@ export function demoQuestion(plan: Plan, index: number, includeModel: boolean, t
     modelAnswer: includeModel
       ? word === "Calculate"
         ? "Gross profit = £2,544,000 − £1,580,000 = £964,000. Gross profit margin = 964 ÷ 2,544 × 100 = 37.9%."
-        : `${biz} could use ${q.topic.toLowerCase()} to respond to its rising costs. Because sales grew by 6% while cost of sales grew by about 10%, the business needs to protect its margin. On balance, the best option depends on how quickly the new product can earn revenue.`
+        : `${biz} could use ${topic.toLowerCase()} to respond to its rising costs. Because sales grew by 6% while cost of sales grew by about 10%, the business needs to protect its margin. On balance, the best option depends on how quickly the new product can earn revenue.`
       : null,
   };
 }

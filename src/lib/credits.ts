@@ -1,7 +1,8 @@
 import "server-only";
-import { and, eq, gte, sql } from "drizzle-orm";
+import { and, desc, eq, gte, inArray, sql } from "drizzle-orm";
+import { member } from "@/lib/db/auth-schema";
 import { db, type DB } from "@/lib/db";
-import { creditEvent, departmentSettings, subscription } from "@/lib/db/app-schema";
+import { creditEvent, departmentSettings, paper, subscription } from "@/lib/db/app-schema";
 import { PLANS, type PlanName } from "@/lib/credits-plans";
 
 export { PLANS, type PlanName };
@@ -11,26 +12,38 @@ const FIVE_HOURS = 5 * 60 * 60 * 1000;
 type Tx = Parameters<Parameters<DB["transaction"]>[0]>[0];
 type Exec = DB | Tx;
 
+function londonDay(now: Date) {
+  const parts = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", year: "numeric", month: "numeric", day: "numeric" }).formatToParts(now);
+  const part = (key: string) => Number(parts.find(p => p.type === key)?.value);
+  return new Date(Date.UTC(part("year"), part("month") - 1, part("day")));
+}
+
+function midnight(day: Date) {
+  const offset = Number(new Intl.DateTimeFormat("en-GB", { timeZone:"Europe/London", hour:"2-digit", hourCycle:"h23" }).format(day));
+  return new Date(day.getTime() - offset * 3600000);
+}
+
+function monday(now: Date, days: number) {
+  const date = londonDay(now);
+  date.setUTCDate(date.getUTCDate() - (date.getUTCDay()+6)%7 + days);
+  return midnight(date);
+}
+
 export function weekStart(now = new Date()) {
-  const d = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()));
-  const day = (d.getUTCDay() + 6) % 7;
-  d.setUTCDate(d.getUTCDate() - day);
-  return d;
+  return monday(now,0);
 }
 
 export function nextWeekStart(now = new Date()) {
-  const d = weekStart(now);
-  d.setUTCDate(d.getUTCDate() + 7);
-  return d;
+  return monday(now,7);
 }
 
 export function currentTerm(now = new Date()) {
-  const y = now.getUTCFullYear();
-  const m = now.getUTCMonth();
-  if (m >= 8) return { start: new Date(Date.UTC(y, 8, 1)), end: new Date(Date.UTC(y, 11, 31)), name: "Autumn term" };
-  if (m <= 3 && !(m === 3 && now.getUTCDate() > 15))
-    return { start: new Date(Date.UTC(y, 0, 1)), end: new Date(Date.UTC(y, 3, 15)), name: "Spring term" };
-  return { start: new Date(Date.UTC(y, 3, 16)), end: new Date(Date.UTC(y, 7, 31)), name: "Summer term" };
+  const day = londonDay(now);
+  const year = day.getUTCFullYear();
+  const boundary = (month: number, date = 1) => midnight(new Date(Date.UTC(year,month,date)));
+  if (now >= boundary(8)) return { start:boundary(8),end:boundary(12),name:"Autumn term" };
+  if (now < boundary(3,16)) return { start:boundary(0),end:boundary(3,16),name:"Spring term" };
+  return { start:boundary(3,16),end:boundary(8),name:"Summer term" };
 }
 
 async function sumSince(where: ReturnType<typeof and>, exec: Exec = db) {
@@ -121,40 +134,63 @@ export type Spend = { userId: string; organizationId?: string | null; amount: nu
 export async function spend<T>(
   opts: Spend,
   create: (tx: Tx) => Promise<{ paperId?: string | null; result: T }>,
-): Promise<{ ok: true; result: T } | { ok: false; usage: Usage }> {
+): Promise<{ ok: true; result: T; chargeId: string } | { ok: false; usage: Usage; error?: string }> {
   return db.transaction(async (tx) => {
-    await tx.execute(sql`select pg_advisory_xact_lock(hashtext(${`credits:${opts.organizationId ?? opts.userId}`}))`);
+    await tx.execute(sql`select pg_advisory_xact_lock(hashtext(${"credits:" + opts.userId}))`);
+    if (opts.organizationId) await tx.execute(sql`select pg_advisory_xact_lock(hashtext(${"pool:" + opts.organizationId}))`);
     const usage = await getUsage(opts.userId, opts.organizationId, tx);
+    if (opts.organizationId && usage.plan === "school") {
+      const members = await tx.select({uid:member.userId}).from(member).where(eq(member.organizationId,opts.organizationId));
+      const [sub] = await tx.select().from(subscription).where(and(eq(subscription.referenceType,"organization"),eq(subscription.referenceId,opts.organizationId)));
+      if (!members.some(m=>m.uid===opts.userId) || !sub?.seats || members.length > sub.seats) {
+        return {ok:false as const,usage,error:"Your department needs to check its paid seats before using the shared pool."};
+      }
+    }
     if (usage.remaining < opts.amount) return { ok: false as const, usage };
+    if (opts.reason.startsWith("paper:") || opts.reason === "version-b") {
+      const active = await tx.select({ id:paper.id }).from(paper).where(and(eq(paper.userId,opts.userId),inArray(paper.status,["queued","generating"]))).limit(2);
+      if (active.length >= 2) return { ok:false as const, usage, error:"Two papers are in progress. Wait for one to finish." };
+    }
     const { paperId, result } = await create(tx);
-    await tx.insert(creditEvent).values({
+    const [event] = await tx.insert(creditEvent).values({
+      pending: opts.reason === "remake",
       userId: opts.userId,
       organizationId: opts.organizationId ?? null,
       paperId: paperId ?? null,
       amount: opts.amount,
       reason: opts.reason,
-    });
-    return { ok: true as const, result };
+    }).returning({id:creditEvent.id});
+    return { ok: true as const, result, chargeId:event.id };
   });
 }
 
-export async function charge(opts: { userId: string; organizationId?: string | null; paperId?: string; amount: number; reason: string }) {
-  await db.insert(creditEvent).values({
-    userId: opts.userId,
-    organizationId: opts.organizationId ?? null,
-    paperId: opts.paperId ?? null,
-    amount: opts.amount,
-    reason: opts.reason,
+export async function refund(opts: { userId:string; paperId?:string; chargeId?:string; amount:number; reason:string }, exec: Exec = db) {
+  const [event] = await exec.select().from(creditEvent).where(and(
+    eq(creditEvent.userId,opts.userId),
+    eq(creditEvent.amount,opts.amount),
+    opts.chargeId ? eq(creditEvent.id,opts.chargeId) : undefined,
+    opts.paperId ? eq(creditEvent.paperId,opts.paperId) : undefined,
+  )).orderBy(desc(creditEvent.createdAt)).limit(1);
+  if (!event || event.amount <= 0) return;
+  await exec.insert(creditEvent).values({
+    id:"refund:" + event.id, userId:event.userId, organizationId:event.organizationId, paperId:event.paperId,
+    createdAt:event.createdAt, amount:-event.amount, reason:opts.reason,
+  }).onConflictDoNothing({ target:creditEvent.id });
+}
+
+export async function recordCost(chargeId: string, pence: number) {
+  const units = Math.round(pence * 1_000_000);
+  const sum = sql`(coalesce(${creditEvent.costMicropence}, 0) + ${units}::int)`;
+  await db.update(creditEvent).set({
+    costMicropence: sum,
+    costPence: sql`round(${sum} / 1000000.0)::int`,
+  }).where(eq(creditEvent.id,chargeId));
+}
+
+export async function failRemake(chargeId:string) {
+  await db.transaction(async tx => {
+    const [event] = await tx.update(creditEvent).set({pending:false})
+      .where(and(eq(creditEvent.id,chargeId),eq(creditEvent.pending,true))).returning();
+    if (event) await refund({userId:event.userId,chargeId,amount:event.amount,reason:"refund:remake"},tx);
   });
-}
-
-export async function refund(opts: { userId: string; organizationId?: string | null; paperId?: string; amount: number; reason: string }) {
-  await charge({ ...opts, amount: -Math.abs(opts.amount) });
-}
-
-export async function recordCost(paperId: string, pence: number) {
-  await db
-    .update(creditEvent)
-    .set({ costPence: sql`coalesce(${creditEvent.costPence}, 0) + ${Math.round(pence)}` })
-    .where(and(eq(creditEvent.paperId, paperId), sql`${creditEvent.amount} > 0`));
 }

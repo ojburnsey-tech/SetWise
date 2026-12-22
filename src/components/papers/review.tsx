@@ -89,7 +89,7 @@ export function Review({
           {!q ? (
             <>
               <h2 className="m-0 text-[20px] font-[680] tracking-[-0.02em]">Check every question</h2>
-              <p className="m-0 text-text-2">Read the paper through before it goes out. Hover a question and choose Fix to remake it, report it or change its wording.</p>
+              <p className="m-0 text-text-2">Read the paper through before it goes out. Choose Fix on a question to remake it, report it or change its wording.</p>
             </>
           ) : (
             <>
@@ -167,6 +167,7 @@ export function Review({
               {tab === "report" ? (
                 <div className="flex flex-col gap-3">
                   <p className="m-0 text-sm text-text-2">Tell us what's wrong. A person reads every report.</p>
+                  <p className="m-0 text-sm">One free attempt per question, up to three an hour. Leave out pupil details.</p>
                   <div role="group" aria-label="What's wrong" className="flex flex-wrap gap-2">
                     {REASONS.map((r) => {
                       const on = reasons.has(r);

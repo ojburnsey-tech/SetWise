@@ -1,5 +1,6 @@
 "use server";
 
+import { checkAction } from "@/lib/action-input";
 import { revalidatePath } from "next/cache";
 import * as z from "zod/v4";
 import { db } from "@/lib/db";
@@ -18,6 +19,7 @@ const schema = z.object({
 
 export async function saveBranding(_: FormState, form: FormData): Promise<FormState> {
   const { user, dept } = await requireTeacher();
+  checkAction([], form);
   const p = schema.safeParse({
     schoolName: (form.get("schoolName") as string) || undefined,
     crestOnPapers: form.get("crestOnPapers") === "on",
@@ -30,7 +32,9 @@ export async function saveBranding(_: FormState, form: FormData): Promise<FormSt
   if (file instanceof File && file.size > 0) {
     if (file.size > MAX) return { error: "The crest must be under 300 KB. Try a smaller PNG." };
     if (!["image/png", "image/jpeg"].includes(file.type)) return { error: "Use a PNG or JPEG image for the crest." };
-    crest = `data:${file.type};base64,${Buffer.from(await file.arrayBuffer()).toString("base64")}`;
+    const bytes = Buffer.from(await file.arrayBuffer());
+    if (file.type === "image/png" ? bytes.subarray(0,8).toString("hex") !== "89504e470d0a1a0a" : bytes.subarray(0,3).toString("hex") !== "ffd8ff") return {error:"Choose a valid PNG or JPEG."};
+    crest = `data:${file.type};base64,${bytes.toString("base64")}`;
   }
   if (p.data.removeCrest) crest = null;
   const values = { schoolName: p.data.schoolName ?? null, crestOnPapers: p.data.crestOnPapers, headingColour: p.data.headingColour ?? null, ...(crest !== undefined ? { crest } : {}) };

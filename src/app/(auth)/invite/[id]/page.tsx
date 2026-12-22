@@ -35,9 +35,11 @@ async function Body({ params }: { params: Promise<{ id: string }> }) {
       </>
     );
   }
-  const settings = (await db.select().from(departmentSettings).where(eq(departmentSettings.organizationId, row.org.id)).limit(1))[0];
-  const expired = row.inv.status !== "pending" || row.inv.expiresAt < new Date();
   const s = await getSession();
+  if (!s) return <ButtonLink href={`/sign-in?next=${encodeURIComponent(`/invite/${id}`)}`} size="lg">Sign in with the invited address</ButtonLink>;
+  if (s.user.email.toLowerCase() !== row.inv.email.toLowerCase()) return <Notice>Sign in with the address that received this invite.</Notice>;
+  const settings = (await db.select().from(departmentSettings).where(eq(departmentSettings.organizationId, row.org.id)).limit(1))[0];
+  const expired = row.inv.status !== "pending" || row.inv.expiresAt <= new Date();
   const inviter = row.inviter.name || row.inviter.email;
   const heading = (
     <>
@@ -63,33 +65,6 @@ async function Body({ params }: { params: Promise<{ id: string }> }) {
       <li>✓ Your own papers stay yours unless you share them.</li>
     </ul>
   );
-  if (!s) {
-    return (
-      <>
-        {heading}
-        {perks}
-        <p className="m-0 text-sm text-text-2">
-          Sign in with <strong>{row.inv.email}</strong>, the email the invite went to.
-        </p>
-        <ButtonLink href={`/sign-in?next=${encodeURIComponent(`/invite/${id}`)}`} size="lg">
-          Sign in to join
-        </ButtonLink>
-      </>
-    );
-  }
-  if (s.user.email.toLowerCase() !== row.inv.email.toLowerCase()) {
-    return (
-      <>
-        {heading}
-        <Notice>
-          This invite is for {row.inv.email}, but you're signed in as {s.user.email}. Sign out, then sign in with the invited email.
-        </Notice>
-        <ButtonLink href="/settings" variant="outline">
-          Go to settings to sign out
-        </ButtonLink>
-      </>
-    );
-  }
   const already = await getDepartment(s.user.id);
   if (already) {
     return (
@@ -115,7 +90,7 @@ async function Body({ params }: { params: Promise<{ id: string }> }) {
     <>
       {heading}
       {perks}
-      {plan.plan === "pro" ? <Notice tone="info">You're on Pro. Joining moves your papers in with you. Cancel Pro from Plans so you don't pay twice.</Notice> : null}
+      {plan.plan === "pro" ? <Notice tone="info">You're on Pro. Joining keeps your existing papers private from the new team. Check your personal subscription in Plans.</Notice> : null}
       <form action={acceptInvite.bind(null, id)}>
         <Button type="submit" size="lg" className="w-full">
           Join {row.org.name}

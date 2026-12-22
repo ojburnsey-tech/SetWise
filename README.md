@@ -6,7 +6,7 @@ Class tests that look like the real exam. Setwise writes original CCEA-style cla
 
 - **Sign in** with an email link, Google or Microsoft. New teachers go through a two-step onboarding.
 - **Classes**: year group, level, pupil count and topics covered, with no pupil names. Tick topics as you teach them. New school year: move classes up or archive them.
-- **Making papers** with Claude: honest progress (planning, each question, mark scheme, checking), then review. Remake one question easier, harder or reworded, edit wording, report a problem (remade free), version history, and Version B papers.
+- **Making papers** with Claude: honest progress (planning, each question, mark scheme, checking), then review. Remake one question easier, harder or reworded, edit wording, report a problem (one free attempt per question, up to three an hour), version history, and Version B papers.
 - **Mark schemes** with levels for extended answers, plus optional model answers.
 - **Downloads**: exam-style PDF and editable Word files, for the paper, the mark scheme or both, with an enlarged copy for access arrangements.
 - **Templates**: 32 slots with Minimal built in, plus your own (fonts and colours).
@@ -46,7 +46,7 @@ npm run dev
 Open http://localhost:3000. With no other settings:
 
 - **Database**: PGlite stores data in `.data/pglite`, and migrations run on start.
-- **Email**: nothing is sent. Sign-in links are printed in the terminal and shown on the "Check your email" page.
+- **Email**: nothing is sent. Sign-in links are shown on the "Check your email" page.
 - **AI**: with the dummy key, Setwise runs in **demo mode**. It writes realistic sample papers, without calling Claude, so you can try every screen. Each paper is labelled as a demo.
 - **Google, Microsoft and Stripe**: their buttons are hidden or disabled until you add keys.
 
@@ -63,6 +63,8 @@ Copy `.env.example` to `.env.local` and fill in what you need.
 | `DATABASE_URL` | A Postgres connection string. Leave it empty locally to use PGlite. Production needs it. |
 | `ANTHROPIC_API_KEY` | A real key turns off demo mode. |
 | `ANTHROPIC_MODEL` | Defaults to `claude-sonnet-5-5` |
+| `AI_DISABLED`, `AI_DAILY_LIMIT_PENCE` | Set the first to `1` to stop provider calls. Estimated daily spend defaults to £10, resetting at London midnight. |
+| `AI_INPUT_USD_PER_MILLION`, `AI_OUTPUT_USD_PER_MILLION` | Supply both rates for model overrides. Review cache multipliers too. |
 | `RESEND_API_KEY`, `EMAIL_FROM` | Real emails. The sending domain must be verified in Resend. |
 | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` | Google sign-in and Google Classroom |
 | `MICROSOFT_CLIENT_ID`, `MICROSOFT_CLIENT_SECRET`, `MICROSOFT_TENANT_ID` | Microsoft sign-in (`common` allows any school) |
@@ -70,7 +72,7 @@ Copy `.env.example` to `.env.local` and fill in what you need.
 | `ADMIN_EMAILS` | Comma-separated emails that can open `/admin` |
 | `NEXT_PUBLIC_SENTRY_DSN` | Error reports to Sentry. Leave blank to turn them off |
 | `NEXT_PUBLIC_PLAUSIBLE_DOMAIN`, `NEXT_PUBLIC_PLAUSIBLE_HOST` | Cookie-free analytics with Plausible, so no cookie banner is needed. The host defaults to `https://plausible.io` |
-| `CRON_SECRET` | A long random string. Vercel sends it to `/api/cron/stalled`, which returns credits for papers that stopped part-way |
+| `CRON_SECRET` | A long random string. Vercel sends it to `/api/cron/stalled`, which recovers interrupted work and releases failed charges |
 
 ### Google (sign-in and Classroom)
 
@@ -98,7 +100,7 @@ Vercel is the simplest option, but any Node host works.
 1. Create a Postgres database (Neon has a free tier) and set `DATABASE_URL`.
 2. Run the migrations against it: `DATABASE_URL=... npm run db:migrate`.
 3. Import the repo into Vercel and add the settings above.
-4. Make sure function timeouts allow 300 seconds. Paper writing runs after the response and can take up to two minutes.
+4. Make sure function timeouts allow 300 seconds. Each worker limits provider time to 270 seconds. Test this on staging.
 5. Set `CRON_SECRET`. `vercel.json` runs the stalled-paper sweep once a day, which works on the Hobby plan. On Pro, change the schedule to every 10 minutes.
 
 ## Database changes
@@ -111,6 +113,10 @@ npm run db:migrate
 ```
 
 Locally, PGlite applies new migrations when the server starts.
+
+## Paper writing
+
+Read the [research](docs/assessment-evidence.md), [rendered requests](docs/prompt-preview.md), [comparison and score sheet](docs/evaluation.md) and [risk review](docs/hardening.md). Run `npm run evaluate` for the offline pairs. The live comparison needs separate approval.
 
 ## Checks
 
@@ -125,7 +131,7 @@ npm run build
 
 - **Legal**: have a solicitor review the privacy notice and terms. Placeholders are marked in square brackets. Check the cancel flow against the UK subscription rules once the final guidance is out.
 - **Claims to confirm**: that papers aren't used to train AI (true of the Anthropic API by default), the School price, and VAT registration.
-- **Background jobs**: paper writing uses `after()`, which is best-effort. A paper that stops part-way is marked as failed after 4 minutes and its credits are returned, either when its page checks progress or when the daily sweep runs. At scale, move generation to a durable queue.
+- **Background jobs** use the Postgres paper row as a queue. Keep the authenticated recovery schedule enabled. See [operations and restore](docs/recovery.md) for worker leases, retries, backups and rollout.
 - **Google verification**: needed for the Classroom scopes, as above.
 - **Email deliverability**: verify your domain in Resend. School filters hold mail from new senders.
 

@@ -1,3 +1,4 @@
+import { tablesFor } from "@/lib/papers/types";
 import type { PaperContent, Question } from "@/lib/papers/types";
 
 type Branding = { schoolName?: string | null; crest?: string | null; crestOnPapers?: boolean } | null;
@@ -8,7 +9,7 @@ export function PaperHeader({ c, levelLabel, branding, heading }: { c: PaperCont
     <div>
       <div className="flex items-start justify-between gap-4">
         <div>
-          <p className="m-0 text-[11px] tracking-[0.06em]">{`${levelLabel} BUSINESS STUDIES`}</p>
+          <p className="m-0 text-[11px] tracking-[0.06em]">{levelLabel.toUpperCase()}</p>
           <p className="m-0 mt-1 text-[15px] font-bold">{c.unitLabel}</p>
           <p className="m-0 mt-1 text-[22px] leading-tight font-bold">{heading ?? c.title}</p>
           <p className="m-0 mt-1 text-[13px]">
@@ -34,13 +35,13 @@ export function CaseStudies({ c }: { c: PaperContent }) {
               {p}
             </p>
           ))}
-          {cs.data ? (
-            <figure className="m-0 mt-3">
-              <figcaption className="text-[13px] font-bold">{cs.data.caption}</figcaption>
+          {tablesFor(cs).map((table, index) => (
+            <figure key={index} tabIndex={0} aria-label={table.caption} className="m-0 mt-3 overflow-x-auto">
+              <figcaption className="text-[13px] font-bold">{table.caption}</figcaption>
               <table className="mt-1 w-full border-collapse text-[13px]">
                 <thead>
                   <tr>
-                    {cs.data.columns.map((h, k) => (
+                    {table.columns.map((h, k) => (
                       <th key={k} scope="col" className="border border-[#111] px-2 py-1 text-left">
                         {h || <span className="sr-only">Item</span>}
                       </th>
@@ -48,7 +49,7 @@ export function CaseStudies({ c }: { c: PaperContent }) {
                   </tr>
                 </thead>
                 <tbody>
-                  {cs.data.rows.map((r, k) => (
+                  {table.rows.map((r, k) => (
                     <tr key={k}>
                       {r.map((cell, m) => (
                         <td key={m} className="border border-[#111] px-2 py-1">
@@ -60,7 +61,7 @@ export function CaseStudies({ c }: { c: PaperContent }) {
                 </tbody>
               </table>
             </figure>
-          ) : null}
+          ))}
         </section>
       ))}
     </>

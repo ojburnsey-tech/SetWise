@@ -86,6 +86,9 @@ export const paper = pgTable(
     title: text("title").notNull(),
     kind: text("kind").notNull(),
     status: text("status").notNull().default("queued"),
+    workerId: text("worker_id"),
+    attempts: integer("attempts").notNull().default(0),
+    versionOptions: jsonb("version_options").$type<{ newBusiness: boolean; newProducts: boolean; newFigures: boolean }>(),
     request: jsonb("request").$type<PaperRequest>().notNull(),
     content: jsonb("content").$type<PaperContent>(),
     progress: jsonb("progress").$type<ProgressState>(),
@@ -142,6 +145,8 @@ export const creditEvent = pgTable(
     amount: integer("amount").notNull(),
     reason: text("reason").notNull(),
     costPence: integer("cost_pence"),
+    costMicropence: integer("cost_micropence"),
+    pending: boolean("pending").notNull().default(false),
     createdAt: created(),
   },
   (t) => [
@@ -149,6 +154,16 @@ export const creditEvent = pgTable(
     index("credit_event_org_time_idx").on(t.organizationId, t.createdAt),
   ],
 );
+
+export const operation = pgTable("operation", {
+  key: text("key").primaryKey(),
+  userId: text("user_id").references(() => user.id, { onDelete: "cascade" }),
+  state: text("state").notNull(),
+  externalId: text("external_id"),
+  units: integer("units").notNull().default(0),
+  createdAt: created(),
+  expiresAt: timestamp("expires_at"),
+});
 
 export const subscription = pgTable(
   "subscription",
