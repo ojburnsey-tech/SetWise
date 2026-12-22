@@ -48,14 +48,14 @@ export async function sendReview(id: string, version: string, _: StudioState, fo
   redirect("/department/reviews/" + review);
 }
 
-export async function recordReview(id: string, version: string, round: number, _: StudioState, form: FormData): Promise<StudioState> {
+export async function recordReview(id: string, version: string, round: number, audience:"review" | "team", _: StudioState, form: FormData): Promise<StudioState> {
   const actor = await teacher();
   checkAction([id,version], form);
   const action = form.get("action");
   if (action !== "comment" && action !== "approve" && action !== "changes") return { error:"Choose a review action." };
   try {
     await reviewAction(actor,{
-      reviewId:id, round, version, token:String(form.get("token")), action,
+      reviewId:id, round, version, audience, token:String(form.get("token")), action,
       question:form.get("question") ? Number(form.get("question")) : undefined, text:String(form.get("text") ?? ""),
     });
   } catch (e) {

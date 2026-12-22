@@ -4,6 +4,9 @@ import { SAMPLE_PAPER } from "@/lib/sample-paper";
 
 vi.hoisted(async () => { (await import("./studio-db")).isolatedDatabase(); });
 vi.mock("server-only", () => ({}));
+const session = vi.hoisted(() => ({ current: vi.fn(), department: vi.fn() }));
+vi.mock("@/lib/session", () => ({ getSession: session.current, getDepartment: session.department }));
+const { GET } = await import("@/app/api/reviews/[id]/file/route");
 const { db, dbReady } = await import("@/lib/db");
 const { user, organization, member } = await import("@/lib/db/auth-schema");
 const { creditEvent, paper } = await import("@/lib/db/app-schema");
@@ -23,7 +26,7 @@ let paperId: string;
 let version: string;
 let reviewId: string;
 const submit = () => ({ paperId, folderId, version, token: token() });
-const decision = () => ({ reviewId, round: 1, version, action: "approve" as const, token: token(), text: "" });
+const decision = () => ({ reviewId, round: 1, version, audience:"review" as const, action: "approve" as const, token: token(), text: "" });
 
 beforeAll(async () => {
   await dbReady();
@@ -108,7 +111,7 @@ it("keeps reviewer comments private, checks question numbers and requires a reas
   await reviewAction(head,{ ...decision(),round:2 });
   expect((await reviewDetail(peer,reviewId))?.comments).toEqual([]);
   expect((await reviewDetail(author,reviewId))?.comments).toHaveLength(2);
-  await reviewAction(peer,{ ...decision(),round:2,action:"comment",text:"Good mix of tasks." });
+  await reviewAction(peer,{ ...decision(),round:2,action:"comment",audience:"team",text:"Good mix of tasks." });
   expect((await reviewDetail(head,reviewId))?.comments).toHaveLength(3);
 });
 
@@ -139,7 +142,7 @@ it("honours a live answer hold including comments, model answers and reviewer ac
     expect(detail?.content?.questions[0].markScheme).toEqual([]);
     expect(JSON.stringify(detail)).not.toMatch(/solution|Private/);
     expect(detail?.comments).toHaveLength(0);
-    await expect(reviewAction(a,{ ...decision(),action:"comment",text:"Solution" })).rejects.toThrow();
+    await expect(reviewAction(a,{ ...decision(),action:"comment",audience:"team",text:"Solution" })).rejects.toThrow();
   }
 });
 
@@ -171,4 +174,53 @@ it("removes access when a member or the author leaves the department", async () 
   expect(await reviewDetail(peer,reviewId)).toBeNull();
   expect((await departmentFolders(head)).items.some(r => r.id === reviewId)).toBe(false);
   await db.update(member).set({ organizationId:org }).where(eq(member.userId,author.userId));
+});
+
+it("does not turn a private note into a team post if another admin approved while typing", async () => {
+  const note = { ...decision(), action:"comment" as const, text:"Reviewers only.", audience:"review" as const };
+  await reviewAction(head,decision());
+  await expect(reviewAction(reviewer,note)).rejects.toThrow();
+  expect(JSON.stringify(await reviewDetail(peer,reviewId))).not.toContain("Reviewers only.");
+});
+
+it("enforces approval, revision, answer holds and withdrawal at the file endpoint", async () => {
+  const fetchFile = (what: string, v = version) => GET(new Request("http://localhost/api/reviews/" + reviewId + "/file?format=docx&what=" + what + "&round=1&v=" + v), {
+    params:Promise.resolve({ id:reviewId }),
+  });
+  session.current.mockResolvedValue(null);
+  expect((await fetchFile("paper")).status).toBe(401);
+  session.current.mockResolvedValue({ user:{ id:peer.userId } });
+  session.department.mockResolvedValue({ org:{ id:org } });
+  expect((await fetchFile("paper")).status).toBe(404);
+  await reviewAction(head,decision());
+  expect((await fetchFile("paper","stale")).status).toBe(409);
+  const answers = await fetchFile("markscheme");
+  expect(answers.status).toBe(200);
+  expect(answers.headers.get("cache-control")).toContain("no-store");
+  const { strFromU8, unzipSync } = await import("fflate");
+  const xml = async (response: Response) => strFromU8(unzipSync(new Uint8Array(await response.arrayBuffer()))["word/document.xml"]);
+  expect(await xml(answers)).toContain("Private solution");
+  await db.update(paper).set({ hideMarkSchemeUntil:new Date(Date.now()+86400000) }).where(eq(paper.id,paperId));
+  expect((await fetchFile("markscheme")).status).toBe(404);
+  expect(await xml(await fetchFile("both"))).not.toMatch(/Private solution|Private earlier wording/);
+  await db.update(paper).set({ title:"Private" }).where(eq(paper.id,paperId));
+  expect((await fetchFile("paper")).status).toBe(404);
+  await withdrawReview(author,paperId,reviewId);
+  expect((await fetchFile("paper")).status).toBe(404);
+},30000);
+
+it("exports the teacher’s own bank, decisions and comments without a colleague’s notes", async () => {
+  const { studioArchive } = await import("@/lib/studio/archive");
+  await reviewAction(head,{ ...decision(),action:"comment",text:"Reviewer’s note." });
+  await reviewAction(author,{ ...decision(),action:"comment",text:"Author’s note." });
+  await reviewAction(head,decision());
+  const record = await studioArchive(author.userId);
+  expect(record.submissions.some(r => r.id === reviewId)).toBe(true);
+  expect(JSON.stringify(record)).toContain("Author’s note.");
+  expect(JSON.stringify(record)).not.toContain("Reviewer’s note.");
+  const decisions = await studioArchive(head.userId);
+  expect(decisions.decisions.some(r => r.id === reviewId)).toBe(true);
+  expect(JSON.stringify(decisions)).not.toContain("Author’s note.");
+  const empty = await studioArchive(stranger.userId);
+  expect(empty).toEqual({ bank:[], submissions:[], comments:[], decisions:[] });
 });

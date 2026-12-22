@@ -1,6 +1,6 @@
 "use client";
 
-import { useActionState } from "react";
+import { useActionState, useState } from "react";
 import { addFolder, recordReview, sendReview, takeBack } from "@/app/actions/reviews";
 import { Button } from "@/components/ui/button";
 import { Field, Input, inputClass, Notice, Textarea } from "@/components/ui/field";
@@ -57,18 +57,20 @@ export function Withdraw({ id, reviewId }: { id:string; reviewId:string }) {
 type Reply = { id:string; version:string; round:number; questions:number[]; canDecide:boolean; approved:boolean; token:string };
 
 export function ReviewForm({ id,version,round,questions,canDecide,approved,token }: Reply) {
-  const [state,action,busy] = useActionState(recordReview.bind(null,id,version,round),undefined);
+  const [state,action,busy] = useActionState(recordReview.bind(null,id,version,round,approved ? "team" : "review"),undefined);
+  const [text, setText] = useState("");
+  const [question, setQuestion] = useState("");
   return (
     <form action={action} className="space-y-4">
       <input type="hidden" name="token" value={token} />
       <Field label="Comment on" htmlFor="comment-on">
-        <select name="question" id="comment-on" className={inputClass}>
+        <select name="question" id="comment-on" value={question} onChange={e => setQuestion(e.target.value)} className={inputClass}>
           <option value="">Whole paper</option>
           {questions.map(n => <option value={n} key={n}>Question {n}</option>)}
         </select>
       </Field>
       <Field label="Comment" htmlFor="comment">
-        <Textarea name="text" id="comment" rows={3} maxLength={600} aria-describedby="comment-help" />
+        <Textarea name="text" id="comment" value={text} onChange={e => setText(e.target.value)} rows={3} maxLength={600} aria-describedby="comment-help" />
       </Field>
       <p id="comment-help" className="text-sm text-text-2">
         {approved ? "Everyone in the department can read new comments." : "Only the author, head and admins can read review comments."} Discuss the paper only. Leave out pupil names, work and marks.

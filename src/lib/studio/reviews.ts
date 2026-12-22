@@ -21,7 +21,7 @@ const folder = z.object({ token, name: z.string().trim().min(2).max(70).transfor
 const submission = z.object({ token, version, paperId: recordId, folderId: recordId });
 const response = z.object({
   token, version, reviewId: recordId, round: z.number().int().positive(),
-  action: z.enum(["approve", "changes", "comment"]),
+  action: z.enum(["approve", "changes", "comment"]), audience: z.enum(["review", "team"]),
   question: z.number().int().positive().optional(), text: z.string().trim().max(600),
 });
 
@@ -223,6 +223,9 @@ export async function reviewAction(actor: TeamActor, input: z.infer<typeof respo
     const found = await scopedReview(tx,actor,data.reviewId,true);
     if (!found || found.rights.hidden || found.rights.state === "edited" || found.item.revision !== data.version ||
       found.item.round !== data.round || (data.action !== "comment" && !found.rights.canDecide)) denied();
+    if ((data.audience === "team") !== (found.item.state === "approved")) {
+      throw new StudioError("The comment audience changed. Copy your note before refreshing and check who can see it.");
+    }
     if (data.action !== "approve" && !data.text) throw new StudioError("Write a short comment about the paper first.");
     if (data.question && !found.content.questions.some(q => q.number === data.question)) denied();
     if (data.text) {
