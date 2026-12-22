@@ -3,6 +3,9 @@ import Anthropic from "@anthropic-ai/sdk";
 import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod";
 import type * as z from "zod/v4";
 
+import { WriterError } from "./writer-error";
+export { WriterError };
+
 export function isDemoMode() {
   const key = process.env.ANTHROPIC_API_KEY ?? "";
   return !key || key.includes("dummy") || key.includes("replace-me");
@@ -17,22 +20,6 @@ let client: Anthropic | null = null;
 function anthropic() {
   if (!client) client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY, maxRetries: 0, timeout: 80_000 });
   return client;
-}
-
-const messages = {
-  refusal: "The writer declined this request. Try different wording.",
-  truncated: "The response was too long. Try a shorter paper.",
-  schema: "The writer sent an incomplete answer. Please try again.",
-  rate: "The writer is busy. Try again in a few minutes.",
-  timeout: "Writing took too long. Try a shorter paper.",
-  unavailable: "The writer is unavailable. Try again later.",
-  limit: "Paper writing is paused. Try again later.",
-};
-
-export class WriterError extends Error {
-  constructor(readonly kind: keyof typeof messages) {
-    super(messages[kind]);
-  }
 }
 
 export type Usage = {
@@ -64,7 +51,10 @@ export async function structured<T extends z.ZodType>(schema: T, system: string,
     if (deadline - Date.now() < 2000) throw new WriterError("timeout");
     const settle = await usage.reserve?.(upper);
     const timeout = Math.min(80_000,deadline - Date.now());
-    if (timeout <= 0) throw new WriterError("timeout");
+    if (timeout < 2000 || process.env.AI_DISABLED === "1") {
+      await settle?.(0);
+      throw new WriterError(timeout < 2000 ? "timeout" : "limit");
+    }
     const res = await anthropic().messages.create({
       model: model(),
       max_tokens: maxTokens,
@@ -89,6 +79,7 @@ export async function structured<T extends z.ZodType>(schema: T, system: string,
     const bill = cost(input,u.output_tokens ?? 0);
     usage.pence += bill;
     await settle?.(bill);
+    if (Date.now() >= deadline) throw new WriterError("timeout");
     if (res.stop_reason === "refusal") throw new WriterError("refusal");
     if (res.stop_reason === "max_tokens" || res.stop_reason === "model_context_window_exceeded") throw new WriterError("truncated");
     if (res.stop_reason !== "end_turn") throw new WriterError("schema");
@@ -96,7 +87,7 @@ export async function structured<T extends z.ZodType>(schema: T, system: string,
       const raw = res.content.filter(b => b.type === "text").map(b => b.text).join("");
       return schema.parse(JSON.parse(raw));
     } catch {
-      throw new WriterError("schema");
+      throw new WriterError("schema", true);
     }
   }
 }

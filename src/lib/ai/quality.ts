@@ -1,4 +1,5 @@
 import { getUnit } from "@/lib/curriculum";
+import { WriterError } from "./writer-error";
 import { validCalculation } from "./arithmetic";
 import { tablesFor, type PaperContent, type PaperRequest } from "@/lib/papers/types";
 import { getProfile, getUnitProfile, levelBands, usesLevels } from "./profiles";
@@ -195,9 +196,15 @@ export function questionIssues(req: PaperRequest, plan: Plan, index: number, g: 
 export class QualityError extends Error {}
 
 export async function checked<T>(write: (suffix: string) => Promise<T>, check: (value: T) => string[], budget: { repairs: number }) {
-  const first = await write("");
-  const issues = check(first);
-  if (!issues.length) return first;
+  let issues: string[];
+  try {
+    const first = await write("");
+    issues = check(first);
+    if (!issues.length) return first;
+  } catch (error) {
+    if (!(error instanceof WriterError) || !error.malformed) throw error;
+    issues = ["The completed answer did not match the required structure. Supply every field exactly as requested."];
+  }
   if (budget.repairs < 1) throw new QualityError("Checks failed");
   budget.repairs--;
   const second = await write("\nReturn a complete replacement. Correct these faults: " + issues.join(". "));
