@@ -1,0 +1,100 @@
+import { eq } from "drizzle-orm";
+import { beforeAll, beforeEach, expect, it, vi } from "vitest";
+import type { PaperRequest } from "@/lib/papers/types";
+import { SAMPLE_PAPER } from "@/lib/sample-paper";
+
+vi.hoisted(async () => { (await import("./studio-db")).isolatedDatabase(); });
+const writer = vi.hoisted(() => ({ create: vi.fn() }));
+vi.mock("server-only", () => ({}));
+vi.mock("@anthropic-ai/sdk", () => ({ default: class { messages = { create: writer.create }; } }));
+
+const { db, dbReady } = await import("@/lib/db");
+const { user } = await import("@/lib/db/auth-schema");
+const { paper, paperVersion, creditEvent } = await import("@/lib/db/app-schema");
+const { saveQuestions, bankList } = await import("@/lib/studio/bank");
+const { digest } = await import("@/lib/studio/papers");
+const { swapSaved, changeQuestion, requestForContent } = await import("@/lib/studio/change");
+const teacher = crypto.randomUUID();
+const other = crypto.randomUUID();
+const req: PaperRequest = { board: "CCEA", unit: "AS 1", level: "AS", subject: "ccea-business", topics: ["Motivation"], minutes: 45, marks: 12, kind: "class-test", includeModelAnswers: true };
+const content = structuredClone(SAMPLE_PAPER);
+content.totalMarks = 12;
+content.questions = content.questions[0].parts.slice(0,2).map((part, i) => ({
+  number: i+1, topic: "Motivation", caseStudyIndex: 0, commandWord: "Explain", parts: [{ ...part, label: "(a)", topic: "Motivation" }],
+  markScheme: [{ ...SAMPLE_PAPER.questions[0].markScheme[i], label: "(a)" }], modelAnswer: "Answer " + i,
+}));
+const source = { userId: teacher, status: "ready", kind: req.kind, title: "Test", request: req, content, demo: true };
+let saved: string;
+let id: string;
+let version: string;
+
+beforeAll(async () => {
+  await dbReady();
+  for (const uid of [teacher, other]) await db.insert(user).values({ id: uid, name: "Teacher", email: uid + "@example.invalid" });
+  const from = structuredClone(source);
+  const q = from.content.questions[0];
+  q.parts[0].text = "Explain how delegation could affect motivation at the bakery.";
+  q.parts[0].marks = 6;
+  q.markScheme[0].marks = 6;
+  q.modelAnswer = "New answer";
+  const [origin] = await db.insert(paper).values(from).returning();
+  await saveQuestions(teacher, origin.id, [1], "swap");
+  saved = (await bankList(teacher))[0].id;
+}, 30000);
+
+beforeEach(async () => {
+  writer.create.mockReset();
+  process.env.ANTHROPIC_API_KEY = "dummy";
+  const [row] = await db.insert(paper).values(source).returning();
+  id = row.id;
+  version = digest(row.content);
+});
+
+const fresh = async () => (await db.select().from(paper).where(eq(paper.id, id)))[0];
+const entries = async () => db.select().from(creditEvent).where(eq(creditEvent.paperId,id));
+const choice = () => ({ id, number: 1, version, token: crypto.randomUUID(), topic: "Quality management", marks: 8 });
+
+it("swaps exactly one question and recalculates request and history totals", async () => {
+  const data = { ...choice(), saved };
+  await expect(swapSaved(other, data)).rejects.toThrow();
+  await Promise.all([0,1].map(() => swapSaved(teacher, data)));
+  const updated = await fresh();
+  expect(updated.request.marks).toBe(14);
+  expect(updated.content?.totalMarks).toBe(14);
+  expect(updated.content?.questions[0].modelAnswer).toBe("New answer");
+  expect(updated.content?.questions[1]).toEqual(content.questions[1]);
+  expect(await db.select().from(paperVersion).where(eq(paperVersion.paperId, id))).toHaveLength(1);
+  expect(await entries()).toEqual([]);
+  await expect(swapSaved(teacher, { ...choice(), saved })).rejects.toThrow();
+  expect(requestForContent(updated.request, content)).toMatchObject({ marks: 12, topics: ["Motivation"] });
+});
+
+it("protects permissions, stale forms and unsupported tariffs before spending", async () => {
+  await expect(changeQuestion(other, null, choice())).rejects.toThrow();
+  for (const bad of [{ topic: "Outside unit" }, { marks: 101 }, { version: "obsolete" }, { number: 9 }]) {
+    await expect(changeQuestion(teacher, null, { ...choice(), ...bad })).rejects.toThrow();
+  }
+  expect(await entries()).toEqual([]);
+});
+
+it("makes one checked replacement under simultaneous retries and preserves the other question", async () => {
+  const data = choice();
+  const attempts = await Promise.allSettled([0,1].map(() => changeQuestion(teacher, null, data)));
+  expect(attempts.some(r => r.status === "fulfilled")).toBe(true);
+  const updated = await fresh();
+  expect(updated.request).toMatchObject({ marks: 16, topics: [data.topic, "Motivation"] });
+  expect(updated.content?.totalMarks).toBe(16);
+  expect(updated.content?.questions[1]).toEqual(content.questions[1]);
+  expect(updated.content?.questions[0].parts[0]).toMatchObject({ marks: 8, commandWord: "Analyse", topic: data.topic });
+  expect(updated.content?.questions[0].markScheme[0].levels).toHaveLength(3);
+  expect((await entries()).map(e => [e.amount,e.pending])).toEqual([[1,false]]);
+});
+
+it("returns the debit on two malformed writer results without changing the paper", async () => {
+  process.env.ANTHROPIC_API_KEY = "stub";
+  writer.create.mockResolvedValue({ stop_reason: "end_turn", usage: { input_tokens: 5, output_tokens: 5 }, content: [{ type: "text", text: JSON.stringify({ stem: null, parts: [], markScheme: [], modelAnswer: null }) }] });
+  await expect(changeQuestion(teacher, null, choice())).rejects.toThrow();
+  expect(writer.create).toHaveBeenCalledTimes(2);
+  expect((await entries()).map(e => e.amount).sort()).toEqual([-1,1]);
+  expect((await fresh()).content).toEqual(content);
+});
