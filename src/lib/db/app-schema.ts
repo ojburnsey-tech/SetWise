@@ -1,4 +1,4 @@
-import { relations } from "drizzle-orm";
+import { relations, sql } from "drizzle-orm";
 import {
   boolean,
   index,
@@ -9,7 +9,7 @@ import {
   timestamp,
   uniqueIndex,
 } from "drizzle-orm/pg-core";
-import { organization, user } from "./auth-schema";
+import { member, organization, user } from "./auth-schema";
 import type { PaperContent, PaperRequest, ProgressState } from "@/lib/papers/types";
 
 const id = () =>
@@ -303,3 +303,37 @@ export const bankQuestion = pgTable("bank_question", {
   uniqueIndex("bank_question_teacher_fingerprint").on(t.userId, t.fingerprint),
   index("bank_question_teacher_time").on(t.userId, t.createdAt),
 ]);
+
+export const reviewFolder = pgTable("review_folder", {
+  id: id(),
+  organizationId: text("organization_id").notNull().references(() => organization.id, { onDelete: "cascade" }),
+  name: text("name").notNull(),
+  createdAt: created(),
+}, t => [uniqueIndex("review_folder_name").on(t.organizationId, sql`lower(${t.name})`)]);
+
+export const paperReview = pgTable("paper_review", {
+  id: id(),
+  paperId: text("paper_id").notNull().references(() => paper.id, { onDelete: "cascade" }),
+  folderId: text("folder_id").notNull().references(() => reviewFolder.id, { onDelete: "cascade" }),
+  authorMemberId: text("author_member_id").references(() => member.id, { onDelete: "set null" }),
+  revision: text("revision").notNull(),
+  round: integer("round").notNull().default(1),
+  state: text("state").$type<"submitted" | "changes" | "approved" | "withdrawn">().notNull().default("submitted"),
+  decidedBy: text("decided_by").references(() => user.id, { onDelete: "set null" }),
+  updatedAt: timestamp("updated_at").notNull().defaultNow(),
+  createdAt: created(),
+}, t => [
+  uniqueIndex("paper_review_current").on(t.paperId).where(sql`${t.state} <> 'withdrawn'`),
+  index("paper_review_folder").on(t.folderId, t.updatedAt),
+]);
+
+export const reviewComment = pgTable("review_comment", {
+  id: id(),
+  reviewId: text("review_id").notNull().references(() => paperReview.id, { onDelete: "cascade" }),
+  userId: text("user_id").references(() => user.id, { onDelete: "cascade" }),
+  round: integer("round").notNull(),
+  team: boolean("team").notNull(),
+  question: integer("question"),
+  text: text("text").notNull(),
+  createdAt: created(),
+}, t => [index("review_comment_thread").on(t.reviewId, t.createdAt)]);
