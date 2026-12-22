@@ -29,3 +29,17 @@ it("compares the two complete prompt sets offline and reports every faulty paper
   expect(readFileSync(".evaluation/report.md", "utf8")).toBe(readFileSync("docs/launch/quality-checks.md", "utf8"));
   expect(readFileSync(".evaluation/prompts.md", "utf8")).toBe(readFileSync("docs/prompt-preview.md", "utf8"));
 }, 30000);
+
+it("produces a blind marking pack with verified working and no internal fields", async () => {
+  const { control } = await import("../scripts/faults");
+  const { reviewText } = await import("../scripts/review-pack");
+  const { req, plan, questions } = control();
+  const text = reviewText(req, plan, questions, true);
+  expect(text).toContain("1500 − 900 = £600");
+  expect(text).toContain(plan.caseStudies[0].title);
+  expect(text).toContain("Monday cash movements");
+  expect(text).toContain("Level");
+  expect(text).not.toMatch(/candidate|baseline|formula|evidenceFor|evidenceAgainst|caseStudyIndex/i);
+  expect(text.indexOf("Mark scheme")).toBeGreaterThan(text.indexOf(questions.at(-1)!.parts[0].text));
+  expect(reviewText(req, plan, questions, false)).toContain(questions[0].modelAnswer!);
+});
