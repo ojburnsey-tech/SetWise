@@ -2,7 +2,7 @@ import { tablesFor, type PaperRequest } from "@/lib/papers/types";
 import { getProfile, getUnitProfile, levelBands, usesLevels } from "./profiles";
 import { partDetails, type GeneratedQuestion, type Plan, type PlannedPart } from "./schemas";
 import { recompute, type Calculation } from "./arithmetic";
-import type { Original } from "./quality";
+import { questionIssues, QualityError, type Original } from "./quality";
 
 type Sample = Plan & { sample?: { subject: string; unit: string; seed: number } };
 
@@ -66,7 +66,10 @@ function sources(title: string, product: string, change: boolean, quiz: boolean,
   const intro = `${title} makes ${product} in a small workshop. Its owner, Rowan, plans to win a supply contract. Staff currently choose their own tasks.`;
   const support = facts.map(([action, yes]) => `Rowan wants to ${action} because ${yes}.`).join(" ");
   const risk = facts.map(([, , no]) => `The team points out that ${no}.`).join(" ");
-  const body = quiz ? [intro, support, risk] : [
+  const body = quiz ? [
+    `${title} makes ${product}. Rowan, the owner, wants a supply contract. Workers choose their tasks.`,
+    ...facts.map(([action, yes, no]) => `Rowan wants to ${action} because ${yes}. However, ${no}.`),
+  ] : [
     intro + " A new buyer wants weekly deliveries. The workshop is quiet in winter but works at full capacity before the summer.",
     support,
     "The buyer may change the size of an order at short notice. Suppliers require a deposit before cutting fabric. The owner has agreed to speak to the team before signing.",
@@ -145,7 +148,7 @@ function numeric(source: Plan["caseStudies"][number], part: PlannedPart, topic: 
   return { text, answer, guidance, calculation };
 }
 
-function recall(topic: string, marks: number, n: number, alt: boolean, detail: string) {
+function recall(topic: string, marks: number, n: number, edition: number, detail: string) {
   const phrase = topic.toLowerCase();
   const single = marks === 1;
   const material: Record<string, [string, string[]][]> = {
@@ -154,37 +157,42 @@ function recall(topic: string, marks: number, n: number, alt: boolean, detail: s
       ["one financial business objective", ["Increase profit"]],
       ["two business objectives that may conflict", ["Increase short-term profits", "Invest in growth"]],
       ["two ways to measure progress towards a business objective of growth", ["Change in sales", "Change in market share"]],
+      ["one business objective for a social enterprise", ["Provide jobs for local people"]],
+      ["two reasons for changing business objectives", ["A new owner takes control", "Demand falls sharply"]],
     ],
     "Organisational culture": [
       ["one factor that can shape organisational culture", ["The owner’s leadership style"]],
       ["one way new staff learn an organisation’s culture", ["Observing how colleagues respond to mistakes"]],
       ["two signs of a participative organisational culture", ["Workers propose changes", "Teams share decisions"]],
       ["two influences on organisational culture during expansion", ["Recruitment choices", "Behaviour of new managers"]],
+      ["one way a manager can reinforce organisational culture", ["Reward staff for sharing ideas"]],
+      ["two ways to find out about a firm’s organisational culture", ["Ask employees about their experience", "Observe a team meeting"]],
     ],
     Motivation: [
       ["one financial method of motivation", ["Commission"]],
       ["one method of motivation that does not involve pay", ["Job rotation"]],
       ["two methods of motivation linked to pay", ["Piece rate", "Profit sharing"]],
       ["two ways to improve motivation by changing a job", ["Job enrichment", "Job rotation"]],
+      ["one possible sign of low motivation", ["High absenteeism"]],
+      ["two ways to recognise achievement and improve motivation", ["A thank-you from a manager", "An award voted for by colleagues"]],
     ],
   };
-  const example = n < 2 ? material[topic]?.[(single ? 0 : 2) + (n + Number(alt)) % 2] : undefined;
+  const example = n < 2 ? material[topic]?.[edition === 2 && n === 0 ? (single ? 4 : 5) : (single ? 0 : 2) + (n + edition) % 2] : undefined;
   if (example) return { task: example[0], points: example[1] };
   const terms = detail.split(/[;,]/).map(t => t.trim().replace(/[.]$/, "")).filter(t => t.length > 2 && !/\d/.test(t));
   const aspect = ["idea", "factor", "term", "issue", "consideration", "feature", "concept", "decision"][n % 8];
   return {
-    task: (single ? "one " + aspect : "two " + aspect + "s") + (alt ? " relevant to " : " linked to ") + phrase,
+    task: (single ? "one " + aspect : "two " + aspect + "s") + [" linked to ", " relevant to ", " associated with "][edition] + phrase,
     points: Array.from({ length: marks }, (_, i) => terms[(n+i) % terms.length] || "Any valid example of " + phrase),
   };
 }
 
-export function demoQuestion(plan: Sample, index: number, includeModel: boolean, twist = "", request?: PaperRequest): GeneratedQuestion {
+export function demoQuestion(plan: Sample, index: number, includeModel: boolean, twist = "", request?: PaperRequest, edition = twist ? 2 : plan.sample?.seed ? 1 : 0): GeneratedQuestion {
   const q = plan.outline[index];
   const cs = plan.caseStudies[q.caseStudyIndex];
   const context = request ?? plan.sample!;
   const profile = getProfile(context.subject);
   const unit = getUnitProfile(context);
-  const sample = Boolean(plan.sample?.seed);
   const result: GeneratedQuestion = { stem: null, parts: [], markScheme: [], modelAnswer: null };
   const models: string[] = [];
   for (const [i, raw] of q.parts.entries()) {
@@ -194,7 +202,7 @@ export function demoQuestion(plan: Sample, index: number, includeModel: boolean,
     const [action, positive, negative, effect] = decisions[index % decisions.length];
     const yes = p.evidenceFor ?? positive;
     const no = p.evidenceAgainst ?? negative;
-    const variant = sample || Boolean(twist);
+    const variant = edition !== 0;
     const issue = variant ? no : yes;
     const subject = topic.toLowerCase();
     let text: string;
@@ -207,14 +215,14 @@ export function demoQuestion(plan: Sample, index: number, includeModel: boolean,
     } else if (word === "State" || word === "Identify") {
       const earlier = [...plan.outline.slice(0, index).flatMap(other => other.parts), ...q.parts.slice(0, i)]
         .filter(x => x.topic === topic && x.marks === marks).length;
-      const { task, points } = recall(topic, marks, earlier, variant, unit.content[topic]);
-      const context = variant ? " in a growing workshop" : "";
+      const { task, points } = recall(topic, marks, earlier, edition, unit.content[topic]);
+      const context = ["", " in a growing workshop", " in a newly opened workshop"][edition];
       text = word + " " + task + context + ".";
       guidance = points.map(point => point + " [1]");
       answer = points.join(". ") + ".";
     } else {
       const decision = `${firm}’s plan to ${action}`;
-      const tip = variant ? "Consider the concerns raised by staff." : "Use the owner’s reasons for the plan.";
+      const tip = edition === 2 ? "Consider the effect of a delay on the contract." : variant ? "Consider the concerns raised by staff." : "Use the owner’s reasons for the plan.";
       const angle = twist === "easier" ? "Use the details about the workshop." : twist === "harder" ? "Consider what could change over time." : tip;
       const count = marks === 10 ? "three" : "two";
       if (word === "Evaluate") {
@@ -239,6 +247,19 @@ export function demoQuestion(plan: Sample, index: number, includeModel: boolean,
           [reason + " [" + Math.floor(marks / 2) + "]", application + " [" + Math.ceil(marks / 2) + "]"];
         answer = `For ${firm}, ${subject} matters because ${issue}. This affects the ability to deliver weekly orders and keep the contract.` +
           (marks === 6 ? ` Also, ${no}, so ${effect}.` : "");
+        if (topic === "Business objectives" && index === 1 && marks === 4) {
+          const objective = variant ? "keeping experienced workers" : "growth through the supply contract";
+          text = `Explain how a business objective of ${objective} might affect ${firm}’s plan to add a weekend shift. ${angle}`;
+          guidance = variant ? [
+            "Recognise that compulsory weekend work conflicts with retaining trained staff [2]",
+            "Link opposition to possible resignations and a decision to offer voluntary shifts instead [2]",
+          ] : [
+            "Explain how an extra shift could increase output to win a larger order [2]",
+            "Use the spare machines to show how the workshop could meet demand without buying equipment [2]",
+          ];
+          answer = variant ? "Trained staff oppose weekend work. Making it compulsory risks resignations, so Rowan could offer voluntary shifts to retain skilled workers." :
+            "Rowan wants to grow sales by winning a contract. A weekend shift would put spare machines to work, allowing the workshop to fill a larger order without waiting for new equipment.";
+        }
       }
       if (usesLevels(marks, word)) {
         const criteria = [
@@ -262,6 +283,15 @@ export function demoQuestion(plan: Sample, index: number, includeModel: boolean,
   }
   result.modelAnswer = includeModel ? models.join("\n") : null;
   return result;
+}
+
+export function checkedDemo(req: PaperRequest, plan: Sample, index: number, avoid: string[], twist = "") {
+  const preferred = twist ? 2 : plan.sample?.seed ? 1 : 0;
+  for (const edition of new Set([preferred, 0, 1, 2])) {
+    const item = demoQuestion(plan, index, req.includeModelAnswers, twist, req, edition);
+    if (!questionIssues(req, plan, index, item, avoid).length) return item;
+  }
+  throw new QualityError();
 }
 
 export function sleep(ms: number) {

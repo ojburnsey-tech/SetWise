@@ -1,6 +1,6 @@
 import { getUnit } from "@/lib/curriculum";
 import { WriterError } from "./writer-error";
-import { validCalculation } from "./arithmetic";
+import { totalsAgree, validCalculation } from "./arithmetic";
 import { tablesFor, type PaperContent, type PaperRequest } from "@/lib/papers/types";
 import { getProfile, getUnitProfile, levelBands, usesLevels } from "./profiles";
 import { partDetails, type GeneratedQuestion, type Plan } from "./schemas";
@@ -21,6 +21,10 @@ function figures(text: string) {
 
 function sourceText(cs: Source) {
   return [cs.title, ...cs.body, ...tablesFor(cs).flatMap(t => [t.caption, ...t.columns, ...t.rows.flat()])].join(" ");
+}
+
+function containsWorking(text: string) {
+  return /\d\s*[%£]?\s*(?:=|[+−×÷*/]|-(?=\s*£))\s*[-−£]?\s*\d/.test(text);
 }
 
 function validTariff(req: PaperRequest, command: string, marks: number) {
@@ -53,6 +57,7 @@ export function planIssues(req: PaperRequest, plan: Plan, original?: Original) {
     if ((keep ? old.title !== cs.title : !profile.names.includes(cs.title) || a?.caseStudies.some(x => x.title === cs.title)) || titles.has(cs.title)) errors.add("Use the permitted fictional business titles");
     titles.add(cs.title);
     if (undeclaredFirm(sourceText(cs).replaceAll(cs.title, ""))) errors.add("Remove undeclared companies and links");
+    if (!totalsAgree(cs) || containsWorking(sourceText(cs))) errors.add("Use raw inputs and check table totals");
     if (!outline.some(item => item.caseStudyIndex === i)) errors.add("Use every case");
     if (!cs.body.join(" ").includes(cs.title)) errors.add("Name the fictional business in the case text");
     if (!cs.body.join("").trim() || tablesFor(cs).length > 3) errors.add("Check case text and table count");
@@ -122,7 +127,7 @@ function undeclaredFirm(text: string) {
 
 function unsupported(text: string, allowed: Set<string>) {
   const clean = text.replace(/\[\d+\]/g, "").replace(/\b(?:AO|AS|A)\d\b/gi, "");
-  return figures(clean).some(n => !allowed.has(n)) || /\d\s*[=+×÷*]\s*[£\d]/.test(clean);
+  return figures(clean).some(n => !allowed.has(n)) || containsWorking(clean);
 }
 
 function answers(question: GeneratedQuestion) {
@@ -155,6 +160,8 @@ export function questionIssues(req: PaperRequest, plan: Plan, index: number, g: 
     if (!["State","Identify"].includes(commandWord) && !part.text.includes(cs.title)) fail("name the business");
     if (unsupported(part.text, allowed)) fail("use only case figures");
     const guidance = scheme.guidance.join(" ");
+    const descriptors = scheme.levels?.map(l => l.descriptor).join(" ") ?? "";
+    if (unsupported(descriptors, allowed) || undeclaredFirm(descriptors.replaceAll(cs.title, ""))) fail("use only case details in level descriptors");
     const section = sections[i] ?? "";
     if (!matchesTopic(topic, getUnitProfile(req).content[topic] ?? "", part.text.replaceAll(cs.title, ""))) fail("ask about the planned topic in the question itself");
     if (undeclaredFirm([part.text, guidance, section, g.stem].join(" ").replaceAll(cs.title, ""))) fail("remove undeclared companies");

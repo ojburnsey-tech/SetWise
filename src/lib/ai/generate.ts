@@ -11,7 +11,7 @@ import { appUrl } from "@/lib/site";
 import type { PaperContent, PaperRequest, ProgressState, StageKey } from "@/lib/papers/types";
 import { KIND_LABEL, caseStudyFor, paperTotal } from "@/lib/papers/types";
 import { WriterError, isDemoMode, structured, type Usage } from "./claude";
-import { demoPlan, demoQuestion, sleep } from "./demo";
+import { checkedDemo, demoPlan, sleep } from "./demo";
 import { assemble, publicationIssues, toQuestion } from "./assembly";
 import {
   planPrompt,
@@ -72,8 +72,7 @@ async function writePlan(req: PaperRequest, usage: Usage, budget: { repairs: num
 async function writeQuestion(req: PaperRequest, plan: Plan, i: number, usage: Usage, extra: string, budget: { repairs: number }, avoid: string[]) {
   if (isDemoMode()) {
     await sleep(700 + (i % 3) * 300);
-    const result = demoQuestion(plan, i, req.includeModelAnswers);
-    if (questionIssues(req, plan, i, result, avoid).length) throw new QualityError();
+    const result = checkedDemo(req, plan, i, avoid);
     avoid.push(...result.parts.map(p => p.text));
     return result;
   }
@@ -219,7 +218,7 @@ export async function remakeQuestion(paperId: string, number: number, way: strin
   let g: GeneratedQuestion;
   if (isDemoMode()) {
     await sleep(900);
-    g = demoQuestion(plan, idx, Boolean(q.modelAnswer), way, row.request);
+    g = checkedDemo(row.request, plan, idx, content.questions.flatMap(x => x.parts.map(p => p.text)), way);
   } else {
     g = await writeQuestion(row.request, plan, idx, usage, remakePrompt(way,current), { repairs: 1 }, content.questions.flatMap(x => x.parts.map(p => p.text)));
   }

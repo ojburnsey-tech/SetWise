@@ -34,6 +34,52 @@ function round(n: bigint, d: bigint, places: number) {
   return Number((n < zero) === (d < zero) ? result : -result) / Number(factor);
 }
 
+export function totalsAgree(source: Source) {
+  return tablesFor(source).every((t, table) => {
+    const total = (s: string) => /^(?:(?:grand|overall)\s+)?totals?(?:\s*\([^)]*\))?$/i.test(s?.trim());
+    const adds = (refs: Calculation["cells"], target: number) => {
+      if (refs.length < 2 || target !== refs.length - 1) return false;
+      const values = refs.map(ref => readCell(source, ref));
+      return values.every(Boolean) && values.slice(0, -1).reduce((sum, v) => sum + v!.scaled, zero) === values[target]!.scaled;
+    };
+    return t.rows.every((r, row) => !total(r[0]) || t.columns.slice(1).every((_, j) =>
+      adds(t.rows.map((_, i) => ({ table, column: j + 1, row: i })), row))) &&
+      t.columns.every((heading, column) => !column || !total(heading) || t.rows.every((_, row) =>
+        adds(t.columns.slice(1).map((_, j) => ({ table, column: j + 1, row })), column - 1)));
+  });
+}
+
+function labelledInputs(source: Source, c: Calculation, text: string) {
+  const tokens = (value: string) => " " + value.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim() + " ";
+  const question = tokens(text);
+  const names = c.cells.map(({ table, row, column }) => {
+    const t = tablesFor(source)[table];
+    return [t.rows[row][0], t.columns[column]].join(" ").replace(/\([^)]*\)/g, "").trim();
+  });
+  for (const table of new Set(c.cells.map(ref => ref.table))) {
+    const t = tablesFor(source)[table];
+    const rows = new Set(c.cells.filter(ref => ref.table === table).map(ref => ref.row));
+    if (rows.size === 1 && t.rows.length > 1) {
+      const row = t.rows[[...rows][0]];
+      if (!question.includes(tokens(row[0]))) return false;
+    }
+  }
+  if (/\bnet cash flow\b/i.test(text)) {
+    return c.formula === "difference" && c.unit === "£" &&
+      /\b(?:in|inflows?|receipts?|received|income)\b/i.test(names[0]) &&
+      /\b(?:out|outflows?|payments?|paid|expenditure)\b/i.test(names[1]);
+  }
+  if (c.formula === "breakEven") {
+    return /\bfixed\b/i.test(names[0]) && /\bprice\b/i.test(names[1]) && /\bvariable\b/i.test(names[2]) &&
+      !["£", "%"].includes(c.unit) && question.includes(tokens(c.unit));
+  }
+  if (c.formula === "netPresentValue") {
+    return c.unit === "£" && /\b(?:cost|investment|outlay)\b/i.test(names[0]) &&
+      names.slice(1).every((name, i) => i % 2 ? /\bfactor\b/i.test(name) : /\b(?:cash|flow|inflow)\b/i.test(name));
+  }
+  return true;
+}
+
 export function compute(source: Source, c: Calculation) {
   if (!Number.isInteger(c.decimals) || c.decimals < 0 || c.decimals > 3 || !c.unit.trim() || c.cells.length > 41) return;
   if (new Set(c.cells.map(r => [r.table, r.row, r.column].join("/"))).size !== c.cells.length) return;
@@ -104,7 +150,8 @@ export function validCalculation(source: Source, c: Calculation, text: string, g
   if (/\b(?:percentage|per cent)\b/i.test(text) && c.unit !== "%") return false;
   if (/\bbreak[- ]?even\b/i.test(text) && c.formula !== "breakEven") return false;
   if (/\b(?:net present value|NPV)\b/i.test(text) && c.formula !== "netPresentValue") return false;
-  if (/\bnet cash flow\b/i.test(text) && c.formula !== "difference") return false;
+  if (/\bpercentage (?:change|growth|increase|decrease)\b/i.test(text) && c.formula !== "change") return false;
+  if (!labelledInputs(source, c, text)) return false;
   const places = ["whole", "one decimal", "two decimal", "three decimal"].findIndex(term => text.toLowerCase().includes(term));
   if (places < 0 || places !== c.decimals) return false;
   return hasAnswer(guidance.join(" "), n, c) && (answer === undefined || hasAnswer(answer, n, c));
