@@ -2,7 +2,7 @@
 
 Run `npm run evaluate` offline for 13 matched request pairs in .evaluation. The original prompts, schemas and profiles are frozen from 2324218. Offline files contain the full system and request templates for each arm. Question requests depending on a fresh plan appear in live results. No canned demo output earns a score.
 
-After explicit approval only, set ANTHROPIC_API_KEY privately and run `SETWISE_EVAL_APPROVED=yes npm run evaluate -- --live` in a POSIX shell. In PowerShell use `$env:SETWISE_EVAL_APPROVED="yes"; npm run evaluate -- --live`. Keep the model at claude-sonnet-5-5. Run in a clean worktree with no production settings. Local files are overwritten on each run. Archive privately before repeating.
+After explicit approval only, set ANTHROPIC_API_KEY privately and run `SETWISE_EVAL_APPROVED=yes npm run evaluate -- --live` in a POSIX shell. In PowerShell use `$env:SETWISE_EVAL_APPROVED="yes"; npm run evaluate -- --live`. Keep the model at claude-sonnet-5-6. Run in a clean worktree with no production settings. Local files are overwritten on each run. Archive privately before repeating.
 
 Four unit mocks, a retrieval quiz, single-topic test, 37-mark test, calculation booklet, Version B and four replacements. Same inputs, model and 16,000 output limit. The original arm uses its original schemas. The candidate permits one quality repair per request. This compares two writing pipelines, not the isolated effect of wording. Both use the same diagnostic checks. Old outputs lack structured calculation and supporting evidence fields, so inspect those findings separately from actual mistakes. Never treat missing metadata as proof of poor content. Costs use the project's approximate 79p per dollar.
 

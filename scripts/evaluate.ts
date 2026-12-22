@@ -41,7 +41,7 @@ function save(name: string, data: unknown) {
 }
 
 async function run() {
-  if (live && (isDemoMode() || model() !== "claude-sonnet-5-5" || process.env.SETWISE_EVAL_APPROVED !== "yes")) throw new Error("Live comparison needs approval, the fixed model and a real key.");
+  if (live && (isDemoMode() || model() !== "claude-sonnet-5-6" || process.env.SETWISE_EVAL_APPROVED !== "yes")) throw new Error("Live comparison needs approval, the fixed model and a real key.");
   mkdirSync(dir,{recursive:true});
   const usage = { pence: 0 };
   const summary = [];

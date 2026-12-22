@@ -8,8 +8,11 @@ export function isDemoMode() {
   return !key || key.includes("dummy") || key.includes("replace-me");
 }
 
+const DEFAULT_MODEL = "claude-sonnet-5-6";
+const PRICED_MODELS = [DEFAULT_MODEL, "claude-sonnet-5-5"];
+
 export function model() {
-  return process.env.ANTHROPIC_MODEL || "claude-sonnet-5-5";
+  return process.env.ANTHROPIC_MODEL || DEFAULT_MODEL;
 }
 
 let client: Anthropic | null = null;
@@ -56,7 +59,7 @@ export async function structured<T extends z.ZodType>(schema: T, system: string,
   const inputPrice = Number(process.env.AI_INPUT_USD_PER_MILLION || 2);
   const outputPrice = Number(process.env.AI_OUTPUT_USD_PER_MILLION || 10);
   if (!(inputPrice > 0 && outputPrice > 0) || !Number.isFinite(inputPrice + outputPrice)) throw new WriterError("limit");
-  if (model() !== "claude-sonnet-5-5" && (!process.env.AI_INPUT_USD_PER_MILLION || !process.env.AI_OUTPUT_USD_PER_MILLION)) throw new WriterError("limit");
+  if (!PRICED_MODELS.includes(model()) && (!process.env.AI_INPUT_USD_PER_MILLION || !process.env.AI_OUTPUT_USD_PER_MILLION)) throw new WriterError("limit");
   const cost = (input: number, output: number) => (input * inputPrice + output * outputPrice) * 79 / 1_000_000;
   const upper = cost((Buffer.byteLength(system + prompt + JSON.stringify(format)) + 4096) * 1.25, maxTokens);
   for (;;) {
@@ -70,7 +73,7 @@ export async function structured<T extends z.ZodType>(schema: T, system: string,
       max_tokens: maxTokens,
       system: [{ type: "text", text: system, cache_control: { type: "ephemeral" } }],
       messages: [{ role: "user", content: prompt }],
-      output_config: { format },
+      output_config: { format, effort: "medium" },
     },{timeout,signal:AbortSignal.timeout(timeout)}).catch(async (cause: unknown) => {
       const err = failure(cause);
       const http = cause as {status?:number;headers?:Headers};
