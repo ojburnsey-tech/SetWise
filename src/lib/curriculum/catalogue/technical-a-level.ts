@@ -16,7 +16,7 @@ export const SOFTWARE_SYSTEMS = subject({
   bands: "2/4/6 3/6/8",
   rules: [
     "All code must compile in the stated language once placed in its class. Check array bounds, types, return paths and off-by-one errors. Keep C# and Java versions equivalent, with string and String, Length and length, and properties and get or set methods used correctly.",
-    "Code parts are always point marked, never by levels. SQL uses standard commands. Use invented organisations and personal data.",
+    "Code parts are always point marked, never by levels. SQL follows SQL Server, with other correct dialects accepted in the scheme. Use invented organisations and personal data.",
     "Describe a PERT chart, entity relationship diagram, class diagram or use case diagram through a table or list of its parts. Pupils may be asked to draw one.",
   ],
   contexts: "garden centre, cinema, vet practice, music school, swimming club, book shop, community centre, bike hire firm, car park, delivery firm, holiday cottages, youth theatre",
@@ -118,7 +118,7 @@ export const TECHNOLOGY_DESIGN = subject({
   name: "Technology and Design",
   qualification: "CCEA GCE Technology and Design",
   style: "applied",
-  objectives: ["AO1: know and understand design, materials, components and systems", "AO2: apply knowledge, understanding and skills to design and technology problems", "AO3: analyse and evaluate products, systems and design decisions"],
+  objectives: ["AO1: know and understand design, materials, components, systems and processes, and apply this in designing", "AO2: apply skills with materials and processes, and in making, testing and evaluating"],
   commands: "Name, State, Describe, Explain, Calculate, Identify, Outline, Discuss, Draw, Give, Sketch, Compare, Evaluate, Suggest, Complete, Analyse, With, What, Which, How, Why",
   bands: "2/4/6 3/5/8 3/6/9 3/6/10",
   contexts: "conveyor system, garden product, medical aid, packaging machine, lighting product, storage unit",

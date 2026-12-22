@@ -196,7 +196,8 @@ export const GCSE_TECHNOLOGY_DESIGN = subject({
   style: "applied",
   objectives: APPLIED_OBJECTIVES,
   commands: COMMANDS,
-  bands: "2/4/6 2/4/6/8/10 7/14/20",
+  bands: "2/4/6 2/4/6/8/10",
+  pointMarked: [20],
   units: [
     unit("Unit 1", "Technology and Design Core Content", "GCSE", [90, 100], "8,1,1,1,1,1,2|1,1,1,1,4|3,2,2,2|5,2,2|3,1,1,3,1,1,1,1|11,1,1,1,1,1,1|1,2,2,4,2|2,1,1,2,3,10", {
       "Design and communication": "Process stages, sketches, models, CAD and ergonomics.",
@@ -271,6 +272,7 @@ export const GCSE_CONSTRUCTION = subject({
   objectives: APPLIED_OBJECTIVES,
   commands: COMMANDS,
   bands: "4/7/10",
+  pointMarked: [12],
   units: [
     unit("Unit 1", "Introduction to the Built Environment", "GCSE", [60, 80], "3,3,3|1,2,1,2,1,2,1,2|4,1,1,1,1,1,1,1,1,1,1|8|1,1,3,3,3,3|1,2,1,2,1,2,2|2,10", {
       "Stages of a building project": "From strategic definition to use.", "Types of buildings": "Low-rise types and domestic dwellings.", "Materials and finishes": "Main materials, properties, functions and advantages.", "Structural forms": "Cellular, rectangular, portal and timber frame; stability.", "Employment in construction": "Technical, professional and craft roles.", "Resource considerations": "Supply, cost, planning, labour and environment.", "Health and safety": "Duties, risk, signs, protective equipment and law.",
@@ -286,7 +288,7 @@ export const GCSE_MOTOR_VEHICLE = subject({
   name: "Motor Vehicle and Road User Studies",
   qualification: "CCEA GCSE Motor Vehicle and Road User Studies",
   style: "applied",
-  objectives: APPLIED_OBJECTIVES,
+  objectives: ["AO1: recall, select and communicate knowledge and understanding", "AO2: analyse and evaluate information and draw conclusions"],
   commands: COMMANDS,
   bands: "3/7/10",
   rules: ["Use Northern Ireland road law and the Highway Code. Avoid limits, fees or penalties that may have changed unless certain."],

@@ -292,7 +292,7 @@ export const ENVIRONMENTAL_TECHNOLOGY = subject({
     "AO3: investigate, analyse, evaluate and make reasoned judgements about environmental issues",
   ],
   commands: "State, Name, Give, Define, Describe, Explain, Outline, Identify, Suggest, Calculate, Discuss, Evaluate, Assess, Compare, What, Which, How, Why",
-  bands: "2/4/6 3/6/9 5/10/15",
+  bands: "2/4/6 3/6/8 3/6/9 5/10/15",
   rules: ["Do not state current targets, tariffs, grants or law as fact unless the paper supplies them as invented data."],
   contexts: "wind farm, housing scheme, council, farm, school, manufacturer, port",
   units: [
