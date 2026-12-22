@@ -35,7 +35,7 @@ export function TabBar() {
   const path = usePathname();
   const items = [...NAV.slice(0, 2), { href: "/papers/new", label: "New", match: ["/papers/new"] }, ...NAV.slice(2)];
   return (
-    <nav aria-label="Main" data-glass className="fixed inset-x-3 bottom-3 z-40 flex h-16 items-center justify-around rounded-[22px] px-1 md:hidden">
+    <nav aria-label="Main" className="sw-navigation fixed inset-x-3 bottom-3 z-40 flex h-16 items-center justify-around rounded-[22px] px-1 md:hidden">
       {items.map((n) => {
         const on = n.match.some((m) => path === m || path.startsWith(`${m}/`));
         if (n.href === "/papers/new")

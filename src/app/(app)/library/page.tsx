@@ -10,8 +10,8 @@ import { requireTeacher } from "@/lib/session";
 export const metadata: Metadata = { title: "Library" };
 
 export default async function Library({ searchParams }: { searchParams: Promise<{ q?: string; scope?: string }> }) {
-  const sp = await searchParams;
   const { user, dept } = await requireTeacher();
+  const sp = await searchParams;
   const papers = await libraryPapers(user.id, dept?.org.id, { q: sp.q, scope: sp.scope });
   const scopes = dept ? [["all", "All"], ["mine", "Mine"], ["department", dept.org.name]] : [];
   return (

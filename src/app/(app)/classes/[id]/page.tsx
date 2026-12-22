@@ -12,8 +12,8 @@ import { TopicToggle } from "./topic-toggle";
 export const metadata: Metadata = { title: "Class" };
 
 export default async function ClassPage({ params }: { params: Promise<{ id: string }> }) {
-  const { id } = await params;
   const { user } = await requireTeacher();
+  const { id } = await params;
   const c = await getClass(id, user.id);
   const papers = await papersForClass(c.id, user.id);
   const units = unitsForLevel(c.subject, c.level);

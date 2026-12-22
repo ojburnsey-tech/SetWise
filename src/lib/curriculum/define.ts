@@ -25,7 +25,6 @@ export type SubjectDefinition = {
   objectives: string[];
   commands: string[];
   bands: Record<number, number[]>;
-  /** Large parts that live papers mark point by point, whatever the command word. */
   pointMarked: number[];
   rules: string[];
   contexts: string[];

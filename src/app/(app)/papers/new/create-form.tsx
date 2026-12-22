@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useActionState, useState } from "react";
+import { useActionState, useEffect, useState } from "react";
 import { createPaper } from "@/app/actions/papers";
 import { SubjectLevel } from "@/components/app/subject-level";
 import { Button, ButtonLink } from "@/components/ui/button";
@@ -13,6 +13,7 @@ import type { SubjectLite, UnitLite } from "@/lib/curriculum/lite";
 import { KIND_CREDITS, type PaperKind } from "@/lib/papers/types";
 
 type Props = {
+  requestId: string;
   classes: { id: string; name: string; subjectLevel: string; topics: string[] }[];
   templates: { id: string; name: string }[];
   subjects: SubjectLite[];
@@ -33,11 +34,14 @@ const PRESETS: Record<PaperKind, { marks: number; minutes: number }> = {
 
 function fmt(iso: string) {
   const d = new Date(iso);
-  return d.toLocaleString("en-GB", { weekday: "long", hour: "numeric", minute: "2-digit" });
+  return d.toLocaleString("en-GB", { timeZone: "Europe/London", weekday: "long", hour: "numeric", minute: "2-digit" });
 }
 
 export function CreateForm(p: Props) {
   const [state, action, pending] = useActionState(createPaper, undefined);
+  const [dismissed, setDismissed] = useState<typeof state>();
+  const [requestId, setRequestId] = useState(p.requestId);
+  useEffect(() => () => setRequestId(crypto.randomUUID()), []);
   const startClass = p.classes.find((c) => c.id === p.initialClass);
   const [classId, setClassId] = useState(startClass?.id ?? "none");
   const cls = p.classes.find((c) => c.id === classId);
@@ -98,7 +102,7 @@ export function CreateForm(p: Props) {
     setTopics(n);
   }
 
-  if (state?.limit) {
+  if (state?.limit && state !== dismissed) {
     return (
       <div className="flex flex-col gap-4">
         <h2 className="m-0 text-[24px] font-[680] tracking-[-0.025em]">You've used your allowance for now</h2>
@@ -107,7 +111,7 @@ export function CreateForm(p: Props) {
         </p>
         <div className="flex flex-col gap-2">
           {state.limit.remaining >= 1 ? (
-            <button type="button" onClick={() => chooseKind("quiz")} className="rounded-2xl p-4 text-left shadow-[inset_0_0_0_1px_rgb(21_23_28/0.12)] hover:bg-ink-soft">
+            <button type="button" onClick={() => { chooseKind("quiz"); setDismissed(state); }} className="rounded-2xl p-4 text-left shadow-[inset_0_0_0_1px_rgb(21_23_28/0.12)] hover:bg-ink-soft">
               <span className="block font-semibold">Make a shorter quiz now</span>
               <span className="text-sm text-text-2">A 10-mark quiz on the same topics uses 1 credit.</span>
             </button>
@@ -131,6 +135,7 @@ export function CreateForm(p: Props) {
 
   return (
     <form action={action} className="flex flex-col gap-6">
+      <input type="hidden" name="requestId" value={requestId} />
       {state?.error ? <Notice tone="danger">{state.error}</Notice> : null}
       <section className="grid gap-4 sm:grid-cols-2">
         <Popup

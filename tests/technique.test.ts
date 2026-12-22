@@ -16,7 +16,6 @@ function request(subject: string, unit: string, kind: PaperKind = "class-test"):
   return { board: "CCEA", subject, level: u.level, unit, topics: Object.keys(u.topics), kind, ...size, includeModelAnswers: true, classId: null, className: null };
 }
 
-/** The brief for one part, as the writer sees it. */
 function brief(subject: string, unit: string, topic: string, commandWord: string, marks: number, focus = "a planned focus") {
   const req = request(subject, unit);
   const plan: Plan = { ...generalDemoPlan(req), outline: [{ number: 1, caseStudyIndex: -1, parts: [{ label: "(a)", marks, topic, commandWord, focus }] }] };
@@ -99,7 +98,6 @@ describe("Business Studies", () => {
     for (const unit of Object.values(CCEA_BUSINESS.units)) {
       for (const t of unit.tariffs.filter((x) => x.marks >= 6)) {
         expect(t.credit).toBeTruthy();
-        // Digits in the brief would tempt the writer to print figures the case study doesn't contain.
         expect(t.credit).not.toMatch(/\d/);
       }
     }

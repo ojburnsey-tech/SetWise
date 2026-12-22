@@ -60,15 +60,15 @@ export function SignInForm({ google, microsoft }: { google: boolean; microsoft: 
     const { error } = await authClient.signIn.magicLink({
       email: email.trim(),
       callbackURL: next,
-      newUserCallbackURL: "/onboarding",
+      newUserCallbackURL: next.startsWith("/invite/") ? next : "/onboarding",
       errorCallbackURL: "/sign-in?error=link",
-    });
+    }).catch(() => ({ error: { message: "We couldn’t send your link. Check your connection and try again." } }));
     setBusy(null);
     if (error) {
       setProblem(error.message ?? "We couldn't send the link. Try again in a minute.");
       return;
     }
-    router.push(`/check-email?email=${encodeURIComponent(email.trim())}`);
+    router.push("/check-email");
   }
 
   async function withProvider(provider: "google" | "microsoft") {
@@ -77,9 +77,9 @@ export function SignInForm({ google, microsoft }: { google: boolean; microsoft: 
     const { error } = await authClient.signIn.social({
       provider,
       callbackURL: next,
-      newUserCallbackURL: "/onboarding",
+      newUserCallbackURL: next.startsWith("/invite/") ? next : "/onboarding",
       errorCallbackURL: "/sign-in?error=blocked",
-    });
+    }).catch(() => ({ error: { message: "We couldn’t connect. Try signing in again." } }));
     if (error) {
       setBusy(null);
       setProblem(error.message ?? "That didn't work. Try an email link instead.");

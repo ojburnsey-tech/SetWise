@@ -43,7 +43,9 @@ export async function postToClassroom(id: string, _: ClassroomState, form: FormD
   if (!p.success) return { error: p.error.issues[0]?.message ?? "Check the form" };
   const v = p.data;
   const due = v.dueDate && v.kind === "assignment" ? { date:v.dueDate,time:v.dueTime ?? "09:00" } : null;
-  if (due && londonToUtc(due.date,due.time).getTime() <= Date.now()) return {error:"Choose a future due date."};
+  const scheduled = due ? londonToUtc(due.date, due.time) : null;
+  if (scheduled && !Number.isFinite(scheduled.getTime())) return { error: "The clocks change at this time. Choose a different UK time." };
+  if (scheduled && scheduled.getTime() <= Date.now()) return { error: "Choose a future due date." };
   const key = "classroom:"+createHash("sha256").update(JSON.stringify([id,v.courseId,v.kind,v.title,due])).digest("hex");
   let reserved = false;
   let published = false;
@@ -72,10 +74,10 @@ export async function postToClassroom(id: string, _: ClassroomState, form: FormD
     });
     published = true;
     await db.update(operation).set({state:"posted",externalId:res.alternateLink}).where(eq(operation.key,key));
-    if (v.markSchemeAfterDue && due && !v.draft) {
+    if (v.markSchemeAfterDue && scheduled && !v.draft) {
       const msPdf = await renderPdf({ ...base, what: "markscheme" });
       const msId = await uploadPdf(token, `${v.title} mark scheme.pdf`, new Uint8Array(msPdf));
-      await scheduleMaterial(token, v.courseId, { title: `${v.title}: mark scheme`, fileId: msId, at: londonToUtc(due.date, due.time) });
+      await scheduleMaterial(token, v.courseId, { title: `${v.title}: mark scheme`, fileId: msId, at: scheduled });
     }
     await db.update(operation).set({state:"complete"}).where(eq(operation.key,key));
     return { link: res.alternateLink };

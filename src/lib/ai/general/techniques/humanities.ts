@@ -2,7 +2,6 @@ import type { Technique, Tip } from "./types";
 
 const NO_STORY = "Telling the story without answering the question stays in the lowest two levels.";
 
-/** Limits set by what an answer leaves out. The scheme must print them so two markers apply them alike. */
 function limits(marks: string, caps: string, extra: Omit<Tip, "note" | "marks"> = {}): Tip {
   return { ...extra, marks, note: `Print these limits as guidance lines: ${caps}.` };
 }

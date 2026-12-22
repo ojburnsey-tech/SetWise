@@ -31,7 +31,10 @@ export async function googleToken(userId: string) {
   const granted = (acc.scope ?? "").split(/[ ,]+/);
   if (!CLASSROOM_SCOPES.every(scope => granted.includes(scope))) throw new Error("Google access expired");
   const res = await auth.api.getAccessToken({ body: { accountId: acc.id, userId }, headers: await headers() }).catch(() => null);
-  if (!res?.accessToken) throw new Error("Google sign-in has expired. Connect again.");
+  const expired = res?.accessTokenExpiresAt && !(new Date(res.accessTokenExpiresAt).getTime() > Date.now());
+  if (!res?.accessToken || expired || (res.scopes && !CLASSROOM_SCOPES.every(scope => res.scopes?.includes(scope)))) {
+    throw new Error("Google sign-in has expired. Connect again.");
+  }
   return res.accessToken;
 }
 
@@ -67,12 +70,16 @@ export async function uploadPdf(token: string, name: string, pdf: Uint8Array) {
 type Due = { date: string; time: string } | null;
 
 export function londonToUtc(date: string, time: string) {
-  const guess = new Date(`${date}T${time}:00Z`);
-  const parts = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", hour: "2-digit", minute: "2-digit", hour12: false }).formatToParts(guess);
-  const h = Number(parts.find((p) => p.type === "hour")?.value ?? 0);
-  const m = Number(parts.find((p) => p.type === "minute")?.value ?? 0);
-  const offsetMin = (h * 60 + m - (guess.getUTCHours() * 60 + guess.getUTCMinutes()) + 1440) % 1440;
-  return new Date(guess.getTime() - (offsetMin > 720 ? offsetMin - 1440 : offsetMin) * 60000);
+  const utc = Date.parse(`${date}T${time}:00Z`);
+  if (!Number.isFinite(utc)) return new Date(NaN);
+  const london = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Europe/London", hourCycle: "h23", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit",
+  });
+  const matches = [utc, utc - 3600000].filter(candidate => {
+    const parts = Object.fromEntries(london.formatToParts(candidate).map(part => [part.type, part.value]));
+    return date === `${parts.year}-${parts.month}-${parts.day}` && time === `${parts.hour}:${parts.minute}`;
+  });
+  return new Date(matches.length === 1 ? matches[0] : NaN);
 }
 
 function dueParts(due: Due) {

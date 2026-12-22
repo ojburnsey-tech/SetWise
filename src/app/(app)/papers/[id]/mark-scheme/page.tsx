@@ -9,8 +9,8 @@ import { MarkSchemeTabs } from "./tabs";
 export const metadata: Metadata = { title: "Mark scheme" };
 
 export default async function MarkScheme({ params }: { params: Promise<{ id: string }> }) {
-  const { id } = await params;
   const { user, dept } = await requireTeacher();
+  const { id } = await params;
   const { paper: p, owner } = await getPaperFor(id, user.id, dept?.org.id);
   if (!p.content) notFound();
   const hidden = !owner && p.hideMarkSchemeUntil && p.hideMarkSchemeUntil > new Date();

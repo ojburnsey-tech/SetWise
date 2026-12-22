@@ -11,8 +11,8 @@ export const metadata: Metadata = { title: "Create a paper" };
 export const maxDuration = 300;
 
 export default async function NewPaper({ searchParams }: { searchParams: Promise<{ class?: string; welcome?: string }> }) {
-  const sp = await searchParams;
   const { user, profile, dept } = await requireTeacher();
+  const sp = await searchParams;
   const [classes, templates, usage] = await Promise.all([listClasses(user.id), listTemplates(user.id), getUsage(user.id, dept?.org.id)]);
   const welcome = sp.welcome === "1";
   const preferred = subjectLevelOptions().find((o) => profile.subjects.includes(o.value))?.value ?? "ccea-business:A2";
@@ -25,6 +25,7 @@ export default async function NewPaper({ searchParams }: { searchParams: Promise
       />
       <Panel>
         <CreateForm
+          requestId={crypto.randomUUID()}
           classes={classes.map((c) => ({ id: c.id, name: c.name, subjectLevel: `${c.subject}:${c.level}`, topics: c.topicsCovered }))}
           templates={[{ id: "minimal", name: "Minimal" }, ...templates.map((t) => ({ id: t.id, name: t.name }))]}
           subjects={subjectsLite()}

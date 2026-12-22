@@ -41,7 +41,7 @@ export async function saveClass(_: FormState, form: FormData): Promise<FormState
   const s = getSubject(subject);
   if (!s?.available) return { error: "That subject isn't available yet" };
   if (!s.units.some((u) => u.level === level)) return { error: "Choose a level this subject is taught at" };
-  if (p.data.topics.some(t => !s.units.some(u => u.level === level && u.topics.includes(t)))) return {error:"Choose topics from this level."};
+  if (new Set(p.data.topics).size !== p.data.topics.length || p.data.topics.some(t => !s.units.some(u => u.level === level && u.topics.includes(t)))) return {error:"Choose topics from this level."};
   const values = {
     name: p.data.name,
     board: s.board,
@@ -75,12 +75,15 @@ export async function archiveClass(id: string) {
 export async function toggleTopic(id: string, topic: string, on: boolean) {
   const { user } = await requireTeacher();
   checkAction([id]);
-  const row = (await db.select().from(schoolClass).where(and(eq(schoolClass.id, id), eq(schoolClass.userId, user.id))).limit(1))[0];
-  if (!row || typeof on !== "boolean" || !getSubject(row.subject)?.units.some(u => u.level===row.level && u.topics.includes(topic))) return;
-  const set = new Set(row.topicsCovered);
-  if (on) set.add(topic);
-  else set.delete(topic);
-  await db.update(schoolClass).set({ topicsCovered: [...set] }).where(eq(schoolClass.id, id));
+  if (typeof on !== "boolean" || typeof topic !== "string") return;
+  await db.transaction(async tx => {
+    const [row] = await tx.select().from(schoolClass).where(and(eq(schoolClass.id, id), eq(schoolClass.userId, user.id))).for("update");
+    if (!row || !getSubject(row.subject)?.units.some(u => u.level === row.level && u.topics.includes(topic))) return;
+    const set = new Set(row.topicsCovered);
+    if (on) set.add(topic);
+    else set.delete(topic);
+    await tx.update(schoolClass).set({ topicsCovered: [...set] }).where(eq(schoolClass.id, id));
+  });
   revalidatePath(`/classes/${id}`);
 }
 
@@ -95,18 +98,20 @@ export async function startNewYear(form: FormData) {
   const ids = Object.keys(choices);
   checkAction(ids);
   if (!ids.length) redirect("/dashboard");
-  const rows = await db.select().from(schoolClass).where(and(eq(schoolClass.userId, user.id), inArray(schoolClass.id, ids)));
-  for (const r of rows) {
-    const c = choices[r.id];
-    if (c === "archive") await db.update(schoolClass).set({ archivedAt: new Date() }).where(eq(schoolClass.id, r.id));
-    const next = moveUp(r.level, r.yearGroup);
-    if (c === "up" && next) {
-      const nextName = r.name.replace(/\b(\d{1,2})(?=[A-Za-z])/, (m) => String(Number(m) + 1));
-      const taught = allTopics(r.subject, next.level).map((t) => t.topic);
-      const topicsCovered = r.topicsCovered.filter((t) => taught.includes(t));
-      await db.update(schoolClass).set({ name: nextName, level: next.level, yearGroup: next.yearGroup, topicsCovered, nextAssessment: null }).where(eq(schoolClass.id, r.id));
+  await db.transaction(async tx => {
+    const rows = await tx.select().from(schoolClass).where(and(eq(schoolClass.userId, user.id), inArray(schoolClass.id, ids))).orderBy(schoolClass.id).for("update");
+    for (const r of rows) {
+      const c = choices[r.id];
+      if (c === "archive") await tx.update(schoolClass).set({ archivedAt: new Date() }).where(eq(schoolClass.id, r.id));
+      const next = moveUp(r.level, r.yearGroup);
+      if (c === "up" && next) {
+        const nextName = r.name.replace(/\b(\d{1,2})(?=[A-Za-z])/, (m) => String(Number(m) + 1));
+        const taught = allTopics(r.subject, next.level).map((t) => t.topic);
+        const topicsCovered = r.topicsCovered.filter((t) => taught.includes(t));
+        await tx.update(schoolClass).set({ name: nextName, level: next.level, yearGroup: next.yearGroup, topicsCovered, nextAssessment: null }).where(eq(schoolClass.id, r.id));
+      }
     }
-  }
+  });
   revalidatePath("/dashboard");
   redirect("/dashboard");
 }

@@ -38,69 +38,47 @@ export default async function Department() {
     .where(and(eq(creditEvent.organizationId, dept.org.id), gte(creditEvent.createdAt, term.start)))
     .groupBy(creditEvent.userId);
   const usedBy = new Map(used.map((u) => [u.userId, Number(u.total)]));
-  const invites = await db.select().from(invitation).where(and(eq(invitation.organizationId, dept.org.id), eq(invitation.status, "pending")));
+  const invites = admin ? await db.select().from(invitation).where(and(eq(invitation.organizationId, dept.org.id), eq(invitation.status, "pending"))) : [];
   return (
     <>
       <PageTitle title={dept.org.name} lede={`${members.length} teacher${members.length === 1 ? "" : "s"} · ${term.name}`} />
-      <div className="grid items-start gap-6 lg:grid-cols-[1fr_360px]">
-        <Panel className="p-0">
-          <table className="w-full border-separate border-spacing-0 text-[15px]">
-            <thead>
-              <tr>
-                <th scope="col" className="w-[52%] px-5 py-3 text-left text-[13px] font-semibold text-text-3">
-                  Teacher
-                </th>
-                <th scope="col" className="w-[18%] px-3 py-3 text-left text-[13px] font-semibold text-text-3">
-                  Role
-                </th>
-                <th scope="col" className="w-[14%] px-3 py-3 text-right text-[13px] font-semibold text-text-3">
-                  Credits
-                </th>
-                <th scope="col" className="w-[16%] px-5 py-3 text-right text-[13px] font-semibold text-text-3">
-                  <span className="sr-only">Actions</span>
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              {members.map((m) => (
-                <tr key={m.id}>
-                  <th scope="row" className="border-t border-line px-5 py-3 text-left font-normal">
+      <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,1fr)_360px]">
+        <Panel className="min-w-0">
+          <h2 className="text-[19px] font-[650]">Department members</h2>
+          <ul className="mt-2 divide-y divide-line">
+            {members.map((m) => {
+              const showDetails = admin || user.id === m.userId;
+              return (
+                <li key={m.id} className="flex flex-wrap items-center gap-x-4 gap-y-2 py-4">
+                  <div className="min-w-0 flex-[1_1_14rem]">
                     <span className="block font-semibold">
-                      {m.name || m.email}
+                      {m.name || (showDetails ? m.email : "Teacher")}
                       {m.userId === user.id ? " (you)" : ""}
                     </span>
-                    <span className="block text-[13px] text-text-3">{m.email}</span>
-                  </th>
-                  <td className="border-t border-line px-3 py-3">
-                    <Pill tone={m.role === "member" ? "grey" : "ink"}>{m.role === "owner" ? "Head" : m.role === "admin" ? "Admin" : "Teacher"}</Pill>
-                  </td>
-                  <td className="border-t border-line px-3 py-3 text-right tabular-nums">{usedBy.get(m.userId) ?? 0}</td>
-                  <td className="border-t border-line px-5 py-3 text-right">
-                    {dept.role === "owner" && m.role === "admin" && user.id !== m.userId ? (
-                      <form action={transferDepartment.bind(null,m.id)}>
-                        <label className="text-sm"><input name="confirm" type="checkbox" required /> Make {m.name || m.email} head and keep me as admin</label>
-                        <Button type="submit" variant="ghost" size="sm">Transfer ownership</Button>
+                    {showDetails && m.name ? <span className="block text-sm text-text-3">{m.email}</span> : null}
+                  </div>
+                  <Pill tone={m.role === "member" ? "grey" : "ink"}>{m.role === "owner" ? "Head" : m.role === "admin" ? "Admin" : "Teacher"}</Pill>
+                  {showDetails ? <span className="text-sm tabular-nums">Credits used this term {usedBy.get(m.userId) ?? 0}</span> : null}
+                  {dept.role === "owner" && m.role === "admin" && user.id !== m.userId ? (
+                    <form action={transferDepartment.bind(null, m.id)} className="flex flex-wrap items-center gap-2">
+                      <label className="text-sm"><input name="confirm" type="checkbox" required /> Make {m.name || m.email} head and keep me as admin</label>
+                      <Button type="submit" variant="ghost" size="sm">Transfer ownership</Button>
+                    </form>
+                  ) : null}
+                  {admin && m.userId !== user.id && m.role === "member" ? (
+                    <div className="flex flex-wrap gap-1">
+                      <form action={makeAdmin.bind(null, m.id)}>
+                        <Button type="submit" variant="ghost" size="sm" aria-label={`Make ${m.name || m.email} an admin`}>Make admin</Button>
                       </form>
-                    ) : null}
-                    {admin && m.userId !== user.id && m.role === "member" ? (
-                      <span className="flex justify-end gap-1">
-                        <form action={makeAdmin.bind(null, m.id)}>
-                          <Button type="submit" variant="ghost" size="sm">
-                            Make admin
-                          </Button>
-                        </form>
-                        <form action={removeTeacher.bind(null, m.id)}>
-                          <Button type="submit" variant="ghost" size="sm">
-                            Remove
-                          </Button>
-                        </form>
-                      </span>
-                    ) : null}
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+                      <form action={removeTeacher.bind(null, m.id)}>
+                        <Button type="submit" variant="ghost" size="sm" aria-label={`Remove ${m.name || m.email}`}>Remove</Button>
+                      </form>
+                    </div>
+                  ) : null}
+                </li>
+              );
+            })}
+          </ul>
           {invites.length ? (
             <div className="border-t border-line px-5 py-4">
               <h2 className="m-0 mb-2 text-[15px] font-[650]">Waiting to join</h2>

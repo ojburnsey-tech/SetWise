@@ -4,7 +4,6 @@ const LISTING = "If a pupil gives more answers than asked for, a wrong one cance
 const CARRY = "Carry an error forward so a slip costs marks once. A correct answer with its unit earns full marks without working, unless the question says show.";
 const VAGUE = "Do not credit vague wording such as amount for volume or mass, human error, or fair test with nothing named.";
 
-/** Extended science answers are placed in a level by counting correct points, then fixed within it by the writing. */
 function counted(marks: string, bands: string, extra: Omit<Tip, "note" | "marks" | "commands"> = {}): Tip {
   return { ...extra, scheme: "levels", marks, commands: "Describe, Explain, Discuss, Compare, Evaluate, Suggest, Account, Outline, Plan, How, Why", note: `Number the creditworthy points in the guidance, with at least two more than the top level needs. Decide the level by how many are correct: ${bands}. Clear order, linked sentences and correct terms decide the mark within the level. Say so in each descriptor.` };
 }

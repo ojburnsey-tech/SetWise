@@ -1,8 +1,8 @@
 import "server-only";
-import { and, desc, eq, gte, inArray, sql } from "drizzle-orm";
+import { and, desc, eq, gt, gte, inArray, sql } from "drizzle-orm";
 import { member } from "@/lib/db/auth-schema";
 import { db, type DB } from "@/lib/db";
-import { creditEvent, departmentSettings, paper, subscription } from "@/lib/db/app-schema";
+import { creditEvent, departmentSettings, operation, paper, subscription } from "@/lib/db/app-schema";
 import { PLANS, type PlanName } from "@/lib/credits-plans";
 
 export { PLANS, type PlanName };
@@ -54,7 +54,26 @@ async function sumSince(where: ReturnType<typeof and>, exec: Exec = db) {
   return Number(r[0]?.total ?? 0);
 }
 
-export async function getPlan(userId: string, organizationId?: string | null, exec: Exec = db): Promise<{ plan: PlanName; status?: string; cancelAtPeriodEnd?: boolean; periodEnd?: Date | null }> {
+export async function closing(userId: string, exec: Exec) {
+  const [receipt] = await exec.select({ key: operation.key }).from(operation).where(and(
+    eq(operation.key, "checkout:user:" + userId), eq(operation.state, "closing"), gt(operation.expiresAt, new Date()),
+  ));
+  return Boolean(receipt);
+}
+
+export async function teamSpend(organizationId: string, term: ReturnType<typeof currentTerm>, exec: Exec = db) {
+  const [row] = await exec.select({
+    total: sql<number>`(coalesce(sum(${creditEvent.amount}), 0) + (
+      select coalesce(sum(saved.units), 0) from operation saved
+      where saved.state = 'closed-pool' and saved.external_id = ${organizationId}
+        and saved.expires_at = ${term.end.toISOString()}::timestamp
+        and not exists (select 1 from operation marker where marker.key = 'member:' || saved.key)
+    ))::int`,
+  }).from(creditEvent).where(and(eq(creditEvent.organizationId, organizationId), gte(creditEvent.createdAt, term.start)));
+  return Number(row.total);
+}
+
+export async function getPlan(userId: string, organizationId?: string | null, exec: Exec = db): Promise<{ plan: PlanName; status?: string; cancelAtPeriodEnd?: boolean; periodEnd?: Date | null; pausedUntil?: Date | null }> {
   if (organizationId) {
     const org = await exec
       .select()
@@ -74,7 +93,7 @@ export async function getPlan(userId: string, organizationId?: string | null, ex
   if (s && ["active", "trialing", "past_due"].includes(s.status) && !(s.pausedUntil && s.pausedUntil > new Date())) {
     return { plan: "pro", status: s.status, cancelAtPeriodEnd: s.cancelAtPeriodEnd, periodEnd: s.periodEnd };
   }
-  return { plan: "free", status: s?.status, cancelAtPeriodEnd: s?.cancelAtPeriodEnd, periodEnd: s?.periodEnd };
+  return { plan: "free", status: s?.status, cancelAtPeriodEnd: s?.cancelAtPeriodEnd, periodEnd: s?.periodEnd, pausedUntil: s?.pausedUntil };
 }
 
 export type Usage = {
@@ -85,18 +104,27 @@ export type Usage = {
   remaining: number;
 };
 
-export async function getUsage(userId: string, organizationId?: string | null, exec: Exec = db): Promise<Usage> {
+export async function getUsage(userId: string, organizationId?: string | null, exec: Exec = db, needed = 1): Promise<Usage> {
   const now = new Date();
   const { plan } = await getPlan(userId, organizationId, exec);
   const p = PLANS[plan];
   const windowStart = new Date(now.getTime() - FIVE_HOURS);
-  const windowUsed = await sumSince(and(eq(creditEvent.userId, userId), gte(creditEvent.createdAt, windowStart)), exec);
-  const oldest = await exec
-    .select({ t: sql<Date>`min(${creditEvent.createdAt})` })
+  const charges = await exec
+    .select({ at: creditEvent.createdAt, net: sql<number>`sum(${creditEvent.amount})::int` })
     .from(creditEvent)
-    .where(and(eq(creditEvent.userId, userId), gte(creditEvent.createdAt, windowStart), sql`${creditEvent.amount} > 0`));
-  const oldestT = oldest[0]?.t ? new Date(oldest[0].t) : now;
-  const windowReset = new Date(oldestT.getTime() + FIVE_HOURS);
+    .where(and(eq(creditEvent.userId, userId), gt(creditEvent.createdAt, windowStart),
+      gt(creditEvent.amount, 0),
+      sql`not exists (select 1 from credit_event reversed where reversed.id = 'refund:' || ${creditEvent.id})`))
+    .groupBy(creditEvent.createdAt)
+    .having(sql`sum(${creditEvent.amount}) > 0`)
+    .orderBy(creditEvent.createdAt);
+  const windowUsed = charges.reduce((n, row) => n + row.net, 0);
+  let released = 0;
+  const frees = charges.find(row => {
+    released += row.net;
+    return windowUsed - released + needed <= p.window;
+  });
+  const windowReset = new Date((frees?.at ?? now).getTime() + FIVE_HOURS);
   const ws = weekStart(now);
   const weeklyUsed = await sumSince(and(eq(creditEvent.userId, userId), gte(creditEvent.createdAt, ws)), exec);
 
@@ -104,7 +132,7 @@ export async function getUsage(userId: string, organizationId?: string | null, e
     const term = currentTerm(now);
     const settings = (await exec.select().from(departmentSettings).where(eq(departmentSettings.organizationId, organizationId)).limit(1))[0];
     const pool = settings?.creditsPerTerm ?? 1200;
-    const deptUsed = await sumSince(and(eq(creditEvent.organizationId, organizationId), gte(creditEvent.createdAt, term.start)), exec);
+    const deptUsed = await teamSpend(organizationId, term, exec);
     const mine = await sumSince(
       and(eq(creditEvent.organizationId, organizationId), eq(creditEvent.userId, userId), gte(creditEvent.createdAt, term.start)),
       exec,
@@ -131,14 +159,37 @@ export async function getUsage(userId: string, organizationId?: string | null, e
 
 export type Spend = { userId: string; organizationId?: string | null; amount: number; reason: string };
 
+export function nextAllowance(usage: Usage, cost: number) {
+  const { window, weekly, department } = usage;
+  const rolling = window.limit - window.used < cost ? window.resetsAt.getTime() : 0;
+  const resets = department
+    ? Math.min(department.limit - department.used, department.myLimit - department.mine) < cost ? department.termEnds.getTime() : 0
+    : weekly.limit - weekly.used < cost ? weekly.resetsAt.getTime() : 0;
+  return new Date(Math.max(rolling, resets));
+}
+
 export async function spend<T>(
   opts: Spend,
   create: (tx: Tx) => Promise<{ paperId?: string | null; result: T }>,
-): Promise<{ ok: true; result: T; chargeId: string } | { ok: false; usage: Usage; error?: string }> {
+  replay?: { requestId: string; restore: (paperId: string) => T },
+): Promise<{ ok: true; result: T; chargeId: string; replayed?: boolean } | { ok: false; usage: Usage; error?: string }> {
+  if (!Number.isSafeInteger(opts.amount) || opts.amount < 1) throw new Error("Invalid debit");
+  if (replay && !/^[a-f0-9-]{36}$/i.test(replay.requestId)) throw new Error("Invalid submission");
+  const id = replay && `submission:${opts.userId}:${replay.requestId}`;
   return db.transaction(async (tx) => {
     await tx.execute(sql`select pg_advisory_xact_lock(hashtext(${"credits:" + opts.userId}))`);
+    if (await closing(opts.userId, tx)) return { ok: false, usage: await getUsage(opts.userId, opts.organizationId, tx), error: "This account is closing." };
+    if (replay && id) {
+      const [prior] = await tx.select().from(creditEvent).where(and(eq(creditEvent.id, id), eq(creditEvent.userId, opts.userId)));
+      if (prior) {
+        if (!prior.paperId || prior.reason !== opts.reason || prior.amount !== opts.amount) {
+          return { ok: false, usage: await getUsage(opts.userId, opts.organizationId, tx), error: "This form was already submitted. Open a new form." };
+        }
+        return { ok: true, chargeId: prior.id, result: replay.restore(prior.paperId), replayed: true };
+      }
+    }
     if (opts.organizationId) await tx.execute(sql`select pg_advisory_xact_lock(hashtext(${"pool:" + opts.organizationId}))`);
-    const usage = await getUsage(opts.userId, opts.organizationId, tx);
+    const usage = await getUsage(opts.userId, opts.organizationId, tx, opts.amount);
     if (opts.organizationId && usage.plan === "school") {
       const members = await tx.select({uid:member.userId}).from(member).where(eq(member.organizationId,opts.organizationId));
       const [sub] = await tx.select().from(subscription).where(and(eq(subscription.referenceType,"organization"),eq(subscription.referenceId,opts.organizationId)));
@@ -153,9 +204,11 @@ export async function spend<T>(
     }
     const { paperId, result } = await create(tx);
     const [event] = await tx.insert(creditEvent).values({
+      id,
+      createdAt: new Date(),
       pending: opts.reason === "remake",
       userId: opts.userId,
-      organizationId: opts.organizationId ?? null,
+      organizationId: usage.plan === "school" ? opts.organizationId : null,
       paperId: paperId ?? null,
       amount: opts.amount,
       reason: opts.reason,
@@ -174,7 +227,7 @@ export async function refund(opts: { userId:string; paperId?:string; chargeId?:s
   if (!event || event.amount <= 0) return;
   await exec.insert(creditEvent).values({
     id:"refund:" + event.id, userId:event.userId, organizationId:event.organizationId, paperId:event.paperId,
-    createdAt:event.createdAt, amount:-event.amount, reason:opts.reason,
+    createdAt:sql`(select created_at from credit_event where id = ${event.id})`, amount:-event.amount, reason:opts.reason,
   }).onConflictDoNothing({ target:creditEvent.id });
 }
 

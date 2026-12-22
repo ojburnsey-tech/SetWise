@@ -12,12 +12,13 @@ async function sync(id: string) {
   const key = "checkout:"+referenceType+":"+referenceId;
   await db.transaction(async tx => {
     await tx.execute(sql`select pg_advisory_xact_lock(hashtext(${key}))`);
+    if (referenceType === "organization") await tx.execute(sql`select pg_advisory_xact_lock(hashtext(${"pool:" + referenceId}))`);
     const ref = referenceType === "user" ? user : organization;
     const [exists] = await tx.select({id:ref.id}).from(ref).where(eq(ref.id,referenceId));
     if (!exists) return;
     const [previous] = await tx.select().from(subscription).where(and(eq(subscription.referenceType,referenceType),eq(subscription.referenceId,referenceId)));
     const sub = await stripe().subscriptions.retrieve(id);
-    if (sub.metadata.referenceId !== referenceId || sub.metadata.referenceType !== referenceType) return;
+    if (sub.id !== id || sub.metadata.referenceId !== referenceId || sub.metadata.referenceType !== referenceType) return;
     const item = sub.items.data[0];
     const expected = referenceType === "organization" ? process.env.STRIPE_PRICE_SCHOOL_SEAT : process.env.STRIPE_PRICE_PRO;
     if (!expected || item?.price.id !== expected || sub.items.data.length !== 1) throw new Error("Unexpected subscription price");
@@ -25,10 +26,13 @@ async function sync(id: string) {
     const [stamp] = await tx.select().from(operation).where(eq(operation.key,stampKey));
     if (previous?.stripeSubscriptionId && previous.stripeSubscriptionId !== sub.id) {
       if (["canceled","incomplete_expired"].includes(sub.status)) return;
-      if (stamp && sub.created <= stamp.units) return;
+      if (stamp && sub.created < stamp.units) return;
       const prior = await stripe().subscriptions.retrieve(previous.stripeSubscriptionId);
-      if (prior.created >= sub.created || !["canceled","incomplete_expired"].includes(prior.status)) return;
+      if (prior.id !== previous.stripeSubscriptionId || prior.created > sub.created || !["canceled","incomplete_expired"].includes(prior.status)) return;
     }
+    const customer = typeof sub.customer === "string" ? sub.customer : sub.customer.id;
+    if (previous?.stripeCustomerId && previous.stripeCustomerId !== customer) throw new Error("Unexpected billing account");
+    if (!Number.isSafeInteger(item.quantity) || !item.quantity || item.quantity < 1 || (referenceType === "user" && item.quantity !== 1)) throw new Error("Unexpected seat count");
     const stampData = {state:"subscription",externalId:sub.id,units:sub.created};
     await tx.insert(operation).values({key:stampKey,...stampData}).onConflictDoUpdate({target:operation.key,set:stampData});
     const periodEnd = item?.current_period_end ? new Date(item.current_period_end * 1000) : null;
@@ -37,7 +41,7 @@ async function sync(id: string) {
       referenceId,
       plan: referenceType === "organization" ? "school" : "pro",
       status: sub.status,
-      stripeCustomerId: typeof sub.customer === "string" ? sub.customer : sub.customer.id,
+      stripeCustomerId: customer,
       stripeSubscriptionId: sub.id,
       seats: item?.quantity ?? null,
       periodEnd,
@@ -63,19 +67,24 @@ export async function POST(req: Request) {
   } catch {
     return new Response("Bad signature", { status: 400 });
   }
-  switch (event.type) {
-    case "customer.subscription.created":
-    case "customer.subscription.updated":
-    case "customer.subscription.deleted":
-    case "customer.subscription.paused":
-    case "customer.subscription.resumed":
-      await sync((event.data.object as Stripe.Subscription).id);
-      break;
-    case "checkout.session.completed": {
-      const cs = event.data.object as Stripe.Checkout.Session;
-      if (cs.subscription) await sync(typeof cs.subscription === "string" ? cs.subscription : cs.subscription.id);
-      break;
+  try {
+    switch (event.type) {
+      case "customer.subscription.created":
+      case "customer.subscription.updated":
+      case "customer.subscription.deleted":
+      case "customer.subscription.paused":
+      case "customer.subscription.resumed":
+        await sync((event.data.object as Stripe.Subscription).id);
+        break;
+      case "checkout.session.completed": {
+        const cs = event.data.object as Stripe.Checkout.Session;
+        if (cs.subscription) await sync(typeof cs.subscription === "string" ? cs.subscription : cs.subscription.id);
+        break;
+      }
     }
+  } catch {
+    console.warn("[billing] Subscription reconciliation needs a retry");
+    return new Response("Retry later", { status: 503 });
   }
   return Response.json({ received: true });
 }
