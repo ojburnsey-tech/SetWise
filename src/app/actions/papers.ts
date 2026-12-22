@@ -1,7 +1,7 @@
 "use server";
 
 import { checkAction } from "@/lib/action-input";
-import { and, eq, gte, sql } from "drizzle-orm";
+import { and, eq, gte, isNull, sql } from "drizzle-orm";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { after } from "next/server";
@@ -11,7 +11,7 @@ import { creditEvent, paper, paperVersion, questionReport, schoolClass, template
 import { closing, failRemake, nextAllowance, spend } from "@/lib/credits";
 import { preference } from "@/lib/ai/prompts";
 import { WriterError } from "@/lib/ai/claude";
-import { getUnit } from "@/lib/curriculum";
+import { getSubject, getUnit } from "@/lib/curriculum";
 import { remakeQuestion, runGeneration } from "@/lib/ai/generate";
 import { KIND_CREDITS, KIND_LABEL, type PaperKind, type PaperRequest } from "@/lib/papers/types";
 import { requireTeacher } from "@/lib/session";
@@ -54,7 +54,7 @@ export async function createPaper(_: CreateState, form: FormData): Promise<Creat
   const v = p.data;
   const [subject, level] = v.subjectLevel.split(":");
   const unit = getUnit(subject, v.unit);
-  if (!unit || unit.level !== level) return { error: "That unit isn't available" };
+  if (!getSubject(subject)?.available || !unit || unit.level !== level) return { error: "That unit isn't available" };
   const topics = v.topics.filter((t) => unit.topics.includes(t));
   if (topics.length !== v.topics.length || new Set(topics).size !== topics.length) return { error:"Choose each topic once from this unit." };
   if (v.templateId && !(await validTemplate(v.templateId,user.id))) return {error:"Choose one of your templates."};
@@ -113,6 +113,13 @@ export async function createPaper(_: CreateState, form: FormData): Promise<Creat
     return { limit: { remaining: usage.remaining, cost, resetsAt: resetsAt.toISOString(), plan: usage.plan } };
   }
   const row = res.result;
+  if (res.replayed) {
+    const [same] = await db.select({ id: paper.id }).from(paper).where(and(
+      eq(paper.id, row.id), eq(paper.userId, user.id), eq(paper.request, request), eq(paper.title, title),
+      v.templateId && v.templateId !== "minimal" ? eq(paper.templateId, v.templateId) : isNull(paper.templateId),
+    ));
+    if (!same) return { error: "This form has already made a paper. Check the library or open a new form." };
+  }
   after(() => runGeneration(row.id));
   revalidatePath("/dashboard");
   redirect(`/papers/${row.id}`);
@@ -280,6 +287,12 @@ export async function makeVersionB(id: string, form: FormData) {
   }, { requestId: requestId.data, restore: id => ({ id }) });
   if (!res.ok) redirect("/papers/"+id+"/version-b?limit="+(res.error?.includes("seats") ? "seats" : res.error ? "busy" : "1"));
   const child = res.result;
+  if (res.replayed) {
+    const [same] = await db.select({ id: paper.id }).from(paper).where(and(
+      eq(paper.id, child.id), eq(paper.userId, user.id), eq(paper.parentId, row.parentId ?? row.id), eq(paper.versionOptions, options),
+    ));
+    if (!same) redirect("/papers/" + id + "/version-b?limit=retry");
+  }
   after(() => runGeneration(child.id));
   redirect(`/papers/${child.id}`);
 }
