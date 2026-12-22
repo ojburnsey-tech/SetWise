@@ -23,6 +23,7 @@ export default async function Download({ params }: { params: Promise<{ id: strin
         </ButtonLink>
       </div>
       <DownloadOptions id={id} paperOnly={Boolean(!owner && p.hideMarkSchemeUntil && p.hideMarkSchemeUntil > new Date())} />
+      {p.content && <ButtonLink href={"/papers/" + id + "/copies"} variant="outline">Adapt a pupil copy</ButtonLink>}
     </Panel>
   );
 }

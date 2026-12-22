@@ -131,6 +131,33 @@ try {
   await keyboard(button("Swap question"));
   await article.waitFor();
   assert.match(await article.innerText(), /Total marks: 10/);
+  step("copies");
+  await page.goto(first + "/tools");
+  await keyboard(link("Pupil copies"));
+  const preview = page.getByRole("article", { name: "Pupil copy preview" });
+  await preview.waitFor();
+  const plain = page.getByRole("checkbox", { name: /Plainer wording/ });
+  const large = page.getByRole("checkbox", { name: /Large print/ });
+  const prompts = page.getByRole("checkbox", { name: /Extra prompts/ });
+  await keyboard(large, "Space");
+  await page.keyboard.press("Tab");
+  assert.ok(await plain.evaluate(node => document.activeElement === node));
+  await page.keyboard.press("Space");
+  await keyboard(prompts, "Space");
+  assert.match(await preview.innerText(), /Plan your answer/);
+  assert.doesNotMatch(await preview.innerText(), /Model answer|Mark scheme/);
+  await capture("copies");
+  for (const [kind,format] of [["PDF","pdf"],["Word","docx"]]) {
+    const target = new URL(await link(kind).getAttribute("href"), url);
+    target.searchParams.set("what","both");
+    const response = await page.request.get(target.href);
+    assert.equal(response.status(),200);
+    assert.match(response.headers()["content-disposition"],/large print - plain wording - with prompts/);
+    assert.doesNotMatch(response.headers()["content-disposition"], /mark scheme/);
+    if (SETWISE_EVIDENCE_DIR) await writeFile(SETWISE_EVIDENCE_DIR + "/copies." + format, await response.body());
+    target.searchParams.set("v","obsolete");
+    assert.equal((await page.request.get(target.href)).status(),409);
+  }
   step("complete");
 } catch (error) {
   console.error("Failure at", stage, error.name, error.actual, error.expected, error.stack?.split("\n").find(line => line.includes("teacher-tools.mjs:"))?.match(/mjs:\d+/)?.[0]);

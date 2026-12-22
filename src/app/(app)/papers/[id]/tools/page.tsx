@@ -18,11 +18,12 @@ export default async function Tools({ params }: { params: Promise<{ id: string }
   return (
     <div className="mx-auto max-w-3xl">
       <Link href={"/papers/" + id} className="mb-4 inline-block font-semibold underline underline-offset-4">Back to paper</Link>
-      <div className="flex flex-wrap items-start justify-between gap-x-3">
-        <PageTitle title="Paper tools" lede={paper.title} />
-        <ButtonLink href={"/papers/" + id + "/change"} variant="outline" className="mb-5">Change a question</ButtonLink>
-        <ButtonLink href="/library/questions" variant="outline" className="mb-5">Question bank</ButtonLink>
-      </div>
+      <PageTitle title="Paper tools" lede={paper.title} />
+      <nav aria-label="Tools for this paper" className="mb-5 flex flex-wrap gap-2">
+        <ButtonLink href={"/papers/" + id + "/copies"} variant="outline">Pupil copies</ButtonLink>
+        <ButtonLink href={"/papers/" + id + "/change"} variant="outline">Change a question</ButtonLink>
+        <ButtonLink href="/library/questions" variant="outline">Question bank</ButtonLink>
+      </nav>
       <Panel>
         <SaveQuestions id={id} version={version} questions={paper.content.questions} />
       </Panel>
