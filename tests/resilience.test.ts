@@ -3,6 +3,12 @@ import { beforeAll, beforeEach, expect, it, vi } from "vitest";
 
 const f = vi.hoisted(() => {
   delete process.env.DATABASE_URL;
+  const name = process.env.SETWISE_ISOLATED_PG;
+  if (name) {
+    const { PGHOST, PGPORT } = process.env;
+    if (!/^setwise_test_[a-f0-9]{32}$/.test(name) || !PGHOST?.startsWith("/") || !PGPORT || !/^\d+$/.test(PGPORT)) throw new Error("Expected a new local test database");
+    process.env.DATABASE_URL = `postgresql:///${name}?host=${encodeURIComponent(PGHOST)}&port=${PGPORT}`;
+  }
   process.env.PGLITE_DIR = "memory://";
   process.env.ANTHROPIC_API_KEY = "dummy";
   process.env.STRIPE_WEBHOOK_SECRET = "local-only";
@@ -240,4 +246,53 @@ it("reconciles a new live subscription created in the same second as the termina
   await Promise.all([notify(), notify()]);
   const [s] = await db.select().from(subscription).where(eq(subscription.referenceId, f.teacher));
   expect(s.stripeSubscriptionId).toBe("sub_new");
+});
+
+it("shares the last two department credits among simultaneous requests without overspending", async () => {
+  await team();
+  const other = crypto.randomUUID();
+  await db.insert(user).values({ id: other, name: "Colleague", email: other + "@example.invalid" });
+  await db.insert(member).values({ id: crypto.randomUUID(), userId: other, organizationId: f.dept, role: "member", createdAt: new Date() });
+  await db.insert(subscription).values({ referenceId: f.dept, referenceType: "organization", plan: "school", status: "active", seats: 2 });
+  await db.insert(creditEvent).values({ userId: f.teacher, organizationId: f.dept, amount: 1198, reason: "fixture", createdAt: new Date(Date.now() - 6 * 3600000) });
+  const requests = Array.from({ length: 12 }, (_, i) => spend({
+    userId: i % 2 ? other : f.teacher, organizationId: f.dept, amount: 1, reason: "test",
+  }, async () => ({ result: "accepted" })));
+  const results = await Promise.all(requests);
+  expect(results.filter(r => r.ok)).toHaveLength(2);
+  expect((await getUsage(other, f.dept)).department?.used).toBe(1200);
+});
+
+it("refuses an invalid debit and keeps the allowance unchanged", async () => {
+  for (const amount of [0, -2, 1.5, Infinity]) {
+    await expect(spend({ userId: f.teacher, amount, reason: "bad" }, async () => ({ result: null }))).rejects.toThrow();
+  }
+  expect((await getUsage(f.teacher)).remaining).toBe(8);
+});
+
+it("rolls back a request approval with the limit change when the database write fails", async () => {
+  await team();
+  const [r] = await db.insert(creditRequest).values({ organizationId: f.dept, userId: f.teacher, amount: 25 }).returning();
+  await db.execute(sql`create function test_reject_limit() returns trigger language plpgsql as $$ begin raise exception 'simulated interruption'; end $$`);
+  await db.execute(sql`create trigger reject_limit before update on department_settings for each row execute function test_reject_limit()`);
+  try {
+    await expect(answerRequest(r.id, true)).rejects.toThrow();
+    const [request] = await db.select().from(creditRequest).where(eq(creditRequest.id, r.id));
+    expect(request.status).toBe("open");
+  } finally {
+    await db.execute(sql`drop trigger reject_limit on department_settings`);
+  }
+});
+
+it("refuses an invalid webhook signature without reading Stripe data", async () => {
+  f.signal.mockRejectedValue(new Error("invalid signature"));
+  expect((await notify()).status).toBe(400);
+  expect(f.remote).not.toHaveBeenCalled();
+});
+
+it("does not issue a second checkout when the prior uncertain attempt is past the replay window", async () => {
+  const { operation } = await import("@/lib/db/app-schema");
+  await db.insert(operation).values({ key: "checkout:user:" + f.teacher, state: "creating", externalId: crypto.randomUUID(), units: 1, expiresAt: new Date(0) });
+  await expect(startCheckout(form({ plan: "pro" }))).rejects.toThrow("/plans?existing=1");
+  expect(f.create).not.toHaveBeenCalled();
 });
