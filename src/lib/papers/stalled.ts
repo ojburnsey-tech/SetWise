@@ -38,6 +38,10 @@ export async function sweepStalled() {
   const expired = stale.filter(row => row.status === "generating" && row.attempts !== 1);
   let failed = 0;
   for (const row of expired) if (await failStalled(row)) failed++;
-  await Promise.all(stale.filter(row => !expired.includes(row)).slice(0,2).map(recover));
+  const queued = stale.filter(row => !expired.includes(row));
+  const deadline = Date.now() + 15000;
+  while (queued.length && Date.now() < deadline) {
+    await Promise.all(queued.splice(0,2).map(recover));
+  }
   return failed;
 }

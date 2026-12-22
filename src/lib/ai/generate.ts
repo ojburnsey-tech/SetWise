@@ -126,6 +126,8 @@ export async function runGeneration(paperId: string) {
   try {
     const charge = await paperCharge(row);
     if (!charge) throw new Error("Missing charge");
+    const [refunded] = await db.select({id:creditEvent.id}).from(creditEvent).where(eq(creditEvent.id,"refund:"+charge.id));
+    if (refunded) throw new Error("Charge already returned");
     const usage = writerUsage(charge.id);
     await setProgress(paperId, workerId, "reading");
     await sleep(500);
@@ -169,6 +171,8 @@ export async function runGeneration(paperId: string) {
     await sleep(300);
     if (total !== req.marks) throw new QualityError();
     await db.transaction(async (tx) => {
+      const [returned] = await tx.select({id:creditEvent.id}).from(creditEvent).where(eq(creditEvent.id,"refund:"+charge.id));
+      if (returned) throw new Error("Charge already returned");
       const [published] = await tx
         .update(paper)
         .set({ content, title: row.title || plan.title, status: "ready", workerId:null, updatedAt: new Date(), demo: isDemoMode() })
