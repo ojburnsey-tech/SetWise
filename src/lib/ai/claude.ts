@@ -15,27 +15,88 @@ export function model() {
 let client: Anthropic | null = null;
 
 function anthropic() {
-  if (!client) client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY, maxRetries: 3, timeout: 240_000 });
+  if (!client) client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY, maxRetries: 0, timeout: 80_000 });
   return client;
 }
 
-const USD_IN_PER_M = 2;
-const USD_OUT_PER_M = 10;
-const PENCE_PER_USD = 79;
+const messages = {
+  refusal: "The writer declined this request. Try different wording.",
+  truncated: "The response was too long. Try a shorter paper.",
+  schema: "The writer sent an incomplete answer. Please try again.",
+  rate: "The writer is busy. Try again in a few minutes.",
+  timeout: "Writing took too long. Try a shorter paper.",
+  unavailable: "The writer is unavailable. Try again later.",
+  limit: "Paper writing is paused. Try again later.",
+};
 
-export type Usage = { pence: number };
+export class WriterError extends Error {
+  constructor(readonly kind: keyof typeof messages) {
+    super(messages[kind]);
+  }
+}
+
+export type Usage = {
+  pence: number;
+  deadline?: number;
+  retries?: number;
+  reserve?: (maximum: number) => Promise<(actual: number) => Promise<void>>;
+};
+
+function failure(e: unknown) {
+  if (e instanceof WriterError) return e;
+  const err = e as { name?: string; status?: number };
+  if (err?.status === 429) return new WriterError("rate");
+  if (err?.status === 408 || /Timeout|Abort/.test(err?.name ?? "")) return new WriterError("timeout");
+  return new WriterError("unavailable");
+}
 
 export async function structured<T extends z.ZodType>(schema: T, system: string, prompt: string, maxTokens: number, usage: Usage): Promise<z.infer<T>> {
-  const res = await anthropic().messages.parse({
-    model: model(),
-    max_tokens: maxTokens,
-    system: [{ type: "text", text: system, cache_control: { type: "ephemeral" } }],
-    messages: [{ role: "user", content: prompt }],
-    output_config: { format: zodOutputFormat(schema) },
-  });
-  const u = res.usage;
-  const input = (u.input_tokens ?? 0) + (u.cache_creation_input_tokens ?? 0) * 1.25 + (u.cache_read_input_tokens ?? 0) * 0.1;
-  usage.pence += ((input * USD_IN_PER_M + (u.output_tokens ?? 0) * USD_OUT_PER_M) / 1_000_000) * PENCE_PER_USD;
-  if (!res.parsed_output) throw new Error("Claude did not return the expected format");
-  return res.parsed_output as z.infer<T>;
+  const format = zodOutputFormat(schema);
+  const deadline = usage.deadline ?? Date.now() + 270_000;
+  const inputPrice = Number(process.env.AI_INPUT_USD_PER_MILLION || 2);
+  const outputPrice = Number(process.env.AI_OUTPUT_USD_PER_MILLION || 10);
+  if (!(inputPrice > 0 && outputPrice > 0) || !Number.isFinite(inputPrice + outputPrice)) throw new WriterError("limit");
+  if (model() !== "claude-sonnet-5-5" && (!process.env.AI_INPUT_USD_PER_MILLION || !process.env.AI_OUTPUT_USD_PER_MILLION)) throw new WriterError("limit");
+  const cost = (input: number, output: number) => (input * inputPrice + output * outputPrice) * 79 / 1_000_000;
+  const upper = cost((Buffer.byteLength(system + prompt + JSON.stringify(format)) + 4096) * 1.25, maxTokens);
+  for (;;) {
+    if (process.env.AI_DISABLED === "1") throw new WriterError("limit");
+    if (deadline - Date.now() < 2000) throw new WriterError("timeout");
+    const settle = await usage.reserve?.(upper);
+    const timeout = Math.min(80_000,deadline - Date.now());
+    if (timeout <= 0) throw new WriterError("timeout");
+    const res = await anthropic().messages.create({
+      model: model(),
+      max_tokens: maxTokens,
+      system: [{ type: "text", text: system, cache_control: { type: "ephemeral" } }],
+      messages: [{ role: "user", content: prompt }],
+      output_config: { format },
+    },{timeout,signal:AbortSignal.timeout(timeout)}).catch(async (cause: unknown) => {
+      const err = failure(cause);
+      const http = cause as {status?:number;headers?:Headers};
+      if (err.kind === "rate" || (http?.status && http.status < 500)) await settle?.(0);
+      const delay = Math.max(1,Number(http?.headers?.get?.("retry-after") ?? 1)) * 1000;
+      if ((usage.retries ?? 0) > 0 && (err.kind === "rate" || http?.status === 503 || http?.status === 529) && delay <= 5000 && Date.now()+delay+10000 < deadline) {
+        usage.retries = (usage.retries ?? 0) - 1;
+        await new Promise(resolve => setTimeout(resolve,delay));
+        return null;
+      }
+      throw err;
+    });
+    if (!res) continue;
+    const u = res.usage;
+    const input = (u.input_tokens ?? 0) + (u.cache_creation_input_tokens ?? 0) * 1.25 + (u.cache_read_input_tokens ?? 0) * 0.05;
+    const bill = cost(input,u.output_tokens ?? 0);
+    usage.pence += bill;
+    await settle?.(bill);
+    if (res.stop_reason === "refusal") throw new WriterError("refusal");
+    if (res.stop_reason === "max_tokens" || res.stop_reason === "model_context_window_exceeded") throw new WriterError("truncated");
+    if (res.stop_reason !== "end_turn") throw new WriterError("schema");
+    try {
+      const raw = res.content.filter(b => b.type === "text").map(b => b.text).join("");
+      return schema.parse(JSON.parse(raw));
+    } catch {
+      throw new WriterError("schema");
+    }
+  }
 }
