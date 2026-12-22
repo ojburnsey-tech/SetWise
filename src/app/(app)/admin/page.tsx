@@ -24,9 +24,9 @@ export default async function Admin() {
     db.select({ n: count() }).from(paper).where(and(gte(paper.createdAt, week), eq(paper.status, "failed"))),
   ]);
   const costs = await db
-    .select({ reason: creditEvent.reason, n: count(), pence: sql<number>`coalesce(sum(${creditEvent.costPence}),0)::int` })
+    .select({ reason: creditEvent.reason, n: count(), pence: sql<number>`round(coalesce(sum(coalesce(${creditEvent.costMicropence}/1000000.0,${creditEvent.costPence})),0))::int` })
     .from(creditEvent)
-    .where(and(gte(creditEvent.createdAt, daysAgo(30)), sql`${creditEvent.amount} > 0`))
+    .where(and(gte(creditEvent.createdAt, daysAgo(30)), sql`${creditEvent.amount} >= 0`))
     .groupBy(creditEvent.reason);
   const soon = SUBJECTS.filter((x) => !x.available);
   const waiting = await Promise.all(
