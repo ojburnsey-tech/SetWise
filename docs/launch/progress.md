@@ -12,19 +12,21 @@ Read this first on resuming. Each active stage has its own draft pull request ba
 
 ## 1 · Reliability and safety
 
-- [ ] B1.1 Limit free replacements.
-- [ ] B1.2 Prevent publication after a refund.
-- [ ] B1.3 Reverse each debit at most once.
-- [ ] B1.4 Preserve concurrent edits.
-- [ ] B1.5 Attribute costs to the correct attempt.
-- [ ] B1.6 Prevent duplicate billing.
-- [ ] B1.7 Recover interrupted jobs or document costed options.
-- [ ] B1.8 Distinguish writer failures.
-- [ ] B1.9 Derive the subject on every delivery path.
-- [ ] B2 audit and no open critical or high findings in the reviewed code.
-- [ ] Duplicate, delayed and simultaneous credit, refund and subscription events.
-- [ ] Simulated Claude, Stripe, Resend and database failures preserve work and credit.
-- [ ] Security, tired teacher and department head review, phone and desktop, typecheck, lint, tests, production build.
+- [x] B1.1 Limit free replacements.
+- [x] B1.2 Prevent publication after a refund.
+- [x] B1.3 Reverse each debit at most once.
+- [x] B1.4 Preserve concurrent edits.
+- [x] B1.5 Attribute costs to the correct attempt.
+- [x] B1.6 Prevent duplicate billing.
+- [x] B1.7 Recover interrupted jobs or document costed options.
+- [x] B1.8 Distinguish writer failures.
+- [x] B1.9 Derive the subject on every delivery path.
+- [x] B2 audit and no open critical or high findings in the reviewed code.
+- [x] Duplicate, delayed and simultaneous credit, refund and subscription events.
+- [x] Simulated Claude, Stripe, Resend and database failures preserve work and credit.
+- [x] Security, tired teacher and department head review, phone and desktop, typecheck, lint, tests, production build.
+
+[Stage 1 findings and evidence](reliability.md) · Base `1d18264`. [Original B1 tests](../../tests/recovery.test.ts), [access](../../tests/access.test.ts), [privacy](../../tests/privacy.test.ts) and [resilience](../../tests/resilience.test.ts). The 28 resilience cases passed on PGlite and local PostgreSQL. The [Chromium journey](../../scripts/demo-journey.mjs) covered 390 × 844 and 1440 × 930. Typecheck, lint, tests, production build, evaluation and migration drift are checked on the review commit. A release still requires the external checks in the report.
 
 ## 2 · Paper quality
 
@@ -85,3 +87,4 @@ Verify each feature in order with automated tests, keyboard and phone checks, an
 
 1. Coordinate the separately owned subject rollout and approvals.
 2. Decide separately on a paid writer pilot, live integrations, production releases and any commercial changes. Local tests use synthetic data and simulated services.
+3. Before enabling billing, rehearse checkout and reconciliation in test mode. Use a separate staging team to check email, Google, a sole head’s closure and backup retention.

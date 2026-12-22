@@ -1,0 +1,54 @@
+# Stage 1 · Reliability and safety
+
+**Keep the release in draft.** The reviewed paths have no unresolved critical or high defect that I could reproduce locally. Launch still depends on the external checks below. This review used local synthetic teachers, two databases and substitutes for the external services. No live bill, sign-in provider, delivery or real account closure was exercised.
+
+## What changed since main
+
+The [previous review](../hardening.md) and [recovery procedure](../recovery.md) describe the fixes already in main at `1d18264`. I kept the original regression cases. In this branch, the first 16 additional resilience cases exposed 11 failures at `e5737ae`. The privacy cases at `e4f2863` exposed another six. Later tests caught closure races, incorrect UK times, incomplete invitation validation and changed requests being treated as retries. Check the tests before and after the associated fix in the branch history. No curriculum or subject profile changed.
+
+| Report | Where to reproduce it | Result |
+| --- | --- | --- |
+| 1 · Unlimited replacements | [Recovery](../../tests/recovery.test.ts), B1.1 | Simultaneous reports make one free replacement per paper and question. Three attempts and ten reports per teacher per rolling hour. |
+| 2 · Publication after refund | Recovery B1.2, [resilience](../../tests/resilience.test.ts) | Only the worker holding the current claim can publish. A stale claim and a returned charge block publication. |
+| 3 · More than one refund | Recovery B1.3, resilience | Each reversal uses the debit’s unique key, original timestamp and department. A refunded charge does not bring forward the next allowance. |
+| 4 · Lost edits | Recovery B1.4, resilience | A remake checks its target against the latest saved row. The editor saves all changed parts in one transaction and rejects stale wording. A failed history insert preserves the old paper and returns just the remake credit. |
+| 5 · Incorrect costs | Recovery B1.5 | Records usage against the actual attempt, including a refused request. A lost provider response can only leave a reservation. |
+| 6 · Duplicate billing | Recovery B1.6, resilience | One payer at a time. Reuse an existing session, save an intent before requesting a new one and check the current subscription. Stale events, failed payments, retries and cancellations have cases. |
+| 7 · Interrupted jobs | Recovery B1.7, [billing](../../tests/billing.test.ts) | The database holds the job and charge together. Polling or a scheduled sweep can claim abandoned work. A claimed job gets one restart, then a refund. No extra queue service. The daily schedule may leave an unattended job waiting until the next run. |
+| 8 · Writer errors | Recovery, stop reasons and timeout cases | Refusal, truncation, malformed output, throttling, timeout and unavailability have distinct outcomes. One short transient retry within the deadline. Pausing prevents calls and returns the debit. |
+| 9 · Fixed subject label | Recovery B1.9, [print](../../tests/print.test.ts), [access](../../tests/access.test.ts) | The review and delivery paths look up the subject. Only the available subject was rendered. |
+
+## Audit and remaining risk
+
+Severity describes the consequence at discovery. The table covers code review of app routes, actions, sign-in, search, status, files, export, Stripe and cron. The listed tests exercise selected boundaries. They do not cover every combination of role and page in a browser.
+
+| Severity | Finding and action | Evidence |
+| --- | --- | --- |
+| Critical | Multiple tabs or a missing redirect could charge again. A submission ID is unique per teacher. The same request restores its result. Changed inputs prompt a new form. The school pool and personal spend are distinct. A UK week starts on Monday. | Resilience, billing, recovery. Twelve racing requests compete for two credits. One grant per request and concurrent head adjustments survive. |
+| Critical | A lost checkout response could create a second subscription. Store an intent before contacting Stripe. Reuse its key inside 23 hours. After that, stop and check Stripe before any new attempt. Reject mismatched customers, prices and quantities. Verify signed webhooks, check the current record under lock, and signal retry on outage. | Resilience and recovery. Stripe documents [out-of-order delivery](https://docs.stripe.com/webhooks) and [key retention](https://docs.stripe.com/api/idempotent_requests). A head with two plans opens the chosen portal. A reduction below current membership blocks use of the pool. |
+| Critical | Shared data could expose answers or private drafts. Strip the key, model answer, original wording, class details and preferences as applicable. Check access at the server for downloads, edits, history, reporting, variants, posting and export. | Seven access cases cover signed-out, unrelated, former and current members, admin, head and owner. Inspect Word contents, archive entries, search results and PDF response headers. The hold expires after 14 days and unsharing removes access. |
+| High | A second browser could see a development sign-in link. The local link now requires an opaque, short-lived, HTTP-only browser cookie. Production refuses the local mailbox. Hash stored sign-in tokens. | [Privacy](../../tests/privacy.test.ts) and [Chromium journey](../../scripts/demo-journey.mjs). The signed-out browser sees no address or link. |
+| High | A closing teacher could acquire a department, accept new work or leave the school with too many credits. Serialize membership changes and block closure during billing, ownership and ongoing work. Record net school use for the term with no teacher on the receipt. The receipt counts only when the linked membership marker disappears with the user. | Resilience and privacy. The closure simulation detaches synthetic rows inside a transaction and rolls it back. No account was deleted. |
+| High | A forged crest, invalid record key or malformed form could get through. Check types, lengths, ownership, unit and topic membership. Decode and resize crests on the server. Validate every invite before sending. | [Input cases](../../tests/action-input.test.ts), privacy, resilience. The invite batch rejects invalid addresses and over 20 recipients. Duplicates count once. |
+| High | Concurrent writer calls could exceed the budget. Keep two active papers per teacher. Reserve costs before a request. The daily limit defaults to £10 with a log warning at 80%. | Recovery. Set `AI_DISABLED=1` to stop new provider calls. Operator alert delivery needs separate setup. |
+| High | Google access may expire or lose scopes. A post could be duplicated or its answers released at the wrong time. Check the refreshed token and refuse skipped or repeated UK hours. Save posting progress. A partial failure tells the teacher to check Drive and Classroom. | Recovery and privacy. No real Classroom access. |
+| High | Provider and database failure could lose work. A failed save rolls back the debit. A notification failure leaves the ready paper and history intact. A failed Stripe call leaves the plan intact. | Resilience uses database triggers to fail writes. Recovery stubs Claude. The [restore test](../../tests/restore.test.ts) opens the backup in a separate database. |
+| High | Paper text and credentials could leak to a writer, archive or monitoring tool. The writer gets recognised preferences and generated wording. Account archives omit credentials. App warnings use fixed messages and Sentry events use an allowlist. | Access, recovery and privacy. Review hosting logs and the retention of historical material separately. Staff must keep pupil details out of free text. |
+| Medium | An obscured keyboard focus and a wide members table made phone use difficult. The editor focuses its selected control and navigation has an opaque background. Member information wraps. Each private route can show its own loading state. | Chromium at 390 × 844 and 1440 × 930. Navigation warnings on Version B and sharing fell from three to zero. The department overflow fell from 166 px to zero. |
+| Medium | Long text, large print and wide tables can break downloads. | Print exercises multiple wide tables, accented text, sterling and a multipage PDF. Check final printer output and Word pagination manually. |
+
+## Three final reviews
+
+- **Security** · Tried held downloads as a colleague, admin and head. Tested outbox isolation, invalid direct submissions, an absent or revoked grant, and a bad webhook signature. Replayed account operations without any live integrations.
+- **Teacher at ten at night** · Signed in, completed onboarding, wrote a quiz, opened the fix panel with Enter, moved by arrow key, saved, reloaded, remade, made Version B, downloaded both formats, created a department and shared. An unrelated teacher could not fetch the file or find the paper. The browser accessibility tree contained page headings. An extra local axe-core 4.14.1 pass found zero violations under the WCAG 2 A, AA, 2.1 AA and 2.2 AA tags on sign-in, creation, review at two sizes, phone editor, department at two sizes and sharing.
+- **Head of department** · Checked team totals, simultaneous grants, pending seats, restricted colleague details, personal versus school portals, ownership transfer and the spend of a departing member.
+
+## Repeating the checks
+
+Run the repository CI commands in [ci.yml](../../.github/workflows/ci.yml). For the extra PostgreSQL drill, use a disposable local server with permission to create a database. Set `PGHOST` to its absolute Unix socket directory, `PGPORT` and `PGUSER` to that local instance and unset `DATABASE_URL`. Run `npx --no-install tsx scripts/postgres-check.ts`. It creates a fresh randomly named test database, applies migrations and runs the resilience cases. It never drops a database. The 28 cases passed on both PGlite and PostgreSQL 17.12. No schema migration was added. To back out, revert the application release after draining jobs. Keep existing receipts. Reconcile any ambiguous checkout with Stripe before enabling another attempt.
+
+## Before real use
+
+1. **High release dependency** · Use approved staging accounts to check signatures, billing, email deliverability, Google permissions and failure alerts. Reconcile sample provider charges and restore a backup on the intended host. Keep the writer off until pricing and the spending limit are verified.
+2. **High release dependency** · Confirm the retention policy and assisted closure for a sole head. Rehearse authorised closure including the identity provider, outstanding links, downloaded copies and historical backups. Provider records have separate lifetimes.
+3. **Medium** · Try a real phone, physical keyboard, screen reader, large account archive and printed paper. Automated accessibility checks do not establish independent usability.
