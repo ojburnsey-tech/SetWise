@@ -62,3 +62,38 @@ it.each([...full, ...shorter])("checks demo, variants and every scheme · $unit 
     }
   }
 });
+
+it("uses each topic on its own in a ten-minute quiz without reusing a question", () => {
+  const errors = [];
+  for (const unit of full) {
+    for (const topic of unit.topics) {
+      const req: PaperRequest = { ...unit, kind: "quiz", topics: [topic], minutes: 10, marks: 10 };
+      const plan = demoPlan(req);
+      const qs = plan.outline.map((_, i) => demoQuestion(plan, i, true));
+      const content = assemble(req, plan, qs);
+      const issues = publicationIssues(req, plan, qs, content);
+      const original = { content, options: { newBusiness: true, newProducts: true, newFigures: true } };
+      const alt = demoPlan(req, 7, original);
+      const variants = alt.outline.map((_, i) => demoQuestion(alt, i, true));
+      issues.push(...publicationIssues(req, alt, variants, assemble(req, alt, variants), original));
+      if (issues.length) errors.push([topic, ...issues]);
+    }
+  }
+  expect(errors).toEqual([]);
+});
+
+it("plans in-range totals without impossible tariffs or repeated questions", () => {
+  const errors = [];
+  for (const unit of full) {
+    for (const kind of ["class-test", "booklet", "quiz", "mock"] as const) {
+      for (const marks of [5, 6, 7, 9, 10, 12, 15, 20, 25, 30, 37, 40, 50, 55, 60, 80, 90, 100, 120]) {
+        const req = { ...unit, kind, topics: [unit.topics[0]], marks, minutes: marks };
+        const plan = demoPlan(req);
+        const qs = plan.outline.map((_, i) => demoQuestion(plan, i, true));
+        const issues = publicationIssues(req, plan, qs, assemble(req, plan, qs));
+        if (issues.length) errors.push([unit.unit, kind, marks, issues[0]]);
+      }
+    }
+  }
+  expect(errors).toEqual([]);
+});

@@ -48,3 +48,12 @@ describe("recalculates from the printed table rather than a supplied answer", ()
     expect(recompute(source, { formula, decimals, cells, answer: 9999, unit: "units" })).toBe(expected);
   });
 });
+
+it("specifies only verifiable calculation output and grounds evaluation in both facts", async () => {
+  const { systemPrompt, questionPrompt, planPrompt } = await import("@/lib/ai/prompts");
+  const { req, plan } = control();
+  expect(systemPrompt(req.subject)).toMatch(/credit.*valid alternative/i);
+  expect(questionPrompt(req, plan, 0)).toContain("Setwise inserts the working");
+  expect(questionPrompt(req, plan, 2)).toContain("both exact phrases");
+  expect(planPrompt(req)).toContain("at least three words");
+});
