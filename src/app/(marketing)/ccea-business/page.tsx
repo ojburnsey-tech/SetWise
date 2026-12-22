@@ -3,6 +3,7 @@ import { JsonLd } from "@/components/json-ld";
 import { ButtonLink } from "@/components/ui/button";
 import { Panel } from "@/components/ui/panel";
 import { getSubject, unitSlug } from "@/lib/curriculum";
+import { AS1_GUIDES } from "@/lib/guides";
 import { SITE, appUrl, authorLd, breadcrumbLd, ORG_ID, pageMeta } from "@/lib/site";
 
 const TITLE = "CCEA A-level Business class tests and mark schemes";
@@ -112,6 +113,26 @@ export default function CceaBusiness() {
           </Panel>
         ))}
       </div>
+      <Panel className="mt-6">
+        <h2 className="m-0 text-[21px] font-[680]">Free guides</h2>
+        <ul className="mt-3 mb-0 grid list-disc gap-1.5 pl-5">
+          <li>
+            <Link href="/ccea-business/command-words">CCEA Business command words</Link>: what each one asks for and where marks are lost
+          </li>
+          <li>
+            <Link href="/ccea-business/levels-marking">How levels-based marking works</Link> at AS and A2
+          </li>
+          <li>
+            AS 1 revision guides:{" "}
+            {AS1_GUIDES.map((g, i) => (
+              <span key={g.slug}>
+                {i ? ", " : ""}
+                <Link href={`/ccea-business/as-1/${g.slug}`}>{g.topic.toLowerCase()}</Link>
+              </span>
+            ))}
+          </li>
+        </ul>
+      </Panel>
       <p className="mt-6 px-1 text-sm text-text-3">Setwise is independent and is not endorsed by CCEA. Questions are original and are not taken from CCEA papers.</p>
       <div className="mt-8">
         <ButtonLink href="/sign-in" size="lg">

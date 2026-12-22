@@ -46,6 +46,12 @@
   a {
     color: var(--color-ink-hover);
   }
+
+  a:not([class]) {
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+    text-decoration-thickness: 1px;
+  }
 }
 
 .sw-root {

@@ -7,15 +7,17 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
     "db:generate": "drizzle-kit generate",
-    "db:migrate": "drizzle-kit migrate"
+    "db:migrate": "drizzle-kit migrate",
+    "sample:pdf": "tsx --require ./scripts/allow-server-only.ts scripts/render-sample.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.23.0",
     "@electric-sql/pglite": "^0.6.3",
     "@react-pdf/renderer": "^4.9.2",
+    "@sentry/nextjs": "^11.29.0",
     "better-auth": "^1.7.31",
     "docx": "^9.18.0",
     "drizzle-orm": "^0.45.4",

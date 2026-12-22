@@ -12,7 +12,7 @@ export default async function Download({ params }: { params: Promise<{ id: strin
   const { user, dept } = await requireTeacher();
   const { paper: p } = await getPaperFor(id, user.id, dept?.org.id);
   return (
-    <Panel as="main" className="mx-auto flex max-w-[640px] flex-col gap-5 p-7">
+    <Panel as="section" className="mx-auto flex max-w-[640px] flex-col gap-5 p-7">
       <div className="flex items-start justify-between gap-3">
         <div>
           <h1 className="m-0 text-[26px] font-[680] tracking-[-0.025em]">Download</h1>

@@ -3,7 +3,8 @@ import { db } from "@/lib/db";
 import { subscription } from "@/lib/db/app-schema";
 import { stripe } from "@/lib/stripe";
 
-async function upsert(sub: Stripe.Subscription) {
+async function sync(id: string) {
+  const sub = await stripe().subscriptions.retrieve(id);
   const referenceType = sub.metadata?.referenceType;
   const referenceId = sub.metadata?.referenceId;
   if (!referenceType || !referenceId) return;
@@ -45,14 +46,11 @@ export async function POST(req: Request) {
     case "customer.subscription.deleted":
     case "customer.subscription.paused":
     case "customer.subscription.resumed":
-      await upsert(event.data.object as Stripe.Subscription);
+      await sync((event.data.object as Stripe.Subscription).id);
       break;
     case "checkout.session.completed": {
       const cs = event.data.object as Stripe.Checkout.Session;
-      if (cs.subscription) {
-        const sub = await stripe().subscriptions.retrieve(typeof cs.subscription === "string" ? cs.subscription : cs.subscription.id);
-        await upsert(sub);
-      }
+      if (cs.subscription) await sync(typeof cs.subscription === "string" ? cs.subscription : cs.subscription.id);
       break;
     }
   }

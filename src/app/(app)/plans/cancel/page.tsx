@@ -17,7 +17,7 @@ export default async function CancelPage({ searchParams }: { searchParams: Promi
   const until = plan.periodEnd?.toLocaleDateString("en-GB", { day: "numeric", month: "long" }) ?? "the end of this period";
   if (done) {
     return (
-      <Panel as="main" role="status" className="mx-auto flex max-w-[560px] flex-col gap-4 p-8">
+      <Panel as="section" role="status" className="mx-auto flex max-w-[560px] flex-col gap-4 p-8">
         <h1 className="m-0 text-[30px] font-[680] tracking-[-0.03em]">Pro is cancelled</h1>
         <p className="m-0 text-text-2">You keep Pro until {until}. Stripe will email you a confirmation.</p>
         <div className="flex gap-2">
@@ -32,7 +32,7 @@ export default async function CancelPage({ searchParams }: { searchParams: Promi
     );
   }
   return (
-    <Panel as="main" className="mx-auto flex max-w-[560px] flex-col gap-5 p-8">
+    <Panel as="section" className="mx-auto flex max-w-[560px] flex-col gap-5 p-8">
       <div>
         <h1 className="m-0 text-[30px] font-[680] tracking-[-0.03em]">Cancel Setwise Pro</h1>
         <p className="m-0 mt-2 text-text-2">Pro stays on until {until}. After that you move to the free plan and you won't be charged again.</p>

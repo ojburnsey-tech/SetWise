@@ -18,7 +18,7 @@ export default async function VersionB({ params, searchParams }: { params: Promi
   if (!owner || !p.content) notFound();
   const marks = p.content.questions.map((q) => q.parts.reduce((a, x) => a + x.marks, 0)).join(", ");
   return (
-    <Panel as="main" className="mx-auto flex max-w-[760px] flex-col gap-5 p-7">
+    <Panel as="section" className="mx-auto flex max-w-[760px] flex-col gap-5 p-7">
       <div className="flex items-start justify-between gap-3">
         <div>
           <h1 className="m-0 text-[26px] font-[680] tracking-[-0.025em]">Make a Version B</h1>

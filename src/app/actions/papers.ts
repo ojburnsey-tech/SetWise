@@ -7,7 +7,7 @@ import { after } from "next/server";
 import * as z from "zod/v4";
 import { db } from "@/lib/db";
 import { paper, paperVersion, questionReport, schoolClass } from "@/lib/db/app-schema";
-import { charge, getUsage } from "@/lib/credits";
+import { charge, spend } from "@/lib/credits";
 import { getUnit } from "@/lib/curriculum";
 import { remakeQuestion, runGeneration } from "@/lib/ai/generate";
 import { KIND_CREDITS, KIND_LABEL, type PaperKind, type PaperRequest } from "@/lib/papers/types";
@@ -64,12 +64,6 @@ export async function createPaper(_: CreateState, form: FormData): Promise<Creat
 
   const kind = v.kind as PaperKind;
   const cost = KIND_CREDITS[kind];
-  const usage = await getUsage(user.id, dept?.org.id);
-  if (usage.remaining < cost) {
-    const resetsAt = usage.window.limit - usage.window.used < cost ? usage.window.resetsAt : usage.weekly.resetsAt;
-    return { limit: { remaining: usage.remaining, cost, resetsAt: resetsAt.toISOString(), plan: usage.plan } };
-  }
-
   const request: PaperRequest = {
     board: "CCEA",
     subject,
@@ -85,20 +79,28 @@ export async function createPaper(_: CreateState, form: FormData): Promise<Creat
     className,
   };
   const title = v.title?.trim() || `${topics.slice(0, 2).join(" and ")} ${KIND_LABEL[kind].toLowerCase()}`;
-  const [row] = await db
-    .insert(paper)
-    .values({
-      userId: user.id,
-      organizationId: dept?.org.id ?? null,
-      classId,
-      title,
-      kind,
-      request,
-      templateId: v.templateId && v.templateId !== "minimal" ? v.templateId : null,
-      progress: { stage: "reading", done: 0, total: 0, startedAt: new Date().toISOString(), seenAt: new Date().toISOString() },
-    })
-    .returning({ id: paper.id });
-  await charge({ userId: user.id, organizationId: dept?.org.id, paperId: row.id, amount: cost, reason: `paper:${kind}` });
+  const res = await spend({ userId: user.id, organizationId: dept?.org.id, amount: cost, reason: `paper:${kind}` }, async (tx) => {
+    const [created] = await tx
+      .insert(paper)
+      .values({
+        userId: user.id,
+        organizationId: dept?.org.id ?? null,
+        classId,
+        title,
+        kind,
+        request,
+        templateId: v.templateId && v.templateId !== "minimal" ? v.templateId : null,
+        progress: { stage: "reading", done: 0, total: 0, startedAt: new Date().toISOString(), seenAt: new Date().toISOString() },
+      })
+      .returning({ id: paper.id });
+    return { paperId: created.id, result: created };
+  });
+  if (!res.ok) {
+    const usage = res.usage;
+    const resetsAt = usage.window.limit - usage.window.used < cost ? usage.window.resetsAt : usage.weekly.resetsAt;
+    return { limit: { remaining: usage.remaining, cost, resetsAt: resetsAt.toISOString(), plan: usage.plan } };
+  }
+  const row = res.result;
   after(() => runGeneration(row.id));
   revalidatePath("/dashboard");
   redirect(`/papers/${row.id}`);
@@ -113,9 +115,8 @@ async function ownPaper(id: string) {
 
 export async function remake(id: string, number: number, way: string) {
   const { user, dept } = await ownPaper(id);
-  const usage = await getUsage(user.id, dept?.org.id);
-  if (usage.remaining < 1) return { error: "You've used your credits for now. Remaking a question needs 1 credit." };
-  await charge({ userId: user.id, organizationId: dept?.org.id, paperId: id, amount: 1, reason: "remake" });
+  const paid = await spend({ userId: user.id, organizationId: dept?.org.id, amount: 1, reason: "remake" }, async () => ({ paperId: id, result: null }));
+  if (!paid.ok) return { error: "You've used your credits for now. Remaking a question needs 1 credit." };
   try {
     await remakeQuestion(id, number, way);
   } catch {
@@ -179,27 +180,29 @@ export async function renamePaper(id: string, title: string) {
 
 export async function makeVersionB(id: string, form: FormData) {
   const { user, dept, row } = await ownPaper(id);
-  const usage = await getUsage(user.id, dept?.org.id);
-  if (usage.remaining < 1) redirect(`/papers/${id}/version-b?limit=1`);
-  const siblings = await db.select({ v: paper.variant }).from(paper).where(eq(paper.parentId, row.parentId ?? row.id));
-  const letters = new Set(["A", ...siblings.map((s) => s.v)]);
-  const variant = "BCDEFGH".split("").find((l) => !letters.has(l)) ?? "B";
-  const [child] = await db
-    .insert(paper)
-    .values({
-      userId: user.id,
-      organizationId: row.organizationId,
-      classId: row.classId,
-      parentId: row.parentId ?? row.id,
-      variant,
-      title: row.title,
-      kind: row.kind,
-      request: row.request,
-      templateId: row.templateId,
-      progress: { stage: "reading", done: 0, total: 0, startedAt: new Date().toISOString(), seenAt: new Date().toISOString() },
-    })
-    .returning({ id: paper.id });
-  await charge({ userId: user.id, organizationId: dept?.org.id, paperId: child.id, amount: 1, reason: "version-b" });
+  const res = await spend({ userId: user.id, organizationId: dept?.org.id, amount: 1, reason: "version-b" }, async (tx) => {
+    const siblings = await tx.select({ v: paper.variant }).from(paper).where(eq(paper.parentId, row.parentId ?? row.id));
+    const letters = new Set(["A", ...siblings.map((s) => s.v)]);
+    const variant = "BCDEFGH".split("").find((l) => !letters.has(l)) ?? "B";
+    const [created] = await tx
+      .insert(paper)
+      .values({
+        userId: user.id,
+        organizationId: row.organizationId,
+        classId: row.classId,
+        parentId: row.parentId ?? row.id,
+        variant,
+        title: row.title,
+        kind: row.kind,
+        request: row.request,
+        templateId: row.templateId,
+        progress: { stage: "reading", done: 0, total: 0, startedAt: new Date().toISOString(), seenAt: new Date().toISOString() },
+      })
+      .returning({ id: paper.id });
+    return { paperId: created.id, result: created };
+  });
+  if (!res.ok) redirect(`/papers/${id}/version-b?limit=1`);
+  const child = res.result;
   const opts = { newBusiness: form.get("newBusiness") === "on", newFigures: form.get("newFigures") === "on", newProducts: form.get("newProducts") === "on" };
   after(() => runGeneration(child.id, { versionB: opts }));
   redirect(`/papers/${child.id}`);

@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { and, count, desc, eq, gte, sql } from "drizzle-orm";
 import { Panel, PageTitle } from "@/components/ui/panel";
 import { db } from "@/lib/db";
-import { creditEvent, paper, questionReport, subscription } from "@/lib/db/app-schema";
+import { creditEvent, paper, profile, questionReport, subscription } from "@/lib/db/app-schema";
+import { SUBJECTS } from "@/lib/curriculum";
 import { user } from "@/lib/db/auth-schema";
 import { requireAdmin } from "@/lib/session";
 
@@ -27,6 +28,13 @@ export default async function Admin() {
     .from(creditEvent)
     .where(and(gte(creditEvent.createdAt, daysAgo(30)), sql`${creditEvent.amount} > 0`))
     .groupBy(creditEvent.reason);
+  const soon = SUBJECTS.filter((x) => !x.available);
+  const waiting = await Promise.all(
+    soon.map(async (x) => {
+      const [r] = await db.select({ n: count() }).from(profile).where(sql`${profile.subjects} @> ${JSON.stringify([x.id])}::jsonb`);
+      return { name: `${x.board} ${x.name}`, n: Number(r?.n ?? 0) };
+    }),
+  );
   const reports = await db.select().from(questionReport).where(eq(questionReport.resolved, false)).orderBy(desc(questionReport.createdAt)).limit(20);
   const tiles = [
     ["Teachers signed up", users.n, `+${newUsers.n} this week`],
@@ -104,6 +112,18 @@ export default async function Admin() {
           ) : (
             <p className="m-0 text-text-2">No open reports.</p>
           )}
+        </Panel>
+        <Panel>
+          <h2 className="m-0 mb-2 text-[19px] font-[650]">Waiting for a subject</h2>
+          <p className="m-0 mb-2 text-sm text-text-2">Teachers who ticked a coming-soon subject when signing up or in settings.</p>
+          <ul className="m-0 flex list-none flex-col p-0">
+            {waiting.map((w) => (
+              <li key={w.name} className="flex justify-between border-t border-line py-2.5 first:border-t-0">
+                <span>{w.name}</span>
+                <span className="tabular-nums">{w.n}</span>
+              </li>
+            ))}
+          </ul>
         </Panel>
       </div>
     </>

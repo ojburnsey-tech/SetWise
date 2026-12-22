@@ -4,6 +4,7 @@ import { Panel } from "@/components/ui/panel";
 import Link from "next/link";
 import { getSubject, unitSlug } from "@/lib/curriculum";
 import { FAQ } from "@/lib/faq";
+import { SAMPLE_PDF } from "@/lib/sample-paper";
 import { SITE, appUrl, ORG_ID, SITE_ID, organizationLd, pageMeta } from "@/lib/site";
 
 export const metadata = pageMeta("/", `${SITE.name}: ${SITE.tagline}`, SITE.shortDescription, {
@@ -103,6 +104,12 @@ export default function Home() {
           </div>
         </div>
         <p className="mt-3 text-center text-sm text-text-3">A sample question. Every paper Setwise writes uses its own fictional businesses and figures.</p>
+        <div className="mt-5 flex flex-col items-center gap-2">
+          <ButtonLink href={SAMPLE_PDF} variant="outline" download>
+            Download a full sample paper and mark scheme (PDF)
+          </ButtonLink>
+          <p className="m-0 text-[13px] text-text-3">An AS 1 class test on motivation and leadership: 40 marks, 45 minutes, with levels-based marking for the longer answers.</p>
+        </div>
       </section>
 
       <section aria-labelledby="what" className="mx-auto mt-24 max-w-[760px] px-1">
