@@ -8,7 +8,7 @@ import { after } from "next/server";
 import * as z from "zod/v4";
 import { db } from "@/lib/db";
 import { creditEvent, paper, paperVersion, questionReport, schoolClass, template } from "@/lib/db/app-schema";
-import { failRemake, nextAllowance, spend } from "@/lib/credits";
+import { closing, failRemake, nextAllowance, spend } from "@/lib/credits";
 import { preference } from "@/lib/ai/prompts";
 import { WriterError } from "@/lib/ai/claude";
 import { getUnit } from "@/lib/curriculum";
@@ -157,6 +157,8 @@ export async function report(id: string, number: number, reasons: string[], note
       !z.string().max(1000).safeParse(note).success) return {error:"Check the question and report details."};
   const result: {error?:string;chargeId?:string} = await db.transaction(async tx => {
     await tx.execute(sql`select pg_advisory_xact_lock(hashtext(${"reports:"+user.id}))`);
+    await tx.execute(sql`select pg_advisory_xact_lock(hashtext(${"credits:" + user.id}))`);
+    if (await closing(user.id, tx)) return { error: "This account is closing." };
     const recent = await tx.select({id:questionReport.id}).from(questionReport).where(and(
       eq(questionReport.userId,user.id),gte(questionReport.createdAt,new Date(Date.now()-3600000)))).limit(10);
     if (recent.length >= 10) return {error:"Please wait before sending more reports."};

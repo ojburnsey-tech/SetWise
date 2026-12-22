@@ -10,6 +10,7 @@ import { auth } from "@/lib/auth";
 import { db, type DB } from "@/lib/db";
 import { creditRequest, departmentSettings, operation } from "@/lib/db/app-schema";
 import { invitation, member } from "@/lib/db/auth-schema";
+import { closing } from "@/lib/credits";
 import { seatsFor, seatsMessage } from "@/lib/seats";
 import { isDepartmentAdmin, requireTeacher, requireUser } from "@/lib/session";
 import type { FormState } from "./profile";
@@ -120,7 +121,7 @@ export async function transferDepartment(memberId:string,form:FormData) {
     const team = await tx.select().from(member).where(eq(member.organizationId,dept.org.id)).for("update");
     const owner = team.find(m=>m.userId===user.id && m.role==="owner");
     const target = team.find(m=>m.id===memberId && m.userId!==user.id && m.role==="admin");
-    if (!owner || !target) return;
+    if (!owner || !target || await closing(target.userId, tx)) return;
     await tx.update(member).set({role:"owner"}).where(eq(member.id,target.id));
     await tx.update(member).set({role:"admin"}).where(eq(member.id,owner.id));
   });

@@ -2,7 +2,7 @@ import "server-only";
 import { and, desc, eq, gt, gte, inArray, sql } from "drizzle-orm";
 import { member } from "@/lib/db/auth-schema";
 import { db, type DB } from "@/lib/db";
-import { creditEvent, departmentSettings, paper, subscription } from "@/lib/db/app-schema";
+import { creditEvent, departmentSettings, operation, paper, subscription } from "@/lib/db/app-schema";
 import { PLANS, type PlanName } from "@/lib/credits-plans";
 
 export { PLANS, type PlanName };
@@ -52,6 +52,25 @@ async function sumSince(where: ReturnType<typeof and>, exec: Exec = db) {
     .from(creditEvent)
     .where(where);
   return Number(r[0]?.total ?? 0);
+}
+
+export async function closing(userId: string, exec: Exec) {
+  const [receipt] = await exec.select({ key: operation.key }).from(operation).where(and(
+    eq(operation.key, "checkout:user:" + userId), eq(operation.state, "closing"), gt(operation.expiresAt, new Date()),
+  ));
+  return Boolean(receipt);
+}
+
+export async function teamSpend(organizationId: string, term: ReturnType<typeof currentTerm>, exec: Exec = db) {
+  const [row] = await exec.select({
+    total: sql<number>`(coalesce(sum(${creditEvent.amount}), 0) + (
+      select coalesce(sum(saved.units), 0) from operation saved
+      where saved.state = 'closed-pool' and saved.external_id = ${organizationId}
+        and saved.expires_at = ${term.end.toISOString()}::timestamp
+        and not exists (select 1 from operation marker where marker.key = 'member:' || saved.key)
+    ))::int`,
+  }).from(creditEvent).where(and(eq(creditEvent.organizationId, organizationId), gte(creditEvent.createdAt, term.start)));
+  return Number(row.total);
 }
 
 export async function getPlan(userId: string, organizationId?: string | null, exec: Exec = db): Promise<{ plan: PlanName; status?: string; cancelAtPeriodEnd?: boolean; periodEnd?: Date | null; pausedUntil?: Date | null }> {
@@ -113,7 +132,7 @@ export async function getUsage(userId: string, organizationId?: string | null, e
     const term = currentTerm(now);
     const settings = (await exec.select().from(departmentSettings).where(eq(departmentSettings.organizationId, organizationId)).limit(1))[0];
     const pool = settings?.creditsPerTerm ?? 1200;
-    const deptUsed = await sumSince(and(eq(creditEvent.organizationId, organizationId), gte(creditEvent.createdAt, term.start)), exec);
+    const deptUsed = await teamSpend(organizationId, term, exec);
     const mine = await sumSince(
       and(eq(creditEvent.organizationId, organizationId), eq(creditEvent.userId, userId), gte(creditEvent.createdAt, term.start)),
       exec,
@@ -159,6 +178,7 @@ export async function spend<T>(
   const id = replay && `submission:${opts.userId}:${replay.requestId}`;
   return db.transaction(async (tx) => {
     await tx.execute(sql`select pg_advisory_xact_lock(hashtext(${"credits:" + opts.userId}))`);
+    if (await closing(opts.userId, tx)) return { ok: false, usage: await getUsage(opts.userId, opts.organizationId, tx), error: "This account is closing." };
     if (replay && id) {
       const [prior] = await tx.select().from(creditEvent).where(and(eq(creditEvent.id, id), eq(creditEvent.userId, opts.userId)));
       if (prior) {
