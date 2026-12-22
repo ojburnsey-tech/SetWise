@@ -41,7 +41,7 @@ export function Segmented({
               const next = buttons?.[(options.indexOf(o)+step+options.length)%options.length];
               next?.focus();
               next?.click();
-            }
+            }}
             onClick={() => {
               if (controlled === undefined) setInner(o.value);
               onChange?.(o.value);
