@@ -72,3 +72,12 @@ it("caps repairs and fails closed",async()=>{
   expect(write).toHaveBeenCalledTimes(2);
   expect(write).toHaveBeenLastCalledWith(expect.stringContaining("wrong marks"));
 });
+
+it("keeps private teacher text out of model instructions and checks the printed result",()=>{
+  const prompt = planPrompt({...req,className:"Group Delta",focus:"Use a hotel and include Jane Example, jane@example.invalid"});
+  expect(prompt).toContain("hotel");
+  expect(prompt).not.toMatch(/Jane Example|Group Delta|@example/);
+  const copy = structuredClone(question);
+  copy.markScheme[0].guidance = ["£600 supplied [1]","Final answer £999 [1]"];
+  expect(questionIssues(req,plan,0,copy).join(" ")).toContain("arithmetic");
+});

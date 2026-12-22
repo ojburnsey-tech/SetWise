@@ -196,6 +196,7 @@ export async function editPart(id: string, number: number, label: string, text: 
     const content = structuredClone(fresh.content);
     const part = content.questions.find(x => x.number === number)?.parts.find(x => x.label === label);
     if (!part || part.text === clean) return;
+    part.originalText ??= part.text;
     part.text = clean;
     await tx.update(paper).set({ content, updatedAt: new Date() }).where(eq(paper.id, id));
     await tx.insert(paperVersion).values({ paperId: id, label: `Edited question ${number} wording`, content, byUser: true });

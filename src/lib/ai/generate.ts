@@ -223,10 +223,10 @@ export async function remakeQuestion(paperId: string, number: number, way: strin
       topic: x.topic,
       commandWord: x.commandWord,
       caseStudyIndex: caseStudyFor(content, x),
-      parts: x.parts.map((p) => ({ label: p.label, marks: p.marks, focus: p.text, topic: p.topic ?? x.topic, commandWord: p.commandWord })),
+      parts: x.parts.map((p) => ({ label: p.label, marks: p.marks, focus: p.originalText ?? p.text, topic: p.topic ?? x.topic, commandWord: p.commandWord })),
     })),
   };
-  const current = q.parts.map((p) => `${p.label} ${p.text} [${p.marks}]`).join("\n");
+  const current = q.parts.map((p) => `${p.label} ${p.originalText ?? p.text} [${p.marks}]`).join("\n");
   const usage = writerUsage(chargeId);
   let g: GeneratedQuestion;
   if (isDemoMode()) {

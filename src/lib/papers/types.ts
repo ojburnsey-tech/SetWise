@@ -16,6 +16,7 @@ export type PaperRequest = {
 };
 
 export type QuestionPart = {
+  originalText?: string;
   topic?: string;
   commandWord?: string;
   label: string;

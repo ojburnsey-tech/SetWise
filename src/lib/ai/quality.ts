@@ -80,9 +80,10 @@ export function planIssues(req: PaperRequest, plan: Plan, original?: Original) {
       if (commandWord === "Calculate" && (!cs || !tablesFor(cs).length)) errors.add("Give calculation inputs in tables");
       if (commandWord === "Evaluate" && (!p.evidenceFor?.trim() || !p.evidenceAgainst?.trim() || normal(p.evidenceFor) === normal(p.evidenceAgainst) || !cs?.body.join(" ").includes(p.evidenceFor) || !cs.body.join(" ").includes(p.evidenceAgainst))) errors.add("Include both distinct evaluation facts verbatim in the case");
       const prev = old?.parts[j];
-      if (prev && (prev.label !== p.label || prev.marks !== p.marks || (prev.topic ?? old?.topic) !== topic || (prev.commandWord ?? prev.text.split(" ")[0]) !== commandWord)) errors.add("Keep Version A labels, marks, topics and commands");
+      if (prev && (prev.label !== p.label || prev.marks !== p.marks || (prev.topic ?? old?.topic) !== topic || (prev.commandWord ?? (prev.originalText ?? prev.text).split(" ")[0]) !== commandWord)) errors.add("Keep Version A labels, marks, topics and commands");
     }
   }
+  if (!a && req.kind === "quiz" && req.minutes === 10 && req.marks === 10 && (outline.flatMap(q => q.parts).length < 5 || outline.flatMap(q => q.parts).length > 8)) errors.add("Use five to eight retrieval parts");
   if (total !== req.marks) errors.add("Total was " + total + ". Require " + req.marks);
   return [...errors];
 }
@@ -146,8 +147,12 @@ export function questionIssues(req: PaperRequest, plan: Plan, index: number, g: 
     if (commandWord === "Calculate") {
       const c = scheme.calculation;
       const result = c && recompute(cs,c);
-      const printed = (s: string) => figures(s.replace(/\[\d+\]/g, "")).some(n => Number(n.replace("%","")) === result);
-      if (!c || !Number.isFinite(result) || result !== c.answer || !printed(scheme.guidance.join(" ")) || (g.modelAnswer && !printed(g.modelAnswer))) fail("correct cell references, arithmetic and printed result");
+      const printed = (s: string) => {
+        const last = figures(s.replace(/\[\d+\]/g, "").replace(/[-−]£/g,"-")).at(-1);
+        return last !== undefined && Number(last.replace("%","")) === result;
+      };
+      const section = g.modelAnswer?.split(p.label).at(-1)?.split(/\([a-h]\)/)[0];
+      if (!c || (["percentage","change","margin"].includes(c.formula) && c.unit !== "%") || !Number.isFinite(result) || result !== c.answer || !printed(scheme.guidance.join(" ")) || (g.modelAnswer && !printed(section ?? ""))) fail("correct cell references, arithmetic and printed result");
     } else if (scheme.calculation) fail("remove calculation");
   }
   return [...errors];

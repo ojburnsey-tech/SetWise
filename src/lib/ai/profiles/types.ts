@@ -23,6 +23,7 @@ export type ExamProfile = {
   qualification: string;
   difficulty: Record<string, string>;
   names: string[];
+  preferences: string[];
   calculationRules: string;
   communication: Record<string, number[]>;
   commandWords: { word: string; use: string }[];

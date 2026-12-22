@@ -1,7 +1,7 @@
 import { getUnit } from "@/lib/curriculum";
 import type { CaseStudy, PaperContent, PaperRequest } from "@/lib/papers/types";
 import { KIND_LABEL, tablesFor } from "@/lib/papers/types";
-import { getProfile, getUnitProfile, levelBands, usesLevels  } from "./profiles";
+import { getProfile, getUnitProfile, levelBands, usesLevels } from "./profiles";
 import { partDetails, type Plan } from "./schemas";
 
 export type VersionBOptions = { newBusiness: boolean; newFigures: boolean; newProducts: boolean };
@@ -75,6 +75,12 @@ ${tariffs}
 You may also use Calculate parts of [2] to [6] where the topic suits them. Reach the total by choosing a combination of these sizes. If no combination fits, add a one-mark retrieval part and keep the extended ones at their usual size.`;
 }
 
+export function preference(req: PaperRequest) {
+  const note = req.focus?.toLowerCase();
+  if (!note) return [];
+  return [...new Set([...getProfile(req.subject).preferences,...req.topics].filter(value => note.includes(value.toLowerCase())))];
+}
+
 export function planPrompt(req: PaperRequest) {
   const unit = getUnit(req.subject, req.unit);
   const profile = getUnitProfile(req);
@@ -89,14 +95,14 @@ ${req.topics.map(t => t + ": " + profile.content[t]).join("\n")}
 ${structure(req)}
 Group related parts into at most six questions, with up to eight parts each. Number questions from 1 and label parts (a), (b) in order, even a single (a). Count caseStudyIndex from 0.
 </structure>
-${req.focus ? "<preference>" + data(req.focus) + "</preference>" : ""}
+${preference(req).length ? "<preference>" + data(preference(req)) + "</preference>" : ""}
 Plan the outline first. For each part copy one exact topic name, select commandWord, and write a distinct focus naming the skill and relevant evidence. Change topic between AS parts while unused choices remain within the question. With one topic vary the aspect. Cover as many choices as the marks allow.
-For every Evaluate part plan two different short facts in evidenceFor and evidenceAgainst. Place both phrases verbatim in different parts of the final source without identifying their sides. Otherwise set both fields to null.
+For every Evaluate part plan two different short facts in evidenceFor and evidenceAgainst. Place both phrases verbatim in different parts of the final source without identifying their sides. Use those facts to ground the judgement. Otherwise set both fields to null.
 Use distinct fictional titles chosen exactly from ${subject.names.join(", ")} unless retaining the original business for Version B. Give a factual account with named people, a decision and conflicting priorities. Spread the facts across paragraphs. Leave the conclusions to pupils.
 Length: ${req.kind === "quiz" ? "one shared scenario under 70 words" : caseStudyLength(req, profile.mockCaseWords)}. ${req.kind === "mock" ? profile.caseStudies : ""}
 ${profile.figures} ${subject.calculationRules}
 Use up to three labelled tables per case, normally one for AS mocks and two or three for A2 mocks. Include units in headings and rectangular rows. Give every input in a numeric cell. Use [] if no table is needed.
-Give a concise title and two to four instructions including which extended answers assess written communication. Recheck the exact total.`;
+Give a short descriptive title and two to four instructions including which extended answers assess written communication. Recheck the exact total.`;
 }
 
 function partBrief(req: PaperRequest, part: ReturnType<typeof partDetails>) {
@@ -110,7 +116,7 @@ function partBrief(req: PaperRequest, part: ReturnType<typeof partDetails>) {
   if (tariff) lines.push(tariff.pattern, tariff.ao ? "Objective balance " + data(tariff.ao) : "");
   if (part.evidenceFor) lines.push("Weigh " + part.evidenceFor + " against " + part.evidenceAgainst);
   if (part.commandWord === "Calculate") {
-    lines.push(unit.figures, profile.calculationRules, "Ask for working and specify rounding in words. In calculation give zero-based table, row and column indices (exclude headers, include row labels), decimals 0 to 3, numeric answer and unit. Print the same final result with unit in guidance and any model answer.");
+    lines.push(unit.figures, profile.calculationRules, "Ask for working and specify rounding in words. In calculation give zero-based table, row and column indices (exclude headers, include row labels), decimals 0 to 3, numeric answer and unit (% for percentages). Make the result and unit the final figure in the calculation guidance and in that model answer part.");
   } else if (usesLevels(part.marks, part.commandWord)) {
     lines.push("Exact levels highest first: " + levelBands(profile, part.marks).map(b => b.level + " [" + b.marks + "]").join(", "));
     if (profile.communication[req.level]?.includes(part.marks)) lines.push("Assess the clarity and coherence of written communication here.");
@@ -156,7 +162,7 @@ function versionBChanges(opts: VersionBOptions) {
 }
 
 function versionAQuestion(q: PaperContent["questions"][number]) {
-  return `Question ${q.number}. Topic: ${q.topic}. Main command word: ${q.commandWord}.\n${q.parts.map((p) => `${p.label} [${p.marks}] ${p.text} (${p.topic ?? q.topic}, ${p.commandWord ?? p.text.split(" ")[0]})`).join("\n")}`;
+  return `Question ${q.number}. Topic: ${q.topic}. Main command word: ${q.commandWord}.\n${q.parts.map((p) => `${p.label} [${p.marks}] ${p.originalText ?? p.text} (${p.topic ?? q.topic}, ${p.commandWord ?? (p.originalText ?? p.text).split(" ")[0]})`).join("\n")}`;
 }
 
 export function versionBPlanPrompt(opts: VersionBOptions, a: PaperContent) {

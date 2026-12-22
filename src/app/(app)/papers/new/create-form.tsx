@@ -192,7 +192,7 @@ export function CreateForm(p: Props) {
             <Input id="title" name="title" placeholder="We'll name it from the topics" />
           </Field>
           <Popup label="Template" name="templateId" defaultValue={p.defaultTemplate} options={p.templates.map((t) => ({ value: t.id, label: t.name }))} />
-          <Field label="Anything else?" hint="Optional" htmlFor="focus">
+          <Field label="Context or skill to practise" hint="Optional. Use keywords such as retail, break-even or harder. Leave out pupil details." htmlFor="focus">
             <Textarea id="focus" name="focus" rows={3} placeholder="For example: include one break-even calculation, and keep the case study about a café" />
           </Field>
           <Check name="includeModelAnswers" defaultChecked label="Include model answers in the mark scheme" />
