@@ -5,7 +5,7 @@ const POINTS = /^(calculate|complete|draw|sketch|list|name|state|identify|conver
 const CODE_WRITERS = new Set(["ccea-software-systems-development", "ccea-digital-technology", "ccea-gcse-digital-technology"]);
 
 export function usesBands(subject: SubjectDefinition, marks: number, command: string) {
-  if (subject.style === "maths" || marks < 5 || POINTS.test(command)) return false;
+  if (subject.style === "maths" || subject.pointMarked.includes(marks) || POINTS.test(command)) return false;
   if (/^write$/i.test(command) && (CODE_WRITERS.has(subject.id) || (subject.style === "language" && marks < 20) || subject.style === "science")) return false;
   return Boolean(subject.bands[marks]) || marks >= 12;
 }

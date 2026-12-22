@@ -75,7 +75,7 @@ export const GEOGRAPHY = subject({
     "AO3: use methods and techniques to investigate questions, evaluate data and resources, construct arguments and draw conclusions",
   ],
   commands: "Describe, Explain, Discuss, Evaluate, Outline, Define, Distinguish, State, Identify, Analyse, Assess, Compare, Calculate, Study, With, Using, Complete, Suggest, Justify, How, What, Why",
-  bands: "2/4/6 2/5/7 2/5/8 3/6/9 3/7/10 4/9/14 5/10/15 6/12/18",
+  bands: "1/3/5 2/4/6 2/5/7 2/5/8 3/6/9 3/7/10 4/9/14 5/10/15 6/12/18",
   rules: ["Case study parts ask pupils to use places they have studied. Never supply invented facts about a real place as if they were true.", "Resources are described in words or tables. Do not refer to an Ordnance Survey map, photograph or chart."],
   contexts: "river catchment, upland area, coastal town, new town, rural district",
   units: [
@@ -153,7 +153,7 @@ export const POLITICS = subject({
     "AO3: construct and communicate coherent arguments using political vocabulary",
   ],
   commands: "Identify, Explain, Describe, Outline, Assess, Evaluate, Discuss, Analyse, What, How, With, To",
-  bands: "3/5 2/4/6 3/7/10 3/6/9/12/15 4/8/12/16/20 5/10/15/20/25 6/11/16/21/26 6/12/18/24/30 7/14/21/28/35",
+  bands: "1/3/5 2/4/6 3/7/10 3/6/9/12/15 4/8/12/16/20 5/10/15/20/25 6/11/16/21/26 6/12/18/24/30 7/14/21/28/35",
   rules: ["Stay balanced between parties and communities. Do not name current office holders or recent election results.", "Label any extract as written for this paper. Never attribute invented words to a real person."],
   units: [
     unit("AS 1", "The Government and Politics of Northern Ireland", "AS", [75, 50], "4|6|15|25", {
@@ -316,7 +316,7 @@ export const HEALTH_SOCIAL_CARE = subject({
     "AO3: investigate, analyse and evaluate, present arguments, make reasoned judgements and draw conclusions",
   ],
   commands: "Identify, Write, Explain, Describe, Discuss, Analyse, Evaluate, Assess, Define, State, Name, Complete, Outline, What, How",
-  bands: "2/4/6 3/6/9 4/8/12 5/10/15 6/12/18",
+  bands: "2/4/6 3/6/9 4/8/12 4/8/12/15 5/10/14/18",
   rules: ["Treat illness, disability and abuse with care and respect. Refer to law and policy only in general, well-established terms."],
   contexts: "residential home, health centre, day centre, nursery, hospital ward, supported living scheme",
   units: [

@@ -3,19 +3,19 @@ import type { ExamProfile, Tariff } from "./types";
 const AS_TARIFFS: Tariff[] = [
   { marks: 2, command: "Calculate", pattern: "one figure from the data given, with the rounding stated", ao: { ao1: 1, ao2: 1, ao3: 0, ao4: 0 } },
   { marks: 4, command: "Explain", pattern: "one term or idea, using an example from the case study", ao: { ao1: 2, ao2: 2, ao3: 0, ao4: 0 } },
-  { marks: 6, command: "Analyse", pattern: "exactly two ways, reasons or factors, usually after a Calculate part" },
-  { marks: 8, command: "Analyse", pattern: "exactly two ways, reasons or factors", ao: { ao1: 2, ao2: 2, ao3: 4, ao4: 0 } },
-  { marks: 10, command: "Analyse", pattern: "exactly three features, benefits or factors, or a stated mix such as two benefits and one drawback", ao: { ao1: 3, ao2: 3, ao3: 4, ao4: 0 } },
-  { marks: 18, command: "Evaluate", pattern: "a decision, method or strategy the business has taken or is considering", ao: { ao1: 3, ao2: 3, ao3: 3, ao4: 9 } },
+  { marks: 6, command: "Analyse", pattern: "exactly two ways, reasons or factors, usually after a Calculate part", credit: "The top level needs both points followed through to an effect on this business. One point alone cannot reach it." },
+  { marks: 8, command: "Analyse", pattern: "exactly two ways, reasons or factors", credit: "The top level needs both points followed through, step by step, to an effect on this business. One point alone cannot reach it, however good. A judgement earns nothing here.", ao: { ao1: 2, ao2: 2, ao3: 4, ao4: 0 } },
+  { marks: 10, command: "Analyse", pattern: "exactly three features, benefits or factors, or a stated mix such as two benefits and one drawback", credit: "The top level needs all three points developed. Two excellent points stay in the middle level. If a mix is asked for, an extra benefit does not replace a missing drawback. A judgement earns nothing here.", ao: { ao1: 3, ao2: 3, ao3: 4, ao4: 0 } },
+  { marks: 18, command: "Evaluate", pattern: "a decision, method or strategy the business has taken or is considering", credit: "Weigh four things for best fit: knowledge, use of the case, the quality of judgement, and writing. One side alone cannot reach the top level. A conclusion that repeats the points or says only that it depends is not a judgement.", ao: { ao1: 3, ao2: 3, ao3: 3, ao4: 9 } },
 ];
 
 const A2_TARIFFS: Tariff[] = [
   { marks: 4, command: "Explain", pattern: "one term or effect, applied to the business", ao: { ao1: 2, ao2: 2, ao3: 0, ao4: 0 } },
-  { marks: 6, command: "Explain", pattern: "two points, or the main issues, applied to the business", ao: { ao1: 3, ao2: 3, ao3: 0, ao4: 0 } },
-  { marks: 9, command: "Analyse", pattern: "two or three outcomes, reasons or ways, with the number stated", ao: { ao1: 3, ao2: 3, ao3: 3, ao4: 0 } },
-  { marks: 15, command: "Evaluate", pattern: "a decision, funding choice or policy, weighing a specific advantage against a limitation before a judgement", ao: { ao1: 3, ao2: 4, ao3: 4, ao4: 4 } },
-  { marks: 20, command: "Evaluate", pattern: "a strategy, model or external influence, with a supported judgement", ao: { ao1: 3, ao2: 4, ao3: 5, ao4: 8 } },
-  { marks: 25, command: "Evaluate", pattern: "performance or a major decision, using the data given", ao: { ao1: 4, ao2: 6, ao3: 6, ao4: 9 } },
+  { marks: 6, command: "Explain", pattern: "two points, or the main issues, applied to the business", credit: "Two sound points with no use of the case stay in the middle level. Applying both to this business opens the top level.", ao: { ao1: 3, ao2: 3, ao3: 0, ao4: 0 } },
+  { marks: 9, command: "Analyse", pattern: "two or three outcomes, reasons or ways, with the number stated", credit: "The top level needs every point asked for as a full chain: the cause, the change it brings, and the result for this business. A list stays in the lowest level. A judgement earns nothing here.", ao: { ao1: 3, ao2: 3, ao3: 3, ao4: 0 } },
+  { marks: 15, command: "Evaluate", pattern: "a decision, funding choice or policy, weighing a specific advantage against a limitation before a judgement", credit: "If one advantage and one limitation are asked for, credit those two only, each in depth. A funding choice is judged against an alternative. The judgement must use size, time, likelihood or who is affected.", ao: { ao1: 3, ao2: 4, ao3: 4, ao4: 4 } },
+  { marks: 20, command: "Evaluate", pattern: "a strategy, model or external influence, with a supported judgement", credit: "If the question asks how useful a model is, judge the model as a tool for this business. Filling it in without judging it stays in the lower levels. Judge an outside influence by its size, timing and likelihood, and by how far the business can respond.", ao: { ao1: 3, ao2: 4, ao3: 5, ao4: 8 } },
+  { marks: 25, command: "Evaluate", pattern: "performance or a major decision, using the data given", credit: "Performance means profitability, liquidity, gearing and return brought together, with what the figures cannot show. Taking the ratios one by one with no overall view stays in the middle levels. A major decision needs both sides, the main risk, and what would change the judgement.", ao: { ao1: 4, ao2: 6, ao3: 6, ao4: 9 } },
 ];
 
 export const CCEA_BUSINESS: ExamProfile = {

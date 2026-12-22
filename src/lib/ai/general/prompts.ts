@@ -3,10 +3,11 @@ import type { SubjectDefinition, UnitDefinition } from "@/lib/curriculum/define"
 import { KIND_LABEL, tablesFor, type PaperRequest } from "@/lib/papers/types";
 import { partDetails, type Plan } from "../schemas";
 import { bandsFor, maxTariff, needsCheck, usesBands } from "./marking";
+import { TECHNIQUES, balanceFor, tipsFor } from "./techniques";
 
 const STYLE: Record<SubjectDefinition["style"], string> = {
   science: "Set science questions around described apparatus, data tables and everyday or industrial contexts. Use SI units, state symbols and correct significant figures. Methods must be safe for a school. Supply constants, and any equation pupils are not expected to know.",
-  maths: "Every question must have a consistent, checkable answer. Work it out fully before you write it. Choose numbers that give sensible answers. Say when an exact answer or a given accuracy is needed. In the scheme use M for method, A for accuracy and W for working, each ending in its mark, such as M1 substitutes into the formula [1]. Allow follow-through.",
+  maths: "Every question must have a consistent, checkable answer. Work it out fully before you write it. Choose numbers that give sensible answers. Say when an exact answer or a given accuracy is needed.",
   essay: "Reward precise knowledge, explained causes and consequences, and judgements built on evidence. Essay questions put one clear, debatable claim or focus. Never require one conclusion.",
   applied: "Ground questions in a believable situation and make its facts matter to a good answer. Move from recall to application and then to judgement.",
   language: "Reading texts must be natural, correct and pitched at the level. Check spelling, accents, agreement and gender twice. Each comprehension answer must be found in the text, and only one option may be right.",
@@ -23,6 +24,7 @@ function required(req: Pick<PaperRequest, "subject" | "unit">): { subject: Subje
 
 export function generalSystem(subject: SubjectDefinition) {
   const gcseOnly = subject.units.every((u) => u.level === "GCSE");
+  const marking = [...subject.objectives, ...(TECHNIQUES[subject.id]?.marking ?? [])];
   const where = subject.board === "CCEA" ? " in Northern Ireland" : "";
   return `Write independent practice material for ${subject.qualification} teachers${where}. Pupils aged ${gcseOnly ? "14 to 16" : "16 to 18"} will read this on paper. Never suggest official approval.
 
@@ -40,10 +42,13 @@ Ask one precise question in plain, clear wording. State the number of points if 
 </task>
 
 <marking>
-${subject.objectives.join("\n")}
+${marking.join("\n")}
 Give one entry per part, in order, with the exact label and marks. Accept valid alternatives, and say so where they are likely.
 When a part is point marked, write one creditworthy step per guidance line, each ending in [n] with integer n. If there are more creditworthy points than marks, put the choices together in one line. The [n] values add to the exact tariff. Return null for levels.
 When a part is marked by levels, describe observable differences between levels for this task. Put possible content in guidance with no [n] marks. Never require one conclusion.
+A question that names a number of points, or two halves, needs a guidance line with no [n] saying how the marks are shared and the most an incomplete answer can earn.
+For parts of [2] or more, end the guidance with one line starting "Do not credit", with no [n], naming the likeliest wrong or vague answer to this question.
+Follow the credit notes given with a part. They describe how marks are won and lost. Apply them to this question, and never copy their wording.
 </marking>`;
 }
 
@@ -86,6 +91,7 @@ function sourcesBrief(req: PaperRequest, unit: UnitDefinition) {
 
 export function generalPlanPrompt(req: PaperRequest, preference: string[]) {
   const { subject, unit } = required(req);
+  const balance = req.kind === "quiz" ? "" : balanceFor(subject.id, unit);
   return `Plan a ${KIND_LABEL[req.kind].toLowerCase()} for ${subject.qualification}, ${unit.code} ${unit.name} (${req.level}).
 Exactly ${req.marks} marks in ${req.minutes} minutes. ${demand(req)}
 
@@ -98,7 +104,7 @@ Only test content listed under topics, whatever the live format covers.
 </exam>
 <structure>
 ${structure(req, unit, subject)}
-Use at most 16 questions, with up to 14 parts each. Number questions from 1 and label parts (a), (b) in order, even a single (a).
+${balance ? `Share the marks across the objectives roughly as the live paper does, as far as the topics allow: ${balance}.\n` : ""}Use at most 16 questions, with up to 14 parts each. Number questions from 1 and label parts (a), (b) in order, even a single (a).
 </structure>
 <sources>
 ${sourcesBrief(req, unit)}
@@ -116,11 +122,14 @@ function sourceText(plan: Plan) {
 
 function partBrief(subject: SubjectDefinition, unit: UnitDefinition, part: ReturnType<typeof partDetails>) {
   const lines = [`${part.label} [${part.marks}] ${part.commandWord}. ${part.topic}: ${unit.topics[part.topic] ?? ""}`, `Focus: ${part.focus}`];
-  if (usesBands(subject, part.marks, part.commandWord)) {
+  const levels = usesBands(subject, part.marks, part.commandWord);
+  if (levels) {
     lines.push("Marked by levels. Exact levels, highest first: " + bandsFor(subject, part.marks).map((b) => `${b.level} [${b.marks}]`).join(", "));
   } else {
     lines.push(`Point marked. The [n] steps add to ${part.marks}. Return null for levels.`);
   }
+  const tips = tipsFor(subject.id, unit, { ...part, levels });
+  if (tips.length) lines.push(`Credit notes: ${tips.join(" ")}`);
   if (needsCheck(part.commandWord)) lines.push("Give at least one entry in checks for the final answer.");
   return lines.join("\n");
 }
@@ -142,5 +151,5 @@ ${others.join(" / ")}
 Keep labels and marks exact, and include the command word in each part's text. Give a stem only if the parts share information. Put data for this question in tables and code in listings, otherwise return []. Name the language of every listing. Mark scheme listings hold sample code solutions, otherwise [].
 In checks, prove numeric and algebraic answers. For value, left is a full expression from the question's numbers and right is the printed answer as a plain number, such as left "0.5*2*3^2" and right "9". For equal, left and right are two forms of one expression in a single-letter variable. For derivative, right is the derivative of left. To check an integral, put the integral in left and the integrand in right. To check a root, put the substituted equation in left and "0" in right. Use + - * / ^ ( ), sqrt, abs, exp, ln, log, pi, fact, ncr(n,r), sin, cos and tan in radians, and sind, cosd, tand, asind, acosd and atand in degrees. Return [] when nothing can be checked.
 Allow about two answerLines per mark for prose, one for a [1] part, and enough space for working, drawing or code. Never exceed 60.
-${req.includeModelAnswers ? "Give a top-grade pupil modelAnswer within the time available. Label each part in order and put each on a new line. Show working." : "Return null for modelAnswer."}`;
+${req.includeModelAnswers ? "Give a top-grade pupil modelAnswer within the time available. Label each part in order and put each on a new line. Show working. It must earn every mark in the scheme you wrote, so check it line by line." : "Return null for modelAnswer."}`;
 }

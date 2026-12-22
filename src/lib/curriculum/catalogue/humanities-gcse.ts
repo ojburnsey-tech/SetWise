@@ -14,10 +14,10 @@ export const GCSE_BUSINESS = subject({
   style: "applied",
   objectives: KNOWLEDGE,
   commands: COMMANDS,
-  bands: "2/4/6 3/6/8",
+  bands: "2/4/6 2/5/7 3/6/8",
   rules: [
     "Use invented small and medium businesses in Northern Ireland with believable prices and costs. Use current terms: income statement, statement of financial position, inventory, non-current assets.",
-    "A [4] explain part usually asks for two points, each stated and developed for 2 marks. [6] and [8] parts need balanced analysis of the business in the source and a supported judgement, in three levels.",
+    "A [4] explain part usually asks for two points, each stated and developed for 2 marks. [6], [7] and [8] parts need reasoning about the business in the source, in three levels. Only Evaluate parts need a judgement.",
     "Show the working for every figure in the guidance and award marks for method. Supply formulae for ratios.",
   ],
   contexts: "bakery, bike repair shop, clothing brand, garden furniture maker, dog groomer, café, printing firm, farm shop, gym, toy maker, mobile app firm, furniture restorer",
@@ -67,7 +67,7 @@ export const GCSE_BCS = subject({
   style: "applied",
   objectives: KNOWLEDGE,
   commands: COMMANDS,
-  bands: "2/4 3/6/8",
+  bands: "3/6/8",
   contexts: "travel agent, letting agent, sports club, craft shop, online retailer",
   units: [
     unit("Unit 1", "Software Applications for Business", "GCSE", [0, 0], "", {
@@ -136,7 +136,7 @@ export const GCSE_GEOGRAPHY = subject({
   style: "applied",
   objectives: KNOWLEDGE,
   commands: COMMANDS,
-  bands: "2/4 2/4/6 2/5/7 2/5/8",
+  bands: "1/3/4 2/4/5 2/4/6 2/5/7 2/5/8",
   rules: ["Give resources as tables or short text, never as an unseen map, photo or graph. Longer case study parts let pupils choose the place they studied: write 'With reference to a place you have studied'. Real place facts must be accurate."],
   units: [
     unit("Unit 1", "Understanding Our Natural World", "GCSE", [90, 100], "2,5,6,2,3,7|1,2,1,3,3,5,3,7|5,2,2,4,6,6|1,2,1,1,4,3,4,2,7", {
@@ -214,7 +214,7 @@ export const GCSE_HISTORY = subject({
   style: "essay",
   objectives: ["AO1: know and understand key features and characteristics of the periods studied", "AO2: explain and analyse historical events and periods using second-order concepts", "AO3: analyse, evaluate and use sources to make substantiated judgements", "AO4: analyse and evaluate interpretations of events in context"],
   commands: `${COMMANDS}, Study, Explain, Give, Describe, Did, In, With`,
-  bands: "2/4 2/4/6 2/5/8 3/6/9 4/8/12/16 5/11/17/22",
+  bands: "1/3/4 1/3/5 1/4/6 2/5/8 3/6/9 4/8/12/16 5/11/17/22",
   rules: ["Every date, person and event must be accurate. Treat Northern Ireland history neutrally and sensitively, with terms fair to all communities."],
   units: [
     pair("Unit 1 Germany and 1920–1949", "Life in Nazi Germany; Northern Ireland and its Neighbours 1920–1949", GERMANY, NI_EARLY),
@@ -240,7 +240,7 @@ export const GCSE_POLITICS = subject({
   style: "essay",
   objectives: KNOWLEDGE,
   commands: COMMANDS,
-  bands: "2/4/6 3/6/8 3/7/10 4/8/12/16",
+  bands: "1/3/5 2/4/6 3/6/8 3/7/10 4/8/12/16",
   rules: ["Stay politically neutral. Avoid claims about current office holders or policies that may have changed. Let pupils supply recent examples."],
   units: [
     unit("Unit 1", "Democracy in Action", "GCSE", [90, 75], "1,1,1,1,1,1,1,1,1|2,2,2,4|5,5|6,6|8|10|16", {
@@ -279,7 +279,7 @@ export const GCSE_RELIGIOUS_STUDIES = subject({
   style: "essay",
   objectives: ["AO1: know and understand religion and belief, including sources, practices and influence", "AO2: analyse and evaluate aspects of religion and belief, their significance and impact"],
   commands: `${COMMANDS}, Do`,
-  bands: "2/4/6/8/10",
+  bands: "1/3/5 2/4/6/8/10",
   rules: ["Treat every tradition and non-religious view with respect and accuracy. Give Bible and Qur'an references accurately, and paraphrase briefly rather than quote at length. Handle sensitive ethical issues with balance."],
   units: [
     paper("Unit 1", "The Christian Church through a Study of the Catholic Church and One Protestant Tradition", { ...CHURCH, "Church government and leadership": "Catholic and one Protestant tradition: priest, bishop, minister or elder; ordination.", "Sacraments and ordinances": "Baptism, Eucharist or Lord's Supper and confirmation in both traditions; meaning and symbol.", "Emergence of Protestantism": "Reformation causes and Luther." }),

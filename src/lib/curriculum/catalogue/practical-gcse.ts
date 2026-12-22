@@ -36,7 +36,7 @@ export const GCSE_CHILD_DEVELOPMENT = subject({
   style: "applied",
   objectives: OBJECTIVES,
   commands: COMMANDS,
-  bands: "2/4 2/4/6 3/6/9",
+  bands: "2/4/6 3/6/9",
   rules: [CARE, "Health facts must match general NHS guidance. Avoid exact doses."],
   units: [
     unit("Unit 1", "Parenthood, Pregnancy and the Newborn Baby", "GCSE", [75, 75], "3,1,1,1,1|2,3,2,2,4|2,2,2,2,4|2,2,2,2|3,2,2,2,2|6|9|9", {
@@ -120,7 +120,7 @@ export const GCSE_LEISURE_TOURISM = subject({
   style: "applied",
   objectives: OBJECTIVES,
   commands: COMMANDS,
-  bands: "2/4 2/4/6 3/6/8 3/6/9",
+  bands: "2/4/6 3/6/8 3/6/9",
   units: [
     unit("Unit 1", "Understanding the Leisure, Travel and Tourism Industry", "GCSE", [90, 100], "2,8,4,3,6|3,6,3,3|1,2,1,6,3,3,6|4,6,6,9|9,6", {
       "Leisure, travel and tourism concepts": "Definitions, visitor and tourist, inbound, outbound and domestic.",

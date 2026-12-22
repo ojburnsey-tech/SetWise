@@ -29,7 +29,7 @@ Except for pure recall, name the business and make a case fact change a good ans
 ${p.objectives.join("\n")}
 Give one matching entry per part in order. Credit the requested number of points and accept valid alternatives. Limit each marking step to one testable idea.
 For short answers and calculations, use one creditworthy step per line ending in [n] with integer n. Add to the exact tariff. Leave levels empty by returning null.
-For levels, use best fit. Distinguish adjacent levels by observable performance on this decision. Show how a named fact becomes a causal link and then a developed consequence where analysis is tested. For evaluation distinguish a claim from a judgement that weighs competing evidence and explains what would change it. Never require one conclusion. Put possible case-linked points in guidance, separate from descriptors. Give both sides for Evaluate.
+For levels, use best fit. Distinguish adjacent levels by observable performance on this decision. Show how a named fact becomes a causal link and then a developed consequence where analysis is tested. For evaluation distinguish a claim from a judgement that weighs competing evidence and explains what would change it. Never require one conclusion. Put possible case-linked points in guidance, separate from descriptors. Give both sides for Evaluate. Say in the descriptors, in words, what an incomplete or one-sided answer can reach. End levels guidance with one line starting "Do not credit", naming the likeliest wrong or vague answer to this question.
 Only Calculate parts may require arithmetic. Use printed facts. Invent no further quantities in the stem, task, guidance or model answer. Express counts in words. For calculations give full credit for the right answer without working. Carry forward a pupil's own figure so a slip costs marks once. Round only the result.
 </marking>`;
 }
@@ -119,7 +119,7 @@ function partBrief(req: PaperRequest, part: ReturnType<typeof partDetails>) {
     `${part.label} [${part.marks}] ${part.commandWord}. ${part.topic}: ${unit.content[part.topic] ?? ""}`,
     `Focus: ${data(part.focus)}`,
   ];
-  if (tariff) lines.push(tariff.pattern, tariff.ao ? "Objective balance " + data(tariff.ao) : "");
+  if (tariff) lines.push(tariff.pattern, tariff.credit ? "How marks are won: " + tariff.credit : "", tariff.ao ? "Objective balance " + data(tariff.ao) : "");
   if (part.evidenceFor) lines.push("Weigh " + data(part.evidenceFor) + " against " + data(part.evidenceAgainst) + ". Include both exact phrases in the guidance and, if requested, the model answer. Explain why each bears on the decision.");
   if (part.commandWord === "Calculate") {
     lines.push(unit.figures, profile.calculationRules, "Ask pupils for working. If all inputs come from one row of a multi-row table, name that row exactly. Specify whole units, one decimal place, two decimal places or three decimal places. In calculation give zero-based table, row and column indices (exclude headers, include row labels). Use distinct numeric cells outside column zero, decimals 0 to 3, answer and unit. Use £ before money and % after percentages. Setwise inserts the working from these cells. In guidance give the method in words only, then a final line containing just the result with unit, required precision and [n]. In that model answer part give the labelled result with unit and no other digits. No equations or intermediate totals.");

@@ -25,6 +25,8 @@ export type SubjectDefinition = {
   objectives: string[];
   commands: string[];
   bands: Record<number, number[]>;
+  /** Large parts that live papers mark point by point, whatever the command word. */
+  pointMarked: number[];
   rules: string[];
   contexts: string[];
   units: UnitDefinition[];
@@ -74,7 +76,7 @@ export function tiers(
   ];
 }
 
-export function subject(s: Omit<SubjectDefinition, "board" | "commands" | "bands" | "rules" | "contexts"> & { board?: string; commands: string; bands?: string; rules?: string[]; contexts?: string }): SubjectDefinition {
+export function subject(s: Omit<SubjectDefinition, "board" | "commands" | "bands" | "pointMarked" | "rules" | "contexts"> & { board?: string; commands: string; bands?: string; pointMarked?: number[]; rules?: string[]; contexts?: string }): SubjectDefinition {
   const bands = Object.fromEntries(
     (s.bands ?? "")
       .split(" ")
@@ -89,6 +91,7 @@ export function subject(s: Omit<SubjectDefinition, "board" | "commands" | "bands
     board: s.board ?? "CCEA",
     commands: [...new Set(s.commands.split(", "))],
     bands,
+    pointMarked: s.pointMarked ?? [],
     rules: s.rules ?? [],
     contexts: s.contexts?.split(", ") ?? [],
   };

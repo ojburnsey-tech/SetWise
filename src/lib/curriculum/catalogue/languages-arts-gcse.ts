@@ -1,6 +1,6 @@
 import { subject, unit, type Topics } from "../define";
 
-const WRITING_BANDS = "5/10/15/20/25/30";
+const WRITING_BANDS = "6/12/18/24/30";
 const CONTEXTS: Topics = {
   "Identity, lifestyle and culture": "Family, friends, home, social media, free time, daily routine, customs and celebrations.",
   "Local, national and global areas": "Home area, community work, environment, social issues, travel and tourism.",
@@ -39,7 +39,7 @@ export const GCSE_GAEILGE = subject({
   name: "Gaeilge",
   qualification: "CCEA GCSE Gaeilge",
   style: "language",
-  objectives: ["AO1: listen, understand and respond", "AO2: speak and interact", "AO3: read, understand and respond", "AO4: write accurately and effectively"],
+  objectives: ["AO1: speak, listen and respond", "AO2: read, understand and respond to texts", "AO3: write accurately and effectively"],
   commands: "Léigh, Freagair, Scríobh, Aistrigh, Cuir, Déan, Mínigh, Luaigh, Tabhair, Cad, Cén, Cé, Conas, Cad chuige, Roghnaigh, Líon, Pléigh, Ainmnigh, Déan cur síos",
   bands: "2/4/7/10 5/10/15 5/10/15/20 7/14/21/28/35",
   rules: ["This is for Irish-medium pupils. Write the whole paper, instructions and questions included, in Irish. Use the official standard with Ulster forms accepted."],
@@ -56,7 +56,7 @@ export const GCSE_ENGLISH_LANGUAGE = subject({
   name: "English Language",
   qualification: "CCEA GCSE English Language",
   style: "literature",
-  objectives: ["AO1: communicate and interact in speech", "AO2: read and understand texts, select material, and explain how writers use language, grammar and structure", "AO3: write clearly, effectively and imaginatively, matching form to purpose and audience, with accurate sentences, spelling and punctuation"],
+  objectives: ["AO1: communicate and interact in speech", "AO3: read and understand texts, select material, and explain how writers use language, grammar and structure", "AO4: write clearly, effectively and imaginatively, matching form to purpose and audience, with accurate sentences, spelling and punctuation"],
   commands: "Write, Read, Explain, Present, Compare, Analyse, Evaluate, Identify, In, How, What, Give",
   bands: "3/6/9/12/15 4/8/12/16/20 5/9/13/17/21 6/12/19/26/32 17/34/51/69/87 18/35/53/70/88",
   rules: [ORIGINAL, "Give the suggested time for each task. In guidance for the writing task, split the marks between content and form, and accuracy."],

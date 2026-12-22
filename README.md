@@ -118,6 +118,8 @@ Locally, PGlite applies new migrations when the server starts.
 
 Read the [research](docs/assessment-evidence.md), [rendered requests](docs/prompt-preview.md), [comparison and score sheet](docs/evaluation.md) and [risk review](docs/hardening.md). Run `npm run evaluate` for the offline pairs. The live comparison needs separate approval.
 
+How marks are won and lost in each subject lives in `src/lib/ai/general/techniques`, in our own words. Each subject has the usual share of marks for each assessment objective, marking conventions for the whole subject, and tips. A tip can be limited to certain units, mark sizes, command words, content, or kind of mark scheme, and the two that fit a part best go into its brief. A level Business keeps the same advice in the `credit` line of each tariff in its profile.
+
 ## Checks
 
 ```bash
@@ -155,5 +157,7 @@ assets/fonts          paper fonts (Inter, Atkinson Hyperlegible, Lora; SIL Open 
 ## Adding a subject
 
 Each subject is one `subject({...})` entry in `src/lib/curriculum/catalogue`: its id, name, exam board, assessment objectives, permitted command words, level bands, rules, and a `unit(...)` for each exam paper. A unit gives the length, total marks, the marks for each part of the live paper, and a short description of what each topic covers in your own words. Add it to `CATALOGUE` in `catalogue/index.ts` and it appears in sign-up, classes, paper creation and the public subject pages.
+
+Then add the subject's marking advice to `TECHNIQUES` in `src/lib/ai/general/techniques/index.ts`. `npm test` fails if a subject has none, or if a tip names a unit or mark size the subject doesn't have. Use `pointMarked` for large parts that live papers mark point by point, such as a design question.
 
 `npm test` checks that every unit's marks add up and that a quiz, class test and mock can be planned for it. Set `mock: false` for units without a written paper Setwise can match. A new board needs only a different `board` value and id prefix. A level Business Studies is the exception: it has its own hand-written profile in `src/lib/ai/profiles`.

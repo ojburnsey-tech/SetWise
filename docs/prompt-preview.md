@@ -33,7 +33,7 @@ AO3: analysis of issues, showing causes, effects and influences
 AO4: evaluation of evidence to reach informed judgements and solutions
 Give one matching entry per part in order. Credit the requested number of points and accept valid alternatives. Limit each marking step to one testable idea.
 For short answers and calculations, use one creditworthy step per line ending in [n] with integer n. Add to the exact tariff. Leave levels empty by returning null.
-For levels, use best fit. Distinguish adjacent levels by observable performance on this decision. Show how a named fact becomes a causal link and then a developed consequence where analysis is tested. For evaluation distinguish a claim from a judgement that weighs competing evidence and explains what would change it. Never require one conclusion. Put possible case-linked points in guidance, separate from descriptors. Give both sides for Evaluate.
+For levels, use best fit. Distinguish adjacent levels by observable performance on this decision. Show how a named fact becomes a causal link and then a developed consequence where analysis is tested. For evaluation distinguish a claim from a judgement that weighs competing evidence and explains what would change it. Never require one conclusion. Put possible case-linked points in guidance, separate from descriptors. Give both sides for Evaluate. Say in the descriptors, in words, what an incomplete or one-sided answer can reach. End levels guidance with one line starting "Do not credit", naming the likeliest wrong or vague answer to this question.
 Only Calculate parts may require arithmetic. Use printed facts. Invent no further quantities in the stem, task, guidance or model answer. Express counts in words. For calculations give full credit for the right answer without working. Carry forward a pupil's own figure so a slip costs marks once. Round only the result.
 </marking>
 ```
@@ -120,6 +120,7 @@ Design for a spread. At C demand signpost one familiar relationship with direct 
 (a) [18] Evaluate. Budgeting: Fixed and flexible budgets; the role of budgets in decisions; difficulties in preparing budgets; benefits and drawbacks.
 Focus: "Changing the equipment budget this week"
 a decision, method or strategy the business has taken or is considering
+How marks are won: Weigh four things for best fit: knowledge, use of the case, the quality of judgement, and writing. One side alone cannot reach the top level. A conclusion that repeats the points or says only that it depends is not a judgement.
 Objective balance {"ao1":3,"ao2":3,"ao3":3,"ao4":9}
 Weigh "the supplier offers a discount" against "the bank has refused an overdraft". Include both exact phrases in the guidance and, if requested, the model answer. Explain why each bears on the decision.
 Exact levels highest first: Level 4 [14–18], Level 3 [10–13], Level 2 [6–9], Level 1 [1–5]

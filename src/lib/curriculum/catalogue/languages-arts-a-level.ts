@@ -15,17 +15,17 @@ function language(id: string, name: string, texts: string, grammar: string) {
       "AO4: show knowledge and understanding of the culture and society of countries where it is spoken",
     ],
     commands: "Read, Answer, Translate, Summarise, Complete, Write, Explain, Discuss, Analyse, Give, Describe, Examine, Evaluate, Choose, How, What, Why, Who, When, Where, According",
-    bands: "2/4/6/8/10 3/6/9/12/15 4/8/12/16/20 5/10/15/20/25 6/12/18/24/30 7/14/21/28/35",
+    bands: "2/4/6/8/10 3/6/9/12/15 4/8/12/16/20 5/10/15/20/25 6/12/18/24/30 7/14/21/28/35 15/30/45/60/75",
     rules: ["Write original passages. Do not present invented figures or quotations about real countries or people as fact.", "Do not quote set works at length. Listening and speaking need audio or an examiner, so set reading, translation, grammar and writing only."],
     units: [
-      unit("AS 2 Reading and Use of Language", "Reading and Use of Language", "AS", [80, 75], "2,2,2,2,2,2,2,2,2,2|20|1,1,1,1,1|1,1,1,1,1|1,1,1,1,1|4,4,4,4,4", {
+      unit("AS 2 Reading and Use of Language", "Reading and Use of Language", "AS", [80, 75], "2,2,2,2,2,2,2,2,2,2|20|1,1,1,1,1|1,1,1,1,1|1,1,1,1,1|1,1,1,1,1|3,3,3,3,3", {
         "Family relationships": "Family structures; roles; challenges; generations; influences on young people.",
         "Health and well-being": "Diet, exercise, risk-taking and dealing with stress.",
         "Culture and leisure": "Hobbies, arts, film, fashion, holidays and festivals.",
         "Social media and technology": "Benefits, risks and effects on relationships.",
         "Grammar and use of language": grammar,
-      }, { sources: [1, 2, `passages of 200 to 300 words in ${name}`], format: "One reading comprehension answered in the target language, one translation into English, three short grammar exercises and five sentences to translate into the target language.", tasks: LANGUAGE_TASKS }),
-      unit("AS 3", "Extended Writing", "AS", [60, 75], "75", { "Set film": "Themes, characters, setting, techniques and the director's message in the class's chosen film.", "Set literary text": `Themes, characters, style and context in the class's chosen text. ${texts}`, "Essay planning and language": "Planning, linking, justifying views and accurate, varied language." }, { format: "One essay in the target language on a film or literary text.", tasks: "Print the essay title in the target language, naming no work so it suits the class's chosen film or text. Mark out of 75 across content, argument, range and accuracy." }),
+      }, { sources: [1, 2, `passages of 200 to 300 words in ${name}`], format: "One reading comprehension answered in the target language, one translation into English, four short grammar exercises and five sentences to translate into the target language.", tasks: LANGUAGE_TASKS }),
+      unit("AS 3", "Extended Writing", "AS", [60, 75], "75", { "Set film": "Themes, characters, setting, techniques and the director's message in the class's chosen film.", "Set literary text": `Themes, characters, style and context in the class's chosen text. ${texts}`, "Essay planning and language": "Planning, linking, justifying views and accurate, varied language." }, { format: "One essay in the target language on a film or literary text.", tasks: "Print the essay title in the target language, naming no work so it suits the class's chosen film or text. Mark out of 75 across the answer, knowledge and language." }),
       unit("A2 2 Reading", "Reading", "A2", [120, 75], "1,1,1,1,1,1,1,1,1,1|3,3,3,3,3|15|35", {
         "Young people, work and democracy": "Part-time jobs, education, careers, citizenship and attitudes.",
         "Equality and poverty": "Discrimination, inequality, causes and responses.",
