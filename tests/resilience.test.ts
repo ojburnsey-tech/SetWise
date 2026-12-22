@@ -15,7 +15,7 @@ const f = vi.hoisted(() => {
   process.env.STRIPE_PRICE_PRO = "price_pro";
   process.env.STRIPE_PRICE_SCHOOL_SEAT = "price_school";
   return {
-    teacher: "", dept: "", email: vi.fn(), create: vi.fn(), retrieve: vi.fn(),
+    teacher: "", dept: "", join: vi.fn(), invite: vi.fn(), email: vi.fn(), create: vi.fn(), retrieve: vi.fn(),
     portal: vi.fn(), remote: vi.fn(), update: vi.fn(), after: vi.fn(), signal: vi.fn(),
   };
 });
@@ -29,7 +29,7 @@ vi.mock("@/lib/session", () => ({
   isDepartmentAdmin: async () => true,
 }));
 vi.mock("@/lib/email/send", () => ({ sendEmail: f.email }));
-vi.mock("@/lib/auth", () => ({ auth: { api: {} } }));
+vi.mock("@/lib/auth", () => ({ auth: { api: { createOrganization: f.join, createInvitation: f.invite } } }));
 vi.mock("@/lib/ai/demo", async original => ({ ...await original<typeof import("@/lib/ai/demo")>(), sleep: async () => {} }));
 vi.mock("@/lib/stripe", () => ({
   stripeConfigured: () => true,
@@ -341,4 +341,41 @@ it("preserves only net team use on closure and never double counts a partial clo
     expect((await getUsage(f.teacher, f.dept, tx)).department?.used).toBe(3);
     tx.rollback();
   }).catch(error => { if (error.message !== "Rollback") throw error; });
+});
+
+it("prevents a new headship while closure is in progress", async () => {
+  const { prepareClosure } = await import("@/lib/account-closure");
+  const { createDepartment } = await import("@/app/actions/department");
+  await prepareClosure(f.teacher);
+  const result = await createDepartment(undefined, form({ name: "Science" }));
+  expect(result?.error).toBeTruthy();
+  expect(f.join).not.toHaveBeenCalled();
+});
+
+it("reserves department creation once under simultaneous requests", async () => {
+  const { createDepartment } = await import("@/app/actions/department");
+  f.join.mockImplementation(async () => {
+    await new Promise(resolve => setTimeout(resolve, 20));
+    const id = crypto.randomUUID();
+    await db.insert(organization).values({ id, slug: id, name: "Team", createdAt: new Date() });
+    await db.insert(member).values({ id: crypto.randomUUID(), organizationId: id, userId: f.teacher, role: "owner", createdAt: new Date() });
+    return { id };
+  });
+  const results = await Promise.allSettled(Array.from({ length: 3 }, () => createDepartment(undefined, form({ name: "Team" }))));
+  expect(f.join).toHaveBeenCalledTimes(1);
+  expect(results.filter(r => r.status === "rejected" && r.reason.message === "/department")).toHaveLength(1);
+  expect((await db.select().from(member).where(eq(member.userId, f.teacher)))).toHaveLength(1);
+});
+
+it("rejects a mixed invalid invitation list before sending and only invites each address once", async () => {
+  const { inviteTeacher } = await import("@/app/actions/department");
+  await team();
+  const bad = await inviteTeacher(undefined, form({ emails: "a@example.invalid, b@@" }));
+  expect(bad?.error).toBeTruthy();
+  expect(f.invite).not.toHaveBeenCalled();
+  const tooMany = Array.from({ length: 21 }, (_, i) => i + "@example.invalid").join(", ");
+  expect((await inviteTeacher(undefined, form({ emails: tooMany })))?.error).toBeTruthy();
+  expect(f.invite).not.toHaveBeenCalled();
+  await inviteTeacher(undefined, form({ emails: "A@example.invalid, a@example.invalid" }));
+  expect(f.invite).toHaveBeenCalledTimes(1);
 });
