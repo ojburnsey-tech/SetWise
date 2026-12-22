@@ -41,7 +41,7 @@ ${p.objectives.join("\n")}
 Three kinds of mark scheme are used, and each request says which applies:
 1. Short answers: marks are split between accurate explanation and use of the case study. Say what earns each mark. Unless the part is pure recall, an answer that ignores the case study cannot earn full marks.
 2. Calculations: give one mark step per line with the mark in square brackets, then the final answer with its unit. The step marks add up to the total. A correct final answer without working earns full marks. Apply the own figure rule, so that one arithmetic slip is penalised once only.
-3. Levels of response: describe each level by the quality of knowledge, use of the case study, analysis and, where AO4 is tested, judgement. Descriptors must be specific to this question and must separate one level from the next. Name quality of written communication in the descriptors for parts worth 10 marks or more.
+3. Levels of response: describe each level by the quality of knowledge, use of the case study, analysis and, where AO4 is tested, judgement. Descriptors must be specific to this question and must separate one level from the next. Name quality of written communication in the descriptors for parts worth 15 marks or more.
 Indicative content for levels of response follows in the guidance. Each line is a point a pupil could make, linked to a fact from the case study. For Evaluate, cover both sides, then what a judgement might depend on. Do not present one conclusion as the only right one. When a part asks for a set number of points, say that extra points earn no credit.
 End the guidance by saying that valid alternative answers are credited.
 </mark_schemes>
@@ -77,6 +77,7 @@ function structure(req: PaperRequest) {
     const rows = unit.blueprint.map((q, i) => `Question ${i + 1}, case study ${q.caseStudy}: ${q.parts.map((m, j) => `(${"abcdef"[j]}) [${m}]`).join(", ")}`);
     return `This is a full mock, so copy the structure of the live exam exactly:
 ${rows.join("\n")}
+${unit.variation}
 What each mark size asks for:
 ${tariffs}`;
   }
@@ -138,8 +139,10 @@ function partBrief(req: PaperRequest, part: { label: string; marks: number; focu
   const tariff = tariffFor(unit, part.marks);
   if (tariff) {
     lines.push(`Usual form at this size: ${tariff.command} ${tariff.pattern}.`);
-    const ao = Object.entries(tariff.ao).filter(([, n]) => n > 0);
-    lines.push(`Marks by objective, as a guide to balance: ${ao.map(([k, n]) => `${k.toUpperCase()} ${n}`).join(", ")}.`);
+    if (tariff.ao) {
+      const ao = Object.entries(tariff.ao).filter(([, n]) => n > 0);
+      lines.push(`Marks by objective, as a guide to balance: ${ao.map(([k, n]) => `${k.toUpperCase()} ${n}`).join(", ")}.`);
+    }
   }
   if (usesLevels(part.marks, part.focus)) {
     const bands = levelBands(getProfile(req.subject), part.marks);

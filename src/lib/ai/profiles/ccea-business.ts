@@ -1,9 +1,11 @@
 import type { ExamProfile, Tariff } from "./types";
 
 const AS_TARIFFS: Tariff[] = [
+  { marks: 2, command: "Calculate", pattern: "one figure from the data given, with the rounding stated", ao: { ao1: 1, ao2: 1, ao3: 0, ao4: 0 } },
   { marks: 4, command: "Explain", pattern: "one term or idea, using an example from the case study", ao: { ao1: 2, ao2: 2, ao3: 0, ao4: 0 } },
+  { marks: 6, command: "Analyse", pattern: "exactly two ways, reasons or factors, usually after a Calculate part" },
   { marks: 8, command: "Analyse", pattern: "exactly two ways, reasons or factors", ao: { ao1: 2, ao2: 2, ao3: 4, ao4: 0 } },
-  { marks: 10, command: "Analyse", pattern: "exactly three features, benefits or factors", ao: { ao1: 3, ao2: 3, ao3: 4, ao4: 0 } },
+  { marks: 10, command: "Analyse", pattern: "exactly three features, benefits or factors, or a stated mix such as two benefits and one drawback", ao: { ao1: 3, ao2: 3, ao3: 4, ao4: 0 } },
   { marks: 18, command: "Evaluate", pattern: "a decision, method or strategy the business has taken or is considering", ao: { ao1: 3, ao2: 3, ao3: 3, ao4: 9 } },
 ];
 
@@ -22,7 +24,7 @@ export const CCEA_BUSINESS: ExamProfile = {
     { word: "State or Identify", use: "1 to 2 marks. Recall only. Use in quizzes, not in mock papers." },
     { word: "Explain", use: "2 to 6 marks. Show what something means or why it happens, then tie it to the business." },
     { word: "Calculate", use: "2 to 6 marks. Every figure needed is in the case study or its table. Ask for working and say how to round." },
-    { word: "Analyse", use: "8 to 10 marks. Build chains of cause and effect. State how many points are wanted. Do not ask for a judgement." },
+    { word: "Analyse", use: "6 to 10 marks. Build chains of cause and effect. State how many points are wanted. Do not ask for a judgement." },
     { word: "Evaluate", use: "15 to 25 marks. Weigh both sides using the case, then reach a justified judgement." },
   ],
   objectives: [
@@ -53,8 +55,9 @@ export const CCEA_BUSINESS: ExamProfile = {
         { caseStudy: 0, parts: [4, 8, 10, 18] },
         { caseStudy: 1, parts: [4, 8, 10, 18] },
       ],
+      variation: "When the topics suit it, one question may replace its [8] part with a Calculate [2] part followed by an Analyse [6] part, which gives it five parts.",
       caseStudies: "Two separate businesses, one for each question.",
-      mockCaseWords: "250 to 350 words each",
+      mockCaseWords: "350 to 550 words each",
       figures: "Figures are light: percentages, percentage changes, productivity per worker and simple pay calculations.",
       content: {
         "Enterprise and entrepreneurship": "Business enterprise; factors of production; motives for becoming an entrepreneur; traits of successful entrepreneurs, such as determination, innovation and calculated risk-taking.",
@@ -75,8 +78,9 @@ export const CCEA_BUSINESS: ExamProfile = {
         { caseStudy: 0, parts: [4, 8, 10, 18] },
         { caseStudy: 1, parts: [4, 8, 10, 18] },
       ],
+      variation: "When the topics suit it, one question may replace its [8] part with a Calculate [2] part followed by an Analyse [6] part, which gives it five parts.",
       caseStudies: "Two separate businesses, one for each question.",
-      mockCaseWords: "250 to 350 words each",
+      mockCaseWords: "350 to 550 words each",
       figures: "Give the formula in the question when pupils must calculate a ratio. Break-even, contribution, margin of safety, elasticity, cash flow and budget figures suit this unit.",
       content: {
         "Spectrum of competition": "Market share, growth and size; market structures; factors that decide how competitive a market is; how competition affects a business.",
@@ -102,8 +106,9 @@ export const CCEA_BUSINESS: ExamProfile = {
         { caseStudy: 0, parts: [20] },
         { caseStudy: 0, parts: [25] },
       ],
+      variation: "When the topics suit it, question 1 (a) may be a Calculate [4] part.",
       caseStudies: "One extended case study that every question draws on.",
-      mockCaseWords: "750 to 950 words",
+      mockCaseWords: "1,000 to 1,200 words",
       figures: "Do not give formulae. Include comparative accounts, ratios or investment figures covering at least two years or two options when the chosen topics allow it.",
       content: {
         "Business objectives": "Mission statements, aims and objectives; survival, growth, profitability and non-financial objectives; internal and external influences; short-term and long-term objectives, and conflicts between them.",
@@ -127,8 +132,9 @@ export const CCEA_BUSINESS: ExamProfile = {
         { caseStudy: 0, parts: [20] },
         { caseStudy: 0, parts: [20] },
       ],
+      variation: "When the topics suit it, question 1 may be a Calculate [6] part.",
       caseStudies: "One case study with data that every question draws on.",
-      mockCaseWords: "750 to 950 words",
+      mockCaseWords: "1,000 to 1,200 words",
       figures: "Do not give formulae. Include business or economic data that pupils must interpret, such as sales by market, costs, exchange rates or interest rates.",
       content: {
         "Macroeconomic framework": "Mixed economies, including social enterprise and the voluntary sector; business cycles; business confidence.",

@@ -78,7 +78,7 @@ describe("exam profiles", () => {
 
   it("split every mark size fully between the assessment objectives", () => {
     for (const u of Object.values(business.units)) {
-      for (const t of u.tariffs) expect(t.ao.ao1 + t.ao.ao2 + t.ao.ao3 + t.ao.ao4).toBe(t.marks);
+      for (const t of u.tariffs) if (t.ao) expect(t.ao.ao1 + t.ao.ao2 + t.ao.ao3 + t.ao.ao4).toBe(t.marks);
     }
   });
 });
@@ -86,6 +86,8 @@ describe("exam profiles", () => {
 describe("level bands", () => {
   it("match CCEA mark schemes", () => {
     const marks = (n: number) => levelBands(business, n).map((b) => b.marks);
+    expect(marks(6)).toEqual(["5–6", "3–4", "1–2"]);
+    expect(marks(15)).toEqual(["11–15", "6–10", "1–5"]);
     expect(marks(8)).toEqual(["7–8", "4–6", "1–3"]);
     expect(marks(10)).toEqual(["8–10", "4–7", "1–3"]);
     expect(marks(18)).toEqual(["14–18", "10–13", "6–9", "1–5"]);

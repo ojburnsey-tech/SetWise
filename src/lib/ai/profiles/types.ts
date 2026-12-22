@@ -4,7 +4,7 @@ export type Tariff = {
   marks: number;
   command: string;
   pattern: string;
-  ao: AoSplit;
+  ao?: AoSplit;
 };
 
 export type BlueprintQuestion = { caseStudy: number; parts: number[] };
@@ -12,6 +12,7 @@ export type BlueprintQuestion = { caseStudy: number; parts: number[] };
 export type UnitProfile = {
   tariffs: Tariff[];
   blueprint: BlueprintQuestion[];
+  variation: string;
   caseStudies: string;
   mockCaseWords: string;
   figures: string;
