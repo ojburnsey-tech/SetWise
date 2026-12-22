@@ -1,9 +1,9 @@
 import "server-only";
-import { and, desc, eq, gte, lt, ne, sql } from "drizzle-orm";
+import { and, desc, eq, ne } from "drizzle-orm";
 import * as z from "zod/v4";
-import { currentTerm } from "@/lib/credits";
+import { currentTerm, teamSpend } from "@/lib/credits";
 import { db, type DB } from "@/lib/db";
-import { creditEvent, paper, paperReview, profile, reviewComment, reviewFolder } from "@/lib/db/app-schema";
+import { paper, paperReview, profile, reviewComment, reviewFolder } from "@/lib/db/app-schema";
 import { member } from "@/lib/db/auth-schema";
 import { paperTotal, type PaperContent } from "@/lib/papers/types";
 import { pupilPaper } from "./copies";
@@ -168,10 +168,9 @@ export async function departmentFolders(actor: TeamActor) {
     });
     if (!manager(person)) return { folders, items, usage:null };
     const term = currentTerm();
-    const [used] = await tx.select({ total:sql<number>`coalesce(sum(${creditEvent.amount}),0)::int` }).from(creditEvent)
-      .where(and(eq(creditEvent.organizationId,actor.organizationId),gte(creditEvent.createdAt,term.start),lt(creditEvent.createdAt,term.end)));
+    const credits = await teamSpend(actor.organizationId,term,tx);
     return { folders, items, usage:{
-      credits:Number(used.total), term:term.name,
+      credits, term:term.name,
       approved:items.filter(i => i.state === "approved").length,
       waiting:items.filter(i => i.state === "submitted").length,
       changes:items.filter(i => i.state === "changes").length,
