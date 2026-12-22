@@ -122,7 +122,7 @@ function QuestionBlock({ q, s }: { q: Question; s: S }) {
   if (single) {
     const p = q.parts[0];
     return (
-      <View wrap={p.answerLines > 30}>
+      <View>
         <View style={s.qRow} minPresenceAhead={80}>
           <Text style={s.qNum}>{q.number}</Text>
           <Text style={s.qBody}>{p.text}</Text>
@@ -141,7 +141,7 @@ function QuestionBlock({ q, s }: { q: Question; s: S }) {
         <Text style={s.qBody}>{q.stem ?? ""}</Text>
       </View>
       {q.parts.map((p) => (
-        <View key={p.label} wrap={p.answerLines > 30}>
+        <View key={p.label}>
           <View style={s.partRow} minPresenceAhead={60}>
             <Text style={s.partLabel}>{p.label}</Text>
             <Text style={s.qBody}>{p.text}</Text>
@@ -218,7 +218,7 @@ function MarkSchemePages({ o, s }: { o: PdfOptions; s: S }) {
       {c.questions.map((q) => (
         <View key={q.number} style={{ marginBottom: 12 }}>
           {q.markScheme.map((m) => (
-            <View key={m.label} wrap={false}>
+            <View key={m.label}>
               <Text style={s.msHead}>{`${q.number}${q.parts.length > 1 ? ` ${m.label}` : ""}   [${m.marks}]   ${q.parts.find((p) => p.label === m.label)?.text ?? ""}`}</Text>
               {m.levels?.length ? (
                 <View style={{ marginTop: 4 }}>
