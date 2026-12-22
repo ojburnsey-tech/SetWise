@@ -37,6 +37,7 @@ export async function saveClass(_: FormState, form: FormData): Promise<FormState
   const [subject, level] = p.data.subjectLevel.split(":");
   const s = getSubject(subject);
   if (!s?.available) return { error: "That subject isn't available yet" };
+  if (p.data.topics.some(t => !s.units.some(u => u.level === level && u.topics.includes(t)))) return {error:"Choose topics from this level."};
   const values = {
     name: p.data.name,
     board: s.board,
@@ -68,7 +69,7 @@ export async function archiveClass(id: string) {
 export async function toggleTopic(id: string, topic: string, on: boolean) {
   const { user } = await requireTeacher();
   const row = (await db.select().from(schoolClass).where(and(eq(schoolClass.id, id), eq(schoolClass.userId, user.id))).limit(1))[0];
-  if (!row) return;
+  if (!row || typeof on !== "boolean" || !getSubject(row.subject)?.units.some(u => u.level===row.level && u.topics.includes(topic))) return;
   const set = new Set(row.topicsCovered);
   if (on) set.add(topic);
   else set.delete(topic);
