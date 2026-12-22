@@ -30,7 +30,7 @@ export async function googleToken(userId: string) {
   if (!acc) throw new Error("Google isn't connected");
   const granted = (acc.scope ?? "").split(/[ ,]+/);
   if (!CLASSROOM_SCOPES.every(scope => granted.includes(scope))) throw new Error("Google access expired");
-  const res = await auth.api.getAccessToken({ body: { accountId: acc.accountId, providerId:"google", userId }, headers: await headers() }).catch(() => null);
+  const res = await auth.api.getAccessToken({ body: { accountId: acc.id, userId }, headers: await headers() }).catch(() => null);
   if (!res?.accessToken) throw new Error("Google sign-in has expired. Connect again.");
   return res.accessToken;
 }

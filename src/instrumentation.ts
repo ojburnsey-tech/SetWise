@@ -11,6 +11,7 @@ export async function register() {
         sendDefaultPii:false,
         maxBreadcrumbs:0,
         beforeSend: event => ({
+          type:event.type,
           event_id:event.event_id,
           timestamp:event.timestamp,
           level:event.level,
