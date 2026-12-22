@@ -17,6 +17,8 @@ const decisions = [
   ["train new supervisors", "experienced workers want promotion", "the owner needs everyone on the line", "lost production now may allow faster growth later"],
 ];
 
+const perspectives = ["weekly production", "staff commitment", "buyer confidence", "delivery dates", "cash needs", "quality checks", "the owner’s workload", "future orders"];
+
 function sizes(req: PaperRequest) {
   const unit = getUnitProfile(req);
   if (req.kind === "mock" && unit.blueprint.flatMap(q => q.parts).reduce((s, n) => s + n, 0) === req.marks) {
@@ -111,7 +113,7 @@ export function demoPlan(req: PaperRequest, seed = 0, original?: Original): Samp
       const commandWord = before?.commandWord ?? (before ? (before.originalText ?? before.text).split(" ")[0]
         : n < maths.length && marks === 2 ? "Calculate" : marks === 1 ? "State" : marks === 2 && req.kind === "quiz" ? "Identify" : tariff?.command ?? "Explain");
       const [action, yes, no] = decisions[i % decisions.length];
-      const focus = [topic, commandWord, action, "abcdefgh"[j]].join(" ");
+      const focus = [topic, commandWord, action, perspectives[j]].join(" ");
       n++;
       return { label: before?.label ?? "(" + "abcdefgh"[j] + ")", marks, commandWord, topic, focus,
         evidenceFor: commandWord === "Evaluate" ? yes : null, evidenceAgainst: commandWord === "Evaluate" ? no : null };
@@ -166,9 +168,9 @@ function recall(topic: string, marks: number, n: number, alt: boolean, detail: s
       ["two ways to improve motivation by changing a job", ["Job enrichment", "Job rotation"]],
     ],
   };
-  const example = material[topic]?.[(single ? 0 : 2) + Number(alt)];
+  const example = n < 2 ? material[topic]?.[(single ? 0 : 2) + (n + Number(alt)) % 2] : undefined;
   if (example) return { task: example[0], points: example[1] };
-  const terms = detail.split(/[;,]/).map(t => t.trim().replace(/[.]$/, "")).filter(t => t.length > 2);
+  const terms = detail.split(/[;,]/).map(t => t.trim().replace(/[.]$/, "")).filter(t => t.length > 2 && !/\d/.test(t));
   const aspect = ["idea", "factor", "term", "issue", "consideration", "feature", "concept", "decision"][n % 8];
   return {
     task: (single ? "one " + aspect : "two " + aspect + "s") + (alt ? " relevant to " : " linked to ") + phrase,
@@ -203,9 +205,11 @@ export function demoQuestion(plan: Sample, index: number, includeModel: boolean,
     if (word === "Calculate") {
       ({ text, answer, guidance, calculation } = numeric(cs, p, topic, variant));
     } else if (word === "State" || word === "Identify") {
-      const earlier = q.parts.slice(0,i).filter(x => x.topic === topic && x.marks === marks).length;
-      const { task, points } = recall(topic, marks, i, Boolean(earlier % 2) !== variant, unit.content[topic]);
-      text = word + " " + task + ".";
+      const earlier = [...plan.outline.slice(0, index).flatMap(other => other.parts), ...q.parts.slice(0, i)]
+        .filter(x => x.topic === topic && x.marks === marks).length;
+      const { task, points } = recall(topic, marks, earlier, variant, unit.content[topic]);
+      const context = variant ? " in a growing workshop" : "";
+      text = word + " " + task + context + ".";
       guidance = points.map(point => point + " [1]");
       answer = points.join(". ") + ".";
     } else {
@@ -247,6 +251,10 @@ export function demoQuestion(plan: Sample, index: number, includeModel: boolean,
         levels = levelBands(profile, marks).map(b => ({ ...b, descriptor: criteria[Number(b.level.at(-1)) - 1] }));
         if (word === "Evaluate" && levels.length === 3) levels[0].descriptor += " Justifies a conclusion using both sides.";
       }
+    }
+    if (i && q.parts.slice(0,i).some(x => x.commandWord === word && x.topic === topic) && !["State", "Identify", "Calculate"].includes(word)) {
+      text += " Focus on " + perspectives[i] + ".";
+      answer += " This would also affect " + perspectives[i] + " if the buyer changes the order.";
     }
     result.parts.push({ label, marks, text, answerLines: Math.max(2, marks * 2) });
     result.markScheme.push({ label, marks, calculation, guidance, levels });
