@@ -59,8 +59,7 @@ function previousPlan(plan: Plan): old.Plan {
 }
 
 async function run() {
-  if (live && (isDemoMode() || model() !== "claude-sonnet-5-6" || process.env.SETWISE_EVAL_APPROVED !== "yes")) throw new Error("Live comparison needs approval, the fixed model and a real key.");
-  if (live && (isDemoMode() || model() !== "claude-sonnet-5-5" || process.env.SETWISE_EVAL_APPROVED !== "yes" || process.env.DATABASE_URL)) {
+  if (live && (isDemoMode() || model() !== "claude-sonnet-5-6" || process.env.SETWISE_EVAL_APPROVED !== "yes" || process.env.DATABASE_URL)) {
     throw new Error("Live comparison needs approval, the fixed model, an isolated environment and a real key.");
   }
   mkdirSync(dir,{recursive:true});
