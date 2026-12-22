@@ -109,6 +109,16 @@ try {
   await page.locator('button[form="vb"]').click();
   await paper.waitFor();
   assert.notEqual(first,page.url());
+  step("new paper from the same tab");
+  const written = [];
+  for (let i = 0; i < 2; i++) {
+    await page.locator('a[href="/papers/new"]:visible').first().click();
+    await page.locator('button:visible', { hasText: "Write my paper" }).click();
+    await page.waitForURL(address => /^\/papers\/[\w-]{20,}$/.test(address.pathname));
+    await page.locator('article[aria-label="Question paper"]:visible').waitFor();
+    written.push(page.url());
+  }
+  assert.notEqual(written[0], written[1]);
   step("download");
   for (const [format,signature] of [["pdf","%PDF"],["docx","PK"]]) {
     const res = await page.request.get(first.replace("/papers/","/api/papers/")+"/file?what=both&large=1&format="+format);

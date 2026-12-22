@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useActionState, useState } from "react";
+import { useActionState, useEffect, useState } from "react";
 import { createPaper } from "@/app/actions/papers";
 import { SubjectLevel } from "@/components/app/subject-level";
 import { Button, ButtonLink } from "@/components/ui/button";
@@ -40,7 +40,8 @@ function fmt(iso: string) {
 export function CreateForm(p: Props) {
   const [state, action, pending] = useActionState(createPaper, undefined);
   const [dismissed, setDismissed] = useState<typeof state>();
-  const [requestId] = useState(p.requestId);
+  const [requestId, setRequestId] = useState(p.requestId);
+  useEffect(() => () => setRequestId(crypto.randomUUID()), []);
   const startClass = p.classes.find((c) => c.id === p.initialClass);
   const [classId, setClassId] = useState(startClass?.id ?? "none");
   const cls = p.classes.find((c) => c.id === classId);
