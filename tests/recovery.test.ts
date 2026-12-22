@@ -37,7 +37,7 @@ const { creditEvent, paper, paperVersion, subscription } = await import("@/lib/d
 const { refund,recordCost } = await import("@/lib/credits");
 const { report,editPart,remake } = await import("@/app/actions/papers");
 const { runGeneration } = await import("@/lib/ai/generate");
-const { structured } = await import("@/lib/ai/claude");
+const { model,structured } = await import("@/lib/ai/claude");
 const { startCheckout } = await import("@/app/actions/billing");
 const { POST } = await import("@/app/api/stripe/webhook/route");
 const { sweepStalled } = await import("@/lib/papers/stalled");
@@ -300,4 +300,34 @@ it("uses generated wording instead of private edits in new and legacy remake cal
   await remake(id,1,"easier");
   expect(f.call).toHaveBeenCalledTimes(2);
   expect(JSON.stringify(f.call.mock.calls)).not.toContain("pupil Alpha");
+});
+
+it("defaults to Sonnet 5.6 at medium effort and prices only known models", async () => {
+  const saved = {model:process.env.ANTHROPIC_MODEL,input:process.env.AI_INPUT_USD_PER_MILLION,output:process.env.AI_OUTPUT_USD_PER_MILLION};
+  delete process.env.ANTHROPIC_MODEL;
+  delete process.env.AI_INPUT_USD_PER_MILLION;
+  delete process.env.AI_OUTPUT_USD_PER_MILLION;
+  try {
+    const schema = z.object({ok:z.boolean()});
+    const reply = {content:[{type:"text",text:'{"ok":true}'}],usage:{input_tokens:1_000_000,output_tokens:100_000}};
+    f.call.mockResolvedValue({...reply,stop_reason:"end_turn"});
+    const usage = {pence:0};
+    await structured(schema,"system","prompt",100,usage);
+    expect(model()).toBe("claude-sonnet-5-6");
+    expect(f.call.mock.calls[0][0]).toMatchObject({model:"claude-sonnet-5-6",output_config:{effort:"medium"}});
+    expect(usage.pence).toBeCloseTo(237);
+    process.env.ANTHROPIC_MODEL = "claude-sonnet-5-5";
+    await structured(schema,"system","prompt",100,{pence:0});
+    process.env.ANTHROPIC_MODEL = "claude-opus-5-6";
+    await expect(structured(schema,"system","prompt",100,{pence:0})).rejects.toMatchObject({kind:"limit"});
+    expect(f.call).toHaveBeenCalledTimes(2);
+    delete process.env.ANTHROPIC_MODEL;
+    f.call.mockResolvedValue({...reply,stop_reason:"schema_enforcement_failed"});
+    await expect(structured(schema,"system","prompt",100,{pence:0})).rejects.toMatchObject({kind:"schema"});
+  } finally {
+    for (const [key,value] of Object.entries({ANTHROPIC_MODEL:saved.model,AI_INPUT_USD_PER_MILLION:saved.input,AI_OUTPUT_USD_PER_MILLION:saved.output})) {
+      if (value === undefined) delete process.env[key];
+      else process.env[key] = value;
+    }
+  }
 });

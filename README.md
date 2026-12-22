@@ -27,7 +27,7 @@ Class tests that look like the real exam. Setwise writes original CCEA-style cla
 | Language | TypeScript | One language from database to UI. |
 | Database | Postgres with Drizzle ORM | Standard SQL that runs on any host (Neon, Supabase, RDS). Locally it uses PGlite, so you need no database to start. |
 | Sign-in | Better Auth | Open source, self-hosted, with email links, Google, Microsoft and departments built in. |
-| AI | Anthropic API (`claude-sonnet-5-5`) | Structured output for papers and prompt caching to keep costs down. |
+| AI | Anthropic API (`claude-sonnet-5-6`) | Structured output for papers and prompt caching to keep costs down. |
 | Files | `@react-pdf/renderer` and `docx` | Pure JavaScript, so they run on serverless hosts. |
 | Payments | Stripe | Checkout, customer portal and webhooks. |
 | Email | Resend | Sign-in links, invites and "paper ready" emails. |
@@ -62,9 +62,9 @@ Copy `.env.example` to `.env.local` and fill in what you need.
 | `GOOGLE_SITE_VERIFICATION`, `BING_SITE_VERIFICATION` | Codes from Google Search Console and Bing Webmaster Tools, added as meta tags |
 | `DATABASE_URL` | A Postgres connection string. Leave it empty locally to use PGlite. Production needs it. |
 | `ANTHROPIC_API_KEY` | A real key turns off demo mode. |
-| `ANTHROPIC_MODEL` | Defaults to `claude-sonnet-5-5` |
+| `ANTHROPIC_MODEL` | Defaults to `claude-sonnet-5-6` |
 | `AI_DISABLED`, `AI_DAILY_LIMIT_PENCE` | Set the first to `1` to stop provider calls. Estimated daily spend defaults to £10, resetting at London midnight. |
-| `AI_INPUT_USD_PER_MILLION`, `AI_OUTPUT_USD_PER_MILLION` | Supply both rates for model overrides. Review cache multipliers too. |
+| `AI_INPUT_USD_PER_MILLION`, `AI_OUTPUT_USD_PER_MILLION` | Supply both rates for any model other than Sonnet 5.6 or 5.5. Review cache multipliers too. |
 | `RESEND_API_KEY`, `EMAIL_FROM` | Real emails. The sending domain must be verified in Resend. |
 | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` | Google sign-in and Google Classroom |
 | `MICROSOFT_CLIENT_ID`, `MICROSOFT_CLIENT_SECRET`, `MICROSOFT_TENANT_ID` | Microsoft sign-in (`common` allows any school) |

@@ -4,7 +4,7 @@ Run `npm run evaluate` without a key. It writes 13 matched prompt pairs, an over
 
 ## Optional paid comparison
 
-**Untested on live output.** Only after separate approval, put the key in a private shell with no database URL or production settings and the default model `claude-sonnet-5-5`. Run `SETWISE_EVAL_APPROVED=yes npm run evaluate -- --live` in a POSIX shell. In PowerShell use `$env:SETWISE_EVAL_APPROVED="yes"; npm run evaluate -- --live`. Remove the approval flag and key afterwards. Keep the time-stamped folder under `.evaluation` private.
+**Untested on live output.** Only after separate approval, put the key in a private shell with no database URL or production settings and the default model `claude-sonnet-5-6`. Run `SETWISE_EVAL_APPROVED=yes npm run evaluate -- --live` in a POSIX shell. In PowerShell use `$env:SETWISE_EVAL_APPROVED="yes"; npm run evaluate -- --live`. Remove the approval flag and key afterwards. Keep the time-stamped folder under `.evaluation` private.
 
 The 13 cases include four unit mocks, a retrieval quiz, a single-topic test, a 37-mark test, a calculation booklet, Version B and four replacements. Each arm gets the same inputs, model and 16,000 output limit per call. The candidate gets one quality repair per request. Each arm has 270 seconds. The comparison runs sequentially, so use it to compare writing quality and spend. The app runs up to three question calls together. Both writers face the same diagnostics. Old outputs lack structured calculations and evidence fields. Review these findings separately from actual errors.
 
