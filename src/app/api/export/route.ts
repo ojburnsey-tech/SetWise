@@ -1,3 +1,4 @@
+import { getSubject } from "@/lib/curriculum";
 import { eq } from "drizzle-orm";
 import { zipSync, strToU8 } from "fflate";
 import { headers } from "next/headers";
@@ -37,7 +38,7 @@ export async function GET() {
     while (used.has(base)) base = `${base} copy`;
     used.add(base);
     const style = await resolveTemplate(p.templateId, uid);
-    const opts = { content: { ...p.content, title: p.title }, style, branding, levelLabel: p.request.level, subjectLabel: "Business Studies", what: "both" as const };
+    const opts = { content: { ...p.content, title: p.title }, style, branding, levelLabel: p.request.level, subjectLabel: getSubject(p.request.subject)?.name ?? "", what: "both" as const };
     files[`papers/${base}.pdf`] = new Uint8Array(await renderPdf(opts));
     files[`papers/${base}.docx`] = new Uint8Array(await renderDocx(opts));
   }

@@ -1,3 +1,4 @@
+import { getSubject } from "@/lib/curriculum";
 import type { Metadata } from "next";
 import { ButtonLink } from "@/components/ui/button";
 import { getBranding, getPaperFor } from "@/lib/queries";
@@ -31,7 +32,7 @@ export default async function MarkScheme({ params }: { params: Promise<{ id: str
       {hidden ? (
         <p className="px-1 text-text-2">The teacher who made this paper is keeping the mark scheme back until their class has sat it.</p>
       ) : (
-        <MarkSchemeTabs content={{ ...p.content, title: p.title }} levelLabel={p.request.level} branding={branding} />
+        <MarkSchemeTabs content={{ ...p.content, title: p.title }} levelLabel={[p.request.level,getSubject(p.request.subject)?.name].filter(Boolean).join(" ")} branding={branding} />
       )}
     </>
   );

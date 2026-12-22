@@ -1,3 +1,4 @@
+import { getSubject } from "@/lib/curriculum";
 import { headers } from "next/headers";
 import { auth } from "@/lib/auth";
 import { renderDocx } from "@/lib/export/docx";
@@ -26,7 +27,7 @@ export async function GET(req: Request, ctx: { params: Promise<{ id: string }> }
   const enlarged = url.searchParams.get("large") === "1";
   const style = await resolveTemplate(p.templateId, p.userId);
   const branding = (await getBranding(p.userId, p.organizationId)) ?? undefined;
-  const opts = { content: { ...p.content, title: p.title }, style, branding, levelLabel: p.request.level, subjectLabel: "Business Studies", enlarged, what };
+  const opts = { content: { ...p.content, title: p.title }, style, branding, levelLabel: p.request.level, subjectLabel: getSubject(p.request.subject)?.name ?? "", enlarged, what };
   const base = `${safeName(p.title)}${p.variant !== "A" ? ` Version ${p.variant}` : ""}${what === "markscheme" ? " mark scheme" : what === "both" ? " with mark scheme" : ""}${enlarged ? " enlarged" : ""}`;
   if (format === "docx") {
     const buf = await renderDocx(opts);

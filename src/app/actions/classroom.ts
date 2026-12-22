@@ -1,5 +1,6 @@
 "use server";
 
+import { getSubject } from "@/lib/curriculum";
 import { and, eq } from "drizzle-orm";
 import * as z from "zod/v4";
 import { db } from "@/lib/db";
@@ -42,7 +43,7 @@ export async function postToClassroom(id: string, _: ClassroomState, form: FormD
     const token = await googleToken(user.id);
     const style = await resolveTemplate(row.templateId, user.id);
     const branding = (await getBranding(user.id, row.organizationId)) ?? undefined;
-    const base = { content: { ...row.content, title: v.title }, style, branding, levelLabel: row.request.level, subjectLabel: "Business Studies" };
+    const base = { content: { ...row.content, title: v.title }, style, branding, levelLabel: row.request.level, subjectLabel: getSubject(row.request.subject)?.name ?? "" };
     const paperPdf = await renderPdf({ ...base, what: "paper" });
     const fileId = await uploadPdf(token, `${v.title}.pdf`, new Uint8Array(paperPdf));
     const due = v.dueDate ? { date: v.dueDate, time: v.dueTime ?? "09:00" } : null;

@@ -1,3 +1,4 @@
+import { getSubject } from "@/lib/curriculum";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ButtonLink } from "@/components/ui/button";
@@ -69,7 +70,7 @@ export default async function PaperPage({ params }: { params: Promise<{ id: stri
           <Notice>This is a sample paper made in demo mode, because no Anthropic API key is set yet. Add a real key to have Claude write papers.</Notice>
         </div>
       ) : null}
-      <Review id={p.id} content={{ ...p.content, title: p.title }} levelLabel={r.level} branding={branding} canEdit={owner} />
+      <Review id={p.id} content={{ ...p.content, title: p.title }} levelLabel={[r.level,getSubject(r.subject)?.name].filter(Boolean).join(" ")} branding={branding} canEdit={owner} />
       {owner ? (
         <div className="mt-6 flex flex-wrap gap-4 px-1 text-sm">
           <Link href={`/papers/${p.id}/history`}>Version history</Link>

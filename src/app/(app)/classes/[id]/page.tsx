@@ -3,7 +3,7 @@ import { archiveClass } from "@/app/actions/classes";
 import { Button, ButtonLink } from "@/components/ui/button";
 import { Meter, Panel, Pill } from "@/components/ui/panel";
 import { PaperRow } from "@/components/app/paper-row";
-import { unitsForLevel } from "@/lib/curriculum";
+import { getSubject, unitsForLevel } from "@/lib/curriculum";
 import { getClass, papersForClass } from "@/lib/queries";
 import { requireTeacher } from "@/lib/session";
 import { TopicToggle } from "./topic-toggle";
@@ -23,7 +23,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
       <div className="mb-6 flex flex-wrap items-end justify-between gap-4 px-1">
         <div>
           <p className="m-0 text-sm font-semibold text-ink">
-            {c.board} Business Studies · {c.level}
+            {c.board} {getSubject(c.subject)?.name} · {c.level}
           </p>
           <h1 className="tracking-display m-0 mt-1 text-[38px] leading-[1.1] font-[680]">{c.name}</h1>
           <p className="m-0 mt-1.5 text-[17px] text-text-3">{[c.yearGroup, c.pupils ? `${c.pupils} pupils` : null, c.nextAssessment].filter(Boolean).join(" · ")}</p>
