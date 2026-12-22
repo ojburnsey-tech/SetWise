@@ -1,5 +1,6 @@
 "use server";
 
+import { checkAction } from "@/lib/action-input";
 import { getSubject } from "@/lib/curriculum";
 import { createHash } from "node:crypto";
 import { and, eq } from "drizzle-orm";
@@ -26,6 +27,7 @@ export type ClassroomState = { error?: string; link?: string } | undefined;
 
 export async function postToClassroom(id: string, _: ClassroomState, form: FormData): Promise<ClassroomState> {
   const { user } = await requireTeacher();
+  checkAction([id], form);
   const row = (await db.select().from(paper).where(and(eq(paper.id, id), eq(paper.userId, user.id))).limit(1))[0];
   if (!row?.content) return { error: "This paper isn't ready yet." };
   const p = schema.safeParse({

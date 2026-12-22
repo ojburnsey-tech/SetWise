@@ -1,5 +1,6 @@
 "use server";
 
+import { checkAction } from "@/lib/action-input";
 import { and, eq } from "drizzle-orm";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
@@ -22,6 +23,7 @@ const schema = z.object({
 
 export async function saveTemplate(_: FormState, form: FormData): Promise<FormState> {
   const { user } = await requireTeacher();
+  checkAction([], form);
   const p = schema.safeParse(Object.fromEntries(form.entries()));
   if (!p.success) return { error: p.error.issues[0]?.message ?? "Check the form" };
   const [row] = await db.insert(template).values({ ...p.data, userId: user.id }).returning({ id: template.id });
@@ -32,6 +34,7 @@ export async function saveTemplate(_: FormState, form: FormData): Promise<FormSt
 
 export async function setDefaultTemplate(id: string) {
   const { user } = await requireTeacher();
+  checkAction([id]);
   if (id !== "minimal") {
     const own = await db.select({ id: template.id }).from(template).where(and(eq(template.id, id), eq(template.userId, user.id))).limit(1);
     if (!own.length) return;
@@ -42,6 +45,7 @@ export async function setDefaultTemplate(id: string) {
 
 export async function deleteTemplate(id: string) {
   const { user, profile: p } = await requireTeacher();
+  checkAction([id]);
   await db.delete(template).where(and(eq(template.id, id), eq(template.userId, user.id)));
   if (p.defaultTemplateId === id) await db.update(profile).set({ defaultTemplateId: "minimal" }).where(eq(profile.userId, user.id));
   revalidatePath("/templates");

@@ -1,5 +1,6 @@
 "use server";
 
+import { checkAction } from "@/lib/action-input";
 import { revalidatePath } from "next/cache";
 import * as z from "zod/v4";
 import { db } from "@/lib/db";
@@ -18,6 +19,7 @@ const schema = z.object({
 
 export async function saveBranding(_: FormState, form: FormData): Promise<FormState> {
   const { user, dept } = await requireTeacher();
+  checkAction([], form);
   const p = schema.safeParse({
     schoolName: (form.get("schoolName") as string) || undefined,
     crestOnPapers: form.get("crestOnPapers") === "on",

@@ -1,5 +1,6 @@
 "use server";
 
+import { checkAction } from "@/lib/action-input";
 import { eq } from "drizzle-orm";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
@@ -24,6 +25,7 @@ export type FormState = { error?: string; ok?: boolean } | undefined;
 
 export async function completeOnboarding(_: FormState, form: FormData): Promise<FormState> {
   const s = await requireUser();
+  checkAction([], form);
   const parsed = onboardSchema.safeParse({
     title: (form.get("title") as string) || undefined,
     displayName: form.get("displayName"),
@@ -53,6 +55,7 @@ const settingsSchema = z.object({
 
 export async function saveSettings(_: FormState, form: FormData): Promise<FormState> {
   const s = await requireUser();
+  checkAction([], form);
   const parsed = settingsSchema.safeParse({
     title: (form.get("title") as string) || undefined,
     displayName: form.get("displayName"),

@@ -1,5 +1,6 @@
 "use server";
 
+import { checkAction } from "@/lib/action-input";
 import { and, eq, gte, sql } from "drizzle-orm";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
@@ -8,6 +9,7 @@ import * as z from "zod/v4";
 import { db } from "@/lib/db";
 import { creditEvent, paper, paperVersion, questionReport, schoolClass, template } from "@/lib/db/app-schema";
 import { failRemake, spend } from "@/lib/credits";
+import { preference } from "@/lib/ai/prompts";
 import { WriterError } from "@/lib/ai/claude";
 import { getUnit } from "@/lib/curriculum";
 import { remakeQuestion, runGeneration } from "@/lib/ai/generate";
@@ -32,6 +34,7 @@ export type CreateState = { error?: string; limit?: { remaining: number; cost: n
 
 export async function createPaper(_: CreateState, form: FormData): Promise<CreateState> {
   const { user, dept } = await requireTeacher();
+  checkAction([], form);
   const p = createSchema.safeParse({
     classId: (form.get("classId") as string) || undefined,
     subjectLevel: form.get("subjectLevel"),
@@ -82,6 +85,7 @@ export async function createPaper(_: CreateState, form: FormData): Promise<Creat
     classId,
     className,
   };
+  request.focus = preference(request).join(", ") || undefined;
   const title = v.title?.trim() || `${topics.slice(0, 2).join(" and ")} ${KIND_LABEL[kind].toLowerCase()}`;
   const res = await spend({ userId: user.id, organizationId: dept?.org.id, amount: cost, reason: `paper:${kind}` }, async (tx) => {
     const [created] = await tx
@@ -126,6 +130,7 @@ async function ownPaper(id: string) {
 }
 
 export async function remake(id: string, number: number, way: string) {
+  checkAction([id]);
   const {user,dept,row} = await ownPaper(id);
   if (!row.content?.questions.some(q=>q.number===number) || !z.enum(["same","easier","harder","different"]).safeParse(way).success) return {error:"Choose a valid question and change."};
   const paid = await spend({ userId: user.id, organizationId: dept?.org.id, amount: 1, reason: "remake" }, async () => ({ paperId: id, result: null }));
@@ -141,6 +146,7 @@ export async function remake(id: string, number: number, way: string) {
 }
 
 export async function report(id: string, number: number, reasons: string[], note: string, remakeAfter: boolean) {
+  checkAction([id]);
   const { user,row } = await ownPaper(id);
   if (!row.content?.questions.some(q=>q.number===number) || typeof remakeAfter !== "boolean" ||
       !z.array(z.enum(["Wrong fact","Marks don't add up","Not on the specification","Wording unclear","Too close to a real paper","Something else"])).min(1).max(6).safeParse(reasons).success ||
@@ -173,6 +179,7 @@ export async function report(id: string, number: number, reasons: string[], note
 }
 
 export async function restoreVersion(id: string, versionId: string) {
+  checkAction([id,versionId]);
   await ownPaper(id);
   const v = (await db.select().from(paperVersion).where(and(eq(paperVersion.id, versionId), eq(paperVersion.paperId, id))).limit(1))[0];
   if (!v) return;
@@ -185,6 +192,7 @@ export async function restoreVersion(id: string, versionId: string) {
 }
 
 export async function editPart(id: string, number: number, label: string, text: string) {
+  checkAction([id]);
   const { row } = await ownPaper(id);
   if (!row.content) return;
   if (typeof text !== "string" || !Number.isSafeInteger(number) || typeof label !== "string") return;
@@ -205,6 +213,7 @@ export async function editPart(id: string, number: number, label: string, text: 
 }
 
 export async function renamePaper(id: string, title: string) {
+  checkAction([id]);
   await ownPaper(id);
   if (typeof title !== "string") return;
   const t = title.trim().slice(0, 120);
@@ -214,6 +223,7 @@ export async function renamePaper(id: string, title: string) {
 }
 
 export async function makeVersionB(id: string, form: FormData) {
+  checkAction([id], form);
   const { user, dept, row } = await ownPaper(id);
   if (!row.content || row.status !== "ready") redirect("/library");
   const options = { newBusiness: form.get("newBusiness") === "on", newFigures: form.get("newFigures") === "on", newProducts: form.get("newProducts") === "on" };
@@ -246,6 +256,7 @@ export async function makeVersionB(id: string, form: FormData) {
 }
 
 export async function setSharing(id: string, form: FormData) {
+  checkAction([id], form);
   const {dept} = await ownPaper(id);
   const shared = Boolean(dept) && form.get("shared") === "on";
   const hide = form.get("hideMarkScheme") === "on";
@@ -258,6 +269,7 @@ export async function setSharing(id: string, form: FormData) {
 }
 
 export async function deletePaper(id: string) {
+  checkAction([id]);
   const {row} = await ownPaper(id);
   if (row.status === "generating" || row.status === "queued") return;
   await db.delete(paper).where(eq(paper.id, id));
@@ -266,6 +278,7 @@ export async function deletePaper(id: string) {
 }
 
 export async function setTemplate(id: string, templateId: string) {
+  checkAction([id,templateId]);
   const {user} = await ownPaper(id);
   if (!await validTemplate(templateId,user.id)) return;
   await db.update(paper).set({ templateId: templateId === "minimal" ? null : templateId }).where(eq(paper.id, id));

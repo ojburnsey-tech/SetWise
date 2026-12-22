@@ -1,5 +1,6 @@
 "use server";
 
+import { checkAction } from "@/lib/action-input";
 import { and, eq, sql } from "drizzle-orm";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
@@ -17,6 +18,7 @@ async function existing(referenceType: "user" | "organization", referenceId: str
 
 export async function startCheckout(form: FormData) {
   const { user, dept } = await requireTeacher();
+  checkAction([], form);
   if (!stripeConfigured()) redirect("/plans?setup=1");
   const plan = form.get("plan");
   if (plan !== "pro" && plan !== "school") redirect("/plans");
@@ -72,6 +74,7 @@ const FEEDBACK = new Set(["too_expensive", "unused", "switched_service", "low_qu
 
 export async function cancelPro(form: FormData) {
   const { user } = await requireTeacher();
+  checkAction([], form);
   const sub = await existing("user", user.id);
   if (!sub?.stripeSubscriptionId) redirect("/plans");
   await stripe().subscriptions.update(sub.stripeSubscriptionId, {
