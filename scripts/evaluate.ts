@@ -1,4 +1,6 @@
 import { mkdirSync, writeFileSync } from "node:fs";
+import { randomInt } from "node:crypto";
+import { reviewText } from "./review-pack";
 import { isDemoMode, model, structured } from "../src/lib/ai/claude";
 import { planIssues, questionIssues, checked } from "../src/lib/ai/quality";
 import * as current from "../src/lib/ai/prompts";
@@ -61,6 +63,9 @@ async function run() {
     throw new Error("Live comparison needs approval, the fixed model, an isolated environment and a real key.");
   }
   mkdirSync(dir,{recursive:true});
+  const first = live ? randomInt(2) : 0;
+  const key: Record<string, string> = {};
+  if (live) mkdirSync(dir + "/review");
   let reserved = 0;
   let calls = 0;
   const reserve = async (maximum: number) => {
@@ -77,6 +82,8 @@ async function run() {
     const original = version ? {content:prior,options:choices} : undefined;
     const fixture = remake ? fixed : demoPlan(req, version ? 7 : 0, original);
     const sideBySide = [];
+    const left = (first + sizes.length) % 2;
+    key[name] = left ? "candidate" : "baseline";
     for (const [arm,prompt] of [baseline,current].entries()) {
       const system = prompt.systemPrompt(req.subject);
       const planText = prompt.planPrompt(req) + (version ? "\n" + prompt.versionBPlanPrompt(choices,prior) : "");
@@ -87,6 +94,7 @@ async function run() {
       const usage = { pence: 0, deadline: started + 270000, reserve, retries: 0 };
       const questions: GeneratedQuestion[] = [];
       const requests: string[] = [];
+      let review = "This paper could not be completed. Record the failure.";
       let plan: Plan = fixture;
       let error = false;
       try {
@@ -114,10 +122,12 @@ async function run() {
           issues.push(...publicationIssues(req, plan, items, paper, original));
         }
         if (arm && issues.length) error = true;
+        if (live && !error) review = reviewText(req, plan, questions, Boolean(arm));
       } catch (cause) {
         error = true;
         issues.push(cause instanceof Error && cause.name !== "Error" ? cause.name : "Generation or validation failed");
       }
+      if (live) writeFileSync(dir + "/review/" + name + (arm === left ? "-left.txt" : "-right.txt"), review);
       sideBySide.push({ arm:arm ? "candidate" : "baseline", system, planText:remake ? undefined : planText, requests, plan: live ? plan : undefined, questions, issues });
       summary.push({ name,arm,live,error,issues,ms:Date.now()-started,pence:usage.pence,repairs:arm-budget.repairs });
     }
@@ -126,6 +136,7 @@ async function run() {
     save(name,{req,model:model(),live,sideBySide});
   }
   save("summary",summary);
+  if (live) save("left-key",key);
   if (!live) evidence(dir, sizes, cases[0][1], prior, choices);
   console.log(cases.length + " pairs. " + (live ? `${calls} calls. Inspect scores and failures in ${dir}.` : "Prompts and local fixtures only. No API calls."));
   if (summary.some(x => x.error)) {
