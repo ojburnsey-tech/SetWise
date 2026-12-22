@@ -10,6 +10,7 @@ import { getBranding, getPaperFor } from "@/lib/queries";
 import { KIND_LABEL } from "@/lib/papers/types";
 import { requireTeacher } from "@/lib/session";
 
+export const maxDuration = 300;
 export const metadata: Metadata = { title: "Paper" };
 
 export default async function PaperPage({ params }: { params: Promise<{ id: string }> }) {

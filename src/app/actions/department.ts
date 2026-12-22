@@ -93,6 +93,8 @@ export async function cancelInvite(invitationId: string) {
 export async function removeTeacher(memberId: string) {
   const { user, dept } = await requireTeacher();
   if (!dept || !(await isDepartmentAdmin(user.id, dept.org.id))) return;
+  const [target] = await db.select().from(member).where(and(eq(member.id,memberId),eq(member.organizationId,dept.org.id)));
+  if (!target || target.role === "owner" || target.userId === user.id) return;
   await auth.api.removeMember({ body: { memberIdOrEmail: memberId, organizationId: dept.org.id }, headers: await headers() });
   revalidatePath("/department");
 }

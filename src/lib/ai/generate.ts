@@ -132,7 +132,7 @@ export async function runGeneration(paperId: string) {
     await setProgress(paperId, workerId, "reading");
     await sleep(500);
     await setProgress(paperId, workerId, "planning");
-    const versionA = opts.versionB && row.parentId ? (await db.select({ c: paper.content }).from(paper).where(eq(paper.id, row.parentId)).limit(1))[0]?.c : null;
+    const versionA = opts.versionB && row.parentId ? (await db.select({ c: paper.content }).from(paper).where(and(eq(paper.id, row.parentId),eq(paper.userId,row.userId))).limit(1))[0]?.c : null;
     if (row.parentId && (!versionA || !opts.versionB)) throw new Error("Missing original");
     const budget = { repairs: 1 };
     const avoid = versionA?.questions.flatMap(q => q.parts.map(p => p.text)) ?? [];

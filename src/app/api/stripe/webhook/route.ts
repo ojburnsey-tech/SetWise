@@ -1,6 +1,7 @@
 import { and, eq, sql } from "drizzle-orm";
 import type Stripe from "stripe";
 import { db } from "@/lib/db";
+import { user, organization } from "@/lib/db/auth-schema";
 import { operation, subscription } from "@/lib/db/app-schema";
 import { stripe } from "@/lib/stripe";
 
@@ -11,6 +12,9 @@ async function sync(id: string) {
   const key = "checkout:"+referenceType+":"+referenceId;
   await db.transaction(async tx => {
     await tx.execute(sql`select pg_advisory_xact_lock(hashtext(${key}))`);
+    const ref = referenceType === "user" ? user : organization;
+    const [exists] = await tx.select({id:ref.id}).from(ref).where(eq(ref.id,referenceId));
+    if (!exists) return;
     const [previous] = await tx.select().from(subscription).where(and(eq(subscription.referenceType,referenceType),eq(subscription.referenceId,referenceId)));
     const sub = await stripe().subscriptions.retrieve(id);
     if (sub.metadata.referenceId !== referenceId || sub.metadata.referenceType !== referenceType) return;
@@ -27,24 +31,24 @@ async function sync(id: string) {
     }
     const stampData = {state:"subscription",externalId:sub.id,units:sub.created};
     await tx.insert(operation).values({key:stampKey,...stampData}).onConflictDoUpdate({target:operation.key,set:stampData});
-  const periodEnd = item?.current_period_end ? new Date(item.current_period_end * 1000) : null;
-  const values = {
-    referenceType,
-    referenceId,
-    plan: referenceType === "organization" ? "school" : "pro",
-    status: sub.status,
-    stripeCustomerId: typeof sub.customer === "string" ? sub.customer : sub.customer.id,
-    stripeSubscriptionId: sub.id,
-    seats: item?.quantity ?? null,
-    periodEnd,
-    cancelAtPeriodEnd: sub.cancel_at_period_end,
-    pausedUntil: sub.pause_collection?.resumes_at ? new Date(sub.pause_collection.resumes_at * 1000) : null,
-    updatedAt: new Date(),
-  };
-  await tx
-    .insert(subscription)
-    .values(values)
-    .onConflictDoUpdate({ target: [subscription.referenceType, subscription.referenceId], set: values });
+    const periodEnd = item?.current_period_end ? new Date(item.current_period_end * 1000) : null;
+    const values = {
+      referenceType,
+      referenceId,
+      plan: referenceType === "organization" ? "school" : "pro",
+      status: sub.status,
+      stripeCustomerId: typeof sub.customer === "string" ? sub.customer : sub.customer.id,
+      stripeSubscriptionId: sub.id,
+      seats: item?.quantity ?? null,
+      periodEnd,
+      cancelAtPeriodEnd: sub.cancel_at_period_end,
+      pausedUntil: sub.pause_collection?.resumes_at ? new Date(sub.pause_collection.resumes_at * 1000) : null,
+      updatedAt: new Date(),
+    };
+    await tx
+      .insert(subscription)
+      .values(values)
+      .onConflictDoUpdate({ target: [subscription.referenceType, subscription.referenceId], set: values });
   });
 }
 

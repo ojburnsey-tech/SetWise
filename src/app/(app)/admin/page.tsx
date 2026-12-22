@@ -56,7 +56,7 @@ export default async function Admin() {
       </div>
       <div className="mt-4 grid gap-4 lg:grid-cols-2">
         <Panel className="p-0">
-          <h2 className="m-0 px-5 pt-5 text-[19px] font-[650]">AI cost, last 30 days</h2>
+          <h2 className="m-0 px-5 pt-5 text-[19px] font-[650]">Estimated AI cost, last 30 days</h2>
           <table className="mt-2 w-full border-separate border-spacing-0 text-[15px]">
             <thead>
               <tr>
