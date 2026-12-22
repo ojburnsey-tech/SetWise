@@ -17,7 +17,7 @@ import {
   WidthType,
 } from "docx";
 import type { PaperContent, Question } from "@/lib/papers/types";
-import { partTotal } from "@/lib/papers/types";
+import { partTotal, printTables } from "@/lib/papers/types";
 import { fontDocx, type TemplateStyle } from "@/lib/templates";
 import type { Branding } from "./pdf";
 
@@ -105,14 +105,14 @@ export async function renderDocx(o: Opts) {
   for (const cs of c.caseStudies) {
     paperChildren.push(new Paragraph({ spacing: { before: 240 }, children: [new TextRun({ text: cs.title, bold, size: 28, color: accent, font: headFont })] }));
     for (const p of cs.body) paperChildren.push(new Paragraph({ spacing: { after: 120 }, children: [text(p)] }));
-    if (cs.data) {
-      paperChildren.push(new Paragraph({ children: [text(cs.data.caption, { bold: true })] }));
+    for (const table of printTables(cs, o.enlarged ? 4 : 5)) {
+      paperChildren.push(new Paragraph({ children: [text(table.caption, { bold: true })] }));
       paperChildren.push(
         new Table({
           width: { size: 100, type: WidthType.PERCENTAGE },
           rows: [
-            new TableRow({ children: cs.data.columns.map((h) => new TableCell({ children: [new Paragraph({ children: [text(h, { bold: true })] })] })) }),
-            ...cs.data.rows.map((r) => new TableRow({ children: r.map((cell) => new TableCell({ children: [new Paragraph({ children: [text(cell)] })] })) })),
+            new TableRow({ tableHeader: true, children: table.columns.map((h) => new TableCell({ children: [new Paragraph({ children: [text(h, { bold: true })] })] })) }),
+            ...table.rows.map((r) => new TableRow({ children: r.map((cell) => new TableCell({ children: [new Paragraph({ children: [text(cell)] })] })) })),
           ],
         }),
       );
