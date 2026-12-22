@@ -1,14 +1,32 @@
+import { and, eq, sql } from "drizzle-orm";
 import type Stripe from "stripe";
 import { db } from "@/lib/db";
-import { subscription } from "@/lib/db/app-schema";
+import { operation, subscription } from "@/lib/db/app-schema";
 import { stripe } from "@/lib/stripe";
 
 async function sync(id: string) {
-  const sub = await stripe().subscriptions.retrieve(id);
-  const referenceType = sub.metadata?.referenceType;
-  const referenceId = sub.metadata?.referenceId;
-  if (!referenceType || !referenceId) return;
-  const item = sub.items.data[0];
+  const current = await stripe().subscriptions.retrieve(id);
+  const {referenceType,referenceId} = current.metadata ?? {};
+  if (!referenceId || !["user","organization"].includes(referenceType)) return;
+  const key = "checkout:"+referenceType+":"+referenceId;
+  await db.transaction(async tx => {
+    await tx.execute(sql`select pg_advisory_xact_lock(hashtext(${key}))`);
+    const [previous] = await tx.select().from(subscription).where(and(eq(subscription.referenceType,referenceType),eq(subscription.referenceId,referenceId)));
+    const sub = await stripe().subscriptions.retrieve(id);
+    if (sub.metadata.referenceId !== referenceId || sub.metadata.referenceType !== referenceType) return;
+    const item = sub.items.data[0];
+    const expected = referenceType === "organization" ? process.env.STRIPE_PRICE_SCHOOL_SEAT : process.env.STRIPE_PRICE_PRO;
+    if (!expected || item?.price.id !== expected || sub.items.data.length !== 1) throw new Error("Unexpected subscription price");
+    const stampKey = "subscription:"+referenceType+":"+referenceId;
+    const [stamp] = await tx.select().from(operation).where(eq(operation.key,stampKey));
+    if (previous?.stripeSubscriptionId && previous.stripeSubscriptionId !== sub.id) {
+      if (["canceled","incomplete_expired"].includes(sub.status)) return;
+      if (stamp && sub.created <= stamp.units) return;
+      const prior = await stripe().subscriptions.retrieve(previous.stripeSubscriptionId);
+      if (prior.created >= sub.created || !["canceled","incomplete_expired"].includes(prior.status)) return;
+    }
+    const stampData = {state:"subscription",externalId:sub.id,units:sub.created};
+    await tx.insert(operation).values({key:stampKey,...stampData}).onConflictDoUpdate({target:operation.key,set:stampData});
   const periodEnd = item?.current_period_end ? new Date(item.current_period_end * 1000) : null;
   const values = {
     referenceType,
@@ -23,10 +41,11 @@ async function sync(id: string) {
     pausedUntil: sub.pause_collection?.resumes_at ? new Date(sub.pause_collection.resumes_at * 1000) : null,
     updatedAt: new Date(),
   };
-  await db
+  await tx
     .insert(subscription)
     .values(values)
     .onConflictDoUpdate({ target: [subscription.referenceType, subscription.referenceId], set: values });
+  });
 }
 
 export async function POST(req: Request) {

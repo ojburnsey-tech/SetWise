@@ -15,7 +15,7 @@ function d(x: Date) {
   return x.toLocaleDateString("en-GB", { day: "numeric", month: "long" });
 }
 
-export default async function Plans({ searchParams }: { searchParams: Promise<{ done?: string; setup?: string; paused?: string }> }) {
+export default async function Plans({ searchParams }: { searchParams: Promise<{ done?: string; existing?: string; seats?: string; unavailable?: string; setup?: string; paused?: string }> }) {
   const sp = await searchParams;
   const { user, dept } = await requireTeacher();
   const [plan, usage] = await Promise.all([getPlan(user.id, dept?.org.id), getUsage(user.id, dept?.org.id)]);
@@ -27,6 +27,9 @@ export default async function Plans({ searchParams }: { searchParams: Promise<{ 
       <div className="mb-4 flex flex-col gap-3">
         {sp.done ? <Notice tone="info">Thanks. Your plan is active. It can take a few seconds to show here.</Notice> : null}
         {sp.paused ? <Notice tone="info">Pro is paused until September. You won't be charged over the summer.</Notice> : null}
+        {sp.existing ? <Notice>A subscription or checkout is already open. Check your plan before trying again.</Notice> : null}
+        {sp.seats ? <Notice>Choose enough seats for your current team.</Notice> : null}
+        {sp.unavailable ? <Notice>Payments are unavailable. Check your plan before trying again.</Notice> : null}
         {sp.setup || !ready ? <Notice>Payments aren't set up yet. Add the Stripe keys to the app's settings to turn on upgrades.</Notice> : null}
         {plan.cancelAtPeriodEnd && plan.periodEnd ? <Notice>Pro is cancelled and stays on until {d(plan.periodEnd)}.</Notice> : null}
       </div>
