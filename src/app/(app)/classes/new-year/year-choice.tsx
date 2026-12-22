@@ -2,12 +2,13 @@
 
 import { useState } from "react";
 import { Segmented } from "@/components/ui/segmented";
+import { moveUp } from "@/lib/curriculum/levels";
 
-export function YearChoice({ id, name, level }: { id: string; name: string; level: string }) {
-  const canMove = level === "AS";
-  const [v, setV] = useState(canMove ? "up" : "archive");
+export function YearChoice({ id, name, level, yearGroup }: { id: string; name: string; level: string; yearGroup: string | null }) {
+  const next = moveUp(level, yearGroup);
+  const [v, setV] = useState(next ? "up" : "archive");
   const note: Record<string, string> = {
-    up: "Becomes A2 next year, and keeps its papers.",
+    up: next?.note ?? "",
     keep: "Stays as it is.",
     archive: "Leaves your dashboard. Its papers stay in your library.",
   };
@@ -19,7 +20,7 @@ export function YearChoice({ id, name, level }: { id: string; name: string; leve
         value={v}
         onChange={setV}
         size="sm"
-        options={[...(canMove ? [{ value: "up", label: "Move up" }] : []), { value: "keep", label: "Keep" }, { value: "archive", label: "Archive" }]}
+        options={[...(next ? [{ value: "up", label: "Move up" }] : []), { value: "keep", label: "Keep" }, { value: "archive", label: "Archive" }]}
       />
       <span className="text-[13px] text-text-3">{note[v]}</span>
     </div>

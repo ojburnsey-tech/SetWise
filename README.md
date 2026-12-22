@@ -1,6 +1,6 @@
 # Setwise
 
-Class tests that look like the real exam. Setwise writes original CCEA-style class tests, quizzes, revision booklets and mock papers, with full mark schemes, for A-level Business teachers in Northern Ireland.
+Class tests that look like the real exam. Setwise writes original CCEA-style class tests, quizzes, revision booklets and mock papers, with full mark schemes, for CCEA GCSE and A level teachers in Northern Ireland.
 
 ## What works
 

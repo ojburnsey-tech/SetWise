@@ -4,12 +4,12 @@ export const SITE = {
   name: "Setwise",
   tagline: "Class tests that look like the real exam",
   description:
-    "Setwise makes CCEA-style class tests, revision booklets and mark schemes for A-level Business teachers in about two minutes. Original questions in the exam's own style, ready to print or post to Google Classroom.",
+    "Setwise makes CCEA-style class tests, revision booklets and mark schemes for GCSE and A level teachers in about two minutes. Original questions in the exam's own style, ready to print or post to Google Classroom.",
   shortDescription:
-    "CCEA-style A-level Business class tests, revision booklets and mark schemes in about two minutes. Original questions, ready to print or post to Classroom.",
+    "CCEA-style GCSE and A level class tests, revision booklets and mark schemes in about two minutes. Original questions, ready to print or post to Classroom.",
   locale: "en_GB",
-  updated: "2026-12-19",
-  updatedLabel: "19 December 2026",
+  updated: "2026-12-22",
+  updatedLabel: "22 December 2026",
   cceaSpecUrl: "https://ccea.org.uk/post-16/gce/subjects/gce-business-studies-2016",
 };
 

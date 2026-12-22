@@ -49,10 +49,9 @@ function topMark(level: Level) {
   return Math.max(0, ...(level.marks.match(/\d+/g) ?? []).map(Number));
 }
 
-export function applyBands(profile: ExamProfile, marks: number, levels: Level[] | null | undefined): Level[] | undefined {
+export function applyBands(bands: LevelBand[], levels: Level[] | null | undefined): Level[] | undefined {
   if (!levels?.length) return undefined;
   const ordered = [...levels].sort((a, b) => topMark(b) - topMark(a));
-  const bands = levelBands(profile, marks);
   if (bands.length !== ordered.length) return ordered;
   return ordered.map((l, i) => ({ ...bands[i], descriptor: l.descriptor }));
 }

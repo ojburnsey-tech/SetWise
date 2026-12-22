@@ -4,6 +4,7 @@ import { Panel, PageTitle } from "@/components/ui/panel";
 import { providers } from "@/lib/auth";
 import { classroomStatus } from "@/lib/google";
 import { requireTeacher } from "@/lib/session";
+import { subjectLevelOptions } from "@/lib/subject-options";
 import { SettingsForm, SignOutButton } from "./form";
 
 export const metadata: Metadata = { title: "Settings" };
@@ -16,7 +17,7 @@ export default async function Settings() {
       <PageTitle title="Settings" lede={user.email} />
       <div className="flex flex-col gap-4">
         <Panel>
-          <SettingsForm initial={{ title: profile.title ?? "none", displayName: profile.displayName ?? "", emailWhenReady: profile.emailWhenReady, subjects: profile.subjects }} />
+          <SettingsForm options={subjectLevelOptions()} initial={{ title: profile.title ?? "none", displayName: profile.displayName ?? "", emailWhenReady: profile.emailWhenReady, subjects: profile.subjects }} />
         </Panel>
         <Panel className="flex flex-col gap-2">
           <h2 className="m-0 text-[19px] font-[650]">Connections</h2>

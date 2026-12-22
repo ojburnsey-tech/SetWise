@@ -4,6 +4,7 @@ import { makeVersionB } from "@/app/actions/papers";
 import { Button, ButtonLink } from "@/components/ui/button";
 import { Check, Notice } from "@/components/ui/field";
 import { Panel } from "@/components/ui/panel";
+import { definition } from "@/lib/curriculum/catalogue";
 import { getPaperFor } from "@/lib/queries";
 import { requireTeacher } from "@/lib/session";
 
@@ -16,6 +17,7 @@ export default async function VersionB({ params, searchParams }: { params: Promi
   const { user, dept } = await requireTeacher();
   const { paper: p, owner } = await getPaperFor(id, user.id, dept?.org.id);
   if (!owner || !p.content) notFound();
+  const general = Boolean(definition(p.request.subject));
   const marks = p.content.questions.map((q) => q.parts.reduce((a, x) => a + x.marks, 0)).join(", ");
   return (
     <Panel as="section" className="mx-auto flex max-w-[760px] flex-col gap-5 p-7">
@@ -42,9 +44,9 @@ export default async function VersionB({ params, searchParams }: { params: Promi
         </div>
         <form id="vb" action={makeVersionB.bind(null, id)} className="flex flex-col gap-2">
           <p className="m-0 mb-1 text-[13px] font-semibold text-text-3">Changes</p>
-          <Check name="newBusiness" defaultChecked label="Use a different business" />
+          <Check name="newBusiness" defaultChecked label={general ? "Use different sources and contexts" : "Use a different business"} />
           <Check name="newFigures" defaultChecked label="Change the figures" />
-          <Check name="newProducts" label="Ask about different products" />
+          <Check name="newProducts" label={general ? "Ask about different examples" : "Ask about different products"} />
         </form>
       </div>
       <div className="flex flex-wrap items-center justify-between gap-3 border-t border-line pt-4">

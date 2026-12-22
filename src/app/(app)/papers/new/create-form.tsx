@@ -3,17 +3,20 @@
 import Link from "next/link";
 import { useActionState, useState } from "react";
 import { createPaper } from "@/app/actions/papers";
+import { SubjectLevel } from "@/components/app/subject-level";
 import { Button, ButtonLink } from "@/components/ui/button";
 import { Check, Field, Input, Notice, Textarea } from "@/components/ui/field";
 import { Popup } from "@/components/ui/popup";
 import { Segmented } from "@/components/ui/segmented";
+import { unitTitle } from "@/lib/curriculum/levels";
+import type { SubjectLite, UnitLite } from "@/lib/curriculum/lite";
 import { KIND_CREDITS, type PaperKind } from "@/lib/papers/types";
 
-type UnitLite = { code: string; name: string; level: string; topics: string[]; examMarks: number; examMinutes: number };
 type Props = {
   classes: { id: string; name: string; subjectLevel: string; topics: string[] }[];
   templates: { id: string; name: string }[];
-  subjects: { id: string; board: string; name: string; units: UnitLite[] }[];
+  subjects: SubjectLite[];
+  mine: string[];
   initialClass?: string;
   defaultSubjectLevel: string;
   welcome: boolean;
@@ -54,6 +57,17 @@ export function CreateForm(p: Props) {
   const [minutes, setMinutes] = useState(preset.minutes);
   const cost = KIND_CREDITS[kind];
 
+  function applyUnit(u: UnitLite | undefined, covered: string[]) {
+    setUnitCode(u?.code ?? "");
+    const t = u?.topics.filter((x) => covered.includes(x)) ?? [];
+    setTopics(new Set(t.length ? t : u?.topics.slice(0, 2)));
+    if (kind !== "mock" || !u) return;
+    const next = u.mock ? { marks: u.examMarks, minutes: u.examMinutes } : PRESETS["class-test"];
+    if (!u.mock) setKind("class-test");
+    setMarks(next.marks);
+    setMinutes(next.minutes);
+  }
+
   function chooseClass(id: string) {
     setClassId(id);
     const c = p.classes.find((x) => x.id === id);
@@ -61,18 +75,12 @@ export function CreateForm(p: Props) {
       setSl(c.subjectLevel);
       const [s, l] = c.subjectLevel.split(":");
       const us = p.subjects.find((x) => x.id === s)?.units.filter((u) => u.level === l) ?? [];
-      const u = us.find((x) => x.topics.some((t) => c.topics.includes(t))) ?? us[0];
-      setUnitCode(u?.code ?? "");
-      const t = u?.topics.filter((x) => c.topics.includes(x)) ?? [];
-      setTopics(new Set(t.length ? t : u?.topics.slice(0, 2)));
+      applyUnit(us.find((x) => x.topics.some((t) => c.topics.includes(t))) ?? us[0], c.topics);
     }
   }
 
   function chooseUnit(code: string) {
-    setUnitCode(code);
-    const u = units.find((x) => x.code === code);
-    const t = cls ? u?.topics.filter((x) => cls.topics.includes(x)) ?? [] : [];
-    setTopics(new Set(t.length ? t : u?.topics.slice(0, 2)));
+    applyUnit(units.find((x) => x.code === code), cls?.topics ?? []);
   }
 
   function chooseKind(k: string) {
@@ -132,23 +140,21 @@ export function CreateForm(p: Props) {
           onChange={chooseClass}
           options={[{ value: "none", label: "No particular class" }, ...(p.classes.length ? (["-"] as const) : []), ...p.classes.map((c) => ({ value: c.id, label: c.name }))]}
         />
-        <Popup
-          label="Subject and level"
-          name="subjectLevel"
+        <SubjectLevel
+          subjects={p.subjects}
+          mine={[...p.mine, ...p.classes.map((c) => c.subjectLevel)]}
           value={sl}
           onChange={(v) => {
             setSl(v);
+            if (cls && cls.subjectLevel !== v) setClassId("none");
             const [s, l] = v.split(":");
-            const us = p.subjects.find((x) => x.id === s)?.units.filter((u) => u.level === l) ?? [];
-            setUnitCode(us[0]?.code ?? "");
-            setTopics(new Set(us[0]?.topics.slice(0, 2)));
+            applyUnit(p.subjects.find((x) => x.id === s)?.units.find((u) => u.level === l), []);
           }}
-          options={p.subjects.flatMap((s) => (["AS", "A2"] as const).map((l) => ({ value: `${s.id}:${l}`, label: `${s.board} ${s.name} ${l}` })))}
         />
       </section>
 
       <section className="flex flex-col gap-3">
-        <Popup label="Unit" name="unit" value={unit?.code ?? ""} onChange={chooseUnit} options={units.map((u) => ({ value: u.code, label: `Unit ${u.code}: ${u.name}` }))} />
+        <Popup label="Unit" name="unit" value={unit?.code ?? ""} onChange={chooseUnit} options={units.map((u) => ({ value: u.code, label: unitTitle(u) }))} />
         <fieldset className="m-0 border-0 p-0">
           <legend className="mb-2 text-sm font-semibold">
             Topics to test {cls ? <span className="font-normal text-text-3">· ticked from what {cls.name} has covered</span> : null}
@@ -172,12 +178,15 @@ export function CreateForm(p: Props) {
             { value: "quiz", label: "Quiz" },
             { value: "class-test", label: "Class test" },
             { value: "booklet", label: "Booklet" },
-            { value: "mock", label: "Full mock" },
+            ...(unit?.mock === false ? [] : [{ value: "mock", label: "Full mock" }]),
           ]}
         />
+        {unit?.mock === false ? (
+          <p className="m-0 text-sm text-text-2">There's no full mock here, because this unit is assessed by coursework, practical or performance work, or by a paper that relies on recordings or pictures. Quizzes, class tests and booklets still work.</p>
+        ) : null}
         <div className="grid gap-4 sm:grid-cols-2">
           <Field label="Total marks" htmlFor="marks">
-            <Input id="marks" name="marks" type="number" min={5} max={120} value={marks} onChange={(e) => setMarks(Number(e.target.value))} />
+            <Input id="marks" name="marks" type="number" min={5} max={160} value={marks} onChange={(e) => setMarks(Number(e.target.value))} />
           </Field>
           <Field label="Time in minutes" htmlFor="minutes">
             <Input id="minutes" name="minutes" type="number" min={5} max={180} value={minutes} onChange={(e) => setMinutes(Number(e.target.value))} />
@@ -192,8 +201,8 @@ export function CreateForm(p: Props) {
             <Input id="title" name="title" placeholder="We'll name it from the topics" />
           </Field>
           <Popup label="Template" name="templateId" defaultValue={p.defaultTemplate} options={p.templates.map((t) => ({ value: t.id, label: t.name }))} />
-          <Field label="Context or skill to practise" hint="Optional. Use keywords such as retail, break-even or harder. Leave out pupil details." htmlFor="focus">
-            <Textarea id="focus" name="focus" rows={3} placeholder="For example: include one break-even calculation, and keep the case study about a café" />
+          <Field label="Context or skill to practise" hint="Optional. Use a topic or setting from your subject, or a word such as harder. Leave out pupil details." htmlFor="focus">
+            <Textarea id="focus" name="focus" rows={3} placeholder="For example: include one calculation, and make it harder" />
           </Field>
           <Check name="includeModelAnswers" defaultChecked label="Include model answers in the mark scheme" />
         </div>

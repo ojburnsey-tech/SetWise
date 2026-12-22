@@ -1,5 +1,6 @@
 import * as z from "zod/v4";
-import type { DataTable } from "@/lib/papers/types";
+import type { Check } from "./general/maths";
+import type { DataTable, Listing } from "@/lib/papers/types";
 
 const table = z.object({ caption: z.string(), columns: z.array(z.string()), rows: z.array(z.array(z.string())) });
 export const caseStudySchema = z.object({ title: z.string(), body: z.array(z.string()), tables: z.array(table) });
@@ -60,7 +61,13 @@ export type Plan = Pick<FreshPlan, "title" | "instructions"> & {
   caseStudies: { title: string; body: string[]; data?: DataTable | null; tables?: DataTable[] }[];
   outline: { number: number; caseStudyIndex: number; topic?: string; commandWord?: string; parts: PlannedPart[] }[];
 };
-export type GeneratedQuestion = z.infer<typeof questionSchema>;
+type FreshQuestion = z.infer<typeof questionSchema>;
+type FreshScheme = FreshQuestion["markScheme"][number];
+export type GeneratedQuestion = Omit<FreshQuestion, "markScheme"> & {
+  tables?: DataTable[];
+  listings?: Listing[];
+  markScheme: (Omit<FreshScheme, "calculation"> & { calculation?: FreshScheme["calculation"]; listings?: Listing[]; checks?: Check[] })[];
+};
 
 export function partDetails(q: Plan["outline"][number], p: PlannedPart) {
   const word = p.focus.match(/^(Explain|Calculate|Analyse|Evaluate|Identify|State)\b/i)?.[1];

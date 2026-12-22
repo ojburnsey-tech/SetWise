@@ -6,7 +6,7 @@ import { SUBJECTS } from "../src/lib/curriculum";
 import { caseStudyFor, type PaperContent, type PaperRequest, type Question } from "../src/lib/papers/types";
 
 const business = getProfile("ccea-business");
-const live = SUBJECTS.filter((s) => s.available);
+const live = SUBJECTS.filter((s) => s.id === "ccea-business");
 
 const req = (over: Partial<PaperRequest> = {}): PaperRequest => ({
   board: "CCEA",
@@ -106,7 +106,7 @@ describe("level bands", () => {
   });
 
   it("corrects bands without mixing up descriptors", () => {
-    const fixed = applyBands(business, 8, [
+    const fixed = applyBands(levelBands(business, 8), [
       { level: "Level 1", marks: "1-2", descriptor: "basic" },
       { level: "Level 2", marks: "3-5", descriptor: "good" },
       { level: "Level 3", marks: "6-8", descriptor: "excellent" },
@@ -128,7 +128,7 @@ describe("level bands", () => {
 describe("prompts", () => {
   it("keep the system prompt the same for every paper in a subject", () => {
     expect(systemPrompt("ccea-business")).toBe(systemPrompt("ccea-business"));
-    expect(() => systemPrompt("ccea-geography")).toThrow();
+    expect(() => systemPrompt("ccea-unknown")).toThrow();
   });
 
   it("give a full mock the live exam structure", () => {

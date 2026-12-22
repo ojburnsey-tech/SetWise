@@ -1,0 +1,470 @@
+import { subject, unit, type Level, type Topics } from "../define";
+
+export const ECONOMICS = subject({
+  id: "ccea-economics",
+  name: "Economics",
+  qualification: "CCEA GCE Economics",
+  style: "essay",
+  objectives: [
+    "AO1: demonstrate knowledge and understanding of terms, concepts, theories and models",
+    "AO2: apply knowledge and understanding to economic contexts to show how agents are affected and respond",
+    "AO3: analyse issues within economics, showing understanding of their effect on agents",
+    "AO4: evaluate economic arguments, using qualitative and quantitative evidence to support judgements",
+  ],
+  commands: "Define, Explain, Calculate, Describe, Identify, Distinguish, Analyse, Examine, Evaluate, Discuss, State, Using, With, What",
+  bands: "2/4/6 3/6/9 4/8/12 5/10/15 7/14/20 7/15/23/30",
+  rules: ["Label all market, price and country data as invented. Do not state current rates, targets or laws as fact.", "Ask pupils to draw or describe a diagram when one would help. Name the axes and shifts in the guidance."],
+  contexts: "local market, manufacturer, island economy, transport market, housing market, energy market",
+  units: [
+    unit("AS 1", "Markets and Market Failure", "AS", [90, 80], "4|4|3,3|5,6|5,6,9,15|20", {
+      "Key economic concepts": "Resources and rewards; positive and normative statements; capital and consumer goods; economic agents and their objectives.",
+      "Scarcity, choice and opportunity cost": "Basic economic problem; production possibility frontiers; specialisation, division of labour and exchange.",
+      "Demand and supply": "Movements and shifts; diminishing marginal utility; marginal cost; consumer and producer surplus; irrational consumers.",
+      "Markets and equilibrium": "Shifts and price changes; role of profit and price; joint, competitive and derived demand; community surplus.",
+      Elasticity: "Price, income and cross elasticity of demand; elasticity of supply; calculation, influences, revenue and usefulness.",
+      "Labour markets": "Demand and supply of labour; wage differentials; economic rent and transfer earnings; minimum wage and other intervention.",
+      "Market failure": "Externalities; merit and demerit goods; public goods; market power; information failure; inequality and poverty.",
+      "Government intervention": "Taxes, subsidies, regulation, provision, information, permits and price controls; government failure.",
+    }, { sources: [1, 1, "a data response source of 250 to 400 words with one or two tables"], format: "Section A has short questions, Section B is a data response and Section C is one essay. Live papers give a choice of essay; print one without the choice.", tasks: "Section A is unlinked to the source. The [20] essay evaluates a policy or claim." }),
+    unit("AS 2", "Managing the National Economy", "AS", [90, 80], "4|4|2,2|4,3,6|5,6,9,15|20", {
+      "Circular flow and national income": "Injections and withdrawals; output, income and expenditure; GDP, GNP and GNI; limits as a measure of living standards.",
+      "Aggregate demand and supply": "Components, shifts and movements; short-run and long-run supply; Keynesian and neoclassical views; equilibrium and the multiplier.",
+      "Macroeconomic objectives": "Stable prices, low unemployment, growth, external balance, equity and environment; conflicts; Lorenz curve and Gini coefficient.",
+      Inflation: "Index numbers; causes, costs and policies; deflation.",
+      Unemployment: "Claimant count and labour force survey measures; types, causes, costs and policies; economic inactivity.",
+      "Economic growth": "Actual and potential growth; economic cycle and output gaps; benefits, costs and sustainability.",
+      "Fiscal and monetary policy": "Government spending, direct and indirect tax, interest rates and money supply; effects shown through AD and AS.",
+      "Supply-side policies": "Tax, deregulation, competition, training and infrastructure; productivity and evaluation.",
+      "Exchange rates": "Meaning, effects of changes on AD and AS, and reasons for influencing them.",
+    }, { sources: [1, 1, "a data response source of 250 to 400 words with one or two tables"], format: "Section A has short questions, Section B is a data response and Section C is one essay. Live papers give a choice of essay; print one without the choice.", tasks: "Section A is unlinked to the source. The [20] essay evaluates a policy or claim." }),
+    unit("A2 1", "Business Economics", "A2", [120, 90], "4|4|4|2,6|4,9,12,15|30", {
+      "Costs, revenue and profit": "Short and long run; diminishing returns; fixed, variable, average and marginal cost; profit maximisation; shutdown; economies and diseconomies of scale; minimum efficient scale.",
+      Efficiency: "Allocative, productive, dynamic and X-inefficiency; normal and supernormal profit.",
+      "Business objectives and growth": "Revenue and sales maximisation, satisficing; ownership and control; organic growth, mergers and integration.",
+      "Measuring markets": "Market size, share and growth; concentration ratios.",
+      "Perfect competition": "Assumptions; short-run and long-run equilibrium; efficiency.",
+      Monopoly: "Barriers; costs and benefits; price discrimination; natural monopoly; creative destruction.",
+      "Monopolistic competition": "Features; short-run and long-run equilibrium; efficiency.",
+      Oligopoly: "Interdependence; collusion; kinked demand; game theory; price and non-price competition.",
+      "Contestable markets": "Sunk costs, entry and exit; effect on behaviour.",
+      "Competition policy": "Regulation, price controls, mergers, nationalisation and privatisation; evaluation of effectiveness.",
+    }, { sources: [1, 1, "a data response source of 350 to 500 words with one or two tables"], format: "Section A has short questions, Section B is a data response and Section C is one essay. Live papers give a choice of essay; print one without the choice.", tasks: "The [30] essay needs sustained theory, application and a supported judgement in four levels." }),
+    unit("A2 2", "Managing the Economy in a Global World", "A2", [120, 90], "2,2|4|2,2|2,6|4,9,12,15|30", {
+      "Trade and globalisation": "Absolute and comparative advantage; terms of trade; causes, benefits and costs of globalisation; protectionism; trading blocs; foreign direct investment.",
+      "Economic development": "Measures including HDI; barriers; aid, debt relief, trade and investment.",
+      "Balance of payments": "Current, capital and financial accounts; causes and effects of deficits; expenditure switching and reducing.",
+      "Exchange rate systems": "Fixed and floating; Marshall-Lerner and J-curve; trade weighted index; purchasing power parity.",
+      "European Union": "Customs union and single market; monetary union; effects of membership, expansion or withdrawal.",
+      "Monetary policy and the financial sector": "Central bank role; quantity theory; regulation; moral hazard; quantitative easing.",
+      "Fiscal policy": "Deficit and debt; cyclical and structural; financing; crowding out; austerity and stimulus.",
+      "Macroeconomic policy in a global economy": "Global shocks; policy conflicts and constraints; comparing policy effectiveness.",
+    }, { sources: [1, 1, "a data response source of 350 to 500 words with one or two tables"], format: "Section A has short questions, Section B is a data response and Section C is one essay. Live papers give a choice of essay; print one without the choice.", tasks: "The [30] essay needs sustained theory, application and a supported judgement in four levels." }),
+  ],
+});
+
+const CHOICE = "Live papers offer a choice between options. This paper sets questions only on the chosen topics.";
+
+export const GEOGRAPHY = subject({
+  id: "ccea-geography",
+  name: "Geography",
+  qualification: "CCEA GCE Geography",
+  style: "essay",
+  objectives: [
+    "AO1: demonstrate knowledge and understanding of places, environments, concepts, processes and change",
+    "AO2: apply that knowledge to analyse, interpret and evaluate geographical information and issues",
+    "AO3: use methods and techniques to investigate questions, evaluate data and resources, construct arguments and draw conclusions",
+  ],
+  commands: "Describe, Explain, Discuss, Evaluate, Outline, Define, Distinguish, State, Identify, Analyse, Assess, Compare, Calculate, Study, With, Using, Complete, Suggest, Justify, How, What, Why",
+  bands: "2/4/6 2/5/7 2/5/8 3/6/9 3/7/10 4/9/14 5/10/15 6/12/18",
+  rules: ["Case study parts ask pupils to use places they have studied. Never supply invented facts about a real place as if they were true.", "Resources are described in words or tables. Do not refer to an Ordnance Survey map, photograph or chart."],
+  contexts: "river catchment, upland area, coastal town, new town, rural district",
+  units: [
+    unit("AS 1", "Physical Geography", "AS", [75, 75], "8,7|4,4,7|6,3,6|15|15", {
+      "Fluvial processes and landforms": "Drainage basin system; storm and annual hydrographs; erosion, transport and deposition, Hjulstrom relationships; waterfalls, meanders, floodplains and deltas.",
+      "Human interaction in fluvial environments": "Need for management; sustainable management; causes and effects of a flood.",
+      "Global biomes": "Climate, soils and vegetation of tundra and one other biome; possible effects of climate change.",
+      "Small-scale ecosystems": "Energy flow, trophic structure and nutrient cycling; succession, seral stages and plagioclimax.",
+      "Atmospheric processes": "Energy balance; general circulation; pressure and wind belts; factors affecting temperature.",
+      "Weather in the British Isles": "Types of precipitation; depressions and anticyclones; interpreting weather data.",
+      "Global weather issues": "Formation, structure and effects of tropical storms; protective measures.",
+    }, { format: "Section A has three structured questions. Section B has two extended answers.", tasks: "[15] parts ask pupils to use located case study knowledge and are marked in three levels." }),
+    unit("AS 2", "Human Geography", "AS", [75, 75], "3,6,6|2,3,2,8|4,3,8|15|15", {
+      "Population data": "Census, vital registration and reliability; contrasts between more and less developed countries.",
+      "Population change": "Vital rates and structure; demographic and epidemiological transition models; migration.",
+      "Population and resources": "Optimum, over and underpopulation; Malthus and Boserup; fertility policies.",
+      "Settlement change": "Settlement definitions and hierarchy; rural-urban fringe, suburbanisation and counterurbanisation.",
+      "Planning in rural environments": "Remote and accessible areas; protected landscapes and arguments over development.",
+      "Urban challenges": "Inner city deprivation, renewal and gentrification; rapid growth and informal settlement in less developed cities.",
+      "Measuring development": "Economic, social and composite indicators and their problems.",
+      "Reducing the development gap": "Global development goals; globalisation, aid, trade and debt.",
+      "Emerging markets": "Characteristics, causes of growth, and effects at home and abroad.",
+    }, { format: "Section A has three structured questions. Section B has two extended answers.", tasks: "[15] parts ask pupils to use located case study knowledge and are marked in three levels." }),
+    unit("AS 3", "Fieldwork Skills and Techniques in Geography", "AS", [60, 60], "2,3,5,7,3,6,4|2,1,1,1,3,3,3,4,2,6,4", {
+      "Planning fieldwork": "Aims, hypotheses and location; risk and safety; primary and secondary sources; pilot surveys.",
+      "Sampling and data collection": "Random, systematic, stratified and pragmatic sampling; point, line and quadrat; justification.",
+      "Presenting geographical data": "Choosing graphs, maps and tables; advantages and limits; use of GIS.",
+      "Statistical techniques": "Mean, median, mode, range; Spearman's rank with a supplied formula and significance; nearest neighbour; chi-squared where given.",
+      "Interpretation and evaluation": "Geographical explanation of results; reliability; limitations; improvements.",
+    }, { tasks: "Question 1 draws on the pupil's own fieldwork. Question 2 works from supplied fieldwork data in tables." }),
+    unit("A2 1", "Physical Processes, Landforms and Management", "A2", [90, 70], "8,9,18|8,9,18", {
+      "Plate margins and landforms": "Evidence and theory; constructive, destructive and conservative processes; ridges, trenches, island arcs and rifts.",
+      "Volcanic activity and management": "Activity by margin; hazards and benefits; preparation and response in a studied country.",
+      "Seismic activity and management": "Causes and effects; prediction; preparation and response in a studied country.",
+      "Tropical climates and ecosystems": "Distribution, climate, soils and biomass; Hadley cell and ITCZ.",
+      "Arid and semi-arid environments": "Irrigation, salinisation and desertification; benefits, problems and solutions.",
+      "Tropical forest management": "Threats to the ecosystem; sustainable development and its success.",
+      "Coastal processes and features": "Waves, refraction and sediment; landforms of high and low energy coasts; dunes.",
+      "Regional coastlines and sea level": "Eustatic and isostatic change; emergent and submergent features; rising sea level.",
+      "Coastal management": "Environmental impact assessment, cost-benefit analysis and shoreline plans; hard and soft engineering.",
+      "Natural climate change": "Evidence from ice, pollen and ocean cores; astronomic, solar and volcanic causes; Holocene change.",
+      "Lowland glacial landscapes": "Till, drumlins, eskers, kames and outwash; use and conflict.",
+      "Managing global climate change": "Human causes; impacts; international action, mitigation and adaptation.",
+    }, { format: CHOICE, tasks: "Each question stays within one option. [18] parts discuss or evaluate with case study detail in three levels." }),
+    unit("A2 2", "Processes and Issues in Human Geography", "A2", [90, 70], "8,9,18|8,9,18", {
+      "Cultural groups and nationalism": "Culture and identity; cultural nationalism; social exclusion; social construction of nature.",
+      "Migration issues": "Push and pull factors, barriers; effects on services and identity; voluntary, forced and undocumented movement.",
+      "Geographies of cyberspace": "Digital communication, networks and global contrasts in access.",
+      "Sustainable development": "Social, economic and environmental sustainability; ecological footprint; waste hierarchy.",
+      "Urban planning and design": "Eco-towns; defensible space; brownfield and greenfield; open space.",
+      "Traffic and transport": "Effects of traffic; management strategies and integrated transport.",
+      "Defining ethnicity": "Factors defining ethnicity; role of residential concentration, age and gender.",
+      "Creating and maintaining ethnic diversity": "Colonisation, annexation and migration; segregation and multiculturalism; outcomes.",
+      "Ethnic conflict": "Causes, nature and social, economic and political outcomes.",
+      "Changing nature of tourism": "Growth of mass tourism; positive and negative effects; resort change.",
+      "Managing mass tourism": "Carrying capacity; strategies and their success.",
+      Ecotourism: "Definition; benefits and harms; regulation and certification.",
+    }, { format: CHOICE, tasks: "Each question stays within one option. [18] parts discuss or evaluate with case study detail in three levels." }),
+    unit("A2 3", "Decision Making in Geography", "A2", [90, 60], "6,9,10|4,6,7|18", {
+      "Interpreting resources": "Maps in words, data tables, reports and views; processing data and judging its limits.",
+      "Conflicting values": "Stakeholders, scale, short-term and long-term interests; social, economic and environmental views.",
+      "Justifying a decision": "Weighing options against evidence; adopting a role; choosing, rejecting and explaining overall benefit.",
+    }, { sources: [1, 1, "a resource pack of 600 to 900 words on an invented development proposal in an invented place, with tables and opposing stakeholder views"], format: "One decision-making exercise based on a resource pack, set here as linked questions.", tasks: "Every part uses the resource pack. The final [18] part justifies a decision for overall benefit from a stated role." }),
+  ],
+});
+
+export const POLITICS = subject({
+  id: "ccea-government-and-politics",
+  name: "Government and Politics",
+  qualification: "CCEA GCE Government and Politics",
+  style: "essay",
+  objectives: [
+    "AO1: demonstrate knowledge and understanding of political institutions, processes, concepts, theories and debates",
+    "AO2: analyse and evaluate political information, arguments and theories, identifying connections, similarities and differences",
+    "AO3: construct and communicate coherent arguments using political vocabulary",
+  ],
+  commands: "Identify, Explain, Describe, Outline, Assess, Evaluate, Discuss, Analyse, What, How, With, To",
+  bands: "3/5 2/4/6 3/7/10 3/6/9/12/15 4/8/12/16/20 5/10/15/20/25 6/11/16/21/26 6/12/18/24/30 7/14/21/28/35",
+  rules: ["Stay balanced between parties and communities. Do not name current office holders or recent election results.", "Label any extract as written for this paper. Never attribute invented words to a real person."],
+  units: [
+    unit("AS 1", "The Government and Politics of Northern Ireland", "AS", [75, 50], "4|6|15|25", {
+      "The Northern Ireland Assembly": "Good Friday Agreement and later agreements; representation, legislation and scrutiny; committees; effectiveness and independence from the Executive.",
+      "The Executive Committee": "Appointment under d'Hondt; Executive Office; policy making; divisions; power sharing and stability.",
+      "Northern Ireland political parties": "Policies and strategies of the main parties; reasons for changing electoral support.",
+    }, { sources: [1, 1, "a balanced extract of 150 to 250 words written for this paper"], tasks: "Short parts use the extract; longer answers use pupils' own knowledge and examples." }),
+    unit("AS 2", "The British Political Process", "AS", [105, 60], "4|10|26|5|15", {
+      Parliament: "Commons and Lords: representation, legislation and scrutiny; effectiveness.",
+      "Prime Minister and Cabinet": "Roles, powers and limits; prime ministerial dominance; executive control of the legislature.",
+      "The British judiciary": "Role, independence and judicial review; relationship with Parliament and the Executive; rights.",
+      "Pressure groups": "Cause and sectional, insider and outsider groups; tactics; influence and democracy.",
+    }, { sources: [1, 1, "a balanced extract of 150 to 250 words written for this paper"], format: "The judiciary and pressure groups are alternatives in the live paper." }),
+    unit("A2 1", "Comparative Government", "A2", [135, 100], "5,10,15,30|10,30", {
+      "US Congress": "Constitutional role; House and Senate; representation, legislation and oversight; lobby groups.",
+      "US Presidency": "Powers and constraints; Cabinet and Executive Office; relationship with Congress and Supreme Court; changing role.",
+      "Comparing the UK and USA": "Similarities, differences and effectiveness of legislatures and executives.",
+      "The Oireachtas": "Constitutional role; Dáil and Seanad; representation, legislation and scrutiny; judicial influence.",
+      "The executive in the Republic of Ireland": "Taoiseach, Cabinet and coalition; constraints; relationship with the Oireachtas.",
+      "Comparing the UK and Republic of Ireland": "Similarities, differences and effectiveness of legislatures and executives.",
+    }, { sources: [1, 1, "a balanced extract of 200 to 300 words written for this paper"], format: "The USA and the Republic of Ireland are alternative options." }),
+    unit("A2 2", "Political Power and Political Ideas", "A2", [90, 75], "5,10,20|5,35", {
+      "Exercise of political power": "Power, authority, legitimacy, coercion and democracy; authoritarian rule; reasons states survive or fail.",
+      "Theories of political power": "Pluralism, Marxism, elite theory and feminism; claims, evidence and criticism.",
+      "Mill, Burke and Marx": "Main ideas of On Liberty, Reflections on the Revolution in France and The Communist Manifesto; evidence and criticism.",
+      Liberalism: "Freedom, individualism, equality, reason and the state; classical and modern forms.",
+      Conservatism: "Human nature, tradition, gradual change, authority and organic society; internal variety.",
+      Socialism: "Human nature, capitalism, equality, community and the state; revolutionary and evolutionary forms.",
+    }, { sources: [1, 1, "an extract of 150 to 250 words written for this paper"], format: "Political power and political ideas are alternative options." }),
+  ],
+});
+
+const SOURCES_NOTE = "Any source is a short reconstruction written for this paper, with its imagined type, author's role and date stated. Never present it as a real document or quote a named historical figure.";
+const AS1 = { sources: [1, 1, "a set of two short contrasting sources of 80 to 120 words each, reconstructed for this paper"] as [number, number, string], format: "Question 1 is based on sources. Question 2 is an extended answer from own knowledge.", tasks: "[10] assesses how useful a source is. [20] uses the sources and own knowledge. [30] is an essay on significance or extent. " + SOURCES_NOTE };
+const A22 = { sources: [1, 1, "a set of three short contrasting sources of 100 to 150 words each, two contemporary in style and one historian's view, all reconstructed for this paper"] as [number, number, string], format: "Question 1 is based on sources, question 2 on interpretations, and question 3 is an essay.", tasks: "[15] and [20] evaluate source usefulness and use sources with own knowledge. [25] weighs an interpretation. [20] is an essay. " + SOURCES_NOTE };
+const AS2 = { format: "Each question has a short explanation followed by an essay.", tasks: "[8] explains reasons, aims or consequences. [22] asks how far or to what extent and needs a judgement." };
+const A21 = { format: "One synoptic essay covering change across the whole period.", tasks: "The essay weighs change and continuity over about a century and reaches a judgement in four levels." };
+const option = (code: string, name: string, level: Level, exam: [number, number], blueprint: string, extra: object, topics: Topics) => unit(code, name, level, exam, blueprint, topics, extra);
+const as1 = (n: number, name: string, t: Topics) => option(`AS 1 Option ${n}`, name, "AS", [90, 60], "10,20|30", AS1, t);
+const as2 = (n: number, name: string, t: Topics) => option(`AS 2 Option ${n}`, name, "AS", [90, 60], "8,22|8,22", AS2, t);
+const a21 = (n: number, name: string, t: Topics) => option(`A2 1 Option ${n}`, name, "A2", [75, 40], "40", A21, t);
+const a22 = (n: number, name: string, t: Topics) => option(`A2 2 Option ${n}`, name, "A2", [150, 80], "15,20|25|20", A22, t);
+
+export const HISTORY = subject({
+  id: "ccea-history",
+  name: "History",
+  qualification: "CCEA GCE History",
+  style: "essay",
+  objectives: [
+    "AO1: demonstrate, organise and communicate knowledge and understanding, making substantiated judgements on cause, consequence, change, continuity and significance",
+    "AO2: analyse and evaluate source material within its historical context",
+    "AO3: analyse and evaluate different ways in which the past has been interpreted",
+  ],
+  commands: "Explain, Assess, Discuss, Evaluate, Analyse, How, To, Why, Using, Consult, With",
+  bands: "2/4/6/8 2/4/7/10 3/7/11/15 5/10/15/20 5/11/17/22 6/13/19/25 7/14/22/30 10/20/30/40",
+  rules: ["Check every date, person and event. Leave out any detail that is uncertain.", "Treat contested events in Ireland with balance and neutral wording."],
+  units: [
+    as1(1, "England 1509–58", {
+      "Henry VIII and government": "Aims, Wolsey and Cromwell, finance, faction and foreign policy.",
+      "The Break with Rome": "Church criticism; the divorce; Reformation Parliament and supremacy.",
+      "Opposition and the Pilgrimage of Grace": "Opponents of religious change; causes, course and significance of rebellion.",
+      "Edward VI": "Somerset and Northumberland; Protestant reform; rebellions of 1549.",
+      "Mary I": "Restoration of Catholicism; marriage; persecution; government and foreign policy.",
+      "Economic and social problems": "Inflation, enclosure, poverty and unrest.",
+    }),
+    as1(2, "England 1603–49", {
+      "James I": "Finance, Parliament, favourites, religion and foreign policy.",
+      "Charles I and Parliament 1625–29": "Finance, religion, Buckingham and the Petition of Right.",
+      "Personal Rule and crisis 1629–42": "Laud, Strafford, ship money, Scotland and the Long Parliament.",
+      "Civil War 1642–46": "Causes, resources, allies and reasons for Parliament's victory.",
+      "Revolution 1646–49": "Search for settlement, the New Model Army, radicals, trial and execution.",
+    }),
+    as1(3, "Britain in the Age of Reform 1830–80", {
+      "Reform crisis 1830–32": "Causes, passage and terms of the Reform Act.",
+      "Whig reforms 1833–40": "Factory, education, poor law and municipal reform.",
+      "Chartism and the Anti-Corn Law League": "Aims, methods, support, failure and success.",
+      "Peel and the Conservative Party": "Tamworth, reforms, Corn Laws and party split.",
+      "Disraeli and Tory Democracy": "Second Reform Act, party organisation and social reform.",
+      "Gladstone and the Liberal Party": "Formation, principles and first ministry.",
+    }),
+    as1(4, "Italy and Germany 1815–71", {
+      "Germany 1815–48": "Metternich, nationalism, liberalism and the Zollverein.",
+      "Revolutions of 1848 in Germany": "Causes, Frankfurt Parliament and failure.",
+      "German unification 1849–71": "Prussian growth, Bismarck, Austria and wars.",
+      "Italy 1815–48": "Restoration, Mazzini, secret societies and early revolutions.",
+      "Italian unification 1849–70": "Cavour, Garibaldi, foreign help, Venetia and Rome.",
+    }),
+    as1(5, "Germany 1919–45", {
+      "The Weimar Republic 1919–29": "Constitution, Versailles, crises to 1923, Stresemann and recovery.",
+      "Rise of the Nazis 1929–33": "Depression, weak coalitions, Nazi appeal, tactics and appointment of Hitler.",
+      "Consolidation and control 1933–39": "Dictatorship, terror, propaganda, opposition and the churches.",
+      "Economy and society 1933–39": "Employment, rearmament, women, young people, workers and Jews.",
+      "The impact of war 1939–45": "Home front, opposition, occupation in eastern Europe and the Holocaust.",
+    }),
+    as2(1, "Spain and Europe 1556–98", { "Government under Philip II": "Councils, regional rights, faction and revolt.", "Economy and finance": "Taxation, silver, debt and bankruptcy.", "Religious policy": "Inquisition, Moriscos and relations with the Papacy.", "Foreign policy": "Mediterranean, Netherlands, Portugal, France and England.", "Success of Philip II": "Aims, achievements and limits by 1598." }),
+    as2(2, "The Ascendancy of France in Europe 1660–1714", { "Growing power of France 1660–88": "Louis XIV's aims, army, diplomacy, Dutch War and Reunions.", "The Nine Years' War": "Causes, Grand Alliance, course and settlement.", "The Spanish Succession problem": "Claims, partition treaties and the will.", "War of the Spanish Succession": "Alliances, campaigns, French recovery and Utrecht." }),
+    as2(3, "Ireland 1823–67", { "O'Connell and Catholic Emancipation": "Catholic Association, methods, Clare election and results.", "Reform and Repeal 1835–47": "Lichfield House, Whig reforms, Repeal campaign and Peel's response.", "Young Ireland and the 1848 rising": "Ideas, split with O'Connell, failure and legacy.", "The Great Famine": "Causes, government response, relief and effects.", "The Fenians 1858–67": "Origins, organisation, rising and reasons for failure." }),
+    as2(4, "France 1815–70", { "The Bourbon monarchy 1815–30": "Louis XVIII, Charles X, ultras and the July Revolution.", "Louis Philippe 1830–48": "Support, opposition, foreign policy and fall.", "The Second Republic 1848–52": "June Days, Louis Napoleon and the coup.", "The Second Empire 1852–70": "Government, economy, liberal reforms, foreign policy and defeat." }),
+    as2(5, "Russia 1914–41", { "Revolutions of 1917": "War, fall of the Tsar, Provisional Government and Bolshevik seizure.", "Lenin's Russia 1917–24": "Consolidation, Civil War, War Communism and NEP.", "Stalin's rise and dictatorship": "Leadership struggle, purges, cult and terror.", "The economy 1924–41": "Industrialisation, Five Year Plans, collectivisation and effects." }),
+    as2(6, "Italy's Quest for Great Power Status 1871–1943", { "Foreign policy 1871–1914": "Weaknesses, Triple Alliance, colonies and Libya.", "First World War and settlement": "Intervention, military record and the mutilated victory.", "Rise of Fascism 1919–26": "Crisis, March on Rome and consolidation.", "Mussolini's foreign policy 1922–43": "Aims, Abyssinia, Spain, Axis and war." }),
+    a21(1, "Crown and Parliament in England 1600–1702", { "Charles I 1625–49": "Prerogative, finance, religion and civil war.", "Charles II 1660–85": "Restoration settlement, finance, religion and exclusion.", "James II 1685–88": "Catholic policy, prerogative and Revolution.", "William III and Anne": "Bill of Rights, war finance, party and the Act of Settlement." }),
+    a21(2, "Ireland under the Union 1800–1900", { "Support for the Union": "Ulster economy, Protestant opinion, Orange Order and Conservative links.", "Constitutional nationalism": "O'Connell, Butt, Parnell and land.", "Revolutionary nationalism": "Emmet, Young Ireland, Fenians and their influence.", "Cultural nationalism": "Gaelic revival, language, sport and literature.", "British government response": "Coercion, conciliation, land and Home Rule.", "Social and economic issues": "Famine, land, industry and religion." }),
+    a21(3, "The Causes and Consequences of Great Power Conflict 1848–1945", { "Germany 1848–90": "Unification and Bismarck's system.", "Eastern Question and Balkan nationalism": "Ottoman decline, rival powers and crises.", "Causes of the First World War": "Alliances, arms, imperialism and July 1914.", "Consequences of the First World War and causes of the Second": "Peace treaties, League, dictators and appeasement.", "Consequences of the Second World War": "Division, superpowers and settlement." }),
+    a21(4, "The American Presidency 1901–2000", { "Roosevelt and Wilson 1901–20": "Progressive reform and world role.", "Harding, Coolidge and Hoover": "Limited government and depression.", "Franklin D Roosevelt": "New Deal, war and wider powers.", "Truman, Eisenhower and Kennedy": "Cold War, civil rights and growing authority.", "Johnson, Nixon, Ford and Carter": "Vietnam, Watergate and limits.", "Reagan, Bush and Clinton": "Recovery, Congress, end of the Cold War and scandal." }),
+    a21(5, "Clash of Ideologies in Europe 1900–2000", { "Russia and Europe 1900–17": "Autocracy, revolution and western attitudes.", "Revolutionary Russia 1917–33": "Intervention, Comintern and recognition.", "Struggle for survival 1933–45": "Fascism, collective security, pact and war.", "Search for security 1945–56": "Eastern Europe, Germany and alliances.", "Co-operation and coexistence 1956–79": "Hungary, Berlin, Prague and détente.", "Decline and collapse 1979–91": "Afghanistan, Gorbachev and the end of Soviet power." }),
+    a22(1, "England 1558–1603", { "Consolidation of power": "Accession, settlement, marriage and succession.", "Political developments": "Council, court, Parliament, faction and Essex.", "Religious developments": "Catholics, Puritans and enforcement.", "Foreign policy": "Scotland, France, Netherlands and Spain.", "Economic and social developments": "Poverty, prices, trade and finance." }),
+    a22(2, "Ireland 1685–1714", { "Catholicising policies in Ireland": "Tyrconnell, army, administration and Protestant fears.", "James II in England": "Policies, opposition and Revolution.", "Conflict in Ireland 1689–91": "Derry, Boyne, Aughrim, Limerick and foreign involvement.", "Results of the conflict 1691–1714": "Treaty of Limerick, land, penal laws and Presbyterians." }),
+    a22(3, "Ireland 1778–1803", { "The Volunteers": "Rise, free trade, legislative independence and decline.", "Grattan's Parliament": "Powers, reform and weaknesses.", "The United Irishmen": "Origins, ideas, radicalisation and France.", "The Catholic Question": "Relief Acts, Fitzwilliam and tension.", "The 1798 Rebellion": "Causes, course and failure.", "Union and Emmet's rebellion": "Motives, passage, opposition and 1803." }),
+    a22(4, "The Partition of Ireland 1900–25", { "Third Home Rule crisis to 1914": "Unionist resistance, nationalist response, volunteers and British parties.", "Political developments 1914–18": "War, Easter Rising, conscription and Sinn Féin.", "Political developments 1919–23": "Dáil, War of Independence, Treaty and Civil War.", "Northern Ireland 1921–25": "Government of Ireland Act, security, minority and Boundary Commission." }),
+  ],
+});
+
+const RS_AS = { format: "Live papers offer a choice of questions. This paper sets two without the choice.", tasks: "The first part of each question explains or outlines. The second comments critically on a claim, and in one question refers to other aspects of human experience." };
+const RS_A2 = { format: "Live papers offer a choice in Section A and a compulsory synoptic theme. This paper sets three questions.", tasks: "[20] parts explain. [30] parts critically assess a claim with other views and a judgement. The last question addresses the synoptic theme where it is among the topics." };
+const rsAs = (n: number, name: string, t: Topics) => unit(`AS ${n}`, name, "AS", [80, 100], "25,25|25,25", t, RS_AS);
+const rsA2 = (n: number, name: string, t: Topics) => unit(`A2 ${n}`, name, "A2", [120, 150], "20,30|20,30|20,30", t, RS_A2);
+
+export const RELIGIOUS_STUDIES = subject({
+  id: "ccea-religious-studies",
+  name: "Religious Studies",
+  qualification: "CCEA GCE Religious Studies",
+  style: "essay",
+  objectives: [
+    "AO1: demonstrate knowledge and understanding of religion, religious thought and belief, including sources, practices and influence",
+    "AO2: analyse and evaluate aspects of, and approaches to, religion and belief, including significance and influence",
+  ],
+  commands: "Explain, Outline, Discuss, Comment, Evaluate, Assess, Analyse, Examine, Critically, Give, With",
+  bands: "4/8/12/16/20 5/10/15/20/25 6/12/18/24/30",
+  rules: ["Be accurate and respectful about every belief. Present disputed questions as open.", "Refer to scripture by reference and summary. Do not print long quotations or invent words for scholars."],
+  units: [
+    rsAs(1, "An Introduction to the Gospel of Luke", { "Background to Luke's Gospel": "Authorship, date, purpose, characteristics and historical reliability.", "Birth and early ministry": "Infancy narratives, baptism, temptation, Nazareth and controversy.", Parables: "Purpose and meaning; mercy and Kingdom parables.", Miracles: "Healing, raising and nature miracles; theology and credibility.", Discipleship: "Call, mission, demands, teaching and Peter.", "Salvation History": "Luke's concept and scholarly debate." }),
+    rsAs(2, "An Introduction to the Acts of the Apostles", { "Background to Acts": "Authorship, date, purpose and accuracy.", "Early Church life": "Sharing, discipline, leadership and miracles.", "Pentecost and Peter's preaching": "Commission, Spirit, speeches and opposition.", "Stephen and Philip": "The Seven, martyrdom, Samaria and the Ethiopian.", "Peter and the Gentiles": "Cornelius, report to Jerusalem and escape.", "Paul the Apostle": "Conversion, journeys, Council and speeches." }),
+    rsAs(3, "An Introduction to Themes in the Old Testament", { "Covenant and election": "Abrahamic and Sinai covenants, failure, inclusion and exclusion.", "David and kingship": "Rise, reign, Davidic covenant and historical debate.", "Kingship and prophecy": "Solomon, Elijah and royal power.", "True and false prophecy": "Criteria, call, Micaiah and Amaziah.", "The prophet Amos": "Visions, God's nature, social justice, election and future." }),
+    rsAs(4, "The Origins and Development of the Early Christian Church to AD 325", { "Expansion of the Church": "Reasons for growth and effect of martyrdom.", Persecution: "Causes, nature and later emperors.", "Baptism and Eucharist": "Practice and meaning in early sources.", "Ignatius and Justin": "Unity, ministry, martyrdom and apologetic.", Constantine: "Rise, conversion, policy and motives." }),
+    rsAs(5, "The Celtic Church in Ireland in the 5th, 6th and 7th Centuries", { "Arrival of Christianity": "Background, evidence and Palladius.", Patrick: "Confessio, letter, character and mission.", "Celtic monasticism": "Origins, founders, features and importance.", "Celtic penitentials": "Penance, content, impact and value.", "Celtic hagiography": "Lives of Brigid, Patrick and Columba; purpose and reliability." }),
+    rsAs(6, "An Introduction to Islam", { "Life of Muhammad": "Background, call, persecution, Hijra, Medina and return.", "Qur'an and authority": "Revelation, structure, Sunnah, Hadith and Sharia.", "The Five Pillars": "Actions, beliefs and significance.", "Worship and the mosque": "Prayer, Friday worship, imam, design and community role." }),
+    rsAs(7, "Foundations of Ethics with Special Reference to Issues in Medical Ethics", { "Christian ethics from scripture": "Decalogue, Sermon on the Mount and moral commands.", "Natural moral law": "Origins, Aquinas, principles and proportionalism.", Utilitarianism: "Bentham, Mill, principles and criticism.", "Situation ethics": "Fletcher, agape, principles and criticism.", "Abortion and euthanasia": "Sanctity and quality of life, personhood, autonomy and views.", Bioethics: "IVF, surrogacy, embryo research and genetic selection." }),
+    rsAs(8, "An Introduction to Philosophy of Religion", { "Ontological argument": "Anselm, Descartes, reformulation and criticism.", "Cosmological argument": "Aquinas, Copleston and Russell, Hume.", "Problem of evil": "Moral and natural evil; Augustinian, Irenaean, free will and other responses.", Miracles: "Definitions, Hume, Holland, Swinburne and Wiles.", "Religious experience": "James, Otto, mysticism, conversion, challenges and Hick." }),
+    rsA2(1, "Themes in the Synoptic Gospels", { "The Synoptic Problem": "Relationships, sources and form and redaction criticism.", "Titles of Jesus": "Messiah, Son of Man, Son of God and meaning.", "Ethics of Jesus": "Love, enemies, wealth and the marginalised.", "Passion and Resurrection": "Comparison of narratives, theology and debate.", "Religious texts, authority and interpretation": "Synoptic theme: scripture, leadership and interpretation in past and present." }),
+    rsA2(2, "Themes in the Selected Letters of St Paul", { Galatians: "Context, justification by faith, law, Spirit and freedom.", "1 Corinthians": "Divisions, moral living, worship, gifts and resurrection.", Ephesians: "Authorship, salvation, unity, household and armour of God.", "Controversy, division and reconciliation": "Synoptic theme: causes of division and religion's role in peace." }),
+    rsA2(3, "Themes in the Old Testament", { "The compassionate God": "Creeds, self-revelation, Hosea and care for the vulnerable.", "The violent God": "Warrior images, herem and interpretation.", Jeremiah: "Call, temple, new covenant and laments.", Ezekiel: "Call, judgement, symbolic acts, fall of Jerusalem and hope.", "Leadership, text and alienation": "Synoptic theme: religious leadership, sin and forgiveness." }),
+    rsA2(4, "Themes in the Early Church and the Church Today", { "Church government": "Threefold ministry and Bishop of Rome.", Heresy: "Gnosticism, Marcion, Montanism and response.", "Tertullian and Cyprian": "Writings, unity, penance and influence.", "Belief and belonging today": "Leadership, secularisation and change.", "Faith, morality and the state": "Synoptic theme: church and state, conscience and public life." }),
+    rsA2(5, "Themes in the Celtic Church, Reformation and Post-Reformation Church", { "Celtic and Roman traditions": "Paschal controversy, Whitby and outcome.", "Patrick and Armagh": "Claims to authority and validity.", "Peregrinatio and Columbanus": "Mission, monasticism, writings and controversy.", "Reformation and later outreach": "Developments, evangelism and secularisation.", "Faith, morality and the state": "Synoptic theme: church and state, conscience and public life." }),
+    rsA2(6, "Islam in a Contemporary Context", { "Articles of faith": "God, angels, prophets, books, judgement and predestination.", "Sunni and Shi'a Islam": "Origins, leadership, practice and current significance.", "Family and women": "Marriage, divorce, inheritance, roles and equality.", "Respect for life and justice": "Abortion, euthanasia, conception, law and punishment.", "Conflict, freedom of belief and religion": "Synoptic theme: freedom, rights and conflict." }),
+    rsA2(7, "Global Ethics", { "Virtue ethics": "Aristotle, Aquinas, modern writers and relativism.", "Free will and determinism": "Hard, soft and libertarian views; responsibility.", "Global rights": "Nature, Universal Declaration, critiques and animals.", "Sexual identity and gender rights": "Religious and secular views, equality and violations.", "War and peace": "Just war, weapons and pacifism.", "Justice, law and punishment": "Purposes, capital punishment and mercy.", "Conscience, freedom and tolerance": "Synoptic theme: state, conscience and extremism." }),
+    rsA2(8, "Themes in the Philosophy of Religion", { "Religious language": "Analogy, symbol, verification, falsification and language games.", "Science and belief": "Evolution, creationism and design.", "Body, soul and identity": "Plato, dualism, materialism and behaviourism.", "Life after death": "Immortality, resurrection, reincarnation, replica theory and evidence.", "Religion and morality": "Euthyphro, Kant, Aquinas, Newman and critics.", "Faith, freedom and atheism": "Synoptic theme: faith, secularism and humanism." }),
+  ],
+});
+
+const HSC = { format: "Three structured questions, each building to extended answers.", tasks: "[9] and above parts discuss, analyse or evaluate and are marked in three levels.", sources: [1, 3, "short care scenarios of 60 to 120 words each about invented service users"] as [number, number, string] };
+
+export const HEALTH_SOCIAL_CARE = subject({
+  id: "ccea-health-and-social-care",
+  name: "Health and Social Care",
+  qualification: "CCEA GCE Health and Social Care",
+  style: "applied",
+  objectives: [
+    "AO1: demonstrate knowledge, understanding and skills in health, social care and early years",
+    "AO2: apply them to a variety of contexts",
+    "AO3: investigate, analyse and evaluate, present arguments, make reasoned judgements and draw conclusions",
+  ],
+  commands: "Identify, Write, Explain, Describe, Discuss, Analyse, Evaluate, Assess, Define, State, Name, Complete, Outline, What, How",
+  bands: "2/4/6 3/6/9 4/8/12 5/10/15 6/12/18",
+  rules: ["Treat illness, disability and abuse with care and respect. Refer to law and policy only in general, well-established terms."],
+  contexts: "residential home, health centre, day centre, nursery, hospital ward, supported living scheme",
+  units: [
+    unit("AS 3", "Health and Well-Being", "AS", [120, 100], "2,1,1,2,2,2,3,3,3,3,9|2,2,3,1,1,1,3,3,12,6,3|2,2,3,3,2,2,2,4,12", {
+      "Concepts of health and well-being": "Definitions of health, ill health, disease and disorder; physical, intellectual, emotional and social needs.",
+      "Factors affecting health": "Socio-economic, physical, environmental and behavioural factors.",
+      "Health promotion": "Educational, medical, behavioural and fear approaches; individual responsibility.",
+      "Organisations responsible for health": "Statutory, voluntary and private roles.",
+      "Discrimination and anti-discriminatory practice": "Types and effects; how managers promote good practice.",
+    }, HSC),
+    unit("AS 5", "Adult Service Users", "AS", [120, 100], "2,1,1,3,3,3,3,6,9|2,2,3,3,3,6,12|2,2,2,3,3,3,9,14", {
+      "Concepts for adult care": "Empowerment, independence, advocacy, autonomy, vulnerability and normalisation.",
+      "Meeting service users' needs": "Needs of older people and those with illness or disability; practitioners' roles.",
+      "Care planning": "Assessment, planning, implementation and review; person-centred practice.",
+      "Services and provision": "Policy aims; statutory, private and voluntary services; strengths and weaknesses.",
+      "Informal care": "Role, difficulties and support for carers.",
+    }, HSC),
+    unit("AS 7", "Understanding the Physiology of Health and Illness", "AS", [120, 100], "1,1,1,1,2,2,3,3,2,2,6,1,1,1|1,2,2,2,3,3,2,3,3,12|3,3,3,3,3,2,9,1,1,12", {
+      "Cells and tissues": "Animal cell parts; epithelial, connective, muscle and nervous tissue.",
+      "Nervous system": "Central and peripheral; neurones, reflex arc and synapse; brain areas; multiple sclerosis, Parkinson's and motor neurone disease.",
+      "Endocrine system": "Glands, hormones and functions; blood glucose; type 1 and type 2 diabetes.",
+      "Digestive system": "Organs, enzymes and absorption; common disorders.",
+      "Urinary system and water balance": "Kidney and nephron; ADH; renal failure, infection and dehydration.",
+      "Impact of disorders": "Physical, intellectual, emotional and social effects on individuals.",
+    }, HSC),
+    unit("A2 3", "Providing Services", "A2", [120, 120], "3,3,3,3,9,18|3,3,9,12,15|3,3,3,3,15,12", {
+      "Legislation and policy": "Origins of the welfare state; effect of law, strategy and policy on service users and practitioners.",
+      "Provision and funding": "Statutory, voluntary, private and informal provision; integrated and community care; demographic change.",
+      "Access and barriers": "Referral; barriers and ways to overcome them; rationing.",
+      "Roles of practitioners": "Health, social care and early years roles for different client groups.",
+      "Team working": "Interdisciplinary teams; benefits, difficulties and consequences of failure.",
+      "Quality assurance": "Codes, inspection, feedback, training and regulation.",
+    }, HSC),
+    unit("A2 6", "Understanding Human Behaviour", "A2", [120, 120], "1,1,1,3,3,3,3,12,9|3,9,3,3,3,3,12|3,3,3,3,18,3,15", {
+      "Psychological perspectives": "Psychoanalytic, behaviourist, social learning, cognitive, biological and humanistic views; key thinkers.",
+      "Applying perspectives to aggression and stress": "Understanding and treating aggression and anxiety.",
+      "Applying perspectives to eating disorders and depression": "Explanations, treatments, strengths and limits.",
+      "Therapies in health and social care": "Behaviour therapy, cognitive behavioural therapy, counselling, psychoanalysis and medication.",
+      "Socio-economic influences on behaviour": "Family, education, employment, housing, culture and income.",
+    }, HSC),
+    unit("A2 7", "Human Nutrition and Health", "A2", [120, 120], "1,1,1,3,3,3,3,1,1,1,1,9,9|2,2,2,15,1,1,9,15|3,3,18,12", {
+      Nutrients: "Functions and sources of macronutrients, vitamins and minerals; water and fibre.",
+      "Dietary guidance": "Balanced diet principles and current advice in general terms.",
+      "Dietary needs across life": "Life stages, vegetarian and vegan diets; energy balance; adapting recipes.",
+      "Diet-related conditions": "Obesity, heart disease, diabetes, coeliac disease, anaemia and osteoporosis.",
+      "Influences on dietary intake": "Income, culture, media, skills, health and access.",
+      "Food safety": "Bacteria, growth conditions, food poisoning, hygiene and regulators.",
+    }, HSC),
+  ],
+});
+
+export const NUTRITION = subject({
+  id: "ccea-nutrition-and-food-science",
+  name: "Nutrition and Food Science",
+  qualification: "CCEA GCE Nutrition and Food Science",
+  style: "applied",
+  objectives: [
+    "AO1: demonstrate specified knowledge and understanding",
+    "AO2: apply knowledge, understanding and skills and analyse problems, issues and situations",
+    "AO3: gather, organise and select information, evaluate knowledge and present and justify an argument",
+  ],
+  commands: "Identify, Define, Describe, Explain, Outline, Discuss, Evaluate, Assess, Examine, Justify, Consider, Write, State, Compare, Comment, Propose",
+  bands: "2/4/6 2/5/8/10 3/6/9/12 3/7/11/15 5/10/15/20",
+  rules: ["Give dietary reference values only as supplied, labelled data. Give no personal dietary or medical advice."],
+  contexts: "family, school canteen, supermarket, food producer, community project",
+  units: [
+    unit("AS 1", "Principles of Nutrition", "AS", [90, 80], "1,1,6|2,4,5|6|2,4,6|2,2,5|12|12|10", {
+      Protein: "Functions and sources; indispensable amino acids; biological value; complementation; nitrogen balance.",
+      Fat: "Functions; saturated, unsaturated and trans fats; cholesterol; essential fatty acids.",
+      Carbohydrate: "Sugars, starch and fibre; glycaemic index and load.",
+      Vitamins: "Functions, sources, deficiency and excess of fat-soluble and water-soluble vitamins.",
+      Minerals: "Calcium, magnesium, phosphorus, potassium, sodium, iron and trace elements; bioavailability.",
+      "Water and hydration": "Functions, sources, dehydration and water intoxication.",
+      "Nutrition through life": "Needs from pre-conception to old age and how to meet them.",
+      "Nutrient requirements": "Dietary reference values and their use.",
+    }, { format: "Section A has short structured questions. Section B has extended answers without the live paper's choice." }),
+    unit("AS 2", "Diet, Lifestyle and Health", "AS", [90, 80], "1,3,4,4|3,3,3|2,6|6|15|15|15", {
+      "Eating patterns": "Demographic, social, employment and leisure trends; barriers to healthy choice.",
+      "Energy balance": "Basal metabolic rate; physical activity; energy needs and balance.",
+      Obesity: "Measures, causes, barriers, health risks and recommendations.",
+      "Cardiovascular disease": "Fixed and modifiable risk factors; diet and lifestyle advice.",
+      Cancer: "Dietary and lifestyle influences; recommendations.",
+      "Type 2 diabetes": "Risk factors, consequences and management.",
+      Alcohol: "Health effects, pregnancy and nutritional consequences.",
+      "Physical activity": "Guidelines in general terms and health benefits.",
+    }, { format: "Section A has short structured questions. Section B has extended answers without the live paper's choice." }),
+    unit("A2 1", "Food Security and Sustainability, or Food Safety and Quality", "A2", [150, 85], "10,15,20|20|20", {
+      "Food security": "Climate, land, population and supply challenges.",
+      "Food poverty": "Causes, effects and responses at different scales.",
+      "Food sustainability": "Farming, seasonal and local food, organic, fair trade and assurance schemes.",
+      "Food waste": "Causes along the chain and ways to cut it.",
+      "Consumer behaviour": "Barriers to sustainable choice and strategies for change.",
+      "Safety through the food chain": "Farm to fork; manufacturers, regulators, HACCP and traceability.",
+      "Microbiological contamination": "Main bacteria, risk foods and control.",
+      "Chemical contamination": "Acrylamide, heavy metals, dioxins and pesticides.",
+      "Additives and allergens": "Uses, regulation, labelling and concern.",
+    }, { format: "Food security and food safety are alternative options in the live paper.", tasks: "All answers are extended and marked in four levels." }),
+  ],
+});
+
+export const PROFESSIONAL_BUSINESS = subject({
+  id: "ccea-professional-business-services",
+  name: "Professional Business Services",
+  qualification: "CCEA GCE Professional Business Services",
+  style: "applied",
+  objectives: [
+    "AO1: demonstrate knowledge and understanding of professional business services",
+    "AO2: apply concepts, theories, methods and models used by firms and their clients",
+    "AO3: investigate, analyse and evaluate those concepts, theories, methods and models",
+  ],
+  commands: "Identify, Define, Explain, Describe, Analyse, Evaluate, Discuss, Calculate, State, Assess, Complete, Outline, Recommend",
+  bands: "3/6/9 4/8/12 4/8/12/16 5/10/15/20",
+  rules: ["Set the case in an invented consultancy and its invented client."],
+  contexts: "Rathmore Advisory, Glenbrook Consulting, Lissan Partners, Carrow Business Support, Tully Client Services",
+  units: [
+    unit("AS 1", "Introduction to Professional Business Services", "AS", [90, 80], "3,2,1|8|12|2,16|16|20", {
+      "The business environment": "Sectors, ownership types, stakeholders and conflicts, factors of production.",
+      "The professional business services sector": "Nature and range of services; tangible and intangible; types of firm.",
+      "The consultancy process": "Entry, diagnosis, action planning, implementation and termination.",
+      "Understanding the client's market": "Market size and share; primary and secondary research; sampling; segmentation.",
+      "Client relationships and ethics": "Trust, communication and culture; ethical code; persuasion and negotiation.",
+      "Business planning techniques": "Cost-benefit, SWOT, PESTEL, Ansoff and Boston matrices.",
+      "Risk management and regulation": "Identification, estimation and evaluation of risk; purpose and benefits of regulation.",
+    }, { sources: [1, 1, "one case study of 300 to 450 words"] }),
+    unit("AS 3", "Financial Decision Making", "AS", [90, 80], "2,2,2,2,3,3,12|3,12,2,2,9|2,2,3,2,2,3,12", {
+      "Sources of finance": "Internal and external sources; choosing for cost, time and risk.",
+      Budgeting: "Purpose, types and variance analysis.",
+      "Cash flow": "Forecast construction, interpretation, profit compared with cash.",
+      "Financial statements": "Income statement and statement of financial position.",
+      "Ratio analysis": "Profitability, liquidity, gearing, efficiency and shareholder ratios; limits.",
+      "Investment appraisal": "Payback and net present value with supplied discount factors.",
+      "Financial decision making": "Use of evidence for investing, expanding or diversifying.",
+    }, { sources: [1, 2, "short case studies with one or two financial tables each"], tasks: "Supply formulae for ratios. Make figures work out cleanly." }),
+    unit("A2 1", "Technology in Business", "A2", [120, 90], "4|8|16|6,16|20|20", {
+      "Role of technology and IT systems": "Communication, people, operations and finance; management information, customer, transaction and stock systems.",
+      "Communication technology": "Messaging, conferencing, document sharing and social media evaluated for cost, time and security.",
+      "Technology for managing people and operations": "Human resource, performance, customer and inventory tools.",
+      "Technology for financial management": "Spreadsheets, databases and accounting software.",
+      "Cyber security": "Confidentiality, integrity and availability; threats; encryption and two-factor authentication; relevant law.",
+      "Disaster recovery": "Backup, storage, roles and recovery strategy.",
+      "Data and ethical issues": "Big data, analytics and storage; automated decisions, privacy and digital divide.",
+    }, { sources: [1, 1, "one case study of 350 to 500 words"] }),
+    unit("A2 2", "Leadership and Management", "A2", [120, 90], "8,8|10|12|12|20|20", {
+      "Leadership and management": "How leading and managing differ and overlap; Fayol's functions and Mintzberg's roles; skills, qualities and emotional intelligence as described by Goleman.",
+      "Leadership styles": "Autocratic, democratic and laissez-faire; the Tannenbaum and Schmidt continuum; transactional and transformational leadership; choosing a style for a client.",
+      "Leadership models": "The Blake and Mouton grid and Adair's action-centred leadership, applied and judged.",
+      "Teams and performance": "Tuckman's stages and Belbin's roles; building and leading teams; performance review.",
+      "Managing change": "Internal and external drivers; causes of resistance; models of change and the leader's part in them.",
+    }, { sources: [1, 1, "one case study of 350 to 500 words"] }),
+  ],
+});
