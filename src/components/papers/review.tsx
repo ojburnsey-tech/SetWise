@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useTransition } from "react";
-import { editPart, remake, report } from "@/app/actions/papers";
+import { editWording, remake, report } from "@/app/actions/papers";
 import { Button } from "@/components/ui/button";
 import { Notice, Textarea } from "@/components/ui/field";
 import { Segmented } from "@/components/ui/segmented";
@@ -131,7 +131,7 @@ export function Review({
                     onClick={() =>
                       start(async () => {
                         setMsg(null);
-                        const r = await remake(id, q.number, way);
+                        const r = await remake(id, q.number, way, crypto.randomUUID());
                         setMsg(r?.error ? { tone: "danger", text: r.error } : { tone: "info", text: "Done. The old version is in the history if you want it back." });
                       })
                     }
@@ -146,14 +146,20 @@ export function Review({
                   {q.parts.map((pt) => (
                     <label key={pt.label} className="flex flex-col gap-1.5 text-sm font-semibold">
                       Part {pt.label} [{pt.marks}]
-                      <Textarea rows={4} defaultValue={pt.text} onChange={(e) => setDraft((d) => ({ ...d, [pt.label]: e.target.value }))} className="font-normal" />
+                      <Textarea rows={4} maxLength={2000} value={draft[pt.label] ?? pt.text} onChange={(e) => setDraft((d) => ({ ...d, [pt.label]: e.target.value }))} className="font-normal" />
                     </label>
                   ))}
                   <Button
                     disabled={pending || Object.keys(draft).length === 0}
                     onClick={() =>
                       start(async () => {
-                        for (const [label, text] of Object.entries(draft)) await editPart(id, q.number, label, text);
+                        const result = await editWording(id, q.number, Object.entries(draft).map(([label, text]) => ({
+                          label, text, expected: q.parts.find(part => part.label === label)?.text,
+                        })));
+                        if ("error" in result && result.error) {
+                          setMsg({ tone: "danger", text: result.error });
+                          return;
+                        }
                         setDraft({});
                         setMsg({ tone: "info", text: "Saved. Your change is in the history." });
                       })

@@ -8,7 +8,7 @@ import { after } from "next/server";
 import * as z from "zod/v4";
 import { db } from "@/lib/db";
 import { creditEvent, paper, paperVersion, questionReport, schoolClass, template } from "@/lib/db/app-schema";
-import { failRemake, spend } from "@/lib/credits";
+import { failRemake, nextAllowance, spend } from "@/lib/credits";
 import { preference } from "@/lib/ai/prompts";
 import { WriterError } from "@/lib/ai/claude";
 import { getUnit } from "@/lib/curriculum";
@@ -35,6 +35,8 @@ export type CreateState = { error?: string; limit?: { remaining: number; cost: n
 export async function createPaper(_: CreateState, form: FormData): Promise<CreateState> {
   const { user, dept } = await requireTeacher();
   checkAction([], form);
+  const requestId = z.uuid().safeParse(form.get("requestId"));
+  if (!requestId.success) return { error: "Reopen the form to start a new paper." };
   const p = createSchema.safeParse({
     classId: (form.get("classId") as string) || undefined,
     subjectLevel: form.get("subjectLevel"),
@@ -102,11 +104,12 @@ export async function createPaper(_: CreateState, form: FormData): Promise<Creat
       })
       .returning({ id: paper.id });
     return { paperId: created.id, result: created };
-  });
+  }, { requestId: requestId.data, restore: id => ({ id }) }).catch(() => null);
+  if (!res) return { error: "We couldn't confirm the save. Try again here. The same form will only use credits once." };
   if (!res.ok) {
     if (res.error) return {error:res.error};
     const usage = res.usage;
-    const resetsAt = usage.window.limit - usage.window.used < cost ? usage.window.resetsAt : usage.weekly.resetsAt;
+    const resetsAt = nextAllowance(usage, cost);
     return { limit: { remaining: usage.remaining, cost, resetsAt: resetsAt.toISOString(), plan: usage.plan } };
   }
   const row = res.result;
@@ -129,12 +132,13 @@ async function ownPaper(id: string) {
   return { user, dept, row };
 }
 
-export async function remake(id: string, number: number, way: string) {
+export async function remake(id: string, number: number, way: string, requestId: string = crypto.randomUUID()) {
   checkAction([id]);
   const {user,dept,row} = await ownPaper(id);
-  if (!row.content?.questions.some(q=>q.number===number) || !z.enum(["same","easier","harder","different"]).safeParse(way).success) return {error:"Choose a valid question and change."};
-  const paid = await spend({ userId: user.id, organizationId: dept?.org.id, amount: 1, reason: "remake" }, async () => ({ paperId: id, result: null }));
+  if (!z.uuid().safeParse(requestId).success || !row.content?.questions.some(q=>q.number===number) || !z.enum(["same","easier","harder","different"]).safeParse(way).success) return {error:"Choose a valid question and change."};
+  const paid = await spend({ userId: user.id, organizationId: dept?.org.id, amount: 1, reason: "remake" }, async () => ({ paperId: id, result: null }), { requestId, restore: () => null });
   if (!paid.ok) return { error: paid.error ?? "You've used your credits for now. Remaking a question needs 1 credit." };
+  if (paid.replayed) return { error: "This request was already received. Check the paper history before trying again." };
   try {
     await remakeQuestion(id, number, way, paid.chargeId);
   } catch (e) {
@@ -191,25 +195,46 @@ export async function restoreVersion(id: string, versionId: string) {
   redirect(`/papers/${id}`);
 }
 
-export async function editPart(id: string, number: number, label: string, text: string) {
+export async function editPart(id: string, number: number, label: string, text: string, expected?: string) {
+  return editWording(id, number, [{ label, text, expected }]);
+}
+
+export async function editWording(id: string, number: number, changes: { label: string; text: string; expected?: string }[]) {
   checkAction([id]);
-  const { row } = await ownPaper(id);
-  if (!row.content) return;
-  if (typeof text !== "string" || !Number.isSafeInteger(number) || typeof label !== "string") return;
-  const clean = text.trim().slice(0, 2000);
-  if (!clean) return;
-  await db.transaction(async tx => {
-    const [fresh] = await tx.select().from(paper).where(and(eq(paper.id,id),eq(paper.userId,row.userId))).for("update");
-    if (!fresh?.content) return;
+  const { user } = await requireTeacher();
+  const parsed = z.array(z.object({
+    label: z.string().min(1).max(30),
+    text: z.string().trim().min(1).max(2000).refine(s => !s.includes("\0")),
+    expected: z.string().max(8000).optional(),
+  })).min(1).max(40).safeParse(changes);
+  if (!Number.isSafeInteger(number) || !parsed.success || new Set(parsed.data.map(c => c.label)).size !== parsed.data.length) {
+    return { error: "Use 1 to 2,000 characters for each part." };
+  }
+  const result = await db.transaction(async tx => {
+    const [fresh] = await tx.select().from(paper).where(and(eq(paper.id, id), eq(paper.userId, user.id), eq(paper.status, "ready"))).for("update");
+    if (!fresh?.content) return { error: "This paper is unavailable." };
     const content = structuredClone(fresh.content);
-    const part = content.questions.find(x => x.number === number)?.parts.find(x => x.label === label);
-    if (!part || part.text === clean) return;
-    part.originalText ??= part.text;
-    part.text = clean;
-    await tx.update(paper).set({ content, updatedAt: new Date() }).where(eq(paper.id, id));
-    await tx.insert(paperVersion).values({ paperId: id, label: `Edited question ${number} wording`, content, byUser: true });
-  });
+    const question = content.questions.find(x => x.number === number);
+    let changed = false;
+    for (const { label, text, expected } of parsed.data) {
+      const part = question?.parts.find(x => x.label === label);
+      if (!part || (part.text !== text && expected !== undefined && part.text !== expected)) {
+        return { error: "The wording changed in another tab. Copy your edits, then refresh before trying again." };
+      }
+      if (part.text === text) continue;
+      part.originalText ??= part.text;
+      part.text = text;
+      changed = true;
+    }
+    if (changed) {
+      await tx.update(paper).set({ content, updatedAt: new Date() }).where(eq(paper.id, id));
+      await tx.insert(paperVersion).values({ paperId: id, label: `Edited question ${number} wording`, content, byUser: true });
+    }
+    return { ok: true };
+  }).catch(() => ({ error: "We couldn't confirm the save. Your draft is still here. Try saving again." }));
+  if ("error" in result) return result;
   revalidatePath(`/papers/${id}`);
+  return result;
 }
 
 export async function renamePaper(id: string, title: string) {
@@ -226,6 +251,8 @@ export async function makeVersionB(id: string, form: FormData) {
   checkAction([id], form);
   const { user, dept, row } = await ownPaper(id);
   if (!row.content || row.status !== "ready") redirect("/library");
+  const requestId = z.uuid().safeParse(form.get("requestId"));
+  if (!requestId.success) redirect("/papers/" + id + "/version-b?limit=retry");
   const options = { newBusiness: form.get("newBusiness") === "on", newFigures: form.get("newFigures") === "on", newProducts: form.get("newProducts") === "on" };
   const res = await spend({ userId: user.id, organizationId: dept?.org.id, amount: 1, reason: "version-b" }, async (tx) => {
     const siblings = await tx.select({ v: paper.variant }).from(paper).where(eq(paper.parentId, row.parentId ?? row.id));
@@ -248,7 +275,7 @@ export async function makeVersionB(id: string, form: FormData) {
       })
       .returning({ id: paper.id });
     return { paperId: created.id, result: created };
-  });
+  }, { requestId: requestId.data, restore: id => ({ id }) });
   if (!res.ok) redirect("/papers/"+id+"/version-b?limit="+(res.error?.includes("seats") ? "seats" : res.error ? "busy" : "1"));
   const child = res.result;
   after(() => runGeneration(child.id));

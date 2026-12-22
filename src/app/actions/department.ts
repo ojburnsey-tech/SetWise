@@ -1,13 +1,13 @@
 "use server";
 
 import { checkAction } from "@/lib/action-input";
-import { and, eq, gt, lt } from "drizzle-orm";
+import { and, eq, gt, lt, sql } from "drizzle-orm";
 import { revalidatePath } from "next/cache";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import * as z from "zod/v4";
 import { auth } from "@/lib/auth";
-import { db } from "@/lib/db";
+import { db, type DB } from "@/lib/db";
 import { creditRequest, departmentSettings, operation } from "@/lib/db/app-schema";
 import { invitation, member } from "@/lib/db/auth-schema";
 import { seatsFor, seatsMessage } from "@/lib/seats";
@@ -152,18 +152,35 @@ export async function acceptInvite(invitationId: string) {
   redirect("/dashboard");
 }
 
+type Tx = Parameters<Parameters<DB["transaction"]>[0]>[0];
+
+async function lockPool(tx: Tx, organizationId: string, actor: string) {
+  await tx.execute(sql`select pg_advisory_xact_lock(hashtext(${"pool:" + organizationId}))`);
+  const [admin] = await tx.select().from(member)
+    .where(and(eq(member.organizationId, organizationId), eq(member.userId, actor))).for("share");
+  return admin?.role === "admin" || admin?.role === "owner";
+}
+
+async function adjustLimit(tx: Tx, organizationId: string, userId: string, delta: number) {
+  const [target] = await tx.select().from(member)
+    .where(and(eq(member.organizationId, organizationId), eq(member.userId, userId))).for("share");
+  if (!target) return false;
+  const [settings] = await tx.select().from(departmentSettings).where(eq(departmentSettings.organizationId, organizationId)).for("update");
+  const pool = settings?.creditsPerTerm ?? 1200;
+  const limits = { ...(settings?.memberLimits ?? {}) };
+  limits[userId] = Math.max(0, Math.min(pool, (limits[userId] ?? pool) + delta));
+  await tx.insert(departmentSettings).values({ organizationId, memberLimits: limits })
+    .onConflictDoUpdate({ target: departmentSettings.organizationId, set: { memberLimits: limits } });
+  return true;
+}
+
 export async function setMemberLimit(userId: string, delta: number) {
   const { user, dept } = await requireTeacher();
   checkAction([userId]);
-  if (!dept || !(await isDepartmentAdmin(user.id, dept.org.id))) return;
-  if (!Number.isSafeInteger(delta) || Math.abs(delta)>1200 || typeof userId !== "string") return;
-  const [target] = await db.select().from(member).where(and(eq(member.organizationId,dept.org.id),eq(member.userId,userId)));
-  if (!target) return;
-  const s = (await db.select().from(departmentSettings).where(eq(departmentSettings.organizationId, dept.org.id)).limit(1))[0];
-  const pool = s?.creditsPerTerm ?? 1200;
-  const limits = { ...(s?.memberLimits ?? {}) };
-  limits[userId] = Math.max(0, Math.min(pool, (limits[userId] ?? pool) + delta));
-  await db.insert(departmentSettings).values({ organizationId: dept.org.id, memberLimits: limits }).onConflictDoUpdate({ target: departmentSettings.organizationId, set: { memberLimits: limits } });
+  if (!dept || !Number.isSafeInteger(delta) || Math.abs(delta) > 1200) return;
+  await db.transaction(async tx => {
+    if (await lockPool(tx, dept.org.id, user.id)) await adjustLimit(tx, dept.org.id, userId, delta);
+  });
   revalidatePath("/department/credits");
 }
 
@@ -181,11 +198,14 @@ export async function requestCredits(_: FormState, form: FormData): Promise<Form
 export async function answerRequest(id: string, approve: boolean) {
   const { user, dept } = await requireTeacher();
   checkAction([id]);
-  if (!dept || !(await isDepartmentAdmin(user.id, dept.org.id))) return;
-  if (typeof approve !== "boolean") return;
-  const [r] = await db.update(creditRequest).set({status:approve?"approved":"declined"})
-    .where(and(eq(creditRequest.status,"open"),eq(creditRequest.id,id),eq(creditRequest.organizationId,dept.org.id))).returning();
-  if (!r) return;
-  if (approve) await setMemberLimit(r.userId, r.amount);
+  if (!dept || typeof approve !== "boolean") return;
+  await db.transaction(async tx => {
+    if (!await lockPool(tx, dept.org.id, user.id)) return;
+    const [r] = await tx.select().from(creditRequest).where(and(
+      eq(creditRequest.status, "open"), eq(creditRequest.id, id), eq(creditRequest.organizationId, dept.org.id),
+    )).for("update");
+    if (!r || (approve && !await adjustLimit(tx, dept.org.id, r.userId, r.amount))) return;
+    await tx.update(creditRequest).set({ status: approve ? "approved" : "declined" }).where(eq(creditRequest.id, id));
+  });
   revalidatePath("/department/credits");
 }
