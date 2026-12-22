@@ -8,8 +8,13 @@ import * as old from "./baseline/schemas";
 import { getUnitProfile } from "../src/lib/ai/profiles";
 import type { PaperRequest, PaperContent } from "../src/lib/papers/types";
 
+import { assemble, publicationIssues } from "../src/lib/ai/assembly";
+import { demoPlan, demoQuestion } from "../src/lib/ai/demo";
+import { tablesFor } from "../src/lib/papers/types";
+import { evidence, type Size } from "./evaluation-report";
+
 const live = process.argv.includes("--live");
-const dir = ".evaluation";
+const dir = live ? ".evaluation/live-" + Date.now() : ".evaluation";
 const choices = { newBusiness: true, newFigures: true, newProducts: true };
 const base: PaperRequest = { board: "CCEA", subject: "ccea-business", unit: "AS 1", level: "AS", topics: ["Motivation"], kind: "class-test", marks: 4, minutes: 5, includeModelAnswers: true };
 const prior: PaperContent = {
@@ -40,15 +45,37 @@ function save(name: string, data: unknown) {
   writeFileSync(dir + "/" + name + ".json", JSON.stringify(data,null,2));
 }
 
+function previousPlan(plan: Plan): old.Plan {
+  return {
+    title: plan.title, instructions: plan.instructions,
+    caseStudies: plan.caseStudies.map(cs => ({ title: cs.title, body: cs.body, data: tablesFor(cs)[0] ?? null })),
+    outline: plan.outline.map(q => ({
+      ...q, topic: q.topic ?? q.parts[0].topic ?? "", commandWord: q.commandWord ?? q.parts[0].commandWord ?? "",
+      parts: q.parts.map(p => ({ label: p.label, marks: p.marks, focus: (p.commandWord ? p.commandWord + " " : "") + p.focus })),
+    })),
+  };
+}
+
 async function run() {
-  if (live && (isDemoMode() || model() !== "claude-sonnet-5-5" || process.env.SETWISE_EVAL_APPROVED !== "yes")) throw new Error("Live comparison needs approval, the fixed model and a real key.");
+  if (live && (isDemoMode() || model() !== "claude-sonnet-5-5" || process.env.SETWISE_EVAL_APPROVED !== "yes" || process.env.DATABASE_URL)) {
+    throw new Error("Live comparison needs approval, the fixed model, an isolated environment and a real key.");
+  }
   mkdirSync(dir,{recursive:true});
-  const usage = { pence: 0 };
+  let reserved = 0;
+  let calls = 0;
+  const reserve = async (maximum: number) => {
+    if (calls >= 147 || reserved + maximum > 2500) throw new Error("Comparison limit reached");
+    calls++;
+    reserved += maximum;
+    return async (actual: number) => { reserved += actual - maximum; };
+  };
   const summary = [];
+  const sizes: Size[] = [];
   for (const [name,req] of cases) {
     const remake = ["same","easier","harder","different"].includes(name);
     const version = name === "version";
     const original = version ? {content:prior,options:choices} : undefined;
+    const fixture = remake ? fixed : demoPlan(req, version ? 7 : 0, original);
     const sideBySide = [];
     for (const [arm,prompt] of [baseline,current].entries()) {
       const system = prompt.systemPrompt(req.subject);
@@ -57,10 +84,10 @@ async function run() {
       const budget = { repairs: arm };
       const issues: string[] = [];
       const started = Date.now();
-      const before = usage.pence;
+      const usage = { pence: 0, deadline: started + 270000, reserve, retries: 0 };
       const questions: GeneratedQuestion[] = [];
       const requests: string[] = [];
-      let plan = fixed;
+      let plan: Plan = fixture;
       let error = false;
       try {
         if (live && !remake) {
@@ -68,10 +95,11 @@ async function run() {
             : await structured(old.planSchema,system,planText,16000,usage);
           issues.push(...planIssues(req,plan,original));
         }
-        if (plan.outline.length > 6) throw new Error("Call cap");
+        if (!plan.outline.length || plan.outline.length > 6) throw new Error("Question count");
         const avoid = version || remake ? [prior.questions[0].parts[0].text] : [];
         for (let i=0;i<plan.outline.length;i++) {
-          const text = (arm ? current.questionPrompt(req,plan,i) : baseline.questionPrompt(req,plan as old.Plan,i)) + "\n" + (version ? prompt.versionBQuestionPrompt(choices,prior,i) : extra);
+          const outline = live ? plan as old.Plan : previousPlan(plan);
+          const text = (arm ? current.questionPrompt(req,plan,i) : baseline.questionPrompt(req,outline,i)) + "\n" + (version ? prompt.versionBQuestionPrompt(choices,prior,i) : extra);
           requests.push(text);
           if (!live) continue;
           const result = arm ? await checked(s => structured(questionSchema,system,text+s,16000,usage), g => questionIssues(req,plan,i,g,avoid), budget) :
@@ -80,18 +108,30 @@ async function run() {
           questions.push(result);
           avoid.push(...result.parts.map(p => p.text));
         }
-      } catch {
+        if (arm && !remake) {
+          const items = live ? questions : fixture.outline.map((_, i) => demoQuestion(fixture, i, req.includeModelAnswers));
+          const paper = assemble(req, plan, items);
+          issues.push(...publicationIssues(req, plan, items, paper, original));
+        }
+        if (arm && issues.length) error = true;
+      } catch (cause) {
         error = true;
-        issues.push("Generation or validation failed");
+        issues.push(cause instanceof Error && cause.name !== "Error" ? cause.name : "Generation or validation failed");
       }
-      sideBySide.push({ arm:arm ? "candidate" : "baseline", system, planText:remake ? undefined : planText, requests:live || remake ? requests : [], plan:live ? plan : undefined, questions, issues });
-      summary.push({ name,arm,live,error,issues,ms:Date.now()-started,pence:usage.pence-before,repairs:arm-budget.repairs });
+      sideBySide.push({ arm:arm ? "candidate" : "baseline", system, planText:remake ? undefined : planText, requests, plan: live ? plan : undefined, questions, issues });
+      summary.push({ name,arm,live,error,issues,ms:Date.now()-started,pence:usage.pence,repairs:arm-budget.repairs });
     }
+    const lengths = sideBySide.map(side => side.system.length + (side.planText?.length ?? 0) + side.requests.join("").length);
+    sizes.push({ name, questions: fixture.outline.length, oldChars: lengths[0], newChars: lengths[1], remake });
     save(name,{req,model:model(),live,sideBySide});
   }
   save("summary",summary);
-  console.log(cases.length + " pairs. " + (live ? "Inspect scores and failures." : "Prompts only. No API calls."));
-  if (summary.some(x => x.error)) process.exitCode = 1;
+  if (!live) evidence(dir, sizes, cases[0][1], prior, choices);
+  console.log(cases.length + " pairs. " + (live ? `${calls} calls. Inspect scores and failures in ${dir}.` : "Prompts and local fixtures only. No API calls."));
+  if (summary.some(x => x.error)) {
+    console.error("Investigate", summary.filter(x => x.error).map(x => x.name + "/" + x.arm));
+    process.exitCode = 1;
+  }
 }
 
 void run();

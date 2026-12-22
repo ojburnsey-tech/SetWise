@@ -138,6 +138,7 @@ export function seedFaults() {
     const p = control();
     inject(p);
     const issues = diagnose(p);
-    return { name, caught: issues.some(issue => expected.test(issue)), issues };
+    const matched = issues.find(issue => expected.test(issue));
+    return { name, caught: Boolean(matched), matched, issues };
   });
 }
