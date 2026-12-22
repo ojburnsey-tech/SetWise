@@ -1,14 +1,22 @@
-import { getUnit } from "@/lib/curriculum";
+import { getUnit, unitLabel } from "@/lib/curriculum";
+import { definition } from "@/lib/curriculum/catalogue";
 import { partTotal, paperTotal, type PaperContent, type PaperRequest, type Question } from "@/lib/papers/types";
 import { workedAnswer } from "./arithmetic";
-import { applyBands, getProfile, usesLevels } from "./profiles";
+import { bandsFor, usesBands } from "./general/marking";
+import { applyBands, getProfile, levelBands, usesLevels } from "./profiles";
 import { planIssues, questionIssues, QualityError, type Original } from "./quality";
 import { partDetails, type GeneratedQuestion, type Plan } from "./schemas";
+
+function levelsFor(subject: string, marks: number, command: string, levels: GeneratedQuestion["markScheme"][number]["levels"]) {
+  const general = definition(subject);
+  if (general) return usesBands(general, marks, command) ? applyBands(bandsFor(general, marks), levels) : undefined;
+  return usesLevels(marks, command) ? applyBands(levelBands(getProfile(subject), marks), levels) : undefined;
+}
 
 export function toQuestion(subject: string, plan: Plan, index: number, g: GeneratedQuestion): Question {
   const outline = plan.outline[index];
   const source = plan.caseStudies[outline.caseStudyIndex];
-  if (!source || !outline.parts.length || outline.parts.length !== g.parts.length || outline.parts.length !== g.markScheme.length) throw new QualityError();
+  if ((!source && !definition(subject)) || !outline.parts.length || outline.parts.length !== g.parts.length || outline.parts.length !== g.markScheme.length) throw new QualityError();
   const parts = outline.parts.map((p, i) => {
     const part = g.parts[i];
     if (part.label !== p.label || part.marks !== p.marks) throw new QualityError();
@@ -35,15 +43,19 @@ export function toQuestion(subject: string, plan: Plan, index: number, g: Genera
     }
     return {
       label: p.label, marks: p.marks, guidance,
-      levels: usesLevels(p.marks, parts[i].commandWord) ? applyBands(getProfile(subject), p.marks, item.levels) : undefined,
+      levels: levelsFor(subject, p.marks, parts[i].commandWord, item.levels),
+      ...(item.listings?.length ? { listings: item.listings } : {}),
       ...(item.calculation ? { calculation: item.calculation } : {}),
       ...(p.evidenceFor && p.evidenceAgainst ? { evidenceFor: p.evidenceFor, evidenceAgainst: p.evidenceAgainst } : {}),
     };
   });
   return {
-    number: outline.number, topic: parts[0].topic, caseStudyIndex: outline.caseStudyIndex,
+    number: outline.number, topic: parts[0].topic, caseStudyIndex: source ? outline.caseStudyIndex : -1,
     commandWord: parts.reduce((a,b) => a.marks >= b.marks ? a : b).commandWord,
-    stem: g.stem ?? undefined, parts, markScheme, modelAnswer,
+    stem: g.stem ?? undefined,
+    ...(g.tables?.length ? { tables: g.tables } : {}),
+    ...(g.listings?.length ? { listings: g.listings } : {}),
+    parts, markScheme, modelAnswer,
   };
 }
 
@@ -52,7 +64,7 @@ export function assemble(req: PaperRequest, plan: Plan, generated: GeneratedQues
   if (!unit || generated.length !== plan.outline.length) throw new QualityError();
   const questions = generated.map((g, i) => toQuestion(req.subject, plan, i, g));
   return {
-    title: plan.title, unitLabel: `Assessment Unit ${req.unit}: ${unit.name}`,
+    title: plan.title, unitLabel: unitLabel(unit),
     minutes: req.minutes, instructions: [...plan.instructions], totalMarks: questions.reduce((sum, q) => sum + partTotal(q), 0),
     caseStudies: plan.caseStudies.map(c => ({ title: c.title, body: c.body, data: c.data ?? undefined, tables: c.tables })),
     questions,

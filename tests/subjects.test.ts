@@ -1,5 +1,6 @@
 import { describe, expect, it, vi } from "vitest";
 import { strFromU8, unzipSync } from "fflate";
+import { assemble, publicationIssues } from "@/lib/ai/assembly";
 import { generalDemoPlan, generalDemoQuestion } from "@/lib/ai/general/demo";
 import { bandsFor, usesBands } from "@/lib/ai/general/marking";
 import { evaluate, holds } from "@/lib/ai/general/maths";
@@ -90,6 +91,16 @@ describe("papers in every subject", () => {
       const plan = generalDemoPlan(req);
       expect(generalPlanIssues(req, plan)).toEqual([]);
       expect(planPrompt(req)).toContain(`Exactly ${req.marks} marks`);
+      const questions = plan.outline.map((_, i) => generalDemoQuestion(req, plan, i));
+      const content = assemble(req, plan, questions);
+      expect(publicationIssues(req, plan, questions, content)).toEqual([]);
+      for (const newBusiness of [true, false]) {
+        const original = { content, options: { newBusiness, newFigures: true, newProducts: true } };
+        const next = generalDemoPlan(req, original);
+        const avoid = content.questions.flatMap((q) => q.parts.map((p) => p.text));
+        const variants = next.outline.map((_, i) => generalDemoQuestion(req, next, i, avoid));
+        expect(publicationIssues(req, next, variants, assemble(req, next, variants), original)).toEqual([]);
+      }
       plan.outline.forEach((_, i) => {
         expect(questionPrompt(req, plan, i)).not.toMatch(/undefined|NaN|\[object/);
         expect(generalQuestionIssues(req, plan, i, generalDemoQuestion(req, plan, i))).toEqual([]);
@@ -145,6 +156,11 @@ describe("question checks", () => {
   it("need Software Systems Development code in both languages", () => {
     const both = ["C#", "Java"].map((language) => ({ title: "Totals", language, code }));
     expect(issues((g) => (g.listings = both))).toBe("");
+    const questions = plan.outline.map((_, i) => generalDemoQuestion(req, plan, i));
+    questions[0].listings = both;
+    questions[0].markScheme[0].listings = both;
+    const printed = assemble(req, plan, questions).questions[0];
+    expect([printed.listings, printed.markScheme[0].listings]).toEqual([both, both]);
     expect(issues((g) => (g.listings = both.slice(0, 1)))).toMatch(/both C# and Java/);
     expect(issues((g) => (g.markScheme[0].listings = [{ ...both[0], code: "if (a) {" }, both[1]]))).toMatch(/correct the sample code/);
   });
