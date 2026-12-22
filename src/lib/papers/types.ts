@@ -37,6 +37,7 @@ export type Question = {
   parts: QuestionPart[];
   markScheme: MarkPoint[];
   modelAnswer?: string;
+  caseStudyIndex?: number;
 };
 
 export type CaseStudy = {
@@ -95,4 +96,10 @@ export function partTotal(q: Question) {
 
 export function paperTotal(c: PaperContent) {
   return c.questions.reduce((a, q) => a + partTotal(q), 0);
+}
+
+export function caseStudyFor(c: Pick<PaperContent, "caseStudies">, q: Question) {
+  if (q.caseStudyIndex !== undefined) return q.caseStudyIndex;
+  const text = [q.stem ?? "", ...q.parts.map((p) => p.text)].join(" ");
+  return Math.max(0, c.caseStudies.findIndex((cs) => text.includes(cs.title)));
 }

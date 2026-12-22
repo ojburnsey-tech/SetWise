@@ -2,7 +2,6 @@ import "server-only";
 import Anthropic from "@anthropic-ai/sdk";
 import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod";
 import type * as z from "zod/v4";
-import { SYSTEM } from "./prompts";
 
 export function isDemoMode() {
   const key = process.env.ANTHROPIC_API_KEY ?? "";
@@ -26,11 +25,11 @@ const PENCE_PER_USD = 79;
 
 export type Usage = { pence: number };
 
-export async function structured<T extends z.ZodType>(schema: T, prompt: string, maxTokens: number, usage: Usage): Promise<z.infer<T>> {
+export async function structured<T extends z.ZodType>(schema: T, system: string, prompt: string, maxTokens: number, usage: Usage): Promise<z.infer<T>> {
   const res = await anthropic().messages.parse({
     model: model(),
     max_tokens: maxTokens,
-    system: [{ type: "text", text: SYSTEM, cache_control: { type: "ephemeral" } }],
+    system: [{ type: "text", text: system, cache_control: { type: "ephemeral" } }],
     messages: [{ role: "user", content: prompt }],
     output_config: { format: zodOutputFormat(schema) },
   });
