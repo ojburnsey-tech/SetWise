@@ -30,12 +30,14 @@ Read this first on resuming. Each active stage has its own draft pull request ba
 
 ## 2 · Paper quality
 
-- [ ] Plan, write, validate, repair and check the assembled paper before publication.
-- [ ] Recompute every supported calculation in code and reject unverifiable calculations.
-- [ ] Detect wrong totals, levels, missing evidence, repeats and off-topic questions. Report the results for at least 30 faulty papers.
-- [ ] One-command old and new prompt comparison.
-- [ ] Time limits tested and cost estimates by paper type.
-- [ ] Three reviews, phone and desktop, typecheck, lint, tests, production build.
+- [x] Plan, write, validate, repair and check the assembled paper before publication.
+- [x] Recompute every supported calculation in code and reject unverifiable calculations.
+- [x] Detect wrong totals, levels, missing evidence, repeats and off-topic questions. Report the results for at least 30 faulty papers.
+- [x] One-command old and new prompt comparison.
+- [x] Time limits tested and cost estimates by paper type.
+- [x] Three reviews, phone and desktop, typecheck, lint, tests, production build.
+
+[Draft #8](https://github.com/ojburnsey-tech/SetWise/pull/8) · Base `1d18264`, checked `81b67dc`. [Research](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-2-paper-quality/docs/assessment-evidence.md), [prompts](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-2-paper-quality/docs/prompt-preview.md), [pipeline and three reviews](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-2-paper-quality/docs/launch/paper-quality.md), [faults, timings and estimates](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-2-paper-quality/docs/launch/quality-checks.md) and [teacher scoring](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-2-paper-quality/docs/evaluation.md). Typecheck, lint, 166 tests, production build, offline comparison and migration drift passed. All 45 seeded faults caught with zero findings on the control. Verified answers stayed out of printed pupil copies and completed Chromium at 390 × 844 and 1440 × 930. Deadline handling used stubs. Live latency and teacher quality remain unmeasured.
 
 ## 3 · Five subjects · assigned elsewhere
 
@@ -88,3 +90,4 @@ Verify each feature in order with automated tests, keyboard and phone checks, an
 1. Coordinate the separately owned subject rollout and approvals.
 2. Decide separately on a paid writer pilot, live integrations, production releases and any commercial changes. Local tests use synthetic data and simulated services.
 3. Before enabling billing, rehearse checkout and reconciliation in test mode. Use a separate staging team to check email, Google, a sole head’s closure and backup retention.
+4. Coordinate the writer changes in #6 and subject work in #7. Confirm the chosen model, rate card and access before approving the pilot. Ask a local teacher to verify examiner guidance against an authorised report.
