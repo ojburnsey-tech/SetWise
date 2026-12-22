@@ -39,7 +39,9 @@ try {
   await paper.waitFor();
   const first = page.url();
   assert.match(first,/\/papers\/[\w-]+$/);
-  console.log("Mobile overflow in pixels",await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth));
+  const overflow = await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth);
+  console.log("Mobile overflow in pixels",overflow);
+  assert.equal(overflow,0);
   step("edit");
   await button("Fix question 1").click();
   await radio("Edit").click();
@@ -75,6 +77,26 @@ try {
   await page.waitForURL(/saved=department/);
   await page.goto(url+"/library?scope=department");
   await page.locator('a[href="'+new URL(first).pathname+'"]').first().waitFor();
+  step("signed-out and unrelated teacher access");
+  const stranger = await browser.newPage();
+  stranger.setDefaultTimeout(35000);
+  const api = first.replace("/papers/","/api/papers/");
+  for (const path of [api+"/file?what=both",api+"/status",url+"/api/export",url+"/api/search"]) {
+    assert.equal((await stranger.request.get(path)).status(),401);
+  }
+  await stranger.goto(url+"/sign-in");
+  await stranger.waitForLoadState("networkidle");
+  await stranger.locator("#email").fill("other@example.invalid");
+  await stranger.locator('button[type="submit"]').click();
+  await stranger.getByRole("link",{name:/Open the sign-in link/}).click();
+  await stranger.locator("#displayName").fill("Other Teacher");
+  await stranger.getByRole("button",{name:"Continue",exact:true}).click();
+  await stranger.getByRole("button",{name:"Write my paper"}).waitFor();
+  assert.equal((await stranger.request.get(api+"/status")).status(),404);
+  assert.equal((await stranger.request.get(api+"/file?what=both")).status(),404);
+  const hits = await (await stranger.request.get(url+"/api/search")).json();
+  assert.equal(hits.some(hit => hit.href === new URL(first).pathname),false);
+  await stranger.close();
   step("complete");
 } catch (error) {
   console.error("Failure at",stage,error.name,error.stack?.split("\n").filter(s => s.includes("demo-journey.mjs:")).at(-1)?.match(/mjs:\d+/)?.[0]);
