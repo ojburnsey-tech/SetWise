@@ -20,8 +20,15 @@ const A2_TARIFFS: Tariff[] = [
 
 export const CCEA_BUSINESS: ExamProfile = {
   qualification: "CCEA GCE Business Studies",
+  difficulty: {
+    AS: "Use familiar decisions about one business. A developed link from one fact to one operational consequence should usually be possible.",
+    A2: "Connect evidence across the source. Require strategic trade-offs, effects over time and consideration of a constraint or competing stakeholder when judging.",
+  },
+  names: ["Rillavern", "Bannowick", "Keldoran", "Brannivale", "Ternacraig", "Finnoweth", "Moylith", "Lurnevan", "Drumavell", "Clonareve", "Tullinor", "Verrowen"],
+  calculationRules: "For Calculate use table cells in actual units. With inputs a,b use difference a-b, sum a+b, product a*b, ratio a/b, percentage 100*a/b, change 100*(b-a)/a or margin 100*(a-b)/a. For breakEven use fixed costs, selling price and variable cost per unit in order, with an exact whole result. For netPresentValue use initial cost then pairs of cash flow and discount factor. No other formula.",
+  communication: { AS: [18], A2: [15, 20, 25] },
   commandWords: [
-    { word: "State or Identify", use: "1 to 2 marks. Recall only. Use in quizzes, not in mock papers." },
+    { word: "State or Identify", use: "1 to 2 marks. Recall only. Use for quizzes and short retrieval tasks outside full mocks." },
     { word: "Explain", use: "2 to 6 marks. Show what something means or why it happens, then tie it to the business." },
     { word: "Calculate", use: "2 to 6 marks. Every figure needed is in the case study or its table. Ask for working and say how to round." },
     { word: "Analyse", use: "6 to 10 marks. Build chains of cause and effect. State how many points are wanted. Do not ask for a judgement." },

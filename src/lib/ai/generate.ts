@@ -15,7 +15,6 @@ import { demoPlan, demoQuestion, sleep } from "./demo";
 import { applyBands, getProfile, usesLevels } from "./profiles";
 import {
   planPrompt,
-  planTotalPrompt,
   questionPrompt,
   remakePrompt,
   systemPrompt,
@@ -23,10 +22,11 @@ import {
   versionBQuestionPrompt,
   type VersionBOptions,
 } from "./prompts";
-import { planSchema, questionSchema, type GeneratedQuestion, type Plan } from "./schemas";
+import { checked, planIssues, questionIssues, type Original } from "./quality";
+import { partDetails, planSchema, questionSchema, type GeneratedQuestion, type Plan } from "./schemas";
 
 const MAX_TOKENS = 16_000;
-const REPLAN_WITHIN_MS = 90_000;
+
 
 async function setProgress(id: string, stage: StageKey, done = 0, total = 0, message?: string) {
   const current = (await db.select({ p: paper.progress }).from(paper).where(eq(paper.id, id)).limit(1))[0]?.p;
@@ -61,6 +61,8 @@ function toQuestion(subject: string, plan: Plan, index: number, g: GeneratedQues
     const got = g.parts.find((p) => p.label === planned.label) ?? g.parts[i];
     return {
       label: planned.label,
+      topic: partDetails(o, planned).topic,
+      commandWord: partDetails(o, planned).commandWord,
       text: got?.text ?? planned.focus,
       marks: planned.marks,
       answerLines: Math.max(2, Math.round(got?.answerLines ?? planned.marks * 2)),
@@ -72,13 +74,13 @@ function toQuestion(subject: string, plan: Plan, index: number, g: GeneratedQues
       label: planned.label,
       marks: planned.marks,
       guidance: got?.guidance ?? [],
-      levels: usesLevels(planned.marks, planned.focus) ? applyBands(getProfile(subject), planned.marks, got?.levels) : (got?.levels ?? undefined),
+      levels: usesLevels(planned.marks, partDetails(o,planned).commandWord) ? applyBands(getProfile(subject), planned.marks, got?.levels) : (got?.levels ?? undefined),
     };
   });
   return {
     number: o.number,
-    topic: o.topic,
-    commandWord: o.commandWord,
+    topic: parts[0].topic,
+    commandWord: parts.reduce((a,b) => a.marks >= b.marks ? a : b).commandWord,
     stem: g.stem ?? undefined,
     parts,
     markScheme,
@@ -87,41 +89,29 @@ function toQuestion(subject: string, plan: Plan, index: number, g: GeneratedQues
   };
 }
 
-function planTotal(plan: Plan) {
-  return plan.outline.reduce((a, q) => a + q.parts.reduce((b, p) => b + p.marks, 0), 0);
-}
-
-function fixPlanTotals(plan: Plan, target: number) {
-  const sum = planTotal(plan);
-  if (sum === target || plan.outline.length === 0) return false;
-  const last = plan.outline[plan.outline.length - 1].parts.at(-1)!;
-  last.marks = Math.max(1, last.marks + (target - sum));
-  return true;
-}
-
 function caseStudies(plan: Plan): CaseStudy[] {
-  return plan.caseStudies.map((c) => ({ title: c.title, body: c.body, data: c.data ?? undefined }));
+  return plan.caseStudies.map((c) => ({ title: c.title, body: c.body, data: c.data ?? undefined, tables: c.tables }));
 }
 
-async function writePlan(req: PaperRequest, usage: Usage, extra = "", seed = 0) {
+async function writePlan(req: PaperRequest, usage: Usage, budget: { repairs: number }, original?: Original) {
   if (isDemoMode()) {
     await sleep(1400);
-    return demoPlan(req, seed);
+    return demoPlan(req, original ? 7 : 0);
   }
   const system = systemPrompt(req.subject);
-  const prompt = planPrompt(req) + (extra ? `\n\n${extra}` : "");
-  const started = Date.now();
-  const plan = await structured(planSchema, system, prompt, MAX_TOKENS, usage);
-  if (planTotal(plan) === req.marks || Date.now() - started > REPLAN_WITHIN_MS) return plan;
-  return structured(planSchema, system, `${prompt}\n\n${planTotalPrompt(plan, req.marks)}`, MAX_TOKENS, usage);
+  const prompt = planPrompt(req) + (original ? "\n" + versionBPlanPrompt(original.options, original.content) : "");
+  return checked<Plan>(suffix => structured(planSchema, system, prompt + suffix, MAX_TOKENS, usage), p => planIssues(req,p,original), budget);
 }
 
-async function writeQuestion(req: PaperRequest, plan: Plan, i: number, usage: Usage, extra = "") {
+async function writeQuestion(req: PaperRequest, plan: Plan, i: number, usage: Usage, extra: string, budget: { repairs: number }, avoid: string[]) {
   if (isDemoMode()) {
     await sleep(700 + (i % 3) * 300);
     return demoQuestion(plan, i, req.includeModelAnswers);
   }
-  return structured(questionSchema, systemPrompt(req.subject), questionPrompt(req, plan, i) + (extra ? `\n\n${extra}` : ""), MAX_TOKENS, usage);
+  const prompt = questionPrompt(req, plan, i) + "\n" + extra;
+  const value = await checked(suffix => structured(questionSchema, systemPrompt(req.subject), prompt + suffix, MAX_TOKENS, usage), q => questionIssues(req,plan,i,q,avoid), budget);
+  avoid.push(...value.parts.map(p => p.text));
+  return value;
 }
 
 export async function runGeneration(paperId: string, opts: { versionB?: VersionBOptions } = {}) {
@@ -134,10 +124,10 @@ export async function runGeneration(paperId: string, opts: { versionB?: VersionB
     await sleep(500);
     await setProgress(paperId, "planning");
     const versionA = opts.versionB && row.parentId ? (await db.select({ c: paper.content }).from(paper).where(eq(paper.id, row.parentId)).limit(1))[0]?.c : null;
-    const planExtra = opts.versionB && versionA ? versionBPlanPrompt(opts.versionB, versionA) : "";
+    const budget = { repairs: 1 };
+    const avoid = versionA?.questions.flatMap(q => q.parts.map(p => p.text)) ?? [];
     const questionExtra = (i: number) => (opts.versionB && versionA ? versionBQuestionPrompt(opts.versionB, versionA, i) : "");
-    const plan = await writePlan(req, usage, planExtra, opts.versionB ? 7 : 0);
-    const fixed = fixPlanTotals(plan, req.marks);
+    const plan = await writePlan(req, usage, budget, opts.versionB && versionA ? { content: versionA, options: opts.versionB } : undefined);
     const n = plan.outline.length;
     await setProgress(paperId, "writing", 0, n);
     let done = 0;
@@ -145,12 +135,7 @@ export async function runGeneration(paperId: string, opts: { versionB?: VersionB
       plan.outline.map((_, i) => i),
       3,
       async (i) => {
-        let g: GeneratedQuestion;
-        try {
-          g = await writeQuestion(req, plan, i, usage, questionExtra(i));
-        } catch {
-          g = await writeQuestion(req, plan, i, usage, questionExtra(i));
-        }
+        const g = await writeQuestion(req, plan, i, usage, questionExtra(i), budget, avoid);
         done++;
         await setProgress(paperId, "writing", done, n);
         return g;
@@ -159,7 +144,7 @@ export async function runGeneration(paperId: string, opts: { versionB?: VersionB
     await setProgress(paperId, "marking", n, n);
     const questions = generated.map((g, i) => toQuestion(req.subject, plan, i, g));
     await sleep(400);
-    await setProgress(paperId, "checking", 0, 0, fixed ? "Adjusted one part so the marks add up" : undefined);
+    await setProgress(paperId, "checking", 0, 0);
     const total = questions.reduce((a, q) => a + partTotal(q), 0);
     const unit = getUnit(req.subject, req.unit);
     const content: PaperContent = {
@@ -229,13 +214,13 @@ export async function remakeQuestion(paperId: string, number: number, way: strin
   const plan: Plan = {
     title: content.title,
     instructions: content.instructions,
-    caseStudies: content.caseStudies.map((c) => ({ title: c.title, body: c.body, data: c.data ?? null })),
+    caseStudies: content.caseStudies.map((c) => ({ title: c.title, body: c.body, data: c.data ?? null, tables: c.tables })),
     outline: content.questions.map((x) => ({
       number: x.number,
       topic: x.topic,
       commandWord: x.commandWord,
       caseStudyIndex: caseStudyFor(content, x),
-      parts: x.parts.map((p) => ({ label: p.label, marks: p.marks, focus: p.text })),
+      parts: x.parts.map((p) => ({ label: p.label, marks: p.marks, focus: p.text, topic: p.topic ?? x.topic, commandWord: p.commandWord })),
     })),
   };
   const current = q.parts.map((p) => `${p.label} ${p.text} [${p.marks}]`).join("\n");
@@ -251,7 +236,7 @@ export async function remakeQuestion(paperId: string, number: number, way: strin
     };
     g = demoQuestion(plan, idx, Boolean(q.modelAnswer), twists[way] ?? twists.same);
   } else {
-    g = await structured(questionSchema, systemPrompt(row.request.subject), questionPrompt(row.request, plan, idx) + "\n\n" + remakePrompt(way, current), MAX_TOKENS, usage);
+    g = await writeQuestion(row.request, plan, idx, usage, remakePrompt(way,current), { repairs: 1 }, content.questions.flatMap(x => x.parts.map(p => p.text)));
   }
   const next = toQuestion(row.request.subject, plan, idx, g);
   const questions = [...content.questions];
