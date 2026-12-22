@@ -11,7 +11,7 @@ import { CreateForm } from "./create-form";
 export const metadata: Metadata = { title: "Create a paper" };
 export const maxDuration = 300;
 
-export default async function NewPaper({ searchParams }: { searchParams: Promise<{ class?: string; welcome?: string }> }) {
+export default async function NewPaper({ searchParams }: { searchParams: Promise<{ class?: string; welcome?: string; unit?: string; topic?: string }> }) {
   const { user, profile, dept } = await requireTeacher();
   const sp = await searchParams;
   const [classes, templates, usage] = await Promise.all([listClasses(user.id), listTemplates(user.id), getUsage(user.id, dept?.org.id)]);
@@ -32,6 +32,8 @@ export default async function NewPaper({ searchParams }: { searchParams: Promise
           subjects={subjectsLite()}
           mine={profile.subjects}
           initialClass={sp.class}
+          suggestedUnit={sp.unit}
+          suggestedTopic={sp.topic}
           defaultSubjectLevel={preferred}
           welcome={welcome}
           remaining={usage.remaining}

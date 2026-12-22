@@ -39,12 +39,12 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
       <div className="grid gap-4 lg:grid-cols-[1fr_380px]">
         <Panel>
           <div className="mb-2 flex items-center justify-between">
-            <h2 className="m-0 text-[19px] font-[650]">Topics covered</h2>
+            <h2 className="m-0 text-[19px] font-[650]">Topics taught</h2>
             <span className="text-sm font-semibold">
               {c.topicsCovered.length} of {total}
             </span>
           </div>
-          <Meter value={c.topicsCovered.length} max={total} label="Topics covered" />
+          <Meter value={c.topicsCovered.length} max={total} label="Topics taught" />
           <div className="mt-5 grid gap-5 sm:grid-cols-2">
             {units.map((u) => (
               <details key={u.code} open={units.length <= 4 || u.topics.some((t) => c.topicsCovered.includes(t))}>
@@ -62,7 +62,8 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
         </Panel>
         <div className="flex flex-col gap-4">
           <Panel>
-            <h2 className="m-0 mb-1 text-[19px] font-[650]">Papers for this class</h2>
+            <h2 className="m-0 mb-2 text-[19px] font-[650]">Papers for this class</h2>
+            <ButtonLink href={"/classes/" + c.id + "/coverage"} variant="outline" className="mb-3">Topic coverage</ButtonLink>
             {papers.length ? (
               <ul className="m-0 list-none p-0">
                 {papers.map((p) => (

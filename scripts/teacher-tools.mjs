@@ -158,6 +158,30 @@ try {
     target.searchParams.set("v","obsolete");
     assert.equal((await page.request.get(target.href)).status(),409);
   }
+  step("coverage");
+  await page.goto(url + "/classes/new");
+  await page.locator("#name").fill("Class coverage");
+  await keyboard(button("Add class"));
+  await heading("Class coverage").waitFor();
+  const classUrl = page.url();
+  await keyboard(link("Topic coverage"));
+  await heading("Topic coverage for Class coverage").waitFor();
+  await page.getByText(/^0 of \d+ topics in 0 papers$/).waitFor();
+  const suggestion = page.getByRole("link", { name: /^Use / }).first();
+  const topic = new URL(await suggestion.getAttribute("href"),url).searchParams.get("topic");
+  await keyboard(suggestion);
+  await button("Write my paper").waitFor();
+  assert.equal(await page.getByRole("checkbox", { name: topic, exact: true }).isChecked(), true);
+  await keyboard(page.getByRole("radio", { name: "Quiz", exact: true }), "Space");
+  await keyboard(button("Write my paper"));
+  await article.waitFor();
+  const classPaper = page.url();
+  await page.goto(classUrl + "/coverage");
+  await page.getByText(/^1 of \d+ topics in 1 paper$/).waitFor();
+  await capture("coverage");
+  await keyboard(page.getByRole("link", { name: /^Open .* for / }).first());
+  await article.waitFor();
+  assert.equal(page.url(),classPaper);
   step("complete");
 } catch (error) {
   console.error("Failure at", stage, error.name, error.actual, error.expected, error.stack?.split("\n").find(line => line.includes("teacher-tools.mjs:"))?.match(/mjs:\d+/)?.[0]);

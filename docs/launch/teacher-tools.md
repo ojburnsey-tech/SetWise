@@ -26,3 +26,12 @@ Choose **Pupil copies** in Paper tools or **Adapt a pupil copy** in Download. Co
 - [Six copy tests](../../tests/studio-copies.test.ts) exercise the eight option combinations, protected vocabulary, conditions and amounts, redaction and individual PDF and Word exports. The wording tool substitutes a small set of phrases. It leaves direct wording alone and reports the number of changes. A teacher should judge whether the change suits the class.
 - Chromium keyboard checks at both widths selected all three controls and downloaded enlarged Word and PDF files. Both showed the planning prompts. Answers stayed out even with a request for both documents. A stale preview returned 409. Extracted text and Word XML confirmed the ten marks and two prompts. Word body text was 16 pt. The page preview shortens the answer space on screen.
 - Recommend all three adaptations on **Free**, also available in Pro and School. They use no writer credits. Physical print, pupils’ reading needs and individual access arrangements still need teacher review.
+
+## 4 · Class coverage
+
+Open **Classes → a class → Topic coverage**. See each unit’s topics, how many papers included them, how many marks were set and a link to the most recent paper by creation date. Start a new paper with a suggested topic and class already selected. Check the class has covered that topic first.
+
+- [Coverage tests](../../tests/studio-coverage.test.ts) count each ready paper once per topic, using the class owner’s papers and the marks on the saved question parts. Older questions can use the whole question’s topic. Parts without a matching topic or valid mark value are counted separately. Drafts, failures, other classes and ticks in the teaching list do not change coverage.
+- Suggestions put missing topics first, then the least recently set. A generated paper cannot show whether pupils sat it or what they learnt. No pupil results are collected.
+- Chromium at both widths showed one topic on a ten-mark paper. A keyboard user followed the date to the original and opened the next suggested topic. This view is for planning on screen. The linked paper has the usual downloads.
+- Recommend **Pro** and School. No new data store or writer call is needed.
