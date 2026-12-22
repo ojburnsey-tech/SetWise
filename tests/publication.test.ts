@@ -27,3 +27,24 @@ it("rejects repeated inputs, scaled currency and a non-numeric column", () => {
   cs.tables![0].rows[0][1] = "1,2,3";
   expect(recompute(cs, calc)).toBeNaN();
 });
+
+describe("recalculates from the printed table rather than a supplied answer", () => {
+  it.each([
+    ["difference", ["200", "265"], 0, -65],
+    ["sum", ["1,234.25", "0.75"], 2, 1235],
+    ["product", ["1.005", "1"], 2, 1.01],
+    ["ratio", ["-1", "8"], 2, -0.13],
+    ["percentage", ["18", "60"], 1, 30],
+    ["change", ["1,500", "900"], 1, -40],
+    ["margin", ["2544", "1580"], 1, 37.9],
+    ["breakEven", ["1800", "12", "6"], 0, 300],
+    ["netPresentValue", ["2000", "1100", "0.9", "1200", "0.8"], 0, -50],
+    ["netPresentValue", ["2000", "1100", "1.2"], 0, NaN],
+    ["ratio", ["6", "0"], 2, NaN],
+    ["breakEven", ["100", "8", "2"], 0, NaN],
+  ] as const)("%s from %s", (formula, values, decimals, expected) => {
+    const source = { title: "Case", body: ["Details"], tables: [{ caption: "Inputs", columns: ["Item", "Value"], rows: values.map((v, i) => ["Entry " + i, v]) }] };
+    const cells = values.map((_, row) => ({ row, table: 0, column: 1 }));
+    expect(recompute(source, { formula, decimals, cells, answer: 9999, unit: "units" })).toBe(expected);
+  });
+});
