@@ -1,6 +1,7 @@
 import { definition, unitDefinition } from "@/lib/curriculum/catalogue";
 import { KIND_LABEL, type PaperRequest } from "@/lib/papers/types";
 import { partDetails, type GeneratedQuestion, type Plan } from "../schemas";
+import type { Original } from "../quality";
 import { bandsFor, maxTariff, needsCheck, usesBands } from "./marking";
 
 const PROSE = ["Explain", "Describe", "Discuss", "Write", "Analyse", "Evaluate", "Scríobh"];
@@ -20,7 +21,7 @@ function split(marks: number, max: number) {
   return questions;
 }
 
-export function generalDemoPlan(req: PaperRequest): Plan {
+export function generalDemoPlan(req: PaperRequest, original?: Original): Plan {
   const subject = definition(req.subject);
   const unit = unitDefinition(req.subject, req.unit);
   if (!subject || !unit) throw new Error(`No exam profile for ${req.subject} ${req.unit}`);
@@ -29,12 +30,15 @@ export function generalDemoPlan(req: PaperRequest): Plan {
   const prose = PROSE.filter((word) => subject.commands.includes(word));
   const words = prose.length ? prose : subject.commands.filter((word) => !needsCheck(word));
   const sources = mock ? unit.sources[0] : Math.min(unit.sources[0], 1);
+  const replace = original?.options.newBusiness && !original.content.caseStudies.some((c) => c.title.includes("second sample"));
+  const kept = original && !original.options.newBusiness && original.content.caseStudies.some((c) => c.title.includes("second sample"));
+  const label = replace || kept ? "second sample source" : "sample source";
   let n = 0;
   return {
     title: `${req.topics.slice(0, 2).join(" and ")} ${KIND_LABEL[req.kind].toLowerCase()}`,
     instructions: ["Answer all questions.", "Write your answers in the spaces provided.", "The marks for each part are shown in brackets."],
     caseStudies: Array.from({ length: sources }, (_, i) => ({
-      title: `Source ${"ABCDEFGH"[i]}: sample source`,
+      title: `Source ${"ABCDEFGH"[i]}: ${label}`,
       body: ["This is sample text shown because the paper writer is running in demo mode. A live paper prints an original source here, written for this paper."],
       tables: [],
     })),
@@ -51,11 +55,17 @@ export function generalDemoPlan(req: PaperRequest): Plan {
   };
 }
 
-export function generalDemoQuestion(req: PaperRequest, plan: Plan, index: number): GeneratedQuestion {
+export function generalDemoQuestion(req: PaperRequest, plan: Plan, index: number, avoid: string[] = []): GeneratedQuestion {
   const subject = definition(req.subject);
   if (!subject) throw new Error(`No exam profile for ${req.subject}`);
   const q = plan.outline[index];
-  const parts = q.parts.map((p) => ({ ...partDetails(q, p), text: `${partDetails(q, p).commandWord}: sample question ${q.number}${p.label} on ${partDetails(q, p).topic}.` }));
+  const parts = q.parts.map((p) => {
+    const details = partDetails(q, p);
+    const wording = (n: number) => `${details.commandWord}: sample question ${q.number}${p.label} on ${details.topic}${n > 1 ? `, version ${n}` : ""}.`;
+    let version = 1;
+    while (avoid.includes(wording(version))) version++;
+    return { ...details, text: wording(version) };
+  });
   return {
     stem: null,
     tables: [],

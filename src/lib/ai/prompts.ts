@@ -147,12 +147,12 @@ Keep labels and marks exact. Use only supplied figures and facts. Give a shared 
 ${req.includeModelAnswers ? "Give a top-band pupil modelAnswer within the time available. Begin with (a) even for one part. Use each part label exactly once in sequence. Follow the calculation format above. Develop consequences and justify judgements with evidence on both sides." : "Return null for modelAnswer."}`;
 }
 
-export function remakePrompt(way: string, current: string) {
+export function remakePrompt(way: string, current: string, general = false) {
   const ways: Record<string, string> = {
     same: "Keep the topic, command words and marks. Test the same skill through a new question, not a rewording.",
-    easier: "Make it easier at the same marks: a narrower, more familiar idea, clearer signposting to the relevant part of any source, and fewer steps in any calculation. Keep each command word.",
-    harder: "Make it harder at the same marks: less signposting, evidence that must be combined from different places, or a less familiar angle. Keep each command word suited to its marks.",
-    different: "Ask about a different aspect of the topic, using different evidence from the same source if there is one, at the same marks.",
+    easier: `Make it easier at the same marks: a narrower, more familiar idea, clearer signposting to the relevant part of ${general ? "any source" : "the case study"}, and fewer steps in any calculation. Keep each command word.`,
+    harder: `Make it harder at the same marks: less signposting, evidence that must be combined from different ${general ? "places" : "parts of the case study"}, or a less familiar angle. Keep each command word suited to its marks.`,
+    different: `Ask about a different aspect of the topic, using different evidence from the same ${general ? "source if there is one" : "case study"}, at the same marks.`,
   };
   return `<replace>
 ${data(current)}
