@@ -15,6 +15,13 @@
       "when": 1797890385174,
       "tag": "0001_rate_limit",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797932403746,
+      "tag": "0002_recovery",
+      "breakpoints": true
     }
   ]
 }

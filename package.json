@@ -7,7 +7,6 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "pretypecheck": "npm run db:generate -- --name recovery && node scripts/migration-preview.mjs",
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
     "evaluate": "tsx --require ./scripts/allow-server-only.ts scripts/evaluate.ts",
