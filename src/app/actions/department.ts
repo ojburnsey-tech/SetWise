@@ -1,13 +1,13 @@
 "use server";
 
-import { and, eq } from "drizzle-orm";
+import { and, eq, gt } from "drizzle-orm";
 import { revalidatePath } from "next/cache";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import * as z from "zod/v4";
 import { auth } from "@/lib/auth";
 import { db } from "@/lib/db";
-import { creditRequest, departmentSettings, paper } from "@/lib/db/app-schema";
+import { creditRequest, departmentSettings } from "@/lib/db/app-schema";
 import { invitation, member } from "@/lib/db/auth-schema";
 import { seatsFor, seatsMessage } from "@/lib/seats";
 import { isDepartmentAdmin, requireTeacher, requireUser } from "@/lib/session";
@@ -46,7 +46,7 @@ export async function inviteTeacher(_: FormState, form: FormData): Promise<FormS
     const open = await db
       .select({ email: invitation.email })
       .from(invitation)
-      .where(and(eq(invitation.organizationId, dept.org.id), eq(invitation.status, "pending")));
+      .where(and(eq(invitation.organizationId, dept.org.id), eq(invitation.status, "pending"),gt(invitation.expiresAt,new Date())));
     const reinvites = new Set(open.map((o) => o.email.toLowerCase()));
     const needed = emails.filter((e) => !reinvites.has(e)).length;
     if (needed > seats.free) return { error: seatsMessage(seats) };
@@ -66,7 +66,10 @@ export async function inviteTeacher(_: FormState, form: FormData): Promise<FormS
 }
 
 export async function cancelInvite(invitationId: string) {
-  await requireTeacher();
+  const {user,dept} = await requireTeacher();
+  if (!dept || !await isDepartmentAdmin(user.id,dept.org.id)) return;
+  const [invite] = await db.select().from(invitation).where(and(eq(invitation.organizationId,dept.org.id),eq(invitation.id,invitationId)));
+  if (!invite) return;
   await auth.api.cancelInvitation({ body: { invitationId }, headers: await headers() });
   revalidatePath("/department");
 }
@@ -81,7 +84,7 @@ export async function removeTeacher(memberId: string) {
 export async function makeAdmin(memberId: string) {
   const { user, dept } = await requireTeacher();
   if (!dept || !(await isDepartmentAdmin(user.id, dept.org.id))) return;
-  await db.update(member).set({ role: "admin" }).where(and(eq(member.id, memberId), eq(member.organizationId, dept.org.id)));
+  await db.update(member).set({ role: "admin" }).where(and(eq(member.id, memberId), eq(member.organizationId, dept.org.id), eq(member.role,"member")));
   revalidatePath("/department");
 }
 
@@ -96,17 +99,19 @@ export async function leaveDepartment() {
 export async function acceptInvite(invitationId: string) {
   const s = await requireUser();
   const inv = (await db.select().from(invitation).where(eq(invitation.id, invitationId)).limit(1))[0];
-  if (!inv) redirect("/dashboard");
+  if (!inv || inv.status !== "pending" || inv.expiresAt <= new Date() || inv.email.toLowerCase() !== s.user.email.toLowerCase()) redirect("/dashboard");
   const seats = await seatsFor(inv.organizationId);
   if (seats && seats.members >= seats.seats) redirect(`/invite/${invitationId}`);
   await auth.api.acceptInvitation({ body: { invitationId }, headers: await headers() });
-  await db.update(paper).set({ organizationId: inv.organizationId }).where(eq(paper.userId, s.user.id));
   redirect("/dashboard");
 }
 
 export async function setMemberLimit(userId: string, delta: number) {
   const { user, dept } = await requireTeacher();
   if (!dept || !(await isDepartmentAdmin(user.id, dept.org.id))) return;
+  if (!Number.isSafeInteger(delta) || Math.abs(delta)>1200 || typeof userId !== "string") return;
+  const [target] = await db.select().from(member).where(and(eq(member.organizationId,dept.org.id),eq(member.userId,userId)));
+  if (!target) return;
   const s = (await db.select().from(departmentSettings).where(eq(departmentSettings.organizationId, dept.org.id)).limit(1))[0];
   const pool = s?.creditsPerTerm ?? 1200;
   const limits = { ...(s?.memberLimits ?? {}) };
@@ -118,7 +123,8 @@ export async function setMemberLimit(userId: string, delta: number) {
 export async function requestCredits(_: FormState, form: FormData): Promise<FormState> {
   const { user, dept } = await requireTeacher();
   if (!dept) return { error: "You're not in a department." };
-  const amount = Math.max(10, Math.min(500, Number(form.get("amount") ?? 50)));
+  const amount = Number(form.get("amount") ?? 50);
+  if (!Number.isSafeInteger(amount) || amount < 10 || amount > 500) return {error:"Request between 10 and 500 credits."};
   await db.insert(creditRequest).values({ organizationId: dept.org.id, userId: user.id, amount, reason: String(form.get("reason") ?? "").slice(0, 300) || null });
   revalidatePath("/department/credits");
   return { ok: true };
@@ -127,9 +133,10 @@ export async function requestCredits(_: FormState, form: FormData): Promise<Form
 export async function answerRequest(id: string, approve: boolean) {
   const { user, dept } = await requireTeacher();
   if (!dept || !(await isDepartmentAdmin(user.id, dept.org.id))) return;
-  const r = (await db.select().from(creditRequest).where(and(eq(creditRequest.id, id), eq(creditRequest.organizationId, dept.org.id))).limit(1))[0];
-  if (!r || r.status !== "open") return;
-  await db.update(creditRequest).set({ status: approve ? "approved" : "declined" }).where(eq(creditRequest.id, id));
+  if (typeof approve !== "boolean") return;
+  const [r] = await db.update(creditRequest).set({status:approve?"approved":"declined"})
+    .where(and(eq(creditRequest.status,"open"),eq(creditRequest.id,id),eq(creditRequest.organizationId,dept.org.id))).returning();
+  if (!r) return;
   if (approve) await setMemberLimit(r.userId, r.amount);
   revalidatePath("/department/credits");
 }

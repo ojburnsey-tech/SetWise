@@ -187,6 +187,7 @@ export async function restoreVersion(id: string, versionId: string) {
 export async function editPart(id: string, number: number, label: string, text: string) {
   const { row } = await ownPaper(id);
   if (!row.content) return;
+  if (typeof text !== "string" || !Number.isSafeInteger(number) || typeof label !== "string") return;
   const clean = text.trim().slice(0, 2000);
   if (!clean) return;
   await db.transaction(async tx => {
@@ -204,6 +205,7 @@ export async function editPart(id: string, number: number, label: string, text: 
 
 export async function renamePaper(id: string, title: string) {
   await ownPaper(id);
+  if (typeof title !== "string") return;
   const t = title.trim().slice(0, 120);
   if (!t) return;
   await db.update(paper).set({ title: t }).where(eq(paper.id, id));
@@ -243,12 +245,12 @@ export async function makeVersionB(id: string, form: FormData) {
 }
 
 export async function setSharing(id: string, form: FormData) {
-  await ownPaper(id);
-  const shared = form.get("shared") === "on";
+  const {dept} = await ownPaper(id);
+  const shared = Boolean(dept) && form.get("shared") === "on";
   const hide = form.get("hideMarkScheme") === "on";
   await db
     .update(paper)
-    .set({ sharedWithDepartment: shared, hideMarkSchemeUntil: hide ? new Date(Date.now() + 1000 * 60 * 60 * 24 * 14) : null })
+    .set({ ...(shared ? {organizationId:dept!.org.id} : {}),sharedWithDepartment: shared, hideMarkSchemeUntil: hide ? new Date(Date.now() + 1000 * 60 * 60 * 24 * 14) : null })
     .where(eq(paper.id, id));
   revalidatePath(`/papers/${id}`);
   redirect(`/papers/${id}/share?saved=department`);
