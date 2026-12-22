@@ -144,3 +144,23 @@ it("ties a stakeholder example to two differing interests in the supplied case",
   expect(answer).toMatch(/consult/i);
   expect(answer).not.toMatch(/improving stakeholder objectives/i);
 });
+
+it("can replace a standalone question using the unit’s own choices", async () => {
+  const { CATALOGUE } = await import("@/lib/curriculum/catalogue");
+  const { samplePlan, sampleQuestion } = await import("@/lib/ai/checked-samples");
+  const { assemble } = await import("@/lib/ai/assembly");
+  const { possibleChanges } = await import("@/lib/studio/change");
+  const subject = CATALOGUE.find(s => s.units[0].sources[0] === 0)!;
+  const unit = subject.units[0];
+  const request = { ...req, subject: subject.id, level: unit.level, unit: unit.code, topics: Object.keys(unit.topics), marks: 24 };
+  const plan = samplePlan(request);
+  const content = assemble(request, plan, plan.outline.map((_,i) => sampleQuestion(request, plan, i, [])));
+  const [created] = await db.insert(paper).values({ ...source, request, content }).returning();
+  const { tariffs, topics } = possibleChanges(request);
+  const { marks, command } = tariffs[0];
+  await changeQuestion(teacher, null, { ...choice(), id: created.id, version: digest(created.content), marks, topic: topics[1] });
+  const [row] = await db.select().from(paper).where(eq(paper.id, created.id));
+  expect(row.content?.questions[0]).toMatchObject({ commandWord: command, topic: topics[1], caseStudyIndex: -1 });
+  expect(row.request.marks).toBe(12 + marks);
+  expect(row.content?.questions[1]).toEqual(content.questions[1]);
+});

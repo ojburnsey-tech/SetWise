@@ -35,3 +35,11 @@ Open **Classes → a class → Topic coverage**. See each unit’s topics, how m
 - Suggestions put missing topics first, then the least recently set. A generated paper cannot show whether pupils sat it or what they learnt. No pupil results are collected.
 - Chromium at both widths showed one topic on a ten-mark paper. A keyboard user followed the date to the original and opened the next suggested topic. This view is for planning on screen. The linked paper has the usual downloads.
 - Recommend **Pro** and School. No new data store or writer call is needed.
+
+### Integration with the new subject list
+
+After the first four tools passed, #8 and #7 landed on main. At `3a06116` a clean install failed type checking at `generate.ts:333`. The merged writer contained two versions of the same code. The [writer checks](../../tests/writer-integration.test.ts) also reproduced the rejection of papers with no shared sources. The repair uses one assembly path and preserves both the subject-specific marking checks and the final paper check. The offline prompt comparison was regenerated to reflect the changes to three replacement prompts on main. No curriculum, subject profiles or historical prompts changed here.
+
+[Catalogue checks](../../tests/studio-catalogue.test.ts) exercise every unit’s available commands and saved questions. The tools keep question tables, code and any earlier source needed for later questions. Worked solutions stay out of adapted copies. The new subjects’ demo wording is illustrative only. These tests check structure and access, not subject quality or readiness for classroom use. Approval remains a separate decision for each subject.
+
+The updated Business starter has four marks in the first question and six in the second. The keyboard journey reads the selected marks from the question and checks the new total and the swap back to ten. The example under section 2 describes the earlier run.

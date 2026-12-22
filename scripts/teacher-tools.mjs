@@ -57,6 +57,8 @@ async function signIn(email, name) {
   await keyboard(page.locator('button[type="submit"]'));
   await keyboard(page.getByRole("link", { name: /Open the sign-in link/ }));
   await page.locator("#displayName").fill(name);
+  await page.getByRole("searchbox", { name: "Search subjects" }).fill("business a2");
+  await keyboard(page.getByRole("checkbox", { name: /Business Studies/ }), "Space");
   await keyboard(button("Continue"));
   await button("Write my paper").waitFor();
 }

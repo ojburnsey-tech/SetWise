@@ -4,6 +4,7 @@ import { and, eq, inArray, isNull } from "drizzle-orm";
 import * as z from "zod/v4";
 import { db, type DB } from "@/lib/db";
 import { bankQuestion, operation, paper, paperVersion, schoolClass } from "@/lib/db/app-schema";
+import { definition } from "@/lib/curriculum/catalogue";
 import { getSubject, getUnit } from "@/lib/curriculum";
 import { caseStudyFor, paperTotal, type PaperContent, type PaperRequest, type Question } from "@/lib/papers/types";
 import type { Snapshot } from "./types";
@@ -52,10 +53,12 @@ export function snapshotOf(row: Pick<typeof paper.$inferSelect, "request" | "con
   const { request, content } = row;
   const question = content?.questions.find(q => q.number === number);
   if (!content || !question) throw new StudioError("That question is unavailable. Refresh the paper.");
-  const source = content.caseStudies[caseStudyFor(content, question)];
-  if (!source && content.caseStudies.length) throw new StudioError("Check the source attached to this question.");
+  const index = caseStudyFor(content, question);
+  const source = content.caseStudies[index];
+  if (!source && index !== -1) throw new StudioError("Check the source attached to this question.");
   const { subject, level, board, unit } = request;
-  const item = { subject, level, board, unit, unitLabel: content.unitLabel, source, question, demo: row.demo };
+  const earlier = definition(subject) && index > 0 ? content.caseStudies.slice(0,index) : undefined;
+  const item = { subject, level, board, unit, unitLabel: content.unitLabel, source, earlier, question, demo: row.demo };
   checkQuestion(item);
   return item;
 }
@@ -70,14 +73,14 @@ export function compile(items: Snapshot[], title: string, minutes: number) {
       throw new StudioError("Choose questions from the same unit.");
     }
     checkQuestion(item);
-    const { source, question } = item;
+    const { question } = item;
     for (const p of question.parts) {
       const key = p.text.toLowerCase().replace(/[^\p{L}\d]/gu, "");
       if (used.has(key)) throw new StudioError("Two questions ask the same thing. Choose a different one.");
       used.add(key);
     }
-    let caseStudyIndex: number | undefined;
-    if (source) {
+    let caseStudyIndex = -1;
+    for (const source of item.source ? [...(item.earlier ?? []), item.source] : []) {
       const index = caseStudies.findIndex(cs => cs.title.toLowerCase() === source.title.toLowerCase());
       if (index >= 0 && digest(caseStudies[index]) !== digest(source)) throw new StudioError("Two different sources have the same name. Choose just one of them.");
       caseStudyIndex = index >= 0 ? index : caseStudies.push(source) - 1;

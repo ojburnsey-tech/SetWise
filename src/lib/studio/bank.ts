@@ -54,9 +54,9 @@ export async function changeTags(userId: string, id: string, raw: string) {
 export async function bankList(userId: string): Promise<BankItem[]> {
   const rows = await db.select().from(bankQuestion).where(eq(bankQuestion.userId, userId)).orderBy(desc(bankQuestion.createdAt), bankQuestion.id);
   return rows.map(({ id, tags, snapshot }) => {
-    const { question: q, source, ...unit } = snapshot;
+    const { question: q, source, earlier, ...unit } = snapshot;
     return { ...unit, id, tags, number: q.number, texts: [q.stem, ...q.parts.map(p => p.label + " " + p.text)].filter((s): s is string => Boolean(s)),
-      topics: questionTopics(q), marks: partTotal(q), context: source?.title ?? "" };
+      topics: questionTopics(q), marks: partTotal(q), context: [...(earlier ?? []), source].map(s => s?.title).filter(Boolean).join(", ") };
   });
 }
 

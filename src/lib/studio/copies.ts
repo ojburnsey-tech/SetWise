@@ -16,6 +16,7 @@ export function pupilPaper(content: PaperContent): PaperContent {
     instructions: content.instructions, caseStudies: content.caseStudies,
     questions: content.questions.map(q => ({
       number: q.number, topic: q.topic, commandWord: q.commandWord, stem: q.stem, caseStudyIndex: q.caseStudyIndex, markScheme: [],
+      tables: q.tables, listings: q.listings,
       parts: q.parts.map(({ label, marks, text, answerLines, topic, commandWord }) => ({ label, marks, text, answerLines, topic, commandWord })),
     })),
   };
@@ -46,13 +47,13 @@ export function simplify(text: string, protectedTerms: string[]) {
   return result.replace(/\uE000(\d+)\uE001/g, (_, i) => safe[Number(i)]);
 }
 
-function promptFor(part: QuestionPart) {
+function promptFor(part: QuestionPart, hasSource: boolean) {
   const command = (part.commandWord ?? part.text.match(/\b(?:state|identify|calculate|explain|analyse|evaluate)\b/i)?.[0] ?? "").toLowerCase();
   switch (command) {
     case "identify":
     case "state": return "Check how many separate points you need.";
     case "calculate": return "Check the units. Choose the figures, show each step and check your final rounding.";
-    case "explain": return "Start with a point. Use a detail from the case to explain why it matters.";
+    case "explain": return hasSource ? "Start with a point. Use a detail from the case to explain why it matters." : "Start with a point. Give a reason and explain how it supports your answer.";
     case "analyse": return "For each point, connect the evidence to a cause and then to a consequence.";
     case "evaluate": return "Consider both sides. Then weigh the evidence and justify your final judgement.";
     default: return "Underline the task. Plan a point and the information that supports it.";
@@ -73,7 +74,7 @@ export function adaptPaper(input: PaperContent, settings: CopySettings) {
   for (const q of content.questions) {
     if (q.stem) q.stem = edit(q.stem);
     for (const part of q.parts) {
-      const prompt = promptFor(part);
+      const prompt = promptFor(part, q.caseStudyIndex !== -1 && content.caseStudies.length > 0);
       part.text = edit(part.text);
       if (settings.scaffold) {
         part.text += " Plan your answer. " + prompt;

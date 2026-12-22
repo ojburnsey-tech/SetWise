@@ -4,10 +4,11 @@ export type Snapshot = Pick<PaperRequest, "board" | "level" | "unit" | "subject"
   unitLabel: string;
   question: Question;
   source?: CaseStudy;
+  earlier?: CaseStudy[];
   demo: boolean;
 };
 
-export type BankItem = Omit<Snapshot, "question" | "source"> & {
+export type BankItem = Omit<Snapshot, "question" | "source" | "earlier"> & {
   id: string;
   tags: string[];
   number: number;

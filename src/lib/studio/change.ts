@@ -3,6 +3,11 @@ import { and, eq } from "drizzle-orm";
 import * as z from "zod/v4";
 import { db, type DB } from "@/lib/db";
 import { creditEvent, operation, paper, paperVersion } from "@/lib/db/app-schema";
+import { toQuestion } from "@/lib/ai/assembly";
+import { sampleQuestion } from "@/lib/ai/checked-samples";
+import { maxTariff, needsCheck } from "@/lib/ai/general/marking";
+import { generalQuestionSchema } from "@/lib/ai/general/schemas";
+import { definition, unitDefinition } from "@/lib/curriculum/catalogue";
 import { remakeQuestion } from "@/lib/ai/generate";
 import { writerUsage } from "@/lib/ai/budget";
 import { isDemoMode, structured } from "@/lib/ai/claude";
@@ -33,6 +38,21 @@ export function requestForContent(req: PaperRequest, content: PaperContent) {
 
 export function possibleChanges(req: PaperRequest) {
   const { topics } = checkUnit(req);
+  const subject = definition(req.subject);
+  if (subject) {
+    const max = maxTariff(subject, req.unit);
+    const choices = unitDefinition(req.subject, req.unit)?.blueprint.flat() ?? [];
+    const marks = [...new Set(choices.length ? choices : [2, 4, ...Object.keys(subject.bands).map(Number)])]
+      .filter(n => n > 0 && n <= max && n <= 120).sort((a,b) => a-b);
+    const commands = subject.commands.filter(c => !needsCheck(c));
+    const tariffs = marks.map(m => {
+      const preferred = m <= 2 ? ["State","Identify","Give","Name","Describe"] :
+        m <= 5 ? ["Explain","Describe","Write"] : ["Analyse","Discuss","Evaluate","Explain","Write"];
+      const command = preferred.find(c => commands.includes(c)) ?? commands[0];
+      return { marks: m, command };
+    });
+    return { topics, tariffs };
+  }
   const tariffs = getUnitProfile(req).tariffs.filter(t => ["Explain", "Analyse"].includes(t.command));
   return { topics, tariffs: tariffs.map(({ command, marks }) => ({ command, marks })) };
 }
@@ -144,13 +164,15 @@ export async function changeQuestion(userId: string, organizationId: string | nu
   const original = snapshotOf(row, data.number);
   const word = tariffs.find(t => t.marks === data.marks)?.command;
   const marks = paperTotal(row.content) - partTotal(original.question) + data.marks;
-  if (!word || !topics.includes(data.topic) || marks > 120 || !original.source) throw new StudioError("Check this unit, source and the new mark total.");
+  const general = definition(row.request.subject);
+  if (!word || !topics.includes(data.topic) || marks > 120 || (!general && !original.source)) throw new StudioError("Check this unit, source and the new mark total.");
   const req = { ...row.request, marks, topics: [data.topic], includeModelAnswers: Boolean(original.question.modelAnswer) };
+  const caseStudies = original.source ? [...(original.earlier ?? []), original.source] : [];
   const plan: Plan = {
-    title: "Replacement", instructions: [], caseStudies: [original.source],
-    outline: [{ number: data.number, caseStudyIndex: 0, parts: [{
+    title: "Replacement", instructions: [], caseStudies,
+    outline: [{ number: data.number, caseStudyIndex: caseStudies.length - 1, parts: [{
       label: "(a)", topic: data.topic, marks: data.marks, commandWord: word,
-      focus: "Test " + data.topic + " with a fresh application to a specific detail in this source.",
+      focus: "Test " + data.topic + (original.source ? " with a fresh application to a specific detail in this source." : " using a new self-contained task."),
     }] }],
   };
   const avoid = row.content.questions.flatMap(q => q.parts.map(p => p.text));
@@ -159,18 +181,14 @@ export async function changeQuestion(userId: string, organizationId: string | nu
     const usage = writerUsage(charge.chargeId);
     const demo = isDemoMode();
     const prompt = questionPrompt(req, plan, 0);
-    const result = await checked(
-      suffix => demo ? Promise.resolve(sample(plan, req, data, word)) : structured(questionSchema, systemPrompt(req.subject), prompt + suffix, 16000, usage),
+    const schema = general ? generalQuestionSchema : questionSchema;
+    const result = await checked<GeneratedQuestion>(
+      suffix => demo
+        ? Promise.resolve(general ? sampleQuestion(req, plan, 0, avoid) : sample(plan, req, data, word))
+        : structured(schema, systemPrompt(req.subject), prompt + suffix, 16000, usage),
       g => questionIssues(req, plan, 0, g, avoid), { repairs: 1 },
     );
-    const item: Snapshot = {
-      ...original, demo, question: {
-        number: data.number, topic: data.topic, commandWord: word, stem: result.stem ?? undefined,
-        parts: result.parts.map(p => ({ ...p, commandWord: word, topic: data.topic })),
-        markScheme: result.markScheme.map(m => ({ label: m.label, marks: m.marks, guidance: m.guidance, levels: m.levels ?? undefined })),
-        modelAnswer: result.modelAnswer ?? undefined,
-      },
-    };
+    const item: Snapshot = { ...original, demo, question: toQuestion(req.subject, plan, 0, result) };
     return await db.transaction(async tx => {
       const latest = await current(tx, userId, data);
       const [held] = await tx.update(creditEvent).set({ pending: false }).where(and(
