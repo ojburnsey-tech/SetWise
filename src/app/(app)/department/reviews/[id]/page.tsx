@@ -37,6 +37,8 @@ export default async function ReviewPaper({ params,searchParams }: { params:Prom
         {data.canDownload && <>
           <a className={buttonClass()} href={file + "&format=pdf"} download>Paper PDF</a>
           <a className={buttonClass("outline")} href={file + "&format=docx"} download>Paper Word</a>
+          <a className={buttonClass("outline")} href={file + "&format=pdf&what=marking"} download>Marking pack PDF</a>
+          <a className={buttonClass("outline")} href={file + "&format=docx&what=marking"} download>Marking pack Word</a>
           {!hidden && <>
             <a className={buttonClass("outline")} href={file + "&format=pdf&what=markscheme"} download>Answers PDF</a>
             <a className={buttonClass("outline")} href={file + "&format=docx&what=markscheme"} download>Answers Word</a>

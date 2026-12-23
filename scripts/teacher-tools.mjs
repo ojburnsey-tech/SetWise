@@ -236,7 +236,7 @@ try {
   await capture("approved");
   step("approved files");
   let opened;
-  for (const label of ["Paper PDF","Paper Word","Answers PDF","Answers Word"]) {
+  for (const label of ["Paper PDF","Paper Word","Marking pack PDF","Marking pack Word","Answers PDF","Answers Word"]) {
     const target = new URL(await link(label).getAttribute("href"),url);
     const response = await page.request.get(target.href);
     assert.equal(response.status(),200);
@@ -255,6 +255,39 @@ try {
   await page.getByText("Withdrawn. The paper is private again.").waitFor();
   assert.equal((await manager.request.get(opened)).status(),404);
   await manager.close();
+  step("marking");
+  await page.goto(first + "/tools");
+  await keyboard(link("Marking pack"));
+  await heading("Marking pack").waitFor();
+  await link("Whole pack PDF").waitFor();
+  assert.equal(await page.locator(".marking-pack :is(input,textarea,[contenteditable])").count(),0);
+  assert.equal(await page.locator("main :is(input,textarea,[contenteditable]):visible").count(),0);
+  await page.reload();
+  await heading("Marking pack").waitFor();
+  assert.equal(await page.locator("main input,main textarea,main [contenteditable]").count(),0);
+  assert.match(await page.locator("main").innerText(),/10 marks/);
+  assert.doesNotMatch(await page.locator("main").innerText(),/Mark scheme|Model answer/);
+  await link("Whole pack PDF").focus();
+  await page.keyboard.press("Tab");
+  assert.ok(await link("Whole pack Word").evaluate(node => document.activeElement === node));
+  await capture("marking");
+  const printed = await page.pdf({ preferCSSPageSize:true, format:"A4" });
+  if (SETWISE_EVIDENCE_DIR) await writeFile(SETWISE_EVIDENCE_DIR + "/marking-browser.pdf", printed);
+  assert.equal(printed.toString("latin1").match(/\/Type \/Page\b/g)?.length,2);
+  for (const name of ["Whole pack", "Mark sheet", "Feedback sheet"]) {
+    for (const format of ["PDF", "Word"]) {
+      const download = page.waitForEvent("download");
+      const linkName = name + " " + format;
+      const target = new URL(await link(linkName).getAttribute("href"),url);
+      await keyboard(link(linkName));
+      const doc = await download;
+      const suffix = format === "PDF" ? ".pdf" : ".docx";
+      assert.ok(doc.suggestedFilename().endsWith(suffix));
+      if (SETWISE_EVIDENCE_DIR) await doc.saveAs(SETWISE_EVIDENCE_DIR + "/marking-" + name.split(" ")[0] + suffix);
+      target.searchParams.set("v","old");
+      assert.equal((await page.request.get(target.href)).status(),409);
+    }
+  }
   step("complete");
 } catch (error) {
   console.error("Failure at", stage, error.name, error.actual, error.expected, error.stack?.split("\n").find(line => line.includes("teacher-tools.mjs:"))?.match(/mjs:\d+/)?.[0]);

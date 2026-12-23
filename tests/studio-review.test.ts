@@ -192,6 +192,7 @@ it("enforces approval, revision, answer holds and withdrawal at the file endpoin
   session.current.mockResolvedValue({ user:{ id:peer.userId } });
   session.department.mockResolvedValue({ org:{ id:org } });
   expect((await fetchFile("paper")).status).toBe(404);
+  expect((await fetchFile("marking")).status).toBe(404);
   await reviewAction(head,decision());
   expect((await fetchFile("paper","stale")).status).toBe(409);
   const answers = await fetchFile("markscheme");
@@ -202,11 +203,16 @@ it("enforces approval, revision, answer holds and withdrawal at the file endpoin
   expect(await xml(answers)).toContain("Private solution");
   await db.update(paper).set({ hideMarkSchemeUntil:new Date(Date.now()+86400000) }).where(eq(paper.id,paperId));
   expect((await fetchFile("markscheme")).status).toBe(404);
+  const blank = await xml(await fetchFile("marking"));
+  expect(blank).toContain("Feedback sheet");
+  expect(blank).not.toMatch(/Private|turnover|Ballyrowan/);
   expect(await xml(await fetchFile("both"))).not.toMatch(/Private solution|Private earlier wording/);
   await db.update(paper).set({ title:"Private" }).where(eq(paper.id,paperId));
   expect((await fetchFile("paper")).status).toBe(404);
+  expect((await fetchFile("marking")).status).toBe(404);
   await withdrawReview(author,paperId,reviewId);
   expect((await fetchFile("paper")).status).toBe(404);
+  expect((await fetchFile("marking")).status).toBe(404);
 },30000);
 
 it("exports the teacher’s own bank, decisions and comments without a colleague’s notes", async () => {
@@ -232,3 +238,32 @@ it("counts the current term's anonymous receipt from a teacher who left", async 
   await db.insert(operation).values({ key:token(),state:"closed-pool",units:4,externalId:org,expiresAt:currentTerm().end });
   expect((await departmentFolders(head)).usage!.credits).toBe(before+4);
 });
+
+it("checks ownership, version and paper status for a blank pack even with the link", async () => {
+  const { GET: download } = await import("@/app/api/papers/[id]/marking/route");
+  const { digest } = await import("@/lib/studio/papers");
+  const [item] = await db.select().from(paper).where(eq(paper.id, paperId));
+  const key = digest([item.title, item.content, item.variant]);
+  const request = (v = key, part = "marks") => download(new Request("http://localhost/api/papers/" + paperId + "/marking?format=docx&what=both&v=" + v + "&part=" + part), {
+    params: Promise.resolve({ id: paperId }),
+  });
+  session.current.mockResolvedValue(null);
+  expect((await request()).status).toBe(401);
+  session.current.mockResolvedValue({ user: { id: peer.userId } });
+  session.department.mockResolvedValue({ org: { id: org } });
+  await expect(request()).rejects.toThrow(/404/);
+  session.current.mockResolvedValue({ user: { id: author.userId } });
+  expect((await request("wrong")).status).toBe(409);
+  expect((await request(key,"answers")).status).toBe(400);
+  const data = await request();
+  expect(data.status).toBe(200);
+  expect(data.headers.get("cache-control")).toContain("no-store");
+  const { strFromU8, unzipSync } = await import("fflate");
+  const xml = strFromU8(unzipSync(new Uint8Array(await data.arrayBuffer()))["word/document.xml"]);
+  expect(xml).toContain("Mark sheet");
+  expect(xml).not.toMatch(/Private|Feedback sheet|turnover|Ballyrowan/);
+  await db.update(paper).set({ title: "Updated paper" }).where(eq(paper.id, paperId));
+  expect((await request()).status).toBe(409);
+  await db.update(paper).set({ status: "failed" }).where(eq(paper.id, paperId));
+  expect((await request()).status).toBe(404);
+}, 30000);

@@ -3,6 +3,7 @@ import { assemble } from "@/lib/ai/assembly";
 import { samplePlan, sampleQuestion } from "@/lib/ai/checked-samples";
 import { CATALOGUE } from "@/lib/curriculum/catalogue";
 import type { PaperRequest } from "@/lib/papers/types";
+import { markingPack } from "@/lib/studio/marking";
 import { adaptPaper } from "@/lib/studio/copies";
 
 vi.hoisted(async () => { (await import("./studio-db")).isolatedDatabase(); });
@@ -32,6 +33,8 @@ it("gives replacements and an intact saved copy for each unit", () => {
       const paper = compile(items, "Revisit", 30);
       expect(paper.content.questions).toEqual(row.content.questions);
       expect(paper.content.totalMarks).toBe(24);
+      const pack = markingPack(paper.content);
+      expect(pack.columns.reduce((sum,c) => sum + c.marks,0)).toBe(24);
     }
   }
 });
