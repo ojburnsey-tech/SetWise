@@ -7,7 +7,7 @@ import { redirect } from "next/navigation";
 import * as z from "zod/v4";
 import { db } from "@/lib/db";
 import { profile, template } from "@/lib/db/app-schema";
-import { FONTS } from "@/lib/templates";
+import { FONTS, builtInTemplate } from "@/lib/templates";
 import { requireTeacher } from "@/lib/session";
 import type { FormState } from "./profile";
 
@@ -35,7 +35,7 @@ export async function saveTemplate(_: FormState, form: FormData): Promise<FormSt
 export async function setDefaultTemplate(id: string) {
   const { user } = await requireTeacher();
   checkAction([id]);
-  if (id !== "minimal") {
+  if (!builtInTemplate(id)) {
     const own = await db.select({ id: template.id }).from(template).where(and(eq(template.id, id), eq(template.userId, user.id))).limit(1);
     if (!own.length) return;
   }

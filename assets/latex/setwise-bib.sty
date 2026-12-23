@@ -1,0 +1,90 @@
+\ProvidesPackage{setwise-bib}
+\SWfontfamily\Saira{Saira-Regular}{Saira-Bold}
+\SWfontfamily\Black{Saira-Black}{Saira-Black}
+\definecolor{ink}{HTML}{121212}
+\definecolor{lime}{HTML}{CBE600}
+\definecolor{lane}{HTML}{D9DBD0}
+\definecolor{grey}{HTML}{5A5D52}
+\definecolor{line}{HTML}{8C8F84}
+\definecolor{wash}{HTML}{F1F2EA}
+\renewcommand\SWcliplength{66}
+\newcommand\Num{28bp}
+\newcommand\Marks{\SWdim{36}}
+\geometry{left=38bp,right=38bp,top=38bp,bottom=58bp,nohead,nofoot}
+\renewcommand\SWtext{\Saira\color{ink}\SWfs{11}{1.4}}
+\SWbackground{%
+  \node[anchor=base west,inner sep=0,text=grey,font=\SWfx{9}{1}] at (38,813) {\SWrunning};
+  \node[anchor=base east,inner sep=0,font=\SWfx{11}{1}\bfseries] at (557.3,813) {\arabic{page}};
+  \SWendmark{\node[anchor=base west,inner sep=0,font=\SWfx{9}{1}\bfseries] at (38,800) {End of questions};}}
+
+\newcommand\Pins[4]{\foreach \px/\py in {#3/#3,{#1-#3}/#3,#3/{#2-#3},{#1-#3}/{#2-#3}} {\draw[fill=white,line width=.8bp] (\px,\py) circle (#4bp);}}
+\newcommand\Centred[1]{{\centering#1\par}}
+\newcommand\Racebib{%
+  \SWset0{431bp}{\Black\Centred{\SWfit{\SWtitle}{22:37,44:28,80:21}{17}{1.08}{1}\SWtitle}}%
+  \SWset2{431bp}{\color{white}\Centred{\SWfx{14}{1.25}\bfseries\SWsubject}\Centred{\SWfx{10.4}{1.3}\SWunit}\ifx\SWschool\@empty\else\Centred{\SWfx{10.4}{1.3}\bfseries\color{lime}\SWschool}\fi}%
+  \edef\Top{\strip@pt\dimexpr.99626\dimexpr\ht0+\dp0+28bp\relax\relax}\edef\Base{\strip@pt\dimexpr.99626\dimexpr\ht2+\dp2+24bp\relax\relax}\edef\High{\fpeval{\Top+176+\Base}}%
+  \hbox{\begin{tikzpicture}[x=1bp,y=-1bp]\useasboundingbox (0,0) rectangle (519.28,\High);
+    \begin{scope}\clip[rounded corners=15bp] (1.2,1.2) rectangle (518.08,{\High-1.2});
+      \fill[lime] (0,0) rectangle (519.28,\Top);\fill[ink] (0,{\High-\Base}) rectangle (519.28,\High);\end{scope}
+    \draw[line width=2.4bp,rounded corners=15bp] (1.2,1.2) rectangle (518.08,{\High-1.2});
+    \node[inner sep=0] at (259.64,{\Top/2}) {\box0};\node[inner sep=0] at (259.64,{\High-\Base/2}) {\box2};
+    \node[anchor=base,inner sep=0] at (259.64,{\Top+150}) {\Black\SWfx{176}{1}\SWtotal\hskip18bp\Saira\SWfx{23}{1.1}\vtop{\vskip-60bp\hbox{\bfseries\strut\SWmarkword{\SWtotal}}\hbox{\strut in \SWminutes\ minutes}}};
+    \ifx\SWcrestfile\@empty\else\node[anchor=north east,inner sep=0] at (479,{\Top+14}) {\SWcrest{44bp}};\fi
+    \Pins{519.28}{\High}{20}{6}\end{tikzpicture}}\nointerlineskip}
+\renewcommand\SWinstruction[1]{{\SWfs{11}{1.4}#1\par}}
+\newcommand\Pupilfield[2]{\begin{tikzpicture}[x=1bp,y=-1bp]\useasboundingbox (0,0) rectangle (#1,40);\draw[line width=1.2bp,rounded corners=6bp] (.6,.6) rectangle ({#1-.6},39.4);\node[anchor=north west,inner sep=0,font=\SWfx{9.4}{1.2}\bfseries] at (9,6) {#2};\end{tikzpicture}}
+\newcommand\SWpaperhead{\Racebib\vskip22bp\hbox to\textwidth{\Pupilfield{270}{Name}\hfil\Pupilfield{114}{Class}\hfil\Pupilfield{114}{Date}}\nointerlineskip\vskip14bp\SWinstructions\vskip26bp}
+\newcommand\SWschemehead{%
+  \SWset0{447bp}{{\SWfx{11.4}{1.25}\bfseries\SWsubjectline\par}\vskip1bp{\Black\SWfit{\SWtitle}{30:29,60:22}{17}{1.2}{1}\SWtitle\par}\vskip5bp{\SWfx{10.4}{1.3}\SWunit\par\bfseries\SWtotal\ \SWmarkword{\SWtotal} in \SWminutes\ minutes\par}}%
+  \edef\High{\strip@pt\dimexpr.99626\dimexpr\ht0+\dp0+30bp\relax\relax}%
+  \hbox{\begin{tikzpicture}[x=1bp,y=-1bp]\useasboundingbox (0,0) rectangle (519.28,\High);
+    \draw[fill=lime,line width=2bp,rounded corners=11bp] (1,1) rectangle (518.28,{\High-1});\node[anchor=west,inner sep=0] at (36,{\High/2}) {\box0};\Pins{519.28}{\High}{14}{4.5}\end{tikzpicture}}\nointerlineskip\vskip20bp}
+
+\newcommand\SWsourcebegin[1]{\SWneed{110bp}{\Black\SWfs{18}{1.15}#1\par}\nobreak\vskip6bp}
+\newcommand\SWsourceend{\vskip14bp}
+\newcommand\passage[1]{#1\par\vskip6bp}
+
+\newcommand\Minibib{\begin{tikzpicture}[x=1bp,y=-1bp]\useasboundingbox (0,0) rectangle (62,46);
+  \draw[fill=lime,line width=1.6bp,rounded corners=6.5bp] (.8,.8) rectangle (61.2,45.2);\Pins{62}{46}{7}{2.5}
+  \node[anchor=base,inner sep=0,font=\Black\SWfx{29}{1}] at (31,33) {\theSWquestion};\end{tikzpicture}}
+\newcommand\SWquestionbegin{\global\SWpendingtrue}
+\renewcommand\SWhead{\edef\Sofar{\directlua{tex.sprint(setwise.before(\theSWquestion))}}\edef\Own{\SWquestionmarks}\edef\Whole{\SWtotal}\ifnum\Whole=0 \def\Whole{1}\fi
+  \SWset0{444bp}{\SWset2{\dimexpr444bp-\SWdim{66}\relax}{\Black\SWfs{15.4}{1.15}\strut\SWtopic}%
+    \hbox to\hsize{\begingroup\SWfs{15.4}{1.15}\SWfirstline2\endgroup\hfil\SWfs{11}{1.3}\bfseries\Own\ \SWmarkword{\Own}}\nointerlineskip\vskip3bp
+    \hbox{\rlap{\color{lane}\vrule height7bp width444bp}\rlap{\color{line}\vrule height7bp width\fpeval{444*\Sofar/\Whole}bp}\hskip\fpeval{444*\Sofar/\Whole}bp\color{ink}\vrule height7bp width\fpeval{444*\Own/\Whole}bp}\nointerlineskip\vskip2bp
+    {\SWfx{8.8}{1.3}\color{grey}Takes you to \fpeval{\Sofar+\Own} of \Whole\ marks\par}}%
+  \hbox{\vtop{\hrule height0bp\hbox{\Minibib}}\hskip13bp\vtop{\hrule height0bp\box0}}\nobreak\nointerlineskip\vskip10bp}
+\newcommand\SWquestionend{\vskip12bp}
+\newcommand\SWstemwidth{\textwidth}
+\newcommand\SWpartwidth{\dimexpr\textwidth-\Num-\Marks\relax}
+\newcommand\SWstem{\SWopenhead{140bp}\SWrow{0bp}{60bp}{}{0bp}{}\vskip7bp}
+\renewcommand\SWlinecolor{line}
+\renewcommand\SWlineweight{.8bp}
+\renewcommand\SWlineheight{\SWdim{24.5}}
+\renewcommand\SWlinewidth{\dimexpr\textwidth-\Num\relax}
+\newcommand\SWpart{\SWopenhead{56bp+\SWheldlines{\SWpartlines}+\SWdim{20}}\SWrow{0bp}{\SWheldlines{\SWpartlines}+6bp}{\SWfs{13}{1.18}\bfseries\SWpartlabel}{\Num}{\Black\SWfs{14}{1.1}\SWpartmarks}\SWlines{\SWpartlines}{\Num}\vskip16bp}
+\newcommand\SWchoice[2]{\vskip4bp\hbox to\hsize{\hbox to33bp{\tikz[x=1bp,y=1bp,baseline=4.5bp]\draw[line width=1.3bp,rounded corners=3.4bp] (.65,.65) rectangle (23.35,16.35);\hfil}\hbox to\SWdim{18}{\strut\bfseries#1\hfil}\vtop{\SWsetwidth{\dimexpr\hsize-33bp-\SWdim{18}\relax}\SWragged\strut#2\par}\hfil}}
+
+\newcommand\SWtablecaption[1]{\vskip8bp{\SWfs{11}{1.3}\bfseries#1\par}\nobreak\vskip5bp}
+\SetTblrInner[datatable]{rows={font=\SWfs{10.4}{1.2}},row{1}={bg=lime,font=\SWfs{9.6}{1.2}\bfseries},colsep=7bp,rowsep=4.6bp,hline{3-Z}={ink,.8bp}}
+\newcommand\SWcodetitle[1]{\vskip8bp{\SWfs{11}{1.3}\bfseries#1\par}\nobreak\vskip4bp}
+\renewcommand\SWcodesize{8.4}
+\renewcommand\SWcodenumber{\color{grey}}
+\renewcommand\SWcoderow[2]{\hbox to\hsize{\setbox0=\hbox{#2}\rlap{\color{wash}\vrule height\dimexpr\ht0+.2bp\relax depth\dimexpr\dp0+.2bp\relax width\hsize}\box0\hfil}}
+\renewcommand\SWcodeend{\vskip8bp}
+
+\newcommand\Small{\SWfs{10.4}{1.35}}
+\newcommand\SWanswer[1]{\ifnum\value{SWpart}=1 \SWneed{140bp}\global\SWpendingfalse\SWhead\fi
+  \SWtextrow{0bp}{60bp}{\SWfs{13}{1.08}\bfseries\SWpartlabel}{\Num}{\SWpartwidth}{\Black\SWfs{14}{1}\SWpartmarks}{\Small\bfseries}{#1}\nobreak\vskip5bp}
+\renewcommand\SWanswerend{\vskip12bp}
+\newcommand\SWcredit[2]{\SWtextrow{0bp}{0bp}{}{\Num}{\dimexpr\textwidth-\Num-30bp\relax}{\Small\bfseries#1}{\Small}{#2}\vskip2.5bp}
+\newcommand\SWguide[1]{\SWcredit{}{#1}}
+\newcommand\SWdeny[1]{\SWcredit{}{\bfseries#1}}
+\newcommand\SWlevel[3]{\SWset\SWbox{\dimexpr\textwidth-\Num-\SWdim{52}-10bp\relax}{\Small\strut{\bfseries#1.} #3}\SWmeasure\SWneed{\SWheight+12bp}\SWruled{ink}{.8bp}{\Num}{\textwidth-\Num}\nobreak\vskip5bp
+  \hbox{\hskip\Num\Small\rlap{\smash{\tikz[x=1bp,y=1bp,baseline=3.6bp]\fill[lime,rounded corners=4bp] (0,0) rectangle (\fpeval{52*\SWk},\fpeval{14*\SWk});}}\hbox to\SWdim{52}{\hss\bfseries\strut#2\hss}\hskip10bp\SWfirstline\SWbox}\nointerlineskip\vskip5bp}
+\renewcommand\SWlooseindent{\Num}
+\renewcommand\SWloosewidth{\dimexpr\textwidth-\Num\relax}
+\newcommand\SWmodelwidth{\dimexpr\textwidth-\Num-30bp\relax}
+\newcommand\SWmodel{\SWmeasure\ifdim\SWheight>.8\textheight\SWneed{80bp}\hbox{\hskip\Num\Small\bfseries\strut Model answer}\nobreak\vskip3bp\SWemit{\Num}\else
+  \SWneed{\SWheight+44bp}\setbox0=\vbox{\hbox{\Small\bfseries\strut Model answer}\vskip3bp\box\SWbox}\edef\High{\strip@pt\dimexpr.99626\dimexpr\ht0+\dp0+22bp\relax\relax}%
+  \hbox{\hskip\Num\begin{tikzpicture}[x=1bp,y=-1bp]\useasboundingbox (0,0) rectangle (491.28,\High);\draw[line width=1.6bp,rounded corners=8bp] (.8,.8) rectangle (490.48,{\High-.8});\node[anchor=west,inner sep=0] at (15,{\High/2}) {\box0};\end{tikzpicture}}\fi\nointerlineskip\vskip18bp}

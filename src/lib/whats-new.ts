@@ -1,4 +1,5 @@
 export const NEWS = [
+  { date: "2026-12-23", title: "Fifteen new templates", body: "Each one changes the whole page, in PDF and Word, from the formal Chambers to a paint chart, a race number and an airmail envelope. See them all in Templates." },
   { date: "2026-12-22", title: "GCSE, AS and A2 subjects", body: "Setwise now writes papers for CCEA subjects across GCSE and A level, including Software Systems Development. Pick yours in Settings." },
   { date: "2026-12-19", title: "Setwise is open", body: "Make CCEA Business class tests, revision booklets and mock papers with full mark schemes, then post them to Google Classroom." },
   { date: "2026-12-19", title: "Minimal template and your own templates", body: "Pick fonts and colours once and every paper uses them, including a dyslexia-friendly font." },

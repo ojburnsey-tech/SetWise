@@ -19,6 +19,8 @@ import {
 import type { DataTable, Listing, PaperContent, Question } from "@/lib/papers/types";
 import { NOT_OFFICIAL, codeLines, listingTitle, partTotal, printTables } from "@/lib/papers/types";
 import { fontDocx, type TemplateStyle } from "@/lib/templates";
+import { designContext } from "@/lib/designs/context";
+import { renderDesignDocx } from "@/lib/designs/word";
 import type { Branding } from "./pdf";
 
 const RIGHT = 9026;
@@ -45,6 +47,7 @@ function crestImage(dataUrl: string) {
 }
 
 export async function renderDocx(o: Opts) {
+  if (o.style.design) return renderDesignDocx(o.style.design, designContext(o), o.what);
   const size = o.enlarged ? 32 : 22;
   const bodyFont = fontDocx(o.style.bodyFont);
   const headFont = fontDocx(o.style.headingFont);

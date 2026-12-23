@@ -1,0 +1,96 @@
+\ProvidesPackage{setwise-phrasebook}
+\SWfontfamily\Rubik{Rubik-Regular}{Rubik-Bold}
+\definecolor{ink}{HTML}{2A1A14}
+\definecolor{orange}{HTML}{C73E14}
+\definecolor{peach}{HTML}{FDE8DD}
+\definecolor{line}{HTML}{C9A190}
+\newcommand\Ask{352bp}
+\newcommand\Between{24bp}
+\geometry{landscape,left=30bp,right=30bp,top=28bp,bottom=42bp,nohead,nofoot}
+\renewcommand\SWtext{\Rubik\color{ink}\SWfs{10.8}{1.42}}
+\SWbackground{%
+  \node[anchor=base west,inner sep=0,font=\SWfx{8.6}{1}] at (30,575) {\SWrunning};
+  \node[anchor=base east,inner sep=0,text=orange,font=\SWfx{8.6}{1}\bfseries] at (811.9,575) {\arabic{page} / \SWpages};
+  \SWendmark{\node[anchor=base west,inner sep=0,font=\SWfx{8.6}{1}] at (421,575) {End of questions};}}
+
+\newcommand\Speech[5]{%
+  \edef\High{\strip@pt\dimexpr.99626\dimexpr#2\relax\relax}\edef\Wide{\strip@pt\dimexpr.99626\dimexpr#1\relax\relax}%
+  \hbox{\begin{tikzpicture}[x=1bp,y=-1bp]\useasboundingbox (0,0) rectangle (\Wide,\High);#3
+    \node[anchor=west,inner sep=0] at (#4,\High/2) {\box#5};\end{tikzpicture}}}
+\newcommand\Banner{%
+  \edef\Leftwide{\ifSWscheme545.9\else396\fi}\edef\Rightwide{\ifSWscheme212\else361.9\fi}%
+  \SWset0{\dimexpr\Leftwide bp-40bp\relax}{\color{white}\vskip17bp{\SWfx{11}{1.3}\SWsubjectline\par}\vskip3bp{\SWfit{\SWtitle}{24:33,46:27,80:21}{17}{1.1}{1}\bfseries\SWtitle\par}\vskip6bp{\SWfx{10}{1.35}\SWunit\par}\vskip17bp}%
+  \SWset2{\dimexpr\Rightwide bp-36bp\relax}{\ifSWscheme\else\vskip12bp\Pupilfield{Name}\Pupilfield{Class}\Pupilfield{Date}\vskip8bp\fi
+    \hbox to\hsize{\SWfx{12.4}{1.3}\bfseries\color{orange}\strut\SWtotal\ marks, \SWminutes\ minutes\hfil\ifSWscheme\else\SWcrest{28bp}\fi}\ifSWscheme\else\ifx\SWschool\@empty\else{\SWfx{9.6}{1.3}\SWschool\par}\fi\vskip9bp\fi}%
+  \dimen@=\dimexpr\ht0+\dp0\relax\dimen@ii=\dimexpr\ht2+\dp2\relax\ifdim\dimen@<\dimen@ii\dimen@=\dimen@ii\fi\skip@=\dimen@
+  \hbox to\textwidth{\Speech{\Leftwide bp}{\skip@}{\fill[orange,rounded corners=18bp] (0,0) rectangle (\Wide,\High);\fill[orange] (34,\High-1)--(56,\High-1)--(37,\High+12)--cycle;}{20}{0}\hfil
+    \Speech{\Rightwide bp}{\skip@}{\draw[orange,line width=1.6bp,rounded corners=18bp] (.8,.8) rectangle (\Wide-.8,\High-.8);\fill[white] (\ifSWscheme28\else210\fi,\High-3) rectangle +(22,3.4);\draw[orange,line width=1.5bp] (\ifSWscheme28\else210\fi,\High-.8)--++(3,13)--++(19,-13);}{18}{2}}\nointerlineskip\vskip26bp}
+\newcommand\Pupilfield[1]{\hbox to\hsize{\vrule height20bp depth5bp width0bp\SWfx{10}{1.2}\hbox to42bp{\bfseries#1\hfil}\leaders\hrule height1bp\hfill}\nointerlineskip}
+\newcommand\SWpaperhead{\Banner\SWinstructions\vskip16bp}
+\newcommand\SWschemehead{\Banner}
+
+\newcommand\Notesbox{\begin{tikzpicture}[x=1bp,y=-1bp]\useasboundingbox (0,0) rectangle (212,196);
+  \draw[orange,line width=1.4bp,dash pattern=on 3bp off 2.4bp,rounded corners=14bp] (.7,.7) rectangle (211.3,195.3);
+  \node[anchor=west,inner sep=0,font=\SWfx{10}{1.3}\bfseries] at (15,18) {New words and notes};
+  \foreach \n in {1,...,6} {\draw[line,line width=.7bp] (15,{24+25*\n})--(197,{24+25*\n});}\end{tikzpicture}}
+\newcommand\SWsourcebegin[1]{\SWneed{250bp}{\SWfs{16}{1.2}\bfseries\color{orange}#1\par}\nobreak\vskip7bp
+  \hbox to\textwidth{\hfil\vbox to0bp{\hbox{\Notesbox}\vss}}\nointerlineskip\nobreak\global\Notestop=\pagetotal\global\Notespage=\c@page
+  \SWfs{11.4}{1.5}\hsize=545.9bp\linewidth=\hsize\columnwidth=\hsize}
+\newdimen\Notestop
+\newcount\Notespage
+\newcommand\SWsourceend{\penalty10000\vskip12bp\ifnum\Notespage=\c@page\dimen@=\dimexpr210bp-\pagetotal+\Notestop\relax\ifdim\dimen@>0bp\vskip\dimen@\fi\fi}
+\newcommand\passage[1]{#1\par\vskip8bp}
+
+\newcommand\SWquestionbegin{}
+\newcommand\SWquestionend{\vskip6bp}
+\newcommand\SWstemwidth{\dimexpr\textwidth-34bp\relax}
+\newcommand\SWpartwidth{\dimexpr\ifSWwide\textwidth\else\Ask\fi-28bp-\SWdim{34}\relax}
+\newcommand\SWstem{\SWrow{0bp}{90bp}{\SWfx{20}{1.05}\bfseries\color{orange}\theSWquestion}{34bp}{}\vskip12bp}
+\renewcommand\SWlinecolor{line}
+\renewcommand\SWlineweight{.9bp}
+\renewcommand\SWlineheight{\SWdim{24}}
+\newcommand\Bubble[2]{\setbox\SWbox=\vbox{\box\SWbox\nointerlineskip\vskip4bp\hbox{\SWfs{9.6}{1.3}\bfseries\color{orange}\strut\SWpartmarks\ \SWmarkword{\SWpartmarks}}}%
+  \setbox\SWbox=\hbox{\vbox to\dimexpr\ht\SWbox+\dp\SWbox\relax{\hbox to\SWdim{34}{\SWfs{13.5}{1.2}\bfseries\color{orange}\strut\SWnumber\hfil}\vfil}\vbox{\unvbox\SWbox}}%
+  \Speech{#1}{\ht\SWbox+\dp\SWbox+20bp}{\fill[peach,rounded corners=13bp] (0,0) rectangle (\Wide,\High);#2}{13}{\SWbox}}
+\newcommand\Tailright{\fill[peach] (\Wide-1,11)--(\Wide+11,16)--(\Wide-1,28)--cycle;}
+\newcommand\Taildown{\fill[peach] (26,\High-1)--(48,\High-1)--(29,\High+12)--cycle;}
+\newcommand\SWpart{\SWmeasure
+  \ifSWwide
+    \ifdim\SWheight>.6\textheight\SWrow{0bp}{0bp}{\SWfs{13.5}{1.42}\bfseries\color{orange}\SWnumber}{\SWdim{48}}{}\hbox{\hskip\SWdim{48}\SWfs{9.6}{1.3}\bfseries\color{orange}\strut\SWpartmarks\ \SWmarkword{\SWpartmarks}}\vskip8bp
+    \else\SWneed{\SWheight+\SWheldlines{\SWpartlines}+60bp}\hbox{\Bubble{\textwidth}{\Taildown}}\nointerlineskip\nobreak\vskip10bp\fi
+    \SWlines{\SWpartlines}{0bp}%
+  \else
+    \setbox\SWrightbox=\vbox{\renewcommand\SWlinewidth{\dimexpr\textwidth-\Ask-\Between\relax}\ifnum\SWpartlines>0 \SWlines{\SWpartlines}{0bp}\fi}%
+    \setbox\SWleftbox=\hbox{\Bubble{\Ask}{\Tailright}}%
+    \dimen@=\dimexpr\ht\SWleftbox+\dp\SWleftbox\relax\ifdim\dimen@<\ht\SWrightbox\dimen@=\ht\SWrightbox\fi\skip@=\dimen@
+    \SWneed{\skip@}\nointerlineskip\hbox to\textwidth{\vbox to\skip@{\box\SWleftbox\vss}\hfil\vbox to\skip@{\box\SWrightbox\vss}}\nointerlineskip
+  \fi\vskip17bp}
+\newcommand\SWchoice[2]{\vskip6bp\hbox to\hsize{\hbox to\SWdim{27}{\tikz[baseline=(p.base)]\node[circle,draw=orange,fill=white,text=orange,line width=1.4bp,minimum size=\SWdim{16.6},inner sep=0,font=\SWfs{9}{1}\bfseries](p){#1};\hfil}\vtop{\SWsetwidth{\dimexpr\hsize-\SWdim{27}\relax}\SWragged#2\par}\hfil}}
+
+\newcommand\SWtablecaption[1]{\vskip7bp{\SWfs{9.6}{1.2}\bfseries#1\par}\nobreak\vskip4bp}
+\SetTblrInner[datatable]{rows={font=\SWfs{9.8}{1.3}},row{1}={fg=orange,font=\SWfs{9.4}{1.25}\bfseries},colsep=8bp,rowsep=4bp,hlines={line,.7bp},hline{1,Z}={orange,1.4bp},vline{1,Z}={orange,1.4bp}}
+\newcommand\SWcodetitle[1]{\vskip8bp{\SWfs{9.6}{1.2}\bfseries#1\par}\nobreak\vskip3bp}
+\renewcommand\SWcodesize{8.4}
+\renewcommand\SWcodenumber{\color{orange}}
+\renewcommand\SWcoderow[2]{\hbox to\hsize{\setbox0=\hbox{#2}\rlap{\color{peach}\vrule height\dimexpr\ht0+.2bp\relax depth\dimexpr\dp0+.2bp\relax width\hsize}\box0\hfil}}
+\renewcommand\SWcodeend{\vskip8bp}
+
+\newcommand\Small{\SWfs{10}{1.4}}
+\newcommand\Reply{\dimexpr\textwidth-314bp\relax}
+\newbox\Askbox
+\newcommand\SWanswer[1]{\SWloosefalse
+  \global\setbox\Askbox=\hbox{\SWset\SWbox{\dimexpr263bp-\SWdim{34}\relax}{\Small\strut#1}\SWfs{10}{1.4}\Bubble{290bp}{\Tailright}}%
+  \SWopenbox{\Reply}\Small}
+\renewcommand\SWanswerend{\SWclosebox\SWmeasure\dimen@=\dimexpr\ht\Askbox+\dp\Askbox\relax
+  \ifdim\SWheight>.6\textheight\SWneed{\dimen@+20bp}\vbox to0bp{\box\Askbox\vss}\nointerlineskip\nobreak\vskip7bp\SWemit{314bp}\else
+  \ifdim\dimen@<\dimexpr\SWheight+7bp\relax\dimen@=\dimexpr\SWheight+7bp\relax\fi\skip@=\dimen@
+  \SWneed{\skip@}\nointerlineskip\hbox to\textwidth{\vbox to\skip@{\box\Askbox\vss}\hfil\vbox to\skip@{\vskip7bp\box\SWbox\vss}}\nointerlineskip\fi\vskip13bp}
+\newcommand\Point[2]{{\Small\hangindent\SWdim{22}\leavevmode\hbox to\SWdim{22}{\bfseries\color{orange}#1\hfil}#2\par}\vskip3bp}
+\newcommand\SWcredit[2]{\Point{#1}{#2}}
+\newcommand\SWguide[1]{\Point{}{#1}}
+\newcommand\SWdeny[1]{\Point{}{\bfseries#1}}
+\newcommand\SWlevel[3]{{\Small\hangindent\SWdim{98}\leavevmode\hbox to\SWdim{56}{\bfseries#1\hfil}\hbox to\SWdim{42}{\bfseries\color{orange}#2\hfil}#3\par}\vskip5bp}
+\newcommand\SWmodelwidth{\dimexpr\textwidth-32bp\relax}
+\newcommand\SWmodel{\SWmeasure
+  \ifdim\SWheight>.7\textheight\SWneed{80bp}\hbox{\SWfs{10.6}{1.3}\bfseries\color{orange}\strut Model answer, question \theSWquestion}\nobreak\vskip4bp\SWemit{0bp}\else
+  \SWneed{\SWheight+40bp}\hbox{\begin{tikzpicture}\node[draw=orange,line width=1.4bp,rounded corners=13bp,inner xsep=15bp,inner ysep=9bp]{\vbox{\SWsetwidth{\SWmodelwidth}\hbox{\SWfs{10.6}{1.3}\bfseries\color{orange}\strut Model answer, question \theSWquestion}\vskip4bp\box\SWbox}};\end{tikzpicture}}\fi\vskip18bp}

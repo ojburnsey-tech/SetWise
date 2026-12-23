@@ -1,0 +1,87 @@
+\ProvidesPackage{setwise-airmail}
+\SWfontfamily\Bricolage{BricolageGrotesque-Regular}{BricolageGrotesque-Bold}
+\definecolor{ink}{HTML}{16233D}
+\definecolor{blue}{HTML}{1B4C9C}
+\definecolor{red}{HTML}{CF2E37}
+\definecolor{deny}{HTML}{B0232C}
+\definecolor{pale}{HTML}{E9F0F9}
+\definecolor{grey}{HTML}{54617A}
+\definecolor{line}{HTML}{7F9CC4}
+\renewcommand\SWcliplength{66}
+\newcommand\Num{26bp}
+\geometry{left=40bp,right=40bp,top=50bp,bottom=60bp,nohead,nofoot}
+\renewcommand\SWtext{\Bricolage\color{ink}\SWfs{11}{1.42}}
+\newcommand\Edge[2]{\edef\Many{\fpeval{round(#1/38)}}\edef\Pitch{\fpeval{#1/round(#1/38)}}%
+  \foreach \n in {1,...,\Many} {\pgfmathparse{isodd(\n)?"red":"blue"}\edef\Ink{\pgfmathresult}\pgfmathsetmacro\Start{(\n-1)*\Pitch}\pgfmathsetmacro\Stripe{\Pitch*.56}%
+    \ifnum#2=0 \fill[\Ink] (\Start+8.8,0)--({min(#1,\Start+8.8+\Stripe)},0)--(\Start+\Stripe,11)--(\Start,11)--cycle;\else\fill[\Ink] (0,\Start+8.8)--(0,{min(#1,\Start+8.8+\Stripe)})--(11,\Start+\Stripe)--(11,\Start)--cycle;\fi}}
+\SWbackground{\Edge{595.28}{0}
+  \node[anchor=base west,inner sep=0,text=grey,font=\SWfx{9}{1}] at (40,811) {\SWrunning};
+  \node[anchor=base east,inner sep=0,text=blue,font=\SWfx{9}{1}\bfseries] at (555.3,811) {\arabic{page} of \SWpages};
+  \SWendmark{\node[anchor=base west,inner sep=0,text=blue,font=\SWfx{9}{1}\bfseries] at (40,798) {End of questions};}}
+
+\newcommand\Stamp[7]{\begin{scope}\fill[#3] (0,0) rectangle (#1,#2);
+  \edef\Along{\fpeval{round(#1/(#7*3))}}\edef\Down{\fpeval{round(#2/(#7*3))}}%
+  \foreach \n in {0,...,\Along} {\fill[#6] ({\n*#1/\Along},0) circle (#7bp);\fill[#6] ({\n*#1/\Along},#2) circle (#7bp);}
+  \foreach \n in {1,...,\Down} {\fill[#6] (0,{\n*#2/\Down}) circle (#7bp);\fill[#6] (#1,{\n*#2/\Down}) circle (#7bp);}
+  \node[inner sep=0,text=white,font=\SWfx{\fpeval{#2*.42}}{1}\bfseries] at ({#1/2},{#2*.4}) {#4};
+  \node[anchor=base,inner sep=0,text=white,font=\SWfx{\fpeval{max(7.6,#2*.125)}}{1}\bfseries] at ({#1/2},{#2*.85}) {#5};\end{scope}}
+\newcommand\Envelope{%
+  \SWset0{240bp}{\SWifschool{\hbox{\SWcrest{32bp}\ifx\SWcrestfile\@empty\else\hskip8bp\fi\SWfx{9.8}{1.3}\SWschool}\vskip8bp}{}{\SWfx{11}{1.3}\bfseries\color{blue}\SWsubjectline\par}\vskip5bp{\SWfit{\SWtitle}{24:33,48:26,80:19}{16}{1.08}{1}\bfseries\SWtitle\par}\vskip6bp{\SWfx{9.8}{1.35}\SWunit\par}}%
+  \edef\High{\fpeval{max(\ifSWscheme178\else296\fi,\strip@pt\dimexpr\ht0+\dp0\relax/1.00375+\ifSWscheme58\else160\fi)}}%
+  \SWbleed{\ifSWscheme12bp\else10bp\fi}\hbox{\begin{tikzpicture}[x=1bp,y=-1bp]\useasboundingbox (0,0) rectangle (515.28,\High);
+    \fill[pale] (0,0) rectangle (515.28,\High);
+    \Edge{515.28}{0}\begin{scope}[shift={(0,{\High-11})}]\Edge{515.28}{0}\end{scope}
+    \begin{scope}[shift={(0,11)}]\Edge{\fpeval{\High-22}}{1}\end{scope}\begin{scope}[shift={(504.28,11)}]\Edge{\fpeval{\High-22}}{1}\end{scope}
+    \node[anchor=north west,inner sep=0] at (32,30) {\box0};
+    \begin{scope}[shift={(407.28,32)}]\Stamp{74}{90}{red}{\SWtotal}{\SWmarkword{\SWtotal}}{pale}{3}\end{scope}
+    \begin{scope}[shift={(279.28,42)}]\draw[line width=1.3bp] (37,37) circle (35bp);\draw[line width=.7bp] (37,37) circle (30.5bp);
+      \foreach \y in {19,28,37,46,55} {\draw[line width=1.1bp] plot[domain=70:140,samples=60,smooth] (\x,{\y-2.5*sin((\x-70)*12.857)});}
+      \node[inner sep=0,font=\SWfx{23}{1}\bfseries] at (37,31) {\SWminutes};\node[anchor=base,inner sep=0,font=\SWfx{9}{1}] at (37,52) {minutes};\end{scope}
+    \ifSWscheme\else\foreach \n/\u in {Name/96,Class/65,Date/34} {\edef\y{\fpeval{\High-\u}}\draw[line width=.9bp] (237.28,\y)--(481.28,\y);\node[anchor=base west,inner sep=0,text=grey,font=\SWfx{9.6}{1}] at (237.28,\y-6) {\n};}\fi
+  \end{tikzpicture}}\nointerlineskip\vskip20bp}
+\renewcommand\SWinstruction[1]{{\SWfs{11}{1.42}#1\par}}
+\newcommand\SWpaperhead{\Envelope\SWinstructions\vskip24bp}
+\newcommand\SWschemehead{\Envelope}
+
+\newcommand\SWsourcebegin[1]{\SWneed{110bp}{\SWfs{17}{1.2}\bfseries\color{blue}#1\par}\nobreak\vskip6bp}
+\newcommand\SWsourceend{\vskip16bp}
+\newcommand\passage[1]{#1\par\vskip6bp}
+
+\newcommand\Questionstamp{\begin{tikzpicture}[x=1bp,y=-1bp]\useasboundingbox (0,0) rectangle (48,57);\Stamp{48}{57}{\ifodd\value{SWquestion}blue\else red\fi}{\theSWquestion}{\SWquestionmarks\ \SWmarkword{\SWquestionmarks}}{white}{2.1}\end{tikzpicture}}
+\newcommand\SWquestionbegin{\global\SWpendingtrue}
+\renewcommand\SWhead{\SWset0{\dimexpr\textwidth-70bp\relax}{\SWfs{15.6}{1.2}\bfseries\strut\SWtopic}\hbox to\textwidth{\raise\dp0\box0\hfil\Questionstamp}\nobreak\nointerlineskip\vskip9bp}
+\newcommand\SWquestionend{\vskip12bp}
+\newcommand\SWstemwidth{\textwidth}
+\newcommand\SWpartwidth{\dimexpr\textwidth-\Num-40bp\relax}
+\newcommand\SWstem{\SWopenhead{140bp}\SWrow{0bp}{60bp}{}{0bp}{}\vskip9bp}
+\renewcommand\SWlinecolor{line}
+\renewcommand\SWlineweight{.8bp}
+\renewcommand\SWlineheight{\SWdim{24.5}}
+\renewcommand\SWlinewidth{\dimexpr\textwidth-\Num\relax}
+\newcommand\Ring{\edef\Side{\fpeval{11.5*min(\SWk,1.3)}}\smash{\tikz[baseline=\fpeval{-3.8*min(\SWk,1.3)}bp]{\draw[line width=1.1bp] (0,0) circle (\Side bp-.55bp);\node[inner sep=0,font=\SWfx{\fpeval{10.6*min(\SWk,1.3)}}{1}\bfseries] at (0,0) {\SWpartmarks};}}}
+\newcommand\Atleast[1]{\SWmeasure\ifdim\SWheight<#1\setbox\SWbox=\vbox to#1{\box\SWbox\vfil}\fi}
+\newcommand\SWpart{\SWopenhead{75bp+\SWheldlines{\SWpartlines}+\SWdim{20}}\Atleast{21bp}\SWrow{0bp}{\SWheldlines{\SWpartlines}+6bp}{\bfseries\color{blue}\SWpartlabel}{\Num}{\Ring}\SWlines{\SWpartlines}{\Num}\vskip17bp}
+\newcommand\SWchoice[2]{\vskip4bp\hbox to\hsize{\hbox to22bp{\tikz[x=1bp,y=1bp,baseline=3.4bp]\draw[blue,line width=1.1bp,dash pattern=on 2bp off 1.4bp] (.55,.55) rectangle (12.45,14.45);\hfil}\hbox to\SWdim{18}{\strut\bfseries#1\hfil}\vtop{\SWsetwidth{\dimexpr\hsize-22bp-\SWdim{18}\relax}\SWragged\strut#2\par}\hfil}}
+
+\newcommand\SWtablecaption[1]{\vskip8bp{\SWfs{10.8}{1.3}\bfseries#1\par}\nobreak\vskip5bp}
+\SetTblrInner[datatable]{rows={font=\SWfs{10}{1.25}},row{1}={bg=pale,fg=blue,font=\SWfs{9.4}{1.25}\bfseries},colsep=8bp,rowsep=4.6bp,hline{1,2,Z}={blue,1bp},hline{3-Y}={line,.5bp},vline{1,Z}={blue,1bp}}
+\newcommand\SWcodetitle[1]{\vskip8bp{\SWfs{10.8}{1.3}\bfseries#1\par}\nobreak\vskip4bp}
+\renewcommand\SWcodesize{8.4}
+\renewcommand\SWcodenumber{\color{blue}}
+\renewcommand\SWcoderow[2]{\hbox to\hsize{\setbox0=\hbox{#2}\rlap{\color{pale}\vrule height\dimexpr\ht0+.2bp\relax depth\dimexpr\dp0+.2bp\relax width\hsize}\box0\hfil}}
+\renewcommand\SWcodeend{\vskip8bp}
+
+\newcommand\Small{\SWfs{10.2}{1.4}}
+\newcommand\SWanswer[1]{\ifnum\value{SWpart}=1 \SWneed{150bp}\global\SWpendingfalse\SWhead\fi
+  {\SWset\SWbox{\SWpartwidth}{\Small\bfseries\strut#1}\Atleast{20bp}\SWrow{0bp}{60bp}{\Small\bfseries\color{blue}\SWpartlabel}{\Num}{\Ring}}\nobreak\vskip5bp}
+\renewcommand\SWanswerend{\vskip12bp}
+\newcommand\SWcredit[2]{\SWtextrow{0bp}{0bp}{}{\Num}{\dimexpr\textwidth-\Num-31bp\relax}{\Small\bfseries#1\hskip8bp}{\Small}{#2}\vskip2.5bp}
+\newcommand\SWguide[1]{\SWcredit{}{#1}}
+\newcommand\SWdeny[1]{\SWcredit{}{\color{deny}\bfseries#1}}
+\newcommand\SWlevel[3]{\SWset\SWbox{\dimexpr\textwidth-\Num-\SWdim{98}\relax}{\Small\strut#3}\SWmeasure\SWneed{\SWheight+12bp}\SWruled{line}{.7bp}{\Num}{\textwidth-\Num}\nobreak\vskip5bp
+  \hbox to\textwidth{\hskip\Num\Small\hbox to\SWdim{54}{\bfseries\color{blue}#1\hfil}\SWfirstline\SWbox\hfil\bfseries#2}\nointerlineskip\vskip5bp}
+\renewcommand\SWlooseindent{\Num}
+\renewcommand\SWloosewidth{\dimexpr\textwidth-\Num\relax}
+\newcommand\SWmodelwidth{\dimexpr\textwidth-\Num-26bp\relax}
+\newcommand\SWmodel{\SWmeasure\ifdim\SWheight>.8\textheight\SWneed{80bp}\hbox{\hskip\Num\Small\bfseries\color{blue}\strut Model answer}\nobreak\vskip3bp\SWemit{\Num}\else
+  \SWneed{\SWheight+44bp}\hbox{\hskip\Num\setlength\fboxsep{0bp}\colorbox{pale}{\hskip13bp\vbox{\vskip10bp\hbox{\Small\bfseries\color{blue}\strut Model answer}\vskip3bp\box\SWbox\vskip10bp}\hskip13bp}}\fi\vskip18bp}

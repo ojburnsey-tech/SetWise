@@ -4,6 +4,7 @@ import { auth } from "@/lib/auth";
 import { db } from "@/lib/db";
 import { paper, schoolClass, template } from "@/lib/db/app-schema";
 import { KIND_LABEL } from "@/lib/papers/types";
+import { BUILT_IN } from "@/lib/templates";
 
 type Hit = { group: string; title: string; sub: string; href: string };
 
@@ -31,7 +32,7 @@ export async function GET(req: Request) {
   for (const p of papers)
     hits.push({ group: "Papers", title: p.title, sub: [p.request.className, KIND_LABEL[p.request.kind], `${p.request.marks} marks`].filter(Boolean).join(" · "), href: `/papers/${p.id}` });
   for (const c of classes) hits.push({ group: "Classes", title: c.name, sub: `${c.level} · ${c.topicsCovered.length} topics covered`, href: `/classes/${c.id}` });
-  if (!q || "minimal".includes(q.toLowerCase())) hits.push({ group: "Templates", title: "Minimal", sub: "Built in", href: "/templates" });
+  for (const t of BUILT_IN.filter((t) => t.name.toLowerCase().includes(q.toLowerCase())).slice(0, q ? undefined : 1)) hits.push({ group: "Templates", title: t.name, sub: "Built in", href: "/templates" });
   for (const t of templates) hits.push({ group: "Templates", title: t.name, sub: "Yours", href: "/templates" });
   const pages: [string, string, string][] = [
     ["Your data", "Download or delete your account", "/settings/data"],

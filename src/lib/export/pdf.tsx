@@ -1,9 +1,13 @@
 import "server-only";
 import path from "node:path";
+import { Children, Fragment, cloneElement, isValidElement, type ReactNode } from "react";
 import { Document, Font, Image as PdfImage, Page, StyleSheet, Text, View, renderToBuffer } from "@react-pdf/renderer";
 import type { DataTable, Listing, PaperContent, Question } from "@/lib/papers/types";
 import { NOT_OFFICIAL, codeLines, listingTitle, partTotal, printTables } from "@/lib/papers/types";
 import type { TemplateStyle } from "@/lib/templates";
+import { DESIGN_PAGES } from "@/lib/designs/pages";
+import { designContext } from "@/lib/designs/context";
+import { registerDesignFonts } from "@/lib/designs/fonts";
 
 let registered = false;
 
@@ -60,7 +64,8 @@ function makeStyles(o: PdfOptions) {
   const bodyBold = boldFamily(body);
   const bodyBoldWeight = ["Helvetica", "Times-Roman"].includes(body) ? "normal" : "bold";
   return StyleSheet.create({
-    page: { paddingTop: 48, paddingBottom: 56, paddingHorizontal: 54, fontFamily: stack(body), fontSize: 11 * s, lineHeight: 1.45, color: "#111111" },
+    page: { paddingTop: 48, paddingBottom: 56, paddingHorizontal: 54, fontFamily: stack(body), fontSize: 11 * s, color: "#111111" },
+    flow: { fontSize: 11 * s, lineHeight: 1.45 },
     kicker: { fontSize: 9 * s, letterSpacing: 0.6, color: o.style.accent },
     title: { fontFamily: stack(head), fontWeight: headWeight, fontSize: 20 * s, lineHeight: 1.2, marginTop: 4, color: o.style.accent },
     unit: { fontFamily: stack(head), fontWeight: headWeight, fontSize: 13 * s, marginTop: 2 },
@@ -223,6 +228,7 @@ function PaperPages({ o, s }: { o: PdfOptions; s: S }) {
   return (
     <>
       <Page size="A4" style={s.page}>
+        <View style={s.flow}>
         <Cover o={o} s={s} heading={c.title} />
         <View style={s.box}>
           <Text style={s.boxHead}>Instructions to candidates</Text>
@@ -242,11 +248,12 @@ function PaperPages({ o, s }: { o: PdfOptions; s: S }) {
           ))}
         </View>
         {c.caseStudies.length ? null : questions}
+        </View>
         <Footer s={s} label={c.title} />
       </Page>
       {c.caseStudies.length ? (
         <Page size="A4" style={s.page}>
-          {questions}
+          <View style={s.flow}>{questions}</View>
           <Footer s={s} label={c.title} />
         </Page>
       ) : null}
@@ -258,6 +265,7 @@ function MarkSchemePages({ o, s }: { o: PdfOptions; s: S }) {
   const c = o.content;
   return (
     <Page size="A4" style={s.page}>
+      <View style={s.flow}>
       <Cover o={o} s={s} heading={`Mark scheme: ${c.title}`} />
       {c.questions.map((q) => (
         <View key={q.number} style={{ marginBottom: 12 }}>
@@ -290,6 +298,7 @@ function MarkSchemePages({ o, s }: { o: PdfOptions; s: S }) {
         </View>
       ))}
       <Text style={{ marginTop: 10 }}>{`Total: ${c.questions.reduce((a, q) => a + partTotal(q), 0)} marks`}</Text>
+      </View>
       <Footer s={s} label={`Mark scheme · ${c.title}`} />
     </Page>
   );
@@ -306,9 +315,29 @@ function clean<T>(v: T): T {
   ) as T;
 }
 
+function marked(node: ReactNode): ReactNode {
+  return Children.map(node, (child) => {
+    if (!isValidElement<{ children?: ReactNode }>(child)) return child;
+    if (typeof child.type === "function") return marked((child.type as (props: object) => ReactNode)(child.props));
+    if ((child.type as unknown) === Fragment) return marked(child.props.children);
+    return cloneElement(child, undefined, child.props.children, <Text key="mark" fixed style={{ position: "absolute", left: 0, right: 0, bottom: 11, textAlign: "center", fontSize: 7, lineHeight: 1, color: "#4A4F58" }}>{NOT_OFFICIAL}</Text>);
+  });
+}
+
 export async function renderPdf(input: PdfOptions) {
   registerFonts();
   const o = { ...input, content: clean(input.content), branding: input.branding ? { ...input.branding, schoolName: input.branding.schoolName ? clean(input.branding.schoolName) : input.branding.schoolName } : input.branding };
+  const design = o.style.design ? DESIGN_PAGES[o.style.design] : undefined;
+  if (design) {
+    registerDesignFonts();
+    const context = designContext(o);
+    return renderToBuffer(
+      <Document title={o.content.title} author="Setwise" creator="Setwise" language="en-GB">
+        {o.what !== "markscheme" ? marked(design.paper(context)) : null}
+        {o.what !== "paper" ? marked(design.scheme(context)) : null}
+      </Document>,
+    );
+  }
   const s = makeStyles(o);
   const doc = (
     <Document title={o.content.title} author="Setwise" creator="Setwise" language="en-GB">

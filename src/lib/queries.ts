@@ -3,7 +3,7 @@ import { and, desc, eq, ilike, isNotNull, isNull, or } from "drizzle-orm";
 import { notFound } from "next/navigation";
 import { db } from "@/lib/db";
 import { branding, departmentSettings, paper, schoolClass, template } from "@/lib/db/app-schema";
-import { MINIMAL, normaliseTemplate, type TemplateStyle } from "@/lib/templates";
+import { MINIMAL, builtInTemplate, normaliseTemplate, type TemplateStyle } from "@/lib/templates";
 
 export async function listClasses(userId: string) {
   return db
@@ -84,7 +84,8 @@ export async function listTemplates(userId: string) {
 }
 
 export async function resolveTemplate(id: string | null | undefined, userId: string): Promise<TemplateStyle> {
-  if (!id || id === "minimal") return MINIMAL;
+  const own = builtInTemplate(id);
+  if (own || !id) return own ?? MINIMAL;
   const row = (await db.select().from(template).where(and(eq(template.id, id), eq(template.userId, userId))).limit(1))[0];
   return row ? normaliseTemplate(row) : MINIMAL;
 }
