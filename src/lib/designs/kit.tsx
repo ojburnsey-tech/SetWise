@@ -1,6 +1,7 @@
 import { Image as PdfImage, Text, View } from "@react-pdf/renderer";
 import type { Style } from "@react-pdf/stylesheet";
 import { Fragment, type ReactNode } from "react";
+import type { Outline } from "./art";
 import { codeLines, listingTitle, printTables, tablesFor, type DataTable, type Listing, type MarkPoint, type PaperContent, type Question } from "@/lib/papers/types";
 
 export type DesignContext = {
@@ -326,3 +327,5 @@ export function topicShares(c: PaperContent) {
   for (const q of c.questions) for (const p of q.parts) shares.set(p.topic ?? q.topic, (shares.get(p.topic ?? q.topic) ?? 0) + p.marks);
   return [...shares].map(([topic, marks]) => ({ topic, marks, share: Math.round((marks / (c.totalMarks || 1)) * 100) }));
 }
+
+export const outlineOf = (c: PaperContent): Outline => ({ title: c.title, minutes: c.minutes, questions: c.questions.map((q) => ({ marks: q.parts.reduce((sum, p) => sum + p.marks, 0), parts: q.parts.map((p) => p.marks) })) });

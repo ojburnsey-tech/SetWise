@@ -138,12 +138,12 @@ export const mosaicSample: DesignSample = {
       },
       {
         number: 4,
-        topic: "Worship and buildings",
+        topic: "Church architecture and festivals",
         commandWord: "Discuss",
         parts: [
           {
             label: "(a)",
-            topic: "Worship and buildings",
+            topic: "Church architecture and festivals",
             commandWord: "Discuss",
             marks: 10,
             answerLines: 18,

@@ -1,10 +1,16 @@
-import { copyFileSync, mkdirSync, readdirSync, writeFileSync } from "node:fs";
+import { copyFileSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { DESIGNS, type DesignId } from "./index";
 import { renderLatex, type LatexOptions } from "./latex";
 
 const SOURCE = "assets/latex";
 const FALLBACKS = ["DejaVu-LICENSE.txt", "DejaVuSans.ttf", "DejaVuSans-Bold.ttf", "DejaVuSansMono.ttf"];
+
+const DRAWING = ["setwise-art.lua", "setwise-draw.lua"];
+
+function drawn(id: DesignId) {
+  return readFileSync(join(SOURCE, `setwise-${id}.sty`), "utf8").includes("setwise-draw");
+}
 
 function readme(id: DesignId) {
   const { name, summary } = DESIGNS.find((d) => d.id === id)!;
@@ -31,7 +37,7 @@ It has to be LuaLaTeX. The design uses its own fonts, and the class adds up the 
 | \`setwise.cls\` | The commands every design shares. |
 | \`setwise-${id}.sty\` | How ${name} looks: colours, sizes and layout. |
 | \`setwise.lua\` | Adds up marks and reads code listings. |
-| \`latexmkrc\` | Tells latexmk to use LuaLaTeX. |
+${drawn(id) ? "| \`setwise-art.lua\`, \`setwise-draw.lua\` | Draw the artwork from the paper's title, questions and marks. |\n" : ""}| \`latexmkrc\` | Tells latexmk to use LuaLaTeX. |
 | \`fonts/\` | The fonts and their licences. |
 
 ## Write a question
@@ -70,7 +76,7 @@ Your school goes in \`\\setpaper\` as \`school={...}\`. For a crest, put the pic
 export function writeLatex(folder: string, options: Omit<LatexOptions, "what" | "enlarged">, fonts: string[]) {
   const { id } = options;
   mkdirSync(join(folder, "fonts"), { recursive: true });
-  for (const file of ["setwise.cls", "setwise.lua", `setwise-${id}.sty`]) copyFileSync(join(SOURCE, file), join(folder, file));
+  for (const file of ["setwise.cls", "setwise.lua", `setwise-${id}.sty`, ...(drawn(id) ? DRAWING : [])]) copyFileSync(join(SOURCE, file), join(folder, file));
   for (const file of readdirSync("assets/fonts/designs").filter((f) => fonts.some((family) => f.startsWith(`${family}-`)))) copyFileSync(join("assets/fonts/designs", file), join(folder, "fonts", file));
   for (const file of FALLBACKS) copyFileSync(join("assets/fonts", file), join(folder, "fonts", file));
   writeFileSync(join(folder, "paper.tex"), renderLatex({ ...options, what: "paper" }));

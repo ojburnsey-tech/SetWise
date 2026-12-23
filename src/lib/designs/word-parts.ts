@@ -24,6 +24,10 @@ export type PartLook = {
   drawing?: boolean;
   stem?: (q: PrintQuestion) => Block[];
   ask?: (p: PrintPart) => Block;
+  leader?: "underscore" | "hyphen";
+  boxed?: IBorderOptions;
+  answer?: (p: PrintPart, width: number) => Block[] | null;
+  beside?: { width: number; rule: IBorderOptions };
 };
 
 const sum = (values: number[]) => values.reduce((a, b) => a + b, 0);
@@ -33,21 +37,47 @@ function askPart(p: PrintPart, q: PrintQuestion, look: PartLook, opening: Block[
   const [a, b, d] = look.cols;
   const width = a + b + d;
   const sketch = Boolean(look.drawing) && p.lines > 0 && /^\s*(draw|sketch)\b/i.test(p.ask);
+  const ruled = (count: number, across = b + d - 2) => lines(count, across, look.line, look.height, look.body.font, look.leader);
+  if (look.beside) return besidePart(p, q, look, look.beside, ruled, opening);
+  const special = p.lines ? look.answer?.(p, b + d) : null;
   const ask = grid([row([
     cell(p.label ? look.label(p.label, q) : [], { width: a }),
     cell([look.ask ? look.ask(p) : text(p.ask, look.body, { after: 3 }), ...options(p, look.body, look.bold)], { width: b }),
     cell(look.marks(p.marks), { width: d }),
   ], { whole: true })], look.cols);
-  const ruled = (count: number) => lines(count, b + d - 2, look.line, look.height, look.body.font);
+  const shut = p.lines <= 2;
+  const around = look.boxed ? { left: look.boxed, right: look.boxed } : {};
+  const inside = look.boxed ? { left: 9, right: 9 } : undefined;
+  const held = look.boxed ? b + d - 20 : b + d - 2;
   const edge = rule(0.8, look.line);
-  const answer = sketch
+  const answer = special
+    ? [grid([row([cell([], { width: a }), cell([...special, gap(1)], { width: b + d })], { whole: true })], [a, b + d])]
+    : sketch
     ? [grid([row([cell([], { width: a }), cell([], { width: b + d, borders: { top: edge, bottom: edge, left: edge, right: edge } })], { height: Math.min(p.lines * 22, 420), whole: true })], [a, b + d])]
-    : [grid([row([cell([], { width: a }), cell([...ruled(Math.min(2, p.lines)), gap(1)], { width: b + d })], { whole: true })], [a, b + d])];
+    : [grid([row([cell([], { width: a }), cell([...ruled(Math.min(2, p.lines), held), gap(shut && look.boxed ? 9 : 1)], { width: b + d, pad: inside, borders: { ...around, ...(look.boxed ? { top: look.boxed, ...(shut ? { bottom: look.boxed } : {}) } : {}) } })], { whole: true })], [a, b + d])];
   return [
     whole([...opening, ask, gap(1), ...(p.lines ? answer : [])], width),
     gap(1),
-    ...(p.lines > 2 && !sketch ? [grid([row([cell([], { width: a }), cell(ruled(p.lines - 2), { width: b + d })])], [a, b + d])] : []),
+    ...(p.lines > 2 && !sketch && !special ? [grid([row([cell([], { width: a }), cell([...ruled(p.lines - 2, held), ...(look.boxed ? [gap(9)] : [])], { width: b + d, pad: inside, borders: { ...around, ...(look.boxed ? { bottom: look.boxed } : {}) } })])], [a, b + d])] : []),
     gap(16),
+  ];
+}
+
+function besidePart(p: PrintPart, q: PrintQuestion, look: PartLook, { width, rule: edge }: NonNullable<PartLook["beside"]>, ruled: (count: number, across: number) => Block[], opening: Block[]): Block[] {
+  const [a, b, d] = look.cols;
+  const right = b + d + a - width;
+  const cols = [a, width - a, right];
+  const held = Math.min(8, Math.max(p.lines, 1));
+  const answer = (count: number) => cell(ruled(count, right - 14), { width: right, borders: { left: edge }, pad: { left: 13 } });
+  return [
+    whole([...opening, grid([row([
+      cell(p.label ? look.label(p.label, q) : [], { width: a }),
+      cell([look.ask ? look.ask(p) : text(p.ask, look.body, { after: 3 }), ...options(p, look.body, look.bold), ...look.marks(p.marks)], { width: width - a, pad: { right: 12 } }),
+      p.lines ? answer(held) : cell([], { width: right, borders: { left: edge } }),
+    ], { whole: true })], cols)], a + b + d),
+    gap(1),
+    ...(p.lines > held ? [grid([row([cell([], { width: a }), cell([], { width: width - a }), answer(p.lines - held)])], cols)] : []),
+    gap(14),
   ];
 }
 

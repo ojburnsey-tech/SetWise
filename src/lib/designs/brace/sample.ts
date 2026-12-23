@@ -19,7 +19,7 @@ export const braceSample: DesignSample = {
     questions: [
       {
         number: 1,
-        topic: "Lenin’s Russia 1917–24",
+        topic: "Lenin's Russia 1917–24",
         commandWord: "Describe",
         stem: "The table gives estimates of the Russian grain harvest. Civil war lasted from 1918 to 1921, and the New Economic Policy began in March 1921.",
         tables: [
@@ -34,7 +34,7 @@ export const braceSample: DesignSample = {
         parts: [
           {
             label: "(a)",
-            topic: "Lenin’s Russia 1917–24",
+            topic: "Lenin's Russia 1917–24",
             commandWord: "Describe",
             marks: 3,
             answerLines: 5,
@@ -42,7 +42,7 @@ export const braceSample: DesignSample = {
           },
           {
             label: "(b)",
-            topic: "Lenin’s Russia 1917–24",
+            topic: "Lenin's Russia 1917–24",
             commandWord: "Explain",
             marks: 6,
             answerLines: 10,
@@ -103,12 +103,12 @@ export const braceSample: DesignSample = {
       },
       {
         number: 3,
-        topic: "Stalin’s rise and dictatorship",
+        topic: "Stalin's rise and dictatorship",
         commandWord: "What",
         parts: [
           {
             label: "(a)",
-            topic: "Stalin’s rise and dictatorship",
+            topic: "Stalin's rise and dictatorship",
             commandWord: "What",
             marks: 1,
             answerLines: 1,
@@ -116,7 +116,7 @@ export const braceSample: DesignSample = {
           },
           {
             label: "(b)",
-            topic: "Stalin’s rise and dictatorship",
+            topic: "Stalin's rise and dictatorship",
             commandWord: "Explain",
             marks: 6,
             answerLines: 10,
