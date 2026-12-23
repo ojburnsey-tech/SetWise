@@ -26,6 +26,12 @@ const FILES: Record<string, [string, string?]> = {
   Barlow: ["Barlow-Regular", "Barlow-Bold"],
   BarlowCondensed: ["BarlowCondensed-Bold"],
   Bricolage: ["BricolageGrotesque-Regular", "BricolageGrotesque-Bold"],
+  SourceSerif: ["SourceSerif4-Regular", "SourceSerif4-Bold"],
+  RedHat: ["RedHatText-Regular", "RedHatText-Bold"],
+  RedHatBlack: ["RedHatDisplay-Black"],
+  Instrument: ["InstrumentSans-Regular", "InstrumentSans-Bold"],
+  Atkinson: ["AtkinsonHyperlegible-Regular", "AtkinsonHyperlegible-Bold"],
+  Jost: ["Jost-Regular", "Jost-Bold"],
   Lexend: ["Lexend-Regular", "Lexend-Bold"],
 };
 

@@ -1,4 +1,5 @@
 import { codeLines, listingTitle, printTables, type DataTable, type Listing, type PaperContent } from "@/lib/papers/types";
+import { command, guide } from "./highlighter/ink";
 import type { DesignId } from "./index";
 import { clip, columnWeights, narrowEnough, numeric, paragraphs, plainLabel, printQuestion, quoted, schemeEntry, splitCredit, type PrintPart } from "./kit";
 
@@ -49,6 +50,12 @@ function keys(p: Pick<PrintPart, "marks"> & Partial<PrintPart>, letter: string) 
   ].join(", ");
 }
 
+function ask(p: PrintPart, id: DesignId) {
+  const found = id === "highlighter" ? command(p.ask, p.marks, p.command) : undefined;
+  if (!found) return prose(p.ask);
+  return prose(`${found.before}\ue000${found.word}\ue001${found.after}`).replace("\ue000", `\\command{${found.pen}}{`).replace("\ue001", "}");
+}
+
 const letter = (i: number) => "abcdefghijklmnopqrstuvwxyz"[i];
 
 function preamble(o: LatexOptions) {
@@ -66,6 +73,7 @@ function preamble(o: LatexOptions) {
     `  school={${flat(o.schoolName ?? "")}},`,
     "}",
     ...content.instructions.map((line) => `\\instruction{${flat(line)}}`),
+    ...(o.id === "highlighter" && !scheme ? guide(content).map((row) => `\\keyword{${row.pen}}{${row.words.map(flat).join(", ")}}{${flat(row.hint)}}`) : []),
     "",
     "\\begin{document}",
     "\\maketitle",
@@ -91,7 +99,7 @@ function paper(o: LatexOptions) {
     ] : [];
     const parts = q.parts.flatMap((p, i) => [
       `  \\begin{part}[${keys(p, letter(i))}]`,
-      indent(prose(p.ask), "    "),
+      indent(ask(p, id), "    "),
       ...(p.options.length ? ["    \\begin{choices}", ...p.options.map((option) => `      \\choice{${flat(option.text)}}`), "    \\end{choices}"] : []),
       "  \\end{part}",
     ]);

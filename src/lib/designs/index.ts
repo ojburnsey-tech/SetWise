@@ -1,4 +1,4 @@
-export type DesignId = "chambers" | "datum" | "route" | "copybook" | "raffle" | "numeral" | "broadsheet" | "fanfold" | "label" | "phrasebook" | "stave" | "divider" | "bib" | "swatch" | "airmail";
+export type DesignId = "chambers" | "datum" | "route" | "copybook" | "raffle" | "numeral" | "broadsheet" | "fanfold" | "label" | "phrasebook" | "stave" | "divider" | "bib" | "swatch" | "airmail" | "brace" | "dial" | "tally" | "highlighter" | "mosaic";
 
 export type DesignInfo = { id: DesignId; name: string; accent: string; summary: string; suits: string };
 
@@ -18,4 +18,9 @@ export const DESIGNS: DesignInfo[] = [
   { id: "bib", name: "Bib", accent: "#CBE600", summary: "A race number on the front, and a track under each question showing how far through the marks pupils are.", suits: "Sport, PE and timed practice" },
   { id: "swatch", name: "Swatch", accent: "#D5402B", summary: "A paint chart. Every question has its own colour, and every part has its own shade.", suits: "Art, design and technology" },
   { id: "airmail", name: "Airmail", accent: "#1B4C9C", summary: "Opens as an airmail envelope. Each question number is a stamp, and marks are ringed like a postmark.", suits: "Travel, geography and languages" },
+  { id: "brace", name: "Brace", accent: "#8F6200", summary: "Formal and quiet. A curly brace gathers each answer space and points to the marks it is worth.", suits: "Any subject, from tests to mocks" },
+  { id: "dial", name: "Dial", accent: "#D3101E", summary: "A clock on the front shares out the time, and a small dial beside each question shows when to start and finish it.", suits: "Any subject, for timed practice" },
+  { id: "tally", name: "Tally", accent: "#CDBDF5", summary: "One circle for every mark. Pupils can see how many points to make, and you fill the circles in as you mark.", suits: "Any subject, for class tests" },
+  { id: "highlighter", name: "Highlighter", accent: "#FFE83D", summary: "The word that tells pupils what to do is highlighted in every question, with a short guide to each one on the front.", suits: "Any subject, for exam technique" },
+  { id: "mosaic", name: "Mosaic", accent: "#1F8A70", summary: "A wall of patterned tiles. Every question has its own tile, and questions worth more fill more of the wall.", suits: "Any subject, for booklets and tests" },
 ];

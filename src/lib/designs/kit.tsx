@@ -54,6 +54,7 @@ export type PrintPart = {
   marks: number;
   lines: number;
   working: boolean;
+  command?: string;
 };
 
 export type PrintQuestion = {
@@ -84,6 +85,7 @@ export function printQuestion(q: Question): PrintQuestion {
         options,
         marks: p.marks,
         lines: options.length ? 0 : Math.max(0, p.answerLines),
+        command: p.commandWord,
         working: WORKING.test(`${p.commandWord ?? ""} ${ask}`),
       };
     }),
