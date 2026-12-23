@@ -69,7 +69,7 @@ async function signIn(email, name) {
   await page.locator("#displayName").waitFor();
   await page.waitForLoadState("networkidle");
   await page.locator("#displayName").fill(name);
-  await page.getByRole("searchbox", { name: "Search subjects" }).fill("business a2");
+  await page.getByRole("searchbox", { name: "Search subjects" }).fill("business studies a2");
   await page.waitForFunction(() => document.querySelectorAll('[aria-label="Subjects"] input[type="checkbox"]').length === 1);
   await keyboard(page.getByRole("checkbox", { name: /Business Studies CCEA A2/ }), "Space");
   await button("Remove Business Studies A2").waitFor();
