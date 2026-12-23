@@ -46,6 +46,8 @@ describe("marking advice", () => {
   });
 
   it("never talks about levels in a part marked by points", () => {
+    const wrong: unknown[] = [];
+    let checked = 0;
     for (const s of CATALOGUE) {
       for (const u of s.units) {
         for (const marks of new Set(u.blueprint.flat())) {
@@ -53,12 +55,15 @@ describe("marking advice", () => {
             if (usesBands(s, marks, commandWord)) continue;
             for (const topic of Object.keys(u.topics)) {
               const notes = tipsFor(s.id, u, { marks, commandWord, topic, focus: "", levels: false }).join(" ");
-              expect([s.id, u.code, marks, commandWord, /\b(?:top|middle|lowest|upper) (?:level|band)|\blevel \d/i.test(notes) && notes]).toEqual([s.id, u.code, marks, commandWord, false]);
+              checked += 1;
+              if (/\b(?:top|middle|lowest|upper) (?:level|band)|\blevel \d/i.test(notes)) wrong.push([s.id, u.code, marks, commandWord, topic, notes]);
             }
           }
         }
       }
     }
+    expect(checked).toBeGreaterThan(0);
+    expect(wrong).toEqual([]);
   });
 
   it("reads unit and mark ranges exactly", () => {
