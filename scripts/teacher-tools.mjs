@@ -288,6 +288,88 @@ try {
       assert.equal((await page.request.get(target.href)).status(),409);
     }
   }
+  step("quiz");
+  await page.goto(url + "/dashboard");
+  await link("10-minute quiz").waitFor();
+  const start = performance.now();
+  await keyboard(link("10-minute quiz"));
+  const quiz = page.getByRole("list", { name:"Quiz questions" });
+  await quiz.waitFor();
+  const select = page.getByRole("combobox", { name:"Subject and level" });
+  assert.equal(await select.inputValue(),"ccea-business:A2");
+  assert.equal(await quiz.getByRole("listitem").count(),5);
+  const questions = async () => quiz.locator("li p:first-child").allTextContents();
+  const original = await questions();
+  await keyboard(button("Show on board"));
+  const board = page.getByRole("dialog", { name:"Growth, culture and the late shift" });
+  await board.waitFor();
+  const elapsed = performance.now() - start;
+  console.log("Dashboard to board in seconds", (elapsed/1000).toFixed(2));
+  assert.ok(elapsed < 60000);
+  assert.deepEqual(await board.locator("li span:last-child").allTextContents(),original);
+  assert.doesNotMatch(await board.innerText(), /Suggested answers|Increase the number of shops/);
+  const timer = board.getByRole("timer");
+  assert.equal(await timer.innerText(),"10:00");
+  await capture("quiz-start");
+  await keyboard(button("Start timer"));
+  await timer.filter({hasText:/9:5/}).waitFor({timeout:4500});
+  await keyboard(button("Pause"));
+  const remaining = await timer.innerText();
+  await delay(1100);
+  assert.equal(await timer.innerText(),remaining);
+  await keyboard(button("Resume"));
+  await keyboard(button("Show answers"));
+  const slide = board.getByRole("list", { name:"Suggested answers" });
+  await slide.waitFor();
+  const solutions = await slide.locator("li span:last-child").allTextContents();
+  assert.match(solutions[0], /Increase the number/);
+  await capture("quiz-answers");
+  await page.keyboard.press("Escape");
+  await board.waitFor({ state:"hidden" });
+  await keyboard(button("Show on board"));
+  await board.waitFor();
+  assert.equal(await timer.innerText(),"10:00");
+  assert.equal(await slide.count(),0);
+  await keyboard(button("Exit board"));
+  await capture("quiz");
+  await keyboard(button("Swap question 2"));
+  const swapped = await questions();
+  assert.equal(swapped.filter((q,i) => q !== original[i]).length,1);
+  await keyboard(button("Shuffle"));
+  const shuffled = await questions();
+  assert.notDeepEqual(shuffled,swapped);
+  assert.deepEqual(new Set(shuffled),new Set(swapped));
+  await keyboard(button("Check answers"));
+  for (const [i,q] of shuffled.entries()) {
+    const index = original.indexOf(q);
+    if (index !== -1) assert.ok((await quiz.getByRole("listitem").nth(i).innerText()).includes(solutions[index]));
+  }
+  await capture("quiz-key");
+  let selection;
+  for (const label of ["Pupil sheet PDF","Pupil sheet Word","Answer slide PDF","Answer slide Word"]) {
+    const target = new URL(await link(label).getAttribute("href"),url);
+    selection ??= target.searchParams.get("order");
+    assert.equal(target.searchParams.get("order"),selection);
+    const response = await page.request.get(target.href);
+    assert.equal(response.status(),200);
+    assert.match(response.headers()["cache-control"],/no-store/);
+    const pdf = label.endsWith("PDF");
+    const bytes = await response.body();
+    assert.equal(bytes.subarray(0,pdf ? 4 : 2).toString(),pdf ? "%PDF" : "PK");
+    if (SETWISE_EVIDENCE_DIR) await writeFile(SETWISE_EVIDENCE_DIR + "/quiz-" + label.split(" ")[0] + (pdf ? ".pdf" : ".docx"),bytes);
+    target.searchParams.append("what","answers");
+    assert.equal((await page.request.get(target.href)).status(),400);
+  }
+  await select.selectOption("ccea-gcse-gaeilge:GCSE");
+  await keyboard(button("Open set"));
+  await heading("Ag scríobh faoi mo lá").waitFor();
+  await capture("quiz-language");
+  await keyboard(button("Show on board"));
+  await page.getByRole("dialog",{ name:"Ag scríobh faoi mo lá" }).waitFor();
+  await keyboard(button("Show answers"));
+  await capture("quiz-language-key");
+  await keyboard(button("Show questions"));
+  await keyboard(button("Exit board"));
   step("complete");
 } catch (error) {
   console.error("Failure at", stage, error.name, error.actual, error.expected, error.stack?.split("\n").find(line => line.includes("teacher-tools.mjs:"))?.match(/mjs:\d+/)?.[0]);

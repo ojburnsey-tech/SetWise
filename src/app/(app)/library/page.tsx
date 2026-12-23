@@ -19,6 +19,7 @@ export default async function Library({ searchParams }: { searchParams: Promise<
       <div className="flex flex-wrap items-end justify-between gap-4">
         <PageTitle title="Library" lede="Every paper you've made, and the ones your department shares." />
         <div className="mb-6 flex flex-wrap gap-2">
+          <ButtonLink href="/library/starter" variant="outline">10-minute quiz</ButtonLink>
           <ButtonLink href="/library/questions" variant="outline">Question bank</ButtonLink>
           <ButtonLink href="/papers/new">Create a paper</ButtonLink>
         </div>
