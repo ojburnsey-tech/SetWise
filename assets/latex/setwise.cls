@@ -85,6 +85,9 @@
 
 \newcommand\SWbackground[1]{\AddToHook{shipout/background}{\put(0,0){\begin{tikzpicture}[overlay,x=1bp,y=-1bp]\normalfont\SWtext#1\end{tikzpicture}}}}
 
+\AddToHook{shipout/foreground}{\put(0,0){\begin{tikzpicture}[overlay,x=1bp,y=-1bp]\normalfont
+  \node[anchor=base,inner sep=0pt,font=\sffamily\fontsize{7bp}{7bp}\selectfont,text=black!70] at (\fpeval{\paperwidth/2bp},\fpeval{\paperheight/1bp-12}) {Practice paper, not an official exam paper};\end{tikzpicture}}}
+
 \newbox\SWbox
 \newbox\SWleftbox
 \newbox\SWrightbox

@@ -6,7 +6,7 @@ export const FAQ: { q: string; a: string; group: FaqGroup }[] = [
   {
     group: "Papers",
     q: "Are the questions copied from CCEA past papers?",
-    a: "No. Setwise writes new questions in the style of CCEA papers, using the same command words, mark splits and layout, with its own contexts, sources and figures. Nothing is copied or reworded from real papers.",
+    a: "No. Setwise writes new questions in the style of CCEA papers, using the same command words, mark splits and layout, with its own contexts, sources and figures. It is told never to copy or reword real papers. AI can still produce something similar by chance, so report any question that looks familiar and we'll look into it.",
   },
   {
     group: "Papers",
@@ -56,7 +56,7 @@ export const FAQ: { q: string; a: string; group: FaqGroup }[] = [
   {
     group: "Your data",
     q: "Is my data used to train AI?",
-    a: "No. Your papers and classes are not used to train AI models. You can download everything or delete your account at any time.",
+    a: "No. We don't use your papers or classes to train AI models, and Anthropic's commercial terms say it may not train on what we send. You can download everything or delete your account at any time.",
   },
   {
     group: "Signing in",

@@ -20,7 +20,7 @@ const steps = [
 
 const features = [
   { t: "Looks like the real exam", d: "Sources, command words, mark splits and layout in the style of CCEA papers, so pupils practise the format they'll sit." },
-  { t: "Original questions, every time", d: "New contexts and new figures. Nothing is copied from past papers, so your class can't look the answers up." },
+  { t: "New questions for each paper", d: "New contexts and new figures. Setwise is told to write its own questions and never to copy past papers." },
   { t: "Mark schemes you can use", d: "Levels-based schemes for the long answers, worked answers for calculations and optional model answers." },
   { t: "Fix one question, not the whole paper", d: "Remake a single question easier or harder, go back to any earlier version, or make a Version B for absent pupils." },
   { t: "Honest progress", d: "You see each real step while your paper is written: planning, each question, the mark scheme and the final check." },

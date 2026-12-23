@@ -185,6 +185,63 @@ export const subscription = pgTable(
   (t) => [uniqueIndex("subscription_reference_idx").on(t.referenceType, t.referenceId)],
 );
 
+export const agreement = pgTable(
+  "agreement",
+  {
+    id: id(),
+    userId: text("user_id")
+      .notNull()
+      .references(() => user.id, { onDelete: "cascade" }),
+    document: text("document").notNull(),
+    version: text("version").notNull(),
+    createdAt: created(),
+  },
+  (t) => [uniqueIndex("agreement_user_document_idx").on(t.userId, t.document, t.version)],
+);
+
+export const contract = pgTable(
+  "contract",
+  {
+    id: text("id").primaryKey(),
+    referenceType: text("reference_type").notNull(),
+    referenceId: text("reference_id").notNull(),
+    buyerId: text("buyer_id").notNull(),
+    email: text("email").notNull(),
+    plan: text("plan").notNull(),
+    termsVersion: text("terms_version").notNull(),
+    agreedAt: timestamp("agreed_at").notNull(),
+    startedAt: timestamp("started_at").notNull(),
+    pricePence: integer("price_pence").notNull(),
+    seats: integer("seats").notNull().default(1),
+    pausedUntil: timestamp("paused_until"),
+    remindedFor: timestamp("reminded_for"),
+    withdrawnAt: timestamp("withdrawn_at"),
+    refund: text("refund").notNull().default("none"),
+    refundedPence: integer("refunded_pence"),
+    endsAt: timestamp("ends_at"),
+    createdAt: created(),
+  },
+  (t) => [index("contract_reference_idx").on(t.referenceType, t.referenceId), index("contract_buyer_idx").on(t.buyerId)],
+);
+
+export const legalNotice = pgTable(
+  "legal_notice",
+  {
+    key: text("key").primaryKey(),
+    contractId: text("contract_id")
+      .notNull()
+      .references(() => contract.id, { onDelete: "cascade" }),
+    recipient: text("recipient").notNull(),
+    subject: text("subject").notNull(),
+    html: text("html").notNull(),
+    text: text("text").notNull(),
+    claimedAt: timestamp("claimed_at"),
+    sentAt: timestamp("sent_at"),
+    createdAt: created(),
+  },
+  (t) => [index("legal_notice_contract_idx").on(t.contractId)],
+);
+
 export const departmentSettings = pgTable("department_settings", {
   organizationId: text("organization_id")
     .primaryKey()

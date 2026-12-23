@@ -46,6 +46,21 @@ async function g<T>(token: string, url: string, init: RequestInit = {}): Promise
   return r.json() as Promise<T>;
 }
 
+export async function disconnectGoogle(userId: string) {
+  const acc = await googleAccount(userId);
+  if (!acc) return;
+  const res = await auth.api.getAccessToken({ body: { accountId: acc.id, userId }, headers: await headers() }).catch(() => null);
+  if (res?.accessToken) {
+    await fetch("https://oauth2.googleapis.com/revoke", {
+      method: "POST",
+      headers: { "content-type": "application/x-www-form-urlencoded" },
+      body: new URLSearchParams({ token: res.accessToken }),
+      signal: AbortSignal.timeout(8000),
+    }).catch(() => console.warn("[google] Could not reach Google to revoke access"));
+  }
+  await db.update(account).set({ accessToken: null, refreshToken: null, idToken: null, accessTokenExpiresAt: null, refreshTokenExpiresAt: null, scope: null }).where(eq(account.id, acc.id));
+}
+
 export type Course = { id: string; name: string; section?: string };
 
 export async function listCourses(token: string) {

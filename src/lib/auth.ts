@@ -49,6 +49,7 @@ export const auth = betterAuth({
   },
   account: {
     accountLinking: { enabled: true, trustedProviders: ["google", "microsoft"] },
+    encryptOAuthTokens: true,
   },
   rateLimit: {
     enabled: process.env.NODE_ENV === "production",

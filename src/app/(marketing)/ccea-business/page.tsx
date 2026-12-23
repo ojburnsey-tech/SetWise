@@ -133,7 +133,7 @@ export default function CceaBusiness() {
           </li>
         </ul>
       </Panel>
-      <p className="mt-6 px-1 text-sm text-text-3">Setwise is independent and is not endorsed by CCEA. Questions are original and are not taken from CCEA papers.</p>
+      <p className="mt-6 px-1 text-sm text-text-3">Setwise is independent and is not endorsed by CCEA. It is told to write its own questions and never to copy CCEA papers.</p>
       <div className="mt-8">
         <ButtonLink href="/sign-in" size="lg">
           Make a Business paper free

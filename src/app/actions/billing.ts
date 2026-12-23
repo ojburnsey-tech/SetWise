@@ -5,18 +5,25 @@ import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import type Stripe from "stripe";
 import { checkAction } from "@/lib/action-input";
+import { recordAgreement } from "@/lib/agreements";
+import { currentContract, settleRefund, withdraw } from "@/lib/contracts";
 import { db, type DB } from "@/lib/db";
 import { invitation, member, user as teacher } from "@/lib/db/auth-schema";
 import { operation, subscription } from "@/lib/db/app-schema";
+import { LEGAL_VERSION, legalReady } from "@/lib/legal/identity";
+import { pounds, PRICE_NOTICE_DAYS, PRO_PENCE } from "@/lib/legal/offer";
 import { appUrl } from "@/lib/site";
 import { stripe, stripeConfigured } from "@/lib/stripe";
 import { isDepartmentAdmin, requireTeacher } from "@/lib/session";
+
+const PAY_MESSAGE = `You pay ${pounds(PRO_PENCE)} today and ${pounds(PRO_PENCE)} every month until you cancel. Cancel online at any time in Plans. Cancel within 14 days for a full refund. We give ${PRICE_NOTICE_DAYS} days' notice of any price rise and send reminders about every six months.`;
 
 type Tx = Parameters<Parameters<DB["transaction"]>[0]>[0];
 type Payer = "user" | "organization";
 const unavailable = "/plans?unavailable=1";
 const existing = "/plans?existing=1";
 const ended = ["canceled", "incomplete_expired"];
+const ATTEMPT_MS = 23 * 3600000;
 
 function payer(type: Payer, id: string) {
   return and(eq(subscription.referenceType, type), eq(subscription.referenceId, id));
@@ -29,7 +36,7 @@ async function lock(tx: Tx, key: string) {
 export async function startCheckout(form: FormData) {
   const { user, dept } = await requireTeacher();
   checkAction([], form);
-  if (!stripeConfigured()) redirect("/plans?setup=1");
+  if (!stripeConfigured() || !legalReady()) redirect("/plans?setup=1");
   const plan = form.get("plan");
   if (plan !== "pro" && plan !== "school") redirect("/plans");
   const school = plan === "school";
@@ -39,6 +46,7 @@ export async function startCheckout(form: FormData) {
   const quantity = school ? Number(form.get("seats") ?? 5) : 1;
   const price = school ? process.env.STRIPE_PRICE_SCHOOL_SEAT : process.env.STRIPE_PRICE_PRO;
   if (!price || !Number.isSafeInteger(quantity) || quantity < 1 || quantity > 200) redirect("/plans?setup=1");
+  if (form.get("agree") !== "on") redirect(`/plans/order?plan=${plan}${school ? `&seats=${quantity}` : ""}&agree=1`);
   const key = "checkout:" + type + ":" + id;
   const prepare = async (tx: Tx) => {
     await lock(tx, key);
@@ -68,25 +76,27 @@ export async function startCheckout(form: FormData) {
       if (prior.status !== "expired" && (!linked || linked !== sub?.stripeSubscriptionId)) return existing;
     }
     const attempt = crypto.randomUUID();
-    const intent = { state: "creating", externalId: attempt, units: quantity, expiresAt: new Date(Date.now() + 23 * 3600000) };
+    const intent = { state: "creating", externalId: attempt, units: quantity, expiresAt: new Date(Date.now() + ATTEMPT_MS) };
     await tx.insert(operation).values({ key, ...intent }).onConflictDoUpdate({ target: operation.key, set: intent });
     return { attempt };
   };
   const intent = await db.transaction(prepare).catch(() => unavailable);
   if (typeof intent === "string") redirect(intent);
+  await recordAgreement(user.id, school ? ["school-terms", "school-data-agreement"] : ["terms"]);
   const target = await db.transaction(async tx => {
     await lock(tx, key);
     const [sub] = await tx.select().from(subscription).where(payer(type, id));
     if (sub && !ended.includes(sub.status)) return existing;
     const [saved] = await tx.select().from(operation).where(eq(operation.key, key));
-    if (!saved || saved.state !== "creating" || saved.externalId !== intent.attempt) return existing;
+    if (!saved || saved.state !== "creating" || saved.externalId !== intent.attempt || !saved.expiresAt) return existing;
+    const agreedAt = new Date(saved.expiresAt.getTime() - ATTEMPT_MS).toISOString();
     const session = await stripe().checkout.sessions.create({
       mode: "subscription", line_items: [{ price, quantity }],
       customer: sub?.stripeCustomerId ?? undefined,
       customer_email: sub?.stripeCustomerId ? undefined : user.email,
-      client_reference_id: type + ":" + id, subscription_data: { metadata: { referenceType: type, referenceId: id } },
-      allow_promotion_codes: true,
-      ...(school ? { billing_address_collection: "required" as const, tax_id_collection: { enabled: true } } : {}),
+      client_reference_id: type + ":" + id, subscription_data: { metadata: { referenceType: type, referenceId: id, terms: LEGAL_VERSION, agreedAt, buyer: user.id } },
+      ...(school ? {} : { custom_text: { submit: { message: PAY_MESSAGE } } }),
+      ...(school ? { allow_promotion_codes: true, billing_address_collection: "required" as const, tax_id_collection: { enabled: true } } : {}),
       success_url: appUrl() + "/plans?done=" + plan, cancel_url: appUrl() + "/plans",
     }, { idempotencyKey: "setwise:" + intent.attempt });
     if (!session.id || !session.url) return unavailable;
@@ -138,6 +148,17 @@ export async function cancelPro(form: FormData) {
     cancel_at_period_end: true,
     cancellation_details: { feedback: FEEDBACK.has(reason) ? reason as Stripe.SubscriptionUpdateParams.CancellationDetails.Feedback : undefined },
   }, "/plans/cancel?done=1");
+}
+
+export async function withdrawPro(form: FormData) {
+  const { user } = await requireTeacher();
+  checkAction([], form);
+  const row = await currentContract(user.id);
+  if (!row || !(await withdraw(row.id))) redirect("/plans/cancel");
+  const settled = await settleRefund(row.id).catch(() => null);
+  if (settled) await db.update(subscription).set({ status: settled.status, cancelAtPeriodEnd: false, updatedAt: new Date() }).where(eq(subscription.stripeSubscriptionId, row.id));
+  revalidatePath("/plans");
+  redirect("/plans/cancel?done=refund");
 }
 
 export async function undoCancel() {

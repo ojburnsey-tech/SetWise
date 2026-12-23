@@ -3,9 +3,11 @@ import type Stripe from "stripe";
 import { db } from "@/lib/db";
 import { user, organization } from "@/lib/db/auth-schema";
 import { operation, subscription } from "@/lib/db/app-schema";
+import { noteContract } from "@/lib/contracts";
 import { stripe } from "@/lib/stripe";
 
 async function sync(id: string) {
+  let latest: Stripe.Subscription | null = null;
   const current = await stripe().subscriptions.retrieve(id);
   const {referenceType,referenceId} = current.metadata ?? {};
   if (!referenceId || !["user","organization"].includes(referenceType)) return;
@@ -19,6 +21,7 @@ async function sync(id: string) {
     const [previous] = await tx.select().from(subscription).where(and(eq(subscription.referenceType,referenceType),eq(subscription.referenceId,referenceId)));
     const sub = await stripe().subscriptions.retrieve(id);
     if (sub.id !== id || sub.metadata.referenceId !== referenceId || sub.metadata.referenceType !== referenceType) return;
+    latest = sub;
     const item = sub.items.data[0];
     const expected = referenceType === "organization" ? process.env.STRIPE_PRICE_SCHOOL_SEAT : process.env.STRIPE_PRICE_PRO;
     if (!expected || item?.price.id !== expected || sub.items.data.length !== 1) throw new Error("Unexpected subscription price");
@@ -54,6 +57,7 @@ async function sync(id: string) {
       .values(values)
       .onConflictDoUpdate({ target: [subscription.referenceType, subscription.referenceId], set: values });
   });
+  await noteContract(latest ?? current);
 }
 
 export async function POST(req: Request) {

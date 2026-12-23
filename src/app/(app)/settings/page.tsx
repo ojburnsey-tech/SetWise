@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { disconnectClassroom } from "@/app/actions/profile";
+import { Button } from "@/components/ui/button";
 import { Panel, PageTitle } from "@/components/ui/panel";
 import { providers } from "@/lib/auth";
 import { classroomStatus } from "@/lib/google";
@@ -21,7 +23,12 @@ export default async function Settings() {
         </Panel>
         <Panel className="flex flex-col gap-2">
           <h2 className="m-0 text-[19px] font-[650]">Connections</h2>
-          <p className="m-0 text-text-2">Google Classroom: {classroom.connected ? "connected" : "not connected"}. Connect it from any paper's Share page.</p>
+          <p className="m-0 text-text-2">Google Classroom: {classroom.connected ? "connected" : "not connected"}. Connect it from any paper&apos;s Share page.</p>
+          {classroom.connected ? (
+            <form action={disconnectClassroom}>
+              <Button type="submit" variant="quiet" size="sm">Disconnect Google Classroom</Button>
+            </form>
+          ) : null}
         </Panel>
         <Panel className="flex flex-col gap-2">
           <h2 className="m-0 text-[19px] font-[650]">Your data</h2>

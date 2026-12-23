@@ -12,9 +12,9 @@ export const metadata = pageMeta(
 
 const steps = [
   { t: "Plan", d: "Setwise reads the unit, the topics you've taught and the length you chose, then plans the paper: the case study, the command words and the marks for each part." },
-  { t: "Write", d: "Each question is written in the CCEA style, with its own context and figures, so answers can't be found online." },
+  { t: "Write", d: "Each question is written in the CCEA style, with its own context and figures, rather than one taken from a past paper." },
   { t: "Mark", d: "It writes the mark scheme alongside the questions: levels for extended answers, worked answers for calculations, and optional model answers." },
-  { t: "Check", d: "A final step makes sure the marks add up to the total you asked for, then lays the paper out ready to print." },
+  { t: "Check", d: "A final step makes sure the marks add up to the total you asked for, then lays the paper out ready for you to check and print." },
 ];
 
 export default function About() {
@@ -72,7 +72,7 @@ export default function About() {
           What Setwise won't do
         </h2>
         <ul className="mt-3 grid max-w-[66ch] list-disc gap-2 pl-6 text-text-2">
-          <li>Copy or reword questions from CCEA past papers. Every question is new.</li>
+          <li>Set out to copy or reword past papers. Setwise is told to write its own questions, and we look into any that seem too close.</li>
           <li>Ask for pupils' names. A class is a year group, a level and a list of topics.</li>
           <li>Use your papers or classes to train AI models.</li>
           <li>Claim to be official. Setwise is independent and is not endorsed by CCEA.</li>
@@ -90,7 +90,7 @@ export default function About() {
         <p className="mt-2 max-w-[62ch] px-1 text-text-2">
           {email ? (
             <>
-              Email <a href={`mailto:${email}`}>{email}</a>. A person reads every message and replies within a school day.
+              Email <a href={`mailto:${email}`}>{email}</a>. A person reads every message, and we aim to reply within two working days.
             </>
           ) : (
             <>
