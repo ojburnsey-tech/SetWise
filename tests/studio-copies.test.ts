@@ -43,6 +43,19 @@ it("does not change conditions or confuse large print with a reading interventio
   expect(adaptPaper(SAMPLE_PAPER, settings).content).toEqual(pupilPaper(SAMPLE_PAPER));
 });
 
+it("puts support with the question and leaves every multiple choice option unchanged", () => {
+  const paper = structuredClone(SAMPLE_PAPER);
+  const part = paper.questions[0].parts[0];
+  const options = "\r\nA. Prior to the sale\r\nB. When the invoice is sent\r\nC. Subsequent to the sale";
+  part.commandWord = "Identify";
+  part.text = "Identify when the shop is able to check the stock." + options;
+  const copy = adaptPaper(paper, { plain: true, scaffold: true, large: true });
+  const edited = copy.content.questions[0].parts[0];
+  expect(edited.text).toBe("Identify when the shop can check the stock. Plan your answer. Read every option before choosing." + options);
+  expect(edited.answerLines).toBe(part.answerLines);
+  expect(edited.marks).toBe(part.marks);
+});
+
 it.each(["plain","scaffold","large"] as const)("exports %s in Word and PDF with no key", async mode => {
   const settings = { large: mode === "large", plain: mode === "plain", scaffold: mode === "scaffold" };
   const { content } = adaptPaper(SAMPLE_PAPER, settings);
