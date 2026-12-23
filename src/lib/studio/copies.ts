@@ -80,7 +80,7 @@ export function adaptPaper(input: PaperContent, settings: CopySettings) {
       if (settings.scaffold) {
         const prompt = options ? "Read every option before choosing." :
           promptFor(part, q.caseStudyIndex !== -1 && content.caseStudies.length > 0);
-        question += " Plan your answer. " + prompt;
+        question += (/\n/.test(question.trim()) ? "\n" : " ") + "Plan your answer. " + prompt;
         if (!options) part.answerLines = Math.min(64, part.answerLines + (part.marks <= 2 ? 1 : 3));
       }
       part.text = question + options;

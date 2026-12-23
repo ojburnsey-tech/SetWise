@@ -67,3 +67,10 @@ it.each(["plain","scaffold","large"] as const)("exports %s in Word and PDF with 
   if (settings.large) expect(xml).toContain('w:sz w:val="32"');
   expect((await renderPdf(opts)).slice(0,4).toString()).toBe("%PDF");
 }, 30000);
+
+it("starts the planning prompt on its own line after an equation", () => {
+  const paper = structuredClone(SAMPLE_PAPER);
+  paper.questions[0].parts[0].text = "Solve these simultaneous equations.\ny = x + 1\nx² + y² = 13";
+  const { content } = adaptPaper(paper, { plain: false, scaffold: true, large: false });
+  expect(content.questions[0].parts[0].text).toMatch(/x² \+ y² = 13\nPlan your answer\. /);
+});
