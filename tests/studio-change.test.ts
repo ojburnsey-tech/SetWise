@@ -116,6 +116,26 @@ it.each(["easier", "harder"] as const)("uses the existing %s remake with unchang
   await expect(changeDifficulty(teacher, null, data)).rejects.toThrow();
 });
 
+it("refunds a difficulty change if the selected question changes between paying and starting", async () => {
+  const { changeDifficulty } = await import("@/lib/studio/change");
+  const generator = await import("@/lib/ai/generate");
+  const run = generator.remakeQuestion;
+  const edited = structuredClone(content);
+  edited.questions[0].parts[0].text = "Explain why retention matters when a bakery expands.";
+  const between = vi.spyOn(generator, "remakeQuestion").mockImplementationOnce(async (...args) => {
+    await db.update(paper).set({ content: edited }).where(eq(paper.id, id));
+    return run(...args);
+  });
+  try {
+    await expect(changeDifficulty(teacher, null, { ...choice(), way: "harder" })).rejects.toThrow("credit has been returned");
+    expect(between).toHaveBeenCalledTimes(1);
+    expect((await entries()).map(e => e.amount).sort()).toEqual([-1, 1]);
+    expect((await fresh()).content).toEqual(edited);
+  } finally {
+    between.mockRestore();
+  }
+});
+
 it("returns one debit and keeps an edit if it arrives while a replacement is being written", async () => {
   process.env.ANTHROPIC_API_KEY = "stub";
   const changed = structuredClone(content);
