@@ -39,3 +39,22 @@ export function artSvg(art: Art, letters: string[] = []) {
   const text = letters.map((d, i) => `<path d="${d}" fill="${art.letters?.[i].fill ?? "#000000"}"/>`);
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${art.width}" height="${art.height}" viewBox="0 0 ${art.width} ${art.height}">${shapes.join("")}${text.join("")}</svg>`;
 }
+
+export type Outline = { title: string; minutes: number; questions: { marks: number; parts: number[] }[] };
+
+export const box = (x: number, y: number, w: number, h: number) => `M${at(x)} ${at(y)} L${at(x + w)} ${at(y)} L${at(x + w)} ${at(y + h)} L${at(x)} ${at(y + h)} Z`;
+
+export const line = (x1: number, y1: number, x2: number, y2: number) => `M${at(x1)} ${at(y1)} L${at(x2)} ${at(y2)}`;
+
+export const curve = (x1: number, y1: number, x2: number, y2: number, x: number, y: number) => ` C${at(x1)} ${at(y1)} ${at(x2)} ${at(y2)} ${at(x)} ${at(y)}`;
+
+export function scatter(seed: number) {
+  const value = Math.sin(seed * 12.9898) * 43758.5453;
+  return value - Math.floor(value);
+}
+
+export function paperTotalOf(o: Outline) {
+  let total = 0;
+  for (const q of o.questions) total += q.marks;
+  return Math.max(1, total);
+}

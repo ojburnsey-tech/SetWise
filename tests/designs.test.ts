@@ -1,5 +1,6 @@
 import { strFromU8, unzipSync } from "fflate";
 import { describe, expect, it, vi } from "vitest";
+import { getSubject } from "@/lib/curriculum";
 import { DESIGNS } from "@/lib/designs";
 import { DESIGN_SAMPLES } from "@/lib/designs/samples";
 import { layoutBrief } from "@/lib/designs/writer";
@@ -29,6 +30,12 @@ describe.each(DESIGNS.map((d) => d.id))("%s", (id) => {
   it("has a sample whose marks add up and match its scheme", () => {
     expect(paperTotal(content)).toBe(content.totalMarks);
     for (const q of content.questions) expect(q.markScheme.map((m) => [m.label, m.marks])).toEqual(q.parts.map((p) => [p.label, p.marks]));
+  });
+
+  it("has a sample whose topics are all in its unit", () => {
+    const { subject, level, unit } = DESIGN_SAMPLES[id].request;
+    const found = getSubject(subject)?.units.find((u) => u.code === unit && u.level === level);
+    for (const topic of content.questions.flatMap((q) => q.parts.map((p) => p.topic ?? q.topic))) expect(found?.topics).toContain(topic);
   });
 
   it("prints awkward papers in PDF and Word, and keeps answers out of the pupil copy", async () => {

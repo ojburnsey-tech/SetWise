@@ -117,11 +117,11 @@ export function topMargin(points: number, widths: number[]) {
   return row(widths.map((width) => cell([gap(1)], { width })), { height: points, exact: true, header: true, whole: true });
 }
 
-export function lines(count: number, width: number, colour: string, height: number, font: string): Paragraph[] {
+export function lines(count: number, width: number, colour: string, height: number, font: string, leader: "underscore" | "hyphen" = "underscore"): Paragraph[] {
   return Array.from({ length: Math.max(0, count) }, () =>
     new Paragraph({
       spacing: { before: 0, after: 0, line: Math.round(height * PT), lineRule: LineRuleType.EXACT },
-      tabStops: [{ type: TabStopType.RIGHT, position: Math.round(width * PT), leader: LeaderType.UNDERSCORE }],
+      tabStops: [{ type: TabStopType.RIGHT, position: Math.round(width * PT), leader: leader === "hyphen" ? LeaderType.HYPHEN : LeaderType.UNDERSCORE }],
       children: [new TextRun({ text: "\t", font, size: 16, color: hex(colour) })],
     }),
   );
