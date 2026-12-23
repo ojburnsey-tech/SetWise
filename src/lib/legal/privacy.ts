@@ -26,9 +26,10 @@ Setwise is for adults who work in education. **We don't ask for pupils' names or
 | What | Why | Lawful basis |
 | --- | --- | --- |
 | Name, title, email, role, subjects, settings, and proof that you accepted our terms | To create and run your account | Contract with you. For proof of acceptance, our legitimate interest in showing what was agreed |
-| Classes, papers, edits, versions, templates, school name and crest | To make, keep and print your papers | Contract with you |
+| Classes, papers, edits, versions, templates, saved questions and their tags, school name and crest | To make, keep, reuse and print your papers | Contract with you |
 | Paper choices and generated paper text sent to Anthropic | To write papers and mark schemes | Contract with you |
 | Department membership, role, invitations, credit limits, usage and requests | To run a department and its shared credits | Our and the school's legitimate interest in managing the plan the school pays for |
+| Department folders, papers sent for review, review decisions and comments, with who made them and when | To let colleagues check a paper before the department uses it | Our and the school's legitimate interest in helping a department check its papers |
 | The email address of someone invited to a department | To send the invitation. We get it from the colleague who invites them | Our and the school's legitimate interest in letting colleagues join |
 | Plan, payment status, customer and payment references, and the order and notice emails we send | To take payment, give refunds and send notices the law requires | Contract with you, and legal obligations under tax and consumer law |
 | Records of past orders, cancellations and notices | To deal with disputes and show that we followed the law | Our legitimate interest in bringing or defending legal claims |
@@ -43,7 +44,7 @@ We don't sell personal data, use it for advertising or send marketing emails wit
 
 ## 5. Artificial intelligence
 
-Anthropic's Claude models write the papers. We send Anthropic your paper choices and text that Setwise has already written. We don't send your name, email, school, class name, notes or the wording of your edits. Notes you type about a paper are matched against a fixed list, and only the matches are sent.
+Anthropic's Claude models write the papers. We send Anthropic your paper choices and text that Setwise has already written. We don't send your name, email, school, class name, notes, tags, review comments or the wording of your edits. Notes you type about a paper are matched against a fixed list, and only the matches are sent.
 
 Anthropic's commercial terms say that it may not train its models on this content. It normally deletes it within 30 days, and can keep it for longer if it is flagged for breaking its rules or if the law requires it. We don't use your papers or classes to train AI models either.
 
@@ -76,6 +77,8 @@ When you use Google or Microsoft features, those companies receive data as indep
 Other people can see some of your information:
 
 - members of your department can see your name, your role and the papers you share
+- if you send a paper for review, the department head and admins can see it, its answers unless you're holding them back, and your name. Once a colleague approves it, everyone in the department can. Editing or withdrawing it hides it from them again
+- the paper's author and department admins can see comments made during a review. Everyone in the department can see comments made after approval
 - department admins can also see your email address, credit use, limits and requests
 - people you invite see your name, or your email address if you haven't added a name.
 
@@ -89,7 +92,9 @@ Some of these companies use data outside the UK, including in the United States.
 
 | What | How long |
 | --- | --- |
-| Account, profile, classes, papers, templates and reports | Until you delete them or close your account |
+| Account, profile, classes, papers, saved questions, templates and reports | Until you delete them or close your account |
+| Reviews of a paper, with their decisions and comments | Until the paper or the department is deleted. Withdrawing a paper hides its review. Your comments are deleted if you close your account |
+| Department folders | Until the department is deleted |
 | Sign-in records, with IP address and browser | Until you sign out, or up to 30 days after you last used that sign-in. Expired records are removed daily |
 | Unused sign-in links | They stop working after 15 minutes and are removed daily |
 | Counts of sign-in attempts | About a day |

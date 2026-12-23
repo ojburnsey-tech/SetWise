@@ -36,12 +36,15 @@ export default async function Dashboard() {
             {classes.length ? `You have ${classes.length} class${classes.length === 1 ? "" : "es"}. What are they being tested on next?` : "Add your first class so Setwise knows what they've covered."}
           </p>
         </div>
-        <ButtonLink href="/papers/new" size="lg">
-          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
-            <path d="M8 2v12M2 8h12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-          </svg>
-          Create a paper
-        </ButtonLink>
+        <div className="flex flex-wrap gap-2">
+          <ButtonLink href="/library/starter" variant="outline" size="lg">10-minute quiz</ButtonLink>
+          <ButtonLink href="/papers/new" size="lg">
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M8 2v12M2 8h12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+            </svg>
+            Create a paper
+          </ButtonLink>
+        </div>
       </div>
 
       {yearPrompt ? (

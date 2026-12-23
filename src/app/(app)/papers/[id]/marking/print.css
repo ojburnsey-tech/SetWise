@@ -1,0 +1,58 @@
+@page marking {
+  size: A4;
+  margin: 14mm;
+}
+
+@media print {
+  body:has(.marking-pack:not([style*="display: none"])) {
+    page: marking;
+  }
+
+  .sw-root:has(.marking-pack:not([style*="display: none"])) {
+    min-height: 0;
+    background: white;
+  }
+
+  .sw-root:has(.marking-pack:not([style*="display: none"])) :is(canvas, .sw-navigation, [href="#main"]) {
+    display: none;
+  }
+
+  .sw-root:has(.marking-pack:not([style*="display: none"])) :is(#main, div:has(> #main), .marking-pack, .marking-sheet) {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+  }
+
+  .marking-pack section + section .marking-sheet,
+  .marking-sheet + .marking-sheet {
+    break-before: page;
+  }
+
+  .marking-sheet {
+    break-inside: avoid;
+    font-size: 11pt;
+  }
+
+  .marking-sheet h3 {
+    font-size: 17pt;
+  }
+
+  .marking-sheet .paper-heading {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .marking-sheet th,
+  .marking-sheet td {
+    height: 6.7mm;
+    line-height: 1.2;
+    font-size: 10pt;
+  }
+
+  .marking-sheet .answer-line {
+    height: 7mm;
+  }
+}

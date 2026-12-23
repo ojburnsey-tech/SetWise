@@ -4,6 +4,8 @@ import { auth } from "@/lib/auth";
 import { renderDocx } from "@/lib/export/docx";
 import { renderPdf } from "@/lib/export/pdf";
 import { getBranding, getPaperFor, resolveTemplate } from "@/lib/queries";
+import { adaptPaper, copyName, copySettings } from "@/lib/studio/copies";
+import { digest } from "@/lib/studio/papers";
 import { getDepartment } from "@/lib/session";
 
 export const maxDuration = 60;
@@ -24,11 +26,20 @@ export async function GET(req: Request, ctx: { params: Promise<{ id: string }> }
   const whatParam = url.searchParams.get("what");
   let what: "paper" | "markscheme" | "both" = whatParam === "markscheme" ? "markscheme" : whatParam === "both" ? "both" : "paper";
   if (!owner && p.hideMarkSchemeUntil && p.hideMarkSchemeUntil > new Date()) what = "paper";
-  const enlarged = url.searchParams.get("large") === "1";
+  const settings = copySettings(url.searchParams);
+  const pupil = url.searchParams.has("pupil") || settings.plain || settings.scaffold;
+  if (pupil) {
+    what = "paper";
+    if (url.searchParams.get("v") !== digest([p.title, p.content])) {
+      return new Response("The paper has changed. Reopen the preview before downloading.", { status: 409, headers: { "cache-control": "private, no-store" } });
+    }
+  }
+  const enlarged = settings.large;
+  const content = pupil ? adaptPaper(p.content, settings).content : p.content;
   const style = await resolveTemplate(p.templateId, p.userId);
   const branding = (await getBranding(p.userId, p.organizationId)) ?? undefined;
-  const opts = { content: { ...p.content, title: p.title }, style, branding, levelLabel: p.request.level, subjectLabel: getSubject(p.request.subject)?.name ?? "", enlarged, what };
-  const base = `${safeName(p.title)}${p.variant !== "A" ? ` Version ${p.variant}` : ""}${what === "markscheme" ? " mark scheme" : what === "both" ? " with mark scheme" : ""}${enlarged ? " enlarged" : ""}`;
+  const opts = { content: { ...content, title: p.title }, style, branding, levelLabel: p.request.level, subjectLabel: getSubject(p.request.subject)?.name ?? "", enlarged, what };
+  const base = `${safeName(p.title)}${p.variant !== "A" ? ` Version ${p.variant}` : ""}${what === "markscheme" ? " mark scheme" : what === "both" ? " with mark scheme" : ""}${pupil ? " " + copyName(settings) : enlarged ? " enlarged" : ""}`;
   if (format === "docx") {
     const buf = await renderDocx(opts);
     return new Response(new Uint8Array(buf), {

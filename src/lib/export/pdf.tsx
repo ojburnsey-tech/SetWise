@@ -11,7 +11,7 @@ import { registerDesignFonts } from "@/lib/designs/fonts";
 
 let registered = false;
 
-function registerFonts() {
+export function registerFonts() {
   if (registered) return;
   const dir = path.join(process.cwd(), "assets", "fonts");
   const fam = (family: string, file: string) =>

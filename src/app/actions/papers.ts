@@ -1,5 +1,7 @@
 "use server";
 
+import { setPaperShare } from "@/lib/studio/reviews";
+import { requestForContent } from "@/lib/studio/change";
 import { checkAction } from "@/lib/action-input";
 import { and, eq, gte, isNull, sql } from "drizzle-orm";
 import { revalidatePath } from "next/cache";
@@ -151,7 +153,7 @@ export async function remake(id: string, number: number, way: string, requestId:
   if (!paid.ok) return { error: paid.error ?? "You've used your credits for now. Remaking a question needs 1 credit." };
   if (paid.replayed) return { error: "This request was already received. Check the paper history before trying again." };
   try {
-    await remakeQuestion(id, number, way, paid.chargeId);
+    await remakeQuestion(id, number, way, paid.chargeId, row.content);
   } catch (e) {
     await failRemake(paid.chargeId);
     return {error:(e instanceof WriterError ? e.message : "We couldn't remake this question. Refresh to see any edits.")+" Your credit has been returned."};
@@ -185,7 +187,7 @@ export async function report(id: string, number: number, reasons: string[], note
   if (result.error) return {error:result.error};
   if (result.chargeId) {
     try {
-      await remakeQuestion(id,number,"same",result.chargeId);
+      await remakeQuestion(id,number,"same",result.chargeId,row.content);
     } catch {
       await failRemake(result.chargeId);
       return {error:"Report saved. The free attempt failed. Your paper is unchanged."};
@@ -197,11 +199,15 @@ export async function report(id: string, number: number, reasons: string[], note
 
 export async function restoreVersion(id: string, versionId: string) {
   checkAction([id,versionId]);
-  await ownPaper(id);
-  const v = (await db.select().from(paperVersion).where(and(eq(paperVersion.id, versionId), eq(paperVersion.paperId, id))).limit(1))[0];
-  if (!v) return;
+  const { user } = await ownPaper(id);
   await db.transaction(async (tx) => {
-    await tx.update(paper).set({ content: v.content, updatedAt: new Date() }).where(eq(paper.id, id));
+    const [row] = await tx.select().from(paper).where(and(eq(paper.id, id), eq(paper.userId, user.id), eq(paper.status, "ready"))).for("update");
+    if (!row?.content) return;
+    const [v] = await tx.select().from(paperVersion).where(and(eq(paperVersion.id, versionId), eq(paperVersion.paperId, id))).limit(1);
+    if (!v) return;
+    const request = requestForContent(row.request, v.content);
+    if (request.marks !== v.content.totalMarks) throw new Error("Check the marks in this version.");
+    await tx.update(paper).set({ content: v.content, request, updatedAt: new Date() }).where(eq(paper.id, id));
     await tx.insert(paperVersion).values({ paperId: id, label: `Went back to "${v.label}"`, content: v.content, byUser: true });
   });
   revalidatePath(`/papers/${id}`);
@@ -303,13 +309,11 @@ export async function makeVersionB(id: string, form: FormData) {
 
 export async function setSharing(id: string, form: FormData) {
   checkAction([id], form);
-  const {dept} = await ownPaper(id);
+  const {user,dept} = await ownPaper(id);
   const shared = Boolean(dept) && form.get("shared") === "on";
   const hide = form.get("hideMarkScheme") === "on";
-  await db
-    .update(paper)
-    .set({ ...(shared ? {organizationId:dept!.org.id} : {}),sharedWithDepartment: shared, hideMarkSchemeUntil: hide ? new Date(Date.now() + 1000 * 60 * 60 * 24 * 14) : null })
-    .where(eq(paper.id, id));
+  const saved = await setPaperShare({ userId:user.id, organizationId:dept?.org.id },id,shared,hide ? new Date(Date.now()+14*86400000) : null);
+  if (!saved) redirect("/papers/" + id + "/review");
   revalidatePath(`/papers/${id}`);
   redirect(`/papers/${id}/share?saved=department`);
 }

@@ -56,6 +56,7 @@ export default async function PaperPage({ params }: { params: Promise<{ id: stri
           </p>
         </div>
         <nav aria-label="Paper actions" className="flex flex-wrap gap-2">
+          {owner ? <ButtonLink variant="outline" href={"/papers/" + p.id + "/tools"}>Paper tools</ButtonLink> : null}
           <ButtonLink href={`/papers/${p.id}/mark-scheme`} variant="outline">
             Mark scheme
           </ButtonLink>

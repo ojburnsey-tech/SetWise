@@ -7,6 +7,7 @@ import { Panel } from "@/components/ui/panel";
 import { providers } from "@/lib/auth";
 import { classroomStatus, googleToken, listCourses, type Course } from "@/lib/google";
 import { getPaperFor } from "@/lib/queries";
+import { activeReview } from "@/lib/studio/reviews";
 import { requireTeacher } from "@/lib/session";
 import { ShareTabs } from "./share-tabs";
 
@@ -53,6 +54,7 @@ export default async function Share({ params, searchParams }: { params: Promise<
         courseError={courseError}
         hasDepartment={Boolean(dept)}
         departmentName={dept?.org.name ?? null}
+        reviewing={Boolean(await activeReview(id))}
         shared={p.sharedWithDepartment}
         hideMarkScheme={Boolean(p.hideMarkSchemeUntil)}
         saved={saved === "department"}

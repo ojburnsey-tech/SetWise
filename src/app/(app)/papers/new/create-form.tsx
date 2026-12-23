@@ -19,6 +19,8 @@ type Props = {
   subjects: SubjectLite[];
   mine: string[];
   initialClass?: string;
+  suggestedTopic?: string;
+  suggestedUnit?: string;
   defaultSubjectLevel: string;
   welcome: boolean;
   remaining: number;
@@ -49,9 +51,11 @@ export function CreateForm(p: Props) {
   const [subjectId, level] = sl.split(":");
   const units = p.subjects.find((s) => s.id === subjectId)?.units.filter((u) => u.level === level) ?? [];
   const coveredUnit = cls ? units.find((u) => u.topics.some((t) => cls.topics.includes(t))) : undefined;
-  const [unitCode, setUnitCode] = useState(coveredUnit?.code ?? units[0]?.code ?? "");
+  const suggestion = startClass && p.suggestedTopic ? units.find(u => u.code === p.suggestedUnit && u.topics.includes(p.suggestedTopic!)) : undefined;
+  const [unitCode, setUnitCode] = useState(suggestion?.code ?? coveredUnit?.code ?? units[0]?.code ?? "");
   const unit = units.find((u) => u.code === unitCode) ?? units[0];
   const [topics, setTopics] = useState<Set<string>>(() => {
+    if (suggestion && p.suggestedTopic) return new Set([p.suggestedTopic]);
     const fromClass = cls ? unit?.topics.filter((t) => cls.topics.includes(t)) : [];
     return new Set(fromClass?.length ? fromClass : (unit?.topics.slice(0, 2) ?? []));
   });

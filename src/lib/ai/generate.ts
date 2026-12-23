@@ -12,7 +12,7 @@ import { appUrl } from "@/lib/site";
 import type { PaperContent, PaperRequest, ProgressState, StageKey } from "@/lib/papers/types";
 import { KIND_LABEL, caseStudyFor, paperTotal } from "@/lib/papers/types";
 import { WriterError, isDemoMode, structured, type Usage } from "./claude";
-import { checkedDemo, demoPlan, sleep } from "./demo";
+import { sleep } from "./demo";
 import { assemble, publicationIssues, toQuestion } from "./assembly";
 import {
   planPrompt,
@@ -24,7 +24,7 @@ import {
 } from "./prompts";
 import { QualityError, checked, planIssues, questionIssues, type Original } from "./quality";
 import { definition } from "@/lib/curriculum/catalogue";
-import { generalDemoPlan, generalDemoQuestion } from "./general/demo";
+import { samplePlan, sampleQuestion } from "./checked-samples";
 import { generalPlanSchema, generalQuestionSchema } from "./general/schemas";
 import { planSchema, questionSchema, type GeneratedQuestion, type Plan } from "./schemas";
 
@@ -64,9 +64,7 @@ async function pool<T>(items: number[], limit: number, fn: (i: number) => Promis
 async function writePlan(req: PaperRequest, usage: Usage, budget: { repairs: number }, original?: Original, templateId?: string | null) {
   if (isDemoMode()) {
     await sleep(1400);
-    const plan = definition(req.subject) ? generalDemoPlan(req, original) : demoPlan(req, original ? 7 : 0, original);
-    if (planIssues(req, plan, original).length) throw new QualityError();
-    return plan;
+    return samplePlan(req, original);
   }
   const system = systemPrompt(req.subject);
   const prompt = planPrompt(req) + (original ? "\n" + versionBPlanPrompt(original.options, original.content, Boolean(definition(req.subject))) : "") + layoutBrief(templateId, "plan");
@@ -77,7 +75,7 @@ async function writePlan(req: PaperRequest, usage: Usage, budget: { repairs: num
 async function writeQuestion(req: PaperRequest, plan: Plan, i: number, usage: Usage, extra: string, budget: { repairs: number }, avoid: string[], templateId?: string | null) {
   if (isDemoMode()) {
     await sleep(700 + (i % 3) * 300);
-    const result = definition(req.subject) ? generalDemoQuestion(req, plan, i, avoid) : checkedDemo(req, plan, i, avoid);
+    const result = sampleQuestion(req, plan, i, avoid);
     avoid.push(...result.parts.map(p => p.text));
     return result;
   }
@@ -197,13 +195,17 @@ async function maybeEmail(paperId: string) {
   await sendEmail({ to: u.email, ...m, devLink: url });
 }
 
-export async function remakeQuestion(paperId: string, number: number, way: string, chargeId:string) {
+export async function remakeQuestion(paperId: string, number: number, way: string, chargeId: string, expected: PaperContent) {
   const row = (await db.select().from(paper).where(eq(paper.id, paperId)).limit(1))[0];
-  if (!row?.content) throw new Error("Paper not ready");
+  if (!row?.content || row.status !== "ready") throw new Error("Paper not ready");
   const content = row.content;
   const idx = content.questions.findIndex((q) => q.number === number);
   if (idx < 0) throw new Error("No such question");
   const q = content.questions[idx];
+  const unchanged = (other: PaperContent) =>
+    JSON.stringify(other.questions[idx]) === JSON.stringify(q) &&
+    JSON.stringify(other.caseStudies) === JSON.stringify(content.caseStudies);
+  if (!unchanged(expected)) throw new Error("Question changed");
   const source = await writerContent(paperId, content);
   const plan: Plan = {
     title: content.title,
@@ -226,7 +228,7 @@ export async function remakeQuestion(paperId: string, number: number, way: strin
   if (isDemoMode()) {
     await sleep(900);
     const avoid = content.questions.flatMap(x => x.parts.map(p => p.text));
-    g = definition(row.request.subject) ? generalDemoQuestion(row.request, plan, idx, avoid) : checkedDemo(row.request, plan, idx, avoid, way);
+    g = sampleQuestion(row.request, plan, idx, avoid, way);
   } else {
     g = await writeQuestion(row.request, plan, idx, usage, remakePrompt(way, current, Boolean(definition(row.request.subject))), { repairs: 1 }, content.questions.flatMap(x => x.parts.map(p => p.text)), row.templateId);
   }
@@ -236,8 +238,7 @@ export async function remakeQuestion(paperId: string, number: number, way: strin
   return db.transaction(async tx => {
     const [latest] = await tx.select().from(paper).where(and(eq(paper.id,paperId),eq(paper.status,"ready"))).for("update");
     const snapshot = latest?.content;
-    if (!snapshot || JSON.stringify(snapshot.questions[idx]) !== JSON.stringify(q) ||
-        JSON.stringify(snapshot.caseStudies) !== JSON.stringify(content.caseStudies)) throw new Error("Question changed");
+    if (!snapshot || !unchanged(snapshot)) throw new Error("Question changed");
     if (questionIssues(row.request, plan, idx, g, otherTasks(snapshot)).length) throw new QualityError();
     if (usage.deadline && Date.now() >= usage.deadline) throw new WriterError("timeout");
     const [held] = await tx.update(creditEvent).set({pending:false}).where(and(

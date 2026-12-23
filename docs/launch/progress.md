@@ -26,7 +26,7 @@ Read this first on resuming. Each active stage has its own draft pull request ba
 - [x] Simulated Claude, Stripe, Resend and database failures preserve work and credit.
 - [x] Security, tired teacher and department head review, phone and desktop, typecheck, lint, tests, production build.
 
-[Stage 1 findings and evidence](reliability.md) · Base `1d18264`. [Original B1 tests](../../tests/recovery.test.ts), [access](../../tests/access.test.ts), [privacy](../../tests/privacy.test.ts) and [resilience](../../tests/resilience.test.ts). The 28 resilience cases passed on PGlite and local PostgreSQL. The [Chromium journey](../../scripts/demo-journey.mjs) covered 390 × 844 and 1440 × 930. Typecheck, lint, tests, production build, evaluation and migration drift are checked on the review commit. A release still requires the external checks in the report.
+[Stage 1 findings and evidence](reliability.md) · [#5](https://github.com/ojburnsey-tech/SetWise/pull/5) was incorporated by a separate contributor through [#11](https://github.com/ojburnsey-tech/SetWise/pull/11). Base `1d18264`. [Original B1 tests](../../tests/recovery.test.ts), [access](../../tests/access.test.ts), [privacy](../../tests/privacy.test.ts) and [resilience](../../tests/resilience.test.ts). The 28 resilience cases passed on PGlite and local PostgreSQL. The [Chromium journey](../../scripts/demo-journey.mjs) covered 390 × 844 and 1440 × 930. Typecheck, lint, tests, production build, evaluation and migration drift are checked on the review commit. A release still requires the external checks in the report.
 
 ## 2 · Paper quality
 
@@ -37,11 +37,11 @@ Read this first on resuming. Each active stage has its own draft pull request ba
 - [x] Time limits tested and cost estimates by paper type.
 - [x] Three reviews, phone and desktop, typecheck, lint, tests, production build.
 
-[Draft #8](https://github.com/ojburnsey-tech/SetWise/pull/8) · Base `1d18264`, checked `81b67dc`. [Research](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-2-paper-quality/docs/assessment-evidence.md), [prompts](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-2-paper-quality/docs/prompt-preview.md), [pipeline and three reviews](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-2-paper-quality/docs/launch/paper-quality.md), [faults, timings and estimates](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-2-paper-quality/docs/launch/quality-checks.md) and [teacher scoring](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-2-paper-quality/docs/evaluation.md). Typecheck, lint, 166 tests, production build, offline comparison and migration drift passed. All 45 seeded faults caught with zero findings on the control. Verified answers stayed out of printed pupil copies and completed Chromium at 390 × 844 and 1440 × 930. Deadline handling used stubs. Live latency and teacher quality remain unmeasured.
+[Merged #8](https://github.com/ojburnsey-tech/SetWise/pull/8) · Base `1d18264`, checked `81b67dc`. [Research](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-2-paper-quality/docs/assessment-evidence.md), [prompts](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-2-paper-quality/docs/prompt-preview.md), [pipeline and three reviews](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-2-paper-quality/docs/launch/paper-quality.md), [faults, timings and estimates](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-2-paper-quality/docs/launch/quality-checks.md) and [teacher scoring](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-2-paper-quality/docs/evaluation.md). Typecheck, lint, 166 tests, production build, offline comparison and migration drift passed. All 45 seeded faults caught with zero findings on the control. Verified answers stayed out of printed pupil copies and completed Chromium at 390 × 844 and 1440 × 930. Deadline handling used stubs. Live latency and teacher quality remain unmeasured.
 
 ## 3 · Five subjects · assigned elsewhere
 
-Excluded by the founder after the initial checklist. These are reference checks for the separate subject work only.
+Excluded by the founder after the initial checklist. These are reference checks for the separate subject work only. The catalogue and writer integrations have been merged by other contributors. A working demo does not count as approval by a teacher.
 
 - [ ] Register subject names and rules in profiles. Gate new subjects at every entry point and show Coming soon until approved.
 - [ ] Record opened sources, units, topics, timings, question types, bands and uncertainties. Keep converted paper material out of Git.
@@ -57,15 +57,17 @@ Excluded by the founder after the initial checklist. These are reference checks 
 
 Verify each feature in order with automated tests, keyboard and phone checks, and Word and PDF where relevant.
 
-- [ ] Save, tag, search, reuse and assemble questions.
-- [ ] Adjust difficulty, topic or marks and keep totals consistent.
-- [ ] Large print, simpler language at the same standard and scaffolding.
-- [ ] Class coverage and next topics based on paper history.
-- [ ] Shared folders, comments, review before use and team usage.
-- [ ] Printable marking and feedback sheets without storing pupil records.
-- [ ] Ten-minute retrieval quiz in under one minute with a board answer slide.
-- [ ] Propose a plan for each feature. No plan or price changes.
-- [ ] Three reviews, phone and desktop, typecheck, lint, tests, production build.
+- [x] Save, tag, search, reuse and assemble questions. [Evidence](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-4-teacher-tools/docs/launch/teacher-tools.md)
+- [x] Adjust difficulty, topic or marks and keep totals consistent. [Evidence](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-4-teacher-tools/docs/launch/teacher-tools.md)
+- [x] Large print, simpler language at the same standard and scaffolding. [Evidence](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-4-teacher-tools/docs/launch/teacher-tools.md)
+- [x] Class coverage and next topics based on paper history. [Evidence](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-4-teacher-tools/docs/launch/teacher-tools.md)
+- [x] Shared folders, comments, review before use and team usage. [Evidence](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-4-teacher-tools/docs/launch/teacher-tools.md)
+- [x] Printable marking and feedback sheets without storing pupil records. [Evidence](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-4-teacher-tools/docs/launch/teacher-tools.md)
+- [x] Ten-minute retrieval quiz in under one minute with a board answer slide. [Evidence](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-4-teacher-tools/docs/launch/teacher-tools.md)
+- [x] Propose a plan for each feature. No plan or price changes. [Evidence](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-4-teacher-tools/docs/launch/teacher-tools.md)
+- [x] Three reviews, phone and desktop, typecheck, lint, tests, production build. [Evidence](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-4-teacher-tools/docs/launch/teacher-tools.md)
+
+[Draft #15](https://github.com/ojburnsey-tech/SetWise/pull/15) · Base `b1e354e` including #12–14. [Teacher instructions, seven plan proposals, tests and three reviews](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-4-teacher-tools/docs/launch/teacher-tools.md) · [source notes](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-4-teacher-tools/docs/launch/starter-references.md) · [keyboard checks](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-4-teacher-tools/scripts/teacher-tools.mjs). Code `4116dd1` passed typecheck, lint, 768 tests, production build, offline evaluation and Drizzle drift. An additional local PostgreSQL run passed 89 cases. Two demo teachers, 32 axe scans, protected PDF and Word downloads, all 96 quiz sets at phone and projector sizes. The last scripted dashboard-to-board step took 2.17 seconds. Word print checks used LibreOffice. Real classroom use and a live writer pilot remain untested.
 
 ## 5 · Design, speed and growth
 
@@ -90,4 +92,5 @@ Verify each feature in order with automated tests, keyboard and phone checks, an
 1. Coordinate the separately owned subject rollout and approvals.
 2. Decide separately on a paid writer pilot, live integrations, production releases and any commercial changes. Local tests use synthetic data and simulated services.
 3. Before enabling billing, rehearse checkout and reconciliation in test mode. Use a separate staging team to check email, Google, a sole head’s closure and backup retention.
-4. Coordinate the writer changes in #6 and subject work in #7. Confirm the chosen model, rate card and access before approving the pilot. Ask a local teacher to verify examiner guidance against an authorised report.
+4. Check the rollout of the model in #6 and subject work in #7, #9 and #10. Confirm the chosen model, rate card and access before approving the pilot. Ask a local teacher to verify examiner guidance against an authorised report.
+5. Try the seven teacher tools with a head and a second teacher. Confirm the proposed plan split only after feedback. Check the agreements and two additive migrations on a staging copy.

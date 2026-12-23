@@ -18,8 +18,10 @@ async function check() {
     await drizzle(admin).execute(sql`create database ${sql.identifier(name)}`);
     await migrate(drizzle(pool), { migrationsFolder: "drizzle" });
     console.log("Using a new local test database", name);
-    execFileSync(process.execPath, ["node_modules/vitest/vitest.mjs", "run", "tests/resilience.test.ts"], {
-      stdio: "inherit", env: { ...process.env, SETWISE_ISOLATED_PG: name },
+    execFileSync(process.execPath, ["node_modules/vitest/vitest.mjs", "run", "tests/resilience.test.ts", "tests/studio-"], {
+      stdio: "inherit", env: {
+        ...process.env, SETWISE_ISOLATED_PG: name, ANTHROPIC_API_KEY: "dummy", RESEND_API_KEY: "", STRIPE_SECRET_KEY: "",
+      },
     });
   } finally {
     await pool.end();
