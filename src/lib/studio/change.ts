@@ -150,7 +150,7 @@ export async function changeDifficulty(userId: string, organizationId: string | 
   checkUnit(row.request);
   const charge = await chargeFor(userId, organizationId, data);
   try {
-    await remakeQuestion(data.id, data.number, data.way, charge.chargeId);
+    await remakeQuestion(data.id, data.number, data.way, charge.chargeId, row.content);
     return data.id;
   } catch {
     await failRemake(charge.chargeId);

@@ -195,13 +195,17 @@ async function maybeEmail(paperId: string) {
   await sendEmail({ to: u.email, ...m, devLink: url });
 }
 
-export async function remakeQuestion(paperId: string, number: number, way: string, chargeId:string) {
+export async function remakeQuestion(paperId: string, number: number, way: string, chargeId: string, expected: PaperContent) {
   const row = (await db.select().from(paper).where(eq(paper.id, paperId)).limit(1))[0];
-  if (!row?.content) throw new Error("Paper not ready");
+  if (!row?.content || row.status !== "ready") throw new Error("Paper not ready");
   const content = row.content;
   const idx = content.questions.findIndex((q) => q.number === number);
   if (idx < 0) throw new Error("No such question");
   const q = content.questions[idx];
+  const unchanged = (other: PaperContent) =>
+    JSON.stringify(other.questions[idx]) === JSON.stringify(q) &&
+    JSON.stringify(other.caseStudies) === JSON.stringify(content.caseStudies);
+  if (!unchanged(expected)) throw new Error("Question changed");
   const source = await writerContent(paperId, content);
   const plan: Plan = {
     title: content.title,
@@ -234,8 +238,7 @@ export async function remakeQuestion(paperId: string, number: number, way: strin
   return db.transaction(async tx => {
     const [latest] = await tx.select().from(paper).where(and(eq(paper.id,paperId),eq(paper.status,"ready"))).for("update");
     const snapshot = latest?.content;
-    if (!snapshot || JSON.stringify(snapshot.questions[idx]) !== JSON.stringify(q) ||
-        JSON.stringify(snapshot.caseStudies) !== JSON.stringify(content.caseStudies)) throw new Error("Question changed");
+    if (!snapshot || !unchanged(snapshot)) throw new Error("Question changed");
     if (questionIssues(row.request, plan, idx, g, otherTasks(snapshot)).length) throw new QualityError();
     if (usage.deadline && Date.now() >= usage.deadline) throw new WriterError("timeout");
     const [held] = await tx.update(creditEvent).set({pending:false}).where(and(
