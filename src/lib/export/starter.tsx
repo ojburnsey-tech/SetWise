@@ -2,12 +2,14 @@ import "server-only";
 import { Document, Page, Text, View, renderToBuffer } from "@react-pdf/renderer";
 import { BorderStyle, Document as Word, Packer, PageOrientation, Paragraph, TextRun } from "docx";
 import type { Starter } from "@/lib/starters";
+import { NOT_OFFICIAL } from "@/lib/papers/types";
 import { selectQuestions } from "@/lib/starters/selection";
 import { registerFonts } from "./pdf";
 
 export type StarterSide = "questions" | "answers";
 const colour = "#20396D";
 const guidance = "Work from memory. Explain two of your answers, then check all five.";
+const footer = "Setwise   ·   " + NOT_OFFICIAL;
 
 function headings(set: Starter, order: number[], side: StarterSide) {
   const reference = "Set " + order.map(n => n + 1).join("");
@@ -43,7 +45,7 @@ export function starterPdf(set: Starter, order: number[], side: StarterSide) {
           </View>
         ))}
         <Text style={{ position: "absolute", left: answers ? 32 : 42, bottom: 21, fontSize: 9, color: "#394659" }}>
-          Setwise   ·   Independent practice for the classroom
+          {footer}
         </Text>
       </Page>
     </Document>,
@@ -78,7 +80,7 @@ export function starterWord(set: Starter, order: number[], side: StarterSide) {
             spacing: { line: 480 }, border: { bottom: rule, between: rule }, indent: { left: 440 },
           }))),
         ]),
-        new Paragraph({ spacing: { before: 260 }, children: [text("Setwise   ·   Independent practice for the classroom", 18)] }),
+        new Paragraph({ spacing: { before: 260 }, children: [text(footer, 18)] }),
       ],
     }],
   }));
