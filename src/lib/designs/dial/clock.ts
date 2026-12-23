@@ -5,7 +5,6 @@ import { plainLabel } from "../kit";
 export const INK = "#15191C";
 export const RED = "#D3101E";
 export const TINT = "#E6E9EB";
-export const DONE = "#B9C0C4";
 
 export type Turn = { number: number; name: string; from: number; to: number; start: number; finish: number };
 

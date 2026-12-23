@@ -19,7 +19,7 @@
 \SWbackground{%
   \node[anchor=base west,inner sep=0,text=grey,font=\SWfx{9.6}{1}] at (49.6,811) {\SWrunning};
   \node[anchor=base east,inner sep=0,font=\SWfx{9.6}{1}\bfseries] at (545.7,811) {\arabic{page}};
-  \foreach \n/\c in {0/jade,1/blush,2/ink} {\fill[\c] ({\n*198.43},832.9) rectangle ({(\n+1)*198.43+.3},842);}
+  \foreach \n/\c in {0/jade,1/blush,2/ink} {\fill[\c] ({\n*198.43},836) rectangle ({(\n+1)*198.43+.3},842);}
   \SWendmark{\node[anchor=base west,inner sep=0,font=\SWfx{9.6}{1}\bfseries] at (49.6,797) {End of questions};}}
 
 \newcommand\Cover[1]{\SWbleed{46bp}\hbox{\hskip-49.6bp\directlua{setwise.wall(12,#1,49.7)}}\nointerlineskip\vskip20bp

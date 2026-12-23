@@ -156,6 +156,10 @@ function sw.melody(width)
   tex.sprint(table.concat(out))
 end
 
+function sw.crowded()
+  tex.sprint((#sw.questions > 8 or sw.total() > 80) and 1 or 0)
+end
+
 function sw.dots(n, across, size, gap, last, colour)
   local step, rows = size + gap, math.ceil(n / across)
   local wide = math.min(n, across) * step

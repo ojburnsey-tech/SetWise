@@ -63,7 +63,7 @@
 \renewcommand\SWcodesize{8.4}
 \renewcommand\SWcodenumber{\color{grey}}
 \renewcommand\SWcodebegin{\SWrule{ink}{.9bp}\nobreak}
-\renewcommand\SWcoderow[2]{\hbox to\hsize{\setbox0=\hbox{#2}\rlap{\color{ink}\vrule height\dimexpr\ht0+.2bp\relax depth\dimexpr\dp0+.2bp\relax width.9bp}\box0\hfil\llap{\color{ink}\vrule width.9bp}}}
+\renewcommand\SWcoderow[2]{\hbox to\hsize{\setbox0=\hbox{#2}\rlap{\color{ink}\vrule height\dimexpr\ht0+.2bp\relax depth\dimexpr\dp0+.2bp\relax width.9bp}\edef\Tall{\the\dimexpr\ht0+.2bp\relax}\edef\Deep{\the\dimexpr\dp0+.2bp\relax}\box0\hfil\llap{\color{ink}\vrule height\Tall depth\Deep width.9bp}}}
 \renewcommand\SWcodeend{\SWrule{ink}{.9bp}\vskip8bp}
 
 \newcommand\Small{\SWfs{10.6}{1.38}}

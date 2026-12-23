@@ -98,7 +98,7 @@ function Part({ p, k }: { p: PrintPart; k: number }) {
 
 const page = (k: number) => ({ fontFamily: face("Jost"), fontSize: 11.8 * k, color: INK, paddingHorizontal: SIDE, paddingTop: 46, paddingBottom: 62 });
 const foot = { fontSize: 9.6, color: GREY };
-const Strip = () => <View fixed style={{ position: "absolute", left: 0, bottom: 0, width: A4.width, height: 9, flexDirection: "row" }}>{[JADE, BLUSH, INK].map((fill) => <View key={fill} style={{ flex: 1, backgroundColor: fill }} />)}</View>;
+const Strip = () => <View fixed style={{ position: "absolute", left: 0, bottom: 0, width: A4.width, height: 6, flexDirection: "row" }}>{[JADE, BLUSH, INK].map((fill) => <View key={fill} style={{ flex: 1, backgroundColor: fill }} />)}</View>;
 
 export const mosaic: Design = {
   paper: (c) => {
