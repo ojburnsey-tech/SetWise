@@ -85,3 +85,12 @@ it("distinguishes a parallel version with the same title and total", () => {
   expect(b.title).toBe("Version B · " + SAMPLE_PAPER.title);
   expect(b.total).toBe(markingPack(SAMPLE_PAPER).total);
 });
+
+it("keeps a long unbroken title inside the print margins without changing the paper", async () => {
+  const title = "W".repeat(120);
+  const pack = markingPack({ ...SAMPLE_PAPER, title }, "B");
+  const xml = strFromU8(unzipSync(await markingWord(pack, "marks"))["word/document.xml"]);
+  expect(xml).toContain("Version B");
+  expect(xml).not.toMatch(/W{40}/);
+  expect(pack.title).toContain(title);
+});

@@ -10,7 +10,8 @@ import { registerFonts } from "./pdf";
 function fit(text: string, max: number) {
   const clean = text.trim().replace(/\s+/g, " ");
   const chars = Array.from(clean);
-  return chars.length > max ? chars.slice(0, max - 1).join("") + "…" : clean;
+  const shortened = chars.length > max ? chars.slice(0, max - 1).join("") + "…" : clean;
+  return shortened.replace(/(\S{35})(?=\S)/gu, "$1 ");
 }
 
 const ink = "#20396D";
