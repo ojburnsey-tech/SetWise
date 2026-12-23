@@ -12,7 +12,7 @@ vi.mock("server-only", () => ({}));
 const { db, dbReady } = await import("@/lib/db");
 const { user } = await import("@/lib/db/auth-schema");
 const { paper, paperVersion, schoolClass, creditEvent, bankQuestion } = await import("@/lib/db/app-schema");
-const { saveQuestions, bankList, changeTags, buildFromBank, parseTags, searchBank } = await import("@/lib/studio/bank");
+const { saveQuestions, bankList, changeTags, buildFromBank, forgetQuestion, parseTags, searchBank } = await import("@/lib/studio/bank");
 const teacher = crypto.randomUUID();
 const other = crypto.randomUUID();
 const input: PaperRequest = { board: "CCEA", unit: "AS 1", level: "AS", subject: "ccea-business", topics: ["Motivation"], minutes: 45, marks: 40, kind: "class-test", includeModelAnswers: true };
@@ -101,4 +101,19 @@ it("rejects forged, duplicate, incompatible, empty and stale selections", async 
   await saveQuestions(teacher, p.id, [1], "second unit");
   const [mismatch] = searchBank(await bankList(teacher), "second unit");
   await expect(buildFromBank(teacher, { ...opts, ids: [ids[0], mismatch.id] })).rejects.toThrow();
+});
+
+it("deletes only the owner's saved question and leaves papers built from it alone", async () => {
+  const [p] = await db.insert(paper).values({ userId: teacher, title: "Source to forget", kind: input.kind, request: input, content, status: "ready" }).returning();
+  await saveQuestions(teacher, p.id, [1], "Forget me");
+  const [saved] = searchBank(await bankList(teacher), "Forget me");
+  const built = await buildFromBank(teacher, { ids: [saved.id], title: "Keeps its copy", minutes: 10, token: crypto.randomUUID() });
+  await expect(forgetQuestion(other, saved.id)).rejects.toThrow();
+  expect((await bankList(teacher)).some(row => row.id === saved.id)).toBe(true);
+  await forgetQuestion(teacher, saved.id);
+  expect((await bankList(teacher)).some(row => row.id === saved.id)).toBe(false);
+  await expect(forgetQuestion(teacher, saved.id)).rejects.toThrow();
+  const [kept] = await db.select().from(paper).where(eq(paper.id, built));
+  expect(kept.content?.questions[0].parts[0].text).toBe(content.questions[0].parts[0].text);
+  expect(kept.content?.questions[0].markScheme[0].guidance).toEqual(content.questions[0].markScheme[0].guidance);
 });

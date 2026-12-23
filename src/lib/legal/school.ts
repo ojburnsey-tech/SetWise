@@ -151,7 +151,7 @@ An audit will normally start with our written answers and documents. The school 
 
 When the plan ends, admins have 30 days to copy anything they need or ask us to return the department's data. After that, or sooner if the school asks us in writing, we'll delete it. Copies in backups are deleted within a further 30 days. We can keep data only where UK law requires it. We'll confirm the deletion in writing if asked.
 
-Teachers' own accounts and papers aren't school data and stay with the teacher. If the school believes that it owns a paper, it should agree with the teacher how a copy is passed on.
+Teachers' own accounts, papers and saved questions aren't school data and stay with the teacher. Department folders, review decisions and comments are school data and are deleted with the department. If the school believes that it owns a paper, it should agree with the teacher how a copy is passed on.
 
 ## 12. Liability and length of the agreement
 
@@ -163,11 +163,11 @@ If the ICO or a change in the law means that this agreement must change, we'll a
 
 | Item | Details |
 | --- | --- |
-| Subject and purpose | Running the school's department in Setwise: membership, invitations, roles, credit limits and requests, the shared library and the school's branding |
+| Subject and purpose | Running the school's department in Setwise: membership, invitations, roles, credit limits and requests, the shared library, paper reviews and the school's branding |
 | What we do with the data | Collect, store, organise, display, share within the department, send by email, back up and delete |
 | How long | The length of the School plan, plus the time in section 11 |
 | People | School staff who are members of, or invited to, the department |
-| Personal data | Name, work email, role in the department, date joined, invitations, credit use, credit limits, requests and their reasons, and the name of a paper's author where a paper is shared |
+| Personal data | Name, work email, role in the department, date joined, invitations, credit use, credit limits, requests and their reasons, the name of a paper's author where a paper is shared or sent for review, and review decisions and comments with who made them and when |
 | Special category and criminal data | None. The school must not enter any |
 | Pupil data | None. The school must not enter any |
 

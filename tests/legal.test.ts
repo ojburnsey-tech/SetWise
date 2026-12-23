@@ -259,6 +259,9 @@ it("needs a tick at onboarding and doesn't let the daily job run without its sec
 it("fills every document from the settings and links only to pages that exist", async () => {
   const { existsSync } = await import("node:fs");
   const documents = [termsText(), privacyText(), schoolTermsText(), dataAgreementText()];
+  expect(privacyText()).toMatch(/saved questions and their tags/);
+  expect(privacyText()).toMatch(/review decisions and comments/);
+  expect(dataAgreementText()).toMatch(/review decisions and comments/);
   for (const text of documents) {
     expect(text).toContain("Example Trader");
     expect(text).not.toMatch(/\[(legal name|address|email address|phone number|[^\]]*solicitor)[^\]]*\](?!\()|undefined|null|TODO/i);

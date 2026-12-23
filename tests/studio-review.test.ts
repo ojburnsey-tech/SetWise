@@ -8,7 +8,7 @@ vi.mock("@/lib/session", () => ({ getSession: session.current, getDepartment: se
 const { GET } = await import("@/app/api/reviews/[id]/file/route");
 const { db, dbReady } = await import("@/lib/db");
 const { user, organization, member } = await import("@/lib/db/auth-schema");
-const { creditEvent, paper } = await import("@/lib/db/app-schema");
+const { creditEvent, departmentSettings, paper, paperReview, reviewComment, template } = await import("@/lib/db/app-schema");
 const { createFolder, departmentFolders, submitForReview, reviewDetail, reviewAction, reviewVersion, setPaperShare, withdrawReview } = await import("@/lib/studio/reviews");
 const token = () => crypto.randomUUID();
 const org = token();
@@ -266,3 +266,40 @@ it("checks ownership, version and paper status for a blank pack even with the li
   await db.update(paper).set({ status: "failed" }).where(eq(paper.id, paperId));
   expect((await request()).status).toBe(404);
 }, 30000);
+
+it("prints an approved paper in the author's design with the department's name", async () => {
+  await db.insert(departmentSettings).values({ organizationId: org, schoolName: "Lagan Example College" }).onConflictDoUpdate({ target: departmentSettings.organizationId, set: { schoolName: "Lagan Example College" } });
+  const [design] = await db.insert(template).values({ userId: author.userId, name: "House style", headingFont: "Lora", bodyFont: "Lora", accent: "#7a1f3d" }).returning();
+  await db.update(paper).set({ templateId: design.id }).where(eq(paper.id, paperId));
+  await reviewAction(head, decision());
+  session.current.mockResolvedValue({ user: { id: peer.userId } });
+  session.department.mockResolvedValue({ org: { id: org } });
+  const response = await GET(new Request("http://localhost/api/reviews/" + reviewId + "/file?format=docx&what=paper&round=1&v=" + version), { params: Promise.resolve({ id: reviewId }) });
+  expect(response.status).toBe(200);
+  const { strFromU8, unzipSync } = await import("fflate");
+  const parts = unzipSync(new Uint8Array(await response.arrayBuffer()));
+  const text = Object.entries(parts).filter(([name]) => name.endsWith(".xml")).map(([, bytes]) => strFromU8(bytes)).join("");
+  expect(text).toContain("Lagan Example College");
+  expect(text).toMatch(/7a1f3d/i);
+  expect(text).not.toMatch(/Private solution|Private earlier wording/);
+}, 30000);
+
+it("removes folders, decisions and comments with the department and keeps the teacher's paper", async () => {
+  const closing = token();
+  await db.insert(organization).values({ id: closing, name: "Closing", slug: closing, createdAt: new Date() });
+  const [writer, lead] = [actor(closing), actor(closing)];
+  for (const [person, role] of [[writer, "member"], [lead, "owner"]] as const) {
+    await db.insert(user).values({ id: person.userId, name: "Teacher", email: token() + "@example.invalid" });
+    await db.insert(member).values({ id: token(), ...person, role, createdAt: new Date() });
+  }
+  const folder = await createFolder(lead, { name: "Closing folder", token: token() });
+  const [source] = await db.select().from(paper).where(eq(paper.id, paperId));
+  const [own] = await db.insert(paper).values({ userId: writer.userId, status: "ready", kind: "class-test", title: "Mine", content: source.content, request: source.request }).returning();
+  const key = reviewVersion(own);
+  const review = await submitForReview(writer, { paperId: own.id, folderId: folder, version: key, token: token() });
+  await reviewAction(lead, { reviewId: review, round: 1, version: key, audience: "review", action: "changes", token: token(), text: "Check question one" });
+  await db.delete(organization).where(eq(organization.id, closing));
+  expect(await db.select().from(paperReview).where(eq(paperReview.id, review))).toEqual([]);
+  expect(await db.select().from(reviewComment).where(eq(reviewComment.reviewId, review))).toEqual([]);
+  expect(await db.select().from(paper).where(eq(paper.id, own.id))).toHaveLength(1);
+});

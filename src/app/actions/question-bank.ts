@@ -5,7 +5,7 @@ import { revalidatePath } from "next/cache";
 import { checkAction } from "@/lib/action-input";
 import { requireTeacher } from "@/lib/session";
 import { actionError } from "@/lib/studio/actions";
-import { buildFromBank, changeTags, saveQuestions } from "@/lib/studio/bank";
+import { buildFromBank, changeTags, forgetQuestion, saveQuestions } from "@/lib/studio/bank";
 import type { StudioState } from "@/lib/studio/types";
 
 export async function keepQuestions(paperId: string, version: string, _: StudioState, form: FormData): Promise<StudioState> {
@@ -31,6 +31,18 @@ export async function retagQuestion(id: string, _: StudioState, form: FormData):
   }
   revalidatePath("/library/questions");
   return { message: "Tags saved." };
+}
+
+export async function deleteQuestion(id: string, _: StudioState, form: FormData): Promise<StudioState> {
+  const { user } = await requireTeacher();
+  checkAction([id], form);
+  try {
+    await forgetQuestion(user.id, id);
+  } catch (e) {
+    return actionError(e);
+  }
+  revalidatePath("/library/questions");
+  return { message: "Question deleted." };
 }
 
 export async function makeFromBank(_: StudioState, form: FormData): Promise<StudioState> {

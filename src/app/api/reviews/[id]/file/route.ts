@@ -1,12 +1,12 @@
 import { getSubject } from "@/lib/curriculum";
 import { renderDocx } from "@/lib/export/docx";
 import { renderPdf } from "@/lib/export/pdf";
+import { getBranding, resolveTemplate } from "@/lib/queries";
 import { getDepartment, getSession } from "@/lib/session";
 import { pupilPaper } from "@/lib/studio/copies";
 import { fileResponse } from "@/lib/studio/download";
 import { markingFile } from "@/lib/studio/marking-file";
 import { reviewDetail } from "@/lib/studio/reviews";
-import { MINIMAL } from "@/lib/templates";
 
 export const maxDuration = 60;
 
@@ -28,7 +28,8 @@ export async function GET(req: Request, ctx: { params: Promise<{ id:string }> })
   const format = query.get("format") === "docx" ? "docx" : "pdf";
   const options = {
     content: answers ? data.content : pupilPaper(data.content), what: answers ? "markscheme" as const : "paper" as const,
-    style: MINIMAL, levelLabel:data.level, subjectLabel:getSubject(data.subject)?.name ?? "",
+    style: await resolveTemplate(data.templateId, data.authorId),
+    branding: (await getBranding(data.authorId, dept.org.id)) ?? undefined, levelLabel:data.level, subjectLabel:getSubject(data.subject)?.name ?? "",
   };
   const bytes = format === "pdf" ? await renderPdf(options) : await renderDocx(options);
   return fileResponse(bytes,format,data.title + (answers ? " answers" : " paper"));

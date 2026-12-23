@@ -93,4 +93,4 @@ Verify each feature in order with automated tests, keyboard and phone checks, an
 2. Decide separately on a paid writer pilot, live integrations, production releases and any commercial changes. Local tests use synthetic data and simulated services.
 3. Before enabling billing, rehearse checkout and reconciliation in test mode. Use a separate staging team to check email, Google, a sole head’s closure and backup retention.
 4. Check the rollout of the model in #6 and subject work in #7, #9 and #10. Confirm the chosen model, rate card and access before approving the pilot. Ask a local teacher to verify examiner guidance against an authorised report.
-5. Try the seven teacher tools with a head and a second teacher. Check the privacy wording for the bank and review notes. Confirm the proposed plan split only after feedback. Check the agreements and two additive migrations on a staging copy.
+5. Try the seven teacher tools with a head and a second teacher. Confirm the proposed plan split only after feedback. Check the agreements and two additive migrations on a staging copy.

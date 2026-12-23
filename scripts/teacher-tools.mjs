@@ -150,6 +150,17 @@ try {
   await keyboard(button("Swap question"));
   await article.waitFor();
   assert.match(await article.innerText(), /Total marks: 10/);
+  step("delete a saved question");
+  await page.goto(url + "/library/questions");
+  await page.getByText("2 of 2 shown").waitFor();
+  await keyboard(page.getByRole("checkbox").first(), "Space");
+  await page.getByText(/^1 selected/).waitFor();
+  await keyboard(page.locator("summary", { hasText: /^Delete$/ }).first());
+  await capture("delete");
+  await keyboard(button("Delete question"));
+  await page.getByText("1 of 1 shown").waitFor();
+  await page.getByText(/^0 selected/).waitFor();
+  assert.equal((await page.request.get(built)).status(), 200);
   step("copies");
   await page.goto(first + "/tools");
   await keyboard(link("Pupil copies"));

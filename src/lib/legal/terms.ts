@@ -51,7 +51,7 @@ You give us permission to store, copy, change and display your papers and settin
 
 ## 7. What you put into Setwise
 
-You're responsible for what you type or upload, such as class names, titles, notes, edits and a school crest. Only add material you have the right to use. Get your school's permission before you add its crest.
+You're responsible for what you type or upload, such as class names, titles, notes, tags, comments, edits and a school crest. Only add material you have the right to use. Get your school's permission before you add its crest.
 
 **Never enter information about a pupil**, such as a name, initials, a candidate number, results, health or special educational needs. Setwise doesn't need it.
 

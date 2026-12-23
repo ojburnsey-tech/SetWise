@@ -1,11 +1,11 @@
 "use client";
 
 import { useActionState, useState } from "react";
-import { makeFromBank, retagQuestion } from "@/app/actions/question-bank";
+import { deleteQuestion, makeFromBank, retagQuestion } from "@/app/actions/question-bank";
 import { Button } from "@/components/ui/button";
 import { Field, Input, inputClass, Notice } from "@/components/ui/field";
 import { Panel } from "@/components/ui/panel";
-import { searchBank, type BankItem } from "@/lib/studio/types";
+import { searchBank, type BankItem, type StudioState } from "@/lib/studio/types";
 
 type Class = { id: string; name: string; subject: string; level: string };
 
@@ -23,6 +23,24 @@ function Tags({ item }: { item: BankItem }) {
         <Button type="submit" variant="outline" disabled={busy}>Save tags</Button>
         {state?.error && <Notice tone="danger">{state.error}</Notice>}
         {state?.message && <p role="status">{state.message}</p>}
+      </form>
+    </details>
+  );
+}
+
+function Delete({ item, onDeleted }: { item: BankItem; onDeleted: () => void }) {
+  const [state, action, busy] = useActionState(async (previous: StudioState, form: FormData) => {
+    const result = await deleteQuestion(item.id, previous, form);
+    if (!result?.error) onDeleted();
+    return result;
+  }, undefined);
+  return (
+    <details className="ml-8">
+      <summary className="w-fit cursor-pointer py-2 text-sm font-semibold text-ink">Delete</summary>
+      <form action={action} className="space-y-2 pb-2">
+        <p className="text-sm text-text-2">This removes it from your bank for good. Papers that already use it keep their copy.</p>
+        <Button type="submit" variant="danger" disabled={busy}>{busy ? "Deleting…" : "Delete question"}</Button>
+        {state?.error && <Notice tone="danger">{state.error}</Notice>}
       </form>
     </details>
   );
@@ -78,6 +96,7 @@ export function QuestionBank({ rows, classes, token }: { rows: BankItem[]; class
                   </span>
                 </label>
                 <Tags item={row} />
+                <Delete item={row} onDeleted={() => remove(row.id)} />
               </li>
             );
           })}

@@ -210,7 +210,7 @@ export async function reviewDetail(actor: TeamActor, reviewId: string) {
         and(eq(reviewComment.team,true),eq(reviewComment.round,item.round)))).orderBy(reviewComment.createdAt,reviewComment.id);
     return {
       ...rights, id:item.id, folderId:item.folderId, folderName, author:author || "Teacher", round:item.round, version:item.revision,
-      paperId:rights.owner ? row.id : undefined, title:row.title, variant:row.variant, demo:row.demo, subject:row.request.subject, level:row.request.level,
+      paperId:rights.owner ? row.id : undefined, title:row.title, variant:row.variant, templateId:row.templateId, authorId:row.userId, demo:row.demo, subject:row.request.subject, level:row.request.level,
       content:visibleContent(content,row.title,rights.hidden), comments,
     };
   });

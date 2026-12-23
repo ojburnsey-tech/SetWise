@@ -51,6 +51,12 @@ export async function changeTags(userId: string, id: string, raw: string) {
   if (!updated.length) throw new StudioError("That question is unavailable.");
 }
 
+export async function forgetQuestion(userId: string, id: string) {
+  recordId.parse(id);
+  const removed = await db.delete(bankQuestion).where(and(eq(bankQuestion.userId, userId), eq(bankQuestion.id, id))).returning({ id: bankQuestion.id });
+  if (!removed.length) throw new StudioError("That question is unavailable.");
+}
+
 export async function bankList(userId: string): Promise<BankItem[]> {
   const rows = await db.select().from(bankQuestion).where(eq(bankQuestion.userId, userId)).orderBy(desc(bankQuestion.createdAt), bankQuestion.id);
   return rows.map(({ id, tags, snapshot }) => {
