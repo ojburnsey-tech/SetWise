@@ -1,0 +1,101 @@
+\ProvidesPackage{setwise-copybook}
+\RequirePackage{lineno}
+\SWfontfamily\Literata{Literata-Regular}{Literata-Bold}
+\SWfontfamily\Clarendon{Besley-Regular}{Besley-Bold}
+\SWfontfamily\Slab{Besley-Black}{Besley-Black}
+\definecolor{ink}{HTML}{1A1917}
+\definecolor{cover}{HTML}{F3B82E}
+\definecolor{red}{HTML}{C8322B}
+\definecolor{feint}{HTML}{8FB3CF}
+\newcommand\Body{102bp}
+\geometry{left=102bp,right=46bp,top=78bp,bottom=62bp,nohead,nofoot}
+\renewcommand\SWtext{\Literata\color{ink}\SWfs{11.2}{1.5}}
+\newif\ifcover
+\newif\ifcompact
+\newif\ifsources
+
+\SWbackground{\ifcover\Covershape\else
+  \draw[red,line width=.8bp] (0,54.4)--(595.3,54.4) (0,57)--(595.3,57);
+  \fill[red] (88,0) rectangle (89.1,842);
+  \ifSWscheme\Runninglabel\else\ifcompact\else\Runninglabel\fi\fi
+  \node[anchor=base east,inner sep=0,font=\Slab\SWfx{12}{1}] at (76,812) {\arabic{page}};
+  \SWendmark{\node[anchor=base west,inner sep=0,font=\Clarendon\SWfx{10}{1}] at (102,812) {The end};}\fi}
+\newcommand\Runninglabel{\node[anchor=base west,inner sep=0,font=\Clarendon\SWfx{9.4}{1}] at (102,42) {\SWrunning};}
+\newcommand\Notch[5]{plot coordinates {(#1+#5,#2) (#3-#5,#2)} .. controls (#3-#5,#2+.55*#5) and (#3-.55*#5,#2+#5) .. (#3,#2+#5) -- (#3,#4-#5) .. controls (#3-.55*#5,#4-#5) and (#3-#5,#4-.55*#5) .. (#3-#5,#4) -- (#1+#5,#4) .. controls (#1+#5,#4-.55*#5) and (#1+.55*#5,#4-#5) .. (#1,#4-#5) -- (#1,#2+#5) .. controls (#1+.55*#5,#2+#5) and (#1+#5,#2+.55*#5) .. cycle}
+\newcommand\Covershape{%
+  \fill[cover] (0,0) rectangle (595.4,842);\fill[ink] (0,0) rectangle (40,842);
+  \draw[ink,line width=3bp] \Notch{64}{24}{571.3}{817.9}{26};
+  \draw[ink,line width=.9bp] \Notch{71}{31}{564.3}{810.9}{24};
+  \fill[ink] (64,24) circle (8bp) (571.3,24) circle (8bp) (64,817.9) circle (8bp) (571.3,817.9) circle (8bp);
+  \Labelshape{120.6}{128}{514.6}{450}}
+\newcommand\Labelshape[4]{%
+  \fill[white,draw=ink,line width=2.4bp] \Notch{#1+1.2}{#2+1.2}{#3-1.2}{#4-1.2}{20};
+  \draw[ink,line width=.8bp] \Notch{#1+7}{#2+7}{#3-7}{#4-7}{18};}
+
+\newcommand\Coverpage{\covertrue
+  \begingroup\SWbleed{78bp}\hbox to\textwidth{\hskip18.6bp\vbox to779bp{\SWsetwidth{394bp}\SWragged\vskip158bp
+    \vbox to262bp{\centering
+      \ifx\SWcrestfile\@empty\else\SWcrest{44bp}\par\vskip7bp\fi
+      \ifx\SWschool\@empty\else{\Clarendon\SWfx{12}{1.3}\bfseries\SWschool\par}\vskip10bp\fi
+      {\leftskip30bp plus1fil\rightskip30bp plus1fil\Slab\SWfit{\SWtitle}{22:34,44:27,80:21}{17}{1.16}{1}\SWtitle\par}\vskip10bp
+      {\Clarendon\SWfx{13}{1.35}\SWsubject\par}\vfil
+      \Coverfield{Name}\Coverfield{Class}\Coverfield{Date}}%
+    \vskip66bp{\centering{\Slab\SWfx{21}{1.2}\SWtotal\ marks in \SWminutes\ minutes\par}\vskip7bp{\Clarendon\SWfx{10.5}{1.4}\SWunit\par}}\vfil
+    \SWrule{ink}{.9bp}\vskip13bp{\centering\SWinstructions}}\hss}\endgroup\newpage\coverfalse}
+\newcommand\Coverfield[1]{\hbox to\hsize{\hskip30bp\vrule height26bp width0bp\Clarendon\SWfx{12}{1.2}\SWblank{334bp}{\hbox to48bp{#1\hfil}}{1bp}\hfil}}
+\renewcommand\SWinstruction[1]{{\ifcover\SWfx{11.2}{1.42}\else\SWfs{10.6}{1.5}\fi#1\par}\vskip3bp}
+\newcommand\Labelheight{\ifSWscheme92\else150\fi}
+\newcommand\Smallcover{%
+  \SWbleed{78bp}\hbox{\hskip-102bp\begin{tikzpicture}[x=1bp,y=-1bp]\useasboundingbox (0,0) rectangle (595.3,\fpeval{\Labelheight+48});
+    \fill[cover] (0,0) rectangle (595.4,\fpeval{\Labelheight+48});\fill[ink] (0,0) rectangle (26,\fpeval{\Labelheight+48});
+    \Labelshape{84.6}{24}{536.6}{\fpeval{\Labelheight+24}}
+    \node[inner sep=0] at (310.6,\fpeval{\Labelheight/2+24}) {\vbox to\fpeval{\Labelheight-39}bp{\SWsetwidth{392bp}\SWragged\centering\vfil
+      \ifx\SWschool\@empty\else{\Clarendon\SWfx{9.5}{1.3}\bfseries\SWschool\par}\vskip4bp\fi
+      {\Slab\SWfit{\SWtitle}{34:19,70:16}{13}{1.16}{1}\SWtitle\par}\vskip5bp{\Clarendon\SWfx{10}{1.35}\SWsubjectline\par}\vfil
+      \ifSWscheme\else\hbox to\hsize{\Clarendon\SWfx{9.6}{1.2}\SWblank{190bp}{Name}{1bp}\hfil\SWblank{88bp}{Class}{1bp}\hfil\SWblank{88bp}{Date}{1bp}}\fi}};
+    \end{tikzpicture}}\nointerlineskip\vskip14bp
+  {\Slab\SWfx{13}{1.3}\SWtotal\ marks in \SWminutes\ minutes\par}\vskip2bp{\Clarendon\SWfx{9.6}{1.4}\SWunit\par}
+  \ifSWscheme\else\vskip8bp\SWinstructions\fi\vskip17bp}
+\newcommand\SWpaperhead{\ifnum\SWtotal>20 \compactfalse\Coverpage\else\compacttrue\Smallcover\fi}
+\newcommand\SWschemehead{\Smallcover}
+
+\renewcommand\linenumberfont{\Clarendon\color{red}\SWfs{9.4}{1}}
+\setlength\linenumbersep{26bp}
+\newcommand\SWsourcebegin[1]{\global\sourcestrue\SWneed{110bp}{\Slab\SWfs{20}{1.2}#1\par}\nobreak\vskip12bp\SWfs{11.4}{1.62}\resetlinenumber\modulolinenumbers[5]\linenumbers}
+\newcommand\SWsourceend{\par\nolinenumbers\vskip24bp}
+\newcommand\passage[1]{#1\par\vskip\SWdim{7}}
+\newcommand\SWtablecaption[1]{\ifnum\value{SWquestion}=0 \nolinenumbers\fi\vskip8bp{\Clarendon\SWfs{10.5}{1.3}\bfseries#1\par}\nobreak\vskip4bp}
+
+\newcommand\Number[1]{{\Slab\SWfs{15}{1.12}#1}}
+\newcommand\Inmargin[1]{\hskip-102bp\hbox to76bp{\hfil#1}}
+\newcommand\SWquestionbegin{\ifsources\ifcompact\else\newpage\fi\fi\global\sourcesfalse}
+\newcommand\SWquestionend{}
+\newcommand\SWstemwidth{\textwidth}
+\newcommand\SWpartwidth{\textwidth}
+\newcommand\SWstem{\SWrow{0bp}{80bp}{\Inmargin{\Number{\theSWquestion}}}{0bp}{}\vskip14bp}
+\renewcommand\SWlinecolor{feint}
+\renewcommand\SWlineweight{.9bp}
+\renewcommand\SWlineheight{\SWdim{24}}
+\renewcommand\SWlinewidth{595.3bp}
+\newcommand\Marginpair{\Inmargin{\vtop{\SWsetwidth{76bp}\SWragged\raggedleft\Number{\SWnumber}\par\nointerlineskip\vskip4bp{\Clarendon\color{red}\SWfx{\fpeval{min(9.4*\SWk,11)}}{1.3}\strut\SWpartmarks\ \SWmarkword{\SWpartmarks}\par}}}}
+\newcommand\SWpart{\SWmeasure\ifdim\SWheight<\SWdim{32}\setbox\SWbox=\vbox to\SWdim{32}{\box\SWbox\vfil}\fi
+  \SWrow{0bp}{\SWheldlines{\SWpartlines}}{\Marginpair}{0bp}{}\SWlines{\SWpartlines}{-102bp}\vskip20bp}
+\newcommand\SWchoice[2]{\vskip4bp\hbox to\hsize{\hbox to\SWdim{22}{\strut\Clarendon\bfseries#1\hfil}\vtop{\SWsetwidth{\dimexpr\hsize-\SWdim{22}\relax}\SWragged\strut#2\par}\hfil}}
+\let\Setchoices\SWsetchoices
+\renewcommand\SWsetchoices{\Setchoices\vskip9bp\hbox{\Clarendon\SWfs{10}{1.2}Answer\hskip8bp\raise-\SWdim{8}\hbox{\setlength\fboxsep{0bp}\setlength\fboxrule{1.1bp}\fbox{\vrule height\SWdim{22}width0bp\hskip\SWdim{26}}}}}
+
+\SetTblrInner[datatable]{rows={font=\SWfs{10.4}{1.35}},row{1}={font=\Clarendon\SWfs{9.6}{1.3}\bfseries},colsep=6bp,rowsep=4.5bp,hline{2}={red,1.6bp},hline{3-Z}={feint,.8bp},vline{2-Y}={feint,.8bp}}
+\newcommand\SWcodetitle[1]{\vskip8bp{\Clarendon\SWfs{10.5}{1.2}\bfseries#1\par}\nobreak\vskip4bp}
+\renewcommand\SWcodenumber{\color{red}}
+\renewcommand\SWcodebegin{\SWrule{red}{1.6bp}\nobreak\vskip6bp}
+\renewcommand\SWcodeend{\nobreak\vskip6bp\SWrule{red}{.8bp}\vskip8bp}
+
+\newcommand\Tick[1]{\Inmargin{\begin{tikzpicture}[x=\SWdim{1},y=-\SWdim{1},baseline=-\SWdim{10}]\draw[red,line width=\SWdim{2},line cap=round,line join=round] (1.2,6.6)--(4.8,10.4)--(12.8,1.2);\end{tikzpicture}\hskip5bp\Clarendon\color{red}\SWfs{11}{1.2}\bfseries#1}}
+\newcommand\SWanswer[1]{\SWset\SWbox{\textwidth}{\SWfs{10.8}{1.5}\bfseries\strut#1}\SWmeasure\ifdim\SWheight<\SWdim{30}\setbox\SWbox=\vbox to\SWdim{30}{\box\SWbox\vfil}\fi\SWrow{0bp}{60bp}{\Marginpair}{0bp}{}\nobreak\vskip5bp}
+\renewcommand\SWanswerend{\vskip15bp}
+\newcommand\SWcredit[2]{\SWtextrow{0bp}{0bp}{\Tick{#1}}{0bp}{\textwidth}{}{\SWfs{10.8}{1.5}}{#2}\vskip4bp}
+\newcommand\SWguide[1]{\SWtextrow{0bp}{0bp}{}{0bp}{\textwidth}{}{\SWfs{10.8}{1.5}}{#1}\vskip4bp}
+\newcommand\SWdeny[1]{\SWguide{\color{red}#1}}
+\newcommand\SWlevel[3]{\SWtextrow{0bp}{0bp}{\Inmargin{\Clarendon\color{red}\SWfs{10.5}{1.3}\bfseries#2}}{0bp}{\textwidth}{}{\SWfs{10.6}{1.5}}{{\Clarendon\bfseries#1}\hskip8bp#3}\vskip7bp}
+\newcommand\SWmodelwidth{\textwidth}
+\newcommand\SWmodel{\SWneed{80bp}\hbox{\Clarendon\SWfs{11}{1.5}\bfseries\strut Model answer}\nobreak\vskip2bp\SWemit{0bp}\vskip16bp}

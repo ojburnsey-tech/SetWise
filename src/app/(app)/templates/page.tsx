@@ -14,7 +14,7 @@ export default async function Templates() {
   return (
     <>
       <div className="flex flex-wrap items-end justify-between gap-4">
-        <PageTitle title="Templates" lede="How your papers look. More designs are on the way." />
+        <PageTitle title="Templates" lede="How your papers look when you print or download them." />
         <ButtonLink href="/templates/new" className="mb-6" variant="outline">
           Make your own
         </ButtonLink>

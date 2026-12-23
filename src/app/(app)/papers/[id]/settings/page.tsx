@@ -6,6 +6,7 @@ import { Field, Input } from "@/components/ui/field";
 import { Panel } from "@/components/ui/panel";
 import { getPaperFor, listTemplates } from "@/lib/queries";
 import { requireTeacher } from "@/lib/session";
+import { BUILT_IN } from "@/lib/templates";
 
 export const metadata: Metadata = { title: "Paper settings" };
 
@@ -44,8 +45,7 @@ export default async function PaperSettings({ params }: { params: Promise<{ id: 
           Template
         </label>
         <select id="templateId" name="templateId" defaultValue={p.templateId ?? "minimal"} className="h-11 rounded-xl bg-white/85 px-3 shadow-[inset_0_0_0_1px_rgb(21_23_28/0.14)]">
-          <option value="minimal">Minimal</option>
-          {templates.map((t) => (
+          {[...BUILT_IN, ...templates].map((t) => (
             <option key={t.id} value={t.id}>
               {t.name}
             </option>

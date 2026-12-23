@@ -1,3 +1,5 @@
+import { DESIGNS, type DesignId } from "@/lib/designs";
+
 export type FontName = "Helvetica" | "Times-Roman" | "Inter" | "Atkinson" | "Lora";
 
 export type TemplateStyle = {
@@ -9,6 +11,7 @@ export type TemplateStyle = {
   accent: string;
   builtIn: boolean;
   available: boolean;
+  design?: DesignId;
 };
 
 export const FONTS: { id: FontName; label: string; docx: string; note: string }[] = [
@@ -34,14 +37,12 @@ export const MINIMAL: TemplateStyle = {
 
 export const BUILT_IN: TemplateStyle[] = [
   MINIMAL,
-  ...Array.from({ length: 31 }, (_, i) => ({
-    ...MINIMAL,
-    id: `soon-${i + 2}`,
-    name: `Template ${i + 2}`,
-    builtIn: true,
-    available: false,
-  })),
+  ...DESIGNS.map((d) => ({ ...MINIMAL, id: d.id, name: d.name, accent: d.accent, design: d.id })),
 ];
+
+export function builtInTemplate(id: string | null | undefined) {
+  return BUILT_IN.find((t) => t.id === (id || MINIMAL.id));
+}
 
 export function fontDocx(f: string) {
   return FONTS.find((x) => x.id === f)?.docx ?? "Arial";

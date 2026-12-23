@@ -23,7 +23,7 @@ const csp = [
 const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
-  serverExternalPackages: ["@react-pdf/renderer", "@electric-sql/pglite", "pg"],
+  serverExternalPackages: ["@react-pdf/renderer", "@electric-sql/pglite", "pg", "fontkit"],
   outputFileTracingIncludes: {
     "/api/papers/[id]/file": ["./assets/fonts/**"],
     "/api/export": ["./assets/fonts/**"],

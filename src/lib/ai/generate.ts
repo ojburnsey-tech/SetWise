@@ -7,6 +7,7 @@ import { claim, failPaper, owns, paperCharge } from "@/lib/papers/jobs";
 import { writerUsage } from "./budget";
 import { sendEmail } from "@/lib/email/send";
 import { paperReadyEmail } from "@/lib/email/templates";
+import { layoutBrief } from "@/lib/designs/writer";
 import { appUrl } from "@/lib/site";
 import type { PaperContent, PaperRequest, ProgressState, StageKey } from "@/lib/papers/types";
 import { KIND_LABEL, caseStudyFor, paperTotal } from "@/lib/papers/types";
@@ -60,7 +61,7 @@ async function pool<T>(items: number[], limit: number, fn: (i: number) => Promis
   return out;
 }
 
-async function writePlan(req: PaperRequest, usage: Usage, budget: { repairs: number }, original?: Original) {
+async function writePlan(req: PaperRequest, usage: Usage, budget: { repairs: number }, original?: Original, templateId?: string | null) {
   if (isDemoMode()) {
     await sleep(1400);
     const plan = definition(req.subject) ? generalDemoPlan(req, original) : demoPlan(req, original ? 7 : 0, original);
@@ -68,19 +69,19 @@ async function writePlan(req: PaperRequest, usage: Usage, budget: { repairs: num
     return plan;
   }
   const system = systemPrompt(req.subject);
-  const prompt = planPrompt(req) + (original ? "\n" + versionBPlanPrompt(original.options, original.content, Boolean(definition(req.subject))) : "");
+  const prompt = planPrompt(req) + (original ? "\n" + versionBPlanPrompt(original.options, original.content, Boolean(definition(req.subject))) : "") + layoutBrief(templateId, "plan");
   const schema = definition(req.subject) ? generalPlanSchema : planSchema;
   return checked<Plan>(suffix => structured(schema, system, prompt + suffix, MAX_TOKENS, usage), p => planIssues(req,p,original), budget);
 }
 
-async function writeQuestion(req: PaperRequest, plan: Plan, i: number, usage: Usage, extra: string, budget: { repairs: number }, avoid: string[]) {
+async function writeQuestion(req: PaperRequest, plan: Plan, i: number, usage: Usage, extra: string, budget: { repairs: number }, avoid: string[], templateId?: string | null) {
   if (isDemoMode()) {
     await sleep(700 + (i % 3) * 300);
     const result = definition(req.subject) ? generalDemoQuestion(req, plan, i, avoid) : checkedDemo(req, plan, i, avoid);
     avoid.push(...result.parts.map(p => p.text));
     return result;
   }
-  const prompt = questionPrompt(req, plan, i) + "\n" + extra;
+  const prompt = questionPrompt(req, plan, i) + "\n" + extra + layoutBrief(templateId, "question");
   const schema = definition(req.subject) ? generalQuestionSchema : questionSchema;
   return checked<GeneratedQuestion>(
     suffix => structured(schema, systemPrompt(req.subject), prompt + suffix, MAX_TOKENS, usage),
@@ -137,7 +138,7 @@ export async function runGeneration(paperId: string) {
     const avoid = versionA?.questions.flatMap(q => q.parts.map(p => p.originalText ?? p.text)) ?? [];
     const questionExtra = (i: number) => (opts.versionB && versionA ? versionBQuestionPrompt(opts.versionB, versionA, i, Boolean(definition(req.subject))) : "");
     const original = opts.versionB && versionA ? { content: versionA, options: opts.versionB } : undefined;
-    const plan = await writePlan(req, usage, budget, original);
+    const plan = await writePlan(req, usage, budget, original, row.templateId);
     const n = plan.outline.length;
     if (definition(req.subject)) budget.repairs += Math.ceil(n / 3);
     await setProgress(paperId, workerId, "writing", 0, n);
@@ -146,7 +147,7 @@ export async function runGeneration(paperId: string) {
       plan.outline.map((_, i) => i),
       n > 6 ? 6 : 3,
       async (i) => {
-        const g = await writeQuestion(req, plan, i, usage, questionExtra(i), budget, avoid);
+        const g = await writeQuestion(req, plan, i, usage, questionExtra(i), budget, avoid, row.templateId);
         done++;
         await setProgress(paperId, workerId, "writing", done, n);
         return g;
@@ -227,7 +228,7 @@ export async function remakeQuestion(paperId: string, number: number, way: strin
     const avoid = content.questions.flatMap(x => x.parts.map(p => p.text));
     g = definition(row.request.subject) ? generalDemoQuestion(row.request, plan, idx, avoid) : checkedDemo(row.request, plan, idx, avoid, way);
   } else {
-    g = await writeQuestion(row.request, plan, idx, usage, remakePrompt(way, current, Boolean(definition(row.request.subject))), { repairs: 1 }, content.questions.flatMap(x => x.parts.map(p => p.text)));
+    g = await writeQuestion(row.request, plan, idx, usage, remakePrompt(way, current, Boolean(definition(row.request.subject))), { repairs: 1 }, content.questions.flatMap(x => x.parts.map(p => p.text)), row.templateId);
   }
   const otherTasks = (c: PaperContent) => c.questions.flatMap(x => x.parts.map(p => p.text));
   if (questionIssues(row.request, plan, idx, g, otherTasks(content)).length) throw new QualityError();

@@ -1,0 +1,132 @@
+import { codeLines, listingTitle, printTables, type DataTable, type Listing, type PaperContent } from "@/lib/papers/types";
+import type { DesignId } from "./index";
+import { clip, columnWeights, narrowEnough, numeric, paragraphs, plainLabel, printQuestion, quoted, schemeEntry, splitCredit, type PrintPart } from "./kit";
+
+const SPECIAL: Record<string, string> = { "\\": "\\textbackslash{}", "{": "\\{", "}": "\\}", $: "\\$", "&": "\\&", "#": "\\#", _: "\\_", "%": "\\%", "^": "\\textasciicircum{}", "~": "\\textasciitilde{}" };
+
+export const escapeLatex = (text: string) => text.replace(/[\\{}$&#_%^~]/g, (found) => SPECIAL[found]);
+
+const flat = (text: string) => escapeLatex(text.replace(/\s+/g, " ").trim());
+const prose = (text: string) => paragraphs(text).map(escapeLatex).join("\n\n");
+const cell = (text: string) => flat(text).replace(/^(?=[[*])/, "{}");
+const indent = (text: string, by = "  ") => text.replace(/^(?=.)/gm, by);
+
+const WIDE: Partial<Record<DesignId, number>> = { raffle: 8, phrasebook: 8 };
+const ROWS: Partial<Record<DesignId, number>> = { raffle: 14, phrasebook: 14 };
+
+function table(data: DataTable, id: DesignId) {
+  const most = ROWS[id] ?? 22;
+  const weights = columnWeights(data);
+  const smallest = Math.min(...weights);
+  const spec = data.columns.map((_, i) => `X[${(weights[i] / smallest).toFixed(1)},${i > 0 && data.rows.every((row) => numeric(row[i] ?? "")) ? "r" : "l"}]`).join("");
+  const row = (cells: string[]) => `  ${data.columns.map((_, i) => cell(cells[i] ?? "")).join(" & ")} \\\\`;
+  const groups = Array.from({ length: Math.max(1, Math.ceil(data.rows.length / most)) }, (_, i) => data.rows.slice(i * most, (i + 1) * most));
+  return groups.map((rows, i) => [
+    ...(data.caption ? [`\\tablecaption{${flat(data.caption)}${i ? " (continued)" : ""}}`] : []),
+    `\\begin{datatable}{colspec={${spec}}}`,
+    row(data.columns),
+    ...rows.map(row),
+    "\\end{datatable}",
+  ].join("\n"));
+}
+
+const tables = (of: Parameters<typeof printTables>[0], id: DesignId) => printTables(of, narrowEnough(of, 74) ? 12 : WIDE[id] ?? 5).flatMap((t) => table(t, id));
+
+function listing(l: Listing) {
+  return [`\\begin{listing}{${flat(listingTitle(l))}}`, ...codeLines(l).map((line) => line.replaceAll("\u00a0", " ").trimEnd()), "\\end{listing}"].join("\n");
+}
+
+function keys(p: Pick<PrintPart, "marks"> & Partial<PrintPart>, letter: string) {
+  const label = plainLabel(p.label ?? "");
+  const wide = (p.lines ?? 0) > 7 || (p.ask?.length ?? 0) > 280 || p.options?.some((o) => o.text.length > 80);
+  return [
+    ...(label === letter ? [] : [`label={${escapeLatex(label)}}`]),
+    `marks=${p.marks}`,
+    ...(p.lines ? [`lines=${p.lines}`] : []),
+    ...(p.lines && p.working ? ["working"] : []),
+    ...(p.lines && /\b(draw|sketch|plot|construct)\b/i.test(p.ask ?? "") ? ["drawing"] : []),
+    ...(wide ? ["wide"] : []),
+  ].join(", ");
+}
+
+const letter = (i: number) => "abcdefghijklmnopqrstuvwxyz"[i];
+
+function preamble(o: LatexOptions) {
+  const { content } = o;
+  const scheme = o.what === "markscheme";
+  return [
+    "% !TEX program = lualatex",
+    `\\documentclass[${o.id}${scheme ? ", scheme" : ""}${o.enlarged ? ", largeprint" : ""}]{setwise}`,
+    "",
+    "\\setpaper{",
+    `  title={${flat(content.title)}},`,
+    `  subject={${flat(`${o.levelLabel} ${o.subjectLabel}`)}},`,
+    `  unit={${flat(content.unitLabel)}},`,
+    `  minutes=${content.minutes},`,
+    `  school={${flat(o.schoolName ?? "")}},`,
+    "}",
+    ...content.instructions.map((line) => `\\instruction{${flat(line)}}`),
+    "",
+    "\\begin{document}",
+    "\\maketitle",
+  ];
+}
+
+function paper(o: LatexOptions) {
+  const { content, id } = o;
+  const sources = content.caseStudies.map((cs) => [
+    `\\begin{source}{${flat(cs.title)}}`,
+    ...cs.body.flatMap(paragraphs).map((p) => `  \\passage{${escapeLatex(id === "broadsheet" ? quoted(p) : p)}}`),
+    ...tables(cs, id).map((t) => indent(t)),
+    "\\end{source}",
+  ].join("\n"));
+  const questions = content.questions.map((question) => {
+    const q = printQuestion(question);
+    const stem = q.stem || q.hasExtras ? [
+      "  \\begin{stem}",
+      ...(q.stem ? [indent(prose(q.stem), "    ")] : []),
+      ...tables(q.source, id).map((t) => indent(t, "    ")),
+      ...(q.source.listings ?? []).map(listing),
+      "  \\end{stem}",
+    ] : [];
+    const parts = q.parts.flatMap((p, i) => [
+      `  \\begin{part}[${keys(p, letter(i))}]`,
+      indent(prose(p.ask), "    "),
+      ...(p.options.length ? ["    \\begin{choices}", ...p.options.map((option) => `      \\choice{${flat(option.text)}}`), "    \\end{choices}"] : []),
+      "  \\end{part}",
+    ]);
+    return [`\\begin{question}{${flat(q.topic)}}`, ...stem, ...parts, "\\end{question}"].join("\n");
+  });
+  return [...preamble(o), "", ...sources.flatMap((s) => [s, ""]), ...questions.flatMap((q) => [q, ""]), "\\end{document}", ""].join("\n");
+}
+
+function scheme(o: LatexOptions) {
+  const questions = o.content.questions.map((q) => {
+    const answers = q.markScheme.flatMap((m, i) => [
+      `  \\begin{answer}[${keys({ marks: m.marks, label: q.parts.length > 1 ? m.label : "" }, letter(i))}${schemeEntry(q, m).text.length + m.guidance.join("").length > 620 || m.levels?.length || m.listings?.length ? ", wide" : ""}]{${flat(schemeEntry(q, m).text)}}`,
+      ...(m.levels ?? []).map((l) => `    \\level{${flat(l.level)}}{${flat(l.marks)}}{${flat(l.descriptor)}}`),
+      ...m.guidance.map((g) => {
+        const line = splitCredit(g);
+        if (line.denied) return `    \\deny{${flat(line.text)}}`;
+        return line.marks === undefined ? `    \\guide{${flat(line.text)}}` : `    \\credit{${line.marks}}{${flat(line.text)}}`;
+      }),
+      ...(m.listings ?? []).map(listing),
+      "  \\end{answer}",
+    ]);
+    const model = q.modelAnswer ? ["  \\begin{modelanswer}", indent(prose(q.modelAnswer), "    "), "  \\end{modelanswer}"] : [];
+    return [`\\begin{question}{${flat(clip(q.topic, 200))}}`, ...answers, ...model, "\\end{question}"].join("\n");
+  });
+  return [...preamble(o), "", ...questions.flatMap((q) => [q, ""]), "\\end{document}", ""].join("\n");
+}
+
+export type LatexOptions = {
+  id: DesignId;
+  content: PaperContent;
+  levelLabel: string;
+  subjectLabel: string;
+  schoolName?: string;
+  what: "paper" | "markscheme";
+  enlarged?: boolean;
+};
+
+export const renderLatex = (o: LatexOptions) => (o.what === "paper" ? paper(o) : scheme(o));
