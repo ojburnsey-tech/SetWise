@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
 import { createRequire } from "node:module";
+import { createServer } from "node:net";
 import { writeFile } from "node:fs/promises";
 import { setTimeout as delay } from "node:timers/promises";
 const { strFromU8, unzipSync } = createRequire(import.meta.url)("fflate");
@@ -9,8 +10,16 @@ const { CI, DATABASE_URL, RESEND_API_KEY, ANTHROPIC_API_KEY, PLAYWRIGHT_CHROMIUM
 if (CI !== "true" || DATABASE_URL || RESEND_API_KEY || !ANTHROPIC_API_KEY?.includes("dummy")) throw new Error("Use an isolated demo environment.");
 const { chromium } = createRequire(import.meta.url)("playwright-core");
 const url = "http://localhost:3000";
-const server = spawn(process.execPath, ["node_modules/next/dist/bin/next","dev","--hostname","127.0.0.1"], {
-  env: { ...process.env, PGLITE_DIR: "memory://" }, stdio: "ignore",
+await new Promise((resolve, reject) => {
+  const probe = createServer();
+  probe.once("error", () => reject(new Error("Port 3000 must be free for the isolated demo.")));
+  probe.listen(3000, "127.0.0.1", () => probe.close(resolve));
+});
+const server = spawn(process.execPath, ["node_modules/next/dist/bin/next","dev","--hostname","127.0.0.1","--port","3000"], {
+  env: { ...process.env, PGLITE_DIR: "memory://", DATABASE_URL: "", RESEND_API_KEY: "", STRIPE_SECRET_KEY: "",
+    GOOGLE_CLIENT_ID: "", MICROSOFT_CLIENT_ID: "", NEXT_PUBLIC_SENTRY_DSN: "", NEXT_PUBLIC_PLAUSIBLE_DOMAIN: "",
+    BETTER_AUTH_URL: url, NEXT_PUBLIC_APP_URL: url, BETTER_AUTH_SECRET: "isolated-demo-only-0123456789abcdef0123456789abcdef" },
+  stdio: "ignore",
 });
 let browser;
 let page;
@@ -67,7 +76,9 @@ async function signIn(email, name) {
 
 try {
   for (let i=0;i<80;i++) {
+    if (server.exitCode !== null) throw new Error("The isolated demo server stopped.");
     if (await fetch(url + "/sign-in").then(r => r.ok).catch(() => false)) break;
+    if (i === 79) throw new Error("The isolated demo server did not start.");
     await delay(1000);
   }
   browser = await chromium.launch(PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH ? { executablePath: PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH } : { channel: "chrome" });
