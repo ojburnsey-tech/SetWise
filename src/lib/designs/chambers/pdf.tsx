@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Page, Text, View } from "@react-pdf/renderer";
-import { A4, Crest, EndMark, Flow, Hold, Listings, Ruled, Tables, face, fit, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, plainLabel, printQuestion, schedule, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
+import { A4, Crest, EndMark, Flow, Gap, Hold, Listings, Ruled, Tables, face, fit, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, plainLabel, printQuestion, schedule, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
 
 const INK = "#16211D";
 const GREEN = "#17493A";
@@ -176,21 +176,24 @@ function Sources({ c }: { c: DesignContext }) {
   return c.content.caseStudies.map((cs, i) => {
     let count = 0;
     return (
-      <View key={i} style={{ marginRight: RAIL + 20, marginBottom: 26 }}>
-        <Text style={{ fontSize: 19 * k, lineHeight: 1.15, fontWeight: "bold", marginBottom: 10, marginLeft: HANG }} minPresenceAhead={80}>{cs.title}</Text>
-        {cs.body.flatMap(paragraphs).map((p, j) => {
-          count += 1;
-          return (
-            <View key={j} style={{ flexDirection: "row", marginBottom: 8 }}>
-              <Text style={{ width: HANG, fontSize: 9.5 * k, lineHeight: 1.75, color: GREEN }}>{count}</Text>
-              <Text style={{ flex: 1 }} orphans={2} widows={2}>{p}</Text>
-            </View>
-          );
-        })}
-        <View style={{ marginLeft: HANG }}>
-          <Tables of={cs} look={table(k)} columns={c.large ? 4 : 5} />
+      <Fragment key={i}>
+        <View style={{ marginRight: RAIL + 20 }}>
+          <Text style={{ fontSize: 19 * k, lineHeight: 1.15, fontWeight: "bold", marginBottom: 10, marginLeft: HANG }} minPresenceAhead={80}>{cs.title}</Text>
+          {cs.body.flatMap(paragraphs).map((p, j) => {
+            count += 1;
+            return (
+              <View key={j} style={{ flexDirection: "row", marginTop: j ? 8 : 0 }}>
+                <Text style={{ width: HANG, fontSize: 9.5 * k, lineHeight: 1.75, color: GREEN }}>{count}</Text>
+                <Text style={{ flex: 1 }} orphans={2} widows={2}>{p}</Text>
+              </View>
+            );
+          })}
+          <View style={{ marginLeft: HANG }}>
+            <Tables of={cs} look={table(k)} columns={c.large ? 4 : 5} />
+          </View>
         </View>
-      </View>
+        <Gap size={26} />
+      </Fragment>
     );
   });
 }
@@ -264,7 +267,7 @@ function Questions({ c }: { c: DesignContext }) {
                 <PartTail p={p} k={k} />
               </Fragment>
             ))}
-            <View style={{ height: 24 }} />
+            <Gap size={24} />
           </Fragment>
         );
       })}

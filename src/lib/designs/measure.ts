@@ -15,14 +15,14 @@ function font(file: string) {
   return found;
 }
 
-export function breakLines(text: string, file: string, size: number, width: number) {
+export function breakLines(text: string, file: string, size: number, width: number, indent = 0) {
   const f = font(file);
   const measure = (s: string) => (f.layout(s).advanceWidth / f.unitsPerEm) * size;
   const out: string[] = [];
   let line = "";
   for (const word of text.split(/\s+/).filter(Boolean)) {
     const next = line ? `${line} ${word}` : word;
-    if (line && measure(next) > width) {
+    if (line && measure(next) > width - (out.length ? 0 : indent)) {
       out.push(line);
       line = word;
     } else line = next;

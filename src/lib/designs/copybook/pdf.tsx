@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Circle, Page, Path, Svg, Text, View } from "@react-pdf/renderer";
-import { A4, Crest, EndMark, Flow, Hold, Listings, Ruled, Tables, face, fit, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, plainLabel, printQuestion, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
+import { A4, Crest, EndMark, Flow, Gap, Hold, Listings, Ruled, Tables, face, fit, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, plainLabel, printQuestion, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
 import { breakLines } from "../measure";
 
 const INK = "#1A1917";
@@ -138,16 +138,19 @@ function Reading({ c }: { c: DesignContext }) {
       broken.forEach((text, j) => lines.push({ text, last: j === broken.length - 1 }));
     }
     return (
-      <View key={i} style={{ marginBottom: 26 }}>
-        <Text style={{ ...slab, fontSize: 20 * k, lineHeight: 1.2, marginBottom: 12 }} minPresenceAhead={90}>{cs.title}</Text>
-        {lines.map((line, j) => (
-          <View key={j} wrap={false} style={{ height: size * 1.62, marginBottom: line.last ? size * 0.62 : 0 }}>
-            {(j + 1) % 5 === 0 ? <Margin><Text style={{ ...clarendon, fontSize: 9.4 * k, lineHeight: 1.9, color: RED }}>{j + 1}</Text></Margin> : null}
-            <Text style={{ fontSize: size, lineHeight: 1.5, width: WIDTH + 30 }}>{line.text}</Text>
-          </View>
-        ))}
-        <Tables of={cs} look={table(k)} columns={c.large ? 4 : 5} />
-      </View>
+      <Fragment key={i}>
+        <View>
+          <Text style={{ ...slab, fontSize: 20 * k, lineHeight: 1.2, marginBottom: 12 }} minPresenceAhead={90}>{cs.title}</Text>
+          {lines.map((line, j) => (
+            <View key={j} wrap={false} style={{ height: size * 1.62, marginBottom: line.last ? size * 0.62 : 0 }}>
+              {(j + 1) % 5 === 0 ? <Margin><Text style={{ ...clarendon, fontSize: 9.4 * k, lineHeight: 1.9, color: RED }}>{j + 1}</Text></Margin> : null}
+              <Text style={{ fontSize: size, lineHeight: 1.5, width: WIDTH + 30 }}>{line.text}</Text>
+            </View>
+          ))}
+          <Tables of={cs} look={table(k)} columns={c.large ? 4 : 5} />
+        </View>
+        <Gap size={26} />
+      </Fragment>
     );
   });
 }
@@ -193,7 +196,7 @@ function PartTail({ p, k }: { p: PrintPart; k: number }) {
   return (
     <>
       <Lines n={p.lines - HELD} k={k} />
-      <View style={{ height: 20 }} />
+      <Gap size={20} />
     </>
   );
 }

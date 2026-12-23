@@ -1,3 +1,8 @@
+import { fanfoldWriter } from "./fanfold/writer";
+import { broadsheetWriter } from "./broadsheet/writer";
+import { labelWriter } from "./label/writer";
+import { phrasebookWriter } from "./phrasebook/writer";
+import { numeralWriter } from "./numeral/writer";
 import { chambersWriter } from "./chambers/writer";
 import { copybookWriter } from "./copybook/writer";
 import { datumWriter } from "./datum/writer";
@@ -6,7 +11,7 @@ import { raffleWriter } from "./raffle/writer";
 import { routeWriter } from "./route/writer";
 import type { DesignWriter } from "./writer-type";
 
-export const DESIGN_WRITERS: Record<DesignId, DesignWriter> = { chambers: chambersWriter, datum: datumWriter, route: routeWriter, copybook: copybookWriter, raffle: raffleWriter };
+export const DESIGN_WRITERS: Record<DesignId, DesignWriter> = { chambers: chambersWriter, datum: datumWriter, route: routeWriter, copybook: copybookWriter, raffle: raffleWriter, fanfold: fanfoldWriter, broadsheet: broadsheetWriter, label: labelWriter, phrasebook: phrasebookWriter, numeral: numeralWriter };
 
 const FIRST = "These notes describe the page your words will be printed on. Marks, topics, structure, originality, answer format and every other rule above come first. Where a note conflicts with one of them, ignore the note.";
 

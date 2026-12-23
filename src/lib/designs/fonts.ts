@@ -10,6 +10,15 @@ const FILES: Record<string, [string, string?]> = {
   BesleyBlack: ["Besley-Black"],
   Literata: ["Literata-Regular", "Literata-Bold"],
   Bowlby: ["BowlbyOne-Regular"],
+  Spline: ["SplineSans-Regular", "SplineSans-Bold"],
+  SplineMono: ["SplineSansMono-Regular", "SplineSansMono-Bold"],
+  Newsreader: ["Newsreader-Regular", "Newsreader-Bold"],
+  RuhlBlack: ["FrankRuhlLibre-Black"],
+  Archivo: ["Archivo-Regular", "Archivo-Bold"],
+  ArchivoBlack: ["ArchivoBlack-Regular"],
+  Rubik: ["Rubik-Regular", "Rubik-Bold"],
+  Schibsted: ["SchibstedGrotesk-Regular", "SchibstedGrotesk-Bold"],
+  SchibstedBlack: ["SchibstedGrotesk-Black"],
   Lexend: ["Lexend-Regular", "Lexend-Bold"],
 };
 

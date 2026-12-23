@@ -18,7 +18,7 @@ import { SAMPLE_PAPER } from "@/lib/sample-paper";
 import { MINIMAL, builtInTemplate } from "@/lib/templates";
 
 const [mode, target] = process.argv.slice(2);
-const FONT_FILES: Record<DesignId, string[]> = { chambers: ["STIXTwoText"], datum: ["B612"], route: ["Overpass"], copybook: ["Besley", "Literata"], raffle: ["Lexend", "BowlbyOne"] };
+const FONT_FILES: Record<DesignId, string[]> = { chambers: ["STIXTwoText"], datum: ["B612"], route: ["Overpass"], copybook: ["Besley", "Literata"], raffle: ["Lexend", "BowlbyOne"], fanfold: ["SplineSans", "SplineSansMono"], broadsheet: ["Newsreader", "FrankRuhlLibre"], label: ["Archivo", "ArchivoBlack"], phrasebook: ["Rubik"], numeral: ["SchibstedGrotesk"] };
 const json = (value: unknown) => JSON.stringify(value, null, 2) + "\n";
 
 function sampleOptions(id: DesignId) {

@@ -71,7 +71,7 @@ export function para(children: IParagraphOptions["children"], look: ParaLook = {
 
 export const text = (value: string, run: RunLook, look?: ParaLook) => para(runs(value, run), look);
 
-export const gap = (points: number) => new Paragraph({ children: [], spacing: { before: 0, after: 0, line: Math.max(1, points) * PT, lineRule: LineRuleType.EXACT } });
+export const gap = (points: number, keep = false) => new Paragraph({ children: [], keepNext: keep, spacing: { before: 0, after: 0, line: Math.max(1, points) * PT, lineRule: LineRuleType.EXACT } });
 
 export const NONE: IBorderOptions = { style: BorderStyle.NONE, size: 0, color: "auto" };
 export const rule = (points: number, colour: string, style: IBorderOptions["style"] = BorderStyle.SINGLE): IBorderOptions => ({ style, size: Math.max(2, Math.round(points * 8)), color: hex(colour) });
@@ -141,6 +141,7 @@ export type WordTable = {
   head: RunLook;
   cell: RunLook;
   headFill?: string;
+  fill?: string;
   altFill?: string;
   outer?: IBorderOptions;
   topRule?: IBorderOptions;
@@ -166,7 +167,7 @@ export function dataTables(of: { data?: DataTable | null; tables?: DataTable[] }
       grid(
         [
           row(table.columns.map((h, i) => make(h, i, look.head, look.topRule ?? look.outer, look.headRule, look.headFill)), { whole: true, header: true }),
-          ...table.rows.map((r, n) => row(table.columns.map((_, i) => make(r[i] ?? "", i, look.cell, n ? look.rowRule : look.headRule, n === last ? (look.topRule ?? look.outer ?? look.rowRule) : look.rowRule, n % 2 ? look.altFill : undefined)), { whole: true })),
+          ...table.rows.map((r, n) => row(table.columns.map((_, i) => make(r[i] ?? "", i, look.cell, n ? look.rowRule : look.headRule, n === last ? (look.topRule ?? look.outer ?? look.rowRule) : look.rowRule, (n % 2 ? look.altFill : undefined) ?? look.fill)), { whole: true })),
         ],
         table.columns.map(() => each),
       ),

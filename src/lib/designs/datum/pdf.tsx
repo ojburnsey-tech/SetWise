@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Line, Page, Path, Svg, Text, View } from "@react-pdf/renderer";
-import { A4, Crest, EndMark, Flow, Hold, Listings, Ruled, Tables, face, fit, NeedsRoom, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, plainLabel, printQuestion, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
+import { A4, Crest, EndMark, Flow, Gap, Hold, Listings, Ruled, Tables, face, fit, NeedsRoom, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, plainLabel, printQuestion, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
 
 const INK = "#0E1B26";
 const BLUE = "#14568C";
@@ -178,7 +178,7 @@ function answerPlan(p: PrintPart, k: number) {
 
 function PartTail({ p, k }: { p: PrintPart; k: number }) {
   const { grid, count, first, height } = answerPlan(p, k);
-  if (grid) return <><Squares from={first} to={count} count={count} marks={p.marks} /><View style={{ height: 15 }} /></>;
+  if (grid) return <><Squares from={first} to={count} count={count} marks={p.marks} /><Gap size={15} /></>;
   if (p.lines <= 3) return null;
   return (
     <>
@@ -231,15 +231,18 @@ function Part({ p, number, k }: { p: PrintPart; number: number; k: number }) {
 function Sources({ c }: { c: DesignContext }) {
   const k = c.k;
   return c.content.caseStudies.map((cs, i) => (
-    <View key={i} style={{ marginBottom: 16 }}>
-      <View style={{ backgroundColor: INK, paddingHorizontal: 9, paddingVertical: 5 }} minPresenceAhead={70}>
-        <Text style={{ color: "#FFFFFF", fontWeight: "bold", fontSize: 11 * k, lineHeight: 1.3 }}>{cs.title}</Text>
+    <Fragment key={i}>
+      <View>
+        <View style={{ backgroundColor: INK, paddingHorizontal: 9, paddingVertical: 5 }} minPresenceAhead={70}>
+          <Text style={{ color: "#FFFFFF", fontWeight: "bold", fontSize: 11 * k, lineHeight: 1.3 }}>{cs.title}</Text>
+        </View>
+        <View style={{ borderWidth: 1, borderTopWidth: 0, borderColor: INK, padding: 11, paddingBottom: 5 }}>
+          {cs.body.flatMap(paragraphs).map((p, j) => <Text key={j} style={{ marginTop: j ? 7 : 0 }} orphans={2} widows={2}>{p}</Text>)}
+          <Tables of={cs} look={table(k)} columns={c.large ? 4 : 6} />
+        </View>
       </View>
-      <View style={{ borderWidth: 1, borderTopWidth: 0, borderColor: INK, padding: 11, paddingBottom: 5 }}>
-        {cs.body.flatMap(paragraphs).map((p, j) => <Text key={j} style={{ marginBottom: 7 }} orphans={2} widows={2}>{p}</Text>)}
-        <Tables of={cs} look={table(k)} columns={c.large ? 4 : 6} />
-      </View>
-    </View>
+      <Gap size={16} />
+    </Fragment>
   ));
 }
 

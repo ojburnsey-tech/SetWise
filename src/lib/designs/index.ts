@@ -1,4 +1,4 @@
-export type DesignId = "chambers" | "datum" | "route" | "copybook" | "raffle";
+export type DesignId = "chambers" | "datum" | "route" | "copybook" | "raffle" | "numeral" | "broadsheet" | "fanfold" | "label" | "phrasebook";
 
 export type DesignInfo = { id: DesignId; name: string; accent: string; summary: string; suits: string };
 
@@ -8,4 +8,9 @@ export const DESIGNS: DesignInfo[] = [
   { id: "route", name: "Route", accent: "#0058A8", summary: "Opens with a map of the paper. Each topic has its own line, with a time to finish by.", suits: "Revision booklets and mixed topics" },
   { id: "copybook", name: "Copybook", accent: "#F3B82E", summary: "An exercise book with a red margin, ruled lines and numbered lines in every passage.", suits: "English, history and languages" },
   { id: "raffle", name: "Raffle", accent: "#D4145F", summary: "Landscape tickets, two across, with each question on its own ticket.", suits: "Quizzes, starters and homework" },
+  { id: "numeral", name: "Numeral", accent: "#7B1E3A", summary: "Quiet and spacious, with very large question numbers so pupils can find their place.", suits: "Any subject, from tests to mocks" },
+  { id: "broadsheet", name: "Broadsheet", accent: "#141414", summary: "Sources are set in newspaper columns under a headline, with figures in a tinted box.", suits: "Economics, politics and media" },
+  { id: "fanfold", name: "Fanfold", accent: "#0B6B3A", summary: "Old computer printout paper. Code sits on striped bars, and so do the numbered answer lines.", suits: "Computing and software" },
+  { id: "label", name: "Label", accent: "#000000", summary: "Opens with a food label showing how much of the paper each topic is worth. Black ink only.", suits: "Food, health and sport" },
+  { id: "phrasebook", name: "Phrasebook", accent: "#C73E14", summary: "Landscape, with questions in speech bubbles on the left and answers on the right.", suits: "Languages and short answers" },
 ];

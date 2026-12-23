@@ -1,6 +1,6 @@
 import { Image as PdfImage, Text, View } from "@react-pdf/renderer";
 import type { Style } from "@react-pdf/stylesheet";
-import type { ReactNode } from "react";
+import { Fragment, type ReactNode } from "react";
 import { codeLines, listingTitle, printTables, tablesFor, type DataTable, type Listing, type MarkPoint, type PaperContent, type Question } from "@/lib/papers/types";
 
 export type DesignContext = {
@@ -121,7 +121,18 @@ export function EndMark({ style, children = "End of questions" }: { style: Style
 }
 
 export function Ruled({ n, height, color, weight = 0.7, style }: { n: number; height: number; color: string; weight?: number; style?: Style }) {
-  return Array.from({ length: n }, (_, i) => <View key={i} style={{ height, borderBottomWidth: weight, borderBottomColor: color, ...style }} />);
+  const line = (i: number) => <View key={i} style={{ height, borderBottomWidth: weight, borderBottomColor: color, ...style }} />;
+  const alone = Math.max(0, n - 2);
+  return (
+    <>
+      {Array.from({ length: alone }, (_, i) => line(i))}
+      {n > 0 ? <View wrap={false}>{Array.from({ length: n - alone }, (_, i) => line(i))}</View> : null}
+    </>
+  );
+}
+
+export function Gap({ size }: { size: number }) {
+  return <View style={{ height: 0, marginBottom: size }} />;
 }
 
 export function Hold({ when, children, style }: { when: boolean; children: ReactNode; style?: Style }) {
@@ -138,7 +149,7 @@ export function NeedsRoom({ height }: { height: number }) {
   return <View wrap={false} style={{ height, marginBottom: -height }} />;
 }
 
-export function OpenTogether({ q, first, lead, children }: { q: PrintQuestion; first?: boolean; lead: ReactNode; children: ReactNode }) {
+export function OpenTogether({ q, first, room = 170, lead, children }: { q: PrintQuestion; first?: boolean; room?: number; lead: ReactNode; children: ReactNode }) {
   const together = first !== false && !q.hasExtras && holdsLead(q) && shortPart(q.parts[0]);
   return (
     <>
@@ -149,7 +160,7 @@ export function OpenTogether({ q, first, lead, children }: { q: PrintQuestion; f
         </View>
       ) : (
         <>
-          {holdsLead(q) ? null : <NeedsRoom height={170} />}
+          {holdsLead(q) ? null : <NeedsRoom height={room} />}
           <View wrap={!holdsLead(q)}>{lead}</View>
           {children}
         </>
@@ -259,3 +270,55 @@ export function Listings({ of, title, frame, size, gutter, style }: { of?: Listi
 }
 
 export const paragraphs = (text: string) => text.split(/\n+/).map((line) => line.trim()).filter(Boolean);
+
+export function QuestionFlow({ c, lead, part, tail, space, after = 0, room }: {
+  c: DesignContext;
+  lead: (q: PrintQuestion) => ReactNode;
+  part: (p: PrintPart, q: PrintQuestion, first: boolean) => ReactNode;
+  tail: (p: PrintPart, q: PrintQuestion) => ReactNode;
+  space: number;
+  after?: number;
+  room?: number;
+}) {
+  const questions = c.content.questions.map(printQuestion);
+  return questions.map((q, n) => (
+    <Fragment key={q.number}>
+      {q.parts.map((p, i) => {
+        const closes = i === q.parts.length - 1;
+        const ends = closes && n === questions.length - 1;
+        return (
+          <Fragment key={p.label}>
+            {i ? part(p, q, false) : <OpenTogether q={q} lead={lead(q)} room={room}>{part(p, q, true)}</OpenTogether>}
+            {tail(p, q)}
+            {ends ? null : <Gap size={space + (closes ? after : 0)} />}
+          </Fragment>
+        );
+      })}
+    </Fragment>
+  ));
+}
+
+export type SchemeEntry = { q: Question; m: MarkPoint; text: string; label: string; first: boolean };
+
+export function SchemeFlow({ c, entry, model, room = 130 }: { c: DesignContext; entry: (e: SchemeEntry) => ReactNode; model: (q: Question, text: string[]) => ReactNode; room?: number }) {
+  return c.content.questions.map((q) => (
+    <Fragment key={q.number}>
+      {q.markScheme.map((m, i) => {
+        const { text, held } = schemeEntry(q, m);
+        return (
+          <Fragment key={m.label}>
+            <NeedsRoom height={room} />
+            <View wrap={!held}>{entry({ q, m, text, label: q.parts.length > 1 ? plainLabel(m.label) : "", first: !i })}</View>
+          </Fragment>
+        );
+      })}
+      {q.modelAnswer ? model(q, paragraphs(q.modelAnswer)) : null}
+    </Fragment>
+  ));
+}
+
+export function topicShares(c: PaperContent) {
+  const shares = new Map<string, number>();
+  for (const q of c.questions) for (const p of q.parts) shares.set(p.topic ?? q.topic, (shares.get(p.topic ?? q.topic) ?? 0) + p.marks);
+  return [...shares].map(([topic, marks]) => ({ topic, marks, share: Math.round((marks / (c.totalMarks || 1)) * 100) }));
+}
