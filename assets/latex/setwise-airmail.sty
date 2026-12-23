@@ -25,8 +25,9 @@
   \foreach \n in {1,...,\Down} {\fill[#6] (0,{\n*#2/\Down}) circle (#7bp);\fill[#6] (#1,{\n*#2/\Down}) circle (#7bp);}
   \node[inner sep=0,text=white,font=\SWfx{\fpeval{#2*.42}}{1}\bfseries] at ({#1/2},{#2*.4}) {#4};
   \node[anchor=base,inner sep=0,text=white,font=\SWfx{\fpeval{max(7.6,#2*.125)}}{1}\bfseries] at ({#1/2},{#2*.85}) {#5};\end{scope}}
-\newcommand\Envelope{\edef\High{\ifSWscheme178\else296\fi}%
+\newcommand\Envelope{%
   \SWset0{240bp}{\SWifschool{\hbox{\SWcrest{32bp}\ifx\SWcrestfile\@empty\else\hskip8bp\fi\SWfx{9.8}{1.3}\SWschool}\vskip8bp}{}{\SWfx{11}{1.3}\bfseries\color{blue}\SWsubjectline\par}\vskip5bp{\SWfit{\SWtitle}{24:33,48:26,80:19}{16}{1.08}{1}\bfseries\SWtitle\par}\vskip6bp{\SWfx{9.8}{1.35}\SWunit\par}}%
+  \edef\High{\fpeval{max(\ifSWscheme178\else296\fi,\strip@pt\dimexpr\ht0+\dp0\relax/1.00375+\ifSWscheme58\else160\fi)}}%
   \SWbleed{\ifSWscheme12bp\else10bp\fi}\hbox{\begin{tikzpicture}[x=1bp,y=-1bp]\useasboundingbox (0,0) rectangle (515.28,\High);
     \fill[pale] (0,0) rectangle (515.28,\High);
     \Edge{515.28}{0}\begin{scope}[shift={(0,{\High-11})}]\Edge{515.28}{0}\end{scope}
@@ -36,7 +37,7 @@
     \begin{scope}[shift={(279.28,42)}]\draw[line width=1.3bp] (37,37) circle (35bp);\draw[line width=.7bp] (37,37) circle (30.5bp);
       \foreach \y in {19,28,37,46,55} {\draw[line width=1.1bp] plot[domain=70:140,samples=60,smooth] (\x,{\y-2.5*sin((\x-70)*12.857)});}
       \node[inner sep=0,font=\SWfx{23}{1}\bfseries] at (37,31) {\SWminutes};\node[anchor=base,inner sep=0,font=\SWfx{9}{1}] at (37,52) {minutes};\end{scope}
-    \ifSWscheme\else\foreach \n/\y in {Name/200,Class/231,Date/262} {\draw[line width=.9bp] (237.28,\y)--(481.28,\y);\node[anchor=base west,inner sep=0,text=grey,font=\SWfx{9.6}{1}] at (237.28,\y-6) {\n};}\fi
+    \ifSWscheme\else\foreach \n/\u in {Name/96,Class/65,Date/34} {\edef\y{\fpeval{\High-\u}}\draw[line width=.9bp] (237.28,\y)--(481.28,\y);\node[anchor=base west,inner sep=0,text=grey,font=\SWfx{9.6}{1}] at (237.28,\y-6) {\n};}\fi
   \end{tikzpicture}}\nointerlineskip\vskip20bp}
 \renewcommand\SWinstruction[1]{{\SWfs{11}{1.42}#1\par}}
 \newcommand\SWpaperhead{\Envelope\SWinstructions\vskip24bp}

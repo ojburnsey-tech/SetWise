@@ -101,15 +101,14 @@ function Foot({ label, end }: { label: string; end?: boolean }) {
 
 function Envelope({ c, scheme }: { c: DesignContext; scheme?: boolean }) {
   const { content } = c;
-  const height = scheme ? 178 : 296;
   const deep = 11;
   return (
-    <View style={{ width: WIDTH, height, backgroundColor: PALE, marginTop: scheme ? -12 : -10, marginBottom: 20 }}>
+    <View style={{ width: WIDTH, minHeight: scheme ? 178 : 296, paddingTop: 30, paddingBottom: scheme ? 28 : 130, backgroundColor: PALE, marginTop: scheme ? -12 : -10, marginBottom: 20 }}>
       <View style={{ position: "absolute", left: 0, top: 0 }}><Edge length={WIDTH} deep={deep} /></View>
       <View style={{ position: "absolute", left: 0, bottom: 0 }}><Edge length={WIDTH} deep={deep} /></View>
-      <View style={{ position: "absolute", left: 0, top: deep }}><Edge length={height - deep * 2} deep={deep} upright /></View>
-      <View style={{ position: "absolute", right: 0, top: deep }}><Edge length={height - deep * 2} deep={deep} upright /></View>
-      <View style={{ position: "absolute", left: 32, top: 30, width: 240 }}>
+      <View style={{ position: "absolute", left: 0, top: deep, bottom: deep, width: deep, overflow: "hidden" }}><Edge length={WIDTH} deep={deep} upright /></View>
+      <View style={{ position: "absolute", right: 0, top: deep, bottom: deep, width: deep, overflow: "hidden" }}><Edge length={WIDTH} deep={deep} upright /></View>
+      <View style={{ marginLeft: 32, width: 240 }}>
         {c.crest || c.school ? (
           <View style={{ flexDirection: "row", alignItems: "center", marginBottom: 8 }}>
             {c.crest ? <View style={{ marginRight: 8 }}><Crest src={c.crest} size={32} /></View> : null}
