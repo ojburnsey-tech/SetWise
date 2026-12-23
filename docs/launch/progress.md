@@ -64,7 +64,7 @@ Verify each feature in order with automated tests, keyboard and phone checks, an
 - [x] Shared folders, comments, review before use and team usage. [Evidence](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-4-teacher-tools/docs/launch/teacher-tools.md)
 - [x] Printable marking and feedback sheets without storing pupil records. [Evidence](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-4-teacher-tools/docs/launch/teacher-tools.md)
 - [x] Ten-minute retrieval quiz in under one minute with a board answer slide. [Evidence](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-4-teacher-tools/docs/launch/teacher-tools.md)
-- [ ] Propose a plan for each feature. No plan or price changes.
+- [x] Propose a plan for each feature. No plan or price changes. [Evidence](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-4-teacher-tools/docs/launch/teacher-tools.md)
 - [ ] Three reviews, phone and desktop, typecheck, lint, tests, production build.
 
 ## 5 · Design, speed and growth
