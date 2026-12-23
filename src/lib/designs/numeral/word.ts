@@ -1,6 +1,6 @@
 import { AlignmentType } from "docx";
 import { markWord, paragraphs, plainLabel, printQuestion, schemeEntry, splitCredit, type DesignContext, type PrintPart } from "../kit";
-import { cell, dataTables, fieldRow, footer, gap, grid, lines, listings, options, para, picture, row, rule, runs, text, type Block, type RunLook, type WordDesign } from "../word-kit";
+import { cell, dataTables, fieldRow, footer, gap, grid, lines, listings, options, para, picture, row, rule, text, type Block, type RunLook, type WordDesign } from "../word-kit";
 
 const F = "Schibsted Grotesk";
 const H = "Schibsted Grotesk Black";

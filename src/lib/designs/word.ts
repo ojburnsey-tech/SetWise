@@ -1,4 +1,9 @@
 import { Document, Packer } from "docx";
+import { staveWord } from "./stave/word";
+import { dividerWord } from "./divider/word";
+import { bibWord } from "./bib/word";
+import { swatchWord } from "./swatch/word";
+import { airmailWord } from "./airmail/word";
 import { fanfoldWord } from "./fanfold/word";
 import { broadsheetWord } from "./broadsheet/word";
 import { labelWord } from "./label/word";
@@ -13,7 +18,7 @@ import { raffleWord } from "./raffle/word";
 import { routeWord } from "./route/word";
 import { embedded, type WordDesign } from "./word-kit";
 
-const DESIGN_WORD: Record<DesignId, WordDesign> = { chambers: chambersWord, datum: datumWord, route: routeWord, copybook: copybookWord, raffle: raffleWord, fanfold: fanfoldWord, broadsheet: broadsheetWord, label: labelWord, phrasebook: phrasebookWord, numeral: numeralWord };
+const DESIGN_WORD: Record<DesignId, WordDesign> = { chambers: chambersWord, datum: datumWord, route: routeWord, copybook: copybookWord, raffle: raffleWord, fanfold: fanfoldWord, broadsheet: broadsheetWord, label: labelWord, phrasebook: phrasebookWord, numeral: numeralWord, stave: staveWord, divider: dividerWord, bib: bibWord, swatch: swatchWord, airmail: airmailWord };
 
 export async function renderDesignDocx(id: DesignId, c: DesignContext, what: "paper" | "markscheme" | "both") {
   const design = DESIGN_WORD[id];

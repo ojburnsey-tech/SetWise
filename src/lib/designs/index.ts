@@ -1,4 +1,4 @@
-export type DesignId = "chambers" | "datum" | "route" | "copybook" | "raffle" | "numeral" | "broadsheet" | "fanfold" | "label" | "phrasebook";
+export type DesignId = "chambers" | "datum" | "route" | "copybook" | "raffle" | "numeral" | "broadsheet" | "fanfold" | "label" | "phrasebook" | "stave" | "divider" | "bib" | "swatch" | "airmail";
 
 export type DesignInfo = { id: DesignId; name: string; accent: string; summary: string; suits: string };
 
@@ -13,4 +13,9 @@ export const DESIGNS: DesignInfo[] = [
   { id: "fanfold", name: "Fanfold", accent: "#0B6B3A", summary: "Old computer printout paper. Code sits on striped bars, and so do the numbered answer lines.", suits: "Computing and software" },
   { id: "label", name: "Label", accent: "#000000", summary: "Opens with a food label showing how much of the paper each topic is worth. Black ink only.", suits: "Food, health and sport" },
   { id: "phrasebook", name: "Phrasebook", accent: "#C73E14", summary: "Landscape, with questions in speech bubbles on the left and answers on the right.", suits: "Languages and short answers" },
+  { id: "stave", name: "Stave", accent: "#2C4958", summary: "A sheet music edition. A tune on the front shows which questions are worth most, and answer lines sit on staves.", suits: "Music, drama and essays" },
+  { id: "divider", name: "Divider", accent: "#0B4F5C", summary: "A folder with a numbered tab at the page edge for every question, and marks for punching holes.", suits: "Politics, law and longer papers" },
+  { id: "bib", name: "Bib", accent: "#CBE600", summary: "A race number on the front, and a track under each question showing how far through the marks pupils are.", suits: "Sport, PE and timed practice" },
+  { id: "swatch", name: "Swatch", accent: "#D5402B", summary: "A paint chart. Every question has its own colour, and every part has its own shade.", suits: "Art, design and technology" },
+  { id: "airmail", name: "Airmail", accent: "#1B4C9C", summary: "Opens as an airmail envelope. Each question number is a stamp, and marks are ringed like a postmark.", suits: "Travel, geography and languages" },
 ];

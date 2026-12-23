@@ -90,6 +90,8 @@ export function printQuestion(q: Question): PrintQuestion {
   };
 }
 
+export const quoted = (t: string) => t.replace(/(^|[\s(\[])"/g, "$1“").replace(/"/g, "”").replace(/(\p{L})'/gu, "$1’").replace(/(^|[\s(\[])'/g, "$1‘");
+
 export const plainLabel = (label: string) => label.replace(/[()]/g, "");
 
 export const markWord = (n: number) => (n === 1 ? "mark" : "marks");
@@ -183,9 +185,9 @@ export function Crest({ src, size }: { src?: string; size: number }) {
   return src ? <PdfImage src={src} style={{ width: size, height: size, objectFit: "contain" }} /> : null;
 }
 
-const numeric = (cell: string) => /^[£€$+\-−(]?\s?[\d][\d,.\s]*\s?[%)a-zA-Z°/²³⁻¹Ω]{0,8}$/.test(cell.trim()) || cell.trim() === "";
+export const numeric = (cell: string) => /^[£€$+\-−(]?\s?[\d][\d,.\s]*\s?[%)a-zA-Z°/²³⁻¹Ω]{0,8}$/.test(cell.trim()) || cell.trim() === "";
 
-function columnWeights(table: DataTable) {
+export function columnWeights(table: DataTable) {
   return table.columns.map((head, i) => {
     const cells = table.rows.map((row) => row[i] ?? "");
     const longest = Math.max(...head.split(/\s+/).map((word) => word.length * 1.15), ...cells.map((cell) => Math.min(cell.length, 44)), 6);
@@ -207,7 +209,7 @@ export type TableLook = {
   divider?: Style;
 };
 
-function narrowEnough(of: { data?: DataTable | null; tables?: DataTable[] }, room: number) {
+export function narrowEnough(of: { data?: DataTable | null; tables?: DataTable[] }, room: number) {
   return tablesFor(of).every((table) => {
     const widths = table.columns.map((head, i) => Math.max(5, ...[head, ...table.rows.map((row) => row[i] ?? "")].flatMap((cell) => cell.split(/\s+/).map((word) => word.length + 2))));
     return widths.reduce((sum, width) => sum + width, 0) <= room;

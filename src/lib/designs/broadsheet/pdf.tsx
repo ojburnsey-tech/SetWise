@@ -1,6 +1,6 @@
 import { Fragment, type ReactNode } from "react";
 import { Page, Text, View } from "@react-pdf/renderer";
-import { A4, Crest, EndMark, Flow, Hold, Listings, QuestionFlow, Ruled, SchemeFlow, Tables, clip, face, fit, markWord, paragraphs, plainLabel, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion } from "../kit";
+import { A4, Crest, EndMark, Flow, Hold, Listings, QuestionFlow, Ruled, SchemeFlow, Tables, clip, face, fit, markWord, paragraphs, plainLabel, quoted, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion } from "../kit";
 import { breakLines } from "../measure";
 
 const INK = "#141414";
@@ -73,8 +73,6 @@ function Masthead({ c, scheme }: { c: DesignContext; scheme?: boolean }) {
     </View>
   );
 }
-
-const quoted = (t: string) => t.replace(/(^|[\s(\[])"/g, "$1“").replace(/"/g, "”").replace(/(\p{L})'/gu, "$1’").replace(/(^|[\s(\[])'/g, "$1‘");
 
 function titleSize(title: string) {
   return fit(title, [[20, 54], [30, 42], [52, 31], [84, 25]], 20);

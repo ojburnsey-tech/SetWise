@@ -5,6 +5,7 @@ import { join } from "node:path";
 import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod";
 import sharp from "sharp";
 import { DESIGNS, type DesignId } from "@/lib/designs";
+import { writeLatex } from "@/lib/designs/latex-files";
 import { DESIGN_SAMPLES } from "@/lib/designs/samples";
 import { DESIGN_WRITERS, layoutBrief } from "@/lib/designs/writer";
 import { renderDocx } from "@/lib/export/docx";
@@ -18,7 +19,7 @@ import { SAMPLE_PAPER } from "@/lib/sample-paper";
 import { MINIMAL, builtInTemplate } from "@/lib/templates";
 
 const [mode, target] = process.argv.slice(2);
-const FONT_FILES: Record<DesignId, string[]> = { chambers: ["STIXTwoText"], datum: ["B612"], route: ["Overpass"], copybook: ["Besley", "Literata"], raffle: ["Lexend", "BowlbyOne"], fanfold: ["SplineSans", "SplineSansMono"], broadsheet: ["Newsreader", "FrankRuhlLibre"], label: ["Archivo", "ArchivoBlack"], phrasebook: ["Rubik"], numeral: ["SchibstedGrotesk"] };
+const FONT_FILES: Record<DesignId, string[]> = { chambers: ["STIXTwoText"], datum: ["B612"], route: ["Overpass"], copybook: ["Besley", "Literata"], raffle: ["Lexend", "BowlbyOne"], fanfold: ["SplineSans", "SplineSansMono"], broadsheet: ["Newsreader", "FrankRuhlLibre"], label: ["Archivo", "ArchivoBlack"], phrasebook: ["Rubik"], numeral: ["SchibstedGrotesk"], stave: ["LibreCaslonText"], divider: ["Hind"], bib: ["Saira"], swatch: ["Barlow", "BarlowCondensed"], airmail: ["BricolageGrotesque"] };
 const json = (value: unknown) => JSON.stringify(value, null, 2) + "\n";
 
 function sampleOptions(id: DesignId) {
@@ -105,6 +106,8 @@ async function pack(root: string) {
     writeFileSync(join(folder, "example-content.json"), json(options.content));
     writeFileSync(join(folder, "writing-brief.md"), `# ${design.name}: writing brief for Sonnet 5.6\n\n${design.summary} Suits ${design.suits.toLowerCase()}.\n\n## When it plans the paper\n\n${DESIGN_WRITERS[id].plan.replaceAll("\n", "\n\n")}\n\n## When it writes each question\n\n${DESIGN_WRITERS[id].question.replaceAll("\n", "\n\n")}\n`);
     for (const file of readdirSync("assets/fonts/designs").filter((f) => FONT_FILES[id].some((family) => f.startsWith(`${family}-`)))) copyFileSync(join("assets/fonts/designs", file), join(folder, "fonts", file));
+    const { content, levelLabel, subjectLabel } = options;
+    writeLatex(join(folder, "latex"), { id, content, levelLabel, subjectLabel }, FONT_FILES[id]);
   }
 }
 

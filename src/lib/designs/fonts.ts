@@ -19,6 +19,13 @@ const FILES: Record<string, [string, string?]> = {
   Rubik: ["Rubik-Regular", "Rubik-Bold"],
   Schibsted: ["SchibstedGrotesk-Regular", "SchibstedGrotesk-Bold"],
   SchibstedBlack: ["SchibstedGrotesk-Black"],
+  Caslon: ["LibreCaslonText-Regular", "LibreCaslonText-Bold"],
+  Hind: ["Hind-Regular", "Hind-Bold"],
+  Saira: ["Saira-Regular", "Saira-Bold"],
+  SairaBlack: ["Saira-Black"],
+  Barlow: ["Barlow-Regular", "Barlow-Bold"],
+  BarlowCondensed: ["BarlowCondensed-Bold"],
+  Bricolage: ["BricolageGrotesque-Regular", "BricolageGrotesque-Bold"],
   Lexend: ["Lexend-Regular", "Lexend-Bold"],
 };
 
