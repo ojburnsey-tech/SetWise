@@ -3,6 +3,7 @@ import { spawn } from "node:child_process";
 import { createRequire } from "node:module";
 import { writeFile } from "node:fs/promises";
 import { setTimeout as delay } from "node:timers/promises";
+const { strFromU8, unzipSync } = createRequire(import.meta.url)("fflate");
 
 const { CI, DATABASE_URL, RESEND_API_KEY, ANTHROPIC_API_KEY, PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH, SETWISE_EVIDENCE_DIR } = process.env;
 if (CI !== "true" || DATABASE_URL || RESEND_API_KEY || !ANTHROPIC_API_KEY?.includes("dummy")) throw new Error("Use an isolated demo environment.");
@@ -59,6 +60,7 @@ async function signIn(email, name) {
   await page.locator("#displayName").fill(name);
   await page.getByRole("searchbox", { name: "Search subjects" }).fill("business a2");
   await keyboard(page.getByRole("checkbox", { name: /Business Studies/ }), "Space");
+  await keyboard(page.getByRole("checkbox", { name: /I agree to the terms of use/ }), "Space");
   await keyboard(button("Continue"));
   await button("Write my paper").waitFor();
 }
@@ -254,6 +256,17 @@ try {
   await keyboard(button("Withdraw from folder"));
   await page.getByText("Withdrawn. The paper is private again.").waitFor();
   assert.equal((await manager.request.get(opened)).status(),404);
+  step("private account exports");
+  for (const [person, isAuthor] of [[author,true],[manager,false]]) {
+    const response = await person.request.get(url + "/api/export");
+    assert.equal(response.status(), 200);
+    const files = unzipSync(await response.body(), { filter: f => ["account.json","teacher-tools.json"].includes(f.name) });
+    const account = JSON.parse(strFromU8(files["account.json"]));
+    const tools = JSON.parse(strFromU8(files["teacher-tools.json"]));
+    assert.ok(account.agreements.length);
+    assert.equal(tools.bank.length > 0, isAuthor);
+    assert.equal(tools.comments.some(c => c.text === "Check the first instruction."), !isAuthor);
+  }
   await manager.close();
   step("marking");
   await page.goto(first + "/tools");

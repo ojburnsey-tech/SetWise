@@ -8,6 +8,7 @@ import { sampleQuestion } from "@/lib/ai/checked-samples";
 import { maxTariff, needsCheck } from "@/lib/ai/general/marking";
 import { generalQuestionSchema } from "@/lib/ai/general/schemas";
 import { definition, unitDefinition } from "@/lib/curriculum/catalogue";
+import { layoutBrief } from "@/lib/designs/writer";
 import { remakeQuestion } from "@/lib/ai/generate";
 import { writerUsage } from "@/lib/ai/budget";
 import { isDemoMode, structured } from "@/lib/ai/claude";
@@ -180,7 +181,7 @@ export async function changeQuestion(userId: string, organizationId: string | nu
   try {
     const usage = writerUsage(charge.chargeId);
     const demo = isDemoMode();
-    const prompt = questionPrompt(req, plan, 0);
+    const prompt = questionPrompt(req, plan, 0) + layoutBrief(row.templateId, "question");
     const schema = general ? generalQuestionSchema : questionSchema;
     const result = await checked<GeneratedQuestion>(
       suffix => demo

@@ -92,9 +92,14 @@ it("makes one checked replacement under simultaneous retries and preserves the o
 
 it("returns the debit on two malformed writer results without changing the paper", async () => {
   process.env.ANTHROPIC_API_KEY = "stub";
+  await db.update(paper).set({ templateId: "chambers" }).where(eq(paper.id, id));
+  const { layoutBrief } = await import("@/lib/designs/writer");
   writer.create.mockResolvedValue({ stop_reason: "end_turn", usage: { input_tokens: 5, output_tokens: 5 }, content: [{ type: "text", text: JSON.stringify({ stem: null, parts: [], markScheme: [], modelAnswer: null }) }] });
   await expect(changeQuestion(teacher, null, choice())).rejects.toThrow();
   expect(writer.create).toHaveBeenCalledTimes(2);
+  const brief = layoutBrief("chambers", "question");
+  expect(brief).toContain("<layout>");
+  for (const [body] of writer.create.mock.calls) expect(body.messages[0].content).toContain(brief);
   expect((await entries()).map(e => e.amount).sort()).toEqual([-1,1]);
   expect((await fresh()).content).toEqual(content);
 });
