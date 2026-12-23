@@ -1,5 +1,5 @@
 import "server-only";
-import { and, desc, eq } from "drizzle-orm";
+import { and, desc, eq, inArray, isNotNull } from "drizzle-orm";
 import * as z from "zod/v4";
 import { db } from "@/lib/db";
 import { bankQuestion, paper } from "@/lib/db/app-schema";
@@ -34,7 +34,7 @@ export async function saveQuestions(userId: string, paperId: string, numbers: nu
     const values = numbers.map(number => {
       const snapshot = snapshotOf(row, number);
       const fingerprint = digest(snapshot);
-      return { userId, tags, snapshot, fingerprint };
+      return { userId, tags, snapshot, fingerprint, originShareId: row.originShareId };
     }).sort((a,b) => a.fingerprint.localeCompare(b.fingerprint));
     for (const value of values) {
       const insert = tx.insert(bankQuestion).values(value);
@@ -59,9 +59,9 @@ export async function forgetQuestion(userId: string, id: string) {
 
 export async function bankList(userId: string): Promise<BankItem[]> {
   const rows = await db.select().from(bankQuestion).where(eq(bankQuestion.userId, userId)).orderBy(desc(bankQuestion.createdAt), bankQuestion.id);
-  return rows.map(({ id, tags, snapshot }) => {
+  return rows.map(({ id, tags, snapshot, originShareId }) => {
     const { question: q, source, earlier, ...unit } = snapshot;
-    return { ...unit, id, tags, number: q.number, texts: [q.stem, ...q.parts.map(p => p.label + " " + p.text)].filter((s): s is string => Boolean(s)),
+    return { ...unit, id, tags, received: Boolean(originShareId), number: q.number, texts: [q.stem, ...q.parts.map(p => p.label + " " + p.text)].filter((s): s is string => Boolean(s)),
       topics: questionTopics(q), marks: partTotal(q), context: [...(earlier ?? []), source].map(s => s?.title).filter(Boolean).join(", ") };
   });
 }
@@ -72,6 +72,8 @@ export async function buildFromBank(userId: string, input: z.infer<typeof submis
   const data = submission.parse(input);
   return writeOnce(userId, data.token, data, async tx => {
     const draft = compile(await selectedSnapshots(tx, userId, data.ids), data.title, data.minutes);
-    return storePaper(tx, userId, draft, data.classId, "Built from saved questions");
+    const [received] = await tx.select({ id: bankQuestion.originShareId }).from(bankQuestion)
+      .where(and(eq(bankQuestion.userId, userId), inArray(bankQuestion.id, data.ids), isNotNull(bankQuestion.originShareId))).limit(1);
+    return storePaper(tx, userId, draft, data.classId, "Built from saved questions", received?.id);
   });
 }

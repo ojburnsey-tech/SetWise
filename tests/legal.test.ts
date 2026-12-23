@@ -55,6 +55,7 @@ const { termsText } = await import("@/lib/legal/terms");
 const { privacyText } = await import("@/lib/legal/privacy");
 const { cancellingText } = await import("@/lib/legal/cancelling");
 const { schoolTermsText, dataAgreementText } = await import("@/lib/legal/school");
+const { safetyText } = await import("@/lib/legal/safety");
 const { blocks } = await import("@/lib/legal/markdown");
 
 const DAY = 86400000;
@@ -259,6 +260,7 @@ it("needs a tick at onboarding and doesn't let the daily job run without its sec
 it("fills every document from the settings and links only to pages that exist", async () => {
   const { existsSync } = await import("node:fs");
   const documents = [termsText(), privacyText(), schoolTermsText(), dataAgreementText()];
+  expect(privacyText()).toMatch(/pause automatically/);
   expect(privacyText()).toMatch(/saved questions and their tags/);
   expect(privacyText()).toMatch(/review decisions and comments/);
   expect(dataAgreementText()).toMatch(/review decisions and comments/);
@@ -266,7 +268,7 @@ it("fills every document from the settings and links only to pages that exist", 
     expect(text).toContain("Example Trader");
     expect(text).not.toMatch(/\[(legal name|address|email address|phone number|[^\]]*solicitor)[^\]]*\](?!\()|undefined|null|TODO/i);
   }
-  for (const text of [...documents, cancellingText()]) {
+  for (const text of [...documents, cancellingText(), safetyText()]) {
     expect(blocks(text).filter((b) => b.kind === "h2").length).toBeGreaterThan(4);
     for (const [, path] of text.matchAll(/\]\((\/[^)#?]*)/g)) {
       expect(existsSync(`src/app/(marketing)${path}/page.tsx`) || existsSync(`src/app/(app)${path}/page.tsx`), path).toBe(true);

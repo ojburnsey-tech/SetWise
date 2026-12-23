@@ -31,6 +31,8 @@ export default async function MarkScheme({ params }: { params: Promise<{ id: str
       </div>
       {hidden ? (
         <p className="px-1 text-text-2">The teacher who made this paper is keeping the mark scheme back until their class has sat it.</p>
+      ) : !p.content.questions.some((q) => q.markScheme.length) ? (
+        <p className="px-1 text-text-2">This paper has no mark scheme.{p.originShareId ? " The teacher who sent it chose not to include one." : ""}</p>
       ) : (
         <MarkSchemeTabs content={{ ...p.content, title: p.title }} levelLabel={[p.request.level,getSubject(p.request.subject)?.name].filter(Boolean).join(" ")} branding={branding} />
       )}

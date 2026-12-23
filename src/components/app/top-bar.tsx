@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Suspense } from "react";
 import { LogoMark } from "@/components/brand/logo";
 import { getUsage } from "@/lib/credits";
+import { networkOn } from "@/lib/network/flag";
 import { requireTeacher } from "@/lib/session";
 import { latestNewsDate } from "@/lib/whats-new";
 import { NavLinks } from "./nav-links";
@@ -45,7 +46,7 @@ export function TopBar() {
         <LogoMark />
         <span className="hidden text-[17px] font-[650] tracking-[-0.02em] sm:inline">Setwise</span>
       </Link>
-      <NavLinks />
+      <NavLinks teachers={networkOn()} />
       <div className="flex-1" />
       <Suspense fallback={<div className="h-10 w-40" />}>
         <Right />

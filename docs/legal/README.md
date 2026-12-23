@@ -9,7 +9,10 @@ The live documents are in `src/lib/legal`, so the site, the order emails and the
 | Cancelling and refunds | `cancelling.ts` | `/cancelling` |
 | School terms | `school.ts` | `/school-terms` |
 | School data agreement | `school.ts` | `/school-data-agreement` |
+| Sharing safely | `safety.ts` | `/safety` |
 | Companies that handle data | `../processors.ts` | Shown in the privacy notice and data agreement |
+
+How to handle a report about a teacher or a shared item is in [safety.md](safety.md).
 
 A solicitor should review them before the first sale.
 

@@ -8,7 +8,7 @@ export function schoolTermsText(id = legalIdentity()) {
 
 ${whoWeAre(id)} ${contactLine(id)}
 
-These terms apply when a school, college or other organisation ("the school") buys the School plan. The contract is made up of the order, these School terms, the [school data agreement](/school-data-agreement) and sections 4 to 9, 12 and 16 of the [terms of use](/terms). If they conflict, the data agreement comes first, then these School terms, then the terms of use. The school's own purchase terms don't apply unless we agree to them in writing.
+These terms apply when a school, college or other organisation ("the school") buys the School plan. The contract is made up of the order, these School terms, the [school data agreement](/school-data-agreement) and sections 4 to 9, 12, 16 and 19 of the [terms of use](/terms). If they conflict, the data agreement comes first, then these School terms, then the terms of use. The school's own purchase terms don't apply unless we agree to them in writing.
 
 The person who places the order confirms that they have authority to buy for the school. The School plan is for organisations. A teacher who is paying for themselves should choose Pro.
 
@@ -31,6 +31,8 @@ The school will:
 - decide for itself whether Setwise fits its policies on AI, safeguarding and data protection.
 
 The school is responsible for what its staff do in Setwise as members of the department.
+
+Where teachers can share with other schools, a department admin can switch this off for the department on the School page. Teachers' profiles and connections belong to their own accounts, not to the school's department.
 
 ## 4. Price and payment
 
@@ -151,7 +153,7 @@ An audit will normally start with our written answers and documents. The school 
 
 When the plan ends, admins have 30 days to copy anything they need or ask us to return the department's data. After that, or sooner if the school asks us in writing, we'll delete it. Copies in backups are deleted within a further 30 days. We can keep data only where UK law requires it. We'll confirm the deletion in writing if asked.
 
-Teachers' own accounts, papers and saved questions aren't school data and stay with the teacher. Department folders, review decisions and comments are school data and are deleted with the department. If the school believes that it owns a paper, it should agree with the teacher how a copy is passed on.
+Teachers' own accounts, papers, saved questions, profiles, connections and items shared with other schools aren't school data and stay with the teacher. Department folders, review decisions and comments are school data and are deleted with the department. If the school believes that it owns a paper, it should agree with the teacher how a copy is passed on.
 
 ## 12. Liability and length of the agreement
 

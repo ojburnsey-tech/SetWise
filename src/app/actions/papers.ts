@@ -290,6 +290,7 @@ export async function makeVersionB(id: string, form: FormData) {
         kind: row.kind,
         request: row.request,
         templateId: row.templateId,
+        originShareId: row.originShareId,
         progress: { stage: "reading", done: 0, total: 0, startedAt: new Date().toISOString(), seenAt: new Date().toISOString() },
       })
       .returning({ id: paper.id });

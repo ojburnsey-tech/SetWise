@@ -4,6 +4,8 @@ import { eq } from "drizzle-orm";
 import { Panel, PageTitle } from "@/components/ui/panel";
 import { db } from "@/lib/db";
 import { branding, departmentSettings } from "@/lib/db/app-schema";
+import { networkOn, outsideOff } from "@/lib/network/access";
+import { OutsideForm } from "@/components/network/forms";
 import { isDepartmentAdmin, requireTeacher } from "@/lib/session";
 import { BrandingForm } from "./form";
 
@@ -15,6 +17,7 @@ export default async function School() {
   const current = dept
     ? (await db.select().from(departmentSettings).where(eq(departmentSettings.organizationId, dept.org.id)).limit(1))[0]
     : (await db.select().from(branding).where(eq(branding.userId, user.id)).limit(1))[0];
+  const outside = dept && networkOn() ? !await outsideOff(dept.org.id) : true;
   return (
     <>
       <PageTitle title="School" lede="Your school's name and crest on every paper." />
@@ -40,6 +43,11 @@ export default async function School() {
               <Link href="/department/credits" className="font-semibold">
                 Department credits
               </Link>
+              {networkOn() ? (
+                <div className="border-t border-line pt-3">
+                  {admin ? <OutsideForm on={outside} /> : <p className="m-0 text-sm text-text-2">Sharing with other schools is {outside ? "on" : "off"}. Your head of department can change this.</p>}
+                </div>
+              ) : null}
             </>
           ) : (
             <>

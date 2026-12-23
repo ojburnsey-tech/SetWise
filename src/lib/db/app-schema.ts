@@ -5,6 +5,7 @@ import {
   integer,
   jsonb,
   pgTable,
+  primaryKey,
   text,
   timestamp,
   uniqueIndex,
@@ -97,10 +98,11 @@ export const paper = pgTable(
     sharedWithDepartment: boolean("shared_with_department").notNull().default(false),
     hideMarkSchemeUntil: timestamp("hide_mark_scheme_until"),
     demo: boolean("demo").notNull().default(false),
+    originShareId: text("origin_share_id"),
     createdAt: created(),
     updatedAt: timestamp("updated_at").notNull().defaultNow(),
   },
-  (t) => [index("paper_user_idx").on(t.userId), index("paper_org_idx").on(t.organizationId)],
+  (t) => [index("paper_user_idx").on(t.userId), index("paper_org_idx").on(t.organizationId), index("paper_origin_share_idx").on(t.originShareId)],
 );
 
 export const paperVersion = pgTable(
@@ -253,6 +255,7 @@ export const departmentSettings = pgTable("department_settings", {
   crest: text("crest"),
   crestOnPapers: boolean("crest_on_papers").notNull().default(true),
   headingColour: text("heading_colour"),
+  outsideSharing: boolean("outside_sharing").notNull().default(true),
 });
 
 export const creditRequest = pgTable("credit_request", {
@@ -298,6 +301,7 @@ export const bankQuestion = pgTable("bank_question", {
   fingerprint: text("fingerprint").notNull(),
   snapshot: jsonb("snapshot").$type<import("@/lib/studio/types").Snapshot>().notNull(),
   tags: jsonb("tags").$type<string[]>().notNull().default([]),
+  originShareId: text("origin_share_id"),
   createdAt: created(),
 }, (t) => [
   uniqueIndex("bank_question_teacher_fingerprint").on(t.userId, t.fingerprint),
@@ -337,3 +341,99 @@ export const reviewComment = pgTable("review_comment", {
   text: text("text").notNull(),
   createdAt: created(),
 }, t => [index("review_comment_thread").on(t.reviewId, t.createdAt)]);
+
+export const networkProfile = pgTable("network_profile", {
+  userId: text("user_id").primaryKey().references(() => user.id, { onDelete: "cascade" }),
+  name: text("name").notNull(),
+  listed: boolean("listed").notNull().default(false),
+  subjects: jsonb("subjects").$type<string[]>().notNull().default([]),
+  school: text("school"),
+  role: text("role"),
+  area: text("area"),
+  emails: boolean("emails").notNull().default(true),
+  confirmedAt: timestamp("confirmed_at").notNull(),
+  pausedAt: timestamp("paused_at"),
+  pausedBy: text("paused_by").$type<"reports" | "admin">(),
+  createdAt: created(),
+}, t => [index("network_profile_listed").on(t.listed, t.name)]);
+
+export const teacherConnection = pgTable("teacher_connection", {
+  id: id(),
+  pairKey: text("pair_key").notNull().unique(),
+  requesterId: text("requester_id").notNull().references(() => user.id, { onDelete: "cascade" }),
+  recipientId: text("recipient_id").notNull().references(() => user.id, { onDelete: "cascade" }),
+  state: text("state").$type<"pending" | "accepted" | "declined" | "cancelled" | "ended">().notNull(),
+  requestedAt: timestamp("requested_at").notNull().defaultNow(),
+  decidedAt: timestamp("decided_at"),
+  decidedBy: text("decided_by"),
+}, t => [
+  index("teacher_connection_requester").on(t.requesterId, t.state),
+  index("teacher_connection_recipient").on(t.recipientId, t.state),
+]);
+
+export const connectLink = pgTable("connect_link", {
+  id: id(),
+  userId: text("user_id").notNull().references(() => user.id, { onDelete: "cascade" }),
+  tokenHash: text("token_hash").notNull().unique(),
+  usedAt: timestamp("used_at"),
+  expiresAt: timestamp("expires_at").notNull(),
+  createdAt: created(),
+}, t => [index("connect_link_user").on(t.userId)]);
+
+export const teacherBlock = pgTable("teacher_block", {
+  blockerId: text("blocker_id").notNull().references(() => user.id, { onDelete: "cascade" }),
+  blockedId: text("blocked_id").notNull().references(() => user.id, { onDelete: "cascade" }),
+  createdAt: created(),
+}, t => [primaryKey({ columns: [t.blockerId, t.blockedId] }), index("teacher_block_blocked").on(t.blockedId)]);
+
+export const shareList = pgTable("share_list", {
+  id: id(),
+  ownerId: text("owner_id").notNull().references(() => user.id, { onDelete: "cascade" }),
+  name: text("name").notNull(),
+  createdAt: created(),
+}, t => [uniqueIndex("share_list_name").on(t.ownerId, sql`lower(${t.name})`)]);
+
+export const shareListMember = pgTable("share_list_member", {
+  listId: text("list_id").notNull().references(() => shareList.id, { onDelete: "cascade" }),
+  userId: text("user_id").notNull().references(() => user.id, { onDelete: "cascade" }),
+}, t => [primaryKey({ columns: [t.listId, t.userId] }), index("share_list_member_user").on(t.userId)]);
+
+export const sharedItem = pgTable("shared_item", {
+  id: id(),
+  senderId: text("sender_id").notNull().references(() => user.id, { onDelete: "cascade" }),
+  organizationId: text("organization_id").references(() => organization.id, { onDelete: "set null" }),
+  title: text("title").notNull(),
+  payload: jsonb("payload").$type<import("@/lib/network/types").SharedPayload>().notNull(),
+  answers: boolean("answers").notNull(),
+  removedAt: timestamp("removed_at"),
+  createdAt: created(),
+}, t => [index("shared_item_sender").on(t.senderId, t.createdAt)]);
+
+export const sharedRecipient = pgTable("shared_recipient", {
+  itemId: text("item_id").notNull().references(() => sharedItem.id, { onDelete: "cascade" }),
+  userId: text("user_id").notNull().references(() => user.id, { onDelete: "cascade" }),
+  savedAt: timestamp("saved_at"),
+  savedId: text("saved_id"),
+  hiddenAt: timestamp("hidden_at"),
+}, t => [primaryKey({ columns: [t.itemId, t.userId] }), index("shared_recipient_user").on(t.userId)]);
+
+export const networkReport = pgTable("network_report", {
+  id: id(),
+  reporterId: text("reporter_id").references(() => user.id, { onDelete: "set null" }),
+  subjectId: text("subject_id").references(() => user.id, { onDelete: "set null" }),
+  itemId: text("item_id"),
+  reason: text("reason").notNull(),
+  details: text("details"),
+  evidence: jsonb("evidence").$type<import("@/lib/network/types").Evidence>().notNull(),
+  state: text("state").$type<"open" | "dismissed" | "upheld" | "overturned">().notNull().default("open"),
+  removedItem: boolean("removed_item").notNull().default(false),
+  pausedTeacher: boolean("paused_teacher").notNull().default(false),
+  note: text("note"),
+  decidedBy: text("decided_by").references(() => user.id, { onDelete: "set null" }),
+  decidedAt: timestamp("decided_at"),
+  appeal: text("appeal"),
+  appealedAt: timestamp("appealed_at"),
+  appealNote: text("appeal_note"),
+  appealDecidedAt: timestamp("appeal_decided_at"),
+  createdAt: created(),
+}, t => [index("network_report_state").on(t.state, t.createdAt), index("network_report_subject").on(t.subjectId, t.createdAt)]);

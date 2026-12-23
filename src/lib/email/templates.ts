@@ -57,6 +57,38 @@ export function inviteEmail(opts: { url: string; inviter: string; department: st
   };
 }
 
+export function connectEmail(opts: { url: string; name: string; settingsUrl: string }) {
+  return {
+    subject: `${opts.name} would like to connect on Setwise`,
+    html: shell(
+      `${esc(opts.name)} would like to connect`,
+      `<p style="margin:0">If you accept, you can send each other papers and questions. They won't be told if you decline.</p>${button(opts.url, "See the request")}<p style="margin:0;font-size:14px;color:#3D4452">Setwise hasn't checked who they are. You can report or block them from the same page.</p>`,
+      `You get this when a teacher asks to connect. <a href="${opts.settingsUrl}" style="color:${INK}">Turn these off</a>`,
+    ),
+    text: `${opts.name} would like to connect on Setwise: ${opts.url}\n\nSetwise hasn't checked who they are. You can report or block them from the same page. Turn these emails off: ${opts.settingsUrl}`,
+  };
+}
+
+export function sharedEmail(opts: { url: string; name: string; settingsUrl: string }) {
+  return {
+    subject: `${opts.name} sent you something on Setwise`,
+    html: shell(
+      `${esc(opts.name)} sent you something`,
+      `<p style="margin:0">Open it to read it and save your own copy.</p>${button(opts.url, "Open it")}`,
+      `You get this when a teacher you're connected to sends you something. <a href="${opts.settingsUrl}" style="color:${INK}">Turn these off</a>`,
+    ),
+    text: `${opts.name} sent you something on Setwise: ${opts.url}\n\nTurn these emails off: ${opts.settingsUrl}`,
+  };
+}
+
+export function reportEmail(opts: { title: string; lines: string[]; url?: string; label?: string }) {
+  return {
+    subject: opts.title,
+    html: shell(esc(opts.title), opts.lines.map((line) => `<p style="margin:0 0 12px">${esc(line)}</p>`).join("") + (opts.url ? button(opts.url, opts.label ?? "Open Setwise") : ""), "Sent because of a report on Setwise."),
+    text: [opts.title, ...opts.lines, opts.url ?? ""].filter(Boolean).join("\n\n"),
+  };
+}
+
 type NoticeRows = [string, string][];
 
 function noticeEmail(subject: string, lead: string, rows: NoticeRows, action?: { href: string; label: string }, after = "", footer = "") {

@@ -41,7 +41,7 @@ As between you and us, you own whatever rights exist in the papers Setwise makes
 
 The law on who owns work made by AI is unsettled, and some papers may not be protected by copyright at all. Setwise can also produce similar questions for different teachers. We can't promise that a paper is unique or that nobody else can use something like it.
 
-You can print, copy, change and share your papers for teaching, with your pupils, your colleagues and your school, including through Google Classroom. You agree not to:
+You can print, copy, change and share your papers for teaching, with your pupils, your colleagues and your school, including through Google Classroom. You can also send copies to teachers at other schools through Setwise, as section 19 explains. You agree not to:
 
 - sell papers, or publish them as a collection or a question bank
 - use papers or Setwise to build or train a competing product or an AI model
@@ -123,7 +123,7 @@ You can close your account at any time from Settings. End any paid plan first, s
 
 We can suspend or close your account if you seriously or repeatedly break these terms, if you don't pay, if the law requires it, or if we need to protect Setwise or other people. We'll tell you why and give you a chance to put things right first, unless that would be unlawful or unsafe. If we close your account and you haven't broken these terms, we'll refund any paid time you haven't used. You can ask us to look at the decision again.
 
-Sections 5, 6, 8, 13, 14 and 17 carry on after your account closes.
+Sections 5, 6, 8, 13, 14, 17 and 19 carry on after your account closes.
 
 ## 16. If you think Setwise has copied something
 
@@ -147,5 +147,29 @@ The law of Northern Ireland applies to these terms, and you can bring a claim in
 ## 18. Other things you should know
 
 We can transfer this contract to another business that takes over Setwise. We'll tell you first, and it won't reduce your rights. You need our agreement to transfer your account to someone else. Nobody else has rights under this contract. If a court finds that part of it is unlawful, the rest still applies. If we don't enforce something straight away, we can still do so later. The contract is in English.
+
+## 19. Connecting and sharing with other teachers
+
+This section applies where teacher profiles and connections are switched on in Setwise. Using them is your choice.
+
+**Your profile.** Use your real name and true details. Don't pretend to be someone else or claim a job or school that isn't yours. We don't check who teachers are, so take care before you connect with someone you don't know.
+
+**What you send.** Only send papers and questions that you have the right to share, and follow your school's rules. If your employer owns a paper, you need its permission. You let each teacher you send something to keep, change, print and use their copy for teaching. You give us permission to make and deliver those copies. Once a teacher has saved a copy, you can't take it back, and it stays with them if you disconnect or close your account.
+
+**What you receive.** You can use your copy for teaching, but you can't send it to teachers at other schools, sell it or publish it. Check it before you use it. Its author isn't responsible to you for mistakes in it.
+
+**What isn't allowed.** You must not use a profile, connection, list or shared item for:
+
+- anything illegal, including terrorism, child sexual abuse or exploitation, threats, stalking, hate, fraud, or selling illegal goods
+- abuse, harassment, sexual content, or anything that encourages suicide, self-harm or violence
+- a pupil's details, or anyone else's private information
+- spam, advertising, or web addresses and contact details added to get round these rules
+- copied exam papers or other people's work.
+
+**How we deal with it.** There are no messages, comments or public posts. We limit how many requests and items each person can send. We don't use automatic tools to look for illegal content. A person reads each report. If a report is right, we can remove the item, including copies that teachers have saved, pause your sharing or close your account. We remove illegal content quickly once we know about it, and tell the police or the National Crime Agency where we should. If three teachers report the same person within 30 days, that person's sharing pauses automatically until we've checked.
+
+**Appeals and complaints.** If we remove something of yours or pause your sharing, we'll tell you why, and you can appeal once in Setwise. Anyone can complain to us about illegal content, a report we got wrong, or how we follow the law on online safety. We weigh people's freedom to share teaching material, and their privacy, before we act. If we remove your content or stop you using Setwise in a way that breaks these terms, you can bring a claim against us for breach of contract.
+
+The [sharing safely](/safety) page explains how to block, report and appeal.
 `;
 }

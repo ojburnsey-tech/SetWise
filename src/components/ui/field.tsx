@@ -25,7 +25,7 @@ export function Textarea(props: ComponentProps<"textarea">) {
 export function Check({ label, ...props }: ComponentProps<"input"> & { label: ReactNode }) {
   return (
     <label className="flex cursor-pointer items-start gap-2.5">
-      <input type="checkbox" {...props} className="mt-0.5 size-[18px] accent-[var(--color-ink)]" />
+      <input type="checkbox" {...props} className="mt-0.5 size-[18px] shrink-0 accent-[var(--color-ink)]" />
       <span>{label}</span>
     </label>
   );

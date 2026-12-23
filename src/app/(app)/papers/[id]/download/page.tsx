@@ -22,7 +22,7 @@ export default async function Download({ params }: { params: Promise<{ id: strin
           Back
         </ButtonLink>
       </div>
-      <DownloadOptions id={id} paperOnly={Boolean(!owner && p.hideMarkSchemeUntil && p.hideMarkSchemeUntil > new Date())} />
+      <DownloadOptions id={id} paperOnly={Boolean(!owner && p.hideMarkSchemeUntil && p.hideMarkSchemeUntil > new Date())} noScheme={Boolean(p.content && !p.content.questions.some((q) => q.markScheme.length))} />
       {p.content && <ButtonLink href={"/papers/" + id + "/copies"} variant="outline">Adapt a pupil copy</ButtonLink>}
       {p.content && p.status === "ready" && <ButtonLink href={"/papers/" + id + "/marking"} variant="outline">Marking pack</ButtonLink>}
     </Panel>

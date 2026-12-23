@@ -10,11 +10,13 @@ export const NAV = [
   { href: "/school", label: "School", match: ["/school", "/department"] },
 ];
 
-export function NavLinks() {
+const TEACHERS = { href: "/teachers", label: "Teachers", match: ["/teachers"] };
+
+export function NavLinks({ teachers = false }: { teachers?: boolean }) {
   const path = usePathname();
   return (
     <nav aria-label="Main" className="hidden gap-0.5 md:flex">
-      {NAV.map((n) => {
+      {(teachers ? [...NAV, TEACHERS] : NAV).map((n) => {
         const on = n.match.some((m) => path === m || path.startsWith(`${m}/`));
         return (
           <Link

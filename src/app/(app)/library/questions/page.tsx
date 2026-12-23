@@ -3,6 +3,7 @@ import { QuestionBank } from "@/components/studio/question-bank";
 import { ButtonLink } from "@/components/ui/button";
 import { Notice } from "@/components/ui/field";
 import { PageTitle, Panel } from "@/components/ui/panel";
+import { networkOn } from "@/lib/network/flag";
 import { listClasses } from "@/lib/queries";
 import { requireTeacher } from "@/lib/session";
 import { bankList } from "@/lib/studio/bank";
@@ -21,7 +22,7 @@ export default async function Bank({ searchParams }: { searchParams: Promise<{ s
       {rows.length > 0 ? (
         <>
           {saved && <div className="mb-5"><Notice tone="info">Your selection is in the bank. Only you can see it.</Notice></div>}
-          <QuestionBank token={randomUUID()} rows={rows} classes={classes.map(({ id, name, subject, level }) => ({ id, name, subject, level }))} />
+          <QuestionBank share={networkOn()} token={randomUUID()} rows={rows} classes={classes.map(({ id, name, subject, level }) => ({ id, name, subject, level }))} />
         </>
       ) : (
         <Panel className="max-w-xl space-y-3">
