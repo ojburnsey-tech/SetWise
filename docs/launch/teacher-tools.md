@@ -100,3 +100,5 @@ SETWISE_CHECK_ALL_BOARDS=true node scripts/teacher-tools.mjs
 ```
 
 The optional `SETWISE_EVIDENCE_DIR` points at an existing private directory for example downloads and screenshots. Keep it outside Git. An independent accessibility run injected axe-core into this local journey at each screenshot. No automated run signs up a real teacher, calls a paid writer or checks the accuracy of every answer with a subject specialist.
+
+For a PostgreSQL run follow the local socket instructions in [reliability](reliability.md#repeating-the-checks). The same `npx --no-install tsx scripts/postgres-check.ts` command now includes the studio tests. It ran 88 cases, including the 28 resilience cases, using a fresh local PostgreSQL 17.12 installation. Database-backed teacher-tool tests used that instance. Rendering and other pure tests run without database calls.
