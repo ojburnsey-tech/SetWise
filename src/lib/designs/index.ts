@@ -1,4 +1,4 @@
-export type DesignId = "chambers" | "datum" | "route" | "copybook" | "raffle" | "numeral" | "broadsheet" | "fanfold" | "label" | "phrasebook" | "stave" | "divider" | "bib" | "swatch" | "airmail" | "brace" | "dial" | "tally" | "highlighter" | "mosaic";
+export type DesignId = "chambers" | "datum" | "route" | "copybook" | "raffle" | "numeral" | "broadsheet" | "fanfold" | "label" | "phrasebook" | "stave" | "divider" | "bib" | "swatch" | "airmail" | "brace" | "dial" | "tally" | "highlighter" | "mosaic" | "form" | "column" | "marble" | "tartan" | "skyline" | "constellation" | "crossword" | "jigsaw" | "stitch" | "ruler" | "flap" | "sprig";
 
 export type DesignInfo = { id: DesignId; name: string; accent: string; summary: string; suits: string };
 
@@ -23,4 +23,16 @@ export const DESIGNS: DesignInfo[] = [
   { id: "tally", name: "Tally", accent: "#CDBDF5", summary: "One circle for every mark. Pupils can see how many points to make, and you fill the circles in as you mark.", suits: "Any subject, for class tests" },
   { id: "highlighter", name: "Highlighter", accent: "#FFE83D", summary: "The word that tells pupils what to do is highlighted in every question, with a short guide to each one on the front.", suits: "Any subject, for exam technique" },
   { id: "mosaic", name: "Mosaic", accent: "#1F8A70", summary: "A wall of patterned tiles. Every question has its own tile, and questions worth more fill more of the wall.", suits: "Any subject, for booklets and tests" },
+  { id: "form", name: "Form", accent: "#2F6B5E", summary: "Set out like an official form. Pupils write in white boxes on a tinted page, with a box beside each part for the marker.", suits: "Any subject, from tests to mocks" },
+  { id: "column", name: "Column", accent: "#1D3FBB", summary: "Questions run down the left and answers down the right, so pupils always write beside the question.", suits: "Any subject, for tests and homework" },
+  { id: "marble", name: "Marble", accent: "#7A2331", summary: "Bound like an old library book, with a marbled cover and a strip of the same paper down every page.", suits: "Any subject, for mocks and essays" },
+  { id: "tartan", name: "Tartan", accent: "#B3202A", summary: "A tartan woven from the paper itself. The width of each stripe comes from the marks for a question.", suits: "Any subject, for tests and booklets" },
+  { id: "skyline", name: "Skyline", accent: "#F26B3A", summary: "Each question is a building on the front, with one window for every mark. Pupils can shade the windows as they go.", suits: "Any subject, for class tests" },
+  { id: "constellation", name: "Constellation", accent: "#141B4D", summary: "A night sky with a star for each question, joined up in order. Brighter stars are worth more marks.", suits: "Any subject, for revision" },
+  { id: "crossword", name: "Crossword", accent: "#111111", summary: "The title is set as a crossword grid, and every question starts in a numbered square. Black ink only.", suits: "Any subject, for quizzes and tests" },
+  { id: "jigsaw", name: "Jigsaw", accent: "#2A7DE1", summary: "Every question is a piece of a jigsaw. The whole picture is on the front, and each piece appears again at its question.", suits: "Any subject, for younger classes" },
+  { id: "stitch", name: "Stitch", accent: "#C2283A", summary: "Question numbers in cross stitch, a sampler on the front and running stitch for the answer lines.", suits: "Any subject, for class tests" },
+  { id: "ruler", name: "Ruler", accent: "#F4C430", summary: "A ruler with one unit for every mark. Each question shows the stretch of marks it covers.", suits: "Any subject, for timed practice" },
+  { id: "flap", name: "Flap", accent: "#FFC72C", summary: "A flip board, like the ones in old stations, listing every question and its marks.", suits: "Any subject, for revision and quizzes" },
+  { id: "sprig", name: "Sprig", accent: "#3E7C4F", summary: "A stem with one leaf for every mark. It grows longer with each question.", suits: "Any subject, for booklets and homework" },
 ];

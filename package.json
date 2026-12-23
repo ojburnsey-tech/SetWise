@@ -14,7 +14,8 @@
     "db:migrate": "drizzle-kit migrate",
     "sample:pdf": "tsx --require ./scripts/allow-server-only.ts scripts/render-sample.ts",
     "templates:previews": "tsx --require ./scripts/allow-server-only.ts scripts/templates.ts previews",
-    "templates:pack": "tsx --require ./scripts/allow-server-only.ts scripts/templates.ts pack"
+    "templates:pack": "tsx --require ./scripts/allow-server-only.ts scripts/templates.ts pack",
+    "templates:lua": "npx -y -p typescript-to-lua@1.37.6 -p typescript@6.0.2 tstl -p scripts/latex-art.json && node scripts/latex-art-tidy.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.23.0",
