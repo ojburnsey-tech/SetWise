@@ -5,7 +5,7 @@ Teacher profiles and sharing between schools are off unless `TEACHER_NETWORK=on`
 ## Before switching it on
 
 1. Approve and date the illegal content risk assessment and the children's access assessment. Keep them with the compliance records, not in this repository.
-2. Name the person responsible for online safety and reports.
+2. Name the person responsible for online safety and reports, name someone to cover holidays, and approve the internal rules for deciding reports.
 3. Have a solicitor review section 19 of the terms, `/safety` and the privacy notice.
 4. Set `ADMIN_EMAILS` and `NEXT_PUBLIC_SUPPORT_EMAIL`, and check that a test report reaches the inbox.
 5. Email account holders about the changes to the terms and privacy notice, with the notice they promise.
@@ -16,16 +16,19 @@ Teacher profiles and sharing between schools are off unless `TEACHER_NETWORK=on`
 
 | Report | Aim |
 |---|---|
-| A child at risk, a threat to life, terrorism | As soon as it is seen |
-| Other content that may be illegal | Within 24 hours |
-| Anything else | Within five working days |
+| A child at risk, a threat to life, terrorism | Seen within 12 hours, decided straight away |
+| Other content that may be illegal, including stalking and threats | Within 24 hours |
+| Pupil details or other private information | Seen within 24 hours, decided within two working days |
+| Anything else, including appeals | Within five working days |
+
+Check the queue at least once a day while the feature is on. The full rules for deciding reports, the code of conduct and the training record are kept with the compliance records.
 
 1. Read the report and the copy of what was shared.
 2. Decide whether it is illegal or breaks section 19. If you have reasonable grounds to think it is illegal, remove it.
 3. Choose **Uphold and act** or **No action needed**, and write the reason. The reported teacher sees the reason if you act, so leave out anything that could identify who reported them.
 4. The person who reported it gets an email with the outcome.
 
-Removing an item deletes the copies that teachers saved from it. Papers they already downloaded or built from other questions are not affected.
+Removing an item deletes the copies that teachers saved from it. Papers they already downloaded or built from other questions are not affected. There is no button for closing an account, so pause the teacher first, which stops all their sharing.
 
 ## Suspected child sexual abuse material
 
