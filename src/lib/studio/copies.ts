@@ -74,12 +74,16 @@ export function adaptPaper(input: PaperContent, settings: CopySettings) {
   for (const q of content.questions) {
     if (q.stem) q.stem = edit(q.stem);
     for (const part of q.parts) {
-      const prompt = promptFor(part, q.caseStudyIndex !== -1 && content.caseStudies.length > 0);
-      part.text = edit(part.text);
+      const start = part.text.search(/\r?\n[ \t]*\(?A[).:]?[ \t]+\S[^\r\n]*\r?\n(?:[ \t]*\r?\n)*[ \t]*\(?B[).:]?[ \t]+\S/);
+      const options = start < 0 ? "" : part.text.slice(start);
+      let question = edit(start < 0 ? part.text : part.text.slice(0, start));
       if (settings.scaffold) {
-        part.text += " Plan your answer. " + prompt;
-        part.answerLines = Math.min(64, part.answerLines + (part.marks <= 2 ? 1 : 3));
+        const prompt = options ? "Read every option before choosing." :
+          promptFor(part, q.caseStudyIndex !== -1 && content.caseStudies.length > 0);
+        question += " Plan your answer. " + prompt;
+        if (!options) part.answerLines = Math.min(64, part.answerLines + (part.marks <= 2 ? 1 : 3));
       }
+      part.text = question + options;
     }
   }
   return { content, changes };
