@@ -1,0 +1,36 @@
+import path from "node:path";
+import { Font } from "@react-pdf/renderer";
+
+const FILES: Record<string, [string, string?]> = {
+  Stix: ["STIXTwoText-Regular", "STIXTwoText-Bold"],
+  B612: ["B612-Regular", "B612-Bold"],
+  Overpass: ["Overpass-Regular", "Overpass-Bold"],
+  OverpassBlack: ["Overpass-Black"],
+  Besley: ["Besley-Regular", "Besley-Bold"],
+  BesleyBlack: ["Besley-Black"],
+  Literata: ["Literata-Regular", "Literata-Bold"],
+  Bowlby: ["BowlbyOne-Regular"],
+  Lexend: ["Lexend-Regular", "Lexend-Bold"],
+};
+
+export type DesignFont = keyof typeof FILES;
+
+export function designFontPath(file: string) {
+  return path.join(process.cwd(), "assets", "fonts", "designs", `${file}.ttf`);
+}
+
+let registered = false;
+
+export function registerDesignFonts() {
+  if (registered) return;
+  for (const [family, [regular, bold]] of Object.entries(FILES)) {
+    Font.register({
+      family,
+      fonts: [
+        { src: designFontPath(regular), fontWeight: "normal" },
+        { src: designFontPath(bold ?? regular), fontWeight: "bold" },
+      ],
+    });
+  }
+  registered = true;
+}

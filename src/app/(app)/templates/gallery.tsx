@@ -1,9 +1,11 @@
 "use client";
 
+import Image from "next/image";
 import { useState, useTransition } from "react";
 import { setDefaultTemplate, deleteTemplate } from "@/app/actions/templates";
 import { Button } from "@/components/ui/button";
 import { Panel, Pill } from "@/components/ui/panel";
+import { DESIGNS } from "@/lib/designs";
 import { FONTS, type TemplateStyle } from "@/lib/templates";
 
 const CSS_FONT: Record<string, string> = {
@@ -35,51 +37,88 @@ export function Preview({ t }: { t: TemplateStyle }) {
   );
 }
 
+const PAGES = ["First page", "Second page", "Mark scheme"];
+
+function Page({ t, page, sizes, className = "" }: { t: TemplateStyle; page: number; sizes: string; className?: string }) {
+  return <Image src={`/templates/${t.id}/${page + 1}.webp`} alt="" fill sizes={sizes} className={`object-contain ${className}`} />;
+}
+
+function Sketch({ t }: { t: TemplateStyle }) {
+  return (
+    <span className="absolute inset-x-[14%] inset-y-0 flex flex-col gap-1.5 bg-white p-4 shadow-[0_0_0_1px_rgb(21_23_28/0.08)]">
+      <i className="h-1.5 w-1/2 rounded" style={{ background: t.accent }} />
+      <i className="h-1 w-full rounded bg-[#E3E6EC]" />
+      <i className="h-1 w-4/5 rounded bg-[#E3E6EC]" />
+      <i className="h-1 w-full rounded bg-[#E3E6EC]" />
+    </span>
+  );
+}
+
+function Pages({ t }: { t: TemplateStyle }) {
+  const [page, setPage] = useState(0);
+  return (
+    <div className="flex flex-col gap-3">
+      <div className="relative aspect-[1/1.414]">
+        <Page t={t} page={page} sizes="340px" className="drop-shadow-[0_1px_3px_rgb(21_23_28/0.25)]" />
+      </div>
+      <div role="group" aria-label={`Pages of ${t.name}`} className="flex gap-1.5">
+        {PAGES.map((label, i) => (
+          <button
+            key={label}
+            type="button"
+            aria-pressed={i === page}
+            onClick={() => setPage(i)}
+            className={`min-h-9 flex-1 rounded-xl px-2 text-[13px] font-semibold ${i === page ? "bg-ink-soft text-ink-hover" : "text-text-2 hover:bg-[rgb(21_23_28/0.05)]"}`}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 export function TemplateGallery({ builtIn, mine, current }: { builtIn: TemplateStyle[]; mine: TemplateStyle[]; current: string }) {
-  const all = [builtIn[0], ...mine, ...builtIn.slice(1)];
+  const all = [...builtIn, ...mine];
   const [sel, setSel] = useState(current);
   const [def, setDef] = useState(current);
   const [pending, start] = useTransition();
   const chosen = all.find((t) => t.id === sel) ?? builtIn[0];
+  const design = DESIGNS.find((d) => d.id === chosen.design);
   return (
     <div className="grid items-start gap-6 lg:grid-cols-[1fr_380px]">
-      <div role="listbox" aria-label="Templates" className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+      <div role="listbox" aria-label="Templates" className="grid grid-cols-2 gap-3 sm:grid-cols-3">
         {all.map((t) => {
-          const on = t.id === sel;
+          const on = t.id === chosen.id;
+          const info = DESIGNS.find((d) => d.id === t.design);
           return (
             <button
               key={t.id}
               type="button"
               role="option"
               aria-selected={on}
-              aria-disabled={!t.available || undefined}
-              onClick={() => t.available && setSel(t.id)}
-              className={`flex aspect-[3/4] flex-col justify-end rounded-[18px] p-3 text-left ${t.available ? "bg-white" : "bg-[rgb(21_23_28/0.04)]"} ${on ? "shadow-[0_0_0_2px_#23439A]" : "shadow-[0_0_0_1px_rgb(21_23_28/0.08)]"}`}
+              onClick={() => setSel(t.id)}
+              className={`flex flex-col rounded-[18px] bg-white p-3 text-left ${on ? "shadow-[0_0_0_2px_#23439A]" : "shadow-[0_0_0_1px_rgb(21_23_28/0.08)] hover:shadow-[0_0_0_1px_rgb(21_23_28/0.25)]"}`}
             >
-              {t.available ? (
-                <span aria-hidden="true" className="mb-auto flex flex-col gap-1.5 pt-2">
-                  <i className="h-1.5 w-1/2 rounded" style={{ background: t.accent }} />
-                  <i className="h-1 w-full rounded bg-[#E3E6EC]" />
-                  <i className="h-1 w-4/5 rounded bg-[#E3E6EC]" />
-                  <i className="h-1 w-full rounded bg-[#E3E6EC]" />
+              <span aria-hidden="true" className="relative mb-3 block aspect-[4/5] w-full overflow-hidden rounded-[10px] bg-[#ECEEF2]">
+                <span className="absolute inset-3">
+                  {t.builtIn ? <Page t={t} page={0} sizes="(min-width: 1024px) 220px, 45vw" className="drop-shadow-[0_1px_2px_rgb(21_23_28/0.25)]" /> : <Sketch t={t} />}
                 </span>
-              ) : (
-                <span className="mb-auto pt-2 text-[12px] text-text-2">No design yet</span>
-              )}
+              </span>
               <span className="font-semibold">{t.name}</span>
-              <span className="text-[12px] text-text-3">{t.builtIn ? (t.available ? "Built in" : "Coming soon") : "Yours"}</span>
+              <span className="text-[13px] text-text-3">{info?.suits ?? (t.builtIn ? "Plain and quick to print" : "Yours")}</span>
             </button>
           );
         })}
       </div>
-      <Panel as="aside" className="sticky top-24 flex flex-col gap-4">
+      <Panel as="aside" className="flex flex-col gap-4 lg:sticky lg:top-24">
         <div className="flex items-center justify-between">
           <h2 className="m-0 text-[20px] font-[680]">{chosen.name}</h2>
           {def === chosen.id ? <Pill>Your default</Pill> : null}
         </div>
-        <Preview t={chosen} />
+        {chosen.builtIn ? <Pages key={chosen.id} t={chosen} /> : <Preview t={chosen} />}
         <p className="m-0 text-sm text-text-2">
-          {FONTS.find((f) => f.id === chosen.bodyFont)?.label} text · {FONTS.find((f) => f.id === chosen.headingFont)?.label} headings
+          {design?.summary ?? `${FONTS.find((f) => f.id === chosen.bodyFont)?.label} text · ${FONTS.find((f) => f.id === chosen.headingFont)?.label} headings`}
         </p>
         <Button
           disabled={pending || def === chosen.id}

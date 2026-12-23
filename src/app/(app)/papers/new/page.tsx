@@ -5,6 +5,7 @@ import { subjectsLite } from "@/lib/curriculum/lite";
 import { listClasses, listTemplates } from "@/lib/queries";
 import { requireTeacher } from "@/lib/session";
 import { subjectLevelOptions } from "@/lib/subject-options";
+import { BUILT_IN } from "@/lib/templates";
 import { CreateForm } from "./create-form";
 
 export const metadata: Metadata = { title: "Create a paper" };
@@ -27,7 +28,7 @@ export default async function NewPaper({ searchParams }: { searchParams: Promise
         <CreateForm
           requestId={crypto.randomUUID()}
           classes={classes.map((c) => ({ id: c.id, name: c.name, subjectLevel: `${c.subject}:${c.level}`, topics: c.topicsCovered }))}
-          templates={[{ id: "minimal", name: "Minimal" }, ...templates.map((t) => ({ id: t.id, name: t.name }))]}
+          templates={[...BUILT_IN, ...templates].map((t) => ({ id: t.id, name: t.name }))}
           subjects={subjectsLite()}
           mine={profile.subjects}
           initialClass={sp.class}

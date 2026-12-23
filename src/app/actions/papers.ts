@@ -16,6 +16,7 @@ import { SUBJECT_LEVEL } from "@/lib/curriculum/levels";
 import { remakeQuestion, runGeneration } from "@/lib/ai/generate";
 import { KIND_CREDITS, KIND_LABEL, type PaperKind, type PaperRequest } from "@/lib/papers/types";
 import { requireTeacher } from "@/lib/session";
+import { builtInTemplate } from "@/lib/templates";
 
 const createSchema = z.object({
   classId: z.string().optional(),
@@ -129,7 +130,7 @@ export async function createPaper(_: CreateState, form: FormData): Promise<Creat
 }
 
 async function validTemplate(id: string, uid: string) {
-  if (id === "minimal") return true;
+  if (builtInTemplate(id)) return true;
   if (typeof id !== "string" || id.length > 100) return false;
   const [row] = await db.select({id:template.id}).from(template).where(and(eq(template.userId,uid),eq(template.id,id)));
   return Boolean(row);
