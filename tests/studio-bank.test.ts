@@ -7,7 +7,6 @@ import { renderDocx } from "@/lib/export/docx";
 import { renderPdf } from "@/lib/export/pdf";
 import type { PaperRequest } from "@/lib/papers/types";
 
-vi.hoisted(async () => { (await import("./studio-db")).isolatedDatabase(); });
 vi.mock("server-only", () => ({}));
 
 const { db, dbReady } = await import("@/lib/db");

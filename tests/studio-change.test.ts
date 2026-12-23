@@ -3,7 +3,6 @@ import { beforeAll, beforeEach, expect, it, vi } from "vitest";
 import type { PaperRequest } from "@/lib/papers/types";
 import { SAMPLE_PAPER } from "@/lib/sample-paper";
 
-vi.hoisted(async () => { (await import("./studio-db")).isolatedDatabase(); });
 const writer = vi.hoisted(() => ({ create: vi.fn() }));
 vi.mock("server-only", () => ({}));
 vi.mock("@anthropic-ai/sdk", () => ({ default: class { messages = { create: writer.create }; } }));

@@ -6,7 +6,6 @@ import type { PaperRequest } from "@/lib/papers/types";
 import { markingPack } from "@/lib/studio/marking";
 import { adaptPaper } from "@/lib/studio/copies";
 
-vi.hoisted(async () => { (await import("./studio-db")).isolatedDatabase(); });
 vi.mock("server-only", () => ({}));
 const { compile, snapshotOf } = await import("@/lib/studio/papers");
 const { possibleChanges } = await import("@/lib/studio/change");

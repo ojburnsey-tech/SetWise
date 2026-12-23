@@ -2,7 +2,6 @@ import { eq } from "drizzle-orm";
 import { beforeAll, beforeEach, expect, it, vi } from "vitest";
 import { SAMPLE_PAPER } from "@/lib/sample-paper";
 
-vi.hoisted(async () => { (await import("./studio-db")).isolatedDatabase(); });
 vi.mock("server-only", () => ({}));
 const session = vi.hoisted(() => ({ current: vi.fn(), department: vi.fn() }));
 vi.mock("@/lib/session", () => ({ getSession: session.current, getDepartment: session.department }));
