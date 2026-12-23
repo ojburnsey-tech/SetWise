@@ -67,6 +67,8 @@ Verify each feature in order with automated tests, keyboard and phone checks, an
 - [x] Propose a plan for each feature. No plan or price changes. [Evidence](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-4-teacher-tools/docs/launch/teacher-tools.md)
 - [x] Three reviews, phone and desktop, typecheck, lint, tests, production build. [Evidence](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-4-teacher-tools/docs/launch/teacher-tools.md)
 
+[Draft #15](https://github.com/ojburnsey-tech/SetWise/pull/15) · Base `b1e354e` including #12–14. [Teacher instructions, seven plan proposals, tests and three reviews](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-4-teacher-tools/docs/launch/teacher-tools.md) · [source notes](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-4-teacher-tools/docs/launch/starter-references.md) · [keyboard checks](https://github.com/ojburnsey-tech/SetWise/blob/codex/launch-4-teacher-tools/scripts/teacher-tools.mjs). Code `4116dd1` passed typecheck, lint, 768 tests, production build, offline evaluation and Drizzle drift. An additional local PostgreSQL run passed 89 cases. Two demo teachers, 32 axe scans, protected PDF and Word downloads, all 96 quiz sets at phone and projector sizes. The last scripted dashboard-to-board step took 2.17 seconds. Word print checks used LibreOffice. Real classroom use and a live writer pilot remain untested.
+
 ## 5 · Design, speed and growth
 
 - [ ] Address observed delays and confusing steps while keeping Setwise recognisable.
@@ -91,3 +93,4 @@ Verify each feature in order with automated tests, keyboard and phone checks, an
 2. Decide separately on a paid writer pilot, live integrations, production releases and any commercial changes. Local tests use synthetic data and simulated services.
 3. Before enabling billing, rehearse checkout and reconciliation in test mode. Use a separate staging team to check email, Google, a sole head’s closure and backup retention.
 4. Check the rollout of the model in #6 and subject work in #7, #9 and #10. Confirm the chosen model, rate card and access before approving the pilot. Ask a local teacher to verify examiner guidance against an authorised report.
+5. Try the seven teacher tools with a head and a second teacher. Check the privacy wording for the bank and review notes. Confirm the proposed plan split only after feedback. Check the agreements and two additive migrations on a staging copy.
