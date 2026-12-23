@@ -24,6 +24,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ["/about", 0.6],
     ["/privacy", 0.3],
     ["/terms", 0.3],
+    ["/cancelling", 0.3],
+    ["/school-terms", 0.3],
+    ["/school-data-agreement", 0.3],
   ];
   return pages.map(([p, priority]) => ({ url: p === "/" ? `${base}/` : `${base}${p}`, lastModified, changeFrequency: "monthly", priority }));
 }

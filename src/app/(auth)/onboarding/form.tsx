@@ -41,6 +41,18 @@ export function OnboardingForm({ defaultName, options }: { defaultName: string; 
       />
       <SubjectPicker name="subjects" legend="Subjects and levels" options={options} />
       <Check name="emailWhenReady" defaultChecked label="Email me when a paper finishes while I'm away" />
+      <Check
+        name="agree"
+        required
+        label={
+          <>
+            I&apos;m 18 or over, I work or train in education, and I agree to the <a href="/terms" target="_blank" rel="noreferrer">terms of use</a>
+          </>
+        }
+      />
+      <p className="m-0 text-[13px] text-text-3">
+        AI writes the papers, so check each one before you use it, and never enter pupils&apos; details. The <a href="/privacy" target="_blank" rel="noreferrer">privacy notice</a> explains how we use your data.
+      </p>
       <Button type="submit" size="lg" disabled={pending}>
         {pending ? "Saving…" : "Continue"}
       </Button>

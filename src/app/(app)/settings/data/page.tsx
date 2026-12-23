@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { count, eq } from "drizzle-orm";
 import { ButtonLink } from "@/components/ui/button";
 import { Notice } from "@/components/ui/field";
@@ -39,7 +40,8 @@ export default async function YourData() {
                 ["Your papers and templates", "Until you delete them"],
                 ["Your classes", "Year group, level and topics only. We never ask for pupils' names."],
                 ["Your name and email", "While you have an account"],
-                ["Receipts", "Six years, as UK tax law requires (kept by Stripe)"],
+                ["Sign-in records", "Up to 30 days after you last used that sign-in"],
+                ["Orders and receipts", "Six years after a paid plan ends, for tax and legal reasons"],
               ].map(([a, b]) => (
                 <tr key={a}>
                   <th scope="row" className="border-t border-line px-5 py-3 text-left font-semibold">
@@ -67,6 +69,7 @@ export default async function YourData() {
               Your {papers.n} papers, {templates.n} templates and {classes.n} classes are deleted straight away.
             </li>
             <li>Papers you shared with your department are deleted too.</li>
+            <li>Records of any paid plan are kept for six years. The <Link href="/privacy">privacy notice</Link> explains why.</li>
             <li>Cancel any paid plan first from Plans, so you aren't charged again.</li>
           </ul>
           {head ? <Notice>You run a department. Transfer ownership to another admin on the Department page before deleting your account.</Notice> : null}

@@ -39,7 +39,7 @@ export default function Help() {
           Quick answers to the questions teachers ask most.{" "}
           {email ? (
             <>
-              Still stuck? Email <a href={`mailto:${email}`}>{email}</a> and a person will reply within a school day.
+              Still stuck? Email <a href={`mailto:${email}`}>{email}</a> and we aim to reply within two working days.
             </>
           ) : null}
         </p>

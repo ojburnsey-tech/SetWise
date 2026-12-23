@@ -60,6 +60,8 @@ Copy `.env.example` to `.env.local` and fill in what you need.
 | `BETTER_AUTH_URL`, `NEXT_PUBLIC_APP_URL` | The site address, such as `https://setwise.co.uk` |
 | `NEXT_PUBLIC_SUPPORT_EMAIL`, `NEXT_PUBLIC_SCHOOLS_EMAIL` | Shown on the help, about and plans pages, and in the organisation schema. Leave blank to hide |
 | `GOOGLE_SITE_VERIFICATION`, `BING_SITE_VERIFICATION` | Codes from Google Search Console and Bing Webmaster Tools, added as meta tags |
+| `LEGAL_NAME`, `LEGAL_ADDRESS`, `LEGAL_PHONE`, `LEGAL_ICO_NUMBER`, `LEGAL_DATABASE_HOST`, `LEGAL_DATABASE_REGION` | Who runs Setwise and where its database is. They fill in the terms, privacy notice, school agreements and order emails. Until these and `NEXT_PUBLIC_SUPPORT_EMAIL` are all set, those pages say they are drafts and nobody can buy a plan. The pages are built once, so deploy again after a change |
+| `LEGAL_COMPANY_NUMBER`, `LEGAL_VAT_NUMBER` | Set these only if the business is a registered company or is registered for VAT |
 | `DATABASE_URL` | A Postgres connection string. Leave it empty locally to use PGlite. Production needs it. |
 | `ANTHROPIC_API_KEY` | A real key turns off demo mode. |
 | `ANTHROPIC_MODEL` | Defaults to `claude-sonnet-5-6` |
@@ -72,7 +74,7 @@ Copy `.env.example` to `.env.local` and fill in what you need.
 | `ADMIN_EMAILS` | Comma-separated emails that can open `/admin` |
 | `NEXT_PUBLIC_SENTRY_DSN` | Error reports to Sentry. Leave blank to turn them off |
 | `NEXT_PUBLIC_PLAUSIBLE_DOMAIN`, `NEXT_PUBLIC_PLAUSIBLE_HOST` | Cookie-free analytics with Plausible, so no cookie banner is needed. The host defaults to `https://plausible.io` |
-| `CRON_SECRET` | A long random string. Vercel sends it to `/api/cron/stalled`, which recovers interrupted work and releases failed charges |
+| `CRON_SECRET` | A long random string. Vercel sends it to `/api/cron/stalled`, which recovers interrupted work and releases failed charges, and to `/api/cron/daily`, which retries refunds and legal emails, sends payment reminders and deletes expired data |
 
 ### Google (sign-in and Classroom)
 
@@ -91,7 +93,9 @@ Register an app in Microsoft Entra ID. Use a redirect URI of `https://YOUR-SITE/
 1. Create two recurring prices: **Pro** at £7.99 a month, and **School seat** at £5 a month per teacher.
 2. Put their price IDs in `STRIPE_PRICE_PRO` and `STRIPE_PRICE_SCHOOL_SEAT`. A department can't have more teachers, counting pending invites, than the seats it pays for.
 3. Add a webhook to `https://YOUR-SITE/api/stripe/webhook` with these events: `checkout.session.completed` and `customer.subscription.created`, `updated`, `deleted`, `paused` and `resumed`.
-4. Turn on the customer portal, and Stripe's emailed receipts and renewal reminders.
+4. Turn on the customer portal and Stripe's emailed receipts. Setwise sends its own order confirmations, payment reminders and cancellation emails.
+5. In the portal settings, let customers cancel at the end of the period and don't let them switch plans.
+6. For a free pilot, create a subscription in the Stripe dashboard that ends on a set date, with `referenceType` and `referenceId` in its metadata. Don't use a discount code that later turns into a paid plan.
 
 ## Deploy
 
@@ -101,7 +105,8 @@ Vercel is the simplest option, but any Node host works.
 2. Run the migrations against it: `DATABASE_URL=... npm run db:migrate`.
 3. Import the repo into Vercel and add the settings above.
 4. Make sure function timeouts allow 300 seconds. Each worker limits provider time to 270 seconds. Test this on staging.
-5. Set `CRON_SECRET`. `vercel.json` runs the stalled-paper sweep once a day, which works on the Hobby plan. On Pro, change the schedule to every 10 minutes.
+5. Set `CRON_SECRET`. `vercel.json` runs the stalled-paper sweep and the daily legal job once a day. On Pro, change the sweep to every 10 minutes. The daily job returns an error if a refund or legal email is still waiting, and `/admin` shows how many.
+6. Use Vercel Pro for the live site. The Hobby plan is for non-commercial use, and Vercel's data processing agreement covers only Pro and Enterprise.
 
 ## Database changes
 
@@ -131,8 +136,8 @@ npm run build
 
 ## Before launch
 
-- **Legal**: have a solicitor review the privacy notice and terms. Placeholders are marked in square brackets. Check the cancel flow against the UK subscription rules once the final guidance is out.
-- **Claims to confirm**: that papers aren't used to train AI (true of the Anthropic API by default), the School price, and VAT registration.
+- **Legal**: have a solicitor review the documents in `src/lib/legal`, then fill in the `LEGAL_` settings. When you change a document, change `LEGAL_VERSION` too. Prices and the 14-day, 30-day and reminder periods are in `src/lib/legal/offer.ts` and must match Stripe.
+- **Claims to confirm**: the School price and VAT registration.
 - **Background jobs** use the Postgres paper row as a queue. Keep the authenticated recovery schedule enabled. See [operations and restore](docs/recovery.md) for worker leases, retries, backups and rollout.
 - **Google verification**: needed for the Classroom scopes, as above.
 - **Email deliverability**: verify your domain in Resend. School filters hold mail from new senders.

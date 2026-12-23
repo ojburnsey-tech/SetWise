@@ -5,7 +5,7 @@ import { SITE, appUrl } from "@/lib/site";
 export function GET() {
   const body = `# Pricing: ${SITE.name}
 
-Prices in GBP, including VAT where it applies. Last updated ${SITE.updatedLabel}. Full page: ${appUrl()}/pricing
+Prices in GBP are the full amount, including any VAT. Paid plans renew monthly until cancelled, and Pro has a full refund within 14 days. Last updated ${SITE.updatedLabel}. Full page: ${appUrl()}/pricing
 
 ## Free
 - Price: £0

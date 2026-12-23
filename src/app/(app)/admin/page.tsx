@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
-import { and, count, desc, eq, gte, sql } from "drizzle-orm";
+import { and, count, desc, eq, gte, isNull, sql } from "drizzle-orm";
+import { Notice } from "@/components/ui/field";
 import { Panel, PageTitle } from "@/components/ui/panel";
 import { db } from "@/lib/db";
-import { creditEvent, paper, profile, questionReport, subscription } from "@/lib/db/app-schema";
+import { contract, creditEvent, legalNotice, paper, profile, questionReport, subscription } from "@/lib/db/app-schema";
 import { user } from "@/lib/db/auth-schema";
 import { requireAdmin } from "@/lib/session";
 import { subjectLevelLabel } from "@/lib/subject-options";
@@ -33,6 +34,10 @@ export default async function Admin() {
   for (const value of choices.flatMap((c) => c.subjects)) tally.set(value, (tally.get(value) ?? 0) + 1);
   const picked = [...tally].map(([value, n]) => ({ value, n })).sort((x, y) => y.n - x.n).slice(0, 10);
   const reports = await db.select().from(questionReport).where(eq(questionReport.resolved, false)).orderBy(desc(questionReport.createdAt)).limit(20);
+  const [[refundsDue], [unsent]] = await Promise.all([
+    db.select({ n: count() }).from(contract).where(eq(contract.refund, "due")),
+    db.select({ n: count() }).from(legalNotice).where(isNull(legalNotice.sentAt)),
+  ]);
   const tiles = [
     ["Teachers signed up", users.n, `+${newUsers.n} this week`],
     ["Paying", paying.n, "active subscriptions"],
@@ -42,6 +47,8 @@ export default async function Admin() {
   return (
     <>
       <PageTitle title="How Setwise is doing" />
+      {refundsDue.n ? <div className="mb-4"><Notice tone="danger">{refundsDue.n} 14-day refund{refundsDue.n === 1 ? " is" : "s are"} still owed. Finish in Stripe within 14 days of the cancellation.</Notice></div> : null}
+      {unsent.n ? <div className="mb-4"><Notice tone="danger">{unsent.n} legal email{unsent.n === 1 ? " hasn't" : "s haven't"} been sent. Check Resend.</Notice></div> : null}
       <div className="grid gap-4 sm:grid-cols-3">
         {tiles.map(([l, v, n]) => (
           <Panel key={l}>

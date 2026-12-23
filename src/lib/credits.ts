@@ -12,13 +12,13 @@ const FIVE_HOURS = 5 * 60 * 60 * 1000;
 type Tx = Parameters<Parameters<DB["transaction"]>[0]>[0];
 type Exec = DB | Tx;
 
-function londonDay(now: Date) {
+export function londonDay(now: Date) {
   const parts = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", year: "numeric", month: "numeric", day: "numeric" }).formatToParts(now);
   const part = (key: string) => Number(parts.find(p => p.type === key)?.value);
   return new Date(Date.UTC(part("year"), part("month") - 1, part("day")));
 }
 
-function midnight(day: Date) {
+export function midnight(day: Date) {
   const offset = Number(new Intl.DateTimeFormat("en-GB", { timeZone:"Europe/London", hour:"2-digit", hourCycle:"h23" }).format(day));
   return new Date(day.getTime() - offset * 3600000);
 }

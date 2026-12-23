@@ -1,3 +1,5 @@
+export const NOT_OFFICIAL = "Practice paper, not an official exam paper";
+
 export type PaperKind = "quiz" | "class-test" | "booklet" | "mock";
 
 export type PaperRequest = {

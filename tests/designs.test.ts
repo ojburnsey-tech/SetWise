@@ -5,7 +5,7 @@ import { DESIGN_SAMPLES } from "@/lib/designs/samples";
 import { layoutBrief } from "@/lib/designs/writer";
 import { renderDocx } from "@/lib/export/docx";
 import { renderPdf } from "@/lib/export/pdf";
-import { paperTotal, type PaperContent } from "@/lib/papers/types";
+import { NOT_OFFICIAL, paperTotal, type PaperContent } from "@/lib/papers/types";
 import { MINIMAL, builtInTemplate } from "@/lib/templates";
 
 vi.mock("server-only", () => ({}));
@@ -38,6 +38,10 @@ describe.each(DESIGNS.map((d) => d.id))("%s", (id) => {
     for (const term of ["Wide table", "Year 7", "Long listing", "value[59]"]) expect(paper).toContain(term);
     expect(paper).not.toContain("Private answer");
     expect(both).toContain("Private answer");
+    for (const what of ["paper", "markscheme"] as const) {
+      const files = unzipSync(await renderDocx({ ...options, what }));
+      expect(Object.keys(files).some((name) => /footer\d+\.xml$/.test(name) && strFromU8(files[name]).includes(NOT_OFFICIAL))).toBe(true);
+    }
     expect((await renderPdf({ ...options, what: "paper", enlarged: true })).subarray(0, 4).toString()).toBe("%PDF");
   }, 60000);
 

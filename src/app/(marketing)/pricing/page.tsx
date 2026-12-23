@@ -145,7 +145,7 @@ export default function Pricing() {
           </Panel>
         ))}
       </div>
-      <p className="mt-4 px-1 text-sm text-text-3">Prices include VAT where it applies. Last updated {SITE.updatedLabel}.</p>
+      <p className="mt-4 px-1 text-sm text-text-3">Prices are the full amount you pay, including any VAT. Pro and School renew every month until you cancel. Cancel Pro within 14 days for a full refund. Last updated {SITE.updatedLabel}.</p>
 
       <section aria-labelledby="credits" className="mt-14">
         <h2 id="credits" className="tracking-display px-1 text-[28px] font-[680]">

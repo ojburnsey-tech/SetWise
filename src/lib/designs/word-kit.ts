@@ -22,7 +22,7 @@ import {
   type ISectionOptions,
   type ITableCellOptions,
 } from "docx";
-import { codeLines, listingTitle, printTables, type DataTable, type Listing } from "@/lib/papers/types";
+import { NOT_OFFICIAL, codeLines, listingTitle, printTables, type DataTable, type Listing } from "@/lib/papers/types";
 import { designFontPath } from "./fonts";
 import type { DesignContext, PrintPart } from "./kit";
 
@@ -201,6 +201,7 @@ export function footer(left: string, run: RunLook, width: number, total = true, 
         tabStops: [{ type: TabStopType.RIGHT, position: Math.round(width * PT) }],
         children: [new TextRun({ ...style, text: `${left}\t` }), new TextRun({ ...style, children: total ? [PageNumber.CURRENT, " / ", PageNumber.TOTAL_PAGES] : [PageNumber.CURRENT] })],
       }),
+      new Paragraph({ alignment: AlignmentType.CENTER, children: [new TextRun({ ...style, size: 14, text: NOT_OFFICIAL })] }),
     ],
   });
 }

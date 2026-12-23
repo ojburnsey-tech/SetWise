@@ -14,6 +14,10 @@ const f = vi.hoisted(() => {
   process.env.STRIPE_WEBHOOK_SECRET = "local-only";
   process.env.STRIPE_PRICE_PRO = "price_pro";
   process.env.STRIPE_PRICE_SCHOOL_SEAT = "price_school";
+  Object.assign(process.env, {
+    LEGAL_NAME: "Example Trader", LEGAL_ADDRESS: "1 Example Street, Belfast", LEGAL_PHONE: "028 9000 0000", LEGAL_ICO_NUMBER: "ZA000000",
+    LEGAL_DATABASE_HOST: "Example Host", LEGAL_DATABASE_REGION: "United Kingdom", NEXT_PUBLIC_SUPPORT_EMAIL: "help@example.invalid",
+  });
   return {
     teacher: "", dept: "", join: vi.fn(), invite: vi.fn(), email: vi.fn(), create: vi.fn(), retrieve: vi.fn(),
     portal: vi.fn(), remote: vi.fn(), update: vi.fn(), after: vi.fn(), signal: vi.fn(),
@@ -200,7 +204,7 @@ it("applies a credit approval once and retains simultaneous head adjustments", a
 it("counts pending invitations when buying School seats", async () => {
   await team();
   await db.insert(invitation).values({ id: crypto.randomUUID(), organizationId: f.dept, email: "other@example.invalid", inviterId: f.teacher, expiresAt: new Date(Date.now() + 1000000) });
-  await expect(startCheckout(form({ plan: "school", seats: "1" }))).rejects.toThrow("/plans?seats=1");
+  await expect(startCheckout(form({ agree: "on", plan: "school", seats: "1" }))).rejects.toThrow("/plans?seats=1");
   expect(f.create).not.toHaveBeenCalled();
 });
 
@@ -224,8 +228,8 @@ it("keeps the original plan and returns an actionable message during a Stripe ou
 
 it("uses the same Stripe key if the checkout response goes missing", async () => {
   f.create.mockRejectedValueOnce(new Error("no reply")).mockResolvedValueOnce({ id: "cs_1", url: "https://example.invalid" });
-  await expect(startCheckout(form({ plan: "pro" }))).rejects.toThrow("/plans?unavailable=1");
-  await expect(startCheckout(form({ plan: "pro" }))).rejects.toThrow("https://example.invalid");
+  await expect(startCheckout(form({ agree: "on", plan: "pro" }))).rejects.toThrow("/plans?unavailable=1");
+  await expect(startCheckout(form({ agree: "on", plan: "pro" }))).rejects.toThrow("https://example.invalid");
   expect(f.create.mock.calls[0][1].idempotencyKey).toBe(f.create.mock.calls[1][1].idempotencyKey);
 });
 
@@ -293,7 +297,7 @@ it("refuses an invalid webhook signature without reading Stripe data", async () 
 it("does not issue a second checkout when the prior uncertain attempt is past the replay window", async () => {
   const { operation } = await import("@/lib/db/app-schema");
   await db.insert(operation).values({ key: "checkout:user:" + f.teacher, state: "creating", externalId: crypto.randomUUID(), units: 1, expiresAt: new Date(0) });
-  await expect(startCheckout(form({ plan: "pro" }))).rejects.toThrow("/plans?existing=1");
+  await expect(startCheckout(form({ agree: "on", plan: "pro" }))).rejects.toThrow("/plans?existing=1");
   expect(f.create).not.toHaveBeenCalled();
 });
 

@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
-import { cancelPro, pauseForSummer, undoCancel } from "@/app/actions/billing";
+import { cancelPro, pauseForSummer, undoCancel, withdrawPro } from "@/app/actions/billing";
 import { Button, ButtonLink } from "@/components/ui/button";
 import { Panel } from "@/components/ui/panel";
 import { Popup } from "@/components/ui/popup";
 import { getPlan } from "@/lib/credits";
+import { canWithdraw, coolingOffEnds, currentContract, longDate } from "@/lib/contracts";
 import { requireTeacher } from "@/lib/session";
 
 export const metadata: Metadata = { title: "Cancel Pro" };
@@ -12,14 +13,40 @@ export const metadata: Metadata = { title: "Cancel Pro" };
 export default async function CancelPage({ searchParams }: { searchParams: Promise<{ done?: string }> }) {
   const { user } = await requireTeacher();
   const { done } = await searchParams;
-  const plan = await getPlan(user.id);
+  const [plan, contract] = await Promise.all([getPlan(user.id), currentContract(user.id)]);
+  if (contract?.withdrawnAt) {
+    return (
+      <Panel as="section" role="status" className="mx-auto flex max-w-[560px] flex-col gap-4 p-8">
+        <h1 className="m-0 text-[30px] font-[680] tracking-[-0.03em]">Your cancellation is recorded</h1>
+        <p className="m-0 text-text-2">
+          {contract.refund === "paid"
+            ? "Pro has ended and your refund is on its way to the card you paid with. Banks can take a few days to show it."
+            : "You cancelled in time and we owe you a full refund. We're finishing it now and will send it within 14 days. You don't need to do anything else."}
+        </p>
+        <div>
+          <ButtonLink href="/dashboard">Back to your classes</ButtonLink>
+        </div>
+      </Panel>
+    );
+  }
   if (!plan.status || ["canceled", "incomplete_expired"].includes(plan.status)) redirect("/plans");
+  const refundable = contract && canWithdraw(contract);
+  const refund = refundable ? (
+    <section aria-labelledby="refund" className="flex flex-col gap-3 rounded-2xl p-4 shadow-[inset_0_0_0_1px_rgb(21_23_28/0.12)]">
+      <h2 id="refund" className="m-0 text-[17px] font-[650]">You can have a full refund</h2>
+      <p className="m-0 text-sm text-text-2">Until the end of {longDate(new Date(coolingOffEnds(contract.startedAt).getTime() - 1))} you can cancel straight away and get back everything you&apos;ve paid.</p>
+      <form action={withdrawPro}>
+        <Button type="submit">Cancel today and get my money back</Button>
+      </form>
+    </section>
+  ) : null;
   const until = plan.periodEnd?.toLocaleDateString("en-GB", { day: "numeric", month: "long" }) ?? "the end of this period";
   if (done && plan.cancelAtPeriodEnd) {
     return (
       <Panel as="section" role="status" className="mx-auto flex max-w-[560px] flex-col gap-4 p-8">
         <h1 className="m-0 text-[30px] font-[680] tracking-[-0.03em]">Pro is cancelled</h1>
-        <p className="m-0 text-text-2">You keep Pro until {until}. You can keep using your saved papers after that.</p>
+        <p className="m-0 text-text-2">You keep Pro until {until}. You can keep using your saved papers after that. We&apos;ll email you to confirm.</p>
+        {refund}
         <div className="flex gap-2">
           <ButtonLink href="/dashboard">Back to your classes</ButtonLink>
           <form action={undoCancel}>
@@ -37,6 +64,7 @@ export default async function CancelPage({ searchParams }: { searchParams: Promi
         <h1 className="m-0 text-[30px] font-[680] tracking-[-0.03em]">Cancel Setwise Pro</h1>
         <p className="m-0 mt-2 text-text-2">Pro stays on until {until}. After that you move to the free plan and you won't be charged again.</p>
       </div>
+      {refund}
       <ul className="m-0 flex list-none flex-col gap-2 p-0">
         <li>✓ Your papers, classes and templates stay. You can open, edit and download them on Free.</li>
         <li>✓ You'll make fewer new papers each week.</li>

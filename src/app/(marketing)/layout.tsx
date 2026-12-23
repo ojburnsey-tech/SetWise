@@ -29,7 +29,7 @@ export default function MarketingLayout({ children }: { children: React.ReactNod
       {children}
       <footer className="mt-24 mb-10 flex flex-col gap-4 border-t border-line pt-8 text-sm text-text-3 sm:flex-row sm:items-center">
         <Logo />
-        <p className="m-0">Original exam-style papers for teachers in Northern Ireland.</p>
+        <p className="m-0">Exam-style practice papers for teachers in Northern Ireland. Independent and not endorsed by CCEA.</p>
         <div className="flex-1" />
         <nav aria-label="Footer" className="flex flex-wrap gap-4">
           <Link href="/about">About</Link>
@@ -39,6 +39,9 @@ export default function MarketingLayout({ children }: { children: React.ReactNod
           <Link href="/help">Help</Link>
           <Link href="/privacy">Privacy</Link>
           <Link href="/terms">Terms</Link>
+          <Link href="/cancelling">Cancelling</Link>
+          <Link href="/school-terms">School terms</Link>
+          <Link href="/school-data-agreement">School data agreement</Link>
         </nav>
       </footer>
     </div>

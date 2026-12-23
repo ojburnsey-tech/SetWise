@@ -56,3 +56,30 @@ export function inviteEmail(opts: { url: string; inviter: string; department: st
     text: `${opts.inviter} invited you to ${opts.department} on Setwise: ${opts.url}`,
   };
 }
+
+type NoticeRows = [string, string][];
+
+function noticeEmail(subject: string, lead: string, rows: NoticeRows, action?: { href: string; label: string }, after = "", footer = "") {
+  const table = `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:16px 0;font-size:14px;line-height:1.5">${rows
+    .map(([label, detail]) => `<tr><td style="padding:9px 12px 9px 0;border-top:1px solid #EEF0F3;vertical-align:top;font-weight:600;width:34%">${esc(label)}</td><td style="padding:9px 0;border-top:1px solid #EEF0F3;vertical-align:top">${esc(detail)}</td></tr>`)
+    .join("")}</table>`;
+  const long = after ? `<div style="margin-top:22px;padding-top:14px;border-top:1px solid #EEF0F3;font-size:13px;color:#3D4452;white-space:pre-wrap">${esc(after)}</div>` : "";
+  return {
+    subject,
+    html: shell(esc(subject), `<p style="margin:0">${esc(lead)}</p>${table}${action ? button(esc(action.href), esc(action.label)) : ""}${long}`, esc(footer)),
+    text: [subject, lead, rows.map(([label, detail]) => `${label}: ${detail}`).join("\n"), action ? `${action.label}: ${action.href}` : "", after, footer].filter(Boolean).join("\n\n"),
+  };
+}
+
+export function orderEmail(opts: { plan: string; rows: NoticeRows; url: string; terms: string; footer: string }) {
+  return noticeEmail(`Your ${opts.plan} order is confirmed`, "Keep this email. It has the details of your order and the terms that apply.", opts.rows, { href: opts.url, label: "See your plan" }, opts.terms, opts.footer);
+}
+
+export function reminderEmail(opts: { date: string; amount: string; rows: NoticeRows; url: string; footer: string }) {
+  return noticeEmail(`Reminder: your next Setwise Pro payment is ${opts.amount} on ${opts.date}`, `You'll be charged ${opts.amount} on ${opts.date} unless you cancel Pro before then.`, opts.rows, { href: opts.url, label: "Cancel or keep Pro" }, "", opts.footer);
+}
+
+export function endedEmail(opts: { plan: string; date: string; ended: boolean; rows: NoticeRows; footer: string }) {
+  const verb = opts.ended ? "ended" : "ends";
+  return noticeEmail(`Your ${opts.plan} plan ${verb} on ${opts.date}`, "This confirms that your plan has been cancelled or ended.", opts.rows, undefined, "", opts.footer);
+}

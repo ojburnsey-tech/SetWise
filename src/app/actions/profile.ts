@@ -5,9 +5,11 @@ import { eq } from "drizzle-orm";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import * as z from "zod/v4";
+import { recordAgreement } from "@/lib/agreements";
 import { db } from "@/lib/db";
 import { profile } from "@/lib/db/app-schema";
 import { user } from "@/lib/db/auth-schema";
+import { disconnectGoogle } from "@/lib/google";
 import { subjectLevelOptions } from "@/lib/subject-options";
 import { requireUser } from "@/lib/session";
 
@@ -22,6 +24,7 @@ const onboardSchema = z.object({
   role: z.enum(["teacher", "head", "other"]).optional(),
   subjects: subjects.refine(values => values.length > 0, "Pick at least one subject and level"),
   emailWhenReady: z.boolean(),
+  agree: z.boolean().refine(Boolean, "Tick the box to agree to the terms before you continue"),
 });
 
 export type FormState = { error?: string; ok?: boolean } | undefined;
@@ -35,9 +38,11 @@ export async function completeOnboarding(_: FormState, form: FormData): Promise<
     role: (form.get("role") as string) || undefined,
     subjects: form.getAll("subjects").map(String),
     emailWhenReady: form.get("emailWhenReady") === "on",
+    agree: form.get("agree") === "on",
   });
   if (!parsed.success) return { error: parsed.error.issues[0]?.message ?? "Check the form" };
   const v = parsed.data;
+  await recordAgreement(s.user.id, ["terms", "privacy-notice-shown"]);
   await db
     .insert(profile)
     .values({ userId: s.user.id, title: v.title === "none" ? null : v.title, displayName: v.displayName, role: v.role, subjects: v.subjects, emailWhenReady: v.emailWhenReady, onboarded: true })
@@ -72,6 +77,12 @@ export async function saveSettings(_: FormState, form: FormData): Promise<FormSt
     .where(eq(profile.userId, s.user.id));
   revalidatePath("/settings");
   return { ok: true };
+}
+
+export async function disconnectClassroom() {
+  const s = await requireUser();
+  await disconnectGoogle(s.user.id);
+  revalidatePath("/settings");
 }
 
 export async function markNewsSeen() {

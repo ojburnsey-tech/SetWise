@@ -1,6 +1,6 @@
 # Launch emails
 
-Plain-text drafts. Replace anything in [brackets]. Keep the subject lines short: school inboxes show about 40 characters.
+Plain-text drafts. Replace anything in [brackets]. Every email to someone who hasn't signed up must say who runs Setwise (legal name and address) and how to stop further emails, for example: "Reply 'no thanks' and I won't email again." Don't send marketing to a personal address without consent. Keep a list of people who said no. Keep the subject lines short: school inboxes show about 40 characters.
 
 ---
 
@@ -18,7 +18,7 @@ Thanks for trying Setwise. Here's the quickest way to see what it can do:
 
 It takes about two minutes. You'll get a CCEA-style paper and a full mark scheme, with levels for the longer answers. Download it as a PDF or an editable Word file.
 
-Every question is new and every business is fictional, but AI can still get things wrong, so please read each paper before you use it. If a question isn't right, press **Report a problem** and we'll remake it for free.
+Setwise is told to write new questions about fictional businesses. AI can still get things wrong, so please read each paper before you use it. If a question isn't right, press **Report a problem** and we'll remake it for free.
 
 Free accounts get 20 credits a week, which is about 10 class tests.
 
