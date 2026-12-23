@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import * as fontkit from "fontkit";
 import { designFontPath } from "./fonts";
 
-type Measured = { unitsPerEm: number; layout: (text: string) => { advanceWidth: number } };
+type Measured = { unitsPerEm: number; layout: (text: string) => { advanceWidth: number; glyphs: { path: { transform: (a: number, b: number, c: number, d: number, e: number, f: number) => { toSVG: () => string } } }[]; positions: { xAdvance: number }[] } };
 
 const open = new Map<string, Measured>();
 
@@ -29,4 +29,16 @@ export function breakLines(text: string, file: string, size: number, width: numb
   }
   if (line) out.push(line);
   return out;
+}
+
+export function outline(text: string, file: string, size: number, x: number, y: number, anchor: "start" | "middle" | "end" = "middle") {
+  const f = font(file);
+  const { glyphs, positions, advanceWidth } = f.layout(text);
+  const scale = size / f.unitsPerEm;
+  let at = x - advanceWidth * scale * { start: 0, middle: 0.5, end: 1 }[anchor];
+  return glyphs.map((glyph, i) => {
+    const d = glyph.path.transform(scale, 0, 0, -scale, at, y).toSVG();
+    at += positions[i].xAdvance * scale;
+    return d;
+  }).join("");
 }

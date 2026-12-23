@@ -23,6 +23,7 @@ export type PartLook = {
   denied?: string;
   drawing?: boolean;
   stem?: (q: PrintQuestion) => Block[];
+  ask?: (p: PrintPart) => Block;
 };
 
 const sum = (values: number[]) => values.reduce((a, b) => a + b, 0);
@@ -34,7 +35,7 @@ function askPart(p: PrintPart, q: PrintQuestion, look: PartLook, opening: Block[
   const sketch = Boolean(look.drawing) && p.lines > 0 && /^\s*(draw|sketch)\b/i.test(p.ask);
   const ask = grid([row([
     cell(p.label ? look.label(p.label, q) : [], { width: a }),
-    cell([text(p.ask, look.body, { after: 3 }), ...options(p, look.body, look.bold)], { width: b }),
+    cell([look.ask ? look.ask(p) : text(p.ask, look.body, { after: 3 }), ...options(p, look.body, look.bold)], { width: b }),
     cell(look.marks(p.marks), { width: d }),
   ], { whole: true })], look.cols);
   const ruled = (count: number) => lines(count, b + d - 2, look.line, look.height, look.body.font);

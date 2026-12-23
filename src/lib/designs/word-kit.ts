@@ -30,8 +30,8 @@ export type Block = Paragraph | Table;
 export type WordDesign = {
   fonts: { name: string; regular: string; bold?: string }[];
   body: { font: string; size: number };
-  paper: (c: DesignContext) => ISectionOptions[];
-  scheme: (c: DesignContext) => ISectionOptions[];
+  paper: (c: DesignContext) => ISectionOptions[] | Promise<ISectionOptions[]>;
+  scheme: (c: DesignContext) => ISectionOptions[] | Promise<ISectionOptions[]>;
 };
 
 export const PT = 20;
