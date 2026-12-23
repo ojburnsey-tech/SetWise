@@ -1,3 +1,4 @@
+import { NOT_OFFICIAL } from "@/lib/papers/types";
 import { expect, it, vi } from "vitest";
 import { strFromU8, unzipSync } from "fflate";
 import { starterFor } from "@/lib/starters";
@@ -32,6 +33,8 @@ it("keeps the key and spare off the handout and numbers both sheets in the same 
   const questions = unzipped(await starterWord(sample, order, "questions"));
   const answers = unzipped(await starterWord(sample, order, "answers"));
   expect(questions).toContain("10 minutes");
+  expect(questions).toContain(NOT_OFFICIAL);
+  expect(answers).toContain(NOT_OFFICIAL);
   expect(questions).not.toContain("Suggested answers");
   expect(answers).toContain("Suggested answers");
   expect(questions).not.toContain("landscape");

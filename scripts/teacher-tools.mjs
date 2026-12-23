@@ -383,6 +383,35 @@ try {
   await capture("quiz-language-key");
   await keyboard(button("Show questions"));
   await keyboard(button("Exit board"));
+  if (process.env.SETWISE_CHECK_ALL_BOARDS === "true") {
+    step("all course boards");
+    const courses = await select.locator("option").evaluateAll(list => list.map(i => i.value));
+    assert.ok(courses.length);
+    const failures = [];
+    const check = async (course, state) => {
+      const dialog = page.getByRole("dialog");
+      await dialog.getByRole("list", { name: state }).waitFor();
+      assert.equal(await dialog.locator("li").count(),5);
+      for (const viewport of [{ width:1366, height:768 }, phone]) {
+        await page.setViewportSize(viewport);
+        const overflow = await dialog.evaluate(d => [d.scrollWidth - d.clientWidth, d.scrollHeight - d.clientHeight]);
+        if (overflow.some(n => n > 1)) failures.push([course, state, viewport.width, overflow]);
+      }
+    };
+    for (const course of courses) {
+      await page.goto(url + "/library/starter?course=" + encodeURIComponent(course), { waitUntil:"domcontentloaded" });
+      const show = button("Show on board");
+      await show.waitFor();
+      assert.equal(await select.inputValue(),course);
+      await keyboard(show);
+      await check(course,"Board questions");
+      await keyboard(button("Show answers"));
+      await check(course,"Suggested answers");
+      await keyboard(button("Exit board"));
+    }
+    console.log("Checked questions and answers at two sizes for",courses.length,"courses");
+    assert.deepEqual(failures,[]);
+  }
   step("complete");
 } catch (error) {
   console.error("Failure at", stage, error.name, error.actual, error.expected, error.stack?.split("\n").find(line => line.includes("teacher-tools.mjs:"))?.match(/mjs:\d+/)?.[0]);
