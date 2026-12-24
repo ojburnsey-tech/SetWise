@@ -4,7 +4,7 @@ import { openPortal } from "@/app/actions/billing";
 import { Button, ButtonLink } from "@/components/ui/button";
 import { Input, Notice } from "@/components/ui/field";
 import { Meter, Panel, PageTitle, Pill } from "@/components/ui/panel";
-import { PLANS, getPlan, getUsage } from "@/lib/credits";
+import { PLANS, getPlan, pageUsage } from "@/lib/credits";
 import { stripeConfigured } from "@/lib/stripe";
 import { canWithdraw, currentContract } from "@/lib/contracts";
 import { legalReady } from "@/lib/legal/identity";
@@ -20,7 +20,7 @@ function d(x: Date) {
 export default async function Plans({ searchParams }: { searchParams: Promise<{ done?: string; existing?: string; seats?: string; unavailable?: string; setup?: string; paused?: string }> }) {
   const { user, dept } = await requireTeacher();
   const sp = await searchParams;
-  const [plan, usage, personal] = await Promise.all([getPlan(user.id, dept?.org.id), getUsage(user.id, dept?.org.id), getPlan(user.id)]);
+  const [plan, usage, personal] = await Promise.all([getPlan(user.id, dept?.org.id), pageUsage(user.id, dept?.org.id), getPlan(user.id)]);
   const hasPersonal = Boolean(personal.status && !["canceled", "incomplete_expired"].includes(personal.status));
   const admin = dept ? await isDepartmentAdmin(user.id, dept.org.id) : false;
   const ready = stripeConfigured() && legalReady();

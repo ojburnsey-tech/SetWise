@@ -82,7 +82,7 @@ export default async function Library({ searchParams }: { searchParams: Promise<
                   </th>
                   <td className="hidden border-t border-line px-3 py-3 text-text-2 sm:table-cell">{p.request.className ?? "—"}</td>
                   <td className="hidden border-t border-line px-3 py-3 text-text-2 md:table-cell">{KIND_LABEL[p.request.kind]}</td>
-                  <td className="border-t border-line px-3 py-3 text-right tabular-nums">{p.content?.totalMarks ?? p.request.marks}</td>
+                  <td className="border-t border-line px-3 py-3 text-right tabular-nums">{p.totalMarks ?? p.request.marks}</td>
                   <td className="border-t border-line px-5 py-3 text-right text-text-2">{p.createdAt.toLocaleDateString("en-GB", { day: "numeric", month: "short" })}</td>
                 </tr>
               ))}

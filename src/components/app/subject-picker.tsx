@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Check, Input } from "@/components/ui/field";
 import { Segmented } from "@/components/ui/segmented";
 import type { SubjectOption } from "@/lib/subject-options";
@@ -9,6 +9,11 @@ export function SubjectPicker({ name, legend, options, initial = [] }: { name: s
   const [chosen, setChosen] = useState(() => options.map((o) => o.value).filter((v) => initial.includes(v)));
   const [level, setLevel] = useState("all");
   const [query, setQuery] = useState("");
+  const search = useRef<HTMLInputElement>(null);
+  useEffect(() => {
+    const typed = search.current?.value;
+    if (typed) setQuery(typed);
+  }, []);
   const words = query.toLowerCase().split(/\s+/).filter(Boolean);
   const shown = options.filter((o) => (level === "all" || o.level === level) && words.every((w) => `${o.board} ${o.name} ${o.level}`.toLowerCase().includes(w)));
 
@@ -42,6 +47,7 @@ export function SubjectPicker({ name, legend, options, initial = [] }: { name: s
         </ul>
       ) : null}
       <Input
+        ref={search}
         type="search"
         aria-label="Search subjects"
         placeholder="Search, for example software"

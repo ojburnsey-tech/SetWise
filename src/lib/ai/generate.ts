@@ -1,5 +1,5 @@
 import "server-only";
-import { and, asc, eq } from "drizzle-orm";
+import { and, asc, eq, sql } from "drizzle-orm";
 import { db } from "@/lib/db";
 import { creditEvent, paper, paperVersion, profile } from "@/lib/db/app-schema";
 import { user } from "@/lib/db/auth-schema";
@@ -9,11 +9,11 @@ import { sendEmail } from "@/lib/email/send";
 import { paperReadyEmail } from "@/lib/email/templates";
 import { layoutBrief } from "@/lib/designs/writer";
 import { appUrl } from "@/lib/site";
-import type { PaperContent, PaperRequest, ProgressState, StageKey } from "@/lib/papers/types";
+import type { PaperContent, PaperRequest, ProgressState, Question, StageKey } from "@/lib/papers/types";
 import { KIND_LABEL, caseStudyFor, paperTotal } from "@/lib/papers/types";
 import { WriterError, isDemoMode, structured, type Usage } from "./claude";
 import { sleep } from "./demo";
-import { assemble, publicationIssues, toQuestion } from "./assembly";
+import { assemble, draftPaper, publicationIssues, toQuestion } from "./assembly";
 import {
   planPrompt,
   questionPrompt,
@@ -29,20 +29,53 @@ import { generalPlanSchema, generalQuestionSchema } from "./general/schemas";
 import { planSchema, questionSchema, type GeneratedQuestion, type Plan } from "./schemas";
 
 const MAX_TOKENS = 16_000;
+const WRITERS = 8;
+const REWRITE_MS = 45_000;
 
+type Step = { stage: StageKey; done?: number; total?: number; message?: string; draft?: PaperContent };
 
-async function setProgress(id: string, workerId: string, stage: StageKey, done = 0, total = 0, message?: string) {
-  const current = (await db.select({ p: paper.progress }).from(paper).where(eq(paper.id, id)).limit(1))[0]?.p;
-  const next: ProgressState = {
-    stage,
-    done,
-    total,
-    startedAt: current?.startedAt ?? new Date().toISOString(),
-    message,
-    seenAt: current?.seenAt,
+function progressWriter(id: string, workerId: string, startedAt: string) {
+  let last: Promise<void> = Promise.resolve();
+  return ({ stage, done = 0, total = 0, message, draft }: Step) => {
+    const next: ProgressState = { stage, done, total, startedAt, message, draft };
+    last = last.then(async () => {
+      const [held] = await db.update(paper)
+        .set({ progress: sql`${JSON.stringify(next)}::jsonb || jsonb_build_object('seenAt', ${paper.progress}->'seenAt')`, updatedAt: new Date() })
+        .where(owns(id, workerId)).returning({ id: paper.id });
+      if (!held) throw new Error("Lease ended");
+    });
+    return last;
   };
-  const [held] = await db.update(paper).set({progress:next,updatedAt:new Date()}).where(owns(id,workerId)).returning({id:paper.id});
-  if (!held) throw new Error("Lease ended");
+}
+
+function rewritable(e: unknown) {
+  return e instanceof QualityError || (e instanceof WriterError && e.kind !== "limit" && e.kind !== "refusal");
+}
+
+async function writeAll(
+  count: number,
+  deadline: number,
+  write: (index: number, budget: { repairs: number }) => Promise<GeneratedQuestion>,
+  rewriting: (numbers: number[]) => Promise<void>,
+) {
+  const out: GeneratedQuestion[] = new Array(count);
+  const failed: number[] = [];
+  let reason: unknown;
+  await pool(Array.from({ length: count }, (_, i) => i), WRITERS, async (i) => {
+    try {
+      out[i] = await write(i, { repairs: 1 });
+    } catch (e) {
+      if (!rewritable(e)) throw e;
+      reason = e;
+      failed.push(i);
+    }
+  });
+  if (!failed.length) return out;
+  if (failed.length > Math.max(2, Math.ceil(count / 3)) || deadline - Date.now() < REWRITE_MS) throw reason;
+  failed.sort((a, b) => a - b);
+  await rewriting(failed.map((i) => i + 1));
+  await pool(failed, WRITERS, async (i) => { out[i] = await write(i, { repairs: 0 }); });
+  return out;
 }
 
 async function pool<T>(items: number[], limit: number, fn: (i: number) => Promise<T>) {
@@ -126,36 +159,41 @@ export async function runGeneration(paperId: string) {
     if (refunded) throw new Error("Charge already returned");
     const usage = writerUsage(charge.id);
     usage.deadline = deadline;
-    await setProgress(paperId, workerId, "reading");
+    const progress = progressWriter(paperId, workerId, row.progress?.startedAt ?? new Date().toISOString());
+    await progress({ stage: "reading" });
     if (isDemoMode()) await sleep(200);
-    await setProgress(paperId, workerId, "planning");
+    await progress({ stage: "planning" });
     const parent = opts.versionB && row.parentId ? (await db.select({ c: paper.content }).from(paper).where(and(eq(paper.id, row.parentId),eq(paper.userId,row.userId))).limit(1))[0]?.c : null;
     const versionA = parent && row.parentId ? await writerContent(row.parentId, parent) : null;
     if (row.parentId && (!versionA || !opts.versionB)) throw new Error("Missing original");
-    const budget = { repairs: 1 };
     const avoid = versionA?.questions.flatMap(q => q.parts.map(p => p.originalText ?? p.text)) ?? [];
     const questionExtra = (i: number) => (opts.versionB && versionA ? versionBQuestionPrompt(opts.versionB, versionA, i, Boolean(definition(req.subject))) : "");
     const original = opts.versionB && versionA ? { content: versionA, options: opts.versionB } : undefined;
-    const plan = await writePlan(req, usage, budget, original, row.templateId);
+    const plan = await writePlan(req, usage, { repairs: 1 }, original, row.templateId);
     const n = plan.outline.length;
-    if (definition(req.subject)) budget.repairs += Math.ceil(n / 3);
-    await setProgress(paperId, workerId, "writing", 0, n);
-    let done = 0;
-    const generated = await pool(
-      plan.outline.map((_, i) => i),
-      n > 6 ? 6 : 3,
-      async (i) => {
+    const written: Question[] = [];
+    const show = (message?: string) => progress({
+      stage: "writing", done: written.length, total: n, message,
+      draft: draftPaper(req, plan, [...written].sort((a, b) => a.number - b.number)),
+    });
+    await show();
+    const generated = await writeAll(
+      n,
+      deadline,
+      async (i, budget) => {
         const g = await writeQuestion(req, plan, i, usage, questionExtra(i), budget, avoid, row.templateId);
-        done++;
-        await setProgress(paperId, workerId, "writing", done, n);
+        written.push(toQuestion(req.subject, plan, i, g));
+        await show();
         return g;
       },
+      (numbers) => show(numbers.length === 1 ? `Question ${numbers[0]} didn't pass its checks, so we're writing it again.` : `Questions ${numbers.join(" and ")} didn't pass their checks, so we're writing them again.`),
     );
-    await setProgress(paperId, workerId, "marking", n, n);
+    const draft = draftPaper(req, plan, [...written].sort((a, b) => a.number - b.number));
+    await progress({ stage: "marking", done: n, total: n, draft });
     const content = assemble(req, plan, generated);
-    await setProgress(paperId, workerId, "checking", 0, 0);
+    await progress({ stage: "checking", draft });
     if (publicationIssues(req, plan, generated, content, original).length) throw new QualityError();
-    await setProgress(paperId, workerId, "layout");
+    await progress({ stage: "layout", draft });
     if (Date.now() >= deadline) throw new WriterError("timeout");
     await db.transaction(async (tx) => {
       const [returned] = await tx.select({id:creditEvent.id}).from(creditEvent).where(eq(creditEvent.id,"refund:"+charge.id));
@@ -163,7 +201,7 @@ export async function runGeneration(paperId: string) {
       if (Date.now() >= deadline) throw new WriterError("timeout");
       const [published] = await tx
         .update(paper)
-        .set({ content, title: row.title || plan.title, status: "ready", workerId:null, updatedAt: new Date(), demo: isDemoMode() })
+        .set({ content, title: row.title || plan.title, status: "ready", workerId:null, progress: sql`${paper.progress} - 'draft'`, updatedAt: new Date(), demo: isDemoMode() })
         .where(owns(paperId,workerId)).returning({id:paper.id});
       if (!published) throw new Error("Lease ended");
       await tx.insert(paperVersion).values({ paperId, label: "Made by Setwise", content, byUser: false });

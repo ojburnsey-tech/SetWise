@@ -1,6 +1,7 @@
 import { eq } from "drizzle-orm";
 import { beforeAll, beforeEach, expect, it, vi } from "vitest";
 import { control } from "../scripts/faults";
+import type { PaperContent } from "@/lib/papers/types";
 
 const calls = vi.hoisted(() => {
   process.env.PGLITE_DIR = "memory://";
@@ -29,7 +30,7 @@ function response(value: unknown) {
 
 beforeEach(() => { vi.resetAllMocks(); });
 
-async function run(opts: { broken?: boolean; late?: boolean; malformed?: boolean; repeated?: boolean } = {}) {
+async function run(opts: { broken?: boolean; late?: boolean; malformed?: boolean; repeated?: boolean; rescued?: boolean } = {}) {
   const { req, plan, questions } = control();
   const [p] = await db.insert(paper).values({ userId: calls.teacher, title: "Practice", kind: req.kind, request: req, status: "queued" }).returning();
   await db.insert(creditEvent).values({ userId: calls.teacher, paperId: p.id, amount: 2, reason: "paper:" + req.kind });
@@ -37,16 +38,24 @@ async function run(opts: { broken?: boolean; late?: boolean; malformed?: boolean
   const broken = structuredClone(questions[0]);
   broken.markScheme[0].calculation!.answer = 602;
   let tries = 0;
+  let running = 0;
+  let together = 0;
+  const drafts: (PaperContent | undefined)[] = [];
   calls.create.mockImplementation(async (payload, request) => {
     expect(request.timeout).toBeLessThanOrEqual(80000);
     const match = payload.messages[0].content.match(/Write question (\d+)/);
     if (!match) return response(wirePlan);
     const index = Number(match[1]) - 1;
+    running++;
+    together = Math.max(together, running);
+    await new Promise(resolve => setTimeout(resolve, 5));
+    running--;
+    drafts.push((await db.select({ progress: paper.progress }).from(paper).where(eq(paper.id, p.id)))[0].progress?.draft);
     if (index === 0) {
       tries++;
       if (opts.late) vi.setSystemTime(Date.now() + 271000);
       if (opts.malformed && tries === 1) return response({ parts: [] });
-      if (opts.broken && (tries === 1 || opts.repeated)) return response(broken);
+      if (opts.broken && (tries === 1 || opts.repeated || (opts.rescued && tries === 2))) return response(broken);
     }
     return response(questions[index]);
   });
@@ -54,7 +63,7 @@ async function run(opts: { broken?: boolean; late?: boolean; malformed?: boolean
   const [row] = await db.select().from(paper).where(eq(paper.id, p.id));
   const entries = await db.select().from(creditEvent).where(eq(creditEvent.paperId, p.id));
   const versions = await db.select().from(paperVersion).where(eq(paperVersion.paperId, p.id));
-  return { row, versions, entries, tries };
+  return { row, versions, entries, tries, together, drafts };
 }
 
 it("saves only the corrected working and one version after one repair", async () => {
@@ -74,14 +83,36 @@ it("can spend its one repair on a malformed completed response", async () => {
   expect(tries).toBe(2);
 });
 
-it("never publishes a twice-invalid question and returns one debit", async () => {
+it("never publishes a question that fails three times and returns one debit", async () => {
   const { row, entries, versions, tries } = await run({ broken: true, repeated: true });
-  expect(tries).toBe(2);
+  expect(tries).toBe(3);
+  expect(row.progress).not.toHaveProperty("draft");
   expect(row.status).toBe("failed");
   expect(row.content).toBeNull();
   expect(versions).toHaveLength(0);
   expect(entries.map(e => e.amount).sort()).toEqual([-2, 2]);
   expect(calls.email).not.toHaveBeenCalled();
+});
+
+it("keeps the good questions and rewrites only the one that failed its repair", async () => {
+  const { row, entries, versions, tries, drafts } = await run({ broken: true, rescued: true });
+  const others = control().questions.length - 1;
+  expect(tries).toBe(3);
+  expect(calls.create).toHaveBeenCalledTimes(1 + others + 3);
+  expect(row.status).toBe("ready");
+  expect(versions).toHaveLength(1);
+  expect(entries.map(e => e.amount)).toEqual([2]);
+  expect(drafts.at(-1)?.questions.map(q => q.number)).toEqual([2, 3]);
+});
+
+it("writes every question side by side and shows checked questions without their answers", async () => {
+  const { row, together, drafts } = await run({ broken: true });
+  expect(together).toBe(control().questions.length);
+  const seen = drafts.at(-1);
+  expect(seen?.caseStudies).toHaveLength(control().plan.caseStudies.length);
+  expect(seen?.questions.length).toBeGreaterThan(0);
+  expect(seen?.questions.every(q => !q.markScheme.length && !q.modelAnswer)).toBe(true);
+  expect(row.progress).not.toHaveProperty("draft");
 });
 
 it("rejects a late completed response even when the provider ignores its abort signal", async () => {

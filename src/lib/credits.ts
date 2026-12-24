@@ -1,5 +1,6 @@
 import "server-only";
-import { and, desc, eq, gt, gte, inArray, sql } from "drizzle-orm";
+import { and, desc, eq, gt, gte, inArray, or, sql } from "drizzle-orm";
+import { cache } from "react";
 import { member } from "@/lib/db/auth-schema";
 import { db, type DB } from "@/lib/db";
 import { creditEvent, departmentSettings, operation, paper, subscription } from "@/lib/db/app-schema";
@@ -46,6 +47,11 @@ export function currentTerm(now = new Date()) {
   return { start:boundary(3,16),end:boundary(8),name:"Summer term" };
 }
 
+async function together<A, B, C>(exec: Exec, [a, b, c]: [() => Promise<A>, () => Promise<B>, () => Promise<C>]): Promise<[A, B, C]> {
+  if (exec === db) return Promise.all([a(), b(), c()]);
+  return [await a(), await b(), await c()];
+}
+
 async function sumSince(where: ReturnType<typeof and>, exec: Exec = db) {
   const r = await exec
     .select({ total: sql<number>`coalesce(sum(${creditEvent.amount}), 0)::int` })
@@ -74,22 +80,16 @@ export async function teamSpend(organizationId: string, term: ReturnType<typeof 
 }
 
 export async function getPlan(userId: string, organizationId?: string | null, exec: Exec = db): Promise<{ plan: PlanName; status?: string; cancelAtPeriodEnd?: boolean; periodEnd?: Date | null; pausedUntil?: Date | null }> {
-  if (organizationId) {
-    const org = await exec
-      .select()
-      .from(subscription)
-      .where(and(eq(subscription.referenceType, "organization"), eq(subscription.referenceId, organizationId)))
-      .limit(1);
-    if (org[0] && ["active", "trialing", "past_due"].includes(org[0].status)) {
-      return { plan: "school", status: org[0].status, cancelAtPeriodEnd: org[0].cancelAtPeriodEnd, periodEnd: org[0].periodEnd };
-    }
-  }
-  const mine = await exec
+  const mine = and(eq(subscription.referenceType, "user"), eq(subscription.referenceId, userId));
+  const rows = await exec
     .select()
     .from(subscription)
-    .where(and(eq(subscription.referenceType, "user"), eq(subscription.referenceId, userId)))
-    .limit(1);
-  const s = mine[0];
+    .where(organizationId ? or(mine, and(eq(subscription.referenceType, "organization"), eq(subscription.referenceId, organizationId))) : mine);
+  const org = rows.find((r) => r.referenceType === "organization");
+  if (org && ["active", "trialing", "past_due"].includes(org.status)) {
+    return { plan: "school", status: org.status, cancelAtPeriodEnd: org.cancelAtPeriodEnd, periodEnd: org.periodEnd };
+  }
+  const s = rows.find((r) => r.referenceType === "user");
   if (s && ["active", "trialing", "past_due"].includes(s.status) && !(s.pausedUntil && s.pausedUntil > new Date())) {
     return { plan: "pro", status: s.status, cancelAtPeriodEnd: s.cancelAtPeriodEnd, periodEnd: s.periodEnd };
   }
@@ -106,18 +106,21 @@ export type Usage = {
 
 export async function getUsage(userId: string, organizationId?: string | null, exec: Exec = db, needed = 1): Promise<Usage> {
   const now = new Date();
-  const { plan } = await getPlan(userId, organizationId, exec);
-  const p = PLANS[plan];
   const windowStart = new Date(now.getTime() - FIVE_HOURS);
-  const charges = await exec
-    .select({ at: creditEvent.createdAt, net: sql<number>`sum(${creditEvent.amount})::int` })
-    .from(creditEvent)
-    .where(and(eq(creditEvent.userId, userId), gt(creditEvent.createdAt, windowStart),
-      gt(creditEvent.amount, 0),
-      sql`not exists (select 1 from credit_event reversed where reversed.id = 'refund:' || ${creditEvent.id})`))
-    .groupBy(creditEvent.createdAt)
-    .having(sql`sum(${creditEvent.amount}) > 0`)
-    .orderBy(creditEvent.createdAt);
+  const [{ plan }, charges, weeklyUsed] = await together(exec, [
+    () => getPlan(userId, organizationId, exec),
+    async () => exec
+      .select({ at: creditEvent.createdAt, net: sql<number>`sum(${creditEvent.amount})::int` })
+      .from(creditEvent)
+      .where(and(eq(creditEvent.userId, userId), gt(creditEvent.createdAt, windowStart),
+        gt(creditEvent.amount, 0),
+        sql`not exists (select 1 from credit_event reversed where reversed.id = 'refund:' || ${creditEvent.id})`))
+      .groupBy(creditEvent.createdAt)
+      .having(sql`sum(${creditEvent.amount}) > 0`)
+      .orderBy(creditEvent.createdAt),
+    () => sumSince(and(eq(creditEvent.userId, userId), gte(creditEvent.createdAt, weekStart(now))), exec),
+  ]);
+  const p = PLANS[plan];
   const windowUsed = charges.reduce((n, row) => n + row.net, 0);
   let released = 0;
   const frees = charges.find(row => {
@@ -125,18 +128,18 @@ export async function getUsage(userId: string, organizationId?: string | null, e
     return windowUsed - released + needed <= p.window;
   });
   const windowReset = new Date((frees?.at ?? now).getTime() + FIVE_HOURS);
-  const ws = weekStart(now);
-  const weeklyUsed = await sumSince(and(eq(creditEvent.userId, userId), gte(creditEvent.createdAt, ws)), exec);
 
   if (plan === "school" && organizationId) {
     const term = currentTerm(now);
-    const settings = (await exec.select().from(departmentSettings).where(eq(departmentSettings.organizationId, organizationId)).limit(1))[0];
+    const [[settings], deptUsed, mine] = await together(exec, [
+      async () => exec.select().from(departmentSettings).where(eq(departmentSettings.organizationId, organizationId)).limit(1),
+      () => teamSpend(organizationId, term, exec),
+      () => sumSince(
+        and(eq(creditEvent.organizationId, organizationId), eq(creditEvent.userId, userId), gte(creditEvent.createdAt, term.start)),
+        exec,
+      ),
+    ]);
     const pool = settings?.creditsPerTerm ?? 1200;
-    const deptUsed = await teamSpend(organizationId, term, exec);
-    const mine = await sumSince(
-      and(eq(creditEvent.organizationId, organizationId), eq(creditEvent.userId, userId), gte(creditEvent.createdAt, term.start)),
-      exec,
-    );
     const myLimit = settings?.memberLimits?.[userId] ?? pool;
     const remaining = Math.max(0, Math.min(pool - deptUsed, myLimit - mine, p.window - windowUsed));
     return {
@@ -156,6 +159,8 @@ export async function getUsage(userId: string, organizationId?: string | null, e
     remaining,
   };
 }
+
+export const pageUsage = cache((userId: string, organizationId?: string | null) => getUsage(userId, organizationId));
 
 export type Spend = { userId: string; organizationId?: string | null; amount: number; reason: string };
 

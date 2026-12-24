@@ -101,7 +101,7 @@ Register an app in Microsoft Entra ID. Use a redirect URI of `https://YOUR-SITE/
 
 Vercel is the simplest option, but any Node host works.
 
-1. Create a Postgres database (Neon has a free tier) and set `DATABASE_URL`.
+1. Create a Postgres database in London (Neon has a free tier) and set `DATABASE_URL`. `vercel.json` runs the app in London (`lhr1`). If your database is somewhere else, change `regions` to match, because every page makes several database trips.
 2. Run the migrations against it: `DATABASE_URL=... npm run db:migrate`.
 3. Import the repo into Vercel and add the settings above.
 4. Make sure function timeouts allow 300 seconds. Each worker limits provider time to 270 seconds. Test this on staging.

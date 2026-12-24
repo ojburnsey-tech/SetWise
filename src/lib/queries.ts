@@ -1,5 +1,5 @@
 import "server-only";
-import { and, desc, eq, ilike, isNotNull, isNull, or } from "drizzle-orm";
+import { and, desc, eq, ilike, isNotNull, isNull, or, sql } from "drizzle-orm";
 import { notFound } from "next/navigation";
 import { db } from "@/lib/db";
 import { branding, departmentSettings, paper, schoolClass, template } from "@/lib/db/app-schema";
@@ -29,7 +29,7 @@ export async function getClass(id: string, userId: string) {
 
 export async function recentPapers(userId: string, limit = 5) {
   return db
-    .select({ id: paper.id, title: paper.title, kind: paper.kind, status: paper.status, request: paper.request, createdAt: paper.createdAt, variant: paper.variant, content: paper.content })
+    .select({ id: paper.id, title: paper.title, kind: paper.kind, status: paper.status, request: paper.request, createdAt: paper.createdAt, variant: paper.variant })
     .from(paper)
     .where(eq(paper.userId, userId))
     .orderBy(desc(paper.createdAt))
@@ -50,12 +50,15 @@ export async function libraryPapers(userId: string, orgId: string | null | undef
   const who = opts.scope === "department" && shared ? shared : opts.scope === "mine" || !shared ? mine : or(mine, shared);
   const text = opts.q ? ilike(paper.title, `%${opts.q}%`) : undefined;
   const rows = await db
-    .select()
+    .select({
+      id: paper.id, userId: paper.userId, title: paper.title, variant: paper.variant, status: paper.status, request: paper.request,
+      createdAt: paper.createdAt, totalMarks: sql<number | null>`(${paper.content} ->> 'totalMarks')::int`,
+    })
     .from(paper)
     .where(text ? and(who, text) : who)
     .orderBy(desc(paper.createdAt))
     .limit(200);
-  return rows.map(p => p.userId === userId ? p : { ...p,classId:null,content:null,request:{...p.request,className:null,classId:null,focus:undefined} });
+  return rows.map(p => p.userId === userId ? p : { ...p,totalMarks:null,request:{...p.request,className:null,classId:null,focus:undefined} });
 }
 
 export async function getPaperFor(id: string, userId: string, orgId?: string | null) {

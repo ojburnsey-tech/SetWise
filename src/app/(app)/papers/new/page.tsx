@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Panel, PageTitle } from "@/components/ui/panel";
-import { getUsage } from "@/lib/credits";
+import { pageUsage } from "@/lib/credits";
 import { subjectsLite } from "@/lib/curriculum/lite";
 import { listClasses, listTemplates } from "@/lib/queries";
 import { requireTeacher } from "@/lib/session";
@@ -14,7 +14,7 @@ export const maxDuration = 300;
 export default async function NewPaper({ searchParams }: { searchParams: Promise<{ class?: string; welcome?: string; unit?: string; topic?: string }> }) {
   const { user, profile, dept } = await requireTeacher();
   const sp = await searchParams;
-  const [classes, templates, usage] = await Promise.all([listClasses(user.id), listTemplates(user.id), getUsage(user.id, dept?.org.id)]);
+  const [classes, templates, usage] = await Promise.all([listClasses(user.id), listTemplates(user.id), pageUsage(user.id, dept?.org.id)]);
   const welcome = sp.welcome === "1";
   const preferred = subjectLevelOptions().find((o) => profile.subjects.includes(o.value))?.value ?? "ccea-business:A2";
   return (
