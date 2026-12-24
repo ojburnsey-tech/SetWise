@@ -30,9 +30,9 @@ async function Right() {
           <path d="M5 8a5 5 0 0110 0v3.5l1.5 2.5h-13L5 11.5z" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" />
           <path d="M8 16.5a2 2 0 004 0" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
         </svg>
-        {unseen ? <span aria-hidden="true" className="absolute top-2 right-2 size-2 rounded-full bg-ink" /> : null}
+        {unseen ? <span aria-hidden="true" className="app-dot absolute top-2 right-2 size-2 rounded-full bg-ink" /> : null}
       </Link>
-      <Link href="/settings" aria-label="Settings" className="ml-1 flex size-10 items-center justify-center rounded-full bg-ink text-[13px] font-bold text-white no-underline">
+      <Link href="/settings" aria-label="Settings" className="app-avatar ml-1 flex size-10 items-center justify-center rounded-full bg-ink text-[13px] font-bold text-white no-underline">
         {initials}
       </Link>
     </div>
@@ -41,9 +41,11 @@ async function Right() {
 
 export function TopBar() {
   return (
-    <header className="sw-navigation sticky top-3 z-40 mt-3 flex items-center gap-2 rounded-[22px] py-2 pr-2 pl-4">
+    <header className="app-bar sw-navigation sticky top-0 z-40 flex h-16 items-center gap-2 px-4 sm:px-6">
       <Link href="/dashboard" className="flex items-center gap-2 pr-2 text-text no-underline" aria-label="Setwise, your classes">
-        <LogoMark />
+        <span className="app-logo flex">
+          <LogoMark />
+        </span>
         <span className="hidden text-[17px] font-[650] tracking-[-0.02em] sm:inline">Setwise</span>
       </Link>
       <NavLinks teachers={networkOn()} />

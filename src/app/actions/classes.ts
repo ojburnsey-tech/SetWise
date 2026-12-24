@@ -85,6 +85,7 @@ export async function toggleTopic(id: string, topic: string, on: boolean) {
     await tx.update(schoolClass).set({ topicsCovered: [...set] }).where(eq(schoolClass.id, id));
   });
   revalidatePath(`/classes/${id}`);
+  revalidatePath("/dashboard");
 }
 
 const yearSchema = z.record(z.string(), z.enum(["up", "keep", "archive"]));

@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 
 export const NAV = [
   { href: "/dashboard", label: "Classes", match: ["/dashboard", "/classes"] },
-  { href: "/library", label: "Library", match: ["/library", "/papers"] },
+  { href: "/library", label: "All papers", match: ["/library", "/papers"] },
   { href: "/templates", label: "Templates", match: ["/templates"] },
   { href: "/school", label: "School", match: ["/school", "/department"] },
 ];
@@ -49,7 +49,7 @@ export function TabBar() {
             </Link>
           );
         return (
-          <Link key={n.href} href={n.href} aria-current={on ? "page" : undefined} className={`min-w-14 px-1 py-2 text-center text-[12px] font-semibold no-underline ${on ? "text-ink-hover" : "text-text-3"}`}>
+          <Link key={n.href} href={n.href} aria-current={on ? "page" : undefined} className={`min-w-14 px-0.5 py-2 text-center text-[12px] font-semibold no-underline ${on ? "text-ink-hover" : "text-text-3"}`}>
             {n.label}
           </Link>
         );
