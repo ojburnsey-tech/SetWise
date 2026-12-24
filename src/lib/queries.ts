@@ -54,6 +54,11 @@ export async function homePapers(userId: string, classIds: string[]) {
     .limit(150);
 }
 
+export async function hasPapers(userId: string) {
+  const rows = await db.select({ id: paper.id }).from(paper).where(eq(paper.userId, userId)).limit(1);
+  return rows.length > 0;
+}
+
 export async function papersForClass(classId: string, userId: string) {
   return db
     .select()

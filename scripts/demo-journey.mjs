@@ -45,9 +45,19 @@ try {
   const button = name => page.getByRole("button",{name,exact:true});
   const radio = name => page.getByRole("radio",{name,exact:true});
   const paper = page.getByRole("article",{name:"Question paper"});
+  const guide = async (on, check = async () => {}) => {
+    for (const title of ["Which exam is it for?","What have you taught them?","How long have you got?","How should it look?"]) {
+      await on.getByRole("heading",{name:title,exact:true}).waitFor();
+      await check(title);
+      await on.getByRole("button",{name:"OK",exact:true}).click();
+    }
+    await on.getByRole("button",{name:"Write my paper",exact:true}).waitFor();
+  };
   step("email link");
-  await page.goto(url+"/sign-in");
+  await page.goto(url+"/");
   await page.waitForLoadState("networkidle");
+  await fits("opening page");
+  await capture("opening-phone");
   await page.locator("#email").fill("demo@example.invalid");
   await page.locator('button[type="submit"]').click();
   const signIn = page.getByRole("link",{name:/Open the sign-in link/});
@@ -65,8 +75,11 @@ try {
   await page.getByRole("checkbox",{name:/Software Systems Development/}).check();
   await page.getByRole("checkbox",{name:/I agree to the terms of use/}).check();
   await button("Continue").click();
+  step("first paper guide");
+  await guide(page, fits);
+  await capture("guide-phone");
+  await delay(600);
   step("write");
-  await button("Write my paper").waitFor();
   await fits("paper form");
   await button("Write my paper").press("Enter");
   await paper.waitFor();
@@ -163,7 +176,7 @@ try {
   await stranger.getByRole("checkbox",{name:/Business Studies/}).first().check();
   await stranger.getByRole("checkbox",{name:/I agree to the terms of use/}).check();
   await stranger.getByRole("button",{name:"Continue",exact:true}).click();
-  await stranger.getByRole("button",{name:"Write my paper"}).waitFor();
+  await guide(stranger);
   assert.equal((await stranger.request.get(api+"/status")).status(),404);
   assert.equal((await stranger.request.get(api+"/file?what=both")).status(),404);
   const hits = await (await stranger.request.get(url+"/api/search")).json();

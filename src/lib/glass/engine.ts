@@ -96,8 +96,10 @@ export function mountGlass(root: HTMLElement, canvas: HTMLCanvasElement, opts: {
   let lost = false;
   const spring = { x: -9999, y: -9999, s: 0, vx: 0, vy: 0, vs: 0, tx: -9999, ty: -9999, ts: 0 };
 
-  function stepSpring(dt: number) {
+  function stepSpring(elapsed: number) {
     const w = (2 * Math.PI) / 0.22;
+    const steps = Math.max(1, Math.ceil(elapsed / 0.008));
+    const dt = elapsed / steps;
     for (const k of ["x", "y", "s"] as const) {
       const t = spring[`t${k}`];
       const vk = `v${k}` as const;
@@ -105,9 +107,11 @@ export function mountGlass(root: HTMLElement, canvas: HTMLCanvasElement, opts: {
         spring[k] = t;
         continue;
       }
-      const a = -w * w * (spring[k] - t) - 2 * w * spring[vk];
-      spring[vk] += a * dt;
-      spring[k] += spring[vk] * dt;
+      for (let i = 0; i < steps; i++) {
+        const a = -w * w * (spring[k] - t) - 2 * w * spring[vk];
+        spring[vk] += a * dt;
+        spring[k] += spring[vk] * dt;
+      }
     }
     return Math.abs(spring.x - spring.tx) + Math.abs(spring.y - spring.ty) + Math.abs(spring.s - spring.ts) * 100 > 0.3;
   }

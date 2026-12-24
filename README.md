@@ -145,7 +145,8 @@ npm run build
 ## Project layout
 
 ```
-src/app/(marketing)   public pages: home, pricing, help, CCEA Business, legal
+src/app/(opening)     the opening page at /: sign in and one line on what Setwise does
+src/app/(marketing)   public pages: how it works, pricing, help, CCEA Business, legal
 src/app/(auth)        sign-in, check email, onboarding, invites
 src/app/(app)         the signed-in app
 src/app/actions       server actions

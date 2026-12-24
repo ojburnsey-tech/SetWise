@@ -18,7 +18,7 @@ async function Body() {
 export default function Onboarding() {
   return (
     <Panel as="main" className="w-full max-w-[560px] p-8">
-      <p className="m-0 text-sm font-semibold text-ink">Step 1 of 2</p>
+      <p className="m-0 text-sm font-semibold text-ink">Welcome to Setwise</p>
       <h1 className="m-0 mt-1 text-[30px] leading-[1.12] font-[680] tracking-[-0.03em]">What do you teach?</h1>
       <p className="m-0 mt-2 text-text-2">This sets up your topics and the papers we suggest. You can change it any time.</p>
       <Suspense fallback={<div className="h-80" />}>

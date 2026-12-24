@@ -27,7 +27,7 @@ type Props = {
   defaultTemplate: string;
 };
 
-const PRESETS: Record<PaperKind, { marks: number; minutes: number }> = {
+export const PRESETS: Record<PaperKind, { marks: number; minutes: number }> = {
   quiz: { marks: 10, minutes: 10 },
   "class-test": { marks: 40, minutes: 30 },
   booklet: { marks: 60, minutes: 60 },
