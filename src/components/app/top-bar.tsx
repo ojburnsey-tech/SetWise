@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Suspense } from "react";
 import { LogoMark } from "@/components/brand/logo";
-import { getUsage } from "@/lib/credits";
+import { pageUsage } from "@/lib/credits";
 import { networkOn } from "@/lib/network/flag";
 import { requireTeacher } from "@/lib/session";
 import { latestNewsDate } from "@/lib/whats-new";
@@ -10,7 +10,7 @@ import { SearchButton } from "./command-palette";
 
 async function Right() {
   const { user, profile, dept } = await requireTeacher();
-  const usage = await getUsage(user.id, dept?.org.id);
+  const usage = await pageUsage(user.id, dept?.org.id);
   const left = usage.remaining;
   const unseen = !profile.lastSeenWhatsNew || profile.lastSeenWhatsNew < latestNewsDate();
   const initials = (profile.displayName || user.name || user.email)

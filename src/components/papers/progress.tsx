@@ -2,11 +2,19 @@
 
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { STAGES, type ProgressState } from "@/lib/papers/types";
+import { STAGES, type PaperContent, type ProgressState } from "@/lib/papers/types";
+import { CaseStudies, PaperHeader, QuestionView } from "./paper-view";
 
-type Status = { status: string; progress: ProgressState | null; error?: string | null };
+type Status = { status: string; progress: ProgressState | null; draft?: PaperContent | null; error?: string | null };
 
-function percent(p: ProgressState | null) {
+const PLANNING_MS = 30_000;
+const QUESTION_MS = 40_000;
+
+function eased(elapsed: number, typical: number) {
+  return 0.9 * (1 - Math.exp(-Math.max(0, elapsed) / typical));
+}
+
+function percent(p: ProgressState | null, elapsed: number) {
   if (!p) return 0;
   const weights: Record<string, [number, number]> = {
     reading: [0, 5],
@@ -17,24 +25,34 @@ function percent(p: ProgressState | null) {
     layout: [96, 100],
   };
   const [a, b] = weights[p.stage] ?? [0, 0];
-  const frac = p.stage === "writing" && p.total ? p.done / p.total : 0;
+  const frac =
+    p.stage === "planning" ? eased(elapsed, PLANNING_MS)
+    : p.stage === "writing" && p.total ? Math.min(1, (p.done + (p.done < p.total ? eased(elapsed, QUESTION_MS) : 0)) / p.total)
+    : 0;
   return Math.round(a + (b - a) * frac);
 }
 
-export function GenerationProgress({ id, initial, title }: { id: string; initial: Status; title: string }) {
+export function GenerationProgress({ id, initial, title, levelLabel }: { id: string; initial: Status; title: string; levelLabel: string }) {
   const router = useRouter();
   const [s, setS] = useState<Status>(initial);
+  const [elapsed, setElapsed] = useState(0);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const shown = useRef(initial.draft?.questions.length ?? -1);
+  const step = useRef({ key: "", at: 0 });
 
   useEffect(() => {
     let alive = true;
     const tick = async () => {
       try {
-        const r = await fetch(`/api/papers/${id}/status`, { cache: "no-store" });
+        const r = await fetch(`/api/papers/${id}/status?shown=${shown.current}`, { cache: "no-store" });
         if (r.ok) {
           const next: Status = await r.json();
           if (!alive) return;
-          setS(next);
+          if (next.draft) shown.current = next.draft.questions.length;
+          const key = `${next.progress?.stage}:${next.progress?.done}`;
+          if (step.current.key !== key) step.current = { key, at: Date.now() };
+          setElapsed(Date.now() - step.current.at);
+          setS((now) => ({ ...next, draft: next.draft ?? now.draft }));
           if (next.status === "ready" || next.status === "failed") {
             router.refresh();
             return;
@@ -51,13 +69,51 @@ export function GenerationProgress({ id, initial, title }: { id: string; initial
   }, [id, router]);
 
   const p = s.progress;
-  const pct = s.status === "ready" ? 100 : percent(p);
+  const pct = s.status === "ready" ? 100 : percent(p, elapsed);
   const idx = Math.max(0, STAGES.findIndex((x) => x.key === p?.stage));
   const C = 2 * Math.PI * 96;
   const label =
     p?.stage === "writing" && p.total
-      ? `Writing question ${Math.min(p.done + 1, p.total)} of ${p.total}`
+      ? `${p.done} of ${p.total} question${p.total === 1 ? "" : "s"} ready`
       : STAGES[idx]?.label ?? "Starting";
+
+  const draft = s.draft;
+  if (draft) {
+    const waiting = Math.max(0, (p?.total || draft.questions.length) - draft.questions.length);
+    return (
+      <div className="mx-auto flex max-w-[800px] flex-col gap-5">
+        <div className="sticky top-20 z-10 flex flex-col gap-2.5 rounded-[22px] bg-white px-5 py-4 shadow-md">
+          <div className="flex items-baseline justify-between gap-3">
+            <p aria-live="polite" className="m-0 text-[17px] font-semibold">
+              {label}
+            </p>
+            <span className="text-sm text-text-3 tabular-nums">{pct}%</span>
+          </div>
+          <div role="progressbar" aria-label="Paper progress" aria-valuemin={0} aria-valuemax={100} aria-valuenow={pct} className="h-2 overflow-hidden rounded-full bg-[rgb(35_67_154/0.12)]">
+            <div className="h-full rounded-full bg-ink" style={{ width: `${pct}%`, transition: "width 600ms cubic-bezier(0.2, 0.9, 0.3, 1)" }} />
+          </div>
+          <p className="m-0 text-sm text-text-2">
+            {p?.message ?? "Start reading now. You can fix and download it once every question has passed its checks."}
+          </p>
+        </div>
+        <article aria-label="Paper so far" className="paper-sheet min-w-0 [overflow-wrap:anywhere] px-6 py-8 text-[15px] leading-[1.55] sm:px-12 sm:py-11">
+          <PaperHeader c={draft} levelLabel={levelLabel} heading={title} />
+          <CaseStudies c={draft} />
+          <div className="mt-6 flex flex-col gap-6">
+            {draft.questions.map((q) => (
+              <QuestionView key={q.number} q={q} />
+            ))}
+          </div>
+          {waiting ? (
+            <p className="m-0 mt-6 animate-pulse text-text-3 motion-reduce:animate-none">
+              {waiting === 1 ? "1 more question is" : `${waiting} more questions are`} being written…
+            </p>
+          ) : null}
+        </article>
+        <p className="m-0 text-center text-sm text-text-2">You can leave this page. We&apos;ll email you when it&apos;s ready, and it&apos;ll be in your library.</p>
+      </div>
+    );
+  }
 
   return (
     <div data-glass className="mx-auto flex max-w-[560px] flex-col items-center gap-6 rounded-[30px] px-6 py-9 sm:px-10">

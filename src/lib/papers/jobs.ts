@@ -31,7 +31,7 @@ export async function paperCharge(row:Row) {
 
 export async function failPaper(row:Row, message:string, stalled=false) {
   return db.transaction(async tx => {
-    const [changed] = await tx.update(paper).set({status:"failed",workerId:null,error:message,updatedAt:new Date()})
+    const [changed] = await tx.update(paper).set({status:"failed",workerId:null,error:message,progress:sql`${paper.progress} - 'draft'`,updatedAt:new Date()})
       .where(and(eq(paper.id,row.id),inArray(paper.status,["queued","generating"]),eq(paper.status,row.status),
         row.workerId ? eq(paper.workerId,row.workerId) : sql`${paper.workerId} is null`,
         stalled ? lt(paper.updatedAt,new Date(Date.now()-(row.workerId ? LEASE_MS : STALE_MS))) : undefined)).returning({id:paper.id});

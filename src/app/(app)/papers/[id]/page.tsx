@@ -19,9 +19,10 @@ export default async function PaperPage({ params }: { params: Promise<{ id: stri
   const { id } = await params;
   const { paper: p, owner } = await getPaperFor(id, user.id, dept?.org.id);
   const r = p.request;
+  const levelLabel = [r.level, getSubject(r.subject)?.name].filter(Boolean).join(" ");
 
   if (p.status === "queued" || p.status === "generating") {
-    return <GenerationProgress id={p.id} title={p.title} initial={{ status: p.status, progress: p.progress ?? null, error: p.error }} />;
+    return <GenerationProgress id={p.id} title={p.title} levelLabel={levelLabel} initial={{ status: p.status, progress: p.progress ?? null, draft: p.progress?.draft, error: p.error }} />;
   }
 
   if (p.status === "failed" || !p.content) {
@@ -73,7 +74,7 @@ export default async function PaperPage({ params }: { params: Promise<{ id: stri
           <Notice>This is a sample paper made in demo mode, because no Anthropic API key is set yet. Add a real key to have Claude write papers.</Notice>
         </div>
       ) : null}
-      <Review id={p.id} content={{ ...p.content, title: p.title }} levelLabel={[r.level,getSubject(r.subject)?.name].filter(Boolean).join(" ")} branding={branding} canEdit={owner} />
+      <Review id={p.id} content={{ ...p.content, title: p.title }} levelLabel={levelLabel} branding={branding} canEdit={owner} />
       {owner ? (
         <div className="mt-6 flex flex-wrap gap-4 px-1 text-sm">
           <Link href={`/papers/${p.id}/history`}>Version history</Link>

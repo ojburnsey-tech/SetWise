@@ -35,9 +35,8 @@ export const getDepartment = cache(async (userId: string) => {
 
 export async function requireTeacher() {
   const s = await requireUser();
-  const p = await getProfile(s.user.id);
+  const [p, dept] = await Promise.all([getProfile(s.user.id), getDepartment(s.user.id)]);
   if (!p?.onboarded) redirect("/onboarding");
-  const dept = await getDepartment(s.user.id);
   return { ...s, profile: p, dept };
 }
 

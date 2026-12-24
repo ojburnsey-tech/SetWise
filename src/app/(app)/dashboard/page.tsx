@@ -4,7 +4,7 @@ import { ButtonLink } from "@/components/ui/button";
 import { Meter, Panel, Pill } from "@/components/ui/panel";
 import { PaperRow } from "@/components/app/paper-row";
 import { allTopics } from "@/lib/curriculum";
-import { getUsage } from "@/lib/credits";
+import { pageUsage } from "@/lib/credits";
 import { listClasses, recentPapers } from "@/lib/queries";
 import { displayName, requireTeacher } from "@/lib/session";
 
@@ -21,7 +21,7 @@ function time(d: Date) {
 
 export default async function Dashboard() {
   const { user, profile, dept } = await requireTeacher();
-  const [classes, papers, usage] = await Promise.all([listClasses(user.id), recentPapers(user.id, 5), getUsage(user.id, dept?.org.id)]);
+  const [classes, papers, usage] = await Promise.all([listClasses(user.id), recentPapers(user.id, 5), pageUsage(user.id, dept?.org.id)]);
   const name = displayName(profile, user.name || "there");
   const month = new Date().getUTCMonth();
   const yearPrompt = (month === 7 || month === 8) && classes.length > 0;

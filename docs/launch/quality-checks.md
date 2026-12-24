@@ -62,12 +62,12 @@ The baseline is frozen at 2324218. Offline question previews use the same fixtur
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | AS 1 | 17207 | 20197 | 3 | 9.01 | 56.88 | 165 |
 | AS 2 | 16964 | 19670 | 3 | 9.01 | 56.88 | 165 |
-| A2 1 | 26729 | 29329 | 6 | 18.01 | 99.54 | 220 |
-| A2 2 | 30898 | 33520 | 7 | 21.01 | 113.76 | 220 |
+| A2 1 | 26729 | 29329 | 6 | 18.01 | 99.54 | 165 |
+| A2 2 | 30898 | 33520 | 7 | 21.01 | 113.76 | 165 |
 | quiz | 11348 | 12073 | 3 | 9.01 | 56.88 | 165 |
 | single | 12905 | 13742 | 3 | 9.01 | 56.88 | 165 |
-| odd | 19857 | 20961 | 5 | 15.01 | 85.32 | 220 |
-| figures | 24134 | 27483 | 6 | 18.01 | 99.54 | 220 |
+| odd | 19857 | 20961 | 5 | 15.01 | 85.32 | 165 |
+| figures | 24134 | 27483 | 6 | 18.01 | 99.54 | 165 |
 | version | 11126 | 11674 | 2 | 6.00 | 42.66 | 165 |
 | same | 7117 | 5860 | 1 | 3.00 | 28.44 | 125 |
 | easier | 7201 | 5944 | 1 | 3.00 | 28.44 | 125 |
@@ -80,4 +80,4 @@ Each ordinary call assumes 4,000 input and 3,000 output tokens. The higher scena
 
 With this question split, two writers would need 84 calls before any repairs, about £2.52. At most 147 application calls in the approval-only pilot would cost about £20.90 under the higher assumptions. This includes 13 possible candidate repairs. Network retries are off in the pilot. Each live arm has a separate 270-second deadline.
 
-A plan is budgeted 40 seconds, a group of up to three questions 55 seconds, one repair 60 seconds and local work 10 seconds. The longest planned path is 220 seconds. The app shares a 270-second deadline across the paper and limits each provider call to 80 seconds, leaving 30 seconds of a 300-second request for overhead. A slow dependency can still time out. Stub tests exercise that boundary and verify that the paper stays unpublished and the charge is returned. No live latency was measured.
+A plan is budgeted 40 seconds, up to eight questions written side by side 55 seconds, one repair 60 seconds and local work 10 seconds. The longest planned path in this table is 165 seconds. Each question has its own repair. If one or two questions still fail, or up to a third of a longer paper, the writer keeps the rest and tries only those once more when at least 45 seconds remain. A paper with several faulty questions can therefore cost more than the single-repair figure. The app shares a 270-second deadline across the paper and limits each provider call to 80 seconds, leaving 30 seconds of a 300-second request for overhead. A slow dependency can still time out. Stub tests exercise that boundary and verify that the paper stays unpublished and the charge is returned. No live latency was measured.

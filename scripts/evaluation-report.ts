@@ -49,7 +49,7 @@ export function evidence(dir: string, sizes: Size[], mock: PaperRequest, prior: 
     "| --- | ---: | ---: | ---: | ---: | ---: | ---: |",
     ...sizes.map(row => {
       const calls = row.questions + Number(!row.remake);
-      const timing = Number(!row.remake) * 40 + Math.ceil(row.questions / 3) * 55 + 60 + 10;
+      const timing = Number(!row.remake) * 40 + Math.ceil(row.questions / 8) * 55 + 60 + 10;
       return `| ${row.name} | ${row.oldChars} | ${row.newChars} | ${calls} | ${typical(calls)} | ${high(calls + 1)} | ${timing} |`;
     }),
     "",
@@ -59,7 +59,7 @@ export function evidence(dir: string, sizes: Size[], mock: PaperRequest, prior: 
     "",
     `With this question split, two writers would need ${all} calls before any repairs, about £${(Number(typical(all))/100).toFixed(2)}. At most 147 application calls in the approval-only pilot would cost about £${(Number(high(147))/100).toFixed(2)} under the higher assumptions. This includes 13 possible candidate repairs. Network retries are off in the pilot. Each live arm has a separate 270-second deadline.`,
     "",
-    "A plan is budgeted 40 seconds, a group of up to three questions 55 seconds, one repair 60 seconds and local work 10 seconds. The longest planned path is 220 seconds. The app shares a 270-second deadline across the paper and limits each provider call to 80 seconds, leaving 30 seconds of a 300-second request for overhead. A slow dependency can still time out. Stub tests exercise that boundary and verify that the paper stays unpublished and the charge is returned. No live latency was measured.",
+    "A plan is budgeted 40 seconds, up to eight questions written side by side 55 seconds, one repair 60 seconds and local work 10 seconds. The longest planned path in this table is 165 seconds. Each question has its own repair. If one or two questions still fail, or up to a third of a longer paper, the writer keeps the rest and tries only those once more when at least 45 seconds remain. A paper with several faulty questions can therefore cost more than the single-repair figure. The app shares a 270-second deadline across the paper and limits each provider call to 80 seconds, leaving 30 seconds of a 300-second request for overhead. A slow dependency can still time out. Stub tests exercise that boundary and verify that the paper stays unpublished and the charge is returned. No live latency was measured.",
     "",
   ].join("\n");
   writeFileSync(dir + "/prompts.md", prompts);

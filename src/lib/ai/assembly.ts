@@ -59,6 +59,16 @@ export function toQuestion(subject: string, plan: Plan, index: number, g: Genera
   };
 }
 
+export function draftPaper(req: PaperRequest, plan: Plan, questions: Question[]): PaperContent {
+  const unit = getUnit(req.subject, req.unit);
+  if (!unit) throw new QualityError();
+  return {
+    title: plan.title, unitLabel: unitLabel(unit), minutes: req.minutes, totalMarks: req.marks, instructions: [...plan.instructions],
+    caseStudies: plan.caseStudies.map(c => ({ title: c.title, body: c.body, data: c.data ?? undefined, tables: c.tables })),
+    questions: questions.map(q => ({ ...q, markScheme: [], modelAnswer: undefined })),
+  };
+}
+
 export function assemble(req: PaperRequest, plan: Plan, generated: GeneratedQuestion[]): PaperContent {
   const unit = getUnit(req.subject, req.unit);
   if (!unit || generated.length !== plan.outline.length) throw new QualityError();

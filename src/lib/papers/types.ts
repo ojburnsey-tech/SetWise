@@ -81,6 +81,7 @@ export type ProgressState = {
   startedAt: string;
   message?: string;
   seenAt?: string;
+  draft?: PaperContent;
 };
 
 export const STAGES: { key: StageKey; label: string }[] = [
