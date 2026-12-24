@@ -61,6 +61,7 @@ try {
   step("onboarding");
   await page.locator("#displayName").fill("Test Teacher");
   await page.getByRole("searchbox",{name:"Search subjects"}).fill("software a2");
+  await page.waitForFunction(() => document.querySelectorAll('[aria-label="Subjects"] input[type="checkbox"]').length === 1);
   await page.getByRole("checkbox",{name:/Software Systems Development/}).check();
   await page.getByRole("checkbox",{name:/I agree to the terms of use/}).check();
   await button("Continue").click();
