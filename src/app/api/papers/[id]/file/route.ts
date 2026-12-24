@@ -26,6 +26,7 @@ export async function GET(req: Request, ctx: { params: Promise<{ id: string }> }
   const whatParam = url.searchParams.get("what");
   let what: "paper" | "markscheme" | "both" = whatParam === "markscheme" ? "markscheme" : whatParam === "both" ? "both" : "paper";
   if (!owner && p.hideMarkSchemeUntil && p.hideMarkSchemeUntil > new Date()) what = "paper";
+  if (!p.content.questions.some((q) => q.markScheme.length)) what = "paper";
   const settings = copySettings(url.searchParams);
   const pupil = url.searchParams.has("pupil") || settings.plain || settings.scaffold;
   if (pupil) {

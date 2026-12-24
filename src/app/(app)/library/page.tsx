@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ButtonLink, buttonClass } from "@/components/ui/button";
 import { Input } from "@/components/ui/field";
 import { Panel, PageTitle } from "@/components/ui/panel";
+import { networkOn } from "@/lib/network/flag";
 import { KIND_LABEL } from "@/lib/papers/types";
 import { libraryPapers } from "@/lib/queries";
 import { requireTeacher } from "@/lib/session";
@@ -19,6 +20,7 @@ export default async function Library({ searchParams }: { searchParams: Promise<
       <div className="flex flex-wrap items-end justify-between gap-4">
         <PageTitle title="Library" lede="Every paper you've made, and the ones your department shares." />
         <div className="mb-6 flex flex-wrap gap-2">
+          {networkOn() ? <ButtonLink href="/teachers/shared" variant="outline">From other teachers</ButtonLink> : null}
           <ButtonLink href="/library/starter" variant="outline">10-minute quiz</ButtonLink>
           <ButtonLink href="/library/questions" variant="outline">Question bank</ButtonLink>
           <ButtonLink href="/papers/new">Create a paper</ButtonLink>

@@ -128,7 +128,7 @@ export async function writeOnce(userId: string, token: string, data: unknown, wr
   });
 }
 
-export async function storePaper(tx: DB, userId: string, draft: ReturnType<typeof compile>, classId: string | undefined, label: string) {
+export async function storePaper(tx: DB, userId: string, draft: ReturnType<typeof compile>, classId: string | undefined, label: string, originShareId?: string | null) {
   const { request, content, demo } = draft;
   if (classId) {
     const [c] = await tx.select().from(schoolClass).where(and(eq(schoolClass.id, classId), eq(schoolClass.userId, userId), isNull(schoolClass.archivedAt))).for("share");
@@ -137,7 +137,7 @@ export async function storePaper(tx: DB, userId: string, draft: ReturnType<typeo
     request.className = c.name;
   }
   const [created] = await tx.insert(paper).values({
-    userId, request, content, demo, classId: classId ?? null, title: content.title, kind: request.kind, status: "ready",
+    userId, request, content, demo, classId: classId ?? null, title: content.title, kind: request.kind, status: "ready", originShareId,
   }).returning({ id: paper.id });
   await tx.insert(paperVersion).values({ paperId: created.id, content, label, byUser: true });
   return created.id;

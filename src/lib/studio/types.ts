@@ -16,6 +16,7 @@ export type BankItem = Omit<Snapshot, "question" | "source" | "earlier"> & {
   topics: string[];
   marks: number;
   context: string;
+  received?: boolean;
 };
 
 export type StudioState = { error?: string; message?: string } | undefined;

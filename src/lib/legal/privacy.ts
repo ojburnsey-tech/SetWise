@@ -36,6 +36,9 @@ Setwise is for adults who work in education. **We don't ask for pupils' names or
 | IP address, browser type, sign-in times and counts of sign-in attempts | To keep accounts secure and stop abuse | Our legitimate interest in the security of Setwise |
 | Reports about a question, and messages you send us | To fix problems and answer you | Our legitimate interest in improving Setwise and helping you |
 | Google or Microsoft account ID, name, email, profile picture and access tokens, if you use them | To sign you in and, if you ask, post to Google Classroom | Contract with you |
+| If you use teacher connections: your profile, connections, requests, links, blocks and lists | To let you find, connect with and avoid other teachers | Contract with you |
+| Copies you send to other teachers, who they went to, and whether they were saved | To deliver them and let you take back unsaved ones | Contract with you |
+| Reports about a teacher or a shared item, a copy of what was reported, our decision and any appeal | To keep people safe, deal with illegal content and treat people fairly | Legal obligations under the Online Safety Act 2023, and our and other teachers' legitimate interest in safe sharing |
 | Error reports and visit counts, if switched on | To fix faults and see which pages are useful | Our legitimate interest in running a reliable website |
 
 You need to give us an email address, a name and at least one subject to have an account. Without them we can't provide one. Everything else is optional.
@@ -44,11 +47,11 @@ We don't sell personal data, use it for advertising or send marketing emails wit
 
 ## 5. Artificial intelligence
 
-Anthropic's Claude models write the papers. We send Anthropic your paper choices and text that Setwise has already written. We don't send your name, email, school, class name, notes, tags, review comments or the wording of your edits. Notes you type about a paper are matched against a fixed list, and only the matches are sent.
+Anthropic's Claude models write the papers. We send Anthropic your paper choices and text that Setwise has already written. We don't send your name, email, school, teacher profile, class name, notes, tags, review comments or the wording of your edits. Notes you type about a paper are matched against a fixed list, and only the matches are sent.
 
 Anthropic's commercial terms say that it may not train its models on this content. It normally deletes it within 30 days, and can keep it for longer if it is flagged for breaking its rules or if the law requires it. We don't use your papers or classes to train AI models either.
 
-Setwise doesn't use AI to make decisions about you, and doesn't make any decision about you with legal or similarly serious effects by automated means alone.
+Setwise doesn't use AI to make decisions about you, and doesn't make any decision about you with legal or similarly serious effects by automated means alone. If three teachers report the same person within 30 days, that person's profile and sharing pause automatically until someone at Setwise has checked. The rest of their account isn't affected.
 
 ## 6. Google and Microsoft
 
@@ -80,7 +83,12 @@ Other people can see some of your information:
 - if you send a paper for review, the department head and admins can see it, its answers unless you're holding them back, and your name. Once a colleague approves it, everyone in the department can. Editing or withdrawing it hides it from them again
 - the paper's author and department admins can see comments made during a review. Everyone in the department can see comments made after approval
 - department admins can also see your email address, credit use, limits and requests
-- people you invite see your name, or your email address if you haven't added a name.
+- people you invite see your name, or your email address if you haven't added a name
+- if you switch your teacher profile on, signed-in teachers who show their own profile can see your name, subjects and any school, role and area you add. It's off until you switch it on, and it never shows your email address
+- teachers you connect with or send a link or request to can see your name, even if your profile is off
+- teachers you send a copy to can see it and your name. If they save it, they keep it. Your class name, notes, tags and school crest aren't sent.
+
+We don't tell someone who reported or blocked them. If a report is about illegal content, we may pass it to the police or the National Crime Agency.
 
 We may also share data with professional advisers, a buyer of the business, or courts, regulators and the police where the law requires or allows it. We'll share only what's needed.
 
@@ -92,9 +100,13 @@ Some of these companies use data outside the UK, including in the United States.
 
 | What | How long |
 | --- | --- |
-| Account, profile, classes, papers, saved questions, templates and reports | Until you delete them or close your account |
+| Account, profile, classes, papers, saved questions, templates and reports about a question | Until you delete them or close your account |
 | Reviews of a paper, with their decisions and comments | Until the paper or the department is deleted. Withdrawing a paper hides its review. Your comments are deleted if you close your account |
 | Department folders | Until the department is deleted |
+| Teacher profile, connections, blocks and lists | Until you change or remove them, or close your account. A connection that has ended or been declined is deleted after 90 days, and an unanswered request after 90 days |
+| Connection links | 30 days after they expire or are used |
+| Copies sent to other teachers | 12 months, or until you close your account. A copy that a teacher has saved stays with them |
+| Reports about teachers and shared items | Two years after the decision, or after any appeal ends. This applies even if someone closes their account, because we may need to show how we dealt with it |
 | Sign-in records, with IP address and browser | Until you sign out, or up to 30 days after you last used that sign-in. Expired records are removed daily |
 | Unused sign-in links | They stop working after 15 minutes and are removed daily |
 | Counts of sign-in attempts | About a day |

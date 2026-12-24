@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useActionState, useState } from "react";
 import { deleteQuestion, makeFromBank, retagQuestion } from "@/app/actions/question-bank";
 import { Button } from "@/components/ui/button";
@@ -46,7 +47,7 @@ function Delete({ item, onDeleted }: { item: BankItem; onDeleted: () => void }) 
   );
 }
 
-export function QuestionBank({ rows, classes, token }: { rows: BankItem[]; classes: Class[]; token: string }) {
+export function QuestionBank({ rows, classes, token, share = false }: { rows: BankItem[]; classes: Class[]; token: string; share?: boolean }) {
   const [state, action, busy] = useActionState(makeFromBank, undefined);
   const [query, setQuery] = useState("");
   const [ids, setIds] = useState<string[]>([]);
@@ -95,6 +96,7 @@ export function QuestionBank({ rows, classes, token }: { rows: BankItem[]; class
                     {unavailable && <span className="mt-1 block text-sm text-text-3">Clear your selection to use this question.</span>}
                   </span>
                 </label>
+                {share && !row.received && <Link href={"/teachers/send/question/" + row.id} className="ml-8 inline-block py-2 text-sm font-semibold">Send to a teacher</Link>}
                 <Tags item={row} />
                 <Delete item={row} onDeleted={() => remove(row.id)} />
               </li>

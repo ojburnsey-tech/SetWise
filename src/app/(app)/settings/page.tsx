@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Panel, PageTitle } from "@/components/ui/panel";
 import { providers } from "@/lib/auth";
 import { classroomStatus } from "@/lib/google";
+import { networkOn } from "@/lib/network/flag";
 import { requireTeacher } from "@/lib/session";
 import { subjectLevelOptions } from "@/lib/subject-options";
 import { SettingsForm, SignOutButton } from "./form";
@@ -30,6 +31,16 @@ export default async function Settings() {
             </form>
           ) : null}
         </Panel>
+        {networkOn() ? (
+          <Panel className="flex flex-col gap-2">
+            <h2 className="m-0 text-[19px] font-[650]">Teachers</h2>
+            <p className="m-0 text-text-2">Connect with teachers at other schools, and choose who can see your profile.</p>
+            <div className="flex gap-4">
+              <Link href="/teachers" className="font-semibold">Your connections</Link>
+              <Link href="/teachers/profile" className="font-semibold">Your profile</Link>
+            </div>
+          </Panel>
+        ) : null}
         <Panel className="flex flex-col gap-2">
           <h2 className="m-0 text-[19px] font-[650]">Your data</h2>
           <p className="m-0 text-text-2">Download everything you've made, or delete your account.</p>

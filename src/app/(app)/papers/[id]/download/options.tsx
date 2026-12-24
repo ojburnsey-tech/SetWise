@@ -5,11 +5,11 @@ import { buttonClass } from "@/components/ui/button";
 import { Check } from "@/components/ui/field";
 import { Segmented } from "@/components/ui/segmented";
 
-export function DownloadOptions({ id,paperOnly }: { id: string; paperOnly:boolean }) {
+export function DownloadOptions({ id, paperOnly, noScheme }: { id: string; paperOnly: boolean; noScheme: boolean }) {
   const [format, setFormat] = useState("pdf");
   const [what, setWhat] = useState("paper");
   const [large, setLarge] = useState(false);
-  const href = `/api/papers/${id}/file?format=${format}&what=${paperOnly ? "paper" : what}${large ? "&large=1" : ""}`;
+  const href = `/api/papers/${id}/file?format=${format}&what=${paperOnly || noScheme ? "paper" : what}${large ? "&large=1" : ""}`;
   return (
     <div className="flex flex-col gap-5">
       <div className="flex flex-col gap-2">
@@ -24,7 +24,7 @@ export function DownloadOptions({ id,paperOnly }: { id: string; paperOnly:boolea
           ]}
         />
       </div>
-      {paperOnly ? <p>The mark scheme is being held back.</p> : (
+      {paperOnly ? <p>The mark scheme is being held back.</p> : noScheme ? <p>This paper has no mark scheme.</p> : (
       <div className="flex flex-col gap-2">
         <span className="text-sm font-semibold">What to include</span>
         <Segmented

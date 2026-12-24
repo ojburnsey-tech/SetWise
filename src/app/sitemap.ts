@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getSubject, unitSlug } from "@/lib/curriculum";
 import { AS1_GUIDES } from "@/lib/guides";
+import { networkOn } from "@/lib/network/flag";
 import { SITE, appUrl } from "@/lib/site";
 import { liveSubjects, subjectPath } from "@/lib/subject-pages";
 
@@ -25,6 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ["/privacy", 0.3],
     ["/terms", 0.3],
     ["/cancelling", 0.3],
+    ...(networkOn() ? [["/safety", 0.3] as [string, number]] : []),
     ["/school-terms", 0.3],
     ["/school-data-agreement", 0.3],
   ];

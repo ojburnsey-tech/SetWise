@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Logo } from "@/components/brand/logo";
+import { networkOn } from "@/lib/network/flag";
 import { ButtonLink } from "@/components/ui/button";
 
 export default function MarketingLayout({ children }: { children: React.ReactNode }) {
@@ -39,6 +40,7 @@ export default function MarketingLayout({ children }: { children: React.ReactNod
           <Link href="/help">Help</Link>
           <Link href="/privacy">Privacy</Link>
           <Link href="/terms">Terms</Link>
+          {networkOn() ? <Link href="/safety">Sharing safely</Link> : null}
           <Link href="/cancelling">Cancelling</Link>
           <Link href="/school-terms">School terms</Link>
           <Link href="/school-data-agreement">School data agreement</Link>

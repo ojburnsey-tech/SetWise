@@ -1,3 +1,4 @@
+import { networkArchive } from "@/lib/network/archive";
 import { studioArchive } from "@/lib/studio/archive";
 import { getSubject } from "@/lib/curriculum";
 import { and, eq, inArray } from "drizzle-orm";
@@ -47,6 +48,7 @@ export async function GET() {
   ]);
   const files: Record<string, Uint8Array> = {};
   files["teacher-tools.json"] = strToU8(JSON.stringify(await studioArchive(uid), null, 2));
+  files["teachers.json"] = strToU8(JSON.stringify(await networkArchive(uid), null, 2));
   const branding = (await getBranding(uid, null)) ?? undefined;
   const used = new Set<string>();
   for (const p of papers) {

@@ -74,7 +74,7 @@ export async function postToClassroom(id: string, _: ClassroomState, form: FormD
     });
     published = true;
     await db.update(operation).set({state:"posted",externalId:res.alternateLink}).where(eq(operation.key,key));
-    if (v.markSchemeAfterDue && scheduled && !v.draft) {
+    if (v.markSchemeAfterDue && row.content.questions.some(q => q.markScheme.length) && scheduled && !v.draft) {
       const msPdf = await renderPdf({ ...base, what: "markscheme" });
       const msId = await uploadPdf(token, `${v.title} mark scheme.pdf`, new Uint8Array(msPdf));
       await scheduleMaterial(token, v.courseId, { title: `${v.title}: mark scheme`, fileId: msId, at: scheduled });

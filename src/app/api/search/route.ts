@@ -3,6 +3,7 @@ import { headers } from "next/headers";
 import { auth } from "@/lib/auth";
 import { db } from "@/lib/db";
 import { paper, schoolClass, template } from "@/lib/db/app-schema";
+import { networkOn } from "@/lib/network/flag";
 import { KIND_LABEL } from "@/lib/papers/types";
 import { BUILT_IN } from "@/lib/templates";
 
@@ -38,6 +39,7 @@ export async function GET(req: Request) {
     ["Your data", "Download or delete your account", "/settings/data"],
     ["Plans and credits", "Upgrade, cancel or see your allowance", "/plans"],
     ["Department", "Colleagues, invites and credits", "/department"],
+    ...(networkOn() ? [["Teachers", "People you share with at other schools", "/teachers"] as [string, string, string]] : []),
     ["New school year", "Move classes up a year", "/classes/new-year"],
   ];
   for (const [t, sub, href] of pages) if (!q || t.toLowerCase().includes(q.toLowerCase())) hits.push({ group: "Settings", title: t, sub, href });

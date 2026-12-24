@@ -6,6 +6,7 @@ import { ButtonLink } from "@/components/ui/button";
 import { Panel } from "@/components/ui/panel";
 import { providers } from "@/lib/auth";
 import { classroomStatus, googleToken, listCourses, type Course } from "@/lib/google";
+import { networkOn } from "@/lib/network/flag";
 import { getPaperFor } from "@/lib/queries";
 import { activeReview } from "@/lib/studio/reviews";
 import { requireTeacher } from "@/lib/session";
@@ -44,6 +45,12 @@ export default async function Share({ params, searchParams }: { params: Promise<
           Close
         </ButtonLink>
       </div>
+      {networkOn() ? (
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-ink-soft px-4 py-3">
+          <p className="m-0 text-sm">Know a teacher at another school? Send them their own copy.</p>
+          <ButtonLink href={`/teachers/send/paper/${id}`} variant="outline" size="sm">Send to a teacher</ButtonLink>
+        </div>
+      ) : null}
       <ShareTabs
         paperId={id}
         title={p.title}
