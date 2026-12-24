@@ -4,9 +4,9 @@ export const SITE = {
   name: "Setwise",
   tagline: "Class tests that look like the real exam",
   description:
-    "Setwise makes CCEA-style class tests, revision booklets and mark schemes for GCSE and A level teachers in about two minutes. New questions in the exam's own style, ready to print or post to Google Classroom.",
+    "Setwise makes CCEA-style class tests, revision booklets and mark schemes for GCSE and A level teachers. New questions in the exam's own style, ready to print or post to Google Classroom.",
   shortDescription:
-    "CCEA-style GCSE and A level class tests, revision booklets and mark schemes in about two minutes. New questions, ready to print or post to Classroom.",
+    "CCEA-style GCSE and A level class tests, revision booklets and mark schemes. New questions, ready to print or post to Classroom.",
   locale: "en_GB",
   updated: "2026-12-22",
   updatedLabel: "22 December 2026",

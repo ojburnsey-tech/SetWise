@@ -39,7 +39,7 @@ export default function Opening() {
             <span className="text-[21px] font-[650] tracking-[-0.02em]">Setwise</span>
           </p>
           <h1 className="m-0 mt-6 text-[27px] leading-[1.15] font-[680] tracking-[-0.028em] text-balance sm:text-[30px]">
-            CCEA-style class tests and mark schemes in about two minutes
+            Class tests and mark schemes in the style of CCEA exams
           </h1>
           <SignInFields google={providers.google} microsoft={providers.microsoft} />
           <p className="m-0 mt-5 text-[13px] text-text-3">
