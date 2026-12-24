@@ -1,0 +1,145 @@
+import assert from "node:assert/strict";
+import { spawn } from "node:child_process";
+import { createRequire } from "node:module";
+import { createServer } from "node:net";
+import { setTimeout as delay } from "node:timers/promises";
+
+const { CI, DATABASE_URL, RESEND_API_KEY, ANTHROPIC_API_KEY, PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH, SETWISE_EVIDENCE_DIR } = process.env;
+if (CI !== "true" || DATABASE_URL || RESEND_API_KEY || !ANTHROPIC_API_KEY?.includes("dummy")) throw new Error("Use an isolated demo environment.");
+const { chromium } = createRequire(import.meta.url)("playwright-core");
+const port = await new Promise((resolve, reject) => {
+  const probe = createServer();
+  probe.once("error", reject);
+  probe.listen(0, "127.0.0.1", () => {
+    const { port } = probe.address();
+    probe.close(() => resolve(port));
+  });
+});
+const url = "http://localhost:" + port;
+const server = spawn(process.execPath, ["node_modules/next/dist/bin/next", "dev", "--hostname", "127.0.0.1", "--port", String(port)], {
+  env: { ...process.env, PGLITE_DIR: "memory://", DATABASE_URL: "", RESEND_API_KEY: "", STRIPE_SECRET_KEY: "", TEACHER_NETWORK: "",
+    ANTHROPIC_API_KEY: "sk-ant-dummy-replace-me", GOOGLE_CLIENT_ID: "", MICROSOFT_CLIENT_ID: "", NEXT_PUBLIC_SENTRY_DSN: "",
+    NEXT_PUBLIC_PLAUSIBLE_DOMAIN: "", BETTER_AUTH_URL: url, NEXT_PUBLIC_APP_URL: url, BETTER_AUTH_SECRET: "isolated-demo-only-0123456789abcdef0123456789abcdef" },
+  stdio: "ignore",
+});
+let browser;
+let step = "server";
+const issues = [];
+
+async function journey(size, viewport, subject, level) {
+  const phone = size === "phone";
+  const page = await browser.newPage({ viewport, isMobile: phone, hasTouch: phone, reducedMotion: "reduce" });
+  page.setDefaultTimeout(45000);
+  const button = name => page.getByRole("button", { name, exact: true });
+  const activate = async (node, key = "Enter") => {
+    if (phone) await node.tap();
+    else await node.press(key);
+  };
+  async function measure(name, button) {
+    await page.evaluate(() => window.scrollTo({ top: 0, behavior: "instant" }));
+    await page.evaluate(() => document.fonts.ready);
+    const metrics = await button.evaluate(el => {
+      const { bottom, left, width, top, height } = el.getBoundingClientRect();
+      return {
+        bottom: Math.ceil(bottom),
+        height: document.documentElement.scrollHeight,
+        overflow: document.documentElement.scrollWidth - innerWidth,
+        reachable: top >= 0 && bottom <= innerHeight && el.contains(document.elementFromPoint(left + width / 2, top + height / 2)),
+      };
+    });
+    console.log(size, name, metrics);
+    if (!metrics.reachable || metrics.overflow) issues.push(size + " " + name);
+    if (SETWISE_EVIDENCE_DIR) await page.screenshot({ path: SETWISE_EVIDENCE_DIR + "/" + size + "-" + name + ".png" });
+  }
+  step = size + " sign-in";
+  await page.goto(url + "/sign-in");
+  await page.waitForLoadState("networkidle");
+  await page.locator("#email").fill(size + "@example.invalid");
+  await activate(page.locator('button[type="submit"]'));
+  const signIn = page.getByRole("link", { name: /Open the sign-in link/ });
+  await signIn.waitFor();
+  const start = performance.now();
+  await activate(signIn);
+  step = size + " subject";
+  await page.locator("#displayName").waitFor();
+  await page.waitForLoadState("networkidle");
+  await page.locator("#displayName").fill("Test Teacher");
+  await page.getByRole("searchbox", { name: "Search subjects" }).fill(subject.toLowerCase() + " " + level.toLowerCase());
+  await activate(page.getByRole("checkbox", { name: subject + " CCEA " + level, exact: true }), "Space");
+  await button("Remove " + subject + " " + level).waitFor();
+  if (size === "edit") {
+    await activate(button("Add another subject"));
+    const search = page.getByRole("searchbox", { name: "Search subjects" });
+    await search.fill("GCSE PE");
+    await search.press("Enter");
+    await activate(button("Remove Physical Education GCSE"));
+    await activate(button("Add another subject"));
+    await search.fill("GCSE Spanish");
+    await search.press("Enter");
+    await button("Remove Spanish GCSE").waitFor();
+  }
+  const consent = page.getByRole("checkbox", { name: /I agree to the terms of use/ });
+  assert.equal(await consent.isChecked(), false);
+  await activate(consent, "Space");
+  await measure("continue", button("Continue"));
+  step = size + " create";
+  await activate(button("Continue"));
+  const write = button("Write my paper");
+  await write.waitFor();
+  await measure("write", write);
+  assert.equal(await write.isEnabled(), true);
+  const summary = page.getByRole("region", { name: "Your paper" });
+  assert.equal(await summary.getByRole("heading").innerText(), subject + " " + level);
+  assert.equal(await summary.getByRole("listitem").count(), 2);
+  if (size === "edit") {
+    const change = page.getByText("Change paper settings", { exact: true });
+    await activate(change);
+    const choices = page.locator('input[name="topics"]');
+    await choices.nth(0).uncheck();
+    await choices.nth(1).uncheck();
+    assert.equal(await write.isDisabled(), true);
+    await choices.nth(0).check();
+    await page.locator("#minutes").fill("15");
+    await activate(page.getByText("More options", { exact: true }));
+    await page.locator("#title").fill("My first quiz");
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), 0);
+    await activate(change);
+    assert.match(await summary.innerText(), /15 minutes/);
+    assert.equal(await summary.getByRole("listitem").count(), 1);
+  }
+  const submit = performance.now();
+  await activate(write);
+  step = size + " review";
+  await page.getByRole("article", { name: "Question paper" }).waitFor();
+  const end = performance.now();
+  console.log(size, "milliseconds", { toSubmit: Math.round(submit - start), writingAndReview: Math.round(end - submit), total: Math.round(end - start) });
+  assert.ok(end - start < 180000);
+  assert.match(page.url(), /\/papers\/[\w-]+$/);
+  if (size === "edit") {
+    assert.equal(await page.getByRole("heading", { level: 1 }).innerText(), "My first quiz");
+    assert.match(await page.getByRole("article", { name: "Question paper" }).innerText(), /15 minutes/);
+  }
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), 0);
+  if (SETWISE_EVIDENCE_DIR) await page.screenshot({ path: SETWISE_EVIDENCE_DIR + "/" + size + "-review.png" });
+  await page.close();
+}
+
+try {
+  for (let i = 0; i < 80; i++) {
+    if (server.exitCode !== null) throw new Error("The isolated demo server stopped.");
+    if (await fetch(url + "/sign-in").then(r => r.ok).catch(() => false)) break;
+    if (i === 79) throw new Error("The demo server did not start.");
+    await delay(1000);
+  }
+  browser = await chromium.launch(PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH ? { executablePath: PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH } : { channel: "chrome" });
+  await journey("phone", { width: 390, height: 844 }, "Business Studies", "A2");
+  await journey("desktop", { width: 1440, height: 930 }, "Mathematics", "GCSE");
+  await journey("edit", { width: 320, height: 1000 }, "Software Systems Development", "AS");
+  assert.deepEqual(issues, []);
+} catch (error) {
+  console.error("Failure at", step, error.name, error.actual, error.expected, error.stack?.split("\n").find(line => line.includes("first-paper.mjs:"))?.match(/mjs:\d+/)?.[0]);
+  process.exitCode = 1;
+} finally {
+  await browser?.close();
+  server.kill("SIGTERM");
+}

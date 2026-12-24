@@ -1,3 +1,5 @@
+import { advanceSpring } from "./spring";
+
 const VS = "attribute vec2 a;void main(){gl_Position=vec4(a,0.0,1.0);}";
 
 const FS = `precision highp float;
@@ -91,13 +93,12 @@ export function mountGlass(root: HTMLElement, canvas: HTMLCanvasElement, opts: {
   let raf = 0;
   let busyUntil = 0;
   let lastT = performance.now();
-  let lastAmbient = 0;
+  let disposed = false;
   let onScreen = true;
   let lost = false;
   const spring = { x: -9999, y: -9999, s: 0, vx: 0, vy: 0, vs: 0, tx: -9999, ty: -9999, ts: 0 };
 
   function stepSpring(dt: number) {
-    const w = (2 * Math.PI) / 0.22;
     for (const k of ["x", "y", "s"] as const) {
       const t = spring[`t${k}`];
       const vk = `v${k}` as const;
@@ -105,16 +106,16 @@ export function mountGlass(root: HTMLElement, canvas: HTMLCanvasElement, opts: {
         spring[k] = t;
         continue;
       }
-      const a = -w * w * (spring[k] - t) - 2 * w * spring[vk];
-      spring[vk] += a * dt;
-      spring[k] += spring[vk] * dt;
+      const next = advanceSpring(spring[k], spring[vk], t, dt);
+      spring[k] = next.position;
+      spring[vk] = next.velocity;
     }
     return Math.abs(spring.x - spring.tx) + Math.abs(spring.y - spring.ty) + Math.abs(spring.s - spring.ts) * 100 > 0.3;
   }
 
   function draw() {
     raf = 0;
-    if (lost) return;
+    if (lost || disposed || document.hidden || !onScreen) return;
     const cr = canvas.getBoundingClientRect();
     const w = Math.max(1, Math.round(cr.width));
     const h = Math.max(1, Math.round(cr.height));
@@ -171,24 +172,11 @@ export function mountGlass(root: HTMLElement, canvas: HTMLCanvasElement, opts: {
     gl!.uniform3f(U.uM, ptr.x, ptr.y, ptr.s);
     gl!.uniform1f(U.uMove, reduce.matches ? 0 : 1);
     gl!.drawArrays(gl!.TRIANGLES, 0, 3);
-    if (now < busyUntil || moving) {
-      raf = requestAnimationFrame(draw);
-      return;
-    }
-    if (onScreen && !reduce.matches && !document.hidden) {
-      const tick = (ts: number) => {
-        if (ts - lastAmbient < 33) {
-          raf = requestAnimationFrame(tick);
-          return;
-        }
-        lastAmbient = ts;
-        draw();
-      };
-      raf = requestAnimationFrame(tick);
-    }
+    if (now < busyUntil || moving) raf = requestAnimationFrame(draw);
   }
 
   function req(ms = 0) {
+    if (disposed || document.hidden || !onScreen) return;
     if (ms) busyUntil = Math.max(busyUntil, performance.now() + ms);
     if (!raf) raf = requestAnimationFrame(draw);
   }
@@ -245,6 +233,7 @@ export function mountGlass(root: HTMLElement, canvas: HTMLCanvasElement, opts: {
   return {
     refresh: () => req(400),
     destroy: () => {
+      disposed = true;
       target.removeEventListener("pointermove", onMove as EventListener);
       document.documentElement.removeEventListener("pointerleave", onLeave);
       root.removeEventListener("animationstart", onAnim);
@@ -258,6 +247,8 @@ export function mountGlass(root: HTMLElement, canvas: HTMLCanvasElement, opts: {
       mo.disconnect();
       io.disconnect();
       if (raf) cancelAnimationFrame(raf);
+      gl.deleteBuffer(buf);
+      gl.deleteProgram(prog);
     },
   };
 }

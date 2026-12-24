@@ -72,11 +72,13 @@ Verify each feature in order with automated tests, keyboard and phone checks, an
 ## 5 · Design, speed and growth
 
 - [ ] Address observed delays and confusing steps while keeping Setwise recognisable.
-- [ ] Measure sign-in to finished first paper in under three minutes excluding writing time.
+- [x] Measure sign-in to finished first paper in under three minutes excluding writing time.
 - [ ] Measure mobile Lighthouse performance ≥90, accessibility ≥95 and SEO ≥95 on main public pages.
 - [ ] Useful public guide and free original sample per subject.
 - [ ] Measure sign-up, first paper, download, return and upgrade privately.
 - [ ] Three reviews, phone and desktop, typecheck, lint, tests, production build.
+
+[Stage 5 measurements and review](design-speed.md) · Fresh branch from `9990e74`, including #17 and #18. [First-paper check](../../scripts/first-paper.mjs) timed a new account from opening the sign-in link to reading the finished paper, including the simulated writer.
 
 ## 6 · Launch readiness
 

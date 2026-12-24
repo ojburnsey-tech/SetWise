@@ -16,13 +16,14 @@ export default async function NewPaper({ searchParams }: { searchParams: Promise
   const sp = await searchParams;
   const [classes, templates, usage] = await Promise.all([listClasses(user.id), listTemplates(user.id), pageUsage(user.id, dept?.org.id)]);
   const welcome = sp.welcome === "1";
-  const preferred = subjectLevelOptions().find((o) => profile.subjects.includes(o.value))?.value ?? "ccea-business:A2";
+  const options = subjectLevelOptions();
+  const preferred = (welcome ? profile.subjects.find(value => options.some(o => o.value === value)) : options.find(o => profile.subjects.includes(o.value))?.value) ?? "ccea-business:A2";
   return (
     <div className="max-w-4xl">
       <PageTitle
         kicker={welcome ? "Step 2 of 2" : undefined}
         title={welcome ? "Make your first paper" : "Create a paper"}
-        lede={welcome ? "Try a short quiz. It takes about a minute, and you'll see each step as it's written." : "Three choices: who it's for, what it covers and how long."}
+        lede={welcome ? "Start with this suggestion or change it. You’ll get a paper and a mark scheme to check." : "Three choices: who it's for, what it covers and how long."}
       />
       <Panel>
         <CreateForm
