@@ -76,7 +76,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
           </Panel>
           <Panel className="flex flex-col gap-2">
             <h2 className="m-0 text-[17px] font-[650]">Finished with this class?</h2>
-            <p className="m-0 text-sm text-text-2">Archiving hides it from your dashboard. Its papers stay in your library.</p>
+            <p className="m-0 text-sm text-text-2">Archiving hides it from your dashboard. Its papers stay in All papers.</p>
             <form action={archive}>
               <Button type="submit" variant="ghost" size="sm">
                 Archive {c.name}

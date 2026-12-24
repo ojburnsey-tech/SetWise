@@ -47,7 +47,7 @@ export function Withdraw({ id, reviewId }: { id:string; reviewId:string }) {
   const [state, action, busy] = useActionState(takeBack.bind(null,id,reviewId),undefined);
   return (
     <form action={action} className="space-y-3 border-t border-line pt-4">
-      <p className="text-sm text-text-2">Withdrawing removes this review and its comments from the folder. Your paper stays in your library.</p>
+      <p className="text-sm text-text-2">Withdrawing removes this review and its comments from the folder. Your paper stays in All papers.</p>
       <ErrorNotice message={state?.error} />
       <Button type="submit" variant="outline" disabled={busy}>Withdraw from folder</Button>
     </form>

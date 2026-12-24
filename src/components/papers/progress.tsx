@@ -82,7 +82,7 @@ export function GenerationProgress({ id, initial, title, levelLabel }: { id: str
     const waiting = Math.max(0, (p?.total || draft.questions.length) - draft.questions.length);
     return (
       <div className="mx-auto flex max-w-[800px] flex-col gap-5">
-        <div className="sticky top-20 z-10 flex flex-col gap-2.5 rounded-[22px] bg-white px-5 py-4 shadow-md">
+        <div className="sticky top-[76px] z-10 flex flex-col gap-2.5 rounded-[22px] bg-white px-5 py-4 shadow-md">
           <div className="flex items-baseline justify-between gap-3">
             <p aria-live="polite" className="m-0 text-[17px] font-semibold">
               {label}
@@ -101,7 +101,9 @@ export function GenerationProgress({ id, initial, title, levelLabel }: { id: str
           <CaseStudies c={draft} />
           <div className="mt-6 flex flex-col gap-6">
             {draft.questions.map((q) => (
-              <QuestionView key={q.number} q={q} />
+              <div key={q.number} className="sw-write">
+                <QuestionView q={q} />
+              </div>
             ))}
           </div>
           {waiting ? (
@@ -110,13 +112,13 @@ export function GenerationProgress({ id, initial, title, levelLabel }: { id: str
             </p>
           ) : null}
         </article>
-        <p className="m-0 text-center text-sm text-text-2">You can leave this page. We&apos;ll email you when it&apos;s ready, and it&apos;ll be in your library.</p>
+        <p className="m-0 text-center text-sm text-text-2">You can leave this page. We&apos;ll email you when it&apos;s ready, and it&apos;ll be in All papers.</p>
       </div>
     );
   }
 
   return (
-    <div data-glass className="mx-auto flex max-w-[560px] flex-col items-center gap-6 rounded-[30px] px-6 py-9 sm:px-10">
+    <div className="mx-auto flex max-w-[560px] flex-col items-center gap-6 rounded-[30px] bg-white shadow-md px-6 py-9 sm:px-10">
       <p className="m-0 text-center text-sm font-semibold text-text-3">{title}</p>
       <div className="relative size-[200px]">
         <svg width="200" height="200" viewBox="0 0 220 220" aria-hidden="true">
@@ -168,7 +170,7 @@ export function GenerationProgress({ id, initial, title, levelLabel }: { id: str
         })}
       </ol>
       {p?.message ? <p className="m-0 text-sm text-text-2">{p.message}</p> : null}
-      <p className="m-0 text-center text-sm text-text-2">You can leave this page. We'll email you when it's ready, and it'll be in your library.</p>
+      <p className="m-0 text-center text-sm text-text-2">You can leave this page. We'll email you when it's ready, and it'll be in All papers.</p>
     </div>
   );
 }
