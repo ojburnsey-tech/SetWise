@@ -6,11 +6,13 @@ import { getSubject, unitSlug } from "@/lib/curriculum";
 import { FAQ } from "@/lib/faq";
 import { SAMPLE_PDF } from "@/lib/sample-paper";
 import { liveSubjects } from "@/lib/subject-pages";
-import { SITE, appUrl, ORG_ID, SITE_ID, organizationLd, pageMeta } from "@/lib/site";
+import { SITE, appUrl, breadcrumbLd, ORG_ID, organizationLd, pageMeta } from "@/lib/site";
 
-export const metadata = pageMeta("/", `${SITE.name}: ${SITE.tagline}`, SITE.shortDescription, {
-  title: { absolute: `${SITE.name}: ${SITE.tagline}` },
-});
+export const metadata = pageMeta(
+  "/how-it-works",
+  "How it works",
+  "Pick a class, choose how long, then print. See a sample question, download a full CCEA-style paper and read what Setwise does for GCSE and A level teachers.",
+);
 
 const steps = [
   { n: "1", t: "Pick the class", d: "Year group, unit and the topics you've taught. Setwise only tests what they know." },
@@ -27,7 +29,7 @@ const features = [
   { t: "Built for departments", d: "Share papers and a school template, and give each teacher a fair share of the department's credits." },
 ];
 
-export default function Home() {
+export default function HowItWorks() {
   const units = getSubject("ccea-business")!.units;
   const { gcse, aLevel } = liveSubjects();
   return (
@@ -35,15 +37,10 @@ export default function Home() {
       <JsonLd
         data={[
           organizationLd(),
-          {
-            "@context": "https://schema.org",
-            "@type": "WebSite",
-            "@id": SITE_ID(),
-            name: SITE.name,
-            url: `${appUrl()}/`,
-            inLanguage: "en-GB",
-            publisher: { "@id": ORG_ID() },
-          },
+          breadcrumbLd([
+            ["Home", "/"],
+            ["How it works", "/how-it-works"],
+          ]),
           {
             "@context": "https://schema.org",
             "@type": "SoftwareApplication",

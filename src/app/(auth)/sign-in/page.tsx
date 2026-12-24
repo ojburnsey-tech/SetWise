@@ -1,18 +1,11 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import { redirect } from "next/navigation";
 import { Panel } from "@/components/ui/panel";
 import { providers } from "@/lib/auth";
-import { getSession } from "@/lib/session";
+import { AlreadySignedIn } from "./already-signed-in";
 import { SignInForm } from "./sign-in-form";
 
 export const metadata: Metadata = { title: "Sign in", robots: { index: false } };
-
-async function AlreadySignedIn() {
-  const s = await getSession();
-  if (s) redirect("/dashboard");
-  return null;
-}
 
 export default function SignInPage() {
   return (

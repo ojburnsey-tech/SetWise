@@ -39,11 +39,15 @@ function MicrosoftIcon() {
 const social =
   "sw-press flex h-12 w-full items-center justify-center gap-2.5 rounded-[15px] bg-white font-semibold text-text shadow-[inset_0_0_0_1px_rgb(21_23_28/0.14)] hover:bg-white/80 disabled:opacity-50";
 
-export function SignInForm({ google, microsoft }: { google: boolean; microsoft: boolean }) {
-  const router = useRouter();
+type Providers = { google: boolean; microsoft: boolean };
+
+export function SignInForm(providers: Providers) {
   const params = useSearchParams();
-  const err = params.get("error");
-  const target = params.get("next") ?? "";
+  return <SignInFields {...providers} err={params.get("error")} target={params.get("next") ?? ""} />;
+}
+
+export function SignInFields({ google, microsoft, err = null, target = "" }: Providers & { err?: string | null; target?: string }) {
+  const router = useRouter();
   const next = /^\/(?![\\/])[\w/?=&.-]*$/.test(target) ? target : "/dashboard";
   const [email, setEmail] = useState("");
   const [busy, setBusy] = useState<string | null>(null);
