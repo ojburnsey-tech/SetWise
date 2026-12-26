@@ -1,5 +1,5 @@
 import "server-only";
-import { and, desc, eq, inArray, isNotNull } from "drizzle-orm";
+import { and, desc, eq, inArray, isNotNull, sql } from "drizzle-orm";
 import * as z from "zod/v4";
 import { db } from "@/lib/db";
 import { bankQuestion, paper } from "@/lib/db/app-schema";
@@ -57,8 +57,11 @@ export async function forgetQuestion(userId: string, id: string) {
   if (!removed.length) throw new StudioError("That question is unavailable.");
 }
 
-export async function bankList(userId: string): Promise<BankItem[]> {
-  const rows = await db.select().from(bankQuestion).where(eq(bankQuestion.userId, userId)).orderBy(desc(bankQuestion.createdAt), bankQuestion.id);
+export async function bankList(userId: string, unit?: Pick<BankItem, "subject" | "unit" | "level" | "board">): Promise<BankItem[]> {
+  const rows = await db.select().from(bankQuestion).where(and(
+    eq(bankQuestion.userId, userId),
+    unit && sql`${bankQuestion.snapshot} @> ${JSON.stringify({ subject: unit.subject, unit: unit.unit, level: unit.level, board: unit.board })}::jsonb`,
+  )).orderBy(desc(bankQuestion.createdAt), bankQuestion.id);
   return rows.map(({ id, tags, snapshot, originShareId }) => {
     const { question: q, source, earlier, ...unit } = snapshot;
     return { ...unit, id, tags, received: Boolean(originShareId), number: q.number, texts: [q.stem, ...q.parts.map(p => p.label + " " + p.text)].filter((s): s is string => Boolean(s)),

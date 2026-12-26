@@ -1,4 +1,4 @@
-import { getSubject } from "@/lib/curriculum";
+import { getSubject, getUnit } from "@/lib/curriculum";
 import { unitCode } from "@/lib/curriculum/levels";
 import type { Metadata } from "next";
 import { ButtonLink } from "@/components/ui/button";
@@ -86,6 +86,8 @@ export default async function PaperPage({ params }: { params: Promise<{ id: stri
     <Review
       id={p.id}
       version={editorVersion(p)}
+      topics={owner ? getUnit(r.subject, r.unit)?.topics ?? r.topics : []}
+      defaultTopic={r.topics[0]}
       content={{ ...p.content, title: p.title }}
       levelLabel={levelLabel}
       branding={branding}

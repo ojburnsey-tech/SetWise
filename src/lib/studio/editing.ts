@@ -41,3 +41,7 @@ export function markProblem({ marks, levels, guidance }: PartDraft) {
   }
   if (!guidance.some(line => line.trim()) && !levels.length) return "Add marking guidance for this part.";
 }
+
+export function blankPart(index: number): PartDraft {
+  return { label: "(" + String.fromCharCode(97 + index) + ")", text: "", marks: 1, answerLines: 2, guidance: [""], levels: [] };
+}

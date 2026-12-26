@@ -37,7 +37,7 @@ export function questionTopics(q: Question) {
   return [...new Set(q.parts.map(p => p.topic || q.topic))];
 }
 
-function checkQuestion(item: Snapshot) {
+export function checkQuestion(item: Snapshot) {
   const unit = checkUnit(item);
   const q = item.question;
   if (!q.parts.length || q.parts.length !== q.markScheme.length || new Set(q.parts.map(p => p.label)).size !== q.parts.length ||
@@ -63,6 +63,16 @@ export function snapshotOf(row: Pick<typeof paper.$inferSelect, "request" | "con
   return item;
 }
 
+export function attachSource(caseStudies: PaperContent["caseStudies"], item: Snapshot) {
+  let caseStudyIndex = -1;
+  for (const source of item.source ? [...(item.earlier ?? []), item.source] : []) {
+    const index = caseStudies.findIndex(cs => cs.title.toLowerCase() === source.title.toLowerCase());
+    if (index >= 0 && digest(caseStudies[index]) !== digest(source)) throw new StudioError("Two different sources have the same name. Choose just one of them.");
+    caseStudyIndex = index >= 0 ? index : caseStudies.push(source) - 1;
+  }
+  return caseStudyIndex;
+}
+
 export function compile(items: Snapshot[], title: string, minutes: number) {
   if (!items.length) throw new StudioError("Choose at least one question.");
   const { subject, level, board, unit, unitLabel } = items[0];
@@ -79,12 +89,7 @@ export function compile(items: Snapshot[], title: string, minutes: number) {
       if (used.has(key)) throw new StudioError("Two questions ask the same thing. Choose a different one.");
       used.add(key);
     }
-    let caseStudyIndex = -1;
-    for (const source of item.source ? [...(item.earlier ?? []), item.source] : []) {
-      const index = caseStudies.findIndex(cs => cs.title.toLowerCase() === source.title.toLowerCase());
-      if (index >= 0 && digest(caseStudies[index]) !== digest(source)) throw new StudioError("Two different sources have the same name. Choose just one of them.");
-      caseStudyIndex = index >= 0 ? index : caseStudies.push(source) - 1;
-    }
+    const caseStudyIndex = attachSource(caseStudies, item);
     return { ...question, number: i + 1, caseStudyIndex };
   });
   const topics = [...new Set(questions.flatMap(questionTopics))];

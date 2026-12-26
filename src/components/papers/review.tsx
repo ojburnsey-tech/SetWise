@@ -10,6 +10,7 @@ import type { PaperContent } from "@/lib/papers/types";
 import { savePaperEdit } from "@/app/actions/edit-paper";
 import { draftFor, markProblem, type QuestionDraft } from "@/lib/studio/editing";
 import type { PaperEdit } from "@/lib/studio/revise";
+import { AddQuestion } from "./add-question";
 import { QuestionFields } from "./question-fields";
 import { MoreMenu } from "./more-menu";
 import { PaperBar } from "./paper-bar";
@@ -29,6 +30,8 @@ const REASONS = ["Wrong fact", "Marks don't add up", "Not on the specification",
 export function Review({
   id,
   version,
+  topics,
+  defaultTopic,
   content,
   levelLabel,
   branding,
@@ -40,6 +43,8 @@ export function Review({
 }: {
   id: string;
   version: string;
+  topics: string[];
+  defaultTopic: string;
   content: PaperContent;
   levelLabel: string;
   branding: { schoolName?: string | null; crest?: string | null; crestOnPapers?: boolean } | null;
@@ -60,12 +65,15 @@ export function Review({
   const [draft, setDraft] = useState<QuestionDraft | null>(null);
   const [editingVersion, setEditingVersion] = useState(version);
   const [undo, setUndo] = useState<{ previous: string; version: string } | null>(null);
+  const [adding, setAdding] = useState(false);
   const [signedOut, setSignedOut] = useState(false);
   const retry = useRef<{ input: string; token: string } | null>(null);
   const saving = useRef(false);
 
+  const undoButton = useRef<HTMLButtonElement>(null);
   const editor = useRef<HTMLElement>(null);
   const trigger = useRef<HTMLElement>(null);
+  const beforeEdit = useRef<number | null>(null);
   const side = useRef<HTMLDivElement>(null);
   const typing = useRef<string | null>(null);
   const [top, setTop] = useState(0);
@@ -83,6 +91,7 @@ export function Review({
 
   useEffect(() => {
     if (selected === null) return;
+    if (trigger.current?.id === "add-question") jump(selected);
     if (typing.current !== null) {
       const field = document.querySelector<HTMLTextAreaElement>(`#question-${selected} textarea[data-part="${CSS.escape(typing.current)}"]`);
       typing.current = null;
@@ -94,6 +103,10 @@ export function Review({
     }
     editor.current?.querySelector<HTMLButtonElement>('[role="radio"][aria-checked="true"]')?.focus({ preventScroll: true });
   }, [selected]);
+
+  useEffect(() => {
+    if (!pending && undo?.version === version) undoButton.current?.focus({ preventScroll: true });
+  }, [pending, undo, version]);
 
   function jump(n: number) {
     const block = document.getElementById(`question-${n}`);
@@ -130,14 +143,40 @@ export function Review({
         retry.current = null;
         setDraft(null);
         setEditingVersion(result.version);
+        if (edit.kind !== "restore") beforeEdit.current = selected;
+        if (edit.kind === "add" || edit.kind === "bank") {
+          setAdding(false);
+          setSelected(content.questions.length+1);
+          setTab("edit");
+        } else if (edit.kind === "move") {
+          setSelected(edit.number + edit.by);
+        } else if (edit.kind === "remove") {
+          setSelected(Math.min(edit.number, content.questions.length-1));
+        } else if (edit.kind === "restore") {
+          setSelected(beforeEdit.current);
+          if (beforeEdit.current === null) trigger.current?.focus();
+        }
         setUndo(edit.kind === "restore" ? null : result);
-        setMsg({ tone: "info", text: edit.kind === "restore" ? "Change undone." : "Saved. Your change is in the history." });
+        const text = edit.kind === "remove" ? "Question removed." : edit.kind === "move" ? "Question moved." :
+          edit.kind === "bank" || edit.kind === "add" ? "Question added." :
+          edit.kind === "restore" ? "Change undone." : "Saved. Your change is in the history.";
+        setMsg({ tone: "info", text });
       } catch {
         setMsg({ tone: "danger", text: "We couldn’t confirm the save. Check your connection and try again here." });
       } finally {
         saving.current = false;
       }
     });
+  }
+
+  function beginAdding(button: HTMLButtonElement) {
+    if (dirty || pending) return;
+    trigger.current = button;
+    setSelected(null);
+    setEditingVersion(version);
+    setMsg(null);
+    setSignedOut(false);
+    setAdding(true);
   }
 
   function save() {
@@ -155,7 +194,8 @@ export function Review({
     setDraft(null);
     setMsg(null);
     setSelected(null);
-    trigger.current?.focus();
+    const button = document.querySelector<HTMLButtonElement>(`#question-${selected} button[aria-controls="question-editor"]`);
+    (button ?? trigger.current)?.focus();
   }
 
   function pick(n: number) {
@@ -175,8 +215,21 @@ export function Review({
     setTab("remake");
   }
 
+  const feedback = (
+    <>
+      {msg && <Notice tone={msg.tone}>{msg.text}</Notice>}
+      {signedOut && <a href="/sign-in" target="_blank" rel="noreferrer" className="font-semibold underline">Sign in in another tab</a>}
+    </>
+  );
+
   return (
     <>
+      {adding && (
+        <AddQuestion id={id} topics={topics} defaultTopic={defaultTopic} sources={content.caseStudies.map(c => c.title)}
+          pending={pending} save={edit => commit(edit, editingVersion)} close={() => { setAdding(false); setMsg(null); }}>
+          {feedback}
+        </AddQuestion>
+      )}
       <PaperBar {...bar}>
         {hasScheme ? (
           <button
@@ -200,6 +253,13 @@ export function Review({
         </div>
         <div className="min-w-0">
         {notice}
+        {canEdit && (
+          <div className="mx-auto mb-4 flex max-w-[760px] flex-wrap items-center justify-between gap-2">
+            <span className="text-sm font-semibold">{content.questions.length} {content.questions.length === 1 ? "question" : "questions"} · {content.totalMarks} marks</span>
+            <Button id="add-question" variant="outline" size="sm" className="rounded-full!" disabled={pending || dirty} onClick={e => beginAdding(e.currentTarget)}>Add a question</Button>
+            {!q && !adding && msg && <div className="w-full">{feedback}</div>}
+          </div>
+        )}
         <ViewTransition name={`paper-${id}`} share="sheet" default="none">
         <article aria-label="Question paper" className="paper-sheet mx-auto w-full max-w-[760px] min-w-0 [overflow-wrap:anywhere] px-6 py-8 text-[15px] leading-[1.55] sm:px-14 sm:py-12">
           <PaperHeader c={content} levelLabel={levelLabel} branding={branding} />
@@ -314,10 +374,9 @@ export function Review({
                   { value: "report", label: "Report" },
                 ]}
               />
-              {msg && <Notice tone={msg.tone}>{msg.text}</Notice>}
-              {signedOut && <a href="/sign-in" target="_blank" rel="noreferrer" className="font-semibold underline">Sign in in another tab</a>}
+              {feedback}
               {!dirty && undo && undo.version === version && (
-                <Button variant="quiet" size="sm" disabled={pending} onClick={() => commit({ kind: "restore", previous: undo.previous }, undo.version)}>Undo</Button>
+                <Button ref={undoButton} className="shrink-0" variant="quiet" disabled={pending} onClick={() => commit({ kind: "restore", previous: undo.previous }, undo.version)}>Undo</Button>
               )}
               <div className="min-h-0 overflow-y-auto overscroll-contain px-1 py-1 -mx-1">
               {tab === "remake" ? (
@@ -354,6 +413,15 @@ export function Review({
               ) : null}
               {tab === "edit" && (
                 <fieldset className="m-0 flex min-w-0 flex-col gap-4 border-0 p-0" disabled={pending}>
+                  <div className="grid grid-cols-3 gap-1">
+                    <Button size="sm" className="px-1!" variant="quiet" aria-label={`Move question ${q.number} up`} disabled={dirty || q.number === 1}
+                      onClick={() => commit({ kind: "move", number: q.number, by: -1 }, version)}>↑ Up</Button>
+                    <Button size="sm" className="px-1!" variant="quiet" aria-label={`Move question ${q.number} down`} disabled={dirty || q.number === content.questions.length}
+                      onClick={() => commit({ kind: "move", number: q.number, by: 1 }, version)}>↓ Down</Button>
+                    <Button size="sm" className="px-1! text-danger-ink!" variant="ghost" aria-label={`Remove question ${q.number}`} disabled={dirty || content.questions.length === 1}
+                      onClick={() => commit({ kind: "remove", number: q.number }, version)}>Remove</Button>
+                  </div>
+                  {content.questions.length === 1 && <p className="m-0 text-[13px] text-text-2">Add another question before removing this one.</p>}
                   <QuestionFields draft={fields} onChange={update} />
                 </fieldset>
               )}

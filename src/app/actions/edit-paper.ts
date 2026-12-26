@@ -1,6 +1,8 @@
 "use server";
 
 import { revalidatePath } from "next/cache";
+import { getPaperFor } from "@/lib/queries";
+import { bankList } from "@/lib/studio/bank";
 import { getSession, requireTeacher } from "@/lib/session";
 import { actionError } from "@/lib/studio/actions";
 import { revisePaper, type PaperEdit } from "@/lib/studio/revise";
@@ -15,4 +17,10 @@ export async function savePaperEdit(id: string, version: string, token: string, 
   } catch (error) {
     return actionError(error);
   }
+}
+
+export async function questionsForPaper(id: string) {
+  const { user } = await requireTeacher();
+  const { paper } = await getPaperFor(id, user.id);
+  return bankList(user.id, paper.request);
 }

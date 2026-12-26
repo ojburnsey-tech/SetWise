@@ -100,3 +100,72 @@ it("rejects invalid labels, marks, answer space and empty wording before changin
   }
   expect(await history()).toHaveLength(0);
 });
+
+const handWritten = () => ({
+  kind: "add" as const, topic: "Motivation", source: -1,
+  draft: { modelAnswer: "A pay rise.", parts: [{ label: "(a)", text: "State one financial incentive.", marks: 1, answerLines: 2, guidance: ["Pay rise [1]"], levels: [] }] },
+});
+
+it("renumbers typed questions through moves and removal, with one undo for every step", async () => {
+  const originals = [];
+  const steps: PaperEdit[] = [handWritten(), { kind: "move", number: 2, by: -1 }, { kind: "move", number: 1, by: 1 }, { kind: "remove", number: 1 }];
+  for (const step of steps) {
+    const previous = (await fresh()).content;
+    const result = await revisePaper(teacher, submit(step));
+    version = result.version;
+    originals.push({ previous, id: result.previous });
+    const updated = (await fresh()).content!;
+    expect(updated.questions.map(q => q.number)).toEqual(step.kind === "remove" ? [1] : [1,2]);
+    const own = updated.questions[step.kind === "remove" || (step.kind === "move" && step.by < 0) ? 0 : 1];
+    expect(own.parts[0].text).toBe(handWritten().draft.parts[0].text);
+    expect(own.parts[0].originalText).not.toContain("financial incentive");
+    expect(own.markScheme[0].guidance).toEqual(["Pay rise [1]"]);
+    expect(own.modelAnswer).toBe("A pay rise.");
+    expect(markingPack(updated).total).toBe(step.kind === "remove" ? 1 : content.totalMarks + 1);
+  }
+  expect((await fresh()).content!.caseStudies).toHaveLength(0);
+  for (const saved of originals.reverse()) {
+    const result = await revisePaper(teacher, submit({ kind: "restore", previous: saved.id }));
+    version = result.version;
+    expect((await fresh()).content).toEqual(saved.previous);
+  }
+  expect(await history()).toHaveLength(9);
+  expect(await db.select().from(creditEvent).where(eq(creditEvent.paperId, id))).toHaveLength(0);
+});
+
+it("keeps the final question and validates movement, topic, source and typed part labels", async () => {
+  const invalid: PaperEdit[] = [
+    { kind: "move", number: 1, by: -1 }, { kind: "move", number: 1, by: 1 },
+    { kind: "remove", number: 1 }, { kind: "remove", number: 99 },
+    { ...handWritten(), source: 15 }, { ...handWritten(), topic: "Outside this unit" },
+  ];
+  const bad = handWritten();
+  bad.draft.parts[0].label = "Q2";
+  invalid.push(bad);
+  for (const edit of invalid) await expect(revisePaper(teacher, submit(edit))).rejects.toThrow();
+  expect((await fresh()).content).toEqual(content);
+  expect(await history()).toHaveLength(0);
+});
+
+it("reads saved questions from the owner's bank, checks the unit and keeps sources and answers", async () => {
+  const { bankList, saveQuestions } = await import("@/lib/studio/bank");
+  const saved = structuredClone(source);
+  saved.content.questions[0].parts[0].text = "Explain a reason for setting an objective.";
+  saved.content.caseStudies[0].title = "Another business";
+  saved.content.questions[0].modelAnswer = "A different example.";
+  const [row] = await db.insert(paper).values(saved).returning();
+  await saveQuestions(teacher, row.id, [1], "June");
+  const [item] = await bankList(teacher, saved.request);
+  expect(await bankList(teacher, { ...saved.request, unit: "AS 2" })).toEqual([]);
+  const [foreign] = await db.insert(paper).values({ ...saved, userId: other }).returning();
+  await saveQuestions(other, foreign.id, [1], "");
+  await expect(revisePaper(teacher, submit({ kind: "bank", saved: (await bankList(other))[0].id }))).rejects.toThrow(/own bank/);
+  const result = await revisePaper(teacher, submit({ kind: "bank", saved: item.id }));
+  const updated = (await fresh()).content!;
+  expect(updated.questions[1]).toMatchObject({ number: 2, modelAnswer: "A different example.", caseStudyIndex: 1, markScheme: saved.content.questions[0].markScheme });
+  expect(updated.caseStudies[1].title).toBe("Another business");
+  expect(markingPack(updated).total).toBe(content.totalMarks * 2);
+  await expect(revisePaper(teacher, submit({ kind: "bank", saved: item.id }, result.version))).rejects.toThrow(/already/);
+  await revisePaper(teacher, submit({ kind: "restore", previous: result.previous }, result.version));
+  expect((await fresh()).content).toEqual(content);
+});
