@@ -27,7 +27,8 @@ import { correction, findFaults } from "./review";
 import { QualityError, checked, planIssues, questionIssues, type Original } from "./quality";
 import { definition } from "@/lib/curriculum/catalogue";
 import { samplePlan, sampleQuestion } from "./checked-samples";
-import { generalPlanSchema, generalQuestionSchema } from "./general/schemas";
+import { planSchemaFor, questionSchemaFor } from "./general/visuals";
+import { keepFigures } from "@/lib/figures/types";
 import { planSchema, questionSchema, type GeneratedQuestion, type Plan } from "./schemas";
 
 const MAX_TOKENS = 16_000;
@@ -103,7 +104,7 @@ async function writePlan(req: PaperRequest, usage: Usage, budget: { repairs: num
   }
   const system = systemPrompt(req.subject);
   const prompt = planPrompt(req) + (original ? "\n" + versionBPlanPrompt(original.options, original.content, Boolean(definition(req.subject))) : "") + layoutBrief(templateId, "plan");
-  const schema = definition(req.subject) ? generalPlanSchema : planSchema;
+  const schema = definition(req.subject) ? planSchemaFor(req.subject) : planSchema;
   return checked<Plan>(suffix => structured(schema, system, prompt + suffix, MAX_TOKENS, usage), p => planIssues(req,p,original), budget);
 }
 
@@ -115,7 +116,7 @@ async function writeQuestion(req: PaperRequest, plan: Plan, i: number, usage: Us
     return result;
   }
   const prompt = questionPrompt(req, plan, i) + "\n" + extra + layoutBrief(templateId, "question");
-  const schema = definition(req.subject) ? generalQuestionSchema : questionSchema;
+  const schema = definition(req.subject) ? questionSchemaFor(req.subject) : questionSchema;
   const write = (suffix: string) => structured(schema, systemPrompt(req.subject), prompt + suffix, MAX_TOKENS, usage);
   const first: GeneratedQuestion = await checked<GeneratedQuestion>(
     write,
@@ -264,7 +265,7 @@ export async function remakeQuestion(paperId: string, number: number, way: strin
   const plan: Plan = {
     title: content.title,
     instructions: content.instructions,
-    caseStudies: content.caseStudies.map((c) => ({ title: c.title, body: c.body, data: c.data ?? null, tables: c.tables })),
+    caseStudies: content.caseStudies.map((c) => ({ title: c.title, body: c.body, data: c.data ?? null, tables: c.tables, ...keepFigures(c) })),
     outline: source.questions.map((x) => ({
       number: x.number,
       topic: x.topic,

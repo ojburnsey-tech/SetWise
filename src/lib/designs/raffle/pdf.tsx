@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Page, Text, View } from "@react-pdf/renderer";
-import { A4, Crest, EndMark, clip, Flow, Listings, Ruled, Tables, face, fit, holdsLead, NeedsRoom, markWord, paragraphs, plainLabel, printQuestion, schemeEntry, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
+import { A4, Crest, EndMark, clip, Flow, Listings, Ruled, Tables, face, fit, holdsLead, leadRoom, NeedsRoom, markWord, paragraphs, plainLabel, printQuestion, schemeEntry, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
 
 const INK = "#171114";
 const PINK = "#D4145F";
@@ -54,7 +54,7 @@ function Ticket({ number, letter, foot, children, style, wrap = false, solid = t
   );
 }
 
-type Slip = { key: string; wide: boolean; node: (style: object) => React.ReactNode };
+type Slip = { key: string; wide: boolean; room?: number; node: (style: object) => React.ReactNode };
 
 function lay(slips: Slip[], columns: number, width: number) {
   const rows: Slip[][] = [];
@@ -67,7 +67,7 @@ function lay(slips: Slip[], columns: number, width: number) {
   return rows.map((row) =>
     row[0].wide ? (
       <Fragment key={row[0].key}>
-        <NeedsRoom height={110} />
+        <NeedsRoom height={row[0].room ?? 110} />
         <View style={{ marginBottom: GAP }}>{row[0].node({ width })}</View>
       </Fragment>
     ) : (
@@ -108,6 +108,7 @@ function questionSlips(c: DesignContext, columns: number): Slip[] {
       slips.push({
         key: `${q.number}-lead`,
         wide: true,
+        room: leadRoom(q, 110),
         node: (style) => (
           <Ticket number={`${q.number}`} solid={false} style={style} wrap={!holdsLead(q)}>
             {q.stem ? <Text>{q.stem}</Text> : null}

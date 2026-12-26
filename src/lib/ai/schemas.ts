@@ -1,5 +1,6 @@
 import * as z from "zod/v4";
 import type { Check } from "./general/maths";
+import type { Figures } from "@/lib/figures/types";
 import type { DataTable, Listing } from "@/lib/papers/types";
 
 const table = z.object({ caption: z.string(), columns: z.array(z.string()), rows: z.array(z.array(z.string())) });
@@ -58,13 +59,14 @@ type FreshPlan = z.infer<typeof planSchema>;
 type Part = z.infer<typeof plannedPart>;
 export type PlannedPart = Pick<Part, "label" | "marks" | "focus"> & Partial<Omit<Part, "commandWord">> & { commandWord?: string };
 export type Plan = Pick<FreshPlan, "title" | "instructions"> & {
-  caseStudies: { title: string; body: string[]; data?: DataTable | null; tables?: DataTable[] }[];
+  caseStudies: { title: string; body: string[]; data?: DataTable | null; tables?: DataTable[]; figures?: Partial<Figures> }[];
   outline: { number: number; caseStudyIndex: number; topic?: string; commandWord?: string; parts: PlannedPart[] }[];
 };
 type FreshQuestion = z.infer<typeof questionSchema>;
 type FreshScheme = FreshQuestion["markScheme"][number];
 export type GeneratedQuestion = Omit<FreshQuestion, "markScheme"> & {
   tables?: DataTable[];
+  figures?: Partial<Figures>;
   listings?: Listing[];
   markScheme: (Omit<FreshScheme, "calculation"> & { calculation?: FreshScheme["calculation"]; listings?: Listing[]; checks?: Check[] })[];
 };

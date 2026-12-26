@@ -49,7 +49,7 @@ const H_FOUR: Topics = {
   "Bounds and harder quadratics": "Bounds with subtraction and division; ax² + bx + c; quadratic formula.",
   "Algebraic fractions": "Algebraic denominators and resulting equations.",
   "Perpendicular lines": "Gradients of perpendicular lines and finding their equations.",
-  "Circle theorems": "Finding angles with reasons, with the figure described fully in words.",
+  "Circle theorems": "Finding angles with reasons.",
   "Complex solids": "Frustums and combined solids.",
   "Histograms and stratified sampling": "Unequal class widths, frequency density and sample sizes.",
   "Percentages, trigonometry and data": "Drawing on earlier higher tier content in longer problems.",
@@ -62,7 +62,7 @@ export const GCSE_MATHEMATICS = subject({
   style: "maths",
   objectives: MATHS_OBJECTIVES,
   commands: MATHS_COMMANDS,
-  rules: ["Describe every shape, graph or diagram fully in words or a table so it can be drawn. Prefer real contexts for number and data."],
+  rules: ["Prefer real contexts for number and data."],
   contexts: "shopping, travel times, cooking, sport, saving, building and decorating, school events",
   units: [
     unit("M1 Foundation", "Foundation Tier with calculator", "GCSE", core(105), "1,1,1|2,3|2,1,2|4,1,1|1,1,1,1|3,2,2|1,1,1,1|3,1,1,3|2,4,3|2,2,3|3,4,2|4,3,3|1,1,1,1|4,4|3,2,2,2,2", { ...F_NUMBER, ...F_ALGEBRA, ...F_SHAPE, ...F_DATA }, { format: CALCULATOR }),
@@ -88,7 +88,7 @@ export const GCSE_FURTHER_MATHS = subject({
   style: "maths",
   objectives: MATHS_OBJECTIVES,
   commands: MATHS_COMMANDS,
-  rules: ["Take g = 10 m s⁻² in mechanics. Supply normal distribution values when needed. Describe diagrams fully in words."],
+  rules: ["Take g = 10 m s⁻² in mechanics. Supply normal distribution values when needed."],
   units: [
     unit("Unit 1", "Pure Mathematics", "GCSE", [120, 100], "2,2|1,2,3|2,2|5|2,4|4|7|1,2,3,5|6,4|2,2,1,3|1,2,4,1|2,8|2,5|7,3", {
       "Algebraic fractions and manipulation": "Four operations; expanding and factorising cubics; completing the square.",
