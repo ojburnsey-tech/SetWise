@@ -20,7 +20,7 @@ export const LANGUAGE: Technique = {
 export const GCSE_LANGUAGE: Technique = {
   marking: ["If more boxes are ticked than asked for, each extra one loses a mark. An answer in the wrong language earns nothing. Accept misspelling that leaves the meaning clear."],
   tips: [
-    { units: "Unit 4", marks: "30", scheme: "levels", note: "Give five bullet points, with one in the past and one in the future or a wish. Mark 20 for communication and 10 for grammar, and split each level the same way: 4 and 2 marks a level. The top level covers every bullet with extra detail and justified opinions." },
+    { units: "Unit 4", marks: "12-30", scheme: "levels", note: "Give five bullet points for [30] and fewer for a shorter task, with one in the past and one in the future or a wish. Two thirds of the marks are for communication and one third for grammar, in every level. The top level covers every bullet with extra detail and justified opinions." },
     { units: "Unit 4", marks: "2", commands: "Write, Answer, Give, Complete, Describe", note: "Give 2 for a clear message with few errors and 1 for a partial message or a wrong tense." },
     { units: "Unit 4", marks: "2", commands: "Translate", note: "Give 2 for a sentence that carries the full meaning with at most a small slip, 1 for part of it. Accept a sensible paraphrase of one word." },
     { units: "Unit 3", marks: "2-4", commands: "Translate", note: "Split each sentence into parts. Small words such as often, never and our count, and so does the tense." },

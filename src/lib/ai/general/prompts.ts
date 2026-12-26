@@ -2,7 +2,7 @@ import { definition, unitDefinition } from "@/lib/curriculum/catalogue";
 import type { SubjectDefinition, UnitDefinition } from "@/lib/curriculum/define";
 import { KIND_LABEL, tablesFor, type PaperRequest } from "@/lib/papers/types";
 import { partDetails, type Plan } from "../schemas";
-import { bandsFor, maxTariff, needsCheck, usesBands } from "./marking";
+import { LEVELS_FROM, bandsFor, maxTariff, needsCheck, usesBands } from "./marking";
 import { TECHNIQUES, balanceFor, tipsFor } from "./techniques";
 
 const STYLE: Record<SubjectDefinition["style"], string> = {
@@ -38,17 +38,18 @@ ${subject.rules.join("\n")}
 <task>
 ${STYLE[subject.style]}
 Use one command word per part, from: ${subject.commands.join(", ")}.
-Ask one precise question in plain, clear wording. State the number of points if limited. Difficulty comes from the thinking, never from obscure wording. Keep parts independent unless one clearly builds on another. Do not give away one answer in another part. Leave numbering, labels and mark totals out of question text.
+Ask one precise question in plain, clear wording. State the number of points if limited. Difficulty comes from the thinking, never from obscure wording. Keep parts independent unless one clearly builds on another. Never print a word, value or idea in a stem, option, table or part that answers another part. Leave numbering, labels and mark totals out of question text.
 </task>
 
 <marking>
 ${marking.join("\n")}
-Give one entry per part, in order, with the exact label and marks. Accept valid alternatives, and say so where they are likely.
-When a part is point marked, write one creditworthy step per guidance line, each ending in [n] with integer n. If there are more creditworthy points than marks, put the choices together in one line. The [n] values add to the exact tariff. Return null for levels.
-When a part is marked by levels, describe observable differences between levels for this task. Put possible content in guidance with no [n] marks. Never require one conclusion.
+Give one entry per part, in order, with the exact label and marks. Credit every correct answer and method that fits the question as worded, and say how the likely alternatives earn the same marks. Never require something the question does not ask for, and never cap marks for leaving it out. If the scheme needs it, ask for it in the question.
+When a part is point marked, write one creditworthy step per guidance line, each ending in [n] with integer n. If there are more creditworthy points than marks, put the choices together in one line, such as "Any three from: ... [3]". For a written answer of [6] or more, offer more points than marks. The [n] values add to the exact tariff. Return null for levels.
+When a part is marked by levels, describe observable differences between levels for this task. The levels must cover every half of the question, so an answer to one half cannot reach the top. Put possible content in guidance with no [n] marks. Never require one conclusion.
 A question that names a number of points, or two halves, needs a guidance line with no [n] saying how the marks are shared and the most an incomplete answer can earn.
-For parts of [2] or more, end the guidance with one line starting "Do not credit", with no [n], naming the likeliest wrong or vague answer to this question.
-Follow the credit notes given with a part. They describe how marks are won and lost. Apply them to this question, and never copy their wording.
+For parts of [2] or more, end the guidance with one line starting "Do not credit", with no [n], naming the likeliest wrong or vague answer to this question. It must never refuse something the scheme credits, or a slip that has been carried forward.
+Follow the credit notes given with a part. They describe how marks are won and lost. Apply a note only where it fits this part, ignore it otherwise, and never copy its wording.
+Before you finish, work out each answer again from the printed question and data, and make the scheme agree with it.
 </marking>`;
 }
 
@@ -59,7 +60,7 @@ function data(value: unknown) {
 function demand(req: PaperRequest) {
   if (/Foundation/.test(req.unit)) return "Pitch it at GCSE Foundation Tier: short sentences, familiar contexts, one step at a time, with a few parts reaching grade C.";
   if (/Higher/.test(req.unit)) return "Pitch it at GCSE Higher Tier: a fair start, then multi-step and unfamiliar work that reaches grade A*.";
-  if (req.level === "GCSE") return "Pitch it at GCSE across grades G to A*: open with accessible recall and rise to developed reasoning. Do not print grades.";
+  if (req.level === "GCSE") return "Pitch it at GCSE across grades G to A*. Where there are several parts, open with accessible recall and rise to developed reasoning. Do not print grades.";
   if (req.level === "AS") return "Pitch it at the first year of A level, for grades E to A. Do not print grades.";
   return "Pitch it at full A level. Expect links across the unit, less signposting and sustained reasoning. Do not print grades.";
 }
@@ -76,17 +77,28 @@ function structure(req: PaperRequest, unit: UnitDefinition, subject: SubjectDefi
   if (isMock(req, unit)) return `This is a full mock. Use exactly this structure:\n${unit.blueprint.map((q, i) => `Question ${i + 1}: ${labels(q)}`).join("\n")}`;
   const max = maxTariff(subject, unit.code);
   const sizes = [...new Set(unit.blueprint.flat())].sort((a, b) => a - b);
-  const usual = sizes.length ? `Prefer the mark sizes used in the live exam: ${sizes.map((n) => `[${n}]`).join(", ")}. No part may exceed [${max}].` : `No part may exceed [${max}].`;
+  const usual = sizes.length ? `Prefer the mark sizes used in the live exam where they fit the total: ${sizes.map((n) => `[${n}]`).join(", ")}. No part may exceed [${max}].` : `No part may exceed [${max}].`;
   if (req.kind === "quiz") return "This is a quick quiz. Use short retrieval and one-step parts of [1] to [4], grouped by theme, with no essays.";
   if (req.kind === "booklet") return `This is a revision booklet. Group questions by topic and move from short recall to extended answers. ${usual}`;
   return `Move from shorter to longer parts. ${usual}`;
+}
+
+function background(req: PaperRequest, unit: UnitDefinition) {
+  return isMock(req, unit) ? "" : "What follows describes the live exam as background. The marks, topics and parts set for this paper win wherever they differ.";
+}
+
+function levelsNote(subject: SubjectDefinition, unit: UnitDefinition) {
+  if (subject.style === "maths") return "";
+  const sizes = [...new Set(unit.blueprint.flat())].filter((n) => n < LEVELS_FROM && usesBands(subject, n, "Explain")).sort((a, b) => a - b);
+  return `\nWritten parts of ${[...sizes.map((n) => `[${n}]`), `[${LEVELS_FROM}] or more`].join(" and ")} are marked by levels, and other sizes by points. Give them a command that asks for connected writing.`;
 }
 
 function sourcesBrief(req: PaperRequest, unit: UnitDefinition) {
   const [min, max, what] = unit.sources;
   if (!max) return "Return [] for caseStudies and use -1 for every caseStudyIndex. Put any data a question needs in that question.";
   if (isMock(req, unit)) return `Write ${min === max ? min : `${min} to ${max}`} sources: ${what}.`;
-  return `Write no more than ${Math.min(max, req.kind === "quiz" ? 1 : max)} sources and only those the questions need. In a live exam they would be ${what}. Scale the length to ${req.marks} marks.`;
+  const most = req.kind === "quiz" ? 1 : max;
+  return `Use at most ${most} ${most === 1 ? "source" : "sources"}, and only what the questions need. In a live exam they would be ${what}. Scale the length to ${req.marks} marks.`;
 }
 
 export function generalPlanPrompt(req: PaperRequest, preference: string[]) {
@@ -96,15 +108,15 @@ export function generalPlanPrompt(req: PaperRequest, preference: string[]) {
 Exactly ${req.marks} marks in ${req.minutes} minutes. ${demand(req)}
 
 <topics>
-${req.topics.map((t) => `${t}: ${unit.topics[t]}`).join("\n")}
+${req.topics.map((t) => `<topic name="${t}">${unit.topics[t]}</topic>`).join("\n")}
 </topics>
 <exam>
-${[unit.format, unit.tasks].filter(Boolean).join("\n")}
+${[background(req, unit), unit.format, unit.tasks].filter(Boolean).join("\n")}
 Only test content listed under topics, whatever the live format covers.
 </exam>
 <structure>
 ${structure(req, unit, subject)}
-${balance ? `Share the marks across the objectives roughly as the live paper does, as far as the topics allow: ${balance}.\n` : ""}Use at most 16 questions, with up to 14 parts each. Number questions from 1 and label parts (a), (b) in order, even a single (a).
+${balance ? `Share the marks across the objectives roughly as the live paper does, as far as the topics allow: ${balance}.\n` : ""}Use at most 16 questions, with up to 14 parts each. Number questions from 1. Every label is a letter in brackets, "(a)" then "(b)", even for a single part.${levelsNote(subject, unit)}
 </structure>
 <sources>
 ${sourcesBrief(req, unit)}
@@ -112,8 +124,9 @@ Title sources plainly, with Source A, Source B and so on when there are several.
 </sources>
 ${preference.length ? `<preference>${data(preference)}</preference>` : ""}
 ${subject.contexts.length ? `Possible contexts, or invent others: ${subject.contexts.join(", ")}.` : ""}
-For each part copy one exact topic name, choose one commandWord from the permitted list, and write a distinct focus of under 30 words naming the skill and content tested. Spread the chosen topics evenly. Match each command to its marks.
-Give a short descriptive title and two to four instructions, including any rule on calculators or choice of answers. Recheck the exact total.`;
+For each part copy one topic name exactly as it appears inside name="", with nothing added, choose one commandWord from the permitted list, and write a distinct focus of under 30 words naming the skill and content tested. Spread the chosen topics evenly. Match each command to its marks.
+Read the focuses together. No part, source or table may name or explain what another part asks pupils to recall.
+Give a short descriptive title and two to four instructions, including any rule on calculators or choice of answers. Mention written communication only when a part marked by levels rewards it, and name that part. Recheck the exact total.`;
 }
 
 function sourceText(plan: Plan) {
@@ -140,16 +153,18 @@ export function generalQuestionPrompt(req: PaperRequest, plan: Plan, index: numb
   const others = plan.outline.filter((o) => o !== q).flatMap((o) => o.parts.map((p) => p.focus));
   return `${sourceText(plan)}
 Write question ${q.number} for a ${KIND_LABEL[req.kind].toLowerCase()} on ${unit.code} ${unit.name}, ${req.marks} marks in ${req.minutes} minutes overall. ${demand(req)}
-${unit.tasks}
+${[background(req, unit), unit.tasks].filter(Boolean).join(" ")}
+The front page tells pupils: ${data(plan.instructions)}
 ${plan.caseStudies.length ? (q.caseStudyIndex < 0 ? "This question uses no source." : `This question rests on source ${q.caseStudyIndex}. It may also use earlier sources.`) : "There is no shared source."}
 <parts>
 ${q.parts.map((p) => partBrief(subject, unit, partDetails(q, p))).join("\n\n")}
 </parts>
 <avoid>
+Other questions in this paper cover the points below. Do not repeat them, and print nothing that answers them.
 ${others.join(" / ")}
 </avoid>
 Keep labels and marks exact, and include the command word in each part's text. Give a stem only if the parts share information. Put data for this question in tables and code in listings, otherwise return []. Name the language of every listing. Mark scheme listings hold sample code solutions, otherwise [].
-In checks, prove numeric and algebraic answers. For value, left is a full expression from the question's numbers and right is the printed answer as a plain number, such as left "0.5*2*3^2" and right "9". For equal, left and right are two forms of one expression in a single-letter variable. For derivative, right is the derivative of left. To check an integral, put the integral in left and the integrand in right. To check a root, put the substituted equation in left and "0" in right. Use + - * / ^ ( ), sqrt, abs, exp, ln, log, pi, fact, ncr(n,r), sin, cos and tan in radians, and sind, cosd, tand, asind, acosd and atand in degrees. Return [] when nothing can be checked.
+In checks, prove numeric and algebraic answers. For value, left is a full expression from the question's numbers and right is the printed answer as a plain number, such as left "0.5*2*3^2" and right "9". Check final answers, not steps on the way. Print each checked value in the guidance, and in the modelAnswer, rounded the same way. When the answer is a surd or fraction, put that expression in right instead of a decimal. For equal, left and right are two forms of one expression in a single-letter variable. For derivative, right is the derivative of left. To check an integral, put the integral in left and the integrand in right. To check a root, put the substituted equation in left and "0" in right. Use + - * / ^ ( ), sqrt, abs, exp, ln, log, pi, fact, ncr(n,r), sin, cos and tan in radians, and sind, cosd, tand, asind, acosd and atand in degrees. Return [] when nothing can be checked.
 Allow about two answerLines per mark for prose, one for a [1] part, and enough space for working, drawing or code. Never exceed 60.
-${req.includeModelAnswers ? "Give a top-grade pupil modelAnswer within the time available. Label each part in order and put each on a new line. Show working. It must earn every mark in the scheme you wrote, so check it line by line." : "Return null for modelAnswer."}`;
+${req.includeModelAnswers ? "Give a top-grade pupil modelAnswer within the time available. Label each part in order and put each on a new line. Show working, give units, and write only what a pupil would write. It must earn every mark in the scheme you wrote, so check it line by line." : "Return null for modelAnswer."}`;
 }

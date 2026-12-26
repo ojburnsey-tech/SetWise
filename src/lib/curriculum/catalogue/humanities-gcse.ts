@@ -203,7 +203,7 @@ const NI_LATE: Topics = {
 const HISTORY_ONE = {
   sources: [3, 3, "original source texts of 45 to 90 words for the Northern Ireland section, each with an invented unnamed author type, date and purpose, labelled as written for this paper"] as [number, number, string],
   format: "Section A has five questions on Germany or the USA, for 40 marks. Section B has six questions on Northern Ireland and its neighbours, for 40 marks, using three sources.",
-  tasks: "In order: match terms; describe two reasons; explain one chosen area; a [8] how question; a [16] 'Do you agree?' judgement; then sources for one effect, two effects, usefulness [5] and reliability [6]; short recall; and two [9] explanations from a choice of three. Do not put words in the mouth of a named real person.",
+  tasks: "In order: match terms; describe two reasons; explain one chosen area; a [8] how question; a [16] 'Do you agree?' judgement; then sources for one effect, two effects, usefulness [5] and reliability [6]; short recall; and two [9] explanations from a choice of three. Do not put words in the mouth of a named real person. One instruction must tell pupils to treat every source as genuine for its stated author and date.",
 };
 const pair = (code: string, name: string, a: Topics, b: Topics) => unit(code, name, "GCSE", [105, 80], "1,1,1,1|3,3|6|8|16|2|2,2|5|6|1,1,1,2|9,9", { ...a, ...b }, HISTORY_ONE);
 
@@ -229,7 +229,7 @@ export const GCSE_HISTORY = subject({
       "Soviet war in Afghanistan": "Reasons, American response and impact 1979–89.",
       "End of the Cold War": "Gorbachev, Reagan, Eastern Europe and Soviet collapse.",
       "New tensions 1991–2003": "Al-Qaeda, September 11, Afghanistan 2001 and Iraq 2003.",
-    }, { sources: [4, 4, "original source texts or views of 50 to 100 words, attributed to an invented unnamed role and date, labelled as written for this paper"], format: "Section A has four questions on four sources. Section B has a short question and one extended answer with three guideline bullets." }),
+    }, { sources: [4, 4, "original source texts or views of 50 to 100 words, attributed to an invented unnamed role and date, labelled as written for this paper"], format: "Section A has four questions on four sources. Section B has a short question and one extended answer with three guideline bullets.", tasks: "One instruction must tell pupils to treat every source as genuine for its stated author and date." }),
   ],
 });
 
