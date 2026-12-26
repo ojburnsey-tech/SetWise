@@ -303,3 +303,24 @@ it("removes folders, decisions and comments with the department and keeps the te
   expect(await db.select().from(reviewComment).where(eq(reviewComment.reviewId, review))).toEqual([]);
   expect(await db.select().from(paper).where(eq(paper.id, own.id))).toHaveLength(1);
 });
+
+it("requires fresh approval after changing marking guidance, even after immediate undo", async () => {
+  const { draftFor } = await import("@/lib/studio/editing");
+  const { editorVersion, revisePaper } = await import("@/lib/studio/revise");
+  await reviewAction(head, decision());
+  expect((await reviewDetail(peer, reviewId))?.canDownload).toBe(true);
+  const [row] = await db.select().from(paper).where(eq(paper.id, paperId));
+  const draft = draftFor(row.content!.questions[0]);
+  draft.parts[0].guidance[0] = "Use an appropriate formula [1].";
+  const result = await revisePaper(author.userId, {
+    id: paperId, token: token(), version: editorVersion(row), edit: { kind: "edit", number: 1, draft },
+  });
+  expect(await reviewDetail(peer, reviewId)).toBeNull();
+  await revisePaper(author.userId, {
+    id: paperId, token: token(), version: result.version, edit: { kind: "restore", previous: result.previous },
+  });
+  expect((await reviewDetail(author, reviewId))?.state).toBe("edited");
+  expect(await reviewDetail(peer, reviewId)).toBeNull();
+  expect(await submitForReview(author, submit())).toBe(reviewId);
+  expect((await reviewDetail(head, reviewId))?.state).toBe("submitted");
+});

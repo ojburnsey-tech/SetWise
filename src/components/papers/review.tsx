@@ -1,12 +1,16 @@
 "use client";
 
 import { ViewTransition, useEffect, useLayoutEffect, useRef, useState, useTransition } from "react";
-import { editWording, remake, report } from "@/app/actions/papers";
+import { remake, report } from "@/app/actions/papers";
 import { Button, ButtonLink } from "@/components/ui/button";
 import { Notice, Textarea } from "@/components/ui/field";
 import { Segmented } from "@/components/ui/segmented";
 import { calm } from "@/lib/motion";
 import type { PaperContent } from "@/lib/papers/types";
+import { savePaperEdit } from "@/app/actions/edit-paper";
+import { draftFor, markProblem, type QuestionDraft } from "@/lib/studio/editing";
+import type { PaperEdit } from "@/lib/studio/revise";
+import { QuestionFields } from "./question-fields";
 import { MoreMenu } from "./more-menu";
 import { PaperBar } from "./paper-bar";
 import { CaseStudies, PaperHeader, QuestionView } from "./paper-view";
@@ -24,6 +28,7 @@ const REASONS = ["Wrong fact", "Marks don't add up", "Not on the specification",
 
 export function Review({
   id,
+  version,
   content,
   levelLabel,
   branding,
@@ -34,6 +39,7 @@ export function Review({
   notice,
 }: {
   id: string;
+  version: string;
   content: PaperContent;
   levelLabel: string;
   branding: { schoolName?: string | null; crest?: string | null; crestOnPapers?: boolean } | null;
@@ -51,7 +57,12 @@ export function Review({
   const [msg, setMsg] = useState<{ tone: "info" | "danger"; text: string } | null>(null);
   const [pending, start] = useTransition();
   const q = content.questions.find((x) => x.number === selected);
-  const [draft, setDraft] = useState<Record<string, string>>({});
+  const [draft, setDraft] = useState<QuestionDraft | null>(null);
+  const [editingVersion, setEditingVersion] = useState(version);
+  const [undo, setUndo] = useState<{ previous: string; version: string } | null>(null);
+  const [signedOut, setSignedOut] = useState(false);
+  const retry = useRef<{ input: string; token: string } | null>(null);
+  const saving = useRef(false);
 
   const editor = useRef<HTMLElement>(null);
   const trigger = useRef<HTMLElement>(null);
@@ -90,24 +101,59 @@ export function Review({
     window.scrollTo({ top: block.getBoundingClientRect().top + window.scrollY - 120, behavior: calm() ? "auto" : "smooth" });
   }
 
-  const dirty = q ? q.parts.some((pt) => draft[pt.label] !== undefined && draft[pt.label] !== pt.text) : false;
+  const original = q ? draftFor(q) : null;
+  const fields = draft ?? original;
+  const dirty = draft !== null && JSON.stringify(draft) !== JSON.stringify(original);
 
-  function save() {
-    if (!q || !dirty) return;
+  function update(next: QuestionDraft | null) {
+    if (!draft) setEditingVersion(version);
+    setDraft(next);
+    setMsg(null);
+  }
+
+  function commit(edit: PaperEdit, expected: string) {
+    if (pending || saving.current) return;
+    saving.current = true;
+    const input = JSON.stringify([expected, edit]);
+    if (retry.current?.input !== input) retry.current = { input, token: crypto.randomUUID() };
+    const token = retry.current.token;
+    setMsg(null);
+    setSignedOut(false);
     start(async () => {
-      const result = await editWording(id, q.number, q.parts.filter((pt) => draft[pt.label] !== undefined && draft[pt.label] !== pt.text).map((pt) => ({ label: pt.label, text: draft[pt.label], expected: pt.text })));
-      if ("error" in result && result.error) {
-        setMsg({ tone: "danger", text: result.error });
-        return;
+      try {
+        const result = await savePaperEdit(id, expected, token, edit);
+        if ("error" in result) {
+          setSignedOut("signedOut" in result && Boolean(result.signedOut));
+          setMsg({ tone: "danger", text: result.error });
+          return;
+        }
+        retry.current = null;
+        setDraft(null);
+        setEditingVersion(result.version);
+        setUndo(edit.kind === "restore" ? null : result);
+        setMsg({ tone: "info", text: edit.kind === "restore" ? "Change undone." : "Saved. Your change is in the history." });
+      } catch {
+        setMsg({ tone: "danger", text: "We couldn’t confirm the save. Check your connection and try again here." });
+      } finally {
+        saving.current = false;
       }
-      setDraft({});
-      setMsg({ tone: "info", text: "Saved. Your change is in the history." });
     });
   }
 
+  function save() {
+    if (!q || !dirty || !draft) return;
+    if (draft.parts.some(p => !p.text.trim() || !Number.isInteger(p.marks) || p.marks < 1 || p.marks > 160 ||
+      !Number.isInteger(p.answerLines) || p.answerLines < 0 || p.answerLines > 60)) {
+      setMsg({ tone: "danger", text: "Each part needs wording, 1 to 160 marks and 0 to 60 answer lines." });
+      return;
+    }
+    commit({ kind: "edit", number: q.number, draft }, editingVersion);
+  }
+
   function closeEditor() {
-    if (pending) return;
-    setDraft({});
+    if (pending || dirty) return;
+    setDraft(null);
+    setMsg(null);
     setSelected(null);
     trigger.current?.focus();
   }
@@ -115,12 +161,14 @@ export function Review({
   function pick(n: number) {
     if (pending || n === selected) return;
     if (dirty) {
-      setMsg({ tone: "danger", text: "Save this wording or undo it before you move on." });
+      setMsg({ tone: "danger", text: "Save or discard your changes before moving on." });
       return;
     }
     setSelected(n);
     setMsg(null);
-    setDraft({});
+    setSignedOut(false);
+    setEditingVersion(version);
+    setDraft(null);
     setReasons(new Set());
     setNote("");
     setWay("same");
@@ -195,10 +243,14 @@ export function Review({
                       Fix question {x.number}
                     </button>
                   ) : null}
+                  {canEdit && draftFor(x).parts.map(part => {
+                    const issue = markProblem(part);
+                    return issue ? <div key={part.label} className="mb-2 font-sans"><Notice>Question {x.number}{part.label} · {issue}</Notice></div> : null;
+                  })}
                   <QuestionView
                     q={x}
                     wording={(pt) =>
-                      on && canEdit ? (
+                      on && canEdit && fields ? (
                         <>
                           <textarea
                             data-part={pt.label}
@@ -206,14 +258,13 @@ export function Review({
                             maxLength={2000}
                             disabled={pending}
                             aria-label={`Wording of question ${x.number}${x.parts.length > 1 ? ` part ${pt.label}` : ""}`}
-                            value={draft[pt.label] ?? pt.text}
+                            value={fields.parts.find(p => p.label === pt.label)?.text ?? pt.text}
                             onChange={(e) => {
-                              setMsg(null);
-                              setDraft((d) => ({ ...d, [pt.label]: e.target.value }));
+                              update({ ...fields, parts: fields.parts.map(p => p.label === pt.label ? { ...p, text: e.target.value } : p) });
                             }}
                             className="wording m-0 hidden w-full border-0 p-0 text-inherit [font:inherit] lg:block"
                           />
-                          <span className="lg:hidden">{draft[pt.label] ?? pt.text}</span>
+                          <span className="lg:hidden">{fields.parts.find(p => p.label === pt.label)?.text ?? pt.text}</span>
                         </>
                       ) : (
                         <span data-wording={pt.label}>{pt.text}</span>
@@ -225,6 +276,7 @@ export function Review({
                       </RedPen>
                     )}
                   />
+                  {marked && x.modelAnswer && <p className="red-pen whitespace-pre-line"><b>Model answer</b>{"\n"}{x.modelAnswer}</p>}
                 </div>
               );
             })}
@@ -234,14 +286,21 @@ export function Review({
         </div>
 
       <div ref={side} className="relative min-w-0">
-      {canEdit && !q ? <p className="m-0 text-sm text-text-2 max-lg:hidden">Read the paper through before it goes out. Click a question to change its wording, remake it or report it.</p> : null}
-      {canEdit && q ? (
+      {canEdit && !q ? <p className="m-0 text-sm text-text-2 max-lg:hidden">Choose a question to edit its wording, marks or answers. You can also remake it or report a problem.</p> : null}
+      {canEdit && q && fields ? (
         <aside ref={editor} id="question-editor" aria-label="Fix a question" onKeyDown={event => {
           if (event.key === "Escape" && !dirty && !note) closeEditor();
-        }} style={{ ["--at" as string]: `${top}px` }} className="sw-pop fixed inset-x-0 bottom-0 z-50 flex max-h-[70dvh] min-w-0 flex-col gap-4 overflow-y-auto rounded-t-[24px] bg-white p-5 shadow-[0_0_0_0.5px_rgb(21_23_28/0.1),0_16px_50px_rgb(20_30_60/0.24)] lg:absolute lg:inset-x-auto lg:top-(--at) lg:bottom-auto lg:left-0 lg:z-10 lg:max-h-[calc(100dvh-7rem)] lg:w-[320px] lg:rounded-[22px]">
+          if (event.key !== "Tab" || window.matchMedia("(min-width: 1024px)").matches) return;
+          const stops = Array.from(event.currentTarget.querySelectorAll<HTMLElement>("button, input, textarea, summary, select, a"))
+            .filter(el => el.tabIndex >= 0 && !el.matches(":disabled") && el.getClientRects().length);
+          if (event.target === stops[event.shiftKey ? 0 : stops.length - 1]) {
+            event.preventDefault();
+            stops[event.shiftKey ? stops.length - 1 : 0]?.focus();
+          }
+        }} style={{ ["--at" as string]: `${top}px` }} className="sw-pop fixed inset-x-0 bottom-0 z-50 flex max-h-[78dvh] min-w-0 flex-col gap-3 overflow-hidden rounded-t-[24px] bg-white p-5 shadow-[0_0_0_0.5px_rgb(21_23_28/0.1),0_16px_50px_rgb(20_30_60/0.24)] lg:sticky lg:inset-x-auto lg:top-20 lg:bottom-auto lg:mt-(--at) lg:z-10 lg:max-h-[calc(100dvh-7rem)] lg:w-[320px] lg:rounded-[22px]">
               <div className="flex items-center justify-between">
                 <h2 className="m-0 text-[20px] font-[680] tracking-[-0.02em]">Question {q.number}</h2>
-                <Button variant="ghost" size="sm" disabled={pending} onClick={closeEditor}>
+                <Button variant="ghost" size="sm" disabled={pending || dirty} onClick={closeEditor}>
                   Done
                 </Button>
               </div>
@@ -255,13 +314,12 @@ export function Review({
                   { value: "report", label: "Report" },
                 ]}
               />
-              {msg ? <Notice tone={msg.tone}>{msg.text}</Notice> : null}
-              {dirty && tab !== "edit" ? (
-                <div className="flex gap-2">
-                  <Button size="sm" disabled={pending} onClick={save} className="flex-1">Save wording</Button>
-                  <Button size="sm" variant="ghost" disabled={pending} onClick={() => { setDraft({}); setMsg(null); }}>Undo</Button>
-                </div>
-              ) : null}
+              {msg && <Notice tone={msg.tone}>{msg.text}</Notice>}
+              {signedOut && <a href="/sign-in" target="_blank" rel="noreferrer" className="font-semibold underline">Sign in in another tab</a>}
+              {!dirty && undo && undo.version === version && (
+                <Button variant="quiet" size="sm" disabled={pending} onClick={() => commit({ kind: "restore", previous: undo.previous }, undo.version)}>Undo</Button>
+              )}
+              <div className="min-h-0 overflow-y-auto overscroll-contain px-1 py-1 -mx-1">
               {tab === "remake" ? (
                 <div className="flex flex-col gap-2">
                   <p className="m-0 text-sm text-text-2">Only this question changes. The rest of the paper stays as it is.</p>
@@ -279,11 +337,12 @@ export function Review({
                   ))}
                   <Button
                     size="lg"
-                    disabled={pending}
+                    disabled={pending || dirty}
                     onClick={() =>
                       start(async () => {
                         setMsg(null);
                         const r = await remake(id, q.number, way, crypto.randomUUID());
+                        if (!r?.error) setDraft(null);
                         setMsg(r?.error ? { tone: "danger", text: r.error } : { tone: "info", text: "Done. The old version is in the history if you want it back." });
                       })
                     }
@@ -293,23 +352,11 @@ export function Review({
                   <p className="m-0 text-center text-[13px] text-text-3">Uses 1 credit</p>
                 </div>
               ) : null}
-              {tab === "edit" ? (
-                <div className="flex flex-col gap-3">
-                  {q.parts.map((pt) => (
-                    <label key={pt.label} className="flex flex-col gap-1.5 text-sm font-semibold">
-                      Part {pt.label} [{pt.marks}]
-                      <Textarea rows={4} maxLength={2000} value={draft[pt.label] ?? pt.text} onChange={(e) => setDraft((d) => ({ ...d, [pt.label]: e.target.value }))} className="font-normal" />
-                    </label>
-                  ))}
-                  <Button
-                    disabled={pending || !dirty}
-                    onClick={save}
-                  >
-                    Save wording
-                  </Button>
-                  <p className="m-0 text-[13px] text-text-3">Editing is free. Leave out pupil details and check the mark scheme still fits.</p>
-                </div>
-              ) : null}
+              {tab === "edit" && (
+                <fieldset className="m-0 flex min-w-0 flex-col gap-4 border-0 p-0" disabled={pending}>
+                  <QuestionFields draft={fields} onChange={update} />
+                </fieldset>
+              )}
               {tab === "report" ? (
                 <div className="flex flex-col gap-3">
                   <p className="m-0 text-sm text-text-2">Tell us what needs checking.</p>
@@ -337,12 +384,13 @@ export function Review({
                   </div>
                   <Textarea rows={3} value={note} onChange={(e) => setNote(e.target.value)} placeholder="Anything else? Optional" aria-label="Anything else" />
                   <Button
-                    disabled={pending || reasons.size === 0}
+                    disabled={pending || dirty || reasons.size === 0}
                     onClick={() =>
                       start(async () => {
                         const r = await report(id, q.number, [...reasons], note, true);
                         setReasons(new Set());
                         setNote("");
+                        if (!r?.error) setDraft(null);
                         setMsg(r?.error ? { tone: "danger", text: r.error } : { tone: "info", text: "Thanks. We've remade the question for free." });
                       })
                     }
@@ -351,6 +399,13 @@ export function Review({
                   </Button>
                 </div>
               ) : null}
+              </div>
+              {(dirty || tab === "edit") && (
+                <div className="flex shrink-0 gap-2 border-t border-line pt-3">
+                  <Button disabled={pending || !dirty} onClick={save} className="flex-1">{pending ? "Saving…" : "Save changes"}</Button>
+                  {dirty && <Button variant="ghost" disabled={pending} onClick={() => update(null)}>Discard</Button>}
+                </div>
+              )}
         </aside>
       ) : null}
       </div>

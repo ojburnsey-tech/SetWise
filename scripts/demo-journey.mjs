@@ -111,7 +111,7 @@ try {
     return rect.top >= 68 && rect.bottom <= innerHeight - 78;
   }), true);
   await page.locator("aside textarea").first().fill("Explain one specific effect on the workshop.");
-  await button("Save wording").click();
+  await button("Save changes").click();
   await page.getByText(/Saved. Your change/).waitFor();
   await page.reload();
   await paper.getByText(/specific effect on the workshop/).waitFor();

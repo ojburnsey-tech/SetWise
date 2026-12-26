@@ -1,0 +1,71 @@
+import { Button } from "@/components/ui/button";
+import { Input, Notice, Textarea } from "@/components/ui/field";
+import { markProblem, type PartDraft, type QuestionDraft } from "@/lib/studio/editing";
+
+type Props = {
+  draft: QuestionDraft;
+  onChange: (draft: QuestionDraft) => void;
+};
+
+function SchemeFields({ part, change }: { part: PartDraft; change: (patch: Partial<PartDraft>) => void }) {
+  const { guidance, levels, label } = part;
+  const updateLevel = (index: number, patch: Partial<PartDraft["levels"][number]>) =>
+    change({ levels: levels.map((level,i) => i === index ? { ...level, ...patch } : level) });
+  return (
+    <details className="rounded-xl bg-ink-soft px-3 py-2">
+      <summary className="cursor-pointer py-1 text-sm font-semibold text-ink-hover">Mark scheme {label}</summary>
+      <div className="mt-2 flex flex-col gap-3">
+        <p className="m-0 text-[13px] text-text-2">For points, put the marks in brackets, for example [2]. Leave a point blank to remove it.</p>
+        {guidance.map((line,i) => (
+          <label key={i} className="grid gap-1 text-sm font-semibold">
+            Point {i+1} <span className="sr-only">for part {label}</span>
+            <Textarea rows={3} maxLength={4000} className="font-normal" value={line}
+              onChange={e => change({ guidance: guidance.map((value,j) => i === j ? e.target.value : value) })} />
+          </label>
+        ))}
+        <Button size="sm" variant="outline" disabled={guidance.length >= 60} onClick={() => change({ guidance: [...guidance, ""] })}>Add a point</Button>
+        {levels.map((level,i) => (
+          <div className="grid gap-2 border-t border-line pt-3" key={i}>
+            <label className="flex items-center justify-between gap-2 text-sm font-semibold">
+              {level.level} marks
+              <Input className="max-w-24 font-normal" maxLength={40} value={level.marks} onChange={e => updateLevel(i, { marks: e.target.value })} />
+            </label>
+            <label className="grid gap-1 text-sm font-semibold">
+              {level.level} descriptor
+              <Textarea rows={4} maxLength={4000} className="font-normal" value={level.descriptor} onChange={e => updateLevel(i, { descriptor: e.target.value })} />
+            </label>
+          </div>
+        ))}
+      </div>
+    </details>
+  );
+}
+
+export function QuestionFields({ draft, onChange }: Props) {
+  return (
+    <>
+      {draft.parts.map((part, index) => {
+        const change = (patch: Partial<PartDraft>) => onChange({
+          ...draft, parts: draft.parts.map((p,i) => i === index ? { ...p, ...patch } : p),
+        });
+        const problem = markProblem(part);
+        return (
+          <fieldset key={part.label} className="m-0 grid min-w-0 gap-3 border-0 p-0 not-first:border-t not-first:border-line not-first:pt-4">
+            <legend className="sr-only">Part {part.label}</legend>
+            <label className="grid gap-1.5 text-sm font-semibold">
+              Wording {part.label}
+              <Textarea rows={3} maxLength={2000} value={part.text} onChange={e => change({ text: e.target.value })} className="font-normal" />
+            </label>
+            {problem && <Notice>{problem}</Notice>}
+            <SchemeFields part={part} change={change} />
+          </fieldset>
+        );
+      })}
+      <label className="grid gap-1.5 border-t border-line pt-4 text-sm font-semibold">
+        Model answer
+        <Textarea rows={6} maxLength={16000} value={draft.modelAnswer} onChange={e => onChange({ ...draft, modelAnswer: e.target.value })} className="font-normal" />
+      </label>
+      <p className="m-0 text-[13px] text-text-3">Editing is free. Leave out pupil details. Check any calculations you change.</p>
+    </>
+  );
+}

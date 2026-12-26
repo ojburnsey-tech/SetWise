@@ -10,6 +10,7 @@ import { Review } from "@/components/papers/review";
 import { classColours, NO_CLASS_COLOUR, shortClassName } from "@/lib/class-colours";
 import { getBranding, getPaperFor, listClasses } from "@/lib/queries";
 import { KIND_LABEL } from "@/lib/papers/types";
+import { editorVersion } from "@/lib/studio/revise";
 import { requireTeacher } from "@/lib/session";
 
 export const maxDuration = 300;
@@ -84,6 +85,7 @@ export default async function PaperPage({ params }: { params: Promise<{ id: stri
   return (
     <Review
       id={p.id}
+      version={editorVersion(p)}
       content={{ ...p.content, title: p.title }}
       levelLabel={levelLabel}
       branding={branding}
