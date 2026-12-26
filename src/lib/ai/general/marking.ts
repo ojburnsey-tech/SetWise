@@ -2,12 +2,16 @@ import type { SubjectDefinition } from "@/lib/curriculum/define";
 import type { LevelBand } from "../profiles";
 
 const POINTS = /^(calculate|complete|draw|sketch|list|name|state|identify|convert|create|rewrite|declare|transform|match|label|plot|give|trace|translate|find|solve|show|prove|tick|choose|fill|define|select|order|put|round|construct)$/i;
+const LISTED = /^(give|state|list|name|identify)$/i;
+export const LEVELS_FROM = 12;
 const CODE_WRITERS = new Set(["ccea-software-systems-development", "ccea-digital-technology", "ccea-gcse-digital-technology"]);
 
 export function usesBands(subject: SubjectDefinition, marks: number, command: string) {
-  if (subject.style === "maths" || subject.pointMarked.includes(marks) || POINTS.test(command)) return false;
-  if (/^write$/i.test(command) && (CODE_WRITERS.has(subject.id) || (subject.style === "language" && marks < 20) || subject.style === "science")) return false;
-  return Boolean(subject.bands[marks]) || marks >= 12;
+  if (subject.style === "maths" || subject.pointMarked.includes(marks)) return false;
+  if (LISTED.test(command) && marks >= LEVELS_FROM) return true;
+  if (POINTS.test(command)) return false;
+  if (/^write$/i.test(command) && (CODE_WRITERS.has(subject.id) || (subject.style === "language" && marks < LEVELS_FROM) || subject.style === "science")) return false;
+  return Boolean(subject.bands[marks]) || marks >= LEVELS_FROM;
 }
 
 export function bandsFor(subject: SubjectDefinition, marks: number): LevelBand[] {

@@ -1,6 +1,6 @@
 import { getUnit } from "@/lib/curriculum";
 import { WriterError } from "./writer-error";
-import { totalsAgree, validCalculation } from "./arithmetic";
+import { calculationFault, totalsAgree } from "./arithmetic";
 import { tablesFor, type PaperContent, type PaperRequest } from "@/lib/papers/types";
 import { getProfile, getUnitProfile, levelBands, usesLevels } from "./profiles";
 import { definition } from "@/lib/curriculum/catalogue";
@@ -59,7 +59,7 @@ export function planIssues(req: PaperRequest, plan: Plan, original?: Original) {
     const keep = old && !original?.options.newBusiness;
     if ((keep ? old.title !== cs.title : !profile.names.includes(cs.title) || a?.caseStudies.some(x => x.title === cs.title)) || titles.has(cs.title)) errors.add("Use the permitted fictional business titles");
     titles.add(cs.title);
-    if (undeclaredFirm(sourceText(cs).replaceAll(cs.title, ""))) errors.add("Remove undeclared companies and links");
+    if (undeclaredFirm(withoutName(sourceText(cs), cs.title))) errors.add("Remove undeclared companies and links");
     if (!totalsAgree(cs) || containsWorking(sourceText(cs))) errors.add("Use raw inputs and check table totals");
     if (!outline.some(item => item.caseStudyIndex === i)) errors.add("Use every case");
     if (!cs.body.join(" ").includes(cs.title)) errors.add("Name the fictional business in the case text");
@@ -124,6 +124,17 @@ function matchesTopic(topic: string, detail: string, text: string) {
   return new Set(vocabulary(topic + " " + detail).filter(term => words.has(term))).size >= 2;
 }
 
+const CREDIT_STEP = /^[^\[\]]+\[\d+\]$/;
+const CREDIT_NOTE = /^(?:Do not credit|Accept|Allow)\b[^\[\]]+$/;
+
+function marked(guidance: string[]) {
+  return guidance.every(line => CREDIT_STEP.test(line.trim()) || CREDIT_NOTE.test(line.trim()));
+}
+
+function withoutName(text: string, name: string) {
+  return ["Limited", "Ltd", "plc", "PLC"].reduce((rest, kind) => rest.replaceAll(name + " " + kind, ""), text).replaceAll(name, "");
+}
+
 function undeclaredFirm(text: string) {
   return /\b(?:[\p{Lu}][\p{L}&'-]+\s+){1,4}(?:Ltd|plc|PLC|Inc|Limited|Corporation|LLC)\b/u.test(text) || /https?:\/\/|www\./i.test(text);
 }
@@ -165,10 +176,10 @@ export function questionIssues(req: PaperRequest, plan: Plan, index: number, g: 
     if (unsupported(part.text, allowed)) fail("use only case figures");
     const guidance = scheme.guidance.join(" ");
     const descriptors = scheme.levels?.map(l => l.descriptor).join(" ") ?? "";
-    if (unsupported(descriptors, allowed) || undeclaredFirm(descriptors.replaceAll(cs.title, ""))) fail("use only case details in level descriptors");
+    if (unsupported(descriptors, allowed) || undeclaredFirm(withoutName(descriptors, cs.title))) fail("use only case details in level descriptors");
     const section = sections[i] ?? "";
-    if (!matchesTopic(topic, getUnitProfile(req).content[topic] ?? "", part.text.replaceAll(cs.title, ""))) fail("ask about the planned topic in the question itself");
-    if (undeclaredFirm([part.text, guidance, section, g.stem].join(" ").replaceAll(cs.title, ""))) fail("remove undeclared companies");
+    if (!matchesTopic(topic, getUnitProfile(req).content[topic] ?? "", part.text.replaceAll(cs.title, ""))) fail(`ask about the topic ${topic} in the question itself, using its own terms`);
+    if (undeclaredFirm(withoutName([part.text, guidance, section, g.stem].join(" "), cs.title))) fail("remove undeclared companies");
     if (commandWord !== "Calculate") {
       if (unsupported(guidance + " " + section, allowed)) fail("remove invented figures from guidance or the model answer");
       if (/\b(?:calculate|work out|compute)\b/i.test(part.text) || /\d\s*(?:=|×|÷|\+|\*)\s*\d/.test(guidance + section)) fail("use a separate structured calculation");
@@ -189,16 +200,15 @@ export function questionIssues(req: PaperRequest, plan: Plan, index: number, g: 
         return !l?.descriptor.trim() || l.level !== b.level || l.marks.replace(/[-–]/g,"–") !== b.marks;
       }) || new Set(scheme.levels?.map(l => normal(l.descriptor))).size !== bands.length) fail("match bands and vary descriptors");
     } else {
-      if (scheme.guidance.some(line => !/^[^\[\]]+\[\d+\]$/.test(line.trim()))) fail("end each credit step with one mark allocation");
+      if (!marked(scheme.guidance)) fail("end each credit step with one mark allocation. Only a line starting Do not credit, Accept or Allow may go without one, and never last in a calculation");
       const steps = scheme.guidance.flatMap(line => [...line.matchAll(/\[(\d+)\]/g)].map(m => Number(m[1])));
       if (scheme.levels !== null || steps.some(n => n <= 0) || steps.reduce((a,b) => a+b,0) !== p.marks) fail("correct step marks and remove levels");
       if (commandWord === "Explain" && p.marks === 4 && steps.join() !== "2,2") fail("use two steps worth two each");
     }
     if (commandWord === "Calculate") {
       const c = scheme.calculation;
-      if (!c || !validCalculation(cs, c, part.text, scheme.guidance, g.modelAnswer ? section : undefined)) {
-        fail("correct arithmetic, cell references, precision, working and printed unit");
-      }
+      const fault = c ? calculationFault(cs, c, part.text, scheme.guidance, g.modelAnswer ? section : undefined) : "fill the calculation field";
+      if (fault) fail("correct arithmetic, cell references, precision, working and printed unit, because " + fault);
     } else if (scheme.calculation) fail("remove calculation");
   }
   return [...errors];

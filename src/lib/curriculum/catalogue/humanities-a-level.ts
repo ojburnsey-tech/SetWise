@@ -186,13 +186,13 @@ export const POLITICS = subject({
   ],
 });
 
-const SOURCES_NOTE = "Any source is a short reconstruction written for this paper, with its imagined type, author's role and date stated. Never present it as a real document or quote a named historical figure.";
-const AS1 = { sources: [1, 1, "a set of two short contrasting sources of 80 to 120 words each, reconstructed for this paper"] as [number, number, string], format: "Question 1 is based on sources. Question 2 is an extended answer from own knowledge.", tasks: "[10] assesses how useful a source is. [20] uses the sources and own knowledge. [30] is an essay on significance or extent. " + SOURCES_NOTE };
+const SOURCES_NOTE = "Any source is a short reconstruction written for this paper, with its imagined type, author's role and date stated. Never present it as a real document or quote a named historical figure. One instruction must tell pupils to treat every source as genuine for its stated origin and date.";
+const AS1 = { sources: [1, 1, "one reconstructed contemporary source of 100 to 150 words, then Interpretation A and Interpretation B, two differing views of about 100 words each by unnamed historians, all written for this paper"] as [number, number, string], format: "Question 1 is an extended answer from own knowledge. Question 2 is based on a source and two interpretations.", tasks: "[10] explains reasons or effects from own knowledge. [20] assesses how useful the source is. [30] asks which of two interpretations is more convincing. " + SOURCES_NOTE };
 const A22 = { sources: [1, 1, "a set of three short contrasting sources of 100 to 150 words each, two contemporary in style and one historian's view, all reconstructed for this paper"] as [number, number, string], format: "Question 1 is based on sources, question 2 on interpretations, and question 3 is an essay.", tasks: "[15] and [20] evaluate source usefulness and use sources with own knowledge. [25] weighs an interpretation. [20] is an essay. " + SOURCES_NOTE };
 const AS2 = { format: "Each question has a short explanation followed by an essay.", tasks: "[8] explains reasons, aims or consequences. [22] asks how far or to what extent and needs a judgement." };
 const A21 = { format: "One synoptic essay covering change across the whole period.", tasks: "The essay weighs change and continuity over about a century and reaches a judgement in four levels." };
 const option = (code: string, name: string, level: Level, exam: [number, number], blueprint: string, extra: object, topics: Topics) => unit(code, name, level, exam, blueprint, topics, extra);
-const as1 = (n: number, name: string, t: Topics) => option(`AS 1 Option ${n}`, name, "AS", [90, 60], "10,20|30", AS1, t);
+const as1 = (n: number, name: string, t: Topics) => option(`AS 1 Option ${n}`, name, "AS", [90, 60], "10|20,30", AS1, t);
 const as2 = (n: number, name: string, t: Topics) => option(`AS 2 Option ${n}`, name, "AS", [90, 60], "8,22|8,22", AS2, t);
 const a21 = (n: number, name: string, t: Topics) => option(`A2 1 Option ${n}`, name, "A2", [75, 40], "40", A21, t);
 const a22 = (n: number, name: string, t: Topics) => option(`A2 2 Option ${n}`, name, "A2", [150, 80], "15,20|25|20", A22, t);

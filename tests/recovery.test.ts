@@ -55,6 +55,7 @@ beforeEach(async () => {
   f.call.mockReset();
   f.create.mockReset().mockResolvedValue({url:"https://example.invalid"});
   process.env.ANTHROPIC_API_KEY = "dummy";
+  process.env.AI_SECOND_CHECK = "off";
   await db.insert(user).values({id:f.id,name:"Teacher",email:f.id+"@example.invalid"});
 });
 

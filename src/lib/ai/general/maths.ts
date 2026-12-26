@@ -121,6 +121,7 @@ function tolerance(printed: string) {
   const scale = 10 ** Number(m[3] ?? 0);
   if (m[2]) return 0.5000001 * 10 ** -m[2].length * scale;
   const zeros = /[1-9](0+)$/.exec(m[1])?.[1].length ?? 0;
+  if (zeros === 1 && m[1].length > 3) return 0.5000001 * 10 * scale;
   return 0.5000001 * 10 ** (zeros > 1 ? zeros - 1 : 0) * scale;
 }
 

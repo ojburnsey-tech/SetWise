@@ -4,6 +4,7 @@ import type { Original } from "../quality";
 import { partDetails, type GeneratedQuestion, type Plan } from "../schemas";
 import { bandsFor, maxTariff, needsCheck, usesBands } from "./marking";
 import { holds } from "./maths";
+import { answerSections, printsAnswer } from "./printed";
 
 const LABELS = "abcdefghijklmn";
 const PAIRED_CODE = "ccea-software-systems-development";
@@ -13,10 +14,6 @@ const LATEX = /\\(?:frac|sqrt|times|left|right|text|begin|cdot|pi|theta|leq|geq)
 
 function normal(s: string) {
   return s.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
-}
-
-function numbers(text: string) {
-  return (text.replace(/[−–](?=\d)/g, "-").replace(/(?<=\d),(?=\d{3}\b)/g, "").match(/-?\d+(?:\.\d+)?/g) ?? []).map(Number);
 }
 
 function badTable(t: DataTable) {
@@ -117,6 +114,7 @@ export function generalQuestionIssues(req: PaperRequest, plan: Plan, index: numb
     return found.csharp !== found.java;
   };
   if (paired && lopsided(listings)) errors.add("Give each code listing in both C# and Java");
+  const sections = g.modelAnswer ? answerSections(g.modelAnswer, q.parts.map((p) => p.label)) : null;
   const seen = new Set(avoid.map(normal));
   for (const [i, p] of q.parts.entries()) {
     const { commandWord } = partDetails(q, p);
@@ -147,14 +145,15 @@ export function generalQuestionIssues(req: PaperRequest, plan: Plan, index: numb
     if (paired && lopsided(solutions)) fail("give the sample solution in both C# and Java");
     const checks = scheme.checks ?? [];
     if (needsCheck(commandWord) && !checks.length) fail("add a check for the answer");
-    const printed = numbers(scheme.guidance.join(" "));
-    for (const c of checks) {
+    const answers = checks.flatMap((c) => {
       if (!holds(c)) fail(`correct the working or the check ${c.left} = ${c.right}`);
-      else if (c.kind === "value" && /^[-−]?\d+(?:\.\d+)?$/.test(c.right.trim())) {
-        const value = Number(c.right.trim().replace("−", "-"));
-        if (value !== 0 && !printed.some((n) => Math.abs(n) === Math.abs(value))) fail("print the checked answer in the guidance");
-      }
-    }
+      else if (c.kind === "value" && /^[-−]?\d+(?:\.\d+)?$/.test(c.right.trim())) return [Number(c.right.trim().replace("−", "-"))];
+      return [];
+    }).filter((value) => value !== 0);
+    const guidance = scheme.guidance.join("\n");
+    for (const value of answers) if (!printsAnswer(guidance, value, part.text)) fail(`print the checked answer ${value} in the guidance`);
+    const final = answers.at(-1);
+    if (/^calculate$/i.test(commandWord) && final !== undefined && sections && !printsAnswer(sections[i], final, part.text)) fail(`reach the checked answer ${final} in the model answer`);
   }
   return [...errors];
 }

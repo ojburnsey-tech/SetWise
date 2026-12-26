@@ -10,7 +10,7 @@ export const HISTORY: Technique = {
   marking: [NO_STORY, "Credit exact names, dates and events when they support a point. Never require one judgement."],
   tips: [
     { units: "AS 1", marks: "20", scheme: "levels", note: "Judge usefulness in steps: what the source says for this enquiry, its strengths from its origin, purpose and tone, then its limits, with knowledge of the time throughout. Content alone stays in Level 1. Limits explained with context open Level 4." },
-    { units: "AS 1", marks: "30", scheme: "levels", note: "The answer tests the argument in the interpretation, not the historian. The top level uses the interpretation, other views and exact knowledge to support and challenge it, then judges how convincing it is." },
+    { units: "AS 1", marks: "30", scheme: "levels", note: "The answer tests the argument in the interpretation, not the historian. The top level tests both interpretations against exact knowledge, then judges which is more convincing." },
     { units: "AS 1", marks: "10", scheme: "levels", note: "Reward explained reasons or effects with exact detail. The top level links them. A list of facts stays in the lowest two levels." },
     { units: "AS 2", marks: "8", scheme: "levels", note: "Reward two or more explained points with exact detail. Description alone stays in Level 2." },
     { units: "AS 2", marks: "22", scheme: "levels", note: "The top level argues throughout, weighs the factor in the question against others, and reaches a judgement that follows. State in the guidance that an answer on the named factor alone cannot reach it." },
