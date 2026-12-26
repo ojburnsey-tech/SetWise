@@ -1,0 +1,585 @@
+{
+ "subject": "ccea-gcse-chemistry",
+ "unit": "Unit 1 Higher",
+ "kind": "class-test",
+ "marks": 40,
+ "minutes": 40,
+ "plan": {
+  "title": "Structures, trends and quantities: Unit 1 Higher class test",
+  "instructions": [
+   "Answer all the questions. You have 40 minutes.",
+   "You may use a calculator. Show your working in calculations.",
+   "Question 10(a) is also marked for the quality of your written communication."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "The Periodic Table",
+      "commandWord": "Give",
+      "focus": "Two differences between Mendeleev's table and the modern Periodic Table"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Bonding",
+      "commandWord": "Describe",
+      "focus": "The structure and bonding in a solid metal"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Bonding",
+      "commandWord": "Explain",
+      "focus": "Why a metal can be hammered into shape without breaking"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "The Periodic Table",
+      "commandWord": "Describe",
+      "focus": "Laboratory test for chlorine gas and its positive result"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "The Periodic Table",
+      "commandWord": "Write",
+      "focus": "Balanced symbol equation with state symbols for chlorine displacing iodine from potassium iodide solution"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "The Periodic Table",
+      "commandWord": "Explain",
+      "focus": "Why potassium is more reactive than sodium, using electronic configurations"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Quantitative chemistry",
+      "commandWord": "Calculate",
+      "focus": "Percentage yield from a given actual and theoretical mass in an industrial context"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Bonding",
+      "commandWord": "Describe",
+      "focus": "Electron transfer and ions formed when magnesium reacts with fluorine"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "The Periodic Table",
+      "commandWord": "Predict",
+      "focus": "Order of reactivity of three unlabelled halogens from a table of displacement results, justified from the data"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Bonding",
+      "commandWord": "Describe",
+      "focus": "Shared pairs and lone pairs in a carbon dioxide molecule, as for a dot and cross diagram"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Quantitative chemistry",
+      "commandWord": "Evaluate",
+      "focus": "A claimed formula of an iron oxide using masses of iron and oxygen"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Quantitative chemistry",
+      "commandWord": "Calculate",
+      "focus": "Maximum mass of aluminium chloride from given masses of both reactants, identifying the limiting one"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Quantitative chemistry",
+      "commandWord": "Plan",
+      "focus": "Safe practical method and working to find x in hydrated copper(II) sulfate"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Give two differences between Mendeleev's Periodic Table and the modern Periodic Table.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: Mendeleev ordered the elements mainly by atomic weight (relative atomic mass), the modern table orders them by atomic (proton) number; Mendeleev left gaps for undiscovered elements, the modern table has no such gaps among the known elements; Mendeleev's table had no noble gases (Group 0), the modern table does; Mendeleev's table had fewer elements; Mendeleev did not have a separate block of transition metals, the modern table does [2]",
+      "One mark for each difference. A statement about only one table is enough if the contrast with the other is clear.",
+      "Do not credit \"Mendeleev's table is older\" or \"the modern table is more accurate\" with no named difference."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Mendeleev put the elements in order of atomic mass but the modern table uses atomic number. Mendeleev's table had no noble gases but the modern table has them in Group 0."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the structure and bonding in a solid metal such as copper.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why copper can be hammered into a new shape without breaking.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Positive ions (cations) arranged in a regular lattice or in layers [1]",
+      "Delocalised electrons (a sea of electrons) that are free to move between the ions [1]",
+      "Attraction between the positive ions and the delocalised electrons holds the structure together [1]",
+      "A clearly labelled diagram showing these features earns the matching marks.",
+      "Do not credit \"molecules held by intermolecular forces\" or \"ionic bonds between metal atoms\"."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "The layers of ions (or atoms) can slide over each other [1]",
+      "The delocalised electrons move with them, so the attraction still holds the metal together (the bonding is not broken apart) [1]",
+      "Do not credit \"the bonds are weak\" or \"copper is soft\"."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) A metal has positive ions packed in regular layers. Electrons from the outer shells are delocalised and move freely between them. The attraction between the positive ions and the delocalised electrons holds the metal together.\n(b) The layers of ions can slide over each other when hit.\nThe delocalised electrons move too and still attract the ions, so the metal does not break."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe a laboratory test for chlorine gas and give the result of the test.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Chlorine gas is bubbled into potassium iodide solution and a reaction takes place. Write a balanced symbol equation for the reaction, including state symbols.",
+     "marks": 3,
+     "answerLines": 3
+    },
+    {
+     "label": "(c)",
+     "text": "Sodium has atomic number 11 and potassium has atomic number 19. Explain, using their electronic configurations, why potassium is more reactive than sodium.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Hold damp litmus paper (or damp universal indicator paper) in the gas [1]",
+      "The paper is bleached (turns white); blue litmus may turn red first [1]",
+      "Damp starch–iodide paper turning blue-black earns both marks in the same way.",
+      "Do not credit \"the litmus paper turns red\" with no mention of bleaching."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Correct formulae of all reactants and products: Cl₂ + KI → KCl + I₂ [1]",
+      "Correct balancing: Cl₂ + 2KI → 2KCl + I₂ [1]",
+      "Correct state symbols: Cl₂(g), KI(aq), KCl(aq), I₂(aq); I₂(s) is also accepted [1]",
+      "A correct ionic equation, Cl₂(g) + 2I⁻(aq) → 2Cl⁻(aq) + I₂(aq), earns all three marks.",
+      "Do not credit I or Cl written as single atoms in place of I₂ or Cl₂."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Sodium is 2,8,1 and potassium is 2,8,8,1 [1]",
+      "The outer electron of potassium is further from the nucleus, or is more shielded by inner shells [1]",
+      "So it is less strongly attracted to the nucleus and is lost more easily than sodium's outer electron [1]",
+      "The reverse argument for sodium earns the same marks.",
+      "Do not credit \"potassium has more electrons so it is more reactive\"."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Put damp blue litmus paper into the gas.\nIt turns red and is then bleached white.\n(b) Cl₂(g) + 2KI(aq) → 2KCl(aq) + I₂(aq)\n(c) Sodium is 2,8,1 and potassium is 2,8,8,1. The outer electron in potassium is further from the nucleus and more shielded, so it is attracted less strongly and is lost more easily."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A factory expects to make a maximum of 340 kg of ammonia in one batch. It actually collects 51 kg. Calculate the percentage yield.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Percentage yield = (51 ÷ 340) × 100 [1]",
+      "= 15% [1]",
+      "A correct answer with no working earns both marks.",
+      "Do not credit 667%, which comes from dividing the theoretical mass by the actual mass."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "51/340*100",
+       "right": "15",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) percentage yield = 51 ÷ 340 × 100 = 15%"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Magnesium (atomic number 12) reacts with fluorine (atomic number 9) to form magnesium fluoride. Describe, in terms of electrons, how the ions in magnesium fluoride are formed. Include the charge on each ion.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "A magnesium atom loses two electrons (from its outer shell) [1]",
+      "Two fluorine atoms each gain one of these electrons [1]",
+      "The magnesium ion has a 2+ charge, Mg²⁺ [1]",
+      "Each fluoride ion has a 1− charge, F⁻ [1]",
+      "A dot and cross diagram or electronic configurations showing these points earn the matching marks.",
+      "Do not credit \"magnesium and fluorine share electrons\"."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Each magnesium atom loses its two outer electrons. It gives one electron to each of two fluorine atoms. This makes one Mg²⁺ ion and two F⁻ ions."
+  },
+  {
+   "stem": "Three halogens are labelled X, Y and Z. A solution of each was added to solutions of the potassium salts of the other two. KX is the potassium salt of halogen X, and KY and KZ are named in the same way.",
+   "tables": [
+    {
+     "caption": "Results of adding halogen solutions to potassium salt solutions",
+     "columns": [
+      "Halogen added",
+      "KX solution",
+      "KY solution",
+      "KZ solution"
+     ],
+     "rows": [
+      [
+       "X",
+       "not tested",
+       "reaction",
+       "reaction"
+      ],
+      [
+       "Y",
+       "no reaction",
+       "not tested",
+       "no reaction"
+      ],
+      [
+       "Z",
+       "no reaction",
+       "reaction",
+       "not tested"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Use the results to predict the order of reactivity of the three halogens, most reactive first. Explain how the results show this.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "X, then Z, then Y (X is most reactive and Y is least reactive) [1]",
+      "X reacts with both of the other salts, Z reacts only with the salt of Y, and Y reacts with neither (a halogen displaces only a less reactive one) [1]",
+      "Do not credit the order X, Y, Z, taken from the order of the letters."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) X > Z > Y. X displaces both of the others, Z only displaces Y, and Y does not displace either of them."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the shared pairs and lone pairs of outer shell electrons in a molecule of carbon dioxide, CO₂. Include where the shared electrons come from.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "The carbon atom forms a double bond (shares two pairs, four electrons) with each of the two oxygen atoms [1]",
+      "In each double bond, two electrons come from carbon and two from the oxygen atom [1]",
+      "Each oxygen atom has two lone pairs (the pupil need not say that carbon has none, but do not credit lone pairs on carbon) [1]",
+      "A correct labelled dot and cross representation earns the matching marks.",
+      "Do not credit single bonds between carbon and oxygen."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Carbon is in the middle and has a double bond to each oxygen, so it shares two pairs with each. In each double bond carbon gives two electrons and oxygen gives two. Each oxygen also has two lone pairs and carbon has no lone pairs."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A student makes an oxide of iron that contains 8.4 g of iron and 3.6 g of oxygen. The student claims that its formula is FeO. Evaluate this claim, using a calculation. (Relative atomic masses: Fe = 56, O = 16)",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Moles of iron atoms = 8.4 ÷ 56 = 0.15 [1]",
+      "Moles of oxygen atoms = 3.6 ÷ 16 = 0.225 [1]",
+      "Simplest ratio Fe : O = 1 : 1.5 = 2 : 3, so the formula is Fe₂O₃ [1]",
+      "The claim is wrong because FeO needs a 1 : 1 ratio [1]",
+      "Another valid method, such as showing that 0.15 mol of iron would need only 2.4 g of oxygen to form FeO, earns the marks for the matching steps: moles of iron, the oxygen needed, the comparison with 3.6 g and the conclusion.",
+      "Do not credit a conclusion based on the masses alone, such as \"there is more iron than oxygen\"."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "8.4/56",
+       "right": "0.15",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "3.6/16",
+       "right": "0.225",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Moles of Fe = 8.4 ÷ 56 = 0.15\nMoles of O = 3.6 ÷ 16 = 0.225\nRatio Fe : O = 1 : 1.5 = 2 : 3, so the formula is Fe₂O₃.\nThe claim is wrong because FeO would need equal moles."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "16.2 g of aluminium is heated with 42.6 g of chlorine.\n2Al + 3Cl₂ → 2AlCl₃\nCalculate the maximum mass of aluminium chloride that can be formed. Show which reactant is limiting. (Relative atomic masses: Al = 27, Cl = 35.5)",
+     "marks": 4,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Moles of Al = 16.2 ÷ 27 = 0.6 and moles of Cl₂ = 42.6 ÷ 71 = 0.6 [1]",
+      "Chlorine is limiting, because 0.6 mol of Al would need 0.9 mol of Cl₂ [1]",
+      "Moles of AlCl₃ = 0.6 × 2 ÷ 3 = 0.4 [1]",
+      "Mass of AlCl₃ = 0.4 × 133.5 = 53.4 g [1]",
+      "Comparing moles divided by the balancing numbers (0.3 for Al, 0.2 for Cl₂) is an equally good way to show the limiting reactant.",
+      "Do not credit 80.1 g, which comes from treating aluminium as limiting."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "42.6/71*2/3*133.5",
+       "right": "53.4",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Moles Al = 16.2 ÷ 27 = 0.6\nMoles Cl₂ = 42.6 ÷ 71 = 0.6\n0.6 mol Al needs 0.9 mol Cl₂, so chlorine is limiting.\nMoles AlCl₃ = 0.6 × 2/3 = 0.4\nMass = 0.4 × 133.5 = 53.4 g"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Plan an experiment to find the value of x in hydrated copper(II) sulfate, CuSO₄·xH₂O. Include a safe and accurate method and show how the results would be used to calculate x. (Relative atomic masses: H = 1, O = 16, S = 32, Cu = 64)",
+     "marks": 6,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "1. Weigh an empty crucible or evaporating basin on a balance.",
+      "2. Add hydrated copper(II) sulfate and weigh again.",
+      "3. Heat gently with a Bunsen burner, with the container supported on a tripod and pipe clay triangle or gauze.",
+      "4. Safety: wear eye protection and heat gently to avoid spitting or breaking down the solid; do not touch hot apparatus.",
+      "5. Allow to cool and weigh again.",
+      "6. Repeat heating, cooling and weighing until the mass is constant.",
+      "7. Mass of water = mass lost; mass of anhydrous copper(II) sulfate = final mass − mass of empty container.",
+      "8. Moles of water = mass of water ÷ 18 and moles of CuSO₄ = mass of anhydrous solid ÷ 160.",
+      "9. x = moles of water ÷ moles of CuSO₄.",
+      "Do not credit heating once for a fixed time as proof that all the water has gone."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "At least 5 of the numbered points are correct, covering both the practical method and the working for x. Steps are in a clear order with linked sentences and correct terms; the quality of this writing decides 5 or 6."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "3 or 4 numbered points are correct, or more points that cover only the method or only the working. The order is mostly clear with some correct terms; the quality of writing decides 3 or 4."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "1 or 2 numbered points are correct. The account is brief or poorly ordered; the clarity of writing and use of terms decides 1 or 2."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Wear eye protection. Weigh an empty crucible, add some hydrated copper(II) sulfate and weigh it again. Put the crucible on a pipe clay triangle on a tripod and heat it gently so that the solid does not spit or break down. Let it cool and weigh it. Heat, cool and weigh again until the mass stays the same, which shows all the water has gone.\nThe mass lost is the mass of water. The final mass minus the crucible mass is the mass of CuSO₄. Divide the mass of water by 18 and the mass of CuSO₄ by 160 to get moles. x is the moles of water divided by the moles of CuSO₄."
+  }
+ ]
+}

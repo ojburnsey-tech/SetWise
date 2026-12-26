@@ -1,0 +1,728 @@
+{
+ "plan": {
+  "title": "Unit B1 Higher: Cells, Living Processes and Biodiversity",
+  "instructions": [
+   "Answer all the questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Quality of written communication will be assessed in Question 9(a)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Photosynthesis and plants",
+      "commandWord": "Write",
+      "focus": "Apply the balanced photosynthesis equation to find numbers of molecules used and formed for a given oxygen release."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Photosynthesis and plants",
+      "commandWord": "Explain",
+      "focus": "Explain two adaptations of the spongy mesophyll layer of a leaf for gas exchange."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Enzymes and digestion",
+      "commandWord": "Explain",
+      "focus": "Apply the lock and key model to explain why a protein-digesting enzyme does not act on fat."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "Describe",
+      "focus": "Describe a consistent rule for counting plants that lie across the edges of a quadrat."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "Calculate",
+      "focus": "Estimate a plant population in a field from quadrat counts, quadrat size and field dimensions."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "Calculate",
+      "focus": "Calculate the percentage of energy transferred between two consumers in a pond food chain."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Photosynthesis and plants",
+      "commandWord": "State",
+      "focus": "State hydrogencarbonate indicator colours for tubes holding only snails or only pondweed in bright light."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Photosynthesis and plants",
+      "commandWord": "Explain",
+      "focus": "Explain why indicator stays unchanged in a lit tube holding both pondweed and snails."
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Enzymes and digestion",
+      "commandWord": "Explain",
+      "focus": "Explain data showing a substance slows an enzyme greatly at low but barely at high substrate concentration."
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Photosynthesis and plants",
+      "commandWord": "Identify",
+      "focus": "Identify the limiting factor on the rising part of carbon dioxide concentration curves, with graph evidence."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Photosynthesis and plants",
+      "commandWord": "Explain",
+      "focus": "Explain what limits the plateau of the dim light curve, using the bright light curve."
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Enzymes and digestion",
+      "commandWord": "Calculate",
+      "focus": "Calculate amylase reaction rates at two temperatures from times using a supplied formula."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Enzymes and digestion",
+      "commandWord": "Explain",
+      "focus": "Explain, using particle movement, why starch remains after ten minutes in a very cold tube."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Enzymes and digestion",
+      "commandWord": "Suggest",
+      "focus": "Suggest two steps that keep each reaction at its stated temperature throughout the test."
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "Describe",
+      "focus": "Describe and explain how a spill of milk into a slow river could kill fish."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A leaf releases 30 molecules of oxygen by photosynthesis. Write down the number of carbon dioxide molecules it uses and the number of glucose molecules it forms.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain two ways in which the spongy mesophyll layer of a leaf is suited to the exchange of gases.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "30 molecules of carbon dioxide [1]",
+      "5 molecules of glucose [1]",
+      "Accept the answers in either order only if each is clearly linked to the correct substance. Working from 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ is not required.",
+      "Do not credit 6 carbon dioxide or 1 glucose, which are the numbers in the unscaled equation."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: there are large air spaces between the cells, so gases can diffuse quickly through the leaf; the cells give a large surface area exposed to the air spaces, so more carbon dioxide can be absorbed (or more gas exchanged) at once; the cell surfaces are moist, so gases dissolve before diffusing into or out of the cells; the cell walls are thin, so the diffusion distance is short [2]",
+      "Accept any other valid feature of the spongy mesophyll that is linked to its effect on gas exchange.",
+      "Each mark needs a feature and how it helps.",
+      "Do not credit many chloroplasts near the top of the leaf, which is about absorbing light in another layer."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Carbon dioxide molecules used = 30. Glucose molecules formed = 30 ÷ 6 = 5.\n(b) It has large air spaces, so gases can diffuse quickly between the cells.\nThe cells have a large surface area next to the air spaces, so more carbon dioxide can diffuse into them at once."
+  },
+  {
+   "stem": "A protease is an enzyme that breaks down protein.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain, using the lock and key model, why this protease does not break down fat.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The active site of the protease has a specific shape that is complementary to the protein (substrate) [1]",
+      "A fat molecule has a different shape, so it does not fit into the active site and no enzyme–substrate complex forms [1]",
+      "Accept the protease as the lock and its substrate as the key for the first point.",
+      "Do not credit the active site having the same shape as the substrate, or the enzyme being killed."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The active site of the protease has a specific shape that is complementary to a protein molecule.\nA fat molecule is a different shape, so it cannot fit into the active site and no enzyme–substrate complex forms."
+  },
+  {
+   "stem": "A pupil estimated the number of clover plants in a school playing field. The field is a rectangle 40 m long and 25 m wide. The pupil placed a square quadrat with sides of 0.5 m at random positions.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Some clover plants lay across the edges of the quadrat. Describe a rule the pupil could use so that these plants are counted in a consistent way and the estimate is not made too high or too low.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "The numbers of clover plants in eight quadrats were 3, 5, 2, 6, 4, 1, 5 and 6. Calculate an estimate of the number of clover plants in the whole field.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Count plants that cross two chosen edges, for example the top and left [1]",
+      "Do not count plants that cross the other two edges [1]",
+      "Accept using the same rule for every quadrat for the second mark. Accept, for both marks, another clear rule, such as counting a plant only if more than half of it is inside the quadrat and leaving out the rest.",
+      "Do not credit counting every plant that touches any edge, which makes the estimate too high, or counting none of them, which makes it too low."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Mean number per quadrat = 32 ÷ 8 = 4 [1]",
+      "Number per square metre = 4 ÷ 0.25 = 16, or number of quadrat areas in the field = 1000 ÷ 0.25 = 4000 [1]",
+      "Estimate = 16 × 1000 = 4 × 4000 = 16 000 plants [1]",
+      "Alternative route: total quadrat area = 8 × 0.25 = 2 m² and 32 ÷ 2 × 1000 = 16 000 earns full marks.",
+      "Carry forward an error in the mean or in an area.",
+      "Do not credit 8000, which comes from using 0.5 m² as the quadrat area."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(3+5+2+6+4+1+5+6)/8/(0.5*0.5)*(40*25)",
+       "right": "16000",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Count plants that cross the top and left edges, but not those that cross the bottom and right edges.\nUse this same rule for every quadrat.\n(b) Mean = (3 + 5 + 2 + 6 + 4 + 1 + 5 + 6) ÷ 8 = 4 plants\nQuadrat area = 0.5 × 0.5 = 0.25 m², so 4 ÷ 0.25 = 16 plants per m²\nField area = 40 × 25 = 1000 m²\nEstimate = 16 × 1000 = 16 000 clover plants"
+  },
+  {
+   "stem": "A food chain in a pond is: pondweed → water fleas → minnows → heron. In one year the water fleas contained 8400 kJ of energy and the minnows contained 924 kJ of energy.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the percentage of the energy in the water fleas that is transferred to the minnows.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "924 ÷ 8400 [1]",
+      "× 100 = 11% [1]",
+      "A correct answer with no working earns both marks.",
+      "Do not credit 89%, which is the percentage not transferred."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "924/8400*100",
+       "right": "11",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 924 ÷ 8400 × 100 = 11%"
+  },
+  {
+   "stem": "A pupil set up three sealed tubes of hydrogencarbonate indicator. The indicator was red at the start. Tube J held water snails, tube K held water snails and pondweed, and tube L held pondweed. All three tubes were left in bright light. The animals were returned to their pond afterwards.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State the colour of the indicator in tube J and in tube L after several hours.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(b)",
+     "text": "After several hours the indicator in tube K was still red. Explain why.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Tube J: yellow [1]",
+      "Tube L: purple [1]",
+      "Do not credit the two colours the wrong way round, or blue for tube L."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "The snails (and the pondweed) release carbon dioxide by respiration [1]",
+      "The pondweed takes in carbon dioxide for photosynthesis [1]",
+      "Carbon dioxide is taken in at the same rate as it is released, so the carbon dioxide concentration (and pH) of the indicator does not change [1]",
+      "Do not credit respiration stopping in the light, or nothing happening in the tube."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Tube J: yellow. Tube L: purple.\n(b) The snails and the pondweed give out carbon dioxide in respiration.\nThe pondweed takes in carbon dioxide for photosynthesis in the light.\nThese happen at the same rate, so the amount of carbon dioxide in the indicator stays the same and the colour does not change."
+  },
+  {
+   "stem": "A scientist measured the rate of an enzyme-controlled reaction with and without substance Y. Substance Y does not change the shape of the enzyme and does not stay attached to it.",
+   "tables": [
+    {
+     "caption": "Rate of reaction with and without substance Y",
+     "columns": [
+      "Substrate concentration",
+      "Rate without Y (arbitrary units)",
+      "Rate with Y (arbitrary units)"
+     ],
+     "rows": [
+      [
+       "low",
+       "40",
+       "12"
+      ],
+      [
+       "very high",
+       "80",
+       "78"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain how substance Y causes the results in the table.",
+     "marks": 4,
+     "answerLines": 9
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Y molecules have a shape similar to the substrate, so they can fit into the active site of the enzyme [1]",
+      "While Y is in an active site the substrate cannot bind, so fewer enzyme–substrate complexes form each second [1]",
+      "This makes the rate much lower at the low substrate concentration (from 40 to 12) [1]",
+      "At the high substrate concentration substrate molecules far outnumber Y molecules, so a substrate molecule is much more likely than Y to enter an active site, and the rate is almost unchanged [1]",
+      "Accept Y is an inhibitor that competes with the substrate for the active site as the second idea when linked to the substrate being blocked; accept Y has a shape complementary to the active site for the first point.",
+      "Do not credit Y denaturing the enzyme or changing the shape of the active site."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Y has a similar shape to the substrate, so it can fit into the enzyme's active site.\nWhile Y is there the substrate cannot bind, so fewer enzyme–substrate complexes form.\nAt low substrate concentration this lowers the rate a lot, from 40 to 12.\nAt high substrate concentration there are many more substrate molecules than Y molecules, so substrate usually reaches the active sites first and the rate is nearly the same, 78 compared with 80."
+  },
+  {
+   "stem": "The graph shows how carbon dioxide concentration affects the rate of photosynthesis of a plant in dim light and in bright light. The temperature was kept constant.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Identify the factor limiting the rate between 0% and 0.02% carbon dioxide, and give your evidence from the graph.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain what limits the rate in dim light at 0.10% carbon dioxide. Use the curve for bright light as evidence.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Carbon dioxide concentration [1]",
+      "As the carbon dioxide concentration increases, the rate (volume of oxygen released) increases, for example from 0 to 10 mm³ per hour [1]",
+      "Accept that the two curves are the same in this range, so the extra light makes no difference, as the evidence.",
+      "Do not credit light intensity as the factor."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Light intensity is the limiting factor [1]",
+      "At 0.10% the bright light curve gives a higher rate than the dim light curve (35 compared with 22 mm³ per hour) [1]",
+      "Increasing the carbon dioxide concentration in dim light no longer increases the rate (the curve is level), so carbon dioxide is not limiting; there is not enough light energy [1]",
+      "Accept readings within ±1 mm³ per hour.",
+      "Do not credit carbon dioxide as the factor limiting the dim light curve at this concentration."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Carbon dioxide concentration. As it increases from 0% to 0.02%, the volume of oxygen released rises from 0 to 10 mm³ per hour.\n(b) Light intensity limits the rate. At 0.10% the rate in bright light is 35 mm³ per hour but in dim light it is only 22 mm³ per hour.\nThe dim light curve is level, so more carbon dioxide does not help; there is not enough light energy.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Effect of carbon dioxide concentration on photosynthesis",
+      "x": {
+       "label": "Carbon dioxide concentration (%)",
+       "min": 0,
+       "max": 0.12,
+       "step": 0.02
+      },
+      "y": {
+       "label": "Volume of oxygen released (mm³ per hour)",
+       "min": 0,
+       "max": 40,
+       "step": 5
+      },
+      "series": [
+       {
+        "name": "dim light",
+        "join": "plotted curve",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 0.02,
+          "y": 10
+         },
+         {
+          "x": 0.04,
+          "y": 18
+         },
+         {
+          "x": 0.06,
+          "y": 22
+         },
+         {
+          "x": 0.08,
+          "y": 22
+         },
+         {
+          "x": 0.1,
+          "y": 22
+         },
+         {
+          "x": 0.12,
+          "y": 22
+         }
+        ]
+       },
+       {
+        "name": "bright light",
+        "join": "plotted curve",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 0.02,
+          "y": 10
+         },
+         {
+          "x": 0.04,
+          "y": 20
+         },
+         {
+          "x": 0.06,
+          "y": 28
+         },
+         {
+          "x": 0.08,
+          "y": 33
+         },
+         {
+          "x": 0.1,
+          "y": 35
+         },
+         {
+          "x": 0.12,
+          "y": 35
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "A pupil investigated how temperature affects the breakdown of starch by amylase. At each temperature, a drop of the mixture was tested with iodine solution every 20 seconds until no starch was detected. The pupil stopped after 600 seconds.",
+   "tables": [
+    {
+     "caption": "Time taken until no starch was detected",
+     "columns": [
+      "Temperature (°C)",
+      "Time (s)"
+     ],
+     "rows": [
+      [
+       "5",
+       "more than 600"
+      ],
+      [
+       "25",
+       "200"
+      ],
+      [
+       "35",
+       "80"
+      ],
+      [
+       "45",
+       "100"
+      ],
+      [
+       "55",
+       "more than 600"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the rate of reaction at 25 °C and at 35 °C, using rate = 1000 ÷ time in seconds.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why starch was still detected after 600 seconds at 5 °C.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Suggest two steps the pupil could take so that each reaction happens at the stated temperature from start to finish.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "25 °C: 1000 ÷ 200 = 5 [1]",
+      "35 °C: 1000 ÷ 80 = 12.5 [1]",
+      "Units are not required.",
+      "Do not credit 0.005 or 0.0125, which come from 1 ÷ time without using 1000, or 0.2 and 0.08, which come from time ÷ 1000."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "1000/200",
+       "right": "5",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "1000/80",
+       "right": "12.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "At low temperature the enzyme and starch molecules have little kinetic energy, so they move slowly [1]",
+      "There are fewer successful collisions between starch and the active sites, so fewer enzyme–substrate complexes form each second [1]",
+      "The reaction is so slow that not all the starch has been broken down in 600 seconds [1]",
+      "Do not credit the amylase being denatured or killed by the cold."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Warm (or cool) the starch and the amylase separately to the test temperature before mixing them [1]",
+      "Keep the reaction tube in a water bath at that temperature for the whole test [1]",
+      "Accept an electrically controlled water bath, or checking the water with a thermometer and adjusting it to keep it at the test temperature. Accept any other valid step that controls the temperature of the reaction mixture.",
+      "Do not credit just measuring the room temperature, or heating the tube directly over a flame."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) 25 °C: 1000 ÷ 200 = 5\n35 °C: 1000 ÷ 80 = 12.5\n(b) At 5 °C the molecules have little kinetic energy and move slowly.\nThere are fewer collisions between starch and active sites, so fewer enzyme–substrate complexes form.\nThe reaction is so slow that some starch is still left after 600 seconds.\n(c) Bring the starch and amylase to the test temperature separately before mixing them.\nKeep the tube in a water bath at that temperature until the test ends."
+  },
+  {
+   "stem": "A tanker overturned and a large volume of milk ran into a small, slow-flowing river. Several days later many fish in the river were dead.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe and explain how the spill of milk could have led to the death of the fish.",
+     "marks": 6,
+     "answerLines": 13
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "1. Milk is a source of food for bacteria and other decomposers in the river.",
+      "2. The bacteria digest (decompose) the milk by releasing enzymes and absorbing the soluble products.",
+      "3. With so much food, the bacteria reproduce quickly and their number rises greatly.",
+      "4. The bacteria respire aerobically.",
+      "5. This uses up dissolved oxygen in the water.",
+      "6. The river is slow, so there is little mixing with air and oxygen is replaced more slowly than it is used.",
+      "7. The cloudy milk reduces light reaching water plants, so they photosynthesise less and release less oxygen.",
+      "8. Fish cannot get enough oxygen for respiration and die.",
+      "9. Dead organisms are decomposed too, so the oxygen level falls further.",
+      "The question has two halves, describing what happens and explaining why; a response that only lists events without any scientific reason cannot reach Level 3.",
+      "Accept any other valid linked step. No mention of fertiliser or algae is needed. An answer that explains the deaths by fertiliser, nitrates or the growth of algae, and does not say that the milk is food for bacteria, cannot go above Level 1.",
+      "Do not credit milk being poisonous to the fish, or bacteria eating the fish alive, as the cause of death."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Five or more correct points, both describing the events and explaining them. The answer follows a clear order with linked sentences and correct scientific terms, which decide the mark within the level."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Three or four correct points, with some events described and explained. Some order and linking and some correct terms; these decide the mark within the level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two correct points. Ideas are loosely connected with few correct terms; order, linking and terms decide the mark within the level."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Milk is food for bacteria, which decompose it using enzymes. Because there is so much food, the bacteria reproduce rapidly. These bacteria respire aerobically, so they use up the dissolved oxygen in the water. The river flows slowly, so oxygen from the air does not replace it quickly enough. The cloudy milk also blocks light, so water plants photosynthesise less and release less oxygen. The fish can no longer get enough oxygen for respiration, so they die. Bacteria then decompose the dead fish, which lowers the oxygen level even more."
+  }
+ ]
+}

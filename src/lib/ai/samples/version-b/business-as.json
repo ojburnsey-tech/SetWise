@@ -1,0 +1,285 @@
+{
+ "plan": {
+  "title": "Tullinor: markets, quality and stakeholders",
+  "instructions": [
+   "Answer all questions. You have 45 minutes and there are 40 marks.",
+   "Use the case study in your answers and show your working for the calculation.",
+   "Quality of written communication is assessed in Question 2 part (b)."
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Markets and market forces",
+      "commandWord": "Calculate",
+      "focus": "Market share of fitted boat covers from the sales table, to one decimal place",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Quality management",
+      "commandWord": "Explain",
+      "focus": "Meaning of quality assurance, using the written stitching method and self-checks on window panels",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Stakeholder groups",
+      "commandWord": "Analyse",
+      "focus": "Two ways the interests of residents near the workshop could affect operations, using parking, evening work and local recruitment",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 10,
+      "topic": "Markets and market forces",
+      "commandWord": "Analyse",
+      "focus": "Three factors affecting the supply of fitted boat covers: canvas cost, skilled machinists, cutting technology, new producers",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(b)",
+      "marks": 18,
+      "topic": "Quality management",
+      "commandWord": "Evaluate",
+      "focus": "Proposal to seek ISO 9000 certification instead of relying mainly on final inspection, weighing the boat builder contract against audit and record-keeping costs",
+      "evidenceFor": "only buys from suppliers with ISO 9000 certification",
+      "evidenceAgainst": "fees for regular outside audits"
+     }
+    ]
+   }
+  ],
+  "caseStudies": [
+   {
+    "title": "Tullinor",
+    "body": [
+     "Tullinor is a private limited company in County Down that makes fitted covers for leisure boats. Each cover is measured on the boat, cut from waterproof canvas and sewn in a small workshop. Ciaran Mallon, the managing director, has built the business around this niche market. Last year it employed nine machinists and two fitters.",
+     "The price of canvas from Tullinor's main supplier has risen twice. Experienced industrial machinists are hard to recruit, and a new worker needs several months of training. Ciaran could buy a computer-controlled cutting table, which would cut panels faster with less waste. Two upholstery firms have also started to sew boat covers.",
+     "Most finished covers are inspected on a bench by Orlaith Keenan, the workshop supervisor, before fitting. In the window panel section, machinists also follow a written stitching method and check each seam before passing the work on. Window panels are rarely returned. Elsewhere, loose straps and poorly placed fasteners are often found late, so covers are sewn again and customers wait longer.",
+     "A boat builder has invited Tullinor to supply covers for its new craft. The order would provide regular work during the quiet winter months. However, the builder only buys from suppliers with ISO 9000 certification. Tullinor would have to document its procedures, keep records at each stage and pay fees for regular outside audits. Orlaith is already fully occupied in spring. Some machinists fear that form filling will slow them down, while others want clearer instructions.",
+     "The workshop stands beside a row of houses. Residents have complained that delivery vans block parking spaces and that machines can be heard during evening shifts in spring. Several residents also work for the company, and a local youth group has asked whether it will offer training places. Ciaran must decide whether to seek certification or keep relying mainly on final inspection."
+    ],
+    "tables": [
+     {
+      "caption": "Fitted boat covers sold in Tullinor's sales area last year",
+      "columns": [
+       "Seller",
+       "Covers sold (number)"
+      ],
+      "rows": [
+       [
+        "Tullinor",
+        "174"
+       ],
+       [
+        "All sellers, including Tullinor",
+        "1130"
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate Tullinor's market share, as a percentage of all fitted boat covers sold in its sales area last year. Show your working and give your answer to one decimal place.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain the term quality assurance, using the work of Tullinor's machinists on window panels as your example.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Analyse two ways in which the interests of residents beside Tullinor's workshop, as a local community stakeholder group, could affect its operations.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "calculation": {
+      "formula": "percentage",
+      "cells": [
+       {
+        "table": 0,
+        "row": 0,
+        "column": 1
+       },
+       {
+        "table": 0,
+        "row": 1,
+        "column": 1
+       }
+      ],
+      "decimals": 1,
+      "answer": 15.4,
+      "unit": "%"
+     },
+     "guidance": [
+      "Divide the number of covers sold by Tullinor by the number sold by all sellers, then express this as a percentage [1]",
+      "15.4% [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "calculation": null,
+     "guidance": [
+      "Explains that quality assurance builds checks and agreed methods into the process so that faults are prevented, rather than only found at the end [2]",
+      "Applies this to machinists following the written stitching method and checking each seam before the work is passed on [2]",
+      "Accept wording about doing the job correctly the first time or about each worker being responsible for checking their stage.",
+      "Do not credit final bench inspection of a finished cover as an example of quality assurance."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "calculation": null,
+     "guidance": [
+      "Parking: residents want access to spaces, so Tullinor may have to change delivery times or unloading arrangements, which could interrupt the arrival of canvas or slow the dispatch of covers.",
+      "Noise: residents want quiet, so late shifts may have to be shortened or machines moved, reducing output in spring and lengthening waiting times.",
+      "Jobs and training: residents and the youth group may want local opportunities, so offering places could widen the supply of future machinists but would take experienced staff time to supervise.",
+      "Reputation and goodwill: ignoring complaints could lead to formal objections and make local recruitment harder.",
+      "Credit any other valid way linked to the interests of these residents. Credit two ways only.",
+      "Do not credit a statement that residents would be unhappy unless it is linked to an effect on Tullinor."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Two ways are each developed from a resident interest, through a named case fact, to a clear effect on Tullinor's operations. One way alone cannot reach this level."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Two ways are identified with limited development, or one way is fully developed and linked to Tullinor."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two simple points about residents or communities, with little link to Tullinor or its operations."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Tullinor's market share was 15.4%.\n\n(b) Quality assurance is a system of agreed methods and checks built into each stage of production, so that faults are prevented instead of being found only when the product is finished. In Tullinor's window panel section, machinists follow a written stitching method and check each seam before passing the work on, so a weak seam is put right before the cover is completed.\n\n(c) First, residents want to park near their homes, and Tullinor's delivery vans block spaces. To answer this complaint Ciaran may have to limit deliveries to certain times. Canvas could then arrive later than the machinists need it, leaving them waiting and delaying covers.\n\nSecond, residents want quiet in the evenings but can hear machines during evening shifts in spring. If Tullinor shortens these shifts, fewer covers can be sewn in a busy period, so boat owners wait longer or Ciaran must move more of the work into the daytime, when space and machines may already be in use."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Analyse three factors that could affect the supply of fitted boat covers in the market in which Tullinor competes.",
+     "marks": 10,
+     "answerLines": 20
+    },
+    {
+     "label": "(b)",
+     "text": "Evaluate Tullinor's proposal to seek ISO 9000 certification instead of relying mainly on final inspection to manage quality.",
+     "marks": 18,
+     "answerLines": 36
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 10,
+     "calculation": null,
+     "guidance": [
+      "Cost of canvas: higher input prices raise the cost of each cover, so firms may be willing to supply fewer at each price, shifting supply to the left.",
+      "Skilled labour: a shortage of experienced machinists and long training limit how quickly output can rise.",
+      "Technology: a computer-controlled cutting table could cut faster with less waste, lowering unit cost and shifting supply to the right.",
+      "Number of producers: upholstery firms starting to sew boat covers increase market supply.",
+      "Credit any other valid supply factor applied to this market. Credit three factors only.",
+      "Do not credit a factor that only changes demand, such as boat owners' incomes or tastes, as a factor affecting supply."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "8–10",
+       "descriptor": "Three supply factors are each developed through cause and effect and applied to fitted boat covers, showing how supply changes."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–7",
+       "descriptor": "Three factors with uneven development, or two well-developed and applied factors. Two excellent factors stay in this level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Simple points or one developed factor, with little use of the case or confusion between supply and demand."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 18,
+     "calculation": null,
+     "guidance": [
+      "For: the invited boat builder only buys from suppliers with ISO 9000 certification, so certification is needed for an order that would give regular winter work.",
+      "For: documented procedures could extend the preventive approach used on window panels to straps and fasteners, reducing repeat sewing and waiting time.",
+      "For: clearer written instructions would help some machinists and new recruits.",
+      "Against: fees for regular outside audits add a continuing cost, whether or not the order stays large.",
+      "Against: record keeping takes time from sewing, Orlaith is already fully occupied in spring and some machinists may resist.",
+      "Against: certification shows that documented procedures are followed; it does not by itself guarantee a fault-free cover.",
+      "Possible judgements include seeking certification after preparing procedures in a quieter period, first confirming the size and length of the builder's order, or improving in-process checks without certification.",
+      "Accept reference to the particular standard within the ISO 9000 family against which certification is awarded.",
+      "Do not credit a claim that ISO 9000 certification guarantees that every cover will be free of faults."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "14–18",
+       "descriptor": "Accurate knowledge and well-chosen case evidence support developed arguments on both sides. A justified judgement weighs the order and fewer faults against cost and time. Writing is clear, well organised and uses terms precisely."
+      },
+      {
+       "level": "Level 3",
+       "marks": "10–13",
+       "descriptor": "Both sides are developed and applied, with a judgement that has some support but weighs the evidence unevenly. Writing is clear and mostly well organised."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–9",
+       "descriptor": "Some relevant analysis and application. A one-sided answer can reach no higher than this level. Judgement is missing or only asserted. Writing conveys meaning with lapses in organisation."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "Basic points about quality with little application or analysis. Writing is unclear or poorly organised."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The first factor is the price of canvas, which has risen twice. Canvas is a main input, so each cover now costs more to make. At the same selling price the profit on a cover is smaller, so firms may be less willing to make as many. This would shift the supply curve to the left.\n\nThe second factor is the availability of skilled machinists. Experienced workers are hard to recruit and new ones need several months of training. Even if more boat owners wanted covers in spring, Tullinor could not quickly raise output, because new staff would sew slowly and take up experienced workers' time. This restricts supply in the short term.\n\nThe third factor is new producers. Two upholstery firms have started to sew boat covers. They add their output to the market, so more covers are offered at each price and the market supply curve shifts to the right. Tullinor may then find it harder to keep its prices high, especially when its canvas costs are rising.\n\n(b) ISO 9000 is a family of external standards for quality management systems, and certification is awarded against one standard within that family. To be certified, Tullinor would document its procedures, keep records and be audited.\n\nThe strongest reason in favour is that the boat builder only buys from suppliers with ISO 9000 certification. Without the certificate Tullinor cannot win this order, which would give machinists regular work in the quiet winter months. Writing down procedures could also help elsewhere. Window panels, where a written method and self-checks are used, are rarely returned. A similar method for straps and fasteners could catch mistakes before a cover is finished, so less sewing would be repeated and customers would wait less.\n\nOn the other side, Tullinor would have to pay fees for regular outside audits. These continue even if the builder orders less than expected. Filling in records takes time from sewing, and Orlaith is already fully occupied in spring, when delays would upset existing boat owners. Some machinists fear the paperwork, so records might be completed carelessly. A certificate also shows that procedures are followed, but poor procedures would still produce poor covers.\n\nOverall, I think Tullinor should seek certification, but prepare for it during the quieter winter and ask the builder how much it expects to order over several years. The order and the fewer late faults together are likely to be worth more than the audit fees. Inspection should continue alongside the new system. If the builder would promise only a small or single order, I would instead extend the window panel method to other sections without paying for certification."
+  }
+ ]
+}

@@ -2,26 +2,70 @@ import type { PaperKind } from "@/lib/papers/types";
 import type { GeneratedQuestion, Plan } from "../schemas";
 import biologyAs from "./biology-as.json";
 import biologyGcse from "./biology-gcse.json";
+import businessA2 from "./business-a2.json";
+import businessA22 from "./business-a22.json";
+import businessAs from "./business-as.json";
+import businessAs2 from "./business-as2.json";
 import businessGcse from "./business-gcse.json";
 import businessGcseQuiz from "./business-gcse-quiz.json";
 import chemistryA2 from "./chemistry-a2.json";
 import chemistryGcse from "./chemistry-gcse.json";
+import chemistryGcseUnit1 from "./chemistry-gcse-unit1.json";
 import digitalGcse from "./digital-gcse.json";
 import digitalGcseMock from "./digital-gcse-mock.json";
+import doubleAwardBiology from "./double-award-biology.json";
+import doubleAwardChemistry from "./double-award-chemistry.json";
+import doubleAwardPhysics from "./double-award-physics.json";
+import dramaGcse from "./drama-gcse.json";
 import economicsA2 from "./economics-a2.json";
 import economicsAs from "./economics-as.json";
+import englishLanguageGcse from "./english-language-gcse.json";
 import frenchGcse from "./french-gcse.json";
 import geographyAs from "./geography-as.json";
 import geographyGcse from "./geography-gcse.json";
+import geographyGcseUnit2 from "./geography-gcse-unit2.json";
+import healthAs from "./health-as.json";
 import historyAs from "./history-as.json";
 import historyGcse from "./history-gcse.json";
+import lifeAndWorkGcse from "./life-and-work-gcse.json";
 import literatureGcse from "./literature-gcse.json";
 import mathsAs from "./maths-as.json";
 import mathsGcse from "./maths-gcse.json";
+import mathsGcseM2 from "./maths-gcse-m2.json";
+import mathsGcseM3 from "./maths-gcse-m3.json";
+import physicalEducationGcse from "./physical-education-gcse.json";
 import physicsAs from "./physics-as.json";
 import physicsGcse from "./physics-gcse.json";
+import physicsGcseUnit2 from "./physics-gcse-unit2.json";
+import politicsAs from "./politics-as.json";
+import religiousStudiesGcse from "./religious-studies-gcse.json";
+import spanishGcse from "./spanish-gcse.json";
 import ssdA2 from "./ssd-a2.json";
 import ssdAs from "./ssd-as.json";
+import biologyGcseB from "./version-b/biology-gcse.json";
+import businessA2B from "./version-b/business-a2.json";
+import businessA22B from "./version-b/business-a22.json";
+import businessAsB from "./version-b/business-as.json";
+import businessAs2B from "./version-b/business-as2.json";
+import businessGcseB from "./version-b/business-gcse.json";
+import chemistryGcseB from "./version-b/chemistry-gcse.json";
+import digitalGcseB from "./version-b/digital-gcse.json";
+import doubleAwardBiologyB from "./version-b/double-award-biology.json";
+import doubleAwardChemistryB from "./version-b/double-award-chemistry.json";
+import doubleAwardPhysicsB from "./version-b/double-award-physics.json";
+import geographyGcseB from "./version-b/geography-gcse.json";
+import historyGcseB from "./version-b/history-gcse.json";
+import mathsGcseM3B from "./version-b/maths-gcse-m3.json";
+import mathsGcseB from "./version-b/maths-gcse.json";
+import physicsGcseB from "./version-b/physics-gcse.json";
+import businessA2BRemade from "./version-b-remade/business-a2.json";
+import businessA2Remade from "./remade/business-a2.json";
+import businessA22BRemade from "./version-b-remade/business-a22.json";
+import businessA22Remade from "./remade/business-a22.json";
+import businessAsBRemade from "./version-b-remade/business-as.json";
+import businessAsRemade from "./remade/business-as.json";
+import businessAs2BRemade from "./version-b-remade/business-as2.json";
+import businessAs2Remade from "./remade/business-as2.json";
 
 export type Sample = {
   subject: string;
@@ -31,29 +75,51 @@ export type Sample = {
   minutes: number;
   plan: Plan;
   questions: GeneratedQuestion[];
+  versionB?: { plan: Plan; questions: GeneratedQuestion[]; remade?: GeneratedQuestion[] };
+  remade?: GeneratedQuestion[];
 };
 
 export const SAMPLES = [
   biologyAs,
-  biologyGcse,
-  businessGcse,
+  { ...biologyGcse, versionB: biologyGcseB },
+  { ...businessA2, versionB: { ...businessA2B, remade: businessA2BRemade }, remade: businessA2Remade },
+  { ...businessA22, versionB: { ...businessA22B, remade: businessA22BRemade }, remade: businessA22Remade },
+  { ...businessAs, versionB: { ...businessAsB, remade: businessAsBRemade }, remade: businessAsRemade },
+  { ...businessAs2, versionB: { ...businessAs2B, remade: businessAs2BRemade }, remade: businessAs2Remade },
+  { ...businessGcse, versionB: businessGcseB },
   businessGcseQuiz,
   chemistryA2,
-  chemistryGcse,
-  digitalGcse,
+  { ...chemistryGcse, versionB: chemistryGcseB },
+  chemistryGcseUnit1,
+  { ...digitalGcse, versionB: digitalGcseB },
   digitalGcseMock,
+  { ...doubleAwardBiology, versionB: doubleAwardBiologyB },
+  { ...doubleAwardChemistry, versionB: doubleAwardChemistryB },
+  { ...doubleAwardPhysics, versionB: doubleAwardPhysicsB },
+  dramaGcse,
   economicsA2,
   economicsAs,
+  englishLanguageGcse,
   frenchGcse,
   geographyAs,
-  geographyGcse,
+  { ...geographyGcse, versionB: geographyGcseB },
+  geographyGcseUnit2,
+  healthAs,
   historyAs,
-  historyGcse,
+  { ...historyGcse, versionB: historyGcseB },
+  lifeAndWorkGcse,
   literatureGcse,
   mathsAs,
-  mathsGcse,
+  { ...mathsGcse, versionB: mathsGcseB },
+  mathsGcseM2,
+  { ...mathsGcseM3, versionB: mathsGcseM3B },
+  physicalEducationGcse,
   physicsAs,
-  physicsGcse,
+  { ...physicsGcse, versionB: physicsGcseB },
+  physicsGcseUnit2,
+  politicsAs,
+  religiousStudiesGcse,
+  spanishGcse,
   ssdA2,
   ssdAs,
 ] as unknown as Sample[];

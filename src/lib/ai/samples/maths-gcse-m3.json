@@ -1,0 +1,891 @@
+{
+ "subject": "ccea-gcse-mathematics",
+ "unit": "M3 Higher",
+ "kind": "class-test",
+ "marks": 40,
+ "minutes": 45,
+ "plan": {
+  "title": "M3 Higher class test: graphs, angles, trigonometry and data",
+  "instructions": [
+   "Answer all the questions.",
+   "You may use a calculator.",
+   "Show your working, so that method marks can be awarded."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Pythagoras and polygons",
+      "commandWord": "Work",
+      "focus": "Back bearing from a given three-figure bearing."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Pythagoras and polygons",
+      "commandWord": "Find",
+      "focus": "Number of sides of a regular polygon from its interior angle."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Graphs and sequences",
+      "commandWord": "Complete",
+      "focus": "Missing values in a table for a quadratic function, including a negative x."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Graphs and sequences",
+      "commandWord": "Find",
+      "focus": "Gradient of a straight line through two points in a saving context."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Trigonometry",
+      "commandWord": "Calculate",
+      "focus": "A side of a right-angled triangle for a ramp, using a given angle."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Trigonometry",
+      "commandWord": "Calculate",
+      "focus": "Angle of elevation from horizontal distance and heights."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Quartiles, cumulative frequency and box plots",
+      "commandWord": "Draw",
+      "focus": "Cumulative frequency graph of journey times from a cumulative frequency table."
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Quartiles, cumulative frequency and box plots",
+      "commandWord": "Estimate",
+      "focus": "Median journey time from the graph."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Quartiles, cumulative frequency and box plots",
+      "commandWord": "Estimate",
+      "focus": "Interquartile range from the graph."
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Quartiles, cumulative frequency and box plots",
+      "commandWord": "Estimate",
+      "focus": "Percentage of journeys longer than a given time, using the graph."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Quartiles, cumulative frequency and box plots",
+      "commandWord": "Compare",
+      "focus": "Two distributions of race times using median and quartiles from a table."
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Graphs and sequences",
+      "commandWord": "Find",
+      "focus": "nth term of a quadratic sequence."
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Trigonometry",
+      "commandWord": "Calculate",
+      "focus": "Bearing of one point from another using east and north distances."
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Graphs and sequences",
+      "commandWord": "Find",
+      "focus": "Where a line parallel to a given line and through a point crosses the x-axis."
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Pythagoras and polygons",
+      "commandWord": "Find",
+      "focus": "Angle at a point where a square and two regular polygons meet, giving number of sides."
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Trigonometry",
+      "commandWord": "Calculate",
+      "focus": "Distance between two boats seen at angles of depression from a cliff."
+     }
+    ]
+   },
+   {
+    "number": 11,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Pythagoras and polygons",
+      "commandWord": "Show",
+      "focus": "Two-step Pythagoras problem deciding whether a rod fits, with area or cost context."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The bearing of a lighthouse from a ferry is 068°. Work out the bearing of the ferry from the lighthouse.",
+     "marks": 1,
+     "answerLines": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Each interior angle of a regular polygon is 156°. Find the number of sides of the polygon.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "A1 248° [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "68+180",
+       "right": "248",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "M1 finds the exterior angle, 180° − 156° = 24°, or forms 180(n − 2) = 156n [1]",
+      "A1 360 ÷ 24 = 15 sides [1]",
+      "Do not credit 180 ÷ 24 = 7.5."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "360/(180-156)",
+       "right": "15",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Bearing = 068° + 180° = 248°\n(b) Exterior angle = 180° − 156° = 24°. Number of sides = 360 ÷ 24 = 15"
+  },
+  {
+   "stem": null,
+   "tables": [
+    {
+     "caption": "Values of y = 2x² − 3x − 1",
+     "columns": [
+      "x",
+      "−2",
+      "−1",
+      "0",
+      "1",
+      "2",
+      "3"
+     ],
+     "rows": [
+      [
+       "y",
+       "",
+       "4",
+       "−1",
+       "−2",
+       "",
+       "8"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Complete the table of values for y = 2x² − 3x − 1 by finding the two missing values of y.",
+     "marks": 2,
+     "answerLines": 5
+    },
+    {
+     "label": "(b)",
+     "text": "Niamh saves the same amount each week. A straight line shows the total, y pounds, in her account after x weeks. The line passes through (3, 74) and (11, 186). Find the gradient of the line.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "A1 when x = −2, y = 13 [1]",
+      "A1 when x = 2, y = 1 [1]",
+      "Do not credit y = −3 at x = −2, which comes from taking (−2)² as −4."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "2*(-2)^2-3*(-2)-1",
+       "right": "13",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "2*2^2-3*2-1",
+       "right": "1",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "M1 divides the change in y by the change in x, (186 − 74) ÷ (11 − 3) [1]",
+      "A1 14 [1]",
+      "Do not credit 8 ÷ 112, which divides the change in x by the change in y."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(186-74)/(11-3)",
+       "right": "14",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) x = −2: y = 2 × 4 + 6 − 1 = 13. x = 2: y = 8 − 6 − 1 = 1\n(b) Gradient = (186 − 74) ÷ (11 − 3) = 112 ÷ 8 = 14"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A straight ramp is 4.8 m long and makes an angle of 7° with the horizontal ground. Calculate the vertical height of the top of the ramp above the ground. Give your answer in metres, to 2 decimal places.",
+     "marks": 2,
+     "answerLines": 5
+    },
+    {
+     "label": "(b)",
+     "text": "Ciaran's eyes are 1.6 m above level ground. Ciaran stands 24 m horizontally from a vertical climbing wall that is 12.8 m high. Calculate the angle of elevation of the top of the wall from Ciaran's eyes. Give your answer to 1 decimal place.",
+     "marks": 2,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "M1 uses sin 7° = height ÷ 4.8, or height = 4.8 × sin 7° [1]",
+      "A1 0.58 m [1]",
+      "Do not credit 4.8 × cos 7° = 4.76 m, which is the horizontal distance."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "4.8*sind(7)",
+       "right": "0.58",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "M1 uses tan θ = (12.8 − 1.6) ÷ 24, or an equivalent complete method [1]",
+      "A1 25.0° (accept 25°) [1]",
+      "Do not credit 28.1°, which ignores the height of Ciaran's eyes."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "atand((12.8-1.6)/24)",
+       "right": "25.0",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Height = 4.8 × sin 7° = 0.58 m\n(b) Height above eyes = 12.8 − 1.6 = 11.2 m. tan θ = 11.2 ÷ 24, so θ = 25.0°"
+  },
+  {
+   "stem": "The table shows information about the times, t minutes, that 80 pupils took to travel to school one morning. No journey took more than 60 minutes.",
+   "tables": [
+    {
+     "caption": "Cumulative frequency of journey times",
+     "columns": [
+      "Time, t (minutes)",
+      "t ≤ 10",
+      "t ≤ 20",
+      "t ≤ 30",
+      "t ≤ 40",
+      "t ≤ 50",
+      "t ≤ 60"
+     ],
+     "rows": [
+      [
+       "Cumulative frequency",
+       "6",
+       "20",
+       "44",
+       "64",
+       "74",
+       "80"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Draw a cumulative frequency graph for these times on the grid.",
+     "marks": 3,
+     "answerLines": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Estimate the median journey time, using your graph.",
+     "marks": 1,
+     "answerLines": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Estimate the interquartile range of the journey times, using your graph.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Estimate the percentage of these pupils whose journey took more than 45 minutes, using your graph.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "M1 plots cumulative frequencies against the upper end of each time interval [1]",
+      "A1 all six points correct: (10, 6), (20, 20), (30, 44), (40, 64), (50, 74), (60, 80), within half a small square [1]",
+      "A1 joins the points with a smooth curve or straight lines, starting at (0, 0) [1]",
+      "Do not credit points plotted at the midpoints 5, 15, 25, 35, 45 and 55, or a bar chart."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "A1 reads the time at cumulative frequency 40: accept 27 to 30 minutes, or follow through from an increasing graph [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "M1 reads the times at cumulative frequencies 20 and 60 [1]",
+      "A1 upper quartile minus lower quartile: accept 16 to 20 minutes, or follow through from an increasing graph [1]",
+      "Do not credit 60 − 20 = 40, which subtracts the cumulative frequencies."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "M1 reads the cumulative frequency at 45 minutes (about 67 to 71) and subtracts it from 80 [1]",
+      "A1 divides by 80 and multiplies by 100: accept 11% to 16.5%, or follow through from the reading [1]",
+      "Do not credit about 86%, which is the percentage taking 45 minutes or less."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Points plotted at (0, 0), (10, 6), (20, 20), (30, 44), (40, 64), (50, 74), (60, 80) and joined with a smooth curve.\n(b) Read across from 40: median = 28 minutes\n(c) Lower quartile (at 20) = 20 minutes, upper quartile (at 60) = 38 minutes. Interquartile range = 38 − 20 = 18 minutes\n(d) At 45 minutes the cumulative frequency is 70. 80 − 70 = 10. 10 ÷ 80 × 100 = 12.5%",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Journey times of 80 pupils",
+      "x": {
+       "label": "Time (minutes)",
+       "min": 0,
+       "max": 60,
+       "step": 10
+      },
+      "y": {
+       "label": "Cumulative frequency",
+       "min": 0,
+       "max": 80,
+       "step": 10
+      },
+      "series": []
+     }
+    ]
+   }
+  },
+  {
+   "stem": "The table summarises the times taken by the members of two running clubs to complete the same 5 km course.",
+   "tables": [
+    {
+     "caption": "Times for a 5 km course, in minutes",
+     "columns": [
+      "Club",
+      "Lower quartile",
+      "Median",
+      "Upper quartile"
+     ],
+     "rows": [
+      [
+       "Ashgrove",
+       "24.1",
+       "27.4",
+       "33.8"
+      ],
+      [
+       "Birchill",
+       "27.2",
+       "29.0",
+       "31.5"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Compare the distributions of the times for the two clubs. Make two comparisons, one of average and one of spread, using figures from your working.",
+     "marks": 2,
+     "answerLines": 5
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "A1 average: Ashgrove's median is lower (27.4 minutes against 29.0 minutes), so Ashgrove members were faster on average [1]",
+      "A1 spread: Birchill's interquartile range is smaller (4.3 minutes against 9.7 minutes), so Birchill members' times were more consistent [1]",
+      "One mark for each comparison; an answer with only one can earn at most 1. Each needs figures and a meaning in context.",
+      "Do not credit \"Ashgrove's median is lower and Birchill's range is smaller\" with no figures or meaning in context."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "33.8-24.1",
+       "right": "9.7",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "31.5-27.2",
+       "right": "4.3",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Ashgrove's median is lower, 27.4 minutes compared with 29.0 minutes, so on average Ashgrove runners were faster.\nBirchill's interquartile range is 31.5 − 27.2 = 4.3 minutes, smaller than Ashgrove's 33.8 − 24.1 = 9.7 minutes, so Birchill runners' times were more consistent."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Here are the first five terms of a quadratic sequence.\n4, 13, 26, 43, 64\nFind an expression, in terms of n, for the nth term of the sequence.",
+     "marks": 3,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "M1 finds a constant second difference of 4 and so uses 2n² [1]",
+      "M1 subtracts 2n² from the terms to get 2, 5, 8, 11, 14, or forms correct equations for the other coefficients [1]",
+      "A1 2n² + 3n − 1 [1]",
+      "Do not credit 4n², which uses the whole second difference as the coefficient of n²."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) First differences: 9, 13, 17, 21. Second difference: 4, so 2n².\nTerms − 2n²: 2, 5, 8, 11, 14, which is 3n − 1.\nnth term = 2n² + 3n − 1"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A buoy is 5.2 km west and 3.7 km north of a harbour. Calculate the bearing of the buoy from the harbour. Give your answer to the nearest degree.",
+     "marks": 3,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "M1 uses tan θ = 5.2 ÷ 3.7 (or 3.7 ÷ 5.2) in the right-angled triangle [1]",
+      "A1 θ = 54.6° from north (or 35.4° from west) [1]",
+      "A1 bearing 360° − 54.6° = 305° [1]",
+      "Do not credit 055°, which measures the angle clockwise from north towards the east."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "atand(5.2/3.7)",
+       "right": "54.6",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "360-atand(5.2/3.7)",
+       "right": "305",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) tan θ = 5.2 ÷ 3.7, so θ = 54.6° west of north.\nBearing = 360° − 54.6° = 305°"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The straight line L is parallel to the line 4x + 2y = 9 and passes through the point (−3, 14). Find the coordinates of the point where L crosses the x-axis.",
+     "marks": 3,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "M1 rearranges to find the gradient, −2 [1]",
+      "M1 substitutes (−3, 14) to find the equation of L, y = −2x + 8 or 4x + 2y = 16 [1]",
+      "A1 (4, 0) [1]",
+      "Do not credit (0, 8), which is where L crosses the y-axis."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "14+2*(-3)",
+       "right": "8",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "8/2",
+       "right": "4",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 2y = 9 − 4x, so y = −2x + 4.5 and the gradient is −2.\n14 = −2 × (−3) + c, so c = 8 and L is y = −2x + 8.\nWhen y = 0, x = 4. L crosses the x-axis at (4, 0)"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A designer fits three flat tiles together at a point with no gaps and no overlaps. One tile is a square, one is a regular pentagon and the third is another regular polygon. Find the number of sides of the third polygon.",
+     "marks": 3,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "M1 finds the interior angle of a regular pentagon, 108° [1]",
+      "M1 finds the third interior angle, 360° − 90° − 108° = 162° [1]",
+      "A1 360 ÷ (180 − 162) = 20 sides [1]",
+      "Do not credit 20 sides reached from a third angle of 198°, which uses the pentagon's exterior angle of 72° as its interior angle."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "360/(180-(360-90-(180-360/5)))",
+       "right": "20",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Pentagon interior angle = 180° − 360° ÷ 5 = 108°\nThird angle = 360° − 90° − 108° = 162°\nExterior angle = 180° − 162° = 18°\nNumber of sides = 360 ÷ 18 = 20"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "From the top of a vertical cliff 65 m high, two boats are seen on a flat, calm sea. The boats and the foot of the cliff are in a straight line, with both boats on the same side of the cliff. The angles of depression of the boats are 32° and 18°. Calculate the distance between the boats. Give your answer to the nearest metre.",
+     "marks": 3,
+     "answerLines": 9
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "M1 a correct method for one horizontal distance, 65 ÷ tan 32° (= 104.0 m) or 65 ÷ tan 18° (= 200.0 m) [1]",
+      "M1 subtracts the two horizontal distances, each found by a correct method [1]",
+      "A1 96 m [1]",
+      "Do not credit 65 ÷ tan 14° = 261 m, which subtracts the angles first."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "65/tand(18)-65/tand(32)",
+       "right": "96",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The angle at each boat equals the angle of depression.\nNearer boat: 65 ÷ tan 32° = 104.02 m\nFarther boat: 65 ÷ tan 18° = 200.05 m\nDistance = 200.05 − 104.02 = 96 m"
+  },
+  {
+   "stem": "The diagram shows a flat wall panel ABCD in the shape of a trapezium, with AB parallel to DC.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A thin straight rod is 2.6 m long. Show that the rod can lie flat on the panel without any part of it going over an edge.",
+     "marks": 4,
+     "answerLines": 11
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "M1 finds the difference between the parallel sides, 2.4 − 1.5 = 0.9 m [1]",
+      "M1 finds the height, AD = √(1.5² − 0.9²) = 1.2 m [1]",
+      "M1 finds the diagonal, BD = √(2.4² + 1.2²) = √7.2 [1]",
+      "A1 states that BD = 2.68 m is longer than 2.6 m, so the rod fits along BD [1]",
+      "Do not credit a claim that the rod does not fit because the longest side, AB, is only 2.4 m."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "sqrt(1.5^2-(2.4-1.5)^2)",
+       "right": "1.2",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "sqrt(2.4^2+1.2^2)",
+       "right": "2.68",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Difference between parallel sides = 2.4 − 1.5 = 0.9 m\nAD = √(1.5² − 0.9²) = √1.44 = 1.2 m (Pythagoras)\nBD = √(2.4² + 1.2²) = √7.2 = 2.68 m (Pythagoras)\n2.68 m > 2.6 m, so the rod can lie along the diagonal BD.",
+   "figures": {
+    "drawings": [
+     {
+      "title": "Wall panel",
+      "accurate": false,
+      "points": [
+       {
+        "name": "A",
+        "x": 0,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "B",
+        "x": 2.4,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "C",
+        "x": 1.5,
+        "y": 1.2,
+        "labelled": true
+       },
+       {
+        "name": "D",
+        "x": 0,
+        "y": 1.2,
+        "labelled": true
+       }
+      ],
+      "lines": [
+       {
+        "from": "A",
+        "to": "B",
+        "label": "2.4 m",
+        "style": "solid"
+       },
+       {
+        "from": "B",
+        "to": "C",
+        "label": "1.5 m",
+        "style": "solid"
+       },
+       {
+        "from": "C",
+        "to": "D",
+        "label": "1.5 m",
+        "style": "solid"
+       },
+       {
+        "from": "D",
+        "to": "A",
+        "label": "",
+        "style": "solid"
+       }
+      ],
+      "circles": [],
+      "arcs": [],
+      "angles": [
+       {
+        "at": "A",
+        "from": "B",
+        "to": "D",
+        "label": "90°"
+       },
+       {
+        "at": "D",
+        "from": "A",
+        "to": "C",
+        "label": "90°"
+       }
+      ],
+      "shaded": [],
+      "notes": []
+     }
+    ]
+   }
+  }
+ ]
+}

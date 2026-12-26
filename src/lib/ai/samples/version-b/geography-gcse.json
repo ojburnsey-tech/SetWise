@@ -1,0 +1,559 @@
+{
+ "plan": {
+  "title": "Unit 1 test: rivers and coasts",
+  "instructions": [
+   "Answer all questions.",
+   "You may use a calculator.",
+   "Use information from the sources where a question asks you to.",
+   "Quality of written communication is assessed in Question 4."
+  ],
+  "caseStudies": [
+   {
+    "title": "Source A: Measurements along the River Kelvarra",
+    "body": [
+     "The River Kelvarra is a fictional river. Students measured it at three sites on one dry afternoon."
+    ],
+    "tables": [
+     {
+      "caption": "River measurements",
+      "columns": [
+       "Site",
+       "Distance from source (km)",
+       "Gradient (m per km)",
+       "Channel width (m)",
+       "Mean depth (m)",
+       "Mean velocity (m/s)",
+       "Mean pebble length (mm)"
+      ],
+      "rows": [
+       [
+        "1",
+        "2",
+        "42",
+        "1.6",
+        "0.15",
+        "0.25",
+        "210"
+       ],
+       [
+        "2",
+        "11",
+        "12",
+        "6.4",
+        "0.55",
+        "0.45",
+        "90"
+       ],
+       [
+        "3",
+        "28",
+        "2",
+        "15.5",
+        "1.30",
+        "0.80",
+        "16"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Source B: Planning for the shore at Carrickvane",
+    "body": [
+     "Carrickvane is a fictional coastal settlement. A railway line, a sewage pumping station, a caravan park and grazing land lie behind a low, sandy shore. The caravan park provides seasonal jobs.",
+     "The edge of the shore is retreating by about 0.8 m each year. The railway is now 14 m from the edge. The council is comparing two plans."
+    ],
+    "tables": [
+     {
+      "caption": "Two plans for the shore at Carrickvane",
+      "columns": [
+       "Feature",
+       "Plan 1: rock armour (large boulders)",
+       "Plan 2: restoring sand dunes with fences and marram grass"
+      ],
+      "rows": [
+       [
+        "Cost to build or first carry out (£ million)",
+        "2.4",
+        "0.35"
+       ],
+       [
+        "Further work",
+        "Displaced boulders reset from time to time",
+        "Fences repaired and grass replanted every 3 years at £0.08 million each time"
+       ],
+       [
+        "Other effects",
+        "Makes it harder to walk onto the beach",
+        "Creates wildlife habitat; visitors kept off planted areas"
+       ],
+       [
+        "In a severe storm",
+        "Usually stays in place",
+        "Sand can be washed away and take years to build up again"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "River environments",
+      "commandWord": "State",
+      "focus": "Name of the drainage basin store that holds water in rocks"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "River environments",
+      "commandWord": "Define",
+      "focus": "Meaning of the transfer called throughflow"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "River environments",
+      "commandWord": "Explain",
+      "focus": "How planting woodland on a bare hillside changes surface runoff"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "River environments",
+      "commandWord": "Explain",
+      "focus": "The four ways a river transports its load, and why larger material moves when flow is faster"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "River environments",
+      "commandWord": "Describe",
+      "focus": "Downstream change in channel width and mean pebble length, using Source A figures"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "River environments",
+      "commandWord": "Suggest",
+      "focus": "Why mean velocity changes as it does between Sites 1 and 3 although the gradient falls"
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "River environments",
+      "commandWord": "Explain",
+      "focus": "Formation of meanders and ox-bow lakes"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": 1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Coastal management",
+      "commandWord": "Describe",
+      "focus": "How managed retreat works as an approach to a threatened coast"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Coastal management",
+      "commandWord": "Explain",
+      "focus": "How gabions protect a stretch of coast"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Coastal management",
+      "commandWord": "Suggest",
+      "focus": "Reasons for defending the shore at Carrickvane, using Source B"
+     },
+     {
+      "label": "(d)",
+      "marks": 6,
+      "topic": "Coastal management",
+      "commandWord": "Evaluate",
+      "focus": "Rock armour against dune restoration in Source B, with a decision"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 7,
+      "topic": "Coastal management",
+      "commandWord": "Evaluate",
+      "focus": "Whether the coastal management methods used in a studied place were a better choice than other methods"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State the name of the drainage basin store that holds water in rocks below the ground.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Define the term throughflow.",
+     "marks": 1,
+     "answerLines": 2
+    },
+    {
+     "label": "(c)",
+     "text": "A farming group plants woodland on a bare hillside. Explain how this would affect surface runoff.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Explain how a river transports its load downstream.",
+     "marks": 4,
+     "answerLines": 9
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Groundwater (store) [1]",
+      "Accept groundwater storage or water held in an aquifer."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "The movement of water downslope through the soil (towards a river) [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Surface runoff would decrease (or happen more slowly) [1]",
+      "Trees intercept rainfall on their leaves and branches, so less water reaches the ground quickly (some evaporates) [1]",
+      "Any one further developed reason from: roots open up the soil so more water infiltrates; roots take up water so the soil can absorb more; leaf litter slows water moving over the ground; accept any other valid reason [1]",
+      "Do not credit \"trees soak up the water\" with no mention of roots or uptake."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "Traction: large stones and boulders are rolled along the bed",
+      "Saltation: small pebbles bounce along the bed",
+      "Suspension: fine silt and clay are carried along in the water",
+      "Solution: dissolved minerals are carried in the water",
+      "A faster flow or higher discharge gives the river more energy, so it can move more and larger material",
+      "The processes do not have to be named if they are described correctly.",
+      "Do not credit a description of erosion, such as abrasion or hydraulic action, as a way of transporting load."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4",
+       "descriptor": "At least three ways are clearly explained, each linked to the size or type of material moved, or to the energy of the river."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "One or two ways are explained, or several are named with little on how the material moves."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "A basic statement, such as that the river carries stones along."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Groundwater\n(b) Throughflow is the movement of water downslope through the soil towards a river.\n(c) Surface runoff would decrease. The leaves intercept rain, so less reaches the ground quickly. Tree roots also open up the soil, so more water infiltrates instead of flowing over the surface.\n(d) The largest stones are rolled along the bed by traction, which needs a lot of energy. Smaller pebbles bounce along the bed by saltation. Fine silt and clay are light enough to be carried in the water, which is suspension, and some minerals are dissolved and carried in solution. When the river flows faster, for example after heavy rain, it has more energy and can move larger material."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how the channel width and the mean pebble length change downstream. Use figures from Source A.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Suggest why the mean velocity is greater at Site 3 than at Site 1, even though the gradient is much gentler at Site 3.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how meanders and ox-bow lakes are formed.",
+     "marks": 6,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Channel width increases downstream, for example from 1.6 m at Site 1 to 15.5 m at Site 3 [1]",
+      "Mean pebble length decreases downstream, for example from 210 mm at Site 1 to 16 mm at Site 3 [1]",
+      "One mark for each change with figures and units. An answer about only one of them earns at most 1.",
+      "Do not credit figures listed with no statement of increase or decrease."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: tributaries add water, so there is a greater volume (discharge) downstream; the channel is deeper and wider, so a smaller proportion of the water touches the bed and banks; so less energy is lost to friction; the bed has smaller or smoother material than the large stones at Site 1, which slow the water; accept any other valid reason linked to the channel or the amount of water [3]",
+      "Figures from Source A, such as depth rising from 0.15 m to 1.30 m, may support a point.",
+      "Do not credit \"it has had longer to speed up\"."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Water flows fastest on the outside of a bend, causing erosion by hydraulic action and abrasion",
+      "A river cliff forms and the outer bank is undercut",
+      "Water flows more slowly on the inside of the bend, so material is deposited to form a slip-off slope",
+      "Continued erosion and deposition make the bend larger and move it sideways",
+      "Erosion narrows the neck between two bends",
+      "During a flood the river breaks through the neck and takes the shorter, straighter course",
+      "Deposition seals off the old bend, leaving an ox-bow lake",
+      "Do not credit erosion on the inside of a bend."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Both meanders and ox-bow lakes are explained in a linked sequence, with erosion, deposition and the cutting off of the neck."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Some explanation of processes, but the sequence has gaps. An answer about only meanders or only ox-bow lakes reaches this level at most."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic statements or labels of features with little explanation of process."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Channel width increases downstream from 1.6 m at Site 1 to 15.5 m at Site 3. Mean pebble length decreases from 210 mm to 16 mm.\n(b) Tributaries add water downstream, so the channel is deeper. A smaller proportion of the water touches the bed and banks, so less energy is lost to friction. The smaller material on the bed also slows the water less than large stones.\n(c) Water flows fastest on the outside of a bend, so hydraulic action and abrasion undercut the bank and form a river cliff. On the inside the water is slower and deposits material as a slip-off slope. The bend grows and the neck becomes narrower. In a flood the river cuts through the neck and takes the straighter route. Deposition then seals off the old bend, leaving an ox-bow lake."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how managed retreat works when a coast is threatened by the sea.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how gabions help to protect a stretch of coast.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Suggest why the shore at Carrickvane should be defended. Use information from Source B.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Evaluate the two plans in Source B and decide which one the council should choose. Refer to costs, further work and other effects, including what could happen in a severe storm.",
+     "marks": 6,
+     "answerLines": 15
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The sea is allowed to erode or flood the land, with no new defences holding the old line (or old defences are removed) [1]",
+      "Buildings, roads or other uses are moved inland, or a new natural barrier such as salt marsh or beach is left to form [1]",
+      "Do not credit \"doing nothing\" with no mention of the sea being allowed to advance or anything being moved."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Gabions are wire cages filled with rocks, placed along the foot of a cliff or shore [1]",
+      "Water passes into the gaps, so wave energy is absorbed and less erosion takes place [1]",
+      "Do not credit \"they stop the waves\" with no mention of energy being absorbed."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: the railway is only 14 m from the edge; at 0.8 m a year it could be reached in under 18 years; losing the railway would disrupt travel or be costly to move; damage to the sewage pumping station could pollute the sea or cut the service; the caravan park provides seasonal jobs that could be lost; grazing land could be lost to farmers; accept any other valid reason developed from Source B [3]",
+      "Credit a reason, its consequence and a figure, one mark each.",
+      "Do not credit \"to stop erosion\" with nothing named that is at risk."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "14/0.8",
+       "right": "17.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 6,
+     "guidance": [
+      "Rock armour costs £2.4 million to build, far more than £0.35 million for dunes",
+      "Dune work costs £0.08 million every 3 years, so over 15 years it totals about £0.75 million, still much less than rock armour",
+      "Rock armour needs only occasional resetting of boulders; dunes need regular fencing and replanting",
+      "Rock armour usually stays in place in a severe storm, giving more certain protection to the railway and pumping station",
+      "Dunes can be washed away and take years to rebuild, leaving the land exposed",
+      "Dunes create wildlife habitat but visitors are kept off planted areas",
+      "Rock armour makes it harder to walk onto the beach, which may affect the caravan park",
+      "Either plan may be chosen if the choice is supported",
+      "Do not credit copying the table with no comparison or judgement."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Compares both plans using costs, further work and other effects including storms, and reaches a clear decision that weighs a drawback of the chosen plan."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Makes some developed points about the plans, with a simple decision or an uneven comparison. An answer about only one plan reaches this level at most."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Simple points lifted from Source B, with little comparison."
+      }
+     ],
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "0.35+5*0.08",
+       "right": "0.75",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The sea is allowed to erode or flood the land instead of being held back. Buildings and other uses are moved inland and a natural salt marsh or beach can form.\n(b) Gabions are wire cages full of rocks. Water goes into the gaps, so wave energy is absorbed and the shore is eroded less.\n(c) The railway is only 14 m from the edge and erosion of 0.8 m a year could reach it in under 18 years, disrupting travel. The caravan park provides seasonal jobs, which would be lost if it were damaged.\n(d) The council should choose rock armour. It costs £2.4 million, much more than the dunes at £0.35 million plus £0.08 million every 3 years, which is only about £0.75 million over 15 years. However, rock armour usually stays in place in a severe storm, while dunes can be washed away and take years to rebuild, leaving the railway and pumping station exposed. Rock armour needs only occasional resetting. It does make the beach harder to reach and does not create habitat like dunes, but protecting essential services matters most."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "With reference to a place you have studied, evaluate whether the coastal management methods used there were a better choice than other methods that could have been used.",
+     "marks": 7,
+     "answerLines": 20
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 7,
+     "guidance": [
+      "The place must be a real stretch of coast with named management, for example Mappleton on the Holderness coast of England",
+      "Methods used at Mappleton: two rock groynes and rock armour, placed in 1991 at a cost of about £2 million",
+      "In favour of the methods used: they protected homes and the B1242 coast road, the beach built up, and rock lasts a long time with little repair",
+      "Against: less sand is carried south, so erosion is faster there, and the rocks change the look of the shore",
+      "Other methods for comparison: a sea wall, which gives strong protection but usually costs far more for each metre; beach nourishment, which looks natural but has to be repeated; managed retreat, which costs less but would have meant losing homes and the road",
+      "A judgement says why the methods used were, or were not, the better choice for that place",
+      "Credit any other place studied, with facts that belong to it, and any realistic alternative. No named place stops at Level 1.",
+      "An answer about the success or effects of the methods used, with no comparison with another method, can reach no higher than Level 2.",
+      "Do not credit general points about sea walls or groynes that are not linked to a named place."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "6–7",
+       "descriptor": "A named place with accurate facts or figures. The methods used are compared with at least one other named method for that place, leading to a clear judgement. Writing is well organised, with fluent linked argument, accurate spelling and correct geographical terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–5",
+       "descriptor": "A named place with some detail. Other methods are mentioned with little comparison, or only the methods used are covered. Writing is mostly clear, with some organisation and some geographical terms."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Simple general points, or no suitable named place. Writing has little organisation, frequent errors and few geographical terms."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) At Mappleton on the Holderness coast, two rock groynes and rock armour were put in place in 1991 at a cost of about £2 million. They trapped sand, so the beach grew and protected the village and the B1242 road. A sea wall would also have protected the village, but it usually costs far more for each metre, waves can scour the beach in front of it, and Mappleton is a small place. Beach nourishment would have looked more natural, but the sand would have been washed south and replaced again and again. Managed retreat would have cost least, but homes and the main road would have been lost. The rock methods do have a serious drawback. Less sand now reaches the coast to the south, where farmland is being lost faster, and beach nourishment would not have caused this. Overall I judge that rock groynes and armour were the better choice for Mappleton itself, because they gave lasting protection at a cost that suited a small village, although they were not the best choice for the coast further south."
+  }
+ ]
+}

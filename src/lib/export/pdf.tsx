@@ -136,10 +136,15 @@ function Cover({ o, s, heading }: { o: PdfOptions; s: S; heading: string }) {
   );
 }
 
+function staysTogether({ columns, rows }: { columns: string[]; rows: string[][] }) {
+  const room = 70 / columns.length;
+  return [columns, ...rows].reduce((lines, row) => lines + Math.max(...row.map((cell) => Math.ceil(cell.length / room))), 0) <= 18;
+}
+
 function Tables({ of, s, columns }: { of: Exhibits; s: S; columns: number }) {
   const limit = columns >= 5 && narrowEnough(of, 74) ? 8 : columns;
   const tables = printTables(of, limit).map((table, index) => (
-    <View key={index}>
+    <View key={index} wrap={!staysTogether(table)}>
       <NeedsRoom height={90} />
       {table.caption ? <Text style={s.caption}>{table.caption}</Text> : null}
       <View style={s.table}>

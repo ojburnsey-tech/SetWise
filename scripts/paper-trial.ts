@@ -6,10 +6,11 @@ import { renderPdf } from "@/lib/export/pdf";
 import { MINIMAL } from "@/lib/templates";
 import { tablesFor, type PaperContent, type PaperKind, type PaperRequest } from "@/lib/papers/types";
 import { assemble, publicationIssues } from "@/lib/ai/assembly";
+import { sampleFor, SAMPLES, type Sample } from "@/lib/ai/samples";
 import { planSchemaFor, questionSchemaFor } from "@/lib/ai/general/visuals";
 import { describe, figureTitle, figuresOf, type HasFigures } from "@/lib/figures";
-import { planPrompt, questionPrompt, systemPrompt } from "@/lib/ai/prompts";
-import { planIssues, questionIssues } from "@/lib/ai/quality";
+import { planPrompt, questionPrompt, remakePrompt, systemPrompt, versionBPlanPrompt, versionBQuestionPrompt } from "@/lib/ai/prompts";
+import { planIssues, questionIssues, type Original } from "@/lib/ai/quality";
 import { planSchema, questionSchema, type GeneratedQuestion, type Plan } from "@/lib/ai/schemas";
 
 type Case = [subject: string, unit: string, kind: PaperKind, marks: number, minutes: number, topics?: number[]];
@@ -39,15 +40,35 @@ const CASES: Record<string, Case> = {
   "economics-a2": ["ccea-economics", "A2 1", "class-test", 45, 60, [0, 2, 4]],
   "digital-gcse": ["ccea-gcse-digital-technology", "Unit 1", "class-test", 40, 30, [0, 3, 6]],
   "digital-gcse-mock": ["ccea-gcse-digital-technology", "Unit 4", "mock", 120, 90],
+  "business-as2": ["ccea-business", "AS 2", "class-test", 40, 45, [2, 8, 9]],
+  "business-a22": ["ccea-business", "A2 2", "class-test", 45, 60, [0, 3, 7]],
+  "double-award-biology": ["ccea-gcse-science-double-award", "Unit B1 Higher", "class-test", 40, 40, [1, 3, 6]],
+  "double-award-chemistry": ["ccea-gcse-science-double-award", "Unit C1 Higher", "class-test", 40, 40, [0, 1, 7]],
+  "double-award-physics": ["ccea-gcse-science-double-award", "Unit P1 Higher", "class-test", 40, 40, [2, 3, 4]],
+  "chemistry-gcse-unit1": ["ccea-gcse-chemistry", "Unit 1 Higher", "class-test", 40, 40, [1, 5, 6]],
+  "physics-gcse-unit2": ["ccea-gcse-physics", "Unit 2 Higher", "class-test", 40, 35, [0, 1, 2]],
+  "maths-gcse-m3": ["ccea-gcse-mathematics", "M3 Higher", "class-test", 40, 45, [3, 4, 13, 14]],
+  "maths-gcse-m2": ["ccea-gcse-mathematics", "M2 Foundation", "class-test", 40, 45, [1, 3, 7, 9]],
+  "geography-gcse-unit2": ["ccea-gcse-geography", "Unit 2", "class-test", 40, 40, [0, 2, 4]],
+  "life-and-work-gcse": ["ccea-gcse-learning-for-life-and-work", "Unit 2", "class-test", 30, 30, [0, 3, 5]],
+  "religious-studies-gcse": ["ccea-gcse-religious-studies", "Unit 6", "class-test", 40, 40, [0, 1, 4]],
+  "physical-education-gcse": ["ccea-gcse-physical-education", "Component 1", "class-test", 40, 40, [0, 1, 4]],
+  "english-language-gcse": ["ccea-gcse-english-language", "Unit 1", "class-test", 40, 45, [1, 2, 3]],
+  "spanish-gcse": ["ccea-gcse-spanish", "Unit 4 Higher", "class-test", 30, 35, [0, 1]],
+  "politics-as": ["ccea-government-and-politics", "AS 1", "class-test", 40, 50, [0, 1]],
+  "health-as": ["ccea-health-and-social-care", "AS 3", "class-test", 40, 45, [0, 1, 2]],
+  "drama-gcse": ["ccea-gcse-english-literature", "Unit 2", "class-test", 40, 60, [1]],
 };
 
+const VERSION_B = "-version-b";
+const REMADE = "-remade";
 const [command, name] = process.argv.slice(2);
 const dir = `.evaluation/trial/${name}`;
 const read = <T>(file: string) => JSON.parse(readFileSync(`${dir}/${file}`, "utf8")) as T;
 const save = (file: string, data: unknown) => writeFileSync(`${dir}/${file}`, typeof data === "string" ? data : JSON.stringify(data, null, 2));
 
 function request(): PaperRequest {
-  const found = CASES[name];
+  const found = CASES[name?.replace(VERSION_B, "").replace(REMADE, "")];
   if (!found) throw new Error(`Choose a case: ${Object.keys(CASES).join(", ")}`);
   const [subject, code, kind, marks, minutes, picks] = found;
   const unit = getUnit(subject, code);
@@ -87,27 +108,67 @@ function pupilText(c: PaperContent) {
   ].join("\n");
 }
 
+function saveForAnswering(folder: string, content: PaperContent) {
+  mkdirSync(folder, { recursive: true });
+  writeFileSync(`${folder}/pupil.txt`, pupilText(content));
+  writeFileSync(`${folder}/scheme.json`, JSON.stringify(content.questions.map((q) => ({ number: q.number, markScheme: q.markScheme, modelAnswer: q.modelAnswer })), null, 2));
+}
+
+function printed({ subject, unit, kind, marks, minutes, plan, questions }: Sample) {
+  const known = getUnit(subject, unit);
+  if (!known) throw new Error(`No unit ${unit}`);
+  const topics = [...new Set(plan.outline.flatMap((q) => q.parts.map((p) => p.topic ?? "")))];
+  return assemble({ board: "CCEA", subject, level: known.level, unit, topics, kind, marks, minutes, includeModelAnswers: true }, plan, questions);
+}
+
+function saveSamples() {
+  for (const sample of SAMPLES) saveForAnswering(`.evaluation/samples/${sample.subject}-${sample.unit.replaceAll(" ", "-")}`, printed(sample));
+}
+
+function stored(req: PaperRequest) {
+  const sample = sampleFor(req.subject, req.unit);
+  if (!sample) throw new Error("Store the first version of this paper first");
+  return name.endsWith(VERSION_B + REMADE) ? { ...sample, ...sample.versionB } : sample;
+}
+
+function firstVersion(req: PaperRequest): Original | undefined {
+  if (!name.endsWith(VERSION_B)) return undefined;
+  const sample = stored(req);
+  return { content: printed(sample), options: { newBusiness: true, newFigures: true, newProducts: false } };
+}
+
 async function main() {
+  if (command === "samples") return saveSamples();
   const req = request();
   const general = Boolean(definition(req.subject));
   const plans = general ? planSchemaFor(req.subject) : planSchema;
   const questions = general ? questionSchemaFor(req.subject) : questionSchema;
   const system = systemPrompt(req.subject);
+  const original = firstVersion(req);
   mkdirSync(dir, { recursive: true });
   if (command === "start") {
     save("request.json", req);
-    save("plan.txt", brief(system, planPrompt(req), plans, `${dir}/plan.json`));
+    if (name.endsWith(REMADE)) {
+      save("plan.json", stored(req).plan);
+      return console.log(`Run plan ${name}`);
+    }
+    save("plan.txt", brief(system, planPrompt(req) + (original ? "\n" + versionBPlanPrompt(original.options, original.content, general) : ""), plans, `${dir}/plan.json`));
     return console.log(`Read ${dir}/plan.txt`);
   }
-  const { value: plan, issues } = check<Plan>(plans, "plan.json", (p) => planIssues(req, p));
+  const current = name.endsWith(REMADE) ? stored(req).questions : undefined;
+  const extra = (i: number) => {
+    if (original) return "\n" + versionBQuestionPrompt(original.options, original.content, i, general);
+    return current ? "\n" + remakePrompt("different", current[i].parts.map((p) => `${p.label} ${p.text} [${p.marks}]`).join("\n"), general) : "";
+  };
+  const { value: plan, issues } = check<Plan>(plans, "plan.json", (p) => planIssues(req, p, original));
   if (command === "plan" || !plan || issues.length) {
     log("plan", issues);
     if (issues.length || !plan) return console.log("Rejected:\n" + issues.join("\n"));
-    plan.outline.forEach((_, i) => save(`question-${i + 1}.txt`, brief(system, questionPrompt(req, plan, i), questions, `${dir}/question-${i + 1}.json`)));
+    plan.outline.forEach((_, i) => save(`question-${i + 1}.txt`, brief(system, questionPrompt(req, plan, i) + extra(i), questions, `${dir}/question-${i + 1}.json`)));
     return console.log(`Accepted. Read question-1.txt to question-${plan.outline.length}.txt`);
   }
   const written: GeneratedQuestion[] = [];
-  const avoid: string[] = [];
+  const avoid = (original?.content.questions ?? current ?? []).flatMap((q) => q.parts.map((p) => p.text));
   let failed = false;
   plan.outline.forEach((_, i) => {
     const result = check<GeneratedQuestion>(questions, `question-${i + 1}.json`, (g) => questionIssues(req, plan, i, g, avoid));
@@ -122,12 +183,11 @@ async function main() {
   });
   if (failed) return;
   const content = assemble(req, plan, written);
-  const final = publicationIssues(req, plan, written, content);
+  const final = publicationIssues(req, plan, written, content, original);
   log("paper", final);
   if (final.length) return console.log("Paper rejected:\n" + final.join("\n"));
   save("content.json", content);
-  save("pupil.txt", pupilText(content));
-  save("scheme.json", content.questions.map((q) => ({ number: q.number, markScheme: q.markScheme, modelAnswer: q.modelAnswer })));
+  saveForAnswering(dir, content);
   const pdf = await renderPdf({ content, style: MINIMAL, levelLabel: req.level, subjectLabel: getSubject(req.subject)!.name, what: "both" });
   writeFileSync(`${dir}/paper.pdf`, new Uint8Array(pdf));
   console.log("Accepted. The paper is finished.");

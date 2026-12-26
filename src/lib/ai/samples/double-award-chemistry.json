@@ -1,0 +1,579 @@
+{
+ "subject": "ccea-gcse-science-double-award",
+ "unit": "Unit C1 Higher",
+ "kind": "class-test",
+ "marks": 40,
+ "minutes": 40,
+ "plan": {
+  "title": "Atoms, bonding and acids: Higher Tier class test",
+  "instructions": [
+   "Answer all questions.",
+   "You have 40 minutes. The test is out of 40 marks.",
+   "You may use a calculator. Show your working in calculations.",
+   "Quality of written communication is assessed in Question 10."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Atomic structure",
+      "commandWord": "Identify",
+      "focus": "Pick the isotopes from a table of particle numbers and give the reason"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Atomic structure",
+      "commandWord": "Give",
+      "focus": "Mass number, charge and electronic configuration of one ion from the table"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Atomic structure",
+      "commandWord": "Describe",
+      "focus": "The plum pudding model of the atom"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Atomic structure",
+      "commandWord": "Calculate",
+      "focus": "Relative atomic mass of gallium from two isotope abundances"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Atomic structure",
+      "commandWord": "Explain",
+      "focus": "Why two isotopes of an element react in the same way"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Acids, bases and salts",
+      "commandWord": "Write",
+      "focus": "Balanced symbol equation for neutralising sulfuric acid with sodium hydroxide solution"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Acids, bases and salts",
+      "commandWord": "Explain",
+      "focus": "Why two acids of equal concentration have different pH values"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Acids, bases and salts",
+      "commandWord": "Identify",
+      "focus": "From gas test observations, one gas and the types of two unknown solids reacting with acid"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Bonding",
+      "commandWord": "Describe",
+      "focus": "Electron transfer when magnesium reacts with chlorine, including the ions formed"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Bonding",
+      "commandWord": "Describe",
+      "focus": "Structure and bonding in a metal"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Bonding",
+      "commandWord": "Explain",
+      "focus": "Why a metal conducts electricity"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Bonding",
+      "commandWord": "Describe",
+      "focus": "Dot and cross diagram of carbon dioxide in words, with shared pairs and lone pairs"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Acids, bases and salts",
+      "commandWord": "Describe",
+      "focus": "Preparing pure dry hydrated copper(II) sulfate crystals from copper(II) oxide safely"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "The table shows the numbers of particles in four atoms or ions, W, X, Y and Z. The letters are not chemical symbols.",
+   "tables": [
+    {
+     "caption": "Particles in W, X, Y and Z",
+     "columns": [
+      "Particle",
+      "Protons",
+      "Neutrons",
+      "Electrons"
+     ],
+     "rows": [
+      [
+       "W",
+       "6",
+       "6",
+       "6"
+      ],
+      [
+       "X",
+       "6",
+       "8",
+       "6"
+      ],
+      [
+       "Y",
+       "13",
+       "14",
+       "10"
+      ],
+      [
+       "Z",
+       "16",
+       "16",
+       "18"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Identify the two particles that are isotopes of the same element, and give the reason for your choice.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Give the mass number, the charge and the electronic configuration of particle Y.",
+     "marks": 3,
+     "answerLines": 3
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "W and X [1]",
+      "They have the same number of protons but different numbers of neutrons [1]",
+      "Accept same atomic number but different mass number.",
+      "Do not credit 'they have the same number of electrons' as the reason."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Mass number 27 [1]",
+      "Charge 3+ [1]",
+      "Electronic configuration 2,8 [1]",
+      "Accept +3 for the charge.",
+      "Do not credit 2,8,3, which is the configuration of the atom and not of this ion."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "13+14",
+       "right": "27",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "13-10",
+       "right": "3",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) W and X. They both have 6 protons but different numbers of neutrons (6 and 8).\n(b) Mass number 27\nCharge 3+\nElectronic configuration 2,8"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the plum pudding model of the atom.",
+     "marks": 3,
+     "answerLines": 5
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: the atom is a ball of positive charge; negative electrons are embedded or dotted through it; the positive charge is spread through the whole atom, with no nucleus; the positive and negative charges balance, so the atom is neutral [3]",
+      "Do not credit 'electrons orbit a nucleus in shells', which describes a later model."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The atom is a ball of positive charge with negative electrons stuck in it. There is no nucleus. The charges balance so the atom is neutral overall."
+  },
+  {
+   "stem": "A sample of gallium contains two isotopes. 60.0% of the atoms are gallium-69 and 40.0% are gallium-71.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the relative atomic mass of gallium in this sample. Give your answer to one decimal place.",
+     "marks": 3,
+     "answerLines": 5
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why gallium-69 and gallium-71 react chemically in the same way.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "(69 × 60.0) + (71 × 40.0), or 4140 + 2840 = 6980 [1]",
+      "Divides the total by 100 [1]",
+      "69.8 [1]",
+      "(69 × 0.600) + (71 × 0.400) = 69.8 earns the same marks.",
+      "Do not credit 70.0, which is the mean of 69 and 71 and ignores the abundances."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(69*60+71*40)/100",
+       "right": "69.8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Their atoms have the same number of electrons, or the same electronic configuration, including the outer shell [1]",
+      "Chemical reactions depend on the electrons, especially those in the outer shell [1]",
+      "Do not credit 'they are the same element' or 'they have the same number of protons' with nothing about electrons."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) (69 × 60.0 + 71 × 40.0) ÷ 100 = 6980 ÷ 100 = 69.8\n(b) Both have the same number of electrons in the outer shell. It is the outer electrons that take part in chemical reactions."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write the balanced symbol equation for the neutralisation of sulfuric acid, H₂SO₄, by sodium hydroxide solution.",
+     "marks": 2,
+     "answerLines": 3
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Correct formulae of reactants and products: H₂SO₄ + NaOH → Na₂SO₄ + H₂O [1]",
+      "Correctly balanced: H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O [1]",
+      "State symbols are not needed.",
+      "Do not credit NaSO₄ as the formula of sodium sulfate."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O"
+  },
+  {
+   "stem": "A pupil measures the pH of two acids of the same concentration. Hydrochloric acid has a pH of 1 and ethanoic acid has a pH of 3.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why the two acids have different pH values.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Hydrochloric acid is a strong acid, so it is completely ionised in water [1]",
+      "Ethanoic acid is a weak acid, so it is only partially ionised in water [1]",
+      "So the hydrochloric acid has a higher concentration of hydrogen ions, which gives the lower pH [1]",
+      "Accept dissociated for ionised.",
+      "Do not credit 'hydrochloric acid is more concentrated', because the two concentrations are the same."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Hydrochloric acid is a strong acid, so it is fully ionised. Ethanoic acid is a weak acid, so only partly ionised. The hydrochloric acid therefore has a higher concentration of H⁺ ions, so its pH is lower."
+  },
+  {
+   "stem": "A pupil adds dilute hydrochloric acid to two solids, P and Q. Both mixtures fizz.\nThe gas from P burns with a squeaky pop when a lit splint is held at the mouth of the test tube.\nThe gas from Q turns limewater from colourless to milky.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Identify the gas given off by P, the type of substance P is, and the type of substance Q is.",
+     "marks": 3,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "The gas from P is hydrogen [1]",
+      "P is a metal [1]",
+      "Q is a carbonate [1]",
+      "Accept hydrogencarbonate for Q. Accept a named suitable metal, such as magnesium or zinc, or a named carbonate.",
+      "Do not credit 'Q is carbon dioxide', which is the gas and not the solid."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Gas from P: hydrogen\nP is a metal\nQ is a carbonate"
+  },
+  {
+   "stem": "Magnesium reacts with chlorine to form the ionic compound magnesium chloride. The atomic number of magnesium is 12 and the atomic number of chlorine is 17.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe what happens to the electrons when magnesium reacts with chlorine, and give the formula of each ion formed.",
+     "marks": 4,
+     "answerLines": 7
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Each magnesium atom loses two electrons from its outer shell [1]",
+      "Two chlorine atoms each gain one of these electrons [1]",
+      "Magnesium ion: Mg²⁺ [1]",
+      "Chloride ion: Cl⁻ [1]",
+      "Do not credit 'magnesium and chlorine share electrons'."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) A magnesium atom loses its two outer electrons. Two chlorine atoms each gain one of them. The ions formed are Mg²⁺ and Cl⁻."
+  },
+  {
+   "stem": "Aluminium is used to make overhead power cables.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the structure and bonding in a metal such as aluminium.",
+     "marks": 3,
+     "answerLines": 5
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why a metal such as aluminium conducts electricity.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: positive ions; arranged in a regular pattern or in layers; surrounded by delocalised electrons; held together by the attraction between the positive ions and the delocalised electrons [3]",
+      "Do not credit 'molecules' or 'attraction between positive and negative ions'."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "The delocalised electrons are free to move [1]",
+      "They carry charge through the metal [1]",
+      "Do not credit 'the ions move and carry the charge'."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) A metal has positive ions arranged in regular layers. Delocalised electrons move around them. The attraction between the positive ions and the electrons holds the metal together.\n(b) The delocalised electrons are free to move, so they carry charge through the metal."
+  },
+  {
+   "stem": "A molecule of carbon dioxide, CO₂, has a carbon atom between two oxygen atoms. The atomic number of carbon is 6 and the atomic number of oxygen is 8.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe a dot and cross diagram for carbon dioxide, showing outer shell electrons only. Include the electrons that are shared and those that are not.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Two pairs of electrons, or four electrons, are shared between the carbon atom and each oxygen atom, making a double bond [1]",
+      "In each double bond, two electrons come from carbon (for example crosses) and two come from oxygen (for example dots) [1]",
+      "Each oxygen atom also has two lone pairs, or four unshared electrons [1]",
+      "The carbon atom has no unshared outer electrons, stated or clear from a description in which only the oxygen atoms have lone pairs [1]",
+      "A correctly drawn diagram showing these features earns the same marks.",
+      "Do not credit single bonds between carbon and oxygen."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Carbon shares two pairs of electrons with each oxygen atom, so there are two double bonds. In each, two crosses come from carbon and two dots from oxygen. Each oxygen also has two lone pairs. Carbon has no lone pairs."
+  },
+  {
+   "stem": "Hydrated copper(II) sulfate can be made from copper(II) oxide, an insoluble black powder, and dilute sulfuric acid.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how to prepare a pure, dry sample of hydrated copper(II) sulfate crystals safely from these two chemicals.",
+     "marks": 6,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "1. Wear eye protection",
+      "2. Warm the dilute sulfuric acid gently, without boiling it",
+      "3. Add copper(II) oxide a little at a time and stir",
+      "4. Keep adding until no more reacts and some black powder remains",
+      "5. Filter to remove the unreacted copper(II) oxide",
+      "6. Heat the filtrate to evaporate some of the water, without boiling it dry",
+      "7. Leave the solution to cool so that crystals form",
+      "8. Filter off or decant to separate the crystals",
+      "9. Dry the crystals between filter papers, or leave them in a warm place or low oven",
+      "Do not credit a method that evaporates the solution to dryness as a way of getting hydrated crystals."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Five or more correct points giving a workable and safe method that reaches pure, dry crystals. Clear order, linked sentences and correct terms decide the mark within the level."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Three or four correct points, with a method that would make some product but misses or misorders important steps. Clear order, linked sentences and correct terms decide the mark within the level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two correct points, mostly isolated steps that would not make crystals on their own. Clear order, linked sentences and correct terms decide the mark within the level."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Wear goggles. Warm the dilute sulfuric acid gently. Add copper(II) oxide a little at a time, stirring, until no more reacts and some is left over. Filter off the excess. Heat the filtrate to evaporate some of the water, then leave it to cool so crystals form. Filter off the crystals and dry them between filter papers."
+  }
+ ]
+}

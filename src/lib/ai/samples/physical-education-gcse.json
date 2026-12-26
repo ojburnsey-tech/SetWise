@@ -1,0 +1,595 @@
+{
+ "subject": "ccea-gcse-physical-education",
+ "unit": "Component 1",
+ "kind": "class-test",
+ "marks": 40,
+ "minutes": 40,
+ "plan": {
+  "title": "Body systems and fitness: Component 1 class test",
+  "instructions": [
+   "Answer all the questions. You have 40 minutes.",
+   "You may use a calculator for Question 6.",
+   "In Questions 8 and 9, write in clear, linked sentences; your written communication is assessed."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Skeletal and muscular systems",
+      "commandWord": "Name",
+      "focus": "Type of synovial joint at the shoulder"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Skeletal and muscular systems",
+      "commandWord": "State",
+      "focus": "One function of the skeleton, other than movement"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Cardiovascular system",
+      "commandWord": "Name",
+      "focus": "Heart chamber that pumps blood out to the body"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Exercise and fitness for health",
+      "commandWord": "Define",
+      "focus": "Meaning of muscular endurance as a fitness component"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Skeletal and muscular systems",
+      "commandWord": "Identify",
+      "focus": "Agonist and antagonist during the upward phase of a biceps curl"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Skeletal and muscular systems",
+      "commandWord": "Compare",
+      "focus": "Slow twitch and fast twitch fibres applied to a marathon runner and a shot putter"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Skeletal and muscular systems",
+      "commandWord": "Explain",
+      "focus": "Long-term effects of regular weight training on muscles, tendons and bones"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Cardiovascular system",
+      "commandWord": "Calculate",
+      "focus": "Resting cardiac output after training from a table of heart rate and stroke volume"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Cardiovascular system",
+      "commandWord": "Analyse",
+      "focus": "What before and after data at rest show about the effect of an endurance programme on the heart"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Exercise and fitness for health",
+      "commandWord": "Evaluate",
+      "focus": "Suitability of the multi-stage fitness test for assessing a netball squad in a sports hall"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Cardiovascular system",
+      "commandWord": "Explain",
+      "focus": "How the structure of arteries, capillaries and veins suits the job each does during exercise"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 9,
+      "topic": "Exercise and fitness for health",
+      "commandWord": "Evaluate",
+      "focus": "A beginner adult runner's weekly training plan using training principles and injury risk"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the type of synovial joint found at the shoulder.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "State one function of the skeleton, other than allowing movement.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Ball and socket (joint) [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: support; protection of organs; giving the body its shape; producing blood cells; storing minerals such as calcium [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Ball and socket joint\n(b) It protects organs such as the brain."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the chamber of the heart that pumps blood out to the body.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Left ventricle [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Left ventricle"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define muscular endurance.",
+     "marks": 2,
+     "answerLines": 3
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The ability of a muscle or group of muscles to contract repeatedly, or to keep working [1]",
+      "For a long period of time without tiring [1]",
+      "Do not credit \"being able to exercise for a long time\" with no mention of muscles."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The ability of muscles to keep contracting repeatedly for a long time without getting tired."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A netball player performs a biceps curl with a dumbbell. Identify the agonist and the antagonist at the elbow as the dumbbell is lifted.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Compare slow twitch and fast twitch muscle fibres. Refer to a marathon runner and a shot putter in your answer.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Agonist: biceps [1]",
+      "Antagonist: triceps [1]",
+      "Do not credit the two muscles the wrong way round."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Slow twitch fibres contract more slowly and with less force, whereas fast twitch fibres contract quickly and powerfully [1]",
+      "Slow twitch fibres resist fatigue for a long time, whereas fast twitch fibres tire quickly [1]",
+      "A marathon runner relies mainly on slow twitch fibres to keep running for a long time [1]",
+      "A shot putter relies mainly on fast twitch fibres for one short, explosive throw [1]",
+      "Marks are shared as two comparisons and one linked point for each performer. Another correct comparison, such as slow twitch having a richer blood supply or working aerobically while fast twitch work mainly anaerobically, can replace either of the first two lines. An answer with no performers can earn no more than 2.",
+      "Do not credit \"slow twitch fibres are for slow people\" or a one-sided statement given as a comparison."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Agonist: biceps. Antagonist: triceps.\n(b) Slow twitch fibres contract slowly with little force, but fast twitch fibres contract quickly with a lot of force.\nSlow twitch fibres resist fatigue, whereas fast twitch fibres tire quickly.\nA marathon runner mainly uses slow twitch fibres to keep going for over two hours.\nA shot putter mainly uses fast twitch fibres for a short, explosive throw."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain how regular weight training over several months can benefit a performer's muscles, tendons and bones.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Muscles become larger (hypertrophy) [1]",
+      "So they can produce more force, or more power [1]",
+      "Tendons become thicker or stronger, so they can cope with larger forces and are less likely to be injured [1]",
+      "Bones become denser or stronger, so they are less likely to break [1]",
+      "An answer must cover muscles, tendons and bones to earn all 4 marks. Improved muscular endurance from light loads with many repetitions can replace the force mark.",
+      "Do not credit \"bones get bigger muscles\" or \"it makes you fitter\" with no named change."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Muscles get bigger, which is called hypertrophy, so they can produce more force.\nTendons get stronger, so they are less likely to be injured by heavy loads.\nBones become denser, so they are less likely to fracture."
+  },
+  {
+   "stem": "A performer completed a 12-week endurance training programme. The table shows measurements taken at rest.",
+   "tables": [
+    {
+     "caption": "Resting measurements before and after the programme",
+     "columns": [
+      "Measurement",
+      "Before",
+      "After"
+     ],
+     "rows": [
+      [
+       "Heart rate (beats per minute)",
+       "75",
+       "60"
+      ],
+      [
+       "Stroke volume (ml per beat)",
+       "68",
+       "85"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the resting cardiac output after the programme. Give the unit.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Analyse what the results show about the effect of the endurance programme on the performer's heart.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Cardiac output = heart rate × stroke volume = 60 × 85 [1]",
+      "= 5100 ml per minute, or 5.1 litres per minute, with unit [1]",
+      "A correct answer with its unit and no working earns both marks.",
+      "Do not credit 145, which comes from adding the two values."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "60*85",
+       "right": "5100",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Resting heart rate has fallen by 15 beats per minute, from 75 to 60 [1]",
+      "Resting stroke volume has risen by 17 ml, from 68 ml to 85 ml [1]",
+      "Resting cardiac output has stayed the same, at 5.1 litres (5100 ml) per minute before and after [1]",
+      "The heart muscle is stronger or larger, so it pumps more blood with each beat and needs to beat less often (it is more efficient) [1]",
+      "Percentage changes (a 20% fall in heart rate, a 25% rise in stroke volume) are accepted in place of the differences. A cardiac output wrongly calculated in part (a) and compared correctly with 5.1 earns the third mark.",
+      "Do not credit \"the heart is fitter\" with no use of the figures or of how the heart pumps."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "75*68",
+       "right": "5100",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "75-60",
+       "right": "15",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "85-68",
+       "right": "17",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 60 × 85 = 5100 ml per minute\n(b) Resting heart rate fell by 15 beats per minute, from 75 to 60.\nStroke volume rose by 17 ml, from 68 to 85 ml.\nCardiac output stayed the same, as 75 × 68 = 5100 ml per minute before.\nThe heart muscle is stronger, so it pumps more blood each beat and does not need to beat as often."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A coach uses the multi-stage fitness test to assess a netball squad in a sports hall. Evaluate how suitable this test is for the squad. Include a strength, a limitation and a judgement.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "One strength from: it measures cardiovascular endurance, which players need to last a match; the whole squad or a group can be tested at once; it is indoors so weather does not affect results; it needs little equipment; it involves running and turning, as netball does [1]",
+      "One limitation from: results depend on motivation; it is a maximal test so may not suit an injured or unfit player; it does not test the short sprints, stops and jumps of netball; poor turning or a slippery floor can affect the score [1]",
+      "A second, different strength or limitation from the lists above, or a development of one that explains its effect on the results or the squad [1]",
+      "A judgement on suitability that follows from the points made [1]",
+      "Either judgement is credited if supported. Without a limitation, or without a strength, the most is 3 marks.",
+      "Do not credit \"it is a good test because it tests fitness\"."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) A strength is that it measures cardiovascular endurance, which netball players need to last the whole match.\nThe whole squad can also do it at once in the hall, so it saves time.\nA limitation is that it does not test the short sprints and jumps used in netball, and players may give up early if not motivated.\nOverall it is suitable for checking endurance, but the coach should use other tests as well."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain how the structure of arteries, capillaries and veins suits the job each does during exercise.",
+     "marks": 6,
+     "answerLines": 16
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Arteries: thick, muscular, elastic walls withstand and maintain the high pressure of blood pumped from the heart.",
+      "Arteries: the muscle can widen (vasodilate) or narrow (vasoconstrict) vessels, so more blood reaches working muscles. Credit this whether the pupil says arteries or arterioles.",
+      "Capillaries: walls one cell thick give a short distance for oxygen to diffuse into muscles and carbon dioxide to diffuse out.",
+      "Capillaries: very narrow and in large networks, giving a large surface area and slow flow that allow more exchange.",
+      "Veins: wide lumen and thinner walls carry low-pressure blood back to the heart easily.",
+      "Veins: valves stop blood flowing backwards, and working muscles squeeze the veins to push blood back to the heart."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "All three vessels (arteries, capillaries, veins) are covered in detail, with structure linked to job by reasons and correct terms, in clear, well-ordered sentences. Leaving out any one vessel rules out this level."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "At least two vessels have structure linked to job, with some reasons and correct terms, or all three are covered with limited detail. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Isolated or listed features with little or no link to the job, or only one vessel explained. A list of features stays in this level. Writing may be unclear."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Arteries carry blood away from the heart at high pressure, so they have thick elastic walls that stretch and recoil without bursting. Their muscle walls can narrow or widen, which sends more blood to the working muscles during exercise.\nCapillaries have walls only one cell thick, so oxygen diffuses quickly into the muscles and carbon dioxide diffuses into the blood. There are many of them, giving a large surface area.\nVeins return blood to the heart at low pressure, so they have thinner walls and a wide lumen. Valves stop the blood flowing backwards, and the contracting muscles squeeze the veins to push blood back faster during exercise."
+  },
+  {
+   "stem": "Sam is an adult who has not exercised for several years. Sam wants to run 5 km without stopping in 12 weeks and has written the plan below for week 1. Each week after that, Sam will add 10 minutes to every session. The plan has no warm-up or cool-down.",
+   "tables": [
+    {
+     "caption": "Sam's plan for week 1",
+     "columns": [
+      "Day",
+      "Session",
+      "Time (minutes)",
+      "Effort"
+     ],
+     "rows": [
+      [
+       "Monday",
+       "Run",
+       "40",
+       "Hard"
+      ],
+      [
+       "Tuesday",
+       "Run",
+       "40",
+       "Hard"
+      ],
+      [
+       "Wednesday",
+       "Hill sprints",
+       "45",
+       "Hard"
+      ],
+      [
+       "Thursday",
+       "Rest",
+       "0",
+       "None"
+      ],
+      [
+       "Friday",
+       "Run",
+       "40",
+       "Hard"
+      ],
+      [
+       "Saturday",
+       "Long run",
+       "60",
+       "Hard"
+      ],
+      [
+       "Sunday",
+       "Rest",
+       "0",
+       "None"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Evaluate Sam's plan. Refer to training principles and the risk of injury, and recommend changes.",
+     "marks": 9,
+     "answerLines": 28
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 9,
+     "guidance": [
+      "Specificity: running sessions match the goal of running 5 km, which is a strength; hill sprints are less suited to a beginner building endurance.",
+      "Progressive overload: adding 10 minutes to every session each week adds 50 minutes a week, which is far too fast; increase time, distance or effort gradually, one at a time.",
+      "Starting load: five hard sessions, 225 minutes in the first week, is too much for someone who has not exercised for years; start with about three shorter, easier sessions such as walking and jogging.",
+      "Rest and recovery: there are only two rest days, and Monday to Wednesday are hard sessions on three days in a row; spread sessions so that each is followed by rest or easy work.",
+      "Injury risk: no warm-up or cool-down and sudden heavy training risk strains and overuse injuries; add both, wear supportive running shoes and check health before starting.",
+      "Variety and individual needs: mostly the same hard run may become boring and Sam may stop; vary pace, route or activity to suit Sam's current fitness.",
+      "Judgement: the plan is unsuitable as it stands, though running regularly suits the goal. Credit any supported judgement."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Covers at least three training principles (such as progressive overload, specificity, intensity, rest and recovery or individual needs) and injury risk in detail, using the plan's details, with reasons, correct terms, suitable changes and a supported judgement. Writing is clear and well organised. Leaving out injury risk, or recommending no changes, rules out this level."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Evaluates some of these headings with some use of the plan and some reasons or changes. Judgement is partly supported. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Simple or listed points with little use of the plan or reasoning. A list of principles or changes stays in this level. Writing may be unclear."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The plan is specific because Sam wants to run 5 km and most sessions are running. However, it is not suitable for a beginner.\nSam has not exercised for years but starts with five hard sessions, 225 minutes in the first week. Sam should start with three easy sessions of about 20 to 30 minutes, mixing walking and jogging.\nAdding 10 minutes to every session each week adds 50 minutes a week. This overload is much too fast. Sam should increase only a little each week and only one thing at a time, such as time before effort.\nThere are only two rest days and Monday to Wednesday are hard sessions on three days in a row. The body adapts during recovery, so Sam should have a rest day after each session.\nThe risk of injury is high because there is no warm-up or cool-down, and tired muscles and joints could suffer strains or overuse injuries. Sam should warm up, cool down, wear supportive running shoes and check with a doctor if there are health concerns.\nThe hill sprints should be replaced with an easier activity such as cycling, which would add variety and stop Sam getting bored.\nOverall the plan needs to be changed because Sam is likely to get injured or give up before reaching 5 km."
+  }
+ ]
+}

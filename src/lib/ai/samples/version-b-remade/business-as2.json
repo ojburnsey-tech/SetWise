@@ -1,0 +1,172 @@
+[
+ {
+  "stem": null,
+  "parts": [
+   {
+    "label": "(a)",
+    "text": "Calculate the contribution per visit that Bannowick earns from gutter cleaning at its planned selling price. Show your working and give your answer in whole pounds.",
+    "marks": 2,
+    "answerLines": 4
+   },
+   {
+    "label": "(b)",
+    "text": "Explain what is meant by people in the marketing mix, using Bannowick's planned drone roof survey as your example.",
+    "marks": 4,
+    "answerLines": 8
+   },
+   {
+    "label": "(c)",
+    "text": "Analyse two reasons why Bannowick's cash flow forecast for January to March may turn out to be inaccurate.",
+    "marks": 6,
+    "answerLines": 12
+   },
+   {
+    "label": "(d)",
+    "text": "Analyse two benefits and one limitation to Bannowick of using break-even analysis when planning its services.",
+    "marks": 10,
+    "answerLines": 20
+   },
+   {
+    "label": "(e)",
+    "text": "Evaluate the case for Bannowick aiming the promotion in its marketing mix for the drone roof survey mainly at estate agents and landlords rather than at households.",
+    "marks": 18,
+    "answerLines": 36
+   }
+  ],
+  "markScheme": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "calculation": {
+     "formula": "difference",
+     "cells": [
+      {
+       "table": 0,
+       "row": 1,
+       "column": 1
+      },
+      {
+       "table": 0,
+       "row": 2,
+       "column": 1
+      }
+     ],
+     "decimals": 0,
+     "answer": 60,
+     "unit": "£"
+    },
+    "guidance": [
+     "Takes the variable cost per visit away from the selling price per visit [1]",
+     "Accept the correct answer without working for full marks.",
+     "£60 [1]"
+    ],
+    "levels": null
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "calculation": null,
+    "guidance": [
+     "Explains that people means those who provide or support the service, whose skills, attitude and behaviour affect the customer's experience [2]",
+     "Applies this to the drone roof survey, for example the trained pilot's skill in flying safely and taking clear photographs, or the way staff explain the written report, affects whether the customer is satisfied and trusts Bannowick [2]",
+     "Allow one mark for a partial meaning such as the staff, and one mark for naming the pilot without saying how the pilot affects the customer.",
+     "Do not credit a description of customers or target markets as the meaning of people."
+    ],
+    "levels": null
+   },
+   {
+    "label": "(c)",
+    "marks": 6,
+    "calculation": null,
+    "guidance": [
+     "Possible reasons include: receipts may be lower if the new rival's price attracts gutter cleaning customers; business customers may pay later than the sixty days allowed; supplier payments may be higher because the price of cleaning fluid is due to rise; receipts from the drone roof survey are uncertain because it is a new service; a second van lease would add a payment.",
+     "Possible chains include: some business customers pay late, so receipts arrive after the month in which they were expected, the bank balance is lower than forecast and Bannowick may pass its overdraft limit.",
+     "No calculation is needed. Credit every valid reason, including one that would make the cash position better than forecast.",
+     "Do not credit a reason that affects profit only, with no effect on the amount or timing of cash."
+    ],
+    "levels": [
+     {
+      "level": "Level 3",
+      "marks": "5–6",
+      "descriptor": "Two reasons are each developed from evidence about Bannowick, through a change in receipts or payments, to a clear effect on the forecast or the business."
+     },
+     {
+      "level": "Level 2",
+      "marks": "3–4",
+      "descriptor": "One reason is fully developed to an effect on the forecast or the business, or two reasons are applied with chains that are only partly complete. One point alone cannot go beyond this level."
+     },
+     {
+      "level": "Level 1",
+      "marks": "1–2",
+      "descriptor": "Identifies one or two reasons, or facts about Bannowick's cash, with little or no development."
+     }
+    ]
+   },
+   {
+    "label": "(d)",
+    "marks": 10,
+    "calculation": null,
+    "guidance": [
+     "Possible benefits include: showing the smallest number of visits or surveys needed to cover costs, which gives a sales target; showing how a change such as the rival's lower price, dearer cleaning fluid or a second van lease would affect the output needed; showing how far sales could fall before a loss is made; helping to judge whether a new service is worthwhile.",
+     "Possible limitations include: assuming one selling price and a constant variable cost, although the survey price is due to fall; difficulty sharing fixed costs between gutter, roof and wall cleaning and surveys; showing the sales needed but not whether customers will buy; taking no account of quiet winter months or of when customers pay.",
+     "Credit any valid benefit or limitation developed for Bannowick. No calculation or judgement is needed.",
+     "Do not credit the claim that reaching break-even output means that Bannowick has made a profit."
+    ],
+    "levels": [
+     {
+      "level": "Level 3",
+      "marks": "8–10",
+      "descriptor": "Two benefits and one limitation are all developed, each as a chain from a feature of break-even analysis to an effect on Bannowick's planning."
+     },
+     {
+      "level": "Level 2",
+      "marks": "4–7",
+      "descriptor": "Some of the three points are developed, or all three are given with chains that are partly complete or only loosely applied. Without a limitation, or without two benefits, the answer cannot go beyond this level."
+     },
+     {
+      "level": "Level 1",
+      "marks": "1–3",
+      "descriptor": "Identifies or describes features of break-even analysis with little development or use of Bannowick."
+     }
+    ]
+   },
+   {
+    "label": "(e)",
+    "marks": 18,
+    "calculation": null,
+    "guidance": [
+     "For business customers: estate agents and landlords look after many buildings, so one successful contact may bring repeat surveys; they have already shown interest; promotion can be direct and personal; more surveys help to recover the cost of the drone and training within a year.",
+     "Against: business customers are allowed sixty days to pay, which delays cash after the drone purchase; a few large customers may demand lower prices or be lost to a rival; households pay when the work is done and may be a larger group.",
+     "The fact that 'no other local firm offers drone surveys' bears on the decision because neither group may yet understand the service, so promotion has to explain it, and Bannowick has a limited chance to win customers before other cleaning firms buy drones.",
+     "The availability of 'ladder inspection for much less' bears on the decision because price may put off households buying a single survey, while agents and landlords also need convincing that seeing hard-to-reach damage is worth the extra cost.",
+     "Possible judgements include: aim mainly at agents and landlords while controlling credit; aim mainly at households because cash arrives sooner; or lead with business customers and use lower cost promotion to existing household customers. Any supported judgement can earn full credit.",
+     "Quality of written communication is assessed in this part.",
+     "Do not credit the claim that promotion only means lowering the price."
+    ],
+    "levels": [
+     {
+      "level": "Level 4",
+      "marks": "14–18",
+      "descriptor": "Shows accurate knowledge of promotion and targeting and weighs developed arguments for both audiences using Bannowick's evidence. Reaches a supported judgement that compares the strength of the competing points. Writing is clear, well organised and uses business terms accurately."
+     },
+     {
+      "level": "Level 3",
+      "marks": "10–13",
+      "descriptor": "Develops arguments for and against targeting business customers with use of Bannowick, but the weighing or the judgement is only partly supported. Writing is mostly clear and organised. A well developed answer on one side only can reach no higher than this level."
+     },
+     {
+      "level": "Level 2",
+      "marks": "6–9",
+      "descriptor": "Gives some relevant points about promotion or customers with limited development or use of Bannowick, and a weak or unsupported view. Writing conveys meaning but lacks organisation in places."
+     },
+     {
+      "level": "Level 1",
+      "marks": "1–5",
+      "descriptor": "Offers isolated or general statements about promotion with little or no use of Bannowick. Writing is unclear or poorly organised."
+     }
+    ]
+   }
+  ],
+  "modelAnswer": "(a) Contribution per visit: £60\n(b) People means everyone involved in providing a service, and how their skills and behaviour affect what the customer experiences. For the drone survey, the trained pilot must fly safely, photograph the right parts of the roof and explain any damage clearly. An owner who receives a clear and helpful report from a capable, polite person is more likely to trust Bannowick and recommend it.\n(c) First, receipts may be lower than forecast. A new rival is advertising gutter cleaning at a lower price, and this is the service Bannowick sells most often. If some customers switch, or if Bannowick cuts its price to keep them, less cash will come in each month. The bank balance would then be lower than Shauna and Marek expect, and they might have to find extra finance at short notice to pay wages.\nSecond, payments to suppliers may be higher than forecast. The supplier of cleaning fluid has warned that its price will rise, and Bannowick pays its suppliers as soon as goods arrive. If the rise comes sooner or is larger than the owners allowed for, more cash leaves the business straight away, while many business customers have still not paid. The shortage would be deeper than the forecast shows, so the owners could go beyond their overdraft limit without warning.\n(d) One benefit is that break-even analysis gives a clear target. By comparing fixed costs with the contribution from each visit, the owners learn how many visits must be completed before the company covers its costs. They can plan staff time around that number and act early if bookings fall short.\nA second benefit is that it shows the effect of a change before it is made. If Marek adds a second van, fixed costs rise, so more visits are needed. The owners can judge whether enough extra work is likely and avoid a monthly payment they cannot support.\nOne limitation is that Bannowick offers several services with different prices and costs, while simple break-even analysis deals with one. The wages and vehicles are shared between gutters, roofs, walls and surveys, so dividing fixed costs between them involves guesswork. A target for gutter visits could therefore mislead the owners about how much work the whole company needs.\n(e) Promotion is how a business informs and persuades its customers, and choosing an audience decides where that effort goes.\nEstate agents and landlords are attractive because each looks after many buildings. A visit or demonstration could win repeat surveys from a single contact, and some have already shown interest. This makes it more likely that the drone and training costs are recovered within a year. At present 'no other local firm offers drone surveys', so promotion can present Bannowick as the specialist and win these accounts before rivals buy drones.\nHowever, roofers offer a 'ladder inspection for much less'. Promotion must therefore show what the drone adds, such as sight of damage in places that are hard to reach. A landlord comparing costs across many buildings may be especially careful, or may ask for a discount. Business customers are also allowed sixty days to pay, so sales made soon after buying the drone would not bring cash quickly at a time when the forecast shows the company past its overdraft limit. Households pay when the work is done, although each may need only an occasional survey and reaching them one at a time takes more effort.\nOverall, Bannowick should aim mainly at agents and landlords, because the volume of possible repeat work matters most for recovering the cost within a year, and the lead over rivals may be short. It should still tell existing household customers about the survey cheaply, for example in booking messages. This judgement depends on agreeing shorter payment terms or a deposit for surveys. If agents refused and cash remained tight, households would deserve more of the promotion."
+ }
+]

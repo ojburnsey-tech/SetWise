@@ -160,7 +160,7 @@
     },
     {
      "label": "(b)",
-     "text": "Explain how, and why, the terminal potential difference of a battery changes when the current drawn from it increases.",
+     "text": "The terminal potential difference of a battery falls when the current drawn from it increases. Explain why.",
      "marks": 3,
      "answerLines": 6
     }
@@ -183,9 +183,9 @@
      "label": "(b)",
      "marks": 3,
      "guidance": [
-      "The terminal potential difference decreases as the current increases [1]",
-      "The battery has internal resistance, so there is a potential difference across it (\"lost volts\"), or energy is transferred as heat inside the battery [1]",
-      "This lost p.d. (Ir) increases with current, leaving less of the e.m.f. across the terminals, since V = E − Ir with E constant [1]",
+      "The battery has internal resistance [1]",
+      "So there is a potential difference Ir across it (“lost volts”), or energy is transferred as heat inside the battery [1]",
+      "Ir increases with current, leaving less of the e.m.f. across the terminals, since V = E − Ir with E constant [1]",
       "Do not credit \"the e.m.f. gets smaller\" or \"the battery runs out\"."
      ],
      "levels": null,
@@ -487,7 +487,7 @@
       "Time of fall measured, repeated for the same height and averaged [1]",
       "Procedure repeated for a range of at least five different heights [1]",
       "Plot s against t² (or 2s against t²) and find g from the gradient, g = 2 × gradient (or g = gradient) [1]",
-      "Credit an equivalent method, such as light gates measuring speed v at different distances with v² plotted against s (gradient = 2g), for the matching points. A calculation of g = 2s/t² from averaged times at several heights, then averaged, also earns the analysis mark.",
+      "Credit an equivalent method, such as light gates measuring speed v at different distances with v² plotted against s (gradient = 2g), for the matching points. Do not award the analysis mark for averaging values of g = 2s/t² without a graph, because the question asks for one.",
       "Do not credit timing a short fall with a hand-held stopwatch as a suitable timing method."
      ],
      "levels": null,

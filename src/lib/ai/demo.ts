@@ -141,7 +141,8 @@ function numeric(source: Plan["caseStudies"][number], part: PlannedPart, topic: 
   calculation.answer = recompute(source, calculation);
   const line = tablesFor(source)[table]?.rows[row]?.[0];
   const target = cash ? `the net cash flow for ${line} in whole pounds` : `the monthly break-even output for the ${line} line in whole items`;
-  const text = `Calculate ${target} at ${source.title}. Show your working.`;
+  const link = /cash flow|break-even/i.test(topic) ? "" : ` This figure is used when studying ${topic.toLowerCase()}.`;
+  const text = `Calculate ${target} at ${source.title}. Show your working.${link}`;
   const answer = cash ? "£" + calculation.answer : calculation.answer + " items";
   const method = cash ? "Deduct payments from receipts" : "Divide the fixed cost by the selling price less variable cost per item";
   const guidance = [method + " [1]", answer + " [" + (part.marks - 1) + "]"];

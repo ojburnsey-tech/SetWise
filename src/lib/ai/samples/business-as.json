@@ -1,0 +1,293 @@
+{
+ "subject": "ccea-business",
+ "unit": "AS 1",
+ "kind": "class-test",
+ "marks": 40,
+ "minutes": 45,
+ "plan": {
+  "title": "Moylith: markets, quality and stakeholders",
+  "instructions": [
+   "Answer all parts of both questions. You have forty-five minutes.",
+   "Use the case study about Moylith to support your answers.",
+   "Show your working in the calculation.",
+   "Quality of written communication is assessed in the answers worth ten marks and eighteen marks."
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Markets and market forces",
+      "commandWord": "Calculate",
+      "focus": "Calculate Moylith's share of the garden office market by volume using the unit sales table",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Quality management",
+      "commandWord": "Explain",
+      "focus": "Explain quality control using the final inspection carried out on finished wall and roof panels",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Stakeholder groups",
+      "commandWord": "Analyse",
+      "focus": "Analyse two ways customers' use of social media could affect Moylith, using the photographs and complaints posted online",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 10,
+      "topic": "Markets and market forces",
+      "commandWord": "Analyse",
+      "focus": "Analyse three factors that could affect demand for Moylith's garden offices, using buyer enquiries, extension prices and household budgets",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(b)",
+      "marks": 18,
+      "topic": "Quality management",
+      "commandWord": "Evaluate",
+      "focus": "Judge the proposed move to total quality management, weighing fault costs against training time and staff resistance",
+      "evidenceFor": "repeat visits to repair leaking roofs",
+      "evidenceAgainst": "paid training away from production"
+     }
+    ]
+   }
+  ],
+  "caseStudies": [
+   {
+    "title": "Moylith",
+    "body": [
+     "Moylith is a private limited company in County Tyrone. It designs and builds insulated garden offices, which are small timber buildings used as workspaces. Aoife Quinn, the managing director, started by making ordinary garden sheds, but she now concentrates on this niche market. Each office is made to order in the workshop and then assembled in the customer's garden.",
+     "Many recent enquirers said that they now work from home for part of each week. Several had also asked builders to price a house extension and found it much more expensive than a garden office. However, some families have delayed orders because their household budgets are tight. A large retailer has started selling cheaper flat-pack offices, which buyers must put together themselves.",
+     "Declan Hughes, the workshop supervisor, checks the wall and roof panels after they have been finished and before they are loaded for delivery. Faulty panels are sent back to be rebuilt. Some faults only appear after installation. Last winter, fitters made repeat visits to repair leaking roofs, and new orders had to wait.",
+     "Customers often share photographs of their finished offices on social media. One buyer also posted a complaint about a leak, and other people added questions below it. Moylith did not reply for several days.",
+     "Aoife is considering total quality management. Every employee would be responsible for quality at each stage, and teams would be expected to suggest improvements. Priya Nair, the finance manager, supports fewer faults but is worried about the cost of paid training away from production. The workshop is already busy in spring, when many customers want installation before summer.",
+     "Some joiners welcome having more say in how work is done. Others feel that checking is Declan's job and do not want extra paperwork. Aoife must decide whether to change the whole approach to quality or keep the present system and improve the final inspection."
+    ],
+    "tables": [
+     {
+      "caption": "Insulated garden offices sold in Moylith's delivery area last year",
+      "columns": [
+       "Seller",
+       "Offices sold (number)"
+      ],
+      "rows": [
+       [
+        "Moylith",
+        "93"
+       ],
+       [
+        "All sellers, including Moylith",
+        "640"
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate Moylith's market share, as a percentage of all insulated garden offices sold in its delivery area last year. Show your working and give your answer to one decimal place.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain the term quality control, using Moylith's inspection of wall and roof panels as your example.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Analyse two ways in which customers' use of social media could affect Moylith as a business.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "calculation": {
+      "formula": "percentage",
+      "cells": [
+       {
+        "table": 0,
+        "row": 0,
+        "column": 1
+       },
+       {
+        "table": 0,
+        "row": 1,
+        "column": 1
+       }
+      ],
+      "decimals": 1,
+      "answer": 14.5,
+      "unit": "%"
+     },
+     "guidance": [
+      "Divide the number of offices sold by Moylith by the number sold by all sellers and express the result as a percentage [1]",
+      "Accept the correct answer without working for full marks.",
+      "14.5% [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "calculation": null,
+     "guidance": [
+      "Quality control means checking or testing products to find faults before they reach the customer, with faulty items rejected or corrected [2]",
+      "At Moylith the supervisor checks finished panels before loading and sends faulty ones back to be rebuilt, so those faults are stopped before delivery [2]",
+      "Accept any accurate wording that presents quality control as detection of faults by inspection or testing.",
+      "Accept one mark within either step for a partial explanation or an undeveloped use of the case.",
+      "Do not credit a description of every employee preventing faults, which is not quality control."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "calculation": null,
+     "guidance": [
+      "Customer photographs could show finished offices to other people, acting as evidence of the design and build, which may raise enquiries and orders without Moylith paying for that promotion.",
+      "A public complaint about a leak, with questions added below it, could make possible buyers doubt reliability, so they delay or order elsewhere.",
+      "A slow reply could suggest poor aftercare, damaging trust beyond the one buyer affected.",
+      "Online comments can give Moylith feedback about faults, leading it to change checks or installation.",
+      "Credit any other valid way that follows from customers' use of social media and is linked to Moylith.",
+      "Allow a list saying only that social media is good or bad advertising, with no effect on Moylith, to reach the lowest level only."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Two ways are each developed from a case fact through a causal link to an effect on Moylith such as orders, reputation or workload."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Two ways are applied but chains are incomplete, or one way is fully developed. An answer with only one way cannot go beyond this level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two ways are identified or described with little or no link to an effect on Moylith."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Moylith's market share: 14.5%\n\n(b) Quality control is checking products for faults so that defective ones can be rejected or put right before customers receive them. At Moylith, Declan inspects finished wall and roof panels before loading and returns faulty panels to be rebuilt. This stops the faults he finds from reaching a customer's garden, although it happens after the work has been done and cannot catch problems that only appear after installation.\n\n(c) First, customers who share photographs of finished offices show other people what Moylith can build in a real garden. Because this comes from a buyer rather than the business, possible customers may trust it, leading to more enquiries and orders without Moylith paying for that promotion.\n\nSecond, a public complaint about a leak can spread doubts about reliability. Others added questions and Moylith did not reply for several days, so readers may assume it does not look after buyers. Some could delay or choose another seller, reducing Moylith's sales and share of its niche market."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Analyse three factors that could affect consumer demand in Moylith's niche market for insulated garden offices.",
+     "marks": 10,
+     "answerLines": 20
+    },
+    {
+     "label": "(b)",
+     "text": "Evaluate Moylith's proposal to introduce total quality management in place of its present approach to quality.",
+     "marks": 18,
+     "answerLines": 36
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 10,
+     "calculation": null,
+     "guidance": [
+      "More home working increases the need for a separate workspace, which may raise demand for garden offices.",
+      "House extensions are a substitute; their much higher price may lead buyers to choose a garden office instead.",
+      "Tight household budgets may lead families to delay what can be a postponable purchase, reducing current orders and leaving workshop capacity unused.",
+      "Cheaper flat-pack offices are a substitute that may draw price-conscious buyers away, although self-assembly may limit this for buyers who want installation.",
+      "Reputation, including shared photographs or a complaint about leaks, and the season could also affect demand.",
+      "Credit any other valid factor that fits the question and is linked to Moylith.",
+      "Do not credit factors that only change supply, such as workshop costs, without a developed link to demand."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "8–10",
+       "descriptor": "Three factors are each developed from a fact about Moylith or its buyers through a causal link to a change in demand for Moylith's garden offices. Writing is clear, well organised and precise."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–7",
+       "descriptor": "Factors are applied with some cause and effect, but development is uneven. An answer with only one or two developed factors, however strong, cannot go beyond this level. Writing is generally clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Factors are listed or described with little application and little or no explanation of how demand changes. Expression may hinder meaning."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 18,
+     "calculation": null,
+     "guidance": [
+      "For: the repeat visits to repair leaking roofs show that the final check does not prevent every fault, using fitters' time and holding up new orders. Prevention at each stage could reduce this and protect reputation.",
+      "For: team suggestions could find causes of leaks in making or fitting that inspection of panels alone cannot, and some joiners welcome more say.",
+      "Against: paid training away from production adds cost and takes joiners from the workshop, which may delay orders, particularly in the busy spring.",
+      "Against: some joiners resist the extra responsibility and paperwork, so the approach may exist only in name; benefits may take time to appear.",
+      "Possible judgements include adopting it with training phased outside spring, improving inspection first and adding installation checks, or adopting it if fault records show repeat visits are frequent and staff can be won over.",
+      "Credit any other valid argument or judgement supported by the case.",
+      "Do not credit a point that treats total quality management as simply more inspection by the supervisor, but credit other valid points in the answer."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "14–18",
+       "descriptor": "Accurate knowledge, sustained use of the case and developed arguments on both sides. The judgement weighs the competing evidence, such as fault costs against lost production and staff support, and is fully supported. It may state what would change it. Writing is clear, well organised and precise."
+      },
+      {
+       "level": "Level 3",
+       "marks": "10–13",
+       "descriptor": "Both sides are developed and applied, with a supported but partly weighed judgement. Writing is mostly clear and ordered."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–9",
+       "descriptor": "Some applied points with limited chains of reasoning. A one-sided answer can reach no higher than this level. Any judgement is asserted or repeats points. Meaning is generally clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "Basic or general statements about quality with little use of the case and no supported judgement. Expression may hinder meaning."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) More people working from home for part of the week is one factor. They need a quiet, separate workspace, so more households may want a garden office. This could raise Moylith's enquiries and orders, helping it keep its workshop busy.\n\nThe price of house extensions is a second factor. An extension is a substitute way of gaining space. As builders' prices are much higher, buyers may switch to a garden office, increasing demand. This effect would weaken if extensions became cheaper or buyers needed a room joined to the house.\n\nHousehold budgets are a third factor. A garden office is a purchase that can be postponed, so families with tight budgets may delay. Demand in the present falls, leaving gaps in the workshop schedule and reducing revenue, even though those families may still order later.\n\n(b) Total quality management would make every employee responsible for quality and expect teams to keep improving. The strongest case for it is the repeat visits to repair leaking roofs. These show that Declan's check of panels does not prevent every fault. Each visit uses fitters' time, delays new orders and may lead to complaints like the one posted online. If joiners and fitters check each stage and suggest changes, the causes of leaks, including poor assembly in gardens, could be prevented. Fewer return visits would free time for paying work and protect Moylith's reputation in a niche market.\n\nThe main drawback is paid training away from production. Moylith would pay joiners who are not building offices, and in spring this could delay installations that customers want before summer. Some joiners also see checking as Declan's job and dislike paperwork. If they take part half-heartedly, Moylith would bear the cost without preventing many faults.\n\nI judge that Moylith should introduce total quality management, but gradually, with training outside spring and fitters involved first in finding why roofs leak. The training cost is mostly felt early and can be planned, whereas leaks can go on causing costs and lost trust after each sale. Improving the final inspection alone is cheaper, but it cannot find faults that only appear after installation. My judgement would change if records showed that the leaks came from one unusual batch or a single design fault, since fixing that directly would be better value. It would also change if most joiners continued to resist, because this approach depends on their commitment."
+  }
+ ]
+}

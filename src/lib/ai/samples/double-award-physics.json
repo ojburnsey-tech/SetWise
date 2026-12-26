@@ -1,0 +1,631 @@
+{
+ "subject": "ccea-gcse-science-double-award",
+ "unit": "Unit P1 Higher",
+ "kind": "class-test",
+ "marks": 40,
+ "minutes": 40,
+ "plan": {
+  "title": "Density, energy and radioactivity: Higher Tier class test",
+  "instructions": [
+   "Answer all questions.",
+   "You have 40 minutes. The test is out of 40 marks.",
+   "You may use a calculator. Show your working in calculations. Use g = 10 N/kg.",
+   "Quality of written communication is assessed in Question 12."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Density and kinetic theory",
+      "commandWord": "Explain",
+      "focus": "Why a gas is much less dense than a liquid, using particle arrangement"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Energy",
+      "commandWord": "Suggest",
+      "focus": "Why a farm powered by a wind turbine also needs another electricity supply"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "Which",
+      "focus": "Choose the radiation for monitoring aluminium foil thickness and give the reason"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Energy",
+      "commandWord": "Explain",
+      "focus": "How a heater near the floor warms the air in a whole room"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Energy",
+      "commandWord": "Calculate",
+      "focus": "Power of a motor lifting a load through a height"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "Complete",
+      "focus": "Balanced alpha decay equation for americium-241"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Density and kinetic theory",
+      "commandWord": "Calculate",
+      "focus": "Density of a metal from the gradient of a mass against volume graph"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "Calculate",
+      "focus": "Half-life from count rates after correcting for background"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Density and kinetic theory",
+      "commandWord": "Describe",
+      "focus": "Method to find the density of a small irregular solid"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Density and kinetic theory",
+      "commandWord": "Evaluate",
+      "focus": "Claim that a cuboid is solid brass using its mass and dimensions"
+     }
+    ]
+   },
+   {
+    "number": 11,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Energy",
+      "commandWord": "Calculate",
+      "focus": "Skateboarder speed at the bottom of a ramp after some energy is wasted as heat"
+     }
+    ]
+   },
+   {
+    "number": 12,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "Describe",
+      "focus": "Alpha scattering results and what each shows about the atom"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain, using the arrangement of particles, why a gas is much less dense than a liquid.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The particles in a gas are much farther apart than the particles in a liquid [1]",
+      "So there are fewer particles, and therefore less mass, in the same volume [1]",
+      "Do not credit 'gas particles are lighter' or 'the particles expand'."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The particles in a gas are much farther apart than in a liquid, so there is less mass in the same volume."
+  },
+  {
+   "stem": "A farm gets some of its electricity from its own wind turbine.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Suggest why the farm also needs another electricity supply.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The wind does not blow all the time, or its speed varies, so the turbine's output changes or stops [1]",
+      "So at times the turbine cannot meet the farm's demand and the other supply makes up the difference [1]",
+      "Accept that the turbine is stopped in very strong winds or for repairs as the first point.",
+      "Do not credit 'wind is not renewable' or 'the wind will run out'."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The wind does not always blow, so at times the turbine cannot produce as much electricity as the farm needs."
+  },
+  {
+   "stem": "A factory makes aluminium sheet that is about 0.5 mm thick. A radioactive source is placed on one side of the moving sheet and a detector on the other side, to check that the thickness stays the same.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Which of alpha, beta or gamma radiation should the source give out, and why?",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Beta [1]",
+      "Some beta passes through the sheet, and the amount reaching the detector changes when the thickness changes, whereas alpha would be stopped completely and gamma would pass through almost unaffected [1]",
+      "The reason mark can be earned without discussing both of the other types, if it says that the amount of beta getting through depends on the thickness.",
+      "Do not credit 'beta is the safest' as the reason."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Beta, because some of it passes through the sheet and the amount getting through changes if the thickness changes."
+  },
+  {
+   "stem": "A room has one heater, which is fixed to a wall near the floor.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain how the heater warms the air in the whole room.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Air near the heater is warmed, expands and becomes less dense [1]",
+      "The warm, less dense air rises [1]",
+      "Cooler, denser air sinks and moves towards the heater to replace it, so a convection current carries energy round the room [1]",
+      "Do not credit 'heat rises' with nothing about the air or its density, or 'the particles expand'."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The air next to the heater is warmed, so it expands and becomes less dense. It rises. Cooler, denser air sinks and moves in to take its place. This is heated too, so a convection current carries energy round the room."
+  },
+  {
+   "stem": "An electric motor lifts a load of mass 40 kg through a vertical height of 6.0 m in 8.0 s. The load moves at a steady speed.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the useful output power of the motor. Use g = 10 N/kg.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Weight of load = 40 × 10 = 400 N [1]",
+      "Work done = 400 × 6.0 = 2400 J [1]",
+      "Power = 2400 ÷ 8.0 = 300 W [1]",
+      "Do not credit 30 W, which uses the mass in place of the weight."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "40*10*6.0/8.0",
+       "right": "300",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Weight = 40 × 10 = 400 N\nWork = 400 × 6.0 = 2400 J\nPower = 2400 ÷ 8.0 = 300 W"
+  },
+  {
+   "stem": "Americium-241, ²⁴¹₉₅Am, decays by giving out an alpha particle. An isotope of neptunium, Np, is formed.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Complete the balanced equation for this decay, showing the mass number and atomic number of each particle formed: ²⁴¹₉₅Am → ______ Np + ______",
+     "marks": 3,
+     "answerLines": 3
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Alpha particle written as ⁴₂He or ⁴₂α [1]",
+      "Mass number of neptunium is 237 [1]",
+      "Atomic number of neptunium is 93 [1]",
+      "Full equation: ²⁴¹₉₅Am → ²³⁷₉₃Np + ⁴₂He",
+      "Carry forward wrong numbers for the alpha particle if the neptunium numbers then balance.",
+      "Do not credit ⁰₋₁e, which is a beta particle."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "241-4",
+       "right": "237",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "95-2",
+       "right": "93",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) ²⁴¹₉₅Am → ²³⁷₉₃Np + ⁴₂He"
+  },
+  {
+   "stem": "A pupil measures the mass and volume of several samples of the same metal. The graph shows the results.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the density of the metal using the gradient of the graph.",
+     "marks": 3,
+     "answerLines": 5
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Reads a change in mass and the matching change in volume from the line, such as 108 g and 40 cm³ [1]",
+      "Gradient = change in mass ÷ change in volume, such as 108 ÷ 40 [1]",
+      "2.7 g/cm³ [1]",
+      "Accept 2.6 to 2.8 g/cm³ from sensible readings of the line, and 2700 kg/m³.",
+      "Do not credit 0.37, which is volume ÷ mass."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "108/40",
+       "right": "2.7",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Gradient = 108 g ÷ 40 cm³ = 2.7 g/cm³",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Mass and volume of samples of a metal",
+      "x": {
+       "label": "Volume (cm³)",
+       "min": 0,
+       "max": 50,
+       "step": 5
+      },
+      "y": {
+       "label": "Mass (g)",
+       "min": 0,
+       "max": 140,
+       "step": 20
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "plotted line",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 10,
+          "y": 27
+         },
+         {
+          "x": 20,
+          "y": 54
+         },
+         {
+          "x": 30,
+          "y": 81
+         },
+         {
+          "x": 40,
+          "y": 108
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "A teacher uses a detector to measure the count rate near a radioactive source. At the start the count rate is 340 counts per minute. After 6.0 hours it is 60 counts per minute. The background count rate is 20 counts per minute throughout.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the half-life of the source.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Subtracts the background: 340 − 20 = 320 and 60 − 20 = 40 counts per minute [1]",
+      "320 → 160 → 80 → 40, which is 3 half-lives [1]",
+      "Half-life = 6.0 ÷ 3 = 2.0 hours [1]",
+      "Do not credit about 2.4 hours, which comes from not subtracting the background."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "6.0/(ln((340-20)/(60-20))/ln(2))",
+       "right": "2.0",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 340 − 20 = 320 and 60 − 20 = 40\n320 → 160 → 80 → 40 is 3 half-lives\n6.0 ÷ 3 = 2.0 hours"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how to find the density of a small stone that has an irregular shape.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Measure the mass of the dry stone on a balance [1]",
+      "Put water in a measuring cylinder and record its volume [1]",
+      "Lower the stone so it is fully under the water, record the new volume and subtract the first volume to get the volume of the stone [1]",
+      "Calculate density = mass ÷ volume [1]",
+      "A displacement can filled to the spout, with the overflow collected in a measuring cylinder, earns the second and third marks: one for filling to the spout, one for measuring the water pushed out by the fully covered stone.",
+      "Do not credit measuring the length, width and height of the stone with a ruler."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Find the mass of the dry stone on a balance. Pour water into a measuring cylinder and record the volume. Lower the stone in until it is covered and record the new volume. Subtract to get the volume of the stone. Density = mass ÷ volume."
+  },
+  {
+   "stem": "A seller says that a metal cuboid is solid brass. The cuboid measures 5.0 cm by 4.0 cm by 2.0 cm and has a mass of 312 g. The density of brass is 8.5 g/cm³.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Evaluate the seller's claim. Support your answer with a calculation.",
+     "marks": 4,
+     "answerLines": 7
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Volume = 5.0 × 4.0 × 2.0 = 40 cm³ [1]",
+      "Density of cuboid = 312 ÷ 40 = 7.8 g/cm³, or mass of a solid brass cuboid = 8.5 × 40 = 340 g [1]",
+      "Compares 7.8 with 8.5 g/cm³, or 312 g with 340 g [1]",
+      "Concludes that the claim is wrong: the cuboid is not solid brass [1]",
+      "A suggestion that it is hollow or another metal is not needed.",
+      "Do not credit a conclusion with no comparison as the comparison mark."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "312/(5.0*4.0*2.0)",
+       "right": "7.8",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "8.5*5.0*4.0*2.0",
+       "right": "340",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Volume = 5.0 × 4.0 × 2.0 = 40 cm³\nDensity = 312 ÷ 40 = 7.8 g/cm³\nThis is less than 8.5 g/cm³, so the cuboid is not solid brass and the claim is wrong."
+  },
+  {
+   "stem": "A skateboarder and board have a total mass of 50 kg. The skateboarder starts from rest at the top of a ramp and drops through a vertical height of 3.2 m. On the way down, 375 J of energy is transferred as heat and sound.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the speed of the skateboarder at the bottom of the ramp. Use g = 10 N/kg.",
+     "marks": 5,
+     "answerLines": 9
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Gravitational potential energy lost = 50 × 10 × 3.2 = 1600 J [1]",
+      "Kinetic energy at the bottom = 1600 − 375 = 1225 J [1]",
+      "½ × 50 × v² = 1225 [1]",
+      "v² = 49 [1]",
+      "v = 7.0 m/s [1]",
+      "Do not credit 8.0 m/s as a full answer, because it ignores the energy transferred as heat and sound."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "sqrt(2*(50*10*3.2-375)/50)",
+       "right": "7.0",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) GPE = mgh = 50 × 10 × 3.2 = 1600 J\nKE = 1600 − 375 = 1225 J\n½ × 50 × v² = 1225\nv² = 49\nv = 7.0 m/s"
+  },
+  {
+   "stem": "In an experiment planned by Rutherford, alpha particles were fired at a very thin sheet of gold foil.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the results of this experiment and explain what they show about the structure of the atom.",
+     "marks": 6,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "1. Most alpha particles passed straight through",
+      "2. This shows that most of the atom is empty space",
+      "3. Some alpha particles were deflected, or changed direction",
+      "4. This shows that there is a positive charge in the atom which repels the positive alpha particles",
+      "5. A very few came back, deflected through more than 90°",
+      "6. This shows that the mass of the atom is concentrated in a nucleus",
+      "7. So few being deflected greatly shows that the nucleus is very small compared with the atom",
+      "An answer giving only results, or only conclusions, cannot reach Level 3.",
+      "Do not credit 'electrons bounced the alpha particles back'."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Five or more correct points, covering both the results and what they show, with results matched to conclusions. Clear order, linked sentences and correct terms decide the mark within the level."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Three or four correct points, such as the results with few conclusions, or conclusions not linked to results. Clear order, linked sentences and correct terms decide the mark within the level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two correct points, mostly isolated statements. Clear order, linked sentences and correct terms decide the mark within the level."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Most alpha particles went straight through, so most of the atom is empty space. Some were deflected, so there is a positive charge in the atom that repels them. A very few bounced back, so the mass is concentrated in a nucleus. As so few did this, the nucleus must be very small."
+  }
+ ]
+}

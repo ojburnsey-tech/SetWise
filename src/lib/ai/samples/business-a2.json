@@ -1,0 +1,276 @@
+{
+ "subject": "ccea-business",
+ "unit": "A2 1",
+ "kind": "class-test",
+ "marks": 45,
+ "minutes": 60,
+ "plan": {
+  "title": "Finnoweth: objectives, stakeholders and communication",
+  "instructions": [
+   "Answer all parts of the question. You have sixty minutes.",
+   "Connect evidence from different parts of the case study and its tables.",
+   "Show your working in the calculation.",
+   "Quality of written communication is assessed in the answers worth fifteen marks and twenty marks."
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Business objectives",
+      "commandWord": "Calculate",
+      "focus": "Calculate the Year 2 operating profit margin from revenue and total operating costs as a measure of the profitability objective",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Communication",
+      "commandWord": "Explain",
+      "focus": "Explain two barriers to communication between the office and drivers, using app messages and poor mobile signal",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(c)",
+      "marks": 15,
+      "topic": "Stakeholder objectives",
+      "commandWord": "Evaluate",
+      "focus": "Judge a monthly drivers' forum as a strategy for conflict between rota demands and customer service",
+      "evidenceFor": "suggestions from experienced drivers",
+      "evidenceAgainst": "paid hours away from driving"
+     },
+     {
+      "label": "(d)",
+      "marks": 20,
+      "topic": "Business objectives",
+      "commandWord": "Evaluate",
+      "focus": "Judge the second depot as a growth strategy against profitability, service reliability and the mission over time",
+      "evidenceFor": "two larger school transport contracts",
+      "evidenceAgainst": "higher monthly loan repayments"
+     }
+    ]
+   }
+  ],
+  "caseStudies": [
+   {
+    "title": "Finnoweth",
+    "body": [
+     "Finnoweth is a private limited company that runs coaches from a depot in County Antrim. It carries pupils, sports clubs and tour groups. Its mission statement promises safe and dependable journeys that keep rural communities connected. Siobhan Kerr, the managing director, also wants the company to grow.",
+     "Siobhan is considering a second depot in the north-west. It would strengthen Finnoweth's bids for two larger school transport contracts, which would provide work over several years. The contracts are not yet won. Coaches could start nearer to these routes, reducing empty mileage. The company would need a bank loan to equip the site and buy more vehicles, leading to higher monthly loan repayments from the start.",
+     "Niall Kerr, a director and shareholder, wants profit to recover before any expansion. He would also like dividends to be maintained. Fuel, repairs and agency drivers made operating costs higher in Year 2. Schools have asked for punctual services and the same familiar drivers where possible.",
+     "Ciara Doyle, a driver representative, says that late rota changes make family plans difficult. The office sometimes changes rotas to accept bookings at short notice, which customers value. Messages are sent through a phone app. Drivers cannot read them while driving, and some routes have poor mobile signal. Important changes can also be buried among routine notices.",
+     "Siobhan has proposed a monthly drivers' forum to discuss rotas, routes and the depot plan. Ciara believes that suggestions from experienced drivers could prevent problems before timetables are fixed. Managers would attend, and drivers would be paid. This would mean paid hours away from driving, and some meetings might need agency cover. Siobhan would keep the final decision, so some drivers doubt that their views would change anything.",
+     "The bank wants evidence that Finnoweth can meet its repayments even if only one contract is won. Siobhan must decide whether to open the depot now, delay it or concentrate on the existing site."
+    ],
+    "tables": [
+     {
+      "caption": "Finnoweth financial results",
+      "columns": [
+       "Item",
+       "Year 1 (£)",
+       "Year 2 (£)"
+      ],
+      "rows": [
+       [
+        "Revenue",
+        "2400000",
+        "2760000"
+       ],
+       [
+        "Total operating costs",
+        "2136000",
+        "2531000"
+       ]
+      ]
+     },
+     {
+      "caption": "Finnoweth service and staffing record",
+      "columns": [
+       "Measure",
+       "Year 1",
+       "Year 2"
+      ],
+      "rows": [
+       [
+        "Journeys arriving on time (%)",
+        "96",
+        "91"
+       ],
+       [
+        "Drivers who left (number)",
+        "4",
+        "11"
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate Finnoweth's operating profit margin for Year 2, as a measure of its profitability objective. Show your working and give your answer to one decimal place.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Explain two barriers to communication between Finnoweth's office and its drivers.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "Evaluate a monthly drivers' forum as Finnoweth's strategy for dealing with stakeholder conflict between drivers' rota needs and customer service, weighing one advantage and one limitation.",
+     "marks": 15,
+     "answerLines": 30
+    },
+    {
+     "label": "(d)",
+     "text": "Evaluate the proposed second depot as a growth strategy for achieving Finnoweth's business objectives.",
+     "marks": 20,
+     "answerLines": 40
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "calculation": {
+      "formula": "margin",
+      "cells": [
+       {
+        "table": 0,
+        "row": 0,
+        "column": 2
+       },
+       {
+        "table": 0,
+        "row": 1,
+        "column": 2
+       }
+      ],
+      "decimals": 1,
+      "answer": 8.3,
+      "unit": "%"
+     },
+     "guidance": [
+      "Select the revenue and total operating costs for the second year [1]",
+      "Subtract total operating costs from revenue to find operating profit [1]",
+      "Divide operating profit by revenue and express the result as a percentage [1]",
+      "Accept the correct answer without working for full marks.",
+      "Allow later method marks where a pupil carries forward their own figure.",
+      "8.3% [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "calculation": null,
+     "guidance": [
+      "Drivers cannot read app messages while driving, so a late rota change may be seen too late for them to respond or plan.",
+      "Poor mobile signal on some routes can stop or delay delivery, so the office may wrongly assume a driver knows about a change.",
+      "Information overload is also a barrier: important changes buried among routine notices may be missed.",
+      "Credit any other valid barrier between the office and drivers that is supported by the case.",
+      "Do not credit a general statement that technology is a barrier without saying how it stops or distorts a message."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Two barriers are each explained and applied to Finnoweth, showing how the message is delayed, missed or misunderstood."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Two sound barriers with no use of the case, or one barrier explained and applied with a second only named. An answer with only one barrier cannot go beyond this level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two barriers are identified with little or no explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 15,
+     "calculation": null,
+     "guidance": [
+      "Advantage: suggestions from experienced drivers may identify unworkable rotas or route problems before timetables are fixed, helping reconcile family planning with punctual service and familiar drivers.",
+      "Other advantages may be credited, such as two-way communication building trust or helping to retain drivers.",
+      "Limitation: paid hours away from driving add cost, and agency cover may be needed while profit is under pressure.",
+      "Other limitations may be credited, such as the manager keeping the final decision, or monthly meetings being too infrequent for short-notice bookings.",
+      "The judgement may consider who attends, the size of the cost against driver losses, the time before benefits appear or the likelihood that views are acted on. It may support, reject or attach conditions to the forum.",
+      "Credit one advantage and one limitation only, choosing the strongest of each.",
+      "Do not credit a claim that the forum will end the conflict simply because drivers can talk, with no reasoning."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "11–15",
+       "descriptor": "One advantage and one limitation are developed in depth with case evidence, then weighed in a supported judgement using size, time, likelihood or who is affected. The answer may say what would change the judgement. Writing is clear, coherent and precise."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "An advantage and a limitation are applied with some development, but weighing is limited or the judgement is mostly asserted. An answer with only one side cannot go beyond this level. Writing is generally clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "General statements about meetings or conflict with little use of the case and no supported judgement. Expression may hinder meaning."
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 20,
+     "calculation": null,
+     "guidance": [
+      "For: the two larger school transport contracts offer work over several years, supporting growth and possibly steadier revenue; a nearer depot reduces empty mileage and may improve punctuality.",
+      "For: serving more communities can fit the mission to keep rural places connected.",
+      "Against: higher monthly loan repayments start at once while the contracts are not won, threatening cash and survival, especially if only one is won.",
+      "Against: the margin fell from the first year to the second despite higher revenue, on-time arrivals fell and more drivers left, so expansion may stretch managers and drivers and weaken dependability and dividends.",
+      "Relevant trade-offs include Niall's wish for profit recovery and dividends, schools' wish for punctuality and familiar drivers, the bank's repayment condition and short-term against long-term effects.",
+      "Possible judgements include opening now, delaying until contracts and repayment evidence are secured, or concentrating on the existing site. Credit any supported judgement and any other valid argument.",
+      "Do not credit a point that treats higher revenue as proof of higher profit or assumes both contracts are already won, but credit other valid points in the answer."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "16–20",
+       "descriptor": "Evidence from the source and both tables is connected into developed arguments for and against. The judgement weighs objectives and stakeholders over time and respects the repayment constraint. It may state what would change it. Writing is fluent, well structured and precise."
+      },
+      {
+       "level": "Level 3",
+       "marks": "11–15",
+       "descriptor": "Both sides are developed and applied, with a supported judgement that weighs some but not all of the key trade-offs. Writing is clear and ordered."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "Some applied points with limited development. A one-sided answer can reach no higher than this level. Any judgement is weak or repeats points. Writing is generally understandable."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "Basic statements about growth with little use of the case and no supported judgement. Expression may hinder meaning."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Operating profit margin in the second year: 8.3%\n\n(b) One barrier is timing and access. Drivers cannot read app messages while driving, so a short-notice rota change sent during a journey may not be seen until later. This leaves the driver less time to arrange family commitments or to reply that they cannot work.\n\nA second barrier is information overload. Important changes can be buried among routine notices, so a driver may receive the message but overlook it. The office may believe it has communicated when the driver does not know the new duty, risking a missed or late journey.\n\n(c) The main advantage of the forum is that suggestions from experienced drivers could expose problems before timetables are fixed. Drivers know which connections between jobs are unrealistic and when short-notice changes hit family plans. Agreeing notice arrangements and cover in advance could let the office still accept valued bookings while reducing disruption. This serves both sides of the conflict and could help stop drivers leaving, which rose sharply between the two years.\n\nThe main limitation is the paid hours away from driving. Finnoweth must pay those attending and may need agency cover, when agency drivers already helped raise operating costs and the profit margin is thin. A meeting could therefore add cost or even disrupt services.\n\nOn balance the forum is worthwhile if kept short, timed for quieter periods and followed by published responses. Its cost is limited and can be planned, while losing experienced drivers would damage punctuality and schools' wish for familiar faces for much longer. However, Siobhan keeps the final decision. If suggestions are ignored without explanation, drivers are likely to stop taking part and the cost would bring little benefit. A monthly meeting also cannot settle urgent changes, so it needs a clear daily rule for notice as well. I would change my view if agency cover were needed for most meetings.\n\n(d) The depot supports the growth objective. It would strengthen Finnoweth's bids for two larger school transport contracts, giving work over several years, and starting nearer the routes would reduce empty mileage. In the long term this could raise revenue, lower cost per paid journey and extend the mission of connecting rural communities.\n\nThe risk is that higher monthly loan repayments begin immediately while neither contract is won. Revenue grew between the two years, yet the margin fell in the second because costs rose faster. On-time arrivals also dropped and more drivers left. Opening another site now could stretch managers, need more agency drivers and weaken the dependable service promised in the mission and wanted by schools. Niall's aims of recovering profit and keeping dividends would also be harder to meet, since cash must first service the loan.\n\nThe two sides differ in timing and certainty. Repayments are certain and early, whereas contract income is possible and later. I therefore judge that Finnoweth should delay the depot, not abandon it. It should first repair rotas and punctuality at the existing site, test through forecasts whether one contract alone would cover repayments with a margin for higher costs, and bid only if it can show the bank this and arrange the site conditionally on winning. This protects survival and service while keeping the chance of growth.\n\nThe weakness of delay is that the bidding opportunity could be lost, and a stronger service record cannot help if the contracts go elsewhere. I would support opening now if the bids closed soon, one contract clearly covered repayments and suitable drivers could be recruited locally. If even two contracts barely covered them, Finnoweth should concentrate on the existing site."
+  }
+ ]
+}

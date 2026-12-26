@@ -847,7 +847,7 @@
      "label": "(c)",
      "marks": 7,
      "guidance": [
-      "Any seven from: pass 1 list 7, 18, 25, 4, 12, 9; pass 2 list 7, 18, 25, 4, 12, 9; pass 3 list 4, 7, 18, 25, 12, 9; pass 4 list 4, 7, 12, 18, 25, 9; pass 5 list 4, 7, 9, 12, 18, 25; numbers moved in passes 1 to 3 are 1, 0, 3; numbers moved in passes 4 and 5 are 2, 3; total number of moves is 9. [7]",
+      "One mark for each of: pass 1 list 7, 18, 25, 4, 12, 9; pass 2 list 7, 18, 25, 4, 12, 9; pass 3 list 4, 7, 18, 25, 12, 9; pass 4 list 4, 7, 12, 18, 25, 9; pass 5 list 4, 7, 9, 12, 18, 25; numbers moved in passes 1 to 5 are 1, 0, 3, 2, 3; total number of moves is 9. [7]",
       "Allow follow-through from an incorrect list or count in an earlier row.",
       "Do not credit the lists produced by a bubble sort, where the largest weight reaches the end after the first pass."
      ],
@@ -980,7 +980,7 @@
      "label": "(e)",
      "marks": 9,
      "guidance": [
-      "Any nine from: sets total tickets to 0 before the repetition; sets total money to 0; sets the count of reduced orders to 0; repeats for all 80 orders, positions 0 to 79; reads the current element of the array using the index; adds it to the total tickets; calculates the order cost as tickets × 42.50; tests for 5 or more tickets; takes £10 off the cost only when the test is true; adds 1 to the count only when the test is true; adds the order cost to the total money; outputs all three results after the repetition has finished. [9]",
+      "One mark for each of: sets total tickets, total money and the count of reduced orders to 0 before the repetition; repeats for all 80 orders, positions 0 to 79; reads the current element of the array using the index; adds it to the total tickets; calculates the order cost as tickets × 42.50; tests for 5 or more tickets; takes £10 off the cost and adds 1 to the count only when the test is true; adds the order cost to the total money; outputs all three results after the repetition has finished. [9]",
       "Accept structured English, a flowchart or program code in any language; a FOR EACH loop earns both the repetition and current element marks.",
       "Do not credit a test of more than 5 tickets for the condition mark, or a program that asks the user to type in the 80 values for the array access mark."
      ],
@@ -1526,7 +1526,7 @@
      "label": "(d)",
      "marks": 8,
      "guidance": [
-      "Any eight from: count column 35, 62, 48, 80, 29; total after day 1 is 35; total after day 2 is 97; total after day 3 is 145; total after day 4 is 225; total after day 5 is 254; busy column 0, 1, 1, 2, 2; highest column 35, 62, 62, 80, 80; final output 254, 2, 80. [8]",
+      "One mark for each of: count column 35, 62, 48, 80, 29; totals after days 1 and 2 are 35 and 97; total after day 3 is 145; total after day 4 is 225; total after day 5 is 254; busy column 0, 1, 1, 2, 2; highest column 35, 62, 62, 80, 80; final output 254, 2, 80. [8]",
       "Allow follow-through from an earlier slip; a blank cell may be taken to mean the value is unchanged.",
       "Do not credit totals that are not carried forward from the day before."
      ],
@@ -1597,8 +1597,8 @@
      "label": "(a)",
      "marks": 2,
      "guidance": [
-      "Names already in the right place are compared once with the one before and are not moved. [1]",
-      "So only the one or two misplaced names have to be moved, and the register is sorted with little work. [1]",
+      "Most names are already in order, so when each is reached it usually needs only one or two comparisons and little or no moving. [1]",
+      "So only the one or two misplaced names cause much extra work, and the register is sorted with few comparisons and moves overall. [1]",
       "Do not credit \"it is quicker\" with no reason linked to the names already being in order."
      ],
      "levels": null,
@@ -1654,7 +1654,7 @@
      "checks": []
     }
    ],
-   "modelAnswer": "(a) Names that are already in order are only compared once and not moved. Only the one or two misplaced names have to be moved, so little work is needed.\n(b) The class Pet is a template that says what data and methods a pet has. An object is one instance of it with its own values, such as a dog called Max.\n(c) The app is split into smaller parts that are simpler to solve. Each programmer can then write and test a different part at the same time.\n(d) It should show a message explaining that the date must be typed as DD/MM/YYYY. It should then ask for the date again until an acceptable one is entered.\n(e) The change could cause new errors in parts that worked before. Testing again shows that the change works and that the other results are still as expected."
+   "modelAnswer": "(a) Most names are already in order, so each needs only one or two comparisons and little or no moving. Only the one or two misplaced names cause extra work, so the sort finishes quickly.\n(b) The class Pet is a template that says what data and methods a pet has. An object is one instance of it with its own values, such as a dog called Max.\n(c) The app is split into smaller parts that are simpler to solve. Each programmer can then write and test a different part at the same time.\n(d) It should show a message explaining that the date must be typed as DD/MM/YYYY. It should then ask for the date again until an acceptable one is entered.\n(e) The change could cause new errors in parts that worked before. Testing again shows that the change works and that the other results are still as expected."
   },
   {
    "stem": null,

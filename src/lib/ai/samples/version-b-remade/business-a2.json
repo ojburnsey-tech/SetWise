@@ -1,0 +1,159 @@
+[
+ {
+  "stem": null,
+  "parts": [
+   {
+    "label": "(a)",
+    "text": "Calculate Rillavern's operating profit margin for Year 2, as a measure of its profitability objective. Show your working and give your answer to one decimal place.",
+    "marks": 4,
+    "answerLines": 8
+   },
+   {
+    "label": "(b)",
+    "text": "Explain two effects that greater use of digital technology could have on Rillavern's communication with its business customers.",
+    "marks": 6,
+    "answerLines": 12
+   },
+   {
+    "label": "(c)",
+    "text": "Evaluate the use of consultation with residents, customers and drivers, before any change to collection times, as a strategy for dealing with conflict between Rillavern's stakeholders, weighing one advantage and one limitation.",
+    "marks": 15,
+    "answerLines": 30
+   },
+   {
+    "label": "(d)",
+    "text": "Evaluate the usefulness of Rillavern's mission statement as a guide to the business objectives it sets for the next three years.",
+    "marks": 20,
+    "answerLines": 40
+   }
+  ],
+  "markScheme": [
+   {
+    "label": "(a)",
+    "marks": 4,
+    "calculation": {
+     "formula": "margin",
+     "cells": [
+      {
+       "table": 0,
+       "row": 0,
+       "column": 2
+      },
+      {
+       "table": 0,
+       "row": 1,
+       "column": 2
+      }
+     ],
+     "decimals": 1,
+     "answer": 7.0,
+     "unit": "%"
+    },
+    "guidance": [
+     "Selects the revenue and total operating costs for the later year [1]",
+     "Takes total operating costs away from revenue to find operating profit [1]",
+     "Divides operating profit by revenue and turns the result into a percentage [1]",
+     "Accept the correct answer without working for full marks.",
+     "7.0% [1]"
+    ],
+    "levels": null
+   },
+   {
+    "label": "(b)",
+    "marks": 6,
+    "calculation": null,
+    "guidance": [
+     "Possible effects include: automated messages or vehicle tracking could tell shops and hotels when bins will be or have been emptied; an online account could share recycling records with hotel groups quickly; queries and missed collections could be reported at any time; messages could be overlooked among many others, feel impersonal or fail if the system breaks down.",
+     "Applications include customers wanting bins emptied before their doors open, and hotel groups needing to know the share of waste that is recycled.",
+     "Credit helpful and harmful effects. Two of either kind can earn full marks.",
+     "Do not credit a list of devices without an effect on communication with customers."
+    ],
+    "levels": [
+     {
+      "level": "Level 3",
+      "marks": "5–6",
+      "descriptor": "Two effects of digital technology are clearly explained, and each is applied to Rillavern's communication with its business customers."
+     },
+     {
+      "level": "Level 2",
+      "marks": "3–4",
+      "descriptor": "Two effects are explained with limited use of Rillavern, or one effect is well explained and applied. Two sound points with no use of Rillavern stay in this level."
+     },
+     {
+      "level": "Level 1",
+      "marks": "1–2",
+      "descriptor": "Identifies one or two technologies or effects with little explanation."
+     }
+    ]
+   },
+   {
+    "label": "(c)",
+    "marks": 15,
+    "calculation": null,
+    "guidance": [
+     "Possible advantages include: finding out which rounds and streets cause the complaints from nearby residents and which customers need collection before their doors open, so changes can be targeted; hearing drivers' differing preferences; building goodwill and acceptance; giving the councillor a clear process to report.",
+     "Possible limitations include: it takes time, with a reply wanted within a month; it may raise expectations that cannot all be met; those who attend may not represent everyone; consultation alone changes nothing while complaints continue.",
+     "The 'complaints from nearby residents' bear on the decision because they have risen, so delay or a consultation seen as empty could damage local relations.",
+     "Customers wanting bins emptied 'before their doors open' bear on the decision because they limit how far times can move without losing business, which consultation can reveal but cannot remove.",
+     "Credit one advantage and one limitation only. A judgement may compare consultation with deciding on a change without it, using time, scale, likelihood or who is affected.",
+     "Quality of written communication is assessed in this part.",
+     "Do not credit the claim that consultation is certain to satisfy every stakeholder."
+    ],
+    "levels": [
+     {
+      "level": "Level 3",
+      "marks": "11–15",
+      "descriptor": "One advantage and one limitation are each developed in depth with Rillavern's evidence and weighed to reach a supported judgement. Writing is clear, well organised and uses business terms accurately."
+     },
+     {
+      "level": "Level 2",
+      "marks": "6–10",
+      "descriptor": "An advantage and a limitation are explained with some use of Rillavern, but development or judgement is partial. Writing is mostly clear. A detailed answer covering only one side can reach no higher than this level."
+     },
+     {
+      "level": "Level 1",
+      "marks": "1–5",
+      "descriptor": "Makes general or isolated points about consultation or stakeholders with little development. Writing lacks clarity or organisation."
+     }
+    ]
+   },
+   {
+    "label": "(d)",
+    "marks": 20,
+    "calculation": null,
+    "guidance": [
+     "For: the mission gives two clear directions, keeping businesses clean and sending less waste to landfill; it supports a recycling objective and can guide choices about sorting; it helps staff and customers understand what Rillavern stands for.",
+     "Against: it states no measure or date; it says nothing about profit, survival or growth, which concern Gerard and the bank; it does not mention residents or drivers; its two promises give no help in ranking service, recycling and cost, and some office customers care more about price.",
+     "The hotel groups' demand that collectors 'recycle at least sixty per cent' bears on the judgement because the mission points towards less landfill but does not say how much recycling is enough to keep these contracts.",
+     "The fact that Rillavern would 'need a large bank loan' bears on the judgement because the mission cannot show whether repayments are affordable, especially if a hotel contract is lost.",
+     "Possible judgements include: useful as a broad direction but it must be turned into measurable objectives that include profit; of limited use while directors disagree; or useful because it settles the long-term priority. Any supported judgement can earn full credit.",
+     "Quality of written communication is assessed in this part.",
+     "Do not credit the claim that the mission statement is itself a measurable target."
+    ],
+    "levels": [
+     {
+      "level": "Level 4",
+      "marks": "16–20",
+      "descriptor": "Shows accurate knowledge of mission statements and objectives and weighs developed arguments on how well this mission guides Rillavern, linking evidence from across the case. Reaches a supported judgement on its usefulness that considers a constraint or competing stakeholder. Writing is clear, well organised and uses business terms accurately."
+     },
+     {
+      "level": "Level 3",
+      "marks": "11–15",
+      "descriptor": "Develops arguments on both the strengths and the limits of the mission with use of Rillavern, but the weighing or judgement is only partly supported. Writing is mostly clear and organised. A strong answer on one side only can reach no higher than this level."
+     },
+     {
+      "level": "Level 2",
+      "marks": "6–10",
+      "descriptor": "Gives some relevant points about the mission or objectives with limited development or use of Rillavern. Any view is weakly supported. Writing conveys meaning but lacks organisation in places."
+     },
+     {
+      "level": "Level 1",
+      "marks": "1–5",
+      "descriptor": "Offers isolated or general statements about missions or objectives with little or no use of Rillavern. Writing is unclear or poorly organised."
+     }
+    ]
+   }
+  ],
+  "modelAnswer": "(a) Operating profit margin: 7.0%\n(b) One effect is that information could reach customers much faster. Automatic messages linked to lorry tracking could tell a shop or hotel that its bins have been emptied or that the lorry will be late. A manager could then plan before opening instead of telephoning the office, which should improve confidence in the service.\nA second effect is that communication could become less personal and easier to miss. A hotel group asking about its recycling record may receive a standard online report that does not answer its concern, or an important notice may be lost among routine alerts. The customer may feel ignored, so Rillavern would still need a named person to deal with important accounts.\n(c) Consultation means asking the groups affected for their views before deciding, with a real chance that those views will change the outcome.\nIts main advantage is that it can show where the conflict really lies. The rise in 'complaints from nearby residents' shows a problem, but noise from the depot may come from a few early lorries or from reversing alarms. Many shops and hotels want bins emptied 'before their doors open', but some may have collection points that could be served later. Asking both groups and the drivers could reveal that only certain rounds need to leave early and that drivers who value an early finish would take them. A targeted change is more likely to reduce noise without losing customers, and people who have been heard are more likely to accept it.\nIts limitation is time and expectations. The councillor wants a reply within a month, while arranging meetings and hearing from shift workers and busy hotels takes effort. Residents may expect early departures to end completely. If customers' needs make that impossible, disappointment could be greater than before and relations could worsen.\nOn balance, consultation is worthwhile if it is short, has a clear closing date and states at the start which limits cannot move. Deciding without it would be quicker, but a wrong change could upset residents, customers and drivers together. Rillavern should tell the councillor its timetable within the month and take simple steps on noise while it listens. Consultation would be much less useful if managers had already decided what to do.\n(d) A mission statement sets out the overall purpose of a business, and objectives turn that purpose into goals that can be measured.\nRillavern's mission is useful because it gives a direction: keep businesses clean while sending less waste to landfill. The first promise reminds managers that reliable collection is still essential, and the second supports investment in sorting. Recycling has risen only from 46 to 49 per cent, so the mission can be used to argue for a more demanding objective. It also matters commercially, because hotel groups will deal only with collectors that 'recycle at least sixty per cent'. A shared purpose may help staff accept new sorting routines.\nHowever, the statement is weak as a guide to choices. It gives no figure or date, so sending slightly less waste to landfill would appear to meet it even if the hotel contracts were lost. It says nothing about profit or cash, although operating costs have risen faster than revenue and Gerard wants profitability restored first. To reach the hotel requirement Rillavern would 'need a large bank loan', with repayments starting before the new line works fully. The mission cannot tell the directors whether this risk is affordable or how to weigh it against replacing two ageing lorries. Nor does it mention residents, whose complaints have increased, or office customers who care more about price.\nOverall, the mission is a useful statement of long-term purpose but a poor guide on its own for the next three years. Its value depends on the directors supporting it with objectives for recycling, profit and service, each with a date and in an agreed order. Profit and the ability to repay should act as limits on how quickly recycling is pursued, because without them the company could not keep either promise. If the directors agreed those objectives and the bank accepted the plan, the mission would become much more useful as a test for later decisions."
+ }
+]

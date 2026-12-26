@@ -1,0 +1,744 @@
+{
+ "subject": "ccea-gcse-mathematics",
+ "unit": "M2 Foundation",
+ "kind": "class-test",
+ "marks": 40,
+ "minutes": 45,
+ "plan": {
+  "title": "M2 Foundation class test: number, ratio, measures and averages",
+  "instructions": [
+   "Answer all the questions.",
+   "You may use a calculator.",
+   "Show your working."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Ratio and proportion",
+      "commandWord": "Simplify",
+      "focus": "Ratio of two quantities to simplest form."
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Measures, perimeter, area and volume",
+      "commandWord": "Convert",
+      "focus": "Kilometres to metres."
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Fractions, decimals and percentages",
+      "commandWord": "Find",
+      "focus": "A unit fraction of an amount of money."
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Averages and spread",
+      "commandWord": "Find",
+      "focus": "Mode of a short list of shoe sizes."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Fractions, decimals and percentages",
+      "commandWord": "Order",
+      "focus": "A fraction, decimals and a percentage, smallest first."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Averages and spread",
+      "commandWord": "Find",
+      "focus": "Median of an even number of values."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Ratio and proportion",
+      "commandWord": "Work",
+      "focus": "Amount of one ingredient when a recipe is scaled."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Measures, perimeter, area and volume",
+      "commandWord": "Work",
+      "focus": "Arrival time after two stages of a journey."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Ratio and proportion",
+      "commandWord": "Share",
+      "focus": "Money in a given three-part ratio and give one share."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Fractions, decimals and percentages",
+      "commandWord": "Calculate",
+      "focus": "Sale price after a percentage decrease, then change from cash."
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Measures, perimeter, area and volume",
+      "commandWord": "Calculate",
+      "focus": "Length of edging round a circular flower bed."
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Averages and spread",
+      "commandWord": "Find",
+      "focus": "A missing score from a given mean."
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Averages and spread",
+      "commandWord": "Compare",
+      "focus": "Mean and range of two sets of race times."
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Ratio and proportion",
+      "commandWord": "Which",
+      "focus": "Better value of two pack sizes of juice, with working."
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Fractions, decimals and percentages",
+      "commandWord": "Show",
+      "focus": "Fraction and percentage of ticket sales, deciding whether a target is met."
+     }
+    ]
+   },
+   {
+    "number": 11,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Measures, perimeter, area and volume",
+      "commandWord": "Work",
+      "focus": "Number of small boxes that fit in a cuboid carton and space used."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A fruit box holds 18 apples and 24 pears. Simplify the ratio 18 : 24 of apples to pears.",
+     "marks": 1,
+     "answerLines": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Convert 3.6 kilometres to metres.",
+     "marks": 1,
+     "answerLines": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Find ¼ of £36.",
+     "marks": 1,
+     "answerLines": 2
+    },
+    {
+     "label": "(d)",
+     "text": "Here are the shoe sizes of seven pupils.\n5, 7, 6, 5, 8, 5, 6\nFind the mode.",
+     "marks": 1,
+     "answerLines": 2
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "A1 3 : 4 [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "18/6",
+       "right": "3",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "24/6",
+       "right": "4",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "A1 3600 m [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "3.6*1000",
+       "right": "3600",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "A1 £9 [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "36/4",
+       "right": "9",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "A1 size 5 [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) 3 : 4\n(b) 3.6 × 1000 = 3600 m\n(c) £36 ÷ 4 = £9\n(d) 5"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Order these from smallest to largest.\n0.7    ⅗    65%    0.58",
+     "marks": 2,
+     "answerLines": 3
+    },
+    {
+     "label": "(b)",
+     "text": "Here are the numbers of minutes six pupils spent reading.\n14, 9, 17, 12, 20, 11\nFind the median.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "M1 writes the values in the same form, such as 0.7, 0.6, 0.65 and 0.58, or has three in the correct order [1]",
+      "A1 0.58, ⅗, 65%, 0.7 [1]",
+      "Do not credit 0.7, 65%, ⅗, 0.58, which is largest to smallest."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "3/5",
+       "right": "0.6",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "M1 puts the values in order and picks the middle pair, 12 and 14 [1]",
+      "A1 13 minutes [1]",
+      "Do not credit 14.5, the middle of the list before it is put in order."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(12+14)/2",
+       "right": "13",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) ⅗ = 0.6 and 65% = 0.65. Order: 0.58, ⅗, 65%, 0.7\n(b) 9, 11, 12, 14, 17, 20. Median = (12 + 14) ÷ 2 = 13 minutes"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A recipe uses 120 g of flour to make 8 pancakes. Work out how much flour is needed to make 20 pancakes.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Erin leaves home at 08:47. The bus journey takes 35 minutes. Erin then walks for 18 minutes to get to a museum. Work out the time Erin arrives at the museum.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "M1 finds the flour for one pancake, 120 ÷ 8 = 15 g, or uses the multiplier 20 ÷ 8 = 2.5 [1]",
+      "A1 300 g [1]",
+      "Do not credit 132 g, which adds 12 g for the 12 extra pancakes."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "120/8*20",
+       "right": "300",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "M1 adds one stage of the journey correctly, such as 08:47 + 35 minutes = 09:22, or finds 53 minutes in total [1]",
+      "A1 09:40 [1]",
+      "Do not credit 09:00, which comes from treating 08:47 + 53 as the decimal sum 847 + 53."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) 120 ÷ 8 = 15 g for one pancake. 15 × 20 = 300 g\n(b) 08:47 + 35 minutes = 09:22. 09:22 + 18 minutes = 09:40"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Aoife, Ben and Cara raise £360 for their club. They split it into three amounts in the ratio Aoife : Ben : Cara = 2 : 3 : 4. Share the £360 in this ratio to find Cara's amount.",
+     "marks": 3,
+     "answerLines": 7
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "M1 adds the parts, 2 + 3 + 4 = 9 [1]",
+      "M1 finds one part, £360 ÷ 9 = £40 [1]",
+      "A1 £160 [1]",
+      "Do not credit £90, which divides £360 by 4."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "360/(2+3+4)*4",
+       "right": "160",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 2 + 3 + 4 = 9 parts. £360 ÷ 9 = £40. Cara: 4 × £40 = £160"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A coat costs £45. In a sale the price is reduced by 20%. Liam buys the coat in the sale and pays with a £50 note. Calculate how much change Liam gets.",
+     "marks": 3,
+     "answerLines": 7
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "M1 finds 20% of £45, £9, or uses the multiplier 0.8 [1]",
+      "A1 sale price £36 [1]",
+      "A1 change £14 (follow through £50 minus the pupil's sale price from a correct percentage method) [1]",
+      "Do not credit £25, which takes £20 off the price instead of 20%."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "50-45*0.8",
+       "right": "14",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 20% of £45 = £9. Sale price = £45 − £9 = £36. Change = £50 − £36 = £14"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A flower bed is a circle with a diameter of 2.4 m. Edging goes once all the way round it. Calculate the length of edging needed. Give your answer in metres, to 1 decimal place.",
+     "marks": 3,
+     "answerLines": 7
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "M1 uses circumference = π × diameter, or 2 × π × radius [1]",
+      "A1 π × 2.4 = 7.539..., accept 7.536 from π = 3.14 [1]",
+      "A1 7.5 m [1]",
+      "Do not credit 4.5 m, which is the area π × 1.2²."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "pi*2.4",
+       "right": "7.5",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Circumference = π × 2.4 = 7.539... = 7.5 m"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Jack plays five rounds of a quiz. Jack's mean score is 14 points. The scores in four of the rounds are 11, 16, 9 and 18. Find the score in the fifth round.",
+     "marks": 3,
+     "answerLines": 7
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "M1 finds the total of the five scores, 14 × 5 = 70 [1]",
+      "M1 subtracts the sum of the four known scores, 70 − 54 [1]",
+      "A1 16 points [1]",
+      "Do not credit 13.5, which is the mean of the four known scores."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "14*5-(11+16+9+18)",
+       "right": "16",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Total = 14 × 5 = 70. 11 + 16 + 9 + 18 = 54. Fifth score = 70 − 54 = 16"
+  },
+  {
+   "stem": "The table shows the times, in seconds, for five runners in each of two teams to run 100 m.",
+   "tables": [
+    {
+     "caption": "100 m times in seconds",
+     "columns": [
+      "Team",
+      "Runner 1",
+      "Runner 2",
+      "Runner 3",
+      "Runner 4",
+      "Runner 5"
+     ],
+     "rows": [
+      [
+       "Red",
+       "14",
+       "17",
+       "15",
+       "19",
+       "15"
+      ],
+      [
+       "Blue",
+       "16",
+       "17",
+       "16",
+       "18",
+       "18"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Compare the times of the two teams. Work out the mean and the range for each team, then write one comparison of each.",
+     "marks": 4,
+     "answerLines": 11
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "M1 finds both means: Red 80 ÷ 5 = 16 seconds and Blue 85 ÷ 5 = 17 seconds [1]",
+      "M1 finds both ranges: Red 19 − 14 = 5 seconds and Blue 18 − 16 = 2 seconds [1]",
+      "A1 states that Red team were faster on average, as their mean time is lower (follow through the pupil's means) [1]",
+      "A1 states that Blue team's times were more consistent, as their range is smaller (follow through the pupil's ranges) [1]",
+      "Do not credit \"Blue team are faster because their mean is higher\"."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(14+17+15+19+15)/5",
+       "right": "16",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "(16+17+16+18+18)/5",
+       "right": "17",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "19-14",
+       "right": "5",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "18-16",
+       "right": "2",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Red: mean = 80 ÷ 5 = 16 s, range = 19 − 14 = 5 s\nBlue: mean = 85 ÷ 5 = 17 s, range = 18 − 16 = 2 s\nRed team were faster on average because their mean time, 16 s, is lower than 17 s.\nBlue team's times were more consistent because their range, 2 s, is smaller than 5 s."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A shop sells the same juice in two sizes of bottle. A 750 ml bottle costs £1.20. A 2 litre bottle costs £3.10. Which bottle is better value for money? Show your working.",
+     "marks": 4,
+     "answerLines": 11
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "M1 writes both sizes in the same unit, such as 2 litres = 2000 ml [1]",
+      "M1 a correct method to compare one bottle, such as a price for each litre or for each 250 ml [1]",
+      "A1 two correct comparable values, such as £1.60 and £1.55 for each litre, or 40p and 38.75p for each 250 ml [1]",
+      "A1 the 2 litre bottle, supported by correct comparable values (follow through from the pupil's two values found by a correct method) [1]",
+      "Do not credit \"the 750 ml bottle because it is cheaper\"."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "1.20/0.75",
+       "right": "1.60",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "3.10/2",
+       "right": "1.55",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 750 ml = 0.75 litres. £1.20 ÷ 0.75 = £1.60 for each litre.\n£3.10 ÷ 2 = £1.55 for each litre.\nThe 2 litre bottle is better value because each litre costs less."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A school show has 320 tickets to sell. On Monday ⅜ of all the tickets are sold. On Tuesday 40% of all the tickets are sold. The target is to sell more than ¾ of all the tickets in these two days. Show that the target is met.",
+     "marks": 4,
+     "answerLines": 11
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "M1 finds ⅜ of 320 = 120 [1]",
+      "M1 finds 40% of 320 = 128 [1]",
+      "M1 finds the total sold, 248, and ¾ of 320 = 240 [1]",
+      "A1 states that 248 is more than 240, so the target is met [1]",
+      "An equivalent method in percentages earns the same marks step for step: 37.5% for Monday, then 40% for Tuesday, then a total of 77.5% with ¾ = 75%, then 77.5% is more than 75%.",
+      "Do not credit \"the target is met\" with no figures."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "320*3/8+320*40/100",
+       "right": "248",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "320*3/4",
+       "right": "240",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Monday: 320 ÷ 8 × 3 = 120\nTuesday: 40% of 320 = 128\nTotal = 120 + 128 = 248. ¾ of 320 = 240\n248 is more than 240, so the target is met."
+  },
+  {
+   "stem": "A carton is a cuboid 40 cm long, 30 cm wide and 20 cm high. It is packed with small boxes. Each small box is a cuboid 8 cm long, 6 cm wide and 9 cm high.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "All the small boxes are placed the same way: 8 cm edges along the length of the carton, 6 cm edges along its width and 9 cm edges upright. As many boxes as possible are packed, and the lid closes flat. Work out the volume of empty space left in the carton.",
+     "marks": 4,
+     "answerLines": 11
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "M1 finds how many boxes fit along each edge: 40 ÷ 8 = 5, 30 ÷ 6 = 5 and 2 whole layers in the 20 cm height [1]",
+      "A1 50 boxes [1]",
+      "M1 subtracts the volume of the pupil's number of boxes from the volume of the carton, 24 000 − 50 × 432 [1]",
+      "A1 2400 cm³ [1]",
+      "Do not credit 55 boxes, which divides 24 000 by 432 and cuts boxes up; the subtraction step can still earn its method mark."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "40*30*20-5*5*2*8*6*9",
+       "right": "2400",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Along the length 40 ÷ 8 = 5, along the width 30 ÷ 6 = 5, layers: 2 (20 ÷ 9 = 2.2...)\nNumber of boxes = 5 × 5 × 2 = 50\nCarton = 40 × 30 × 20 = 24 000 cm³. Boxes = 50 × 8 × 6 × 9 = 21 600 cm³\nEmpty space = 24 000 − 21 600 = 2400 cm³"
+  }
+ ]
+}
