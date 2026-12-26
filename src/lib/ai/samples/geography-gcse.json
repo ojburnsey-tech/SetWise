@@ -1,0 +1,563 @@
+{
+ "subject": "ccea-gcse-geography",
+ "unit": "Unit 1",
+ "kind": "class-test",
+ "marks": 40,
+ "minutes": 40,
+ "plan": {
+  "title": "Rivers and coasts class test",
+  "instructions": [
+   "Answer all questions. You have 40 minutes.",
+   "The number of marks for each part is shown in brackets.",
+   "Quality of written communication will be assessed in Question 4 (a)."
+  ],
+  "caseStudies": [
+   {
+    "title": "Source A: Measurements along the River Corravarn",
+    "body": [
+     "The River Corravarn is a fictional river. A class measured it at three sites on the same day."
+    ],
+    "tables": [
+     {
+      "caption": "Channel and load measurements",
+      "columns": [
+       "Site",
+       "Distance from source (km)",
+       "Channel width (m)",
+       "Mean depth (m)",
+       "Mean velocity (m/s)",
+       "Mean pebble length (mm)"
+      ],
+      "rows": [
+       [
+        "1",
+        "3",
+        "2.1",
+        "0.2",
+        "0.3",
+        "180"
+       ],
+       [
+        "2",
+        "14",
+        "7.5",
+        "0.6",
+        "0.5",
+        "75"
+       ],
+       [
+        "3",
+        "31",
+        "18.0",
+        "1.4",
+        "0.7",
+        "12"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Source B: Planning for the shore at Portnacrannagh",
+    "body": [
+     "Portnacrannagh is a fictional village of 420 people. Its only main road, a primary school and several small tourist businesses are close to the shore. Many visitors come for the sandy beach.",
+     "The soft cliff and shore in front of the village are retreating by about 1.2 m each year. The road is now 18 m from the cliff edge. The council is comparing two plans."
+    ],
+    "tables": [
+     {
+      "caption": "Two plans for the village shore",
+      "columns": [
+       "Feature",
+       "Plan 1: concrete sea wall",
+       "Plan 2: beach nourishment (adding sand)"
+      ],
+      "rows": [
+       [
+        "Cost to build or first carry out (£ million)",
+        "3.6",
+        "0.9"
+       ],
+       [
+        "Further work",
+        "Inspections and occasional repairs",
+        "More sand every 5 years at £0.6 million each time"
+       ],
+       [
+        "Effect on the beach",
+        "Waves bouncing off the wall may remove sand",
+        "Makes the beach wider"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "River environments",
+      "commandWord": "State",
+      "focus": "Recall of one store of water in a drainage basin."
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "River environments",
+      "commandWord": "Define",
+      "focus": "Recall of the meaning of the term infiltration."
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "River environments",
+      "commandWord": "Explain",
+      "focus": "Apply understanding of drainage basin transfers to how replacing woodland with housing changes surface runoff."
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "River environments",
+      "commandWord": "Explain",
+      "focus": "Developed account of how erosion of different rock types forms a waterfall."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "River environments",
+      "commandWord": "Describe",
+      "focus": "Use Source A figures to describe how two channel characteristics change downstream."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "River environments",
+      "commandWord": "Suggest",
+      "focus": "Apply understanding of erosion and transport to the change in pebble size shown in Source A."
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "River environments",
+      "commandWord": "Explain",
+      "focus": "How flooding and deposition build floodplains and levees along a river's lower course."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": 1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Coastal management",
+      "commandWord": "Describe",
+      "focus": "Recall of the difference between hard and soft engineering approaches to coastal defence."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Coastal management",
+      "commandWord": "Explain",
+      "focus": "Recall of how groynes help to protect a stretch of coast."
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Coastal management",
+      "commandWord": "Suggest",
+      "focus": "Use Source B to give developed reasons why the village shore should be defended."
+     },
+     {
+      "label": "(d)",
+      "marks": 6,
+      "topic": "Coastal management",
+      "commandWord": "Evaluate",
+      "focus": "Weigh the two plans in Source B using costs, upkeep and beach effects, reaching a judgement."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 7,
+      "topic": "Coastal management",
+      "commandWord": "Evaluate",
+      "focus": "Case study: how successful coastal management has been at a named place, using place facts."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State one store of water in a drainage basin.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Define the term infiltration.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how replacing an area of woodland with housing would affect surface runoff.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Explain how a waterfall is formed where a river flows over different types of rock.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: interception (water held on leaves and branches); surface storage (puddles, ponds, lakes); soil moisture; groundwater (water held in rock); channel storage (water in the river) [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Water soaking from the ground surface into the soil [1]",
+      "Do not credit water moving down from the soil into the rock (percolation) or sideways through the soil (throughflow)."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "States that surface runoff would increase, or happen more quickly [1]",
+      "Gives a reason: concrete, tarmac and roofs are impermeable so less water can infiltrate; or removing trees means less interception, so more rain reaches the ground [1]",
+      "Adds a further linked detail, such as: drains and gutters carry water quickly to the river; a second reason from the line above; fewer roots take up water; the river rises faster or flooding becomes more likely [1]",
+      "Gardens or drainage schemes that hold back water may be credited as further detail where the answer explains their effect on runoff.",
+      "Do not credit \"there is more water\" or \"more rain falls\", as building houses does not change the rainfall."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "Possible content: a band of hard, resistant rock lies over or in front of softer, less resistant rock.",
+      "The softer rock is eroded faster, by hydraulic action and abrasion, making a step in the river bed.",
+      "The falling water and the rocks it carries erode a deep plunge pool.",
+      "The softer rock is undercut, leaving an overhang of hard rock which becomes unsupported and collapses.",
+      "The process repeats and the waterfall retreats upstream, which may leave a gorge.",
+      "A labelled diagram may support the explanation and is credited for the same points.",
+      "Do not credit an answer that only says the water wears away the rock and falls over the edge, above Level 1."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4",
+       "descriptor": "A full, ordered explanation that links the difference in rock resistance to faster erosion of the softer rock and then to how the waterfall develops, such as undercutting and collapse of the overhang or formation of a plunge pool. Uses accurate terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "A limited explanation: identifies that softer rock erodes faster than harder rock and gives some result, but the sequence has gaps."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "A basic statement about a waterfall, erosion or hard and soft rock with little or no explanation."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Groundwater.\n(b) Water soaking from the surface into the soil.\n(c) Surface runoff would increase. Roofs and tarmac are impermeable, so less water can infiltrate. Drains then carry the water quickly to the river.\n(d) A band of hard rock lies over softer rock. The river erodes the softer rock faster by hydraulic action and abrasion, forming a step. Falling water and stones scour a plunge pool and undercut the hard rock. The overhang is left unsupported and collapses. This repeats, so the waterfall retreats upstream and leaves a gorge."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how the width and the mean depth of the river channel change downstream. Use figures from Source A.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Suggest why the mean length of the pebbles decreases downstream.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how floodplains and levees are formed along the lower course of a river.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Width increases downstream, for example from 2.1 m at Site 1 to 18.0 m at Site 3 [1]",
+      "Mean depth increases downstream, for example from 0.2 m at Site 1 to 1.4 m at Site 3 [1]",
+      "One mark for each characteristic with its trend and a figure with its unit. Accept a correct change, such as width increasing by 15.9 m or depth by 1.2 m. Both trends with no figures, or figures with no trend stated, earn 1 mark at most.",
+      "Do not credit \"the river gets bigger\" with no mention of width or depth."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Identifies a process: attrition, where pebbles knock into each other; abrasion of pebbles against the bed and banks; or deposition of the larger, heavier pebbles first [1]",
+      "Gives the consequence: pieces break or wear off so pebbles become smaller (and rounder); or only the smaller material is carried further downstream [1]",
+      "Adds a further detail: the further pebbles travel, the more they are worn; mean length falls from 180 mm at Site 1 to 12 mm at Site 3 (a fall of 168 mm); or a second process explained [1]",
+      "Do not credit \"erosion makes them smaller\" for more than the consequence mark, or an answer that only repeats that the pebbles get smaller."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "180-12",
+       "right": "168",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Possible content for floodplains: the river floods and water spreads over the flat land beside the channel; it slows and loses energy; it deposits fine silt (alluvium); repeated floods build up layers.",
+      "Meanders moving across the valley and downstream also widen the flat floor and leave deposits.",
+      "Possible content for levees: as water leaves the channel it loses speed at once; the heaviest, coarsest material is deposited first, on the banks; finer material is carried further; repeated floods raise the banks into natural levees.",
+      "Deposition on the river bed during low flow may raise the river and add to later flooding.",
+      "Explaining only one of the two landforms stops at Level 2.",
+      "Do not credit walls or embankments built by people as the way natural levees form."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Explains both floodplains and levees as a clear sequence, linking flooding, loss of energy and deposition, and why coarser material builds up at the banks while finer material spreads further, with repeated floods building the landforms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Explains one landform well, or both in part. Links flooding to deposition but with gaps in the sequence."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic points, such as the river floods or drops material, with little linked explanation."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Width increases downstream from 2.1 m at Site 1 to 18.0 m at Site 3. Mean depth also increases, from 0.2 m to 1.4 m.\n(b) Pebbles knock into each other as they are carried (attrition). Pieces break off, so they become smaller and rounder. The further they travel the more they are worn, so mean length falls from 180 mm to 12 mm.\n(c) In the lower course the river can overflow onto the flat land beside it. The water slows and loses energy, so it deposits its load. The heaviest material is dropped first, right beside the channel. Finer silt is carried further across the valley. After many floods the coarse material builds up into raised banks called levees, and layers of silt build up a wide, flat floodplain. Meanders moving across the valley also widen the floodplain."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the difference between hard engineering and soft engineering as approaches to coastal defence.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how groynes help to protect a stretch of coast.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Suggest why the shore at Portnacrannagh should be defended. Use information from Source B.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Evaluate the two plans in Source B and decide which one the council should choose. Refer to costs, further work and effects on the beach.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Hard engineering uses artificial structures to resist or block the sea and control natural processes [1]",
+      "Soft engineering works with natural processes, using natural materials or features, to reduce erosion or flooding [1]",
+      "One mark for each approach. Correct contrasts, such as hard usually costing more to build or looking less natural, may earn a mark for the approach described. Correct examples alone, one of each, earn 1 mark at most.",
+      "Do not credit \"hard is strong and soft is weak\", or that soft engineering uses soft materials, with nothing more."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Groynes are barriers built out into the sea that trap sand or shingle being moved along the coast by longshore drift [1]",
+      "This builds a wider or higher beach which absorbs wave energy, so less erosion reaches the land behind [1]",
+      "Do not credit \"groynes stop the waves\" or describe them as walls running along the shore."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Identifies something at risk from Source B: the only main road, the primary school, the village of 420 people or the tourist businesses [1]",
+      "Gives the consequence of losing it: for example the village could be cut off, pupils' schooling disrupted, homes endangered, or jobs and income from visitors lost [1]",
+      "Adds a further detail: the shore retreats about 1.2 m a year and the road is 18 m from the edge, so it could be reached in about 15 years; the soft cliff erodes easily; or a second consequence [1]",
+      "Do not credit a list of things copied from Source B with no reason why they matter for more than 1 mark."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "18/1.2",
+       "right": "15",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 6,
+     "guidance": [
+      "Possible content for the sea wall: costs £3.6 million to build, £2.7 million more than the first sand; needs only inspections and occasional repairs; gives a solid barrier for the road; reflected waves may remove the beach that visitors come for.",
+      "Possible content for beach nourishment: costs £0.9 million at first and widens the beach, which helps tourism and absorbs wave energy; needs more sand every 5 years at £0.6 million; after five top-ups the total is £3.9 million, more than the £3.6 million first cost of the wall (repairs to the wall not included); sand may be washed away, for example in storms.",
+      "Either plan may be chosen if the choice is supported. A reasoned case for combining them is also creditworthy if both given plans are weighed.",
+      "Discussing only one plan stops at Level 2.",
+      "Do not credit choosing nourishment only because it is cheaper, with no mention of the repeated cost, as a full judgement."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Weighs strengths and weaknesses of both plans using Source B on costs, further work and beach effects, and reaches a clear judgement supported by comparison, for example of short-term and long-term cost or protection against the loss of the beach."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Some comparison of the plans with relevant evidence, but unbalanced, missing one of costs, further work or beach effects, or with a weakly supported choice."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic points or facts copied from Source B about a plan, with little or no comparison or judgement."
+      }
+     ],
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "3.6-0.9",
+       "right": "2.7",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "0.9+5*0.6",
+       "right": "3.9",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Hard engineering uses artificial structures to block the sea. Soft engineering works with natural processes, using natural materials.\n(b) Groynes trap sand moved by longshore drift. This widens the beach, which absorbs wave energy and reduces erosion behind it.\n(c) The village's only main road is at risk, and losing it could cut people off. At 1.2 m a year, the sea could reach it in about 15 years.\n(d) The sea wall costs £3.6 million, £2.7 million more than the first sand, but then needs only inspections and repairs. It protects the road firmly, but reflected waves may remove the beach that visitors come for. Nourishment costs £0.9 million and widens the beach, helping tourism and absorbing waves. However, sand is needed every 5 years, and after five top-ups it has cost £3.9 million. I would choose the sea wall, because the road is the only main one and is only 18 m from the edge, so reliable long-term protection matters most, even though the beach may suffer."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "With reference to a place you have studied, evaluate how successful coastal management has been there.",
+     "marks": 7,
+     "answerLines": 18
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 7,
+     "guidance": [
+      "Answers need a named, real stretch of coast with its management methods and facts that belong to it. No named place, or a place that is not a coast, stops at Level 1. The fictional village in Source B is not a place studied.",
+      "Example, Mappleton on the Holderness coast of England: rock groynes and rock armour built in 1991 at a cost of about £2 million protect the village and the B1242 road; the beach has built up; erosion has increased further south, for example around Cowden, as less sediment reaches it.",
+      "Example, Newcastle, County Down: a sea wall protects the promenade and seafront, with rock armour on parts of the shore; successes include protection of property and tourism; limits include upkeep, storm damage or overtopping, appearance and loss of beach material.",
+      "Any other studied coast is equally creditworthy, including one managed by soft methods.",
+      "Success may be judged by protection given, cost, effects on the environment, people and neighbouring coasts, and how long it will last. Any supported judgement is acceptable.",
+      "Describing only successes or only problems stops at Level 2. Full marks need a clear judgement.",
+      "Do not credit a general list of defence methods with no link to the named place as evaluation."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "6–7",
+       "descriptor": "Names a place and uses accurate facts about it. Weighs both successes and limitations of the management and reaches a clear, supported judgement. Well organised, with accurate terms, spelling, punctuation and grammar."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–5",
+       "descriptor": "Names a suitable place with some relevant detail. Explains some successes or limitations, but the answer is one-sided or the judgement is weak. Mostly clear writing."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic points about coastal defences with little place detail or evaluation, or no suitable named place. Writing may be hard to follow."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) At Mappleton on the Holderness coast, two rock groynes and rock armour were built in 1991 for about £2 million. They have been successful for the village. The groynes trap sand, so the beach is wider and absorbs wave energy, and the rock armour protects the foot of the cliff. This has helped to save homes and the B1242, an important coast road. However, the scheme has had costs elsewhere. Because the groynes hold back sediment moved by longshore drift, less reaches the coast to the south, such as around Cowden, where farmland is eroding quickly. The rocks also make the shore look less natural and will need upkeep. Overall, I think the management has been successful at protecting Mappleton itself, but only partly successful for the coast as a whole, because it has moved some of the problem to people further south."
+  }
+ ]
+}

@@ -1,0 +1,467 @@
+{
+ "subject": "ccea-biology",
+ "unit": "AS 1",
+ "kind": "class-test",
+ "marks": 40,
+ "minutes": 45,
+ "plan": {
+  "title": "AS 1 Molecules and Cells: class test on DNA, viruses and membranes",
+  "instructions": [
+   "Answer all the questions in the spaces provided.",
+   "You may use a calculator.",
+   "Quality of written communication is assessed in Question 3 part (a)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Nucleic acids and DNA replication",
+      "commandWord": "State",
+      "focus": "Recall two structural differences between DNA and RNA molecules."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Nucleic acids and DNA replication",
+      "commandWord": "Calculate",
+      "focus": "Apply base pairing to find one base percentage in a double-stranded DNA sample."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Nucleic acids and DNA replication",
+      "commandWord": "Describe",
+      "focus": "Recall how two nucleotides are joined to each other within one strand."
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Nucleic acids and DNA replication",
+      "commandWord": "Describe",
+      "focus": "Recall the action of DNA polymerase while a new strand is made."
+     },
+     {
+      "label": "(e)",
+      "marks": 4,
+      "topic": "Nucleic acids and DNA replication",
+      "commandWord": "Evaluate",
+      "focus": "Judge two replication models against described nitrogen isotope band results over two generations."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Viruses",
+      "commandWord": "Describe",
+      "focus": "Recall the structure of a bacteriophage."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Viruses",
+      "commandWord": "Calculate",
+      "focus": "Find mean phages released per infected bacterium from described culture counts."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Viruses",
+      "commandWord": "Evaluate",
+      "focus": "Judge a pupil's conclusion about why the phage count later levels off."
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Viruses",
+      "commandWord": "Explain",
+      "focus": "Apply the phage replication cycle to the delay before the count rises."
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Viruses",
+      "commandWord": "Explain",
+      "focus": "Apply HIV replication to the effect of a reverse transcriptase inhibitor."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 15,
+      "topic": "Membrane structure and cell transport",
+      "commandWord": "Discuss",
+      "focus": "Connect membrane structure with water and ion uptake by root cells, interpreting described inhibitor data."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State two differences between the structure of a DNA molecule and the structure of an RNA molecule.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "In a sample of DNA from a plant nucleus, 22% of the bases are adenine. Calculate the percentage of the bases that are cytosine.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Describe how two neighbouring nucleotides in the same polynucleotide chain become joined to each other.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Describe three actions of DNA polymerase during DNA replication.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Bacteria were grown for many generations with only the heavy nitrogen isotope, ¹⁵N. They were then moved to a medium containing only the light isotope, ¹⁴N. Their DNA was centrifuged. After one generation there was a single band, midway between the heavy and light positions. After two generations there were two bands of equal thickness, one midway and one light. Evaluate how far these results support the conservative model and the semi-conservative model of DNA replication.",
+     "marks": 4,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: DNA contains deoxyribose and RNA contains ribose; DNA contains thymine and RNA contains uracil; DNA is double stranded and RNA is usually single stranded; DNA forms a double helix and RNA does not; DNA molecules are much longer (larger) than RNA molecules [2]",
+      "Each difference is worth one mark and must refer to both DNA and RNA, or clearly compare them.",
+      "Do not credit 'they have different bases or sugars' without naming them."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Adenine pairs with thymine, so A + T = 44%, leaving 56% for C + G [1]",
+      "Cytosine = 56 ÷ 2 = 28% [1]",
+      "A correct answer of 28% earns both marks without working.",
+      "Do not credit 22%, which gives the thymine value, or 56%, which is cytosine and guanine together."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(100-2*22)/2",
+       "right": "28",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "By a condensation reaction, in which a molecule of water is removed [1]",
+      "A phosphodiester bond forms between the phosphate group of one nucleotide and the sugar (deoxyribose or ribose) of the other [1]",
+      "Do not credit hydrogen bonds between bases, which do not join neighbouring nucleotides in one chain."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: moves along the exposed template (original) strand; adds or positions free DNA nucleotides by complementary base pairing with the template; catalyses condensation reactions forming phosphodiester bonds, so building the sugar-phosphate backbone of the new strand; extends the new strand in the 5' to 3' direction; proofreads and replaces wrongly paired nucleotides [3]",
+      "Do not credit unwinding the helix or breaking hydrogen bonds, which is the work of DNA helicase."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(e)",
+     "marks": 4,
+     "guidance": [
+      "The conservative model predicts separate heavy and light bands after one generation, but one midway band was seen, so the results do not support it [1]",
+      "The semi-conservative model predicts that each molecule has one original ¹⁵N strand and one new ¹⁴N strand, which explains the midway band [1]",
+      "In the second generation the ¹⁵N and ¹⁴N strands each act as templates, giving equal numbers of hybrid and light molecules, matching the two equal bands [1]",
+      "The conservative model would give only heavy and light bands after two generations, with no midway band, so overall the evidence supports the semi-conservative model [1]",
+      "Do not credit a statement that the results prove semi-conservative replication with no link to the positions of the bands."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) DNA contains deoxyribose but RNA contains ribose. DNA contains thymine but RNA contains uracil.\n(b) A = T = 22%, so C + G = 100 − 44 = 56%. C = 56 ÷ 2 = 28%\n(c) A condensation reaction removes water and forms a phosphodiester bond between the phosphate of one nucleotide and the sugar of the next.\n(d) It moves along the template strand. It adds free nucleotides by complementary base pairing. It catalyses the formation of phosphodiester bonds between them.\n(e) The conservative model would give a heavy band and a light band after one generation, but there was one midway band, so it is not supported. Semi-conservative replication gives molecules with one ¹⁵N strand and one ¹⁴N strand, explaining the midway band. In the next generation each strand is a template, giving equal amounts of hybrid and light DNA, as seen. The conservative model would give no midway band, so the results support the semi-conservative model."
+  },
+  {
+   "stem": "Phages were added to a culture of bacteria. A few minutes later all unattached phages were removed. The culture then contained 2.0 × 10³ infected bacteria per cm³ and no uninfected bacteria. The number of free phages was measured over one hour.",
+   "tables": [
+    {
+     "caption": "Free phages in the culture",
+     "columns": [
+      "Time / min",
+      "Free phages per cm³"
+     ],
+     "rows": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "10",
+       "0"
+      ],
+      [
+       "20",
+       "0"
+      ],
+      [
+       "30",
+       "1.8 × 10⁵"
+      ],
+      [
+       "40",
+       "3.0 × 10⁵"
+      ],
+      [
+       "50",
+       "3.0 × 10⁵"
+      ],
+      [
+       "60",
+       "3.0 × 10⁵"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the structure of a bacteriophage.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the mean number of phages released by each infected bacterium.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "A pupil concluded that the number of phages stopped rising after 40 minutes because the phages had lost the ability to replicate. Evaluate this conclusion.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why no free phages were detected during the first 20 minutes.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Explain why a drug that inhibits reverse transcriptase can prevent new HIV particles being made in a newly infected human cell.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Nucleic acid (DNA) enclosed in a protein coat or capsid (head) [1]",
+      "A tail (sheath) with tail fibres that attach to the host cell [1]",
+      "Do not credit a description that gives the phage a nucleus, cytoplasm or cell surface membrane."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Divides the final number of free phages by the number of infected bacteria: 3.0 × 10⁵ ÷ 2.0 × 10³ [1]",
+      "150 phages per bacterium [1]",
+      "A correct answer of 150 earns both marks without working.",
+      "Do not credit 90, which uses the count at 30 minutes before release was complete."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(3.0*10^5)/(2.0*10^3)",
+       "right": "150",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "The conclusion is not supported: all the infected bacteria have burst (lysed), so no more phages are being released [1]",
+      "There are no uninfected host cells for the released phages to enter and replicate in, so they could still replicate if more bacteria were added [1]",
+      "Do not credit 'the phages have died' or 'the phages have run out of food'."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: unattached phages were removed at the start, so none were free to count; the phage DNA has been injected into the host cell; the phage DNA is replicated using host nucleotides and enzymes; phage proteins are synthesised using host ribosomes; new phages are assembled inside the bacterium; they are only released when the bacterium bursts (lysis), which has not yet happened [3]",
+      "Do not credit 'the phages are still attaching', since attachment was complete before counting began."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "HIV has RNA as its genetic material and reverse transcriptase is needed to make a DNA copy of this RNA [1]",
+      "Without the DNA copy, no viral DNA can be inserted (by integrase) into the host cell's DNA [1]",
+      "So the host cell cannot transcribe and translate the viral genes to make new viral RNA and proteins [1]",
+      "Do not credit 'the drug kills the virus' or a claim that it stops the virus entering the cell."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) DNA is enclosed in a protein head. It has a protein tail with tail fibres that attach to bacteria.\n(b) 3.0 × 10⁵ ÷ 2.0 × 10³ = 150\n(c) It is not supported. All the infected bacteria have burst and there are no uninfected bacteria left for the phages to infect, so they could still replicate if given new hosts.\n(d) The phage DNA is inside the bacteria, where it is replicated and phage proteins are made. New phages are then assembled. None are free until the bacteria burst.\n(e) HIV contains RNA, and reverse transcriptase copies this into DNA. With the enzyme inhibited there is no viral DNA to insert into the host DNA. The cell therefore cannot transcribe and translate viral genes to make new particles."
+  },
+  {
+   "stem": "The roots of young barley plants were placed in an aerated dilute nitrate solution. Uptake was measured over a short period, with and without an inhibitor of respiration.",
+   "tables": [
+    {
+     "caption": "Conditions at the start",
+     "columns": [
+      "Location",
+      "Nitrate concentration / mmol dm⁻³",
+      "Water potential / kPa"
+     ],
+     "rows": [
+      [
+       "External solution",
+       "2",
+       "−50"
+      ],
+      [
+       "Inside root hair cells",
+       "30",
+       "−600"
+      ]
+     ]
+    },
+    {
+     "caption": "Mean rate of uptake by the roots",
+     "columns": [
+      "Treatment",
+      "Nitrate uptake / arbitrary units",
+      "Water uptake / arbitrary units"
+     ],
+     "rows": [
+      [
+       "Without inhibitor",
+       "48",
+       "20"
+      ],
+      [
+       "With inhibitor",
+       "5",
+       "19"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Discuss how the structure of the cell surface membrane and the movement of substances across it account for the uptake of water and of nitrate ions by these root hair cells. Use the data in both tables.",
+     "marks": 15,
+     "answerLines": 30
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 15,
+     "guidance": [
+      "Creditworthy points, which may be made in any order:",
+      "1. The membrane is a phospholipid bilayer with hydrophilic heads facing outwards and hydrophobic tails inwards.",
+      "2. It is a fluid mosaic: phospholipids move and proteins are scattered through or on the bilayer.",
+      "3. The hydrophobic core is a barrier to charged or polar particles such as nitrate ions.",
+      "4. Intrinsic (transmembrane) channel and carrier proteins provide routes that are specific to particular substances.",
+      "5. Water moves by osmosis, from a higher (less negative) to a lower (more negative) water potential.",
+      "6. Water potential is −50 kPa outside and −600 kPa inside, so water enters the cell.",
+      "7. Water crosses the bilayer directly and through water channels (aquaporins).",
+      "8. Water potential is the sum of solute potential and pressure potential.",
+      "9. As water enters, pressure potential rises and water potential becomes less negative, limited by the cell wall.",
+      "10. Nitrate is more concentrated inside (30 against 2 mmol dm⁻³), so it is taken up against its concentration gradient.",
+      "11. This is active transport by carrier proteins, which change shape.",
+      "12. Active transport uses ATP from respiration.",
+      "13. The inhibitor cuts nitrate uptake from 48 to 5 units (about 90%), as less ATP is available.",
+      "14. Water uptake barely changes (20 to 19) because osmosis is passive.",
+      "15. Nitrate held in the cell lowers its solute potential, helping to maintain water uptake, so a longer period of inhibition could reduce water uptake.",
+      "16. The remaining nitrate uptake may use ATP still present or incomplete inhibition of respiration.",
+      "17. A large surface area of the root hair increases the rate of uptake.",
+      "Do not credit 'water moves by active transport' or 'nitrate diffuses into the cell down its concentration gradient'."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "11–15",
+       "descriptor": "About 12 or more of the listed points are correct, covering membrane structure, water uptake, nitrate uptake and both sets of data. The account is clearly ordered, with linked sentences and correct terms, which decide the mark within the level."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "About 7 to 11 listed points are correct, or one of membrane structure, water uptake, nitrate uptake or use of data is missing. Some ideas are linked and most terms are correct. Order, linking and terms decide the mark within the level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "About 1 to 6 listed points are correct, given as separate statements with little use of the data. Order, linking and terms decide the mark within the level."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The cell surface membrane is a fluid mosaic. A phospholipid bilayer has hydrophilic heads facing the watery surroundings and hydrophobic tails in the middle, and proteins are scattered through it. The phospholipids can move. The hydrophobic core stops charged nitrate ions passing, so they need specific proteins that span the membrane.\nWater moves by osmosis from a higher to a lower water potential. It is −50 kPa outside and −600 kPa inside, so water enters, both between the phospholipids and through aquaporins. Water potential is the sum of solute potential and pressure potential. As water enters, the cell wall resists expansion, pressure potential rises and water potential becomes less negative.\nNitrate is 30 mmol dm⁻³ inside but only 2 mmol dm⁻³ outside, so it is absorbed against its concentration gradient by active transport. Carrier proteins use ATP from respiration to change shape and move the ions in. This is why the inhibitor reduces nitrate uptake from 48 to 5 units, about 90%. The small uptake left may use ATP that remains.\nWater uptake hardly changes, from 20 to 19 units, because osmosis is passive. However, the nitrate already in the cell helps to keep its solute potential low. Over a longer time less ion uptake could make the solute potential less negative and so reduce water uptake. The long root hair gives a large surface area for both processes."
+  }
+ ]
+}

@@ -1,0 +1,626 @@
+{
+ "subject": "ccea-physics",
+ "unit": "AS 1",
+ "kind": "class-test",
+ "marks": 40,
+ "minutes": 45,
+ "plan": {
+  "title": "AS 1 class test: motion, charge and circuits",
+  "instructions": [
+   "Answer all questions in the spaces provided. You have 45 minutes; the test is worth 40 marks.",
+   "You may use a calculator. Show your working in calculations and give units with your answers.",
+   "Take the acceleration of free fall, g, to be 9.81 m s⁻²."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Current, charge and potential difference",
+      "commandWord": "State",
+      "focus": "Recall the meaning of the electromotive force of a battery."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Internal resistance and potential dividers",
+      "commandWord": "Explain",
+      "focus": "Account in words for how a battery's terminal voltage depends on the current drawn from it."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Linear motion and dynamics",
+      "commandWord": "Calculate",
+      "focus": "Find the total stopping distance of a delivery van from its speed, reaction time and uniform deceleration."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Current, charge and potential difference",
+      "commandWord": "Calculate",
+      "focus": "Find the charge delivered to an electric scooter battery by a steady charging current."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Current, charge and potential difference",
+      "commandWord": "Calculate",
+      "focus": "Find the energy transferred to that charge and the average input power of the battery."
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Current, charge and potential difference",
+      "commandWord": "Evaluate",
+      "focus": "Judge a supplier's claim about how quickly a different charger could deliver the same charge."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Internal resistance and potential dividers",
+      "commandWord": "Calculate",
+      "focus": "Find the output voltage of a potential divider containing a thermistor at one temperature."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Internal resistance and potential dividers",
+      "commandWord": "Explain",
+      "focus": "Predict and justify how the divider output responds when the thermistor becomes warmer."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Linear motion and dynamics",
+      "commandWord": "Calculate",
+      "focus": "Find the time of flight of a ball leaving a level bench horizontally."
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Linear motion and dynamics",
+      "commandWord": "Determine",
+      "focus": "Find the magnitude and direction of the ball's velocity just before it reaches the floor."
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Linear motion and dynamics",
+      "commandWord": "Describe",
+      "focus": "Describe a school experiment to measure the acceleration of free fall, including measurements and analysis."
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Internal resistance and potential dividers",
+      "commandWord": "Determine",
+      "focus": "Use a graph of terminal voltage against current to obtain a battery's e.m.f. and internal resistance."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Current, charge and potential difference",
+      "commandWord": "Evaluate",
+      "focus": "Judge, using the graph data, whether the battery can supply the power a stated device needs."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State what is meant by the electromotive force (e.m.f.) of a battery.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how, and why, the terminal potential difference of a battery changes when the current drawn from it increases.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Energy transferred (from chemical to electrical energy), or work done, by the battery [1]",
+      "per unit charge passing through it (per coulomb) [1]",
+      "A formula E = W/Q earns both marks only if E, W and Q are all defined.",
+      "Do not credit \"the voltage of the battery\" or \"the force that pushes the current\"."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "The terminal potential difference decreases as the current increases [1]",
+      "The battery has internal resistance, so there is a potential difference across it (\"lost volts\"), or energy is transferred as heat inside the battery [1]",
+      "This lost p.d. (Ir) increases with current, leaving less of the e.m.f. across the terminals, since V = E − Ir with E constant [1]",
+      "Do not credit \"the e.m.f. gets smaller\" or \"the battery runs out\"."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The energy transferred from chemical to electrical energy by the battery for each coulomb of charge passing through it.\n(b) The terminal p.d. decreases. The battery has internal resistance r, so some p.d., Ir, is lost across it. As I increases Ir increases, and since V = E − Ir with E constant, V falls."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A delivery van is travelling along a straight, level road at 18 m s⁻¹ when the driver sees a hazard. The driver's reaction time is 0.60 s. The van then decelerates uniformly at 4.5 m s⁻² until it stops. Calculate the total distance travelled by the van from the moment the driver sees the hazard until it stops.",
+     "marks": 3,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Distance during reaction time = 18 × 0.60 = 10.8 m [1]",
+      "Braking distance from v² = u² + 2as: s = 18²/(2 × 4.5) = 36 m (or t = 4.0 s and s = ½(18 + 0) × 4.0) [1]",
+      "Total distance = 10.8 + 36 = 46.8 m, accept 47 m [1]",
+      "A correct area under a velocity–time graph earns the same marks.",
+      "Do not credit 36 m as the total distance."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "18*0.60+18^2/(2*4.5)",
+       "right": "46.8",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Thinking distance = 18 × 0.60 = 10.8 m\n0 = 18² − 2 × 4.5 × s, so s = 36 m\nTotal distance = 10.8 + 36 = 46.8 m"
+  },
+  {
+   "stem": "The battery of an electric scooter is charged by a steady current of 2.5 A for 4.0 hours.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the charge delivered to the battery in this time.",
+     "marks": 2,
+     "answerLines": 5
+    },
+    {
+     "label": "(b)",
+     "text": "The potential difference across the battery during charging has an average value of 42 V. Calculate the energy transferred to the battery by this charge and the average input power to the battery.",
+     "marks": 3,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "A supplier claims that a different charger, which supplies a constant current of 6.0 A, could deliver the same charge in less than 1.5 hours. Evaluate this claim, using a calculation.",
+     "marks": 3,
+     "answerLines": 7
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Q = It = 2.5 × (4.0 × 3600) [1]",
+      "Q = 3.6 × 10⁴ C [1]",
+      "Do not credit 10 C, from leaving the time in hours."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "2.5*4.0*3600",
+       "right": "36000",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Energy W = QV = 3.6 × 10⁴ × 42 = 1.51 × 10⁶ J, accept 1.5 × 10⁶ J [1]",
+      "Average power = W/t with t = 14 400 s, or P = IV = 2.5 × 42 [1]",
+      "P = 105 W, accept 1.1 × 10² W [1]",
+      "Carry forward the charge from (a).",
+      "Do not credit a power found by dividing the energy by 4.0, with the time left in hours."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "36000*42",
+       "right": "1512000",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "2.5*42",
+       "right": "105",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "t = Q/I = 3.6 × 10⁴/6.0 = 6000 s [1]",
+      "= 1.67 h (or 1.5 h expressed as 5400 s for comparison) [1]",
+      "This is longer than 1.5 h, so the claim is not correct [1]",
+      "Alternatives: charge delivered in 1.5 h = 6.0 × 5400 = 3.24 × 10⁴ C, less than 3.6 × 10⁴ C, or current needed = 3.6 × 10⁴/5400 = 6.7 A, more than 6.0 A; the calculation [1], the comparison value [1] and the conclusion [1].",
+      "Carry forward the charge from (a).",
+      "Do not credit \"the claim is wrong\" with no supporting calculation."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "36000/6.0",
+       "right": "6000",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Q = It = 2.5 × 4.0 × 3600 = 3.6 × 10⁴ C\n(b) W = QV = 3.6 × 10⁴ × 42 = 1.51 × 10⁶ J\nP = W/t = 1.51 × 10⁶/14 400 = 105 W\n(c) t = Q/I = 3.6 × 10⁴/6.0 = 6000 s = 1.67 h\nThis is more than 1.5 h, so the claim is not correct."
+  },
+  {
+   "stem": "The circuit shows a potential divider containing a negative temperature coefficient (ntc) thermistor. The battery has negligible internal resistance.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "At 15 °C the resistance of the thermistor is 4.7 kΩ. Calculate the reading on the voltmeter at this temperature.",
+     "marks": 3,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "The temperature of the thermistor is increased. Explain what happens to the reading on the voltmeter.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "V_out = V_in × R/(R + R_T), or current I = V/(total resistance) [1]",
+      "V_out = 9.0 × 2.2/(2.2 + 4.7), or I = 9.0/6900 = 1.30 × 10⁻³ A [1]",
+      "V_out = 2.9 V (2.87 V) [1]",
+      "Do not credit 6.1 V, the potential difference across the thermistor."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "9.0*2.2/(2.2+4.7)",
+       "right": "2.87",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "The resistance of the thermistor decreases [1]",
+      "The total resistance decreases so the current increases, or the thermistor takes a smaller share of the supply voltage [1]",
+      "The potential difference across the 2.2 kΩ resistor, and so the voltmeter reading, increases [1]",
+      "Do not credit \"the reading changes because the temperature changes\" or \"the thermistor's resistance increases when heated\"."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) V = 9.0 × 2.2/(2.2 + 4.7) = 2.9 V\n(b) The resistance of the thermistor falls, so the total resistance falls and the current increases. The p.d. across the 2.2 kΩ resistor (V = IR) therefore increases, so the voltmeter reading rises.",
+   "figures": {
+    "circuits": [
+     {
+      "title": "Temperature-sensing circuit",
+      "supply": "battery",
+      "supplyLabel": "9.0 V",
+      "components": [
+       {
+        "kind": "thermistor",
+        "label": "Thermistor",
+        "branch": 0,
+        "voltmeter": ""
+       },
+       {
+        "kind": "resistor",
+        "label": "2.2 kΩ",
+        "branch": 0,
+        "voltmeter": "V"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "A ball rolls off the edge of a level bench with a horizontal velocity of 2.4 m s⁻¹. The bench top is 1.10 m above a level floor. Air resistance is negligible.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the time taken for the ball to reach the floor.",
+     "marks": 2,
+     "answerLines": 5
+    },
+    {
+     "label": "(b)",
+     "text": "Determine the magnitude and direction of the velocity of the ball just before it reaches the floor.",
+     "marks": 4,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Vertical motion: s = ½gt², so 1.10 = ½ × 9.81 × t² [1]",
+      "t = 0.474 s, accept 0.47 s [1]",
+      "Do not credit t = 1.10/2.4, which uses the height with the horizontal velocity."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "sqrt(2*1.10/9.81)",
+       "right": "0.474",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Vertical velocity v_v = gt = 9.81 × 0.474 = 4.65 m s⁻¹, or v_v² = 2 × 9.81 × 1.10 [1]",
+      "Speed v = √(2.4² + 4.65²) [1]",
+      "v = 5.2 m s⁻¹ [1]",
+      "Direction: tan θ = 4.65/2.4, so θ = 63° below the horizontal (or 27° to the vertical) [1]",
+      "Carry forward the time from (a).",
+      "Do not credit 4.65 m s⁻¹ as the velocity of the ball, or an angle with no reference direction."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "sqrt(2.4^2+2*9.81*1.10)",
+       "right": "5.2",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "atand(sqrt(2*9.81*1.10)/2.4)",
+       "right": "63",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 1.10 = ½ × 9.81 × t², so t = 0.474 s\n(b) Vertical velocity = 9.81 × 0.474 = 4.65 m s⁻¹\nv = √(2.4² + 4.65²) = 5.2 m s⁻¹\ntan θ = 4.65/2.4, θ = 63° below the horizontal"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe an experiment, suitable for a school laboratory, to determine the acceleration of free fall, using a range of heights and a graph. Include the apparatus, the measurements taken and how the graph is used to obtain g.",
+     "marks": 5,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Suitable apparatus to release an object from rest and time its fall, e.g. electromagnet, steel ball, trapdoor and electronic timer, or light gates, or a dropped card through light gates with a data logger [1]",
+      "Distance fallen measured with a metre rule, from the bottom of the ball to the trapdoor (or between the stated positions) [1]",
+      "Time of fall measured, repeated for the same height and averaged [1]",
+      "Procedure repeated for a range of at least five different heights [1]",
+      "Plot s against t² (or 2s against t²) and find g from the gradient, g = 2 × gradient (or g = gradient) [1]",
+      "Credit an equivalent method, such as light gates measuring speed v at different distances with v² plotted against s (gradient = 2g), for the matching points. A calculation of g = 2s/t² from averaged times at several heights, then averaged, also earns the analysis mark.",
+      "Do not credit timing a short fall with a hand-held stopwatch as a suitable timing method."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) An electromagnet holds a steel ball above a trapdoor. Switching off the magnet releases the ball and starts an electronic timer, and the ball opening the trapdoor stops it. Measure the height s from the bottom of the ball to the trapdoor with a metre rule. Time the fall three times and find the mean t. Repeat for at least five heights. Since s = ½gt², plot s against t², draw the line of best fit and find its gradient. g = 2 × gradient."
+  },
+  {
+   "stem": "A student varies the current drawn from a battery and measures the potential difference across its terminals. The graph shows the results and the line of best fit.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Use the graph to determine the e.m.f. and the internal resistance of the battery.",
+     "marks": 4,
+     "answerLines": 9
+    },
+    {
+     "label": "(b)",
+     "text": "A device takes a power of 7.5 W and works only if the potential difference across it is at least 5.0 V. A student claims that this battery, connected directly to the device, can supply it. Use data from the graph to evaluate this claim.",
+     "marks": 3,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "e.m.f. = intercept on the p.d. axis = 6.0 V [1]",
+      "Gradient found from a large triangle, e.g. (3.6 − 6.0)/(3.0 − 0) [1]",
+      "Gradient = −0.80 V A⁻¹ [1]",
+      "Internal resistance = 0.80 Ω (accept 0.77 to 0.83 Ω) [1]",
+      "Substituting two points from the line into V = E − Ir earns the same marks.",
+      "Do not credit r = V/I taken from a single point on the line."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(6.0-3.6)/3.0",
+       "right": "0.80",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "At a terminal p.d. of 5.0 V the current is 1.25 A (from the graph or V = E − Ir) [1]",
+      "Greatest power available at 5.0 V or more = 5.0 × 1.25 = 6.25 W [1]",
+      "6.25 W is less than 7.5 W, so the claim is not correct [1]",
+      "Alternative: 7.5 W at 5.0 V needs 1.5 A [1]; at 1.5 A the terminal p.d. is 4.8 V [1]; this is below 5.0 V, so the claim is not correct [1].",
+      "Carry forward the values of e.m.f. and internal resistance from (a).",
+      "Do not credit \"yes, because the e.m.f. of 6.0 V is more than 5.0 V\"."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "5.0*(6.0-5.0)/0.80",
+       "right": "6.25",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "6.0-1.5*0.80",
+       "right": "4.8",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) e.m.f. = intercept = 6.0 V\nGradient = (3.6 − 6.0)/3.0 = −0.80 V A⁻¹, so r = 0.80 Ω\n(b) At V = 5.0 V the graph gives I = 1.25 A.\nP = VI = 5.0 × 1.25 = 6.25 W\nThis is less than 7.5 W (and a larger current lowers V below 5.0 V), so the claim is wrong.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Terminal potential difference against current",
+      "x": {
+       "label": "Current / A",
+       "min": 0,
+       "max": 3,
+       "step": 0.5
+      },
+      "y": {
+       "label": "Terminal p.d. / V",
+       "min": 0,
+       "max": 7,
+       "step": 1
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "plotted line",
+        "points": [
+         {
+          "x": 0.0,
+          "y": 6.0
+         },
+         {
+          "x": 0.5,
+          "y": 5.6
+         },
+         {
+          "x": 1.0,
+          "y": 5.2
+         },
+         {
+          "x": 1.5,
+          "y": 4.8
+         },
+         {
+          "x": 2.0,
+          "y": 4.4
+         },
+         {
+          "x": 2.5,
+          "y": 4.0
+         },
+         {
+          "x": 3.0,
+          "y": 3.6
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

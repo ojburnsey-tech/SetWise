@@ -1,0 +1,539 @@
+{
+ "subject": "ccea-gcse-digital-technology",
+ "unit": "Unit 1",
+ "kind": "class-test",
+ "marks": 40,
+ "minutes": 30,
+ "plan": {
+  "title": "Digital Technology Class Test: Data, Spreadsheets and Security",
+  "instructions": [
+   "Answer all questions. You have 30 minutes. The test is worth 40 marks.",
+   "You may use a calculator.",
+   "Quality of written communication is assessed in Questions 5(a) and 6(a)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Digital data",
+      "commandWord": "State",
+      "focus": "State a suitable data type for a yes or no membership field."
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Digital data",
+      "commandWord": "Which",
+      "focus": "Choose the largest storage unit from four listed units."
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Cyberspace and security",
+      "commandWord": "Name",
+      "focus": "Name the protocol that encrypts data between a web browser and a website."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Spreadsheet applications",
+      "commandWord": "Name",
+      "focus": "Name the function that gives the mean of a range of cells."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Spreadsheet applications",
+      "commandWord": "Explain",
+      "focus": "Explain why a copied formula needs an absolute reference to a ticket price cell."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Cyberspace and security",
+      "commandWord": "Describe",
+      "focus": "Describe how a phishing attack could target a sports centre member."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Digital data",
+      "commandWord": "Calculate",
+      "focus": "Calculate total storage for a set of festival photographs and convert units."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Digital data",
+      "commandWord": "Describe",
+      "focus": "Describe how buffering supports playback of streamed sound."
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Spreadsheet applications",
+      "commandWord": "Write",
+      "focus": "Write an IF formula applying a shop discount above a spending level."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Cyberspace and security",
+      "commandWord": "Describe",
+      "focus": "Describe how two types of malware could harm a vet practice."
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Digital data",
+      "commandWord": "Compare",
+      "focus": "Compare bitmap and vector images for a club logo used at different sizes."
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Spreadsheet applications",
+      "commandWord": "Explain",
+      "focus": "Explain how a template and a macro each help with weekly club records."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Spreadsheet applications",
+      "commandWord": "Discuss",
+      "focus": "Discuss using a spreadsheet model and charts to plan music festival ticket prices."
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Cyberspace and security",
+      "commandWord": "Evaluate",
+      "focus": "Evaluate a sports centre's current arrangements for protecting member records."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State a suitable data type for a field that records whether a person is a member, with the answer yes or no.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Which of these units of storage is the largest?\nA Kilobyte\nB Terabyte\nC Byte\nD Gigabyte",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Name the protocol that encrypts data sent between a web browser and a website.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Boolean (accept yes/no or logical). [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "B (Terabyte). [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "HTTPS (Hypertext Transfer Protocol Secure); accept TLS or SSL. [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Boolean\n(b) B Terabyte\n(c) HTTPS"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the spreadsheet function that gives the mean of the values in a range of cells.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "A festival spreadsheet holds the price of one ticket in cell E1 and the number of tickets in each order in column B. The formula =B2*$E$1 is entered in cell C2 and copied down column C. Explain why $E$1 is used instead of E1.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Describe how a phishing attack could be used against a member of a sports centre.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "AVERAGE [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "The dollar signs make an absolute reference, so the reference to E1 does not change when the formula is copied. [1]",
+      "So every order is multiplied by the ticket price; without them later rows would refer to E2, E3 and so on, which do not hold the price. [1]",
+      "Do not credit \"to lock it\" with no reference to what happens when the formula is copied."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "The member is sent an email or message that pretends to come from the sports centre or another trusted organisation. [1]",
+      "It persuades them to follow a link or reply and give details such as a password or bank card number, which the attacker then uses. [1]",
+      "Do not credit \"hacking into the member's computer\" with no false message that tricks the member."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) AVERAGE\n(b) $E$1 is an absolute reference, so it stays the same when the formula is copied. Every row is then multiplied by the ticket price, not by E2, E3 and so on.\n(c) The member gets an email pretending to be from the sports centre. It asks them to click a link and enter their card details, which go to the attacker."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A music festival stores 1536 photographs. Each photograph is 4 MB. Calculate the total storage needed in GB, using 1 GB = 1024 MB. Show your working.",
+     "marks": 3,
+     "answerLines": 5
+    },
+    {
+     "label": "(b)",
+     "text": "Describe how buffering helps a song to play while it is being streamed.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "In a shop spreadsheet, cell B2 holds the total cost of a customer's shopping in pounds. A customer who spends more than £40 gets 10% off. Write an IF formula for cell C2 that gives the amount the customer must pay.",
+     "marks": 3,
+     "answerLines": 3
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Multiplies the number of photographs by the size of each: 1536 × 4 = 6144 MB. [1]",
+      "Divides the total in MB by 1024. [1]",
+      "Correct answer of 6 GB. [1]",
+      "Allow follow-through from a wrong total in MB. A correct final answer earns all three marks.",
+      "Do not credit 6144 given as the answer in GB."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "1536*4",
+       "right": "6144",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "1536*4/1024",
+       "right": "6",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Part of the song is downloaded ahead of the point being played and held in a temporary store (buffer). [1]",
+      "The song plays from this store, so it carries on without stopping if the connection slows for a short time. [1]",
+      "Do not credit \"it loads the song\" or \"it makes it faster\" with no mention of data held ahead of playing."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "A formula beginning =IF( with the correct condition, B2>40. [1]",
+      "Correct result when the condition is true: B2*0.9 (or B2-B2*10%). [1]",
+      "Correct result when it is false: B2, with the arguments separated and the bracket closed. [1]",
+      "Accept the reversed test, =IF(B2<=40,B2,B2*0.9), for all three marks.",
+      "Do not credit B2>=40, which gives the discount at exactly £40, for the condition mark."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) 1536 × 4 = 6144 MB, then 6144 ÷ 1024 = 6 GB\n(b) The next part of the song is downloaded early and kept in a buffer. The song plays from the buffer, so it does not stop if the connection slows briefly.\n(c) =IF(B2>40,B2*0.9,B2)"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how two different types of malware could each harm a vet practice.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "A club logo will be printed very small on membership cards and very large on a banner. Compare the use of a bitmap image and a vector image for this logo.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "A club secretary records attendance in a spreadsheet every week. Explain how a template and a macro would each help with this task.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "First type of malware named with what it does, such as ransomware locking files until money is paid, spyware secretly recording what is typed, or a virus copying itself and damaging files. [1]",
+      "A harm to the vet practice from the first type, such as staff being unable to see animals' treatment histories, or owners' details being stolen. [1]",
+      "A second, different type of malware named with what it does, such as a worm spreading across the network or a trojan hiding inside software that looks useful. [1]",
+      "A harm to the vet practice from the second type. [1]",
+      "Two marks for each type: at most 2 if only one type is described.",
+      "Do not credit \"it damages the computer\" with no effect on the practice, or phishing as a type of malware."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "A bitmap stores the colour of each pixel, whereas a vector stores shapes by their positions and properties. [1]",
+      "When enlarged for the banner a bitmap becomes blocky or blurred. [1]",
+      "A vector is redrawn from its shapes, so it stays sharp at both sizes. [1]",
+      "Any one from: a simple vector logo usually has a smaller file than a bitmap large enough for the banner; one vector file serves both sizes; a bitmap is better if the logo has photographic detail; a bitmap opens in more programs. [1]",
+      "Do not credit \"vector is better quality\" with no reference to resizing or how the image is stored."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "A template is a saved sheet with the layout, headings or formulae already set up. [1]",
+      "Each week a new copy is used, so these need not be made again and every week's record is laid out in the same way. [1]",
+      "A macro is a recorded set of actions that can be run with one button or key press. [1]",
+      "It carries out a weekly job, such as sorting names or totalling and printing, without repeating each step, so fewer steps are missed. [1]",
+      "Two marks for the template and two for the macro.",
+      "Do not credit \"saves time\" with no explanation of what is no longer done by hand."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Ransomware locks files until a payment is made, so the vets could not see animals' treatment histories. Spyware secretly records what staff type, so passwords could be stolen and used to take owners' details.\n(b) A bitmap stores the colour of every pixel, but a vector stores the shapes in the logo. A bitmap made for a card would look blocky on the banner, but a vector is redrawn and stays sharp. One small vector file can be used for both.\n(c) A template has the headings and formulae ready, so each week the secretary opens a new copy with the same layout and does not set it up again. A macro records steps such as sorting the names and printing, then repeats them with one button so no step is forgotten."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A music festival organiser is choosing a ticket price. Discuss how the organiser could use both a spreadsheet model and charts to make this decision, including the limits of this approach.",
+     "marks": 6,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Model: enter ticket price, expected number sold and costs, with formulae for income and profit.",
+      "Model: change the price or sales figure and the results recalculate, to test what-if questions; goal seek can find the price or sales needed to break even.",
+      "Charts: a column or line chart can compare profit at different prices and show where profit becomes a loss, for people who do not want to read rows of figures.",
+      "Limits: results depend on estimates of sales and costs; weather, rival events or how buyers react may not be included; a badly labelled or scaled chart can mislead.",
+      "Both parts of the question, the model and the charts, must be covered, with limits, to reach the top level; a list of spreadsheet features cannot reach it."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Explains how both the model and charts help choose the price, applied to the festival, and discusses limits of the approach. Well organised, with correct terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Explains some uses of the model and charts with some link to the price, or covers one well and the other briefly; limits are thin or missing. Mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Names a few features or covers only the model or only charts, with little link to choosing a price."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The organiser could build a model with cells for the ticket price, expected sales and each cost. Formulae would work out income and profit. Changing the price and the expected sales would recalculate the results at once, so different what-if cases could be tried, such as a higher price with fewer buyers. Goal seek could find how many tickets must be sold to break even.\nA column chart could compare the profit at several prices, so the best one stands out to the organising team, and a line chart of income and costs could show where the festival starts to make money.\nThe approach is limited because the sales figures are only estimates. The model will not allow for bad weather or a rival event unless they are put in, and a chart with a misleading scale could make a small difference look large. The organiser should use the model to compare choices but also check what buyers are willing to pay."
+  },
+  {
+   "stem": "A sports centre keeps its members' names, addresses and payment details on an office computer connected to the internet.",
+   "tables": [
+    {
+     "caption": "Current arrangements",
+     "columns": [
+      "Area",
+      "What the centre does"
+     ],
+     "rows": [
+      [
+       "Logging in",
+       "All staff use the same password"
+      ],
+      [
+       "Network",
+       "A firewall is switched on"
+      ],
+      [
+       "Anti-virus software",
+       "Installed, with automatic updates switched off"
+      ],
+      [
+       "Backups",
+       "Made every Friday and saved on the same computer"
+      ],
+      [
+       "Stored records",
+       "Not encrypted"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Evaluate these arrangements for protecting the members' records. Consider both their strengths and weaknesses, and recommend improvements.",
+     "marks": 6,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Strengths: the firewall can block unauthorised access from the internet; anti-virus software and weekly backups give some protection.",
+      "Shared password: actions cannot be traced to a person and former staff may still know it; give each user a strong password and access rights.",
+      "Updates off: new malware may not be detected; switch on automatic updates.",
+      "Backups: theft, fire or ransomware could destroy records and backup together, and up to a week of changes could be lost; back up more often to a separate, secure location.",
+      "No encryption: stolen files can be read; encrypt the records.",
+      "Both parts of the question, judging the strengths and weaknesses and recommending improvements, must be covered to reach the top level; a list cannot reach it."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Judges strengths and several weaknesses, explains the risk each poses to members' records, recommends matching improvements and reaches an overall judgement. Well organised, with correct terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Identifies some weaknesses or strengths with some explanation and some improvements; the judgement is partial. Mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Lists points or improvements with little explanation of risk, or covers only strengths, only weaknesses or only improvements."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The centre has made a start: the firewall helps to stop outsiders getting in, the anti-virus software can catch known malware and a backup exists.\nThe weaknesses are serious. With one shared password, nobody can tell who changed a record, and someone who has left can still get in. Each person should have their own strong password and only the access they need. With updates off, the anti-virus software will miss new malware, so automatic updates should be switched on. The backup is on the same computer, so theft, fire or ransomware could destroy both copies. It should be made daily and kept securely elsewhere. As the records are not encrypted, anyone who gets the files can read payment details, so they should be encrypted.\nOverall the arrangements are not good enough. The backup and the shared password should be dealt with first."
+  }
+ ]
+}

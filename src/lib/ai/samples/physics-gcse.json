@@ -1,0 +1,916 @@
+{
+ "subject": "ccea-gcse-physics",
+ "unit": "Unit 1 Higher",
+ "kind": "class-test",
+ "marks": 40,
+ "minutes": 35,
+ "plan": {
+  "title": "Motion and Force: Higher Tier class test",
+  "instructions": [
+   "Answer all questions in the spaces provided.",
+   "You may use a calculator. Show your working in calculations and give units.",
+   "Take g = 10 N/kg unless the question gives another value.",
+   "Quality of written communication is assessed in Question 11(a)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Motion",
+      "commandWord": "Which",
+      "focus": "Pick the one vector from a short list of quantities."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Motion",
+      "commandWord": "Calculate",
+      "focus": "Average speed of a cyclist, converting a journey time from minutes to seconds."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Force",
+      "commandWord": "Define",
+      "focus": "Meaning of centre of gravity."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Force",
+      "commandWord": "Calculate",
+      "focus": "Weight of a rover on another planet, starting from its weight on Earth."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Force",
+      "commandWord": "Calculate",
+      "focus": "Pressure under a crate, using base dimensions given in centimetres."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Motion",
+      "commandWord": "Compare",
+      "focus": "Compare distance travelled and displacement, with values, for a swimmer finishing where they started."
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Force",
+      "commandWord": "Explain",
+      "focus": "Why loading luggage on a minibus roof affects how easily it topples."
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Motion",
+      "commandWord": "Calculate",
+      "focus": "Acceleration from the sloping section of a printed velocity–time graph of a tram."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Motion",
+      "commandWord": "Calculate",
+      "focus": "Total displacement of the tram from the area under the same velocity–time graph."
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Force",
+      "commandWord": "Explain",
+      "focus": "Judge from a load–extension table where a spring stops behaving proportionally, using the figures."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Force",
+      "commandWord": "Calculate",
+      "focus": "Spring constant from proportional readings, then the load giving a stated extension."
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Force",
+      "commandWord": "Calculate",
+      "focus": "Position of a third load that balances a pivoted beam already carrying two loads."
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Motion",
+      "commandWord": "Calculate",
+      "focus": "Total stopping distance of a van from speed, reaction time and constant deceleration."
+     }
+    ]
+   },
+   {
+    "number": 11,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Motion",
+      "commandWord": "Describe",
+      "focus": "Practical method to find the acceleration of a trolley on a ramp, with measurements and working."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Which one of these quantities is a vector?\nA energy\nB mass\nC velocity\nD time",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "A cyclist rides 5400 m in 12 minutes. Calculate the cyclist’s average speed in m/s.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "C (velocity) [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Time = 12 × 60 = 720 s and average speed = distance ÷ time = 5400 ÷ 720 [1]",
+      "Average speed = 7.5 m/s [1]",
+      "Do not credit 450, from dividing the distance by 12 minutes and calling the result m/s."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "5400/(12*60)",
+       "right": "7.5",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) C\n(b) time = 12 × 60 = 720 s\naverage speed = distance ÷ time = 5400 ÷ 720 = 7.5 m/s"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define the centre of gravity of an object.",
+     "marks": 1,
+     "answerLines": 2
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The point through which the whole weight of the object acts (or appears to act) [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The point through which the whole weight of the object appears to act."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A rover weighs 1800 N on Earth. Calculate its weight on Mars, where g = 3.7 N/kg.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Mass = weight ÷ g = 1800 ÷ 10 = 180 kg [1]",
+      "Weight on Mars = mass × g = 180 × 3.7 [1]",
+      "Weight = 666 N [1]",
+      "Do not credit 6660 N, from multiplying the weight on Earth by 3.7 as if it were the mass."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "1800/10*3.7",
+       "right": "666",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) mass = 1800 ÷ 10 = 180 kg\nweight on Mars = mg = 180 × 3.7 = 666 N"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A crate weighing 720 N rests on a level floor. Its rectangular base measures 80 cm by 60 cm. Calculate the pressure, in Pa, that the crate exerts on the floor.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Area = 0.80 × 0.60 = 0.48 m² [1]",
+      "Pressure = force ÷ area = 720 ÷ 0.48 [1]",
+      "Pressure = 1500 Pa (or 1500 N/m²) [1]",
+      "Do not credit 0.15 Pa, from using an area in cm² and labelling the answer in pascals."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "720/(0.8*0.6)",
+       "right": "1500",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) area = 0.80 × 0.60 = 0.48 m²\npressure = force ÷ area = 720 ÷ 0.48 = 1500 Pa"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A swimmer swims 6 lengths of a 25 m pool and finishes at the same end as they started. Compare, using values, the total distance travelled with the swimmer’s final displacement, including why they differ.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Total distance travelled = 6 × 25 = 150 m [1]",
+      "Final displacement = 0 m [1]",
+      "Distance is the whole length of the path swum, but displacement depends only on the straight line from start to finish (with its direction), and these are the same point [1]",
+      "Do not credit “displacement is different because it is a vector” with no link to the start and finish positions."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "6*25",
+       "right": "150",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The distance is 6 × 25 = 150 m but the displacement is 0 m, which is 150 m less.\nDistance counts the whole path swum, whereas displacement is only the straight line from start to finish with its direction, and the swimmer finishes where they started."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain how loading heavy luggage onto the roof rack of a minibus affects how easily the minibus topples.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "The centre of gravity of the loaded minibus is higher [1]",
+      "So the line of action of the weight passes outside the base (wheels) at a smaller angle of tilt [1]",
+      "So the minibus topples more easily, or is less stable [1]",
+      "Saying that the weight then has a moment that tips the minibus further is a correct extra detail; it is not needed for a mark.",
+      "Do not credit “it is less stable because it is heavier” or “top heavy” with no mention of the position of the centre of gravity."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The luggage raises the centre of gravity of the minibus. The line of action of its weight then falls outside the wheelbase at a smaller angle of tilt, so the weight produces a moment that turns it over. The minibus therefore topples more easily."
+  },
+  {
+   "stem": "The graph shows how the velocity of a tram changes as it travels along a straight track.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the acceleration of the tram during the first 10 s.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the total displacement of the tram during the 60 s.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Acceleration = change in velocity ÷ time = (12 − 0) ÷ 10 [1]",
+      "Acceleration = 1.2 m/s² [1]",
+      "Do not credit 0.83, from dividing the time by the change in velocity."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(12-0)/10",
+       "right": "1.2",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Displacement = area under the velocity–time graph, shown by a correct area such as ½ × 10 × 12 = 60 m [1]",
+      "All areas added: 60 + (30 × 12) + (½ × 20 × 12), or ½ × (60 + 30) × 12 [1]",
+      "Displacement = 540 m in the direction of travel (540 m is enough) [1]",
+      "Do not credit 720 m, from multiplying 12 m/s by the whole 60 s."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "0.5*10*12+30*12+0.5*20*12",
+       "right": "540",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) acceleration = (12 − 0) ÷ 10 = 1.2 m/s²\n(b) displacement = area under graph = (½ × 10 × 12) + (30 × 12) + (½ × 20 × 12) = 60 + 360 + 120 = 540 m",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Velocity of a tram against time",
+      "x": {
+       "label": "Time (s)",
+       "min": 0,
+       "max": 60,
+       "step": 10
+      },
+      "y": {
+       "label": "Velocity (m/s)",
+       "min": 0,
+       "max": 14,
+       "step": 2
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "line",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 10,
+          "y": 12
+         },
+         {
+          "x": 40,
+          "y": 12
+         },
+         {
+          "x": 60,
+          "y": 0
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "A student hangs loads from a spring and records its extension.",
+   "tables": [
+    {
+     "caption": "Extension of a spring for different loads",
+     "columns": [
+      "Load (N)",
+      "Extension (cm)"
+     ],
+     "rows": [
+      [
+       "0",
+       "0.0"
+      ],
+      [
+       "2",
+       "3.0"
+      ],
+      [
+       "4",
+       "6.0"
+      ],
+      [
+       "6",
+       "9.0"
+      ],
+      [
+       "8",
+       "12.0"
+      ],
+      [
+       "10",
+       "16.5"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain, using figures from the table, where the spring stops behaving proportionally.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the spring constant using the proportional readings, and hence the load that would give an extension of 10.5 cm.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Up to 8 N each extra 2 N adds 3.0 cm (or load ÷ extension stays constant) [1]",
+      "At 10 N the extension is 16.5 cm, not the 15.0 cm expected (it rises by 4.5 cm), so proportionality ends after 8 N, between 8 N and 10 N [1]",
+      "Do not credit “at 10 N the spring stretches more” with no figures from the table."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Spring constant = load ÷ extension, using a proportional reading such as 8 ÷ 12.0 [1]",
+      "Spring constant = 0.67 N/cm (or 67 N/m) [1]",
+      "Load = spring constant × extension = 7 N (accept 7.0 or 7.04 N from a rounded spring constant) [1]",
+      "Do not credit a spring constant worked out from the 10 N reading."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "8/12",
+       "right": "2/3",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "10.5*8/12",
+       "right": "7",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Up to 8 N every extra 2 N gives 3.0 cm more extension. At 10 N the extension is 16.5 cm instead of 15.0 cm, so the spring stops being proportional between 8 N and 10 N.\n(b) k = F ÷ x = 8 ÷ 12.0 = 0.67 N/cm\nF = kx = (8 ÷ 12) × 10.5 = 7 N"
+  },
+  {
+   "stem": "The diagram shows two loads hung from a uniform metre rule that is pivoted at its centre.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate how far from the pivot, and on which side, an 8 N load must be hung to balance the rule.",
+     "marks": 4,
+     "answerLines": 9
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Anticlockwise moment of the 6 N load = 6 × 40 = 240 N cm (2.4 N m) [1]",
+      "Clockwise moment of the 5 N load = 5 × 20 = 100 N cm (1.0 N m) [1]",
+      "For balance, clockwise moments = anticlockwise moments: 100 + 8d = 240 [1]",
+      "d = 17.5 cm (0.175 m) on the same side as the 5 N load (the right) [1]",
+      "Do not credit 30 cm, from leaving out the moment of the 5 N load."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(6*40-5*20)/8",
+       "right": "17.5",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) anticlockwise moment = 6 × 40 = 240 N cm\nclockwise moment of 5 N = 5 × 20 = 100 N cm\nclockwise moments = anticlockwise moments, so 100 + 8d = 240\nd = 140 ÷ 8 = 17.5 cm to the right of the pivot",
+   "figures": {
+    "drawings": [
+     {
+      "title": "Loaded metre rule",
+      "accurate": false,
+      "points": [
+       {
+        "name": "L",
+        "x": -50,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "R",
+        "x": 50,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "O",
+        "x": 0,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "T1",
+        "x": -5,
+        "y": -9,
+        "labelled": false
+       },
+       {
+        "name": "T2",
+        "x": 5,
+        "y": -9,
+        "labelled": false
+       },
+       {
+        "name": "A",
+        "x": -40,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "A2",
+        "x": -40,
+        "y": -22,
+        "labelled": false
+       },
+       {
+        "name": "B",
+        "x": 20,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "B2",
+        "x": 20,
+        "y": -22,
+        "labelled": false
+       },
+       {
+        "name": "C",
+        "x": -40,
+        "y": 12,
+        "labelled": false
+       },
+       {
+        "name": "D",
+        "x": 0,
+        "y": 12,
+        "labelled": false
+       },
+       {
+        "name": "E",
+        "x": 20,
+        "y": 12,
+        "labelled": false
+       },
+       {
+        "name": "L3",
+        "x": -50,
+        "y": 3,
+        "labelled": false
+       },
+       {
+        "name": "R3",
+        "x": 50,
+        "y": 3,
+        "labelled": false
+       },
+       {
+        "name": "A3",
+        "x": -40,
+        "y": 3,
+        "labelled": false
+       },
+       {
+        "name": "O3",
+        "x": 0,
+        "y": 3,
+        "labelled": false
+       },
+       {
+        "name": "B3",
+        "x": 20,
+        "y": 3,
+        "labelled": false
+       }
+      ],
+      "lines": [
+       {
+        "from": "L",
+        "to": "R",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "O",
+        "to": "T1",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "O",
+        "to": "T2",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "T1",
+        "to": "T2",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "A",
+        "to": "A2",
+        "label": "6 N",
+        "style": "arrow"
+       },
+       {
+        "from": "B",
+        "to": "B2",
+        "label": "5 N",
+        "style": "arrow"
+       },
+       {
+        "from": "C",
+        "to": "D",
+        "label": "40 cm",
+        "style": "solid"
+       },
+       {
+        "from": "D",
+        "to": "E",
+        "label": "20 cm",
+        "style": "solid"
+       },
+       {
+        "from": "A3",
+        "to": "C",
+        "label": "",
+        "style": "dashed"
+       },
+       {
+        "from": "O3",
+        "to": "D",
+        "label": "",
+        "style": "dashed"
+       },
+       {
+        "from": "B3",
+        "to": "E",
+        "label": "",
+        "style": "dashed"
+       },
+       {
+        "from": "L",
+        "to": "L3",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "L3",
+        "to": "R3",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "R3",
+        "to": "R",
+        "label": "",
+        "style": "solid"
+       }
+      ],
+      "circles": [],
+      "arcs": [],
+      "angles": [],
+      "shaded": [],
+      "notes": [
+       {
+        "x": 0,
+        "y": -15,
+        "text": "pivot"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A van is travelling at 18 m/s when its driver sees a hazard. The driver’s reaction time is 0.70 s. The brakes then give a constant deceleration of 6.0 m/s² until the van stops. Calculate the total distance travelled from when the hazard is seen until the van stops.",
+     "marks": 4,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Distance during reaction time = 18 × 0.70 = 12.6 m [1]",
+      "Braking time = change in velocity ÷ deceleration = 18 ÷ 6.0 = 3.0 s [1]",
+      "Braking distance = average velocity × time = 9 × 3.0 = 27 m [1]",
+      "Total distance = 39.6 m (accept 40 m) [1]",
+      "The second and third marks are also earned by using v² = u² + 2as, or the area of the triangle on a velocity–time graph, to get 27 m.",
+      "Do not credit 66.6 m, from using 18 m/s for the whole of the braking time."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "18*0.7+18^2/(2*6)",
+       "right": "39.6",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) reaction distance = 18 × 0.70 = 12.6 m\nbraking time = 18 ÷ 6.0 = 3.0 s\nbraking distance = ½ × (18 + 0) × 3.0 = 27 m\ntotal = 12.6 + 27 = 39.6 m"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe a practical method to find the acceleration of a trolley moving down a ramp. Include the measurements you take and how you use them to work out the acceleration.",
+     "marks": 6,
+     "answerLines": 16
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "1. Set up the ramp at a fixed angle and mark start and finish lines.",
+      "2. Measure the distance between the lines with a metre rule.",
+      "3. Release the trolley from rest at the start line, without pushing it.",
+      "4. Measure the time to travel the distance with a stopwatch (or light gates).",
+      "5. Repeat the timing and calculate a mean.",
+      "6. Average speed = distance ÷ time.",
+      "7. Final speed = 2 × average speed (or card length ÷ time to pass through a light gate at the finish).",
+      "8. Acceleration = (final speed − initial speed) ÷ time taken, with initial speed zero.",
+      "9. Keep the slope of the ramp unchanged for every repeat.",
+      "10. Stop the trolley safely at the bottom, for example with a soft barrier.",
+      "A valid light gate method that finds two speeds and the time between them, then uses (v − u) ÷ t, earns the equivalent points.",
+      "The answer has two halves, measurements and working. An answer covering only one half can reach no higher than Level 2 (4 marks).",
+      "Do not credit “acceleration = distance ÷ time” as the working."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Five or more creditworthy points, covering both the measurements and the working that leads to acceleration. Clear order, linked sentences and correct terms give 6; weaker communication gives 5."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Three or four creditworthy points, or a fuller answer that gives only the measurements or only the working. Clear order, linked sentences and correct terms give 4; otherwise 3."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two creditworthy points, such as isolated measurements. Clear linked writing with correct terms gives 2; otherwise 1."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Set up a ramp at a fixed angle and mark a start line and a finish line. Measure the distance between them with a metre rule. Release the trolley from rest at the start, without pushing, and time it to the finish with a stopwatch. Repeat several times with the same slope and calculate the mean time. Calculate average speed = distance ÷ mean time. Because the trolley starts from rest and accelerates uniformly, its final speed is twice the average speed. Then acceleration = (final speed − 0) ÷ mean time. Stop the trolley at the bottom with a soft barrier."
+  }
+ ]
+}

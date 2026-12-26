@@ -1,0 +1,1756 @@
+{
+ "subject": "ccea-gcse-digital-technology",
+ "unit": "Unit 4",
+ "kind": "mock",
+ "marks": 120,
+ "minutes": 90,
+ "plan": {
+  "title": "Digital Development Concepts: Full Mock Paper",
+  "instructions": [
+   "Answer all questions. You have 90 minutes. The paper is worth 120 marks.",
+   "Do not use a calculator. Show your working in conversion, addition and trace questions.",
+   "Quality of written communication is assessed in Question 7(a)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Digital data",
+      "commandWord": "State",
+      "focus": "Recall the number base used by hexadecimal."
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Contemporary software development",
+      "commandWord": "Name",
+      "focus": "Recall the paradigm that organises a program as a sequence of procedures."
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Digital design principles",
+      "commandWord": "Define",
+      "focus": "Recall the meaning of abstraction."
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Programming constructs",
+      "commandWord": "Name",
+      "focus": "Recall the term for a named store whose value can change while a program runs."
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Sorting and searching",
+      "commandWord": "State",
+      "focus": "Apply linear search to give the most comparisons needed for a list of 40 items."
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Error handling",
+      "commandWord": "Name",
+      "focus": "Identify the type of error caused by division by zero while a program is running."
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Testing and evaluation",
+      "commandWord": "Name",
+      "focus": "Recall the type of testing that uses knowledge of the internal code."
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Contemporary software development",
+      "commandWord": "Name",
+      "focus": "Recall the term for a subroutine that belongs to a class."
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Digital data",
+      "commandWord": "State",
+      "focus": "Recall how many different characters 7-bit ASCII can represent."
+     },
+     {
+      "label": "(j)",
+      "marks": 1,
+      "topic": "Digital design principles",
+      "commandWord": "Name",
+      "focus": "Recall the flowchart symbol shape used for a decision."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Digital data",
+      "commandWord": "Convert",
+      "focus": "Convert a school club locker number from denary to 8-bit binary."
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Digital data",
+      "commandWord": "Convert",
+      "focus": "Convert an 8-bit binary value to hexadecimal."
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Digital data",
+      "commandWord": "Calculate",
+      "focus": "Add two 8-bit binary numbers without overflow, showing carries."
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Digital data",
+      "commandWord": "Name",
+      "focus": "Identify the problem when a sum needs more bits than are available."
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Digital data",
+      "commandWord": "Give",
+      "focus": "Give a reason for using Unicode to store members' names from many languages."
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Digital data",
+      "commandWord": "Give",
+      "focus": "Give a reason programmers write binary values in hexadecimal."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Sorting and searching",
+      "commandWord": "State",
+      "focus": "State the comparisons made in the first bubble sort pass over six pet weights."
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Sorting and searching",
+      "commandWord": "State",
+      "focus": "State how an improved bubble sort knows it can stop."
+     },
+     {
+      "label": "(c)",
+      "marks": 7,
+      "topic": "Sorting and searching",
+      "commandWord": "Trace",
+      "focus": "Trace an insertion sort of six pet weights at a vet, showing each pass."
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Sorting and searching",
+      "commandWord": "Trace",
+      "focus": "Trace a binary search for a pet ID in eleven ordered values."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Programming constructs",
+      "commandWord": "State",
+      "focus": "Choose a suitable data type for a festival ticket price with pence."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Programming constructs",
+      "commandWord": "Explain",
+      "focus": "Explain why an array suits storing many ticket sales."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Digital design principles",
+      "commandWord": "Identify",
+      "focus": "Decompose a festival entry system into two sub-problems."
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Programming constructs",
+      "commandWord": "State",
+      "focus": "Determine outputs of string length and substring operations on a wristband code."
+     },
+     {
+      "label": "(e)",
+      "marks": 9,
+      "topic": "Programming constructs",
+      "commandWord": "Write",
+      "focus": "Write an algorithm using a loop, array, selection and totals for festival ticket sales."
+     },
+     {
+      "label": "(f)",
+      "marks": 4,
+      "topic": "Testing and evaluation",
+      "commandWord": "Give",
+      "focus": "Give valid, invalid and extreme test data with expected results for an age entry."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Contemporary software development",
+      "commandWord": "Name",
+      "focus": "Name the editor feature that colours keywords and text differently."
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Contemporary software development",
+      "commandWord": "State",
+      "focus": "State what a breakpoint does during debugging."
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Contemporary software development",
+      "commandWord": "Name",
+      "focus": "Name the debugging feature that runs a program one line at a time."
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Contemporary software development",
+      "commandWord": "Give",
+      "focus": "Give one benefit of auto-complete to a sports centre programmer."
+     },
+     {
+      "label": "(e)",
+      "marks": 4,
+      "topic": "Contemporary software development",
+      "commandWord": "Compare",
+      "focus": "Compare a compiler and an interpreter for developing and distributing a booking program."
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Error handling",
+      "commandWord": "Describe",
+      "focus": "Describe a syntax error with an example from shop till code."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Error handling",
+      "commandWord": "Identify",
+      "focus": "Find a logic error in a short discount algorithm, show its effect and correct it."
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Error handling",
+      "commandWord": "Describe",
+      "focus": "Describe three validation checks suited to a shop product code."
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Testing and evaluation",
+      "commandWord": "Suggest",
+      "focus": "Suggest three ways to judge whether a new till program meets shop staff needs."
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Error handling",
+      "commandWord": "Describe",
+      "focus": "Describe how a program can cope when its price file is missing."
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Testing and evaluation",
+      "commandWord": "Explain",
+      "focus": "Explain how a written test plan helps a till program developer."
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Testing and evaluation",
+      "commandWord": "Evaluate",
+      "focus": "Judge whether a school club sign-in program is ready, using requirements and test results."
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Digital design principles",
+      "commandWord": "Identify",
+      "focus": "Identify a repeated pattern in a described sports centre booking task."
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Digital design principles",
+      "commandWord": "State",
+      "focus": "State what a rectangle represents in a flowchart."
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Digital data",
+      "commandWord": "State",
+      "focus": "State the number of rows in a truth table with three inputs."
+     },
+     {
+      "label": "(d)",
+      "marks": 8,
+      "topic": "Digital design principles",
+      "commandWord": "Trace",
+      "focus": "Complete a trace table for a loop with selection over sports centre visitor numbers."
+     },
+     {
+      "label": "(e)",
+      "marks": 4,
+      "topic": "Digital data",
+      "commandWord": "Complete",
+      "focus": "Complete a two-input truth table output column for a compound Boolean expression."
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Sorting and searching",
+      "commandWord": "Explain",
+      "focus": "Explain why insertion sort suits a nearly ordered register."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Contemporary software development",
+      "commandWord": "Explain",
+      "focus": "Explain how an object differs from a class using a vet example."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Digital design principles",
+      "commandWord": "Explain",
+      "focus": "Explain how decomposition helps a team build an app."
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Error handling",
+      "commandWord": "Describe",
+      "focus": "Describe how a program should respond after rejecting an entry so it can be corrected."
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Testing and evaluation",
+      "commandWord": "Explain",
+      "focus": "Explain why a program is tested again after a change."
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Programming constructs",
+      "commandWord": "Describe",
+      "focus": "Describe what a function is given and returns when calculating a club fee."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Error handling",
+      "commandWord": "Explain",
+      "focus": "Explain why data passing a range check may still be wrong."
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Digital data",
+      "commandWord": "State",
+      "focus": "State what a character code such as ASCII assigns to each character."
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Digital design principles",
+      "commandWord": "Explain",
+      "focus": "Explain why an algorithm is planned before it is coded."
+     },
+     {
+      "label": "(e)",
+      "marks": 4,
+      "topic": "Contemporary software development",
+      "commandWord": "Compare",
+      "focus": "Compare procedural and object-oriented approaches for a growing club membership system."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State the number base used by the hexadecimal system.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name the programming approach in which a program is built from subroutines that act on separately stored data.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Define the term abstraction.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Name the term for a named store whose value can change while a program runs.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "State the greatest number of comparisons a linear search could make when searching a list of 40 items.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Name the type of error that happens when a program that is running tries to divide by zero.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Name the type of testing in which the tester uses knowledge of the code inside the program.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Name the term for a subroutine that belongs to a class.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "State how many different characters can be represented using 7-bit ASCII.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(j)",
+     "text": "Name the shape of the flowchart symbol used to show a decision.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "16 (accept base 16 or base sixteen). [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Procedural (programming). [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Removing or ignoring unnecessary detail so that only the important features of a problem are considered. [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Variable. [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "40 [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Run-time error (accept execution error). [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "White box testing (accept clear box or glass box testing). [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "Method. [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "128 (accept 2⁷). [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "2^7",
+       "right": "128",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(j)",
+     "marks": 1,
+     "guidance": [
+      "Diamond (accept rhombus). [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) 16\n(b) Procedural programming\n(c) Leaving out unnecessary detail so that only what matters to the problem is kept.\n(d) Variable\n(e) 40\n(f) Run-time error\n(g) White box testing\n(h) Method\n(i) 2⁷ = 128\n(j) Diamond"
+  },
+  {
+   "stem": "A school club stores information about its members on a computer.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Convert the locker number 109 from denary to 8-bit binary. Show your working.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Convert the binary number 10110110 to hexadecimal.",
+     "marks": 1,
+     "answerLines": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate 01011010 + 00110111. Give your answer as an 8-bit binary number and show the carries.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Name the problem that occurs when the result of an addition needs more bits than are available to store it.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Give one reason why the club should use Unicode, not ASCII, to store the names of members from many different countries.",
+     "marks": 1,
+     "answerLines": 2
+    },
+    {
+     "label": "(f)",
+     "text": "Give one reason why programmers often write binary values in hexadecimal.",
+     "marks": 1,
+     "answerLines": 2
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Correct method, such as adding place values 64 + 32 + 8 + 4 + 1 or repeated division by 2. [1]",
+      "Correct answer 01101101. [1]",
+      "Do not credit 1101101 written without the leading zero for the answer mark."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "64+32+8+4+1",
+       "right": "109",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "B6 [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Carries shown correctly in the working. [1]",
+      "Right-hand four bits of the result correct: 0001. [1]",
+      "Left-hand four bits of the result correct: 1001, giving 10010001 (denary 145). Allow follow-through from one carry slip. [1]",
+      "Do not credit a denary answer of 145 on its own as the 8-bit binary result."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(64+16+8+2)+(32+16+4+2+1)",
+       "right": "145",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Overflow (error). [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Unicode has a much larger set of characters, so it can represent letters, accents and alphabets from many languages that ASCII cannot. [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: it uses fewer digits, as one hexadecimal digit stands for four bits; it is easier to read and check because it is shorter; fewer mistakes are made when copying it. [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) 109 = 64 + 32 + 8 + 4 + 1, so the answer is 01101101\n(b) 1011 = B and 0110 = 6, so the answer is B6\n(c) Carries into each column, left to right: 1 1 1 1 1 1 0 (no carry into the right-hand column).\n01011010\n+00110111\n=10010001, which is denary 145\n(d) Overflow\n(e) Unicode has far more characters, so it can store accented letters and other alphabets used in members' names.\n(f) It is much shorter, because each hexadecimal digit replaces four bits, so it is easier to read without mistakes."
+  },
+  {
+   "stem": "A vet records the weights, in kilograms, of six dogs in this order: 18, 7, 25, 4, 12, 9. The weights are to be sorted into ascending order.",
+   "tables": [
+    {
+     "caption": "Insertion sort trace",
+     "columns": [
+      "Pass",
+      "List after the pass",
+      "Number of weights moved right"
+     ],
+     "rows": [
+      [
+       "Start",
+       "18, 7, 25, 4, 12, 9",
+       "-"
+      ],
+      [
+       "1",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State the number of comparisons made during the first pass of a bubble sort on the six weights in their starting order.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "State how an improved bubble sort knows that it can stop early.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Trace an insertion sort of the six weights. For each pass, complete the table with the list and the number of weights moved one place right. Then give the total number of moves.",
+     "marks": 7,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "The vet also keeps these pet ID numbers:\n103, 118, 126, 134, 149, 157, 162, 178, 185, 191, 204\nTrace a binary search for ID 178. List, in order, each ID that is compared with 178. If there are two middle values, use the lower one.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "5 [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "6-1",
+       "right": "5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "A complete pass is made in which no swaps take place (for example, a swapped flag stays false). [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 7,
+     "guidance": [
+      "Any seven from: pass 1 list 7, 18, 25, 4, 12, 9; pass 2 list 7, 18, 25, 4, 12, 9; pass 3 list 4, 7, 18, 25, 12, 9; pass 4 list 4, 7, 12, 18, 25, 9; pass 5 list 4, 7, 9, 12, 18, 25; numbers moved in passes 1 to 3 are 1, 0, 3; numbers moved in passes 4 and 5 are 2, 3; total number of moves is 9. [7]",
+      "Allow follow-through from an incorrect list or count in an earlier row.",
+      "Do not credit the lists produced by a bubble sort, where the largest weight reaches the end after the first pass."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "1+0+3+2+3",
+       "right": "9",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "First comparison is with 157, the middle ID. [1]",
+      "Second comparison is with 185, the middle of the upper half. [1]",
+      "Third comparison is with 162. [1]",
+      "Fourth comparison is with 178, where the ID is found. [1]",
+      "Allow follow-through from one wrong middle value if the correct half is then kept.",
+      "Do not credit checking the IDs one at a time from the start of the list."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) 5\n(b) It stops when a whole pass is completed with no swaps.\n(c) Pass 1: 7, 18, 25, 4, 12, 9 (1 moved)\nPass 2: 7, 18, 25, 4, 12, 9 (0 moved)\nPass 3: 4, 7, 18, 25, 12, 9 (3 moved)\nPass 4: 4, 7, 12, 18, 25, 9 (2 moved)\nPass 5: 4, 7, 9, 12, 18, 25 (3 moved)\nTotal moves = 1 + 0 + 3 + 2 + 3 = 9\n(d) 157 (178 is higher), then 185 (178 is lower), then 162 (178 is higher), then 178 (found)."
+  },
+  {
+   "stem": "A music festival is developing software to sell tickets and to manage entry at the gates.",
+   "listings": [
+    {
+     "title": "Wristband code",
+     "language": "Structured English",
+     "code": "SET code TO \"RF27VIP0384\"\nOUTPUT LENGTH(code)\nOUTPUT SUBSTRING(code, 0, 2)\nOUTPUT SUBSTRING(code, 4, 3)\nOUTPUT SUBSTRING(code, LENGTH(code) - 4, 4)"
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State a suitable data type for storing a ticket price such as £42.50.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Explain one advantage of using an array to hold the number of tickets bought in each of 80 orders.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Identify two smaller problems that the task of managing entry at the gates could be broken into.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "State the four outputs of the wristband code listing. LENGTH(text) gives the number of characters. SUBSTRING(text, start, count) gives count characters beginning at position start. The first character is at position 0.",
+     "marks": 4,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "An array called tickets holds the number of tickets in each of 80 orders, at positions 0 to 79. A ticket costs £42.50. An order of 5 or more tickets has £10 taken off its cost. Write an algorithm that processes every order and then outputs the total number of tickets sold, the total money taken and the number of orders given money off.",
+     "marks": 9,
+     "answerLines": 24
+    },
+    {
+     "label": "(f)",
+     "text": "Online buyers must enter their age as a whole number from 16 to 100 inclusive. Give one valid, one invalid and two extreme test values for this entry, each with its expected result.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Real, float, double, decimal or currency. [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Advantage: all 80 values are held under one name, each found by its position (index). [1]",
+      "Development: so the same few lines of code, repeated with a changing index, can process every order instead of separate code for each. [1]",
+      "Do not credit \"it is easier\" or \"it stores lots of data\" with no explanation of how."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: read or scan the ticket or wristband; check that the ticket is genuine; check that it has not already been used; check it is valid for that day or area; record the entry; count the people inside; tell staff whether to admit the person. [2]",
+      "One mark for each different smaller problem.",
+      "Do not credit \"manage entry\" reworded, or tasks about selling tickets."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "11 [1]",
+      "RF [1]",
+      "VIP [1]",
+      "0384 [1]",
+      "Do not credit outputs that count the first character as position 1."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(e)",
+     "marks": 9,
+     "guidance": [
+      "Any nine from: sets total tickets to 0 before the repetition; sets total money to 0; sets the count of reduced orders to 0; repeats for all 80 orders, positions 0 to 79; reads the current element of the array using the index; adds it to the total tickets; calculates the order cost as tickets × 42.50; tests for 5 or more tickets; takes £10 off the cost only when the test is true; adds 1 to the count only when the test is true; adds the order cost to the total money; outputs all three results after the repetition has finished. [9]",
+      "Accept structured English, a flowchart or program code in any language; a FOR EACH loop earns both the repetition and current element marks.",
+      "Do not credit a test of more than 5 tickets for the condition mark, or a program that asks the user to type in the 80 values for the array access mark."
+     ],
+     "levels": null,
+     "listings": [
+      {
+       "title": "Sample solution",
+       "language": "C#",
+       "code": "int totalTickets = 0;\ndecimal totalMoney = 0;\nint reducedOrders = 0;\nfor (int i = 0; i < 80; i++)\n{\n    int number = tickets[i];\n    decimal cost = number * 42.50m;\n    if (number >= 5)\n    {\n        cost = cost - 10;\n        reducedOrders = reducedOrders + 1;\n    }\n    totalTickets = totalTickets + number;\n    totalMoney = totalMoney + cost;\n}\nConsole.WriteLine(totalTickets);\nConsole.WriteLine(totalMoney);\nConsole.WriteLine(reducedOrders);"
+      },
+      {
+       "title": "Sample solution",
+       "language": "Python",
+       "code": "total_tickets = 0\ntotal_money = 0\nreduced_orders = 0\nfor i in range(80):\n    number = tickets[i]\n    cost = number * 42.50\n    if number >= 5:\n        cost = cost - 10\n        reduced_orders = reduced_orders + 1\n    total_tickets = total_tickets + number\n    total_money = total_money + cost\nprint(total_tickets)\nprint(total_money)\nprint(reduced_orders)"
+      }
+     ],
+     "checks": []
+    },
+    {
+     "label": "(f)",
+     "marks": 4,
+     "guidance": [
+      "A valid value from 17 to 99, with the result that it is accepted. [1]",
+      "An invalid value, such as 15, 101, -3 or a word, with the result that it is rejected. [1]",
+      "Extreme value 16 with the result that it is accepted. [1]",
+      "Extreme value 100 with the result that it is accepted. [1]",
+      "Do not credit a value with no expected result, or 15 and 101 as extreme values."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Real\n(b) All 80 values are stored under one name and found by an index, so one loop can process every order without separate code for each.\n(c) Check that the wristband is genuine and unused. Record each person who goes in.\n(d) 11\nRF\nVIP\n0384\n(e) SET totalTickets TO 0\nSET totalMoney TO 0\nSET reduced TO 0\nFOR i FROM 0 TO 79\n    SET number TO tickets[i]\n    SET cost TO number × 42.50\n    IF number >= 5 THEN\n        SET cost TO cost - 10\n        SET reduced TO reduced + 1\n    END IF\n    SET totalTickets TO totalTickets + number\n    SET totalMoney TO totalMoney + cost\nEND FOR\nOUTPUT totalTickets, totalMoney, reduced\n(f) Valid: 30, accepted.\nInvalid: 15, rejected.\nExtreme: 16, accepted.\nExtreme: 100, accepted."
+  },
+  {
+   "stem": "A programmer is writing a booking program for a sports centre.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the editor feature that shows keywords and other parts of the code in different colours.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "State what happens when a program being debugged reaches a breakpoint.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Name the debugging feature that lets the programmer run the program one line at a time.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Give one way in which auto-complete helps the programmer when typing the code.",
+     "marks": 1,
+     "answerLines": 2
+    },
+    {
+     "label": "(e)",
+     "text": "Compare the use of a compiler with the use of an interpreter, both for developing the booking program and for giving the finished program to the sports centre.",
+     "marks": 4,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Syntax highlighting (accept colour coding). [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "The program pauses (execution stops at that line) so that values can be inspected. The pause alone earns the mark. [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Stepping (accept single stepping, step through, step into or step over). [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: suggests names already used, so they are not misspelt; completes keywords or names, so less has to be typed; shows the available options, so the programmer need not remember exact names. [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(e)",
+     "marks": 4,
+     "guidance": [
+      "Developing: a compiler translates the whole program before it runs and reports errors afterwards, whereas an interpreter translates and runs one line at a time and stops at the first error found. [1]",
+      "Developing: with an interpreter a change can be tried at once, whereas a compiled program must be compiled again before it is run. [1]",
+      "Distributing: a compiled program can run on the centre's computers without the translator, whereas an interpreted program needs an interpreter installed there. [1]",
+      "Distributing: any one comparison from: compiled code runs faster as no translation is needed while it runs; the source code need not be given out with compiled code, so it is harder to copy or change. [1]",
+      "Up to 2 marks for developing and up to 2 for distributing.",
+      "Do not credit \"a compiler is faster\" without saying that it is the finished program that runs faster, and why."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Syntax highlighting\n(b) The program pauses at that line.\n(c) Stepping\n(d) It suggests names that have already been used, so the programmer is less likely to misspell them.\n(e) Developing: a compiler translates the whole program and then lists the errors, but an interpreter runs it line by line and stops at the first error. With an interpreter a change can be tried at once, but compiled code has to be compiled again first.\nDistributing: the compiled program runs on the centre's computers without a translator, but an interpreted one needs an interpreter installed. The compiled program also runs faster because it is not translated while it runs."
+  },
+  {
+   "stem": "A shop is having a new program written for its till.",
+   "listings": [
+    {
+     "title": "Discount section of the till program",
+     "language": "Structured English",
+     "code": "INPUT total\nIF total > 50 THEN\n    SET discount TO total * 0.10\nELSE\n    SET discount TO 0\nEND IF\nOUTPUT total - discount"
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe what is meant by a syntax error. Include an example that could occur in the till program.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "The shop gives 10% off any bill of £50 or more. Identify the logic error in the discount section, state its effect on a customer and write the corrected line.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Each product code is two capital letters followed by four digits, such as KT4821. Describe three validation checks the till could carry out on a code that is typed in.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Suggest three ways the shop could judge whether the finished till program meets the needs of its staff.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "The till program reads prices from a file when it starts. Describe how the program could cope if this file cannot be found.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Explain how writing a test plan before testing begins helps the developer of the till program.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "A mistake that breaks the rules (grammar) of the programming language, so the code cannot be translated. [1]",
+      "A suitable example, such as a misspelt keyword like OUTPTU, a missing bracket or a missing END IF. [1]",
+      "Do not credit \"an error in the code\" with no reference to the rules of the language."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Identifies that the condition uses > when it should use >= [1]",
+      "Effect: a customer whose bill is exactly £50 gets no discount and pays £50 instead of £45. [1]",
+      "Corrected line: IF total >= 50 THEN (accept IF total > 49.99 THEN). [1]",
+      "Do not credit changing 0.10, or changing the condition to total < 50."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "50-50*0.10",
+       "right": "45",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: presence check, that a code has been entered; length check, that it has exactly six characters; format check, that it is two capital letters then four digits; type check, that the last four characters are digits (or the first two are letters); lookup check, that the code is in the shop's list of products. [3]",
+      "One mark for each check that is described as it applies to the code; two type checks count once.",
+      "Do not credit the names of checks alone, with no description of what each tests."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: compare the program with the list of requirements agreed with staff; watch staff using it for real tasks; ask staff for their views in a questionnaire or interview; time how long it takes staff to complete a sale; count the mistakes staff make or the help they need; keep a log of problems during a trial period. [3]",
+      "Do not credit \"test it\" or \"see if it works\" with no way of judging."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "The program checks that the file exists, or catches the error raised when opening it (exception handling), so that it does not crash. [1]",
+      "It then responds usefully, such as telling staff the price file is missing and letting them retry, choose another location, load a backup copy or close safely. [1]",
+      "Do not credit \"make sure the file is there\" with nothing the program does."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: test data is chosen in advance, so it can include a range of normal and unusual cases; all features or requirements can be listed, so that none is missed; expected results are written down, so that actual results can be compared with them to reveal faults; actual results are recorded, so the developer knows which parts need fixing; the same tests can be repeated later in the same way. [3]",
+      "Do not credit \"it helps to find errors\" without saying how the plan does this."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) A syntax error is a mistake that breaks the rules of the programming language, so the code cannot be translated. An example is typing OUTPTU instead of OUTPUT.\n(b) The condition uses > instead of >=. A customer spending exactly £50 gets no discount and pays £50, not £45.\nIF total >= 50 THEN\n(c) A presence check makes sure a code has been entered. A length check makes sure it has exactly six characters. A format check makes sure it is two capital letters followed by four digits.\n(d) Compare the program with the requirements agreed with staff. Watch staff using it to make sales. Ask staff for their views in a questionnaire.\n(e) The program should check that the file exists before opening it, so it does not crash. If it is missing, it shows a message and lets the staff load a backup copy.\n(f) The developer chooses data in advance that covers every feature. The expected results are written down, so they can be compared with the actual results to show faults. The record of results shows which parts need fixing."
+  },
+  {
+   "stem": "A school club has a new program to record which members are present. The leader must be able to rely on it, for example during a fire drill.",
+   "tables": [
+    {
+     "caption": "Table 1: Requirements",
+     "columns": [
+      "Requirement",
+      "Description"
+     ],
+     "rows": [
+      [
+       "R1",
+       "A member signs in by entering their member number"
+      ],
+      [
+       "R2",
+       "A number that does not belong to a member is not accepted"
+      ],
+      [
+       "R3",
+       "Each sign-in takes no more than 5 seconds"
+      ],
+      [
+       "R4",
+       "The leader can print a list of everyone present"
+      ],
+      [
+       "R5",
+       "A member cannot appear as present more than once"
+      ]
+     ]
+    },
+    {
+     "caption": "Table 2: Test results",
+     "columns": [
+      "Test",
+      "What was done",
+      "What happened"
+     ],
+     "rows": [
+      [
+       "1",
+       "Entered a member's number",
+       "The member was marked present"
+      ],
+      [
+       "2",
+       "Entered a number that belongs to no member",
+       "The number was not accepted"
+      ],
+      [
+       "3",
+       "Timed 30 members signing in one after another",
+       "The slowest sign-in took 4 seconds"
+      ],
+      [
+       "4",
+       "Entered the same member's number twice",
+       "The member was listed as present twice"
+      ],
+      [
+       "5",
+       "Printed the list with 30 members present",
+       "Only the first 25 members were printed"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Evaluate whether the program is ready for the club to use. Refer to both the requirements and the test results, considering what works and what does not, and justify your decision.",
+     "marks": 6,
+     "answerLines": 16
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Met: R1 is shown by test 1, R2 by test 2 and R3 by test 3, as 4 seconds is within the 5 second limit.",
+      "Not met: test 4 shows R5 fails, so the number of people present would be wrong.",
+      "Not met: test 5 shows R4 fails, as 5 of the 30 members are missing from the printed list.",
+      "Weighing: the missing names matter most, as in a fire drill a member could be left out of the roll call.",
+      "Limits of testing: only one unknown number was tried, more than 30 members were not tried, and what happens with blank or mistyped entries is not known.",
+      "Decision: for example, not ready until R4 and R5 are fixed; a limited trial with a paper register as a back-up is also acceptable if justified.",
+      "Both parts of the question, what works and what does not, linked to a justified decision, must be covered to reach the top level; a list of test outcomes cannot reach it."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Judges both what works and what fails, linking test results to requirements, explains what the failures mean for the leader and reaches a justified decision. Well organised, clear writing with correct terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Covers both what works and what fails with some links to requirements and some explanation of effect; the decision is weakly supported. Mostly clear writing."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Lists or repeats a few results, or considers only what works or only what fails, with little or no link to the club and no supported decision."
+      }
+     ],
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "30-25",
+       "right": "5",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Parts of the program work well. Test 1 shows that a member can sign in with their number (R1), test 2 shows that an unknown number is refused (R2) and test 3 shows that even the slowest sign-in took 4 seconds, inside the limit of 5 seconds (R3).\nHowever, two requirements are not met. Test 4 shows that a member can be listed twice, breaking R5, so the leader would think more people were present than really are. Test 5 is more serious: only 25 of 30 members were printed, breaking R4. In a fire drill, 5 members would be missing from the roll call and nobody might look for them.\nThe tests also did not try more than 30 members, so it is not known how the program copes with a larger group.\nI judge that the program is not ready. The leader cannot rely on its list, which is its most important job. R4 and R5 should be fixed and tested before the club uses it."
+  },
+  {
+   "stem": null,
+   "tables": [
+    {
+     "caption": "Table for part (d): trace table",
+     "columns": [
+      "day",
+      "count",
+      "total",
+      "busy",
+      "highest"
+     ],
+     "rows": [
+      [
+       "-",
+       "-",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "1",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "caption": "Table for part (e): truth table",
+     "columns": [
+      "A",
+      "B",
+      "Output"
+     ],
+     "rows": [
+      [
+       "0",
+       "0",
+       ""
+      ],
+      [
+       "0",
+       "1",
+       ""
+      ],
+      [
+       "1",
+       "0",
+       ""
+      ],
+      [
+       "1",
+       "1",
+       ""
+      ]
+     ]
+    }
+   ],
+   "listings": [
+    {
+     "title": "Visitor numbers for part (d)",
+     "language": "Structured English",
+     "code": "SET visitors[1 TO 5] TO 35, 62, 48, 80, 29\nSET total TO 0\nSET busy TO 0\nSET highest TO 0\nFOR day FROM 1 TO 5\n    SET count TO visitors[day]\n    SET total TO total + count\n    IF count > 50 THEN\n        SET busy TO busy + 1\n    END IF\n    IF count > highest THEN\n        SET highest TO count\n    END IF\nEND FOR\nOUTPUT total, busy, highest"
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A sports centre takes bookings for its hall, pool and pitch. For a hall booking, staff take a name, check the time is free and record payment. For the pool, they take a name, check a lane is free and record payment. For the pitch, they take a name, check the pitch is free and record payment. Identify the pattern in this task.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "State what a rectangle represents in a flowchart.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "State the number of rows of input combinations in a truth table that has three inputs.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Trace the visitor numbers algorithm. Complete the trace table and write down the final output.",
+     "marks": 8,
+     "answerLines": 8
+    },
+    {
+     "label": "(e)",
+     "text": "Complete the Output column of the truth table for the expression (A OR B) AND NOT (A AND B).",
+     "marks": 4,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The same steps (take a name, check it is free, record payment) are repeated for every booking, whichever facility is booked. [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "A process (an action or calculation to carry out). [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "8 [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "2^3",
+       "right": "8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 8,
+     "guidance": [
+      "Any eight from: count column 35, 62, 48, 80, 29; total after day 1 is 35; total after day 2 is 97; total after day 3 is 145; total after day 4 is 225; total after day 5 is 254; busy column 0, 1, 1, 2, 2; highest column 35, 62, 62, 80, 80; final output 254, 2, 80. [8]",
+      "Allow follow-through from an earlier slip; a blank cell may be taken to mean the value is unchanged.",
+      "Do not credit totals that are not carried forward from the day before."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "35+62+48+80+29",
+       "right": "254",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 4,
+     "guidance": [
+      "A = 0, B = 0 gives 0 [1]",
+      "A = 0, B = 1 gives 1 [1]",
+      "A = 1, B = 0 gives 1 [1]",
+      "A = 1, B = 1 gives 0 [1]",
+      "Do not credit the column 0, 1, 1, 1, which is A OR B alone, for the last row."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The same three steps are repeated for every booking, whether it is the hall, pool or pitch.\n(b) A process\n(c) 2³ = 8\n(d) day, count, total, busy, highest\n1, 35, 35, 0, 35\n2, 62, 97, 1, 62\n3, 48, 145, 1, 62\n4, 80, 225, 2, 80\n5, 29, 254, 2, 80\nOutput: 254, 2, 80\n(e) The Output column is 0, 1, 1, 0"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A club register is in alphabetical order except for one or two names. Explain why an insertion sort is suitable for putting this register in order.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "A program for a vet has a class called Pet. Explain how an object differs from this class.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how decomposition helps a team of programmers to build an app.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "A program rejects a date of birth that a user has typed. Describe how the program should then respond so that the user can put the entry right.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Explain why a program should be tested again after a change has been made to it.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Names already in the right place are compared once with the one before and are not moved. [1]",
+      "So only the one or two misplaced names have to be moved, and the register is sorted with little work. [1]",
+      "Do not credit \"it is quicker\" with no reason linked to the names already being in order."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "The class is a template that defines the data (attributes) and methods that every pet record will have. [1]",
+      "An object is one instance made from the class, holding its own values, such as a particular dog with its name and weight. [1]",
+      "Do not credit \"an object is a thing and a class is a group\" with no reference to a template or an instance."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "The app is broken into smaller parts that are each simpler to solve. [1]",
+      "So different team members can write and test separate parts at the same time (or a part can be reused or a fault traced to one part). [1]",
+      "Do not credit \"it makes it easier\" with no mention of smaller parts or what the team can then do."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Show a clear message saying what was wrong or what form the date must take, such as DD/MM/YYYY. [1]",
+      "Ask for the date again, repeating until an acceptable date is entered. [1]",
+      "Do not credit \"show an error\" with no information for the user and no chance to enter the date again."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "The change may introduce new errors, including in parts that worked before. [1]",
+      "Testing again confirms that the change does what was intended and that the rest still gives the expected results. [1]",
+      "Do not credit \"to check it works\" with no reference to the effect of the change."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Names that are already in order are only compared once and not moved. Only the one or two misplaced names have to be moved, so little work is needed.\n(b) The class Pet is a template that says what data and methods a pet has. An object is one instance of it with its own values, such as a dog called Max.\n(c) The app is split into smaller parts that are simpler to solve. Each programmer can then write and test a different part at the same time.\n(d) It should show a message explaining that the date must be typed as DD/MM/YYYY. It should then ask for the date again until an acceptable one is entered.\n(e) The change could cause new errors in parts that worked before. Testing again shows that the change works and that the other results are still as expected."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A club program uses a function to work out the fee a member must pay. Describe what this function would be given and what it would give back.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "A program uses a range check to accept quiz scores from 0 to 50. Explain why a score that passes this check may still be wrong.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "State what a character code such as ASCII assigns to each character.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why an algorithm is planned before it is coded.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "A club membership system will keep growing, with new kinds of member added. Compare an object-oriented approach with an approach that does not use objects for building this system.",
+     "marks": 4,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "It is given one or more values (parameters or arguments) needed for the fee, such as the type of membership or number of sessions. [1]",
+      "It gives back (returns) the calculated fee to the part of the program that called it. [1]",
+      "Do not credit \"it works out the fee\", which repeats the question."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "The check only tests that the score lies between the limits, not that it is the true score. [1]",
+      "For example, 34 typed instead of the real score of 43 is still accepted. [1]",
+      "Do not credit a score outside 0 to 50, as this would not pass the check."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "A unique number (accept unique binary code or value). [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Planning lets the steps and their order be worked out and checked, for example by a dry run, without worrying about the rules of a language. [1]",
+      "So mistakes in the logic are found early and less code has to be rewritten (or the plan can then be followed in any language). [1]",
+      "Do not credit \"so the code is better\" with no explanation of how."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(e)",
+     "marks": 4,
+     "guidance": [
+      "Any four from: objects keep data and methods together in classes, whereas otherwise data and subroutines are kept separately; a new kind of member can be a subclass that inherits and reuses existing code, whereas otherwise code is often copied or existing subroutines edited; encapsulation means member data is changed only through methods, whereas shared data can be changed by many subroutines; a change can often be kept inside one class, whereas a change to the data may affect many subroutines; an approach without objects can be simpler and quicker to write while the system is small, whereas classes need more design at the start. [4]",
+      "Points must compare the two approaches; an answer about only one approach earns at most 2.",
+      "Do not credit \"object-oriented is better\" or \"easier\" with no explanation of how."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) It would be given values such as the membership type and the number of sessions. It would return the fee to the code that called it.\n(b) The check only makes sure the score is between 0 and 50. A score of 34 typed instead of 43 would still be accepted.\n(c) A unique number\n(d) The steps can be worked out and dry run without worrying about the language. Mistakes in the logic are then found before time is spent writing code.\n(e) With objects, a member's data and methods are kept together in a class, but without objects the data and subroutines are separate. A new kind of member can be a subclass that inherits existing code, but otherwise code would have to be copied or changed. Objects can protect data so only their methods change it, whereas shared data can be changed anywhere. Without objects the program may be quicker to write while it is small, but classes need more design first."
+  }
+ ]
+}

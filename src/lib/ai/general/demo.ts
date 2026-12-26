@@ -5,6 +5,7 @@ import type { Original } from "../quality";
 import { bandsFor, maxTariff, needsCheck, usesBands } from "./marking";
 
 const PROSE = ["Explain", "Describe", "Discuss", "Write", "Analyse", "Evaluate", "Scríobh"];
+const SAMPLE_WORKING = "Sample working: 60 + 7 = 67";
 
 function split(marks: number, max: number) {
   const sizes = [2, 4, 6, 3, 8, 5].filter((n) => n <= max);
@@ -73,16 +74,17 @@ export function generalDemoQuestion(req: PaperRequest, plan: Plan, index: number
     parts: parts.map((p) => ({ label: p.label, text: p.text, marks: p.marks, answerLines: Math.min(60, Math.max(1, p.marks * 2)) })),
     markScheme: parts.map((p) => {
       const levelled = usesBands(subject, p.marks, p.commandWord);
+      const worked = needsCheck(p.commandWord) ? [SAMPLE_WORKING] : [];
       const bands = levelled ? bandsFor(subject, p.marks) : [];
       return {
         label: p.label,
         marks: p.marks,
-        guidance: levelled ? [`Credit accurate, relevant points on ${p.topic}.`] : Array.from({ length: p.marks }, (_, i) => `Creditworthy point ${i + 1} on ${p.topic} [1]`),
+        guidance: levelled ? [`Credit accurate, relevant points on ${p.topic}.`, ...worked] : [...Array.from({ length: p.marks }, (_, i) => `Creditworthy point ${i + 1} on ${p.topic} [1]`), ...worked],
         levels: levelled ? bands.map((b, i) => ({ ...b, descriptor: ["Thorough and well supported.", "Good with some support.", "Sound but limited.", "Basic with little support."][i] ?? `Limited response at step ${i + 1}.` })) : null,
         listings: [],
-        checks: [],
+        checks: worked.length ? [{ kind: "value", left: "60+7", right: "67", variable: null }] : [],
       };
     }),
-    modelAnswer: req.includeModelAnswers ? parts.map((p) => `${p.label} Sample answer on ${p.topic}.`).join("\n") : null,
+    modelAnswer: req.includeModelAnswers ? parts.map((p) => `${p.label} Sample answer on ${p.topic}.${needsCheck(p.commandWord) ? ` ${SAMPLE_WORKING}` : ""}`).join("\n") : null,
   };
 }

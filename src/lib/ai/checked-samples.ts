@@ -3,6 +3,7 @@ import { caseStudyFor, type PaperRequest } from "@/lib/papers/types";
 import { checkedDemo, demoPlan } from "./demo";
 import { generalDemoPlan, generalDemoQuestion } from "./general/demo";
 import { planIssues, QualityError, questionIssues, type Original } from "./quality";
+import { testedPlan, testedQuestion } from "./samples/pick";
 import type { Plan } from "./schemas";
 
 function parallelPlan(original: Original): Plan {
@@ -27,7 +28,7 @@ function parallelPlan(original: Original): Plan {
 
 export function samplePlan(req: PaperRequest, original?: Original) {
   const plan = definition(req.subject)
-    ? original ? parallelPlan(original) : generalDemoPlan(req)
+    ? original ? parallelPlan(original) : testedPlan(req) ?? generalDemoPlan(req)
     : demoPlan(req, original ? 7 : 0, original);
   if (planIssues(req, plan, original).length) throw new QualityError();
   return plan;
@@ -41,6 +42,8 @@ export function sampleQuestion(req: PaperRequest, plan: Plan, index: number, avo
     different: " Consider another example.",
     same: " Use a fresh example.",
   };
+  const tested = way ? null : testedQuestion(req, plan, index, avoid);
+  if (tested && !questionIssues(req, plan, index, tested, avoid).length) return tested;
   const draft = generalDemoQuestion(req, plan, index, avoid);
   const hint = hints[way] ?? "";
   if (hint) draft.parts = draft.parts.map(p => ({ ...p, text: p.text + hint }));
