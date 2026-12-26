@@ -1,7 +1,9 @@
 "use server";
 
 import { setPaperShare } from "@/lib/studio/reviews";
-import { requestForContent } from "@/lib/studio/change";
+import { actionError } from "@/lib/studio/actions";
+import { draftFor } from "@/lib/studio/editing";
+import { editorVersion, revisePaper } from "@/lib/studio/revise";
 import { checkAction } from "@/lib/action-input";
 import { and, eq, gte, isNull, sql } from "drizzle-orm";
 import { revalidatePath } from "next/cache";
@@ -9,7 +11,7 @@ import { redirect } from "next/navigation";
 import { after } from "next/server";
 import * as z from "zod/v4";
 import { db } from "@/lib/db";
-import { creditEvent, paper, paperVersion, questionReport, schoolClass, template } from "@/lib/db/app-schema";
+import { creditEvent, paper, questionReport, schoolClass, template } from "@/lib/db/app-schema";
 import { closing, failRemake, nextAllowance, spend } from "@/lib/credits";
 import { preference } from "@/lib/ai/prompts";
 import { WriterError } from "@/lib/ai/claude";
@@ -148,9 +150,10 @@ async function ownPaper(id: string) {
   return { user, dept, row };
 }
 
-export async function remake(id: string, number: number, way: string, requestId: string = crypto.randomUUID()) {
+export async function remake(id: string, number: number, way: string, requestId: string = crypto.randomUUID(), expected?: string) {
   checkAction([id]);
   const {user,dept,row} = await ownPaper(id);
+  if (expected !== undefined && expected !== editorVersion(row)) return { error: "The paper has changed. Reopen it before replacing a question." };
   if (!z.uuid().safeParse(requestId).success || !row.content?.questions.some(q=>q.number===number) || !z.enum(["same","easier","harder","different"]).safeParse(way).success) return {error:"Choose a valid question and change."};
   const paid = await spend({ userId: user.id, organizationId: dept?.org.id, amount: 1, reason: "remake" }, async () => ({ paperId: id, result: null }), { requestId, restore: () => null });
   if (!paid.ok) return { error: paid.error ?? "You've used your credits for now. Remaking a question needs 1 credit." };
@@ -165,9 +168,10 @@ export async function remake(id: string, number: number, way: string, requestId:
   return { ok: true };
 }
 
-export async function report(id: string, number: number, reasons: string[], note: string, remakeAfter: boolean) {
+export async function report(id: string, number: number, reasons: string[], note: string, remakeAfter: boolean, expected?: string) {
   checkAction([id]);
   const { user,row } = await ownPaper(id);
+  if (expected !== undefined && expected !== editorVersion(row)) return { error: "The paper has changed. Reopen it before replacing a question." };
   if (!row.content?.questions.some(q=>q.number===number) || typeof remakeAfter !== "boolean" ||
       !z.array(z.enum(["Wrong fact","Marks don't add up","Not on the specification","Wording unclear","Too close to a real paper","Something else"])).min(1).max(6).safeParse(reasons).success ||
       !z.string().max(1000).safeParse(note).success) return {error:"Check the question and report details."};
@@ -200,63 +204,35 @@ export async function report(id: string, number: number, reasons: string[], note
   return { ok: true };
 }
 
-export async function restoreVersion(id: string, versionId: string) {
+export async function restoreVersion(id: string, versionId: string, version?: string) {
   checkAction([id,versionId]);
   const { user } = await ownPaper(id);
-  await db.transaction(async (tx) => {
-    const [row] = await tx.select().from(paper).where(and(eq(paper.id, id), eq(paper.userId, user.id), eq(paper.status, "ready"))).for("update");
-    if (!row?.content) return;
-    const [v] = await tx.select().from(paperVersion).where(and(eq(paperVersion.id, versionId), eq(paperVersion.paperId, id))).limit(1);
-    if (!v) return;
-    const request = requestForContent(row.request, v.content);
-    if (request.marks !== v.content.totalMarks) throw new Error("Check the marks in this version.");
-    await tx.update(paper).set({ content: v.content, request, updatedAt: new Date() }).where(eq(paper.id, id));
-    await tx.insert(paperVersion).values({ paperId: id, label: `Went back to "${v.label}"`, content: v.content, byUser: true });
-  });
-  revalidatePath(`/papers/${id}`);
+  if (!version) throw new Error("Reopen History before restoring this version.");
+  try {
+    await revisePaper(user.id, { id, version, token: crypto.randomUUID(), edit: { kind: "restore", previous: versionId } });
+  } catch {
+    redirect(`/papers/${id}/history?stale=1`);
+  }
+  revalidatePath(`/papers/${id}`, "layout");
   redirect(`/papers/${id}`);
 }
 
 export async function editPart(id: string, number: number, label: string, text: string, expected?: string) {
-  return editWording(id, number, [{ label, text, expected }]);
-}
-
-export async function editWording(id: string, number: number, changes: { label: string; text: string; expected?: string }[]) {
   checkAction([id]);
-  const { user } = await requireTeacher();
-  const parsed = z.array(z.object({
-    label: z.string().min(1).max(30),
-    text: z.string().trim().min(1).max(2000).refine(s => !s.includes("\0")),
-    expected: z.string().max(8000).optional(),
-  })).min(1).max(40).safeParse(changes);
-  if (!Number.isSafeInteger(number) || !parsed.success || new Set(parsed.data.map(c => c.label)).size !== parsed.data.length) {
-    return { error: "Use 1 to 2,000 characters for each part." };
+  const { user, row } = await ownPaper(id);
+  const question = row.content?.questions.find(q => q.number === number);
+  if (!question || typeof text !== "string") return { error: "Choose a question and enter its wording." };
+  const draft = draftFor(question);
+  const part = draft.parts.find(p => p.label === label);
+  if (!part || (expected !== undefined && expected !== part.text)) return { error: "The wording changed in another tab. Reopen the paper." };
+  part.text = text.trim();
+  try {
+    await revisePaper(user.id, { id, version: editorVersion(row), token: crypto.randomUUID(), edit: { kind: "edit", number, draft } });
+  } catch (error) {
+    return actionError(error);
   }
-  const result = await db.transaction(async tx => {
-    const [fresh] = await tx.select().from(paper).where(and(eq(paper.id, id), eq(paper.userId, user.id), eq(paper.status, "ready"))).for("update");
-    if (!fresh?.content) return { error: "This paper is unavailable." };
-    const content = structuredClone(fresh.content);
-    const question = content.questions.find(x => x.number === number);
-    let changed = false;
-    for (const { label, text, expected } of parsed.data) {
-      const part = question?.parts.find(x => x.label === label);
-      if (!part || (part.text !== text && expected !== undefined && part.text !== expected)) {
-        return { error: "The wording changed in another tab. Copy your edits, then refresh before trying again." };
-      }
-      if (part.text === text) continue;
-      part.originalText ??= part.text;
-      part.text = text;
-      changed = true;
-    }
-    if (changed) {
-      await tx.update(paper).set({ content, updatedAt: new Date() }).where(eq(paper.id, id));
-      await tx.insert(paperVersion).values({ paperId: id, label: `Edited question ${number} wording`, content, byUser: true });
-    }
-    return { ok: true };
-  }).catch(() => ({ error: "We couldn't confirm the save. Your draft is still here. Try saving again." }));
-  if ("error" in result) return result;
   revalidatePath(`/papers/${id}`);
-  return result;
+  return { ok: true };
 }
 
 export async function renamePaper(id: string, title: string) {

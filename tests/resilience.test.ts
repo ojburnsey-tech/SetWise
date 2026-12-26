@@ -48,7 +48,7 @@ vi.mock("@/lib/stripe", () => ({
 const { db, dbReady } = await import("@/lib/db");
 const { user, member, organization, invitation } = await import("@/lib/db/auth-schema");
 const { paper, paperVersion, creditEvent, creditRequest, departmentSettings, subscription } = await import("@/lib/db/app-schema");
-const { createPaper, makeVersionB, remake, editPart } = await import("@/app/actions/papers");
+const { createPaper, makeVersionB, remake, report, editPart } = await import("@/app/actions/papers");
 const { getUsage, spend, failRemake, refund, currentTerm } = await import("@/lib/credits");
 const { runGeneration } = await import("@/lib/ai/generate");
 const { sweepStalled } = await import("@/lib/papers/stalled");
@@ -133,6 +133,19 @@ it("holds the teacher's newer wording when a second tab saves an old copy", asyn
   const result = await editPart(p.id, 1, part.label, "Old tab", part.text);
   expect(result).toMatchObject({ error: expect.stringMatching(/changed/) });
   expect((await papers())[0].content!.questions[0].parts[0].text).toBe("First edit");
+});
+
+it("refuses stale remake and report buttons before spending or replacing an edited question", async () => {
+  const p = await ready();
+  const { editorVersion } = await import("@/lib/studio/revise");
+  const before = editorVersion(p);
+  const part = p.content!.questions[0].parts[0];
+  await editPart(p.id, 1, part.label, "Updated wording", part.text);
+  const used = (await getUsage(f.teacher)).window.used;
+  await expect(remake(p.id, 1, "same", crypto.randomUUID(), before)).resolves.toMatchObject({ error: expect.stringMatching(/changed/) });
+  await expect(report(p.id, 1, ["Wrong fact"], "", true, before)).resolves.toMatchObject({ error: expect.stringMatching(/changed/) });
+  expect((await getUsage(f.teacher)).window.used).toBe(used);
+  expect((await papers())[0].content!.questions[0].parts[0].text).toBe("Updated wording");
 });
 
 it("keeps publication and its history after Resend fails", async () => {

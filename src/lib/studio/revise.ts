@@ -1,0 +1,180 @@
+import "server-only";
+import { and, desc, eq, ne, notLike, sql } from "drizzle-orm";
+import * as z from "zod/v4";
+import type { DB } from "@/lib/db";
+import { definition } from "@/lib/curriculum/catalogue";
+import { bankQuestion, paper, paperReview, paperVersion } from "@/lib/db/app-schema";
+import { caseStudyFor, paperTotal, type PaperContent, type Question } from "@/lib/papers/types";
+import { requestForContent } from "./change";
+import { blankPart, draftFor, type QuestionDraft } from "./editing";
+import { attachSource, checkQuestion, checkUnit, digest, recordId, StudioError, writeOnce } from "./papers";
+
+const text = (max: number) => z.string().max(max).refine(s => !s.includes("\0"));
+const required = (max: number) => text(max).refine(s => s.trim().length > 0);
+const part = z.object({
+  label: text(30),
+  text: required(2000),
+  marks: z.number().int().min(1).max(160),
+  answerLines: z.number().int().min(0).max(60),
+  guidance: z.array(text(4000)).max(60),
+  levels: z.array(z.object({ level: required(40), marks: required(40), descriptor: required(4000) })).max(20),
+});
+const draft = z.object({ parts: z.array(part).min(1).max(40), modelAnswer: text(16000) });
+const number = z.number().int().positive();
+const edit = z.discriminatedUnion("kind", [
+  z.object({ kind: z.literal("edit"), number, draft }),
+  z.object({ kind: z.literal("move"), number, by: z.union([z.literal(-1), z.literal(1)]) }),
+  z.object({ kind: z.literal("remove"), number }),
+  z.object({ kind: z.literal("bank"), saved: recordId }),
+  z.object({ kind: z.literal("add"), topic: required(250), source: z.number().int().min(-1), draft }),
+  z.object({ kind: z.literal("restore"), previous: recordId }),
+]);
+const submission = z.object({
+  id: recordId, version: z.string().regex(/^[a-f0-9]{64}$/), token: z.uuid(), edit,
+});
+export type PaperEdit = z.infer<typeof edit>;
+type Saved = Pick<typeof paper.$inferSelect, "content" | "updatedAt">;
+
+export function editorVersion(row: Saved) {
+  return digest([row.updatedAt, row.content]);
+}
+
+function applyDraft(question: Question, data: QuestionDraft): Question {
+  if (question.parts.length !== data.parts.length || question.parts.some((p,i) => p.label !== data.parts[i].label)) {
+    throw new StudioError("The parts have changed. Reopen the paper before editing.");
+  }
+  const parts = question.parts.map((p,i) => {
+    const { text, marks, answerLines } = data.parts[i];
+    return {
+      ...p, text, marks, answerLines,
+      ...(text !== p.text ? { originalText: p.originalText ?? p.text } : {}),
+    };
+  });
+  const markScheme = data.parts.map(p => {
+    const old = question.markScheme.find(m => m.label === p.label);
+    const point = { ...old, label: p.label, marks: p.marks, guidance: p.guidance.filter(s => s.trim()) };
+    if (p.levels.length) point.levels = p.levels;
+    else delete point.levels;
+    delete point.calculation;
+    return point;
+  });
+  const result = { ...question, parts, markScheme };
+  if (data.modelAnswer.trim()) result.modelAnswer = data.modelAnswer;
+  else delete result.modelAnswer;
+  if (JSON.stringify(draftFor(result)) === JSON.stringify(draftFor(question))) throw new StudioError("Make a change before saving.");
+  return result;
+}
+
+function writtenQuestion(content: PaperContent, subject: string, edit: Extract<PaperEdit, { kind: "add" }>): Question {
+  const { draft, source, topic } = edit;
+  if (draft.parts.length > 26 || source >= content.caseStudies.length) throw new StudioError("Check the parts and the source for this question.");
+  const words = definition(subject)?.commands ?? ["State", "Identify", "Explain", "Analyse", "Evaluate", "Calculate"];
+  const parts = draft.parts.map((p,i) => {
+    const commandWord = words.find(word => p.text.toLowerCase().startsWith(word.toLowerCase() + " ")) ?? "Explain";
+    const originalText = commandWord + " " + topic;
+    return { ...blankPart(i), topic, commandWord, originalText };
+  });
+  const question = {
+    number: content.questions.length+1, topic, commandWord: parts[0].commandWord, caseStudyIndex: source,
+    parts: parts.map(({ label, topic, commandWord, originalText }) => ({ label, topic, commandWord, originalText, text: "", answerLines: 0, marks: 1 })),
+    markScheme: [],
+  };
+  return applyDraft(question, draft);
+}
+
+function removeQuestion(content: PaperContent, index: number, subject: string) {
+  if (content.questions.length <= 1) throw new StudioError("Add a question before removing the last one.");
+  content.questions.splice(index, 1);
+  const sources = content.questions.map(q => caseStudyFor(content, q));
+  const keep = new Set(sources);
+  if (definition(subject)) {
+    for (let i = 0; i < Math.max(...sources); i++) keep.add(i);
+  }
+  const order = content.caseStudies.map((_, i) => i).filter(i => keep.has(i));
+  content.caseStudies = order.map(i => content.caseStudies[i]);
+  content.questions.forEach((q,i) => { q.caseStudyIndex = order.indexOf(sources[i]); });
+}
+
+async function previousVersion(tx: DB, id: string, content: PaperContent) {
+  const [latest] = await tx.select().from(paperVersion).where(eq(paperVersion.paperId, id))
+    .orderBy(desc(paperVersion.createdAt)).limit(1);
+  if (latest && digest(latest.content) === digest(content)) return latest;
+  const [saved] = await tx.insert(paperVersion).values({ paperId: id, label: "Before editing", content }).returning();
+  return saved;
+}
+
+export async function revisePaper(userId: string, input: z.infer<typeof submission>) {
+  const data = submission.parse(input);
+  const { id, edit } = data;
+  return writeOnce(userId, data.token, data, async tx => {
+    const [row] = await tx.select().from(paper)
+      .where(and(eq(paper.id, id), eq(paper.userId, userId), eq(paper.status, "ready"))).for("update");
+    if (!row?.content || editorVersion(row) !== data.version) {
+      throw new StudioError("This paper has changed or is unavailable. Copy any edits you want to keep, then reopen it.");
+    }
+    let content = structuredClone(row.content);
+    let label: string;
+    let { demo, originShareId } = row;
+    if (edit.kind === "restore") {
+      const [v] = await tx.select().from(paperVersion).where(and(eq(paperVersion.id, edit.previous), eq(paperVersion.paperId, id)));
+      if (!v) throw new StudioError("Choose a version of this paper from History.");
+      content = v.content;
+      label = "Restored an earlier version";
+    } else if (edit.kind === "bank") {
+      const [item] = await tx.select().from(bankQuestion)
+        .where(and(eq(bankQuestion.id, edit.saved), eq(bankQuestion.userId, userId))).for("share");
+      const saved = item?.snapshot;
+      const { subject, unit, board, level } = row.request;
+      if (!saved || saved.subject !== subject || saved.unit !== unit || saved.board !== board || saved.level !== level) {
+        throw new StudioError("Choose a question from your own bank for this unit.");
+      }
+      checkQuestion(saved);
+      const sameText = (q: Question) => q.parts.map(p => p.text.trim().toLowerCase()).join("\n");
+      if (content.questions.some(q => sameText(q) === sameText(saved.question))) throw new StudioError("That question is already on the paper. Choose another one.");
+      for (const q of content.questions) q.caseStudyIndex ??= caseStudyFor(content, q);
+      const caseStudyIndex = attachSource(content.caseStudies, saved);
+      content.questions.push({ ...saved.question, caseStudyIndex });
+      demo ||= saved.demo;
+      originShareId ??= item.originShareId;
+      label = "Added question " + content.questions.length + " from the bank";
+    } else if (edit.kind === "add") {
+      if (!checkUnit(row.request).topics.includes(edit.topic)) throw new StudioError("Choose a topic from this unit.");
+      content.questions.push(writtenQuestion(content, row.request.subject, edit));
+      label = "Added question " + content.questions.length;
+    } else {
+      const index = content.questions.findIndex(q => q.number === edit.number);
+      if (index < 0) throw new StudioError("Choose a question on this paper.");
+      if (edit.kind === "edit") {
+        const question = content.questions[index];
+        const revised = applyDraft(question, edit.draft);
+        revised.caseStudyIndex ??= caseStudyFor(content, question);
+        content.questions[index] = revised;
+        label = "Edited question " + edit.number;
+      } else if (edit.kind === "remove") {
+        removeQuestion(content, index, row.request.subject);
+        label = "Removed question " + edit.number;
+      } else {
+        const to = index + edit.by;
+        if (!content.questions[to]) throw new StudioError("This question can’t move any further.");
+        const [moving] = content.questions.splice(index, 1);
+        content.questions.splice(to, 0, moving);
+        label = "Moved question " + edit.number + " to " + (to+1);
+      }
+    }
+    content.questions.forEach((q,i) => { q.number = i+1; });
+    content.totalMarks = paperTotal(content);
+    if (edit.kind !== "restore" && content.totalMarks > Math.max(160, row.content.totalMarks)) throw new StudioError("Keep the paper within 160 marks.");
+    const request = requestForContent(row.request, content);
+    const previous = await previousVersion(tx, id, row.content);
+    const updatedAt = new Date(Math.max(Date.now(), previous.createdAt.getTime()+1, row.updatedAt.getTime()+1));
+    const [saved] = await tx.update(paper).set({ content, request, updatedAt, demo, originShareId }).where(eq(paper.id, id))
+      .returning({ content: paper.content, updatedAt: paper.updatedAt });
+    await tx.insert(paperVersion).values({ paperId: id, label, content, createdAt: updatedAt, byUser: true });
+    await tx.update(paperReview).set({ revision: sql`'edited:' || ${paperReview.revision}`, updatedAt })
+      .where(and(eq(paperReview.paperId, id), ne(paperReview.state, "withdrawn"), notLike(paperReview.revision, "edited:%")));
+    return previous.id + ":" + editorVersion(saved);
+  }).then(receipt => {
+    const [previous, version] = receipt.split(":");
+    return { previous, version };
+  });
+}
