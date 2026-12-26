@@ -79,6 +79,11 @@ async function journey(size, viewport, subject, level) {
   if (size === "edit") {
     await activate(button("Add another subject"));
     const search = page.getByRole("searchbox", { name: "Search subjects" });
+    await search.fill("gcse maths");
+    const subjects = page.getByRole("group", { name: "Subjects", exact: true });
+    await subjects.getByRole("checkbox", { name: "Mathematics CCEA GCSE", exact: true }).waitFor();
+    assert.match(await subjects.locator("label").first().innerText(), /^Mathematics/);
+    await subjects.getByRole("checkbox", { name: "Further Mathematics CCEA GCSE", exact: true }).waitFor();
     await search.fill("GCSE PE");
     await search.press("Enter");
     await activate(button("Remove Physical Education GCSE"));

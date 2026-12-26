@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { Check, Input } from "@/components/ui/field";
 import { Segmented } from "@/components/ui/segmented";
 import type { SubjectOption } from "@/lib/subject-options";
-import { matchSubject } from "@/lib/subject-search";
+import { rankedSubjects } from "@/lib/studio/subject-ranking";
 
 type Props = { name: string; legend: string; options: SubjectOption[]; initial?: string[]; compact?: boolean };
 
@@ -22,7 +22,7 @@ export function SubjectPicker({ name, legend, options, initial = [], compact = f
   const selected = new Map(options.map(o => [o.value, o]));
   const names = new Set(chosen.map(v => selected.get(v)!.name));
   const otherLevels = options.filter(o => names.has(o.name) && !chosen.includes(o.value));
-  const shown = options.filter((o) => (level === "all" || o.level === level) && matchSubject(query, o.name, [o.level], o.board));
+  const shown = rankedSubjects(options, query, level);
 
   function expand() {
     setCollapsed(false);
