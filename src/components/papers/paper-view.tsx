@@ -1,6 +1,8 @@
-import { listingTitle, tablesFor } from "@/lib/papers/types";
+import { describe, figureArt, figureTitle, figuresOf } from "@/lib/figures";
+import { typeset } from "@/lib/figures/typeset";
+import { hasExtras, listingTitle, tablesFor, type Exhibits } from "@/lib/papers/types";
 import type { ReactNode } from "react";
-import type { DataTable, Listing, PaperContent, Question, QuestionPart } from "@/lib/papers/types";
+import type { Listing, PaperContent, Question, QuestionPart } from "@/lib/papers/types";
 
 type Branding = { schoolName?: string | null; crest?: string | null; crestOnPapers?: boolean } | null;
 
@@ -25,8 +27,26 @@ export function PaperHeader({ c, levelLabel, branding, heading }: { c: PaperCont
   );
 }
 
-function Tables({ of }: { of: { data?: DataTable | null; tables?: DataTable[] } }) {
-  return tablesFor(of).map((table, index) => (
+function Figures({ of }: { of: Exhibits }) {
+  return figuresOf(of).map((figure, index) => {
+    const art = figureArt(figure);
+    const title = figureTitle(figure);
+    return (
+      <figure key={index} className="m-0 mt-3">
+        {title ? <figcaption className="text-[13px] font-bold">{title}</figcaption> : null}
+        <svg viewBox={`0 0 ${art.width} ${art.height}`} role="img" aria-label={describe(figure)} className="mt-1 block h-auto max-w-full" style={{ width: art.width * 1.3 }}>
+          {art.shapes.map((s, i) => <path key={i} d={s.d} fill={s.fill ?? "none"} stroke={s.stroke} strokeWidth={s.stroke ? (s.width ?? 1) : undefined} strokeDasharray={s.dash} />)}
+          {(art.letters ?? []).map((l, i) => (
+            <text key={`t${i}`} x={l.x} y={l.y} textAnchor={l.anchor ?? "middle"} fill={l.fill} fontSize={l.size} fontWeight={l.heavy ? 700 : 400} fontFamily="Verdana, 'DejaVu Sans', Geneva, sans-serif">{l.text}</text>
+          ))}
+        </svg>
+      </figure>
+    );
+  });
+}
+
+function Tables({ of }: { of: Exhibits }) {
+  const tables = tablesFor(of).map((table, index) => (
     <figure key={index} tabIndex={0} aria-label={table.caption} className="m-0 mt-3 overflow-x-auto">
       <figcaption className="text-[13px] font-bold">{table.caption}</figcaption>
       <table className="mt-1 w-full border-collapse text-[13px]">
@@ -53,6 +73,12 @@ function Tables({ of }: { of: { data?: DataTable | null; tables?: DataTable[] } 
       </table>
     </figure>
   ));
+  return (
+    <>
+      {tables}
+      <Figures of={of} />
+    </>
+  );
 }
 
 export function Listings({ of }: { of?: Listing[] }) {
@@ -74,7 +100,7 @@ export function CaseStudies({ c }: { c: PaperContent }) {
           <h2 className="m-0 mb-2 text-[16px] font-bold">{cs.title}</h2>
           {cs.body.map((p, j) => (
             <p key={j} className="m-0 mb-2.5 whitespace-pre-line">
-              {p}
+              {typeset(p)}
             </p>
           ))}
           <Tables of={cs} />
@@ -90,8 +116,8 @@ function AnswerLines({ count }: { count: number }) {
 
 type Slots = { wording?: (part: QuestionPart) => ReactNode; answer?: (part: QuestionPart, lines: ReactNode) => ReactNode };
 
-export function QuestionView({ q, lines = true, wording = (p) => p.text, answer = (_, blank) => blank }: { q: Question; lines?: boolean } & Slots) {
-  const extras = Boolean(q.tables?.length || q.listings?.length);
+export function QuestionView({ q, lines = true, wording = (p) => typeset(p.text), answer = (_, blank) => blank }: { q: Question; lines?: boolean } & Slots) {
+  const extras = hasExtras(q);
   const single = q.parts.length === 1 && !q.stem && !extras;
   const space = (p: QuestionPart) => answer(p, lines ? <AnswerLines count={p.answerLines} /> : null);
   return (
@@ -105,7 +131,7 @@ export function QuestionView({ q, lines = true, wording = (p) => p.text, answer 
       ) : (
         <div className="flex gap-3">
           <b className="w-5">{q.number}</b>
-          <span className="flex-1 whitespace-pre-line">{q.stem}</span>
+          <span className="flex-1 whitespace-pre-line">{q.stem && typeset(q.stem)}</span>
         </div>
       )}
       {extras ? (

@@ -193,7 +193,7 @@ function ____exports.artSvg(self, art, letters)
     end
     local shapes = __TS__ArrayMap(
         art.shapes,
-        function(____, s) return ((((("<path d=\"" .. s.d) .. "\" fill=\"") .. (s.fill or "none")) .. "\"") .. (s.stroke and (((" stroke=\"" .. s.stroke) .. "\" stroke-width=\"") .. tostring(s.width or 1)) .. "\"" or "")) .. "/>" end
+        function(____, s) return ((((("<path d=\"" .. s.d) .. "\" fill=\"") .. (s.fill or "none")) .. "\"") .. (s.stroke and ((((" stroke=\"" .. s.stroke) .. "\" stroke-width=\"") .. tostring(s.width or 1)) .. "\"") .. (s.dash and (" stroke-dasharray=\"" .. s.dash) .. "\"" or "") or "")) .. "/>" end
     )
     local text = __TS__ArrayMap(
         letters,

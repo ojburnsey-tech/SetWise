@@ -67,6 +67,7 @@ Copy `.env.example` to `.env.local` and fill in what you need.
 | `ANTHROPIC_MODEL` | Defaults to `claude-sonnet-5-6` |
 | `AI_DISABLED`, `AI_DAILY_LIMIT_PENCE` | Set the first to `1` to stop provider calls. Estimated daily spend defaults to £10, resetting at London midnight. |
 | `AI_SECOND_CHECK` | On unless set to `off`. A second request answers each new question, compares it with the mark scheme and has a wrong one corrected once. It never fails a paper and is skipped when time is short. |
+| `AI_FIGURES` | On unless set to `off`. Lets new papers in maths, science and similar subjects print graphs, bar charts, line diagrams, circuits and set-out equations. Turn it off if Claude refuses the larger answer format; papers go back to words and tables. |
 | `AI_INPUT_USD_PER_MILLION`, `AI_OUTPUT_USD_PER_MILLION` | Supply both rates for any model other than Sonnet 5.6 or 5.5. Review cache multipliers too. |
 | `RESEND_API_KEY`, `EMAIL_FROM` | Real emails. The sending domain must be verified in Resend. |
 | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` | Google sign-in and Google Classroom |

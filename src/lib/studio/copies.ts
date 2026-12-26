@@ -16,7 +16,7 @@ export function pupilPaper(content: PaperContent): PaperContent {
     instructions: content.instructions, caseStudies: content.caseStudies,
     questions: content.questions.map(q => ({
       number: q.number, topic: q.topic, commandWord: q.commandWord, stem: q.stem, caseStudyIndex: q.caseStudyIndex, markScheme: [],
-      tables: q.tables, listings: q.listings,
+      tables: q.tables, figures: q.figures, listings: q.listings,
       parts: q.parts.map(({ label, marks, text, answerLines, topic, commandWord }) => ({ label, marks, text, answerLines, topic, commandWord })),
     })),
   };

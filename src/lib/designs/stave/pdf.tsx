@@ -31,7 +31,7 @@ function Code({ of, k }: { of: Parameters<typeof Listings>[0]["of"]; k: number }
 function Foot({ label, end }: { label: string; end?: boolean }) {
   return (
     <>
-      <Text fixed style={{ position: "absolute", left: SIDE, bottom: 30, fontSize: 8.4, color: DEEP }}>{clip(label, 60)}</Text>
+      <Text fixed style={{ position: "absolute", left: SIDE, bottom: 30, fontSize: 8.4, color: DEEP }}>{clip(label, 44)}</Text>
       <Text fixed style={{ position: "absolute", left: SIDE, width: WIDTH, bottom: 30, textAlign: "center", fontSize: 9.4, ...bold }} render={({ pageNumber }) => `${pageNumber}`} />
       {end ? <EndMark style={{ right: SIDE, width: 120, bottom: 30, textAlign: "right", fontSize: 8.4, color: DEEP }} /> : null}
     </>

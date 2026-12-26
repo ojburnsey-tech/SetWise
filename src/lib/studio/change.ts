@@ -6,7 +6,7 @@ import { creditEvent, operation, paper, paperVersion } from "@/lib/db/app-schema
 import { toQuestion } from "@/lib/ai/assembly";
 import { sampleQuestion } from "@/lib/ai/checked-samples";
 import { maxTariff, needsCheck } from "@/lib/ai/general/marking";
-import { generalQuestionSchema } from "@/lib/ai/general/schemas";
+import { questionSchemaFor } from "@/lib/ai/general/visuals";
 import { definition, unitDefinition } from "@/lib/curriculum/catalogue";
 import { layoutBrief } from "@/lib/designs/writer";
 import { remakeQuestion } from "@/lib/ai/generate";
@@ -182,7 +182,7 @@ export async function changeQuestion(userId: string, organizationId: string | nu
     const usage = writerUsage(charge.chargeId);
     const demo = isDemoMode();
     const prompt = questionPrompt(req, plan, 0) + layoutBrief(row.templateId, "question");
-    const schema = general ? generalQuestionSchema : questionSchema;
+    const schema = general ? questionSchemaFor(req.subject) : questionSchema;
     const result = await checked<GeneratedQuestion>(
       suffix => demo
         ? Promise.resolve(general ? sampleQuestion(req, plan, 0, avoid) : sample(plan, req, data, word))

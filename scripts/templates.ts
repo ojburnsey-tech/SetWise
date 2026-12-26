@@ -10,7 +10,7 @@ import { DESIGN_SAMPLES } from "@/lib/designs/samples";
 import { DESIGN_WRITERS, layoutBrief } from "@/lib/designs/writer";
 import { renderDocx } from "@/lib/export/docx";
 import { renderPdf } from "@/lib/export/pdf";
-import { generalPlanSchema, generalQuestionSchema } from "@/lib/ai/general/schemas";
+import { planSchemaFor, questionSchemaFor } from "@/lib/ai/general/visuals";
 import { planPrompt, questionPrompt, systemPrompt } from "@/lib/ai/prompts";
 import { planSchema, questionSchema, type Plan } from "@/lib/ai/schemas";
 import { definition } from "@/lib/curriculum/catalogue";
@@ -82,8 +82,8 @@ function requests(id: DesignId) {
     output_config: { effort: "medium", format: zodOutputFormat(schema) },
   });
   return {
-    plan: body(general ? generalPlanSchema : planSchema, planPrompt(req) + layoutBrief(id, "plan")),
-    question: body(general ? generalQuestionSchema : questionSchema, questionPrompt(req, plan, 0) + "\n" + layoutBrief(id, "question")),
+    plan: body(general ? planSchemaFor(req.subject) : planSchema, planPrompt(req) + layoutBrief(id, "plan")),
+    question: body(general ? questionSchemaFor(req.subject) : questionSchema, questionPrompt(req, plan, 0) + "\n" + layoutBrief(id, "question")),
   };
 }
 
