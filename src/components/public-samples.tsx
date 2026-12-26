@@ -20,8 +20,8 @@ export function PublicSamples({ subject }: { subject: Subject }) {
       <div className={samples.length === 1 ? "max-w-3xl" : "grid items-start gap-4 lg:grid-cols-2"}>
         {samples.map(sample => (
           <Panel as="article" id={"sample-" + sample.level} key={sample.level} aria-labelledby={sample.slug} className="min-w-0 scroll-mt-24 max-sm:p-5">
-            <p className="m-0 text-sm font-semibold text-ink">{sample.unit} · {sample.topic}</p>
-            <h3 id={sample.slug} className="mt-1 text-[22px] leading-tight font-[680]">{sample.title}</h3>
+            <p className="m-0 text-sm font-semibold text-ink">{sample.unit} · <span lang={sample.questionLanguage}>{sample.topic}</span></p>
+            <h3 id={sample.slug} lang={sample.questionLanguage} className="mt-1 text-[22px] leading-tight font-[680]">{sample.title}</h3>
             <p className="my-4 border-l-2 border-ink bg-ink-soft px-4 py-3 text-[16px]" lang={sample.language}>{sample.context}</p>
             <ol lang={sample.questionLanguage} className="my-4 list-decimal space-y-2 pl-5 marker:font-semibold marker:text-ink">
               {sample.questions.map(([q]) => <li key={q} className="pl-1">{q}</li>)}

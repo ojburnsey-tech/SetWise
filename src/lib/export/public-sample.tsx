@@ -11,7 +11,7 @@ export function samplePdf(sample: PublicSample, side: SampleSide) {
   const answers = side === "answers";
   const label = answers ? "Suggested answers" : "Pupil questions";
   return renderToBuffer(
-    <Document title={sample.title + " · " + label} author="Setwise" language="en-GB">
+    <Document title={sample.title + " · " + label} author="Setwise" language={sample.questionLanguage ?? "en-GB"}>
       <Page size="A4" style={{ fontFamily: ["Inter", "Symbols"], padding: 44, fontSize: 12, lineHeight: 1.45, color: "#15171C" }}>
         <View style={{ flexDirection: "row", justifyContent: "space-between", color: ink, fontWeight: "bold", borderBottom: "1.4pt solid " + ink, paddingBottom: 7 }}>
           <Text>Setwise</Text>

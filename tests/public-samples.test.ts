@@ -84,4 +84,18 @@ describe("original public practice", () => {
       expect(pdf).toMatch(/\/MediaBox \[0 0 595\.\d+ 841\.\d+\]/);
     }
   });
+
+  it("marks the Irish-medium exercise for readers while leaving English questions in English", async () => {
+    const gaeilge = live.find(s => s.id === "ccea-gcse-gaeilge")!;
+    const html = renderToStaticMarkup(createElement(PublicSamples, { subject: gaeilge }));
+    expect(html).toMatch(/<h3[^>]*lang="ga"[^>]*>Obair sa leabharlann/);
+    expect(html).toContain('<span lang="ga">Saol na hoibre</span>');
+    expect(html.match(/<ol[^>]*lang="ga"/g)).toHaveLength(2);
+    const irish = live.find(s => s.id === "ccea-gcse-irish")!;
+    for (const [subject, language] of [[gaeilge, "ga"], [irish, "en-GB"]] as const) {
+      const [sample] = samplesFor(subject);
+      const pdf = (await samplePdf(sample, "questions")).toString("latin1");
+      expect(pdf).toContain("/Lang (" + language + ")");
+    }
+  });
 });
