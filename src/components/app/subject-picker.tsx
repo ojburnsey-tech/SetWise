@@ -73,7 +73,7 @@ export function SubjectPicker({ name, legend, options, initial = [], compact = f
                     className="inline-flex min-h-9 items-center gap-1.5 rounded-full px-3 text-sm font-semibold text-ink shadow-[inset_0_0_0_1px_var(--color-ink)] hover:bg-ink-soft"
                   >
                     <span aria-hidden="true">+</span>
-                    {o.name} {o.level}
+                    {names.size > 1 ? `${o.name} ` : ""}{o.level}
                   </button>
                 </li>
               ))}
