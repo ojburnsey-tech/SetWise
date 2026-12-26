@@ -169,3 +169,17 @@ it("reads saved questions from the owner's bank, checks the unit and keeps sourc
   await revisePaper(teacher, submit({ kind: "restore", previous: result.previous }, result.version));
   expect((await fresh()).content).toEqual(content);
 });
+
+it("keeps an inferred second source after its title is removed from the wording", async () => {
+  const before = structuredClone(content);
+  before.caseStudies.push({ title: "The second bakery", body: ["New location"] });
+  const q = before.questions[0];
+  delete q.caseStudyIndex;
+  q.stem = "";
+  for (const part of q.parts) part.text = "Explain an effect on The second bakery.";
+  const [row] = await db.update(paper).set({ content: before }).where(eq(paper.id, id)).returning();
+  const draft = draftFor(q);
+  for (const part of draft.parts) part.text = "Explain an effect on the firm.";
+  await revisePaper(teacher, submit({ kind: "edit", number: 1, draft }, editorVersion(row)));
+  expect((await fresh()).content?.questions[0].caseStudyIndex).toBe(1);
+});

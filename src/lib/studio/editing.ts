@@ -24,6 +24,7 @@ export function draftFor(q: Question): QuestionDraft {
 export function markProblem({ marks, levels, guidance }: PartDraft) {
   if (!Number.isInteger(marks) || marks < 1) return "Give this part at least one mark.";
   if (levels.length) {
+    if (levels.some(l => !l.descriptor.trim() || !l.marks.trim())) return "Give each level marks and a description, or remove the level.";
     const ranges = levels.map(l => {
       const bounds = l.marks.trim().match(/^(\d+)(?:\s*(?:[–—-]|to)\s*(\d+))?$/i);
       return { from: Number(bounds?.[1]), to: Number(bounds?.[2] ?? bounds?.[1]) };

@@ -9,6 +9,7 @@ type Props = {
 
 function SchemeFields({ part, change }: { part: PartDraft; change: (patch: Partial<PartDraft>) => void }) {
   const { guidance, levels, label } = part;
+  const nextLevel = Math.max(0, ...levels.map(l => Number(l.level.match(/(\d+)$/)?.[1] ?? 0))) + 1;
   const updateLevel = (index: number, patch: Partial<PartDraft["levels"][number]>) =>
     change({ levels: levels.map((level,i) => i === index ? { ...level, ...patch } : level) });
   return (
@@ -24,6 +25,9 @@ function SchemeFields({ part, change }: { part: PartDraft; change: (patch: Parti
           </label>
         ))}
         <Button size="sm" variant="outline" disabled={guidance.length >= 60} onClick={() => change({ guidance: [...guidance, ""] })}>Add a point</Button>
+        <Button size="sm" variant="outline" disabled={levels.length >= 20} onClick={() => change({
+          levels: [{ level: "Level " + nextLevel, marks: levels.length ? "" : part.marks > 1 ? "1–" + part.marks : "1", descriptor: "" }, ...levels],
+        })}>Add a level</Button>
         {levels.map((level,i) => (
           <div className="grid gap-2 border-t border-line pt-3" key={i}>
             <label className="flex items-center justify-between gap-2 text-sm font-semibold">
@@ -34,6 +38,7 @@ function SchemeFields({ part, change }: { part: PartDraft; change: (patch: Parti
               {level.level} descriptor
               <Textarea rows={4} maxLength={4000} className="font-normal" value={level.descriptor} onChange={e => updateLevel(i, { descriptor: e.target.value })} />
             </label>
+            <Button variant="ghost" size="sm" onClick={() => change({ levels: levels.filter((_,j) => j !== i) })}>Remove {level.level}</Button>
           </div>
         ))}
       </div>

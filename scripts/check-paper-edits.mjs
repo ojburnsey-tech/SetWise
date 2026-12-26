@@ -50,6 +50,10 @@ export async function checkPaperEdits(page, capture) {
   await box.getByLabel("Wording (a)").fill("Calculate 2 × 3.");
   await press(box.getByText("Mark scheme (a)", { exact: true }));
   await box.getByLabel("Point 1 for part (a)").fill("6 [1]");
+  await press(button("Add a level"));
+  await box.getByLabel("Level 1 descriptor").fill("The correct value.");
+  await press(button("Remove Level 1"));
+  await box.getByLabel("Level 1 descriptor").waitFor({ state: "detached" });
   await box.getByLabel("Model answer").fill("2 × 3 = 6");
   await capture("write-a-question");
   await press(button("Add to paper"));

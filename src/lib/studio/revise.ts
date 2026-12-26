@@ -145,7 +145,10 @@ export async function revisePaper(userId: string, input: z.infer<typeof submissi
       const index = content.questions.findIndex(q => q.number === edit.number);
       if (index < 0) throw new StudioError("Choose a question on this paper.");
       if (edit.kind === "edit") {
-        content.questions[index] = applyDraft(content.questions[index], edit.draft);
+        const question = content.questions[index];
+        const revised = applyDraft(question, edit.draft);
+        revised.caseStudyIndex ??= caseStudyFor(content, question);
+        content.questions[index] = revised;
         label = "Edited question " + edit.number;
       } else if (edit.kind === "remove") {
         removeQuestion(content, index, row.request.subject);

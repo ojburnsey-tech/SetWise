@@ -257,6 +257,9 @@ export function Review({
           <div className="mx-auto mb-4 flex max-w-[760px] flex-wrap items-center justify-between gap-2">
             <span className="text-sm font-semibold">{content.questions.length} {content.questions.length === 1 ? "question" : "questions"} · {content.totalMarks} marks</span>
             <Button id="add-question" variant="outline" size="sm" className="rounded-full!" disabled={pending || dirty} onClick={e => beginAdding(e.currentTarget)}>Add a question</Button>
+            {!q && !adding && undo?.version === version && (
+              <Button size="sm" variant="quiet" disabled={pending} onClick={() => commit({ kind: "restore", previous: undo.previous }, undo.version)}>Undo</Button>
+            )}
             {!q && !adding && msg && <div className="w-full">{feedback}</div>}
           </div>
         )}
