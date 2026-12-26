@@ -172,7 +172,7 @@ export const asExercises: Record<string, Exercise> = {
     unit: "AS 2 Reading and Use of Language",
     topic: "Family relationships",
     title: "A lift to training",
-    context: "Nuair a bhí mé níos óige, thug m’athair síob dom go dtí an traenáil gach seachtain. Anois téim ann ar an rothar le mo dheirfiúr. Bíonn níos mó ama againn le bheith ag caint le chéile.",
+    context: "Nuair a bhí mé níos óige, thugadh m’athair síob dom go dtí an traenáil gach seachtain. Anois téim ann ar an rothar le mo dheirfiúr. Bíonn níos mó ama againn le bheith ag caint le chéile.",
     language: "ga",
     questions: [
       ["How has the writer’s journey to training changed?", "The writer’s father used to give them a lift each week. Now the writer cycles there with their sister."],

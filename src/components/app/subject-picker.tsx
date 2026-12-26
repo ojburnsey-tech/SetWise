@@ -20,6 +20,8 @@ export function SubjectPicker({ name, legend, options, initial = [], compact = f
   }, []);
   const add = useRef<HTMLButtonElement>(null);
   const selected = new Map(options.map(o => [o.value, o]));
+  const names = new Set(chosen.map(v => selected.get(v)!.name));
+  const otherLevels = options.filter(o => names.has(o.name) && !chosen.includes(o.value));
   const shown = options.filter((o) => (level === "all" || o.level === level) && matchSubject(query, o.name, [o.level], o.board));
 
   function expand() {
@@ -60,6 +62,23 @@ export function SubjectPicker({ name, legend, options, initial = [], compact = f
               </li>
             ))}
           </ul>
+          {collapsed && otherLevels.length ? (
+            <ul aria-label="Other levels" className="m-0 flex list-none flex-wrap gap-2 p-0">
+              {otherLevels.map(o => (
+                <li key={o.value}>
+                  <button
+                    type="button"
+                    aria-label={`Add ${o.name} ${o.level}`}
+                    onClick={() => toggle(o.value, true)}
+                    className="inline-flex min-h-9 items-center gap-1.5 rounded-full px-3 text-sm font-semibold text-ink shadow-[inset_0_0_0_1px_var(--color-ink)] hover:bg-ink-soft"
+                  >
+                    <span aria-hidden="true">+</span>
+                    {o.name} {o.level}
+                  </button>
+                </li>
+              ))}
+            </ul>
+          ) : null}
           {collapsed ? (
             <button type="button" ref={add} onClick={expand} className="min-h-9 text-sm font-semibold text-ink underline underline-offset-4">
               Add another subject

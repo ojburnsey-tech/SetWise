@@ -20,10 +20,10 @@ The signed-in home, All papers and the paper editor also match main. The earlier
 
 The phone used touch. The two keyboard runs used the guide and the standard form respectively. All three used reduced motion and separate browser contexts on one local development server.
 
-- Onboarding now recognises searches such as “GCSE maths”, “PE” and “A2 SSD”. After a choice, the list collapses. Teachers can remove a course or add another. Consent starts unticked.
+- Onboarding now recognises searches such as “GCSE maths”, “PE” and “A2 SSD”. After a choice, the list collapses. Teachers can remove a course, add the same subject at another level in one press, or add a different subject. Consent starts unticked.
 - The bottom of **Continue** moved from 966 to 793 px on a 390 × 844 phone and from 958 to 717 px at 1,440 × 930. These measurements are from the top of the viewport after choosing one subject. The button used to be below both screens.
 - The first two teachers used all five guide steps. In the keyboard check, removing both topics disabled the next step. Restoring them allowed a 10-minute quiz at a cost of one credit. **Write my paper** ended at 541 and 606 px respectively. No scrolling was needed for either final button. Each centre was checked for overlap.
-- On the desktop design step the bottom of OK was at 931 px in a 930 px viewport before scrolling. It was fully reachable with keyboard focus and scrolling. The existing guide was left intact.
+- On the desktop design step the bottom of OK was at 931 px in a 930 px viewport before scrolling. At a laptop's 780 px it was 151 px below the fold. The Back and OK bar now stays at the bottom of the window until the end of the step.
 - The third teacher added and removed courses, skipped the guide at 320 × 1,000, checked that zero topics blocked writing, selected one topic and changed the title and duration. The paper showed the edited title and 15 minutes.
 
 ## Public subject guides
@@ -62,7 +62,7 @@ The old background kept drawing on idle phones. Small screens, touch devices and
 
 The 15 performance medians were 99–100. Accessibility medians were 100 and SEO medians were 100. All 45 final runs cleared all three targets. An earlier exploratory test of the long Enterprise and entrepreneurship article on the pre-merge build had returned 84 for performance. It is included in the three-run comparison above.
 
-**Outside the main pages.** A separate diagnostic on the legal pages found that `Disallow: /school` also matches `/school-terms` and `/school-data-agreement`. Both are in the sitemap and both scored 66 for SEO. The documents and robots rule were left unchanged for their owner.
+**Outside the main pages.** A separate diagnostic on the legal pages found that `Disallow: /school` also matches `/school-terms` and `/school-data-agreement`. Both are in the sitemap and both scored 66 for SEO. The robots rule now allows both pages, and a test checks that every page in the sitemap can be crawled.
 
 ## Teacher activity
 
