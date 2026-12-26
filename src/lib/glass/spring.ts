@@ -1,11 +1,12 @@
-const frequency = (2 * Math.PI) / 0.22;
+const w = (2 * Math.PI) / 0.22;
 
 export function advanceSpring(position: number, velocity: number, target: number, seconds: number) {
-  const offset = position - target;
-  const drift = (velocity + frequency * offset) * seconds;
-  const decay = Math.exp(-frequency * seconds);
-  return {
-    position: target + (offset + drift) * decay,
-    velocity: (velocity - frequency * drift) * decay,
-  };
+  const steps = Math.max(1, Math.ceil(seconds / 0.008));
+  const dt = seconds / steps;
+  for (let i = 0; i < steps; i++) {
+    const a = -w * w * (position - target) - 2 * w * velocity;
+    velocity += a * dt;
+    position += velocity * dt;
+  }
+  return { position, velocity };
 }

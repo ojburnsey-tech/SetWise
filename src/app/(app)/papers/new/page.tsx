@@ -1,30 +1,45 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Panel, PageTitle } from "@/components/ui/panel";
 import { pageUsage } from "@/lib/credits";
 import { subjectsLite } from "@/lib/curriculum/lite";
-import { listClasses, listTemplates } from "@/lib/queries";
+import { hasPapers, listClasses, listTemplates } from "@/lib/queries";
 import { requireTeacher } from "@/lib/session";
 import { subjectLevelOptions } from "@/lib/subject-options";
 import { BUILT_IN } from "@/lib/templates";
 import { CreateForm } from "./create-form";
+import { Guide } from "./guide";
 
 export const metadata: Metadata = { title: "Create a paper" };
 export const maxDuration = 300;
 
+const GUIDE_DESIGNS = ["minimal", "datum", "copybook", "highlighter", "broadsheet", "tartan"];
+
 export default async function NewPaper({ searchParams }: { searchParams: Promise<{ class?: string; welcome?: string; unit?: string; topic?: string }> }) {
   const { user, profile, dept } = await requireTeacher();
   const sp = await searchParams;
-  const [classes, templates, usage] = await Promise.all([listClasses(user.id), listTemplates(user.id), pageUsage(user.id, dept?.org.id)]);
-  const welcome = sp.welcome === "1";
-  const options = subjectLevelOptions();
-  const preferred = (welcome ? profile.subjects.find(value => options.some(o => o.value === value)) : options.find(o => profile.subjects.includes(o.value))?.value) ?? "ccea-business:A2";
+  const [classes, templates, usage, made] = await Promise.all([listClasses(user.id), listTemplates(user.id), pageUsage(user.id, dept?.org.id), hasPapers(user.id)]);
+  const preferred = subjectLevelOptions().find((o) => profile.subjects.includes(o.value))?.value ?? "ccea-business:A2";
+  if (sp.welcome === "1" && !made) {
+    return (
+      <Guide
+        requestId={crypto.randomUUID()}
+        subjects={subjectsLite()}
+        mine={profile.subjects}
+        defaultSubjectLevel={preferred}
+        designs={BUILT_IN.filter((t) => GUIDE_DESIGNS.includes(t.id)).map((t) => ({ id: t.id, name: t.name }))}
+        remaining={usage.remaining}
+      />
+    );
+  }
   return (
     <div className="max-w-4xl">
-      <PageTitle
-        kicker={welcome ? "Step 2 of 2" : undefined}
-        title={welcome ? "Make your first paper" : "Create a paper"}
-        lede={welcome ? "Start with this suggestion or change it. You’ll get a paper and a mark scheme to check." : "Three choices: who it's for, what it covers and how long."}
-      />
+      <PageTitle title="Create a paper" lede="Three choices: who it's for, what it covers and how long." />
+      {made ? null : (
+        <p className="m-0 -mt-3 mb-5 px-1">
+          <Link href="/papers/new?welcome=1">Show me step by step</Link>
+        </p>
+      )}
       <Panel>
         <CreateForm
           requestId={crypto.randomUUID()}
@@ -36,7 +51,7 @@ export default async function NewPaper({ searchParams }: { searchParams: Promise
           suggestedUnit={sp.unit}
           suggestedTopic={sp.topic}
           defaultSubjectLevel={preferred}
-          welcome={welcome}
+          welcome={!made}
           remaining={usage.remaining}
           defaultTemplate={profile.defaultTemplateId ?? "minimal"}
         />

@@ -172,3 +172,187 @@
 #main :is(fieldset, section, article) {
   min-inline-size: 0;
 }
+
+.app-shell:has([data-app-stage="home"], [data-app-stage="paper"], [data-app-stage="library"]) #main {
+  max-width: none;
+  padding: 0;
+}
+
+.sw-root:has([data-app-stage="home"], [data-app-stage="paper"], [data-app-stage="library"]) > canvas {
+  display: none;
+}
+
+.app-shell:has([data-app-stage="paper"]) {
+  background: #e4e6ea;
+}
+
+.app-shell:has([data-app-stage="paper"]) .app-bar {
+  display: none;
+}
+
+.app-shell:has([data-app-stage="library"]) {
+  background: #eceef1;
+}
+
+.app-shell:has([data-app-stage="home"]) {
+  background: #15171c;
+}
+
+.app-bar {
+  box-shadow: 0 1px 0 rgb(21 23 28 / 0.08);
+}
+
+.app-shell:has([data-app-stage="home"]) .app-bar {
+  background: transparent;
+  box-shadow: none;
+  color: #fff;
+}
+
+.app-shell:has([data-app-stage="home"]) .app-bar :is(a, button, kbd, span) {
+  color: #fff;
+}
+
+.app-shell:has([data-app-stage="home"]) .app-bar :is(a, button):hover,
+.app-shell:has([data-app-stage="home"]) .app-bar nav a[aria-current="page"] {
+  background: rgb(255 255 255 / 0.16);
+}
+
+.app-shell:has([data-app-stage="home"]) .app-bar kbd {
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.4);
+}
+
+.app-shell:has([data-app-stage="home"]) .app-bar .app-avatar {
+  background: #fff;
+  color: #15171c;
+}
+
+.app-shell:has([data-app-stage="home"]) .app-bar .app-logo {
+  filter: brightness(0) invert(1);
+}
+
+.app-shell:has([data-app-stage="home"]) .app-bar .app-dot {
+  background: #fff;
+}
+
+.app-shell:has([data-app-stage="home"]) .app-bar :focus-visible,
+.home-stage .on-colour :focus-visible,
+.home-stage .on-colour:focus-visible {
+  outline-color: #fff;
+}
+
+.home-stage {
+  --page: clamp(150px, calc((100dvh - 500px) / 1.414), 290px);
+  --peek: 84px;
+  --edge: 20px;
+  height: calc(100dvh - 4rem);
+  min-height: 560px;
+}
+
+@media (min-width: 768px) {
+  .home-stage {
+    --edge: 72px;
+  }
+}
+
+@media (max-width: 767px) {
+  .home-stage {
+    --page: clamp(150px, calc((100dvh - 590px) / 1.414), 240px);
+    --peek: 172px;
+  }
+}
+
+.no-bar {
+  scrollbar-width: none;
+}
+
+.no-bar::-webkit-scrollbar {
+  display: none;
+}
+
+.page-thumb {
+  container-type: inline-size;
+  aspect-ratio: 1 / 1.414;
+  font-family: var(--font-paper);
+  box-shadow:
+    0 1px 2px rgb(0 0 0 / 0.16),
+    0 10px 28px rgb(10 15 30 / 0.2);
+}
+
+.page-lift {
+  transition: transform 260ms cubic-bezier(0.2, 0.9, 0.3, 1);
+}
+
+@media (hover: hover) {
+  a:hover > .page-lift {
+    transform: translateY(-6px);
+  }
+}
+
+a:active > .page-lift {
+  transform: scale(0.98);
+}
+
+.wording {
+  field-sizing: content;
+  resize: none;
+  border-radius: 3px;
+  background: rgb(255 255 255 / 0.85);
+  box-shadow: 0 0 0 5px rgb(255 255 255 / 0.85);
+}
+
+@keyframes sw-pen {
+  from {
+    clip-path: inset(-4px 100% -4px 0);
+  }
+  to {
+    clip-path: inset(-4px 0 -4px 0);
+  }
+}
+
+.red-pen {
+  color: #b3261b;
+  animation: sw-pen 620ms cubic-bezier(0.3, 0.1, 0.3, 1) both;
+  animation-delay: var(--wait, 0ms);
+}
+
+@keyframes sw-write {
+  from {
+    opacity: 0;
+    filter: blur(6px);
+    transform: translateY(14px);
+  }
+}
+
+.sw-write {
+  animation: sw-write 620ms cubic-bezier(0.2, 0.9, 0.3, 1);
+}
+
+::view-transition-group(.sheet) {
+  animation-duration: 420ms;
+  animation-timing-function: cubic-bezier(0.25, 0.9, 0.3, 1);
+}
+
+::view-transition-image-pair(.sheet) {
+  overflow: clip;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .red-pen,
+  .sw-write {
+    animation: none;
+  }
+
+  .page-lift {
+    transition: none;
+  }
+
+  a:is(:hover, :active) > .page-lift {
+    transform: none;
+  }
+
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}

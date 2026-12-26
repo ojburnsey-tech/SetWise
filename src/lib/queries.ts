@@ -1,8 +1,9 @@
 import "server-only";
-import { and, desc, eq, ilike, isNotNull, isNull, or, sql } from "drizzle-orm";
+import { and, desc, eq, ilike, inArray, isNotNull, isNull, or, sql } from "drizzle-orm";
 import { notFound } from "next/navigation";
 import { db } from "@/lib/db";
 import { branding, departmentSettings, paper, schoolClass, template } from "@/lib/db/app-schema";
+import type { PagePreview } from "@/lib/papers/types";
 import { MINIMAL, builtInTemplate, normaliseTemplate, type TemplateStyle } from "@/lib/templates";
 
 export async function listClasses(userId: string) {
@@ -27,13 +28,35 @@ export async function getClass(id: string, userId: string) {
   return row;
 }
 
-export async function recentPapers(userId: string, limit = 5) {
+const pagePreview = sql<PagePreview | null>`case when ${paper.content} is null then null else jsonb_build_object(
+  'intro', left(${paper.content} #>> '{caseStudies,0,body,0}', 240),
+  'marks', ${paper.content} -> 'totalMarks',
+  'minutes', ${paper.content} -> 'minutes',
+  'questions', (
+    select coalesce(jsonb_agg(jsonb_build_object(
+      'number', q -> 'number',
+      'text', left(coalesce(nullif(q ->> 'stem', ''), q #>> '{parts,0,text}', ''), 110),
+      'marks', (select coalesce(sum((p ->> 'marks')::int), 0) from jsonb_array_elements(q -> 'parts') p)
+    ) order by i), '[]'::jsonb)
+    from jsonb_array_elements(${paper.content} -> 'questions') with ordinality t(q, i) where i <= 4
+  )
+) end`;
+
+export async function homePapers(userId: string, classIds: string[]) {
   return db
-    .select({ id: paper.id, title: paper.title, kind: paper.kind, status: paper.status, request: paper.request, createdAt: paper.createdAt, variant: paper.variant })
+    .select({
+      id: paper.id, classId: paper.classId, title: paper.title, status: paper.status, request: paper.request,
+      createdAt: paper.createdAt, variant: paper.variant, templateId: paper.templateId, preview: pagePreview,
+    })
     .from(paper)
-    .where(eq(paper.userId, userId))
+    .where(and(eq(paper.userId, userId), classIds.length ? or(isNull(paper.classId), inArray(paper.classId, classIds)) : isNull(paper.classId)))
     .orderBy(desc(paper.createdAt))
-    .limit(limit);
+    .limit(150);
+}
+
+export async function hasPapers(userId: string) {
+  const rows = await db.select({ id: paper.id }).from(paper).where(eq(paper.userId, userId)).limit(1);
+  return rows.length > 0;
 }
 
 export async function papersForClass(classId: string, userId: string) {
@@ -52,13 +75,13 @@ export async function libraryPapers(userId: string, orgId: string | null | undef
   const rows = await db
     .select({
       id: paper.id, userId: paper.userId, title: paper.title, variant: paper.variant, status: paper.status, request: paper.request,
-      createdAt: paper.createdAt, totalMarks: sql<number | null>`(${paper.content} ->> 'totalMarks')::int`,
+      createdAt: paper.createdAt, classId: paper.classId, templateId: paper.templateId, preview: pagePreview,
     })
     .from(paper)
     .where(text ? and(who, text) : who)
     .orderBy(desc(paper.createdAt))
     .limit(200);
-  return rows.map(p => p.userId === userId ? p : { ...p,totalMarks:null,request:{...p.request,className:null,classId:null,focus:undefined} });
+  return rows.map(p => p.userId === userId ? p : { ...p,classId:null,request:{...p.request,className:null,classId:null,focus:undefined} });
 }
 
 export async function getPaperFor(id: string, userId: string, orgId?: string | null) {

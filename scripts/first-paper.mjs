@@ -36,9 +36,17 @@ async function journey(size, viewport, subject, level) {
     if (phone) await node.tap();
     else await node.press(key);
   };
-  async function measure(name, button) {
+  async function measure(name, button, scrollToControl = false) {
     await page.evaluate(() => window.scrollTo({ top: 0, behavior: "instant" }));
     await page.evaluate(() => document.fonts.ready);
+    const initialBottom = await button.evaluate(el => Math.ceil(el.getBoundingClientRect().bottom));
+    if (scrollToControl) {
+      await button.scrollIntoViewIfNeeded();
+      if (!phone) {
+        await button.focus();
+        assert.equal(await button.evaluate(el => document.activeElement === el), true);
+      }
+    }
     const metrics = await button.evaluate(el => {
       const { bottom, left, width, top, height } = el.getBoundingClientRect();
       return {
@@ -48,12 +56,12 @@ async function journey(size, viewport, subject, level) {
         reachable: top >= 0 && bottom <= innerHeight && el.contains(document.elementFromPoint(left + width / 2, top + height / 2)),
       };
     });
-    console.log(size, name, metrics);
+    console.log(size, name, initialBottom, metrics);
     if (!metrics.reachable || metrics.overflow) issues.push(size + " " + name);
     if (SETWISE_EVIDENCE_DIR) await page.screenshot({ path: SETWISE_EVIDENCE_DIR + "/" + size + "-" + name + ".png" });
   }
   step = size + " sign-in";
-  await page.goto(url + "/sign-in");
+  await page.goto(url + "/");
   await page.waitForLoadState("networkidle");
   await page.locator("#email").fill(size + "@example.invalid");
   await activate(page.locator('button[type="submit"]'));
@@ -78,6 +86,7 @@ async function journey(size, viewport, subject, level) {
     await search.fill("GCSE Spanish");
     await search.press("Enter");
     await button("Remove Spanish GCSE").waitFor();
+    await activate(button("Remove Spanish GCSE"));
   }
   const consent = page.getByRole("checkbox", { name: /I agree to the terms of use/ });
   assert.equal(await consent.isChecked(), false);
@@ -86,15 +95,16 @@ async function journey(size, viewport, subject, level) {
   step = size + " create";
   await activate(button("Continue"));
   const write = button("Write my paper");
-  await write.waitFor();
-  await measure("write", write);
-  assert.equal(await write.isEnabled(), true);
-  const summary = page.getByRole("region", { name: "Your paper" });
-  assert.equal(await summary.getByRole("heading").innerText(), subject + " " + level);
-  assert.equal(await summary.getByRole("listitem").count(), 2);
+  const headings = ["Which exam is it for?", "What have you taught them?", "How long have you got?", "How should it look?", "Ready to write it?"];
+  const heading = index => page.getByRole("heading", { name: headings[index], exact: true });
+  await heading(0).waitFor();
+  assert.ok((await page.locator(".paper-sheet").innerText()).includes(level + " " + subject));
+  assert.equal(await page.locator('input[name="topics"]').count(), 2);
   if (size === "edit") {
-    const change = page.getByText("Change paper settings", { exact: true });
-    await activate(change);
+    step = "skip the guide";
+    await activate(page.getByRole("link", { name: "Skip the guide" }));
+    await write.waitFor();
+    await page.getByRole("link", { name: "Show me step by step" }).waitFor();
     const choices = page.locator('input[name="topics"]');
     await choices.nth(0).uncheck();
     await choices.nth(1).uncheck();
@@ -104,10 +114,37 @@ async function journey(size, viewport, subject, level) {
     await activate(page.getByText("More options", { exact: true }));
     await page.locator("#title").fill("My first quiz");
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), 0);
-    await activate(change);
-    assert.match(await summary.innerText(), /15 minutes/);
-    assert.equal(await summary.getByRole("listitem").count(), 1);
+    assert.equal(await page.locator("#minutes").inputValue(), "15");
+    assert.equal(await page.locator('input[name="topics"]:checked').count(), 1);
+    await measure("write", write, true);
+  } else {
+    for (let i = 0; i < headings.length - 1; i++) {
+      step = size + " guide " + (i + 1);
+      await heading(i).waitFor();
+      await page.getByRole("img", { name: "Step " + (i + 1) + " of 5" }).waitFor();
+      const next = button("OK");
+      if (i === 1 && !phone) {
+        const topics = page.getByRole("group", { name: "Topics to test" }).getByRole("checkbox");
+        await activate(topics.nth(0), "Space");
+        await activate(topics.nth(1), "Space");
+        assert.equal(await next.isDisabled(), true);
+        await activate(topics.nth(0), "Space");
+        await activate(topics.nth(1), "Space");
+      }
+      assert.equal(await next.isEnabled(), true);
+      await measure("step-" + (i + 1), next, true);
+      await activate(next);
+    }
+    step = size + " confirm";
+    await heading(4).waitFor();
+    await write.waitFor();
+    await page.getByText(/Uses 1 credit of your/).waitFor();
+    assert.equal(await page.locator('input[name="topics"]').count(), 2);
+    assert.equal(await page.locator('input[name="minutes"]').inputValue(), "10");
+    await measure("write", write);
+    await delay(600);
   }
+  assert.equal(await write.isEnabled(), true);
   const submit = performance.now();
   await activate(write);
   step = size + " review";
@@ -117,8 +154,13 @@ async function journey(size, viewport, subject, level) {
   assert.ok(end - start < 180000);
   assert.match(page.url(), /\/papers\/[\w-]+$/);
   if (size === "edit") {
+    const paper = page.getByRole("article", { name: "Question paper" });
+    await paper.getByText("My first quiz", { exact: true }).waitFor();
+    assert.match(await paper.innerText(), /15 minutes/);
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), 0);
+    await page.setViewportSize({ width: 1440, height: 930 });
     assert.equal(await page.getByRole("heading", { level: 1 }).innerText(), "My first quiz");
-    assert.match(await page.getByRole("article", { name: "Question paper" }).innerText(), /15 minutes/);
+    await page.setViewportSize(viewport);
   }
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), 0);
   if (SETWISE_EVIDENCE_DIR) await page.screenshot({ path: SETWISE_EVIDENCE_DIR + "/" + size + "-review.png" });

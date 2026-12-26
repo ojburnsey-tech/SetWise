@@ -127,7 +127,16 @@ async function checkScreen(size, viewport) {
   }
   await page.goto("/", { waitUntil: "networkidle" });
   assert.equal(await page.locator("[data-sw-root] > canvas").isVisible(), false);
-  await check("home");
+  assert.equal(await page.locator("#email").isVisible(), true);
+  assert.equal(await page.getByRole("region", { name: "Example paper" }).count(), 0);
+  await check("opening");
+  await page.getByRole("navigation", { name: "More about Setwise" }).getByRole("link", { name: "How it works" }).click();
+  await page.waitForURL("**/how-it-works");
+  const example = page.getByRole("region", { name: "Example paper" });
+  await example.getByText("Check the calculation").press("Enter");
+  await example.getByText(/£110 a week/).waitFor();
+  assert.equal(await page.getByRole("link", { name: "Try free questions by subject" }).getAttribute("href"), "/subjects");
+  await check("how-it-works");
   await page.getByRole("navigation", { name: "Site" }).getByRole("link", { name: "Subjects" }).click();
   const search = page.getByRole("searchbox", { name: "Search subjects" });
   await search.waitFor();

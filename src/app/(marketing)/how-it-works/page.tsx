@@ -7,11 +7,13 @@ import { FAQ } from "@/lib/faq";
 import { samplesFor } from "@/lib/public-samples";
 import { SAMPLE_PDF } from "@/lib/sample-paper";
 import { liveSubjects } from "@/lib/subject-pages";
-import { SITE, appUrl, ORG_ID, SITE_ID, organizationLd, pageMeta } from "@/lib/site";
+import { SITE, appUrl, breadcrumbLd, ORG_ID, organizationLd, pageMeta } from "@/lib/site";
 
-export const metadata = pageMeta("/", `${SITE.name}: ${SITE.tagline}`, SITE.shortDescription, {
-  title: { absolute: `${SITE.name}: ${SITE.tagline}` },
-});
+export const metadata = pageMeta(
+  "/how-it-works",
+  "How it works",
+  "Try free CCEA-style questions for GCSE, AS and A2. See how to choose topics, make a class test with a mark scheme and print it or export it to Word.",
+);
 
 const steps = [
   { n: "1", t: "Pick the topics", d: "Choose a subject and level, then the unit and topics you’ve taught. You can link a class later." },
@@ -28,7 +30,7 @@ const features = [
   { t: "Built for departments", d: "Share papers and a school template, and give each teacher a fair share of the department's credits." },
 ];
 
-export default function Home() {
+export default function HowItWorks() {
   const business = getSubject("ccea-business")!;
   const units = business.units;
   const example = samplesFor(business).find(sample => sample.level === "A2")!;
@@ -38,15 +40,10 @@ export default function Home() {
       <JsonLd
         data={[
           organizationLd(),
-          {
-            "@context": "https://schema.org",
-            "@type": "WebSite",
-            "@id": SITE_ID(),
-            name: SITE.name,
-            url: `${appUrl()}/`,
-            inLanguage: "en-GB",
-            publisher: { "@id": ORG_ID() },
-          },
+          breadcrumbLd([
+            ["Home", "/"],
+            ["How it works", "/how-it-works"],
+          ]),
           {
             "@context": "https://schema.org",
             "@type": "SoftwareApplication",

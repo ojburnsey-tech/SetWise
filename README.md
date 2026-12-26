@@ -45,7 +45,7 @@ npm run dev
 
 Open http://localhost:3000. With no other settings:
 
-- **Database**: PGlite stores data in `.data/pglite`, and migrations run on start.
+- **Database**: PGlite stores data in `.data/pglite`, and migrations run on start. Only one Setwise can use that folder at a time, because opening it twice can damage every saved paper. A second one stops with a message, and `.data/pglite.lock` records which process has it.
 - **Email**: nothing is sent. Sign-in links are shown on the "Check your email" page.
 - **AI**: with the dummy key, Setwise runs in **demo mode**. It writes realistic sample papers, without calling Claude, so you can try every screen. Each paper is labelled as a demo.
 - **Google, Microsoft and Stripe**: their buttons are hidden or disabled until you add keys.
@@ -145,7 +145,8 @@ npm run build
 ## Project layout
 
 ```
-src/app/(marketing)   public pages: home, pricing, help, CCEA Business, legal
+src/app/(opening)     the opening page at /: sign in and one line on what Setwise does
+src/app/(marketing)   public pages: how it works, pricing, help, CCEA Business, legal
 src/app/(auth)        sign-in, check email, onboarding, invites
 src/app/(app)         the signed-in app
 src/app/actions       server actions

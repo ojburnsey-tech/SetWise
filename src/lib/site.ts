@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 
 export const SITE = {
   name: "Setwise",
-  tagline: "CCEA practice papers and mark schemes",
+  tagline: "Class tests that look like the real exam",
   description:
-    "Setwise makes CCEA-style class tests, revision booklets and mark schemes for GCSE and A level teachers. Try free practice questions by subject, then create a paper on the topics you have taught.",
+    "Setwise makes CCEA-style class tests, revision booklets and mark schemes for GCSE and A level teachers. New questions in the exam's own style, ready to print or post to Google Classroom.",
   shortDescription:
-    "Try free CCEA-style questions for GCSE, AS and A2. Make original class tests, revision booklets and mark schemes for the topics you teach.",
+    "CCEA-style GCSE and A level class tests, revision booklets and mark schemes. New questions, ready to print or post to Classroom.",
   locale: "en_GB",
   updated: "2026-12-22",
   updatedLabel: "22 December 2026",

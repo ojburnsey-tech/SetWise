@@ -10,7 +10,7 @@ export function YearChoice({ id, name, level, yearGroup }: { id: string; name: s
   const note: Record<string, string> = {
     up: next?.note ?? "",
     keep: "Stays as it is.",
-    archive: "Leaves your dashboard. Its papers stay in your library.",
+    archive: "Leaves your dashboard. Its papers stay in All papers.",
   };
   return (
     <div className="flex flex-col items-end gap-1.5">

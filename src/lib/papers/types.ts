@@ -72,6 +72,13 @@ export type PaperContent = {
   questions: Question[];
 };
 
+export type PagePreview = {
+  intro: string | null;
+  marks: number;
+  minutes: number;
+  questions: { number: number; text: string; marks: number }[];
+};
+
 export type StageKey = "reading" | "planning" | "writing" | "marking" | "checking" | "layout";
 
 export type ProgressState = {

@@ -1,5 +1,6 @@
 import { listingTitle, tablesFor } from "@/lib/papers/types";
-import type { DataTable, Listing, PaperContent, Question } from "@/lib/papers/types";
+import type { ReactNode } from "react";
+import type { DataTable, Listing, PaperContent, Question, QuestionPart } from "@/lib/papers/types";
 
 type Branding = { schoolName?: string | null; crest?: string | null; crestOnPapers?: boolean } | null;
 
@@ -83,15 +84,22 @@ export function CaseStudies({ c }: { c: PaperContent }) {
   );
 }
 
-export function QuestionView({ q, lines = true }: { q: Question; lines?: boolean }) {
+function AnswerLines({ count }: { count: number }) {
+  return Array.from({ length: Math.min(count, 6) }, (_, i) => <div key={i} className="answer-line" />);
+}
+
+type Slots = { wording?: (part: QuestionPart) => ReactNode; answer?: (part: QuestionPart, lines: ReactNode) => ReactNode };
+
+export function QuestionView({ q, lines = true, wording = (p) => p.text, answer = (_, blank) => blank }: { q: Question; lines?: boolean } & Slots) {
   const extras = Boolean(q.tables?.length || q.listings?.length);
   const single = q.parts.length === 1 && !q.stem && !extras;
+  const space = (p: QuestionPart) => answer(p, lines ? <AnswerLines count={p.answerLines} /> : null);
   return (
     <div>
       {single ? (
         <div className="flex gap-3">
           <b className="w-5">{q.number}</b>
-          <span className="flex-1 whitespace-pre-line">{q.parts[0].text}</span>
+          <span className="flex-1 whitespace-pre-line">{wording(q.parts[0])}</span>
           <b>[{q.parts[0].marks}]</b>
         </div>
       ) : (
@@ -106,30 +114,20 @@ export function QuestionView({ q, lines = true }: { q: Question; lines?: boolean
           <Listings of={q.listings} />
         </div>
       ) : null}
-      {single
-        ? lines && (
-            <div className="mt-2 ml-8 flex flex-col">
-              {Array.from({ length: Math.min(q.parts[0].answerLines, 6) }, (_, i) => (
-                <div key={i} className="answer-line" />
-              ))}
+      {single ? (
+        <div className="mt-2 ml-8">{space(q.parts[0])}</div>
+      ) : (
+        q.parts.map((p) => (
+          <div key={p.label} className="mt-3">
+            <div className="flex gap-3 pl-8">
+              <span className="w-7">{p.label}</span>
+              <span className="flex-1 whitespace-pre-line">{wording(p)}</span>
+              <b>[{p.marks}]</b>
             </div>
-          )
-        : q.parts.map((p) => (
-            <div key={p.label} className="mt-3">
-              <div className="flex gap-3 pl-8">
-                <span className="w-7">{p.label}</span>
-                <span className="flex-1 whitespace-pre-line">{p.text}</span>
-                <b>[{p.marks}]</b>
-              </div>
-              {lines ? (
-                <div className="mt-2 ml-[4.5rem] flex flex-col">
-                  {Array.from({ length: Math.min(p.answerLines, 6) }, (_, i) => (
-                    <div key={i} className="answer-line" />
-                  ))}
-                </div>
-              ) : null}
-            </div>
-          ))}
+            <div className="mt-2 ml-[4.5rem]">{space(p)}</div>
+          </div>
+        ))
+      )}
     </div>
   );
 }

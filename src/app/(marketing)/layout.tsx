@@ -8,7 +8,10 @@ export default function MarketingLayout({ children }: { children: React.ReactNod
     <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
       <header data-glass className="sticky top-3 z-40 mt-3 flex items-center gap-2 rounded-[22px] py-2.5 pr-2.5 pl-3 md:gap-3 md:pl-5">
         <Logo />
-        <nav aria-label="Site" className="ml-auto flex gap-1 text-sm sm:ml-4">
+        <nav aria-label="Site" className="ml-auto flex gap-1 text-sm whitespace-nowrap sm:ml-4">
+          <Link href="/how-it-works" className="hidden rounded-lg px-3 py-2 text-text-2 no-underline hover:bg-ink-soft sm:block">
+            How it works
+          </Link>
           <Link href="/subjects" className="rounded-lg px-1 py-2 text-text-2 no-underline hover:bg-ink-soft sm:px-3">
             Subjects
           </Link>
@@ -23,7 +26,7 @@ export default function MarketingLayout({ children }: { children: React.ReactNod
         <Link href="/sign-in" className="rounded-xl px-3 py-2 text-sm font-semibold whitespace-nowrap no-underline max-sm:bg-ink max-sm:text-white">
           Sign in
         </Link>
-        <ButtonLink href="/sign-in" size="sm" className="max-sm:hidden">
+        <ButtonLink href="/sign-in" size="sm" className="max-md:hidden">
           Try it free
         </ButtonLink>
       </header>
@@ -33,6 +36,7 @@ export default function MarketingLayout({ children }: { children: React.ReactNod
         <p className="m-0">Exam-style practice papers for teachers in Northern Ireland. Independent and not endorsed by CCEA.</p>
         <div className="flex-1" />
         <nav aria-label="Footer" className="flex flex-wrap gap-4">
+          <Link href="/how-it-works">How it works</Link>
           <Link href="/about">About</Link>
           <Link href="/subjects">Subjects</Link>
           <Link href="/ccea-business">CCEA Business</Link>

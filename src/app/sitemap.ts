@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const subjects = [...aLevel, ...gcse].map(subjectPath).filter((path) => path !== "/ccea-business").map((path): [string, number] => [path, 0.6]);
   const pages: [string, number][] = [
     ["/", 1],
+    ["/how-it-works", 0.9],
     ["/subjects", 0.9],
     ["/ccea-business", 0.9],
     ...units,

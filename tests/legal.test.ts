@@ -151,7 +151,8 @@ it("doesn't treat a pilot subscription without agreed terms as an order", async 
 
 it("confirms a month-end cancellation by email once", async () => {
   await notify();
-  f.remote.mockImplementation(async () => remote({ cancel_at_period_end: true, canceled_at: unix(new Date()) }));
+  const canceledAt = unix(new Date());
+  f.remote.mockImplementation(async () => remote({ cancel_at_period_end: true, canceled_at: canceledAt }));
   await notify();
   await notify();
   expect(f.email).toHaveBeenCalledTimes(2);

@@ -10,7 +10,7 @@ import { Popup } from "@/components/ui/popup";
 import { Segmented } from "@/components/ui/segmented";
 import { unitTitle } from "@/lib/curriculum/levels";
 import type { SubjectLite, UnitLite } from "@/lib/curriculum/lite";
-import { KIND_CREDITS, KIND_LABEL, type PaperKind } from "@/lib/papers/types";
+import { KIND_CREDITS, type PaperKind } from "@/lib/papers/types";
 
 type Props = {
   requestId: string;
@@ -27,7 +27,7 @@ type Props = {
   defaultTemplate: string;
 };
 
-const PRESETS: Record<PaperKind, { marks: number; minutes: number }> = {
+export const PRESETS: Record<PaperKind, { marks: number; minutes: number }> = {
   quiz: { marks: 10, minutes: 10 },
   "class-test": { marks: 40, minutes: 30 },
   booklet: { marks: 60, minutes: 60 },
@@ -49,8 +49,7 @@ export function CreateForm(p: Props) {
   const cls = p.classes.find((c) => c.id === classId);
   const [sl, setSl] = useState(cls?.subjectLevel ?? p.defaultSubjectLevel);
   const [subjectId, level] = sl.split(":");
-  const subject = p.subjects.find((s) => s.id === subjectId);
-  const units = subject?.units.filter((u) => u.level === level) ?? [];
+  const units = p.subjects.find((s) => s.id === subjectId)?.units.filter((u) => u.level === level) ?? [];
   const coveredUnit = cls ? units.find((u) => u.topics.some((t) => cls.topics.includes(t))) : undefined;
   const suggestion = startClass && p.suggestedTopic ? units.find(u => u.code === p.suggestedUnit && u.topics.includes(p.suggestedTopic!)) : undefined;
   const [unitCode, setUnitCode] = useState(suggestion?.code ?? coveredUnit?.code ?? units[0]?.code ?? "");
@@ -138,8 +137,10 @@ export function CreateForm(p: Props) {
     );
   }
 
-  const settings = (
-    <>
+  return (
+    <form action={action} className="flex flex-col gap-6">
+      <input type="hidden" name="requestId" value={requestId} />
+      {state?.error ? <Notice tone="danger">{state.error}</Notice> : null}
       <section className="grid gap-4 sm:grid-cols-2">
         <Popup
           label="Who it's for"
@@ -215,35 +216,12 @@ export function CreateForm(p: Props) {
           <Check name="includeModelAnswers" defaultChecked label="Include model answers in the mark scheme" />
         </div>
       </details>
-    </>
-  );
 
-  return (
-    <form action={action} className="flex flex-col gap-5">
-      <input type="hidden" name="requestId" value={requestId} />
-      {state?.error ? <Notice tone="danger">{state.error}</Notice> : null}
-      {p.welcome ? (
-        <>
-          <section aria-label="Your paper" aria-live="polite">
-            <p className="m-0 text-sm font-semibold text-ink">{KIND_LABEL[kind]} · {marks} marks · {minutes} minutes</p>
-            <h2 className="mt-1 text-[22px] leading-tight font-[680]">{subject?.name} {level}</h2>
-            <p className="mt-1 text-text-2">{unit && unitTitle(unit)}</p>
-            <ul className="mt-3 mb-0 list-disc space-y-1 pl-5 marker:text-ink">
-              {Array.from(topics).map(topic => <li key={topic}>{topic}</li>)}
-            </ul>
-          </section>
-          <details>
-            <summary className="cursor-pointer py-2 font-semibold text-ink">Change paper settings</summary>
-            <div className="mt-3 flex flex-col gap-6">{settings}</div>
-          </details>
-        </>
-      ) : settings}
-      {topics.size === 0 ? <Notice>Choose at least one topic{p.welcome ? " in Change paper settings" : ""} to start.</Notice> : null}
       <div className="flex flex-wrap items-center justify-between gap-3 border-t border-line pt-5">
         <span className="text-sm text-text-2">
           Uses {cost} credit{cost === 1 ? "" : "s"} · you have {p.remaining} left
         </span>
-        <Button type="submit" size="lg" className={p.welcome ? "max-sm:w-full" : undefined} disabled={pending || topics.size === 0}>
+        <Button type="submit" size="lg" disabled={pending || topics.size === 0}>
           {pending ? "Starting…" : "Write my paper"}
         </Button>
       </div>
