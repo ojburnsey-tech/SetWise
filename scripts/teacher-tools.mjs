@@ -75,6 +75,9 @@ async function signIn(email, name) {
   await button("Remove Business Studies A2").waitFor();
   await keyboard(page.getByRole("checkbox", { name: /I agree to the terms of use/ }), "Space");
   await keyboard(button("Continue"));
+  await heading("Which exam is it for?").waitFor();
+  await keyboard(link("Skip the guide"));
+  await link("Show me step by step").waitFor();
   await button("Write my paper").waitFor();
 }
 
@@ -95,7 +98,8 @@ try {
   await article.waitFor();
   const first = page.url();
   step("save");
-  await keyboard(link("Paper tools"));
+  await keyboard(button("More for this paper"));
+  await keyboard(link("Save questions"));
   await heading("Paper tools").waitFor();
   await keyboard(page.getByLabel("Save question 1", { exact: true }), "Space");
   await page.keyboard.press("Tab");
@@ -120,8 +124,11 @@ try {
   await page.locator("#bank-title").fill("From my bank");
   await capture("bank");
   await keyboard(button("Build paper"));
-  await heading("From my bank").waitFor();
   await article.waitFor();
+  await article.getByText("From my bank", { exact: true }).waitFor();
+  await page.setViewportSize(desktop);
+  await heading("From my bank").waitFor();
+  await page.setViewportSize(phone);
   const built = page.url();
   assert.notEqual(first, built);
   await files(built);
@@ -329,9 +336,12 @@ try {
   }
   step("quiz");
   await page.goto(url + "/dashboard");
-  await link("10-minute quiz").waitFor();
+  const activeClass = page.locator('[role="tabpanel"]:not([inert])');
+  const startQuiz = activeClass.getByRole("link", { name: "10-minute quiz", exact: true });
+  await startQuiz.waitFor();
+  assert.equal(await activeClass.count(), 1);
   const start = performance.now();
-  await keyboard(link("10-minute quiz"));
+  await keyboard(startQuiz);
   const quiz = page.getByRole("list", { name:"Quiz questions" });
   await quiz.waitFor();
   const select = page.getByRole("combobox", { name:"Subject and level" });
