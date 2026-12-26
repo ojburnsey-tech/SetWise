@@ -1,10 +1,13 @@
 export type Axis = { label: string; min: number; max: number; step: number };
 
+export const JOINS = ["line", "curve", "points", "plotted line", "plotted curve"] as const;
+export type Join = (typeof JOINS)[number];
+
 export type Graph = {
   title: string;
   x: Axis;
   y: Axis;
-  series: { name: string; join: "line" | "curve" | "points"; points: { x: number; y: number }[] }[];
+  series: { name: string; join: Join; points: { x: number; y: number }[] }[];
 };
 
 export type Chart = {

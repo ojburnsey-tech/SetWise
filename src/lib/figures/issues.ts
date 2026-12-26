@@ -27,7 +27,7 @@ function graphIssues(graph: Graph) {
   for (const { points, join, name } of graph.series) {
     if (!points.length || points.length > 40 || (join !== "points" && points.length < 2)) out.push("give each series 2 to 40 points");
     if (points.some((p) => !Number.isFinite(p.x) || !Number.isFinite(p.y) || !within(p.x, graph.x) || !within(p.y, graph.y))) out.push("keep every point inside the axes");
-    if (join === "curve" && points.some((p, i) => i > 0 && p.x <= points[i - 1].x)) out.push("list the points of a curve with x rising");
+    if (join.endsWith("curve") && points.some((p, i) => i > 0 && p.x <= points[i - 1].x)) out.push("list the points of a curve with x rising");
     if (!short(name, 40)) out.push("keep series names under 40 characters");
   }
   return out;
@@ -135,6 +135,14 @@ const NOUNS: [keyof Figures, RegExp][] = [
 
 export function printsVisual(phrase: string, printed: (Partial<Figures> | undefined | null)[]) {
   return NOUNS.some(([kind, noun]) => noun.test(phrase) && printed.some((figures) => figures?.[kind]?.length));
+}
+
+const UNKNOWN = /^[a-zθαβφ]°?$/;
+
+export function unusedLetters(figures: Partial<Figures> | undefined | null, asked: string) {
+  const printed = (figures?.drawings ?? []).flatMap((d) => [...d.angles.map((a) => a.label), ...d.lines.map((l) => l.label)].map((t) => t.trim()));
+  const letters = printed.filter((t) => UNKNOWN.test(t)).map((t) => t.replace("°", ""));
+  return [...new Set(letters)].filter((t) => !new RegExp(`(?<!\\p{L})${t}(?!\\p{L})`, "u").test(asked));
 }
 
 export function drawnFigures(figures: Partial<Figures> | undefined | null) {

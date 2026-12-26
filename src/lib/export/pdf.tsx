@@ -4,11 +4,11 @@ import { Children, Fragment, cloneElement, isValidElement, type ReactNode } from
 import { Document, Font, Image as PdfImage, Page, StyleSheet, Text, View, renderToBuffer } from "@react-pdf/renderer";
 import { FigureViews } from "@/lib/figures/print";
 import { typesetPaper } from "@/lib/figures/typeset";
-import type { Exhibits, Listing, PaperContent, Question } from "@/lib/papers/types";
+import type { Exhibits, Listing, PaperContent, Question, QuestionPart } from "@/lib/papers/types";
 import { NOT_OFFICIAL, codeLines, hasExtras, listingTitle, partTotal, printTables } from "@/lib/papers/types";
 import type { TemplateStyle } from "@/lib/templates";
 import { DESIGN_PAGES } from "@/lib/designs/pages";
-import { NeedsRoom, holdsLead, leadRoom, printQuestion } from "@/lib/designs/kit";
+import { Gap, NeedsRoom, holdsLead, leadRoom, narrowEnough, printQuestion } from "@/lib/designs/kit";
 import { designContext } from "@/lib/designs/context";
 import { registerDesignFonts } from "@/lib/designs/fonts";
 
@@ -111,7 +111,7 @@ function Footer({ s, label }: { s: S; label: string }) {
   return (
     <View style={s.footer} fixed>
       <Text style={{ flex: 1, paddingRight: 16 }}>{`${label} · ${NOT_OFFICIAL}`}</Text>
-      <Text render={({ pageNumber, totalPages }) => `Page ${pageNumber} of ${totalPages}`} />
+      <Text style={{ width: s.footer.fontSize * 9, textAlign: "right" }} render={({ pageNumber, totalPages }) => `Page ${pageNumber} of ${totalPages}`} />
     </View>
   );
 }
@@ -137,8 +137,10 @@ function Cover({ o, s, heading }: { o: PdfOptions; s: S; heading: string }) {
 }
 
 function Tables({ of, s, columns }: { of: Exhibits; s: S; columns: number }) {
-  const tables = printTables(of, columns).map((table, index) => (
+  const limit = columns >= 5 && narrowEnough(of, 74) ? 8 : columns;
+  const tables = printTables(of, limit).map((table, index) => (
     <View key={index}>
+      <NeedsRoom height={90} />
       {table.caption ? <Text style={s.caption}>{table.caption}</Text> : null}
       <View style={s.table}>
         <View style={s.tr}>
@@ -177,52 +179,76 @@ function Listings({ of, s }: { of?: Listing[]; s: S }) {
   ));
 }
 
+function AnswerLines({ from, to, s }: { from: number; to: number; s: S }) {
+  return Array.from({ length: Math.max(0, to - from) }, (_, i) => <View key={i} style={s.line} />);
+}
+
+const opening = (p: QuestionPart) => Math.min(2, p.answerLines);
+
+function Asked({ p, s, row }: { p: QuestionPart; s: S; row: ReactNode }) {
+  return (
+    <View wrap={p.text.length > 1100}>
+      {row}
+      <AnswerLines from={0} to={opening(p)} s={s} />
+    </View>
+  );
+}
+
 function QuestionBlock({ q, s, columns }: { q: Question; s: S; columns: number }) {
   const extras = hasExtras(q);
   const single = q.parts.length === 1 && !q.stem && !extras;
   if (single) {
     const p = q.parts[0];
     return (
-      <View>
-        <View style={s.qRow} minPresenceAhead={80}>
-          <Text style={s.qNum}>{q.number}</Text>
-          <Text style={s.qBody}>{p.text}</Text>
-          <Text style={s.marks}>{`[${p.marks}]`}</Text>
-        </View>
-        {Array.from({ length: p.answerLines }, (_, i) => (
-          <View key={i} style={s.line} />
-        ))}
-      </View>
-    );
-  }
-  const lead = printQuestion(q);
-  const held = holdsLead(lead);
-  return (
-    <View>
-      {held ? null : <NeedsRoom height={leadRoom(lead, 120)} />}
-      <View wrap={!held}>
-      <View style={s.qRow} minPresenceAhead={120}>
-        <Text style={s.qNum}>{q.number}</Text>
-        <Text style={s.qBody}>{q.stem ?? ""}</Text>
-      </View>
-      {extras ? (
-        <View style={{ paddingLeft: 22, marginTop: 6 }}>
-          <Tables of={q} s={s} columns={columns} />
-          <Listings of={q.listings} s={s} />
-        </View>
-      ) : null}
-      </View>
-      {q.parts.map((p) => (
-        <View key={p.label}>
-          <View style={s.partRow} minPresenceAhead={60}>
-            <Text style={s.partLabel}>{p.label}</Text>
+      <>
+        <Asked p={p} s={s} row={
+          <View style={s.qRow}>
+            <Text style={s.qNum}>{q.number}</Text>
             <Text style={s.qBody}>{p.text}</Text>
             <Text style={s.marks}>{`[${p.marks}]`}</Text>
           </View>
-          {Array.from({ length: p.answerLines }, (_, i) => (
-            <View key={i} style={s.line} />
-          ))}
+        } />
+        <AnswerLines from={opening(p)} to={p.answerLines} s={s} />
+      </>
+    );
+  }
+  const lead = printQuestion(q);
+  const led = Boolean(q.stem || extras);
+  const held = !led || holdsLead(lead);
+  const joined = led && held && q.parts[0].text.length < 400;
+  const asked = (p: QuestionPart, i: number) => (
+    <Asked p={p} s={s} row={
+      <View style={i || led ? s.partRow : s.qRow}>
+        {i || led ? null : <Text style={s.qNum}>{q.number}</Text>}
+        <Text style={s.partLabel}>{p.label}</Text>
+        <Text style={s.qBody}>{p.text}</Text>
+        <Text style={s.marks}>{`[${p.marks}]`}</Text>
+      </View>
+    } />
+  );
+  return (
+    <View>
+      {held ? null : <NeedsRoom height={leadRoom(lead, 120)} />}
+      {led ? (
+        <View wrap={!held}>
+          <View style={s.qRow} minPresenceAhead={120}>
+            <Text style={s.qNum}>{q.number}</Text>
+            <Text style={s.qBody}>{q.stem ?? ""}</Text>
+          </View>
+          {extras ? (
+            <View style={{ paddingLeft: 22, marginTop: 6 }}>
+              <Tables of={q} s={s} columns={columns} />
+              <Listings of={q.listings} s={s} />
+            </View>
+          ) : null}
+          {joined ? asked(q.parts[0], 0) : null}
         </View>
+      ) : null}
+      {q.parts.map((p, i) => (
+        <Fragment key={p.label}>
+          {joined && !i ? null : asked(p, i)}
+          <AnswerLines from={opening(p)} to={p.answerLines} s={s} />
+        </Fragment>
       ))}
     </View>
   );
@@ -282,14 +308,15 @@ function MarkSchemePages({ o, s }: { o: PdfOptions; s: S }) {
       <View style={s.flow}>
       <Cover o={o} s={s} heading={`Mark scheme: ${c.title}`} />
       {c.questions.map((q) => (
-        <View key={q.number} style={{ marginBottom: 12 }}>
+        <Fragment key={q.number}>
           {q.markScheme.map((m) => (
-            <View key={m.label}>
+            <Fragment key={m.label}>
+              <NeedsRoom height={110} />
               <Text style={s.msHead}>{`${q.number}${q.parts.length > 1 ? ` ${m.label}` : ""}   [${m.marks}]   ${q.parts.find((p) => p.label === m.label)?.text ?? ""}`}</Text>
               {m.levels?.length ? (
                 <View style={{ marginTop: 4 }}>
                   {m.levels.map((l) => (
-                    <View key={l.level} style={s.level}>
+                    <View key={l.level} wrap={false} style={s.level}>
                       <Text style={s.levelName}>{l.level}</Text>
                       <Text style={s.levelMarks}>{l.marks}</Text>
                       <Text style={s.levelDesc}>{l.descriptor}</Text>
@@ -301,15 +328,16 @@ function MarkSchemePages({ o, s }: { o: PdfOptions; s: S }) {
                 <Text key={i} style={s.bullet}>{`• ${g}`}</Text>
               ))}
               <Listings of={m.listings} s={s} />
-            </View>
+            </Fragment>
           ))}
           {q.modelAnswer ? (
-            <View style={s.model}>
+            <View style={s.model} wrap={q.modelAnswer.length > 1600}>
               <Text style={s.boxHead}>Model answer</Text>
               <Text>{q.modelAnswer}</Text>
             </View>
           ) : null}
-        </View>
+          <Gap size={12} />
+        </Fragment>
       ))}
       <Text style={{ marginTop: 10 }}>{`Total: ${c.questions.reduce((a, q) => a + partTotal(q), 0)} marks`}</Text>
       </View>

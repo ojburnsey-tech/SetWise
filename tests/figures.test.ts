@@ -9,7 +9,7 @@ import { renderDocx } from "@/lib/export/docx";
 import { renderPdf } from "@/lib/export/pdf";
 import { describe, figureArt, figuresOf, type Drawing, type Figure, type Figures } from "@/lib/figures";
 import { balanced } from "@/lib/figures/equation";
-import { figureIssues, printsVisual } from "@/lib/figures/issues";
+import { figureIssues, printsVisual, unusedLetters } from "@/lib/figures/issues";
 import { typeset, typesetPaper } from "@/lib/figures/typeset";
 import type { PaperContent } from "@/lib/papers/types";
 import { MINIMAL, builtInTemplate } from "@/lib/templates";
@@ -74,9 +74,20 @@ group("figures", () => {
     expect(printsVisual("The graph shows", [undefined])).toBe(false);
   });
 
+  it("shows crosses on measured results and asks for unused letters", () => {
+    const graph = structuredClone(named("Two vehicles").of) as Figures["graphs"][number];
+    const before = figureArt({ kind: "graph", of: graph }).shapes.length;
+    const plotted = { ...graph, series: graph.series.map((s) => ({ ...s, join: "plotted line" as const })) };
+    expect(figureArt({ kind: "graph", of: plotted }).shapes.length).toBe(before + 6 + 2);
+    const drawing = { drawings: [triangle()] };
+    expect(unusedLetters(drawing, "Find angle CBD.")).toEqual(["x"]);
+    expect(unusedLetters(drawing, "Find the value of x.")).toEqual([]);
+  });
+
   it("sets fractions and leaves everything else alone", () => {
     expect(typeset("Find 3/4 of 7/12.")).toBe("Find ¾ of ⁷⁄₁₂.");
     for (const text of ["on 24/12/2026", "open 24/7", "m/s", "3/4/25", "2/3 marks", "x/2", "0/5"]) expect(typeset(text)).toBe(text);
+    expect(typeset("falls 4.5 m s⁻² for 60 cm in 5 stages")).toBe("falls 4.5\u00a0m\u00a0s⁻² for 60\u00a0cm in 5 stages");
     expect(balanced("(x + 1)/(x − 2)")).toBe(true);
     expect(balanced("(x + 1")).toBe(false);
   });

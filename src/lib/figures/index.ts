@@ -76,7 +76,7 @@ export function describe(figure: Figure): string {
       const { x, y, series } = figure.of;
       const axes = `${x.label || "x"} runs from ${x.min} to ${x.max} and ${y.label || "y"} from ${y.min} to ${y.max}`;
       if (!series.length) return `Blank graph grid. ${axes}.`;
-      return `Graph. ${axes}. ${series.map((s) => `${s.name || (s.join === "points" ? "Plotted points" : "Line")}: ${s.points.map(pair).join(", ")}`).join(". ")}.`;
+      return `Graph. ${axes}. ${series.map((s) => `${s.name || (s.join === "points" ? "Plotted points" : s.join.startsWith("plotted") ? "Plotted points, joined" : "Line")}: ${s.points.map(pair).join(", ")}`).join(". ")}.`;
     }
     case "chart": {
       const { y, groups, series } = figure.of;

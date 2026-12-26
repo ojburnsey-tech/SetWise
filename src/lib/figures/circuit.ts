@@ -58,7 +58,7 @@ function source(supply: Circuit["supply"], x: number, y: number): Shape[] {
 }
 
 const meter = (kind: Part["kind"]) => (kind === "ammeter" ? "A" : kind === "motor" ? "M" : "");
-const above = (kind: Part["kind"]) => (kind === "LDR" || kind === "LED" ? 25 : kind === "variable resistor" ? 16 : 14);
+const above = (kind: Part["kind"]) => (kind === "LDR" || kind === "LED" ? 25 : kind === "variable resistor" || kind === "thermistor" ? 17 : 14);
 
 export function circuitRows(circuit: Circuit) {
   const main = circuit.components.filter((c) => c.branch === 0);

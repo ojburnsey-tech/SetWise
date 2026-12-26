@@ -6,8 +6,11 @@ const FRACTION = /(?<![\p{L}\p{N}.,/:_^(√-]|\d\s)(\d{1,3})\/(\d{1,3})(?![\p{L}
 const raised = (digits: string) => [...digits].map((d) => "⁰¹²³⁴⁵⁶⁷⁸⁹"[Number(d)]).join("");
 const lowered = (digits: string) => [...digits].map((d) => "₀₁₂₃₄₅₆₇₈₉"[Number(d)]).join("");
 
+const UNIT = /(\d) (?=(?:°C|%|[kMGmµn]?(?:g|m|J|W|V|A|N|Pa|s|Ω|C|Hz|mol)|cm|dm|min|h|ml|l)(?:[²³/⁻]|(?![\p{L}\p{N}])))/gu;
+const POWER = / (?=(?:kg|mol|dm|cm|[smAKCJN])⁻[¹²³])/g;
+
 export function typeset(text: string) {
-  return text.replace(FRACTION, (found, top: string, bottom: string) => {
+  return text.replace(UNIT, "$1\u00a0").replace(POWER, "\u00a0").replace(FRACTION, (found, top: string, bottom: string) => {
     if (PLAIN.has(found) || Number(bottom) < 2 || top.startsWith("0") || bottom.startsWith("0")) return found;
     return WHOLE[found] ?? `${raised(top)}⁄${lowered(bottom)}`;
   });

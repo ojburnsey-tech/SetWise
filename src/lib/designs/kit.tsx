@@ -117,8 +117,13 @@ export function Flow({ lineHeight, size, children }: { lineHeight: number; size:
 
 const codeRows = (l: Listing) => codeLines(l).reduce((sum, line) => sum + Math.max(1, Math.ceil(line.length / 70)), 0);
 
+function tableRows(t: DataTable) {
+  const across = 62 / Math.max(1, t.columns.length);
+  return t.rows.reduce((sum, row) => sum + 0.25 + 0.75 * Math.max(1, ...row.map((cell) => Math.ceil(cell.length / across))), 2);
+}
+
 export function holdsLead(q: PrintQuestion) {
-  const rows = (q.source.tables ?? []).reduce((sum, t) => sum + t.rows.length + 2, 0);
+  const rows = (q.source.tables ?? []).reduce((sum, t) => sum + tableRows(t), 0);
   const code = (q.source.listings ?? []).reduce((sum, l) => sum + codeRows(l), 0);
   const drawn = figuresOf(q.source).reduce((sum, figure) => sum + figureArt(figure).height / 15 + 2, 0);
   if (drawn && rows + code + drawn + (q.stem?.length ?? 0) / 90 > 24) return false;

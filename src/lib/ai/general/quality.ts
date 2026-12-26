@@ -1,7 +1,7 @@
 import { definition, unitDefinition } from "@/lib/curriculum/catalogue";
 import { tablesFor, type DataTable, type PaperRequest } from "@/lib/papers/types";
 import { describe, figureTitle, figuresOf } from "@/lib/figures";
-import { drawnFigures, figureIssues, printsVisual } from "@/lib/figures/issues";
+import { drawnFigures, figureIssues, printsVisual, unusedLetters } from "@/lib/figures/issues";
 import type { Original } from "../quality";
 import { partDetails, type GeneratedQuestion, type Plan } from "../schemas";
 import { visualKinds, type Kind } from "./visuals";
@@ -116,6 +116,8 @@ export function generalQuestionIssues(req: PaperRequest, plan: Plan, index: numb
   for (const issue of figureIssues(g.figures)) errors.add(issue);
   if (Object.entries(g.figures ?? {}).some(([kind, list]) => list.length && !kinds.includes(kind as Kind))) errors.add("Use only the kinds of figure this subject allows");
   if (drawnFigures(g.figures) && !POINTS_OUT.test(asked)) errors.add("Name the printed figure in the stem or a part");
+  const unused = unusedLetters(g.figures, asked);
+  if (unused.length) errors.add(`Use the letter ${unused[0]} from the diagram in the question, or leave it off the diagram`);
   if (LATEX.test(everything)) errors.add("Use plain Unicode, not LaTeX");
   if (/\btable (?:below|above)\b/i.test(asked) && !tables.length && !plan.caseStudies.some((c) => tablesFor(c).length)) errors.add("Supply the table the question mentions");
   if (/\b(?:code|listing) (?:below|above)\b/i.test(asked) && !listings.length) errors.add("Supply the code the question mentions");

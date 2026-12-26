@@ -161,8 +161,10 @@ export function graphSheet(graph: Graph): Sheet {
       entries.push({ name: name.trim(), mark: (kx, ky) => [mark(kx + 11, ky - 3)] });
     } else {
       const dash = DASHES[lines++ % DASHES.length];
-      sheet.shapes.push({ d: path(spots, join === "curve", f.top, f.bottom), stroke: INK, width: 1.5, dash });
-      entries.push({ name: name.trim(), mark: (kx, ky) => [{ d: line(kx, ky - 3, kx + 21, ky - 3), stroke: INK, width: 1.5, dash }] });
+      sheet.shapes.push({ d: path(spots, join.endsWith("curve"), f.top, f.bottom), stroke: INK, width: 1.5, dash });
+      const mark = join.startsWith("plotted") ? MARKS[clouds++ % MARKS.length] : undefined;
+      if (mark) sheet.shapes.push(...spots.map((s) => mark(s.x, s.y)));
+      entries.push({ name: name.trim(), mark: (kx, ky) => [{ d: line(kx, ky - 3, kx + 21, ky - 3), stroke: INK, width: 1.5, dash }, ...(mark ? [mark(kx + 10.5, ky - 3)] : [])] });
     }
   }
   const named = entries.filter((e) => e.name);
