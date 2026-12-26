@@ -187,7 +187,8 @@ try {
   await page.waitForFunction(() => document.querySelector(".app-bar-paper")?.textContent.includes("Donaudampf"));
   for (const screen of ["", "/preview", "/copies", "/share", "/download", "/mark-scheme", "/marking", "/history", "/change", "/version-b"]) {
     await page.goto(paper + screen);
-    await page.waitForLoadState("load");
+    await page.locator(".app-bar-paper:visible").first().waitFor();
+    await page.waitForLoadState("networkidle");
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), 0, "Sideways scrolling on " + (screen || "the paper"));
     const cut = await page.evaluate(() => [...document.querySelectorAll("main p, main h1, main h2")].find(el => el.getBoundingClientRect().right > innerWidth + 2 && getComputedStyle(el).textOverflow !== "ellipsis")?.textContent.slice(0, 60));
     assert.equal(cut, undefined, "Text cut off on " + (screen || "the paper"));

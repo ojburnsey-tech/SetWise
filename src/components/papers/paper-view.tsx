@@ -11,7 +11,7 @@ export function PaperHeader({ c, levelLabel, branding, heading }: { c: PaperCont
   return (
     <div>
       <div className="flex items-start justify-between gap-4">
-        <div>
+        <div className="min-w-0 wrap-anywhere">
           <p className="m-0 text-[11px] tracking-[0.06em]">{levelLabel.toUpperCase()}</p>
           <p className="m-0 mt-1 text-[15px] font-bold">{c.unitLabel}</p>
           <p className="m-0 mt-1 text-[22px] leading-tight font-bold">{heading ?? c.title}</p>
