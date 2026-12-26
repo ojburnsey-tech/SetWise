@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { eq } from "drizzle-orm";
-import { Panel, PageTitle } from "@/components/ui/panel";
+import { PageHead } from "@/components/app/page-head";
+import { Panel } from "@/components/ui/panel";
 import { db } from "@/lib/db";
 import { branding, departmentSettings } from "@/lib/db/app-schema";
 import { networkOn, outsideOff } from "@/lib/network/access";
@@ -20,7 +21,7 @@ export default async function School() {
   const outside = dept && networkOn() ? !await outsideOff(dept.org.id) : true;
   return (
     <>
-      <PageTitle title="School" lede="Your school's name and crest on every paper." />
+      <PageHead title="School" lede="Your school's name and crest on every paper." />
       <div className="grid items-start gap-6 lg:grid-cols-[1fr_340px]">
         <Panel>
           {dept && !admin ? (

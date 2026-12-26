@@ -2,11 +2,12 @@ import { randomUUID } from "node:crypto";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { MarkSchemeTabs } from "@/app/(app)/papers/[id]/mark-scheme/tabs";
+import { PageHead } from "@/components/app/page-head";
 import { CaseStudies, PaperHeader, QuestionView } from "@/components/papers/paper-view";
 import { ReviewForm } from "@/components/studio/review-forms";
 import { buttonClass, ButtonLink } from "@/components/ui/button";
 import { Notice } from "@/components/ui/field";
-import { PageTitle, Panel, Pill } from "@/components/ui/panel";
+import { Panel, Pill } from "@/components/ui/panel";
 import { getSubject } from "@/lib/curriculum";
 import { requireTeacher } from "@/lib/session";
 import { reviewDetail } from "@/lib/studio/reviews";
@@ -27,8 +28,7 @@ export default async function ReviewPaper({ params,searchParams }: { params:Prom
   const token = randomUUID();
   return (
     <>
-      <Link href={"/department/folders?folder=" + data.folderId} className="mb-4 inline-block font-semibold underline underline-offset-4">Back to {data.folderName}</Link>
-      <PageTitle kicker={reviewLabels[state]} title={data.title} lede={levelLabel + " · " + data.author + " · Round " + data.round} />
+      <PageHead back={{ href: "/department/folders?folder=" + data.folderId, label: data.folderName }} kicker={reviewLabels[state]} title={data.title} lede={levelLabel + " · " + data.author + " · Round " + data.round} />
       <div className="mb-6 flex flex-wrap items-center gap-3">
         {owner && <>
           <ButtonLink variant="outline" href={"/papers/" + data.paperId}>Edit paper</ButtonLink>

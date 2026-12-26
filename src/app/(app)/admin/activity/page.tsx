@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import { PageTitle, Panel } from "@/components/ui/panel";
+import { PageHead } from "@/components/app/page-head";
+import { Panel } from "@/components/ui/panel";
 import { activitySummary } from "@/lib/measurement/activity";
 import { requireAdmin, requireTeacher } from "@/lib/session";
 
@@ -23,8 +23,7 @@ export default async function TeacherActivity() {
   const day = new Intl.DateTimeFormat("en-GB", { dateStyle: "long", timeZone: "UTC" }).format(now);
   return (
     <div className="max-w-3xl">
-      <p className="mb-3 px-1 text-sm"><Link href="/admin">Back to admin</Link></p>
-      <PageTitle title="Teacher activity" lede={`Today is ${day} in UTC. Compare the last seven complete days with the seven days before them.`} />
+      <PageHead back={{ href: "/admin", label: "Admin" }} title="Teacher activity" lede={`Today is ${day} in UTC. Compare the last seven complete days with the seven days before them.`} />
       <Panel className="max-sm:p-3">
         <table className="w-full table-fixed border-collapse text-right text-sm tabular-nums sm:text-base">
           <caption className="sr-only">Teacher activity</caption>

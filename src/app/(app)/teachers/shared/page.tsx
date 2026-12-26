@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { PageHead } from "@/components/app/page-head";
 import { Back } from "@/components/network/parts";
 import { Quick } from "@/components/network/forms";
 import { Notice } from "@/components/ui/field";
-import { PageTitle, Panel, Pill } from "@/components/ui/panel";
+import { Panel, Pill } from "@/components/ui/panel";
 import { requireNetwork } from "@/lib/network/access";
 import { receivedItems, sentItems } from "@/lib/network/sharing";
 import { requireTeacher } from "@/lib/session";
@@ -19,7 +20,7 @@ export default async function Shared({ searchParams }: { searchParams: Promise<{
   return (
     <div className="max-w-3xl">
       <Back />
-      <PageTitle title="Sent and received" lede="Items stay here for 12 months. Copies you save are yours to keep." />
+      <PageHead title="Sent and received" lede="Items stay here for 12 months. Copies you save are yours to keep." />
       {done === "sent" ? <div className="mb-5"><Notice tone="info">Sent. Each teacher can now save their own copy.</Notice></div> : null}
       <Panel>
         <h2 className="m-0 mb-2 text-[19px] font-[650]">Sent to you</h2>

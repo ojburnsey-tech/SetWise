@@ -10,6 +10,7 @@ import { Review } from "@/components/papers/review";
 import { classColours, NO_CLASS_COLOUR, shortClassName } from "@/lib/class-colours";
 import { getBranding, getPaperFor, listClasses } from "@/lib/queries";
 import { KIND_LABEL } from "@/lib/papers/types";
+import { digest } from "@/lib/studio/papers";
 import { editorVersion } from "@/lib/studio/revise";
 import { requireTeacher } from "@/lib/session";
 
@@ -65,20 +66,14 @@ export default async function PaperPage({ params }: { params: Promise<{ id: stri
   const menu = owner
     ? [
         [
-          { href: `${at}/copies`, label: "Pupil copies" },
-          { href: `${at}/marking`, label: "Marking pack" },
+          { href: `${at}/share`, label: "Share", phone: true },
           { href: `${at}/mark-scheme`, label: "Full mark scheme" },
-        ],
-        [
-          { href: `${at}/change`, label: "Swap a question" },
           { href: `${at}/version-b`, label: "Make a Version B" },
-          { href: `${at}/settings`, label: "Template and title" },
-          { href: `${at}/history`, label: "Version history" },
+          { href: `${at}/tools`, label: "Save several questions" },
         ],
         [
-          { href: `${at}/share`, label: "Share" },
-          { href: `${at}/review`, label: "Department review" },
-          { href: `${at}/tools`, label: "Save questions" },
+          { href: `${at}/history`, label: "Version history" },
+          { href: `${at}/settings`, label: "Title and template" },
         ],
       ]
     : [];
@@ -86,6 +81,7 @@ export default async function PaperPage({ params }: { params: Promise<{ id: stri
     <Review
       id={p.id}
       version={editorVersion(p)}
+      contentVersion={digest(p.content)}
       topics={owner ? getUnit(r.subject, r.unit)?.topics ?? r.topics : []}
       defaultTopic={r.topics[0]}
       content={{ ...p.content, title: p.title }}
@@ -98,7 +94,7 @@ export default async function PaperPage({ params }: { params: Promise<{ id: stri
       notice={
         p.demo ? (
           <div className="mx-auto mb-5 max-w-[760px]">
-            <Notice>This is a sample paper made in demo mode, because no Anthropic API key is set yet. Add a real key to have Claude write papers.</Notice>
+            <Notice>This is a sample paper, so you can see how everything works. New papers will be written for you once the paper writer is switched on.</Notice>
           </div>
         ) : null
       }

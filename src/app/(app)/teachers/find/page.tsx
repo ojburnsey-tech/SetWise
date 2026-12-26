@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { PageHead } from "@/components/app/page-head";
 import { About, Back, Unchecked } from "@/components/network/parts";
 import { ButtonLink, buttonClass } from "@/components/ui/button";
 import { Field, Input, inputClass } from "@/components/ui/field";
-import { PageTitle, Panel } from "@/components/ui/panel";
+import { Panel } from "@/components/ui/panel";
 import { membership, requireNetwork } from "@/lib/network/access";
 import { findTeachers } from "@/lib/network/people";
 import { AREAS } from "@/lib/network/types";
@@ -21,7 +22,7 @@ export default async function Find({ searchParams }: { searchParams: Promise<{ q
   return (
     <div className="max-w-3xl">
       <Back />
-      <PageTitle title="Find teachers" lede="Teachers who have chosen to show their profile." />
+      <PageHead title="Find teachers" lede="Teachers who have chosen to show their profile." />
       {!found ? (
         <Panel className="flex flex-col items-start gap-3">
           <p className="m-0">{me?.pausedAt ? "You can't look for teachers while your sharing is paused." : "Show your own profile first. That way, everyone who can look for teachers can be found too."}</p>

@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { disconnectClassroom } from "@/app/actions/profile";
+import { PageHead } from "@/components/app/page-head";
 import { Button } from "@/components/ui/button";
-import { Panel, PageTitle } from "@/components/ui/panel";
+import { Panel } from "@/components/ui/panel";
 import { providers } from "@/lib/auth";
 import { classroomStatus } from "@/lib/google";
 import { networkOn } from "@/lib/network/flag";
@@ -17,7 +18,7 @@ export default async function Settings() {
   const classroom = providers.google ? await classroomStatus(user.id) : { connected: false };
   return (
     <div className="max-w-3xl">
-      <PageTitle title="Settings" lede={user.email} />
+      <PageHead title="Settings" lede={user.email} />
       <div className="flex flex-col gap-4">
         <Panel>
           <SettingsForm options={subjectLevelOptions()} initial={{ title: profile.title ?? "none", displayName: profile.displayName ?? "", emailWhenReady: profile.emailWhenReady, subjects: profile.subjects }} />

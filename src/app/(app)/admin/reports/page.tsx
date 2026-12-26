@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import { PageHead } from "@/components/app/page-head";
 import { About, Back, PaperPreview, SchemePreview } from "@/components/network/parts";
 import { AppealDecisionForm, DecisionForm } from "@/components/network/forms";
 import { Notice } from "@/components/ui/field";
-import { PageTitle, Panel, Pill } from "@/components/ui/panel";
+import { Panel, Pill } from "@/components/ui/panel";
 import { payloadContent } from "@/lib/network/types";
 import { reportQueue } from "@/lib/network/reports";
 import { requireAdmin } from "@/lib/session";
@@ -16,8 +17,8 @@ export default async function Reports() {
   const rows = await reportQueue();
   return (
     <div className="max-w-3xl">
-      <Back href="/admin">Back to admin</Back>
-      <PageTitle title="Reports about teachers" lede="Oldest first. Deal with anything about a child or a threat straight away." />
+      <Back href="/admin">Admin</Back>
+      <PageHead title="Reports about teachers" lede="Oldest first. Deal with anything about a child or a threat straight away." />
       <div className="mb-5"><Notice>If you find child sexual abuse material, don&apos;t copy, download or send it to anyone. Follow docs/legal/safety.md, which covers the police and the National Crime Agency.</Notice></div>
       {rows.length ? rows.map(({ report, pausedAt }) => {
         const { profile, payload, title } = report.evidence;

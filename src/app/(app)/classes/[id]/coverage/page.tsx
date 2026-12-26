@@ -1,7 +1,8 @@
 import Link from "next/link";
+import { PageHead } from "@/components/app/page-head";
 import { ButtonLink } from "@/components/ui/button";
 import { Notice } from "@/components/ui/field";
-import { PageTitle, Panel, Meter } from "@/components/ui/panel";
+import { Panel, Meter } from "@/components/ui/panel";
 import { unitsForLevel } from "@/lib/curriculum";
 import { getClass, papersForClass } from "@/lib/queries";
 import { requireTeacher } from "@/lib/session";
@@ -19,8 +20,7 @@ export default async function TopicCoverage({ params }: { params: Promise<{ id: 
   const report = coverage(group, await papersForClass(id, user.id));
   return (
     <>
-      <Link href={"/classes/" + id} className="mb-4 inline-block font-semibold underline underline-offset-4">Back to {group.name}</Link>
-      <PageTitle title={"Topic coverage for " + group.name} lede="Based on finished papers for this class. A paper shows what you set. It can’t tell you what pupils completed or understood." />
+      <PageHead back={{ href: "/classes/" + id, label: group.name }} title={"Topic coverage for " + group.name} lede="Based on finished papers for this class. A paper shows what you set. It can’t tell you what pupils completed or understood." />
       <div className="grid items-start gap-5 lg:grid-cols-[20rem_minmax(0,1fr)]">
         <Panel as="aside" className="space-y-4">
           <h2 className="text-xl font-semibold">What to test next</h2>

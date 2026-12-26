@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { postToClassroom } from "@/app/actions/classroom";
 import { setSharing } from "@/app/actions/papers";
+import { PaperScreen } from "@/components/papers/paper-screen";
 import { ButtonLink } from "@/components/ui/button";
 import { Panel } from "@/components/ui/panel";
 import { providers } from "@/lib/auth";
@@ -32,19 +33,8 @@ export default async function Share({ params, searchParams }: { params: Promise<
     }
   }
   return (
-    <Panel as="section" className="mx-auto flex max-w-[680px] flex-col gap-5 p-7">
-      <div className="flex items-start justify-between gap-3">
-        <div>
-          <h1 className="m-0 text-[26px] font-[680] tracking-[-0.025em]">Share</h1>
-          <p className="m-0 mt-1 text-text-3">
-            {p.title}
-            {p.request.className ? ` · ${p.request.className}` : ""}
-          </p>
-        </div>
-        <ButtonLink href={`/papers/${id}`} variant="ghost" size="sm">
-          Close
-        </ButtonLink>
-      </div>
+    <PaperScreen paper={p} title="Share" lede={p.request.className ? `Made for ${p.request.className}.` : undefined}>
+    <Panel as="section" className="flex flex-col gap-5">
       {networkOn() ? (
         <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-ink-soft px-4 py-3">
           <p className="m-0 text-sm">Know a teacher at another school? Send them their own copy.</p>
@@ -70,5 +60,6 @@ export default async function Share({ params, searchParams }: { params: Promise<
         email={user.email}
       />
     </Panel>
+    </PaperScreen>
   );
 }

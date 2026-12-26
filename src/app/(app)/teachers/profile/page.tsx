@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
+import { PageHead } from "@/components/app/page-head";
 import { Back, About, Unchecked } from "@/components/network/parts";
 import { ProfileForm } from "@/components/network/forms";
-import { PageTitle, Panel } from "@/components/ui/panel";
+import { Panel } from "@/components/ui/panel";
 import { membership, requireNetwork } from "@/lib/network/access";
 import { requireTeacher } from "@/lib/session";
 import { subjectLevelOptions } from "@/lib/subject-options";
@@ -16,7 +17,7 @@ export default async function TeacherProfile({ searchParams }: { searchParams: P
   return (
     <div className="max-w-3xl">
       <Back />
-      <PageTitle title={me ? "Your profile" : "Set up sharing"} lede="Choose what other teachers can see. Your email address is never shown." />
+      <PageHead title={me ? "Your profile" : "Set up sharing"} lede="Choose what other teachers can see. Your email address is never shown." />
       {me ? (
         <Panel className="mb-5 flex flex-col gap-1.5">
           <h2 className="m-0 text-sm font-semibold text-text-2">{me.listed && !me.pausedAt ? "What other teachers see" : "What your connections see"}</h2>

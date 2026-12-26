@@ -1,8 +1,7 @@
-import Link from "next/link";
 import { notFound } from "next/navigation";
+import { PaperScreen } from "@/components/papers/paper-screen";
 import { buttonClass } from "@/components/ui/button";
 import { Notice } from "@/components/ui/field";
-import { PageTitle } from "@/components/ui/panel";
 import { getPaperFor } from "@/lib/queries";
 import { requireTeacher } from "@/lib/session";
 import { markingPack, prompts, registerSize, responseLines, sheetsFor, tableRows, type MarkingPart, type Sheet } from "@/lib/studio/marking";
@@ -74,19 +73,17 @@ export default async function Marking({ params }: { params: Promise<{ id: string
   const { id } = await params;
   const { paper } = await getPaperFor(id, user.id, dept?.org.id);
   if (!paper.content || paper.status !== "ready") notFound();
-  const back = <Link href={"/papers/" + id} className="mb-4 inline-block font-semibold underline underline-offset-4">Back to paper</Link>;
   let pack;
   try {
     pack = markingPack({ ...paper.content, title: paper.title }, paper.variant);
   } catch {
-    return <>{back}<PageTitle title="Marking pack" /><Notice>Check the question numbers and marks on the paper first.</Notice></>;
+    return <PaperScreen paper={paper} title="Marking pack"><Notice>Check the question numbers and marks on the paper first.</Notice></PaperScreen>;
   }
   const url = "/api/papers/" + id + "/marking?v=" + digest([paper.title, paper.content, paper.variant]);
   return (
-    <div className="marking-pack mx-auto max-w-3xl">
+    <PaperScreen paper={paper} title="Marking pack" lede={"Blank sheets for marking this paper out of " + pack.total + " marks."}>
+    <div className="marking-pack">
       <div className="print:hidden">
-        {back}
-        <PageTitle title="Marking pack" lede={pack.title + " · " + pack.total + " marks"} />
         <Downloads url={url} part="both" />
         <p className="mt-4 text-text-2">Print the blank sheets or edit your Word copy offline. Setwise never collects pupil names, marks or feedback here.</p>
       </div>
@@ -103,5 +100,6 @@ export default async function Marking({ params }: { params: Promise<{ id: string
         </section>
       ))}
     </div>
+    </PaperScreen>
   );
 }

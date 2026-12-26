@@ -1,10 +1,10 @@
 import { randomUUID } from "node:crypto";
-import Link from "next/link";
 import { notFound } from "next/navigation";
+import { PaperScreen } from "@/components/papers/paper-screen";
 import { SubmitPaper, Withdraw } from "@/components/studio/review-forms";
 import { ButtonLink } from "@/components/ui/button";
 import { Notice } from "@/components/ui/field";
-import { PageTitle, Panel } from "@/components/ui/panel";
+import { Panel } from "@/components/ui/panel";
 import { getPaperFor } from "@/lib/queries";
 import { requireTeacher } from "@/lib/session";
 import { activeReview, departmentFolders, reviewVersion } from "@/lib/studio/reviews";
@@ -23,9 +23,7 @@ export default async function Submit({ params, searchParams }: { params: Promise
   const version = reviewVersion(paper);
   const edited = current && current.revision !== version;
   return (
-    <div className="mx-auto max-w-2xl">
-      <Link href={"/papers/" + id} className="mb-4 inline-block font-semibold underline underline-offset-4">Back to paper</Link>
-      <PageTitle title="Department review" lede={paper.title} />
+    <PaperScreen paper={paper} title="Department review" lede="Ask a colleague to check this paper before the team uses it.">
       <Panel className="space-y-5">
         {(await searchParams).withdrawn === "1" && !item && <Notice tone="info">Withdrawn. The paper is private again.</Notice>}
         {current && <div className="space-y-3">
@@ -47,6 +45,6 @@ export default async function Submit({ params, searchParams }: { params: Promise
         ) : null}
         {item && <Withdraw id={id} reviewId={item.id} />}
       </Panel>
-    </div>
+    </PaperScreen>
   );
 }

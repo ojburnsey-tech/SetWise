@@ -21,6 +21,19 @@ export async function keepQuestions(paperId: string, version: string, _: StudioS
   redirect("/library/questions?saved=" + count);
 }
 
+export async function keepQuestion(paperId: string, version: string, number: number): Promise<StudioState> {
+  const { user } = await requireTeacher();
+  checkAction([paperId, version]);
+  if (!Number.isInteger(number) || number < 1) return { error: "Choose a question to save." };
+  try {
+    await saveQuestions(user.id, paperId, [number], "", version);
+  } catch (e) {
+    return actionError(e);
+  }
+  revalidatePath("/library/questions");
+  return { message: `Question ${number} is in your question bank.` };
+}
+
 export async function retagQuestion(id: string, _: StudioState, form: FormData): Promise<StudioState> {
   const { user } = await requireTeacher();
   checkAction([id], form);

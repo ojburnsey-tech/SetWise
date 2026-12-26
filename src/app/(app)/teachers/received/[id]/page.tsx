@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { PageHead } from "@/components/app/page-head";
 import { Back, PaperPreview, SchemePreview, Unchecked } from "@/components/network/parts";
 import { Quick } from "@/components/network/forms";
 import { ButtonLink } from "@/components/ui/button";
 import { Notice } from "@/components/ui/field";
-import { PageTitle } from "@/components/ui/panel";
 import { requireNetwork } from "@/lib/network/access";
 import { receivedItem } from "@/lib/network/sharing";
 import { requireTeacher } from "@/lib/session";
@@ -21,8 +21,8 @@ export default async function Received({ params }: { params: Promise<{ id: strin
   if (!item) notFound();
   return (
     <div className="mx-auto max-w-3xl">
-      <Back href="/teachers/shared">Back to sent and received</Back>
-      <PageTitle title={item.title} lede={`From ${item.from}`} />
+      <Back href="/teachers/shared">Sent and received</Back>
+      <PageHead title={item.title} lede={`From ${item.from}`} />
       <div className="mb-5 flex flex-col gap-3 px-1">
         <Unchecked />
         <div className="flex flex-wrap items-start gap-2">

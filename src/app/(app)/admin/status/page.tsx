@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { eq } from "drizzle-orm";
 import { switchWriter, testAlert } from "@/app/actions/operations";
-import { Button, ButtonLink } from "@/components/ui/button";
+import { PageHead } from "@/components/app/page-head";
+import { Button } from "@/components/ui/button";
 import { Notice } from "@/components/ui/field";
-import { Meter, PageTitle, Panel, Pill } from "@/components/ui/panel";
+import { Meter, Panel, Pill } from "@/components/ui/panel";
 import { dailyBudget } from "@/lib/ai/budget";
 import { db } from "@/lib/db";
 import { operation } from "@/lib/db/app-schema";
@@ -40,8 +41,7 @@ export default async function Status({ searchParams }: { searchParams: Promise<{
   const todo = checks.filter((c) => c.state === "todo").length;
   return (
     <div className="max-w-4xl">
-      <div className="mb-4"><ButtonLink href="/admin" variant="outline" size="sm">Back to admin</ButtonLink></div>
-      <PageTitle title="Launch status" lede={todo ? `${todo} thing${todo === 1 ? "" : "s"} still to do.` : "Everything needed is in place."} />
+      <PageHead back={{ href: "/admin", label: "Admin" }} title="Launch status" lede={todo ? `${todo} thing${todo === 1 ? "" : "s"} still to do.` : "Everything needed is in place."} />
       {test === "sent" ? <div className="mb-4"><Notice tone="info">Test alert sent. Check your inbox and junk folder.</Notice></div> : null}
       {test === "failed" ? <div className="mb-4"><Notice tone="danger">The test alert wasn&apos;t sent. Check the email settings and ADMIN_EMAILS.</Notice></div> : null}
       <div className="grid gap-4 sm:grid-cols-2">

@@ -1,8 +1,9 @@
 import { randomUUID } from "node:crypto";
+import { PageHead } from "@/components/app/page-head";
 import { QuestionBank } from "@/components/studio/question-bank";
 import { ButtonLink } from "@/components/ui/button";
 import { Notice } from "@/components/ui/field";
-import { PageTitle, Panel } from "@/components/ui/panel";
+import { Panel } from "@/components/ui/panel";
 import { networkOn } from "@/lib/network/flag";
 import { listClasses } from "@/lib/queries";
 import { requireTeacher } from "@/lib/session";
@@ -15,10 +16,7 @@ export default async function Bank({ searchParams }: { searchParams: Promise<{ s
   const [rows, classes, { saved }] = await Promise.all([bankList(user.id), listClasses(user.id), searchParams]);
   return (
     <>
-      <div className="flex flex-wrap items-start justify-between gap-x-4">
-        <PageTitle title="Question bank" lede="Find a question you’ve used before and build a fresh paper." />
-        <ButtonLink href="/library" className="mb-5" variant="outline">Back to library</ButtonLink>
-      </div>
+      <PageHead back={{ href: "/library", label: "All papers" }} title="Question bank" lede="Find a question you’ve used before and build a fresh paper." />
       {rows.length > 0 ? (
         <>
           {saved && <div className="mb-5"><Notice tone="info">Your selection is in the bank. Only you can see it.</Notice></div>}
@@ -27,7 +25,7 @@ export default async function Bank({ searchParams }: { searchParams: Promise<{ s
       ) : (
         <Panel className="max-w-xl space-y-3">
           <h2 className="text-xl font-semibold">Save your first question</h2>
-          <p>Open one of your papers and choose <strong>Paper tools</strong>. Tick the questions to keep and add tags to find them later.</p>
+          <p>Open one of your papers and choose a question. Press <strong className="font-semibold">Save to question bank</strong> and it will be here next time you need it.</p>
           <ButtonLink href="/library">Choose a paper</ButtonLink>
         </Panel>
       )}

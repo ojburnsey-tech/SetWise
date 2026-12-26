@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { BackLink } from "@/components/app/page-head";
 import { MarkSchemeTabs } from "@/app/(app)/papers/[id]/mark-scheme/tabs";
 import { CaseStudies, PaperHeader, QuestionView } from "@/components/papers/paper-view";
 import { getSubject } from "@/lib/curriculum";
@@ -40,6 +40,6 @@ export function Unchecked() {
   return <p className="m-0 text-sm text-text-3">Setwise hasn&apos;t checked this person&apos;s job or school.</p>;
 }
 
-export function Back({ href = "/teachers", children = "Back to teachers" }: { href?: string; children?: React.ReactNode }) {
-  return <Link href={href} className="mb-4 inline-block font-semibold underline underline-offset-4">{children}</Link>;
+export function Back({ href = "/teachers", children = "Teachers" }: { href?: string; children?: string }) {
+  return <div className="mb-4 px-1"><BackLink href={href} label={children} /></div>;
 }

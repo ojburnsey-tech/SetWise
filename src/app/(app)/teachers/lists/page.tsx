@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
+import { PageHead } from "@/components/app/page-head";
 import { Back } from "@/components/network/parts";
 import { ListForm, Quick } from "@/components/network/forms";
-import { PageTitle, Panel } from "@/components/ui/panel";
+import { Panel } from "@/components/ui/panel";
 import { requireNetwork } from "@/lib/network/access";
 import { myLists, myPeople } from "@/lib/network/people";
 import { requireTeacher } from "@/lib/session";
@@ -16,7 +17,7 @@ export default async function Lists() {
   return (
     <div className="max-w-2xl">
       <Back />
-      <PageTitle title="Lists" lede="Only you can see your lists. Teachers aren't told they're on one." />
+      <PageHead title="Lists" lede="Only you can see your lists. Teachers aren't told they're on one." />
       <div className="flex flex-col gap-5">
         {lists.map((list) => (
           <Panel key={list.id}>

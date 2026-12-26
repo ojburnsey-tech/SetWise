@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 
-export function MoreMenu({ groups }: { groups: { href: string; label: string }[][] }) {
+export function MoreMenu({ groups }: { groups: { href: string; label: string; phone?: boolean }[][] }) {
   const [open, setOpen] = useState(false);
   const box = useRef<HTMLDivElement>(null);
   const button = useRef<HTMLButtonElement>(null);
@@ -46,7 +46,7 @@ export function MoreMenu({ groups }: { groups: { href: string; label: string }[]
           {groups.map((links, i) => (
             <ul key={i} className="m-0 list-none border-line p-0 not-first:mt-1.5 not-first:border-t not-first:pt-1.5">
               {links.map((l) => (
-                <li key={l.href}>
+                <li key={l.href} className={l.phone ? "sm:hidden" : undefined}>
                   <Link href={l.href} onClick={() => setOpen(false)} className="block rounded-xl px-3 py-2.5 text-[15px] text-text no-underline hover:bg-ink-soft">
                     {l.label}
                   </Link>

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { markNewsSeen } from "@/app/actions/profile";
-import { Panel, PageTitle } from "@/components/ui/panel";
+import { PageHead } from "@/components/app/page-head";
+import { Panel } from "@/components/ui/panel";
 import { NEWS } from "@/lib/whats-new";
 import { requireTeacher } from "@/lib/session";
 
@@ -11,7 +12,7 @@ export default async function WhatsNew() {
   await markNewsSeen();
   return (
     <div className="max-w-2xl">
-      <PageTitle title="What's new" lede="Changes to Setwise, newest first." />
+      <PageHead title="What's new" lede="Changes to Setwise, newest first." />
       <div className="flex flex-col gap-4">
         {NEWS.map((n) => (
           <Panel key={n.title} as="article">

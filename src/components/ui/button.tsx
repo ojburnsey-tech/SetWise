@@ -10,15 +10,15 @@ const base =
 const variants: Record<Variant, string> = {
   solid: "bg-ink text-white hover:bg-ink-hover",
   quiet: "bg-ink-soft text-ink-hover hover:bg-[rgb(35_67_154/0.13)]",
-  outline: "bg-white/70 text-ink-hover shadow-[inset_0_0_0_1px_rgb(35_67_154/0.28)] hover:bg-white",
+  outline: "sw-outline bg-white/70 text-ink-hover shadow-[inset_0_0_0_1px_rgb(35_67_154/0.28)] hover:bg-white",
   danger: "bg-danger text-white hover:bg-danger-ink",
   ghost: "bg-transparent text-ink-hover hover:bg-ink-soft",
 };
 
 const sizes: Record<Size, string> = {
-  sm: "h-9 rounded-[11px] px-3.5 text-sm",
-  md: "h-11 rounded-[13px] px-4.5 text-[15px]",
-  lg: "h-12 rounded-[15px] px-6 text-base",
+  sm: "h-9 rounded-(--button,11px) px-3.5 text-sm",
+  md: "h-11 rounded-(--button,13px) px-4.5 text-[15px]",
+  lg: "h-12 rounded-(--button,15px) px-6 text-base",
 };
 
 export function buttonClass(variant: Variant = "solid", size: Size = "md", extra = "") {

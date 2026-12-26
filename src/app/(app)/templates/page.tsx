@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
+import { PageHead } from "@/components/app/page-head";
 import { ButtonLink } from "@/components/ui/button";
-import { PageTitle } from "@/components/ui/panel";
 import { listTemplates } from "@/lib/queries";
 import { requireTeacher } from "@/lib/session";
 import { BUILT_IN, normaliseTemplate } from "@/lib/templates";
@@ -13,12 +13,8 @@ export default async function Templates() {
   const mine = (await listTemplates(user.id)).map(normaliseTemplate);
   return (
     <>
-      <div className="flex flex-wrap items-end justify-between gap-4">
-        <PageTitle title="Templates" lede="How your papers look when you print or download them." />
-        <ButtonLink href="/templates/new" className="mb-6" variant="outline">
-          Make your own
-        </ButtonLink>
-      </div>
+      <PageHead title="Templates" lede="How your papers look when you print or download them."
+        actions={<ButtonLink href="/templates/new" variant="outline">Make your own</ButtonLink>} />
       <TemplateGallery builtIn={BUILT_IN} mine={mine} current={profile.defaultTemplateId ?? "minimal"} />
     </>
   );
