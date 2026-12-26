@@ -86,8 +86,20 @@ Verify each feature in order with automated tests, keyboard and phone checks, an
 - [x] Backups and verified restore on local PostgreSQL. [Procedure and evidence](../recovery.md#backup-drill). A drill on the live host is still to do.
 - [x] [Click-by-click go-live guide](go-live.md) covering database, host, keys, email, Stripe, Google sign-in, Classroom, cron, smoke checks and rollback.
 - [x] [Support guide](support.md) for twenty common teacher problems.
-- [ ] Follow the documents alone to run a fresh demo checkout.
-- [ ] Three reviews, phone and desktop, typecheck, lint, tests, production build.
+- [x] Follow the documents alone to run a fresh demo checkout.
+- [x] Three reviews, phone and desktop, typecheck, lint, tests, production build.
+
+Stage 6 was done by Claude, not in the chat that did Stages 1 to 5. On 26 December 2026 a fresh clone was set up with only the three README commands. It reached a finished demo paper in Chromium, with no settings changed. A production build on PostgreSQL 16 was used as an admin on a phone and as a second teacher. Checked there: the status page at 390 and 1440 pixels, a test alert, pausing and restarting paper writing, both scheduled jobs, and the health check with a missing migration and with no database. Resend was a local stand-in and papers were demo papers.
+
+| Reviewer | What they would complain about | Change |
+| --- | --- | --- |
+| Hostile tester | The example sign-in secret is long enough to pass a length check, so a site left with it could have sessions forged. | The status page flags it. |
+| Hostile tester | Anyone could overspend overnight without the owner knowing. | Alerts at 80% and 100% of the daily limit, and a pause button that works at once. |
+| Tired teacher | Filling in the form only to learn that writing is paused. | A notice above the form, and no credit is taken. |
+| Tired teacher | The Plans page talked about Stripe keys. | It now says paid plans aren't open yet. |
+| Head of department | Paying, then staying on Free because Stripe can't reach Setwise. | Nobody can buy until the webhook secret is set, and failed Stripe updates alert the owner. |
+
+**Not tested:** any live account. That includes Neon, Vercel, Resend, Claude, Stripe, Google and Microsoft. Follow the [go-live guide](go-live.md) and correct it as you go.
 
 ## Needs Olly
 
