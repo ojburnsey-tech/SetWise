@@ -56,6 +56,18 @@ export function QuestionFields({ draft, onChange }: Props) {
               Wording {part.label}
               <Textarea rows={3} maxLength={2000} value={part.text} onChange={e => change({ text: e.target.value })} className="font-normal" />
             </label>
+            <div className="grid grid-cols-2 gap-2">
+              <label className="grid gap-1 text-sm font-semibold">
+                Marks <span className="sr-only">for part {part.label}</span>
+                <Input type="number" inputMode="numeric" min={1} max={160} value={Number.isFinite(part.marks) ? part.marks : ""}
+                  onChange={e => change({ marks: e.target.valueAsNumber })} />
+              </label>
+              <label className="grid gap-1 text-sm font-semibold">
+                Answer lines <span className="sr-only">for part {part.label}</span>
+                <Input type="number" inputMode="numeric" min={0} max={60} value={Number.isFinite(part.answerLines) ? part.answerLines : ""}
+                  onChange={e => change({ answerLines: e.target.valueAsNumber })} />
+              </label>
+            </div>
             {problem && <Notice>{problem}</Notice>}
             <SchemeFields part={part} change={change} />
           </fieldset>
