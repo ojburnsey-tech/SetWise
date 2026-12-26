@@ -4,6 +4,7 @@ import { Panel } from "@/components/ui/panel";
 import Link from "next/link";
 import { getSubject, unitSlug } from "@/lib/curriculum";
 import { FAQ } from "@/lib/faq";
+import { samplesFor } from "@/lib/public-samples";
 import { SAMPLE_PDF } from "@/lib/sample-paper";
 import { liveSubjects } from "@/lib/subject-pages";
 import { SITE, appUrl, ORG_ID, SITE_ID, organizationLd, pageMeta } from "@/lib/site";
@@ -13,7 +14,7 @@ export const metadata = pageMeta("/", `${SITE.name}: ${SITE.tagline}`, SITE.shor
 });
 
 const steps = [
-  { n: "1", t: "Pick the class", d: "Year group, unit and the topics you've taught. Setwise only tests what they know." },
+  { n: "1", t: "Pick the topics", d: "Choose a subject and level, then the unit and topics you’ve taught. You can link a class later." },
   { n: "2", t: "Choose how long", d: "A 10-minute quiz, a 40-mark class test or a full revision booklet." },
   { n: "3", t: "Print or post it", d: "Download a PDF or Word file, or post it straight to Google Classroom." },
 ];
@@ -28,7 +29,9 @@ const features = [
 ];
 
 export default function Home() {
-  const units = getSubject("ccea-business")!.units;
+  const business = getSubject("ccea-business")!;
+  const units = business.units;
+  const example = samplesFor(business).find(sample => sample.level === "A2")!;
   const { gcse, aLevel } = liveSubjects();
   return (
     <main>
@@ -63,49 +66,46 @@ export default function Home() {
           },
         ]}
       />
-      <section className="px-1 pt-20 pb-12 text-center sm:pt-28">
+      <section className="px-1 pt-12 pb-10 text-center sm:pt-20 sm:pb-14">
         <p className="text-sm font-semibold text-ink">For CCEA GCSE and A level teachers</p>
         <h1 className="tracking-display mx-auto mt-3 max-w-[14ch] text-[44px] leading-[1.04] font-[700] sm:text-[68px]">
-          Class tests that look like the real exam
+          A class test on the topics you’ve taught
         </h1>
         <p className="mx-auto mt-5 max-w-[52ch] text-[19px] text-text-2">
-          Setwise writes original, exam-style papers with full mark schemes in about two minutes. Check them, print them, and get your evening back.
+          Pick your subject, topics and time limit. Setwise writes an original practice paper and mark scheme for you to check, edit and print.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
           <ButtonLink href="/sign-in" size="lg">
             Make your first paper free
           </ButtonLink>
           <ButtonLink href="/subjects" size="lg" variant="outline">
-            See what's covered
+            Try free questions by subject
           </ButtonLink>
         </div>
-        <p className="mt-4 text-sm text-text-3">No card needed. Your first paper takes about two minutes.</p>
+        <p className="mt-4 text-sm text-text-3">No card needed. You can try the samples without signing in.</p>
       </section>
 
       <section aria-label="Example paper" className="mx-auto max-w-[920px]">
         <div className="paper-sheet mx-auto max-w-[680px] p-8 text-[14px] leading-[1.55] sm:p-12">
           <p className="m-0 text-[11px] tracking-[0.06em]">A2 BUSINESS STUDIES</p>
-          <p className="m-0 mt-1 text-[22px] leading-tight font-bold">
-            Assessment Unit A2 1
-            <br />
-            Class test
-          </p>
-          <p className="m-0 mt-1 text-[13px]">Time: 30 minutes · Total marks: 40</p>
+          <p className="m-0 mt-1 text-[22px] leading-tight font-bold">{example.title}</p>
+          <p className="m-0 mt-1 text-[13px]">Unit {example.unit} · {example.topic}</p>
           <div className="my-4 h-0.5 bg-[#111]" />
-          <p className="m-0">
-            <b>Ardglass Foods Ltd</b> makes chilled ready meals for supermarkets across Northern Ireland. Its beef stew holds 34% of a market growing by 1% a year.
-          </p>
+          <p className="m-0">{example.context}</p>
           <div className="mt-4 flex gap-3">
             <b>1</b>
-            <span className="flex-1">Using the Boston Matrix, classify the beef stew and the plant-based range. Justify each answer.</span>
-            <b>[4]</b>
+            <span className="flex-1">{example.questions[0][0]}</span>
           </div>
           <div className="mt-3 ml-6 flex flex-col">
             <div className="answer-line" />
             <div className="answer-line" />
           </div>
+          <details className="mt-4 ml-6">
+            <summary className="cursor-pointer py-2 font-semibold text-ink">Check the calculation</summary>
+            <p className="mt-1">{example.questions[0][1]}</p>
+          </details>
         </div>
-        <p className="mt-3 text-center text-sm text-text-3">A sample question. Every paper Setwise writes is new, with its own contexts and figures.</p>
+        <p className="mt-3 text-center text-sm text-text-3"><Link href="/ccea-business#free-practice">See both Business Studies exercises and answers</Link></p>
         <div className="mt-5 flex flex-col items-center gap-2">
           <ButtonLink href={SAMPLE_PDF} variant="outline" download>
             Download a full sample paper (PDF)
@@ -120,7 +120,7 @@ export default function Home() {
         </h2>
         <p className="mt-3 text-[17px] text-text-2">
           Setwise is a web app that writes practice papers for teachers of CCEA GCSE and A level subjects in Northern Ireland. You choose a class, the topics you've taught
-          and the length of the paper. About two minutes later you have an original paper in the CCEA exam style, with a mark scheme, ready to print, edit in Word or
+          and the length of the paper. You get an original paper in the CCEA exam style, with a mark scheme, ready to print, edit in Word or
           post to Google Classroom.
         </p>
         <p className="mt-3 text-[17px] text-text-2">

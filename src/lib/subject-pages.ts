@@ -9,7 +9,7 @@ export function subjectPath(subject: Subject) {
 }
 
 export function subjectBySlug(slug: string) {
-  return SUBJECTS.find((s) => subjectSlug(s) === slug && subjectPath(s).startsWith("/subjects/"));
+  return SUBJECTS.find((s) => s.available && subjectSlug(s) === slug && subjectPath(s).startsWith("/subjects/"));
 }
 
 export function isGcse(subject: Subject) {
