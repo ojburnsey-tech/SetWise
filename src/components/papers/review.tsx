@@ -400,7 +400,7 @@ export function Review({
                     onClick={() =>
                       start(async () => {
                         setMsg(null);
-                        const r = await remake(id, q.number, way, crypto.randomUUID());
+                        const r = await remake(id, q.number, way, crypto.randomUUID(), version);
                         if (!r?.error) setDraft(null);
                         setMsg(r?.error ? { tone: "danger", text: r.error } : { tone: "info", text: "Done. The old version is in the history if you want it back." });
                       })
@@ -455,7 +455,7 @@ export function Review({
                     disabled={pending || dirty || reasons.size === 0}
                     onClick={() =>
                       start(async () => {
-                        const r = await report(id, q.number, [...reasons], note, true);
+                        const r = await report(id, q.number, [...reasons], note, true, version);
                         setReasons(new Set());
                         setNote("");
                         if (!r?.error) setDraft(null);

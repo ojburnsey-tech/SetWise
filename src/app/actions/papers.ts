@@ -150,9 +150,10 @@ async function ownPaper(id: string) {
   return { user, dept, row };
 }
 
-export async function remake(id: string, number: number, way: string, requestId: string = crypto.randomUUID()) {
+export async function remake(id: string, number: number, way: string, requestId: string = crypto.randomUUID(), expected?: string) {
   checkAction([id]);
   const {user,dept,row} = await ownPaper(id);
+  if (expected !== undefined && expected !== editorVersion(row)) return { error: "The paper has changed. Reopen it before replacing a question." };
   if (!z.uuid().safeParse(requestId).success || !row.content?.questions.some(q=>q.number===number) || !z.enum(["same","easier","harder","different"]).safeParse(way).success) return {error:"Choose a valid question and change."};
   const paid = await spend({ userId: user.id, organizationId: dept?.org.id, amount: 1, reason: "remake" }, async () => ({ paperId: id, result: null }), { requestId, restore: () => null });
   if (!paid.ok) return { error: paid.error ?? "You've used your credits for now. Remaking a question needs 1 credit." };
@@ -167,9 +168,10 @@ export async function remake(id: string, number: number, way: string, requestId:
   return { ok: true };
 }
 
-export async function report(id: string, number: number, reasons: string[], note: string, remakeAfter: boolean) {
+export async function report(id: string, number: number, reasons: string[], note: string, remakeAfter: boolean, expected?: string) {
   checkAction([id]);
   const { user,row } = await ownPaper(id);
+  if (expected !== undefined && expected !== editorVersion(row)) return { error: "The paper has changed. Reopen it before replacing a question." };
   if (!row.content?.questions.some(q=>q.number===number) || typeof remakeAfter !== "boolean" ||
       !z.array(z.enum(["Wrong fact","Marks don't add up","Not on the specification","Wording unclear","Too close to a real paper","Something else"])).min(1).max(6).safeParse(reasons).success ||
       !z.string().max(1000).safeParse(note).success) return {error:"Check the question and report details."};

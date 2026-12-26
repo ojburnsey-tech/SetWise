@@ -135,6 +135,19 @@ it("holds the teacher's newer wording when a second tab saves an old copy", asyn
   expect((await papers())[0].content!.questions[0].parts[0].text).toBe("First edit");
 });
 
+it("refuses stale remake and report buttons before spending or replacing an edited question", async () => {
+  const p = await ready();
+  const { editorVersion } = await import("@/lib/studio/revise");
+  const before = editorVersion(p);
+  const part = p.content!.questions[0].parts[0];
+  await editPart(p.id, 1, part.label, "Updated wording", part.text);
+  const used = (await getUsage(f.teacher)).window.used;
+  await expect(remake(p.id, 1, "same", crypto.randomUUID(), before)).resolves.toMatchObject({ error: expect.stringMatching(/changed/) });
+  await expect(report(p.id, 1, ["Wrong fact"], "", true, before)).resolves.toMatchObject({ error: expect.stringMatching(/changed/) });
+  expect((await getUsage(f.teacher)).window.used).toBe(used);
+  expect((await papers())[0].content!.questions[0].parts[0].text).toBe("Updated wording");
+});
+
 it("keeps publication and its history after Resend fails", async () => {
   const p = await ready();
   const [copy] = await db.insert(paper).values({ userId: f.teacher, title: "Another", request: p.request, kind: p.kind }).returning();
