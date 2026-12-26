@@ -22,7 +22,7 @@ export function Segmented({
   const [inner, setInner] = useState(defaultValue ?? options[0]?.value ?? "");
   const value = controlled ?? inner;
   return (
-    <div role="radiogroup" aria-label={label} className="flex flex-wrap gap-0.5 rounded-[13px] bg-[rgb(21_23_28/0.06)] p-[3px]">
+    <div role="radiogroup" aria-label={label} className="no-bar flex max-w-full shrink-0 gap-0.5 overflow-x-auto rounded-(--button,13px) bg-[rgb(21_23_28/0.06)] p-[3px]">
       {name ? <input type="hidden" name={name} value={value} /> : null}
       {options.map((o) => {
         const on = o.value === value;
@@ -46,7 +46,7 @@ export function Segmented({
               if (controlled === undefined) setInner(o.value);
               onChange?.(o.value);
             }}
-            className={`sw-press flex-1 rounded-[10px] px-3.5 ${size === "sm" ? "h-8 text-[13px]" : "h-[38px] text-sm"} ${on ? "bg-white font-semibold shadow-[0_1px_3px_rgb(20_30_60/0.12)]" : "text-text-2"}`}
+            className={`sw-press flex-[1_0_auto] rounded-(--button,10px) whitespace-nowrap ${size === "sm" ? "h-8 px-3.5 text-[13px]" : "h-[38px] px-3 text-sm sm:px-3.5"} ${on ? "bg-white font-semibold shadow-[0_1px_3px_rgb(20_30_60/0.12)]" : "text-text-2"} outline-offset-[-3px]`}
           >
             {o.label}
           </button>

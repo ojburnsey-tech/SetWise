@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { archiveClass } from "@/app/actions/classes";
+import { PageHead } from "@/components/app/page-head";
 import { Button, ButtonLink } from "@/components/ui/button";
 import { Meter, Panel, Pill } from "@/components/ui/panel";
 import { PaperRow } from "@/components/app/paper-row";
@@ -21,21 +22,18 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
   const archive = archiveClass.bind(null, c.id);
   return (
     <>
-      <div className="mb-6 flex flex-wrap items-end justify-between gap-4 px-1">
-        <div>
-          <p className="m-0 text-sm font-semibold text-ink">
-            {c.board} {getSubject(c.subject)?.name} · {c.level}
-          </p>
-          <h1 className="tracking-display m-0 mt-1 text-[38px] leading-[1.1] font-[680]">{c.name}</h1>
-          <p className="m-0 mt-1.5 text-[17px] text-text-3">{[c.yearGroup, c.pupils ? `${c.pupils} pupils` : null, c.nextAssessment].filter(Boolean).join(" · ")}</p>
-        </div>
-        <div className="flex gap-2">
-          <ButtonLink href={`/classes/${c.id}/edit`} variant="outline">
-            Edit class
-          </ButtonLink>
-          <ButtonLink href={`/papers/new?class=${c.id}`}>Create for {c.name.split(" ")[0]}</ButtonLink>
-        </div>
-      </div>
+      <PageHead
+        back={{ href: `/dashboard?class=${c.id}`, label: "Classes" }}
+        kicker={`${c.board} ${getSubject(c.subject)?.name} · ${c.level}`}
+        title={c.name}
+        lede={[c.yearGroup, c.pupils ? `${c.pupils} pupils` : null, c.nextAssessment].filter(Boolean).join(" · ")}
+        actions={
+          <>
+            <ButtonLink href={`/classes/${c.id}/edit`} variant="outline">Edit class</ButtonLink>
+            <ButtonLink href={`/papers/new?class=${c.id}`}>New paper</ButtonLink>
+          </>
+        }
+      />
       <div className="grid gap-4 lg:grid-cols-[1fr_380px]">
         <Panel>
           <div className="mb-2 flex items-center justify-between">

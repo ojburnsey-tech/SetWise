@@ -104,8 +104,8 @@ try {
   const first = page.url();
   step("save");
   await keyboard(button("More for this paper"));
-  await keyboard(link("Save questions"));
-  await heading("Paper tools").waitFor();
+  await keyboard(link("Save several questions"));
+  await heading("Save questions").waitFor();
   await keyboard(page.getByLabel("Save question 1", { exact: true }), "Space");
   await page.keyboard.press("Tab");
   assert.equal(await page.evaluate(() => document.activeElement.getAttribute("aria-label")), "Save question 2");
@@ -137,21 +137,33 @@ try {
   const built = page.url();
   assert.notEqual(first, built);
   await files(built);
-  step("edit on the paper");
+  step("save from the question itself");
   await page.goto(first);
   await article.waitFor();
   await page.waitForLoadState("networkidle");
+  await keyboard(button("Fix question 1"));
+  await keyboard(button("Save to question bank"));
+  await page.getByText("Question 1 is in your question bank.").waitFor();
+  await capture("save-one");
+  await keyboard(button("Done"));
+  step("edit on the paper");
   await checkPaperEdits(page, capture, async (total, ...words) => {
     step("edited-" + total);
     await files(first, "", ["pdf", "docx"], ["Total marks: " + total, "Total: " + total + " marks", ...words]);
   });
   step("change");
-  await page.goto(first + "/tools");
-  await keyboard(link("Change a question"));
+  await page.goto(first);
+  await article.waitFor();
+  await page.waitForLoadState("networkidle");
+  await keyboard(button("Fix question 2"));
+  await keyboard(link("Swap for another question"));
+  await heading("Swap a question").waitFor();
+  assert.equal(await page.locator("#target").inputValue(), "2");
+  await page.locator("#target").selectOption("1");
   await keyboard(page.getByRole("radio", { name: "Different topic or marks" }), "Space");
   await page.locator("#topic").selectOption({ index: 2 });
   await page.locator("#marks").selectOption("9");
-  const changedTotal = 10 - Number((await page.locator("#target option:checked").textContent()).match(/(\d+) marks/)[1]) + 9;
+  const changedTotal = 10 - Number((await page.locator("#target option:checked").textContent()).match(/(\d+) marks?/)[1]) + 9;
   await page.getByText("Paper total · " + changedTotal + " marks").waitFor();
   await capture("change");
   await keyboard(button("Replace question · 1 credit"));
@@ -185,7 +197,8 @@ try {
   await page.getByText(/^0 selected/).waitFor();
   assert.equal((await page.request.get(built)).status(), 200);
   step("copies");
-  await page.goto(first + "/tools");
+  await page.goto(first + "/download");
+  await capture("download");
   await keyboard(link("Pupil copies"));
   const preview = page.getByRole("article", { name: "Pupil copy preview" });
   await preview.waitFor();
@@ -259,8 +272,8 @@ try {
   await keyboard(button("Join Local team"));
   await page.waitForURL("**/dashboard");
   step("submit");
-  await page.goto(first + "/tools");
-  await keyboard(link("Department review"));
+  await page.goto(first + "/share");
+  await keyboard(link("Ask for review first"));
   await page.locator("#folder").selectOption({ label:"Autumn tests" });
   await capture("submit");
   await keyboard(button("Submit for review"));
@@ -319,7 +332,7 @@ try {
   }
   await manager.close();
   step("marking");
-  await page.goto(first + "/tools");
+  await page.goto(first + "/download");
   await keyboard(link("Marking pack"));
   await heading("Marking pack").waitFor();
   await link("Whole pack PDF").waitFor();

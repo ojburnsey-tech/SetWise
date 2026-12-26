@@ -1,9 +1,10 @@
 import { randomUUID } from "node:crypto";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
+import { PageHead } from "@/components/app/page-head";
 import { NewFolder } from "@/components/studio/review-forms";
 import { ButtonLink } from "@/components/ui/button";
-import { PageTitle, Panel, Pill } from "@/components/ui/panel";
+import { Panel, Pill } from "@/components/ui/panel";
 import { requireTeacher } from "@/lib/session";
 import { departmentFolders } from "@/lib/studio/reviews";
 import { reviewLabels } from "@/lib/studio/types";
@@ -21,8 +22,7 @@ export default async function DepartmentFolders({ searchParams }: { searchParams
   const path = "/department/folders";
   return (
     <>
-      <Link href="/department" className="mb-4 inline-block font-semibold underline underline-offset-4">Back to department</Link>
-      <PageTitle title="Department folders" kicker={dept.org.name} lede="Ask a colleague to check a paper before the team uses it. Open Paper tools on one of your papers to submit it." />
+      <PageHead back={{ href: "/department", label: "Department" }} title="Department folders" kicker={dept.org.name} lede="Ask a colleague to check a paper before the team uses it. To send one, open the paper, choose Share, then Department." />
       {usage && <Panel className="mb-5">
         <h2 className="text-lg font-semibold">Team usage</h2>
         <dl className="mt-3 grid grid-cols-2 gap-4 sm:grid-cols-4">

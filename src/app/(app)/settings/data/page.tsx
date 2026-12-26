@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { count, eq } from "drizzle-orm";
+import { PageHead } from "@/components/app/page-head";
 import { ButtonLink } from "@/components/ui/button";
 import { Notice } from "@/components/ui/field";
-import { Panel, PageTitle } from "@/components/ui/panel";
+import { Panel } from "@/components/ui/panel";
 import { db } from "@/lib/db";
 import { paper, schoolClass, template } from "@/lib/db/app-schema";
 import { requireTeacher } from "@/lib/session";
@@ -21,16 +22,16 @@ export default async function YourData() {
   const head = dept?.role === "owner";
   return (
     <div className="max-w-3xl">
-      <PageTitle title="Your data" lede="What Setwise keeps, how to take it with you, and how to delete it." />
+      <PageHead back={{ href: "/settings", label: "Settings" }} title="Your data" lede="What Setwise keeps, how to take it with you, and how to delete it." />
       <div className="flex flex-col gap-4">
-        <Panel className="p-0">
+        <Panel className="max-sm:px-4">
           <table className="w-full border-separate border-spacing-0 text-[15px]">
             <thead>
               <tr>
-                <th scope="col" className="w-[34%] px-5 pt-4 pb-2 text-left text-[13px] font-semibold text-text-3">
+                <th scope="col" className="w-[42%] pr-4 sm:w-[34%] pt-4 pb-2 text-left text-[13px] font-semibold text-text-3">
                   What
                 </th>
-                <th scope="col" className="w-[66%] px-5 pt-4 pb-2 text-left text-[13px] font-semibold text-text-3">
+                <th scope="col" className="w-[58%] sm:w-[66%] pt-4 pb-2 text-left text-[13px] font-semibold text-text-3">
                   How long
                 </th>
               </tr>
@@ -44,10 +45,10 @@ export default async function YourData() {
                 ["Orders and receipts", "Six years after a paid plan ends, for tax and legal reasons"],
               ].map(([a, b]) => (
                 <tr key={a}>
-                  <th scope="row" className="border-t border-line px-5 py-3 text-left font-semibold">
+                  <th scope="row" className="border-t border-line py-3 pr-4 text-left align-top font-semibold">
                     {a}
                   </th>
-                  <td className="border-t border-line px-5 py-3 text-text-2">{b}</td>
+                  <td className="border-t border-line py-3 align-top text-text-2">{b}</td>
                 </tr>
               ))}
             </tbody>

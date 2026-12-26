@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import { and, count, desc, eq, gte, isNull, sql } from "drizzle-orm";
+import { PageHead } from "@/components/app/page-head";
 import { ButtonLink } from "@/components/ui/button";
 import { Notice } from "@/components/ui/field";
-import { Panel, PageTitle } from "@/components/ui/panel";
+import { Panel } from "@/components/ui/panel";
 import { db } from "@/lib/db";
 import { contract, creditEvent, legalNotice, paper, profile, questionReport, subscription } from "@/lib/db/app-schema";
 import { user } from "@/lib/db/auth-schema";
@@ -49,7 +50,7 @@ export default async function Admin() {
   const totalPence = costs.reduce((a, c) => a + Number(c.pence), 0);
   return (
     <>
-      <PageTitle title="How Setwise is doing" />
+      <PageHead title="How Setwise is doing" />
       <div className="mb-4 flex flex-wrap gap-3">
         <ButtonLink href="/admin/status" variant="outline" prefetch={false}>Launch status</ButtonLink>
         <ButtonLink href="/admin/activity" variant="outline" prefetch={false}>Teacher activity</ButtonLink>

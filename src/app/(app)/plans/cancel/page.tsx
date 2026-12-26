@@ -17,7 +17,7 @@ export default async function CancelPage({ searchParams }: { searchParams: Promi
   if (contract?.withdrawnAt) {
     return (
       <Panel as="section" role="status" className="mx-auto flex max-w-[560px] flex-col gap-4 p-8">
-        <h1 className="m-0 text-[30px] font-[680] tracking-[-0.03em]">Your cancellation is recorded</h1>
+        <h1 className="m-0 text-[30px] leading-[1.12] font-[720] tracking-[-0.03em] sm:text-[34px]">Your cancellation is recorded</h1>
         <p className="m-0 text-text-2">
           {contract.refund === "paid"
             ? "Pro has ended and your refund is on its way to the card you paid with. Banks can take a few days to show it."
@@ -44,7 +44,7 @@ export default async function CancelPage({ searchParams }: { searchParams: Promi
   if (done && plan.cancelAtPeriodEnd) {
     return (
       <Panel as="section" role="status" className="mx-auto flex max-w-[560px] flex-col gap-4 p-8">
-        <h1 className="m-0 text-[30px] font-[680] tracking-[-0.03em]">Pro is cancelled</h1>
+        <h1 className="m-0 text-[30px] leading-[1.12] font-[720] tracking-[-0.03em] sm:text-[34px]">Pro is cancelled</h1>
         <p className="m-0 text-text-2">You keep Pro until {until}. You can keep using your saved papers after that. We&apos;ll email you to confirm.</p>
         {refund}
         <div className="flex gap-2">
@@ -61,7 +61,7 @@ export default async function CancelPage({ searchParams }: { searchParams: Promi
   return (
     <Panel as="section" className="mx-auto flex max-w-[560px] flex-col gap-5 p-8">
       <div>
-        <h1 className="m-0 text-[30px] font-[680] tracking-[-0.03em]">Cancel Setwise Pro</h1>
+        <h1 className="m-0 text-[30px] leading-[1.12] font-[720] tracking-[-0.03em] sm:text-[34px]">Cancel Setwise Pro</h1>
         <p className="m-0 mt-2 text-text-2">Pro stays on until {until}. After that you move to the free plan and you won't be charged again.</p>
       </div>
       {refund}

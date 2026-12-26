@@ -1,7 +1,6 @@
-import Link from "next/link";
 import { notFound } from "next/navigation";
+import { PaperScreen } from "@/components/papers/paper-screen";
 import { Copies } from "@/components/studio/pupil-copies";
-import { PageTitle } from "@/components/ui/panel";
 import { getSubject } from "@/lib/curriculum";
 import { getPaperFor } from "@/lib/queries";
 import { requireTeacher } from "@/lib/session";
@@ -18,11 +17,9 @@ export default async function Adapt({ params }: { params: Promise<{ id: string }
   const { level, subject } = paper.request;
   const version = digest([paper.title, paper.content]);
   return (
-    <>
-      <Link href={"/papers/" + id} className="mb-4 inline-block font-semibold underline underline-offset-4">Back to paper</Link>
-      <PageTitle title="Pupil copies" lede="Keep the same marks, tasks and evidence. Choose the support each copy needs." />
+    <PaperScreen paper={paper} width="max-w-[1200px]" title="Pupil copies" lede="Keep the same marks, tasks and evidence. Choose the support each copy needs.">
       <Copies id={id} version={version} level={[level, getSubject(subject)?.name].filter(Boolean).join(" ")}
         paper={pupilPaper({ ...paper.content, title: paper.title })} />
-    </>
+    </PaperScreen>
   );
 }

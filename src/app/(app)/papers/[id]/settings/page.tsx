@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { deletePaper, renamePaper, setTemplate } from "@/app/actions/papers";
-import { Button, ButtonLink } from "@/components/ui/button";
+import { PaperScreen } from "@/components/papers/paper-screen";
+import { Button } from "@/components/ui/button";
 import { Field, Input } from "@/components/ui/field";
 import { Panel } from "@/components/ui/panel";
 import { getPaperFor, listTemplates } from "@/lib/queries";
@@ -25,13 +26,8 @@ export default async function PaperSettings({ params }: { params: Promise<{ id: 
     await setTemplate(id, String(form.get("templateId") ?? "minimal"));
   }
   return (
-    <div className="mx-auto flex max-w-[640px] flex-col gap-4">
-      <div className="flex items-center justify-between px-1">
-        <h1 className="m-0 text-[28px] font-[680] tracking-[-0.025em]">Paper settings</h1>
-        <ButtonLink href={`/papers/${id}`} variant="ghost" size="sm">
-          Back
-        </ButtonLink>
-      </div>
+    <PaperScreen paper={p} title="Title and template">
+      <div className="flex flex-col gap-4">
       <Panel as="form" action={rename} className="flex flex-col gap-3">
         <Field label="Title" htmlFor="title">
           <Input id="title" name="title" defaultValue={p.title} />
@@ -64,6 +60,7 @@ export default async function PaperSettings({ params }: { params: Promise<{ id: 
           </Button>
         </div>
       </Panel>
-    </div>
+      </div>
+    </PaperScreen>
   );
 }

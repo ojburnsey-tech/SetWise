@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { PageHead } from "@/components/app/page-head";
 import { Notice } from "@/components/ui/field";
-import { PageTitle } from "@/components/ui/panel";
 import { pageUsage } from "@/lib/credits";
 import { subjectsLite } from "@/lib/curriculum/lite";
 import { hasPapers, listClasses, listTemplates } from "@/lib/queries";
@@ -41,7 +41,7 @@ export default async function NewPaper({ searchParams }: { searchParams: Promise
   const lastSubject = Object.keys(recent).find(key => key.includes(":") && profile.subjects.includes(key));
   return (
     <div className="min-w-0">
-      <PageTitle title="Create a paper" />
+      <PageHead title="Create a paper" />
       {paused ? <div className="mb-4"><Notice>{PAUSED_MESSAGE}</Notice></div> : null}
       {made || repeat ? null : (
         <p className="m-0 -mt-3 mb-5 px-1">

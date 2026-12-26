@@ -17,13 +17,13 @@ const ways = [
 ];
 
 type Props = {
-  id: string; version: string; token: string; total: number; bank: BankItem[]; questions: Question[];
+  id: string; start?: number; version: string; token: string; total: number; bank: BankItem[]; questions: Question[];
   topics: string[]; tariffs: { marks: number; command: string }[];
 };
 
-export function ChangeQuestion({ id, version, token, total, bank, questions, topics, tariffs }: Props) {
+export function ChangeQuestion({ id, start = 0, version, token, total, bank, questions, topics, tariffs }: Props) {
   const [state, action, busy] = useActionState(submitChange.bind(null, id, version), undefined);
-  const [index, select] = useState(0);
+  const [index, select] = useState(start);
   const [way, change] = useState(bank.length ? "bank" : "rewrite");
   const [chosen, setChosen] = useState("");
   const [marks, setMarks] = useState(0);
@@ -41,7 +41,7 @@ export function ChangeQuestion({ id, version, token, total, bank, questions, top
         <Field htmlFor="target" label="Which question?">
           <select id="target" name="number" className={inputClass} value={q.number}
             onChange={e => { select(e.target.selectedIndex); setTopic(""); setMarks(0); }}>
-            {questions.map(item => <option key={item.number} value={item.number}>Question {item.number} · {partTotal(item)} marks · {item.topic}</option>)}
+            {questions.map(item => <option key={item.number} value={item.number}>Question {item.number} · {partTotal(item)} {partTotal(item) === 1 ? "mark" : "marks"} · {item.topic}</option>)}
           </select>
         </Field>
         <div className="space-y-1 break-words text-text-2">{q.parts.map(p => <p key={p.label}>{p.label} {p.text} [{p.marks}]</p>)}</div>

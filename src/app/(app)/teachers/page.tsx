@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { PageHead } from "@/components/app/page-head";
 import { About, Unchecked } from "@/components/network/parts";
 import { LinkMaker, Quick } from "@/components/network/forms";
 import { ButtonLink } from "@/components/ui/button";
 import { Notice } from "@/components/ui/field";
-import { PageTitle, Panel } from "@/components/ui/panel";
+import { Panel } from "@/components/ui/panel";
 import { membership, requireNetwork } from "@/lib/network/access";
 import { myPeople } from "@/lib/network/people";
 import { LIMITS } from "@/lib/network/types";
@@ -25,7 +26,7 @@ export default async function Teachers({ searchParams }: { searchParams: Promise
   if (!me) {
     return (
       <>
-        <PageTitle title="Teachers" lede="Connect with teachers you know at other schools, and swap papers and questions." />
+        <PageHead title="Teachers" lede="Connect with teachers you know at other schools, and swap papers and questions." />
         <Panel className="flex max-w-2xl flex-col gap-4">
           <ul className="m-0 flex list-disc flex-col gap-1.5 pl-5">
             <li>You choose what to send, and who gets it. Nothing is shared automatically.</li>
@@ -44,7 +45,7 @@ export default async function Teachers({ searchParams }: { searchParams: Promise
   return (
     <>
       <div className="flex flex-wrap items-end justify-between gap-4">
-        <PageTitle title="Teachers" lede="Send papers and questions to teachers you're connected to." />
+        <PageHead title="Teachers" lede="Send papers and questions to teachers you're connected to." />
         <nav aria-label="Teachers" className="mb-6 flex flex-wrap gap-2">
           <ButtonLink href="/teachers/shared" variant="outline">Sent and received</ButtonLink>
           <ButtonLink href="/teachers/find" variant="outline">Find teachers</ButtonLink>

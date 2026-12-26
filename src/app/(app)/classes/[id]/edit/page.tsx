@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { Panel, PageTitle } from "@/components/ui/panel";
+import { PageHead } from "@/components/app/page-head";
+import { Panel } from "@/components/ui/panel";
 import { subjectsLite } from "@/lib/curriculum/lite";
 import { getClass } from "@/lib/queries";
 import { requireTeacher } from "@/lib/session";
@@ -13,7 +14,7 @@ export default async function EditClass({ params }: { params: Promise<{ id: stri
   const c = await getClass(id, user.id);
   return (
     <div className="max-w-3xl">
-      <PageTitle title={`Edit ${c.name}`} />
+      <PageHead back={{ href: `/classes/${c.id}`, label: c.name }} title={`Edit ${c.name}`} />
       <Panel>
         <ClassForm
           subjects={subjectsLite()}

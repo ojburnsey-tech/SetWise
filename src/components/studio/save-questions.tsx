@@ -22,7 +22,7 @@ export function SaveQuestions({ id, version, questions }: { id: string; version:
               onChange={e => select(e.target.checked ? [...selection, q.number] : selection.filter(n => n !== q.number))}
               className="mt-0.5 size-5 shrink-0 accent-ink" />
             <span className="min-w-0 break-words">
-              <span className="mb-1 block font-semibold">Question {q.number} · {partTotal(q)} marks</span>
+              <span className="mb-1 block font-semibold">Question {q.number} · {partTotal(q)} {partTotal(q) === 1 ? "mark" : "marks"}</span>
               {q.parts.map(p => <span key={p.label} className="block text-text-2">{p.label} {p.text}</span>)}
             </span>
           </label>

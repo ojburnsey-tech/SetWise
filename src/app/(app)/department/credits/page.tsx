@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import { and, eq, gte, sql } from "drizzle-orm";
 import { redirect } from "next/navigation";
 import { answerRequest, setMemberLimit } from "@/app/actions/department";
+import { PageHead } from "@/components/app/page-head";
 import { Button } from "@/components/ui/button";
-import { Meter, Panel, PageTitle } from "@/components/ui/panel";
+import { Meter, Panel } from "@/components/ui/panel";
 import { currentTerm, teamSpend } from "@/lib/credits";
 import { db } from "@/lib/db";
 import { creditEvent, creditRequest, departmentSettings } from "@/lib/db/app-schema";
@@ -44,7 +45,7 @@ export default async function DepartmentCredits() {
     : [];
   return (
     <>
-      <PageTitle title="Department credits" lede={`${dept.org.name} · ${term.name} ends ${new Date(term.end.getTime()-1).toLocaleDateString("en-GB", { day: "numeric", month: "long" })} · unused credits don't carry over`} />
+      <PageHead back={{ href: "/department", label: "Department" }} title="Department credits" lede={`${dept.org.name} · ${term.name} ends ${new Date(term.end.getTime()-1).toLocaleDateString("en-GB", { day: "numeric", month: "long" })} · unused credits don't carry over`} />
       <Panel className="mb-4">
         <div className="flex flex-wrap items-baseline justify-between gap-2">
           <h2 className="m-0 text-[19px] font-[650]">

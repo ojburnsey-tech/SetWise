@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { desc, eq } from "drizzle-orm";
 import { notFound } from "next/navigation";
 import { restoreVersion } from "@/app/actions/papers";
-import { Button, ButtonLink } from "@/components/ui/button";
+import { PaperScreen } from "@/components/papers/paper-screen";
+import { Button } from "@/components/ui/button";
 import { Panel } from "@/components/ui/panel";
 import { Notice } from "@/components/ui/field";
 import { RedPen } from "@/components/papers/red-pen";
@@ -25,16 +26,7 @@ export default async function History({ params, searchParams }: { params: Promis
   const current = versions.find((x) => x.id === v) ?? versions[0];
   const isLatest = current?.id === versions[0]?.id;
   return (
-    <>
-      <div className="mb-6 flex flex-wrap items-end justify-between gap-4 px-1">
-        <div>
-          <p className="m-0 text-sm font-semibold text-ink">Version history</p>
-          <h1 className="tracking-display m-0 mt-1 text-[32px] leading-[1.1] font-[680]">{p.title}</h1>
-        </div>
-        <ButtonLink href={`/papers/${id}`} variant="outline">
-          Back to paper
-        </ButtonLink>
-      </div>
+    <PaperScreen paper={p} width="max-w-[1200px]" title="Version history" lede="Every change is kept. Go back to an earlier version whenever you like.">
       {stale && <Notice>We couldn’t restore that version. Check the latest changes before trying again.</Notice>}
       <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_380px]">
         <article className="paper-sheet min-w-0 [overflow-wrap:anywhere] px-6 py-8 text-[15px] leading-[1.55] sm:px-12">
@@ -101,6 +93,6 @@ export default async function History({ params, searchParams }: { params: Promis
           </div>
         </Panel>
       </div>
-    </>
+    </PaperScreen>
   );
 }

@@ -19,8 +19,8 @@ export function DownloadOptions({ id, paperOnly, noScheme }: { id: string; paper
           value={format}
           onChange={setFormat}
           options={[
-            { value: "pdf", label: "PDF, ready to print" },
-            { value: "docx", label: "Word, to edit" },
+            { value: "pdf", label: "PDF to print" },
+            { value: "docx", label: "Word to edit" },
           ]}
         />
       </div>
@@ -43,7 +43,6 @@ export function DownloadOptions({ id, paperOnly, noScheme }: { id: string; paper
       <a href={href} className={buttonClass("solid", "lg")} download>
         Download {format === "pdf" ? "PDF" : "Word file"}
       </a>
-      <p className="m-0 text-[13px] text-text-3">Prints on A4. Downloading is always free.</p>
     </div>
   );
 }

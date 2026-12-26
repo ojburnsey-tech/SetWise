@@ -1,8 +1,7 @@
-import Link from "next/link";
 import { notFound } from "next/navigation";
+import { PageHead } from "@/components/app/page-head";
 import { Button } from "@/components/ui/button";
 import { inputClass } from "@/components/ui/field";
-import { PageTitle } from "@/components/ui/panel";
 import { requireTeacher } from "@/lib/session";
 import { starterFor, starterOptions } from "@/lib/starters";
 import { starterRevision } from "@/lib/starters/revision";
@@ -22,10 +21,8 @@ export default async function Quiz({ searchParams }: { searchParams: Promise<{ c
   if (!set) notFound();
   return (
     <div className="mx-auto max-w-5xl">
-      <Link href="/library" className="mb-3 inline-block font-semibold underline underline-offset-4">Back to library</Link>
-      <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-1">
-        <PageTitle title="10-minute quiz" lede="Five questions from memory. No writer credits needed." />
-        <form method="get" action="/library/starter" className="mb-5 flex w-full items-end gap-2 sm:max-w-sm">
+      <PageHead back={{ href: "/library", label: "All papers" }} title="10-minute quiz" lede="Five questions from memory. No writer credits needed." actions={
+        <form method="get" action="/library/starter" className="flex w-full items-end gap-2 sm:max-w-sm">
           <label className="min-w-0 flex-1 text-sm font-semibold">
             Subject and level
             <select className={inputClass + " mt-1 pr-8 font-normal"} name="course" defaultValue={set.key}>
@@ -39,7 +36,7 @@ export default async function Quiz({ searchParams }: { searchParams: Promise<{ c
           </label>
           <Button variant="outline" type="submit">Open set</Button>
         </form>
-      </div>
+      } />
       <StarterQuiz key={set.key} set={set} version={starterRevision(set)} />
     </div>
   );

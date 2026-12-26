@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
+import { PageHead } from "@/components/app/page-head";
 import { Back } from "@/components/network/parts";
 import { AppealForm } from "@/components/network/forms";
-import { PageTitle, Panel } from "@/components/ui/panel";
+import { Panel } from "@/components/ui/panel";
 import { membership, requireNetwork } from "@/lib/network/access";
 import { decisionsAbout } from "@/lib/network/reports";
 import { requireTeacher } from "@/lib/session";
@@ -17,7 +18,7 @@ export default async function Decisions() {
   return (
     <div className="max-w-2xl">
       <Back />
-      <PageTitle title="Decisions about your sharing" />
+      <PageHead title="Decisions about your sharing" />
       {me?.pausedBy === "reports" ? (
         <Panel className="mb-5">
           <h2 className="m-0 mb-2 text-[19px] font-[650]">Paused while we check</h2>

@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { startNewYear } from "@/app/actions/classes";
+import { PageHead } from "@/components/app/page-head";
 import { Button, ButtonLink } from "@/components/ui/button";
-import { Panel, PageTitle } from "@/components/ui/panel";
+import { Panel } from "@/components/ui/panel";
 import { listClasses } from "@/lib/queries";
 import { requireTeacher } from "@/lib/session";
 import { YearChoice } from "./year-choice";
@@ -13,7 +14,7 @@ export default async function NewYear() {
   const classes = await listClasses(user.id);
   return (
     <div className="max-w-3xl">
-      <PageTitle kicker={`September ${new Date().getUTCFullYear()}`} title="Set up the new school year" lede="Tell us what happened to each class. Papers are never deleted: archived classes keep everything." />
+      <PageHead back={{ href: "/dashboard", label: "Classes" }} kicker={`September ${new Date().getUTCFullYear()}`} title="Set up the new school year" lede="Tell us what happened to each class. Papers are never deleted: archived classes keep everything." />
       <form action={startNewYear} className="flex flex-col gap-3">
         {classes.map((c) => (
           <Panel key={c.id} className="flex flex-wrap items-center gap-4 py-4">

@@ -7,6 +7,7 @@ import { Notice, Textarea } from "@/components/ui/field";
 import { Segmented } from "@/components/ui/segmented";
 import { calm } from "@/lib/motion";
 import type { PaperContent } from "@/lib/papers/types";
+import { keepQuestion } from "@/app/actions/question-bank";
 import { savePaperEdit } from "@/app/actions/edit-paper";
 import { draftFor, markProblem, type QuestionDraft } from "@/lib/studio/editing";
 import type { PaperEdit } from "@/lib/studio/revise";
@@ -30,6 +31,7 @@ const REASONS = ["Wrong fact", "Marks don't add up", "Not on the specification",
 export function Review({
   id,
   version,
+  contentVersion,
   topics,
   defaultTopic,
   content,
@@ -43,6 +45,7 @@ export function Review({
 }: {
   id: string;
   version: string;
+  contentVersion: string;
   topics: string[];
   defaultTopic: string;
   content: PaperContent;
@@ -51,7 +54,7 @@ export function Review({
   canEdit: boolean;
   bar: { back: string; backLabel: string; title: string; detail: string };
   colour: string;
-  menu: { href: string; label: string }[][];
+  menu: { href: string; label: string; phone?: boolean }[][];
   notice?: React.ReactNode;
 }) {
   const [selected, setSelected] = useState<number | null>(null);
@@ -165,6 +168,19 @@ export function Review({
         setMsg({ tone: "danger", text: "We couldn’t confirm the save. Check your connection and try again here." });
       } finally {
         saving.current = false;
+      }
+    });
+  }
+
+  function keep(number: number) {
+    if (pending) return;
+    setMsg(null);
+    start(async () => {
+      try {
+        const result = await keepQuestion(id, contentVersion, number);
+        setMsg(result?.error ? { tone: "danger", text: result.error } : { tone: "info", text: result?.message ?? "Saved." });
+      } catch {
+        setMsg({ tone: "danger", text: "We couldn’t save that question. Check your connection and try again." });
       }
     });
   }
@@ -411,6 +427,7 @@ export function Review({
                     {pending ? "Remaking…" : `Remake question ${q.number}`}
                   </Button>
                   <p className="m-0 text-center text-[13px] text-text-3">Uses 1 credit</p>
+                  <ButtonLink href={`/papers/${id}/change?q=${q.number}`} prefetch={false} variant="outline" className="mt-1">Swap for another question</ButtonLink>
                 </div>
               ) : null}
               {tab === "edit" && (
@@ -470,6 +487,11 @@ export function Review({
                 </div>
               ) : null}
               </div>
+              {!dirty && tab !== "edit" && (
+                <div className="shrink-0 border-t border-line pt-3">
+                  <Button variant="ghost" size="sm" className="w-full" disabled={pending} onClick={() => keep(q.number)}>Save to question bank</Button>
+                </div>
+              )}
               {(dirty || tab === "edit") && (
                 <div className="flex shrink-0 gap-2 border-t border-line pt-3">
                   <Button disabled={pending || !dirty} onClick={save} className="flex-1">{pending ? "Saving…" : "Save changes"}</Button>

@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { makeVersionB } from "@/app/actions/papers";
-import { Button, ButtonLink } from "@/components/ui/button";
+import { PaperScreen } from "@/components/papers/paper-screen";
+import { Button } from "@/components/ui/button";
 import { Check, Notice } from "@/components/ui/field";
 import { Panel } from "@/components/ui/panel";
 import { definition } from "@/lib/curriculum/catalogue";
@@ -20,16 +21,8 @@ export default async function VersionB({ params, searchParams }: { params: Promi
   const general = Boolean(definition(p.request.subject));
   const marks = p.content.questions.map((q) => q.parts.reduce((a, x) => a + x.marks, 0)).join(", ");
   return (
-    <Panel as="section" className="mx-auto flex max-w-[760px] flex-col gap-5 p-7">
-      <div className="flex items-start justify-between gap-3">
-        <div>
-          <h1 className="m-0 text-[26px] font-[680] tracking-[-0.025em]">Make a Version B</h1>
-          <p className="m-0 mt-1 text-text-3">A matching paper with new questions, for absences, resits or another class.</p>
-        </div>
-        <ButtonLink href={`/papers/${id}`} variant="ghost" size="sm">
-          Cancel
-        </ButtonLink>
-      </div>
+    <PaperScreen paper={p} title="Make a Version B" lede="A matching paper with new questions, for absences, resits or another class.">
+    <Panel as="section" className="flex flex-col gap-5">
       {limit ? <Notice tone="danger">{limit === "retry" ? "This form has changed. Check your library before making another version." : limit === "seats" ? "Your department needs to check its paid seats." : limit === "busy" ? "Two papers are in progress. Wait for one to finish." : "You need 1 credit to make a Version B."}</Notice> : null}
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
@@ -57,5 +50,6 @@ export default async function VersionB({ params, searchParams }: { params: Promi
         </Button>
       </div>
     </Panel>
+    </PaperScreen>
   );
 }
