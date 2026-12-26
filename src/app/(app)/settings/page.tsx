@@ -1,3 +1,4 @@
+import { SafeForm } from "@/components/ui/action-form";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { disconnectClassroom } from "@/app/actions/profile";
@@ -27,9 +28,9 @@ export default async function Settings() {
           <h2 className="m-0 text-[19px] font-[650]">Connections</h2>
           <p className="m-0 text-text-2">Google Classroom: {classroom.connected ? "connected" : "not connected"}. Connect it from any paper&apos;s Share page.</p>
           {classroom.connected ? (
-            <form action={disconnectClassroom}>
+            <SafeForm action={disconnectClassroom}>
               <Button type="submit" variant="quiet" size="sm">Disconnect Google Classroom</Button>
-            </form>
+            </SafeForm>
           ) : null}
         </Panel>
         {networkOn() ? (

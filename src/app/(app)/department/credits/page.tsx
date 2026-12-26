@@ -1,3 +1,4 @@
+import { SafeForm } from "@/components/ui/action-form";
 import type { Metadata } from "next";
 import { and, eq, gte, sql } from "drizzle-orm";
 import { redirect } from "next/navigation";
@@ -86,19 +87,19 @@ export default async function DepartmentCredits() {
                   </div>
                   <span className="flex items-center gap-1">
                     {admin ? (
-                      <form action={setMemberLimit.bind(null, m.userId, -50)}>
+                      <SafeForm action={setMemberLimit.bind(null, m.userId, -50)}>
                         <Button type="submit" variant="ghost" size="sm" aria-label={`Lower ${m.name || m.email}'s limit`}>
                           −
                         </Button>
-                      </form>
+                      </SafeForm>
                     ) : null}
                     <span className="min-w-16 text-center tabular-nums">{lim}</span>
                     {admin ? (
-                      <form action={setMemberLimit.bind(null, m.userId, 50)}>
+                      <SafeForm action={setMemberLimit.bind(null, m.userId, 50)}>
                         <Button type="submit" variant="ghost" size="sm" aria-label={`Raise ${m.name || m.email}'s limit`}>
                           +
                         </Button>
-                      </form>
+                      </SafeForm>
                     ) : null}
                   </span>
                 </li>
@@ -113,16 +114,16 @@ export default async function DepartmentCredits() {
                 <strong>{r.name || r.email}</strong> asked for {r.amount} more credits{r.reason ? ` for ${r.reason}` : ""}.
               </p>
               <div className="flex gap-2">
-                <form action={answerRequest.bind(null, r.id, true)}>
+                <SafeForm action={answerRequest.bind(null, r.id, true)}>
                   <Button type="submit" size="sm">
                     Give {r.amount}
                   </Button>
-                </form>
-                <form action={answerRequest.bind(null, r.id, false)}>
+                </SafeForm>
+                <SafeForm action={answerRequest.bind(null, r.id, false)}>
                   <Button type="submit" size="sm" variant="ghost">
                     Not now
                   </Button>
-                </form>
+                </SafeForm>
               </div>
             </Panel>
           ))}

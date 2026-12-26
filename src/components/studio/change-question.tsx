@@ -1,7 +1,8 @@
 "use client";
 
+import { ActionForm, useSafeAction } from "@/components/ui/action-form";
 import Link from "next/link";
-import { useActionState, useState } from "react";
+import { useState } from "react";
 import { submitChange } from "@/app/actions/change-question";
 import { Button } from "@/components/ui/button";
 import { Field, inputClass, Notice } from "@/components/ui/field";
@@ -22,7 +23,7 @@ type Props = {
 };
 
 export function ChangeQuestion({ id, start = 0, version, token, total, bank, questions, topics, tariffs }: Props) {
-  const [state, action, busy] = useActionState(submitChange.bind(null, id, version), undefined);
+  const [state, action, busy] = useSafeAction(submitChange.bind(null, id, version), undefined);
   const [index, select] = useState(start);
   const [way, change] = useState(bank.length ? "bank" : "rewrite");
   const [chosen, setChosen] = useState("");
@@ -36,7 +37,7 @@ export function ChangeQuestion({ id, start = 0, version, token, total, bank, que
   const proposed = total - old + (replacement ?? old);
   return (
     <Panel>
-      <form action={action} className="space-y-5">
+      <ActionForm failed={Boolean(state?.error)} action={action} className="space-y-5">
         <input type="hidden" name="token" value={token} />
         <Field htmlFor="target" label="Which question?">
           <select id="target" name="number" className={inputClass} value={q.number}
@@ -86,7 +87,7 @@ export function ChangeQuestion({ id, start = 0, version, token, total, bank, que
         <Button type="submit" disabled={busy || !replacement || proposed > 120}>
           {busy ? "Replacing…" : way === "bank" ? "Swap question" : "Replace question · 1 credit"}
         </Button>
-      </form>
+      </ActionForm>
     </Panel>
   );
 }

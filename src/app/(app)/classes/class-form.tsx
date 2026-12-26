@@ -1,6 +1,7 @@
 "use client";
 
-import { useActionState, useState } from "react";
+import { ActionForm, useSafeAction } from "@/components/ui/action-form";
+import { useState } from "react";
 import { saveClass } from "@/app/actions/classes";
 import { Button } from "@/components/ui/button";
 import { Check, Field, Input, Notice } from "@/components/ui/field";
@@ -12,7 +13,7 @@ import type { SubjectLite } from "@/lib/curriculum/lite";
 type Initial = { id?: string; name?: string; subjectLevel?: string; yearGroup?: string | null; pupils?: number | null; topics?: string[]; nextAssessment?: string | null };
 
 export function ClassForm({ initial = {}, subjects, mine }: { initial?: Initial; subjects: SubjectLite[]; mine: string[] }) {
-  const [state, action, pending] = useActionState(saveClass, undefined);
+  const [state, action, pending] = useSafeAction(saveClass, undefined);
   const [sl, setSl] = useState(() => {
     const known = (value: string) => subjects.some((s) => s.units.some((u) => `${s.id}:${u.level}` === value));
     return [initial.subjectLevel, ...mine].find((v) => v && known(v)) ?? "ccea-business:A2";
@@ -32,7 +33,7 @@ export function ClassForm({ initial = {}, subjects, mine }: { initial?: Initial;
   }
 
   return (
-    <form action={action} className="flex flex-col gap-5">
+    <ActionForm failed={Boolean(state?.error)} action={action} className="flex flex-col gap-5">
       {initial.id ? <input type="hidden" name="id" value={initial.id} /> : null}
       {state?.error ? <Notice tone="danger">{state.error}</Notice> : null}
       <div className="grid gap-4 sm:grid-cols-2">
@@ -91,6 +92,6 @@ export function ClassForm({ initial = {}, subjects, mine }: { initial?: Initial;
           {pending ? "Saving…" : initial.id ? "Save changes" : "Add class"}
         </Button>
       </div>
-    </form>
+    </ActionForm>
   );
 }

@@ -1,6 +1,6 @@
 "use client";
 
-import { useActionState } from "react";
+import { ActionForm, useSafeAction } from "@/components/ui/action-form";
 import { completeOnboarding } from "@/app/actions/profile";
 import { SubjectPicker } from "@/components/app/subject-picker";
 import { Button } from "@/components/ui/button";
@@ -9,10 +9,10 @@ import { Popup } from "@/components/ui/popup";
 import type { SubjectOption } from "@/lib/subject-options";
 
 export function OnboardingForm({ defaultName, options }: { defaultName: string; options: SubjectOption[] }) {
-  const [state, action, pending] = useActionState(completeOnboarding, undefined);
+  const [state, action, pending] = useSafeAction(completeOnboarding, undefined);
   const surname = defaultName.split(/\s+/).slice(-1)[0] ?? "";
   return (
-    <form action={action} className="mt-4 flex flex-col gap-3.5">
+    <ActionForm failed={Boolean(state?.error)} action={action} className="mt-4 flex flex-col gap-3.5">
       {state?.error ? <Notice tone="danger">{state.error}</Notice> : null}
       <div className="flex gap-3">
         <div className="w-24 sm:w-32">
@@ -56,6 +56,6 @@ export function OnboardingForm({ defaultName, options }: { defaultName: string; 
       <Button type="submit" size="lg" disabled={pending}>
         {pending ? "Saving…" : "Continue"}
       </Button>
-    </form>
+    </ActionForm>
   );
 }

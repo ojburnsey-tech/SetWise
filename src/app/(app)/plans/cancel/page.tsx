@@ -1,3 +1,4 @@
+import { SafeForm } from "@/components/ui/action-form";
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { cancelPro, pauseForSummer, undoCancel, withdrawPro } from "@/app/actions/billing";
@@ -35,9 +36,9 @@ export default async function CancelPage({ searchParams }: { searchParams: Promi
     <section aria-labelledby="refund" className="flex flex-col gap-3 rounded-2xl p-4 shadow-[inset_0_0_0_1px_rgb(21_23_28/0.12)]">
       <h2 id="refund" className="m-0 text-[17px] font-[650]">You can have a full refund</h2>
       <p className="m-0 text-sm text-text-2">Until the end of {longDate(new Date(coolingOffEnds(contract.startedAt).getTime() - 1))} you can cancel straight away and get back everything you&apos;ve paid.</p>
-      <form action={withdrawPro}>
+      <SafeForm action={withdrawPro}>
         <Button type="submit">Cancel today and get my money back</Button>
-      </form>
+      </SafeForm>
     </section>
   ) : null;
   const until = plan.periodEnd?.toLocaleDateString("en-GB", { day: "numeric", month: "long" }) ?? "the end of this period";
@@ -49,11 +50,11 @@ export default async function CancelPage({ searchParams }: { searchParams: Promi
         {refund}
         <div className="flex gap-2">
           <ButtonLink href="/dashboard">Back to your classes</ButtonLink>
-          <form action={undoCancel}>
+          <SafeForm action={undoCancel}>
             <Button type="submit" variant="ghost">
               Undo
             </Button>
-          </form>
+          </SafeForm>
         </div>
       </Panel>
     );
@@ -72,13 +73,13 @@ export default async function CancelPage({ searchParams }: { searchParams: Promi
       </ul>
       <div className="flex flex-wrap items-center gap-3 rounded-2xl p-4 shadow-[inset_0_0_0_1px_rgb(21_23_28/0.12)]">
         <span className="min-w-60 flex-1 text-sm text-text-2">Only need a break? Pause Pro over the summer holidays instead, until September.</span>
-        <form action={pauseForSummer}>
+        <SafeForm action={pauseForSummer}>
           <Button type="submit" variant="quiet" size="sm">
             Pause instead
           </Button>
-        </form>
+        </SafeForm>
       </div>
-      <form action={cancelPro} className="flex flex-col gap-4">
+      <SafeForm action={cancelPro} className="flex flex-col gap-4">
         <Popup
           label="Why are you leaving? Optional"
           name="reason"
@@ -101,7 +102,7 @@ export default async function CancelPage({ searchParams }: { searchParams: Promi
             Cancel Pro
           </Button>
         </div>
-      </form>
+      </SafeForm>
     </Panel>
   );
 }

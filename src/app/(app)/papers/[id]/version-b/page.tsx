@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SafeForm } from "@/components/ui/action-form";
 import { notFound } from "next/navigation";
 import { makeVersionB } from "@/app/actions/papers";
 import { PaperScreen } from "@/components/papers/paper-screen";
@@ -35,13 +36,13 @@ export default async function VersionB({ params, searchParams }: { params: Promi
             <li>✓ Same question types: {marks} marks</li>
           </ul>
         </div>
-        <form id="vb" action={makeVersionB.bind(null, id)} className="flex flex-col gap-2">
+        <SafeForm id="vb" action={makeVersionB.bind(null, id)} className="flex flex-col gap-2">
           <input type="hidden" name="requestId" value={crypto.randomUUID()} />
           <p className="m-0 mb-1 text-[13px] font-semibold text-text-3">Changes</p>
           <Check name="newBusiness" defaultChecked label={general ? "Use different sources and contexts" : "Use a different business"} />
           <Check name="newFigures" defaultChecked label="Change the figures" />
           <Check name="newProducts" label={general ? "Ask about different examples" : "Ask about different products"} />
-        </form>
+        </SafeForm>
       </div>
       <div className="flex flex-wrap items-center justify-between gap-3 border-t border-line pt-4">
         <span className="text-sm text-text-3">Uses 1 credit · comes with its own mark scheme</span>

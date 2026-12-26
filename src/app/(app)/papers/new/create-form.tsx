@@ -1,7 +1,8 @@
 "use client";
 
+import { ActionForm, useSafeAction } from "@/components/ui/action-form";
 import Link from "next/link";
-import { useActionState, useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { createPaper } from "@/app/actions/papers";
 import { TemplatePicker } from "@/components/papers/template-picker";
 import { SubjectLevel } from "@/components/app/subject-level";
@@ -23,7 +24,7 @@ function fmt(iso: string) {
 }
 
 export function CreateForm(p: Props) {
-  const [state, action, pending] = useActionState(createPaper, undefined);
+  const [state, action, pending] = useSafeAction(createPaper, undefined);
   const [dismissed, setDismissed] = useState<typeof state>();
   const [requestId, setRequestId] = useState(p.requestId);
   useEffect(() => () => setRequestId(crypto.randomUUID()), []);
@@ -84,7 +85,7 @@ export function CreateForm(p: Props) {
   }
 
   return (
-    <form action={action} className="grid min-w-0 grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(300px,350px)] lg:items-start lg:gap-12 max-lg:[&_:focus]:scroll-mb-48">
+    <ActionForm failed={Boolean(state?.error)} action={action} className="grid min-w-0 grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(300px,350px)] lg:items-start lg:gap-12 max-lg:[&_:focus]:scroll-mb-48">
       <Panel className="flex min-w-0 flex-col gap-6 max-sm:p-4">
         <input type="hidden" name="requestId" value={requestId} />
         {form.source === "repeat" && (
@@ -184,6 +185,6 @@ export function CreateForm(p: Props) {
           </div>
         </div>
       </div>
-    </form>
+    </ActionForm>
   );
 }

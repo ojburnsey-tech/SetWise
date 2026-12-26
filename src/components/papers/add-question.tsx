@@ -6,6 +6,7 @@ import { Segmented } from "@/components/ui/segmented";
 import { blankPart, type QuestionDraft } from "@/lib/studio/editing";
 import type { PaperEdit } from "@/lib/studio/revise";
 import { searchBank, type BankItem } from "@/lib/studio/types";
+import { useLeaveGuard } from "@/lib/use-leave-guard";
 import { QuestionFields } from "./question-fields";
 
 type Props = {
@@ -29,6 +30,7 @@ export function AddQuestion({ id, topics, defaultTopic, sources, pending, childr
   const [draft, setDraft] = useState<QuestionDraft>({ parts: [blankPart(0)], modelAnswer: "" });
   const [discard, setDiscard] = useState(false);
   const dirty = draft.parts.some(p => p.text || p.guidance.some(Boolean) || p.levels.length) || draft.modelAnswer;
+  useLeaveGuard(Boolean(dirty), () => setDiscard(true));
   function dismiss() {
     if (pending) return;
     if (dirty && !discard) setDiscard(true);

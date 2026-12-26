@@ -1,7 +1,7 @@
 "use client";
 
+import { ActionForm, useSafeAction } from "@/components/ui/action-form";
 import { useRouter } from "next/navigation";
-import { useActionState } from "react";
 import { saveSettings } from "@/app/actions/profile";
 import { authClient } from "@/lib/auth-client";
 import { SubjectPicker } from "@/components/app/subject-picker";
@@ -11,9 +11,9 @@ import { Popup } from "@/components/ui/popup";
 import type { SubjectOption } from "@/lib/subject-options";
 
 export function SettingsForm({ initial, options }: { options: SubjectOption[]; initial: { title: string; displayName: string; emailWhenReady: boolean; subjects: string[] } }) {
-  const [state, action, pending] = useActionState(saveSettings, undefined);
+  const [state, action, pending] = useSafeAction(saveSettings, undefined);
   return (
-    <form action={action} className="flex flex-col gap-5">
+    <ActionForm failed={Boolean(state?.error)} action={action} className="flex flex-col gap-5">
       <h2 className="m-0 text-[19px] font-[650]">You</h2>
       {state?.error ? <Notice tone="danger">{state.error}</Notice> : null}
       {state?.ok ? <Notice tone="info">Saved.</Notice> : null}
@@ -34,7 +34,7 @@ export function SettingsForm({ initial, options }: { options: SubjectOption[]; i
           Save
         </Button>
       </div>
-    </form>
+    </ActionForm>
   );
 }
 

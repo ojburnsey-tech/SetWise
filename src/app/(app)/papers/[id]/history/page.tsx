@@ -1,3 +1,4 @@
+import { SafeForm } from "@/components/ui/action-form";
 import type { Metadata } from "next";
 import { desc, eq } from "drizzle-orm";
 import { notFound } from "next/navigation";
@@ -81,12 +82,12 @@ export default async function History({ params, searchParams }: { params: Promis
           </ul>
           <div className="mt-3 border-t border-line pt-4">
             {current && !isLatest ? (
-              <form action={restoreVersion.bind(null, id, current.id, editorVersion(p))} className="flex flex-col gap-2">
+              <SafeForm action={restoreVersion.bind(null, id, current.id, editorVersion(p))} className="flex flex-col gap-2">
                 <Button type="submit" size="lg">
                   Go back to this version
                 </Button>
                 <p className="m-0 text-center text-[13px] text-text-3">The current version is kept, so you can switch back. Free.</p>
-              </form>
+              </SafeForm>
             ) : (
               <p className="m-0 text-center text-sm text-text-2">You're looking at the current version.</p>
             )}

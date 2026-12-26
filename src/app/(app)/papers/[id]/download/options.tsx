@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { DownloadLink } from "@/components/ui/download-link";
 import { buttonClass } from "@/components/ui/button";
 import { Check } from "@/components/ui/field";
 import { Segmented } from "@/components/ui/segmented";
@@ -40,9 +41,9 @@ export function DownloadOptions({ id, paperOnly, noScheme }: { id: string; paper
       </div>
       )}
       <Check checked={large} onChange={(e) => setLarge(e.target.checked)} label="Enlarged copy for access arrangements (larger text)" />
-      <a href={href} className={buttonClass("solid", "lg")} download>
+      <DownloadLink href={href} className={buttonClass("solid", "lg")}>
         Download {format === "pdf" ? "PDF" : "Word file"}
-      </a>
+      </DownloadLink>
     </div>
   );
 }

@@ -1,3 +1,4 @@
+import { SafeForm } from "@/components/ui/action-form";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { openPortal } from "@/app/actions/billing";
@@ -94,11 +95,11 @@ export default async function Plans({ searchParams }: { searchParams: Promise<{ 
             {hasPersonal ? (
               <div className="flex flex-col gap-2">
                 {plan.plan === "school" ? <Notice>You also have a personal Pro subscription. Manage it here.</Notice> : null}
-                <form action={openPortal.bind(null, "user")}>
+                <SafeForm action={openPortal.bind(null, "user")}>
                   <Button type="submit" variant="outline" className="w-full">
                     Card and receipts
                   </Button>
-                </form>
+                </SafeForm>
                 {!personal.cancelAtPeriodEnd || refundable ? (
                   <Link href="/plans/cancel" className="text-center text-sm">
                     {personal.cancelAtPeriodEnd ? "Get a refund" : "Cancel Pro"}
@@ -123,11 +124,11 @@ export default async function Plans({ searchParams }: { searchParams: Promise<{ 
           <div className="mt-auto">
             {plan.plan === "school" ? (
               admin ? (
-                <form action={openPortal.bind(null, "organization")}>
+                <SafeForm action={openPortal.bind(null, "organization")}>
                   <Button type="submit" variant="outline" className="w-full">
                     Manage billing
                   </Button>
-                </form>
+                </SafeForm>
               ) : (
                 <p className="m-0 text-sm text-text-3">Your department head manages billing.</p>
               )

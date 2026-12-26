@@ -1,3 +1,4 @@
+import { SafeForm } from "@/components/ui/action-form";
 import type { Metadata } from "next";
 import { startNewYear } from "@/app/actions/classes";
 import { PageHead } from "@/components/app/page-head";
@@ -15,7 +16,7 @@ export default async function NewYear() {
   return (
     <div className="max-w-3xl">
       <PageHead back={{ href: "/dashboard", label: "Classes" }} kicker={`September ${new Date().getUTCFullYear()}`} title="Set up the new school year" lede="Tell us what happened to each class. Papers are never deleted: archived classes keep everything." />
-      <form action={startNewYear} className="flex flex-col gap-3">
+      <SafeForm action={startNewYear} className="flex flex-col gap-3">
         {classes.map((c) => (
           <Panel key={c.id} className="flex flex-wrap items-center gap-4 py-4">
             <div className="min-w-0 flex-1">
@@ -36,7 +37,7 @@ export default async function NewYear() {
             Not now
           </ButtonLink>
         </div>
-      </form>
+      </SafeForm>
     </div>
   );
 }

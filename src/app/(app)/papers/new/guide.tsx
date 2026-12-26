@@ -1,8 +1,9 @@
 "use client";
 
+import { useSafeAction } from "@/components/ui/action-form";
 import Image from "next/image";
 import Link from "next/link";
-import { useActionState, useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { createPaper } from "@/app/actions/papers";
 import { SubjectLevel } from "@/components/app/subject-level";
 import { Button } from "@/components/ui/button";
@@ -43,7 +44,7 @@ const credits = (n: number) => `${n} credit${n === 1 ? "" : "s"}`;
 const startingTopics = (unit?: UnitLite) => new Set(unit?.topics.slice(0, 2));
 
 export function Guide(p: Props) {
-  const [state, action, pending] = useActionState(createPaper, undefined);
+  const [state, action, pending] = useSafeAction(createPaper, undefined);
   const [requestId, setRequestId] = useState(p.requestId);
   useEffect(() => () => setRequestId(crypto.randomUUID()), []);
   const [step, setStep] = useState(0);

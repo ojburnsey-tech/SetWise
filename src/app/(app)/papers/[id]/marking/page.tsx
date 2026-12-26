@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { DownloadLink } from "@/components/ui/download-link";
 import { PaperScreen } from "@/components/papers/paper-screen";
 import { buttonClass } from "@/components/ui/button";
 import { Notice } from "@/components/ui/field";
@@ -17,10 +18,9 @@ function Downloads({ url, part }: { url: string; part: MarkingPart }) {
       {(["pdf", "docx"] as const).map(format => {
         const title = format === "pdf" ? "PDF" : "Word";
         return (
-          <a key={format} className={buttonClass(part === "both" && format === "pdf" ? "solid" : "outline")}
-            download href={url + "&part=" + part + "&format=" + format} aria-label={label + " " + title}>
+          <DownloadLink key={format} className={buttonClass(part === "both" && format === "pdf" ? "solid" : "outline")} href={url + "&part=" + part + "&format=" + format} aria-label={label + " " + title}>
             {part === "both" && "Whole pack "}{title}
-          </a>
+          </DownloadLink>
         );
       })}
     </div>

@@ -1,6 +1,8 @@
 "use client";
 
-import { useActionState, useState } from "react";
+import { ActionForm, SafeForm, useSafeAction } from "@/components/ui/action-form";
+import { DownloadLink } from "@/components/ui/download-link";
+import { useState } from "react";
 import type { ClassroomState } from "@/app/actions/classroom";
 import { authClient } from "@/lib/auth-client";
 import { SITE } from "@/lib/site";
@@ -38,7 +40,7 @@ type Props = {
 export function ShareTabs(p: Props) {
   const canPost = p.googleAvailable && p.connected && p.courses.length > 0 && !p.courseError;
   const [tab, setTab] = useState(p.saved ? "department" : canPost ? "classroom" : p.hasDepartment ? "department" : "file");
-  const [state, action, pending] = useActionState(p.post, undefined);
+  const [state, action, pending] = useSafeAction(p.post, undefined);
   const [kind, setKind] = useState("assignment");
   const [connecting, setConnecting] = useState(false);
   const [failed, setFailed] = useState(false);
@@ -72,8 +74,8 @@ export function ShareTabs(p: Props) {
         <div className="flex flex-col gap-4">
           <p className="m-0 text-text-2">Download the questions to send to pupils or add to Classroom. The answers stay private.</p>
           <div className="flex flex-wrap gap-2">
-            <a className={buttonClass()} href={`/api/papers/${p.paperId}/file?what=paper&format=pdf`} download>Paper PDF</a>
-            <a className={buttonClass("outline")} href={`/api/papers/${p.paperId}/file?what=paper&format=docx`} download>Paper Word file</a>
+            <DownloadLink className={buttonClass()} href={`/api/papers/${p.paperId}/file?what=paper&format=pdf`}>Paper PDF</DownloadLink>
+            <DownloadLink className={buttonClass("outline")} href={`/api/papers/${p.paperId}/file?what=paper&format=docx`}>Paper Word file</DownloadLink>
           </div>
         </div>
       ) : tab === "classroom" ? (
@@ -100,7 +102,7 @@ export function ShareTabs(p: Props) {
             </div>
           </div>
         ) : (
-          <form action={action} className="flex flex-col gap-4">
+          <ActionForm failed={Boolean(state?.error)} action={action} className="flex flex-col gap-4">
             {state?.error ? <Notice tone="danger">{state.error}</Notice> : null}
             <div className="grid gap-3 sm:grid-cols-2">
               <Popup label="Class" name="courseId" placeholder={p.courses.length ? "Choose a class" : "No classes found"} options={p.courses.map((c) => ({ value: c.id, label: c.section ? `${c.name} · ${c.section}` : c.name }))} />
@@ -139,7 +141,7 @@ export function ShareTabs(p: Props) {
                 {pending ? "Posting…" : "Post to Google Classroom"}
               </Button>
             </div>
-          </form>
+          </ActionForm>
         )
       ) : !p.hasDepartment ? (
         <div className="flex flex-col gap-3">
@@ -156,7 +158,7 @@ export function ShareTabs(p: Props) {
           <ButtonLink href={"/papers/" + p.paperId + "/review"}>Department review</ButtonLink>
         </div>
       ) : (
-        <form action={p.share} className="flex flex-col gap-4">
+        <SafeForm action={p.share} className="flex flex-col gap-4">
           {p.saved ? <Notice tone="info">Saved.</Notice> : null}
           <ButtonLink variant="outline" href={"/papers/" + p.paperId + "/review"}>Ask for review first</ButtonLink>
           <p className="m-0 text-text-2">Add it to the {p.departmentName} library so colleagues can find, print and make their own copy.</p>
@@ -167,7 +169,7 @@ export function ShareTabs(p: Props) {
               Save sharing
             </Button>
           </div>
-        </form>
+        </SafeForm>
       )}
     </div>
   );

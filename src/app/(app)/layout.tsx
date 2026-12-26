@@ -3,6 +3,7 @@ import { AppStage } from "@/components/app/app-stage";
 import { TopBar } from "@/components/app/top-bar";
 import { TabBar } from "@/components/app/nav-links";
 import { CommandPalette } from "@/components/app/command-palette";
+import { TroubleNotice } from "@/components/app/trouble-notice";
 
 export default function AppLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -21,6 +22,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
         <TabBar />
       </Suspense>
       <CommandPalette />
+      <TroubleNotice />
     </div>
   );
 }

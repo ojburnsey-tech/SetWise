@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { DownloadLink } from "@/components/ui/download-link";
 import { CaseStudies, PaperHeader, QuestionView } from "@/components/papers/paper-view";
 import { buttonClass } from "@/components/ui/button";
 import { Check } from "@/components/ui/field";
@@ -16,7 +17,7 @@ export function Copies({ paper, level, id, version }: { paper: PaperContent; lev
   const params = new URLSearchParams({ pupil: "1", v: version, large: String(Number(large)), plain: String(Number(plain)), scaffold: String(Number(scaffold)) });
   const path = "/api/papers/" + id + "/file?" + params.toString();
   return (
-    <div className="grid items-start gap-6 lg:grid-cols-[21rem_minmax(0,1fr)]">
+    <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-[21rem_minmax(0,1fr)]">
       <Panel className="space-y-5">
         <fieldset className="space-y-4">
           <legend className="text-xl font-semibold">Choose any combination</legend>
@@ -29,8 +30,8 @@ export function Copies({ paper, level, id, version }: { paper: PaperContent; lev
           {content.totalMarks} marks · {content.minutes} minutes
         </p>
         <div className="grid grid-cols-2 gap-2">
-          <a className={buttonClass("solid")} href={path + "&format=pdf"} download>PDF</a>
-          <a className={buttonClass("outline")} href={path + "&format=docx"} download>Word</a>
+          <DownloadLink className={buttonClass("solid")} href={path + "&format=pdf"}>PDF</DownloadLink>
+          <DownloadLink className={buttonClass("outline")} href={path + "&format=docx"}>Word</DownloadLink>
         </div>
         <p className="text-sm text-text-3">Check the preview before printing. These downloads leave out answers. The saved paper stays as it was.</p>
         <a className="font-semibold underline underline-offset-4" href="#preview">Review the questions</a>

@@ -11,6 +11,9 @@ import { keepQuestion } from "@/app/actions/question-bank";
 import { savePaperEdit } from "@/app/actions/edit-paper";
 import { draftFor, markProblem, type QuestionDraft } from "@/lib/studio/editing";
 import type { PaperEdit } from "@/lib/studio/revise";
+import { keepDraft, readDraft } from "@/lib/studio/kept-draft";
+import { caughtTrouble } from "@/lib/trouble";
+import { useLeaveGuard } from "@/lib/use-leave-guard";
 import { AddQuestion } from "./add-question";
 import { QuestionFields } from "./question-fields";
 import { MoreMenu } from "./more-menu";
@@ -121,6 +124,26 @@ export function Review({
   const fields = draft ?? original;
   const dirty = draft !== null && JSON.stringify(draft) !== JSON.stringify(original);
 
+  useLeaveGuard(dirty, () => {
+    setMsg({ tone: "danger", text: pending ? "Wait for the change to finish first." : "Save or discard your changes before leaving this page." });
+  });
+
+  useEffect(() => {
+    const kept = readDraft(id, version);
+    if (!canEdit || !kept) return;
+    queueMicrotask(() => {
+      setSelected(kept.number);
+      setTab("edit");
+      setDraft(kept.draft);
+      setEditingVersion(version);
+      setMsg({ tone: "info", text: "We kept the changes you hadn't saved. Save or discard them." });
+    });
+  }, [id, version, canEdit]);
+
+  useEffect(() => {
+    keepDraft(id, dirty && selected !== null ? { version: editingVersion, number: selected, draft } : null);
+  }, [id, dirty, selected, draft, editingVersion]);
+
   function update(next: QuestionDraft | null) {
     if (!draft) setEditingVersion(version);
     setDraft(next);
@@ -172,6 +195,12 @@ export function Review({
     });
   }
 
+  function explain(error: unknown) {
+    const trouble = caughtTrouble(error);
+    setSignedOut(trouble.signedOut);
+    return trouble.text;
+  }
+
   function keep(number: number) {
     if (pending) return;
     setMsg(null);
@@ -179,8 +208,8 @@ export function Review({
       try {
         const result = await keepQuestion(id, contentVersion, number);
         setMsg(result?.error ? { tone: "danger", text: result.error } : { tone: "info", text: result?.message ?? "Saved." });
-      } catch {
-        setMsg({ tone: "danger", text: "We couldn’t save that question. Check your connection and try again." });
+      } catch (e) {
+        setMsg({ tone: "danger", text: explain(e) });
       }
     });
   }
@@ -203,12 +232,6 @@ export function Review({
       return;
     }
     commit({ kind: "edit", number: q.number, draft }, editingVersion);
-  }
-
-  function guard(event: React.MouseEvent) {
-    if (!dirty && !pending) return;
-    event.preventDefault();
-    setMsg({ tone: "danger", text: pending ? "Wait for the change to finish first." : "Save or discard your changes before leaving this page." });
   }
 
   function closeEditor() {
@@ -265,7 +288,7 @@ export function Review({
         ) : (
           <ButtonLink href={`/papers/${id}/mark-scheme`} variant="ghost" size="sm">Mark scheme</ButtonLink>
         )}
-        <ButtonLink href={`/papers/${id}/preview`} variant="outline" className="h-10! px-4! text-sm! max-sm:hidden" onClick={guard}>Preview</ButtonLink>
+        <ButtonLink href={`/papers/${id}/preview`} variant="outline" className="h-10! px-4! text-sm! max-sm:hidden">Preview</ButtonLink>
         {menu.length ? <MoreMenu groups={menu} /> : null}
         {canEdit ? <ButtonLink href={`/papers/${id}/share`} variant="quiet" className="h-10! rounded-full! px-4! text-sm! max-sm:hidden">Share</ButtonLink> : null}
         <ButtonLink href={`/papers/${id}/download`} className="h-10! rounded-full! px-3.5! text-sm! sm:px-4!">Download</ButtonLink>
@@ -278,7 +301,7 @@ export function Review({
         {notice}
         <div className="mx-auto mb-4 flex max-w-[760px] flex-wrap items-center gap-2">
           <span className="mr-auto text-sm font-semibold">{content.questions.length} {content.questions.length === 1 ? "question" : "questions"} · {content.totalMarks} marks</span>
-          <ButtonLink href={`/papers/${id}/preview`} variant="outline" size="sm" className="sm:hidden" onClick={guard}>Preview</ButtonLink>
+          <ButtonLink href={`/papers/${id}/preview`} variant="outline" size="sm" className="sm:hidden">Preview</ButtonLink>
           <span className="basis-full sm:hidden" />
           <ButtonLink href={`/papers/new?like=${id}`} prefetch={false} variant="ghost" className="rounded-full! px-2!" size="sm">Make another like this</ButtonLink>
           {canEdit && <Button id="add-question" variant="outline" size="sm" className="rounded-full!" disabled={pending || dirty} onClick={e => beginAdding(e.currentTarget)}>Add a question</Button>}
@@ -427,7 +450,12 @@ export function Review({
                     onClick={() =>
                       start(async () => {
                         setMsg(null);
-                        const r = await remake(id, q.number, way, crypto.randomUUID(), version);
+                        const input = JSON.stringify(["remake", q.number, way, version]);
+                        if (retry.current?.input !== input) retry.current = { input, token: crypto.randomUUID() };
+                        const r = await remake(id, q.number, way, retry.current.token, version).then((answer) => {
+                          retry.current = null;
+                          return answer;
+                        }, (e) => ({ error: explain(e) }));
                         if (!r?.error) setDraft(null);
                         setMsg(r?.error ? { tone: "danger", text: r.error } : { tone: "info", text: "Done. The old version is in the history if you want it back." });
                       })
@@ -483,10 +511,12 @@ export function Review({
                     disabled={pending || dirty || reasons.size === 0}
                     onClick={() =>
                       start(async () => {
-                        const r = await report(id, q.number, [...reasons], note, true, version);
-                        setReasons(new Set());
-                        setNote("");
-                        if (!r?.error) setDraft(null);
+                        const r = await report(id, q.number, [...reasons], note, true, version).catch(e => ({ error: explain(e) }));
+                        if (!r?.error) {
+                          setReasons(new Set());
+                          setNote("");
+                          setDraft(null);
+                        }
                         setMsg(r?.error ? { tone: "danger", text: r.error } : { tone: "info", text: "Thanks. We've remade the question for free." });
                       })
                     }

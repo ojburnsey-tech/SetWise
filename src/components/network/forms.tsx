@@ -1,7 +1,8 @@
 "use client";
 
+import { ActionForm, useSafeAction } from "@/components/ui/action-form";
 import Link from "next/link";
-import { useActionState, useState, type ReactNode } from "react";
+import { useState, type ReactNode } from "react";
 import {
   appealDecision, askTeacher, answerTeacher, dismissItem, dropLinks, keepCopy, leaveTeacher, newLink, removeList, reportTeacher, saveTeacher,
   sendToTeachers, setBlock, setOutsideSharing, settleAppeal, settleReport, storeList, takeBack, useLink as acceptLink,
@@ -37,29 +38,29 @@ const quick = {
 export function Quick({ kind, id = "", label, about, variant = "outline", size = "sm", confirm }: {
   kind: keyof typeof quick; id?: string; label: string; about?: string; variant?: "solid" | "outline" | "danger" | "ghost" | "quiet"; size?: "sm" | "md" | "lg"; confirm?: string;
 }) {
-  const [state, action, busy] = useActionState(quick[kind](id), undefined);
+  const [state, action, busy] = useSafeAction(quick[kind](id), undefined);
   const [sure, setSure] = useState(false);
   const name = about ? `${label} ${about}` : undefined;
   if (confirm && !sure) return <Button variant={variant} size={size} aria-label={name} onClick={() => setSure(true)}>{label}</Button>;
   return (
-    <form action={action} className="flex max-w-md flex-col gap-2">
+    <ActionForm failed={Boolean(state?.error)} action={action} className="flex max-w-md flex-col gap-2">
       {confirm ? <p role="status" className="m-0 text-sm text-text-2">{confirm}</p> : null}
       <Result state={state} />
       <div className="flex flex-wrap gap-2">
         <Button type="submit" variant={variant} size={size} disabled={busy} aria-label={name}>{busy ? "Working…" : label}</Button>
         {confirm ? <Button variant="ghost" size={size} onClick={() => setSure(false)}>Keep as it is</Button> : null}
       </div>
-    </form>
+    </ActionForm>
   );
 }
 
 type Details = { name: string; school: string | null; role: string | null; area: string | null; subjects: string[]; listed: boolean; emails: boolean };
 
 export function ProfileForm({ initial, options, next, isNew }: { initial: Details; options: SubjectOption[]; next: string; isNew: boolean }) {
-  const [state, action, busy] = useActionState(saveTeacher.bind(null, next), undefined);
+  const [state, action, busy] = useSafeAction(saveTeacher.bind(null, next), undefined);
   const [listed, setListed] = useState(initial.listed);
   return (
-    <form action={action} className="flex flex-col gap-5">
+    <ActionForm failed={Boolean(state?.error)} action={action} className="flex flex-col gap-5">
       <Result state={state} />
       <Field label="Your name" hint="Teachers you connect with see this" htmlFor="teacher-name">
         <Input id="teacher-name" name="name" defaultValue={initial.name} autoComplete="name" minLength={2} maxLength={60} required />
@@ -87,15 +88,15 @@ export function ProfileForm({ initial, options, next, isNew }: { initial: Detail
       <Check name="emails" defaultChecked={initial.emails} label="Email me when a teacher asks to connect or sends me something" />
       {isNew ? <Check name="confirmed" required label={<>I&apos;m 18 or over, I work or train in education, and I&apos;ll follow the <Link href="/safety" target="_blank">sharing rules</Link></>} /> : null}
       <div><Button type="submit" size="lg" disabled={busy}>{busy ? "Saving…" : "Save"}</Button></div>
-    </form>
+    </ActionForm>
   );
 }
 
 export function LinkMaker() {
-  const [state, action, busy] = useActionState(newLink, undefined);
+  const [state, action, busy] = useSafeAction(newLink, undefined);
   const [copied, setCopied] = useState("");
   return (
-    <form action={action} className="flex flex-col gap-3">
+    <ActionForm failed={Boolean(state?.error)} action={action} className="flex flex-col gap-3">
       {state?.error ? <Notice tone="danger">{state.error}</Notice> : null}
       {state?.link ? (
         <Field label="Your link" hint="Copy it now, as we can't show it again" htmlFor="connect-link">
@@ -106,17 +107,17 @@ export function LinkMaker() {
         </Field>
       ) : null}
       <div><Button type="submit" variant={state?.link ? "outline" : "solid"} disabled={busy}>{busy ? "Making…" : state?.link ? "Make another link" : "Make a link"}</Button></div>
-    </form>
+    </ActionForm>
   );
 }
 
 type Person = { id: string; name: string };
 
 export function ListForm({ people, list }: { people: Person[]; list?: { id: string; name: string; members: string[] } }) {
-  const [state, action, busy] = useActionState(storeList.bind(null, list?.id ?? null), undefined);
+  const [state, action, busy] = useSafeAction(storeList.bind(null, list?.id ?? null), undefined);
   const key = list?.id ?? "new";
   return (
-    <form action={action} className="flex flex-col gap-3">
+    <ActionForm failed={Boolean(state?.error)} action={action} className="flex flex-col gap-3">
       <Result state={state} />
       <Field label="List name" htmlFor={"list-" + key}>
         <Input id={"list-" + key} name="name" defaultValue={list?.name ?? ""} placeholder="NI Business teachers" minLength={2} maxLength={60} required />
@@ -126,20 +127,20 @@ export function ListForm({ people, list }: { people: Person[]; list?: { id: stri
         {people.map((p) => <Check key={p.id} name="member" value={p.id} defaultChecked={list?.members.includes(p.id)} label={p.name} />)}
       </fieldset>
       <div><Button type="submit" variant="outline" disabled={busy}>{busy ? "Saving…" : list ? "Save list" : "Create list"}</Button></div>
-    </form>
+    </ActionForm>
   );
 }
 
 export function SendForm({ kind, id, version, token, people, lists, hasAnswers, paperView, schemeView }: {
   kind: "paper" | "question"; id: string; version: string; token: string; people: Person[]; lists: { id: string; name: string; members: string[] }[]; hasAnswers: boolean; paperView: ReactNode; schemeView: ReactNode;
 }) {
-  const [state, action, busy] = useActionState(sendToTeachers.bind(null, kind, id, version), undefined);
+  const [state, action, busy] = useSafeAction(sendToTeachers.bind(null, kind, id, version), undefined);
   const [chosen, setChosen] = useState<string[]>([]);
   const [answers, setAnswers] = useState(false);
   const included = kind === "question" || (answers && hasAnswers);
   const add = (ids: string[]) => setChosen((now) => [...new Set([...now, ...ids])]);
   return (
-    <form action={action} className="grid items-start gap-5 lg:grid-cols-[22rem_minmax(0,1fr)]">
+    <ActionForm failed={Boolean(state?.error)} action={action} className="grid items-start gap-5 lg:grid-cols-[22rem_minmax(0,1fr)]">
       <input type="hidden" name="token" value={token} />
       <div data-glass className="flex flex-col gap-4 rounded-[24px] p-6">
         <Result state={state} />
@@ -172,14 +173,14 @@ export function SendForm({ kind, id, version, token, people, lists, hasAnswers, 
         {paperView}
         {included ? schemeView : null}
       </section>
-    </form>
+    </ActionForm>
   );
 }
 
 export function ReportForm({ kind, id, name }: { kind: "profile" | "item"; id: string; name: string }) {
-  const [state, action, busy] = useActionState(reportTeacher.bind(null, kind, id), undefined);
+  const [state, action, busy] = useSafeAction(reportTeacher.bind(null, kind, id), undefined);
   return (
-    <form action={action} className="flex flex-col gap-5">
+    <ActionForm failed={Boolean(state?.error)} action={action} className="flex flex-col gap-5">
       <Result state={state} />
       <Field label="What's wrong?" htmlFor="report-reason">
         <select id="report-reason" name="reason" className={inputClass} required defaultValue="">
@@ -192,28 +193,28 @@ export function ReportForm({ kind, id, name }: { kind: "profile" | "item"; id: s
       </Field>
       <Check name="block" defaultChecked label={`Block ${name} too`} />
       <div><Button type="submit" variant="danger" size="lg" disabled={busy}>{busy ? "Sending…" : "Send report"}</Button></div>
-    </form>
+    </ActionForm>
   );
 }
 
 export function AppealForm({ id }: { id: string }) {
-  const [state, action, busy] = useActionState(appealDecision.bind(null, id), undefined);
+  const [state, action, busy] = useSafeAction(appealDecision.bind(null, id), undefined);
   if (state?.message) return <Result state={state} />;
   return (
-    <form action={action} className="flex flex-col gap-3">
+    <ActionForm failed={Boolean(state?.error)} action={action} className="flex flex-col gap-3">
       <Result state={state} />
       <Field label="Why do you think this is wrong?" hint="You can appeal once" htmlFor={"appeal-" + id}>
         <Textarea id={"appeal-" + id} name="appeal" rows={4} minLength={10} maxLength={1000} required />
       </Field>
       <div><Button type="submit" variant="outline" disabled={busy}>{busy ? "Sending…" : "Send appeal"}</Button></div>
-    </form>
+    </ActionForm>
   );
 }
 
 export function DecisionForm({ id, hasItem, hasTeacher }: { id: string; hasItem: boolean; hasTeacher: boolean }) {
-  const [state, action, busy] = useActionState(settleReport.bind(null, id), undefined);
+  const [state, action, busy] = useSafeAction(settleReport.bind(null, id), undefined);
   return (
-    <form action={action} className="flex flex-col gap-3">
+    <ActionForm failed={Boolean(state?.error)} action={action} className="flex flex-col gap-3">
       <Result state={state} />
       {hasItem ? <Check name="remove" label="Remove the shared item, including copies teachers have saved" /> : null}
       {hasTeacher ? <Check name="pause" label="Pause this teacher's profile and sharing" /> : null}
@@ -224,14 +225,14 @@ export function DecisionForm({ id, hasItem, hasTeacher }: { id: string; hasItem:
         <Button type="submit" name="action" value="uphold" variant="danger" disabled={busy}>Uphold and act</Button>
         <Button type="submit" name="action" value="dismiss" variant="outline" disabled={busy}>No action needed</Button>
       </div>
-    </form>
+    </ActionForm>
   );
 }
 
 export function AppealDecisionForm({ id }: { id: string }) {
-  const [state, action, busy] = useActionState(settleAppeal.bind(null, id), undefined);
+  const [state, action, busy] = useSafeAction(settleAppeal.bind(null, id), undefined);
   return (
-    <form action={action} className="flex flex-col gap-3">
+    <ActionForm failed={Boolean(state?.error)} action={action} className="flex flex-col gap-3">
       <Result state={state} />
       <Field label="Reason" hint="The teacher sees this" htmlFor={"appeal-note-" + id}>
         <Textarea id={"appeal-note-" + id} name="note" rows={3} minLength={10} maxLength={1000} required />
@@ -240,17 +241,17 @@ export function AppealDecisionForm({ id }: { id: string }) {
         <Button type="submit" name="action" value="accept" disabled={busy}>Undo the decision</Button>
         <Button type="submit" name="action" value="reject" variant="outline" disabled={busy}>Keep the decision</Button>
       </div>
-    </form>
+    </ActionForm>
   );
 }
 
 export function OutsideForm({ on }: { on: boolean }) {
-  const [state, action, busy] = useActionState(setOutsideSharing, undefined);
+  const [state, action, busy] = useSafeAction(setOutsideSharing, undefined);
   return (
-    <form action={action} className="flex flex-col gap-3">
+    <ActionForm failed={Boolean(state?.error)} action={action} className="flex flex-col gap-3">
       <Result state={state} />
       <Check name="outside" defaultChecked={on} label={<>Teachers can share with other schools<span className="block text-sm text-text-3">Turning this off also hides things they&apos;ve sent that nobody has saved yet.</span></>} />
       <div><Button type="submit" variant="outline" size="sm" disabled={busy}>{busy ? "Saving…" : "Save"}</Button></div>
-    </form>
+    </ActionForm>
   );
 }

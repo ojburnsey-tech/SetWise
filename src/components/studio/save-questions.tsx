@@ -1,6 +1,7 @@
 "use client";
 
-import { useActionState, useState } from "react";
+import { ActionForm, useSafeAction } from "@/components/ui/action-form";
+import { useState } from "react";
 import { keepQuestions } from "@/app/actions/question-bank";
 import { Button } from "@/components/ui/button";
 import { Field, Input, Notice } from "@/components/ui/field";
@@ -8,11 +9,11 @@ import type { Question } from "@/lib/papers/types";
 import { partTotal } from "@/lib/papers/types";
 
 export function SaveQuestions({ id, version, questions }: { id: string; version: string; questions: Question[] }) {
-  const [state, action, busy] = useActionState(keepQuestions.bind(null, id, version), undefined);
+  const [state, action, busy] = useSafeAction(keepQuestions.bind(null, id, version), undefined);
   const [selection, select] = useState<number[]>([]);
   const [tags, setTags] = useState("");
   return (
-    <form action={action} className="space-y-5">
+    <ActionForm failed={Boolean(state?.error)} action={action} className="space-y-5">
       <fieldset>
         <legend className="text-xl font-semibold">Save to your question bank</legend>
         <p className="mt-1 mb-3 text-text-3">Keep a private copy with its source and mark scheme. Later edits stay on the original paper.</p>
@@ -34,6 +35,6 @@ export function SaveQuestions({ id, version, questions }: { id: string; version:
       </Field>
       {state?.error && <Notice tone="danger">{state.error}</Notice>}
       <Button type="submit" disabled={!selection.length || busy}>{busy ? "Saving…" : "Save selected questions"}</Button>
-    </form>
+    </ActionForm>
   );
 }

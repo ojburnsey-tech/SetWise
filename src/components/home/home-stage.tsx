@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { attempt } from "@/lib/trouble";
 import { useCallback, useEffect, useLayoutEffect, useOptimistic, useRef, useState, useTransition } from "react";
 import { toggleTopic } from "@/app/actions/classes";
 import { mixColour } from "@/lib/class-colours";
@@ -222,7 +223,7 @@ export function HomeStage({ sections, start, credits, newYear, firstRun }: { sec
           onToggle={(topic, on) =>
             begin(async () => {
               change({ id: current.id, topic, on });
-              await toggleTopic(current.classId!, topic, on);
+              await attempt(() => toggleTopic(current.classId!, topic, on));
             })
           }
         />

@@ -1,7 +1,8 @@
 "use client";
 
+import { ActionForm, useSafeAction } from "@/components/ui/action-form";
 import Link from "next/link";
-import { useActionState, useState } from "react";
+import { useState } from "react";
 import { deleteQuestion, makeFromBank, retagQuestion } from "@/app/actions/question-bank";
 import { Button } from "@/components/ui/button";
 import { Field, Input, inputClass, Notice } from "@/components/ui/field";
@@ -11,12 +12,12 @@ import { searchBank, type BankItem, type StudioState } from "@/lib/studio/types"
 type Class = { id: string; name: string; subject: string; level: string };
 
 function Tags({ item }: { item: BankItem }) {
-  const [state, action, busy] = useActionState(retagQuestion.bind(null, item.id), undefined);
+  const [state, action, busy] = useSafeAction(retagQuestion.bind(null, item.id), undefined);
   const [tags, setTags] = useState(item.tags.join(", "));
   return (
     <details className="ml-8">
       <summary className="w-fit cursor-pointer py-2 text-sm font-semibold text-ink">{item.tags.length ? "Edit tags" : "Add tags"}</summary>
-      <form action={action} className="space-y-2 pb-2">
+      <ActionForm failed={Boolean(state?.error)} action={action} className="space-y-2 pb-2">
         <Field label="Tags" htmlFor={"tags-" + item.id} hint="Separate with commas">
           <Input name="tags" id={"tags-" + item.id} value={tags} maxLength={350} onChange={e => setTags(e.target.value)} />
           <span className="text-sm text-text-3">Leave out pupil details.</span>
@@ -24,13 +25,13 @@ function Tags({ item }: { item: BankItem }) {
         <Button type="submit" variant="outline" disabled={busy}>Save tags</Button>
         {state?.error && <Notice tone="danger">{state.error}</Notice>}
         {state?.message && <p role="status">{state.message}</p>}
-      </form>
+      </ActionForm>
     </details>
   );
 }
 
 function Delete({ item, onDeleted }: { item: BankItem; onDeleted: () => void }) {
-  const [state, action, busy] = useActionState(async (previous: StudioState, form: FormData) => {
+  const [state, action, busy] = useSafeAction(async (previous: StudioState, form: FormData) => {
     const result = await deleteQuestion(item.id, previous, form);
     if (!result?.error) onDeleted();
     return result;
@@ -38,17 +39,17 @@ function Delete({ item, onDeleted }: { item: BankItem; onDeleted: () => void }) 
   return (
     <details className="ml-8">
       <summary className="w-fit cursor-pointer py-2 text-sm font-semibold text-ink">Delete</summary>
-      <form action={action} className="space-y-2 pb-2">
+      <ActionForm failed={Boolean(state?.error)} action={action} className="space-y-2 pb-2">
         <p className="text-sm text-text-2">This removes it from your bank for good. Papers that already use it keep their copy.</p>
         <Button type="submit" variant="danger" disabled={busy}>{busy ? "Deleting…" : "Delete question"}</Button>
         {state?.error && <Notice tone="danger">{state.error}</Notice>}
-      </form>
+      </ActionForm>
     </details>
   );
 }
 
 export function QuestionBank({ rows, classes, token, share = false }: { rows: BankItem[]; classes: Class[]; token: string; share?: boolean }) {
-  const [state, action, busy] = useActionState(makeFromBank, undefined);
+  const [state, action, busy] = useSafeAction(makeFromBank, undefined);
   const [query, setQuery] = useState("");
   const [ids, setIds] = useState<string[]>([]);
   const [title, setTitle] = useState("Revision test");
@@ -109,7 +110,7 @@ export function QuestionBank({ rows, classes, token, share = false }: { rows: Ba
         <p className="mt-1 text-text-3">Choose up to 20 questions from one unit. The total can be up to 120 marks.</p>
         <p aria-live="polite" className="my-4 font-semibold text-ink tabular-nums">{selected.length} selected · {marks} marks</p>
         {first && (
-          <form className="space-y-4" action={action}>
+          <ActionForm className="space-y-4" failed={Boolean(state?.error)} action={action}>
             <input type="hidden" name="token" value={token} />
             <ol>
               {selected.map((row,i) => (
@@ -140,7 +141,7 @@ export function QuestionBank({ rows, classes, token, share = false }: { rows: Ba
             {state?.error && <Notice tone="danger">{state.error}</Notice>}
             <Button type="submit" className="w-full" disabled={busy || marks > 120 || !title.trim()}>{busy ? "Building…" : "Build paper"}</Button>
             <p className="text-sm text-text-3">Uses your saved questions and marking guidance. No new writing or credits needed.</p>
-          </form>
+          </ActionForm>
         )}
       </Panel>
     </div>

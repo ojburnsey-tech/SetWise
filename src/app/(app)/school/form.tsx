@@ -1,15 +1,16 @@
 "use client";
 
-import { useActionState, useState } from "react";
+import { ActionForm, useSafeAction } from "@/components/ui/action-form";
+import { useState } from "react";
 import { saveBranding } from "@/app/actions/school";
 import { Button } from "@/components/ui/button";
 import { Check, Field, Input, Notice } from "@/components/ui/field";
 
 export function BrandingForm({ scope, initial }: { scope: "department" | "personal"; initial: { schoolName: string; crest: string | null; crestOnPapers: boolean; headingColour: string } }) {
-  const [state, action, pending] = useActionState(saveBranding, undefined);
+  const [state, action, pending] = useSafeAction(saveBranding, undefined);
   const [preview, setPreview] = useState<string | null>(initial.crest);
   return (
-    <form action={action} className="flex flex-col gap-5">
+    <ActionForm failed={Boolean(state?.error)} action={action} className="flex flex-col gap-5">
       <input type="hidden" name="scope" value={scope} />
       {state?.error ? <Notice tone="danger">{state.error}</Notice> : null}
       {state?.ok ? <Notice tone="info">Saved. New downloads use it straight away.</Notice> : null}
@@ -45,6 +46,6 @@ export function BrandingForm({ scope, initial }: { scope: "department" | "person
           {pending ? "Saving…" : "Save"}
         </Button>
       </div>
-    </form>
+    </ActionForm>
   );
 }

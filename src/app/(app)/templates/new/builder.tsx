@@ -1,6 +1,7 @@
 "use client";
 
-import { useActionState, useState } from "react";
+import { ActionForm, useSafeAction } from "@/components/ui/action-form";
+import { useState } from "react";
 import { saveTemplate } from "@/app/actions/templates";
 import { Button } from "@/components/ui/button";
 import { Field, Input, Notice } from "@/components/ui/field";
@@ -11,7 +12,7 @@ import { ACCENTS, FONTS, type FontName } from "@/lib/templates";
 import { Preview } from "../gallery";
 
 export function TemplateBuilder() {
-  const [state, action, pending] = useActionState(saveTemplate, undefined);
+  const [state, action, pending] = useSafeAction(saveTemplate, undefined);
   const [name, setName] = useState("My template");
   const [headingFont, setHeadingFont] = useState<FontName>("Helvetica");
   const [bodyFont, setBodyFont] = useState<FontName>("Helvetica");
@@ -20,7 +21,7 @@ export function TemplateBuilder() {
   const fontOptions = FONTS.map((f) => ({ value: f.id, label: f.label, hint: f.note }));
   return (
     <div className="grid items-start gap-6 lg:grid-cols-[1fr_420px]">
-      <Panel as="form" action={action} className="flex flex-col gap-5">
+      <Panel as={ActionForm} failed={Boolean(state?.error)} action={action} className="flex flex-col gap-5">
         {state?.error ? <Notice tone="danger">{state.error}</Notice> : null}
         <Field label="Name" htmlFor="name">
           <Input id="name" name="name" value={name} onChange={(e) => setName(e.target.value)} maxLength={40} />
