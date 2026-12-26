@@ -79,6 +79,11 @@ async function journey(size, viewport, subject, level) {
   if (size === "edit") {
     await activate(button("Add another subject"));
     const search = page.getByRole("searchbox", { name: "Search subjects" });
+    await search.fill("gcse maths");
+    const subjects = page.getByRole("group", { name: "Subjects", exact: true });
+    await subjects.getByRole("checkbox", { name: "Mathematics CCEA GCSE", exact: true }).waitFor();
+    assert.match(await subjects.locator("label").first().innerText(), /^Mathematics/);
+    await subjects.getByRole("checkbox", { name: "Further Mathematics CCEA GCSE", exact: true }).waitFor();
     await search.fill("GCSE PE");
     await search.press("Enter");
     await activate(button("Remove Physical Education GCSE"));
@@ -105,6 +110,14 @@ async function journey(size, viewport, subject, level) {
     await activate(page.getByRole("link", { name: "Skip the guide" }));
     await write.waitFor();
     await page.getByRole("link", { name: "Show me step by step" }).waitFor();
+    await measure("form-start", write);
+    const designs = page.getByRole("group", { name: "Template", exact: true });
+    assert.equal(await designs.getByRole("radio").count(), 4);
+    assert.equal(await designs.locator("img").count(), 4);
+    await activate(button("See all"));
+    assert.equal(await designs.getByRole("radio").count(), 33);
+    await activate(designs.getByRole("radio", { name: "Minimal" }), "Space");
+    await activate(button("Show fewer"));
     const choices = page.locator('input[name="topics"]');
     await choices.nth(0).uncheck();
     await choices.nth(1).uncheck();
@@ -113,6 +126,10 @@ async function journey(size, viewport, subject, level) {
     await page.locator("#minutes").fill("15");
     await activate(page.getByText("More options", { exact: true }));
     await page.locator("#title").fill("My first quiz");
+    const cover = page.getByRole("region", { name: "Your paper so far" });
+    assert.match(await cover.innerText(), /My first quiz/);
+    assert.match(await cover.innerText(), /15 minutes.*10/);
+    assert.equal(await cover.getByRole("listitem").count(), 1);
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), 0);
     assert.equal(await page.locator("#minutes").inputValue(), "15");
     assert.equal(await page.locator('input[name="topics"]:checked').count(), 1);

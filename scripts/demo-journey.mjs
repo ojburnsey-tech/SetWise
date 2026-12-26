@@ -134,12 +134,43 @@ try {
     written.push(page.url());
   }
   assert.notEqual(written[0], written[1]);
+  step("prepare another paper without writing");
+  const posts = [];
+  const watch = request => {
+    if (request.method() === "POST" && request.headers()["next-action"]) posts.push(request.url());
+  };
+  page.on("request", watch);
+  await page.getByRole("link", { name: "Make another like this", exact: true }).press("Enter");
+  await button("Write my paper").waitFor();
+  await page.getByText(/ask for fresh questions/).waitFor();
+  assert.equal(new URL(page.url()).searchParams.get("like"), new URL(written[1]).pathname.split("/").pop());
+  assert.equal(await page.locator("input#marks:visible").inputValue(), "10");
+  assert.equal(await page.locator("input#minutes:visible").inputValue(), "10");
+  assert.deepEqual(posts, []);
+  page.off("request", watch);
+  await page.goBack();
+  await paper.waitFor();
+  assert.equal(page.url(), written[1]);
   step("download");
   for (const [format,signature] of [["pdf","%PDF"],["docx","PK"]]) {
     const res = await page.request.get(first.replace("/papers/","/api/papers/")+"/file?what=both&large=1&format="+format);
     assert.equal(res.status(),200);
     assert.equal((await res.body()).subarray(0,signature.length).toString(),signature);
   }
+  step("share a file without Classroom or a department");
+  await page.goto(first + "/share");
+  await page.getByRole("link", { name: "Paper PDF", exact: true }).waitFor();
+  assert.equal(await radio("Paper file").getAttribute("aria-checked"), "true");
+  assert.doesNotMatch(await page.locator("main").innerText(), /sign-in details|app's settings/);
+  for (const name of ["Paper PDF", "Paper Word file"]) {
+    const file = page.getByRole("link", { name, exact: true });
+    const address = new URL(await file.getAttribute("href"), url);
+    assert.equal(address.searchParams.get("what"), "paper");
+    const download = page.waitForEvent("download");
+    await file.press("Enter");
+    assert.equal(await (await download).failure(), null);
+  }
+  await fits("share files");
   step("department");
   await page.goto(url+"/department");
   await page.locator("#name").fill("Demo team");
@@ -154,6 +185,8 @@ try {
   await page.setViewportSize({width: 390, height: 844});
   step("share and hold back answers");
   await page.goto(first+"/share");
+  await button("Save sharing").waitFor();
+  assert.equal(await radio("Department").getAttribute("aria-checked"), "true");
   await radio("Department").click();
   await button("Save sharing").click();
   await page.waitForURL(/saved=department/);

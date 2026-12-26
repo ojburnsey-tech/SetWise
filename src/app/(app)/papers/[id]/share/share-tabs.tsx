@@ -3,7 +3,8 @@
 import { useActionState, useState } from "react";
 import type { ClassroomState } from "@/app/actions/classroom";
 import { authClient } from "@/lib/auth-client";
-import { Button, ButtonLink } from "@/components/ui/button";
+import { SITE } from "@/lib/site";
+import { Button, ButtonLink, buttonClass } from "@/components/ui/button";
 import { Check, Field, Input, Notice, Textarea } from "@/components/ui/field";
 import { Popup } from "@/components/ui/popup";
 import { Segmented } from "@/components/ui/segmented";
@@ -35,14 +36,24 @@ type Props = {
 };
 
 export function ShareTabs(p: Props) {
-  const [tab, setTab] = useState(p.saved ? "department" : "classroom");
+  const canPost = p.googleAvailable && p.connected && p.courses.length > 0 && !p.courseError;
+  const [tab, setTab] = useState(p.saved ? "department" : canPost ? "classroom" : p.hasDepartment ? "department" : "file");
   const [state, action, pending] = useActionState(p.post, undefined);
   const [kind, setKind] = useState("assignment");
   const [connecting, setConnecting] = useState(false);
+  const [failed, setFailed] = useState(false);
 
   async function connect() {
     setConnecting(true);
-    await authClient.linkSocial({ provider: "google", scopes: SCOPES, callbackURL: `/papers/${p.paperId}/share` });
+    setFailed(false);
+    try {
+      const result = await authClient.linkSocial({ provider: "google", scopes: SCOPES, callbackURL: `/papers/${p.paperId}/share` });
+      if (result.error) setFailed(true);
+    } catch {
+      setFailed(true);
+    } finally {
+      setConnecting(false);
+    }
   }
 
   return (
@@ -52,22 +63,33 @@ export function ShareTabs(p: Props) {
         value={tab}
         onChange={setTab}
         options={[
-          { value: "classroom", label: "Google Classroom" },
+          ...(!canPost ? [{ value: "file", label: "Paper file" }] : []),
+          ...(p.googleAvailable ? [{ value: "classroom", label: canPost ? "Google Classroom" : "Classroom" }] : []),
           { value: "department", label: "Department" },
         ]}
       />
-      {tab === "classroom" ? (
-        !p.googleAvailable ? (
-          <Notice tone="info">Google Classroom isn't switched on yet. Add Google sign-in details to the app's settings to turn it on.</Notice>
-        ) : !p.connected ? (
+      {tab === "file" ? (
+        <div className="flex flex-col gap-4">
+          <p className="m-0 text-text-2">Download the questions to send to pupils or add to Classroom. The answers stay private.</p>
+          <div className="flex flex-wrap gap-2">
+            <a className={buttonClass()} href={`/api/papers/${p.paperId}/file?what=paper&format=pdf`} download>Paper PDF</a>
+            <a className={buttonClass("outline")} href={`/api/papers/${p.paperId}/file?what=paper&format=docx`} download>Paper Word file</a>
+          </div>
+        </div>
+      ) : tab === "classroom" ? (
+        !p.connected || p.courseError ? (
           <div className="flex flex-col gap-3">
-            <p className="m-0 text-text-2">Connect your school Google account once. Setwise can then see your Classroom classes and post papers you choose. Google's permission screen also mentions pupils' work, because it has no narrower option. Setwise never asks for it.</p>
+            {p.courseError && <Notice tone="danger">{p.courseError}</Notice>}
+            {failed && <Notice tone="danger">Google couldn’t connect. Try again or choose Paper file.</Notice>}
+            <p className="m-0 text-text-2">Connect your school Google account to choose a class and post a paper. Google also asks for access to pupils’ work. {SITE.name} never requests it.</p>
             <div>
               <Button onClick={connect} disabled={connecting} size="lg">
                 {connecting ? "Opening Google…" : "Connect Google Classroom"}
               </Button>
             </div>
           </div>
+        ) : !p.courses.length ? (
+          <Notice tone="info">You have no classes in Google Classroom. Create a class there or choose Paper file to download the questions.</Notice>
         ) : state?.link ? (
           <div className="flex flex-col gap-3">
             <Notice tone="info">Posted to Google Classroom.</Notice>
@@ -80,7 +102,6 @@ export function ShareTabs(p: Props) {
         ) : (
           <form action={action} className="flex flex-col gap-4">
             {state?.error ? <Notice tone="danger">{state.error}</Notice> : null}
-            {p.courseError ? <Notice tone="danger">{p.courseError}</Notice> : null}
             <div className="grid gap-3 sm:grid-cols-2">
               <Popup label="Class" name="courseId" placeholder={p.courses.length ? "Choose a class" : "No classes found"} options={p.courses.map((c) => ({ value: c.id, label: c.section ? `${c.name} · ${c.section}` : c.name }))} />
               <Popup

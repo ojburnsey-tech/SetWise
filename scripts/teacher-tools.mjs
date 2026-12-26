@@ -226,6 +226,7 @@ try {
   await button("Write my paper").waitFor();
   assert.equal(await page.getByRole("checkbox", { name: topic, exact: true }).isChecked(), true);
   await keyboard(page.getByRole("radio", { name: "Quiz", exact: true }), "Space");
+  await page.locator("#minutes").fill("15");
   await keyboard(button("Write my paper"));
   await article.waitFor();
   const classPaper = page.url();
@@ -464,6 +465,25 @@ try {
     console.log("Checked questions and answers at two sizes for",courses.length,"courses");
     assert.deepEqual(failures,[]);
   }
+  step("two clicks from home to another 15-minute quiz");
+  await page.goto(url + "/dashboard");
+  const startPaper = link("New paper for Class coverage");
+  await startPaper.waitFor();
+  await page.waitForLoadState("networkidle");
+  await startPaper.click();
+  const write = button("Write my paper");
+  await write.waitFor();
+  assert.equal(await page.locator("#minutes").inputValue(), "15");
+  assert.equal(await page.locator("#marks").inputValue(), "10");
+  assert.equal(await page.getByRole("checkbox", { name: topic, exact: true }).isChecked(), true);
+  assert.equal(await write.evaluate(el => {
+    const r = el.getBoundingClientRect();
+    return r.top >= 0 && r.bottom <= innerHeight && el.contains(document.elementFromPoint(r.x + r.width/2, r.y + r.height/2));
+  }), true);
+  await write.click();
+  await article.waitFor();
+  assert.notEqual(page.url(), classPaper);
+  assert.match(await article.innerText(), /15 minutes.*Total marks: 10/);
   step("complete");
 } catch (error) {
   console.error("Failure at", stage, error.name, error.actual, error.expected, error.stack?.split("\n").find(line => line.includes("teacher-tools.mjs:"))?.match(/mjs:\d+/)?.[0]);

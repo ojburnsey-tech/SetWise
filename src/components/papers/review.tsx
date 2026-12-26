@@ -253,16 +253,15 @@ export function Review({
         </div>
         <div className="min-w-0">
         {notice}
-        {canEdit && (
-          <div className="mx-auto mb-4 flex max-w-[760px] flex-wrap items-center justify-between gap-2">
-            <span className="text-sm font-semibold">{content.questions.length} {content.questions.length === 1 ? "question" : "questions"} · {content.totalMarks} marks</span>
-            <Button id="add-question" variant="outline" size="sm" className="rounded-full!" disabled={pending || dirty} onClick={e => beginAdding(e.currentTarget)}>Add a question</Button>
-            {!q && !adding && undo?.version === version && (
-              <Button size="sm" variant="quiet" disabled={pending} onClick={() => commit({ kind: "restore", previous: undo.previous }, undo.version)}>Undo</Button>
-            )}
-            {!q && !adding && msg && <div className="w-full">{feedback}</div>}
-          </div>
-        )}
+        <div className="mx-auto mb-4 flex max-w-[760px] flex-wrap items-center gap-2">
+          <span className="mr-auto text-sm font-semibold max-sm:w-full">{content.questions.length} {content.questions.length === 1 ? "question" : "questions"} · {content.totalMarks} marks</span>
+          <ButtonLink href={`/papers/new?like=${id}`} prefetch={false} variant="ghost" className="rounded-full! px-2!" size="sm">Make another like this</ButtonLink>
+          {canEdit && <Button id="add-question" variant="outline" size="sm" className="rounded-full!" disabled={pending || dirty} onClick={e => beginAdding(e.currentTarget)}>Add a question</Button>}
+          {!q && !adding && undo?.version === version && (
+            <Button size="sm" variant="quiet" disabled={pending} onClick={() => commit({ kind: "restore", previous: undo.previous }, undo.version)}>Undo</Button>
+          )}
+          {!q && !adding && msg && <div className="w-full">{feedback}</div>}
+        </div>
         <ViewTransition name={`paper-${id}`} share="sheet" default="none">
         <article aria-label="Question paper" className="paper-sheet mx-auto w-full max-w-[760px] min-w-0 [overflow-wrap:anywhere] px-6 py-8 text-[15px] leading-[1.55] sm:px-14 sm:py-12">
           <PaperHeader c={content} levelLabel={levelLabel} branding={branding} />
