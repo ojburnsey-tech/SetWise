@@ -1,15 +1,14 @@
 "use client";
 
 import { useEffect, useRef, type ReactNode } from "react";
-import { mountGlass } from "@/lib/glass/engine";
+import { attachGlass } from "@/lib/glass/activate";
 
 export function GlassRoot({ children }: { children: ReactNode }) {
   const root = useRef<HTMLDivElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
   useEffect(() => {
     if (!root.current || !canvas.current) return;
-    const h = mountGlass(root.current, canvas.current);
-    return () => h?.destroy();
+    return attachGlass(root.current, canvas.current, false);
   }, []);
   return (
     <div ref={root} data-sw-root className="sw-root relative isolate min-h-dvh">
@@ -24,8 +23,7 @@ export function GlassMenuSurface({ children, className = "", style }: { children
   const canvas = useRef<HTMLCanvasElement>(null);
   useEffect(() => {
     if (!root.current || !canvas.current) return;
-    const h = mountGlass(root.current, canvas.current, { menu: true });
-    return () => h?.destroy();
+    return attachGlass(root.current, canvas.current, true);
   }, []);
   return (
     <div ref={root} data-glass-menu className={`sw-menu relative isolate overflow-hidden ${className}`} style={style}>

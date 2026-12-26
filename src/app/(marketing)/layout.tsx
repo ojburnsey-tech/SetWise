@@ -6,27 +6,27 @@ import { ButtonLink } from "@/components/ui/button";
 export default function MarketingLayout({ children }: { children: React.ReactNode }) {
   return (
     <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
-      <header data-glass className="sticky top-3 z-40 mt-3 flex items-center gap-3 rounded-[22px] py-2.5 pr-2.5 pl-5">
+      <header data-glass className="sticky top-3 z-40 mt-3 flex items-center gap-2 rounded-[22px] py-2.5 pr-2.5 pl-3 md:gap-3 md:pl-5">
         <Logo />
-        <nav aria-label="Site" className="ml-4 hidden gap-1 text-sm sm:flex">
-          <Link href="/how-it-works" className="rounded-lg px-3 py-1.5 text-text-2 no-underline hover:bg-ink-soft">
+        <nav aria-label="Site" className="ml-auto flex gap-1 text-sm whitespace-nowrap sm:ml-4">
+          <Link href="/how-it-works" className="hidden rounded-lg px-3 py-2 text-text-2 no-underline hover:bg-ink-soft sm:block">
             How it works
           </Link>
-          <Link href="/subjects" className="rounded-lg px-3 py-1.5 text-text-2 no-underline hover:bg-ink-soft">
+          <Link href="/subjects" className="rounded-lg px-1 py-2 text-text-2 no-underline hover:bg-ink-soft sm:px-3">
             Subjects
           </Link>
-          <Link href="/pricing" className="rounded-lg px-3 py-1.5 text-text-2 no-underline hover:bg-ink-soft">
+          <Link href="/pricing" className="hidden rounded-lg px-3 py-2 text-text-2 no-underline hover:bg-ink-soft sm:block">
             Pricing
           </Link>
-          <Link href="/help" className="rounded-lg px-3 py-1.5 text-text-2 no-underline hover:bg-ink-soft">
+          <Link href="/help" className="hidden rounded-lg px-3 py-2 text-text-2 no-underline hover:bg-ink-soft sm:block">
             Help
           </Link>
         </nav>
-        <div className="flex-1" />
-        <Link href="/sign-in" className="px-3 text-sm font-semibold no-underline">
+        <div className="hidden flex-1 sm:block" />
+        <Link href="/sign-in" className="rounded-xl px-3 py-2 text-sm font-semibold whitespace-nowrap no-underline max-sm:bg-ink max-sm:text-white">
           Sign in
         </Link>
-        <ButtonLink href="/sign-in" size="sm">
+        <ButtonLink href="/sign-in" size="sm" className="max-md:hidden">
           Try it free
         </ButtonLink>
       </header>

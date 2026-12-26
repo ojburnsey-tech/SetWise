@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { JsonLd } from "@/components/json-ld";
+import { PublicSamples } from "@/components/public-samples";
 import { ButtonLink } from "@/components/ui/button";
 import { Panel } from "@/components/ui/panel";
 import { getSubject, unitSlug } from "@/lib/curriculum";
@@ -11,14 +12,14 @@ const TITLE = "CCEA A-level Business class tests and mark schemes";
 export const metadata = pageMeta(
   "/ccea-business",
   TITLE,
-  "Original practice papers for CCEA GCE Business Studies AS 1, AS 2, A2 1 and A2 2, in each unit's exam format, with levels-based mark schemes.",
+  "Free AS and A2 questions and answers for CCEA GCE Business Studies, with the topics and format of each unit and original practice papers with mark schemes.",
 );
 
 export default function CceaBusiness() {
   const s = getSubject("ccea-business")!;
   const topicCount = s.units.reduce((n, u) => n + u.topics.length, 0);
   return (
-    <main className="pt-14">
+    <main className="pt-8 sm:pt-12">
       <JsonLd
         data={[
           {
@@ -38,16 +39,17 @@ export default function CceaBusiness() {
           ]),
         ]}
       />
-      <header className="mb-8 px-1">
-        <p className="text-sm font-semibold text-ink">CCEA GCE Business Studies</p>
-        <h1 className="tracking-display mt-1 max-w-[20ch] text-[34px] leading-[1.1] font-[680] sm:text-[40px]">Every unit, every topic, in the exam's own style</h1>
+      <nav aria-label="Breadcrumb" className="px-1 text-sm">
+        <Link href="/subjects">Subjects</Link> <span aria-hidden="true">/</span> Business Studies
+      </nav>
+      <header className="mt-3 mb-8 px-1">
+        <h1 className="tracking-display m-0 max-w-[28ch] text-[34px] leading-[1.1] font-[680] sm:text-[40px]">CCEA A level Business Studies practice papers</h1>
         <p className="mt-3 max-w-[64ch] text-[17px] text-text-2">
-          Setwise writes original class tests, mock papers and revision booklets for all four units of CCEA GCE Business Studies, with mark schemes that use the levels
-          approach for longer answers. It covers {s.units.length} units and {topicCount} topics, and each mock matches the length and marks of the real unit exam.
+          Choose from <a href="#units">{topicCount} topics across {s.units.length} units</a> for a class test, mock paper or revision booklet. Mark schemes include levels for longer answers.
         </p>
-        <p className="mt-2 text-sm text-text-3">Last updated {SITE.updatedLabel}</p>
       </header>
 
+      <PublicSamples subject={s} />
       <Panel className="mb-8">
         <h2 className="m-0 text-[21px] font-[680]">How the CCEA Business A level is examined</h2>
         <p className="mt-2 mb-0 max-w-[70ch] text-text-2">
@@ -92,7 +94,7 @@ export default function CceaBusiness() {
         </p>
       </Panel>
 
-      <h2 className="tracking-display px-1 text-[28px] font-[680]">Topics by unit</h2>
+      <h2 id="units" className="tracking-display scroll-mt-24 px-1 text-[28px] font-[680]">Topics by unit</h2>
       <div className="mt-4 grid gap-4 md:grid-cols-2">
         {s.units.map((u) => (
           <Panel key={u.code}>

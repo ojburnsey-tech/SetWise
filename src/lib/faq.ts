@@ -16,7 +16,7 @@ export const FAQ: { q: string; a: string; group: FaqGroup }[] = [
   {
     group: "Papers",
     q: "How long does it take to make a paper?",
-    a: "A class test usually takes about two minutes. You can watch each step as it happens, and you can leave the page: we'll email you when it's ready.",
+    a: "Writing time varies with the paper. A short quiz is a good place to start. You can follow each step or leave the page and come back to your library. Turn on email updates if you want a message when it’s ready.",
   },
   {
     group: "Papers",

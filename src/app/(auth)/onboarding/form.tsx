@@ -12,10 +12,10 @@ export function OnboardingForm({ defaultName, options }: { defaultName: string; 
   const [state, action, pending] = useActionState(completeOnboarding, undefined);
   const surname = defaultName.split(/\s+/).slice(-1)[0] ?? "";
   return (
-    <form action={action} className="mt-6 flex flex-col gap-5">
+    <form action={action} className="mt-4 flex flex-col gap-3.5">
       {state?.error ? <Notice tone="danger">{state.error}</Notice> : null}
       <div className="flex gap-3">
-        <div className="w-32">
+        <div className="w-24 sm:w-32">
           <Popup
             label="Title"
             name="title"
@@ -23,9 +23,9 @@ export function OnboardingForm({ defaultName, options }: { defaultName: string; 
             options={[{ value: "none", label: "None" }, "-", ...["Mr", "Mrs", "Ms", "Miss", "Mx", "Dr"].map((t) => ({ value: t, label: t }))]}
           />
         </div>
-        <div className="flex-1">
+        <div className="min-w-0 flex-1">
           <Field label="Name pupils use" htmlFor="displayName">
-            <Input id="displayName" name="displayName" defaultValue={surname} placeholder="Quinn" required />
+            <Input id="displayName" name="displayName" defaultValue={surname} placeholder="Quinn" maxLength={60} required />
           </Field>
         </div>
       </div>
@@ -39,7 +39,7 @@ export function OnboardingForm({ defaultName, options }: { defaultName: string; 
           { value: "other", label: "Something else" },
         ]}
       />
-      <SubjectPicker name="subjects" legend="Subjects and levels" options={options} />
+      <SubjectPicker name="subjects" legend="Subjects and levels" options={options} compact />
       <Check name="emailWhenReady" defaultChecked label="Email me when a paper finishes while I'm away" />
       <Check
         name="agree"

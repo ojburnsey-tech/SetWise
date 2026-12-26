@@ -3,6 +3,7 @@ import { headers } from "next/headers";
 import { auth } from "@/lib/auth";
 import { renderDocx } from "@/lib/export/docx";
 import { renderPdf } from "@/lib/export/pdf";
+import { countPaperDownload } from "@/lib/measurement/download";
 import { getBranding, getPaperFor, resolveTemplate } from "@/lib/queries";
 import { adaptPaper, copyName, copySettings } from "@/lib/studio/copies";
 import { digest } from "@/lib/studio/papers";
@@ -41,18 +42,13 @@ export async function GET(req: Request, ctx: { params: Promise<{ id: string }> }
   const branding = (await getBranding(p.userId, p.organizationId)) ?? undefined;
   const opts = { content: { ...content, title: p.title }, style, branding, levelLabel: p.request.level, subjectLabel: getSubject(p.request.subject)?.name ?? "", enlarged, what };
   const base = `${safeName(p.title)}${p.variant !== "A" ? ` Version ${p.variant}` : ""}${what === "markscheme" ? " mark scheme" : what === "both" ? " with mark scheme" : ""}${pupil ? " " + copyName(settings) : enlarged ? " enlarged" : ""}`;
-  if (format === "docx") {
-    const buf = await renderDocx(opts);
-    return new Response(new Uint8Array(buf), {
-      headers: {
-        "content-type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-        "content-disposition": `attachment; filename="${base}.docx"`,
-        "cache-control": "private, no-store",
-      },
-    });
-  }
-  const buf = await renderPdf(opts);
-  return new Response(new Uint8Array(buf), {
-    headers: { "content-type": "application/pdf", "content-disposition": `attachment; filename="${base}.pdf"`, "cache-control": "private, no-store" },
+  const buf = format === "docx" ? await renderDocx(opts) : await renderPdf(opts);
+  const response = new Response(new Uint8Array(buf), {
+    headers: {
+      "content-type": format === "docx" ? "application/vnd.openxmlformats-officedocument.wordprocessingml.document" : "application/pdf",
+      "content-disposition": `attachment; filename="${base}.${format}"`,
+      "cache-control": "private, no-store",
+    },
   });
+  return countPaperDownload(req, response);
 }

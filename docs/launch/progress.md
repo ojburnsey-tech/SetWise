@@ -71,12 +71,14 @@ Verify each feature in order with automated tests, keyboard and phone checks, an
 
 ## 5 · Design, speed and growth
 
-- [ ] Address observed delays and confusing steps while keeping Setwise recognisable.
-- [ ] Measure sign-in to finished first paper in under three minutes excluding writing time.
-- [ ] Measure mobile Lighthouse performance ≥90, accessibility ≥95 and SEO ≥95 on main public pages.
-- [ ] Useful public guide and free original sample per subject.
-- [ ] Measure sign-up, first paper, download, return and upgrade privately.
-- [ ] Three reviews, phone and desktop, typecheck, lint, tests, production build.
+- [x] Address observed delays and confusing steps while keeping Setwise recognisable.
+- [x] Measure sign-in to finished first paper in under three minutes excluding writing time.
+- [x] Measure mobile Lighthouse performance ≥90, accessibility ≥95 and SEO ≥95 on main public pages.
+- [x] Useful public guide and free original sample per subject.
+- [x] Measure sign-up, first paper, download, return and upgrade privately.
+- [x] Three reviews, phone and desktop, typecheck, lint, tests, production build.
+
+[Stage 5 measurements and review](design-speed.md) · Started after #17 and #18 and brought in main through #22. The sign-in page, first-time guide and redesigned screens match main. The worked example lives on How it works. The [first-paper check](../../scripts/first-paper.mjs) took 8.99 seconds on a phone and 7.30 seconds on desktop, including simulated writing. All 45 Lighthouse runs on 15 public pages met the targets. Median performance was 99–100 with 100 for accessibility and SEO. The [public check](../../scripts/check-public.mjs) covered 68 guides, 96 exercises and 192 A4 downloads. [Admin metrics](../../tests/teacher-activity.test.ts) used synthetic accounts on PGlite and PostgreSQL. Download counting is off by default.
 
 ## 6 · Launch readiness
 
@@ -94,3 +96,4 @@ Verify each feature in order with automated tests, keyboard and phone checks, an
 3. Before enabling billing, rehearse checkout and reconciliation in test mode. Use a separate staging team to check email, Google, a sole head’s closure and backup retention.
 4. Check the rollout of the model in #6 and subject work in #7, #9 and #10. Confirm the chosen model, rate card and access before approving the pilot. Ask a local teacher to verify examiner guidance against an authorised report.
 5. Try the seven teacher tools with a head and a second teacher. Confirm the proposed plan split only after feedback. Check the agreements and two additive migrations on a staging copy.
+6. Ask subject teachers to check the new samples for difficulty and accuracy before classroom use. Keep the daily download counter off unless those totals are useful. Confirm with the legal-page owner whether the two public school documents should appear in search results.

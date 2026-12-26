@@ -224,7 +224,7 @@ export function Guide(p: Props) {
               ) : null}
             </div>
 
-            <div className="sticky bottom-22 z-10 -mx-3 flex items-center justify-between gap-3 rounded-[20px] bg-white p-3 md:static md:m-0 md:bg-transparent md:p-0">
+            <div className="sticky bottom-22 z-10 -mx-3 flex items-center justify-between gap-3 rounded-[20px] bg-white p-3 md:bottom-3">
               {step ? (
                 <Button variant="ghost" size="lg" disabled={pending} onClick={() => move(step - 1)}>
                   Back
