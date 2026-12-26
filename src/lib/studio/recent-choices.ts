@@ -1,5 +1,8 @@
 import "server-only";
 import { and, desc, eq, isNull, sql } from "drizzle-orm";
+import { notFound } from "next/navigation";
+import { getPaperFor } from "@/lib/queries";
+import { getUnit } from "@/lib/curriculum";
 import { db } from "@/lib/db";
 import { paper } from "@/lib/db/app-schema";
 import { choicesFrom, type PaperChoices } from "./paper-choices";
@@ -20,4 +23,13 @@ export async function recentChoices(userId: string) {
     recent[key] ??= saved;
   }
   return recent;
+}
+
+export async function repeatChoices(id: string | undefined, userId: string, orgId?: string | null) {
+  if (!id) return;
+  if (typeof id !== "string" || !/^[\w-]{1,128}$/.test(id)) notFound();
+  const { paper: original } = await getPaperFor(id, userId, orgId);
+  const { subject, unit, level } = original.request;
+  if (original.status !== "ready" || !original.content || getUnit(subject, unit)?.level !== level) notFound();
+  return choicesFrom(original);
 }

@@ -87,6 +87,9 @@ export function CreateForm(p: Props) {
     <form action={action} className="grid min-w-0 grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(300px,350px)] lg:items-start lg:gap-12 max-lg:[&_:focus]:scroll-mb-48">
       <Panel className="flex min-w-0 flex-col gap-6 max-sm:p-4">
         <input type="hidden" name="requestId" value={requestId} />
+        {form.source === "repeat" && (
+          <Notice tone="info">Your choices are filled in. Press Write my paper to ask for fresh questions. The original stays as it is.</Notice>
+        )}
         <section className="grid gap-4 sm:grid-cols-2">
           <Popup
             label="Who it's for"

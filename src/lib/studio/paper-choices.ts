@@ -22,6 +22,7 @@ export type Options = {
   classes: { id: string; name: string; subjectLevel: string; topics: string[] }[];
   templates: TemplateChoice[];
   recent: Record<string, PaperChoices>;
+  repeat?: PaperChoices;
   defaultTemplate: string;
   defaultSubjectLevel: string;
   initialClass?: string;
@@ -57,12 +58,14 @@ export function topicsFor(unit?: UnitLite, preferred: string[] = []) {
 }
 
 export function paperChoices(p: Options, selection?: { classId: string; subjectLevel: string }) {
-  const cls = p.classes.find(c => c.id === (selection?.classId ?? p.initialClass));
-  const subjectLevel = cls?.subjectLevel ?? selection?.subjectLevel ?? p.defaultSubjectLevel;
+  const repeat = selection ? undefined : p.repeat;
+  const cls = p.classes.find(c => c.id === (selection?.classId ?? repeat?.classId ?? p.initialClass)
+    && (!repeat || repeat.subjectLevel === c.subjectLevel));
+  const subjectLevel = cls?.subjectLevel ?? selection?.subjectLevel ?? repeat?.subjectLevel ?? p.defaultSubjectLevel;
   const units = unitsFor(p.subjects, subjectLevel);
-  const previous = p.recent[cls?.id ?? subjectLevel];
+  const previous = repeat ?? p.recent[cls?.id ?? subjectLevel];
   const saved = previous?.subjectLevel === subjectLevel && units.some(u => u.code === previous.unit) ? previous : undefined;
-  const suggestion = !selection && cls && p.suggestedTopic ? units.find(u => u.code === p.suggestedUnit && u.topics.includes(p.suggestedTopic!)) : undefined;
+  const suggestion = !selection && !repeat && cls && p.suggestedTopic ? units.find(u => u.code === p.suggestedUnit && u.topics.includes(p.suggestedTopic!)) : undefined;
   const unit = suggestion ?? units.find(u => u.code === saved?.unit)
     ?? units.find(u => u.topics.some(t => cls?.topics.includes(t))) ?? units[0];
   const prior = saved && !(saved.kind === "mock" && !unit?.mock) ? saved : undefined;
@@ -76,6 +79,6 @@ export function paperChoices(p: Options, selection?: { classId: string; subjectL
     minutes: prior ? Math.max(5, Math.min(180,prior.minutes)) : size.minutes,
     title: suggestion ? "" : saved?.title ?? "", focus: suggestion ? "" : saved?.focus ?? "",
     template, preferredTemplate: template, includeModelAnswers: saved?.includeModelAnswers ?? true,
-    source: suggestion ? "coverage" : saved ? "recent" : "default",
+    source: repeat ? "repeat" : suggestion ? "coverage" : saved ? "recent" : "default",
   };
 }

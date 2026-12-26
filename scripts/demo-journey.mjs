@@ -134,6 +134,23 @@ try {
     written.push(page.url());
   }
   assert.notEqual(written[0], written[1]);
+  step("prepare another paper without writing");
+  const posts = [];
+  const watch = request => {
+    if (request.method() === "POST" && request.headers()["next-action"]) posts.push(request.url());
+  };
+  page.on("request", watch);
+  await page.getByRole("link", { name: "Make another like this", exact: true }).press("Enter");
+  await button("Write my paper").waitFor();
+  await page.getByText(/ask for fresh questions/).waitFor();
+  assert.equal(new URL(page.url()).searchParams.get("like"), new URL(written[1]).pathname.split("/").pop());
+  assert.equal(await page.locator("input#marks:visible").inputValue(), "10");
+  assert.equal(await page.locator("input#minutes:visible").inputValue(), "10");
+  assert.deepEqual(posts, []);
+  page.off("request", watch);
+  await page.goBack();
+  await paper.waitFor();
+  assert.equal(page.url(), written[1]);
   step("download");
   for (const [format,signature] of [["pdf","%PDF"],["docx","PK"]]) {
     const res = await page.request.get(first.replace("/papers/","/api/papers/")+"/file?what=both&large=1&format="+format);

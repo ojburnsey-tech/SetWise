@@ -79,3 +79,24 @@ it("pairs the selected design with subject and task suggestions and keeps a pers
   expect(templateChoices(list, "Computing", "booklet", "fanfold").map(t => t.id)).toEqual(["fanfold","route","mosaic","sprig"]);
   for (const t of BUILT_IN) expect(templateDetails(t.id)?.suits).toBeTruthy();
 });
+
+it("prepares a fresh form from a readable paper without creating a paper or spending a credit", async () => {
+  const { SAMPLE_PAPER } = await import("@/lib/sample-paper");
+  const { repeatChoices } = await import("@/lib/studio/recent-choices");
+  const { creditEvent } = await import("@/lib/db/app-schema");
+  const [original] = await db.insert(paper).values({
+    userId: teacher, classId: classes[0].id, request: { ...request, className: "Private class" },
+    kind: request.kind, status: "ready", templateId: "tally", title: "Friday", content: SAMPLE_PAPER,
+  }).returning({ id: paper.id });
+  const before = await db.select({ id: paper.id }).from(paper);
+  const repeat = await repeatChoices(original.id, teacher);
+  const next = paperChoices({ ...options, repeat, initialClass: classes[1].id });
+  expect(next).toMatchObject({ classId: classes[0].id, focus: "harder", title: "Friday", template: "tally", minutes: 15, marks: 12 });
+  expect(repeat).not.toHaveProperty("content");
+  expect(repeat).not.toHaveProperty("className");
+  expect(paperChoices({ ...options, repeat, classes: [] })).toMatchObject({ classId: "none", subjectLevel: course });
+  expect(paperChoices({ ...options, repeat }, { classId: classes[1].id, subjectLevel: course }).focus).toBe("");
+  await expect(repeatChoices(original.id, other)).rejects.toThrow();
+  expect(await db.select({ id: paper.id }).from(paper)).toEqual(before);
+  expect(await db.select().from(creditEvent)).toEqual([]);
+});

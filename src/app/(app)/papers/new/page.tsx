@@ -7,7 +7,7 @@ import { subjectsLite } from "@/lib/curriculum/lite";
 import { hasPapers, listClasses, listTemplates } from "@/lib/queries";
 import { PAUSED_MESSAGE, writerPaused } from "@/lib/ops/writer-switch";
 import { requireTeacher } from "@/lib/session";
-import { recentChoices } from "@/lib/studio/recent-choices";
+import { recentChoices, repeatChoices } from "@/lib/studio/recent-choices";
 import { subjectLevelOptions } from "@/lib/subject-options";
 import { BUILT_IN } from "@/lib/templates";
 import { CreateForm } from "./create-form";
@@ -18,12 +18,15 @@ export const maxDuration = 300;
 
 const GUIDE_DESIGNS = ["minimal", "datum", "copybook", "highlighter", "broadsheet", "tartan"];
 
-export default async function NewPaper({ searchParams }: { searchParams: Promise<{ class?: string; welcome?: string; unit?: string; topic?: string }> }) {
+export default async function NewPaper({ searchParams }: { searchParams: Promise<{ class?: string; welcome?: string; like?: string; unit?: string; topic?: string }> }) {
   const { user, profile, dept } = await requireTeacher();
   const sp = await searchParams;
-  const [classes, templates, usage, made, paused, recent] = await Promise.all([listClasses(user.id), listTemplates(user.id), pageUsage(user.id, dept?.org.id), hasPapers(user.id), writerPaused(), recentChoices(user.id)]);
+  const [classes, templates, usage, made, paused, recent, repeat] = await Promise.all([
+    listClasses(user.id), listTemplates(user.id), pageUsage(user.id, dept?.org.id), hasPapers(user.id), writerPaused(),
+    recentChoices(user.id), repeatChoices(sp.like, user.id, dept?.org.id),
+  ]);
   const preferred = subjectLevelOptions().find((o) => profile.subjects.includes(o.value))?.value ?? "ccea-business:A2";
-  if (sp.welcome === "1" && !made) {
+  if (sp.welcome === "1" && !made && !repeat) {
     return (
       <Guide
         requestId={crypto.randomUUID()}
@@ -40,12 +43,14 @@ export default async function NewPaper({ searchParams }: { searchParams: Promise
     <div className="min-w-0">
       <PageTitle title="Create a paper" />
       {paused ? <div className="mb-4"><Notice>{PAUSED_MESSAGE}</Notice></div> : null}
-      {made ? null : (
+      {made || repeat ? null : (
         <p className="m-0 -mt-3 mb-5 px-1">
           <Link href="/papers/new?welcome=1">Show me step by step</Link>
         </p>
       )}
       <CreateForm
+        key={[sp.like, sp.class, sp.unit, sp.topic].join("|")}
+        repeat={repeat}
         requestId={crypto.randomUUID()}
         classes={classes.map((c) => ({ id: c.id, name: c.name, subjectLevel: `${c.subject}:${c.level}`, topics: c.topicsCovered }))}
         templates={[...BUILT_IN, ...templates].map((t) => ({ id: t.id, name: t.name, accent: t.accent }))}
