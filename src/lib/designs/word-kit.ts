@@ -22,7 +22,8 @@ import {
   type ISectionOptions,
   type ITableCellOptions,
 } from "docx";
-import { NOT_OFFICIAL, codeLines, listingTitle, printTables, type DataTable, type Listing } from "@/lib/papers/types";
+import { figureBlocks } from "@/lib/figures/word";
+import { NOT_OFFICIAL, codeLines, listingTitle, printTables, type Exhibits, type Listing } from "@/lib/papers/types";
 import { designFontPath } from "./fonts";
 import type { DesignContext, PrintPart } from "./kit";
 
@@ -150,8 +151,8 @@ export type WordTable = {
   columnRule?: IBorderOptions;
 };
 
-export function dataTables(of: { data?: DataTable | null; tables?: DataTable[] }, width: number, look: WordTable, large: boolean): Block[] {
-  return printTables(of, large ? 4 : 8).flatMap((table) => {
+export function dataTables(of: Exhibits, width: number, look: WordTable, large: boolean): Block[] {
+  const tables = printTables(of, large ? 4 : 8).flatMap((table) => {
     const each = width / table.columns.length;
     const right = table.columns.map((_, i) => i > 0 && table.rows.every((r) => numeric(r[i] ?? "")));
     const last = table.rows.length - 1;
@@ -174,6 +175,7 @@ export function dataTables(of: { data?: DataTable | null; tables?: DataTable[] }
       gap(8),
     ];
   });
+  return [...tables, ...figureBlocks(of, width, large, (title) => text(title, look.caption, { before: 8, after: 4, keep: true }))];
 }
 
 export function listings(of: Listing[] | undefined, title: RunLook, look: { fill?: string; border?: IBorderOptions; size: number }): Block[] {

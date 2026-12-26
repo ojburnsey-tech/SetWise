@@ -1,7 +1,10 @@
 import { definition, unitDefinition } from "@/lib/curriculum/catalogue";
 import { tablesFor, type DataTable, type PaperRequest } from "@/lib/papers/types";
+import { describe, figureTitle, figuresOf } from "@/lib/figures";
+import { drawnFigures, figureIssues, printsVisual } from "@/lib/figures/issues";
 import type { Original } from "../quality";
 import { partDetails, type GeneratedQuestion, type Plan } from "../schemas";
+import { visualKinds, type Kind } from "./visuals";
 import { bandsFor, maxTariff, needsCheck, usesBands } from "./marking";
 import { holds } from "./maths";
 import { answerSections, printsAnswer } from "./printed";
@@ -10,6 +13,8 @@ const LABELS = "abcdefghijklmn";
 const PAIRED_CODE = "ccea-software-systems-development";
 const VISUAL = "(?:diagram|graph|photograph|photo|map|image|picture|chart|illustration|video|clip|recording|screenshot|drawing|figure|sketch)";
 const MISSING_VISUAL = new RegExp(`\\b${VISUAL}s?\\b[^.?!\\n]{0,20}\\b(?:below|above|opposite|overleaf|shows?|shown|provided|supplied)\\b|\\b(?:look at|study|using|use|watch|listen to|from|in) the (?:\\w+ )?${VISUAL}\\b(?! (?:you|that you))|\\bfig(?:ure|\\.)\\s*\\d`, "i");
+const EVERY_VISUAL = new RegExp(MISSING_VISUAL.source, "gi");
+const POINTS_OUT = /\b(?:graph|chart|grid|axes|diagram|figure|circuit|sketch|drawing|shows?|shown|below|above)s?\b/i;
 const LATEX = /\\(?:frac|sqrt|times|left|right|text|begin|cdot|pi|theta|leq|geq)\b|\$[^$\n]*[\\^_{][^$\n]*\$/;
 
 function normal(s: string) {
@@ -21,7 +26,7 @@ function badTable(t: DataTable) {
 }
 
 function sourceWords(cs: Plan["caseStudies"][number]) {
-  return [cs.title, ...cs.body, ...tablesFor(cs).flatMap((t) => [t.caption, ...t.columns, ...t.rows.flat()])].join("\n");
+  return [cs.title, ...cs.body, ...tablesFor(cs).flatMap((t) => [t.caption, ...t.columns, ...t.rows.flat()]), ...figuresOf(cs).flatMap((f) => [figureTitle(f), describe(f)])].join("\n");
 }
 
 export function generalPlanIssues(req: PaperRequest, plan: Plan, original?: Original) {
@@ -42,8 +47,9 @@ export function generalPlanIssues(req: PaperRequest, plan: Plan, original?: Orig
     const words = sourceWords(cs);
     if (!cs.title.trim() || titles.has(cs.title)) errors.add("Give each source its own title");
     titles.add(cs.title);
-    if (!cs.body.join("").trim() && !tablesFor(cs).length) errors.add("Fill every source");
+    if (!cs.body.join("").trim() && !tablesFor(cs).length && !drawnFigures(cs.figures)) errors.add("Fill every source");
     if (tablesFor(cs).some(badTable)) errors.add("Use rectangular labelled tables");
+    for (const issue of figureIssues(cs.figures)) errors.add(issue);
     if (LATEX.test(words)) errors.add("Use plain Unicode, not LaTeX");
     if (!outline.some((q) => q.caseStudyIndex >= i)) errors.add("Use every source");
     const old = a?.caseStudies[i];
@@ -103,8 +109,13 @@ export function generalQuestionIssues(req: PaperRequest, plan: Plan, index: numb
   if (tables.some(badTable)) errors.add("Use rectangular labelled tables");
   if (listings.some((l) => !l.code.trim() || !l.language.trim())) errors.add("Fill every listing and name its language");
   const asked = [g.stem ?? "", ...g.parts.map((p) => p.text)].join("\n");
-  const everything = [asked, g.modelAnswer ?? "", ...g.markScheme.flatMap((m) => m.guidance)].join("\n");
-  if (MISSING_VISUAL.test(asked)) errors.add("Do not refer to a visual or recording that is not printed. Use words, a table or a listing");
+  const everything = [asked, g.modelAnswer ?? "", ...(g.figures?.equations ?? []), ...g.markScheme.flatMap((m) => m.guidance)].join("\n");
+  const kinds = visualKinds(subject);
+  const printed = [g.figures, ...plan.caseStudies.map((c) => c.figures)];
+  if ([...asked.matchAll(EVERY_VISUAL)].some((found) => !printsVisual(found[0], printed))) errors.add(kinds.length ? "Do not refer to a visual or recording that is not printed. Supply it in figures, or use words, a table or a listing" : "Do not refer to a visual or recording that is not printed. Use words, a table or a listing");
+  for (const issue of figureIssues(g.figures)) errors.add(issue);
+  if (Object.entries(g.figures ?? {}).some(([kind, list]) => list.length && !kinds.includes(kind as Kind))) errors.add("Use only the kinds of figure this subject allows");
+  if (drawnFigures(g.figures) && !POINTS_OUT.test(asked)) errors.add("Name the printed figure in the stem or a part");
   if (LATEX.test(everything)) errors.add("Use plain Unicode, not LaTeX");
   if (/\btable (?:below|above)\b/i.test(asked) && !tables.length && !plan.caseStudies.some((c) => tablesFor(c).length)) errors.add("Supply the table the question mentions");
   if (/\b(?:code|listing) (?:below|above)\b/i.test(asked) && !listings.length) errors.add("Supply the code the question mentions");

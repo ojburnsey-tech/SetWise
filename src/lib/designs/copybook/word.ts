@@ -85,7 +85,7 @@ function flow(c: DesignContext, top = false): Block[] {
     ];
   });
   for (const q of c.content.questions.map(printQuestion)) {
-    if (q.stem || q.hasExtras) rows.push(leaf([text(`${q.number}`, slab, { align: AlignmentType.RIGHT })], [text(q.stem ?? q.topic, body, { after: 6 }), ...dataTables(q.source, w, table, c.large), ...listings(q.source.listings, bold, { border: rule(1.2, RED), size: 9 * c.k }), gap(6)]));
+    if (q.stem || q.hasExtras) rows.push(leaf([text(`${q.number}`, slab, { align: AlignmentType.RIGHT })], [text(q.stem ?? q.topic, body, { after: 6, keep: true }), ...dataTables(q.source, w, table, c.large), ...listings(q.source.listings, bold, { border: rule(1.2, RED), size: 9 * c.k }), gap(6)]));
     for (const p of q.parts) {
       rows.push(leaf(marginNote(`${q.number}${plainLabel(p.label)}`, p.marks, c.k), [text(p.ask, body, { after: 4 }), ...options(p, body, bold), ...lines(Math.min(2, p.lines), w - 4, FEINT, 24 * c.k, F)], true), leaf([], [...lines(p.lines - 2, w - 4, FEINT, 24 * c.k, F), gap(18)]));
     }

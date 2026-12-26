@@ -89,7 +89,7 @@ function flow(c: DesignContext): Block[] {
     const colour = colours[i];
     return [
       station(q, colour, c.k, stops[i].by),
-      ...(q.stem || q.hasExtras ? [track([], [...(q.stem ? [text(q.stem, body, { after: 5 })] : []), ...dataTables(q.source, MAIN, table, c.large), ...listings(q.source.listings, bold, { fill: GREY, size: 9 * c.k }), gap(4)], colour)] : []),
+      ...(q.stem || q.hasExtras ? [track([], [...(q.stem ? [text(q.stem, body, { after: 5, keep: true })] : []), ...dataTables(q.source, MAIN, table, c.large), ...listings(q.source.listings, bold, { fill: GREY, size: 9 * c.k }), gap(4)], colour)] : []),
       ...q.parts.flatMap((p) => [track(
         [text(plainLabel(p.label), { ...heavy, size: 12 * c.k })],
         [para([...runs(p.ask, body), ...runs(`   ${p.marks}\u00a0${markWord(p.marks)}`, { ...bold, color: colour, size: 10.4 * c.k })], { after: 2 }), ...options(p, body, bold), ...lines(Math.min(2, p.lines), MAIN, "#A5ABB2", 23 * c.k, F)],

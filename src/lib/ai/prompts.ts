@@ -1,3 +1,4 @@
+import { describe, figuresOf, keepFigures } from "@/lib/figures";
 import { getUnit } from "@/lib/curriculum";
 import { definition } from "@/lib/curriculum/catalogue";
 import type { CaseStudy, PaperContent, PaperRequest } from "@/lib/papers/types";
@@ -40,7 +41,7 @@ function data(value: unknown) {
 
 function caseStudyText(cs: CaseStudy | Plan["caseStudies"][number] | undefined) {
   if (!cs) return "";
-  return data({ title: cs.title, body: cs.body, tables: tablesFor(cs) });
+  return data({ title: cs.title, body: cs.body, tables: tablesFor(cs), ...keepFigures(cs) });
 }
 
 function demand(req: PaperRequest) {
@@ -176,7 +177,7 @@ function versionBChanges(opts: VersionBOptions, general: boolean) {
 }
 
 function versionAQuestion(q: PaperContent["questions"][number]) {
-  return `Question ${q.number}. Topic: ${q.topic}. Main command word: ${q.commandWord}.\n${q.parts.map((p) => `${p.label} [${p.marks}] ${p.originalText ?? p.text} (${p.topic ?? q.topic}, ${p.commandWord ?? (p.originalText ?? p.text).split(" ")[0]})`).join("\n")}`;
+  return `Question ${q.number}. Topic: ${q.topic}. Main command word: ${q.commandWord}.${figuresOf(q).map((f) => ` ${describe(f)}`).join("")}\n${q.parts.map((p) => `${p.label} [${p.marks}] ${p.originalText ?? p.text} (${p.topic ?? q.topic}, ${p.commandWord ?? (p.originalText ?? p.text).split(" ")[0]})`).join("\n")}`;
 }
 
 export function versionBPlanPrompt(opts: VersionBOptions, a: PaperContent, general = false) {

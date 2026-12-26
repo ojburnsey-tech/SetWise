@@ -1,3 +1,4 @@
+import { keepFigures } from "@/lib/figures/types";
 import { getUnit, unitLabel } from "@/lib/curriculum";
 import { definition } from "@/lib/curriculum/catalogue";
 import { partTotal, paperTotal, type PaperContent, type PaperRequest, type Question } from "@/lib/papers/types";
@@ -54,6 +55,7 @@ export function toQuestion(subject: string, plan: Plan, index: number, g: Genera
     commandWord: parts.reduce((a,b) => a.marks >= b.marks ? a : b).commandWord,
     stem: g.stem ?? undefined,
     ...(g.tables?.length ? { tables: g.tables } : {}),
+    ...keepFigures(g),
     ...(g.listings?.length ? { listings: g.listings } : {}),
     parts, markScheme, modelAnswer,
   };
@@ -64,7 +66,7 @@ export function draftPaper(req: PaperRequest, plan: Plan, questions: Question[])
   if (!unit) throw new QualityError();
   return {
     title: plan.title, unitLabel: unitLabel(unit), minutes: req.minutes, totalMarks: req.marks, instructions: [...plan.instructions],
-    caseStudies: plan.caseStudies.map(c => ({ title: c.title, body: c.body, data: c.data ?? undefined, tables: c.tables })),
+    caseStudies: plan.caseStudies.map(c => ({ title: c.title, body: c.body, data: c.data ?? undefined, tables: c.tables, ...keepFigures(c) })),
     questions: questions.map(q => ({ ...q, markScheme: [], modelAnswer: undefined })),
   };
 }
@@ -76,7 +78,7 @@ export function assemble(req: PaperRequest, plan: Plan, generated: GeneratedQues
   return {
     title: plan.title, unitLabel: unitLabel(unit),
     minutes: req.minutes, instructions: [...plan.instructions], totalMarks: questions.reduce((sum, q) => sum + partTotal(q), 0),
-    caseStudies: plan.caseStudies.map(c => ({ title: c.title, body: c.body, data: c.data ?? undefined, tables: c.tables })),
+    caseStudies: plan.caseStudies.map(c => ({ title: c.title, body: c.body, data: c.data ?? undefined, tables: c.tables, ...keepFigures(c) })),
     questions,
   };
 }

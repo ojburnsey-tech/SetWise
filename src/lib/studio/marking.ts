@@ -1,4 +1,4 @@
-import type { PaperContent } from "@/lib/papers/types";
+import { hasExtras, type PaperContent } from "@/lib/papers/types";
 
 type Column = { label: string; marks: number };
 type Grid = { columns: Column[]; total: number | null };
@@ -15,7 +15,7 @@ export function markingPack(paper: PaperContent, variant = "A"): MarkingPack {
   for (const q of paper.questions) {
     if (!Number.isSafeInteger(q.number) || q.number < 1 || seen.has(q.number) || !q.parts.length) throw new Error("Check question numbers.");
     seen.add(q.number);
-    const short = q.parts.length === 1 && !q.stem && !q.tables?.length && !q.listings?.length;
+    const short = q.parts.length === 1 && !q.stem && !hasExtras(q);
     const labels = new Set<string>();
     for (const part of q.parts) {
       const suffix = short ? "" : part.label.trim();

@@ -16,8 +16,10 @@ import {
   TextRun,
   WidthType,
 } from "docx";
-import type { DataTable, Listing, PaperContent, Question } from "@/lib/papers/types";
-import { NOT_OFFICIAL, codeLines, listingTitle, partTotal, printTables } from "@/lib/papers/types";
+import { drawFigures, figureBlocks } from "@/lib/figures/word";
+import { typesetPaper } from "@/lib/figures/typeset";
+import type { Exhibits, Listing, PaperContent, Question } from "@/lib/papers/types";
+import { NOT_OFFICIAL, codeLines, hasExtras, listingTitle, partTotal, printTables } from "@/lib/papers/types";
 import { fontDocx, type TemplateStyle } from "@/lib/templates";
 import { designContext } from "@/lib/designs/context";
 import { renderDesignDocx } from "@/lib/designs/word";
@@ -47,6 +49,8 @@ function crestImage(dataUrl: string) {
 }
 
 export async function renderDocx(o: Opts) {
+  o = { ...o, content: typesetPaper(o.content) };
+  await drawFigures(o.content);
   if (o.style.design) return renderDesignDocx(o.style.design, designContext(o), o.what);
   const size = o.enlarged ? 32 : 22;
   const bodyFont = fontDocx(o.style.bodyFont);
@@ -75,8 +79,8 @@ export async function renderDocx(o: Opts) {
 
   const lines = (t: string) => t.split("\n").map((line, i) => new TextRun({ text: line, size, font: bodyFont, break: i ? 1 : 0 }));
 
-  const tableBlocks = (of: { data?: DataTable | null; tables?: DataTable[] }) =>
-    printTables(of, o.enlarged ? 4 : 5).flatMap((table) => [
+  const tableBlocks = (of: Exhibits) => [
+    ...printTables(of, o.enlarged ? 4 : 5).flatMap((table) => [
       ...(table.caption ? [new Paragraph({ keepNext: true, spacing: { before: 120 }, children: [text(table.caption, { bold: true })] })] : []),
       new Table({
         width: { size: 100, type: WidthType.PERCENTAGE },
@@ -85,7 +89,9 @@ export async function renderDocx(o: Opts) {
           ...table.rows.map((r) => new TableRow({ cantSplit: true, children: r.map((cell) => new TableCell({ children: [new Paragraph({ children: lines(cell) })] })) })),
         ],
       }),
-    ]);
+    ]),
+    ...figureBlocks(of, 420, Boolean(o.enlarged), (title) => new Paragraph({ keepNext: true, spacing: { before: 120, after: 60 }, children: [text(title, { bold: true })] })),
+  ];
 
   const listingBlocks = (listings?: Listing[]) =>
     (listings ?? []).flatMap((listing) => [
@@ -118,9 +124,9 @@ export async function renderDocx(o: Opts) {
     );
 
   const questionBlocks = (q: Question) => {
-    if (q.parts.length === 1 && !q.stem && !q.tables?.length && !q.listings?.length) return [markLine(`${q.number}`, q.parts[0].text, q.parts[0].marks), ...answerLines(q.parts[0].answerLines)];
+    if (q.parts.length === 1 && !q.stem && !hasExtras(q)) return [markLine(`${q.number}`, q.parts[0].text, q.parts[0].marks), ...answerLines(q.parts[0].answerLines)];
     const out: (Paragraph | Table)[] = [
-      new Paragraph({ spacing: { before: 200 }, indent: { left: 400, hanging: 400 }, children: [text(`${q.number}\t`, { bold: true }), ...lines(q.stem ?? "")] }),
+      new Paragraph({ keepNext: true, spacing: { before: 200 }, indent: { left: 400, hanging: 400 }, children: [text(`${q.number}\t`, { bold: true }), ...lines(q.stem ?? "")] }),
       ...tableBlocks(q),
       ...listingBlocks(q.listings),
     ];

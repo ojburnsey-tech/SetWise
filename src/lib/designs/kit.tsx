@@ -2,7 +2,9 @@ import { Image as PdfImage, Text, View } from "@react-pdf/renderer";
 import type { Style } from "@react-pdf/stylesheet";
 import { Fragment, type ReactNode } from "react";
 import type { Outline } from "./art";
-import { codeLines, listingTitle, printTables, tablesFor, type DataTable, type Listing, type MarkPoint, type PaperContent, type Question } from "@/lib/papers/types";
+import { FigureViews } from "@/lib/figures/print";
+import { figureArt, figuresOf } from "@/lib/figures";
+import { codeLines, hasExtras, listingTitle, printTables, tablesFor, type Exhibits, type Listing, type DataTable, type MarkPoint, type PaperContent, type Question } from "@/lib/papers/types";
 
 export type DesignContext = {
   content: PaperContent;
@@ -62,7 +64,7 @@ export type PrintQuestion = {
   number: number;
   topic: string;
   stem?: string;
-  source: Pick<Question, "tables" | "listings">;
+  source: Pick<Question, "tables" | "figures" | "listings">;
   hasExtras: boolean;
   parts: PrintPart[];
   marks: number;
@@ -75,8 +77,8 @@ export function printQuestion(q: Question): PrintQuestion {
     number: q.number,
     topic: q.topic,
     stem: q.stem || undefined,
-    source: { tables: q.tables, listings: q.listings },
-    hasExtras: Boolean(q.tables?.length || q.listings?.length),
+    source: { tables: q.tables, figures: q.figures, listings: q.listings },
+    hasExtras: hasExtras(q),
     marks: q.parts.reduce((sum, p) => sum + p.marks, 0),
     parts: q.parts.map((p) => {
       const { ask, options } = splitOptions(p.text);
@@ -118,7 +120,15 @@ const codeRows = (l: Listing) => codeLines(l).reduce((sum, line) => sum + Math.m
 export function holdsLead(q: PrintQuestion) {
   const rows = (q.source.tables ?? []).reduce((sum, t) => sum + t.rows.length + 2, 0);
   const code = (q.source.listings ?? []).reduce((sum, l) => sum + codeRows(l), 0);
+  const drawn = figuresOf(q.source).reduce((sum, figure) => sum + figureArt(figure).height / 15 + 2, 0);
+  if (drawn && rows + code + drawn + (q.stem?.length ?? 0) / 90 > 24) return false;
   return rows + code <= 26 && rows <= 16 && (q.stem?.length ?? 0) < 900;
+}
+
+export function leadRoom(q: PrintQuestion, least: number) {
+  const first = q.source.tables?.length ? undefined : figuresOf(q.source)[0];
+  if (!first) return least;
+  return Math.max(least, Math.min(440, figureArt(first).height * 1.3 + 40 + ((q.stem?.length ?? 0) / 80) * 18));
 }
 
 export function EndMark({ style, children = "End of questions" }: { style: Style; children?: string }) {
@@ -165,7 +175,7 @@ export function OpenTogether({ q, first, room = 170, lead, children }: { q: Prin
         </View>
       ) : (
         <>
-          {holdsLead(q) ? null : <NeedsRoom height={room} />}
+          {holdsLead(q) ? null : <NeedsRoom height={leadRoom(q, room)} />}
           <View wrap={!holdsLead(q)}>{lead}</View>
           {children}
         </>
@@ -212,16 +222,16 @@ export type TableLook = {
   divider?: Style;
 };
 
-export function narrowEnough(of: { data?: DataTable | null; tables?: DataTable[] }, room: number) {
+export function narrowEnough(of: Exhibits, room: number) {
   return tablesFor(of).every((table) => {
     const widths = table.columns.map((head, i) => Math.max(5, ...[head, ...table.rows.map((row) => row[i] ?? "")].flatMap((cell) => cell.split(/\s+/).map((word) => word.length + 2))));
     return widths.reduce((sum, width) => sum + width, 0) <= room;
   });
 }
 
-export function Tables({ of, look, columns = 5, room = 74 }: { of: { data?: DataTable | null; tables?: DataTable[] }; look: TableLook; columns?: number; room?: number }) {
+export function Tables({ of, look, columns = 5, room = 74 }: { of: Exhibits; look: TableLook; columns?: number; room?: number }) {
   const limit = columns >= 5 && narrowEnough(of, room) ? 12 : columns;
-  return printTables(of, limit).map((table, index) => {
+  const tables = printTables(of, limit).map((table, index) => {
     const weights = columnWeights(table);
     const right = table.columns.map((_, i) => i > 0 && table.rows.every((row) => numeric(row[i] ?? "")));
     const cell = (i: number): Style => ({
@@ -253,6 +263,12 @@ export function Tables({ of, look, columns = 5, room = 74 }: { of: { data?: Data
       </View>
     );
   });
+  return (
+    <>
+      {tables}
+      <FigureViews of={of} caption={look.caption} size={Number(look.cell.fontSize ?? 9)} outer={look.outer} />
+    </>
+  );
 }
 
 export function Listings({ of, title, frame, size, gutter, style }: { of?: Listing[]; title: Style; frame: Style; size: number; gutter: Style; style?: Style }) {

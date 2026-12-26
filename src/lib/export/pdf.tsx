@@ -2,10 +2,13 @@ import "server-only";
 import path from "node:path";
 import { Children, Fragment, cloneElement, isValidElement, type ReactNode } from "react";
 import { Document, Font, Image as PdfImage, Page, StyleSheet, Text, View, renderToBuffer } from "@react-pdf/renderer";
-import type { DataTable, Listing, PaperContent, Question } from "@/lib/papers/types";
-import { NOT_OFFICIAL, codeLines, listingTitle, partTotal, printTables } from "@/lib/papers/types";
+import { FigureViews } from "@/lib/figures/print";
+import { typesetPaper } from "@/lib/figures/typeset";
+import type { Exhibits, Listing, PaperContent, Question } from "@/lib/papers/types";
+import { NOT_OFFICIAL, codeLines, hasExtras, listingTitle, partTotal, printTables } from "@/lib/papers/types";
 import type { TemplateStyle } from "@/lib/templates";
 import { DESIGN_PAGES } from "@/lib/designs/pages";
+import { NeedsRoom, holdsLead, leadRoom, printQuestion } from "@/lib/designs/kit";
 import { designContext } from "@/lib/designs/context";
 import { registerDesignFonts } from "@/lib/designs/fonts";
 
@@ -133,8 +136,8 @@ function Cover({ o, s, heading }: { o: PdfOptions; s: S; heading: string }) {
   );
 }
 
-function Tables({ of, s, columns }: { of: { data?: DataTable | null; tables?: DataTable[] }; s: S; columns: number }) {
-  return printTables(of, columns).map((table, index) => (
+function Tables({ of, s, columns }: { of: Exhibits; s: S; columns: number }) {
+  const tables = printTables(of, columns).map((table, index) => (
     <View key={index}>
       {table.caption ? <Text style={s.caption}>{table.caption}</Text> : null}
       <View style={s.table}>
@@ -153,6 +156,12 @@ function Tables({ of, s, columns }: { of: { data?: DataTable | null; tables?: Da
       </View>
     </View>
   ));
+  return (
+    <>
+      {tables}
+      <FigureViews of={of} caption={s.caption} size={Number(s.td.fontSize)} />
+    </>
+  );
 }
 
 function Listings({ of, s }: { of?: Listing[]; s: S }) {
@@ -169,7 +178,7 @@ function Listings({ of, s }: { of?: Listing[]; s: S }) {
 }
 
 function QuestionBlock({ q, s, columns }: { q: Question; s: S; columns: number }) {
-  const extras = Boolean(q.tables?.length || q.listings?.length);
+  const extras = hasExtras(q);
   const single = q.parts.length === 1 && !q.stem && !extras;
   if (single) {
     const p = q.parts[0];
@@ -186,8 +195,12 @@ function QuestionBlock({ q, s, columns }: { q: Question; s: S; columns: number }
       </View>
     );
   }
+  const lead = printQuestion(q);
+  const held = holdsLead(lead);
   return (
     <View>
+      {held ? null : <NeedsRoom height={leadRoom(lead, 120)} />}
+      <View wrap={!held}>
       <View style={s.qRow} minPresenceAhead={120}>
         <Text style={s.qNum}>{q.number}</Text>
         <Text style={s.qBody}>{q.stem ?? ""}</Text>
@@ -198,6 +211,7 @@ function QuestionBlock({ q, s, columns }: { q: Question; s: S; columns: number }
           <Listings of={q.listings} s={s} />
         </View>
       ) : null}
+      </View>
       {q.parts.map((p) => (
         <View key={p.label}>
           <View style={s.partRow} minPresenceAhead={60}>
@@ -326,7 +340,7 @@ function marked(node: ReactNode): ReactNode {
 
 export async function renderPdf(input: PdfOptions) {
   registerFonts();
-  const o = { ...input, content: clean(input.content), branding: input.branding ? { ...input.branding, schoolName: input.branding.schoolName ? clean(input.branding.schoolName) : input.branding.schoolName } : input.branding };
+  const o = { ...input, content: typesetPaper(clean(input.content)), branding: input.branding ? { ...input.branding, schoolName: input.branding.schoolName ? clean(input.branding.schoolName) : input.branding.schoolName } : input.branding };
   const design = o.style.design ? DESIGN_PAGES[o.style.design] : undefined;
   if (design) {
     registerDesignFonts();

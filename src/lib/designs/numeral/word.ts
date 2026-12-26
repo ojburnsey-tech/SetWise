@@ -73,7 +73,7 @@ function paper(c: DesignContext): Block[] {
     ...c.content.questions.map(printQuestion).flatMap((q) => {
       const led = Boolean(q.stem || q.hasExtras);
       return [
-        ...(led ? [band([numeral(q.number)], [], [...(q.stem ? [text(q.stem, body, { after: 5 })] : []), ...dataTables(q.source, MAIN, table, true), ...listings(q.source.listings, bold, code), gap(6)])] : []),
+        ...(led ? [band([numeral(q.number)], [], [...(q.stem ? [text(q.stem, body, { after: 5, keep: true })] : []), ...dataTables(q.source, MAIN, table, true), ...listings(q.source.listings, bold, code), gap(6)])] : []),
         ...q.parts.flatMap((p, i) => part(p, !i && !led ? q.number : null, c.k)),
         band([], [], [gap(10)]),
       ];
