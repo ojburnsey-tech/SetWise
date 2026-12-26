@@ -73,7 +73,7 @@ export default async function PaperPage({ params }: { params: Promise<{ id: stri
         ],
         [
           { href: `${at}/history`, label: "Version history" },
-          { href: `${at}/settings`, label: "Title and template" },
+          { href: `${at}/settings`, label: "Rename or delete" },
         ],
       ]
     : [];
