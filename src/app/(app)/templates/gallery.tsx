@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { attempt } from "@/lib/trouble";
 import { useState, useTransition } from "react";
 import { setDefaultTemplate, deleteTemplate } from "@/app/actions/templates";
 import { Button } from "@/components/ui/button";
@@ -124,8 +125,7 @@ export function TemplateGallery({ builtIn, mine, current }: { builtIn: TemplateS
           disabled={pending || def === chosen.id}
           onClick={() =>
             start(async () => {
-              await setDefaultTemplate(chosen.id);
-              setDef(chosen.id);
+              if (await attempt(() => setDefaultTemplate(chosen.id))) setDef(chosen.id);
             })
           }
         >
@@ -138,8 +138,7 @@ export function TemplateGallery({ builtIn, mine, current }: { builtIn: TemplateS
             disabled={pending}
             onClick={() =>
               start(async () => {
-                await deleteTemplate(chosen.id);
-                setSel("minimal");
+                if (await attempt(() => deleteTemplate(chosen.id))) setSel("minimal");
               })
             }
           >

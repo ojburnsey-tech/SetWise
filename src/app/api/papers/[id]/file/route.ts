@@ -2,6 +2,7 @@ import { getSubject } from "@/lib/curriculum";
 import { headers } from "next/headers";
 import { auth } from "@/lib/auth";
 import { renderDocx } from "@/lib/export/docx";
+import { fileDisposition, fileName } from "@/lib/export/file-name";
 import { renderPdf } from "@/lib/export/pdf";
 import { countPaperDownload } from "@/lib/measurement/download";
 import { getBranding, getPaperFor, resolveTemplate } from "@/lib/queries";
@@ -10,10 +11,6 @@ import { digest } from "@/lib/studio/papers";
 import { getDepartment } from "@/lib/session";
 
 export const maxDuration = 60;
-
-function safeName(s: string) {
-  return s.replace(/[^A-Za-z0-9 ._-]+/g, "").trim().slice(0, 80) || "Setwise paper";
-}
 
 export async function GET(req: Request, ctx: { params: Promise<{ id: string }> }) {
   const { id } = await ctx.params;
@@ -43,12 +40,12 @@ export async function GET(req: Request, ctx: { params: Promise<{ id: string }> }
   const style = await resolveTemplate(design || p.templateId, p.userId);
   const branding = (await getBranding(p.userId, p.organizationId)) ?? undefined;
   const opts = { content: { ...content, title: p.title }, style, branding, levelLabel: p.request.level, subjectLabel: getSubject(p.request.subject)?.name ?? "", enlarged, what };
-  const base = `${safeName(p.title)}${p.variant !== "A" ? ` Version ${p.variant}` : ""}${what === "markscheme" ? " mark scheme" : what === "both" ? " with mark scheme" : ""}${pupil ? " " + copyName(settings) : enlarged ? " enlarged" : ""}`;
+  const base = `${fileName(p.title)}${p.variant !== "A" ? ` Version ${p.variant}` : ""}${what === "markscheme" ? " mark scheme" : what === "both" ? " with mark scheme" : ""}${pupil ? " " + copyName(settings) : enlarged ? " enlarged" : ""}`;
   const buf = format === "docx" ? await renderDocx(opts) : await renderPdf(opts);
   const response = new Response(new Uint8Array(buf), {
     headers: {
       "content-type": format === "docx" ? "application/vnd.openxmlformats-officedocument.wordprocessingml.document" : "application/pdf",
-      "content-disposition": `${preview ? "inline" : "attachment"}; filename="${base}.${format}"`,
+      "content-disposition": fileDisposition(preview ? "inline" : "attachment", `${base}.${format}`),
       "cache-control": "private, no-store",
     },
   });

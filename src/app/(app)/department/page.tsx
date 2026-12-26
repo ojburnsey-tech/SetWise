@@ -1,3 +1,4 @@
+import { SafeForm } from "@/components/ui/action-form";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { and, eq, gt, gte, sql } from "drizzle-orm";
@@ -73,19 +74,19 @@ export default async function Department() {
                   <Pill tone={m.role === "member" ? "grey" : "ink"}>{m.role === "owner" ? "Head" : m.role === "admin" ? "Admin" : "Teacher"}</Pill>
                   {showDetails ? <span className="text-sm tabular-nums">Credits used this term {usedBy.get(m.userId) ?? 0}</span> : null}
                   {dept.role === "owner" && m.role === "admin" && user.id !== m.userId ? (
-                    <form action={transferDepartment.bind(null, m.id)} className="flex flex-wrap items-center gap-2">
+                    <SafeForm action={transferDepartment.bind(null, m.id)} className="flex flex-wrap items-center gap-2">
                       <label className="text-sm"><input name="confirm" type="checkbox" required /> Make {m.name || m.email} head and keep me as admin</label>
                       <Button type="submit" variant="ghost" size="sm">Transfer ownership</Button>
-                    </form>
+                    </SafeForm>
                   ) : null}
                   {admin && m.userId !== user.id && m.role === "member" ? (
                     <div className="flex flex-wrap gap-1">
-                      <form action={makeAdmin.bind(null, m.id)}>
+                      <SafeForm action={makeAdmin.bind(null, m.id)}>
                         <Button type="submit" variant="ghost" size="sm" aria-label={`Make ${m.name || m.email} an admin`}>Make admin</Button>
-                      </form>
-                      <form action={removeTeacher.bind(null, m.id)}>
+                      </SafeForm>
+                      <SafeForm action={removeTeacher.bind(null, m.id)}>
                         <Button type="submit" variant="ghost" size="sm" aria-label={`Remove ${m.name || m.email}`}>Remove</Button>
-                      </form>
+                      </SafeForm>
                     </div>
                   ) : null}
                 </li>
@@ -102,11 +103,11 @@ export default async function Department() {
                       {i.email} <span className="text-text-3">· expires {i.expiresAt.toLocaleDateString("en-GB", { day: "numeric", month: "short" })}</span>
                     </span>
                     {admin ? (
-                      <form action={cancelInvite.bind(null, i.id)}>
+                      <SafeForm action={cancelInvite.bind(null, i.id)}>
                         <Button type="submit" variant="ghost" size="sm">
                           Cancel
                         </Button>
-                      </form>
+                      </SafeForm>
                     ) : null}
                   </li>
                 ))}
@@ -130,11 +131,11 @@ export default async function Department() {
             </Link>
           </Panel>
           {members.find((m) => m.userId === user.id)?.role !== "owner" ? (
-            <form action={leaveDepartment}>
+            <SafeForm action={leaveDepartment}>
               <Button type="submit" variant="ghost" size="sm">
                 Leave {dept.org.name}
               </Button>
-            </form>
+            </SafeForm>
           ) : null}
         </div>
       </div>

@@ -1,11 +1,11 @@
 import "server-only";
+import { fileDisposition, fileName } from "@/lib/export/file-name";
 
 export function fileResponse(bytes: Uint8Array, format: "pdf" | "docx", title: string) {
-  const name = title.replace(/[^A-Za-z0-9 ._-]+/g, "").trim().slice(0,100) || "Setwise";
   return new Response(new Uint8Array(bytes), {
     headers: {
       "content-type": format === "pdf" ? "application/pdf" : "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-      "content-disposition": 'attachment; filename="' + name + '.' + format + '"',
+      "content-disposition": fileDisposition("attachment", `${fileName(title, 100)}.${format}`),
       "cache-control":"private, no-store",
       "x-content-type-options":"nosniff",
     },

@@ -1,3 +1,4 @@
+import { SafeForm } from "@/components/ui/action-form";
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { eq } from "drizzle-orm";
@@ -91,11 +92,11 @@ async function Body({ params }: { params: Promise<{ id: string }> }) {
       {heading}
       {perks}
       {plan.plan === "pro" ? <Notice tone="info">You're on Pro. Joining keeps your existing papers private from the new team. Check your personal subscription in Plans.</Notice> : null}
-      <form action={acceptInvite.bind(null, id)}>
+      <SafeForm action={acceptInvite.bind(null, id)}>
         <Button type="submit" size="lg" className="w-full">
           Join {row.org.name}
         </Button>
-      </form>
+      </SafeForm>
       <p className="m-0 text-[13px] text-text-3">Not you, or don't work there? Just close this page. Nothing happens until you join.</p>
     </>
   );

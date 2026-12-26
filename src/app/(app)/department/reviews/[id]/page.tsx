@@ -1,4 +1,5 @@
 import { randomUUID } from "node:crypto";
+import { DownloadLink } from "@/components/ui/download-link";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { MarkSchemeTabs } from "@/app/(app)/papers/[id]/mark-scheme/tabs";
@@ -35,13 +36,13 @@ export default async function ReviewPaper({ params,searchParams }: { params:Prom
           <ButtonLink variant="quiet" href={"/papers/" + data.paperId + "/review"}>Manage submission</ButtonLink>
         </>}
         {data.canDownload && <>
-          <a className={buttonClass()} href={file + "&format=pdf"} download>Paper PDF</a>
-          <a className={buttonClass("outline")} href={file + "&format=docx"} download>Paper Word</a>
-          <a className={buttonClass("outline")} href={file + "&format=pdf&what=marking"} download>Marking pack PDF</a>
-          <a className={buttonClass("outline")} href={file + "&format=docx&what=marking"} download>Marking pack Word</a>
+          <DownloadLink className={buttonClass()} href={file + "&format=pdf"}>Paper PDF</DownloadLink>
+          <DownloadLink className={buttonClass("outline")} href={file + "&format=docx"}>Paper Word</DownloadLink>
+          <DownloadLink className={buttonClass("outline")} href={file + "&format=pdf&what=marking"}>Marking pack PDF</DownloadLink>
+          <DownloadLink className={buttonClass("outline")} href={file + "&format=docx&what=marking"}>Marking pack Word</DownloadLink>
           {!hidden && <>
-            <a className={buttonClass("outline")} href={file + "&format=pdf&what=markscheme"} download>Answers PDF</a>
-            <a className={buttonClass("outline")} href={file + "&format=docx&what=markscheme"} download>Answers Word</a>
+            <DownloadLink className={buttonClass("outline")} href={file + "&format=pdf&what=markscheme"}>Answers PDF</DownloadLink>
+            <DownloadLink className={buttonClass("outline")} href={file + "&format=docx&what=markscheme"}>Answers Word</DownloadLink>
           </>}
         </>}
         {!data.canDownload && <Pill tone="warn">Review copy only</Pill>}

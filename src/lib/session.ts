@@ -8,6 +8,7 @@ import { db } from "@/lib/db";
 import { member, organization } from "@/lib/db/auth-schema";
 import { profile } from "@/lib/db/app-schema";
 import { adminEmails } from "@/lib/ops/admins";
+import { SIGNED_OUT } from "@/lib/trouble";
 
 export const getSession = cache(async () => {
   return auth.api.getSession({ headers: await headers() });
@@ -15,8 +16,9 @@ export const getSession = cache(async () => {
 
 export async function requireUser() {
   const s = await getSession();
-  if (!s) redirect("/sign-in");
-  return s;
+  if (s) return s;
+  if ((await headers()).has("next-action")) throw Object.assign(new Error("Signed out"), { digest: SIGNED_OUT });
+  redirect("/sign-in");
 }
 
 export const getProfile = cache(async (userId: string) => {

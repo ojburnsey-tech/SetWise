@@ -63,3 +63,4 @@ jobs:
       - run: npm ci
       - run: npm install --prefix "$RUNNER_TEMP/journey" --ignore-scripts --no-audit --no-fund playwright-core@1.56.1
       - run: NODE_PATH="$RUNNER_TEMP/journey/node_modules" node scripts/demo-journey.mjs
+      - run: NODE_PATH="$RUNNER_TEMP/journey/node_modules" node scripts/rough-use.mjs

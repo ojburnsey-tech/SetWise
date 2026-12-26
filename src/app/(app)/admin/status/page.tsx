@@ -1,3 +1,4 @@
+import { SafeForm } from "@/components/ui/action-form";
 import type { Metadata } from "next";
 import { eq } from "drizzle-orm";
 import { switchWriter, testAlert } from "@/app/actions/operations";
@@ -49,18 +50,18 @@ export default async function Status({ searchParams }: { searchParams: Promise<{
           <h2 className="m-0 text-[19px] font-[650]">Paper writing is {paused ? "paused" : "on"}</h2>
           <p className="m-0 text-text-2">{locked ? "It was paused with the AI_DISABLED setting, so change that and deploy again." : paused ? "Teachers can still open and download saved papers." : "Pausing stops new papers and question changes straight away. Saved papers still open."}</p>
           {locked ? null : (
-            <form action={switchWriter.bind(null, paused)} className="mt-auto">
+            <SafeForm action={switchWriter.bind(null, paused)} className="mt-auto">
               <Button type="submit" variant={paused ? "solid" : "danger"}>{paused ? "Turn writing back on" : "Pause paper writing"}</Button>
-            </form>
+            </SafeForm>
           )}
         </Panel>
         <Panel className="flex flex-col gap-3">
           <h2 className="m-0 text-[19px] font-[650]">AI spending today</h2>
           <p className="m-0 text-text-2">About £{(pence / 100).toFixed(2)} of £{(budget.cap / 100).toFixed(2)}, an estimate that includes papers being written now.</p>
           <Meter value={pence} max={budget.cap} label="AI spending today" tone={pence >= budget.cap * 0.8 ? "danger" : "ink"} />
-          <form action={testAlert} className="mt-auto">
+          <SafeForm action={testAlert} className="mt-auto">
             <Button type="submit" variant="outline">Send me a test alert</Button>
-          </form>
+          </SafeForm>
         </Panel>
       </div>
       <Panel className="mt-4">

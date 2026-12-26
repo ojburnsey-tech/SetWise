@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { DownloadLink } from "@/components/ui/download-link";
 import { Button, buttonClass } from "@/components/ui/button";
 import { Panel } from "@/components/ui/panel";
 import type { Starter } from "@/lib/starters";
@@ -60,8 +61,8 @@ export function StarterQuiz({ set, version }: { set: Starter; version: string })
               <div className="flex flex-wrap gap-2">
                 {(["pdf","docx"] as const).map(format => {
                   const label = format === "pdf" ? "PDF" : "Word";
-                  return <a key={format} download className={buttonClass("outline")} href={url + "&format=" + format + "&what=" + side}
-                    aria-label={(side === "answers" ? "Answer slide " : "Pupil sheet ") + label}>{label}</a>;
+                  return <DownloadLink key={format} className={buttonClass("outline")} href={url + "&format=" + format + "&what=" + side}
+                    aria-label={(side === "answers" ? "Answer slide " : "Pupil sheet ") + label}>{label}</DownloadLink>;
                 })}
               </div>
             </div>

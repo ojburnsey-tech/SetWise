@@ -2,6 +2,7 @@
 
 import { useOptimistic, useTransition } from "react";
 import { toggleTopic } from "@/app/actions/classes";
+import { attempt } from "@/lib/trouble";
 
 export function TopicToggle({ classId, topic, on }: { classId: string; topic: string; on: boolean }) {
   const [state, set] = useOptimistic(on);
@@ -15,7 +16,7 @@ export function TopicToggle({ classId, topic, on }: { classId: string; topic: st
           const v = e.target.checked;
           start(async () => {
             set(v);
-            await toggleTopic(classId, topic, v);
+            await attempt(() => toggleTopic(classId, topic, v));
           });
         }}
         className="size-[18px] accent-[var(--color-ink)]"

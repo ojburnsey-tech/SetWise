@@ -1,3 +1,4 @@
+import { SafeForm } from "@/components/ui/action-form";
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { startCheckout } from "@/app/actions/billing";
@@ -46,7 +47,7 @@ export default async function OrderPage({ searchParams }: { searchParams: Promis
           ))}
         </dl>
       </section>
-      <form action={startCheckout} className="flex flex-col gap-4">
+      <SafeForm action={startCheckout} className="flex flex-col gap-4">
         <input type="hidden" name="plan" value={plan} />
         {school ? (
           <Field label="Teacher places" hint="(count open invitations too)" htmlFor="seats">
@@ -67,7 +68,7 @@ export default async function OrderPage({ searchParams }: { searchParams: Promis
           <ButtonLink href="/plans" variant="ghost">Go back</ButtonLink>
         </div>
         <p className="m-0 text-sm text-text-3">You pay by card on Stripe&apos;s secure page. Nothing is charged until you confirm there.</p>
-      </form>
+      </SafeForm>
     </Panel>
   );
 }

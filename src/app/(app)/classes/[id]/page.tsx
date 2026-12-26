@@ -1,3 +1,4 @@
+import { SafeForm } from "@/components/ui/action-form";
 import type { Metadata } from "next";
 import { archiveClass } from "@/app/actions/classes";
 import { PageHead } from "@/components/app/page-head";
@@ -75,11 +76,11 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
           <Panel className="flex flex-col gap-2">
             <h2 className="m-0 text-[17px] font-[650]">Finished with this class?</h2>
             <p className="m-0 text-sm text-text-2">Archiving hides it from your dashboard. Its papers stay in All papers.</p>
-            <form action={archive}>
+            <SafeForm action={archive}>
               <Button type="submit" variant="ghost" size="sm">
                 Archive {c.name}
               </Button>
-            </form>
+            </SafeForm>
           </Panel>
           <p className="m-0 px-1 text-sm text-text-3">
             <Pill tone="grey">Tip</Pill> Tick topics as you teach them and new papers will keep up.
