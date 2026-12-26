@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 
-export async function checkPaperEdits(page, capture) {
+export async function checkPaperEdits(page, capture, exportsFor) {
   const editor = page.locator("#question-editor");
   const paper = page.getByRole("article", { name: "Question paper" });
   const button = name => page.getByRole("button", { name, exact: true });
@@ -24,6 +24,7 @@ export async function checkPaperEdits(page, capture) {
   await total(12);
   await paper.getByText(/add up to 1 but this part is worth 3/).waitFor();
   await capture("edited-scheme");
+  await exportsFor(12, "Accept a relevant example [1]", "Example from Gráinne.");
   await press(button("Undo"));
   await total(10);
   assert.equal(await editor.getByLabel("Marks for part (a)", { exact: true }).inputValue(), "1");
@@ -58,6 +59,7 @@ export async function checkPaperEdits(page, capture) {
   await capture("write-a-question");
   await press(button("Add to paper"));
   await total(7);
+  await exportsFor(7, "Calculate 2 × 3.", "6 [1]", "2 × 3 = 6");
   await paper.getByText("Calculate 2 × 3.").filter({ visible: true }).waitFor();
   await press(button("Undo"));
   await total(6);
