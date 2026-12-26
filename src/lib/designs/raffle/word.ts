@@ -50,7 +50,7 @@ function lay(slips: Slip[], width: number, columns: number): Block[] {
 function questionSlips(c: DesignContext): Slip[] {
   const { body, bold, table } = looks(c.k);
   return c.content.questions.map(printQuestion).flatMap((q) => [
-    ...(q.stem || q.hasExtras ? [{ number: `${q.number}`, solid: false, wide: true, body: (w: number) => [...(q.stem ? [text(q.stem, body)] : []), ...dataTables(q.source, w, table, c.large), ...listings(q.source.listings, bold, { fill: BLUSH, size: 9 * c.k })] }] : []),
+    ...(q.stem || q.hasExtras ? [{ number: `${q.number}`, solid: false, wide: true, body: (w: number) => [...(q.stem ? [text(q.stem, body, { keep: true })] : []), ...dataTables(q.source, w, table, c.large), ...listings(q.source.listings, bold, { fill: BLUSH, size: 9 * c.k })] }] : []),
     ...q.parts.map((p) => ({
       number: `${q.number}${plainLabel(p.label)}`,
       foot: `${p.marks} ${markWord(p.marks)}`,

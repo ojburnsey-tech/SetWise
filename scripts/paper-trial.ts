@@ -6,7 +6,8 @@ import { renderPdf } from "@/lib/export/pdf";
 import { MINIMAL } from "@/lib/templates";
 import { tablesFor, type PaperContent, type PaperKind, type PaperRequest } from "@/lib/papers/types";
 import { assemble, publicationIssues } from "@/lib/ai/assembly";
-import { generalPlanSchema, generalQuestionSchema } from "@/lib/ai/general/schemas";
+import { planSchemaFor, questionSchemaFor } from "@/lib/ai/general/visuals";
+import { describe, figureTitle, figuresOf, type HasFigures } from "@/lib/figures";
 import { planPrompt, questionPrompt, systemPrompt } from "@/lib/ai/prompts";
 import { planIssues, questionIssues } from "@/lib/ai/quality";
 import { planSchema, questionSchema, type GeneratedQuestion, type Plan } from "@/lib/ai/schemas";
@@ -75,11 +76,12 @@ function check<T>(schema: z.ZodType, file: string, issues: (value: T) => string[
 
 function pupilText(c: PaperContent) {
   const tables = (list: { caption: string; columns: string[]; rows: string[][] }[]) => list.flatMap((t) => [t.caption, t.columns.join(" | "), ...t.rows.map((r) => r.join(" | ")), ""]);
+  const drawn = (of: HasFigures) => figuresOf(of).flatMap((f) => [`[${figureTitle(f) || "Equation"}: ${describe(f)}]`, ""]);
   return [
     c.title, `${c.unitLabel}. ${c.minutes} minutes, ${c.totalMarks} marks`, ...c.instructions, "",
-    ...c.caseStudies.flatMap((s) => [s.title, ...s.body, ...tables(tablesFor(s))]),
+    ...c.caseStudies.flatMap((s) => [s.title, ...s.body, ...tables(tablesFor(s)), ...drawn(s)]),
     ...c.questions.flatMap((q) => [
-      `Question ${q.number}`, q.stem ?? "", ...tables(q.tables ?? []), ...(q.listings ?? []).flatMap((l) => [`${l.title} (${l.language})`, l.code]),
+      `Question ${q.number}`, q.stem ?? "", ...tables(q.tables ?? []), ...drawn(q), ...(q.listings ?? []).flatMap((l) => [`${l.title} (${l.language})`, l.code]),
       ...q.parts.map((p) => `${p.label} ${p.text} [${p.marks}]`), "",
     ]),
   ].join("\n");
@@ -88,8 +90,8 @@ function pupilText(c: PaperContent) {
 async function main() {
   const req = request();
   const general = Boolean(definition(req.subject));
-  const plans = general ? generalPlanSchema : planSchema;
-  const questions = general ? generalQuestionSchema : questionSchema;
+  const plans = general ? planSchemaFor(req.subject) : planSchema;
+  const questions = general ? questionSchemaFor(req.subject) : questionSchema;
   const system = systemPrompt(req.subject);
   mkdirSync(dir, { recursive: true });
   if (command === "start") {

@@ -1,3 +1,4 @@
+import { keepFigures } from "@/lib/figures/types";
 import { getUnit, unitLabel } from "@/lib/curriculum";
 import { definition } from "@/lib/curriculum/catalogue";
 import { partTotal, paperTotal, type PaperContent, type PaperRequest, type Question } from "@/lib/papers/types";
@@ -54,17 +55,23 @@ export function toQuestion(subject: string, plan: Plan, index: number, g: Genera
     commandWord: parts.reduce((a,b) => a.marks >= b.marks ? a : b).commandWord,
     stem: g.stem ?? undefined,
     ...(g.tables?.length ? { tables: g.tables } : {}),
+    ...keepFigures(g),
     ...(g.listings?.length ? { listings: g.listings } : {}),
     parts, markScheme, modelAnswer,
   };
+}
+
+function frontPage(plan: Plan) {
+  const alone = new Set(plan.outline.filter((q) => q.parts.length === 1).map((q) => String(q.number)));
+  return plan.instructions.map((line) => line.replace(/(\b(?:Questions?|and|or|,) ?)(\d+) ?\(a\)/gi, (found, before: string, number: string) => (alone.has(number) ? before + number : found)));
 }
 
 export function draftPaper(req: PaperRequest, plan: Plan, questions: Question[]): PaperContent {
   const unit = getUnit(req.subject, req.unit);
   if (!unit) throw new QualityError();
   return {
-    title: plan.title, unitLabel: unitLabel(unit), minutes: req.minutes, totalMarks: req.marks, instructions: [...plan.instructions],
-    caseStudies: plan.caseStudies.map(c => ({ title: c.title, body: c.body, data: c.data ?? undefined, tables: c.tables })),
+    title: plan.title, unitLabel: unitLabel(unit), minutes: req.minutes, totalMarks: req.marks, instructions: frontPage(plan),
+    caseStudies: plan.caseStudies.map(c => ({ title: c.title, body: c.body, data: c.data ?? undefined, tables: c.tables, ...keepFigures(c) })),
     questions: questions.map(q => ({ ...q, markScheme: [], modelAnswer: undefined })),
   };
 }
@@ -75,8 +82,8 @@ export function assemble(req: PaperRequest, plan: Plan, generated: GeneratedQues
   const questions = generated.map((g, i) => toQuestion(req.subject, plan, i, g));
   return {
     title: plan.title, unitLabel: unitLabel(unit),
-    minutes: req.minutes, instructions: [...plan.instructions], totalMarks: questions.reduce((sum, q) => sum + partTotal(q), 0),
-    caseStudies: plan.caseStudies.map(c => ({ title: c.title, body: c.body, data: c.data ?? undefined, tables: c.tables })),
+    minutes: req.minutes, instructions: frontPage(plan), totalMarks: questions.reduce((sum, q) => sum + partTotal(q), 0),
+    caseStudies: plan.caseStudies.map(c => ({ title: c.title, body: c.body, data: c.data ?? undefined, tables: c.tables, ...keepFigures(c) })),
     questions,
   };
 }

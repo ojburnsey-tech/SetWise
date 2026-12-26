@@ -1,3 +1,5 @@
+import { figuresOf, type Figures } from "@/lib/figures/types";
+
 export const NOT_OFFICIAL = "Practice paper, not an official exam paper";
 
 export type PaperKind = "quiz" | "class-test" | "booklet" | "mock";
@@ -46,6 +48,7 @@ export type Question = {
   commandWord: string;
   stem?: string;
   tables?: DataTable[];
+  figures?: Partial<Figures>;
   listings?: Listing[];
   parts: QuestionPart[];
   markScheme: MarkPoint[];
@@ -60,6 +63,7 @@ export type CaseStudy = {
   body: string[];
   data?: DataTable;
   tables?: DataTable[];
+  figures?: Partial<Figures>;
 };
 
 export type PaperContent = {
@@ -143,6 +147,10 @@ export function printTables(cs: { data?: DataTable | null; tables?: DataTable[] 
     });
   });
 }
+
+export const hasExtras = (q: Pick<Question, "tables" | "listings" | "figures">) => Boolean(q.tables?.length || q.listings?.length || figuresOf(q).length);
+
+export type Exhibits = { data?: DataTable | null; tables?: DataTable[]; figures?: Partial<Figures> | null };
 
 export function listingTitle(listing: Listing) {
   const named = listing.language && !listing.title.toLowerCase().includes(listing.language.toLowerCase());

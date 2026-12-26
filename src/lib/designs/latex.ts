@@ -1,4 +1,5 @@
-import { codeLines, listingTitle, printTables, type DataTable, type Listing, type PaperContent } from "@/lib/papers/types";
+import { figureArt, figureTitle, figuresOf, type Figure } from "@/lib/figures";
+import { codeLines, listingTitle, printTables, type Exhibits, type DataTable, type Listing, type PaperContent } from "@/lib/papers/types";
 import { command, guide } from "./highlighter/ink";
 import type { DesignId } from "./index";
 import { clip, columnWeights, narrowEnough, numeric, paragraphs, plainLabel, printQuestion, quoted, schemeEntry, splitCredit, type PrintPart } from "./kit";
@@ -31,7 +32,28 @@ function table(data: DataTable, id: DesignId) {
   ].join("\n"));
 }
 
-const tables = (of: Parameters<typeof printTables>[0], id: DesignId) => printTables(of, narrowEnough(of, 74) ? 12 : WIDE[id] ?? 5).flatMap((t) => table(t, id));
+function figure(of: Figure) {
+  const art = figureArt(of);
+  const title = figureTitle(of);
+  const colour = (value: string) => `{rgb,255:red,${parseInt(value.slice(1, 3), 16)};green,${parseInt(value.slice(3, 5), 16)};blue,${parseInt(value.slice(5, 7), 16)}}`;
+  const path = (d: string) => d
+    .replace(/([MLCZ])/g, " $1 ").trim().split(/\s+/).join(" ")
+    .replace(/M (\S+) (\S+)/g, "($1,$2)").replace(/L (\S+) (\S+)/g, "-- ($1,$2)")
+    .replace(/C (\S+) (\S+) (\S+) (\S+) (\S+) (\S+)/g, ".. controls ($1,$2) and ($3,$4) .. ($5,$6)").replace(/Z/g, "-- cycle");
+  const shapes = art.shapes.map((s) => {
+    const look = [
+      ...(s.fill && s.fill !== "none" ? [`fill=${colour(s.fill)}`] : []),
+      ...(s.stroke ? [`draw=${colour(s.stroke)}`, `line width=${s.width ?? 1}bp`] : []),
+      ...(s.dash ? [`dash pattern=${s.dash.split(" ").map((n, i) => `${i % 2 ? "off" : "on"} ${n}bp`).join(" ")}`] : []),
+    ];
+    return `\\path[${look.join(", ")}] ${path(s.d)};`;
+  });
+  const anchors = { start: "base west", middle: "base", end: "base east" };
+  const letters = (art.letters ?? []).map((l) => `\\node[anchor=${anchors[l.anchor ?? "middle"]}, inner sep=0pt, font=\\sffamily${l.heavy ? "\\bfseries" : ""}\\fontsize{${l.size}bp}{${l.size}bp}\\selectfont] at (${l.x},${l.y}) {${escapeLatex(l.text)}};`);
+  return [...(title ? [`\\tablecaption{${flat(title)}}`] : []), "\\begin{center}\\begin{tikzpicture}[x=1bp,y=-1bp]", ...[...shapes, ...letters].map((row) => `  ${row}`), "\\end{tikzpicture}\\end{center}"].join("\n");
+}
+
+const tables = (of: Exhibits, id: DesignId) => [...printTables(of, narrowEnough(of, 74) ? 12 : WIDE[id] ?? 5).flatMap((t) => table(t, id)), ...figuresOf(of).map(figure)];
 
 function listing(l: Listing) {
   return [`\\begin{listing}{${flat(listingTitle(l))}}`, ...codeLines(l).map((line) => line.replaceAll("\u00a0", " ").trimEnd()), "\\end{listing}"].join("\n");
