@@ -1,0 +1,80 @@
+import type { SubjectLite, UnitLite } from "@/lib/curriculum/lite";
+import { KIND_LABEL, type PaperKind, type PaperRequest } from "@/lib/papers/types";
+
+export const PRESETS: Record<PaperKind, { marks: number; minutes: number }> = {
+  quiz: { marks: 10, minutes: 10 },
+  "class-test": { marks: 40, minutes: 30 },
+  booklet: { marks: 60, minutes: 60 },
+  mock: { marks: 80, minutes: 90 },
+};
+
+export type PaperChoices = Pick<PaperRequest, "unit" | "kind" | "topics" | "marks" | "minutes" | "includeModelAnswers"> & {
+  subjectLevel: string;
+  classId: string;
+  title: string;
+  focus: string;
+  template: string;
+};
+
+export type Options = {
+  subjects: SubjectLite[];
+  classes: { id: string; name: string; subjectLevel: string; topics: string[] }[];
+  templates: { id: string; name: string }[];
+  recent: Record<string, PaperChoices>;
+  defaultTemplate: string;
+  defaultSubjectLevel: string;
+  initialClass?: string;
+  suggestedTopic?: string;
+  suggestedUnit?: string;
+  welcome: boolean;
+};
+
+export function choicesFrom({ classId, title, templateId, request }: {
+  classId: string | null; title: string; templateId: string | null; request: PaperRequest;
+}): PaperChoices {
+  const { subject, level, unit, kind, topics, minutes, marks, focus, includeModelAnswers } = request;
+  const automatic = topics.slice(0,2).join(" and ") + " " + KIND_LABEL[kind].toLowerCase();
+  return {
+    subjectLevel: subject + ":" + level, unit, topics, minutes, marks, kind, includeModelAnswers,
+    classId: classId ?? "none", template: templateId ?? "minimal", focus: focus?.slice(0,400) ?? "",
+    title: title === automatic ? "" : title.slice(0,120),
+  };
+}
+
+export function unitsFor(subjects: SubjectLite[], subjectLevel: string) {
+  const [subject, level] = subjectLevel.split(":");
+  return subjects.find(s => s.id === subject)?.units.filter(u => u.level === level) ?? [];
+}
+
+export function sizeFor(kind: PaperKind, unit?: UnitLite) {
+  return kind === "mock" && unit ? { marks: unit.examMarks, minutes: unit.examMinutes } : PRESETS[kind];
+}
+
+export function topicsFor(unit?: UnitLite, preferred: string[] = []) {
+  const chosen = unit?.topics.filter(t => preferred.includes(t)) ?? [];
+  return chosen.length ? chosen : unit?.topics.slice(0,2) ?? [];
+}
+
+export function paperChoices(p: Options, selection?: { classId: string; subjectLevel: string }) {
+  const cls = p.classes.find(c => c.id === (selection?.classId ?? p.initialClass));
+  const subjectLevel = cls?.subjectLevel ?? selection?.subjectLevel ?? p.defaultSubjectLevel;
+  const units = unitsFor(p.subjects, subjectLevel);
+  const previous = p.recent[cls?.id ?? subjectLevel];
+  const saved = previous?.subjectLevel === subjectLevel && units.some(u => u.code === previous.unit) ? previous : undefined;
+  const suggestion = !selection && cls && p.suggestedTopic ? units.find(u => u.code === p.suggestedUnit && u.topics.includes(p.suggestedTopic!)) : undefined;
+  const unit = suggestion ?? units.find(u => u.code === saved?.unit)
+    ?? units.find(u => u.topics.some(t => cls?.topics.includes(t))) ?? units[0];
+  const prior = saved && !(saved.kind === "mock" && !unit?.mock) ? saved : undefined;
+  const kind = prior?.kind ?? (p.welcome ? "quiz" : "class-test");
+  const size = sizeFor(kind, unit);
+  const template = [saved?.template, p.defaultTemplate].find(id => p.templates.some(t => t.id === id)) ?? "minimal";
+  const topics = suggestion ? [p.suggestedTopic!] : topicsFor(unit, saved?.topics ?? cls?.topics);
+  return {
+    classId: cls?.id ?? "none", subjectLevel, unit: unit?.code ?? "", topics, kind,
+    marks: prior ? Math.max(5, Math.min(160,prior.marks)) : size.marks,
+    minutes: prior ? Math.max(5, Math.min(180,prior.minutes)) : size.minutes,
+    title: suggestion ? "" : saved?.title ?? "", focus: suggestion ? "" : saved?.focus ?? "",
+    template, includeModelAnswers: saved?.includeModelAnswers ?? true,
+    source: suggestion ? "coverage" : saved ? "recent" : "default",
+  };
+}

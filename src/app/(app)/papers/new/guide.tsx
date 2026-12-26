@@ -13,7 +13,7 @@ import { unitTitle } from "@/lib/curriculum/levels";
 import type { SubjectLite, UnitLite } from "@/lib/curriculum/lite";
 import { KIND_CREDITS, KIND_LABEL, type PaperKind } from "@/lib/papers/types";
 import { DraftCover } from "./draft-cover";
-import { PRESETS } from "./create-form";
+import { PRESETS } from "@/lib/studio/paper-choices";
 
 type Props = {
   requestId: string;
