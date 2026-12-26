@@ -67,6 +67,24 @@ describe.each(SAMPLES.map((s) => [`${s.subject} ${s.unit}`, s] as const))("%s", 
   });
 });
 
+it("fills most short quizzes with tested questions", () => {
+  const real = SAMPLES.map((sample) => {
+    const { paper } = write(request(sample, { kind: "quiz", marks: 10, minutes: 10 }));
+    return paper.questions.flatMap((q) => q.parts).filter((p) => !PLACEHOLDER.test(p.text)).reduce((sum, p) => sum + p.marks, 0);
+  });
+  expect(real.filter((marks) => marks === 10).length).toBeGreaterThanOrEqual(14);
+});
+
+it("cuts a question short with its own marking and answer", () => {
+  const sample = sampleFor("ccea-software-systems-development", "A2 1")!;
+  const { paper } = write(request(sample, { kind: "quiz", marks: 7, minutes: 10, topics: ["Traditional methodologies"] }));
+  const [question] = paper.questions;
+  expect(question.parts.map((p) => p.label)).toEqual(["(a)", "(b)", "(c)"]);
+  expect(question.markScheme.map((m) => m.label)).toEqual(["(a)", "(b)", "(c)"]);
+  expect(question.modelAnswer).toContain("(c)");
+  expect(question.modelAnswer).not.toContain("(d)");
+});
+
 it("renames a source that is printed without the ones before it", () => {
   const sample = sampleFor("ccea-gcse-business-studies", "Unit 1")!;
   const { paper, text } = write(request(sample, { topics: ["Product"], marks: sample.plan.outline[2].parts.reduce((sum, p) => sum + p.marks, 0) }));
