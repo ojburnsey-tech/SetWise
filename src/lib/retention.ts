@@ -15,6 +15,7 @@ export async function removeExpired(now = new Date()) {
   await db.delete(rateLimit).where(lt(rateLimit.lastRequest, daysAgo(1).getTime()));
   await db.delete(invitation).where(lt(invitation.expiresAt, daysAgo(30)));
   await db.delete(operation).where(and(inArray(operation.state, ["closed-pool", "pool-member"]), lt(operation.expiresAt, daysAgo(1))));
+  await db.delete(operation).where(and(eq(operation.state, "alert"), lt(operation.expiresAt, now)));
   await db.delete(contract).where(and(ne(contract.refund, "due"), lt(contract.endsAt, addMonths(now, -72))));
 
   await db.delete(connectLink).where(or(lt(connectLink.expiresAt, daysAgo(30)), lt(connectLink.usedAt, daysAgo(30))));

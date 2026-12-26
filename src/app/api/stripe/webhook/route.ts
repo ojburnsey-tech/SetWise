@@ -4,6 +4,7 @@ import { db } from "@/lib/db";
 import { user, organization } from "@/lib/db/auth-schema";
 import { operation, subscription } from "@/lib/db/app-schema";
 import { noteContract } from "@/lib/contracts";
+import { alertAdmins } from "@/lib/ops/alerts";
 import { stripe } from "@/lib/stripe";
 
 async function sync(id: string) {
@@ -88,6 +89,7 @@ export async function POST(req: Request) {
     }
   } catch {
     console.warn("[billing] Subscription reconciliation needs a retry");
+    await alertAdmins("billing", { title: "Setwise couldn't process a Stripe update", lines: ["Someone's plan may not match what they pay for. Stripe tries again for up to three days.", "In Stripe, open Webhooks and look at the failed deliveries. If they keep failing, check the price IDs in the Setwise settings."] });
     return new Response("Retry later", { status: 503 });
   }
   return Response.json({ received: true });

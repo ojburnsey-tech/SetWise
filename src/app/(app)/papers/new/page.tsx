@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Notice } from "@/components/ui/field";
 import { Panel, PageTitle } from "@/components/ui/panel";
 import { pageUsage } from "@/lib/credits";
 import { subjectsLite } from "@/lib/curriculum/lite";
 import { hasPapers, listClasses, listTemplates } from "@/lib/queries";
+import { PAUSED_MESSAGE, writerPaused } from "@/lib/ops/writer-switch";
 import { requireTeacher } from "@/lib/session";
 import { subjectLevelOptions } from "@/lib/subject-options";
 import { BUILT_IN } from "@/lib/templates";
@@ -18,7 +20,7 @@ const GUIDE_DESIGNS = ["minimal", "datum", "copybook", "highlighter", "broadshee
 export default async function NewPaper({ searchParams }: { searchParams: Promise<{ class?: string; welcome?: string; unit?: string; topic?: string }> }) {
   const { user, profile, dept } = await requireTeacher();
   const sp = await searchParams;
-  const [classes, templates, usage, made] = await Promise.all([listClasses(user.id), listTemplates(user.id), pageUsage(user.id, dept?.org.id), hasPapers(user.id)]);
+  const [classes, templates, usage, made, paused] = await Promise.all([listClasses(user.id), listTemplates(user.id), pageUsage(user.id, dept?.org.id), hasPapers(user.id), writerPaused()]);
   const preferred = subjectLevelOptions().find((o) => profile.subjects.includes(o.value))?.value ?? "ccea-business:A2";
   if (sp.welcome === "1" && !made) {
     return (
@@ -35,6 +37,7 @@ export default async function NewPaper({ searchParams }: { searchParams: Promise
   return (
     <div className="max-w-4xl">
       <PageTitle title="Create a paper" lede="Three choices: who it's for, what it covers and how long." />
+      {paused ? <div className="mb-4"><Notice>{PAUSED_MESSAGE}</Notice></div> : null}
       {made ? null : (
         <p className="m-0 -mt-3 mb-5 px-1">
           <Link href="/papers/new?welcome=1">Show me step by step</Link>

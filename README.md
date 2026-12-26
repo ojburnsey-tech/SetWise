@@ -70,8 +70,8 @@ Copy `.env.example` to `.env.local` and fill in what you need.
 | `RESEND_API_KEY`, `EMAIL_FROM` | Real emails. The sending domain must be verified in Resend. |
 | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` | Google sign-in and Google Classroom |
 | `MICROSOFT_CLIENT_ID`, `MICROSOFT_CLIENT_SECRET`, `MICROSOFT_TENANT_ID` | Microsoft sign-in (`common` allows any school) |
-| `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `STRIPE_PRICE_PRO`, `STRIPE_PRICE_SCHOOL_SEAT` | Payments |
-| `ADMIN_EMAILS` | Comma-separated emails that can open `/admin` |
+| `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `STRIPE_PRICE_PRO`, `STRIPE_PRICE_SCHOOL_SEAT` | Payments. Nobody can buy until the webhook secret is set, because Setwise learns about payments from it |
+| `ADMIN_EMAILS` | Comma-separated emails that can open `/admin` and get alerts |
 | `NEXT_PUBLIC_SENTRY_DSN` | Error reports to Sentry. Leave blank to turn them off |
 | `NEXT_PUBLIC_PLAUSIBLE_DOMAIN`, `NEXT_PUBLIC_PLAUSIBLE_HOST` | Cookie-free analytics with Plausible, so no cookie banner is needed. The host defaults to `https://plausible.io` |
 | `CRON_SECRET` | A long random string. Vercel sends it to `/api/cron/stalled`, which recovers interrupted work and releases failed charges, and to `/api/cron/daily`, which retries refunds and legal emails, sends payment reminders and deletes expired data |
@@ -94,19 +94,26 @@ Register an app in Microsoft Entra ID. Use a redirect URI of `https://YOUR-SITE/
 2. Put their price IDs in `STRIPE_PRICE_PRO` and `STRIPE_PRICE_SCHOOL_SEAT`. A department can't have more teachers, counting pending invites, than the seats it pays for.
 3. Add a webhook to `https://YOUR-SITE/api/stripe/webhook` with these events: `checkout.session.completed` and `customer.subscription.created`, `updated`, `deleted`, `paused` and `resumed`.
 4. Turn on the customer portal and Stripe's emailed receipts. Setwise sends its own order confirmations, payment reminders and cancellation emails.
-5. In the portal settings, let customers cancel at the end of the period and don't let them switch plans.
+5. In the portal settings, let customers cancel at the end of the period and don't let them switch plans. Allow quantity changes for the School seat product only.
 6. For a free pilot, create a subscription in the Stripe dashboard that ends on a set date, with `referenceType` and `referenceId` in its metadata. Don't use a discount code that later turns into a paid plan.
 
 ## Deploy
 
-Vercel is the simplest option, but any Node host works.
+Follow the [go-live guide](docs/launch/go-live.md). It covers every account, setting, check, rollback and restore, click by click. The [support guide](docs/launch/support.md) has replies to the 20 likeliest teacher problems. In short:
 
 1. Create a Postgres database in London (Neon has a free tier) and set `DATABASE_URL`. `vercel.json` runs the app in London (`lhr1`). If your database is somewhere else, change `regions` to match, because every page makes several database trips.
 2. Run the migrations against it: `DATABASE_URL=... npm run db:migrate`.
 3. Import the repo into Vercel and add the settings above.
 4. Make sure function timeouts allow 300 seconds. Each worker limits provider time to 270 seconds. Test this on staging.
-5. Set `CRON_SECRET`. `vercel.json` runs the stalled-paper sweep and the daily legal job once a day. On Pro, change the sweep to every 10 minutes. The daily job returns an error if a refund or legal email is still waiting, and `/admin` shows how many.
+5. Set `CRON_SECRET`. `vercel.json` runs the stalled-paper sweep and the daily legal job once a day. On Pro, the sweep can run hourly. More often keeps a database that sleeps when idle, such as Neon, awake and costing money. The daily job returns an error if a refund or legal email is still waiting, and `/admin` shows how many.
 6. Use Vercel Pro for the live site. The Hobby plan is for non-commercial use, and Vercel's data processing agreement covers only Pro and Enterprise.
+
+### Running it
+
+- `/admin/status` lists what still needs setting up, shows today's AI spending, and has a button that pauses paper writing at once.
+- `/api/health` answers 200 when the database, its tables and the scheduled jobs are fine, and 503 when they aren't. Point an uptime checker at it once an hour.
+- Alerts go to `ADMIN_EMAILS`, at most once a day for each problem.
+- `npm run db:drill` backs up a made-up database, restores it into an empty one and compares every row. It needs a local Postgres socket in `PGHOST` and `PGPORT`, and refuses to run with `DATABASE_URL` set.
 
 ## Database changes
 

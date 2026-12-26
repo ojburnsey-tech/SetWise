@@ -10,8 +10,9 @@ import { currentContract, settleRefund, withdraw } from "@/lib/contracts";
 import { db, type DB } from "@/lib/db";
 import { invitation, member, user as teacher } from "@/lib/db/auth-schema";
 import { operation, subscription } from "@/lib/db/app-schema";
-import { LEGAL_VERSION, legalReady } from "@/lib/legal/identity";
+import { LEGAL_VERSION } from "@/lib/legal/identity";
 import { pounds, PRICE_NOTICE_DAYS, PRO_PENCE } from "@/lib/legal/offer";
+import { salesOpen } from "@/lib/ops/sales";
 import { appUrl } from "@/lib/site";
 import { stripe, stripeConfigured } from "@/lib/stripe";
 import { isDepartmentAdmin, requireTeacher } from "@/lib/session";
@@ -36,7 +37,7 @@ async function lock(tx: Tx, key: string) {
 export async function startCheckout(form: FormData) {
   const { user, dept } = await requireTeacher();
   checkAction([], form);
-  if (!stripeConfigured() || !legalReady()) redirect("/plans?setup=1");
+  if (!salesOpen()) redirect("/plans?setup=1");
   const plan = form.get("plan");
   if (plan !== "pro" && plan !== "school") redirect("/plans");
   const school = plan === "school";

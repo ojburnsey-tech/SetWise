@@ -89,6 +89,14 @@ export function reportEmail(opts: { title: string; lines: string[]; url?: string
   };
 }
 
+export function alertEmail(opts: { title: string; lines: string[]; url: string }) {
+  return {
+    subject: opts.title,
+    html: shell(esc(opts.title), opts.lines.map((line) => `<p style="margin:0 0 12px">${esc(line)}</p>`).join("") + button(opts.url, "Open launch status"), "Sent to the people who run Setwise. You get each alert at most once a day."),
+    text: [opts.title, ...opts.lines, opts.url].join("\n\n"),
+  };
+}
+
 type NoticeRows = [string, string][];
 
 function noticeEmail(subject: string, lead: string, rows: NoticeRows, action?: { href: string; label: string }, after = "", footer = "") {

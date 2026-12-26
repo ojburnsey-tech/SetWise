@@ -31,7 +31,14 @@ jobs:
       - run: npm run lint
       - run: npm test
       - run: npm run build
-
+      - name: Backup and restore drill
+        env:
+          PGHOST: /var/run/postgresql
+          PGPORT: "5432"
+        run: |
+          sudo systemctl start postgresql.service
+          sudo -u postgres createuser --superuser "$USER"
+          npm run db:drill
       - run: npm run evaluate
       - run: npm run db:generate && git diff --exit-code -- drizzle && test -z "$(git ls-files --others --exclude-standard drizzle)"
   demo:

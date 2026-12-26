@@ -12,6 +12,7 @@
     "evaluate": "tsx --require ./scripts/allow-server-only.ts scripts/evaluate.ts",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
+    "db:drill": "tsx --require ./scripts/allow-server-only.ts scripts/restore-drill.ts",
     "sample:pdf": "tsx --require ./scripts/allow-server-only.ts scripts/render-sample.ts",
     "templates:previews": "tsx --require ./scripts/allow-server-only.ts scripts/templates.ts previews",
     "templates:pack": "tsx --require ./scripts/allow-server-only.ts scripts/templates.ts pack",
