@@ -18,6 +18,7 @@ const port = await new Promise((resolve, reject) => {
 const url = "http://localhost:" + port;
 const server = spawn(process.execPath, ["node_modules/next/dist/bin/next", "dev", "--hostname", "127.0.0.1", "--port", String(port)], {
   env: { ...process.env, PGLITE_DIR: "memory://", DATABASE_URL: "", RESEND_API_KEY: "", STRIPE_SECRET_KEY: "", TEACHER_NETWORK: "",
+    ADMIN_EMAILS: "desktop@example.invalid", SETWISE_COUNT_DOWNLOADS: "on",
     ANTHROPIC_API_KEY: "sk-ant-dummy-replace-me", GOOGLE_CLIENT_ID: "", MICROSOFT_CLIENT_ID: "", NEXT_PUBLIC_SENTRY_DSN: "",
     NEXT_PUBLIC_PLAUSIBLE_DOMAIN: "", BETTER_AUTH_URL: url, NEXT_PUBLIC_APP_URL: url, BETTER_AUTH_SECRET: "isolated-demo-only-0123456789abcdef0123456789abcdef" },
   stdio: "ignore",
@@ -121,6 +122,48 @@ async function journey(size, viewport, subject, level) {
   }
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), 0);
   if (SETWISE_EVIDENCE_DIR) await page.screenshot({ path: SETWISE_EVIDENCE_DIR + "/" + size + "-review.png" });
+  if (size === "phone") {
+    step = "count successful downloads";
+    const file = page.url().replace("/papers/", "/api/papers/") + "/file";
+    for (const format of ["pdf", "docx"]) {
+      const result = await page.request.get(file + "?format=" + format);
+      assert.equal(result.status(), 200);
+      assert.equal((await result.body()).subarray(0, 2).toString(), format === "pdf" ? "%P" : "PK");
+    }
+    assert.equal((await page.request.head(file)).status(), 200);
+    assert.equal((await page.request.get(file + "?pupil=1&v=stale")).status(), 409);
+    const visitor = await browser.newContext();
+    assert.equal((await visitor.request.get(file)).status(), 401);
+    step = "signed-out redirect";
+    const signedOut = await visitor.newPage();
+    await signedOut.goto(url + "/admin/activity");
+    await signedOut.waitForURL(target => target.pathname === "/sign-in");
+    assert.equal(await signedOut.getByRole("table", { name: "Teacher activity" }).count(), 0);
+    await visitor.close();
+    step = "non-admin redirect";
+    await page.goto(url + "/admin/activity");
+    await page.waitForURL(url + "/dashboard");
+    assert.equal(await page.getByRole("table", { name: "Teacher activity" }).count(), 0);
+  }
+  if (size === "desktop") {
+    step = "admin activity";
+    await page.goto(url + "/admin");
+    await activate(page.getByRole("link", { name: "Teacher activity", exact: true }));
+    await page.waitForURL(url + "/admin/activity");
+    const report = page.getByRole("table", { name: "Teacher activity" });
+    await report.waitFor();
+    const rows = await report.locator("tbody tr").evaluateAll(rows => rows.map(row => Array.from(row.cells, cell => cell.innerText)));
+    assert.deepEqual(rows, [
+      ["Sign-ups", "2", "0", "0"], ["First papers", "2", "0", "0"], ["Downloads", "2", "0", "0"],
+      ["Returns", "0", "0", "0"], ["Upgrades", "0", "0", "0"],
+    ]);
+    for (const width of [1440, 390, 320]) {
+      await page.setViewportSize({ width, height: 900 });
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), 0);
+      if (SETWISE_EVIDENCE_DIR) await page.screenshot({ path: SETWISE_EVIDENCE_DIR + "/activity-" + width + ".png" });
+    }
+    console.log("Admin-only aggregate report matched two sign-ups, papers and downloads");
+  }
   await page.close();
 }
 
