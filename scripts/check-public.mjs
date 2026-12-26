@@ -16,7 +16,7 @@ let scans = 0;
 
 async function checkFile(request, href, sample, answers) {
   const name = href.split("/").pop();
-  assert.match(name, /^setwise-[a-z0-9-]+-(questions|answers)\.pdf$/);
+  assert.match(name, /^setandmark-[a-z0-9-]+-(questions|answers)\.pdf$/);
   assert.equal(name.endsWith("-answers.pdf"), answers);
   assert.equal(files.has(name), false, name);
   files.add(name);
@@ -81,8 +81,8 @@ async function guides() {
     await page.locator("article details").evaluateAll(nodes => nodes.forEach(node => { node.open = true; }));
     if (await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)) issues.push([link, "320px overflow"]);
   }
-  assert.equal((await page.request.get("/samples/setwise-sample-as1-class-test.pdf")).status(), 200);
-  for (const invalid of ["unknown.pdf", "constructor", "setwise-business-as-questions.pdf.extra"]) {
+  assert.equal((await page.request.get("/samples/setandmark-sample-as1-class-test.pdf")).status(), 200);
+  for (const invalid of ["unknown.pdf", "constructor", "setandmark-business-as-questions.pdf.extra"]) {
     assert.equal((await page.request.get("/samples/" + invalid)).status(), 404);
   }
   console.log(links.length, "guides,", courses, "courses,", files.size, "unique one-page downloads without signing in or using JavaScript");
@@ -130,7 +130,7 @@ async function checkScreen(size, viewport) {
   assert.equal(await page.locator("#email").isVisible(), true);
   assert.equal(await page.getByRole("region", { name: "Example paper" }).count(), 0);
   await check("opening");
-  await page.getByRole("navigation", { name: "More about Setwise" }).getByRole("link", { name: "How it works" }).click();
+  await page.getByRole("navigation", { name: "More about SetAndMark" }).getByRole("link", { name: "How it works" }).click();
   await page.waitForURL("**/how-it-works");
   const example = page.getByRole("region", { name: "Example paper" });
   await example.getByText("Check the calculation").press("Enter");

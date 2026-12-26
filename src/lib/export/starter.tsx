@@ -9,7 +9,7 @@ import { registerFonts } from "./pdf";
 export type StarterSide = "questions" | "answers";
 const colour = "#20396D";
 const guidance = "Work from memory. Explain two of your answers, then check all five.";
-const footer = "Setwise   ·   " + NOT_OFFICIAL;
+const footer = "SetAndMark   ·   " + NOT_OFFICIAL;
 
 function headings(set: Starter, order: number[], side: StarterSide) {
   const reference = "Set " + order.map(n => n + 1).join("");
@@ -27,7 +27,7 @@ export function starterPdf(set: Starter, order: number[], side: StarterSide) {
   registerFonts();
   const { answers, course, title, line, rows } = headings(set, order, side);
   return renderToBuffer(
-    <Document title={title} author="Setwise">
+    <Document title={title} author="SetAndMark">
       <Page size="A4" orientation={answers ? "landscape" : "portrait"}
         style={{ padding: answers ? 32 : 42, fontFamily: ["Inter", "Symbols"], fontSize: 11, color: "#15171C" }}>
         <Text style={{ color: colour, fontWeight: "bold", fontSize: 11 }}>{course}</Text>
@@ -59,7 +59,7 @@ export function starterWord(set: Starter, order: number[], side: StarterSide) {
     new TextRun({ text: value, font: "Arial", size, bold, color: ink ? colour.slice(1) : "15171C" });
   const rule = { style: BorderStyle.SINGLE, size: 5, color: "8692A7" };
   return Packer.toBuffer(new Word({
-    title, creator: "Setwise",
+    title, creator: "SetAndMark",
     sections: [{
       properties: { page: {
         size: { width: 11906, height: 16838, orientation: answers ? PageOrientation.LANDSCAPE : PageOrientation.PORTRAIT },

@@ -85,7 +85,7 @@ export async function postToClassroom(id: string, _: ClassroomState, form: FormD
     if (published) return {error:"The paper is in Classroom. Check the mark scheme there before sharing it separately. Do not repost the paper."};
     const msg = e instanceof Error ? e.message : "";
     if (msg.includes("expired") || msg.includes("isn't connected") || msg.includes("(401)")) return { error: "Your Google connection has expired. Connect Google again, then post." };
-    if (msg.includes("(403)")) return { error: "Google Classroom refused. Your school may need to allow Setwise in its Google admin settings." };
+    if (msg.includes("(403)")) return { error: "Google Classroom refused. Your school may need to allow SetAndMark in its Google admin settings." };
     if (reserved) return {error:"We couldn't confirm delivery. Check Classroom and Drive before posting again."};
     return {error:"We couldn't prepare the post. Try again in a moment."};
   }

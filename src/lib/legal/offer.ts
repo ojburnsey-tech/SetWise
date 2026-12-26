@@ -20,4 +20,4 @@ export const PRO_KEY_INFORMATION: [string, string][] = [
   ["Reminders", `We email you about every six months, between 3 and ${REMINDER_DAYS} days before a payment, to remind you that Pro is still running. We also email before the first payment after a pause.`],
 ];
 
-export const PRO_DESCRIPTION = `Setwise Pro: ${PLANS.pro.weekly} credits a week and up to ${PLANS.pro.window} in any five hours, with revision booklets, full mock papers, your own templates, your school crest and posting to Google Classroom. It works in an up-to-date web browser and needs an internet connection. Papers download as PDF and Word files with no copy protection. It starts as soon as your payment goes through.`;
+export const PRO_DESCRIPTION = `SetAndMark Pro: ${PLANS.pro.weekly} credits a week and up to ${PLANS.pro.window} in any five hours, with revision booklets, full mock papers, your own templates, your school crest and posting to Google Classroom. It works in an up-to-date web browser and needs an internet connection. Papers download as PDF and Word files with no copy protection. It starts as soon as your payment goes through.`;

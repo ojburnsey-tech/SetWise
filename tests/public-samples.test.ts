@@ -53,11 +53,11 @@ describe("original public practice", () => {
     for (const sample of samples) {
       for (const side of sides) {
         const name = sampleFile(sample, side);
-        expect(name).toMatch(/^setwise-[a-z0-9-]+-(questions|answers)\.pdf$/);
+        expect(name).toMatch(/^setandmark-[a-z0-9-]+-(questions|answers)\.pdf$/);
         expect(publicFiles.get(name)).toEqual({ sample, side });
       }
     }
-    for (const name of ["__proto__", "toString", "../../teacher.pdf", "setwise-business-as-questions.pdf/extra", ""]) {
+    for (const name of ["__proto__", "toString", "../../teacher.pdf", "setandmark-business-as-questions.pdf/extra", ""]) {
       expect(publicFiles.has(name)).toBe(false);
     }
   });

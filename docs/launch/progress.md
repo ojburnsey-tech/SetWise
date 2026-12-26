@@ -1,4 +1,4 @@
-# Setwise launch checks
+# SetAndMark launch checks
 
 Read this first on resuming. Each active stage has its own draft pull request based on the latest main when the branch is created. The founder reassigned Stage 3 to a separate contributor. No curriculum or subject profile files are in scope here. A tick means there is evidence here or in the linked record. Live services, classroom quality and teacher approval need their own evidence. No merge or deployment is part of this work.
 
@@ -71,7 +71,7 @@ Verify each feature in order with automated tests, keyboard and phone checks, an
 
 ## 5 · Design, speed and growth
 
-- [x] Address observed delays and confusing steps while keeping Setwise recognisable.
+- [x] Address observed delays and confusing steps while keeping SetAndMark recognisable.
 - [x] Measure sign-in to finished first paper in under three minutes excluding writing time.
 - [x] Measure mobile Lighthouse performance ≥90, accessibility ≥95 and SEO ≥95 on main public pages.
 - [x] Useful public guide and free original sample per subject.
@@ -97,7 +97,7 @@ Stage 6 was done by Claude, not in the chat that did Stages 1 to 5. On 26 Decemb
 | Hostile tester | Anyone could overspend overnight without the owner knowing. | Alerts at 80% and 100% of the daily limit, and a pause button that works at once. |
 | Tired teacher | Filling in the form only to learn that writing is paused. | A notice above the form, and no credit is taken. |
 | Tired teacher | The Plans page talked about Stripe keys. | It now says paid plans aren't open yet. |
-| Head of department | Paying, then staying on Free because Stripe can't reach Setwise. | Nobody can buy until the webhook secret is set, and failed Stripe updates alert the owner. |
+| Head of department | Paying, then staying on Free because Stripe can't reach SetAndMark. | Nobody can buy until the webhook secret is set, and failed Stripe updates alert the owner. |
 
 **Not tested:** any live account. That includes Neon, Vercel, Resend, Claude, Stripe, Google and Microsoft. Follow the [go-live guide](go-live.md) and correct it as you go.
 

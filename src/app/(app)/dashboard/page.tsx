@@ -56,7 +56,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
       tab: classes.length ? "Other papers" : "Your papers",
       name: classes.length ? "Other papers" : "Your papers",
       lead: null,
-      detail: classes.length ? "Papers you made without choosing a class" : "Add your first class so Setwise knows what they've covered.",
+      detail: classes.length ? "Papers you made without choosing a class" : "Add your first class so SetAndMark knows what they've covered.",
       colour: NO_CLASS_COLOUR,
       units: [],
       taught: [],

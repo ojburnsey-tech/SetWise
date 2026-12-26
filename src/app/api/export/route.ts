@@ -66,6 +66,6 @@ export async function GET() {
   files["account.json"] = strToU8(JSON.stringify({ memberships,providers,versions,credits,requests,reports,billing,receipts,signIns,agreements,orders,notices,branding,classes,templates,email: s.user.email, name: s.user.name, profile: prof[0] ?? null, papers: papers.map((p) => ({ id: p.id, title: p.title, createdAt: p.createdAt, request: p.request, content: p.content })) }, null, 2));
   const zip = zipSync(files, { level: 6 });
   return new Response(new Uint8Array(zip), {
-    headers: { "content-type": "application/zip", "content-disposition": `attachment; filename="Setwise data ${new Date().toISOString().slice(0, 10)}.zip"`, "cache-control": "private, no-store" },
+    headers: { "content-type": "application/zip", "content-disposition": `attachment; filename="SetAndMark data ${new Date().toISOString().slice(0, 10)}.zip"`, "cache-control": "private, no-store" },
   });
 }

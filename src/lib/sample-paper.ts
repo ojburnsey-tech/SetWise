@@ -1,6 +1,6 @@
 import type { PaperContent } from "@/lib/papers/types";
 
-export const SAMPLE_PDF = "/samples/setwise-sample-as1-class-test.pdf";
+export const SAMPLE_PDF = "/samples/setandmark-sample-as1-class-test.pdf";
 
 export const SAMPLE_PAPER: PaperContent = {
   title: "Motivation and leadership class test",

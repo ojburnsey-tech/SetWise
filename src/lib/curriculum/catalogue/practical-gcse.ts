@@ -209,7 +209,7 @@ export const GCSE_MUSIC = subject({
       "Musical traditions of Ireland": "Irish traditional and Ulster Scots dance forms, instruments and ornament; Beoga and Stonewall.",
       "Popular music 1980 to present": "Song structure, technology and vocal style; Eurythmics, Ash and Florence and the Machine.",
       "Musical elements": "Melody, harmony, tonality, form, timbre, texture, rhythm and dynamics.",
-    }, { format: "This is written practice. The live exam uses recordings, which SetWise does not supply.", tasks: "Ask about features, style and context from memory of the set works. Never refer to an extract as if it is playing." }),
+    }, { format: "This is written practice. The live exam uses recordings, which SetAndMark does not supply.", tasks: "Ask about features, style and context from memory of the set works. Never refer to an extract as if it is playing." }),
   ],
 });
 
@@ -231,7 +231,7 @@ export const GCSE_MOVING_IMAGE = subject({
       "Storyboarding and production management": "Planning documents, roles and schedules.",
       "Industry practices": "Stages, technology, marketing and distribution.",
       "Comparative analysis": "Comparing how two scenes create meaning.",
-    }, { sources: [0, 2, "original film scenes described in 100 to 200 words"], format: "This is written practice. The live online exam uses film clips, which SetWise does not supply.", tasks: "Analyse original scenes written in words. Never refer to a clip or still." }),
+    }, { sources: [0, 2, "original film scenes described in 100 to 200 words"], format: "This is written practice. The live online exam uses film clips, which SetAndMark does not supply.", tasks: "Analyse original scenes written in words. Never refer to a clip or still." }),
   ],
 });
 

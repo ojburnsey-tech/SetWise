@@ -188,7 +188,7 @@ export async function renderDocx(o: Opts) {
   if (o.what !== "paper") sections.push({ footers: { default: footer(`Mark scheme · ${c.title}`) }, children: msChildren });
 
   const doc = new Document({
-    creator: "Setwise",
+    creator: "SetAndMark",
     title: c.title,
     styles: { default: { document: { run: { font: bodyFont, size } } } },
     sections,

@@ -42,11 +42,11 @@ async function Right() {
 export function TopBar() {
   return (
     <header className="app-bar sw-navigation sticky top-0 z-40 flex h-16 items-center gap-2 px-4 sm:px-6">
-      <Link href="/dashboard" className="flex items-center gap-2 pr-2 text-text no-underline" aria-label="Setwise, your classes">
+      <Link href="/dashboard" className="flex items-center gap-2 pr-2 text-text no-underline" aria-label="Set &amp; Mark, your classes">
         <span className="app-logo flex">
           <LogoMark />
         </span>
-        <span className="hidden text-[17px] font-[650] tracking-[-0.02em] sm:inline">Setwise</span>
+        <span className="hidden whitespace-nowrap text-[17px] font-[650] tracking-[-0.02em] sm:inline">Set &amp; Mark</span>
       </Link>
       <NavLinks teachers={networkOn()} />
       <div className="flex-1" />

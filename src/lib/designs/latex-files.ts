@@ -6,10 +6,10 @@ import { renderLatex, type LatexOptions } from "./latex";
 const SOURCE = "assets/latex";
 const FALLBACKS = ["DejaVu-LICENSE.txt", "DejaVuSans.ttf", "DejaVuSans-Bold.ttf", "DejaVuSansMono.ttf"];
 
-const DRAWING = ["setwise-art.lua", "setwise-draw.lua"];
+const DRAWING = ["setandmark-art.lua", "setandmark-draw.lua"];
 
 function drawn(id: DesignId) {
-  return readFileSync(join(SOURCE, `setwise-${id}.sty`), "utf8").includes("setwise-draw");
+  return readFileSync(join(SOURCE, `setandmark-${id}.sty`), "utf8").includes("setandmark-draw");
 }
 
 function readme(id: DesignId) {
@@ -18,7 +18,7 @@ function readme(id: DesignId) {
 
 ${summary}
 
-SetWise makes its own PDF and Word files without LaTeX. This folder is a separate version of the same design, so you can edit a paper by hand and print it outside the app. It matches the app's pages closely, but lines and pages can break in slightly different places.
+SetAndMark makes its own PDF and Word files without LaTeX. This folder is a separate version of the same design, so you can edit a paper by hand and print it outside the app. It matches the app's pages closely, but lines and pages can break in slightly different places.
 
 ## Make the PDF
 
@@ -34,10 +34,10 @@ It has to be LuaLaTeX. The design uses its own fonts, and the class adds up the 
 | \`paper.tex\` | The pupil paper. Edit this one. |
 | \`paper-large-print.tex\` | The same paper at 140%. |
 | \`mark-scheme.tex\` | The mark scheme. |
-| \`setwise.cls\` | The commands every design shares. |
-| \`setwise-${id}.sty\` | How ${name} looks: colours, sizes and layout. |
-| \`setwise.lua\` | Adds up marks and reads code listings. |
-${drawn(id) ? "| \`setwise-art.lua\`, \`setwise-draw.lua\` | Draw the artwork from the paper's title, questions and marks. |\n" : ""}| \`latexmkrc\` | Tells latexmk to use LuaLaTeX. |
+| \`setandmark.cls\` | The commands every design shares. |
+| \`setandmark-${id}.sty\` | How ${name} looks: colours, sizes and layout. |
+| \`setandmark.lua\` | Adds up marks and reads code listings. |
+${drawn(id) ? "| \`setandmark-art.lua\`, \`setandmark-draw.lua\` | Draw the artwork from the paper's title, questions and marks. |\n" : ""}| \`latexmkrc\` | Tells latexmk to use LuaLaTeX. |
 | \`fonts/\` | The fonts and their licences. |
 
 ## Write a question
@@ -76,7 +76,7 @@ Your school goes in \`\\setpaper\` as \`school={...}\`. For a crest, put the pic
 export function writeLatex(folder: string, options: Omit<LatexOptions, "what" | "enlarged">, fonts: string[]) {
   const { id } = options;
   mkdirSync(join(folder, "fonts"), { recursive: true });
-  for (const file of ["setwise.cls", "setwise.lua", `setwise-${id}.sty`, ...(drawn(id) ? DRAWING : [])]) copyFileSync(join(SOURCE, file), join(folder, file));
+  for (const file of ["setandmark.cls", "setandmark.lua", `setandmark-${id}.sty`, ...(drawn(id) ? DRAWING : [])]) copyFileSync(join(SOURCE, file), join(folder, file));
   for (const file of readdirSync("assets/fonts/designs").filter((f) => fonts.some((family) => f.startsWith(`${family}-`)))) copyFileSync(join("assets/fonts/designs", file), join(folder, "fonts", file));
   for (const file of FALLBACKS) copyFileSync(join("assets/fonts", file), join(folder, "fonts", file));
   writeFileSync(join(folder, "paper.tex"), renderLatex({ ...options, what: "paper" }));

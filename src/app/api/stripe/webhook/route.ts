@@ -89,7 +89,7 @@ export async function POST(req: Request) {
     }
   } catch {
     console.warn("[billing] Subscription reconciliation needs a retry");
-    await alertAdmins("billing", { title: "Setwise couldn't process a Stripe update", lines: ["Someone's plan may not match what they pay for. Stripe tries again for up to three days.", "In Stripe, open Webhooks and look at the failed deliveries. If they keep failing, check the price IDs in the Setwise settings."] });
+    await alertAdmins("billing", { title: "SetAndMark couldn't process a Stripe update", lines: ["Someone's plan may not match what they pay for. Stripe tries again for up to three days.", "In Stripe, open Webhooks and look at the failed deliveries. If they keep failing, check the price IDs in the SetAndMark settings."] });
     return new Response("Retry later", { status: 503 });
   }
   return Response.json({ received: true });

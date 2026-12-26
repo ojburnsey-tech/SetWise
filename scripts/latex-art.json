@@ -1,5 +1,5 @@
 {
   "compilerOptions": { "target": "ESNext", "lib": ["ESNext"], "strict": true, "module": "ESNext", "moduleResolution": "bundler", "types": [], "rootDir": "..", "outDir": "../assets/latex" },
   "files": ["../src/lib/designs/latex-art.ts"],
-  "tstl": { "luaTarget": "5.3", "luaLibImport": "inline", "noHeader": true, "luaBundle": "setwise-art.lua", "luaBundleEntry": "../src/lib/designs/latex-art.ts" }
+  "tstl": { "luaTarget": "5.3", "luaLibImport": "inline", "noHeader": true, "luaBundle": "setandmark-art.lua", "luaBundleEntry": "../src/lib/designs/latex-art.ts" }
 }

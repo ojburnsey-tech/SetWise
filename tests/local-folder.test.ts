@@ -29,7 +29,7 @@ it("claims the folder beside the saved papers, not inside them", () => {
   expect(existsSync(join(dir, "pglite.lock"))).toBe(false);
 });
 
-it("refuses a folder that another running Setwise is using", async () => {
+it("refuses a folder that another running SetAndMark is using", async () => {
   const other = spawn(process.execPath, ["-e", "setInterval(() => {}, 1000)"], { stdio: "ignore" });
   try {
     writeFileSync(lock, String(other.pid));
@@ -40,7 +40,7 @@ it("refuses a folder that another running Setwise is using", async () => {
   }
 });
 
-it("waits for a Setwise that is closing", () => {
+it("waits for a SetAndMark that is closing", () => {
   writeFileSync(lock, "999999999");
   vi.spyOn(process, "kill").mockImplementationOnce(() => true).mockImplementationOnce(() => true).mockImplementation(() => {
     throw Object.assign(new Error("gone"), { code: "ESRCH" });

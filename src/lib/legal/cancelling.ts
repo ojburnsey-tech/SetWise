@@ -27,7 +27,7 @@ This right applies when you first subscribe, and again each time you start a new
 
 You don't have to use this form. You can copy it into an email if it helps.
 
-To Setwise, ${id.email ?? "[email address]"}, ${id.address ?? "[address]"}. I want to cancel my contract for Setwise Pro. I subscribed on: [date]. My name: [name]. The email address on my account: [email]. Today's date: [date].
+To SetAndMark, ${id.email ?? "[email address]"}, ${id.address ?? "[address]"}. I want to cancel my contract for SetAndMark Pro. I subscribed on: [date]. My name: [name]. The email address on my account: [email]. Today's date: [date].
 
 ## Reminders and price changes
 
@@ -35,7 +35,7 @@ While Pro is running, we email you about every six months, between 3 and ${REMIN
 
 We'll email you at least ${PRICE_NOTICE_DAYS} days before any price rise, so you can leave first.
 
-## If something is wrong with Setwise
+## If something is wrong with SetAndMark
 
 Your right to cancel is separate from your rights when a service or digital content is faulty. See section 13 of the [terms](/terms).
 

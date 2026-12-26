@@ -38,7 +38,7 @@ async function allowLinkTo(email: string) {
 export const providers = { google: googleOn, microsoft: microsoftOn };
 
 export const auth = betterAuth({
-  appName: "Setwise",
+  appName: "SetAndMark",
   baseURL: process.env.BETTER_AUTH_URL ?? appUrl(),
   secret: process.env.BETTER_AUTH_SECRET,
   database: drizzleAdapter(db, { provider: "pg", schema }),

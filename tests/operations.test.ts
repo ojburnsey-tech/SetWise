@@ -73,10 +73,10 @@ it("warns at 80% of the daily limit and again when it stops writing", async () =
   await usage.reserve!(7);
   expect(f.send).not.toHaveBeenCalled();
   await usage.reserve!(2);
-  expect(new Set(subjects())).toEqual(new Set(["Setwise has used 80% of today's AI limit"]));
+  expect(new Set(subjects())).toEqual(new Set(["SetAndMark has used 80% of today's AI limit"]));
   await expect(usage.reserve!(2)).rejects.toMatchObject({ kind: "limit" });
   await expect(usage.reserve!(2)).rejects.toMatchObject({ kind: "limit" });
-  expect(subjects().filter((s) => s === "Setwise has reached today's AI limit")).toHaveLength(2);
+  expect(subjects().filter((s) => s === "SetAndMark has reached today's AI limit")).toHaveLength(2);
 });
 
 it("stops provider calls at once when an admin pauses writing, and starts again", async () => {
@@ -115,7 +115,7 @@ it("alerts when the Claude account is refused, but not for an ordinary outage", 
   expect(f.send).not.toHaveBeenCalled();
   f.call.mockRejectedValue(Object.assign(new Error("Your credit balance is too low"), { status: 400 }));
   await expect(ask()).rejects.toMatchObject({ kind: "unavailable" });
-  expect(subjects()[0]).toBe("Setwise can't use its Claude account");
+  expect(subjects()[0]).toBe("SetAndMark can't use its Claude account");
 });
 
 it("alerts after three papers fail within an hour", async () => {
@@ -171,8 +171,8 @@ it("clears old alert records and keeps the switch", async () => {
 });
 
 const LIVE = {
-  BETTER_AUTH_URL: "https://setwise.example", NEXT_PUBLIC_APP_URL: "https://setwise.example/", BETTER_AUTH_SECRET: "x".repeat(40), DATABASE_URL: "postgres://x",
-  ANTHROPIC_API_KEY: "sk-ant-live", RESEND_API_KEY: "re", EMAIL_FROM: "Setwise <hello@mail.setwise.example>", ADMIN_EMAILS: "a@b.c", CRON_SECRET: "x".repeat(32),
+  BETTER_AUTH_URL: "https://setandmark.example", NEXT_PUBLIC_APP_URL: "https://setandmark.example/", BETTER_AUTH_SECRET: "x".repeat(40), DATABASE_URL: "postgres://x",
+  ANTHROPIC_API_KEY: "sk-ant-live", RESEND_API_KEY: "re", EMAIL_FROM: "SetAndMark <hello@mail.setandmark.example>", ADMIN_EMAILS: "a@b.c", CRON_SECRET: "x".repeat(32),
   LEGAL_NAME: "a", LEGAL_ADDRESS: "a", LEGAL_PHONE: "a", LEGAL_ICO_NUMBER: "a", LEGAL_DATABASE_HOST: "a", LEGAL_DATABASE_REGION: "a", NEXT_PUBLIC_SUPPORT_EMAIL: "a@b.c",
   STRIPE_SECRET_KEY: "sk_live_x", STRIPE_WEBHOOK_SECRET: "w", STRIPE_PRICE_PRO: "p", STRIPE_PRICE_SCHOOL_SEAT: "s",
 };
@@ -184,7 +184,7 @@ it("lists what is left to set up without showing a secret", () => {
   expect(todo({ NEXT_PUBLIC_APP_URL: "http://localhost:3000" })).toEqual(["Site address"]);
   expect(todo({ ANTHROPIC_API_KEY: "sk-ant-dummy-replace-me" })).toEqual(["Paper writer"]);
   expect(todo({ ANTHROPIC_MODEL: "claude-opus-5-6" })).toEqual(["Paper writer"]);
-  expect(todo({ EMAIL_FROM: "Setwise <hello@example.com>" })).toEqual(["Email"]);
+  expect(todo({ EMAIL_FROM: "SetAndMark <hello@example.com>" })).toEqual(["Email"]);
   expect(todo({ CRON_SECRET: "short" })).toEqual(["Scheduled jobs"]);
   expect(todo({ STRIPE_WEBHOOK_SECRET: "" })).toEqual(["Payments"]);
   expect(todo({ STRIPE_SECRET_KEY: "sk_test_x" })).toEqual(["Payments"]);
@@ -196,7 +196,7 @@ it("lists what is left to set up without showing a secret", () => {
   expect(text).not.toMatch(/private-value|sk-ant|sk_live|postgres:/);
 });
 
-it("keeps plans closed until Stripe can tell Setwise about a payment", () => {
+it("keeps plans closed until Stripe can tell SetAndMark about a payment", () => {
   for (const name of ["LEGAL_NAME", "LEGAL_ADDRESS", "LEGAL_PHONE", "LEGAL_ICO_NUMBER", "LEGAL_DATABASE_HOST", "LEGAL_DATABASE_REGION", "NEXT_PUBLIC_SUPPORT_EMAIL"]) vi.stubEnv(name, "set");
   vi.stubEnv("STRIPE_WEBHOOK_SECRET", "");
   expect(salesOpen()).toBe(false);

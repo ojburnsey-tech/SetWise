@@ -1,6 +1,6 @@
 # Go-live guide
 
-Follow this from top to bottom to put Setwise on the internet. It assumes you've never done it before. Provider screens were checked against their own help pages on 26 December 2026, but nobody has yet run these steps against real accounts, so a button may have moved.
+Follow this from top to bottom to put SetAndMark on the internet. It assumes you've never done it before. Provider screens were checked against their own help pages on 26 December 2026, but nobody has yet run these steps against real accounts, so a button may have moved.
 
 You can stop after part 2 and run a free pilot. Payments and Google Classroom can come later without redoing anything.
 
@@ -37,9 +37,9 @@ Turn on two-step sign-in for all of them.
 
 ### 2.1 Database
 
-1. In Neon, choose **New project**. Name it `setwise`. Choose the **London** region (AWS Europe West 2), which is where Vercel will run the site.
-2. Open **Connect**. Turn **Connection pooling** off and copy the connection string. Save it as "Setwise database, direct".
-3. Turn **Connection pooling** on and copy it again. Its address contains `-pooler`. Save it as "Setwise database, pooled".
+1. In Neon, choose **New project**. Name it `setandmark`. Choose the **London** region (AWS Europe West 2), which is where Vercel will run the site.
+2. Open **Connect**. Turn **Connection pooling** off and copy the connection string. Save it as "SetAndMark database, direct".
+3. Turn **Connection pooling** on and copy it again. Its address contains `-pooler`. Save it as "SetAndMark database, pooled".
 4. In the project's settings, set the history or restore window to 7 days.
 5. Open **Backup & Restore**. Turn on **Enhanced view**, choose **Edit schedule** and pick **Daily**. Keep backups for 30 days at most, because the privacy notice promises deleted data leaves the backups within 30 days.
 
@@ -74,14 +74,14 @@ You also need an inbox people can write to, such as `help@your-domain.co.uk`. Re
 ### 2.4 Claude
 
 1. In the Claude Console, open **Billing** and buy a small amount of credit. Leave auto-reload off until you know what a normal week costs.
-2. Open **Spend limits** and set a **Monthly spend limit**. This is your real safety net. Setwise's own daily limit works from an estimate.
-3. Create an API key called `setwise-live`. Save it.
+2. Open **Spend limits** and set a **Monthly spend limit**. This is your real safety net. SetAndMark's own daily limit works from an estimate.
+3. Create an API key called `setandmark-live`. Save it.
 
 New accounts can have lower speed limits. If the smoke test shows "The writer is busy", check your limits in the Console.
 
 ### 2.5 Vercel
 
-1. Choose **Add New**, then **Project**, and import the Setwise repository. Vercel recognises Next.js by itself. Don't deploy yet.
+1. Choose **Add New**, then **Project**, and import the SetAndMark repository. Vercel recognises Next.js by itself. Don't deploy yet.
 2. Add these under **Environment Variables**, for **Production** only. For the two random strings, let your password manager make 40 letters and numbers. Use a different one for each.
 
 | Name | Value |
@@ -94,10 +94,10 @@ New accounts can have lower speed limits. If the smoke test shows "The writer is
 | `ANTHROPIC_API_KEY` | From 2.4 |
 | `AI_DAILY_LIMIT_PENCE` | `1000` means £10 a day |
 | `RESEND_API_KEY` | From 2.3 |
-| `EMAIL_FROM` | `Setwise <hello@mail.your-domain.co.uk>`, on the domain Resend verified |
+| `EMAIL_FROM` | `SetAndMark <hello@mail.your-domain.co.uk>`, on the domain Resend verified |
 | `ADMIN_EMAILS` | The address you sign in with. It opens the admin pages and gets the alerts. |
 | `NEXT_PUBLIC_SUPPORT_EMAIL` | The inbox from 2.3 |
-| `LEGAL_NAME`, `LEGAL_ADDRESS`, `LEGAL_PHONE`, `LEGAL_ICO_NUMBER` | Who runs Setwise. These are shown to the public. |
+| `LEGAL_NAME`, `LEGAL_ADDRESS`, `LEGAL_PHONE`, `LEGAL_ICO_NUMBER` | Who runs SetAndMark. These are shown to the public. |
 | `LEGAL_DATABASE_HOST` | `Neon` |
 | `LEGAL_DATABASE_REGION` | `London, United Kingdom` |
 
@@ -118,7 +118,7 @@ Leave `TEACHER_NETWORK` out. Sharing between schools stays off until the steps i
 
 ### 2.7 Watch it from outside
 
-Setwise can't email you if the whole site is down, so ask something else to look. Set up an uptime checker (UptimeRobot is one) to open `https://your-domain.co.uk/api/health` **once an hour** and email you if the answer isn't 200. It turns red if the database is down, a database update was missed, or a scheduled job hasn't run for 26 hours.
+SetAndMark can't email you if the whole site is down, so ask something else to look. Set up an uptime checker (UptimeRobot is one) to open `https://your-domain.co.uk/api/health` **once an hour** and email you if the answer isn't 200. It turns red if the database is down, a database update was missed, or a scheduled job hasn't run for 26 hours.
 
 Hourly matters. The database sleeps after five quiet minutes and you pay only while it's awake. A check every five minutes would keep it awake all month.
 
@@ -126,7 +126,7 @@ Hourly matters. The database sleeps after five quiet minutes and you pay only wh
 
 ### Google
 
-1. In [Google Cloud Console](https://console.cloud.google.com), create a project called Setwise. Enable the **Google Classroom API** and the **Google Drive API**.
+1. In [Google Cloud Console](https://console.cloud.google.com), create a project called SetAndMark. Enable the **Google Classroom API** and the **Google Drive API**.
 2. Open **Google Auth Platform**. Fill in the branding: name, support email, home page, `/privacy` and `/terms`. Choose **External** as the audience.
 3. Under **Data access**, add `classroom.courses.readonly`, `classroom.coursework.students`, `classroom.courseworkmaterials` and `drive.file`.
 4. Under **Clients**, create a **Web application** with the redirect address `https://your-domain.co.uk/api/auth/callback/google`.
@@ -134,11 +134,11 @@ Hourly matters. The database sleeps after five quiet minutes and you pay only wh
 6. In [Search Console](https://search.google.com/search-console), add your site and choose the HTML tag method. Put the code in `GOOGLE_SITE_VERIFICATION`, deploy again and press **Verify**. Use the same Google account as the Cloud project.
 7. Try sign-in and one Classroom post yourself while the app is in **Testing**. Add your address as a test user first.
 8. Under **Audience**, choose **Publish app**. In **Testing**, only the test users you list can sign in, and their connection runs out after seven days.
-9. Apply for verification. Google wants a reason for each permission and an unlisted YouTube video, in English, showing the permission screen, the client ID in the address bar and Setwise using each permission. Google says this can take up to 10 days.
+9. Apply for verification. Google wants a reason for each permission and an unlisted YouTube video, in English, showing the permission screen, the client ID in the address bar and SetAndMark using each permission. Google says this can take up to 10 days.
 
 Until Google approves the Classroom permissions, teachers who connect Classroom see an "unverified app" warning, and only 100 people can ever get past it. Ordinary Google sign-in isn't affected.
 
-A school's Google admin may still need to allow Setwise. The steps to send them are in the [support guide](support.md#for-school-it-teams).
+A school's Google admin may still need to allow SetAndMark. The steps to send them are in the [support guide](support.md#for-school-it-teams).
 
 ### Microsoft
 
@@ -163,10 +163,10 @@ Rehearse everything in a Stripe **sandbox** first, before you tell anyone about 
    - `customer.subscription.paused`
    - `customer.subscription.resumed`
 3. Choose **Webhook** and the address `https://your-domain.co.uk/api/stripe/webhook`. Copy the signing secret.
-4. In the [customer portal settings](https://dashboard.stripe.com/settings/billing/portal), let customers cancel **at the end of the billing period**. Leave **Switch plan** and **Pause subscriptions** off, because Setwise has its own pause. Turn **Update quantities** on for the **School seat** product only, so a department can add places. A Pro plan must always have a quantity of 1.
+4. In the [customer portal settings](https://dashboard.stripe.com/settings/billing/portal), let customers cancel **at the end of the billing period**. Leave **Switch plan** and **Pause subscriptions** off, because SetAndMark has its own pause. Turn **Update quantities** on for the **School seat** product only, so a department can add places. A Pro plan must always have a quantity of 1.
 5. In [email settings](https://dashboard.stripe.com/settings/emails), turn on emails for successful payments.
 6. Add `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `STRIPE_PRICE_PRO` and `STRIPE_PRICE_SCHOOL_SEAT` in Vercel and deploy again.
-7. Make a **spare Setwise account** for the rehearsal, not your own. With Stripe's test card `4242 4242 4242 4242`, buy Pro and check:
+7. Make a **spare SetAndMark account** for the rehearsal, not your own. With Stripe's test card `4242 4242 4242 4242`, buy Pro and check:
    - `/plans` says you're on Pro, and the order email arrives
    - every delivery in Stripe's Webhooks page says **Delivered**
    - **Cancel today and get my money back** refunds the payment in Stripe and sends the email
@@ -179,7 +179,7 @@ Rehearse everything in a Stripe **sandbox** first, before you tell anyone about 
 
 Prices also appear in `src/lib/legal/offer.ts`. Change both together, and give the notice that the terms promise.
 
-**Free Pro for pilot teachers.** In Stripe, create a subscription for them at the Pro price, with a free trial up to a set date and set to cancel on that date. Give it `referenceType` set to `user` and `referenceId` set to their Setwise user ID, in its metadata. The ID is in the `user` table in Neon. Don't use a discount code that later turns into a paid plan.
+**Free Pro for pilot teachers.** In Stripe, create a subscription for them at the Pro price, with a free trial up to a set date and set to cancel on that date. Give it `referenceType` set to `user` and `referenceId` set to their SetAndMark user ID, in its metadata. The ID is in the `user` table in Neon. Don't use a discount code that later turns into a paid plan.
 
 ## 5. Opening day
 
@@ -235,7 +235,7 @@ Alerts go to `ADMIN_EMAILS`, at most once a day for each problem.
 | Several papers have failed | Three or more in an hour. Often a Claude outage. |
 | Couldn't process a Stripe update | Someone's plan may be wrong. Stripe retries for three days. |
 | A 14-day refund is still owed | Finish it in Stripe. The law sets the deadline. |
-| A plan email hasn't been sent | Check Resend. Setwise tries again each day. |
+| A plan email hasn't been sent | Check Resend. SetAndMark tries again each day. |
 | A scheduled job failed or hasn't run | Look at its log in Vercel |
 
 ### Go back to the last version

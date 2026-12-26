@@ -16,7 +16,7 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 
 <!-- END:nextjs-agent-upgrade -->
 
-## Setwise project rules
+## SetAndMark project rules
 
 - Never add comments to code: no `//`, `/* */` or JSX comments, and no commented-out code.
 - Pages that read the session stream behind a Suspense boundary (`(app)/loading.tsx` covers the app). Call `requireTeacher()` first in app pages.

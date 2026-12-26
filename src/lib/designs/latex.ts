@@ -63,7 +63,7 @@ function preamble(o: LatexOptions) {
   const scheme = o.what === "markscheme";
   return [
     "% !TEX program = lualatex",
-    `\\documentclass[${o.id}${scheme ? ", scheme" : ""}${o.enlarged ? ", largeprint" : ""}]{setwise}`,
+    `\\documentclass[${o.id}${scheme ? ", scheme" : ""}${o.enlarged ? ", largeprint" : ""}]{setandmark}`,
     "",
     "\\setpaper{",
     `  title={${flat(content.title)}},`,

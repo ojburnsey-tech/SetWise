@@ -40,7 +40,7 @@ const DESIGN_WORD: Record<DesignId, WordDesign> = { chambers: chambersWord, datu
 export async function renderDesignDocx(id: DesignId, c: DesignContext, what: "paper" | "markscheme" | "both") {
   const design = DESIGN_WORD[id];
   const document = new Document({
-    creator: "Setwise",
+    creator: "SetAndMark",
     title: c.content.title,
     fonts: embedded(design),
     styles: { default: { document: { run: { font: design.body.font, size: Math.round(design.body.size * 2 * c.k) } } } },

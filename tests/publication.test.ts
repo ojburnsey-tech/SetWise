@@ -53,7 +53,7 @@ it("specifies only verifiable calculation output and grounds evaluation in both 
   const { systemPrompt, questionPrompt, planPrompt } = await import("@/lib/ai/prompts");
   const { req, plan } = control();
   expect(systemPrompt(req.subject)).toMatch(/credit.*valid alternative/i);
-  expect(questionPrompt(req, plan, 0)).toContain("Setwise inserts the working");
+  expect(questionPrompt(req, plan, 0)).toContain("SetAndMark inserts the working");
   expect(questionPrompt(req, plan, 2)).toContain("both exact phrases");
   expect(planPrompt(req)).toContain("at least three words");
 });

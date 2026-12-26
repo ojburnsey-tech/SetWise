@@ -54,7 +54,7 @@ export default async function SubjectPage({ params }: PageProps<"/subjects/[subj
         <h1 className="tracking-display m-0 max-w-[28ch] text-[34px] leading-[1.1] font-[680] sm:text-[40px]">{name} practice papers</h1>
         <p className="mt-3 max-w-[64ch] text-[17px] text-text-2">
           Choose from <a href="#units">{topics} topics across {s.units.length} {s.units.length === 1 ? "unit" : "units"}</a> for a written quiz, test or booklet with a mark scheme.
-          {s.units.some(u => u.mock) ? " Full mocks are available for the units marked below." : " This subject has no full mock in Setwise."}
+          {s.units.some(u => u.mock) ? " Full mocks are available for the units marked below." : " This subject has no full mock in SetAndMark."}
         </p>
       </header>
       <PublicSamples subject={s} />
@@ -73,7 +73,7 @@ export default async function SubjectPage({ params }: PageProps<"/subjects/[subj
           </Panel>
         ))}
       </div>
-      <p className="mt-6 px-1 text-sm text-text-3">Setwise is independent and is not endorsed by CCEA. It is told to write its own questions and never to copy CCEA papers.</p>
+      <p className="mt-6 px-1 text-sm text-text-3">SetAndMark is independent and is not endorsed by CCEA. It is told to write its own questions and never to copy CCEA papers.</p>
       <div className="mt-8">
         <ButtonLink href="/sign-in" size="lg">
           Make a paper free

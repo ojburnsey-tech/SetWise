@@ -1,6 +1,6 @@
-# Setwise
+# SetAndMark
 
-Class tests that look like the real exam. Setwise writes original CCEA-style class tests, quizzes, revision booklets and mock papers, with full mark schemes, for CCEA GCSE and A level teachers in Northern Ireland.
+Class tests that look like the real exam. SetAndMark writes original CCEA-style class tests, quizzes, revision booklets and mock papers, with full mark schemes, for CCEA GCSE and A level teachers in Northern Ireland.
 
 ## What works
 
@@ -45,9 +45,9 @@ npm run dev
 
 Open http://localhost:3000. With no other settings:
 
-- **Database**: PGlite stores data in `.data/pglite`, and migrations run on start. Only one Setwise can use that folder at a time, because opening it twice can damage every saved paper. A second one stops with a message, and `.data/pglite.lock` records which process has it.
+- **Database**: PGlite stores data in `.data/pglite`, and migrations run on start. Only one SetAndMark can use that folder at a time, because opening it twice can damage every saved paper. A second one stops with a message, and `.data/pglite.lock` records which process has it.
 - **Email**: nothing is sent. Sign-in links are shown on the "Check your email" page.
-- **AI**: with the dummy key, Setwise runs in **demo mode**. It writes realistic sample papers, without calling Claude, so you can try every screen. Each paper is labelled as a demo.
+- **AI**: with the dummy key, SetAndMark runs in **demo mode**. It writes realistic sample papers, without calling Claude, so you can try every screen. Each paper is labelled as a demo.
 - **Google, Microsoft and Stripe**: their buttons are hidden or disabled until you add keys.
 
 ## Settings
@@ -57,10 +57,10 @@ Copy `.env.example` to `.env.local` and fill in what you need.
 | Setting | What it's for |
 | --- | --- |
 | `BETTER_AUTH_SECRET` | A long random string. Generate one with `openssl rand -hex 32`. |
-| `BETTER_AUTH_URL`, `NEXT_PUBLIC_APP_URL` | The site address, such as `https://setwise.co.uk` |
+| `BETTER_AUTH_URL`, `NEXT_PUBLIC_APP_URL` | The site address, such as `https://setandmark.co.uk` |
 | `NEXT_PUBLIC_SUPPORT_EMAIL`, `NEXT_PUBLIC_SCHOOLS_EMAIL` | Shown on the help, about and plans pages, and in the organisation schema. Leave blank to hide |
 | `GOOGLE_SITE_VERIFICATION`, `BING_SITE_VERIFICATION` | Codes from Google Search Console and Bing Webmaster Tools, added as meta tags |
-| `LEGAL_NAME`, `LEGAL_ADDRESS`, `LEGAL_PHONE`, `LEGAL_ICO_NUMBER`, `LEGAL_DATABASE_HOST`, `LEGAL_DATABASE_REGION` | Who runs Setwise and where its database is. They fill in the terms, privacy notice, school agreements and order emails. Until these and `NEXT_PUBLIC_SUPPORT_EMAIL` are all set, those pages say they are drafts and nobody can buy a plan. The pages are built once, so deploy again after a change |
+| `LEGAL_NAME`, `LEGAL_ADDRESS`, `LEGAL_PHONE`, `LEGAL_ICO_NUMBER`, `LEGAL_DATABASE_HOST`, `LEGAL_DATABASE_REGION` | Who runs SetAndMark and where its database is. They fill in the terms, privacy notice, school agreements and order emails. Until these and `NEXT_PUBLIC_SUPPORT_EMAIL` are all set, those pages say they are drafts and nobody can buy a plan. The pages are built once, so deploy again after a change |
 | `LEGAL_COMPANY_NUMBER`, `LEGAL_VAT_NUMBER` | Set these only if the business is a registered company or is registered for VAT |
 | `DATABASE_URL` | A Postgres connection string. Leave it empty locally to use PGlite. Production needs it. |
 | `ANTHROPIC_API_KEY` | A real key turns off demo mode. |
@@ -70,7 +70,7 @@ Copy `.env.example` to `.env.local` and fill in what you need.
 | `RESEND_API_KEY`, `EMAIL_FROM` | Real emails. The sending domain must be verified in Resend. |
 | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` | Google sign-in and Google Classroom |
 | `MICROSOFT_CLIENT_ID`, `MICROSOFT_CLIENT_SECRET`, `MICROSOFT_TENANT_ID` | Microsoft sign-in (`common` allows any school) |
-| `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `STRIPE_PRICE_PRO`, `STRIPE_PRICE_SCHOOL_SEAT` | Payments. Nobody can buy until the webhook secret is set, because Setwise learns about payments from it |
+| `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `STRIPE_PRICE_PRO`, `STRIPE_PRICE_SCHOOL_SEAT` | Payments. Nobody can buy until the webhook secret is set, because SetAndMark learns about payments from it |
 | `ADMIN_EMAILS` | Comma-separated emails that can open `/admin` and get alerts |
 | `NEXT_PUBLIC_SENTRY_DSN` | Error reports to Sentry. Leave blank to turn them off |
 | `NEXT_PUBLIC_PLAUSIBLE_DOMAIN`, `NEXT_PUBLIC_PLAUSIBLE_HOST` | Cookie-free analytics with Plausible, so no cookie banner is needed. The host defaults to `https://plausible.io` |
@@ -93,7 +93,7 @@ Register an app in Microsoft Entra ID. Use a redirect URI of `https://YOUR-SITE/
 1. Create two recurring prices: **Pro** at £7.99 a month, and **School seat** at £5 a month per teacher.
 2. Put their price IDs in `STRIPE_PRICE_PRO` and `STRIPE_PRICE_SCHOOL_SEAT`. A department can't have more teachers, counting pending invites, than the seats it pays for.
 3. Add a webhook to `https://YOUR-SITE/api/stripe/webhook` with these events: `checkout.session.completed` and `customer.subscription.created`, `updated`, `deleted`, `paused` and `resumed`.
-4. Turn on the customer portal and Stripe's emailed receipts. Setwise sends its own order confirmations, payment reminders and cancellation emails.
+4. Turn on the customer portal and Stripe's emailed receipts. SetAndMark sends its own order confirmations, payment reminders and cancellation emails.
 5. In the portal settings, let customers cancel at the end of the period and don't let them switch plans. Allow quantity changes for the School seat product only.
 6. For a free pilot, create a subscription in the Stripe dashboard that ends on a set date, with `referenceType` and `referenceId` in its metadata. Don't use a discount code that later turns into a paid plan.
 
@@ -152,7 +152,7 @@ npm run build
 ## Project layout
 
 ```
-src/app/(opening)     the opening page at /: sign in and one line on what Setwise does
+src/app/(opening)     the opening page at /: sign in and one line on what SetAndMark does
 src/app/(marketing)   public pages: how it works, pricing, help, CCEA Business, legal
 src/app/(auth)        sign-in, check email, onboarding, invites
 src/app/(app)         the signed-in app
@@ -173,4 +173,4 @@ Each subject is one `subject({...})` entry in `src/lib/curriculum/catalogue`: it
 
 Then add the subject's marking advice to `TECHNIQUES` in `src/lib/ai/general/techniques/index.ts`. `npm test` fails if a subject has none, or if a tip names a unit or mark size the subject doesn't have. Use `pointMarked` for large parts that live papers mark point by point, such as a design question.
 
-`npm test` checks that every unit's marks add up and that a quiz, class test and mock can be planned for it. Set `mock: false` for units without a written paper Setwise can match. A new board needs only a different `board` value and id prefix. A level Business Studies is the exception: it has its own hand-written profile in `src/lib/ai/profiles`.
+`npm test` checks that every unit's marks add up and that a quiz, class test and mock can be planned for it. Set `mock: false` for units without a written paper SetAndMark can match. A new board needs only a different `board` value and id prefix. A level Business Studies is the exception: it has its own hand-written profile in `src/lib/ai/profiles`.

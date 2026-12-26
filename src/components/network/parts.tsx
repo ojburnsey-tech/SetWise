@@ -37,7 +37,7 @@ export function About({ card }: { card: Omit<Card, "id" | "name"> }) {
 }
 
 export function Unchecked() {
-  return <p className="m-0 text-sm text-text-3">Setwise hasn&apos;t checked this person&apos;s job or school.</p>;
+  return <p className="m-0 text-sm text-text-3">SetAndMark hasn&apos;t checked this person&apos;s job or school.</p>;
 }
 
 export function Back({ href = "/teachers", children = "Back to teachers" }: { href?: string; children?: React.ReactNode }) {

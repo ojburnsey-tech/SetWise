@@ -16,7 +16,7 @@ describe.each(DESIGNS.map((d) => d.id))("%s in LaTeX", (id) => {
   const parts = content.questions.flatMap((q) => q.parts);
 
   it("has a style file whose fonts are all in the repository", () => {
-    const style = readFileSync(`assets/latex/setwise-${id}.sty`, "utf8");
+    const style = readFileSync(`assets/latex/setandmark-${id}.sty`, "utf8");
     const fonts = [...style.matchAll(/\\SWfontfamily(?:\[[^\]]*\])?\\\w+\{([^}]+)\}\{([^}]+)\}/g)].flatMap((found) => [found[1], found[2]]);
     expect(fonts.length).toBeGreaterThan(0);
     for (const font of fonts) expect(existsSync(`assets/fonts/designs/${font}.ttf`)).toBe(true);
@@ -25,7 +25,7 @@ describe.each(DESIGNS.map((d) => d.id))("%s in LaTeX", (id) => {
   it("prints every question, part and mark, and keeps answers out of the pupil copy", () => {
     const paper = renderLatex({ ...options, what: "paper" });
     const scheme = renderLatex({ ...options, what: "markscheme" });
-    expect(paper).toContain(`\\documentclass[${id}]{setwise}`);
+    expect(paper).toContain(`\\documentclass[${id}]{setandmark}`);
     expect(count(paper, /\\begin\{question\}/g)).toBe(content.questions.length);
     expect([...paper.matchAll(/\\begin\{part\}\[[^\n]*?marks=(\d+)/g)].map((found) => Number(found[1]))).toEqual(parts.map((p) => p.marks));
     expect(count(scheme, /\\begin\{answer\}/g)).toBe(parts.length);

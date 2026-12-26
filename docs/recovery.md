@@ -25,9 +25,9 @@ For PostgreSQL run `npm run db:drill` with `PGHOST` and `PGPORT` set to a dispos
 For managed Postgres use provider snapshots or a [custom-format dump](https://www.postgresql.org/docs/current/app-pgdump.html). The following rehearsal requires two isolated staging databases and an empty restore target. Keep connection settings in a protected service configuration. Do not use production credentials. Keep the archive private, encrypted and outside the repository.
 
 ```sh
-pg_dump --format=custom --file=setwise-rehearsal.dump --dbname=service=setwise_staging
-pg_restore --list setwise-rehearsal.dump
-pg_restore --exit-on-error --single-transaction --no-owner --no-acl --dbname=service=setwise_empty_restore setwise-rehearsal.dump
+pg_dump --format=custom --file=setandmark-rehearsal.dump --dbname=service=setandmark_staging
+pg_restore --list setandmark-rehearsal.dump
+pg_restore --exit-on-error --single-transaction --no-owner --no-acl --dbname=service=setandmark_empty_restore setandmark-rehearsal.dump
 ```
 
 Keep the restored site offline with outbound services and cron disabled. Verify migration history, counts, a sample download, version history and net credits. Reconcile Stripe changes and outstanding jobs before any cutover. Retain the original database until an authorised recovery is verified. The [Postgres restore](https://www.postgresql.org/docs/current/app-pgrestore.html) procedure still needs a drill with the intended host. The [go-live guide](launch/go-live.md#restore-the-database) has the steps for Neon.

@@ -16,7 +16,7 @@ The contract starts when we confirm the payment or, if the school pays by invoic
 
 ## 2. What the school gets
 
-A department in Setwise with a set number of teacher places, a shared pool of credits each term, a shared library, and controls for admins. The order shows the number of places. The current size of the pool is shown on the [pricing page](/pricing). Unused credits don't carry over to the next term.
+A department in SetAndMark with a set number of teacher places, a shared pool of credits each term, a shared library, and controls for admins. The order shows the number of places. The current size of the pool is shown on the [pricing page](/pricing). Unused credits don't carry over to the next term.
 
 We'll provide the service with reasonable care and skill, and keep to the law that applies to us in providing it. We aim to answer support emails within two working days.
 
@@ -28,9 +28,9 @@ The school will:
 - choose department admins, who can add and remove members, set limits and manage billing for the school
 - make sure staff know that they must check papers before use and must not enter pupil information
 - have permission to use any name or crest it adds
-- decide for itself whether Setwise fits its policies on AI, safeguarding and data protection.
+- decide for itself whether SetAndMark fits its policies on AI, safeguarding and data protection.
 
-The school is responsible for what its staff do in Setwise as members of the department.
+The school is responsible for what its staff do in SetAndMark as members of the department.
 
 Where teachers can share with other schools, a department admin can switch this off for the department on the School page. Teachers' profiles and connections belong to their own accounts, not to the school's department.
 
@@ -77,7 +77,7 @@ These limits take account of the price of the plan. A school that needs a higher
 
 We can change these terms by giving the school at least 60 days' notice by email. The school can end the plan before the change starts and get a refund of any unused period it has paid for.
 
-Neither of us can transfer the contract without the other's agreement, which can't be unreasonably refused, except that we can transfer it with the whole Setwise business after telling the school. Neither of us is responsible for a delay caused by events outside our reasonable control. Nobody else has rights under the contract. If part of it is unlawful, the rest still applies. Notices must be sent by email to the address on the order, for the school, and to the address in section 1, for us.
+Neither of us can transfer the contract without the other's agreement, which can't be unreasonably refused, except that we can transfer it with the whole SetAndMark business after telling the school. Neither of us is responsible for a delay caused by events outside our reasonable control. Nobody else has rights under the contract. If part of it is unlawful, the rest still applies. Notices must be sent by email to the address on the order, for the school, and to the address in section 1, for us.
 
 We'll both try to settle a dispute by discussion between senior people for at least 20 working days before going to court, unless the matter is urgent. The law of Northern Ireland applies, and the courts of Northern Ireland have exclusive jurisdiction.
 `;
@@ -87,7 +87,7 @@ export function dataAgreementText(id = legalIdentity()) {
   return `
 ## 1. Who this agreement is between
 
-This agreement is between the school that buys the School plan ("the school") and the business that runs Setwise ("we"). ${whoWeAre(id)} It forms part of the [School terms](/school-terms) and is accepted when the school places its order. A school can ask us for a signed copy.
+This agreement is between the school that buys the School plan ("the school") and the business that runs SetAndMark ("we"). ${whoWeAre(id)} It forms part of the [School terms](/school-terms) and is accepted when the school places its order. A school can ask us for a signed copy.
 
 "Data protection law" means the UK GDPR, the Data Protection Act 2018 and the Privacy and Electronic Communications (EC Directive) Regulations 2003, as changed from time to time, including by the Data (Use and Access) Act 2025. "Controller", "processor", "personal data", "data subject", "processing" and "personal data breach" have the meanings given there. "School data" means personal data that we process for the school, as described in Annex 1.
 
@@ -99,13 +99,13 @@ We are a separate controller for each teacher's own account, sign-in and securit
 
 ## 3. The school's instructions
 
-We will process school data only on the school's documented instructions, including for transfers outside the UK, unless UK law requires something else. In that case we'll tell the school first, unless the law forbids it. The instructions are this agreement, the order, and what the school and its admins choose in Setwise.
+We will process school data only on the school's documented instructions, including for transfers outside the UK, unless UK law requires something else. In that case we'll tell the school first, unless the law forbids it. The instructions are this agreement, the order, and what the school and its admins choose in SetAndMark.
 
 We'll tell the school straight away if we think an instruction breaks data protection law. We won't use school data for advertising, sell it, or use it to train AI models.
 
 ## 4. The school's responsibilities
 
-The school will have a lawful basis for using Setwise, tell its staff how their data is used, and give only lawful instructions. It will make sure its staff don't enter pupil information. If pupil information is entered by mistake, the school will tell us and we'll help remove it.
+The school will have a lawful basis for using SetAndMark, tell its staff how their data is used, and give only lawful instructions. It will make sure its staff don't enter pupil information. If pupil information is entered by mistake, the school will tell us and we'll help remove it.
 
 ## 5. Confidentiality and security
 
@@ -117,7 +117,7 @@ The school gives general permission for us to use the processors in Annex 3. We 
 
 - have a written contract with each one that gives the same level of protection as this agreement
 - stay fully liable to the school for what each one does with school data
-- email department admins at least 30 days before we add or replace one. If we must act sooner to keep Setwise secure or running, we'll tell them as soon as we can.
+- email department admins at least 30 days before we add or replace one. If we must act sooner to keep SetAndMark secure or running, we'll tell them as soon as we can.
 
 The school can object on reasonable data protection grounds before the change. We'll try to find a solution. If we can't, the school can end the plan before the change and get a refund of any unused period it has paid for.
 
@@ -165,7 +165,7 @@ If the ICO or a change in the law means that this agreement must change, we'll a
 
 | Item | Details |
 | --- | --- |
-| Subject and purpose | Running the school's department in Setwise: membership, invitations, roles, credit limits and requests, the shared library, paper reviews and the school's branding |
+| Subject and purpose | Running the school's department in SetAndMark: membership, invitations, roles, credit limits and requests, the shared library, paper reviews and the school's branding |
 | What we do with the data | Collect, store, organise, display, share within the department, send by email, back up and delete |
 | How long | The length of the School plan, plus the time in section 11 |
 | People | School staff who are members of, or invited to, the department |
@@ -197,6 +197,6 @@ ${processorTable(id)}
 
 ## Annex 4: Contacts
 
-For us: ${contactLine(id)} For the school: the department head named in Setwise, unless the school gives us another contact. The school should tell us the name of its data protection officer.
+For us: ${contactLine(id)} For the school: the department head named in SetAndMark, unless the school gives us another contact. The school should tell us the name of its data protection officer.
 `;
 }

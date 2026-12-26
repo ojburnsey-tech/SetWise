@@ -36,7 +36,7 @@ export default function Opening() {
         <Panel className="px-6 py-8 sm:p-10">
           <p className="m-0 flex items-center gap-2">
             <LogoMark size={28} />
-            <span className="text-[21px] font-[650] tracking-[-0.02em]">Setwise</span>
+            <span className="text-[21px] font-[650] tracking-[-0.02em]">Set &amp; Mark</span>
           </p>
           <h1 className="m-0 mt-6 text-[27px] leading-[1.15] font-[680] tracking-[-0.028em] text-balance sm:text-[30px]">
             Class tests and mark schemes in the style of CCEA exams
@@ -49,7 +49,7 @@ export default function Opening() {
         </Panel>
       </main>
       <footer className="pb-6 text-center text-[13px] text-text-3">
-        <nav aria-label="More about Setwise" className="flex flex-wrap justify-center gap-x-1">
+        <nav aria-label="More about SetAndMark" className="flex flex-wrap justify-center gap-x-1">
           {[
             ["/how-it-works", "How it works"],
             ["/subjects", "Subjects"],

@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 
 export const SITE = {
-  name: "Setwise",
+  name: "SetAndMark",
   tagline: "Class tests that look like the real exam",
   description:
-    "Setwise makes CCEA-style class tests, revision booklets and mark schemes for GCSE and A level teachers. New questions in the exam's own style, ready to print or post to Google Classroom.",
+    "SetAndMark makes CCEA-style class tests, revision booklets and mark schemes for GCSE and A level teachers. New questions in the exam's own style, ready to print or post to Google Classroom.",
   shortDescription:
     "CCEA-style GCSE and A level class tests, revision booklets and mark schemes. New questions, ready to print or post to Classroom.",
   locale: "en_GB",

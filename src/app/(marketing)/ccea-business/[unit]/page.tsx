@@ -78,7 +78,7 @@ export default async function UnitPage({ params }: PageProps<"/ccea-business/[un
         <h1 className="tracking-display mt-1 max-w-[22ch] text-[34px] leading-[1.1] font-[680] sm:text-[40px]">{title}</h1>
         <p className="mt-3 max-w-[62ch] text-[17px] text-text-2">
           {u.code} {u.name} is {u.level === "AS" ? "an AS" : "an A2"} unit of CCEA GCE Business Studies. The exam lasts {u.examMinutes} minutes and is worth{" "}
-          {u.examMarks} marks. {u.format} Setwise writes original papers in that format, with mark schemes, in about two minutes.
+          {u.examMarks} marks. {u.format} SetAndMark writes original papers in that format, with mark schemes, in about two minutes.
         </p>
         <p className="mt-2 text-sm text-text-3">Last updated {SITE.updatedLabel}</p>
       </header>
@@ -116,7 +116,7 @@ export default async function UnitPage({ params }: PageProps<"/ccea-business/[un
             })}
           </ul>
           <p className="mt-4 mb-0 text-sm text-text-3">
-            Tick the topics you've taught and Setwise only tests those.{slug === "as-1" ? " Each linked topic has a free revision guide." : ""}
+            Tick the topics you've taught and SetAndMark only tests those.{slug === "as-1" ? " Each linked topic has a free revision guide." : ""}
           </p>
         </Panel>
       </div>
@@ -160,7 +160,7 @@ export default async function UnitPage({ params }: PageProps<"/ccea-business/[un
             <b>[{content.example.marks}]</b>
           </div>
         </div>
-        <p className="mt-3 px-1 text-sm text-text-3">A sample written for this page. The business is fictional, like every business in a Setwise paper.</p>
+        <p className="mt-3 px-1 text-sm text-text-3">A sample written for this page. The business is fictional, like every business in a SetAndMark paper.</p>
       </section>
 
       <section aria-labelledby="more" className="mt-12">
@@ -182,7 +182,7 @@ export default async function UnitPage({ params }: PageProps<"/ccea-business/[un
         <ButtonLink href="/sign-in" size="lg">
           Make an {u.code} paper
         </ButtonLink>
-        <p className="m-0 text-sm text-text-3">Setwise is independent and not endorsed by CCEA.</p>
+        <p className="m-0 text-sm text-text-3">SetAndMark is independent and not endorsed by CCEA.</p>
       </div>
     </main>
   );

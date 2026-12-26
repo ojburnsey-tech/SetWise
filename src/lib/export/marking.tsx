@@ -20,7 +20,7 @@ const rule = "#788394";
 export function markingPdf(pack: MarkingPack, part: MarkingPart) {
   registerFonts();
   return renderToBuffer(
-    <Document title={pack.title} author="Setwise">
+    <Document title={pack.title} author="SetAndMark">
       {sheetsFor(pack, part).map(sheet => (
         <Page key={sheet.heading} size="A4" style={{ padding: 38, fontFamily: ["Inter", "Symbols"], fontSize: 10 }}>
           <Text style={{ color: ink, fontSize: 18, fontWeight: "bold" }}>{sheet.heading}</Text>
@@ -88,7 +88,7 @@ function heading(text: string, size: number, bold = false) {
 
 export function markingWord(pack: MarkingPack, part: MarkingPart) {
   return Packer.toBuffer(new Word({
-    creator: "Setwise", title: pack.title,
+    creator: "SetAndMark", title: pack.title,
     styles: { default: { document: { run: { font: "Arial", size: 20 } } } },
     sections: sheetsFor(pack, part).map(sheet => ({
       properties: { page: { size: { width: 11906, height: 16838 }, margin: { left: 760, right: 760, top: 760, bottom: 760 } } },

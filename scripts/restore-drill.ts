@@ -34,7 +34,7 @@ async function seed(db: ReturnType<typeof drizzle>) {
       userId, title: "Drill paper " + n, kind: "class-test" as const, status: "ready" as const, content: SAMPLE_PAPER,
       request: { subject: "ccea-business", unit: "AS 1", board: "CCEA", topics: ["Motivation"], kind: "class-test" as const, level: "AS" as const, minutes: 30, marks: 20, includeModelAnswers: false },
     }))).returning({ id: paper.id });
-    await db.insert(paperVersion).values(papers.map(({ id }) => ({ paperId: id, label: "Made by Setwise", content: SAMPLE_PAPER })));
+    await db.insert(paperVersion).values(papers.map(({ id }) => ({ paperId: id, label: "Made by SetAndMark", content: SAMPLE_PAPER })));
     await db.insert(creditEvent).values(papers.map(({ id }) => ({ userId, paperId: id, amount: 2, reason: "paper:class-test" })));
   }
   await db.insert(subscription).values({ referenceId: "teacher-0", referenceType: "user", plan: "pro", status: "active" });

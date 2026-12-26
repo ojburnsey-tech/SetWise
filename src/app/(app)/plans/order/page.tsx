@@ -31,7 +31,7 @@ export default async function OrderPage({ searchParams }: { searchParams: Promis
   return (
     <Panel as="section" className="mx-auto flex max-w-[640px] flex-col gap-5 p-7 sm:p-8">
       <div>
-        <h1 className="m-0 text-[30px] font-[680] tracking-[-0.03em]">{school ? "Setwise School" : "Setwise Pro"}</h1>
+        <h1 className="m-0 text-[30px] font-[680] tracking-[-0.03em]">{school ? "SetAndMark School" : "SetAndMark Pro"}</h1>
         <p className="m-0 mt-2 text-text-2">{school ? `For ${dept!.org.name}. A shared pool of credits, a shared library and controls for admins.` : PRO_DESCRIPTION}</p>
       </div>
       {agree ? <Notice tone="danger">Tick the box to agree before you continue.</Notice> : null}

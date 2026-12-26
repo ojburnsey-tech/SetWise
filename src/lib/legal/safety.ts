@@ -4,7 +4,7 @@ export function safetyText(id = legalIdentity()) {
   return `
 ## 1. How sharing works
 
-This page covers teacher profiles, connections and sending papers to teachers at other schools, where they're switched on in Setwise. The full rules are in section 19 of the [terms of use](/terms).
+This page covers teacher profiles, connections and sending papers to teachers at other schools, where they're switched on in SetAndMark. The full rules are in section 19 of the [terms of use](/terms).
 
 - Your profile is off until you switch it on. Only signed-in teachers who show their own profile can see it.
 - Both of you must agree before either can send anything.
@@ -18,7 +18,7 @@ This page covers teacher profiles, connections and sending papers to teachers at
 - Anything illegal, including terrorism, child sexual abuse, threats, stalking, hate and fraud
 - Abuse, harassment or sexual content, or anything that encourages suicide, self-harm or violence
 - Pretending to be someone else, or giving a false job or school
-- Pupils using Setwise, or anyone sharing a pupil's details
+- Pupils using SetAndMark, or anyone sharing a pupil's details
 - Spam and advertising
 - Copied exam papers or other people's work.
 

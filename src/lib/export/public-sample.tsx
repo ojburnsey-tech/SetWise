@@ -11,10 +11,10 @@ export function samplePdf(sample: PublicSample, side: SampleSide) {
   const answers = side === "answers";
   const label = answers ? "Suggested answers" : "Pupil questions";
   return renderToBuffer(
-    <Document title={sample.title + " · " + label} author="Setwise" language={sample.questionLanguage ?? "en-GB"}>
+    <Document title={sample.title + " · " + label} author="SetAndMark" language={sample.questionLanguage ?? "en-GB"}>
       <Page size="A4" style={{ fontFamily: ["Inter", "Symbols"], padding: 44, fontSize: 12, lineHeight: 1.45, color: "#15171C" }}>
         <View style={{ flexDirection: "row", justifyContent: "space-between", color: ink, fontWeight: "bold", borderBottom: "1.4pt solid " + ink, paddingBottom: 7 }}>
-          <Text>Setwise</Text>
+          <Text>SetAndMark</Text>
           <Text>{label}</Text>
         </View>
         <Text style={{ fontSize: 11, color: ink, fontWeight: "bold", marginTop: 19 }}>{sample.course}</Text>
@@ -42,7 +42,7 @@ export function samplePdf(sample: PublicSample, side: SampleSide) {
           </View>
         ) : null}
         <Text style={{ position: "absolute", left: 44, bottom: 29, fontSize: 9, color: "#46546D" }}>
-          Original Setwise practice   ·   Independent of CCEA   ·   {label}
+          Original SetAndMark practice   ·   Independent of CCEA   ·   {label}
         </Text>
       </Page>
     </Document>,

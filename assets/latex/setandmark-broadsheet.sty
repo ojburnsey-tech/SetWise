@@ -1,0 +1,77 @@
+\ProvidesPackage{setandmark-broadsheet}
+\RequirePackage{multicol}
+\SWfontfamily\Newsreader{Newsreader-Regular}{Newsreader-Bold}
+\SWfontfamily\Headline{FrankRuhlLibre-Black}{FrankRuhlLibre-Black}
+\definecolor{ink}{HTML}{141414}
+\definecolor{hair}{HTML}{8B8580}
+\definecolor{salmon}{HTML}{F8E3D6}
+\definecolor{line}{HTML}{A09A94}
+\definecolor{gutter}{HTML}{6B625B}
+\newcommand\Num{46bp}
+\geometry{left=42bp,right=42bp,top=36bp,bottom=60bp,nohead,nofoot}
+\renewcommand\SWtext{\Newsreader\color{ink}\SWfs{12}{1.36}}
+\SWbackground{%
+  \draw[ink,line width=.6bp] (42,804)--(553.3,804);
+  \node[anchor=base west,inner sep=0,font=\SWfx{9}{1}] at (42,816) {\ifSWscheme Mark scheme\else\SWsubject\fi: \SWtitle};
+  \node[anchor=base east,inner sep=0,font=\SWfx{9}{1}\bfseries] at (553.3,816) {\arabic{page}};
+  \SWendmark{\node[anchor=base,inner sep=0,font=\SWfx{10}{1}] at (297.6,792) {End of questions};}}
+
+\renewcommand\SWinstruction[1]{{\centering\SWfs{10.8}{1.4}#1\par}}
+\newcommand\Mast{%
+  \SWset0{\textwidth}{\centering\ifx\SWcrestfile\@empty\else\SWcrest{46bp}\par\vskip4bp\fi{\Headline\SWfit{\SWtitle}{20:54,30:42,52:31,84:25}{20}{1.02}{1}\SWtitle\par}}%
+  \dimen@=\dimexpr\ht0+\dp0\relax\ifdim\dimen@<50bp\dimen@=50bp\fi
+  \hbox{\vbox to\dimen@{\vfil\box0\vfil}}\nointerlineskip\vskip9bp\SWrule{ink}{3bp}\vskip1.8bp\SWrule{ink}{.7bp}\vskip4bp
+  \hbox to\textwidth{\SWfx{10.4}{1.25}\strut{\bfseries\SWsubjectline}\hfil\SWschool\hfil{\bfseries\SWtotal\ marks, \SWminutes\ minutes}}\nointerlineskip\vskip4bp\SWrule{ink}{.7bp}\vskip7bp
+  {\centering\SWfx{10.4}{1.3}\SWunit\par}
+  \ifSWscheme\else\vskip13bp\hbox to\textwidth{\SWfx{10.4}{1.2}\SWblank{270bp}{Name}{.7bp}\hfil\SWblank{106bp}{Class}{.7bp}\hfil\SWblank{106bp}{Date}{.7bp}}\vskip12bp\SWinstructions\fi\vskip16bp}
+\newcommand\SWpaperhead{\Mast}
+\newcommand\SWschemehead{\Mast}
+
+\setlength\columnsep{20bp}
+\setlength\columnseprule{.5bp}
+\renewcommand\columnseprulecolor{\color{hair}}
+\setlength\multicolsep{0bp}
+\newif\ifcolumns
+\newcommand\SWsourcebegin[1]{\SWneed{140bp}\SWrule{ink}{.7bp}\nobreak\vskip10bp{\Headline\SWfit{#1}{24:30,40:26,58:21.5}{19}{1.06}{\fpeval{min(\SWk,1.2)}}#1\par}\nobreak\vskip9bp\SWfs{10.8}{1.34}\begin{multicols}{2}\SWragged\columnstrue\Firsttrue}
+\newif\ifFirst
+\newcommand\passage[1]{{\ifFirst\else\parindent\SWdim{11.9}\fi#1\par}\Firstfalse}
+\newcommand\SWsourceend{\ifcolumns\end{multicols}\fi\vskip14bp}
+\newcommand\Endcolumns{\ifcolumns\end{multicols}\SWtext\SWragged\columnsfalse\vskip12bp\fi}
+
+\newcommand\SWtablecaption[1]{\Endcolumns\SWneed{100bp}\SWrule{ink}{2.4bp}\nobreak\nointerlineskip
+  \hbox{\color{salmon}\setlength\fboxsep{0bp}\colorbox{salmon}{\color{ink}\vbox{\SWsetwidth{\linewidth}\SWragged\leftskip12bp\vskip10bp{\SWfs{11.4}{1.25}\bfseries#1\par}\vskip1bp}}}\nobreak}
+\SetTblrInner[datatable]{rows={bg=salmon,font=\SWfs{10.4}{1.3}},row{1}={font=\SWfs{9.8}{1.25}\bfseries},colsep=4bp,column{1}={leftsep=12bp},column{Z}={rightsep=12bp},rowsep=4bp,row{Z}={belowsep=10bp},hline{2}={ink,.8bp},hline{3-Y}={hair,.4bp}}
+\newcommand\SWcodetitle[1]{\vskip8bp{\SWfs{11}{1.2}\bfseries#1\par}\nobreak\vskip4bp}
+\renewcommand\SWcodenumber{\color{gutter}}
+\renewcommand\SWcodebegin{\SWrule{ink}{2.4bp}\nobreak}
+\renewcommand\SWcoderow[2]{\hbox to\hsize{\setbox0=\hbox{#2}\rlap{\color{salmon}\vrule height\dimexpr\ht0+.2bp\relax depth\dimexpr\dp0+.2bp\relax width\hsize}\box0\hfil}}
+\renewcommand\SWcodeend{\vskip10bp}
+
+\newcommand\Bignumber{\smash{\raise-5bp\hbox{\Headline\SWfx{30}{1}\theSWquestion}}}
+\newcommand\SWquestionbegin{\global\SWpendingtrue}
+\renewcommand\SWhead{\SWrule{ink}{2.4bp}\nobreak\vskip9bp}
+\newcommand\SWquestionend{}
+\newcommand\SWstemwidth{\dimexpr\textwidth-\Num\relax}
+\newcommand\Letterwidth{\ifx\SWpartlabel\@empty0bp\else\SWdim{20}\fi}
+\newcommand\SWpartwidth{\dimexpr\textwidth-\Num-\Letterwidth-\SWdim{62}\relax}
+\newcommand\SWstem{\SWopenhead{100bp}\SWrow{0bp}{70bp}{\Bignumber}{\Num}{}\vskip9bp}
+\renewcommand\SWlinecolor{line}
+\renewcommand\SWlineheight{\SWdim{24}}
+\renewcommand\SWlinewidth{\dimexpr\textwidth-\Num\relax}
+\newcommand\SWpart{\SWopenhead{110bp}\SWrow{0bp}{\SWheldlines{\SWpartlines}}{\rlap{\ifSWfirst\Bignumber\fi}\hskip\Num{\bfseries\SWpartlabel}}{\dimexpr\Num+\Letterwidth\relax}{\SWfs{11}{1.36}\bfseries\SWpartmarks\ \SWmarkword{\SWpartmarks}}\vskip2bp\SWlines{\SWpartlines}{\Num}\vskip20bp}
+\newcommand\SWchoice[2]{\vskip4bp\hbox to\hsize{\raise-2bp\hbox{\SWtick{11bp}{.9bp}}\hskip8bp\hbox to\SWdim{17}{\strut\bfseries#1\hfil}\vtop{\SWsetwidth{\dimexpr\hsize-22bp-\SWdim{17}\relax}\SWragged\strut#2\par}\hfil}}
+
+\newcommand\Small{\SWfs{11}{1.36}}
+\newcommand\SWanswer[1]{\ifnum\value{SWpart}=1 \global\SWpendingfalse\SWneed{120bp}\SWhead\else\SWneed{100bp}\SWrule{hair}{.5bp}\nobreak\vskip8bp\fi
+  \SWtextrow{0bp}{60bp}{\rlap{\ifnum\value{SWpart}=1 \Bignumber\fi}\hskip\Num{\Small\bfseries\SWpartlabel}}{\dimexpr\Num+\Letterwidth\relax}{\SWpartwidth}{\Small\bfseries\SWpartmarks\ \SWmarkword{\SWpartmarks}}{\Small\bfseries}{#1}\nobreak\vskip5bp}
+\renewcommand\SWanswerend{\vskip10bp}
+\newif\ifAfterlevels
+\newcommand\SWcredit[2]{\ifAfterlevels\global\Afterlevelsfalse\nobreak\vskip7bp\fi\SWtextrow{0bp}{0bp}{}{\Num}{\dimexpr\textwidth-\Num-40bp\relax}{\Small#1}{\Small}{#2}\vskip2.5bp}
+\newcommand\SWguide[1]{\SWcredit{}{#1}}
+\newcommand\SWdeny[1]{\SWcredit{}{\bfseries#1}}
+\newcommand\SWlevel[3]{\SWset0{\dimexpr\textwidth-\Num-\SWdim{98}-20bp\relax}{\Small\strut#3}\dimen@=\dimexpr\ht0+\dp0+8bp\relax
+  \SWneed{\dimen@}\hbox{\hskip\Num\rlap{\color{salmon}\vrule height\dimen@ width\dimexpr\textwidth-\Num\relax}\hskip10bp\vbox to\dimen@{\hbox{\vrule height4bp width0bp}\nointerlineskip\hbox to\SWdim{54}{\Small\bfseries\strut#1\hfil}\vfil}\vbox to\dimen@{\vskip4bp\box0\vfil}\vbox to\dimen@{\hbox{\vrule height4bp width0bp}\nointerlineskip\hbox to\SWdim{44}{\hfil\Small\bfseries\strut#2}\vfil}}\SWruled{hair}{.4bp}{\Num}{\textwidth-\Num}\penalty0\global\Afterlevelstrue}
+\renewcommand\SWlooseindent{\Num}
+\renewcommand\SWloosewidth{\dimexpr\textwidth-\Num\relax}
+\newcommand\SWmodelwidth{\dimexpr(\textwidth-20bp)/2\relax}
+\newcommand\SWmodel{\SWneed{110bp}\SWrule{ink}{.7bp}\nobreak\vskip7bp\hbox{\Headline\SWfs{15}{1.1}\strut Model answer}\nobreak\vskip6bp\begin{multicols}{2}\unvbox\SWbox\end{multicols}\vskip14bp}

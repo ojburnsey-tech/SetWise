@@ -9,6 +9,6 @@ For pilot teachers to fill in after using a paper with a class. It takes about f
 5. **How useful was the mark scheme for marking real answers?** 1 to 5
 6. **How much did you change before using it?** Nothing / Small edits / Rewrote some questions / Rewrote most of it
 7. **About how long did it save you compared with writing it yourself?** None / Under 30 minutes / 30 to 60 minutes / Over an hour
-8. **How likely are you to recommend Setwise to another Business teacher?** 0 to 10
+8. **How likely are you to recommend SetAndMark to another Business teacher?** 0 to 10
 9. **What was the weakest question or part of the mark scheme, and why?** (open)
-10. **What one thing would make Setwise more useful to you?** (open)
+10. **What one thing would make SetAndMark more useful to you?** (open)

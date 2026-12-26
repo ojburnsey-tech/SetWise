@@ -12,7 +12,7 @@ import { getDepartment } from "@/lib/session";
 export const maxDuration = 60;
 
 function safeName(s: string) {
-  return s.replace(/[^A-Za-z0-9 ._-]+/g, "").trim().slice(0, 80) || "Setwise paper";
+  return s.replace(/[^A-Za-z0-9 ._-]+/g, "").trim().slice(0, 80) || "SetAndMark paper";
 }
 
 export async function GET(req: Request, ctx: { params: Promise<{ id: string }> }) {

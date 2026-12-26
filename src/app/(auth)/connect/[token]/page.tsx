@@ -26,7 +26,7 @@ async function Body({ params }: { params: Promise<{ token: string }> }) {
     return (
       <>
         <Heading>A teacher would like to connect with you</Heading>
-        <p className="m-0 text-text-2">Setwise helps teachers write practice papers and share them. Sign in or create a free account to see who sent this link.</p>
+        <p className="m-0 text-text-2">SetAndMark helps teachers write practice papers and share them. Sign in or create a free account to see who sent this link.</p>
         <ButtonLink href={`/sign-in?next=${encodeURIComponent(path)}`} size="lg">Continue</ButtonLink>
       </>
     );

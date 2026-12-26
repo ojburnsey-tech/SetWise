@@ -11,7 +11,7 @@ const ERRORS: Record<string, string> = {
   EXPIRED_TOKEN: "That sign-in link has expired. Send yourself a new one below.",
   INVALID_TOKEN: "That sign-in link isn't valid any more. Send yourself a new one below.",
   access_denied: "Sign-in was cancelled. You can try again, or use an email link instead.",
-  blocked: "Your school's account settings blocked that sign-in. Ask your IT team to allow Setwise, or use an email link instead.",
+  blocked: "Your school's account settings blocked that sign-in. Ask your IT team to allow SetAndMark, or use an email link instead.",
 };
 
 function GoogleIcon() {
