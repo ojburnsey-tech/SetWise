@@ -68,3 +68,14 @@ it("respects a coverage gap and ignores a missing template, removed topics and a
 it("leaves an automatic title free to follow new topics", () => {
   expect(choicesFrom({ request, title: "Profit quick quiz", classId: null, templateId: null }).title).toBe("");
 });
+
+it("pairs the selected design with subject and task suggestions and keeps a personal design", async () => {
+  const { templateChoices, templateDetails } = await import("@/lib/studio/template-choices");
+  const { BUILT_IN } = await import("@/lib/templates");
+  const list = [...BUILT_IN, { id: "custom", name: "School" }];
+  const maths = templateChoices(list, "Mathematics", "mock", "custom");
+  expect(maths.map(t => t.id)).toEqual(["custom", "datum", "chambers", "dial"]);
+  expect(templateChoices(list, "Spanish", "quiz", "minimal").map(t => t.id)).toEqual(["minimal", "phrasebook", "raffle", "crossword"]);
+  expect(templateChoices(list, "Computing", "booklet", "fanfold").map(t => t.id)).toEqual(["fanfold","route","mosaic","sprig"]);
+  for (const t of BUILT_IN) expect(templateDetails(t.id)?.suits).toBeTruthy();
+});

@@ -48,7 +48,7 @@ export default async function NewPaper({ searchParams }: { searchParams: Promise
       <CreateForm
         requestId={crypto.randomUUID()}
         classes={classes.map((c) => ({ id: c.id, name: c.name, subjectLevel: `${c.subject}:${c.level}`, topics: c.topicsCovered }))}
-        templates={[...BUILT_IN, ...templates].map((t) => ({ id: t.id, name: t.name }))}
+        templates={[...BUILT_IN, ...templates].map((t) => ({ id: t.id, name: t.name, accent: t.accent }))}
         subjects={subjectsLite()}
         mine={profile.subjects}
         initialClass={sp.class}

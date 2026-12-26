@@ -106,6 +106,13 @@ async function journey(size, viewport, subject, level) {
     await write.waitFor();
     await page.getByRole("link", { name: "Show me step by step" }).waitFor();
     await measure("form-start", write);
+    const designs = page.getByRole("group", { name: "Template", exact: true });
+    assert.equal(await designs.getByRole("radio").count(), 4);
+    assert.equal(await designs.locator("img").count(), 4);
+    await activate(button("See all"));
+    assert.equal(await designs.getByRole("radio").count(), 33);
+    await activate(designs.getByRole("radio", { name: "Minimal" }), "Space");
+    await activate(button("Show fewer"));
     const choices = page.locator('input[name="topics"]');
     await choices.nth(0).uncheck();
     await choices.nth(1).uncheck();

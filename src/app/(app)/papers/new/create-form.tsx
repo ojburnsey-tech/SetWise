@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useActionState, useEffect, useState } from "react";
 import { createPaper } from "@/app/actions/papers";
+import { TemplatePicker } from "@/components/papers/template-picker";
 import { SubjectLevel } from "@/components/app/subject-level";
 import { Button, ButtonLink } from "@/components/ui/button";
 import { Check, Field, Input, Notice, Textarea } from "@/components/ui/field";
@@ -30,6 +31,7 @@ export function CreateForm(p: Props) {
   const { classId, subjectLevel: sl, unit: unitCode, topics, kind, marks, minutes, title, template, focus, includeModelAnswers } = form;
   const cls = p.classes.find(c => c.id === classId);
   const [subjectId, level] = sl.split(":");
+  const subject = p.subjects.find(s => s.id === subjectId)?.name ?? "";
   const units = unitsFor(p.subjects, sl);
   const unit = units.find(u => u.code === unitCode);
   const cost = KIND_CREDITS[kind];
@@ -108,7 +110,7 @@ export function CreateForm(p: Props) {
           <fieldset className="m-0 border-0 p-0">
             <legend className="mb-2 text-sm font-semibold">
               Topics to test
-              {form.source === "recent" ? <span className="font-normal text-text-2"> · your last choices for {cls?.name ?? p.subjects.find(s => s.id === subjectId)?.name}</span> :
+              {form.source === "recent" ? <span className="font-normal text-text-2"> · your last choices for {cls?.name ?? subject}</span> :
                 cls && form.source === "default" && unit?.topics.some(t => cls.topics.includes(t)) && <span className="font-normal text-text-2"> · from what {cls.name} has covered</span>}
             </legend>
             <div className="grid gap-2 sm:grid-cols-2">
@@ -146,13 +148,14 @@ export function CreateForm(p: Props) {
           </div>
         </section>
 
+        <TemplatePicker templates={p.templates} subject={subject} kind={kind} preferred={form.preferredTemplate}
+          value={template} onChange={template => patch({ template })} />
         <details className="rounded-2xl p-4 shadow-[inset_0_0_0_1px_rgb(21_23_28/0.1)]">
           <summary className="cursor-pointer font-semibold">More options</summary>
           <div className="mt-4 flex flex-col gap-4">
             <Field label="Title" hint="Optional" htmlFor="title">
               <Input id="title" name="title" maxLength={120} value={title} onChange={e => patch({ title: e.target.value })} placeholder="We'll name it from the topics" />
             </Field>
-            <Popup label="Template" name="templateId" value={template} onChange={template => patch({ template })} options={p.templates.map((t) => ({ value: t.id, label: t.name }))} />
             <Field label="Context or skill to practise" hint="Optional. Use a topic or setting from your subject, or a word such as harder. Leave out pupil details." htmlFor="focus">
               <Textarea id="focus" name="focus" rows={3} maxLength={400} value={focus} onChange={e => patch({ focus: e.target.value })} placeholder="For example: include one calculation, and make it harder" />
             </Field>
@@ -162,7 +165,7 @@ export function CreateForm(p: Props) {
       </Panel>
       <div className="contents lg:sticky lg:top-20 lg:flex lg:flex-col lg:gap-4">
         <div role="region" aria-label="Your paper so far" className="mx-auto w-full max-w-[340px] lg:w-[clamp(236px,calc((100dvh-317px)/1.414),340px)]">
-          <DraftCover subject={level + " " + p.subjects.find(s => s.id === subjectId)?.name} unit={unit} kind={kind}
+          <DraftCover subject={level + " " + subject} unit={unit} kind={kind}
             marks={marks} minutes={minutes} topics={unit?.topics.filter(t => topics.includes(t))} title={title} design={p.templates.find(t => t.id === template)?.name} />
         </div>
         <div className="sticky bottom-21 z-20 flex flex-col gap-2 rounded-[20px] md:bottom-3 max-lg:bg-white max-lg:p-3 max-lg:shadow-lg">
