@@ -3,14 +3,14 @@ import { SAMPLE_PAPER } from "@/lib/sample-paper";
 import { GET } from "@/app/api/papers/[id]/file/route";
 
 const mocks = vi.hoisted(() => ({
-  getSession: vi.fn(), getPaperFor: vi.fn(), render: vi.fn(),
+  getSession: vi.fn(), getPaperFor: vi.fn(), render: vi.fn(), style: vi.fn(),
   count: vi.fn((_: Request, response: Response) => response),
 }));
 vi.mock("server-only", () => ({}));
 vi.mock("next/headers", () => ({ headers: async () => new Headers() }));
 vi.mock("@/lib/auth", () => ({ auth: { api: { getSession: mocks.getSession } } }));
 vi.mock("@/lib/session", () => ({ getDepartment: async () => null }));
-vi.mock("@/lib/queries", () => ({ getPaperFor: mocks.getPaperFor, resolveTemplate: async () => ({}), getBranding: async () => null }));
+vi.mock("@/lib/queries", () => ({ getPaperFor: mocks.getPaperFor, resolveTemplate: mocks.style, getBranding: async () => null }));
 vi.mock("@/lib/export/docx", () => ({ renderDocx: mocks.render }));
 vi.mock("@/lib/export/pdf", () => ({ renderPdf: mocks.render }));
 vi.mock("@/lib/studio/papers", () => ({ digest: () => "current" }));
@@ -28,6 +28,7 @@ beforeEach(() => {
     paper: { title: "Synthetic paper", variant: "A", request: { subject: "ccea-business", level: "AS" }, content: SAMPLE_PAPER },
     owner: true,
   });
+  mocks.style.mockResolvedValue({});
   mocks.render.mockResolvedValue(new Uint8Array([1, 2, 3]));
 });
 
@@ -51,4 +52,30 @@ it("schedules nothing when signed out, missing access, not ready, stale or unabl
   mocks.render.mockRejectedValueOnce(new Error("No file"));
   await expect(serve("")).rejects.toThrow("No file");
   expect(mocks.count).not.toHaveBeenCalled();
+});
+
+it("shows a preview in the chosen design without counting it as a download", async () => {
+  const response = await serve("format=pdf&preview=1&what=markscheme&design=raffle");
+  expect(response.status).toBe(200);
+  expect(response.headers.get("content-disposition")).toMatch(/^inline;/);
+  expect(mocks.style).toHaveBeenCalledWith("raffle", undefined);
+  expect(mocks.render.mock.calls[0][0].what).toBe("markscheme");
+  expect(mocks.count).not.toHaveBeenCalled();
+});
+
+it("prints the same thing in the preview and the download", async () => {
+  await serve("format=pdf&what=paper&preview=1");
+  await serve("format=pdf&what=paper");
+  expect(mocks.render.mock.calls[0]).toEqual(mocks.render.mock.calls[1]);
+});
+
+it("ignores a design on a real download, and on a colleague's preview", async () => {
+  const mine = { paper: { userId: "2", templateId: "minimal", title: "Synthetic paper", variant: "A", request: { subject: "ccea-business", level: "AS" }, content: SAMPLE_PAPER, hideMarkSchemeUntil: new Date(Date.now() + 86400000) } };
+  mocks.getPaperFor.mockResolvedValue({ ...mine, owner: true });
+  await serve("format=pdf&design=raffle");
+  expect(mocks.style).toHaveBeenLastCalledWith("minimal", "2");
+  mocks.getPaperFor.mockResolvedValue({ ...mine, owner: false });
+  await serve("format=pdf&preview=1&what=markscheme&design=raffle");
+  expect(mocks.style).toHaveBeenLastCalledWith("minimal", "2");
+  expect(mocks.render.mock.lastCall?.[0].what).toBe("paper");
 });

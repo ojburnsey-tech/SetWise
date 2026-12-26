@@ -307,10 +307,11 @@ export async function deletePaper(id: string) {
   redirect("/library");
 }
 
-export async function setTemplate(id: string, templateId: string) {
+export async function setTemplate(id: string, templateId: string): Promise<{ error?: string }> {
   checkAction([id,templateId]);
   const {user} = await ownPaper(id);
-  if (!await validTemplate(templateId,user.id)) return;
+  if (!await validTemplate(templateId,user.id)) return { error: "That design isn’t available any more. Choose another." };
   await db.update(paper).set({ templateId: templateId === "minimal" ? null : templateId }).where(eq(paper.id, id));
   revalidatePath(`/papers/${id}`);
+  return {};
 }

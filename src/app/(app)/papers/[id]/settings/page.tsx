@@ -1,32 +1,26 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { deletePaper, renamePaper, setTemplate } from "@/app/actions/papers";
+import { deletePaper, renamePaper } from "@/app/actions/papers";
 import { PaperScreen } from "@/components/papers/paper-screen";
 import { Button } from "@/components/ui/button";
 import { Field, Input } from "@/components/ui/field";
 import { Panel } from "@/components/ui/panel";
-import { getPaperFor, listTemplates } from "@/lib/queries";
+import { getPaperFor } from "@/lib/queries";
 import { requireTeacher } from "@/lib/session";
-import { BUILT_IN } from "@/lib/templates";
 
-export const metadata: Metadata = { title: "Paper settings" };
+export const metadata: Metadata = { title: "Rename or delete" };
 
 export default async function PaperSettings({ params }: { params: Promise<{ id: string }> }) {
   const { user, dept } = await requireTeacher();
   const { id } = await params;
   const { paper: p, owner } = await getPaperFor(id, user.id, dept?.org.id);
   if (!owner) notFound();
-  const templates = await listTemplates(user.id);
   async function rename(form: FormData) {
     "use server";
     await renamePaper(id, String(form.get("title") ?? ""));
   }
-  async function template(form: FormData) {
-    "use server";
-    await setTemplate(id, String(form.get("templateId") ?? "minimal"));
-  }
   return (
-    <PaperScreen paper={p} title="Title and template">
+    <PaperScreen paper={p} title="Rename or delete">
       <div className="flex flex-col gap-4">
       <Panel as="form" action={rename} className="flex flex-col gap-3">
         <Field label="Title" htmlFor="title">
@@ -34,21 +28,6 @@ export default async function PaperSettings({ params }: { params: Promise<{ id: 
         </Field>
         <div>
           <Button type="submit">Save title</Button>
-        </div>
-      </Panel>
-      <Panel as="form" action={template} className="flex flex-col gap-3">
-        <label htmlFor="templateId" className="text-sm font-semibold">
-          Template
-        </label>
-        <select id="templateId" name="templateId" defaultValue={p.templateId ?? "minimal"} className="h-11 rounded-xl bg-white/85 px-3 shadow-[inset_0_0_0_1px_rgb(21_23_28/0.14)]">
-          {[...BUILT_IN, ...templates].map((t) => (
-            <option key={t.id} value={t.id}>
-              {t.name}
-            </option>
-          ))}
-        </select>
-        <div>
-          <Button type="submit">Use this template</Button>
         </div>
       </Panel>
       <Panel as="form" action={deletePaper.bind(null, id)} className="flex flex-col gap-2">

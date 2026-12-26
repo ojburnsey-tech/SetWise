@@ -38,7 +38,9 @@ export async function GET(req: Request, ctx: { params: Promise<{ id: string }> }
   }
   const enlarged = settings.large;
   const content = pupil ? adaptPaper(p.content, settings).content : p.content;
-  const style = await resolveTemplate(p.templateId, p.userId);
+  const preview = !pupil && format === "pdf" && url.searchParams.get("preview") === "1";
+  const design = preview && owner ? url.searchParams.get("design") : null;
+  const style = await resolveTemplate(design || p.templateId, p.userId);
   const branding = (await getBranding(p.userId, p.organizationId)) ?? undefined;
   const opts = { content: { ...content, title: p.title }, style, branding, levelLabel: p.request.level, subjectLabel: getSubject(p.request.subject)?.name ?? "", enlarged, what };
   const base = `${safeName(p.title)}${p.variant !== "A" ? ` Version ${p.variant}` : ""}${what === "markscheme" ? " mark scheme" : what === "both" ? " with mark scheme" : ""}${pupil ? " " + copyName(settings) : enlarged ? " enlarged" : ""}`;
@@ -46,9 +48,9 @@ export async function GET(req: Request, ctx: { params: Promise<{ id: string }> }
   const response = new Response(new Uint8Array(buf), {
     headers: {
       "content-type": format === "docx" ? "application/vnd.openxmlformats-officedocument.wordprocessingml.document" : "application/pdf",
-      "content-disposition": `attachment; filename="${base}.${format}"`,
+      "content-disposition": `${preview ? "inline" : "attachment"}; filename="${base}.${format}"`,
       "cache-control": "private, no-store",
     },
   });
-  return countPaperDownload(req, response);
+  return preview ? response : countPaperDownload(req, response);
 }

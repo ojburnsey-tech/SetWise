@@ -205,6 +205,12 @@ export function Review({
     commit({ kind: "edit", number: q.number, draft }, editingVersion);
   }
 
+  function guard(event: React.MouseEvent) {
+    if (!dirty && !pending) return;
+    event.preventDefault();
+    setMsg({ tone: "danger", text: pending ? "Wait for the change to finish first." : "Save or discard your changes before leaving this page." });
+  }
+
   function closeEditor() {
     if (pending || dirty) return;
     setDraft(null);
@@ -259,6 +265,7 @@ export function Review({
         ) : (
           <ButtonLink href={`/papers/${id}/mark-scheme`} variant="ghost" size="sm">Mark scheme</ButtonLink>
         )}
+        <ButtonLink href={`/papers/${id}/preview`} variant="outline" className="h-10! px-4! text-sm! max-sm:hidden" onClick={guard}>Preview</ButtonLink>
         {menu.length ? <MoreMenu groups={menu} /> : null}
         {canEdit ? <ButtonLink href={`/papers/${id}/share`} variant="quiet" className="h-10! rounded-full! px-4! text-sm! max-sm:hidden">Share</ButtonLink> : null}
         <ButtonLink href={`/papers/${id}/download`} className="h-10! rounded-full! px-3.5! text-sm! sm:px-4!">Download</ButtonLink>
@@ -270,7 +277,9 @@ export function Review({
         <div className="min-w-0">
         {notice}
         <div className="mx-auto mb-4 flex max-w-[760px] flex-wrap items-center gap-2">
-          <span className="mr-auto text-sm font-semibold max-sm:w-full">{content.questions.length} {content.questions.length === 1 ? "question" : "questions"} · {content.totalMarks} marks</span>
+          <span className="mr-auto text-sm font-semibold">{content.questions.length} {content.questions.length === 1 ? "question" : "questions"} · {content.totalMarks} marks</span>
+          <ButtonLink href={`/papers/${id}/preview`} variant="outline" size="sm" className="sm:hidden" onClick={guard}>Preview</ButtonLink>
+          <span className="basis-full sm:hidden" />
           <ButtonLink href={`/papers/new?like=${id}`} prefetch={false} variant="ghost" className="rounded-full! px-2!" size="sm">Make another like this</ButtonLink>
           {canEdit && <Button id="add-question" variant="outline" size="sm" className="rounded-full!" disabled={pending || dirty} onClick={e => beginAdding(e.currentTarget)}>Add a question</Button>}
           {!q && !adding && undo?.version === version && (
