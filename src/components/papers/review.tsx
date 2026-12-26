@@ -105,7 +105,7 @@ export function Review({
   }, [selected]);
 
   useEffect(() => {
-    if (!pending && undo?.version === version) undoButton.current?.focus({ preventScroll: true });
+    if (!pending && undo?.version === version && document.activeElement === document.body) undoButton.current?.focus({ preventScroll: true });
   }, [pending, undo, version]);
 
   function jump(n: number) {

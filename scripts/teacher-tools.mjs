@@ -1,3 +1,4 @@
+import { checkLevelEdit, checkPaperEdits } from "./check-paper-edits.mjs";
 import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
 import { createRequire } from "node:module";
@@ -132,6 +133,11 @@ try {
   const built = page.url();
   assert.notEqual(first, built);
   await files(built);
+  step("edit on the paper");
+  await page.goto(first);
+  await article.waitFor();
+  await page.waitForLoadState("networkidle");
+  await checkPaperEdits(page, capture);
   step("change");
   await page.goto(first + "/tools");
   await keyboard(link("Change a question"));
@@ -146,6 +152,8 @@ try {
   await article.getByText(/Analyse two ways/).waitFor();
   assert.match(await article.innerText(), new RegExp("Total marks: " + changedTotal));
   await files(first);
+  step("edit a descriptor");
+  await checkLevelEdit(page);
   step("swap");
   await page.goto(first + "/change");
   const originalMarks = 10 + 9 - changedTotal;
