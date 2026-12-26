@@ -7,6 +7,7 @@ import { auth } from "@/lib/auth";
 import { db } from "@/lib/db";
 import { member, organization } from "@/lib/db/auth-schema";
 import { profile } from "@/lib/db/app-schema";
+import { adminEmails } from "@/lib/ops/admins";
 
 export const getSession = cache(async () => {
   return auth.api.getSession({ headers: await headers() });
@@ -41,11 +42,7 @@ export async function requireTeacher() {
 }
 
 export async function isAdmin(email: string) {
-  const list = (process.env.ADMIN_EMAILS ?? "")
-    .split(",")
-    .map((x) => x.trim().toLowerCase())
-    .filter(Boolean);
-  return list.includes(email.toLowerCase());
+  return adminEmails().includes(email.toLowerCase());
 }
 
 export async function requireAdmin() {

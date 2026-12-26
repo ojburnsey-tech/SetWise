@@ -1,5 +1,6 @@
 import "server-only";
 import { and, asc, eq, sql } from "drizzle-orm";
+import { watchFailures } from "@/lib/ops/failures";
 import { db } from "@/lib/db";
 import { creditEvent, paper, paperVersion, profile } from "@/lib/db/app-schema";
 import { user } from "@/lib/db/auth-schema";
@@ -209,6 +210,7 @@ export async function runGeneration(paperId: string) {
   } catch (e) {
     const message = e instanceof WriterError ? e.message : e instanceof QualityError ? "The paper did not pass its checks." : "We couldn't finish this paper.";
     await failPaper(row,message+" Your credits have been returned.");
+    await watchFailures();
     return;
   }
   await maybeEmail(paperId).catch(() => console.warn("[email] Could not send a ready notification"));

@@ -5,9 +5,8 @@ import { Button, ButtonLink } from "@/components/ui/button";
 import { Input, Notice } from "@/components/ui/field";
 import { Meter, Panel, PageTitle, Pill } from "@/components/ui/panel";
 import { PLANS, getPlan, pageUsage } from "@/lib/credits";
-import { stripeConfigured } from "@/lib/stripe";
 import { canWithdraw, currentContract } from "@/lib/contracts";
-import { legalReady } from "@/lib/legal/identity";
+import { salesOpen } from "@/lib/ops/sales";
 import { isDepartmentAdmin, requireTeacher } from "@/lib/session";
 import { schoolsEmail } from "@/lib/site";
 
@@ -23,7 +22,7 @@ export default async function Plans({ searchParams }: { searchParams: Promise<{ 
   const [plan, usage, personal] = await Promise.all([getPlan(user.id, dept?.org.id), pageUsage(user.id, dept?.org.id), getPlan(user.id)]);
   const hasPersonal = Boolean(personal.status && !["canceled", "incomplete_expired"].includes(personal.status));
   const admin = dept ? await isDepartmentAdmin(user.id, dept.org.id) : false;
-  const ready = stripeConfigured() && legalReady();
+  const ready = salesOpen();
   const contract = await currentContract(user.id);
   const refundable = Boolean(contract && canWithdraw(contract));
   return (
@@ -36,7 +35,7 @@ export default async function Plans({ searchParams }: { searchParams: Promise<{ 
         {sp.existing ? <Notice>A subscription or checkout is already open. Check your plan before trying again.</Notice> : null}
         {sp.seats ? <Notice>Include your team and outstanding invitations in the seat count.</Notice> : null}
         {sp.unavailable ? <Notice>Payments are unavailable. Check your plan before trying again.</Notice> : null}
-        {sp.setup || !ready ? <Notice>Payments aren't set up yet. The Stripe keys and the business's legal details need to be added first.</Notice> : null}
+        {sp.setup || !ready ? <Notice>Paid plans aren't open yet. You can keep using the free plan.</Notice> : null}
         {personal.cancelAtPeriodEnd && personal.periodEnd ? <Notice>Pro is cancelled and stays on until {d(personal.periodEnd)}.</Notice> : null}
       </div>
       <Panel className="mb-6 grid gap-5 sm:grid-cols-2">

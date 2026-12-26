@@ -40,6 +40,11 @@ function failure(e: unknown) {
   return new WriterError("unavailable");
 }
 
+function accountProblem(e: unknown) {
+  const err = e as { status?: number; message?: string };
+  return [401, 402, 403, 404].includes(err?.status ?? 0) || (err?.status === 400 && /credit balance|billing|usage limit/i.test(err.message ?? ""));
+}
+
 export async function structured<T extends z.ZodType>(schema: T, system: string, prompt: string, maxTokens: number, usage: Usage): Promise<z.infer<T>> {
   const format = zodOutputFormat(schema);
   const deadline = usage.deadline ?? Date.now() + 270_000;
@@ -67,6 +72,7 @@ export async function structured<T extends z.ZodType>(schema: T, system: string,
     },{timeout,signal:AbortSignal.timeout(timeout)}).catch(async (cause: unknown) => {
       const err = failure(cause);
       const http = cause as {status?:number;headers?:Headers};
+      if (accountProblem(cause)) await (await import("@/lib/ops/alerts")).alertAdmins("writer-account", { title: "Setwise can't use its Claude account", lines: [`Claude refused a request with code ${http.status}. Papers will keep failing until it's fixed, and credits are returned each time.`, "Check the credit balance, the monthly spend limit, the API key and the model name in the Claude Console."] });
       if (err.kind === "rate" || (http?.status && http.status < 500)) await settle?.(0);
       const delay = Math.max(1,Number(http?.headers?.get?.("retry-after") ?? 1)) * 1000;
       if ((usage.retries ?? 0) > 0 && (err.kind === "rate" || http?.status === 503 || http?.status === 529) && delay <= 5000 && Date.now()+delay+10000 < deadline) {

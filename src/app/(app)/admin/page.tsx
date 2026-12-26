@@ -50,7 +50,8 @@ export default async function Admin() {
   return (
     <>
       <PageTitle title="How Setwise is doing" />
-      <div className="mb-4">
+      <div className="mb-4 flex flex-wrap gap-3">
+        <ButtonLink href="/admin/status" variant="outline" prefetch={false}>Launch status</ButtonLink>
         <ButtonLink href="/admin/activity" variant="outline" prefetch={false}>Teacher activity</ButtonLink>
       </div>
       {refundsDue.n ? <div className="mb-4"><Notice tone="danger">{refundsDue.n} 14-day refund{refundsDue.n === 1 ? " is" : "s are"} still owed. Finish in Stripe within 14 days of the cancellation.</Notice></div> : null}

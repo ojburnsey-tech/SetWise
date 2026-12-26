@@ -82,10 +82,10 @@ Verify each feature in order with automated tests, keyboard and phone checks, an
 
 ## 6 · Launch readiness
 
-- [ ] Alerts, daily AI limit and emergency off switch.
-- [ ] Backups and verified restore.
-- [ ] Click-by-click go-live guide covering database, host, keys, email, Stripe, Google sign-in, Classroom, cron, smoke checks and rollback.
-- [ ] Support guide for twenty common teacher problems.
+- [x] Alerts, daily AI limit and emergency off switch. [Tests](../../tests/operations.test.ts)
+- [x] Backups and verified restore on local PostgreSQL. [Procedure and evidence](../recovery.md#backup-drill). A drill on the live host is still to do.
+- [x] [Click-by-click go-live guide](go-live.md) covering database, host, keys, email, Stripe, Google sign-in, Classroom, cron, smoke checks and rollback.
+- [x] [Support guide](support.md) for twenty common teacher problems.
 - [ ] Follow the documents alone to run a fresh demo checkout.
 - [ ] Three reviews, phone and desktop, typecheck, lint, tests, production build.
 

@@ -4,10 +4,9 @@ import { startCheckout } from "@/app/actions/billing";
 import { Button, ButtonLink } from "@/components/ui/button";
 import { Check, Field, Input, Notice } from "@/components/ui/field";
 import { Panel } from "@/components/ui/panel";
-import { legalReady } from "@/lib/legal/identity";
 import { pounds, PRO_DESCRIPTION, PRO_KEY_INFORMATION, PRO_PENCE, SEAT_PENCE } from "@/lib/legal/offer";
+import { salesOpen } from "@/lib/ops/sales";
 import { isDepartmentAdmin, requireTeacher } from "@/lib/session";
-import { stripeConfigured } from "@/lib/stripe";
 
 export const metadata: Metadata = { title: "Check your order" };
 
@@ -17,7 +16,7 @@ export default async function OrderPage({ searchParams }: { searchParams: Promis
   const { user, dept } = await requireTeacher();
   const { plan, seats, agree } = await searchParams;
   if (plan !== "pro" && plan !== "school") redirect("/plans");
-  if (!stripeConfigured() || !legalReady()) redirect("/plans?setup=1");
+  if (!salesOpen()) redirect("/plans?setup=1");
   const school = plan === "school";
   if (school && (!dept || !(await isDepartmentAdmin(user.id, dept.org.id)))) redirect("/department");
   const places = Math.min(200, Math.max(1, Math.trunc(Number(seats)) || 5));

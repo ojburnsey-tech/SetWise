@@ -17,6 +17,7 @@ import { getSubject, getUnit } from "@/lib/curriculum";
 import { SUBJECT_LEVEL } from "@/lib/curriculum/levels";
 import { remakeQuestion, runGeneration } from "@/lib/ai/generate";
 import { KIND_CREDITS, KIND_LABEL, type PaperKind, type PaperRequest } from "@/lib/papers/types";
+import { PAUSED_MESSAGE, writerPaused } from "@/lib/ops/writer-switch";
 import { requireTeacher } from "@/lib/session";
 import { builtInTemplate } from "@/lib/templates";
 
@@ -76,6 +77,8 @@ export async function createPaper(_: CreateState, form: FormData): Promise<Creat
       classId = c.id;
     }
   }
+
+  if (await writerPaused()) return { error: PAUSED_MESSAGE };
 
   const kind = v.kind as PaperKind;
   const cost = KIND_CREDITS[kind];
