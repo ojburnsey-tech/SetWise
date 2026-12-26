@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useActionState, useEffect, useRef, useState, type ReactNode } from "react";
+import { useActionState, useEffect, useRef, useState } from "react";
 import { createPaper } from "@/app/actions/papers";
 import { SubjectLevel } from "@/components/app/subject-level";
 import { Button } from "@/components/ui/button";
@@ -12,6 +12,7 @@ import { Popup } from "@/components/ui/popup";
 import { unitTitle } from "@/lib/curriculum/levels";
 import type { SubjectLite, UnitLite } from "@/lib/curriculum/lite";
 import { KIND_CREDITS, KIND_LABEL, type PaperKind } from "@/lib/papers/types";
+import { DraftCover } from "./draft-cover";
 import { PRESETS } from "./create-form";
 
 type Props = {
@@ -40,14 +41,6 @@ const KINDS: { kind: PaperKind; use: string }[] = [
 
 const credits = (n: number) => `${n} credit${n === 1 ? "" : "s"}`;
 const startingTopics = (unit?: UnitLite) => new Set(unit?.topics.slice(0, 2));
-
-function Fresh({ id, children }: { id: string; children: ReactNode }) {
-  return (
-    <div key={id} className="sw-write">
-      {children}
-    </div>
-  );
-}
 
 export function Guide(p: Props) {
   const [state, action, pending] = useActionState(createPaper, undefined);
@@ -245,39 +238,8 @@ export function Guide(p: Props) {
               <Image src={`/templates/${design}/1.webp`} alt="" fill sizes="340px" className="object-contain drop-shadow-[0_8px_24px_rgb(20_30_60/0.18)]" />
             </div>
           ) : (
-            <div className="paper-sheet flex aspect-[1/1.414] flex-col overflow-hidden p-7 text-[12px] leading-[1.45]">
-              <Fresh id={subjectLevel}>
-                <p className="m-0 font-bold">
-                  {level} {subject?.name}
-                </p>
-              </Fresh>
-              <Fresh id={`${subjectLevel}${unit?.code}`}>
-                <p className="m-0 mt-1 line-clamp-3 text-[19px] leading-[1.2] font-bold">{unit ? unitTitle(unit) : ""}</p>
-              </Fresh>
-              {step >= 2 ? (
-                <Fresh id={`${kind}${size.marks}`}>
-                  <p className="m-0 mt-1.5">
-                    {KIND_LABEL[kind]}. Time: {size.minutes} minutes. Total marks: {size.marks}
-                  </p>
-                </Fresh>
-              ) : null}
-              <div className="my-3 h-0.5 shrink-0 bg-[#111]" />
-              {step >= 1 ? (
-                <ol className="m-0 flex list-none flex-col gap-4 p-0">
-                  {chosen.slice(0, 5).map((t, i) => (
-                    <li key={t} className="sw-write flex gap-2.5">
-                      <b>{i + 1}</b>
-                      <span className="min-w-0 flex-1">
-                        <span className="line-clamp-2">{t}</span>
-                        <span className="answer-line block !h-5" />
-                        <span className="answer-line block !h-5" />
-                      </span>
-                    </li>
-                  ))}
-                </ol>
-              ) : null}
-              {step >= 1 && chosen.length > 5 ? <p className="m-0 mt-3">and {chosen.length - 5} more</p> : null}
-            </div>
+            <DraftCover subject={level + " " + subject?.name} unit={unit} kind={step >= 2 ? kind : undefined}
+              marks={size.marks} minutes={size.minutes} topics={step >= 1 ? chosen : undefined} />
           )}
           <p className="m-0 mt-3 text-center text-sm text-text-3">{step === 3 ? "An example page in this design" : "Your paper so far"}</p>
         </div>

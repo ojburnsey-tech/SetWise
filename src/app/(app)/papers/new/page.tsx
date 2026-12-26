@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Notice } from "@/components/ui/field";
-import { Panel, PageTitle } from "@/components/ui/panel";
+import { PageTitle } from "@/components/ui/panel";
 import { pageUsage } from "@/lib/credits";
 import { subjectsLite } from "@/lib/curriculum/lite";
 import { hasPapers, listClasses, listTemplates } from "@/lib/queries";
@@ -35,30 +35,28 @@ export default async function NewPaper({ searchParams }: { searchParams: Promise
     );
   }
   return (
-    <div className="max-w-4xl">
-      <PageTitle title="Create a paper" lede="Three choices: who it's for, what it covers and how long." />
+    <div className="min-w-0">
+      <PageTitle title="Create a paper" />
       {paused ? <div className="mb-4"><Notice>{PAUSED_MESSAGE}</Notice></div> : null}
       {made ? null : (
         <p className="m-0 -mt-3 mb-5 px-1">
           <Link href="/papers/new?welcome=1">Show me step by step</Link>
         </p>
       )}
-      <Panel>
-        <CreateForm
-          requestId={crypto.randomUUID()}
-          classes={classes.map((c) => ({ id: c.id, name: c.name, subjectLevel: `${c.subject}:${c.level}`, topics: c.topicsCovered }))}
-          templates={[...BUILT_IN, ...templates].map((t) => ({ id: t.id, name: t.name }))}
-          subjects={subjectsLite()}
-          mine={profile.subjects}
-          initialClass={sp.class}
-          suggestedUnit={sp.unit}
-          suggestedTopic={sp.topic}
-          defaultSubjectLevel={preferred}
-          welcome={!made}
-          remaining={usage.remaining}
-          defaultTemplate={profile.defaultTemplateId ?? "minimal"}
-        />
-      </Panel>
+      <CreateForm
+        requestId={crypto.randomUUID()}
+        classes={classes.map((c) => ({ id: c.id, name: c.name, subjectLevel: `${c.subject}:${c.level}`, topics: c.topicsCovered }))}
+        templates={[...BUILT_IN, ...templates].map((t) => ({ id: t.id, name: t.name }))}
+        subjects={subjectsLite()}
+        mine={profile.subjects}
+        initialClass={sp.class}
+        suggestedUnit={sp.unit}
+        suggestedTopic={sp.topic}
+        defaultSubjectLevel={preferred}
+        welcome={!made}
+        remaining={usage.remaining}
+        defaultTemplate={profile.defaultTemplateId ?? "minimal"}
+      />
     </div>
   );
 }

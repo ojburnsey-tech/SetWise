@@ -105,6 +105,7 @@ async function journey(size, viewport, subject, level) {
     await activate(page.getByRole("link", { name: "Skip the guide" }));
     await write.waitFor();
     await page.getByRole("link", { name: "Show me step by step" }).waitFor();
+    await measure("form-start", write);
     const choices = page.locator('input[name="topics"]');
     await choices.nth(0).uncheck();
     await choices.nth(1).uncheck();
@@ -113,6 +114,10 @@ async function journey(size, viewport, subject, level) {
     await page.locator("#minutes").fill("15");
     await activate(page.getByText("More options", { exact: true }));
     await page.locator("#title").fill("My first quiz");
+    const cover = page.getByRole("region", { name: "Your paper so far" });
+    assert.match(await cover.innerText(), /My first quiz/);
+    assert.match(await cover.innerText(), /15 minutes.*10/);
+    assert.equal(await cover.getByRole("listitem").count(), 1);
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), 0);
     assert.equal(await page.locator("#minutes").inputValue(), "15");
     assert.equal(await page.locator('input[name="topics"]:checked').count(), 1);
