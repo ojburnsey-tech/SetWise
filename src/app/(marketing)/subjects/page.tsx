@@ -7,7 +7,7 @@ import { SubjectDirectory } from "./directory";
 
 const TITLE = "CCEA GCSE and A level subjects";
 
-export const metadata = pageMeta("/subjects", TITLE, "Find your CCEA GCSE, AS or A2 subject. Try free original questions, download the answers and check the units and topics you can use in Setwise.");
+export const metadata = pageMeta("/subjects", TITLE, "Find your CCEA GCSE, AS or A2 subject. Try free original questions, download the answers and check the units and topics you can use in SetAndMark.");
 
 function guide(s: Subject) {
   return { name: s.name, board: s.board, path: subjectPath(s) };
@@ -46,9 +46,9 @@ export default function Subjects() {
         { title: "AS and A2", levels: ["AS", "A2"], list: aLevel.map(guide) },
       ]} />
       <p className="mt-6 max-w-[64ch] px-1 text-text-2">
-        Setwise makes written practice. Listening and speaking tests, practicals and coursework are outside its scope. The questions work without pictures or recordings.
+        SetAndMark makes written practice. Listening and speaking tests, practicals and coursework are outside its scope. The questions work without pictures or recordings.
       </p>
-      <p className="mt-6 px-1 text-sm text-text-3">Setwise is independent and is not endorsed by CCEA. It is told to write its own questions and never to copy CCEA papers.</p>
+      <p className="mt-6 px-1 text-sm text-text-3">SetAndMark is independent and is not endorsed by CCEA. It is told to write its own questions and never to copy CCEA papers.</p>
       <div className="mt-8">
         <ButtonLink href="/sign-in" size="lg">
           Make a paper free

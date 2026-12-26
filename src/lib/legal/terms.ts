@@ -7,64 +7,64 @@ export function termsText(id = legalIdentity()) {
 
 ${whoWeAre(id)} ${contactLine(id)}
 
-These terms are the contract between you and us when you create a Setwise account. In them, "Setwise" means the website and app, "paper" means anything Setwise makes for you, including mark schemes and model answers, and "we" means the business named above.
+These terms are the contract between you and us when you create a SetAndMark account. In them, "SetAndMark" means the website and app, "paper" means anything SetAndMark makes for you, including mark schemes and model answers, and "we" means the business named above.
 
 If you buy Pro, the prices, payment dates and cancellation details you see before you pay are part of this contract too. If a school buys the School plan, the [School terms](/school-terms) and the [school data agreement](/school-data-agreement) apply between us and the school. These terms still apply to each teacher who uses it.
 
-## 2. Who can use Setwise
+## 2. Who can use SetAndMark
 
-You can use Setwise if you are 18 or over and work or train in education, for example as a teacher, tutor or member of school staff. It isn't for pupils, and pupils must not have accounts.
+You can use SetAndMark if you are 18 or over and work or train in education, for example as a teacher, tutor or member of school staff. It isn't for pupils, and pupils must not have accounts.
 
-Setwise is offered to people in the United Kingdom.
+SetAndMark is offered to people in the United Kingdom.
 
-If you use Setwise for a school, your school may have its own rules about AI tools, online accounts and sharing files. Please follow them.
+If you use SetAndMark for a school, your school may have its own rules about AI tools, online accounts and sharing files. Please follow them.
 
 ## 3. Your account
 
 Give us accurate details, keep your email account and sign-in links secure, and don't let anyone else use your account. Tell us straight away if you think someone has got in. You aren't responsible for what someone else does with your account if you took reasonable care of it.
 
-## 4. What Setwise does, and what it doesn't
+## 4. What SetAndMark does, and what it doesn't
 
-Setwise uses artificial intelligence to write practice papers and mark schemes. We use reasonable care and skill to run it, and automatic checks look for problems such as marks that don't add up. Even so, AI makes mistakes. A paper can contain a wrong fact, a wrong answer, an unfair question, an unsuitable context or a mark scheme that doesn't fit the question. It can also look like material that already exists.
+SetAndMark uses artificial intelligence to write practice papers and mark schemes. We use reasonable care and skill to run it, and automatic checks look for problems such as marks that don't add up. Even so, AI makes mistakes. A paper can contain a wrong fact, a wrong answer, an unfair question, an unsuitable context or a mark scheme that doesn't fit the question. It can also look like material that already exists.
 
 **Read every paper and mark scheme before you use it with pupils, and correct anything that's wrong.** You decide whether a paper is right for your class.
 
-Don't rely on a Setwise paper as the only evidence for a decision that matters to a pupil, such as a predicted or reported grade, entry to a course or tier, or access arrangements. Don't use Setwise to write or mark work that counts towards a qualification, such as controlled assessment or coursework.
+Don't rely on a SetAndMark paper as the only evidence for a decision that matters to a pupil, such as a predicted or reported grade, entry to a course or tier, or access arrangements. Don't use SetAndMark to write or mark work that counts towards a qualification, such as controlled assessment or coursework.
 
-## 5. Setwise is independent
+## 5. SetAndMark is independent
 
-Setwise is not run, approved or endorsed by CCEA or any other awarding body. We use exam board names, subject names and unit codes only to say which course a paper is meant to help with. Setwise papers are not official exam papers. Don't present them as official, and don't remove the line at the foot of a paper that says so.
+SetAndMark is not run, approved or endorsed by CCEA or any other awarding body. We use exam board names, subject names and unit codes only to say which course a paper is meant to help with. SetAndMark papers are not official exam papers. Don't present them as official, and don't remove the line at the foot of a paper that says so.
 
 ## 6. Your papers and what you can do with them
 
-As between you and us, you own whatever rights exist in the papers Setwise makes for you. If any of those rights belong to us, we transfer them to you when the paper is made. Your contract of employment may mean that they belong to your school instead.
+As between you and us, you own whatever rights exist in the papers SetAndMark makes for you. If any of those rights belong to us, we transfer them to you when the paper is made. Your contract of employment may mean that they belong to your school instead.
 
-The law on who owns work made by AI is unsettled, and some papers may not be protected by copyright at all. Setwise can also produce similar questions for different teachers. We can't promise that a paper is unique or that nobody else can use something like it.
+The law on who owns work made by AI is unsettled, and some papers may not be protected by copyright at all. SetAndMark can also produce similar questions for different teachers. We can't promise that a paper is unique or that nobody else can use something like it.
 
-You can print, copy, change and share your papers for teaching, with your pupils, your colleagues and your school, including through Google Classroom. You can also send copies to teachers at other schools through Setwise, as section 19 explains. You agree not to:
+You can print, copy, change and share your papers for teaching, with your pupils, your colleagues and your school, including through Google Classroom. You can also send copies to teachers at other schools through SetAndMark, as section 19 explains. You agree not to:
 
 - sell papers, or publish them as a collection or a question bank
-- use papers or Setwise to build or train a competing product or an AI model
+- use papers or SetAndMark to build or train a competing product or an AI model
 - pass a paper off as an official exam paper.
 
-You give us permission to store, copy, change and display your papers and settings only so that we can run Setwise for you, keep it secure and look into problems you report. That permission ends when they are deleted, apart from copies in backups, which are removed on the timetable in our [privacy notice](/privacy).
+You give us permission to store, copy, change and display your papers and settings only so that we can run SetAndMark for you, keep it secure and look into problems you report. That permission ends when they are deleted, apart from copies in backups, which are removed on the timetable in our [privacy notice](/privacy).
 
-## 7. What you put into Setwise
+## 7. What you put into SetAndMark
 
 You're responsible for what you type or upload, such as class names, titles, notes, tags, comments, edits and a school crest. Only add material you have the right to use. Get your school's permission before you add its crest.
 
-**Never enter information about a pupil**, such as a name, initials, a candidate number, results, health or special educational needs. Setwise doesn't need it.
+**Never enter information about a pupil**, such as a name, initials, a candidate number, results, health or special educational needs. SetAndMark doesn't need it.
 
 ## 8. Fair use
 
 You agree not to:
 
-- break the law, or use Setwise to harass, deceive or discriminate against anyone
-- copy exam papers, textbooks or other people's work into Setwise without permission
+- break the law, or use SetAndMark to harass, deceive or discriminate against anyone
+- copy exam papers, textbooks or other people's work into SetAndMark without permission
 - try to get around credit limits, for example with several accounts
 - share your account, or resell access to it
-- use scripts, scrapers or bots to use Setwise or collect its content
-- try to break, overload, reverse engineer or get unauthorised access to Setwise, except where the law allows it. If you find a security problem, please tell us and give us a reasonable time to fix it.
+- use scripts, scrapers or bots to use SetAndMark or collect its content
+- try to break, overload, reverse engineer or get unauthorised access to SetAndMark, except where the law allows it. If you find a security problem, please tell us and give us a reasonable time to fix it.
 
 ## 9. Free accounts and credits
 
@@ -94,7 +94,7 @@ We email you to confirm the date Pro ends. Your papers, classes and templates st
 
 ## 12. Changes and availability
 
-We can change Setwise to add or improve features, meet legal or security requirements, or replace a supplier. We aim to keep Setwise working all the time but can't promise it will never be interrupted.
+We can change SetAndMark to add or improve features, meet legal or security requirements, or replace a supplier. We aim to keep SetAndMark working all the time but can't promise it will never be interrupted.
 
 If a change makes Pro noticeably worse for you, or we stop offering Pro, we'll email you at least 30 days before, unless the law or a security risk means we must act sooner. You can then end Pro straight away, and we'll refund the part of the month you haven't used.
 
@@ -121,17 +121,17 @@ We aren't responsible for:
 
 You can close your account at any time from Settings. End any paid plan first, so that you aren't charged again.
 
-We can suspend or close your account if you seriously or repeatedly break these terms, if you don't pay, if the law requires it, or if we need to protect Setwise or other people. We'll tell you why and give you a chance to put things right first, unless that would be unlawful or unsafe. If we close your account and you haven't broken these terms, we'll refund any paid time you haven't used. You can ask us to look at the decision again.
+We can suspend or close your account if you seriously or repeatedly break these terms, if you don't pay, if the law requires it, or if we need to protect SetAndMark or other people. We'll tell you why and give you a chance to put things right first, unless that would be unlawful or unsafe. If we close your account and you haven't broken these terms, we'll refund any paid time you haven't used. You can ask us to look at the decision again.
 
 Sections 5, 6, 8, 13, 14, 17 and 19 carry on after your account closes.
 
-## 16. If you think Setwise has copied something
+## 16. If you think SetAndMark has copied something
 
-If you believe a paper or a page on Setwise uses your work without permission, or is unlawful in another way, email us with:
+If you believe a paper or a page on SetAndMark uses your work without permission, or is unlawful in another way, email us with:
 
 - your name and contact details
 - what the original work is, and that you own it or act for the owner
-- where you saw the material on Setwise, or a copy of it
+- where you saw the material on SetAndMark, or a copy of it
 - why you think it isn't allowed.
 
 We'll acknowledge it within two working days, look into it, and remove or block material where we should. Teachers who find a question that looks like a real exam question should press Report a problem.
@@ -146,11 +146,11 @@ The law of Northern Ireland applies to these terms, and you can bring a claim in
 
 ## 18. Other things you should know
 
-We can transfer this contract to another business that takes over Setwise. We'll tell you first, and it won't reduce your rights. You need our agreement to transfer your account to someone else. Nobody else has rights under this contract. If a court finds that part of it is unlawful, the rest still applies. If we don't enforce something straight away, we can still do so later. The contract is in English.
+We can transfer this contract to another business that takes over SetAndMark. We'll tell you first, and it won't reduce your rights. You need our agreement to transfer your account to someone else. Nobody else has rights under this contract. If a court finds that part of it is unlawful, the rest still applies. If we don't enforce something straight away, we can still do so later. The contract is in English.
 
 ## 19. Connecting and sharing with other teachers
 
-This section applies where teacher profiles and connections are switched on in Setwise. Using them is your choice.
+This section applies where teacher profiles and connections are switched on in SetAndMark. Using them is your choice.
 
 **Your profile.** Use your real name and true details. Don't pretend to be someone else or claim a job or school that isn't yours. We don't check who teachers are, so take care before you connect with someone you don't know.
 
@@ -168,7 +168,7 @@ This section applies where teacher profiles and connections are switched on in S
 
 **How we deal with it.** There are no messages, comments or public posts. We limit how many requests and items each person can send. We don't use automatic tools to look for illegal content. A person reads each report. If a report is right, we can remove the item, including copies that teachers have saved, pause your sharing or close your account. We remove illegal content quickly once we know about it, and tell the police or the National Crime Agency where we should. If three teachers report the same person within 30 days, that person's sharing pauses automatically until we've checked.
 
-**Appeals and complaints.** If we remove something of yours or pause your sharing, we'll tell you why, and you can appeal once in Setwise. Anyone can complain to us about illegal content, a report we got wrong, or how we follow the law on online safety. We weigh people's freedom to share teaching material, and their privacy, before we act. If we remove your content or stop you using Setwise in a way that breaks these terms, you can bring a claim against us for breach of contract.
+**Appeals and complaints.** If we remove something of yours or pause your sharing, we'll tell you why, and you can appeal once in SetAndMark. Anyone can complain to us about illegal content, a report we got wrong, or how we follow the law on online safety. We weigh people's freedom to share teaching material, and their privacy, before we act. If we remove your content or stop you using SetAndMark in a way that breaks these terms, you can bring a claim against us for breach of contract.
 
 The [sharing safely](/safety) page explains how to block, report and appeal.
 `;

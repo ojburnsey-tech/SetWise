@@ -61,7 +61,7 @@ export default async function CancelPage({ searchParams }: { searchParams: Promi
   return (
     <Panel as="section" className="mx-auto flex max-w-[560px] flex-col gap-5 p-8">
       <div>
-        <h1 className="m-0 text-[30px] font-[680] tracking-[-0.03em]">Cancel Setwise Pro</h1>
+        <h1 className="m-0 text-[30px] font-[680] tracking-[-0.03em]">Cancel SetAndMark Pro</h1>
         <p className="m-0 mt-2 text-text-2">Pro stays on until {until}. After that you move to the free plan and you won't be charged again.</p>
       </div>
       {refund}

@@ -6,7 +6,7 @@ The 20 problems teachers are most likely to write in about. Each has a reply you
 
 - Aim to answer within two working days, which is what the help page says.
 - Never ask for a password, a sign-in link or pupils' details. If someone sends pupil details, delete the message and ask them to send it again without them.
-- Look at `/admin/status` first. If several people report the same thing, it's probably Setwise.
+- Look at `/admin/status` first. If several people report the same thing, it's probably SetAndMark.
 - Reply to the address on the account. Don't discuss an account with anyone else, including a colleague or head.
 
 ## Signing in
@@ -21,11 +21,11 @@ Leave out the Google and Microsoft sentence if those buttons aren't on.
 
 ### 2. "The link says it has expired or was already used"
 
-**Check:** did they use an older email, or wait more than 15 minutes? If it happens on the first click every time, their school's email scanner may be opening the link before they do. Tell whoever looks after the code, because that needs a change to Setwise.
+**Check:** did they use an older email, or wait more than 15 minutes? If it happens on the first click every time, their school's email scanner may be opening the link before they do. Tell whoever looks after the code, because that needs a change to SetAndMark.
 
 > Each link works once and lasts 15 minutes, and only the newest one is worth trying. Please ask for a new one and open it straight away. If it happens again, tell me and I'll look into it. You can also sign in with Google or Microsoft instead.
 
-### 3. "It says my school hasn't allowed Setwise"
+### 3. "It says my school hasn't allowed SetAndMark"
 
 > Your school's IT team decides which apps staff can sign in to. I've put what they need below, so you can forward this email. Until then, choose Email me a sign-in link, which doesn't need their approval.
 
@@ -43,25 +43,25 @@ Paste in [the note for IT teams](#for-school-it-teams).
 
 **Check:** `/admin/status` for a pause or a used-up limit, then Claude's [status page](https://status.claude.com).
 
-> You can close the page while it writes, and the paper will be in All papers when it's done. If a paper stops part-way, Setwise either tries again or gives your credits back. That can take until the next morning. If it still says it's writing tomorrow, send me its title.
+> You can close the page while it writes, and the paper will be in All papers when it's done. If a paper stops part-way, SetAndMark either tries again or gives your credits back. That can take until the next morning. If it still says it's writing tomorrow, send me its title.
 
 ### 6. "This paper couldn't be written"
 
-**Check:** the message on the paper. "Paper writing is paused" means the switch is off or the daily limit has been reached. "The paper did not pass its checks" means Setwise found a fault and wouldn't show it.
+**Check:** the message on the paper. "Paper writing is paused" means the switch is off or the daily limit has been reached. "The paper did not pass its checks" means SetAndMark found a fault and wouldn't show it.
 
-> Sorry, that one didn't finish. Your credits have gone back. Setwise checks each paper before showing it, and stops if something doesn't add up. Please try again. If it fails twice, try fewer topics or a shorter paper, and send me the unit and topics so I can look into it.
+> Sorry, that one didn't finish. Your credits have gone back. SetAndMark checks each paper before showing it, and stops if something doesn't add up. Please try again. If it fails twice, try fewer topics or a shorter paper, and send me the unit and topics so I can look into it.
 
 ### 7. "There's a mistake in a question"
 
 **Check:** reports are listed on `/admin`. If a fact is wrong, tell whoever looks after the code, because the same mistake may come up again.
 
-> Thank you for catching that. Open the paper, click the question and choose to report it. Setwise rewrites it for free, once for each question. You can also change the wording yourself at no cost. Please check the mark scheme still fits if you do. AI does get things wrong, so it's always worth reading a paper before pupils see it.
+> Thank you for catching that. Open the paper, click the question and choose to report it. SetAndMark rewrites it for free, once for each question. You can also change the wording yourself at no cost. Please check the mark scheme still fits if you do. AI does get things wrong, so it's always worth reading a paper before pupils see it.
 
 ### 8. "This looks like a real past paper question"
 
 **Check:** treat this as urgent. Ask which paper, year and question, then compare them yourself. Keep a note of what you decided. If it is close, tell the teacher not to use it, and check your compliance pack.
 
-> Thank you for telling me. Please don't use that question for now. Which paper, year and question does it remind you of? Setwise is told to write its own questions and never to copy past papers, but AI can produce something similar by chance. I'll compare them and come back to you.
+> Thank you for telling me. Please don't use that question for now. Which paper, year and question does it remind you of? SetAndMark is told to write its own questions and never to copy past papers, but AI can produce something similar by chance. I'll compare them and come back to you.
 
 ### 9. "It's too easy", "too hard" or "not what we've covered"
 
@@ -69,7 +69,7 @@ Paste in [the note for IT teams](#for-school-it-teams).
 
 ### 10. "Can it do listening, practicals or coursework?"
 
-> Not at the moment. Setwise covers written work only. The Subjects page on the site lists every unit and topic. If there's a written unit you need that isn't there, tell me and I'll add it to the list.
+> Not at the moment. SetAndMark covers written work only. The Subjects page on the site lists every unit and topic. If there's a written unit you need that isn't there, tell me and I'll add it to the list.
 
 ### 11. "I've lost my earlier version"
 
@@ -99,7 +99,7 @@ Paste in [the note for IT teams](#for-school-it-teams).
 
 **Check:** has Google finished approving the app? See [part 3 of the go-live guide](go-live.md#google). If it has, their school is probably blocking it.
 
-> Your school's Google admin needs to allow Setwise. I've put what they need below, so you can forward this email. In the meantime, download the PDF and add it to Classroom yourself.
+> Your school's Google admin needs to allow SetAndMark. I've put what they need below, so you can forward this email. In the meantime, download the PDF and add it to Classroom yourself.
 
 Paste in [the note for IT teams](#for-school-it-teams).
 
@@ -141,13 +141,13 @@ To add places to a School plan, the head opens **Plans**, then **Manage billing*
 
 Replace the parts in capitals before you send it. The client IDs are in your Google and Microsoft accounts and aren't secret.
 
-> Setwise writes practice papers and mark schemes for teachers. Only staff use it, and it never asks for pupils' names.
+> SetAndMark writes practice papers and mark schemes for teachers. Only staff use it, and it never asks for pupils' names.
 >
 > **Email:** please allow messages from SENDING-DOMAIN. Sign-in links work once, so please exclude them from any scanner that opens links.
 >
 > **Web:** please allow https://YOUR-DOMAIN.
 >
-> **Google Workspace:** in the Admin console, open Security, Access and data control, API controls, Manage App Access. Choose Configure new app and search for GOOGLE-CLIENT-ID. Allow it for staff only. Teachers who post to Classroom also give it permission to see their classes, create assignments and materials, and add the files Setwise makes to their Drive.
+> **Google Workspace:** in the Admin console, open Security, Access and data control, API controls, Manage App Access. Choose Configure new app and search for GOOGLE-CLIENT-ID. Allow it for staff only. Teachers who post to Classroom also give it permission to see their classes, create assignments and materials, and add the files SetAndMark makes to their Drive.
 >
 > **Microsoft 365:** approve the app with ID MICROSOFT-CLIENT-ID in Entra, under Enterprise applications. It's used only to sign in and read the teacher's name and email address.
 >
@@ -160,4 +160,4 @@ Replace the parts in capitals before you send it. The client IDs are in your Goo
 | Someone can see another person's papers or account | Pause paper writing, save the details and follow the breach plan the same day |
 | A pupil is at risk, or shared content may be illegal | Follow [safety.md](../legal/safety.md) |
 | A letter from CCEA, a publisher or a solicitor | Don't reply yet. Take advice first. |
-| The same fault from three teachers | Treat it as Setwise's fault. Check `/admin/status` and the Vercel logs. |
+| The same fault from three teachers | Treat it as SetAndMark's fault. Check `/admin/status` and the Vercel logs. |

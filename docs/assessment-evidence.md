@@ -1,6 +1,6 @@
-# How Setwise designs and checks practice papers
+# How SetAndMark designs and checks practice papers
 
-Sources opened 22 December 2026. These are independent practice materials. The regulator and awarding body sources below are design guidance from outside Northern Ireland. The teacher and project profile provide the local structure. CCEA has no role in approving Setwise.
+Sources opened 22 December 2026. These are independent practice materials. The regulator and awarding body sources below are design guidance from outside Northern Ireland. The teacher and project profile provide the local structure. CCEA has no role in approving SetAndMark.
 
 | Finding | Opened source and strength | Change in the writer or review |
 | --- | --- | --- |

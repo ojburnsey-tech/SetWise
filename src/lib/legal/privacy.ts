@@ -9,17 +9,17 @@ ${whoWeAre(id)} We are registered with the Information Commission (the ICO) unde
 
 ${contactLine(id)} Use the same details for any question, request or complaint about your personal data. We don't have a data protection officer because the law doesn't require us to appoint one.
 
-This notice covers visitors to the website, people with a Setwise account, people invited to join a department, and people who contact us.
+This notice covers visitors to the website, people with a SetAndMark account, people invited to join a department, and people who contact us.
 
 ## 2. When a school is responsible instead of us
 
 We are the controller for your account, which means we decide how and why your personal data is used.
 
-If your school buys the School plan, the school is the controller for the department it runs in Setwise: who is a member, their roles and limits, and what is shared in the department. We handle that information for the school under our [school data agreement](/school-data-agreement). Ask your school first about it. We remain the controller for signing in, security, billing and your own papers and settings.
+If your school buys the School plan, the school is the controller for the department it runs in SetAndMark: who is a member, their roles and limits, and what is shared in the department. We handle that information for the school under our [school data agreement](/school-data-agreement). Ask your school first about it. We remain the controller for signing in, security, billing and your own papers and settings.
 
 ## 3. Pupils
 
-Setwise is for adults who work in education. **We don't ask for pupils' names or any other information about pupils, and you must not enter it.** A class is a name you choose, a year group, a level, a pupil count and a list of topics. If we find pupil information in Setwise, we'll delete it or ask you to, and tell the school if we need to.
+SetAndMark is for adults who work in education. **We don't ask for pupils' names or any other information about pupils, and you must not enter it.** A class is a name you choose, a year group, a level, a pupil count and a list of topics. If we find pupil information in SetAndMark, we'll delete it or ask you to, and tell the school if we need to.
 
 ## 4. What we use and why
 
@@ -33,8 +33,8 @@ Setwise is for adults who work in education. **We don't ask for pupils' names or
 | The email address of someone invited to a department | To send the invitation. We get it from the colleague who invites them | Our and the school's legitimate interest in letting colleagues join |
 | Plan, payment status, customer and payment references, and the order and notice emails we send | To take payment, give refunds and send notices the law requires | Contract with you, and legal obligations under tax and consumer law |
 | Records of past orders, cancellations and notices | To deal with disputes and show that we followed the law | Our legitimate interest in bringing or defending legal claims |
-| IP address, browser type, sign-in times and counts of sign-in attempts | To keep accounts secure and stop abuse | Our legitimate interest in the security of Setwise |
-| Reports about a question, and messages you send us | To fix problems and answer you | Our legitimate interest in improving Setwise and helping you |
+| IP address, browser type, sign-in times and counts of sign-in attempts | To keep accounts secure and stop abuse | Our legitimate interest in the security of SetAndMark |
+| Reports about a question, and messages you send us | To fix problems and answer you | Our legitimate interest in improving SetAndMark and helping you |
 | Google or Microsoft account ID, name, email, profile picture and access tokens, if you use them | To sign you in and, if you ask, post to Google Classroom | Contract with you |
 | If you use teacher connections: your profile, connections, requests, links, blocks and lists | To let you find, connect with and avoid other teachers | Contract with you |
 | Copies you send to other teachers, who they went to, and whether they were saved | To deliver them and let you take back unsaved ones | Contract with you |
@@ -47,11 +47,11 @@ We don't sell personal data, use it for advertising or send marketing emails wit
 
 ## 5. Artificial intelligence
 
-Anthropic's Claude models write the papers. We send Anthropic your paper choices and text that Setwise has already written. We don't send your name, email, school, teacher profile, class name, notes, tags, review comments or the wording of your edits. Notes you type about a paper are matched against a fixed list, and only the matches are sent.
+Anthropic's Claude models write the papers. We send Anthropic your paper choices and text that SetAndMark has already written. We don't send your name, email, school, teacher profile, class name, notes, tags, review comments or the wording of your edits. Notes you type about a paper are matched against a fixed list, and only the matches are sent.
 
 Anthropic's commercial terms say that it may not train its models on this content. It normally deletes it within 30 days, and can keep it for longer if it is flagged for breaking its rules or if the law requires it. We don't use your papers or classes to train AI models either.
 
-Setwise doesn't use AI to make decisions about you, and doesn't make any decision about you with legal or similarly serious effects by automated means alone. If three teachers report the same person within 30 days, that person's profile and sharing pause automatically until someone at Setwise has checked. The rest of their account isn't affected.
+SetAndMark doesn't use AI to make decisions about you, and doesn't make any decision about you with legal or similarly serious effects by automated means alone. If three teachers report the same person within 30 days, that person's profile and sharing pause automatically until someone at SetAndMark has checked. The rest of their account isn't affected.
 
 ## 6. Google and Microsoft
 
@@ -61,17 +61,17 @@ If you connect Google Classroom, Google asks you for four permissions. We use th
 
 - list the classes you teach, so you can choose one
 - create the assignment or material you ask for
-- save the PDF you're posting in your Google Drive. We can see only files that Setwise created there.
+- save the PDF you're posting in your Google Drive. We can see only files that SetAndMark created there.
 
-Google's permission for creating assignments also covers viewing pupils' work and grades, because Google doesn't offer a narrower one. **Setwise never asks Google for pupils' work, grades or class lists.** We don't store your list of classes. We keep the link to what you posted, so that it isn't posted twice.
+Google's permission for creating assignments also covers viewing pupils' work and grades, because Google doesn't offer a narrower one. **SetAndMark never asks Google for pupils' work, grades or class lists.** We don't store your list of classes. We keep the link to what you posted, so that it isn't posted twice.
 
-Setwise's use and transfer of information received from Google APIs to any other app will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements. We don't send Google user data to Anthropic, use it to train AI models, use it for advertising, or let people read it unless you ask us to, the law requires it or it's needed for security.
+SetAndMark's use and transfer of information received from Google APIs to any other app will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements. We don't send Google user data to Anthropic, use it to train AI models, use it for advertising, or let people read it unless you ask us to, the law requires it or it's needed for security.
 
-You can disconnect Classroom in Settings at any time. You can also remove Setwise from your [Google Account](https://myaccount.google.com/connections). Material you've already posted stays in your Drive and Classroom until you delete it there.
+You can disconnect Classroom in Settings at any time. You can also remove SetAndMark from your [Google Account](https://myaccount.google.com/connections). Material you've already posted stays in your Drive and Classroom until you delete it there.
 
 ## 7. Who we share it with
 
-These companies work for us, or provide a service that Setwise needs. Stripe also uses some payment data for its own legal duties and to prevent fraud, as an independent controller. Its privacy policy explains this.
+These companies work for us, or provide a service that SetAndMark needs. Stripe also uses some payment data for its own legal duties and to prevent fraud, as an independent controller. Its privacy policy explains this.
 
 ${processorTable(id)}
 
@@ -121,15 +121,15 @@ When you close your account, we delete it from the live database straight away. 
 
 ## 10. How we protect it
 
-We use encrypted connections, encrypted Google and Microsoft tokens, sign-in links that work once, limits on sign-in attempts and checks on who can open each paper. We don't store passwords. Only people who need access to run Setwise have it. No system is completely secure. If a breach is likely to put you at high risk, we'll tell you without undue delay.
+We use encrypted connections, encrypted Google and Microsoft tokens, sign-in links that work once, limits on sign-in attempts and checks on who can open each paper. We don't store passwords. Only people who need access to run SetAndMark have it. No system is completely secure. If a breach is likely to put you at high risk, we'll tell you without undue delay.
 
 ## 11. Cookies and similar storage
 
-We use only what Setwise needs to work, so we don't ask for cookie consent.
+We use only what SetAndMark needs to work, so we don't ask for cookie consent.
 
 | Name | What it does | How long |
 | --- | --- | --- |
-| better-auth.session_token | Keeps you signed in | 30 days, renewed while you use Setwise |
+| better-auth.session_token | Keeps you signed in | 30 days, renewed while you use SetAndMark |
 | better-auth.state and similar | Protects sign-in with Google or Microsoft | A few minutes |
 
 Browsers may add "__Secure-" to the start of these names. Stripe, Google and Microsoft set their own cookies when you visit their pages. If visit counting is switched on, it uses no cookies and stores nothing on your device.

@@ -11,7 +11,7 @@ export default async function WhatsNew() {
   await markNewsSeen();
   return (
     <div className="max-w-2xl">
-      <PageTitle title="What's new" lede="Changes to Setwise, newest first." />
+      <PageTitle title="What's new" lede="Changes to SetAndMark, newest first." />
       <div className="flex flex-col gap-4">
         {NEWS.map((n) => (
           <Panel key={n.title} as="article">

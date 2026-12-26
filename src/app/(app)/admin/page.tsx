@@ -49,7 +49,7 @@ export default async function Admin() {
   const totalPence = costs.reduce((a, c) => a + Number(c.pence), 0);
   return (
     <>
-      <PageTitle title="How Setwise is doing" />
+      <PageTitle title="How SetAndMark is doing" />
       <div className="mb-4 flex flex-wrap gap-3">
         <ButtonLink href="/admin/status" variant="outline" prefetch={false}>Launch status</ButtonLink>
         <ButtonLink href="/admin/activity" variant="outline" prefetch={false}>Teacher activity</ButtonLink>

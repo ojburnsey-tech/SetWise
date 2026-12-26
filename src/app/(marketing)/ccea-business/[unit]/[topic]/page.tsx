@@ -130,7 +130,7 @@ export default async function TopicGuide({ params }: PageProps<"/ccea-business/[
         <ButtonLink href="/sign-in" size="lg">
           Make a {g.topic.toLowerCase()} test with a mark scheme
         </ButtonLink>
-        <p className="m-0 text-sm text-text-3">Setwise is independent and not endorsed by CCEA.</p>
+        <p className="m-0 text-sm text-text-3">SetAndMark is independent and not endorsed by CCEA.</p>
       </div>
     </main>
   );

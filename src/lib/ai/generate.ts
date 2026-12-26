@@ -205,7 +205,7 @@ export async function runGeneration(paperId: string) {
         .set({ content, title: row.title || plan.title, status: "ready", workerId:null, progress: sql`${paper.progress} - 'draft'`, updatedAt: new Date(), demo: isDemoMode() })
         .where(owns(paperId,workerId)).returning({id:paper.id});
       if (!published) throw new Error("Lease ended");
-      await tx.insert(paperVersion).values({ paperId, label: "Made by Setwise", content, byUser: false });
+      await tx.insert(paperVersion).values({ paperId, label: "Made by SetAndMark", content, byUser: false });
     });
   } catch (e) {
     const message = e instanceof WriterError ? e.message : e instanceof QualityError ? "The paper did not pass its checks." : "We couldn't finish this paper.";

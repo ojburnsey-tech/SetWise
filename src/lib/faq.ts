@@ -6,11 +6,11 @@ export const FAQ: { q: string; a: string; group: FaqGroup }[] = [
   {
     group: "Papers",
     q: "Are the questions copied from CCEA past papers?",
-    a: "No. Setwise writes new questions in the style of CCEA papers, using the same command words, mark splits and layout, with its own contexts, sources and figures. It is told never to copy or reword real papers. AI can still produce something similar by chance, so report any question that looks familiar and we'll look into it.",
+    a: "No. SetAndMark writes new questions in the style of CCEA papers, using the same command words, mark splits and layout, with its own contexts, sources and figures. It is told never to copy or reword real papers. AI can still produce something similar by chance, so report any question that looks familiar and we'll look into it.",
   },
   {
     group: "Papers",
-    q: "Which subjects and exam boards does Setwise cover?",
+    q: "Which subjects and exam boards does SetAndMark cover?",
     a: "CCEA subjects at GCSE, AS and A2, from Business Studies and Software Systems Development to the sciences, languages and humanities. The Subjects page lists every unit and topic. Papers are written work only, so listening tests, speaking tests, practicals and coursework aren't included.",
   },
   {
@@ -25,13 +25,13 @@ export const FAQ: { q: string; a: string; group: FaqGroup }[] = [
   },
   {
     group: "Papers",
-    q: "What kinds of paper can Setwise make?",
-    a: "A 10-minute quiz, a class test, a revision booklet and, where the unit has a written exam Setwise can match, a full mock paper with the same length and mark total. Every paper comes with a mark scheme, and you can add model answers.",
+    q: "What kinds of paper can SetAndMark make?",
+    a: "A 10-minute quiz, a class test, a revision booklet and, where the unit has a written exam SetAndMark can match, a full mock paper with the same length and mark total. Every paper comes with a mark scheme, and you can add model answers.",
   },
   {
     group: "Classes and Google Classroom",
     q: "Do I need to enter pupils' names?",
-    a: "Never. A class in Setwise is just a year group, a level and the topics you've taught. We don't ask for or store pupil names.",
+    a: "Never. A class in SetAndMark is just a year group, a level and the topics you've taught. We don't ask for or store pupil names.",
   },
   {
     group: "Classes and Google Classroom",
@@ -41,7 +41,7 @@ export const FAQ: { q: string; a: string; group: FaqGroup }[] = [
   {
     group: "Plans and credits",
     q: "How much does it cost?",
-    a: "Setwise costs nothing to start, with 20 credits a week, enough for about 10 class tests. Pro is £7.99 a month for 120 credits a week. Schools pay £5 per teacher a month for a shared department pool, by card or invoice.",
+    a: "SetAndMark costs nothing to start, with 20 credits a week, enough for about 10 class tests. Pro is £7.99 a month for 120 credits a week. Schools pay £5 per teacher a month for a shared department pool, by card or invoice.",
   },
   {
     group: "Plans and credits",
@@ -61,12 +61,12 @@ export const FAQ: { q: string; a: string; group: FaqGroup }[] = [
   {
     group: "Signing in",
     q: "My sign-in email hasn't arrived. What should I do?",
-    a: "Check your junk or spam folder first. School email systems, including C2k, sometimes hold mail from new senders for a few minutes or quarantine it. Each link lasts 15 minutes and works once, so if it has expired, ask for a new one. If emails keep going missing, ask your IT team to allow mail from Setwise, or sign in with Google or Microsoft instead.",
+    a: "Check your junk or spam folder first. School email systems, including C2k, sometimes hold mail from new senders for a few minutes or quarantine it. Each link lasts 15 minutes and works once, so if it has expired, ask for a new one. If emails keep going missing, ask your IT team to allow mail from SetAndMark, or sign in with Google or Microsoft instead.",
   },
   {
     group: "Signing in",
     q: "Can I sign in with my C2k or school account?",
-    a: "Yes. If your school email runs on Microsoft 365 or Google Workspace, use Continue with Microsoft or Continue with Google. Some schools need their IT team to allow Setwise the first time. If you see a message about permissions, send it to your IT team, or use an email link in the meantime.",
+    a: "Yes. If your school email runs on Microsoft 365 or Google Workspace, use Continue with Microsoft or Continue with Google. Some schools need their IT team to allow SetAndMark the first time. If you see a message about permissions, send it to your IT team, or use an email link in the meantime.",
   },
   {
     group: "Signing in",
@@ -86,6 +86,6 @@ export const FAQ: { q: string; a: string; group: FaqGroup }[] = [
   {
     group: "Classes and Google Classroom",
     q: "How do I connect Google Classroom?",
-    a: "Open a paper, choose Share, then Connect Google Classroom and sign in with your school Google account. After that you can pick a class and post the paper as an assignment or material. If Google says Setwise isn't allowed, your school's Google admin needs to allow it.",
+    a: "Open a paper, choose Share, then Connect Google Classroom and sign in with your school Google account. After that you can pick a class and post the paper as an assignment or material. If Google says SetAndMark isn't allowed, your school's Google admin needs to allow it.",
   },
 ];

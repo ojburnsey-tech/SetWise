@@ -332,7 +332,7 @@ export async function renderPdf(input: PdfOptions) {
     registerDesignFonts();
     const context = designContext(o);
     return renderToBuffer(
-      <Document title={o.content.title} author="Setwise" creator="Setwise" language="en-GB">
+      <Document title={o.content.title} author="SetAndMark" creator="SetAndMark" language="en-GB">
         {o.what !== "markscheme" ? marked(design.paper(context)) : null}
         {o.what !== "paper" ? marked(design.scheme(context)) : null}
       </Document>,
@@ -340,7 +340,7 @@ export async function renderPdf(input: PdfOptions) {
   }
   const s = makeStyles(o);
   const doc = (
-    <Document title={o.content.title} author="Setwise" creator="Setwise" language="en-GB">
+    <Document title={o.content.title} author="SetAndMark" creator="SetAndMark" language="en-GB">
       {o.what !== "markscheme" ? <PaperPages o={o} s={s} /> : null}
       {o.what !== "paper" ? <MarkSchemePages o={o} s={s} /> : null}
     </Document>

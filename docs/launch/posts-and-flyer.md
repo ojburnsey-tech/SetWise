@@ -8,16 +8,16 @@ Check each group's rules on promotion before posting, and post as yourself.
 Writing a good CCEA Business class test takes most of an evening: a case study, questions at the right mark splits, then a mark scheme with levels. I've built a tool that does a first draft in about two minutes so you can spend the time checking it instead. Free to try: [link]
 
 **2. Sample paper**
-Here's a full AS 1 class test and mark scheme Setwise wrote, on motivation and leadership, 40 marks: [link to sample PDF]. New questions, fictional business, levels for the 10 and 18 markers. I'd love to know what a Business teacher thinks of it.
+Here's a full AS 1 class test and mark scheme SetAndMark wrote, on motivation and leadership, 40 marks: [link to sample PDF]. New questions, fictional business, levels for the 10 and 18 markers. I'd love to know what a Business teacher thinks of it.
 
 **3. Revision season**
-Mocks are coming. Setwise makes full-length CCEA Business mock papers for AS 1, AS 2, A2 1 and A2 2, in the real exam's length and mark total, with a mark scheme. A Version B with different figures takes one click. [link]
+Mocks are coming. SetAndMark makes full-length CCEA Business mock papers for AS 1, AS 2, A2 1 and A2 2, in the real exam's length and mark total, with a mark scheme. A Version B with different figures takes one click. [link]
 
 **4. Free guides**
 Two free guides for CCEA Business: what each command word asks for, and how levels-based marking works at AS and A2. Useful for pupils and anyone new to the spec. [link to /ccea-business/command-words]
 
 **5. Pilot call**
-Looking for five NI Business teachers to pilot Setwise this term: free Pro until summer in return for honest feedback. Reply or message me. [link]
+Looking for five NI Business teachers to pilot SetAndMark this term: free Pro until summer in return for honest feedback. Reply or message me. [link]
 
 ## One-page flyer for Business departments
 
@@ -34,4 +34,4 @@ Looking for five NI Business teachers to pilot Setwise this term: free Pro until
 
 **Call to action:** Try it free at [website]. No card needed.
 
-**Footer:** Setwise is independent and not endorsed by CCEA. It writes new questions about fictional businesses, and teachers check each paper before use.
+**Footer:** SetAndMark is independent and not endorsed by CCEA. It writes new questions about fictional businesses, and teachers check each paper before use.

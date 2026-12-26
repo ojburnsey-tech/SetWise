@@ -41,7 +41,7 @@ export async function sendEmail(email: OutgoingEmail, signIn = false) {
   }
   const resend = new Resend(key);
   const { error } = await resend.emails.send({
-    from: process.env.EMAIL_FROM ?? "Setwise <hello@example.com>",
+    from: process.env.EMAIL_FROM ?? "SetAndMark <hello@example.com>",
     to: email.to,
     subject: email.subject,
     html: email.html,

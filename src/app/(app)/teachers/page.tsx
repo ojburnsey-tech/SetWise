@@ -53,7 +53,7 @@ export default async function Teachers({ searchParams }: { searchParams: Promise
       </div>
       <div className="mb-4 flex flex-col gap-3 empty:hidden">
         {done && DONE[done] ? <Notice tone="info">{DONE[done]}</Notice> : null}
-        {me.pausedAt ? <Notice>Your profile and sharing are paused. You can still use the rest of Setwise. <Link href="/teachers/decisions" className="font-semibold">See why, and what you can do</Link></Notice> : null}
+        {me.pausedAt ? <Notice>Your profile and sharing are paused. You can still use the rest of SetAndMark. <Link href="/teachers/decisions" className="font-semibold">See why, and what you can do</Link></Notice> : null}
       </div>
       <div className="grid items-start gap-5 lg:grid-cols-[minmax(0,1fr)_22rem]">
         <div className="flex min-w-0 flex-col gap-5">

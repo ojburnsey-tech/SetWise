@@ -94,7 +94,7 @@ function confirmation(row: Contract) {
   const total = pounds(row.pricePence * row.seats);
   const rows: [string, string][] = school
     ? [
-        ["Plan", `Setwise School, ${row.seats} teacher ${row.seats === 1 ? "place" : "places"}`],
+        ["Plan", `SetAndMark School, ${row.seats} teacher ${row.seats === 1 ? "place" : "places"}`],
         ["Started", longDate(row.startedAt)],
         ["Price", `${pounds(row.pricePence)} for each place, ${total} a month in all, until the school ends the plan`],
         ["How to end it", "A department admin can end it at any time from Plans, under Manage billing"],
@@ -105,7 +105,7 @@ function confirmation(row: Contract) {
     ? [["School terms", schoolTermsText()], ["School data agreement", dataAgreementText()], ["Terms of use", termsText()]]
     : [["Cancelling and refunds", cancellingText()], ["Terms of use", termsText()]];
   return orderEmail({
-    plan: school ? "Setwise School" : "Setwise Pro",
+    plan: school ? "SetAndMark School" : "SetAndMark Pro",
     rows,
     url: `${base}/plans`,
     terms: documents.map(([title, source]) => `${title.toUpperCase()}\n\n${plainText(source, base)}`).join("\n\n\n"),
@@ -116,7 +116,7 @@ function confirmation(row: Contract) {
 function ending(row: Contract, ends: Date) {
   const ended = ends <= new Date();
   const school = row.plan === "school";
-  const plan = school ? "Setwise School" : "Setwise Pro";
+  const plan = school ? "SetAndMark School" : "SetAndMark Pro";
   const rows: [string, string][] = [[ended ? "Ended" : "Ends", longDate(ends)]];
   if (row.withdrawnAt) rows.push(["Your refund", "We're returning everything you paid to the card you used. It will be sent within 14 days of your cancellation, and usually much sooner."]);
   else if (!school && canWithdraw(row)) rows.push(["Want your money back?", `You can still have a full refund if you ask by ${longDate(new Date(coolingOffEnds(row.startedAt).getTime() - 1))}. Go to ${appUrl()}/plans/cancel or reply by email.`]);

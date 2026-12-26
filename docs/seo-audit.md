@@ -50,11 +50,11 @@ Average citability score from seo-3 (0 to 100, passage-level):
 - FAQ schema kept on Help. Google no longer shows FAQ rich results, but other engines read it.
 
 **Content (for AI answers and search)**
-- Home: a "What is Setwise?" section that answers the question in one self-contained paragraph and links to every unit.
+- Home: a "What is SetAndMark?" section that answers the question in one self-contained paragraph and links to every unit.
 - Pricing: plain-language summary of the plans, a "What a credit buys" table, and billing questions. The page had 132 words and was flagged as thin.
 - CCEA Business: how the A level is examined (four units, all external, AS 40% and A2 60%, synoptic at A2), with a link to the CCEA specification as the source.
 - Four new unit pages (`/ccea-business/as-1` and so on): exam format, topics, the papers you can make, and an original example question. Each targets a search teachers make, such as "CCEA A2 1 Strategic Decision Making".
-- New About page: how a paper is written, what Setwise won't do, contact. Linked from the footer.
+- New About page: how a paper is written, what SetAndMark won't do, contact. Linked from the footer.
 - Help: questions grouped under headings, three new answers on paper types, credits and cancelling.
 - `llms.txt` now lists the unit pages and About. New `/pricing.md` gives plans and credit costs in plain text for AI agents.
 
@@ -69,7 +69,7 @@ Average citability score from seo-3 (0 to 100, passage-level):
 - **AI training crawlers** (`GPTBot`, `ClaudeBot`, `Google-Extended`) are allowed, like every other bot. Blocking them is a policy choice and doesn't affect AI search; decide before launch.
 - **`/.well-known/ai.txt`, `/ai/*.json` and WebMCP attributes** were suggested by `geo`. They are the tool's own conventions with no adoption by search engines, so they weren't added.
 - **"Keyword stuffing" warnings** on `business`, `paper` and `credits` are false positives: "Business" is the subject's name and appears in every unit name.
-- **No `sameAs` links** in the organisation schema, because Setwise has no public profiles yet.
+- **No `sameAs` links** in the organisation schema, because SetAndMark has no public profiles yet.
 - **Unknown unit URLs** show the not-found page with `noindex`, but return status 200 because the page streams. Search engines treat this as a soft 404, which is fine.
 
 ## Before and after launch

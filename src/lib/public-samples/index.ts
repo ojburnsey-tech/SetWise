@@ -46,5 +46,5 @@ export function samplesFor(subject: Subject): PublicSample[] {
 }
 
 export function sampleFile(sample: PublicSample, side: SampleSide) {
-  return `setwise-${sample.slug}-${side}.pdf`;
+  return `setandmark-${sample.slug}-${side}.pdf`;
 }

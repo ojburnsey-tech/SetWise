@@ -27,9 +27,9 @@ export function legalReady(id = legalIdentity()) {
 
 export function whoWeAre(id: LegalIdentity) {
   const name = id.name ?? "[legal name]";
-  const status = id.companyNumber ? `${name}, a company registered in Northern Ireland under number ${id.companyNumber}, trading as Setwise` : `${name}, trading as Setwise`;
+  const status = id.companyNumber ? `${name}, a company registered in Northern Ireland under number ${id.companyNumber}, trading as SetAndMark` : `${name}, trading as SetAndMark`;
   const vat = id.vatNumber ? ` Our VAT number is ${id.vatNumber}.` : "";
-  return `Setwise is run by ${status}. Our address, including for legal notices, is ${id.address ?? "[address]"}.${vat}`;
+  return `SetAndMark is run by ${status}. Our address, including for legal notices, is ${id.address ?? "[address]"}.${vat}`;
 }
 
 export function contactLine(id: LegalIdentity) {

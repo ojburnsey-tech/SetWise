@@ -1,8 +1,8 @@
 export const NEWS = [
   { date: "2026-12-23", title: "Seven new teacher tools", body: "Save questions to reuse, change one question, print adapted pupil copies and marking sheets, see which topics a class has been tested on, ask a colleague to review a paper, and start a lesson with a 10-minute quiz." },
   { date: "2026-12-23", title: "Thirty-two new templates", body: "Each one changes the whole page, in PDF and Word. Most suit any subject, from the plain Form and Column to the bold Tartan and Skyline. See them all in Templates." },
-  { date: "2026-12-22", title: "GCSE, AS and A2 subjects", body: "Setwise now writes papers for CCEA subjects across GCSE and A level, including Software Systems Development. Pick yours in Settings." },
-  { date: "2026-12-19", title: "Setwise is open", body: "Make CCEA Business class tests, revision booklets and mock papers with full mark schemes, then post them to Google Classroom." },
+  { date: "2026-12-22", title: "GCSE, AS and A2 subjects", body: "SetAndMark now writes papers for CCEA subjects across GCSE and A level, including Software Systems Development. Pick yours in Settings." },
+  { date: "2026-12-19", title: "SetAndMark is open", body: "Make CCEA Business class tests, revision booklets and mock papers with full mark schemes, then post them to Google Classroom." },
   { date: "2026-12-19", title: "Minimal template and your own templates", body: "Pick fonts and colours once and every paper uses them, including a dyslexia-friendly font." },
   { date: "2026-12-19", title: "Version B papers", body: "Make a matching paper with new questions for pupils who were absent or are resitting." },
 ];

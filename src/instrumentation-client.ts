@@ -9,7 +9,7 @@ if (process.env.NEXT_PUBLIC_SENTRY_DSN) {
           event_id:event.event_id,
           timestamp:event.timestamp,
           level:event.level,
-          message:"Setwise application error",
+          message:"SetAndMark application error",
           environment:event.environment,
           release:event.release,
         }),

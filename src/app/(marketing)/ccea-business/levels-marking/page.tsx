@@ -70,7 +70,7 @@ export default function LevelsMarking() {
               </li>
             ))}
           </ul>
-          <p className="mt-3 mb-0 text-sm text-text-3">These are the bands Setwise uses, based on recent CCEA mark schemes. Always follow the mark scheme for the paper in front of you.</p>
+          <p className="mt-3 mb-0 text-sm text-text-3">These are the bands SetAndMark uses, based on recent CCEA mark schemes. Always follow the mark scheme for the paper in front of you.</p>
         </Panel>
       </div>
 
@@ -97,7 +97,7 @@ export default function LevelsMarking() {
         </p>
       </Panel>
 
-      <p className="mt-6 px-1 text-sm text-text-3">Setwise is independent and not endorsed by CCEA.</p>
+      <p className="mt-6 px-1 text-sm text-text-3">SetAndMark is independent and not endorsed by CCEA.</p>
       <div className="mt-8">
         <ButtonLink href="/sign-in" size="lg">
           Make a paper with a levels mark scheme

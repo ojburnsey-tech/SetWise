@@ -16,12 +16,12 @@ export function GET() {
 
 > ${SITE.description}
 
-Setwise is a web app for teachers in Northern Ireland. It writes class tests, quizzes, revision booklets and mock papers in the style of CCEA exams, with mark schemes and optional model answers. It is told to write its own questions, contexts and sources and never to copy past papers. Teachers check each paper before use. Papers download as PDF or Word, or post to Google Classroom. Setwise is independent and not endorsed by CCEA.
+SetAndMark is a web app for teachers in Northern Ireland. It writes class tests, quizzes, revision booklets and mock papers in the style of CCEA exams, with mark schemes and optional model answers. It is told to write its own questions, contexts and sources and never to copy past papers. Teachers check each paper before use. Papers download as PDF or Word, or post to Google Classroom. SetAndMark is independent and not endorsed by CCEA.
 
 ## Product
 - [Home](${base}/): sign in or create an account
-- [How it works](${base}/how-it-works): what Setwise does, with a sample question
-- [About](${base}/about): how a paper is written and what Setwise won't do
+- [How it works](${base}/how-it-works): what SetAndMark does, with a sample question
+- [About](${base}/about): how a paper is written and what SetAndMark won't do
 - [Pricing](${base}/pricing): Free (20 credits a week), Pro (£7.99 a month, 120 credits a week), School (£5 per teacher a month, 1,200 credits a term)
 - [Pricing in plain text](${base}/pricing.md): plans, limits and what each paper costs in credits
 - [Help and FAQs](${base}/help): answers about papers, Google Classroom, credits and data

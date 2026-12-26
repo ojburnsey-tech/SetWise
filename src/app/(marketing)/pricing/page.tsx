@@ -115,7 +115,7 @@ export default function Pricing() {
       <header className="mb-8 px-1">
         <h1 className="tracking-display text-[34px] leading-[1.1] font-[680] sm:text-[40px]">Simple pricing</h1>
         <p className="mt-3 max-w-[62ch] text-[17px] text-text-2">
-          Setwise has three plans. Free gives each teacher 20 credits a week, enough for about 10 class tests. Pro costs £7.99 a month for 120 credits a week. School costs £5
+          SetAndMark has three plans. Free gives each teacher 20 credits a week, enough for about 10 class tests. Pro costs £7.99 a month for 120 credits a week. School costs £5
           per teacher a month and gives the department a shared pool of 1,200 credits a term.
         </p>
       </header>

@@ -13,7 +13,7 @@ async function run() {
   const notices = await deliverPending();
   const removed = await removeExpired();
   if (refunds?.waiting) await alertAdmins("refunds", { title: "A 14-day refund is still owed", lines: [`${refunds.waiting} refund${refunds.waiting === 1 ? "" : "s"} couldn't be sent. Finish in Stripe within 14 days of the cancellation.`] });
-  if (notices.waiting) await alertAdmins("notices", { title: "A plan email hasn't been sent", lines: [`${notices.waiting} email${notices.waiting === 1 ? "" : "s"} about a plan couldn't be sent. Setwise tries again every day. Check Resend.`] });
+  if (notices.waiting) await alertAdmins("notices", { title: "A plan email hasn't been sent", lines: [`${notices.waiting} email${notices.waiting === 1 ? "" : "s"} about a plan couldn't be sent. SetAndMark tries again every day. Check Resend.`] });
   const sweep = (await jobStates()).find((state) => state.job === "stalled");
   if (sweep?.late) await alertAdmins("job-stalled-late", { title: "The rescue of stopped papers hasn't run", lines: ["It should run at least once a day. In Vercel, check that Cron Jobs are on and look at its log."] });
   return { refunds, reminders, notices, removed };

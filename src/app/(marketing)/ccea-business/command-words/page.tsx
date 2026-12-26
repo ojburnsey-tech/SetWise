@@ -83,7 +83,7 @@ export default function CommandWords() {
         <a href={SITE.cceaSpecUrl} rel="noopener">
           CCEA GCE Business Studies specification
         </a>{" "}
-        and published mark schemes. Setwise is independent and not endorsed by CCEA.
+        and published mark schemes. SetAndMark is independent and not endorsed by CCEA.
       </p>
       <div className="mt-8">
         <ButtonLink href="/sign-in" size="lg">

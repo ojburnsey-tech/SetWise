@@ -24,7 +24,7 @@ type Props = {
 };
 
 const STEPS = [
-  { title: "Which exam is it for?", why: "Every unit has its own exam. Setwise follows that exam's layout and command words, and writes its own questions." },
+  { title: "Which exam is it for?", why: "Every unit has its own exam. SetAndMark follows that exam's layout and command words, and writes its own questions." },
   { title: "What have you taught them?", why: "Only the topics you tick get tested, so nobody meets something they haven't covered. Two is plenty for a quiz." },
   { title: "How long have you got?", why: "Start small. A quiz is the quickest to make and to check." },
   { title: "How should it look?", why: "Pick the design pupils will see. The questions stay the same, and you can switch later." },

@@ -7,7 +7,7 @@ export function processors(id: LegalIdentity): Processor[] {
     {
       name: "Anthropic",
       purpose: "Writes papers and mark schemes with its Claude models",
-      data: "Your paper choices (subject, unit, topics, length and recognised preferences) and the paper text Setwise wrote. Not your name, email, school, class names, notes or edits",
+      data: "Your paper choices (subject, unit, topics, length and recognised preferences) and the paper text SetAndMark wrote. Not your name, email, school, class names, notes or edits",
       location: "United States and other countries where Anthropic works",
       safeguard: "Contract with Anthropic Ireland, which UK adequacy rules cover, and standard contract clauses with the UK Addendum for onward transfers",
     },

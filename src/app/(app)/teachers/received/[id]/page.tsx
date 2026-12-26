@@ -31,7 +31,7 @@ export default async function Received({ params }: { params: Promise<{ id: strin
           <ButtonLink href={`/teachers/report/item/${id}`} variant="ghost">Report</ButtonLink>
         </div>
         <p className="m-0 text-sm text-text-2">Saving is free. You can change your copy and use it with your classes, but you can&apos;t send it on to teachers at other schools. {item.payload.kind === "question" ? "It goes in your " : "It goes in your library."}{item.payload.kind === "question" ? <Link href="/library/questions">question bank</Link> : null}{item.payload.kind === "question" ? "." : ""}</p>
-        <Notice>Read it through before you use it. AI may have written it, and Setwise hasn&apos;t checked it.{item.answers ? "" : " It came without a mark scheme."}</Notice>
+        <Notice>Read it through before you use it. AI may have written it, and SetAndMark hasn&apos;t checked it.{item.answers ? "" : " It came without a mark scheme."}</Notice>
       </div>
       <PaperPreview payload={item.payload} title={item.title} />
       {item.answers ? <div className="mt-5"><SchemePreview payload={item.payload} title={item.title} /></div> : null}

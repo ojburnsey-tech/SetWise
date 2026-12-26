@@ -197,7 +197,7 @@ export async function reportTeacher(kind: "profile" | "item", id: string, _: Net
     checkAction([id], form);
     await sendReport(user.id, { kind, id, reason: text(form, "reason") as never, details: text(form, "details"), block: flag(form, "block") });
     const admins = (process.env.ADMIN_EMAILS ?? "").split(",").map(value => value.trim()).filter(Boolean);
-    deliver(async () => admins.map(to => ({ to, ...reportEmail({ title: "New report on Setwise", lines: ["A teacher has reported something. Check it as soon as you can."], url: `${appUrl()}/admin/reports`, label: "Open reports" }) })));
+    deliver(async () => admins.map(to => ({ to, ...reportEmail({ title: "New report on SetAndMark", lines: ["A teacher has reported something. Check it as soon as you can."], url: `${appUrl()}/admin/reports`, label: "Open reports" }) })));
   });
   if (result?.error) return result;
   redirect("/teachers?done=reported");
@@ -221,8 +221,8 @@ export async function settleReport(id: string, _: NetworkState, form: FormData):
     deliver(async () => [
       ...(result.reporter ? [{ to: result.reporter, ...reportEmail({ title: "We've checked your report", lines: [result.upheld ? "Thank you. We found a problem and have acted on it." : "Thank you. We looked into it and haven't taken action this time.", `If you disagree, ${contact ? `email ${contact}` : "contact us"} and we'll look again.`] }) }] : []),
       ...(result.upheld && result.subject ? [{ to: result.subject, ...reportEmail({
-        title: "We've made a decision about your Setwise sharing",
-        lines: [[result.removed ? "We've removed something you shared." : "", result.paused ? "We've paused your sharing with other teachers. You can still use the rest of Setwise." : ""].filter(Boolean).join(" "), `Reason: ${result.note}`, "If you think this is wrong, you can appeal."],
+        title: "We've made a decision about your SetAndMark sharing",
+        lines: [[result.removed ? "We've removed something you shared." : "", result.paused ? "We've paused your sharing with other teachers. You can still use the rest of SetAndMark." : ""].filter(Boolean).join(" "), `Reason: ${result.note}`, "If you think this is wrong, you can appeal."],
         url: `${appUrl()}/teachers/decisions`, label: "See the decision",
       }) }] : []),
     ]);

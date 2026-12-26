@@ -1,0 +1,138 @@
+\ProvidesPackage{setandmark-chambers}
+\SWfontfamily\Stix{STIXTwoText-Regular}{STIXTwoText-Bold}
+\definecolor{ink}{HTML}{16211D}
+\definecolor{green}{HTML}{17493A}
+\definecolor{hair}{HTML}{9DB0A8}
+\definecolor{rule}{HTML}{8C9994}
+\newcommand\Rail{94bp}
+\newcommand\Column{\dimexpr\textwidth-\Rail-20bp\relax}
+\newcommand\Hang{30bp}
+
+\geometry{left=54bp,right=0bp,top=66bp,bottom=62bp,nohead,nofoot}
+\renewcommand\SWtext{\Stix\color{ink}\SWfs{12}{1.38}}
+\newif\ifcompact
+\newif\ifcover
+
+\SWbackground{%
+  \ifcover\else
+    \fill[hair] (500.5,0) rectangle (501.3,842);
+    \ifSWscheme\else\ifcompact\else\node[anchor=base west,inner sep=0,text=green,font=\SWfx{9.5}{1.2}] at (54,41) {\SWrunning};\fi\fi
+    \node[anchor=base west,inner sep=0,text=green,font=\SWfx{9.5}{1.2}] at (54,806) {\SWsubject};
+    \node[anchor=base west,inner sep=0,text=green,font=\SWfx{9.5}{1.2}] at (516,806) {\arabic{page} of \SWpages};
+    \SWendmark{\node[anchor=base east,inner sep=0,text=green,font=\SWfx{9.5}{1.2}] at (481,806) {End of questions};}
+  \fi}
+
+\newcommand\Fields{%
+  \hbox to\hsize{%
+    \Field{\dimexpr(\hsize-28bp)*24/44\relax}{Name}\hfil
+    \Field{\dimexpr(\hsize-28bp)*10/44\relax}{Class}\hfil
+    \Field{\dimexpr(\hsize-28bp)*10/44\relax}{Date}}}
+\newcommand\Field[2]{\dimen@=#1\vtop{\hsize\dimen@\vskip26bp\hrule height.9bp width\dimen@\vskip3bp\hbox{\SWfx{9.5}{1.2}\strut#2}}}
+\newcommand\Figure[2]{{\color{white}\SWfx{38}{1}\bfseries#1\par\vskip1bp\SWfx{11}{1.2}\mdseries#2\par\vskip16bp}}
+\newcommand\Figures{\Figure{\SWtotal}{marks}\Figure{\SWminutes}{minutes}}
+\renewcommand\SWinstruction[1]{{\SWfs{11.5}{1.35}#1\par}\vskip4bp}
+
+\newcommand\Register{%
+  \begingroup\SWfx{9.5}{1.2}\count@=0 \def\Heads{}\def\Totals{}\def\Blanks{}%
+  \global\let\RegisterRow\@empty
+  \hrule height1.4bp
+  \hbox to\hsize{\Registerlabel{Question}\SWeachpart\Registerhead\Registertotal{\bfseries Total}}
+  \nointerlineskip\hbox{\color{hair}\vrule height.5bp width\hsize}\nointerlineskip
+  \hbox to\hsize{\Registerlabel{Out of}\SWeachpart\Registermark\Registertotal{\SWtotal}}
+  \nointerlineskip\hbox{\color{hair}\vrule height.5bp width\hsize}\nointerlineskip
+  \hbox to\hsize{\vrule height18bp depth10bp width0pt\hbox to58bp{Awarded\hfil}\SWeachpart\Registerblank{\color{ink}\vrule width1.4bp}\hbox to48bp{\hfil}}
+  \nointerlineskip\hrule height1.4bp\endgroup}
+\newcommand\Registerstrut{\vrule height12bp depth6bp width0pt}
+\newcommand\Registerlabel[1]{\Registerstrut\hbox to58bp{#1\hfil}}
+\newcommand\Registertotal[1]{{\color{ink}\vrule width1.4bp}\hbox to48bp{\hfil#1\hfil}}
+\newcommand\Registercell[1]{{\color{hair}\vrule width.5bp}\hfil#1\hfil}
+\newcommand\Registerhead[3]{\Registercell{\hbox to16bp{\hss\bfseries#1#2\hss}}}
+\newcommand\Registermark[3]{\Registercell{\hbox to16bp{\hss#3\hss}}}
+\newcommand\Registerblank[3]{\Registercell{\hbox to16bp{}}}
+
+\newcommand\Topline[2]{\SWifschool{\hbox to\hsize{\vbox to#1{\vfil\hbox{\SWcrest{#1}}\vfil}\ifx\SWcrestfile\@empty\else\hskip12bp\fi\vbox to#1{\vfil\hbox{\SWfx{#2}{1.2}\bfseries\SWschool}\vfil}\hfil}}{}}
+
+\newcommand\Coverpage{%
+  \covertrue
+  \vbox to0bp{\hbox{\begin{tikzpicture}[overlay,x=1bp,y=-1bp]\fill[green] (447.3,-66) rectangle (541.4,776);
+    \node[anchor=south west,inner sep=0] at (462.3,738) {\vbox{\SWsetwidth{74bp}\SWragged\Figures}};\end{tikzpicture}}\vss}\nointerlineskip
+  \vbox to698bp{\SWsetwidth{417bp}\SWragged
+    \vbox to54bp{\vfil\Topline{50bp}{13}\vfil}
+    \vskip84bp
+    {\color{green}\SWfx{15}{1.2}\SWsubject\par}\vskip7bp
+    {\SWfit{\SWtitle}{34:38,60:32,90:26}{21}{1.08}{1}\bfseries\SWtitle\par}\vskip12bp
+    {\SWfx{12.5}{1.3}\SWunit\par}\vskip34bp
+    \Fields
+    \vfil
+    \SWinstructions\vskip26bp
+    \Register}
+  \newpage\coverfalse}
+
+\newcommand\Compacthead{%
+  \SWset\z@{423bp}{%
+    \SWifschool{\Topline{36bp}{11}\vskip14bp}{}
+    {\color{green}\SWfx{13}{1.2}\SWsubjectline\par}\vskip6bp
+    {\SWfit{\SWtitle}{40:27,80:22}{18}{1.1}{1}\bfseries\SWtitle\par}\vskip7bp
+    {\SWfx{11}{1.3}\SWunit\par}
+    \ifSWscheme\else\vskip6bp\Fields\vskip14bp\SWinstructions\fi}%
+  \dimen@=\dimexpr\ht\z@+\dp\z@+48bp\relax\ifdim\dimen@<170bp\dimen@=170bp\fi
+  \SWbleed{66bp}
+  \hbox to\textwidth{\vbox to\dimen@{\vskip44bp\box\z@\vfil}\hfil\rlap{\color{green}\vrule height\dimen@ width\Rail}\hbox to\Rail{\hskip15bp\vbox to\dimen@{\SWsetwidth{74bp}\SWragged\vskip44bp\Figures\vfil}\hfil}}
+  \nointerlineskip\vskip14bp}
+
+\newcommand\Smallpaper{\ifnum\SWtotal>20 \compactfalse\else\compacttrue\fi}
+\newcommand\SWpaperhead{\Smallpaper\ifcompact\Compacthead\else\Coverpage\fi}
+\newcommand\SWschemehead{\Compacthead}
+
+\newcounter{paragraphs}
+\newif\ifsources
+\newcommand\SWsourcebegin[1]{\global\sourcestrue\setcounter{paragraphs}{0}\SWneed{110bp}%
+  \hbox{\hskip\Hang\vbox{\SWsetwidth{\dimexpr\Column-\Hang\relax}\SWragged\SWfs{19}{1.15}\bfseries#1\par}}\nobreak\vskip10bp
+  \advance\hsize-\dimexpr\Rail+20bp\relax\columnwidth\hsize\linewidth\dimexpr\hsize-\Hang\relax\leftskip\Hang
+  \let\par\@@par}
+\newcommand\SWsourceend{\par\vskip26bp}
+\newcommand\passage[1]{{\stepcounter{paragraphs}\leavevmode\llap{\hbox to\Hang{\color{green}\SWfs{9.5}{1.2}\theparagraphs\hfil}}#1\par}\vskip8bp}
+
+\newcommand\Numberbig{{\SWfs{17}{1}\bfseries\theSWquestion}}
+\newcommand\SWstemwidth{\dimexpr\Column-\Hang\relax}
+\newcommand\SWpartwidth{\dimexpr\Column-\Hang-\ifx\SWpartlabel\@empty0bp\else\SWdim{24}\fi\relax}
+\newcommand\SWquestionbegin{\ifsources\ifcompact\else\newpage\fi\fi\global\sourcesfalse}
+\newcommand\SWquestionend{\vskip24bp}
+\newcommand\SWstem{\SWrow{0bp}{80bp}{\Numberbig}{\Hang}{}\vskip12bp}
+\newcommand\Markbox{\hbox to\Rail{\hskip15bp\raise-8bp\hbox{\color{ink}\setlength\fboxsep{0bp}\setlength\fboxrule{.9bp}\fbox{\vrule height22bp width0bp\hskip25bp}}\hskip6bp{\bfseries/ \SWpartmarks}\hfil}}
+\renewcommand\SWlinecolor{rule}
+\renewcommand\SWlineheight{\SWdim{24}}
+\renewcommand\SWlinewidth{\dimexpr\Column-\Hang\relax}
+\newcommand\SWpart{%
+  \SWrow{\ifnum\value{SWpart}=1 0bp\else15bp\fi}{\SWheldlines{\SWpartlines}}{\ifSWfirst\rlap{\Numberbig}\fi\hskip\Hang{\bfseries\ifx\SWpartlabel\@empty\else(\SWpartlabel)\fi}}{\dimexpr\Hang+\ifx\SWpartlabel\@empty0bp\else\SWdim{24}\fi\relax}{\Markbox}%
+  \SWlines{\SWpartlines}{\Hang}}
+\newcommand\SWchoice[2]{\vskip4bp\hbox to\hsize{\vtop{\hbox{\strut\setlength\fboxsep{0bp}\setlength\fboxrule{.9bp}\raise-1.5bp\hbox{\fbox{\vrule height11bp width0bp\hskip11bp}}\hskip9bp\hbox to\SWdim{18}{\bfseries#1\hfil}}}\vtop{\SWsetwidth{\dimexpr\hsize-22bp-\SWdim{18}\relax}\SWragged\strut#2\par}\hfil}}
+
+\newcommand\SWtablecaption[1]{\vskip8bp{\SWfs{11}{1.2}\bfseries#1\par}\nobreak\vskip5bp}
+\SetTblrInner[datatable]{rows={font=\SWfs{10.5}{1.3},valign=b},row{1}={font=\SWfs{10.5}{1.25}\bfseries},colsep=4bp,column{1}={leftsep=0bp},column{Z}={rightsep=0bp},rowsep=4.5bp,hlines={hair,.4bp},hline{1,Z}={ink,1.4bp},hline{2}={ink,.6bp}}
+\newcommand\SWcodetitle[1]{\vskip8bp{\SWfs{11}{1.2}\bfseries#1\par}\vskip5bp}
+\renewcommand\SWcodenumber{\color{green}}
+\renewcommand\SWcodebegin{\SWrule{ink}{1.4bp}\nobreak\vskip6bp}
+\renewcommand\SWcodeend{\nobreak\vskip4bp\SWrule{ink}{1.4bp}\vskip10bp}
+
+\newcommand\Answerhang{38bp}
+\newcommand\Answerwidth{\dimexpr\textwidth-\Answerhang-\Rail-20bp\relax}
+\newcommand\Railmark[1]{\hbox to\Rail{\hskip15bp#1\hfil}}
+\newcommand\Schemeline[3]{\SWset\SWbox{\Answerwidth}{\SWfs{11.5}{1.38}\color{#1}\strut#3}\nobreak\vskip3.5bp\penalty\ifnum\value{SWline}=0 10000\else50\fi\setcounter{SWline}{1}{\SWfs{11.5}{1.38}\SWoverlay{}{\Railmark{\color{green}\bfseries#2}}}\SWemit{\Answerhang}}
+\newcommand\SWanswer[1]{\setcounter{SWline}{0}\SWset\SWbox{\Answerwidth}{\SWfs{11.5}{1.38}\bfseries\strut#1}%
+  \SWrow{16bp}{60bp}{\SWfs{14}{1.15}\bfseries\SWnumber}{\Answerhang}{\Railmark{\bfseries\SWpartmarks\ \SWmarkword{\SWpartmarks}}}\nobreak\vskip2.5bp}
+\newcommand\SWcredit[2]{\Schemeline{ink}{#1}{#2}}
+\newcommand\SWguide[1]{\Schemeline{ink}{}{#1}}
+\newcommand\SWdeny[1]{\Schemeline{green}{}{#1}}
+\newcommand\SWlevel[3]{\nobreak
+  \ifnum\value{SWline}=0 \nointerlineskip\hbox{\hskip\Answerhang\vrule height1.4bp width\dimexpr\textwidth-\Answerhang-20bp\relax}\nobreak\fi\setcounter{SWline}{1}%
+  \SWset\SWbox{\dimexpr\Answerwidth-\SWdim{54}\relax}{\SWfs{11}{1.38}\strut#3}%
+  \vskip5bp\SWneed{\ht\SWbox+\dp\SWbox}{\SWfs{11}{1.38}\SWoverlay{\hskip\Answerhang\bfseries#1}{\Railmark{\color{green}\bfseries#2}}}\SWemit{\dimexpr\Answerhang+\SWdim{54}\relax}\nobreak\vskip5bp
+  \nointerlineskip\hbox{\hskip\Answerhang\color{hair}\vrule height.4bp width\dimexpr\textwidth-\Answerhang-20bp\relax}}
+\newcommand\SWmodelwidth{\Answerwidth}
+\newcommand\SWmodel{\SWneed{70bp}\vskip14bp
+  \hbox{\hskip\Answerhang\color{green}\vrule height.6bp width\Answerwidth}\nobreak\vskip7bp
+  \hbox{\hskip\Answerhang\color{green}\bfseries\strut Model answer}\nobreak\vskip3bp\SWemit{\Answerhang}\nobreak\vskip8bp\nointerlineskip
+  \hbox{\hskip\Answerhang\color{green}\vrule height.6bp width\Answerwidth}}
+\renewcommand\SWlooseindent{\Answerhang}
+\renewcommand\SWloosewidth{\Answerwidth}

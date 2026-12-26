@@ -1,0 +1,81 @@
+\ProvidesPackage{setandmark-flap}
+\directlua{require('setandmark-draw')}
+\newcommand\SWartheavy{\bfseries}
+\newcommand\Art[1]{\directlua{setandmark.paint('\luaescapestring{\unexpanded\expandafter{\SWtitle}}',\SWminutes,function(a,o,w) return #1 end)}}
+\SWfontfamily\Work{WorkSans-Regular}{WorkSans-Bold}
+\SWfontfamily\Narrow{ArchivoNarrow-Bold}{ArchivoNarrow-Bold}
+\definecolor{ink}{HTML}{1B1C20}
+\definecolor{board}{HTML}{17181B}
+\definecolor{amber}{HTML}{FFC72C}
+\definecolor{seam}{HTML}{4A4D55}
+\definecolor{grey}{HTML}{5F626B}
+\definecolor{line}{HTML}{A6A8B0}
+\definecolor{wash}{HTML}{F1F1F3}
+\definecolor{red}{HTML}{B3261E}
+\renewcommand\SWcliplength{64}
+\newcommand\Num{25bp}
+\newcommand\Marks{\SWdim{56}}
+\newcommand\Gutter{\SWdim{56}}
+\newcommand\Worth{\SWfs{10}{1.36}\bfseries\SWpartmarks\ \SWmarkword{\SWpartmarks}}
+\geometry{left=46bp,right=46bp,top=42bp,bottom=62bp,nohead,nofoot}
+\renewcommand\SWtext{\Work\color{ink}\SWfs{10.6}{1.43}}
+\renewcommand\SWartheavy{\Narrow}
+\SWbackground{%
+  \node[anchor=base west,inner sep=0,text=grey,font=\SWfx{9}{1}] at (46,811) {\SWrunning};
+  \node[anchor=base east,inner sep=0,font=\SWfx{9}{1}\bfseries] at (549.3,811) {\arabic{page} of \SWpages};
+  \SWendmark{\node[anchor=base west,inner sep=0,font=\SWfx{9}{1}\bfseries] at (46,797) {End of questions};}}
+
+\newcommand\Flaps[4]{\directlua{setandmark.flaps(#1,#2,#3,"#4")}}
+\newcommand\Crowdedtest{\edef\Crowded{\directlua{tex.sprint(setandmark.many()>9 and 1 or 0)}}}
+\newcommand\Listing[4]{{\color{seam}\hrule height.8bp}\vskip\ifnum\Crowded=1 2\else4.4\fi bp\hbox to\hsize{$\vcenter{\hbox{\ifnum\Crowded=1 \Flaps{#1}{10}{14}{FFC72C}\else\Flaps{#1}{13}{18.4}{FFC72C}\fi}}$\hskip12bp$\vcenter{\hbox{\SWfx{\ifnum\Crowded=1 9.4\else11.4\fi}{1.25}\directlua{setandmark.clip("\luaescapestring{\unexpanded{#2}}",62)}}}$\hfil$\vcenter{\hbox{\ifnum\Crowded=1 \Flaps{#3}{10}{14}{FFFFFF}\else\Flaps{#3}{13}{18.4}{FFFFFF}\fi}}$\hbox to38bp{\hfil$\vcenter{\hbox{\SWfx{\ifnum\Crowded=1 8.6\else10\fi}{1.25}\SWmarkword{#3}}}$}}\nointerlineskip\vskip\ifnum\Crowded=1 2\else4.4\fi bp}
+\newcommand\Board{\Crowdedtest\setbox4=\vbox{\SWsetwidth{503.28bp}\color@begingroup\color{white}\offinterlineskip
+    \hbox to\hsize{\vtop{\hrule height0bp\SWsetwidth{380bp}\SWragged{\SWfx{11.6}{1.35}\bfseries\color{amber}\strut\SWsubjectline\par}{\SWfx{10.4}{1.4}\SWunit\par\ifx\SWschool\@empty\else\SWschool\par\fi}}\hfil\ifSWscheme\else\ifx\SWcrestfile\@empty\else\vtop{\hrule height0bp\hbox{\fboxsep3bp\colorbox{white}{\SWcrest{34bp}}}}\hskip14bp\fi\fi\vtop{\hrule height0bp\SWsetwidth{78bp}\raggedleft\parindent0bp\SWfx{12}{1.35}\bfseries\strut\SWtotal\ \SWmarkword{\SWtotal}\par\SWminutes\ minutes\par}}\nointerlineskip\vskip14bp
+    \hbox{\Art{a:sign(w,503.28)}}\nointerlineskip\ifSWscheme\else\vskip18bp\nointerlineskip\SWeachquestion\Listing\fi\color@endgroup}%
+  \edef\High{\strip@pt\dimexpr.99626\dimexpr\ht4+\dp4+56bp\relax\relax}%
+  \SWbleed{42bp}\hbox{\hskip-46bp\begin{tikzpicture}[x=1bp,y=-1bp]\useasboundingbox (0,0) rectangle (596.28,\High);\fill[board] (0,-1) rectangle (596.28,\High);\node[anchor=north west,inner sep=0] at (46,34) {\box4};\end{tikzpicture}}\nointerlineskip}
+\newcommand\Pupilfield[2]{\vbox{\hsize=#1\relax\hbox{\color{grey}\SWfx{9.4}{1.3}\strut#2}\vskip3bp{\color{ink}\hrule height1.2bp width\hsize}}}
+\newcommand\Fields{\hbox to\textwidth{\Pupilfield{.52\textwidth}{Name}\hfil\Pupilfield{.21\textwidth}{Class}\hfil\Pupilfield{.21\textwidth}{Date}}\nointerlineskip}
+\renewcommand\SWinstruction[1]{{\SWfs{10.6}{1.44}#1\par}}
+\newcommand\SWpaperhead{\Board\vskip15bp\Fields\vskip13bp\SWinstructions\vskip24bp}
+\newcommand\SWschemehead{\Board\vskip24bp}
+\renewcommand\SWhead{\SWset0{\dimexpr\textwidth-61bp-\SWdim{74}\relax}{\SWfs{14.6}{1.18}\bfseries\SWtopic\par}%
+  \hbox to\textwidth{$\vcenter{\hbox{\fboxsep4bp\colorbox{board}{\Flaps{\theSWquestion}{20}{29}{FFC72C}}}}$\hskip13bp$\vcenter{\box0}$\hfil$\vcenter{\hbox{\SWfs{10}{1.3}\color{grey}\SWquestionmarks\ \SWmarkword{\SWquestionmarks}}}$}\nobreak\nointerlineskip\vskip11bp}
+
+\newcommand\SWsourcebegin[1]{\SWneed{110bp}{\SWfs{14.6}{1.2}\bfseries#1\par}\nobreak\vskip6bp}
+\newcommand\SWsourceend{\vskip16bp}
+\newcommand\passage[1]{#1\par\vskip6bp}
+\newcommand\SWquestionbegin{\global\SWpendingtrue}
+\newcommand\SWquestionend{\vskip12bp}
+\newcommand\SWstemwidth{\textwidth}
+\newcommand\SWstem{\SWopenhead{140bp}\SWrow{0bp}{60bp}{}{0bp}{}\vskip8bp}
+\newcommand\SWpartwidth{\dimexpr\textwidth-\Num-\Marks-8bp\relax}
+\renewcommand\SWlinewidth{\dimexpr\textwidth-\Num\relax}
+\newcommand\SWpart{\SWopenhead{56bp+\SWheldlines{\SWpartlines}+\SWdim{20}}\SWrow{0bp}{\SWheldlines{\SWpartlines}+6bp}{\bfseries\SWpartlabel}{\Num}{\Worth}\SWlines{\SWpartlines}{\Num}\vskip17bp}
+\renewcommand\SWlinecolor{line}
+\renewcommand\SWlineweight{.8bp}
+\renewcommand\SWlineheight{\SWdim{24.5}}
+\newcommand\SWchoice[2]{\vskip4bp\hbox to\hsize{\hbox to23bp{\tikz[x=1bp,y=1bp,baseline=3bp]\draw[line width=1.2bp] (.6,.6) rectangle (12.4,14.4);\hfil}\hbox to\SWdim{18}{\strut\bfseries#1\hfil}\vtop{\SWsetwidth{\dimexpr\hsize-23bp-\SWdim{18}\relax}\SWragged\strut#2\par}\hfil}}
+
+\newcommand\SWtablecaption[1]{\vskip8bp{\SWfs{10.4}{1.3}\bfseries#1\par}\nobreak\vskip5bp}
+\SetTblrInner[datatable]{rows={font=\SWfs{10}{1.22}},row{1}={bg=board,fg=amber,font=\SWfs{9.4}{1.22}\bfseries},colsep=10bp,rowsep=5bp,hline{1,Z}={board,3bp},vline{1,Z}={board,3bp},hline{3-Y}={board,1.4bp}}
+\newcommand\SWcodetitle[1]{\vskip8bp{\SWfs{10.4}{1.3}\bfseries#1\par}\nobreak\vskip4bp}
+\renewcommand\SWcodesize{8.4}
+\renewcommand\SWcodenumber{\color{grey}}
+\renewcommand\SWcoderow[2]{\hbox to\hsize{\setbox0=\hbox{#2}\rlap{\color{wash}\vrule height\dimexpr\ht0+.2bp\relax depth\dimexpr\dp0+.2bp\relax width\hsize}\box0\hfil}}
+\renewcommand\SWcodeend{\vskip8bp}
+
+\newcommand\Small{\SWfs{10}{1.4}}
+\newcommand\SWanswer[1]{\ifnum\value{SWpart}=1 \SWneed{140bp}\global\SWpendingfalse\SWhead\fi
+  \SWset\SWbox{\dimexpr\textwidth-\Num-\Gutter-10bp\relax}{\Small\bfseries\strut#1}\Small\SWrow{0bp}{60bp}{\Small\bfseries\SWpartlabel}{\Num}{\Small\bfseries\SWpartmarks\ \SWmarkword{\SWpartmarks}}\nobreak\vskip5bp}
+\renewcommand\SWanswerend{\vskip12bp}
+\newcommand\SWcredit[2]{\SWtextrow{0bp}{0bp}{}{\Num}{\dimexpr\textwidth-\Num-30bp\relax}{\Small\bfseries#1}{\Small}{#2}\vskip2.5bp}
+\newcommand\SWguide[1]{\SWcredit{}{#1}}
+\newcommand\SWdeny[1]{\SWcredit{}{\color{red}\bfseries#1}}
+\newcommand\SWlevel[3]{\SWset\SWbox{\dimexpr\textwidth-\Num-\SWdim{96}\relax}{\Small\strut#3}\SWmeasure\SWneed{\SWheight+12bp}\SWruled{line}{.9bp}{\Num}{\textwidth-\Num}\nobreak\vskip5bp
+  \SWoverlay{\hskip\Num\Small\bfseries#1}{\Small\bfseries#2}\SWemit{\dimexpr\Num+\SWdim{52}\relax}\vskip5bp}
+\renewcommand\SWlooseindent{\Num}
+\renewcommand\SWloosewidth{\dimexpr\textwidth-\Num\relax}
+\newcommand\SWmodelwidth{\dimexpr\textwidth-\Num-30bp\relax}
+\newcommand\SWmodel{\SWmeasure\ifdim\SWheight>.8\textheight\SWneed{80bp}\hbox{\hskip\Num\Small\bfseries\strut Model answer}\nobreak\vskip3bp\SWemit{\Num}\else
+  \SWneed{\SWheight+44bp}\setbox0=\vbox{\hbox{\Small\bfseries\strut Model answer}\vskip3bp\box\SWbox}\edef\High{\strip@pt\dimexpr.99626\dimexpr\ht0+\dp0+21bp\relax\relax}\edef\Wide{\strip@pt\dimexpr.99626\dimexpr\textwidth-\Num\relax\relax}%
+  \hbox{\hskip\Num\begin{tikzpicture}[x=1bp,y=-1bp]\useasboundingbox (0,0) rectangle (\Wide,\High);\fill[wash] (0,0) rectangle (\Wide,\High);\node[anchor=west,inner sep=0] at (15,{\High/2}) {\box0};\end{tikzpicture}}\fi\nointerlineskip\vskip18bp}

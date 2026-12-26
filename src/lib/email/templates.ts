@@ -5,7 +5,7 @@ function shell(title: string, body: string, footer: string) {
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="padding:32px 12px"><tr><td align="center">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:520px;background:#ffffff;border-radius:14px;overflow:hidden">
 <tr><td style="padding:32px 30px 8px;font-size:15px;line-height:1.55">
-<p style="margin:0 0 18px;font-weight:700;color:${INK};font-size:17px">Setwise</p>
+<p style="margin:0 0 18px;font-weight:700;color:${INK};font-size:17px">SetAndMark</p>
 <h1 style="margin:0 0 12px;font-size:24px;line-height:1.2">${title}</h1>
 ${body}
 </td></tr>
@@ -23,13 +23,13 @@ function esc(s: string) {
 
 export function signInEmail(url: string, to: string) {
   return {
-    subject: "Your Setwise sign-in link",
+    subject: "Your SetAndMark sign-in link",
     html: shell(
-      "Sign in to Setwise",
+      "Sign in to SetAndMark",
       `<p style="margin:0">Tap the button on this device. It works once and stops working in 15 minutes.</p>${button(url, "Sign in")}<p style="margin:0;font-size:14px;color:#3D4452">Didn't ask to sign in? You can ignore this email. Nobody can get in without the link.</p>`,
       `Sent to ${esc(to)} because someone asked to sign in.`,
     ),
-    text: `Sign in to Setwise: ${url}\n\nThe link works once and stops working in 15 minutes. If you didn't ask for it, ignore this email.`,
+    text: `Sign in to SetAndMark: ${url}\n\nThe link works once and stops working in 15 minutes. If you didn't ask for it, ignore this email.`,
   };
 }
 
@@ -47,44 +47,44 @@ export function paperReadyEmail(opts: { url: string; title: string; meta: string
 
 export function inviteEmail(opts: { url: string; inviter: string; department: string; to: string }) {
   return {
-    subject: `${opts.inviter} invited you to ${opts.department} on Setwise`,
+    subject: `${opts.inviter} invited you to ${opts.department} on SetAndMark`,
     html: shell(
       `Join ${esc(opts.department)}`,
-      `<p style="margin:0">${esc(opts.inviter)} has invited you to join the department on Setwise. The school pays, so you won't be asked for a card.</p>${button(opts.url, "Accept the invite")}<p style="margin:0;font-size:14px;color:#3D4452">The invite lasts 14 days. Not expecting it? Ignore this email and nothing happens.</p>`,
+      `<p style="margin:0">${esc(opts.inviter)} has invited you to join the department on SetAndMark. The school pays, so you won't be asked for a card.</p>${button(opts.url, "Accept the invite")}<p style="margin:0;font-size:14px;color:#3D4452">The invite lasts 14 days. Not expecting it? Ignore this email and nothing happens.</p>`,
       `Sent to ${esc(opts.to)}.`,
     ),
-    text: `${opts.inviter} invited you to ${opts.department} on Setwise: ${opts.url}`,
+    text: `${opts.inviter} invited you to ${opts.department} on SetAndMark: ${opts.url}`,
   };
 }
 
 export function connectEmail(opts: { url: string; name: string; settingsUrl: string }) {
   return {
-    subject: `${opts.name} would like to connect on Setwise`,
+    subject: `${opts.name} would like to connect on SetAndMark`,
     html: shell(
       `${esc(opts.name)} would like to connect`,
-      `<p style="margin:0">If you accept, you can send each other papers and questions. They won't be told if you decline.</p>${button(opts.url, "See the request")}<p style="margin:0;font-size:14px;color:#3D4452">Setwise hasn't checked who they are. You can report or block them from the same page.</p>`,
+      `<p style="margin:0">If you accept, you can send each other papers and questions. They won't be told if you decline.</p>${button(opts.url, "See the request")}<p style="margin:0;font-size:14px;color:#3D4452">SetAndMark hasn't checked who they are. You can report or block them from the same page.</p>`,
       `You get this when a teacher asks to connect. <a href="${opts.settingsUrl}" style="color:${INK}">Turn these off</a>`,
     ),
-    text: `${opts.name} would like to connect on Setwise: ${opts.url}\n\nSetwise hasn't checked who they are. You can report or block them from the same page. Turn these emails off: ${opts.settingsUrl}`,
+    text: `${opts.name} would like to connect on SetAndMark: ${opts.url}\n\nSetAndMark hasn't checked who they are. You can report or block them from the same page. Turn these emails off: ${opts.settingsUrl}`,
   };
 }
 
 export function sharedEmail(opts: { url: string; name: string; settingsUrl: string }) {
   return {
-    subject: `${opts.name} sent you something on Setwise`,
+    subject: `${opts.name} sent you something on SetAndMark`,
     html: shell(
       `${esc(opts.name)} sent you something`,
       `<p style="margin:0">Open it to read it and save your own copy.</p>${button(opts.url, "Open it")}`,
       `You get this when a teacher you're connected to sends you something. <a href="${opts.settingsUrl}" style="color:${INK}">Turn these off</a>`,
     ),
-    text: `${opts.name} sent you something on Setwise: ${opts.url}\n\nTurn these emails off: ${opts.settingsUrl}`,
+    text: `${opts.name} sent you something on SetAndMark: ${opts.url}\n\nTurn these emails off: ${opts.settingsUrl}`,
   };
 }
 
 export function reportEmail(opts: { title: string; lines: string[]; url?: string; label?: string }) {
   return {
     subject: opts.title,
-    html: shell(esc(opts.title), opts.lines.map((line) => `<p style="margin:0 0 12px">${esc(line)}</p>`).join("") + (opts.url ? button(opts.url, opts.label ?? "Open Setwise") : ""), "Sent because of a report on Setwise."),
+    html: shell(esc(opts.title), opts.lines.map((line) => `<p style="margin:0 0 12px">${esc(line)}</p>`).join("") + (opts.url ? button(opts.url, opts.label ?? "Open SetAndMark") : ""), "Sent because of a report on SetAndMark."),
     text: [opts.title, ...opts.lines, opts.url ?? ""].filter(Boolean).join("\n\n"),
   };
 }
@@ -92,7 +92,7 @@ export function reportEmail(opts: { title: string; lines: string[]; url?: string
 export function alertEmail(opts: { title: string; lines: string[]; url: string }) {
   return {
     subject: opts.title,
-    html: shell(esc(opts.title), opts.lines.map((line) => `<p style="margin:0 0 12px">${esc(line)}</p>`).join("") + button(opts.url, "Open launch status"), "Sent to the people who run Setwise. You get each alert at most once a day."),
+    html: shell(esc(opts.title), opts.lines.map((line) => `<p style="margin:0 0 12px">${esc(line)}</p>`).join("") + button(opts.url, "Open launch status"), "Sent to the people who run SetAndMark. You get each alert at most once a day."),
     text: [opts.title, ...opts.lines, opts.url].join("\n\n"),
   };
 }
@@ -116,7 +116,7 @@ export function orderEmail(opts: { plan: string; rows: NoticeRows; url: string; 
 }
 
 export function reminderEmail(opts: { date: string; amount: string; rows: NoticeRows; url: string; footer: string }) {
-  return noticeEmail(`Reminder: your next Setwise Pro payment is ${opts.amount} on ${opts.date}`, `You'll be charged ${opts.amount} on ${opts.date} unless you cancel Pro before then.`, opts.rows, { href: opts.url, label: "Cancel or keep Pro" }, "", opts.footer);
+  return noticeEmail(`Reminder: your next SetAndMark Pro payment is ${opts.amount} on ${opts.date}`, `You'll be charged ${opts.amount} on ${opts.date} unless you cancel Pro before then.`, opts.rows, { href: opts.url, label: "Cancel or keep Pro" }, "", opts.footer);
 }
 
 export function endedEmail(opts: { plan: string; date: string; ended: boolean; rows: NoticeRows; footer: string }) {

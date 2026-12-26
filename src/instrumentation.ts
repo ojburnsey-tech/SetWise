@@ -13,7 +13,7 @@ export async function register() {
           event_id:event.event_id,
           timestamp:event.timestamp,
           level:event.level,
-          message:"Setwise application error",
+          message:"SetAndMark application error",
           environment:event.environment,
           release:event.release,
         }),

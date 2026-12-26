@@ -88,7 +88,7 @@ export default async function Marking({ params }: { params: Promise<{ id: string
         {back}
         <PageTitle title="Marking pack" lede={pack.title + " · " + pack.total + " marks"} />
         <Downloads url={url} part="both" />
-        <p className="mt-4 text-text-2">Print the blank sheets or edit your Word copy offline. Setwise never collects pupil names, marks or feedback here.</p>
+        <p className="mt-4 text-text-2">Print the blank sheets or edit your Word copy offline. SetAndMark never collects pupil names, marks or feedback here.</p>
       </div>
       {(["marks", "feedback"] as const).map(part => (
         <section key={part}>

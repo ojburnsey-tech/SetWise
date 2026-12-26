@@ -6,7 +6,7 @@ import { SITE, appUrl, authorLd, breadcrumbLd, ORG_ID, pageMeta, supportEmail } 
 export const metadata = pageMeta(
   "/help",
   "Help and FAQs",
-  "Answers to teachers' questions about Setwise: how papers are written, editing, Google Classroom, credits, cancelling and your data.",
+  "Answers to teachers' questions about SetAndMark: how papers are written, editing, Google Classroom, credits, cancelling and your data.",
 );
 
 const slug = (g: string) => `faq-${g.toLowerCase().replace(/[^a-z]+/g, "-")}`;

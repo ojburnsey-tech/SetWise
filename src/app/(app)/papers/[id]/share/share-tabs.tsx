@@ -61,7 +61,7 @@ export function ShareTabs(p: Props) {
           <Notice tone="info">Google Classroom isn't switched on yet. Add Google sign-in details to the app's settings to turn it on.</Notice>
         ) : !p.connected ? (
           <div className="flex flex-col gap-3">
-            <p className="m-0 text-text-2">Connect your school Google account once. Setwise can then see your Classroom classes and post papers you choose. Google's permission screen also mentions pupils' work, because it has no narrower option. Setwise never asks for it.</p>
+            <p className="m-0 text-text-2">Connect your school Google account once. SetAndMark can then see your Classroom classes and post papers you choose. Google's permission screen also mentions pupils' work, because it has no narrower option. SetAndMark never asks for it.</p>
             <div>
               <Button onClick={connect} disabled={connecting} size="lg">
                 {connecting ? "Opening Google…" : "Connect Google Classroom"}

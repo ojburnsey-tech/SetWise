@@ -65,7 +65,7 @@ export function ClassForm({ initial = {}, subjects, mine }: { initial?: Initial;
       </Field>
       <fieldset className="m-0 border-0 p-0">
         <legend className="mb-1 text-sm font-semibold">Topics they've covered</legend>
-        <p className="m-0 mb-3 text-sm text-text-3">Setwise only tests these. You can tick more as you teach them.</p>
+        <p className="m-0 mb-3 text-sm text-text-3">SetAndMark only tests these. You can tick more as you teach them.</p>
         <div className={`grid items-start gap-5 ${units.length > 4 ? "" : "sm:grid-cols-2"}`}>
           {units.map((u) => {
             const list = u.topics.map((t) => <Check key={t} name="topics" value={t} checked={topics.has(t)} onChange={(e) => toggle(t, e.target.checked)} label={t} />);

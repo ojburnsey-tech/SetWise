@@ -42,5 +42,5 @@ export async function alertAdmins(key: string, alert: Alert, now = new Date()) {
 
 export async function sendTestAlert() {
   if (!emailConfigured() || !adminEmails().length) return false;
-  return send({ title: "Setwise test alert", lines: ["Alerts are working. You'll get an email like this if something needs your attention."] }).then(() => true, () => false);
+  return send({ title: "SetAndMark test alert", lines: ["Alerts are working. You'll get an email like this if something needs your attention."] }).then(() => true, () => false);
 }

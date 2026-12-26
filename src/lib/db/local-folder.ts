@@ -58,7 +58,7 @@ export function claimFolder(dir: string) {
       pause();
     } else {
       throw new Error(
-        `Setwise is already running (process ${owner}) and using the saved papers in ${dir}. Opening them twice would damage them. Close the other Setwise first. If nothing else is running, delete ${lock} and start again.`,
+        `SetAndMark is already running (process ${owner}) and using the saved papers in ${dir}. Opening them twice would damage them. Close the other SetAndMark first. If nothing else is running, delete ${lock} and start again.`,
       );
     }
   }

@@ -21,7 +21,7 @@ export default async function YourData() {
   const head = dept?.role === "owner";
   return (
     <div className="max-w-3xl">
-      <PageTitle title="Your data" lede="What Setwise keeps, how to take it with you, and how to delete it." />
+      <PageTitle title="Your data" lede="What SetAndMark keeps, how to take it with you, and how to delete it." />
       <div className="flex flex-col gap-4">
         <Panel className="p-0">
           <table className="w-full border-separate border-spacing-0 text-[15px]">

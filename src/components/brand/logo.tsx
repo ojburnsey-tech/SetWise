@@ -11,9 +11,9 @@ export function LogoMark({ size = 24 }: { size?: number }) {
 
 export function Logo({ href = "/" }: { href?: string }) {
   return (
-    <Link href={href} className="flex items-center gap-2 text-text no-underline" aria-label="Setwise home">
+    <Link href={href} className="flex items-center gap-2 text-text no-underline" aria-label="Set &amp; Mark home">
       <LogoMark />
-      <span className="text-[18px] font-[650] tracking-[-0.02em]">Setwise</span>
+      <span className="whitespace-nowrap text-[18px] font-[650] tracking-[-0.02em]">Set &amp; Mark</span>
     </Link>
   );
 }

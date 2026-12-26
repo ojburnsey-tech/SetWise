@@ -23,7 +23,7 @@ const steps = [
 
 const features = [
   { t: "Looks like the real exam", d: "Sources, command words, mark splits and layout in the style of CCEA papers, so pupils practise the format they'll sit." },
-  { t: "New questions for each paper", d: "New contexts and new figures. Setwise is told to write its own questions and never to copy past papers." },
+  { t: "New questions for each paper", d: "New contexts and new figures. SetAndMark is told to write its own questions and never to copy past papers." },
   { t: "Mark schemes you can use", d: "Levels-based schemes for the long answers, worked answers for calculations and optional model answers." },
   { t: "Fix one question, not the whole paper", d: "Remake a single question easier or harder, go back to any earlier version, or make a Version B for absent pupils." },
   { t: "Honest progress", d: "You see each real step while your paper is written: planning, each question, the mark scheme and the final check." },
@@ -69,7 +69,7 @@ export default function HowItWorks() {
           A class test on the topics you’ve taught
         </h1>
         <p className="mx-auto mt-5 max-w-[52ch] text-[19px] text-text-2">
-          Pick your subject, topics and time limit. Setwise writes an original practice paper and mark scheme for you to check, edit and print.
+          Pick your subject, topics and time limit. SetAndMark writes an original practice paper and mark scheme for you to check, edit and print.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
           <ButtonLink href="/sign-in" size="lg">
@@ -113,10 +113,10 @@ export default function HowItWorks() {
 
       <section aria-labelledby="what" className="mx-auto mt-24 max-w-[760px] px-1">
         <h2 id="what" className="tracking-display text-[32px] font-[680]">
-          What is Setwise?
+          What is SetAndMark?
         </h2>
         <p className="mt-3 text-[17px] text-text-2">
-          Setwise is a web app that writes practice papers for teachers of CCEA GCSE and A level subjects in Northern Ireland. You choose a class, the topics you've taught
+          SetAndMark is a web app that writes practice papers for teachers of CCEA GCSE and A level subjects in Northern Ireland. You choose a class, the topics you've taught
           and the length of the paper. You get an original paper in the CCEA exam style, with a mark scheme, ready to print, edit in Word or
           post to Google Classroom.
         </p>

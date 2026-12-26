@@ -141,7 +141,7 @@ export default async function Plans({ searchParams }: { searchParams: Promise<{ 
                   Pay by card
                 </Button>
                 {schoolsEmail() ? (
-                  <a href={`mailto:${schoolsEmail()}?subject=Setwise%20school%20invoice`} className="text-center text-sm">
+                  <a href={`mailto:${schoolsEmail()}?subject=SetAndMark%20school%20invoice`} className="text-center text-sm">
                     Need an invoice instead?
                   </a>
                 ) : null}
