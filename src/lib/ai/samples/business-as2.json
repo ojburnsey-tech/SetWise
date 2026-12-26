@@ -1,0 +1,333 @@
+{
+ "subject": "ccea-business",
+ "unit": "AS 2",
+ "kind": "class-test",
+ "marks": 40,
+ "minutes": 45,
+ "plan": {
+  "title": "Drumavell: prices, visits and cash",
+  "instructions": [
+   "Answer all parts of the question using the case study.",
+   "Show your working in the calculation.",
+   "Quality of written communication is assessed in parts (d) and (e)."
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Break-even analysis",
+      "commandWord": "Calculate",
+      "focus": "Break-even output in visits per month from fixed costs, price and variable cost.",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Marketing mix",
+      "commandWord": "Explain",
+      "focus": "Define physical environment as one of the seven Ps and illustrate it with the centre's facilities.",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Cash flow",
+      "commandWord": "Analyse",
+      "focus": "Two reasons from the forecast data and case why cash is expected to run short in summer.",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(d)",
+      "marks": 10,
+      "topic": "Break-even analysis",
+      "commandWord": "Analyse",
+      "focus": "Two benefits and one drawback of break-even analysis for planning the membership.",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(e)",
+      "marks": 18,
+      "topic": "Marketing mix",
+      "commandWord": "Evaluate",
+      "focus": "Judge the penetration price for the membership against the marketing objective, capacity and revenue.",
+      "evidenceFor": "weekday afternoons are mostly empty",
+      "evidenceAgainst": "weekend sessions are already full"
+     }
+    ]
+   }
+  ],
+  "caseStudies": [
+   {
+    "title": "Drumavell",
+    "body": [
+     "Drumavell is an indoor climbing centre in County Antrim, owned as a private limited company by Niamh Gilmore and her brother Conor. Customers climb on roped walls and on lower bouldering walls, and a coach is on duty whenever the centre is open. The reception area was refitted last year with bright lighting, clean changing rooms and a viewing area where parents can watch.",
+     "Single visit tickets are currently the only way to pay. In an average month during term time the centre sells 950 of them. Niamh's main marketing objective is to raise the total number of visits by a quarter within a year. She has noticed that weekday afternoons are mostly empty, while many people who try climbing once do not return.",
+     "Niamh has decided to launch a monthly membership in September at a penetration price of £22 for the first six months, rising to £34 afterwards. Members could climb as often as they like. She expects a typical member to visit four times a month. A larger centre thirty miles away charges £38 a month for its membership.",
+     "Conor is concerned. Many regular customers already pay for three visits a month, and weekend sessions are already full, with some people turned away. Extra coaches would have to be hired if weekend numbers rose. Conor also points out that the company has an overdraft limit of £5,000, and that the bank balance on 1 June is expected to be £4,000.",
+     "Summer is always the quietest season, because many families are away and climbers move outdoors. The yearly insurance premium is due in July, and part of the climbing wall must be resurfaced in August for safety reasons. Niamh argues that waiting until next year to change the pricing would leave the empty afternoons unfilled. Conor would prefer to see the company get through the summer before taking on any new risk."
+    ],
+    "tables": [
+     {
+      "caption": "Planning figures for single visit tickets",
+      "columns": [
+       "Item",
+       "Amount (£)"
+      ],
+      "rows": [
+       [
+        "Fixed costs per month",
+        "9600"
+       ],
+       [
+        "Selling price per visit",
+        "14"
+       ],
+       [
+        "Variable cost per visit",
+        "2"
+       ]
+      ]
+     },
+     {
+      "caption": "Cash flow forecast data for June to August",
+      "columns": [
+       "Receipts and payments",
+       "June (£)",
+       "July (£)",
+       "August (£)"
+      ],
+      "rows": [
+       [
+        "Receipts from customers",
+        "11000",
+        "8500",
+        "8000"
+       ],
+       [
+        "Payments for wages",
+        "5600",
+        "5600",
+        "5600"
+       ],
+       [
+        "Payments for rent",
+        "2800",
+        "2800",
+        "2800"
+       ],
+       [
+        "Payments to suppliers and for running costs",
+        "2700",
+        "2500",
+        "2500"
+       ],
+       [
+        "Payment of insurance premium",
+        "0",
+        "4200",
+        "0"
+       ],
+       [
+        "Payment for wall resurfacing",
+        "0",
+        "0",
+        "5000"
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the number of single visits Drumavell must sell in an average month to break even. Break-even output = fixed costs ÷ (selling price per visit − variable cost per visit). Show your working and give your answer in whole visits.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain what is meant by physical environment in the marketing mix, using an example from Drumavell.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Analyse two reasons why the cash flow forecast data suggest that Drumavell will run short of cash during the summer.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(d)",
+     "text": "Analyse two benefits and one drawback to Drumavell of using break-even analysis when planning the monthly membership.",
+     "marks": 10,
+     "answerLines": 22
+    },
+    {
+     "label": "(e)",
+     "text": "Evaluate Niamh's decision to use penetration pricing for Drumavell's new monthly membership.",
+     "marks": 18,
+     "answerLines": 38
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "calculation": {
+      "formula": "breakEven",
+      "cells": [
+       {
+        "table": 0,
+        "row": 0,
+        "column": 1
+       },
+       {
+        "table": 0,
+        "row": 1,
+        "column": 1
+       },
+       {
+        "table": 0,
+        "row": 2,
+        "column": 1
+       }
+      ],
+      "decimals": 0,
+      "answer": 800,
+      "unit": "visits"
+     },
+     "guidance": [
+      "Finds the contribution per visit by taking the variable cost from the selling price, then divides the fixed costs by it. [1]",
+      "800 visits [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "calculation": null,
+     "guidance": [
+      "Explains that physical environment is the surroundings in which a service is delivered and which customers can see and experience, helping them to judge its quality. [2]",
+      "Applies this to a feature at Drumavell and its effect on customers, for example the clean changing rooms, bright reception or parents' viewing area making visitors feel comfortable or confident. [2]",
+      "Accept any relevant feature of the centre, including the climbing and bouldering walls, where the answer links it to the customer's experience.",
+      "Do not credit a description of the location of the centre alone, which is place, or of the coaches alone, which is people."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "calculation": null,
+     "guidance": [
+      "Seasonal receipts: fewer families and climbers visit in summer, so receipts fall from June to August while wages and rent stay the same, leaving less cash to meet them.",
+      "Insurance: the yearly premium is paid in one sum in July, when receipts are already lower, so payments rise far above receipts and the opening cash is used up.",
+      "Wall resurfacing: the large August payment is needed for safety, so it cannot easily be dropped, and it follows July's shortfall, which takes the company past its overdraft limit.",
+      "Fixed commitments: wages and rent take up much of the receipts even in June, so there is little cash to build a reserve before the large payments.",
+      "Accept any two distinct reasons supported by the forecast data or the case.",
+      "Do not credit low profit on its own as a reason without a link to the timing of cash coming in or going out."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Two reasons are each developed from a fact in the forecast or case, through its effect on cash coming in or going out, to a consequence for Drumavell's bank balance or ability to pay."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Two reasons are identified with use of the case but the chain is complete for only one, or one reason is fully developed. A single reason cannot go beyond this level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic points about cash flow or facts copied from the table with little explanation of why cash runs short."
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 10,
+     "calculation": null,
+     "guidance": [
+      "Benefit: shows the level of sales needed to cover costs, so Niamh can set a target for visits or members and see whether it is realistic within the centre's capacity.",
+      "Benefit: allows the effect of a change in price or cost to be tested, for example a lower membership price or the cost of extra coaches, before the September launch.",
+      "Benefit: comparing expected visits with the break-even point gives a margin of safety, showing how far demand could fall, for instance in summer, before a loss is made.",
+      "Drawback: it assumes one selling price per unit, but a member pays a monthly fee however often they climb, so income per visit changes and the single-ticket figures no longer apply directly.",
+      "Drawback: it assumes fixed costs stay the same, but hiring extra coaches for busier weekends would raise them and move the break-even point.",
+      "Drawback: it relies on estimates such as a typical member visiting four times a month, so a wrong forecast would mislead the decision.",
+      "Accept any other valid benefit or drawback that is tied to planning the membership. Credit two benefits and one drawback only.",
+      "Do not credit break-even analysis as a forecast of the cash in the bank or of how many memberships will actually be sold."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "8–10",
+       "descriptor": "Two benefits and one drawback are all developed as chains from a feature of break-even analysis, through a fact about Drumavell, to an effect on a planning choice. Writing is clear, well organised and precise."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–7",
+       "descriptor": "Some points are developed and applied, but the chains are uneven or one is missing. Two excellent points, or three benefits with no drawback, stay in this level. Writing is generally clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "General statements or a list about break-even with little or no development or link to the membership. Expression may hinder meaning."
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 18,
+     "calculation": null,
+     "guidance": [
+      "For: weekday afternoons are mostly empty, so a low price could fill spare capacity with little extra cost per visit, raising total visits towards the marketing objective.",
+      "For: a low starting price may persuade people who try climbing once to come back, building habit and loyalty before the price rises, and it is well below the larger centre's charge.",
+      "For: monthly fees could give more predictable receipts than single tickets.",
+      "Against: weekend sessions are already full, so members who climb at weekends may crowd out other customers, harm the experience or force the company to hire extra coaches.",
+      "Against: regulars who already pay for three visits a month would pay less as members, so receipts could fall while visits and variable costs rise.",
+      "Against: the rise to the higher price may lead members to cancel, and a September launch follows a summer in which cash is forecast to be short.",
+      "Judgement: may depend on how many members are new rather than existing customers and when they climb; an off-peak membership, a different launch date or a different price are possible alternatives. Either support or rejection can be credited.",
+      "Do not credit price skimming, or a claim that penetration pricing means charging less than cost, as an account of the decision."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "14–18",
+       "descriptor": "Accurate knowledge applied throughout. Developed arguments on both sides, using facts about capacity, customers and revenue, are weighed to reach a supported judgement that says which matters most. It may say what would change the judgement. Communication is clear, well organised and uses accurate terms."
+      },
+      {
+       "level": "Level 3",
+       "marks": "10–13",
+       "descriptor": "Both sides are analysed with good use of the case and a judgement with some support, though the weighing is partial. Communication is mostly clear."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–9",
+       "descriptor": "Some relevant points with limited development or application. Any judgement is asserted or repeats the points. Communication has some lapses. A one-sided answer cannot go beyond this level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "Basic or general statements about pricing or marketing with little use of the case and no real judgement. Communication is weak."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Break-even output: 800 visits\n(b) Physical environment is the setting in which a service is provided, including the things customers see and use while they are there. Customers cannot inspect a climbing session before buying it, so they judge it partly by these surroundings. At Drumavell the bright reception, clean changing rooms and parents' viewing area can make a first-time family feel welcome and confident, which may encourage them to book again.\n(c) First, receipts fall as summer goes on because families are away and climbers move outdoors. Wages and rent are still due in full, so the money coming in no longer covers the money going out and the bank balance is run down.\nSecond, two large payments arrive in the quiet months: the yearly insurance premium in July and the wall resurfacing in August. Neither is matched by extra receipts. The second comes after cash has already been drained by the first, so the forecast takes the company well beyond its overdraft limit, and it may be unable to pay suppliers or staff on time.\n(d) One benefit is that break-even analysis shows Niamh the sales needed to cover costs. She can compare this with expected visits and with the space available, so she can judge whether a membership target is realistic before launching it.\nA second benefit is that she can change a figure and see the effect. If weekend demand forced her to hire coaches, fixed costs would rise and so would the break-even point. This would warn her that extra popularity may not bring extra profit.\nOne drawback is that the method assumes a single selling price for each visit. A member pays the same monthly fee whether they climb twice or many times, so the income from each visit changes with behaviour. Break-even figures based on single tickets could therefore overstate what each member visit contributes, leading Niamh to think costs are covered when they are not.\n(e) Penetration pricing means entering with a low price to win customers quickly, then raising it. The case for it is strong where weekday afternoons are mostly empty. The coach is already on duty and the walls are already there, so an extra afternoon visit adds little cost. A low fee could bring back people who tried climbing once, build a habit and help Niamh raise visits by a quarter. It is also well below the larger centre's charge, although that centre is some distance away.\nThe risk is that members choose when to climb. If weekend sessions are already full, more frequent visits will add crowding, turn away ticket buyers and perhaps require more coaches. Regulars who now pay for three visits would pay less as members, even at the later price, while probably climbing more often. The company could end up busier but with less money, which matters when cash is forecast to be short over the summer. Some members may also leave when the price rises.\nOn balance I would support a membership but not this version of it. The objective is about visits, and a cheap offer can raise them, but visits are only worth having where there is room and where they do not replace better-paying ones. An off-peak membership at the low price would aim the offer at the empty afternoons and protect weekend income. My view would change if research showed that most buyers would be new customers who could only attend on weekdays, or that regulars would not switch. In that case the unrestricted offer would carry much less risk."
+  }
+ ]
+}

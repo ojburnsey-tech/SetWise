@@ -136,10 +136,15 @@ function Cover({ o, s, heading }: { o: PdfOptions; s: S; heading: string }) {
   );
 }
 
+function staysTogether({ columns, rows }: { columns: string[]; rows: string[][] }) {
+  const room = 70 / columns.length;
+  return [columns, ...rows].reduce((lines, row) => lines + Math.max(...row.map((cell) => Math.ceil(cell.length / room))), 0) <= 18;
+}
+
 function Tables({ of, s, columns }: { of: Exhibits; s: S; columns: number }) {
   const limit = columns >= 5 && narrowEnough(of, 74) ? 8 : columns;
   const tables = printTables(of, limit).map((table, index) => (
-    <View key={index}>
+    <View key={index} wrap={!staysTogether(table)}>
       <NeedsRoom height={90} />
       {table.caption ? <Text style={s.caption}>{table.caption}</Text> : null}
       <View style={s.table}>
@@ -278,7 +283,7 @@ function PaperPages({ o, s }: { o: PdfOptions; s: S }) {
         </View>
         <View style={{ marginTop: 18 }}>
           {c.caseStudies.map((cs, i) => (
-            <View key={i} style={{ marginBottom: 14 }}>
+            <View key={i} style={{ marginBottom: i < c.caseStudies.length - 1 ? 14 : -10 }}>
               <Text style={s.csTitle}>{cs.title}</Text>
               {cs.body.map((p, j) => (
                 <Text key={j} style={s.para}>{p}</Text>

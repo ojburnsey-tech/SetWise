@@ -1,0 +1,177 @@
+[
+ {
+  "stem": null,
+  "parts": [
+   {
+    "label": "(a)",
+    "text": "Calculate the contribution that Drumavell earns from each single visit, using the selling price and the variable cost. Show your working and give your answer in whole pounds.",
+    "marks": 2,
+    "answerLines": 4
+   },
+   {
+    "label": "(b)",
+    "text": "Explain what is meant by people in the marketing mix, using an example from Drumavell.",
+    "marks": 4,
+    "answerLines": 8
+   },
+   {
+    "label": "(c)",
+    "text": "Analyse two ways in which Drumavell could improve its cash flow between June and August.",
+    "marks": 6,
+    "answerLines": 12
+   },
+   {
+    "label": "(d)",
+    "text": "Analyse three changes in price or costs that could raise Drumavell's break-even output for single visits.",
+    "marks": 10,
+    "answerLines": 20
+   },
+   {
+    "label": "(e)",
+    "text": "Evaluate the use of a promotional campaign to help Drumavell achieve Niamh's marketing objective of raising the total number of visits.",
+    "marks": 18,
+    "answerLines": 36
+   }
+  ],
+  "markScheme": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "calculation": {
+     "formula": "difference",
+     "cells": [
+      {
+       "table": 0,
+       "row": 1,
+       "column": 1
+      },
+      {
+       "table": 0,
+       "row": 2,
+       "column": 1
+      }
+     ],
+     "decimals": 0,
+     "answer": 12,
+     "unit": "£"
+    },
+    "guidance": [
+     "Takes the variable cost of a visit away from the selling price of a visit [1]",
+     "Accept the correct answer without working for full marks.",
+     "£12 [1]"
+    ],
+    "levels": null
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "calculation": null,
+    "guidance": [
+     "Explains that people in the marketing mix are the staff and others involved in delivering the service, whose skills and behaviour affect the customer's experience [2]",
+     "Applies this to Drumavell, for example the coach on duty can give friendly help and safety advice to a first-time climber, which may encourage a return visit [2]",
+     "Accept any accurate example involving staff or owners who affect the customer's experience.",
+     "Do not credit people described only as the customers in the target market."
+    ],
+    "levels": null
+   },
+   {
+    "label": "(c)",
+    "marks": 6,
+    "calculation": null,
+    "guidance": [
+     "Ask the insurer to spread the yearly premium over monthly instalments: this avoids one large payment in July, so less cash leaves in that month and the overdraft is used less.",
+     "Agree with the resurfacing contractor to pay in stages, with part after the summer: the safety work still goes ahead in August but some of the outflow moves to a time when receipts may be higher.",
+     "Increase summer receipts, for example through children's holiday courses, because more cash would come in during the quiet season, provided the extra costs are lower than the takings.",
+     "Arrange a larger overdraft or a short-term loan before June: this covers the timing gap so wages and rent can be paid, although interest adds to later outflows.",
+     "Accept any other two realistic ways that either raise or bring forward inflows, or cut or delay outflows, such as adjusting staff hours while keeping a coach on duty.",
+     "Do not credit cancelling the safety resurfacing."
+    ],
+    "levels": [
+     {
+      "level": "Level 3",
+      "marks": "5–6",
+      "descriptor": "Analyses two realistic ways, each linking the action to its effect on the timing or size of cash flows and then to a consequence for Drumavell."
+     },
+     {
+      "level": "Level 2",
+      "marks": "3–4",
+      "descriptor": "Develops one way fully, or gives two with partial links to the case. One developed way alone cannot go beyond this level."
+     },
+     {
+      "level": "Level 1",
+      "marks": "1–2",
+      "descriptor": "Names actions or states that cash would improve, with little development."
+     }
+    ]
+   },
+   {
+    "label": "(d)",
+    "marks": 10,
+    "calculation": null,
+    "guidance": [
+     "A rise in fixed costs per month, such as a higher insurance premium or rent: more total cost must be covered by the same contribution from each visit, so more visits are needed to break even.",
+     "A rise in the variable cost per visit, such as dearer supplies used by each climber: each visit contributes less towards fixed costs, so the break-even output rises.",
+     "A cut in the single visit price from £14, for example to compete for climbers: contribution per visit falls, so more visits are needed, which may be hard when weekend sessions are full.",
+     "Hiring extra coaches for busier weekends: if their pay does not change with each visit it raises fixed costs, and the extra visits must cover it before adding profit.",
+     "Accept any other three changes in price or costs that would raise break-even output, with the link through fixed costs or contribution. Extra coaching may be treated as variable if the reasoning is consistent.",
+     "Do not credit a fall in the number of visits sold as a change that raises break-even output."
+    ],
+    "levels": [
+     {
+      "level": "Level 3",
+      "marks": "8–10",
+      "descriptor": "Analyses three distinct changes, each linking the change to fixed costs or contribution, then to break-even output and to what this means for Drumavell. Writing is clear, well ordered and uses terms accurately."
+     },
+     {
+      "level": "Level 2",
+      "marks": "4–7",
+      "descriptor": "Develops one or two changes well, or gives three with incomplete chains. Two excellent points alone remain in this level. Writing is mostly clear."
+     },
+     {
+      "level": "Level 1",
+      "marks": "1–3",
+      "descriptor": "Identifies changes or defines break-even with little causal development or use of the case. Writing is brief or unclear."
+     }
+    ]
+   },
+   {
+    "label": "(e)",
+    "marks": 18,
+    "calculation": null,
+    "guidance": [
+     "Promotion means communicating with customers to inform and persuade them, for example through social media, local school and club links, or introductory offers.",
+     "Case for: weekday afternoons are mostly empty, so a campaign aimed at schools, students or shift workers could add visits using space and a coach already there, raising contribution at little extra variable cost.",
+     "Case for: many people try climbing only once, so follow-up messages or a return offer could bring them back and move Drumavell towards raising visits by a quarter. It could also publicise the new membership.",
+     "Case against: weekend sessions are already full, so a general campaign could add demand that must be turned away, disappointing customers or requiring extra coaches. It matters because only visits that can be served count towards the objective.",
+     "Case against: a campaign costs money when cash is short and summer receipts are low, discounts reduce contribution, and climbers who are away or outdoors may not respond until autumn.",
+     "A judgement might support a low-cost campaign aimed only at weekday times, starting after summer, and track whether visits rise. A general campaign or a change to another part of the mix could be judged differently.",
+     "Accept any supported judgement, including preferring another element of the mix, if the use of promotion is weighed.",
+     "Do not credit the claim that any promotion will certainly raise visits by a quarter."
+    ],
+    "levels": [
+     {
+      "level": "Level 4",
+      "marks": "14–18",
+      "descriptor": "Shows accurate knowledge of promotion, weighs developed arguments on both sides using Drumavell evidence and reaches a justified judgement linked to the marketing objective. Writing is clear, well ordered and uses terms accurately."
+     },
+     {
+      "level": "Level 3",
+      "marks": "10–13",
+      "descriptor": "Gives developed arguments on both sides with use of the case, but the judgement is only partly supported. Writing is mostly clear and organised."
+     },
+     {
+      "level": "Level 2",
+      "marks": "6–9",
+      "descriptor": "Explains some relevant arguments with limited balance or application. A one-sided answer goes no higher than this level. Writing conveys meaning but organisation is uneven."
+     },
+     {
+      "level": "Level 1",
+      "marks": "1–5",
+      "descriptor": "States isolated points about promotion with little use of the case and no supported judgement. Writing is brief or unclear."
+     }
+    ]
+   }
+  ],
+  "modelAnswer": "(a) Contribution per single visit: £12\n\n(b) People in the marketing mix are those who deliver the service, and their skill and attitude shape what the customer experiences. At Drumavell the coach on duty can welcome a nervous beginner and show them how to climb safely. A good first visit may persuade that person to come back.\n\n(c) Drumavell could ask to pay its insurance premium monthly instead of in one sum in July. This would lower the July outflow just when receipts are falling, so less of the overdraft would be needed to pay wages and rent.\n\nIt could also run holiday climbing courses for children. These would bring cash in during the quiet summer and use the coach already on duty. If the courses take more than they cost, the closing balance each month would be higher.\n\n(d) First, a rise in the insurance premium would increase fixed costs. Each visit would still contribute the same, so Drumavell would need more visits to cover the higher total before making a profit.\n\nSecond, if supplies and running costs used by each climber became dearer, the variable cost per visit would rise above £2. Contribution would fall, and each visit would cover less of the £9,600 fixed costs, raising break-even output.\n\nThird, a cut in the price below £14 would also reduce contribution. More visits would be needed to break even. This could be hard to achieve because weekends are full, so the extra visits would have to come on weekdays.\n\n(e) Promotion informs customers and persuades them to buy. Drumavell could use it to publicise climbing times to schools, students and local people, and to invite first-time visitors back.\n\nIt could help because weekday afternoons are mostly empty. A campaign aimed at those times would fill space where a coach is already on duty, so most of each extra ticket would be contribution. Many people also try climbing only once, so a return offer could raise visit numbers without having to find entirely new customers.\n\nHowever, weekend sessions are already full. A general advertisement could attract more weekend demand that has to be turned away, which adds nothing to visits and may damage goodwill. A campaign also uses cash when the forecast already points to a shortage, and in summer many families are away, so the response could be weak.\n\nI would use promotion, but only a cheap campaign that is clearly limited to weekday sessions and begins after the summer. This targets the spare capacity on which the objective depends and limits the risk to cash. Promotion alone may not raise visits by a quarter, so Niamh should record weekday and return visits and change the price or product if they do not grow enough."
+ }
+]

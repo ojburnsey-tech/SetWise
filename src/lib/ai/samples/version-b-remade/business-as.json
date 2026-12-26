@@ -1,0 +1,180 @@
+[
+ {
+  "stem": null,
+  "parts": [
+   {
+    "label": "(a)",
+    "text": "Calculate the number of fitted boat covers sold in Tullinor's niche market last year by sellers other than Tullinor. Show your working and give your answer as a whole number of covers.",
+    "marks": 2,
+    "answerLines": 4
+   },
+   {
+    "label": "(b)",
+    "text": "Explain what quality means for a customer who buys a fitted boat cover from Tullinor.",
+    "marks": 4,
+    "answerLines": 8
+   },
+   {
+    "label": "(c)",
+    "text": "Analyse two ways in which Tullinor could use social media to respond to the interests of its stakeholder groups.",
+    "marks": 6,
+    "answerLines": 12
+   }
+  ],
+  "markScheme": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "calculation": {
+     "formula": "difference",
+     "cells": [
+      {
+       "table": 0,
+       "row": 1,
+       "column": 1
+      },
+      {
+       "table": 0,
+       "row": 0,
+       "column": 1
+      }
+     ],
+     "decimals": 0,
+     "answer": 956,
+     "unit": "covers"
+    },
+    "guidance": [
+     "Takes Tullinor's sales away from the sales of all sellers, including Tullinor [1]",
+     "Accept the correct answer without working for full marks.",
+     "956 covers [1]"
+    ],
+    "levels": null
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "calculation": null,
+    "guidance": [
+     "Explains that quality means a product or service meets the needs and expectations of the customer, or is fit for its purpose [2]",
+     "Applies this to Tullinor's cover, for example it fits the measured boat, keeps out water, has secure straps and well placed fasteners, or is ready without delays caused by sewing it again [2]",
+     "Allow one mark for a partial meaning such as made well, and one mark for a feature of a cover that is named but not linked to what the customer needs.",
+     "Do not credit a description of how Tullinor inspects covers unless it shows what the customer expects."
+    ],
+    "levels": null
+   },
+   {
+    "label": "(c)",
+    "marks": 6,
+    "calculation": null,
+    "guidance": [
+     "Possible ways include: posting progress updates or answering messages so that boat owners waiting for a cover know when to expect it; showing the workshop's sewing work and advertising vacancies to reach possible machinists; replying to residents about van arrivals and evening shifts; telling the youth group and local people about training places.",
+     "Possible chains include: owners receive news of a delay, so they are less frustrated and more likely to order again, although staff time is needed to keep replies current. Posts of skilled work reach people interested in sewing, so more may apply and Tullinor can reduce the shortage of machinists.",
+     "Credit every valid way, stakeholder group and risk, such as public complaints being seen by other customers, where it is followed to an effect on Tullinor.",
+     "Do not credit the bare statement that social media is cheap or popular without a link to a stakeholder's interest."
+    ],
+    "levels": [
+     {
+      "level": "Level 3",
+      "marks": "5–6",
+      "descriptor": "Two uses of social media are each linked to a stakeholder's interest and followed through to a clear effect on Tullinor."
+     },
+     {
+      "level": "Level 2",
+      "marks": "3–4",
+      "descriptor": "One use is fully followed through to an effect on Tullinor, or two uses are applied to Tullinor with chains that are only partly developed. One point alone cannot go beyond this level."
+     },
+     {
+      "level": "Level 1",
+      "marks": "1–2",
+      "descriptor": "Identifies one or two uses of social media or stakeholder interests, with little or no link to an effect on Tullinor."
+     }
+    ]
+   }
+  ],
+  "modelAnswer": "(a) Covers sold by other sellers: 956 covers\n(b) Quality means that a product meets what the customer needs and expects. A boat owner buys a cover to protect a particular boat, so a quality cover from Tullinor matches the measurements taken on that boat and keeps water out. It also has secure straps and correctly placed fasteners and is ready when promised, because a cover sent back to be sewn again leaves the owner waiting and the boat unprotected.\n(c) First, Tullinor could use social media messages to keep boat owners informed when a cover has to be sewn again. Owners want to know when their boat will be protected, so an early update lets them make other arrangements. This makes the delay less frustrating and they are more likely to order from Tullinor again or recommend it, although someone must spend time answering messages promptly.\nSecond, it could post pictures of machinists at work and advertise openings and training. People looking for skilled work, including those linked to the local youth group, can see what the job involves, so more of them may apply. Because experienced machinists are hard to recruit, a larger pool of applicants would help Tullinor fill vacancies and keep orders moving, even though new workers still need several months of training."
+ },
+ {
+  "stem": null,
+  "parts": [
+   {
+    "label": "(a)",
+    "text": "Analyse two benefits and one drawback to Tullinor of concentrating on a niche market.",
+    "marks": 10,
+    "answerLines": 20
+   },
+   {
+    "label": "(b)",
+    "text": "Evaluate the case for Tullinor adopting total quality management throughout its workshop.",
+    "marks": 18,
+    "answerLines": 36
+   }
+  ],
+  "markScheme": [
+   {
+    "label": "(a)",
+    "marks": 10,
+    "calculation": null,
+    "guidance": [
+     "Possible benefits include: specialist knowledge of measuring and sewing for individual boats, which helps products stand out and may support a higher price; a clear group of customers whose needs are known, so promotion and design can be focused; a reputation as a specialist, which can bring repeat orders and recommendations.",
+     "Possible drawbacks include: a small market that limits how far sales can grow; demand tied to boat use, shown by the quiet winter months, so staff and equipment may be underused; rivals such as the upholstery firms taking a share of a limited number of buyers; heavy reliance on one kind of product.",
+     "Credit any valid benefit or drawback of a niche market that is developed for Tullinor. A judgement is not needed.",
+     "Credit the benefit that a niche market may have fewer direct rivals than a mass market, so there is less pressure to cut prices. Do not credit the claim that a niche market has no competitors."
+    ],
+    "levels": [
+     {
+      "level": "Level 3",
+      "marks": "8–10",
+      "descriptor": "Two benefits and one drawback are all developed, each as a chain from a feature of Tullinor's niche market to an effect on the business."
+     },
+     {
+      "level": "Level 2",
+      "marks": "4–7",
+      "descriptor": "Some of the three points are developed, or all three are given with chains that are partly complete or only loosely applied. Without a drawback, or without two benefits, the answer cannot go beyond this level."
+     },
+     {
+      "level": "Level 1",
+      "marks": "1–3",
+      "descriptor": "Identifies or describes features of a niche market with little development or use of Tullinor."
+     }
+    ]
+   },
+   {
+    "label": "(b)",
+    "marks": 18,
+    "calculation": null,
+    "guidance": [
+     "For: total quality management makes every worker responsible and seeks continuous improvement, so loose straps and poorly placed fasteners could be prevented or caught where they happen; window panels, where machinists already check their own seams, are rarely returned; less sewing again saves canvas and time; some machinists want clearer instructions; Orlaith would not be the main check.",
+     "Against: it needs a change of culture, training and time for discussing improvements; new machinists already take months to train; some machinists fear extra form filling and may resist; Orlaith is fully occupied in spring, when evening shifts add pressure; benefits may take a long time to appear.",
+     "The boat builder 'only buys from suppliers with ISO 9000 certification', so total quality management alone would not win that order. It bears on the decision because an improvement in quality may not bring the regular winter work.",
+     "Certification would mean 'fees for regular outside audits'. Total quality management does not require these, which bears on the comparison of costs, although training and staff time are still costs.",
+     "Possible judgements include: adopt it, starting by extending self-checks to straps and fasteners after the busy spring; adopt it only with machinist involvement; prefer certification first if winter work matters most; or combine the two. Any supported judgement can earn full credit.",
+     "Quality of written communication is assessed in this part.",
+     "Do not credit the claim that total quality management is a certificate awarded by an outside body."
+    ],
+    "levels": [
+     {
+      "level": "Level 4",
+      "marks": "14–18",
+      "descriptor": "Shows accurate knowledge of total quality management and weighs developed arguments for and against it using Tullinor's evidence. Reaches a supported judgement that compares the strength of the competing points. Writing is clear, well organised and uses business terms accurately."
+     },
+     {
+      "level": "Level 3",
+      "marks": "10–13",
+      "descriptor": "Develops arguments for and against with use of Tullinor, but the weighing or the judgement is only partly supported. Writing is mostly clear and organised. A well developed answer on one side only can reach no higher than this level."
+     },
+     {
+      "level": "Level 2",
+      "marks": "6–9",
+      "descriptor": "Gives some relevant points about total quality management with limited development or use of Tullinor, and a weak or unsupported view. Writing conveys meaning but lacks organisation in places."
+     },
+     {
+      "level": "Level 1",
+      "marks": "1–5",
+      "descriptor": "Offers isolated or general statements about quality with little or no use of Tullinor. Writing is unclear or poorly organised."
+     }
+    ]
+   }
+  ],
+  "modelAnswer": "(a) One benefit is that Tullinor can become a specialist. Each cover is measured on the boat, so the workshop builds skill in fitting individual shapes that a general sewing firm may lack. Owners who want an exact fit are therefore likely to see its covers as different, which may let Ciaran charge more and protect his profit when canvas becomes dearer.\nA second benefit is that Tullinor deals with a clearly defined group of buyers. It can learn what boat owners need and direct its designs and promotion at them. Less money is wasted reaching people who will never buy a cover, and satisfied owners may recommend it to other owners.\nOne drawback is that the market is limited. There are only so many boats in need of covers and demand is weak in the winter months. With two upholstery firms now sewing boat covers, the same buyers are shared among more sellers, so Tullinor may find it hard to grow and could have machinists with too little work in winter.\n(b) Total quality management means that everyone is responsible for quality and keeps looking for ways to improve. At Tullinor, machinists and fitters would check their own work and suggest changes, instead of leaving most faults for Orlaith or for fitting to reveal.\nThe case for it is strong. Window panels, where seams are already checked by the people who sew them, are rarely returned. Applying the same habit to straps and fasteners would catch faults where they are made. Fewer covers would be sewn again, saving canvas that has become dearer and shortening customers' waits. Machinists who want clearer instructions could help to write them, so they may be more willing to follow them. It would also reduce the dependence on Orlaith.\nThere are serious difficulties. Workers need training and time to discuss improvements, which is scarce during spring evening shifts. Some machinists already fear paperwork and may see new checks as slowing them down. If they only go through the motions, faults will continue and the training time will be wasted.\nThe approach also has a commercial limit. The builder 'only buys from suppliers with ISO 9000 certification', so total quality management by itself would not secure the regular winter work. On the other hand, it avoids the 'fees for regular outside audits' that certification brings, so Tullinor would not be committing money that depends on keeping the contract.\nOverall, Tullinor should adopt it, beginning after the spring rush with straps and fasteners. The window panel record shows that self-checking can work in this workshop, and late faults affect customers now, while the builder's order is only one opportunity. The approach depends on the machinists accepting it, so Ciaran should involve them from the start. If winter work became essential to keep staff employed, he should also seek certification."
+ }
+]

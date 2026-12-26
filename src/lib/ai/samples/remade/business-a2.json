@@ -1,0 +1,164 @@
+[
+ {
+  "stem": null,
+  "parts": [
+   {
+    "label": "(a)",
+    "text": "Calculate the percentage change in Finnoweth's revenue between Year 1 and Year 2, as a measure of its growth objective. Show your working and give your answer to one decimal place.",
+    "marks": 4,
+    "answerLines": 8
+   },
+   {
+    "label": "(b)",
+    "text": "Explain two factors that Finnoweth should consider when choosing a communication channel to tell schools that a coach is running late.",
+    "marks": 6,
+    "answerLines": 12
+   },
+   {
+    "label": "(c)",
+    "text": "Evaluate a minimum notice period for rota changes as Finnoweth's strategy for dealing with conflict between the stakeholder objectives of drivers and customers, weighing one advantage against one limitation.",
+    "marks": 15,
+    "answerLines": 30
+   },
+   {
+    "label": "(d)",
+    "text": "Evaluate how useful Finnoweth's mission statement is as a guide when the company sets its business objectives.",
+    "marks": 20,
+    "answerLines": 40
+   }
+  ],
+  "markScheme": [
+   {
+    "label": "(a)",
+    "marks": 4,
+    "calculation": {
+     "formula": "change",
+     "cells": [
+      {
+       "table": 0,
+       "row": 0,
+       "column": 1
+      },
+      {
+       "table": 0,
+       "row": 0,
+       "column": 2
+      }
+     ],
+     "decimals": 1,
+     "answer": 15.0,
+     "unit": "%"
+    },
+    "guidance": [
+     "Finds the change in revenue by taking the earlier revenue away from the later revenue [1]",
+     "Divides that change by the earlier revenue [1]",
+     "Multiplies the result by one hundred to give a percentage [1]",
+     "Accept the correct answer without working for full marks.",
+     "Accept the calculation steps in any correct equivalent order.",
+     "15.0% [1]"
+    ],
+    "levels": null
+   },
+   {
+    "label": "(b)",
+    "marks": 6,
+    "calculation": null,
+    "guidance": [
+     "Speed: schools need to know while there is still time to act, so a phone call or instant alert is more suitable than a letter or an email that may not be read until later.",
+     "Reliability of the sender: drivers cannot use the app while driving and signal can be poor, so the channel should let office staff send the warning.",
+     "Confirmation: a phone call or a message that asks for a reply shows that the school has received the news, so pupils are not left waiting without supervision.",
+     "Reach: the channel must get to every affected school or contact at once, so a group text may work better than separate calls on a busy morning.",
+     "Accept any other two relevant factors, such as cost, clarity, the need for a record or what schools prefer.",
+     "Do not credit naming two channels without a factor that affects the choice."
+    ],
+    "levels": [
+     {
+      "level": "Level 3",
+      "marks": "5–6",
+      "descriptor": "Explains two factors and applies both to warning schools about a late Finnoweth coach."
+     },
+     {
+      "level": "Level 2",
+      "marks": "3–4",
+      "descriptor": "Explains two factors with little or uneven application, or one factor well applied. Two sound points with no use of the case stay here."
+     },
+     {
+      "level": "Level 1",
+      "marks": "1–2",
+      "descriptor": "Identifies a factor or channel with little explanation."
+     }
+    ]
+   },
+   {
+    "label": "(c)",
+    "marks": 15,
+    "calculation": null,
+    "guidance": [
+     "A minimum notice period is a rule that rota changes must be given to drivers a set time ahead, except in agreed emergencies.",
+     "Possible advantage: drivers can plan family life with more certainty, which may reduce the number leaving and help give schools the same familiar drivers.",
+     "Possible limitation: Finnoweth may have to refuse bookings made at short notice, which customers value, so revenue and goodwill could be lost unless spare cover is paid for.",
+     "Compared with a drivers' forum, a rule takes no paid hours away from driving, so it is cheaper and needs no agency cover for meetings. This matters because operating costs have already risen.",
+     "However, a rule set by managers misses suggestions from experienced drivers about which changes cause most difficulty. This matters because a poorly chosen rule may not settle the conflict.",
+     "A judgement should use size, time, likelihood or who is affected, for example a notice rule with volunteers for late bookings, trialled first. It would depend on how often short-notice work arises and how much it earns.",
+     "Credit one advantage and one limitation only, each in depth. Accept any supported alternative advantage, limitation or judgement. A comparison with the forum is not required.",
+     "Do not credit the claim that a notice period removes all rota conflict."
+    ],
+    "levels": [
+     {
+      "level": "Level 3",
+      "marks": "11–15",
+      "descriptor": "Weighs one developed advantage against one developed limitation using Finnoweth evidence and reaches a justified judgement based on size, time, likelihood or who is affected. Writing is clear, coherent and uses terms accurately."
+     },
+     {
+      "level": "Level 2",
+      "marks": "6–10",
+      "descriptor": "Explains an advantage and a limitation with some application, but weighing or judgement is limited. A one-sided answer goes no higher than this level. Writing is mostly clear."
+     },
+     {
+      "level": "Level 1",
+      "marks": "1–5",
+      "descriptor": "States general points about rotas or conflict with little development. Writing is brief or unclear."
+     }
+    ]
+   },
+   {
+    "label": "(d)",
+    "marks": 20,
+    "calculation": null,
+    "guidance": [
+     "A mission statement sets out the purpose and values of a business. Objectives are the more specific aims that it then works towards.",
+     "Useful: it promises safe and dependable journeys, so it points managers towards objectives for punctuality and for keeping drivers. This matters because fewer journeys arrived on time and more drivers left in the second year.",
+     "Useful: it gives a test for growth. The two larger school transport contracts could keep more rural communities connected, so bidding for them fits the mission as well as Siobhan's wish to expand.",
+     "Limited: it says nothing about profit, dividends or borrowing. It cannot show whether Finnoweth could afford higher monthly loan repayments, which matter to Niall and the bank.",
+     "Limited: it is broad and has no targets or dates, so directors who disagree can both claim to follow it, and it does not say which objective comes first.",
+     "A judgement might see it as a useful starting point that needs measurable objectives and financial limits beside it, or as of little use while its promise is not being met. Whether managers act on it could change the view.",
+     "Accept any supported judgement on how useful the mission statement is.",
+     "Do not credit an evaluation of the second depot that is not linked to the mission statement."
+    ],
+    "levels": [
+     {
+      "level": "Level 4",
+      "marks": "16–20",
+      "descriptor": "Weighs the usefulness of the mission statement against its limits using developed, connected evidence, considers objectives over time and more than one stakeholder, and reaches a justified judgement. Writing is clear, coherent and uses terms accurately."
+     },
+     {
+      "level": "Level 3",
+      "marks": "11–15",
+      "descriptor": "Analyses how the mission statement helps and where it falls short, with use of the case, but weighing is uneven. Writing is mostly clear and organised."
+     },
+     {
+      "level": "Level 2",
+      "marks": "6–10",
+      "descriptor": "Explains relevant points with limited balance or application. A one-sided answer goes no higher than this level. Writing conveys meaning but lacks structure in places."
+     },
+     {
+      "level": "Level 1",
+      "marks": "1–5",
+      "descriptor": "States isolated points about mission statements or objectives with little use of the case and no supported judgement. Writing is brief or unclear."
+     }
+    ]
+   }
+  ],
+  "modelAnswer": "(a) Percentage change in revenue: 15.0%\n\n(b) The first factor is speed. A school needs to know that a coach is late while staff can still keep pupils inside and tell families. A phone call or instant text is therefore better than a letter or an email that may be seen too late.\n\nThe second is confirmation that the message has arrived. Finnoweth's office should use a channel that allows a reply, such as a call, especially when young pupils could be left waiting. Sending it from the office also avoids asking a driver to use a phone at the wheel.\n\n(c) A minimum notice period would require the office to tell drivers about rota changes a set time in advance, apart from emergencies.\n\nIts main advantage is certainty. Drivers could arrange family commitments, so frustration should fall and fewer may leave. This would matter to customers too, because schools want familiar drivers and more experienced staff could stay.\n\nIts main limitation is lost flexibility. Customers value being able to book at short notice. If Finnoweth had to refuse them, it could lose revenue and goodwill, or pay for spare cover when operating costs are already high. Compared with a drivers' forum, the rule would take no paid hours away from driving, but it would be fixed without suggestions from experienced drivers about which changes matter most.\n\nI would introduce a modest notice period for existing school runs, with volunteers covering late bookings. Drivers' turnover rose sharply, so the problem affects many people and could damage the service for years. The exception protects some flexibility. If late bookings turn out to be a large source of income, a shorter period would be better.\n\n(d) A mission statement sets out what a business is for. Finnoweth's promises safe and dependable journeys that keep rural communities connected. Objectives turn a purpose like this into aims that managers can work towards.\n\nThe mission is useful because it shows managers what must not be sacrificed. Fewer journeys arrived on time in the second year and more drivers left, so the company is moving away from its promise. This points to clear objectives: improve punctuality and keep experienced drivers, which schools also want. It helps to judge growth too. Winning the two larger school transport contracts could connect more rural communities, so an objective to bid for them fits the company's purpose and is not growth for its own sake.\n\nHowever, the mission leaves out money. It gives no guidance on profit or dividends, which Niall wants to protect. It cannot tell Siobhan whether Finnoweth could meet higher monthly loan repayments if only one contract were won, which is the bank's main concern. It is also broad. Siobhan could use it to support a new depot, while Niall could use it to argue for a more dependable service from the existing site. A statement that supports both sides does not settle which objective comes first.\n\nI think the mission statement is a useful starting point but not a sufficient guide. It is strongest on service, where it affects pupils, schools and drivers every day, and weakest on finance, where a wrong decision could threaten the whole company. Finnoweth should keep it, but add measurable objectives for punctuality, driver turnover and profit margin, and agree that expansion must pass a financial test as well as fit the mission. If managers ignored these when setting rotas and budgets, the statement would be little more than publicity."
+ }
+]

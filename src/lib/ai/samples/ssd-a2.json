@@ -408,7 +408,7 @@
       "First invalid row: data such as 0 or 9, reason it is just outside the lowest or highest limit, expected result rejected with a message asking for 1 to 8 [1]",
       "Second invalid row: a different fault, such as the word two, 2.5, a blank, the other limit or a larger number, with the rule broken and expected result rejected with a message [1]",
       "A row earns its mark only with data, reason and expected result. Any wording of the error message is accepted.",
-      "Two numbers outside opposite limits, such as 0 and 9, or two different numbers above the highest limit, such as 12 and 20, earn both invalid marks.",
+      "Any two different invalid values earn both invalid marks, such as 0 and 9, 12 and 20, 0 and -3, or the word two and 2.5; neither has to be just outside a limit.",
       "Do not credit reasons that say only \"valid\" or \"invalid\", or expected results such as \"it works\"."
      ],
      "levels": null,

@@ -1,0 +1,595 @@
+{
+ "plan": {
+  "title": "Unit C1 Higher: Structures, Reactions and Quantitative Chemistry",
+  "instructions": [
+   "Answer all the questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Quality of written communication will be assessed in Question 10(a)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Atomic structure",
+      "commandWord": "Identify",
+      "focus": "Identify two isotopes from a table of subatomic particle numbers, including an ion, and justify the choice."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Atomic structure",
+      "commandWord": "Give",
+      "focus": "Give mass number, charge and electronic configuration for a negative ion in the table."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Atomic structure",
+      "commandWord": "Describe",
+      "focus": "Describe the nuclear model of the atom that replaced an earlier model."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Atomic structure",
+      "commandWord": "Calculate",
+      "focus": "Calculate the relative atomic mass of antimony from two isotope percentages, to one decimal place."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Atomic structure",
+      "commandWord": "Explain",
+      "focus": "Explain what a higher relative atomic mass in a prepared sample shows about its isotope proportions."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Acids, bases and salts",
+      "commandWord": "Write",
+      "focus": "Write the balanced equation for neutralising nitric acid with calcium hydroxide."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Acids, bases and salts",
+      "commandWord": "Explain",
+      "focus": "Explain how two acid solutions of very different concentrations can have the same pH."
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Acids, bases and salts",
+      "commandWord": "Identify",
+      "focus": "Identify a gas and two types of substance from observations of reactions with a dilute acid."
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Bonding",
+      "commandWord": "Describe",
+      "focus": "Describe electron transfer when lithium reacts with oxygen and give the ion formulae."
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Bonding",
+      "commandWord": "Describe",
+      "focus": "Describe, using structure and bonding, how copper can be hammered into shape without breaking."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Bonding",
+      "commandWord": "Explain",
+      "focus": "Explain why copper has a high melting point."
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Bonding",
+      "commandWord": "Describe",
+      "focus": "Describe a dot and cross diagram for ethene showing outer shell electrons."
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Acids, bases and salts",
+      "commandWord": "Describe",
+      "focus": "Describe how to prepare pure dry potassium chloride crystals safely from an alkali and an acid."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "The table shows the numbers of particles in four atoms or ions, A, D, E and G. The letters are not chemical symbols.",
+   "tables": [
+    {
+     "caption": "Particles A to G",
+     "columns": [
+      "Particle",
+      "Protons",
+      "Neutrons",
+      "Electrons"
+     ],
+     "rows": [
+      [
+       "A",
+       "11",
+       "12",
+       "11"
+      ],
+      [
+       "D",
+       "17",
+       "18",
+       "18"
+      ],
+      [
+       "E",
+       "17",
+       "20",
+       "17"
+      ],
+      [
+       "G",
+       "16",
+       "18",
+       "18"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Identify the particle that is an isotope of the same element as particle D. Use numbers from the table to justify your choice.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Give the mass number, the charge and the electronic configuration of particle G.",
+     "marks": 3,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "E [1]",
+      "They have the same number of protons (17) but different numbers of neutrons (18 and 20) [1]",
+      "The difference between D and E in their numbers of electrons does not stop them being isotopes of the same element.",
+      "Do not credit G, which has the same number of neutrons and electrons but a different number of protons from D."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Mass number 34 [1]",
+      "Charge 2− [1]",
+      "Electronic configuration 2,8,8 [1]",
+      "Accept −2 for the charge, and 2.8.8.",
+      "Do not credit 2,8,6, which is the configuration of the neutral atom."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "16+18",
+       "right": "34",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) E, because D and E both have 17 protons but D has 18 neutrons and E has 20 neutrons.\n(b) Mass number = 16 + 18 = 34\nCharge = 2−\nElectronic configuration = 2,8,8"
+  },
+  {
+   "stem": "Ideas about the structure of the atom have changed as scientists have collected new evidence.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the nuclear model of the atom that replaced the plum pudding model.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: there is a small, central nucleus; the nucleus is positively charged; most of the mass of the atom is in the nucleus; electrons move around (orbit) the nucleus; most of the atom is empty space [3]",
+      "Accept any other valid feature of the nuclear model, including electrons in shells.",
+      "Do not credit positive charge spread through the whole atom with electrons embedded in it."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The atom has a very small central nucleus which is positively charged and contains most of the mass. Electrons move around the nucleus, and most of the atom is empty space."
+  },
+  {
+   "stem": "A sample of antimony contains two isotopes. 57.0% of its atoms are antimony-121 and 43.0% are antimony-123.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the relative atomic mass of antimony in this sample. Give your answer to one decimal place.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "A specially prepared sample of antimony contains only these two isotopes and has a relative atomic mass of 122.4. Explain what this shows about the proportions of the two isotopes in the prepared sample.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "(121 × 57.0) + (123 × 43.0) = 6897 + 5289 = 12 186 [1]",
+      "12 186 ÷ 100 = 121.86 [1]",
+      "121.9 to one decimal place [1]",
+      "Accept 121 × 0.570 + 123 × 0.430. A correct answer of 121.9 with no working earns all three marks.",
+      "Do not credit 122.0, which is the simple mean of 121 and 123."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(121*57+123*43)/100",
+       "right": "121.86",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "More than half of the atoms are antimony-123 (there is more antimony-123 than antimony-121) [1]",
+      "The relative atomic mass is a weighted mean, and 122.4 is closer to 123 than to 121 (above the halfway value of 122) [1]",
+      "Accept 70% antimony-123 and 30% antimony-121, with a supporting calculation, for both marks.",
+      "Do not credit only that it contains more antimony-123 than the first sample, without comparing the two isotopes within the prepared sample."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) (121 × 57.0 + 123 × 43.0) ÷ 100 = 12 186 ÷ 100 = 121.86 = 121.9 (1 d.p.)\n(b) More than half of its atoms are antimony-123.\nThe relative atomic mass is a weighted mean, and 122.4 is closer to 123 than to 121."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write the balanced symbol equation for the neutralisation of dilute nitric acid, HNO₃, by calcium hydroxide, Ca(OH)₂.",
+     "marks": 2,
+     "answerLines": 3
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Correct formulae of both products, Ca(NO₃)₂ and H₂O [1]",
+      "Correct balancing: 2HNO₃ + Ca(OH)₂ → Ca(NO₃)₂ + 2H₂O [1]",
+      "State symbols are not required. Accept correct multiples.",
+      "Do not credit CaNO₃ as the formula of calcium nitrate."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) 2HNO₃ + Ca(OH)₂ → Ca(NO₃)₂ + 2H₂O"
+  },
+  {
+   "stem": "A solution of hydrochloric acid and a solution of citric acid both have a pH of 3. The citric acid solution is more concentrated than the hydrochloric acid solution.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain how the two solutions can have the same pH.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Hydrochloric acid is a strong acid, which is completely ionised in water [1]",
+      "Citric acid is a weak acid, which is only partially ionised in water [1]",
+      "So a higher concentration of citric acid is needed to give the same concentration of hydrogen ions (and so the same pH) [1]",
+      "Accept dissociated for ionised.",
+      "Do not credit strong meaning concentrated, or weak meaning dilute."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Hydrochloric acid is a strong acid, so it is completely ionised in water.\nCitric acid is a weak acid, so only some of its molecules ionise.\nThe citric acid must be more concentrated to give the same concentration of hydrogen ions, so both have pH 3."
+  },
+  {
+   "stem": "A technician tested two unlabelled substances, P and Q. The observations are shown in the table.",
+   "tables": [
+    {
+     "caption": "Tests on P and Q",
+     "columns": [
+      "Test",
+      "Observations"
+     ],
+     "rows": [
+      [
+       "A piece of solid P is added to dilute hydrochloric acid",
+       "Bubbles of gas. The gas turns limewater from colourless to milky."
+      ],
+      [
+       "Colourless solution Q is slowly added to dilute hydrochloric acid containing universal indicator",
+       "No bubbles. The mixture warms. The colour changes from red to green and then to purple."
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Use the observations to identify the gas formed with P, and classify P and Q as types of substance.",
+     "marks": 3,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Gas from P: carbon dioxide [1]",
+      "P is a carbonate or hydrogencarbonate [1]",
+      "Q is an alkali [1]",
+      "Accept CO₂ for carbon dioxide, a named carbonate such as calcium carbonate for P, and soluble base or a named alkali such as sodium hydroxide solution for Q.",
+      "Do not credit metal for P, since a metal would give hydrogen, which does not turn limewater milky."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The gas is carbon dioxide. P is a carbonate. Q is an alkali."
+  },
+  {
+   "stem": "Lithium reacts with oxygen to form the ionic compound lithium oxide. A lithium atom has the electronic configuration 2,1 and an oxygen atom has the electronic configuration 2,6.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe what happens to the electrons when lithium reacts with oxygen, and give the formula of each ion formed.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Each lithium atom loses its one outer electron [1]",
+      "Each oxygen atom gains two electrons, one from each of two lithium atoms [1]",
+      "Lithium ion: Li⁺ [1]",
+      "Oxide ion: O²⁻ [1]",
+      "The two electron points may be given by saying two lithium atoms each transfer one electron to one oxygen atom.",
+      "Do not credit the atoms sharing electrons."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Two lithium atoms each lose their one outer electron. One oxygen atom gains these two electrons, so it has a full outer shell.\nThe ions formed are Li⁺ and O²⁻."
+  },
+  {
+   "stem": "Copper is a metal. It can be hammered into thin sheets.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe, in terms of its structure and bonding, how copper can be hammered into a thin sheet without breaking.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why copper has a high melting point.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Copper has layers of positive ions in a regular arrangement [1]",
+      "When hammered, the layers can slide over each other [1]",
+      "The delocalised electrons still attract the positive ions, so the metallic bonding holds the structure together [1]",
+      "Accept sea of electrons for delocalised electrons.",
+      "Do not credit layers of molecules, or bonds that stay broken between copper atoms."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "There is a strong attraction between the positive ions and the delocalised electrons (strong metallic bonding) [1]",
+      "A large amount of energy is needed to overcome these attractions [1]",
+      "Accept heat for energy.",
+      "Do not credit strong forces between molecules or strong covalent bonds."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Copper has layers of positive ions surrounded by delocalised electrons.\nWhen it is hammered the layers slide over each other.\nThe electrons still attract the ions, so the metal stays held together.\n(b) There is strong attraction between the positive ions and the delocalised electrons.\nA lot of energy is needed to overcome it."
+  },
+  {
+   "stem": "Ethene, C₂H₄, is a covalent molecule. Each carbon atom is bonded to two hydrogen atoms and to the other carbon atom. A carbon atom has four electrons in its outer shell and a hydrogen atom has one electron.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe a dot and cross diagram for ethene, showing outer shell electrons only. Include the electrons that are shared and state whether any are not shared.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "The two carbon atoms share two pairs of electrons (four electrons), a double bond [1]",
+      "Each carbon atom shares one pair of electrons with each of its two hydrogen atoms, giving four C–H shared pairs [1]",
+      "In each shared pair one electron (dot or cross) comes from each of the two bonded atoms [1]",
+      "There are no unshared (lone pair) electrons: each carbon has eight outer electrons and each hydrogen has two [1]",
+      "For the last mark accept a clear statement that no electrons are unshared.",
+      "Do not credit a single shared pair between the two carbon atoms."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The two carbon atoms share two pairs of electrons, which is a double bond.\nEach carbon also shares one pair with each of two hydrogen atoms.\nEach shared pair has one electron from each atom, shown as a dot and a cross.\nNo electrons are left unshared: each carbon has eight and each hydrogen has two."
+  },
+  {
+   "stem": "A pupil is given potassium hydroxide solution and dilute hydrochloric acid.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how to prepare pure, dry crystals of potassium chloride safely from these two solutions.",
+     "marks": 6,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "1. Wear eye protection.",
+      "2. Measure a fixed volume of potassium hydroxide solution into a conical flask (with a pipette or measuring cylinder) and add a few drops of indicator.",
+      "3. Add dilute hydrochloric acid slowly from a burette, swirling, until the indicator just changes colour.",
+      "4. Note the volume of acid needed.",
+      "5. Repeat using the same volumes without the indicator (or remove the indicator with charcoal and filter), so the product is not contaminated.",
+      "6. Heat the solution in an evaporating basin to evaporate some of the water, stopping before it is dry.",
+      "7. Leave to cool and crystallise.",
+      "8. Filter off the crystals.",
+      "9. Dry the crystals between filter papers or in a low-temperature (drying) oven.",
+      "Accept any other valid safe step, including other correct apparatus, such as a water bath for gentle evaporation.",
+      "No result depends on naming a particular indicator.",
+      "Do not credit adding excess solid and filtering it off, since both starting chemicals are in solution."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Five or more correct points, covering both how to get a neutral solution with no contamination and how to obtain dry crystals from it. Clear order, linked sentences and correct terms decide the mark within the level."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Three or four correct points. Some logical order and some correct terms; these and the linking decide the mark within the level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two correct points. Little order or linking and few correct terms; these decide the mark within the level."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Wear eye protection. Use a pipette to put 25 cm³ of potassium hydroxide solution into a conical flask and add a few drops of indicator. Add hydrochloric acid from a burette, swirling, until the colour just changes, and note the volume. Repeat with the same volumes but no indicator. Pour the solution into an evaporating basin and heat it to evaporate some of the water. Leave it to cool so that crystals form. Filter off the crystals and dry them between filter papers."
+  }
+ ]
+}

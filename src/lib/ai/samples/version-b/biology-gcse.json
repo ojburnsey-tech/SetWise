@@ -1,0 +1,557 @@
+{
+ "plan": {
+  "title": "Unit 1 Foundation: Cells, Living Processes and Biodiversity",
+  "instructions": [
+   "Answer all the questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Quality of written communication will be assessed in Question 7(a)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Cells",
+      "commandWord": "Give",
+      "focus": "Give an advantage of using a patient's own stem cells and a concern about embryo stem cells."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Cells",
+      "commandWord": "Name",
+      "focus": "Name a structure found in bacterial cells but not in animal cells."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Cells",
+      "commandWord": "Calculate",
+      "focus": "Calculate the magnification of a drawing of an onion cell."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Respiratory system and respiration",
+      "commandWord": "Write",
+      "focus": "Write the word equation for anaerobic respiration in muscle."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Respiratory system and respiration",
+      "commandWord": "Explain",
+      "focus": "Explain why breathing rate rises while a swimmer is exercising."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Nutrition and food tests",
+      "commandWord": "Identify",
+      "focus": "Use food test results to identify whether a food contains starch, fat and protein."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Nutrition and food tests",
+      "commandWord": "Describe",
+      "focus": "Describe how to test a crushed food sample for reducing sugar."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Nutrition and food tests",
+      "commandWord": "Calculate",
+      "focus": "Calculate energy released per gram of a burning food using supplied equations."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Nutrition and food tests",
+      "commandWord": "Suggest",
+      "focus": "Suggest two things to keep the same when comparing the energy content of two foods."
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Cells",
+      "commandWord": "Describe",
+      "focus": "Describe from a graph how surface area to volume ratio affects the time for dye to reach a cube's centre."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Cells",
+      "commandWord": "Explain",
+      "focus": "Explain, using surface area and volume, why a large animal needs lungs but a single-celled organism does not."
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Respiratory system and respiration",
+      "commandWord": "Describe",
+      "focus": "Describe what happens in a bell jar model of the chest as its rubber sheet is moved, and link it to breathing."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "A patient can be treated with stem cells taken from their own body. Stem cells can also be taken from embryos.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Give one advantage of using the patient's own stem cells. Give one concern about using stem cells from embryos.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Advantage: the cells will not be rejected (by the patient's immune system) [1]",
+      "Concern: the embryo is destroyed, or some people think it is unethical (wrong) to use a human embryo [1]",
+      "One mark for the advantage and one for the concern.",
+      "Accept no donor is needed as the advantage; accept religious or moral objections as the concern.",
+      "Do not credit 'it is safer' with no reason."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Advantage: the patient's body will not reject the cells.\nConcern: the embryo is destroyed, and some people think this is wrong."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name one structure that is found in bacterial cells but not in animal cells.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "A pupil draws an onion cell. The drawing is 60 mm long. The real cell is 0.2 mm long. Calculate the magnification of the drawing.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: cell wall; plasmid [1]",
+      "Accept any other valid structure found in bacteria and not in animal cells, such as a slime capsule or a loop of DNA.",
+      "Do not credit cell membrane or cytoplasm."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Magnification = 60 ÷ 0.2 [1]",
+      "= 300 (×300) [1]",
+      "A correct answer with no working earns both marks.",
+      "Do not credit 12, which comes from multiplying 60 by 0.2."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "60/0.2",
+       "right": "300",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Cell wall.\n(b) Magnification = 60 ÷ 0.2 = ×300"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write the word equation for anaerobic respiration in muscle.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(b)",
+     "text": "A swimmer's breathing rate goes up while they swim. Explain why.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "glucose on the left [1]",
+      "lactic acid as the only product on the right [1]",
+      "glucose → lactic acid (+ energy)",
+      "Accept lactate. Energy may be left out.",
+      "Do not credit ethanol or carbon dioxide as products in muscle."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: the muscles are working harder and need more energy; more (aerobic) respiration takes place; more oxygen is needed by the muscles; more carbon dioxide is made and must be removed [2]",
+      "Accept any other valid linked reason, such as taking in oxygen faster.",
+      "Do not credit respiration meaning breathing, or energy being made."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) glucose → lactic acid\n(b) The muscles work harder, so they need more energy from respiration.\nThey need more oxygen, so the swimmer breathes faster."
+  },
+  {
+   "stem": "A pupil tested samples of a new dip for some nutrients. The results are shown in the table.",
+   "tables": [
+    {
+     "caption": "Results of tests on the dip",
+     "columns": [
+      "Test",
+      "Result"
+     ],
+     "rows": [
+      [
+       "Iodine solution added",
+       "stays yellow-brown"
+      ],
+      [
+       "Shaken with ethanol, then poured into water",
+       "white cloudy layer forms"
+      ],
+      [
+       "Biuret solution added",
+       "turns purple"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Use the results to identify whether the dip contains each of these: starch, fat and protein.",
+     "marks": 3,
+     "answerLines": 3
+    },
+    {
+     "label": "(b)",
+     "text": "Describe how to test a crushed sample of the dip for reducing sugar.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Starch: no (not present) [1]",
+      "Fat: yes (present) [1]",
+      "Protein: yes (present) [1]",
+      "One mark for each of the three.",
+      "Do not credit starch being present because iodine solution has a colour."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Add Benedict's solution to the sample [1]",
+      "Heat the mixture in a hot water bath [1]",
+      "Accept boiling water bath. The colour change is not asked for.",
+      "Do not credit heating directly over a Bunsen flame."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Starch: no. Fat: yes. Protein: yes.\n(b) Add Benedict's solution to the sample.\nHeat it in a hot water bath."
+  },
+  {
+   "stem": "A pupil burned a piece of dried food under a boiling tube of water. The results are shown in the table.",
+   "tables": [
+    {
+     "caption": "Results for the food",
+     "columns": [
+      "Measurement",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Mass of food (g)",
+       "0.8"
+      ],
+      [
+       "Mass of water (g)",
+       "25"
+      ],
+      [
+       "Temperature rise (°C)",
+       "32"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate how many joules each gram of this dried food gave to the water. Use the results in the table and these equations:\nenergy released (J) = mass of water (g) × temperature rise (°C) × 4.2\nenergy per gram (J/g) = energy released (J) ÷ mass of food (g)",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "The pupil now wants to compare this food with a second food. Suggest two things the pupil should keep the same to make the comparison fair.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Energy released = 25 × 32 × 4.2 [1]",
+      "= 3360 J [1]",
+      "Energy per gram = 3360 ÷ 0.8 = 4200 J/g [1]",
+      "A correct answer with no working earns all three marks. Carry forward an error in the energy released.",
+      "Do not credit 2688, which comes from multiplying by 0.8 instead of dividing."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "25*32*4.2/0.8",
+       "right": "4200",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: mass (volume) of water; distance between the burning food and the tube; starting temperature of the water; the same tube or apparatus; mass of food [2]",
+      "Accept any other valid variable that affects how much energy reaches the water.",
+      "Do not credit 'the amount' with nothing named, or the type of food."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Energy released = 25 × 32 × 4.2 = 3360 J\nEnergy per gram = 3360 ÷ 0.8 = 4200 J/g\n(b) The mass of water.\nThe distance between the flame and the tube."
+  },
+  {
+   "stem": "A pupil put agar cubes of different sizes into dye. The graph shows how long the dye took to reach the centre of each cube. Each cube had a different surface area to volume ratio.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how the surface area to volume ratio affects the time taken for the dye to reach the centre. Use values from the graph.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "A single-celled organism gets all its oxygen through its surface. A large animal needs lungs. Explain why. Use ideas about surface area and volume.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "As the surface area to volume ratio increases, the time taken decreases [1]",
+      "Correct pair of values from the graph, for example the time falls from 15 minutes at 0.3 to 2 minutes at 3 [1]",
+      "Accept any two correct points, read within ±0.5 minutes.",
+      "Do not credit the time increasing as the ratio increases."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "The single-celled organism has a large surface area compared with its volume [1]",
+      "So enough oxygen can diffuse in through its surface (and it only has a short distance to travel) [1]",
+      "A large animal has a small surface area to volume ratio, so diffusion through its outer surface is too slow to supply it, and lungs give a much larger surface area for diffusion [1]",
+      "Do not credit saying a large animal has a smaller total surface area than a single cell."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) As the ratio goes up, the time goes down. It falls from 15 minutes at a ratio of 0.3 to 2 minutes at a ratio of 3.\n(b) A single cell has a large surface area compared with its volume.\nEnough oxygen can diffuse in through its surface, and it only has a short way to go.\nA large animal has a small surface area to volume ratio, so it needs lungs to give a large surface for oxygen to diffuse in.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Time for dye to reach the centre of agar cubes",
+      "x": {
+       "label": "Surface area to volume ratio (per mm)",
+       "min": 0,
+       "max": 3,
+       "step": 0.5
+      },
+      "y": {
+       "label": "Time (minutes)",
+       "min": 0,
+       "max": 16,
+       "step": 2
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "plotted line",
+        "points": [
+         {
+          "x": 0.3,
+          "y": 15
+         },
+         {
+          "x": 0.5,
+          "y": 10
+         },
+         {
+          "x": 1,
+          "y": 5
+         },
+         {
+          "x": 1.5,
+          "y": 3.5
+         },
+         {
+          "x": 3,
+          "y": 2
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "A model of the chest is made from a bell jar. Two balloons are joined to a tube that goes through the top of the jar. A rubber sheet is stretched across the bottom of the jar.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe what happens in the model when the rubber sheet is pulled down and then pushed back up. Link what happens to breathing.",
+     "marks": 6,
+     "answerLines": 13
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "1. The rubber sheet stands for the diaphragm.",
+      "2. The balloons stand for the lungs (the jar stands for the chest wall or ribs).",
+      "3. Pulling the sheet down increases the volume inside the jar.",
+      "4. This lowers the pressure inside the jar.",
+      "5. Air moves in through the tube and the balloons inflate (get bigger).",
+      "6. Pushing the sheet back up decreases the volume and increases the pressure.",
+      "7. Air is pushed out and the balloons deflate.",
+      "8. This is like breathing in (inhaling) and breathing out (exhaling).",
+      "9. One difference: the jar wall cannot move, but the ribs move in breathing.",
+      "The question has two parts, what happens in the model and how it links to breathing; a response with only one of these cannot reach Level 3.",
+      "Accept any other valid linked point, including the diaphragm contracting and flattening when we breathe in and relaxing when we breathe out. A difference between the model and the chest is not needed for full marks.",
+      "Do not credit air entering the balloons making the volume of the jar increase, as the cause."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Five or more correct points, covering both what happens in the model and how it links to breathing. Clear order, linked sentences and correct terms decide the mark within the level."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Three or four correct points. Some order and some correct terms; these and the linking decide the mark within the level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two correct points. Little order or linking and few correct terms; these decide the mark within the level."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The rubber sheet is like the diaphragm and the balloons are like the lungs. When the sheet is pulled down, the volume in the jar gets bigger and the pressure gets lower. Air goes down the tube and the balloons inflate. This is like breathing in. When the sheet is pushed up, the volume gets smaller and the pressure gets higher. Air is pushed out and the balloons go down. This is like breathing out."
+  }
+ ]
+}

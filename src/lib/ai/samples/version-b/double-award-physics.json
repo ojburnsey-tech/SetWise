@@ -1,0 +1,645 @@
+{
+ "plan": {
+  "title": "Unit P1 Higher: Force and Motion, Energy, Moments and Radioactivity",
+  "instructions": [
+   "Answer all the questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Quality of written communication will be assessed in Question 12(a)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Density and kinetic theory",
+      "commandWord": "Explain",
+      "focus": "Explain, using particles, why a liquid takes the shape of its container but a solid does not."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Energy",
+      "commandWord": "Suggest",
+      "focus": "Suggest why tidal generation could be more dependable than wind generation for a coastal community."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "Which",
+      "focus": "Choose the radiation suited to a smoke alarm source and justify the choice."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Energy",
+      "commandWord": "Explain",
+      "focus": "Explain how a cooling unit at the top of a fridge cools all the air inside."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Energy",
+      "commandWord": "Calculate",
+      "focus": "Calculate the useful output power of a pump raising water."
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "Complete",
+      "focus": "Complete a balanced beta decay equation for iodine-131."
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Density and kinetic theory",
+      "commandWord": "Calculate",
+      "focus": "Calculate the density of a liquid from the gradient of a mass against volume graph."
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "Calculate",
+      "focus": "Calculate a half-life from count rates that include background radiation."
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Density and kinetic theory",
+      "commandWord": "Describe",
+      "focus": "Describe how to find the density of an irregular object that floats in water."
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Density and kinetic theory",
+      "commandWord": "Evaluate",
+      "focus": "Evaluate a claim about the metal of a cube using a density calculation."
+     }
+    ]
+   },
+   {
+    "number": 11,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Energy",
+      "commandWord": "Calculate",
+      "focus": "Calculate a sledger's final speed using energy conservation with work done against friction."
+     }
+    ]
+   },
+   {
+    "number": 12,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "Describe",
+      "focus": "Describe what scattering data show about atoms and why an older model cannot explain them."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain, using the arrangement and movement of particles, why a liquid takes the shape of its container but a solid does not.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "In a liquid the particles can move past (around) one another, so the liquid can flow to fill the shape of the container [1]",
+      "In a solid the particles are held in fixed positions by strong forces and can only vibrate, so the shape stays the same [1]",
+      "Do not credit the particles of a liquid being far apart, as in a gas."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The particles in a liquid are close together but can move past each other, so the liquid flows into the shape of the container.\nThe particles in a solid are held in fixed positions by strong forces and only vibrate, so the solid keeps its shape."
+  },
+  {
+   "stem": "A small coastal community plans to generate electricity from the sea or the wind. It could use a tidal turbine or a wind turbine.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Suggest why the tidal turbine could be a more dependable choice than the wind turbine.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Tides happen at regular, predictable times, so the output of a tidal turbine can be planned [1]",
+      "Wind speed varies unpredictably (and can drop to nothing), so the output of a wind turbine cannot be relied on [1]",
+      "Do not credit saying tidal turbines generate electricity all the time, since the flow stops at the turn of the tide."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Tides rise and fall at times that can be predicted, so the community knows when the tidal turbine will generate.\nThe wind is unpredictable and may stop, so the wind turbine's output cannot be relied on."
+  },
+  {
+   "stem": "A smoke alarm contains a radioactive source inside a plastic case. Radiation from the source allows a small electric current to cross an air gap next to it. Smoke entering the gap reduces the current and the alarm sounds.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Which type of radiation, alpha, beta or gamma, is most suitable for the source in this alarm? Give a reason for your choice.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Alpha radiation [1]",
+      "It is strongly ionising, so it ionises the air in the gap and allows a current to flow; or it is stopped (absorbed) by smoke, so the smoke changes the current [1]",
+      "Accept that alpha cannot pass through the plastic case, so people nearby are not exposed, as the reason.",
+      "Do not credit alpha being the most penetrating."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Alpha radiation, because it is strongly ionising, so it ionises the air in the gap and lets a current flow."
+  },
+  {
+   "stem": "A drinks fridge in a shop has its cooling unit at the top, inside the fridge.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain how the cooling unit cools the air in the whole of the inside of the fridge.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Air next to the cooling unit is cooled, contracts and becomes more dense [1]",
+      "The cooler, denser air sinks to the bottom [1]",
+      "Warmer, less dense air rises to the cooling unit and is cooled, so a convection current circulates through the whole fridge [1]",
+      "Do not credit particles expanding or becoming denser; it is the air that changes density. Do not credit heat or cold rising."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The air near the cooling unit is cooled, so it becomes more dense.\nThis dense cold air sinks to the bottom of the fridge.\nWarmer, less dense air rises to the top, where it is cooled, so a convection current cools all the air."
+  },
+  {
+   "stem": "An electric pump on a farm raises 360 kg of water through a vertical height of 8.0 m in 40 s.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the useful output power of the pump. Use g = 10 N/kg.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Work done = weight × height = 360 × 10 × 8.0 [1]",
+      "= 28 800 J [1]",
+      "Power = 28 800 ÷ 40 = 720 W [1]",
+      "Accept mgh ÷ t in one line. A correct answer with unit earns all three marks.",
+      "Do not credit 72 W, which comes from leaving out g."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "360*10*8/40",
+       "right": "720",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Work done = 360 × 10 × 8.0 = 28 800 J\nPower = 28 800 ÷ 40 = 720 W"
+  },
+  {
+   "stem": "Iodine-131, ¹³¹₅₃I, is a radioactive isotope that decays by giving out a beta particle. A xenon (Xe) nucleus is formed.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Complete the balanced equation for this decay, showing the mass number and atomic number of each particle formed: ¹³¹₅₃I → ______ Xe + ______",
+     "marks": 3,
+     "answerLines": 3
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Xenon has mass number 131 [1]",
+      "Xenon has atomic number 54 [1]",
+      "Beta particle written as ⁰₋₁e (or ⁰₋₁β) [1]",
+      "Full equation: ¹³¹₅₃I → ¹³¹₅₄Xe + ⁰₋₁e",
+      "Do not credit 52 as the atomic number of xenon, or a helium nucleus as the particle."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "53-(-1)",
+       "right": "54",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) ¹³¹₅₃I → ¹³¹₅₄Xe + ⁰₋₁e"
+  },
+  {
+   "stem": "A pupil poured a liquid into a measuring cylinder a little at a time. The graph shows the total mass of the cylinder and liquid against the volume of liquid.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the density of the liquid using the gradient of the graph.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Change in mass and change in volume read from two points on the line, for example 180 − 60 = 120 g and 100 − 0 = 100 cm³ [1]",
+      "Gradient = 120 ÷ 100 [1]",
+      "Density = 1.2 g/cm³ [1]",
+      "Accept any pair of points on the line, and 1200 kg/m³.",
+      "Do not credit 1.8 g/cm³, which divides the total mass of 180 g by 100 cm³ and includes the cylinder."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(180-60)/100",
+       "right": "1.2",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Gradient = (180 − 60) ÷ (100 − 0) = 120 ÷ 100\nDensity = 1.2 g/cm³",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Mass of measuring cylinder and liquid",
+      "x": {
+       "label": "Volume of liquid (cm³)",
+       "min": 0,
+       "max": 100,
+       "step": 10
+      },
+      "y": {
+       "label": "Total mass (g)",
+       "min": 0,
+       "max": 200,
+       "step": 20
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "plotted line",
+        "points": [
+         {
+          "x": 0,
+          "y": 60
+         },
+         {
+          "x": 20,
+          "y": 84
+         },
+         {
+          "x": 40,
+          "y": 108
+         },
+         {
+          "x": 60,
+          "y": 132
+         },
+         {
+          "x": 80,
+          "y": 156
+         },
+         {
+          "x": 100,
+          "y": 180
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "A detector near a radioactive source recorded 500 counts per minute. Exactly 36 hours later it recorded 80 counts per minute. The background count rate was 20 counts per minute throughout.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate, from these readings, the time taken for the activity of the radioactive material to halve.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Corrected count rates: 500 − 20 = 480 and 80 − 20 = 60 counts per minute [1]",
+      "480 → 240 → 120 → 60, which is 3 half-lives [1]",
+      "Half-life = 36 ÷ 3 = 12 hours [1]",
+      "Carry forward an error in the corrected count rates if the method is correct.",
+      "Do not credit halving 500 and 80 without first subtracting the background."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "36/3",
+       "right": "12",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Corrected count rates: 500 − 20 = 480 and 80 − 20 = 60 counts per minute.\n480 → 240 → 120 → 60 is 3 half-lives.\nHalf-life = 36 ÷ 3 = 12 hours"
+  },
+  {
+   "stem": "A pupil has a small lump of wax with an irregular shape. The wax floats in water. The pupil also has a balance, a measuring cylinder, water, thread and a small metal weight that sinks.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how the pupil could find the density of the wax.",
+     "marks": 4,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Measure the mass of the dry wax on the balance [1]",
+      "Lower the metal weight on its own into the water in the measuring cylinder and record the reading [1]",
+      "Tie the wax to the weight so that both are fully under water, record the new reading, and subtract the first of these readings to get the volume of the wax [1]",
+      "Calculate density = mass ÷ volume [1]",
+      "Accept pushing the wax just under the water with a very thin rod, taking the change from the water-only reading as its volume, for the second and third marks. Accept any other valid method of keeping the wax fully submerged.",
+      "Do not credit reading the volume change while the wax is floating."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Measure the mass of the dry wax on the balance.\nPut water in the measuring cylinder, lower in the metal weight and record the reading.\nTie the wax to the weight so both are completely under water and record the new reading. The difference is the volume of the wax.\nDensity = mass ÷ volume."
+  },
+  {
+   "stem": "A market trader says that a small cube is solid copper. Each side of the cube is 4.0 cm long and its mass is 448 g. The density of copper is 8.9 g/cm³.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Evaluate whether the trader's description of the cube can be right. Support your decision with a calculation.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Volume = 4.0 × 4.0 × 4.0 = 64 cm³ [1]",
+      "Density = 448 ÷ 64 = 7.0 g/cm³ [1]",
+      "7.0 g/cm³ is less than the density of copper, 8.9 g/cm³ [1]",
+      "So the cube cannot be solid copper (it may be hollow or contain a less dense material) [1]",
+      "Accept comparing the mass of a solid copper cube, 64 × 8.9 = 569.6 g, with 448 g for the second and third marks.",
+      "Carry forward an error in volume or density to a matching decision.",
+      "Do not credit 37.3 g/cm³, which comes from using 12 cm³ as the volume."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "448/4^3",
+       "right": "7",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Volume = 4.0 × 4.0 × 4.0 = 64 cm³\nDensity = 448 ÷ 64 = 7.0 g/cm³\nThis is less than 8.9 g/cm³, so the trader is wrong: the cube is not solid copper. It could be hollow or a different material."
+  },
+  {
+   "stem": "A sledger starts from rest and slides 40 m down a snowy slope. The vertical height of the slope is 9.0 m. The total mass of the sledger and sledge is 60 kg. A constant friction force of 27 N acts on the sledge along the slope.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the speed of the sledger at the bottom of the slope. Use g = 10 N/kg.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Gravitational potential energy lost = 60 × 10 × 9.0 = 5400 J [1]",
+      "Work done against friction = 27 × 40 = 1080 J [1]",
+      "Kinetic energy at bottom = 5400 − 1080 = 4320 J [1]",
+      "4320 = ½ × 60 × v², so v² = 144 [1]",
+      "v = 12 m/s [1]",
+      "A correct answer with unit earns all five marks. Carry forward errors.",
+      "Do not credit 13.4 m/s, which ignores friction."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "sqrt(2*(60*10*9-27*40)/60)",
+       "right": "12",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Potential energy lost = 60 × 10 × 9.0 = 5400 J\nWork against friction = 27 × 40 = 1080 J\nKinetic energy = 5400 − 1080 = 4320 J\n4320 = ½ × 60 × v², so v² = 144\nv = 12 m/s"
+  },
+  {
+   "stem": "A computer program models alpha particles being fired at a very thin gold foil. The results of one run are shown in the table.",
+   "tables": [
+    {
+     "caption": "Results for 40 000 alpha particles",
+     "columns": [
+      "What happened to the alpha particle",
+      "Number of alpha particles"
+     ],
+     "rows": [
+      [
+       "Passed through with little or no deflection",
+       "39 200"
+      ],
+      [
+       "Deflected noticeably, by 90° or less",
+       "795"
+      ],
+      [
+       "Deflected by more than 90°",
+       "5"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe what these results show about the structure of the atom, and explain why the plum pudding model cannot account for them.",
+     "marks": 6,
+     "answerLines": 13
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "1. Nearly all the alpha particles pass straight through with little or no deflection.",
+      "2. This shows most of the atom is empty space.",
+      "3. A few are deflected.",
+      "4. This shows there is a positive charge in the atom that repels the positive alpha particles.",
+      "5. Very few come back (deflected by more than 90°).",
+      "6. This shows the positive charge is concentrated in a very small nucleus.",
+      "7. It also shows the nucleus contains most of the mass of the atom.",
+      "8. In the plum pudding model the positive charge and mass are spread through the whole atom.",
+      "9. So nothing in it would push hard enough to send an alpha particle back; all should pass through with only very small deflections.",
+      "The question has two halves, what the results show and why the older model fails; a response covering only one half, or one that makes no use of the figures in the table, earns no more than 3 marks.",
+      "Accept any other valid linked point, including using the numbers, such as 5 out of 40 000 being 1 in 8000.",
+      "Do not credit alpha particles bouncing off electrons as the cause of the large deflections."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Five or more correct points, covering both what the results show and why the plum pudding model fails. Clear order, linked sentences and correct terms decide the mark within the level."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Three or four correct points linking some results to conclusions. Some order and correct terms; these and the linking decide the mark within the level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two correct points. Little linking and few correct terms; order, linking and terms decide the mark within the level."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Nearly all the particles pass straight through, so most of the atom is empty space. A few are deflected, so there is positive charge that repels the alpha particles. Only 5 out of 40 000 come back, so the positive charge and most of the mass are concentrated in a very small nucleus. The plum pudding model has positive charge and mass spread thinly through the whole atom, so nothing could push an alpha particle hard enough to send it back. It predicts that they would all pass through with only very small deflections."
+  }
+ ]
+}

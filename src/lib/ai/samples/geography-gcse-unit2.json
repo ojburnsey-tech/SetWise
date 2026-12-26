@@ -1,0 +1,523 @@
+{
+ "subject": "ccea-gcse-geography",
+ "unit": "Unit 2",
+ "kind": "class-test",
+ "marks": 40,
+ "minutes": 40,
+ "plan": {
+  "title": "Living in Our World: Unit 2 class test",
+  "instructions": [
+   "Answer all the questions. You have 40 minutes.",
+   "Use the sources where a question tells you to.",
+   "In Questions 1(d) and 2(d), the quality of your written communication is assessed."
+  ],
+  "caseStudies": [
+   {
+    "title": "Source A",
+    "body": [
+     "Population figures for two invented countries, Norvale and Tamberi."
+    ],
+    "tables": [
+     {
+      "caption": "Population data for one year",
+      "columns": [
+       "Country",
+       "Birth rate (per 1000)",
+       "Death rate (per 1000)",
+       "Aged under 15 (%)",
+       "Aged 65 and over (%)"
+      ],
+      "rows": [
+       [
+        "Norvale",
+        "9",
+        "11",
+        "14",
+        "23"
+       ],
+       [
+        "Tamberi",
+        "38",
+        "9",
+        "43",
+        "3"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Source B",
+    "body": [
+     "Millgate is an invented district next to the centre of a large city. Most homes are small terraced houses built over 100 years ago for factory workers. Many are damp and have no garden, and several stand empty and boarded up.",
+     "Every weekday, drivers from the outer suburbs use Millgate's narrow streets as a short cut to work. In recent years, families from several different countries have moved into the district."
+    ]
+   },
+   {
+    "title": "Source C",
+    "body": [
+     "Development data for three invented countries."
+    ],
+    "tables": [
+     {
+      "caption": "Development indicators",
+      "columns": [
+       "Country",
+       "GNI per person (US$)",
+       "Adult literacy (%)",
+       "Life expectancy (years)"
+      ],
+      "rows": [
+       [
+        "Arlen",
+        "1300",
+        "55",
+        "62"
+       ],
+       [
+        "Brosk",
+        "14500",
+        "71",
+        "66"
+       ],
+       [
+        "Cadira",
+        "11200",
+        "96",
+        "78"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Population growth and structure",
+      "commandWord": "Name",
+      "focus": "The model showing how birth and death rates change over time as a country develops"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Population growth and structure",
+      "commandWord": "Calculate",
+      "focus": "Natural change for Tamberi from birth and death rates in Source A"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Population growth and structure",
+      "commandWord": "Explain",
+      "focus": "Why birth rates tend to fall as a country develops economically"
+     },
+     {
+      "label": "(d)",
+      "marks": 7,
+      "topic": "Population growth and structure",
+      "commandWord": "Discuss",
+      "focus": "Challenges of youth dependency and aged dependency, using the two countries in Source A"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Changing urban areas",
+      "commandWord": "Name",
+      "focus": "The land use zone where most large shops and offices are concentrated"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Changing urban areas",
+      "commandWord": "Describe",
+      "focus": "Two housing problems shown in Source B"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Changing urban areas",
+      "commandWord": "Explain",
+      "focus": "How one traffic management scheme can reduce congestion in an inner city"
+     },
+     {
+      "label": "(d)",
+      "marks": 7,
+      "topic": "Changing urban areas",
+      "commandWord": "Explain",
+      "focus": "Cultural issues in an inner city area and responses, with reference to a place studied"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": 2,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "The development gap",
+      "commandWord": "Identify",
+      "focus": "One economic and one social indicator from Source C"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "The development gap",
+      "commandWord": "Explain",
+      "focus": "Why the number of people per doctor is a useful measure of a country's level of development"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "The development gap",
+      "commandWord": "Evaluate",
+      "focus": "A claim that the country with the highest income is the most developed, using Source C"
+     },
+     {
+      "label": "(d)",
+      "marks": 5,
+      "topic": "The development gap",
+      "commandWord": "Explain",
+      "focus": "Two factors that can hinder a country's development"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the model that shows how birth rates and death rates change over time as a country develops.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Using Source A, calculate the natural change per 1000 people in Tamberi. State whether it is an increase or a decrease.",
+     "marks": 2,
+     "answerLines": 3
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why birth rates tend to fall as a country develops economically.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Discuss the challenges that youth dependency brings to Tamberi and that aged dependency brings to Norvale. Use figures from Source A.",
+     "marks": 7,
+     "answerLines": 16
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The demographic transition model (accept DTM) [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "38 − 9 = 29 per 1000 [1]",
+      "An increase (natural increase) [1]",
+      "An answer of +29 per 1000, or 2.9% increase, with no working earns both marks.",
+      "Do not credit 47, which comes from adding the two rates."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "38-9",
+       "right": "29",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "A valid reason, such as better education and careers for women, wider access to contraception, lower infant mortality, fewer children needed to work or to support parents, or the rising cost of raising children [1]",
+      "How that reason leads to people having fewer children [1]",
+      "A further detail or development of the chain, or a second explained reason [1]",
+      "Two or three separate reasons earn up to 3 marks if at least one is linked to why families become smaller.",
+      "Do not credit \"the death rate falls\" on its own, or \"the country is richer\" with no link to family size."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(d)",
+     "marks": 7,
+     "guidance": [
+      "Tamberi: 43% are under 15 and only 3% are 65 or over, so about 54% are of working age.",
+      "Youth dependency: pressure to provide schools, teachers, vaccinations and child and maternity healthcare; cost falls on workers and taxpayers; less money for other development.",
+      "Youth dependency: many young people will soon need jobs and homes, and may have families of their own, adding to population growth.",
+      "Norvale: 23% are 65 or over and 14% under 15, so about 63% are of working age.",
+      "Aged dependency: rising cost of pensions, health care and residential care; more carers needed.",
+      "Aged dependency: a shrinking workforce (low birth rate of 9 and only 14% under 15), labour shortages and higher taxes; natural decrease, as the death rate of 11 exceeds the birth rate.",
+      "Credit judgement such as which challenge is harder to manage, or benefits that offset them, without requiring one view."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "6–7",
+       "descriptor": "Developed discussion of the challenges of both youth dependency and aged dependency, using accurate figures from Source A. Well organised, with correct terms and accurate spelling, punctuation and grammar."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–5",
+       "descriptor": "Some explained challenges, with limited development or use of figures. An answer on only youth or only aged dependency cannot go above this level. Meaning is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Simple or listed points with little explanation or use of the source. Written communication is weak."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The demographic transition model.\n(b) 38 − 9 = 29 per 1000, which is a natural increase.\n(c) As a country develops, more girls stay in education and more women have careers. They often marry and start families later, so they have fewer children. Contraception also becomes easier to get, so families can plan how many children to have.\n(d) Tamberi has a high youth dependency, with 43% of people under 15 and only about 54% of working age. The government has to pay for many schools, teachers, vaccinations and maternity clinics, and this cost falls on a fairly small group of workers. This leaves less money for roads or industry. In a few years these children will need jobs and homes, and as they have their own children the population will keep growing.\nNorvale has a high aged dependency, with 23% aged 65 or over and only 14% under 15. More money is needed for pensions, hospitals and care homes. The birth rate is only 9 per 1000, so fewer young people will join the workforce, and because the death rate of 11 is higher the population is falling naturally. There may be labour shortages, and taxes may rise for those who work.\nTamberi's problem may be harder to manage because it is a larger share of dependants and the country is likely to have less money, although its young people could become a large workforce if there are jobs."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the land use zone of a city where most large shops and offices are found.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Using Source B, describe two housing problems in Millgate.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how one traffic management scheme could reduce congestion in an inner city area.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "With reference to an inner city area you have studied, explain the cultural issues found there and how people have responded to them.",
+     "marks": 7,
+     "answerLines": 16
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Central Business District (accept CBD) [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: many homes are damp; many have no garden; several are empty and boarded up; the houses are very old (over 100 years) and small [2]",
+      "One mark for each problem.",
+      "Do not credit traffic using the streets, which is not a housing problem."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "A suitable scheme named or described, such as park and ride, bus lanes, a congestion charge, residents-only parking or closing streets to through traffic [1]",
+      "How it changes what drivers do, for example they leave cars outside the centre, switch to the bus or stop using side streets [1]",
+      "A further detail or consequence that shows why congestion falls, such as one bus replacing many cars [1]",
+      "Do not credit \"build more houses\" or \"reduce traffic\" with no scheme."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(d)",
+     "marks": 7,
+     "guidance": [
+      "Issues may include: segregation of communities; tension or conflict between groups; language barriers for newcomers; pressure on services; lack of shared facilities or places of worship.",
+      "Belfast example: communities in parts of north and west Belfast live separately, with peace walls such as the one at Cupar Way between the Falls and Shankill areas, which can limit contact and access to services.",
+      "Responses may include: cross-community projects; shared spaces such as the Girdwood Community Hub in north Belfast; plans to remove interface barriers with local agreement; translation services and English classes.",
+      "Any inner city the pupil has studied is credited. Credit accurate facts that belong to the named place.",
+      "No named place, or a place that is not an inner city area, cannot go above Level 1. Only issues or only responses cannot go above Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "6–7",
+       "descriptor": "Names an inner city area and explains both the cultural issues and the responses in developed detail, with accurate facts about that place. Well organised, with correct terms and accurate spelling, punctuation and grammar."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–5",
+       "descriptor": "A named place with some explanation and limited place detail. An answer covering only issues or only responses cannot go above this level. Meaning is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Simple or general points, or no named inner city area. Written communication is weak."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The Central Business District (CBD).\n(b) Many of the houses are damp. Several homes are empty and boarded up.\n(c) A park and ride scheme gives drivers a car park on the edge of the city with buses into the centre. Commuters leave their cars there, so fewer cars drive through inner city streets. One bus can carry the people from many cars, so there is less congestion.\n(d) In inner north and west Belfast, many people live in separate Catholic and Protestant communities. This is because of past conflict and fear, and families often want to live where they feel safe. Peace walls such as the one at Cupar Way separate the Falls and Shankill areas. They can make people feel safer, but they also mean longer journeys, less contact between neighbours and less trust, so divisions can pass to the next generation.\nPeople have responded by setting up cross-community projects, where young people from both sides take part in sport and activities together and get to know each other. Shared spaces have also been built, such as the Girdwood Community Hub in north Belfast, which has sports and community facilities that both communities can use. There are also plans to remove peace walls, but only with the agreement of local residents, because some people still feel unsafe. This means change has been slow."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Identify one economic indicator and one social indicator shown in Source C.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why the number of people per doctor is a useful measure of a country's level of development.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "A student claims that the country with the highest income in Source C is the most developed. Evaluate this claim, using figures from Source C.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "Explain two factors that can hinder a country's development.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Economic: GNI per person [1]",
+      "Social: adult literacy or life expectancy [1]",
+      "Do not credit a country name or a figure given without naming the indicator."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "It shows how easily people can get health care, or how much a country can spend on training and paying doctors [1]",
+      "A lower number of people per doctor suggests better access and a higher level of development (a higher number suggests the opposite) [1]",
+      "A further development, such as the effect of this on treating disease and keeping people healthy enough to work, or that countries can easily be compared [1]",
+      "Do not credit \"more doctors is good\" with no link to development, or the claim that a higher number of people per doctor shows more development."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Brosk has the highest GNI per person, US$14500, compared with US$11200 in Cadira.",
+      "Cadira has higher adult literacy (96% against 71%) and longer life expectancy (78 against 66 years).",
+      "Income is an average and may be shared unequally, so it does not show how well most people live.",
+      "A judgement: the claim is weak, as Cadira appears the most developed overall. A different judgement is credited if supported by the figures."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4",
+       "descriptor": "Compares income and social indicators with accurate figures and reaches a clear, supported judgement."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Some comparison using figures, with a judgement that is partly supported, or only one kind of indicator used."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "A simple statement or judgement with little or no use of figures."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(d)",
+     "marks": 5,
+     "guidance": [
+      "Debt: repayments take money that could be spent on schools, health and infrastructure.",
+      "Trade: relying on low-value primary products with changing prices gives an unreliable income.",
+      "Natural hazards such as drought or floods destroy crops and buildings, and money goes on recovery.",
+      "Conflict damages infrastructure, disrupts schooling and discourages investment.",
+      "Disease reduces the number of people able to work and raises health costs.",
+      "Other valid factors, such as being landlocked or lacking clean water, are credited. No named place is needed. Only one factor cannot go above Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5",
+       "descriptor": "Two factors, each clearly explained with a chain showing how it holds back development."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Two factors with limited explanation, or one factor explained well. An answer with only one factor cannot go above this level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two factors named or described with little or no explanation."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Economic: GNI per person. Social: adult literacy.\n(b) It shows how easily people can get health care. A country with few people per doctor can afford to train and pay many doctors, so it is likely to be more developed. People there can get illnesses treated quickly and stay healthy enough to work.\n(c) Brosk has the highest GNI per person, US$14500, but only 71% literacy and a life expectancy of 66. Cadira earns less, US$11200, but has 96% literacy and a life expectancy of 78. Income is only an average and may not be shared fairly. The claim is wrong, as Cadira seems the most developed overall.\n(d) Debt can hinder development because a country has to use money to repay loans and interest. This leaves less to spend on schools and hospitals, so people stay less educated and less healthy.\nNatural hazards such as floods can destroy crops, roads and homes. Money then goes on repairs instead of new development, and farmers lose income."
+  }
+ ]
+}

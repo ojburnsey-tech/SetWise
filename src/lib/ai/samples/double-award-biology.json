@@ -1,0 +1,785 @@
+{
+ "subject": "ccea-gcse-science-double-award",
+ "unit": "Unit B1 Higher",
+ "kind": "class-test",
+ "marks": 40,
+ "minutes": 40,
+ "plan": {
+  "title": "Cells, living processes and biodiversity: Higher Tier class test",
+  "instructions": [
+   "Answer all questions.",
+   "You have 40 minutes. The test is out of 40 marks.",
+   "You may use a calculator. Show your working in calculations.",
+   "Quality of written communication is assessed in Question 9."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Photosynthesis and plants",
+      "commandWord": "Write",
+      "focus": "Balanced symbol equation for photosynthesis"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Photosynthesis and plants",
+      "commandWord": "Explain",
+      "focus": "How the palisade layer's structure and position suit light absorption"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Enzymes and digestion",
+      "commandWord": "Explain",
+      "focus": "Lock and key idea applied to why amylase does not digest protein"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "Describe",
+      "focus": "How to place quadrats randomly in a school field"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "Calculate",
+      "focus": "Estimate a daisy population from quadrat counts and field area"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "Calculate",
+      "focus": "Percentage of energy transferred between two trophic levels in an unfamiliar food chain"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Photosynthesis and plants",
+      "commandWord": "State",
+      "focus": "Final hydrogencarbonate indicator colours for pondweed in bright light and in darkness"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Photosynthesis and plants",
+      "commandWord": "Explain",
+      "focus": "Why indicator around pondweed in dim light stays unchanged: compensation point"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Enzymes and digestion",
+      "commandWord": "Explain",
+      "focus": "How an unfamiliar inhibitor shaped like the substrate slows an enzyme reaction"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Photosynthesis and plants",
+      "commandWord": "Identify",
+      "focus": "Limiting factor at low light from two-curve graph, with graph evidence"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Photosynthesis and plants",
+      "commandWord": "Explain",
+      "focus": "What limits one curve's plateau, using the other curve as evidence"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Enzymes and digestion",
+      "commandWord": "Calculate",
+      "focus": "Rate as 1000 ÷ time from amylase results table"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Enzymes and digestion",
+      "commandWord": "Explain",
+      "focus": "Result at the highest temperature where starch never disappears"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Enzymes and digestion",
+      "commandWord": "Suggest",
+      "focus": "Improvement to find the optimum temperature more precisely"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "Describe",
+      "focus": "Describe and explain how fertiliser run-off leads to fish deaths in a lough"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write the balanced symbol equation for photosynthesis.",
+     "marks": 2,
+     "answerLines": 3
+    },
+    {
+     "label": "(b)",
+     "text": "Explain two ways in which the palisade layer of a leaf is suited to absorbing light.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Correct formulae of both reactants and both products on the correct sides: CO₂ + H₂O → C₆H₁₂O₆ + O₂ [1]",
+      "Correctly balanced: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ [1]",
+      "Light or chlorophyll written over the arrow is not needed.",
+      "Do not credit a word equation on its own."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: palisade cells contain many chloroplasts or much chlorophyll, so more light is absorbed; the layer is near the upper surface of the leaf, so less light is lost before reaching it; the cells are tall, narrow and tightly packed, so many chloroplasts are in the path of the light [2]",
+      "One mark for each feature linked to its reason, up to two features.",
+      "Do not credit 'the cells have a large surface area' with no link to a feature of the palisade layer."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂\n(b) The cells contain many chloroplasts, so more light is absorbed. The layer is near the top of the leaf, so less light is lost before it reaches the cells."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Amylase is an enzyme that breaks down starch. Explain, using the lock and key model, why amylase does not break down protein.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The active site of amylase has a specific shape that is complementary to starch [1]",
+      "Protein has a different shape, so it does not fit into the active site and no enzyme–substrate complex forms [1]",
+      "Do not credit 'the active site is the same shape as starch' or 'amylase has been denatured'."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The active site of amylase has a specific shape which is complementary to starch. Protein is a different shape so it cannot fit into the active site and is not broken down."
+  },
+  {
+   "stem": "A pupil uses a quadrat to estimate the number of daisy plants in a school field. The field is a rectangle 60 m long and 40 m wide. Each quadrat has an area of 0.25 m². The table shows the results.",
+   "tables": [
+    {
+     "caption": "Daisy plants counted in ten quadrats",
+     "columns": [
+      "Quadrat",
+      "Number of daisy plants"
+     ],
+     "rows": [
+      [
+       "1",
+       "3"
+      ],
+      [
+       "2",
+       "0"
+      ],
+      [
+       "3",
+       "5"
+      ],
+      [
+       "4",
+       "2"
+      ],
+      [
+       "5",
+       "4"
+      ],
+      [
+       "6",
+       "1"
+      ],
+      [
+       "7",
+       "0"
+      ],
+      [
+       "8",
+       "6"
+      ],
+      [
+       "9",
+       "2"
+      ],
+      [
+       "10",
+       "2"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how the pupil could choose positions for the quadrats at random.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate an estimate of the number of daisy plants in the whole field.",
+     "marks": 3,
+     "answerLines": 5
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Set out two tape measures at right angles along two edges of the field to make a grid, or divide a plan of the field into numbered squares [1]",
+      "Use random numbers, from a generator or table, to give the coordinates or square, and place the quadrat there [1]",
+      "Do not credit throwing the quadrat, or 'place it anywhere'."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Mean number of daisy plants per quadrat = 25 ÷ 10 = 2.5 [1]",
+      "Number of quadrat areas in the field = (60 × 40) ÷ 0.25 = 9600, or daisy plants per m² = 2.5 ÷ 0.25 = 10 [1]",
+      "Estimate = 2.5 × 9600 = 24 000 daisy plants [1]",
+      "Carry forward an incorrect mean or area.",
+      "Do not credit 6000, which comes from treating each quadrat as 1 m²."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(25/10)*(60*40/0.25)",
+       "right": "24000",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Lay two tape measures at right angles along the edges of the field. Use a random number generator to give coordinates and put the quadrat at each point.\n(b) Mean = 25 ÷ 10 = 2.5\nArea = 60 × 40 = 2400 m², so 2400 ÷ 0.25 = 9600 quadrats\n2.5 × 9600 = 24 000 daisy plants"
+  },
+  {
+   "stem": "On an area of moorland, heather is eaten by heather beetles, and the beetles are eaten by meadow pipits.\nIn one year the heather beetles on one square metre of the moorland store 2400 kJ of energy in their biomass. Of this energy, 168 kJ becomes part of the biomass of meadow pipits.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the percentage of the energy in the heather beetles that is transferred to the meadow pipits.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "168 ÷ 2400 × 100 [1]",
+      "7 (%) [1]",
+      "Do not credit 93, which is the percentage not transferred."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "168/2400*100",
+       "right": "7",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 168 ÷ 2400 × 100 = 7%"
+  },
+  {
+   "stem": "A pupil puts equal lengths of pondweed into three sealed tubes, A, B and C. Each tube contains hydrogencarbonate indicator, which is red at the start.\nTube A is placed in bright light. Tube B is placed in dim light. Tube C is wrapped in foil.\nAfter several hours the indicator in tube B is still red.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State the colour of the indicator in tube A and in tube C after several hours.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why the indicator in tube B is still red.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Tube A: purple [1]",
+      "Tube C: yellow [1]",
+      "Do not credit blue for tube A, or colours given with no tube when it is unclear which is which."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "The pondweed is carrying out both photosynthesis and respiration [1]",
+      "The rate of photosynthesis equals the rate of respiration, or the plant is at its compensation point [1]",
+      "So carbon dioxide is used up as fast as it is produced and its concentration in the tube does not change [1]",
+      "Do not credit 'no photosynthesis or respiration is happening'."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) A: purple. C: yellow.\n(b) The pondweed is photosynthesising and respiring. In dim light the two rates are equal (compensation point), so carbon dioxide is taken in as fast as it is given out and its concentration stays the same."
+  },
+  {
+   "stem": "An enzyme breaks down substance X into smaller products. Chemical M has a shape similar to part of substance X. Chemical M is not broken down by the enzyme.\nWhen chemical M is added to a mixture of the enzyme and substance X, the reaction becomes slower.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why adding chemical M makes the reaction slower.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Chemical M fits into the active site of the enzyme [1]",
+      "Because its shape is similar to substance X, so it is complementary to the active site [1]",
+      "While M is there, substance X cannot enter that active site, or M blocks it [1]",
+      "Fewer enzyme–substrate complexes form each second, so less X is broken down in a given time [1]",
+      "Naming M as an inhibitor is not needed.",
+      "Do not credit 'M denatures the enzyme' or 'M kills the enzyme'."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) M has a similar shape to X, so it is complementary to the active site. M fits into the active site and blocks it. X cannot get into the active site. Fewer enzyme–substrate complexes form, so X is broken down more slowly."
+  },
+  {
+   "stem": "The graph shows how light intensity affects the rate of photosynthesis of a water plant at two concentrations of carbon dioxide. The temperature was kept at 20 °C.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Identify the factor limiting the rate between 0 and 2 units of light intensity, and give your evidence from the graph.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain what limits the rate for 0.04% carbon dioxide at 8 units of light intensity. Use the curve for 0.10% carbon dioxide as evidence.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Light intensity [1]",
+      "Evidence: the rate rises as light intensity increases, or both curves are the same there, so extra carbon dioxide makes no difference [1]",
+      "Do not credit carbon dioxide or temperature as the limiting factor."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Carbon dioxide concentration is the limiting factor [1]",
+      "At 8 units the rate is higher with 0.10% carbon dioxide than with 0.04% (36 and 20 mm³ per hour; values are not required) [1]",
+      "Light and temperature are not limiting: only the carbon dioxide concentration was changed, or the 0.04% curve is level so more light does not raise the rate [1]",
+      "Allow values read within 1 mm³ per hour.",
+      "Do not credit light intensity as the limiting factor at 8 units."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Light intensity. The rate goes up as the light intensity goes up.\n(b) Carbon dioxide concentration limits it. At 8 units the rate is 20 mm³ per hour at 0.04% but 36 mm³ per hour at 0.10%. Only the carbon dioxide was changed, and it is a reactant, so having more of it lets photosynthesis go faster.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Rate of photosynthesis of a water plant at 20 °C",
+      "x": {
+       "label": "Light intensity (arbitrary units)",
+       "min": 0,
+       "max": 10,
+       "step": 1
+      },
+      "y": {
+       "label": "Volume of oxygen released (mm³ per hour)",
+       "min": 0,
+       "max": 40,
+       "step": 5
+      },
+      "series": [
+       {
+        "name": "0.04% carbon dioxide",
+        "join": "curve",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 1,
+          "y": 6
+         },
+         {
+          "x": 2,
+          "y": 12
+         },
+         {
+          "x": 3,
+          "y": 16
+         },
+         {
+          "x": 4,
+          "y": 19
+         },
+         {
+          "x": 5,
+          "y": 20
+         },
+         {
+          "x": 6,
+          "y": 20
+         },
+         {
+          "x": 7,
+          "y": 20
+         },
+         {
+          "x": 8,
+          "y": 20
+         },
+         {
+          "x": 9,
+          "y": 20
+         },
+         {
+          "x": 10,
+          "y": 20
+         }
+        ]
+       },
+       {
+        "name": "0.10% carbon dioxide",
+        "join": "curve",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 1,
+          "y": 6
+         },
+         {
+          "x": 2,
+          "y": 12
+         },
+         {
+          "x": 3,
+          "y": 18
+         },
+         {
+          "x": 4,
+          "y": 24
+         },
+         {
+          "x": 5,
+          "y": 29
+         },
+         {
+          "x": 6,
+          "y": 33
+         },
+         {
+          "x": 7,
+          "y": 35
+         },
+         {
+          "x": 8,
+          "y": 36
+         },
+         {
+          "x": 9,
+          "y": 36
+         },
+         {
+          "x": 10,
+          "y": 36
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "A pupil mixes starch solution with amylase at different temperatures. Every 25 seconds, the pupil tests a drop of each mixture with iodine solution and records the time at which starch is no longer detected. The test is stopped after 600 seconds. The table shows the results.",
+   "tables": [
+    {
+     "caption": "Time for starch to disappear",
+     "columns": [
+      "Temperature (°C)",
+      "Time (s)"
+     ],
+     "rows": [
+      [
+       "20",
+       "400"
+      ],
+      [
+       "30",
+       "250"
+      ],
+      [
+       "40",
+       "125"
+      ],
+      [
+       "50",
+       "200"
+      ],
+      [
+       "60",
+       "still detected at 600"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the rate of reaction at 30 °C and at 40 °C, using rate = 1000 ÷ time in seconds.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why starch was still detected after 600 seconds at 60 °C.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Suggest how the investigation could be changed to find the optimum temperature more precisely. Give two changes.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "30 °C: 1000 ÷ 250 = 4 [1]",
+      "40 °C: 1000 ÷ 125 = 8 [1]",
+      "No unit is required.",
+      "Do not credit 0.25 or 0.125, which are time ÷ 1000."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "1000/250",
+       "right": "4",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "1000/125",
+       "right": "8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "The amylase has been denatured by the high temperature [1]",
+      "The shape of its active site has changed [1]",
+      "Starch no longer fits into the active site, so it is not broken down [1]",
+      "Do not credit 'the enzyme was killed'."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: test more temperatures at smaller intervals, such as every 2 °C, between 30 °C and 50 °C; test drops with iodine more often than every 25 seconds; repeat at each temperature and calculate a mean time [2]",
+      "One mark for each change, up to two changes.",
+      "Do not credit 'repeat it' with nothing about calculating a mean, or 'use higher temperatures'."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) At 30 °C: 1000 ÷ 250 = 4\nAt 40 °C: 1000 ÷ 125 = 8\n(b) The amylase was denatured. Its active site changed shape, so starch could no longer fit and was not broken down.\n(c) Test more temperatures between 30 °C and 50 °C, going up in 2 °C steps. Test drops with iodine every 10 seconds."
+  },
+  {
+   "stem": "Heavy rain falls soon after a farmer spreads fertiliser on fields beside a lough. Some weeks later, many dead fish are found in the lough.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe and explain how the fertiliser could have led to the death of the fish.",
+     "marks": 6,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "1. Minerals such as nitrates dissolve and are washed from the fields into the lough",
+      "2. The minerals cause algae to grow rapidly, forming an algal bloom",
+      "3. The algae block light from reaching plants below the surface",
+      "4. The plants cannot photosynthesise and they die",
+      "5. Decomposers, such as bacteria, break down the dead plants and algae",
+      "6. The number of bacteria increases",
+      "7. The bacteria respire aerobically, using up dissolved oxygen",
+      "8. The fish cannot get enough oxygen for respiration and die",
+      "Do not credit 'the fertiliser poisons the fish' or 'the algae use up all the oxygen' as the whole explanation."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Five or more correct points that both describe the changes in the lough and explain why the fish die. Clear order, linked sentences and correct terms decide the mark within the level."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Three or four correct points, with some links between cause and effect but gaps in the sequence. Clear order, linked sentences and correct terms decide the mark within the level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two correct points, mostly isolated statements. Clear order, linked sentences and correct terms decide the mark within the level."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The rain washes nitrates from the fertiliser into the lough. The nitrates make algae grow quickly and cover the surface. This blocks light, so plants underneath cannot photosynthesise and die. Bacteria decompose the dead plants and their numbers increase. The bacteria respire and use up the oxygen dissolved in the water. The fish do not have enough oxygen to respire, so they die."
+  }
+ ]
+}

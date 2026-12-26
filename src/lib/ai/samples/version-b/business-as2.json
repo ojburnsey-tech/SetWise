@@ -1,0 +1,326 @@
+{
+ "plan": {
+  "title": "Bannowick: pricing, break-even and cash flow",
+  "instructions": [
+   "Answer all questions. You have 45 minutes and there are 40 marks.",
+   "Use the case study and tables in your answers and show your working for the calculation.",
+   "Quality of written communication is assessed in part (e)."
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Break-even analysis",
+      "commandWord": "Calculate",
+      "focus": "Monthly break-even number of gutter cleaning visits from the planning table",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Marketing mix",
+      "commandWord": "Explain",
+      "focus": "Meaning of processes in the marketing mix, using the online booking and photograph report",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Cash flow",
+      "commandWord": "Analyse",
+      "focus": "Two ways to improve the forecast cash position, using payment timing, the drone purchase and the insurance premium, with consequences",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(d)",
+      "marks": 10,
+      "topic": "Break-even analysis",
+      "commandWord": "Analyse",
+      "focus": "Three changes in price or costs that would alter the break-even number of visits: rival price, cleaning fluid cost, second van lease",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(e)",
+      "marks": 18,
+      "topic": "Marketing mix",
+      "commandWord": "Evaluate",
+      "focus": "Price skimming for the new drone roof survey, weighing lack of local rivals against cheaper alternatives",
+      "evidenceFor": "no other local firm offers drone surveys",
+      "evidenceAgainst": "ladder inspection for much less"
+     }
+    ]
+   }
+  ],
+  "caseStudies": [
+   {
+    "title": "Bannowick",
+    "body": [
+     "Bannowick is a private limited company in County Londonderry that cleans gutters, roofs and outside walls. It is run by Shauna Doherty and her business partner Marek Nowak. Customers book online, receive a text the day before a visit and are sent photographs of the finished work. Gutter cleaning is the service sold most often.",
+     "A new rival has started to advertise gutter cleaning at a lower price than Bannowick charges. The supplier of cleaning fluid has warned that its price will rise. Marek also wants to lease a second van, which would add a fixed monthly payment.",
+     "Shauna plans to launch a drone roof survey in March. A trained pilot would photograph a roof and send the owner a written report within two days. At present, no other local firm offers drone surveys. Shauna intends to charge £240 at first and to lower the price to £160 after about a year. Each survey has a variable cost of £40. Her main marketing objective is to recover the cost of the drone and training within a year.",
+     "Marek doubts that enough households will pay the opening price. A roofer can carry out a ladder inspection for much less, although it may miss damage in places that are hard to reach. Some estate agents and landlords have shown interest because they look after many buildings. Marek expects other cleaning firms to buy drones if the service proves popular.",
+     "Winter is a quiet period. Business customers, who provide much of the income, are allowed sixty days to pay. Households pay when the work is done. The company pays its suppliers as soon as goods arrive. The yearly vehicle insurance premium is due in January, although the insurer also offers monthly payments at a slightly higher total cost. The drone could be bought in February or hired for each job. Bannowick has an overdraft limit of £4,000 and expects to have £3,500 in the bank on 1 January."
+    ],
+    "tables": [
+     {
+      "caption": "Planning figures for gutter cleaning visits",
+      "columns": [
+       "Item",
+       "Amount (£)"
+      ],
+      "rows": [
+       [
+        "Fixed costs per month",
+        "5400"
+       ],
+       [
+        "Selling price per visit",
+        "75"
+       ],
+       [
+        "Variable cost per visit",
+        "15"
+       ]
+      ]
+     },
+     {
+      "caption": "Cash flow forecast data for January to March",
+      "columns": [
+       "Receipts and payments",
+       "January (£)",
+       "February (£)",
+       "March (£)"
+      ],
+      "rows": [
+       [
+        "Receipts from customers",
+        "7200",
+        "7800",
+        "10400"
+       ],
+       [
+        "Payments for wages",
+        "5900",
+        "5900",
+        "5900"
+       ],
+       [
+        "Payments for rent and van lease",
+        "1900",
+        "1900",
+        "1900"
+       ],
+       [
+        "Payments to suppliers and for running costs",
+        "1500",
+        "1600",
+        "1900"
+       ],
+       [
+        "Payment of vehicle insurance premium",
+        "2600",
+        "0",
+        "0"
+       ],
+       [
+        "Payment for drone and pilot training",
+        "0",
+        "6800",
+        "0"
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the number of gutter cleaning visits Bannowick must complete in a month to break even. Break-even output = fixed costs ÷ (selling price per visit − variable cost per visit). Show your working and give your answer in whole visits.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain what is meant by processes in the marketing mix, using an example from Bannowick.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Analyse two ways in which Bannowick could improve the cash position shown in its cash flow forecast data, including a consequence of each way for the business.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(d)",
+     "text": "Analyse three possible changes in price or costs at Bannowick that would alter the number of gutter cleaning visits needed to break even each month.",
+     "marks": 10,
+     "answerLines": 20
+    },
+    {
+     "label": "(e)",
+     "text": "Evaluate Shauna's plan to use price skimming for Bannowick's new drone roof survey.",
+     "marks": 18,
+     "answerLines": 36
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "calculation": {
+      "formula": "breakEven",
+      "cells": [
+       {
+        "table": 0,
+        "row": 0,
+        "column": 1
+       },
+       {
+        "table": 0,
+        "row": 1,
+        "column": 1
+       },
+       {
+        "table": 0,
+        "row": 2,
+        "column": 1
+       }
+      ],
+      "decimals": 0,
+      "answer": 90,
+      "unit": "visits"
+     },
+     "guidance": [
+      "Divide the monthly fixed costs by the contribution per visit, found by taking the variable cost from the selling price [1]",
+      "90 visits [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "calculation": null,
+     "guidance": [
+      "Explains processes as the systems and steps used to deliver a service to the customer, which affect how easy and reliable the experience is [2]",
+      "Applies this to a Bannowick process, such as online booking, the text before a visit or the photographs of finished work, and shows how it serves the customer [2]",
+      "Accept the planned written report sent after a drone roof survey as the example.",
+      "Do not credit a description of the staff, the price or the advertising as an explanation of processes."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "calculation": null,
+     "guidance": [
+      "Hire the drone for each job, or delay buying it: avoids or postpones the purchase part of the large February payment, although pilot training may still have to be paid for, and hiring adds a cost to each survey and delay may let rivals enter first.",
+      "Pay the insurance monthly: spreads the January payment and protects the early balance, but the total cost is slightly higher.",
+      "Collect money sooner from business customers, for example by shorter credit terms or deposits: brings receipts forward, but some customers may take their work elsewhere.",
+      "Ask suppliers for credit: delays payments out, but suppliers may refuse or the business may lose goodwill if it pays late.",
+      "Arrange a larger overdraft or a loan: covers the shortfall, but adds interest and may not be approved.",
+      "Credit any other valid way to improve the timing or size of cash flows. Credit two ways only.",
+      "Do not credit a suggestion to make more profit unless it shows how or when cash would be received or paid."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Two ways are each linked to evidence from the case or forecast, explain the effect on the cash balance and develop a consequence. One way alone cannot reach this level."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Two ways with limited development, or one way fully developed and applied."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Simple suggestions with little explanation or link to Bannowick."
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 10,
+     "calculation": null,
+     "guidance": [
+      "Lower selling price to match the new rival: contribution per visit falls, so more visits are needed to cover fixed costs.",
+      "Higher cleaning fluid price: variable cost per visit rises, contribution falls and break-even output rises.",
+      "Leasing a second van: monthly fixed costs rise, so more visits are needed, although the van may also raise the number of visits that can be completed.",
+      "Credit any other valid change in price, variable cost or fixed cost, in either direction, such as a price rise or a wage change. Credit three changes only.",
+      "Do not credit a claim that the rival's lower price changes Bannowick's break-even output when Bannowick's own price and costs stay the same."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "8–10",
+       "descriptor": "Three changes are each traced through contribution or fixed costs to the direction of change in break-even output, and applied to Bannowick."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–7",
+       "descriptor": "Three changes with uneven development, or two well-developed and applied changes. Two excellent changes stay in this level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Simple points about price or costs, or one developed change, with little link to break-even output or Bannowick."
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 18,
+     "calculation": null,
+     "guidance": [
+      "For: at present no other local firm offers drone surveys, so early customers who value a detailed, safe survey may pay a high first price.",
+      "For: a high price gives a larger contribution from each survey, helping to meet the objective of recovering the cost of the drone and training within a year.",
+      "For: estate agents and landlords who look after many buildings have shown interest, and the later lower price can reach more households.",
+      "Against: a roofer can carry out a ladder inspection for much less, so many households may choose it and survey numbers may be too low to recover the cost.",
+      "Against: other firms may buy drones and enter with lower prices, and early customers may dislike the later reduction.",
+      "Alternatives such as a lower penetration price or cost-plus pricing are relevant when compared with skimming.",
+      "Possible judgements include skimming for a short period, skimming only if enough surveys are booked in advance, or a lower opening price.",
+      "Do not credit a claim that a higher price will bring higher total revenue without considering how many surveys are sold."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "14–18",
+       "descriptor": "Accurate knowledge of price skimming and well-chosen case evidence support developed arguments on both sides. A justified judgement weighs the lack of rivals against cheaper alternatives in relation to the marketing objective. Writing is clear, well organised and uses terms precisely."
+      },
+      {
+       "level": "Level 3",
+       "marks": "10–13",
+       "descriptor": "Both sides are developed and applied, with a judgement that has some support but weighs the evidence unevenly. Writing is clear and mostly well organised."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–9",
+       "descriptor": "Some relevant analysis and application. A one-sided answer can reach no higher than this level. Judgement is missing or only asserted. Writing conveys meaning with lapses in organisation."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "Basic points about price with little application or analysis. Writing is unclear or poorly organised."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Bannowick's monthly break-even output is 90 visits.\n\n(b) Processes are the steps and systems a business uses to deliver its service to customers, from the first order to what happens after the work is done. At Bannowick, customers book online, receive a text the day before and are then sent photographs. This makes booking easy and lets the customer see that a gutter has been cleared without climbing up to check.\n\n(c) First, Bannowick could hire a drone for each job instead of buying one in February. The forecast shows a very large payment that month, when receipts are still low, so taking out the purchase of the drone would reduce the shortfall and could help to keep the company within its overdraft limit, although pilot training might still have to be paid for. The consequence is that each survey would cost more to carry out, so less would be left from each sale.\n\nSecond, it could ask business customers to pay sooner than sixty days, perhaps within thirty. Cash for winter work would arrive earlier and help to pay wages, which are due every month. However, some estate agents or landlords may value the longer credit and move to another cleaning firm, which would reduce later receipts.\n\n(d) First, Bannowick may lower its price to compete with the new rival. Variable cost per visit would be unchanged, so each visit would contribute less towards fixed costs. More visits would be needed to break even, which may be hard if a lower price does not attract many extra customers, especially in the quiet winter.\n\nSecond, the supplier has warned that cleaning fluid will cost more. This raises the variable cost of each visit and so reduces contribution if the price stays the same. Break-even output would rise, and Bannowick would have a smaller margin of safety at its present level of work.\n\nThird, Marek wants to lease a second van. The lease is a fixed monthly payment, so it must be paid however many visits are made. Fixed costs and therefore break-even output would rise. The van would only help profit if it allowed enough extra visits to be sold to cover this added cost.\n\n(e) Price skimming means launching at a high price and lowering it later.\n\nIt suits this launch because no other local firm offers drone surveys. Customers who want a detailed report quickly, or whose roofs are hard to reach, have no similar local choice. Each survey has a low variable cost compared with the price, so each sale would contribute a large amount towards the cost of the drone and training. This supports Shauna's objective of recovering that cost within a year, and lowering the price later could then attract households who had waited.\n\nHowever, the drone is not the only way to check a roof. A roofer can carry out a ladder inspection for much less. Many households with simple roofs may see little reason to pay extra, and a large margin on very few surveys would not recover the cost. Success also attracts competitors: if other cleaning firms buy drones, Bannowick may have to cut its price sooner than planned.\n\nOn balance, I support skimming, but aimed first at estate agents and landlords. They look after many buildings and may value written reports more than a single household would. The lack of a local rival gives only a short opportunity, so Shauna should test bookings before launch and be ready to lower the price early. If few bookings came from these customers, the cheaper ladder inspection would be the stronger competitor and a lower opening price would be better. Hiring the drone at first would also reduce the risk."
+  }
+ ]
+}

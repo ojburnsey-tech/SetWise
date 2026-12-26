@@ -3,13 +3,13 @@ import { assemble, publicationIssues } from "@/lib/ai/assembly";
 import { samplePlan, sampleQuestion } from "@/lib/ai/checked-samples";
 import { sampleFor, SAMPLES, type Sample } from "@/lib/ai/samples";
 import { generalDemoPlan } from "@/lib/ai/general/demo";
-import { unitDefinition } from "@/lib/curriculum/catalogue";
+import { getUnit } from "@/lib/curriculum";
 import type { PaperRequest } from "@/lib/papers/types";
 
 const PLACEHOLDER = /sample question \d/;
 
 function request(sample: Sample, changes: Partial<PaperRequest> = {}): PaperRequest {
-  const unit = unitDefinition(sample.subject, sample.unit)!;
+  const unit = getUnit(sample.subject, sample.unit)!;
   const topics = [...new Set(sample.plan.outline.flatMap((q) => q.parts.map((p) => p.topic!)))];
   return { board: "CCEA", subject: sample.subject, level: unit.level, unit: sample.unit, topics, kind: sample.kind, marks: sample.marks, minutes: sample.minutes, includeModelAnswers: true, ...changes };
 }
@@ -54,16 +54,48 @@ describe.each(SAMPLES.map((s) => [`${s.subject} ${s.unit}`, s] as const))("%s", 
     }
   });
 
-  it("gives a second version and a remade question", () => {
+  it("gives a second version, tested when one is stored and the usual changes are chosen", () => {
     const req = request(sample);
-    const { plan, paper, text } = write(req);
-    for (const newBusiness of [true, false]) {
-      const original = { content: paper, options: { newBusiness, newFigures: true, newProducts: true } };
+    const { paper, text } = write(req);
+    const business = sample.subject === "ccea-business";
+    for (const n of [0, 1, 2, 3, 4, 5, 6, 7]) {
+      const options = { newBusiness: Boolean(n & 1), newFigures: Boolean(n & 2), newProducts: Boolean(n & 4) };
+      const original = { content: paper, options };
       const second = samplePlan(req, original);
       const drafts = second.outline.map((_, i) => sampleQuestion(req, second, i, text));
-      expect(publicationIssues(req, second, drafts, assemble(req, second, drafts), original)).toEqual([]);
+      const printed = assemble(req, second, drafts);
+      expect(publicationIssues(req, second, drafts, printed, original)).toEqual([]);
+      const wording = printed.questions.flatMap((q) => q.parts.map((p) => p.text));
+      expect(wording.filter((line) => text.includes(line))).toEqual([]);
+      const usual = options.newBusiness && options.newFigures;
+      if (sample.versionB && usual && (business || !options.newProducts)) {
+        expect(wording).toEqual(sample.versionB.questions.flatMap((q) => q.parts.map((p) => p.text)));
+        expect(printed.title).toBe(sample.versionB.plan.title + " · Version B");
+      }
+      if (business) {
+        expect(wording.join(" ")).not.toContain("accept a large order");
+        const row = { ...second, outline: second.outline.map((q, i) => ({ ...q, parts: q.parts.map((p, j) => ({ ...p, focus: drafts[i].parts[j].text })) })) };
+        for (const [i] of row.outline.entries()) {
+          const again = sampleQuestion(req, row, i, wording, "harder");
+          expect(again.parts.map((p) => p.text).join(" ")).toContain(row.caseStudies[0].title);
+        }
+      }
     }
-    for (const [i] of plan.outline.entries()) expect(sampleQuestion(req, plan, i, text, "easier").parts[0].text).toMatch(PLACEHOLDER);
+  });
+
+  it("remakes every question, with tested wording where it can", () => {
+    const req = request(sample);
+    const { plan, paper, text } = write(req);
+    const row = { ...plan, outline: plan.outline.map((q, i) => ({ ...q, parts: q.parts.map((p, j) => ({ ...p, focus: paper.questions[i].parts[j].text })) })) };
+    for (const [i, q] of row.outline.entries()) {
+      for (const way of ["same", "different"]) {
+        const made = sampleQuestion(req, row, i, text, way);
+        const stored = sample.remade?.[i] ?? (q.caseStudyIndex < 0 ? sample.versionB?.questions[i] : undefined);
+        if (stored && !/Source [A-H]/.test(JSON.stringify(stored))) expect(made.parts.map((p) => p.text)).toEqual(stored.parts.map((p) => p.text));
+        else expect(made.parts[0].text).toMatch(PLACEHOLDER);
+      }
+      if (!sample.remade) expect(sampleQuestion(req, row, i, text, "easier").parts[0].text).toMatch(PLACEHOLDER);
+    }
   });
 });
 
@@ -92,6 +124,22 @@ it("renames a source that is printed without the ones before it", () => {
   expect(paper.questions[0].caseStudyIndex).toBe(0);
   expect(text.join(" ")).not.toMatch(PLACEHOLDER);
   expect(JSON.stringify(paper)).not.toMatch(/Source [BC]/);
+});
+
+it("gives a tested second version of a paper cut to other topics, and falls back once a question is edited", () => {
+  const sample = sampleFor("ccea-gcse-physics", "Unit 1 Higher")!;
+  const req = request(sample, { topics: ["Force"], marks: 9 });
+  const { paper, text } = write(req);
+  expect(text.join(" ")).not.toMatch(PLACEHOLDER);
+  const options = { newBusiness: true, newFigures: true, newProducts: false };
+  const wording = (content: typeof paper) => {
+    const second = samplePlan(req, { content, options });
+    return second.outline.flatMap((_, i) => sampleQuestion(req, second, i, text).parts.map((p) => p.text)).join(" ");
+  };
+  expect(wording(paper)).not.toMatch(PLACEHOLDER);
+  const [first, ...others] = paper.questions;
+  const edited = { ...paper, questions: [{ ...first, parts: first.parts.map((p) => ({ ...p, text: p.text + " Show your method." })) }, ...others] };
+  expect(wording(edited)).toMatch(PLACEHOLDER);
 });
 
 it("keeps the placeholder paper where no tested question fits", () => {

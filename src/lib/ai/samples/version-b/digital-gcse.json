@@ -1,0 +1,491 @@
+{
+ "plan": {
+  "title": "Data, spreadsheets and security",
+  "instructions": [
+   "Answer all questions.",
+   "Show your working in calculations."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Digital data",
+      "commandWord": "State",
+      "focus": "Data type for a field holding a mobile phone number."
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Digital data",
+      "commandWord": "Which",
+      "focus": "Identify the smallest of four units of storage."
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Cyberspace and security",
+      "commandWord": "Name",
+      "focus": "Protocol used to send email from a computer to a mail server."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Spreadsheet applications",
+      "commandWord": "Name",
+      "focus": "Function that counts the cells in a range that contain numbers."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Spreadsheet applications",
+      "commandWord": "Explain",
+      "focus": "How relative references change when a bookshop formula is copied down, and why that helps."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Cyberspace and security",
+      "commandWord": "Describe",
+      "focus": "How a pharming attack could be used against an online shop customer."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Digital data",
+      "commandWord": "Calculate",
+      "focus": "Number of audio files that fit on a memory card, converting GB to MB."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Digital data",
+      "commandWord": "Describe",
+      "focus": "Why a streamed video keeps pausing on a slow connection, in terms of the buffer."
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Spreadsheet applications",
+      "commandWord": "Write",
+      "focus": "IF formula adding a delivery charge to orders below a threshold."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Cyberspace and security",
+      "commandWord": "Describe",
+      "focus": "Two different ways malware could get onto the computers of a dental practice."
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Digital data",
+      "commandWord": "Compare",
+      "focus": "Bitmap and vector images for storing and editing a detailed photograph."
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Spreadsheet applications",
+      "commandWord": "Explain",
+      "focus": "One risk of macros and one problem a poorly designed template could cause."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Spreadsheet applications",
+      "commandWord": "Discuss",
+      "focus": "Using a spreadsheet model and charts to decide how many cakes to bake for a market stall, with limits."
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Cyberspace and security",
+      "commandWord": "Evaluate",
+      "focus": "Strengths, weaknesses and improvements for a physiotherapy clinic's arrangements to protect patient records."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State a suitable data type for a field that stores a mobile phone number.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Which of these units of storage is the smallest?\nA Megabyte\nB Nibble\nC Kilobyte\nD Byte",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Name the protocol used to send an email from a computer to a mail server.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Text (also accept string or alphanumeric). [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "B (Nibble). [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "SMTP (Simple Mail Transfer Protocol). [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Text\n(b) B\n(c) SMTP"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the spreadsheet function that counts how many cells in a range contain numbers.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "A bookshop spreadsheet holds quantities in column B and prices in column C. The formula =B2*C2 is entered in cell D2 and copied down column D. Explain what happens to the cell references as the formula is copied, and why this is useful.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Describe how a pharming attack could be used against a customer of an online shoe shop.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "COUNT (accept =COUNT with a range). [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "The references are relative, so the row numbers change to match the new row, for example =B3*C3 in D3. [1]",
+      "This is useful because each row multiplies its own quantity and price without the formula being typed again. [1]",
+      "Do not credit saying that the references stay fixed on B2 and C2."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Malicious code on the customer’s computer, or a change to a DNS server, redirects the customer to a fake website even when the correct web address is typed. [1]",
+      "The customer enters login or payment card details on the fake site and the attacker captures them. [1]",
+      "Do not credit an email asking the customer to click a link as the pharming attack itself, since that describes phishing."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) COUNT\n(b) The references are relative, so they change with the row, such as =B3*C3 in D3.\nThis means each row uses its own quantity and price without retyping the formula.\n(c) Malicious code redirects the customer to a fake copy of the shop’s website, even though they typed the correct address.\nThe customer enters their card details there and the attacker steals them."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A local history group saves sound recordings on a 16 GB memory card. Each recording is 8 MB. Calculate the greatest number of recordings the card can hold, using 1 GB = 1024 MB. Show your working.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "A video is being streamed over a slow internet connection. Describe why the video might keep pausing, referring to the buffer.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "In an online shop spreadsheet, cell B2 holds the value of a customer’s order in pounds. Orders under £30 have a £3.95 delivery charge added, and orders of £30 or more are delivered free. Write an IF formula for cell C2 that gives the total the customer must pay.",
+     "marks": 3,
+     "answerLines": 3
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "16 × 1024 [1]",
+      "= 16 384 MB [1]",
+      "16 384 ÷ 8 = 2048 recordings [1]",
+      "Do not credit using 1000 MB in 1 GB, which gives 2000."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "16*1024/8",
+       "right": "2048",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "The buffer, a temporary store of downloaded data, is filled more slowly than the video is played from it, so it runs out. [1]",
+      "Playback stops until enough data has arrived in the buffer again. [1]",
+      "Do not credit “the internet is slow” on its own, which repeats the question."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "An IF formula with a correct test on the order value, such as =IF(B2<30, or =IF(B2>=30, [1]",
+      "Correct result when the test is true, B2+3.95 for B2<30 or B2 for B2>=30. [1]",
+      "Correct result when the test is false, giving for example =IF(B2<30,B2+3.95,B2) or =IF(B2>=30,B2,B2+3.95). [1]",
+      "Do not credit B2>30 as the test for free delivery, which wrongly charges an order of exactly £30."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) 16 × 1024 = 16 384 MB\n16 384 ÷ 8 = 2048 recordings\n(b) The buffer stores data before it is played, but on a slow connection it empties faster than it fills.\nThe video then pauses until more data has been downloaded into the buffer.\n(c) =IF(B2<30,B2+3.95,B2)"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe two different ways that malware could get onto the computers of a dental practice.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "A wildlife centre needs to store and edit a detailed photograph of an otter for a poster. Compare the use of a bitmap image and a vector image for this photograph.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "A driving school records lesson payments in spreadsheets made from a template that contains a macro. Explain one risk of opening spreadsheet files that contain macros, and one problem that a poorly designed template could cause.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "First way identified, from any two of: opening an infected email attachment; downloading software from an untrustworthy website; connecting an infected USB device; clicking a malicious link or advert; a worm exploiting software that has not been updated; accept any other valid route. [1]",
+      "Description of how the first way lets the malware in, such as the hidden program running when the file is opened. [1]",
+      "Second, different way identified from the same list; accept any other valid route. [1]",
+      "Description of how the second way lets the malware in. [1]",
+      "Each way earns 1 mark for naming it and 1 for describing it; one way earns no more than 2.",
+      "Do not credit naming a type of malware, such as a virus, without saying how it gets onto the computers."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Any four from: a bitmap stores the colour of each pixel; so it can record the fine detail and gradual changes of colour in a photograph; a vector stores shapes as mathematical descriptions, such as points, lines and fills; so it is poorly suited to photographic detail such as fur; a bitmap can be retouched pixel by pixel, whereas a vector is edited object by object; a bitmap may lose quality or look blocky when enlarged, whereas a vector does not; a detailed bitmap usually has a large file size; accept any other valid comparison. [4]",
+      "Both kinds of image must be considered; points about only one kind earn no more than 3.",
+      "Do not credit claiming that a bitmap can be enlarged to any size with no loss of quality."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Macro risk: the macro could be malicious, such as a macro virus. [1]",
+      "Developed: it can run when the file is opened or the macro is enabled, and then delete, change or copy data, or spread to other files. [1]",
+      "Template problem: such as a wrong formula, a missing field, unclear labels or unprotected formula cells; accept any other valid design fault. [1]",
+      "Developed: the effect on the school’s records, such as the same wrong total appearing in every new file, or payment details being left out or overwritten. [1]",
+      "Each half earns up to 2 marks, so an answer about only one half earns no more than 2.",
+      "Do not credit “the macro might not work” with no reason or effect."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) A member of staff could open an infected email attachment. The hidden program then runs and installs itself on the computer.\nSomeone could plug in an infected USB stick. The malware on it copies itself onto the computer when its files are opened.\n(b) A bitmap stores the colour of every pixel, so it can show the fine detail and shades in the otter’s fur.\nA vector stores shapes using mathematical descriptions, so it cannot easily show this photographic detail.\nThe bitmap can be retouched pixel by pixel, but it may look blocky if it is enlarged too much.\n(c) A macro could contain a virus. When the file is opened and the macro runs, it could delete payment records.\nThe template could have a wrong total formula. Every new spreadsheet made from it would then show wrong payment totals."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A market stall holder bakes cakes to sell every Saturday. Some weeks cakes are left over and other weeks they sell out. Discuss how the stall holder could use both a spreadsheet model and charts to decide how many cakes to bake, including the limits of this approach.",
+     "marks": 6,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Model: enter costs, selling price, number baked and number sold; use formulae to work out income, cost, waste and profit; change the number baked to ask what-if questions; record past weeks and find averages.",
+      "Charts: a line graph of sales over weeks to show trends or busy times; a column chart comparing baked, sold and left over, or profit for different numbers baked.",
+      "Limits: results depend on accurate data and formulae; future demand is uncertain; weather, events and competitors may not be in the model; a few weeks of data may mislead; sold-out weeks hide how many could have been sold.",
+      "Top level needs the model, charts and limits all covered; a list of points cannot reach it.",
+      "Do not credit the claim that the spreadsheet will tell the stall holder exactly how many cakes will be sold."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Explains in connected writing how both a model and charts would inform the number of cakes to bake, and discusses at least one limit of the approach."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Explains some use of a model or charts for the stall with partial development; one of model, charts or limits may be missing or weak."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Lists or states simple points about spreadsheets with little link to the decision."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The stall holder could build a model with the cost of each cake, the price, the number baked and the number sold. Formulae would work out income, cost, profit and cakes wasted. Changing the number baked shows what would happen to profit for different levels of demand.\nRecording sales each week and drawing a line graph would show trends, such as busier weeks before holidays. A column chart could compare cakes baked with cakes sold so that waste stands out.\nHowever, the model is only as good as its data. Weather or a rival stall could change demand, and when cakes sell out the figures do not show how many more could have been sold. It should guide the decision, not make it."
+  },
+  {
+   "stem": "A physiotherapy clinic stores patient records on its computers.\n• All four staff share one login, and the password is written on a card at the front desk.\n• Records are backed up every Friday to an external drive kept beside the computer.\n• Anti-virus software updates automatically and a firewall is switched on.\n• One physiotherapist takes records home on a laptop that is not encrypted.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Evaluate how well the clinic protects its patient records. Weigh what works against what does not, and recommend changes.",
+     "marks": 6,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Strengths: anti-virus that updates automatically can detect newer threats; a firewall helps block unauthorised access; a weekly backup allows some recovery.",
+      "Weaknesses: a shared login means actions cannot be traced and access cannot be limited; a password on a card at the desk can be seen; a week of records could be lost; a drive beside the computer could be lost in the same fire or theft; an unencrypted laptop taken home exposes records if lost or stolen.",
+      "Recommendations: individual accounts and strong, private passwords; access levels; daily backups kept off site or in secure cloud storage and tested; encrypt the laptop or stop records leaving the clinic; staff training.",
+      "Both evaluation and recommendations are needed for the top level; a list cannot reach it.",
+      "Do not credit the claim that anti-virus software and a firewall alone keep the records completely safe."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Weighs strengths against weaknesses in connected writing, explaining their effect on patient records, and gives justified recommendations."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Explains some strengths or weaknesses with some recommendations; evaluation may be one-sided or partly developed."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "States simple points with little explanation or link to the clinic."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The automatic anti-virus updates help detect new malware, the firewall helps to block unauthorised access and the backup means most records could be recovered.\nHowever, sharing one login means the clinic cannot tell who viewed or changed a record, and anyone at the desk could read the password. A weekly backup could lose a week of notes, and a drive beside the computer could be stolen or burnt with it. Records on an unencrypted laptop can be read if it is lost.\nThe clinic should give each person their own account and strong password, back up daily to a secure off-site or cloud store, encrypt the laptop and train staff. The shared login and unencrypted laptop should be fixed first, as they put private health data at most risk."
+  }
+ ]
+}

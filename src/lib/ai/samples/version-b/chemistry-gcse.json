@@ -1,0 +1,543 @@
+{
+ "plan": {
+  "title": "Unit 2 test: redox, equilibrium and quantitative chemistry",
+  "instructions": [
+   "Answer all questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Quality of written communication is assessed in Question 2 part (d)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Redox, rusting and iron",
+      "commandWord": "Name",
+      "focus": "Naming what a drying agent removes in a rusting test, and the compound that makes up rust"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Redox, rusting and iron",
+      "commandWord": "Write",
+      "focus": "Balanced equation for hot coke reacting with carbon dioxide in the blast furnace"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Redox, rusting and iron",
+      "commandWord": "Explain",
+      "focus": "Electron transfer: which reactant is reduced when chlorine displaces bromide ions"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Redox, rusting and iron",
+      "commandWord": "Explain",
+      "focus": "Why copper blocks fitted to a steel pipeline fail as sacrificial protection"
+     },
+     {
+      "label": "(e)",
+      "marks": 4,
+      "topic": "Redox, rusting and iron",
+      "commandWord": "Evaluate",
+      "focus": "Choosing a coating for rarely scratched steel racks from cost and rusting data"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Equilibrium",
+      "commandWord": "Describe",
+      "focus": "How forward and reverse rates change from mixing hydrogen and iodine until equilibrium"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Equilibrium",
+      "commandWord": "Predict",
+      "focus": "Effect of removing chlorine on the amount of yellow iodine trichloride, with reason"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Equilibrium",
+      "commandWord": "Which",
+      "focus": "Deciding the exothermic direction from sulfur trioxide yields at different temperatures"
+     },
+     {
+      "label": "(d)",
+      "marks": 6,
+      "topic": "Equilibrium",
+      "commandWord": "Explain",
+      "focus": "Why temperature and pressure used to make hydrogen from methane and steam are compromise conditions"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Further quantitative chemistry",
+      "commandWord": "Calculate",
+      "focus": "Concentration in g/dm³ of a sodium hydrogencarbonate solution"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Further quantitative chemistry",
+      "commandWord": "Calculate",
+      "focus": "Atom economy for making ethanol by fermentation of glucose"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Further quantitative chemistry",
+      "commandWord": "Calculate",
+      "focus": "Gas volume at room conditions from a mass of magnesium carbonate reacting with acid"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Further quantitative chemistry",
+      "commandWord": "Describe",
+      "focus": "Preparing the burette and measuring the alkali before a titration begins"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Further quantitative chemistry",
+      "commandWord": "Calculate",
+      "focus": "Concentration of sulfuric acid from a titration with potassium hydroxide"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "tables": [
+    {
+     "caption": "Results after 30 days",
+     "columns": [
+      "Coating",
+      "Cost per rack in £",
+      "Rust on unscratched plate in g",
+      "Rust on scratched plate in g"
+     ],
+     "rows": [
+      [
+       "None",
+       "0.00",
+       "2.6",
+       "2.6"
+      ],
+      [
+       "Paint",
+       "0.70",
+       "0.6",
+       "1.8"
+      ],
+      [
+       "Plastic",
+       "1.20",
+       "0.0",
+       "2.0"
+      ],
+      [
+       "Tin",
+       "1.90",
+       "0.1",
+       "3.3"
+      ],
+      [
+       "Zinc",
+       "2.40",
+       "0.0",
+       "0.0"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "An iron nail is sealed in a tube containing anhydrous calcium chloride. After two weeks there is no rust on the nail. Name the substance that the calcium chloride removes from the air in the tube, and name the compound that rust is made of.",
+     "marks": 2,
+     "answerLines": 3
+    },
+    {
+     "label": "(b)",
+     "text": "In a blast furnace, carbon dioxide reacts with hot coke, which is carbon, to form carbon monoxide. Write a balanced symbol equation for this reaction.",
+     "marks": 2,
+     "answerLines": 3
+    },
+    {
+     "label": "(c)",
+     "text": "Chlorine reacts with bromide ions: Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂. Explain, in terms of electrons, which reactant is reduced.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "An engineer bolts blocks of copper to an underground steel pipeline to try to stop it rusting. Explain why the copper blocks will not protect the pipeline.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "A company makes steel storage racks for use indoors in a damp shed. The racks are handled carefully and are rarely scratched. The coating must cost no more than £1.50 for each rack. Identical steel plates were kept in damp air for 30 days, and the results are shown in the table. Evaluate which coating the company should use. Include one drawback of your choice and why other coatings are less suitable.",
+     "marks": 4,
+     "answerLines": 9
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Water (vapour) is removed [1]",
+      "Rust is hydrated iron(III) oxide [1]",
+      "Do not credit \"iron oxide\" with no mention that it is hydrated."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Correct formulae: CO₂ and C as reactants and CO as the only product [1]",
+      "Correctly balanced: CO₂ + C → 2CO [1]",
+      "State symbols are not needed. Accept multiples of the balanced equation.",
+      "Do not credit the unbalanced CO₂ + C → CO."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Chlorine (Cl₂) is reduced [1]",
+      "Because it gains electrons (to form chloride ions) [1]",
+      "Accept Cl₂ + 2e⁻ → 2Cl⁻ as the explanation of gaining electrons.",
+      "Do not credit bromide ions or chloride ions as the reactant that is reduced."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Copper is less reactive than iron (or iron is more reactive than copper) [1]",
+      "So iron loses electrons more readily than copper does [1]",
+      "So the iron, not the copper, is oxidised and the pipeline still rusts (copper is not sacrificed in place of the iron) [1]",
+      "Credit a statement that the copper may make the iron rust faster as part of the third point.",
+      "Do not credit \"copper does not rust\" as the reason on its own."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(e)",
+     "marks": 4,
+     "guidance": [
+      "Chooses the plastic coating [1]",
+      "No rust forms on the unscratched plate, whereas paint still lets 0.6 g of rust form (or tin lets 0.1 g form) [1]",
+      "It costs £1.20, within the limit, whereas zinc (£2.40) and tin (£1.90) cost too much [1]",
+      "One drawback of plastic: if scratched it lets 2.0 g of rust form (though the racks are rarely scratched), or it costs £0.50 more for each rack than paint [1]",
+      "A choice of zinc can earn credit for correct comparisons of data, but not the choice mark or the cost mark, because it is over the limit.",
+      "Do not credit \"plastic is the best\" with no data or cost used as a reason."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Water vapour is removed. Rust is hydrated iron(III) oxide.\n(b) CO₂ + C → 2CO\n(c) Chlorine is reduced because each Cl₂ molecule gains two electrons.\n(d) Copper is less reactive than iron, so iron loses electrons more readily than copper. The iron is still oxidised, so the pipeline rusts and the copper is not sacrificed.\n(e) Use plastic. No rust forms when it is unscratched, but paint still allows 0.6 g. It costs £1.20, which is within £1.50, while tin (£1.90) and zinc (£2.40) are too expensive. Its drawback is that 2.0 g of rust forms if scratched, but the racks are rarely scratched."
+  },
+  {
+   "stem": null,
+   "tables": [
+    {
+     "caption": "Sulfur trioxide at equilibrium",
+     "columns": [
+      "Temperature in °C",
+      "SO₃ in the equilibrium mixture in %"
+     ],
+     "rows": [
+      [
+       "400",
+       "98"
+      ],
+      [
+       "500",
+       "92"
+      ],
+      [
+       "600",
+       "74"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Hydrogen and iodine vapour are mixed in a sealed flask: H₂(g) + I₂(g) ⇌ 2HI(g). Describe how the rate of the forward reaction and the rate of the reverse reaction each change from the moment of mixing until equilibrium is reached.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "In a sealed container this equilibrium is set up: ICl(l) + Cl₂(g) ⇌ ICl₃(s). ICl is a brown liquid and ICl₃ is a yellow solid. Predict the effect on the mass of yellow solid when some chlorine gas is removed from the container. Give a reason.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "The table gives data for 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) at the same pressure. Which direction of this reaction is exothermic? Give your reasons.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Hydrogen is made in industry: CH₄(g) + H₂O(g) ⇌ CO(g) + 3H₂(g). The forward reaction is endothermic. A catalyst, a temperature of about 850 °C and a pressure of about 25 atmospheres are used. Explain why this temperature and this pressure are compromise conditions.",
+     "marks": 6,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The forward rate is greatest at the start and then decreases [1]",
+      "The reverse rate starts at zero and increases until it equals the forward rate [1]",
+      "Do not credit a statement that the reactions stop at equilibrium."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "The mass of yellow solid decreases [1]",
+      "The equilibrium shifts to the left to replace (oppose the removal of) the chlorine [1]",
+      "Do not credit \"the equilibrium changes\" with no direction."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "The forward reaction is exothermic [1]",
+      "As the temperature increases, the percentage of SO₃ decreases [1]",
+      "So raising the temperature shifts the equilibrium to the left, which is the endothermic direction [1]",
+      "Accept the reverse argument: lowering the temperature shifts the equilibrium in the exothermic direction, to the right.",
+      "Do not credit the backward reaction as the exothermic one."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(d)",
+     "marks": 6,
+     "guidance": [
+      "1. A higher temperature favours the endothermic forward reaction, giving a higher yield of hydrogen",
+      "2. A higher temperature also gives a faster rate",
+      "3. But a higher temperature uses more energy, which costs more",
+      "4. A very high temperature needs equipment that can stand the heat, or may damage the catalyst",
+      "5. 850 °C gives a good yield and rate at an acceptable cost",
+      "6. There are two moles of gas on the left and four on the right",
+      "7. So a higher pressure shifts the equilibrium left and lowers the yield",
+      "8. But a higher pressure gives a faster rate",
+      "9. A low pressure would give a better yield but too slow a rate",
+      "10. 25 atmospheres balances yield against rate",
+      "Credit as extra points the idea that the catalyst gives a good rate without an even higher temperature, and the idea that a higher pressure needs stronger, more expensive equipment.",
+      "A full answer covers temperature and pressure. An answer about only one of them cannot reach Level 3.",
+      "Do not credit a claim that a higher pressure raises the yield, or that the catalyst does."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Six or more of the numbered points, covering both temperature and pressure. Ideas are in a clear order with linked sentences and correct terms such as yield, rate and equilibrium."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Four or five of the numbered points, or more points about only one of temperature and pressure. Mostly clear, with some linking and some correct terms."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One to three of the numbered points, given as separate statements with limited order and few correct terms."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The forward rate is fastest at the start and then decreases. The reverse rate starts at zero and increases until it equals the forward rate.\n(b) The mass of yellow solid decreases, because the equilibrium shifts left to replace the chlorine removed.\n(c) The forward reaction is exothermic. As temperature rises the percentage of SO₃ falls, so heating shifts the equilibrium left, which must be the endothermic direction.\n(d) The forward reaction is endothermic, so a high temperature shifts the equilibrium right and gives a higher yield of hydrogen. It also gives a faster rate. However, heating to an even higher temperature would use more energy and need equipment that can stand the heat, so about 850 °C is a compromise between yield, rate and cost. There are two moles of gas on the left and four on the right, so a high pressure shifts the equilibrium left and lowers the yield. A low pressure would give a better yield, but the reaction would be too slow. A pressure of about 25 atmospheres gives a fast enough rate while keeping an acceptable yield."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "4.20 g of sodium hydrogencarbonate is dissolved in water to make 200 cm³ of solution. Calculate the concentration of the solution in g/dm³.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Ethanol is made by fermentation: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂. Calculate the atom economy for making ethanol. Give your answer to 3 significant figures. (Relative atomic masses: H = 1, C = 12, O = 16)",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "3.36 g of magnesium carbonate reacts with excess hydrochloric acid: MgCO₃ + 2HCl → MgCl₂ + H₂O + CO₂. Calculate the volume, in dm³, of carbon dioxide formed at room temperature and pressure. One mole of any gas has a volume of 24 dm³ under these conditions. (Relative atomic masses: C = 12, O = 16, Mg = 24)",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Before a titration, a student has to fill a burette with hydrochloric acid and put exactly 25.0 cm³ of sodium hydroxide solution into a conical flask. Describe how to do both of these accurately.",
+     "marks": 3,
+     "answerLines": 7
+    },
+    {
+     "label": "(e)",
+     "text": "In a titration, 30.0 cm³ of potassium hydroxide solution of concentration 0.200 mol/dm³ exactly neutralises 25.0 cm³ of sulfuric acid. The equation is H₂SO₄ + 2KOH → K₂SO₄ + 2H₂O. Calculate the concentration of the sulfuric acid in mol/dm³.",
+     "marks": 3,
+     "answerLines": 7
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Converts the volume: 200 cm³ = 0.200 dm³ [1]",
+      "4.20 ÷ 0.200 = 21.0 g/dm³ [1]",
+      "Accept 21. A correct answer with no working earns both marks.",
+      "Do not credit 0.021 g/dm³, which comes from dividing by 200."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "4.2/0.2",
+       "right": "21",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Mass of the wanted product: 2 × 46 = 92 [1]",
+      "Total mass of reactant (or of all products): 180 [1]",
+      "(92 ÷ 180) × 100 = 51.1% to 3 significant figures [1]",
+      "Carry an error in either mass into the final step.",
+      "Do not credit 25.6%, which uses only one mole of ethanol (46 ÷ 180)."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "92/180*100",
+       "right": "51.1",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Moles of MgCO₃ = 3.36 ÷ 84 = 0.0400 mol [1]",
+      "The ratio is 1 : 1, so moles of CO₂ = 0.0400 mol [1]",
+      "Volume = 0.0400 × 24 = 0.960 dm³ [1]",
+      "Accept 0.96 dm³. Carry an error in the moles into later steps.",
+      "Do not credit 80.6 dm³, which multiplies the mass in grams by 24."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "3.36/84*24",
+       "right": "0.96",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: rinse the burette with the hydrochloric acid before filling; run some acid through so the space below the tap is full with no air bubble; remove the filling funnel; use a pipette with a pipette filler for the sodium hydroxide; rinse the pipette with the sodium hydroxide solution first; line up the bottom of the meniscus with the mark or scale at eye level; accept any other valid step that improves the accuracy of filling or measuring [3]",
+      "At least one step must be about the burette and one about the pipette (a shared point about reading the meniscus counts for whichever is named). An answer about only one piece of apparatus earns at most 2.",
+      "Do not credit a measuring cylinder for measuring the 25.0 cm³."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Moles of KOH = 30.0 × 0.200 ÷ 1000 = 0.00600 mol [1]",
+      "Ratio 1 : 2, so moles of H₂SO₄ = 0.00300 mol [1]",
+      "Concentration = 0.00300 ÷ 0.0250 = 0.120 mol/dm³ [1]",
+      "Accept 0.12 mol/dm³. Carry errors forward.",
+      "Do not credit 0.240 mol/dm³, which misses the 1 : 2 ratio."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "30*0.2/1000/2/0.025",
+       "right": "0.12",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 200 cm³ = 0.200 dm³. 4.20 ÷ 0.200 = 21.0 g/dm³\n(b) Mass of ethanol = 2 × 46 = 92. Total mass = 180. Atom economy = (92 ÷ 180) × 100 = 51.1%\n(c) Mr of MgCO₃ = 84. Moles = 3.36 ÷ 84 = 0.0400 mol. The ratio is 1 : 1, so 0.0400 mol of CO₂ forms. Volume = 0.0400 × 24 = 0.960 dm³\n(d) Rinse the burette with the acid, fill it and run some through so there is no air bubble below the tap, and remove the funnel. Use a pipette and pipette filler for the sodium hydroxide, with the bottom of the meniscus on the line at eye level.\n(e) Moles of KOH = 30.0 × 0.200 ÷ 1000 = 0.00600 mol. Moles of H₂SO₄ = 0.00600 ÷ 2 = 0.00300 mol. Concentration = 0.00300 ÷ 0.0250 = 0.120 mol/dm³"
+  }
+ ]
+}

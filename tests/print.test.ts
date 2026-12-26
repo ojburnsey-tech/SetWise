@@ -35,3 +35,13 @@ it("keeps recomputed working in the teacher copy only", async () => {
     expect((await renderPdf(options)).slice(0, 4).toString()).toBe("%PDF");
   }
 }, 30000);
+
+it("leaves no blank page after a case study that fills the first page", async () => {
+  const { assemble } = await import("@/lib/ai/assembly");
+  const { sampleFor } = await import("@/lib/ai/samples");
+  const { plan, questions } = sampleFor("ccea-business", "AS 1")!.versionB!;
+  const topics = [...new Set(plan.outline.flatMap((q) => q.parts.map((p) => p.topic!)))];
+  const content = assemble({ board: "CCEA", subject: "ccea-business", level: "AS", unit: "AS 1", topics, kind: "class-test", marks: 40, minutes: 45, includeModelAnswers: true }, plan, questions);
+  const pdf = await renderPdf({ content, style: MINIMAL, levelLabel: "AS", subjectLabel: "Business Studies", what: "paper" });
+  expect(pdf.toString("latin1").match(/\/Type \/Page\b/g)?.length).toBe(4);
+}, 30000);

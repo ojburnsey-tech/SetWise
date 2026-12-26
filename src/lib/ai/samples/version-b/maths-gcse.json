@@ -1,0 +1,888 @@
+{
+ "plan": {
+  "title": "Higher Tier M4: number, quadratics and circles",
+  "instructions": [
+   "Answer all questions.",
+   "You may use a calculator.",
+   "Show your working clearly. Marks may be given for correct working."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Percentages, bounds and factors",
+      "commandWord": "Express",
+      "focus": "Write 1188 as a product of prime factors in index form."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Percentages, bounds and factors",
+      "commandWord": "Find",
+      "focus": "Highest common factor in context: most identical bunches from 180 roses and 252 carnations."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Circle geometry and mensuration",
+      "commandWord": "Calculate",
+      "focus": "Perimeter of a sector-shaped patio, radius 3.8 m and angle 140°."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Circle theorems",
+      "commandWord": "Find",
+      "focus": "Angle in a triangle drawn on a diameter, with a reason."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Percentages, bounds and factors",
+      "commandWord": "Calculate",
+      "focus": "Reverse percentage: club membership before a 12% increase."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Bounds and harder quadratics",
+      "commandWord": "Solve",
+      "focus": "Solve 5x² − 8x − 2 = 0 to 2 decimal places."
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Percentages, bounds and factors",
+      "commandWord": "Calculate",
+      "focus": "Lower bound of total mass of a pallet and 36 boxes of tiles."
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Circle theorems",
+      "commandWord": "Work",
+      "focus": "Angle in a cyclic quadrilateral split by a diagonal, given two angles, with reasons."
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Circle geometry and mensuration",
+      "commandWord": "Calculate",
+      "focus": "Mass of a solid cone from its dimensions and density."
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Bounds and harder quadratics",
+      "commandWord": "Calculate",
+      "focus": "Lower bound of oil density using subtraction of masses and division by volume."
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Circle theorems",
+      "commandWord": "Find",
+      "focus": "Angle at the circumference using two tangents from an external point, with reasons."
+     }
+    ]
+   },
+   {
+    "number": 11,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Bounds and harder quadratics",
+      "commandWord": "Show",
+      "focus": "Form a quadratic from a triangular flower bed's area, then solve it for the height."
+     }
+    ]
+   },
+   {
+    "number": 12,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Circle geometry and mensuration",
+      "commandWord": "Work",
+      "focus": "Radius of a cylinder made by melting a solid cone and a solid sphere."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Express 1188 as a product of its prime factors. Give your answer in index form.",
+     "marks": 2,
+     "answerLines": 5
+    },
+    {
+     "label": "(b)",
+     "text": "A florist has 180 roses and 252 carnations. All the flowers are used to make identical bunches, with none left over. Find the greatest number of bunches the florist can make.",
+     "marks": 2,
+     "answerLines": 5
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "M1 a correct method of repeated division or a factor tree reaching at least two prime factors [1]",
+      "A1 1188 = 2² × 3³ × 11 [1]",
+      "Do not credit a product that still contains a number that is not prime, such as 4 × 27 × 11, as the final answer."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "2^2*3^3*11",
+       "right": "1188",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "M1 a correct method for the highest common factor, such as writing both numbers as products of primes or listing factors of both [1]",
+      "A1 36 bunches [1]",
+      "Do not credit 1260, which is the lowest common multiple."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "2^2*3^2",
+       "right": "36",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 1188 = 2 × 594 = 2 × 2 × 297 = 2² × 3 × 99 = 2² × 3³ × 11\n(b) 180 = 2² × 3² × 5 and 252 = 2² × 3² × 7\nHCF = 2² × 3² = 36 bunches"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A patio is in the shape of a sector of a circle with radius 3.8 m and angle 140°. Calculate the perimeter of the patio. Give your answer in metres, correct to 2 decimal places.",
+     "marks": 2,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "M1 (140 ÷ 360) × 2 × π × 3.8 for the curved edge, about 9.29 m [1]",
+      "A1 adds the two radii to get 16.89 m [1]",
+      "Do not credit 9.29 m as the perimeter, since it is only the curved edge."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "140/360*2*pi*3.8+2*3.8",
+       "right": "16.89",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Arc = 140/360 × 2 × π × 3.8 = 9.285 m\nPerimeter = 9.285 + 3.8 + 3.8 = 16.89 m"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "In the diagram, AB is a diameter of the circle, centre O, and C is a point on the circle. Find the size of the angle marked x. Give a reason for your answer.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "A1 x = 52° [1]",
+      "Reason: the angle in a semicircle is 90°, used with angles in a triangle adding to 180° [1]",
+      "Do not credit “it is a right angle” with no mention of the semicircle or diameter as the reason."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "180-90-38",
+       "right": "52",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) x = 180° − 90° − 38° = 52°\nThe angle in a semicircle is 90°, and angles in a triangle add to 180°.",
+   "figures": {
+    "drawings": [
+     {
+      "title": "Circle with diameter AB",
+      "accurate": false,
+      "points": [
+       {
+        "name": "O",
+        "x": 0,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "A",
+        "x": -5.0,
+        "y": 0.0,
+        "labelled": true
+       },
+       {
+        "name": "B",
+        "x": 5.0,
+        "y": 0.0,
+        "labelled": true
+       },
+       {
+        "name": "C",
+        "x": 1.2096,
+        "y": 4.8515,
+        "labelled": true
+       }
+      ],
+      "lines": [
+       {
+        "from": "A",
+        "to": "B",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "A",
+        "to": "C",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "B",
+        "to": "C",
+        "label": "",
+        "style": "solid"
+       }
+      ],
+      "circles": [
+       {
+        "centre": "O",
+        "radius": 5
+       }
+      ],
+      "arcs": [],
+      "angles": [
+       {
+        "at": "A",
+        "from": "B",
+        "to": "C",
+        "label": "38°"
+       },
+       {
+        "at": "B",
+        "from": "C",
+        "to": "A",
+        "label": "x"
+       }
+      ],
+      "shaded": [],
+      "notes": []
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A sports club’s membership has increased by 12% since last year. The club now has 476 members. Calculate the number of members it had last year.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "M1 recognises that 476 is 112% of last year’s number, or uses the multiplier 1.12 [1]",
+      "M1 476 ÷ 1.12 [1]",
+      "A1 425 members [1]",
+      "Do not credit 476 × 0.88 = 418.88, which takes 12% off the new number."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "476/1.12",
+       "right": "425",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 112% = 476\nLast year = 476 ÷ 1.12 = 425 members"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Solve the equation 5x² − 8x − 2 = 0. Give your answers correct to 2 decimal places.",
+     "marks": 3,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "M1 correct substitution into the quadratic formula, x = (8 ± √((−8)² − 4 × 5 × (−2))) ÷ (2 × 5), or an equivalent correct method [1]",
+      "A1 simplifies to x = (8 ± √104) ÷ 10 or an equivalent such as x = 0.8 ± √1.04, which may be implied by two correct final answers after correct working [1]",
+      "A1 x = 1.82 and x = −0.22 [1]",
+      "Do not credit x = 0.22 and x = −1.82, which come from using −8 in place of −b."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(8+sqrt(104))/10",
+       "right": "1.82",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "(8-sqrt(104))/10",
+       "right": "-0.22",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) x = (8 ± √((−8)² − 4 × 5 × (−2))) ÷ 10\nx = (8 ± √104) ÷ 10\nx = 1.82 or x = −0.22"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A pallet has a mass of 28 kg, correct to the nearest kilogram. It is loaded with 36 boxes of tiles. Each box has a mass of 12.5 kg, correct to the nearest 0.5 kg. Calculate the lower bound of the total mass of the loaded pallet.",
+     "marks": 3,
+     "answerLines": 7
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "M1 both lower bounds, 27.5 kg for the pallet and 12.25 kg for a box [1]",
+      "M1 36 × 12.25 + 27.5, using their lower bounds [1]",
+      "A1 468.5 kg [1]",
+      "Do not credit 12 kg as the lower bound of a box, which gives 459.5 kg."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "36*12.25+27.5",
+       "right": "468.5",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Lower bounds: pallet 27.5 kg, box 12.25 kg\nTotal = 36 × 12.25 + 27.5 = 468.5 kg"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The diagram shows four points, A, B, C and D, on a circle. Work out the size of the angle marked y. Give a reason for each step of your working.",
+     "marks": 3,
+     "answerLines": 7
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "M1 angle DAB = 180° − 46° − 58° = 76°, because angles in a triangle add to 180° [1]",
+      "A1 y = 104° [1]",
+      "Reason: opposite angles of a cyclic quadrilateral add to 180° [1]",
+      "Another correct route, drawing AC and using angles in the same segment to get 58° + 46° = 104°, earns the same marks: M1 for one of these angles, A1 for 104° and the final mark for naming the theorem.",
+      "Do not credit y = 76°, which treats opposite angles of the cyclic quadrilateral as equal."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "180-(180-46-58)",
+       "right": "104",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Angle DAB = 180° − 46° − 58° = 76° (angles in a triangle add to 180°)\ny = 180° − 76° = 104° (opposite angles of a cyclic quadrilateral add to 180°)",
+   "figures": {
+    "drawings": [
+     {
+      "title": "Points on a circle",
+      "accurate": false,
+      "points": [
+       {
+        "name": "O",
+        "x": 0,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "A",
+        "x": -4.6985,
+        "y": -1.7101,
+        "labelled": true
+       },
+       {
+        "name": "B",
+        "x": 3.5967,
+        "y": -3.4733,
+        "labelled": true
+       },
+       {
+        "name": "C",
+        "x": 4.8515,
+        "y": 1.2096,
+        "labelled": true
+       },
+       {
+        "name": "D",
+        "x": -1.5451,
+        "y": 4.7553,
+        "labelled": true
+       }
+      ],
+      "lines": [
+       {
+        "from": "A",
+        "to": "B",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "B",
+        "to": "C",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "C",
+        "to": "D",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "D",
+        "to": "A",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "B",
+        "to": "D",
+        "label": "",
+        "style": "solid"
+       }
+      ],
+      "circles": [
+       {
+        "centre": "O",
+        "radius": 5
+       }
+      ],
+      "arcs": [],
+      "angles": [
+       {
+        "at": "B",
+        "from": "D",
+        "to": "A",
+        "label": "46°"
+       },
+       {
+        "at": "D",
+        "from": "A",
+        "to": "B",
+        "label": "58°"
+       },
+       {
+        "at": "C",
+        "from": "D",
+        "to": "B",
+        "label": "y"
+       }
+      ],
+      "shaded": [],
+      "notes": []
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A solid wax cone has a base radius of 4.2 cm and a height of 9.5 cm. The density of the wax is 0.92 g/cm³. The volume of a cone with radius r and height h is (1/3)πr²h. Calculate the mass of the cone. Give your answer in grams, correct to 3 significant figures.",
+     "marks": 3,
+     "answerLines": 7
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "M1 (1/3) × π × 4.2² × 9.5, about 175.5 cm³ [1]",
+      "M1 multiplies their volume by 0.92 [1]",
+      "A1 161 g [1]",
+      "Do not credit dividing the volume by the density, which gives about 191 g."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "pi*4.2^2*9.5/3*0.92",
+       "right": "161",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Volume = (1/3) × π × 4.2² × 9.5 = 175.49 cm³\nMass = 175.49 × 0.92 = 161 g"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A can of oil has a total mass of 2.46 kg. The empty can has a mass of 0.58 kg. Both masses are correct to the nearest 0.01 kg. The volume of oil in the can is 2.1 litres, correct to the nearest 0.1 litre. Calculate the lower bound of the density of the oil in kilograms per litre. Give your answer correct to 3 significant figures.",
+     "marks": 4,
+     "answerLines": 9
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "M1 lower bound of the total mass, 2.455 kg, and upper bound of the empty can, 0.585 kg [1]",
+      "M1 upper bound of the volume, 2.15 litres [1]",
+      "M1 (lower total mass − upper can mass) ÷ upper volume, such as 1.87 ÷ 2.15 [1]",
+      "A1 0.870 kg per litre [1]",
+      "Do not credit subtracting the lower bound of the can, 0.575 kg, which gives 0.874."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(2.455-0.585)/2.15",
+       "right": "0.870",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Lower mass of oil = 2.455 − 0.585 = 1.87 kg\nUpper volume = 2.15 litres\nLower density = 1.87 ÷ 2.15 = 0.870 kg per litre"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "In the diagram, PA and PB are tangents to the circle, centre O, touching it at A and B. C is a point on the circle. Find the size of the angle marked w. Give a reason for each step of your working.",
+     "marks": 4,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "M1 angle PAB = (180° − 48°) ÷ 2 = 66° [1]",
+      "Reason: tangents from a point to a circle are equal in length, so triangle PAB is isosceles [1]",
+      "A1 w = 66° [1]",
+      "Reason: alternate segment theorem, the angle between a tangent and a chord equals the angle in the alternate segment [1]",
+      "The route through O earns the same marks: M1 angle AOB = 360° − 90° − 90° − 48° = 132°, reason that a tangent is perpendicular to the radius, A1 w = 66°, reason that the angle at the centre is twice the angle at the circumference.",
+      "Do not credit w = 132°, which is the angle AOB at the centre."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(180-48)/2",
+       "right": "66",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) PA = PB (tangents from a point are equal), so angle PAB = (180° − 48°) ÷ 2 = 66°\nw = 66° (alternate segment theorem)",
+   "figures": {
+    "drawings": [
+     {
+      "title": "Two tangents from P",
+      "accurate": false,
+      "points": [
+       {
+        "name": "O",
+        "x": 0,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "P",
+        "x": -9.8344,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "A",
+        "x": -1.6269,
+        "y": 3.6542,
+        "labelled": true
+       },
+       {
+        "name": "B",
+        "x": -1.6269,
+        "y": -3.6542,
+        "labelled": true
+       },
+       {
+        "name": "C",
+        "x": 3.8637,
+        "y": 1.0353,
+        "labelled": true
+       }
+      ],
+      "lines": [
+       {
+        "from": "P",
+        "to": "A",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "P",
+        "to": "B",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "C",
+        "to": "A",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "C",
+        "to": "B",
+        "label": "",
+        "style": "solid"
+       }
+      ],
+      "circles": [
+       {
+        "centre": "O",
+        "radius": 4
+       }
+      ],
+      "arcs": [],
+      "angles": [
+       {
+        "at": "P",
+        "from": "B",
+        "to": "A",
+        "label": "48°"
+       },
+       {
+        "at": "C",
+        "from": "A",
+        "to": "B",
+        "label": "w"
+       }
+      ],
+      "shaded": [],
+      "notes": []
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A flower bed is in the shape of a triangle with a height of x metres. Its base is 3 metres longer than twice its height. The area of the flower bed is 27 m². Show that 2x² + 3x − 54 = 0, then use this equation to find the height of the flower bed.",
+     "marks": 4,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "M1 a correct expression for the area, ½ × x × (2x + 3), set equal to 27 [1]",
+      "A1 clears the fraction and rearranges with no errors, x(2x + 3) = 54, to reach 2x² + 3x − 54 = 0 [1]",
+      "M1 (2x − 9)(x + 6) = 0, or correct substitution into the quadratic formula [1]",
+      "A1 height = 4.5 m, with x = −6 rejected or not offered as a height [1]",
+      "Do not credit substituting a value of x into the given equation as a proof that the equation is correct."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "2*4.5^2+3*4.5-54",
+       "right": "0",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Area = ½ × x × (2x + 3) = 27\nx(2x + 3) = 54\n2x² + 3x − 54 = 0\n(2x − 9)(x + 6) = 0, so x = 4.5 or x = −6\nA height cannot be negative, so the height is 4.5 m."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A solid metal cone with base radius 8 cm and height 15 cm and a solid metal sphere of radius 4 cm are melted down. All of the metal is used to make one solid cylinder of height 9 cm. Work out the radius of the cylinder, correct to 1 decimal place.\nVolume of a cone = (1/3)πr²h\nVolume of a sphere = (4/3)πr³",
+     "marks": 5,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "M1 volume of the cone, (1/3) × π × 8² × 15 = 320π, about 1005.3 cm³ [1]",
+      "M1 volume of the sphere, (4/3) × π × 4³, about 268.1 cm³ [1]",
+      "M1 sets π × r² × 9 equal to the total of their two volumes [1]",
+      "M1 r² = their total ÷ (9π), about 45.04, followed by a square root [1]",
+      "A1 6.7 cm [1]",
+      "Do not credit using a diameter as the radius: 16 cm for the cone or 8 cm for the sphere."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "sqrt((pi*8^2*15/3+4*pi*4^3/3)/(9*pi))",
+       "right": "6.7",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Cone = (1/3) × π × 8² × 15 = 1005.31 cm³\nSphere = (4/3) × π × 4³ = 268.08 cm³\nTotal = 1273.39 cm³\nπ × r² × 9 = 1273.39\nr² = 45.04\nr = 6.7 cm"
+  }
+ ]
+}

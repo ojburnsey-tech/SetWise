@@ -1,0 +1,186 @@
+[
+ {
+  "stem": null,
+  "parts": [
+   {
+    "label": "(a)",
+    "text": "Calculate how many insulated garden offices in this niche market were sold by Moylith's competitors last year. Show your working and give your answer in whole offices.",
+    "marks": 2,
+    "answerLines": 4
+   },
+   {
+    "label": "(b)",
+    "text": "Explain the meaning of quality, using a customer who buys a Moylith garden office as a workspace as your example.",
+    "marks": 4,
+    "answerLines": 8
+   },
+   {
+    "label": "(c)",
+    "text": "Analyse two ways in which the differing wants of Moylith's joiners, as a stakeholder group, could affect the business.",
+    "marks": 6,
+    "answerLines": 12
+   }
+  ],
+  "markScheme": [
+   {
+    "label": "(a)",
+    "marks": 2,
+    "calculation": {
+     "formula": "difference",
+     "cells": [
+      {
+       "table": 0,
+       "row": 1,
+       "column": 1
+      },
+      {
+       "table": 0,
+       "row": 0,
+       "column": 1
+      }
+     ],
+     "decimals": 0,
+     "answer": 547,
+     "unit": "offices"
+    },
+    "guidance": [
+     "Takes Moylith's sales away from the total number of offices sold by all sellers, which already includes Moylith [1]",
+     "Accept the correct answer without working for full marks.",
+     "547 offices [1]"
+    ],
+    "levels": null
+   },
+   {
+    "label": "(b)",
+    "marks": 4,
+    "calculation": null,
+    "guidance": [
+     "Explains that quality means a product or service meeting the needs and expectations of the customer, or being fit for its purpose [2]",
+     "Applies this to the buyer, for example a quality office stays warm and dry so that it can be used comfortably as a workspace, or it is built and installed as ordered without a leaking roof [2]",
+     "Accept any other accurate meaning of quality and any relevant feature of a garden office or its installation.",
+     "Do not credit quality described only as expensive or luxurious."
+    ],
+    "levels": null
+   },
+   {
+    "label": "(c)",
+    "marks": 6,
+    "calculation": null,
+    "guidance": [
+     "Some joiners welcome having more say: if they are given it, their workshop knowledge can improve how panels are built, which can reduce rework and faults and may raise their commitment.",
+     "If the joiners who want more say are ignored, motivation may fall or skilled staff may leave, which would slow production of made to order offices.",
+     "Some joiners do not want extra paperwork: if more is imposed, they may resist or complete records carelessly, so a change in working methods may fail to reduce faults.",
+     "The view that checking is Declan's job can leave faults unnoticed until the final inspection, so panels are rebuilt and delivery is held back, especially when the workshop is busy in spring.",
+     "Accept any other two developed ways that follow from what Moylith's joiners want, whether the effect helps or harms the business.",
+     "Do not credit a want of customers or managers presented as a want of the joiners."
+    ],
+    "levels": [
+     {
+      "level": "Level 3",
+      "marks": "5–6",
+      "descriptor": "Analyses two ways, each linking what joiners want to a change in their behaviour and then to an effect on Moylith."
+     },
+     {
+      "level": "Level 2",
+      "marks": "3–4",
+      "descriptor": "Develops one way fully, or gives two ways with partial links to Moylith. One developed way alone cannot go beyond this level."
+     },
+     {
+      "level": "Level 1",
+      "marks": "1–2",
+      "descriptor": "Identifies what joiners want or states a possible effect, with little development or use of the case."
+     }
+    ]
+   }
+  ],
+  "modelAnswer": "(a) Offices sold by competitors: 547 offices\n\n(b) Quality means that a product meets the needs and expectations of the customer and is fit for its purpose. A customer buying a Moylith office to work in needs it to stay warm and dry all year. A well insulated office with a sound roof would therefore be a quality product to that buyer, even if it is small and plain.\n\n(c) First, some joiners want more say in how work is done. If Moylith listens to them, they can use their experience of building panels to point out why faults happen. Fixing those causes would mean fewer panels being rebuilt, so made to order offices could be delivered on time.\n\nSecond, other joiners do not want extra paperwork and see checking as Declan's job. If Aoife asks them to record checks, they may resist or rush the forms. Faults could then still be missed until inspection or installation, leading to rework and delays during the busy spring period."
+ },
+ {
+  "stem": null,
+  "parts": [
+   {
+    "label": "(a)",
+    "text": "Analyse three ways in which product differentiation could help Moylith to compete with the cheaper flat-pack offices sold by a large retailer.",
+    "marks": 10,
+    "answerLines": 20
+   },
+   {
+    "label": "(b)",
+    "text": "Evaluate the case for Moylith seeking ISO certification for the way it manages quality.",
+    "marks": 18,
+    "answerLines": 36
+   }
+  ],
+  "markScheme": [
+   {
+    "label": "(a)",
+    "marks": 10,
+    "calculation": null,
+    "guidance": [
+     "Made to order: each office can suit the customer's garden and intended use, which a standard flat-pack may not, so some buyers may accept a higher price and Moylith can protect sales.",
+     "Assembly in the garden: buyers avoid putting the office together themselves, which saves time and reduces the risk of building it wrongly, so Moylith can appeal to people who lack the time or skill.",
+     "Specialist insulated design: an office that is comfortable to work in throughout the year can attract people who work from home, strengthening Moylith's position in its niche.",
+     "Specialist reputation: photographs of finished offices shared by customers can show the finished standard and build trust in Moylith's brand, which may lead to more enquiries.",
+     "Accept any other three developed forms of differentiation that are supported by the case, such as after-installation service.",
+     "Do not credit simply cutting the price as a form of product differentiation."
+    ],
+    "levels": [
+     {
+      "level": "Level 3",
+      "marks": "8–10",
+      "descriptor": "Develops three distinct forms of differentiation, each linking a feature of Moylith's offer to a reason buyers may choose it over a flat-pack and to an effect on the business. Writing is clear, well ordered and uses terms accurately."
+     },
+     {
+      "level": "Level 2",
+      "marks": "4–7",
+      "descriptor": "Develops one or two forms well, or gives three with uneven links. Two excellent points alone remain in this level. Writing is mostly clear."
+     },
+     {
+      "level": "Level 1",
+      "marks": "1–3",
+      "descriptor": "Identifies features or benefits with little causal development or use of the case. Writing is brief or unclear."
+     }
+    ]
+   },
+   {
+    "label": "(b)",
+    "marks": 18,
+    "calculation": null,
+    "guidance": [
+     "ISO certification means having a documented quality management system that an independent body checks against an international standard.",
+     "Case for: the repeat visits to repair leaking roofs take fitters' time and have made new orders wait. Written procedures for building, checking and installing roofs could help find the cause and prevent it happening again, cutting rework and protecting reputation.",
+     "Case for: certification can reassure buyers comparing Moylith with cheaper sellers, and gives clear routines that do not depend on one supervisor.",
+     "Case against: paid training away from production adds cost and takes joiners out of a workshop that is already busy in spring, which could delay installations. It matters because the cost arrives before any saving.",
+     "Case against: records and audits add paperwork that some joiners do not want, and there are fees for certification. A certificate shows that procedures are followed but does not by itself guarantee a roof that does not leak. Households buying a garden office may not ask for it.",
+     "A judgement might weigh the likely saving in repairs against cost and disruption, suggest preparing outside spring, or prefer a cheaper step such as better roof checks without certification. Knowing the cause and cost of the leaks could change the decision.",
+     "An answer about total quality management or better checking in general, with nothing specific to certification such as the independent audit, the recognised standard, the fees or its value to buyers, can reach only the two lowest levels.",
+     "Accept any supported judgement, for or against certification.",
+     "Do not credit the claim that certification means every office will be free from faults."
+    ],
+    "levels": [
+     {
+      "level": "Level 4",
+      "marks": "14–18",
+      "descriptor": "Shows accurate knowledge of certification, weighs developed arguments on both sides using Moylith evidence and reaches a justified judgement that compares their importance. Writing is clear, well ordered and uses terms accurately."
+     },
+     {
+      "level": "Level 3",
+      "marks": "10–13",
+      "descriptor": "Gives developed arguments on both sides with use of the case, but the judgement is only partly supported. Writing is mostly clear and organised."
+     },
+     {
+      "level": "Level 2",
+      "marks": "6–9",
+      "descriptor": "Explains some relevant arguments with limited balance or application. A one-sided answer goes no higher than this level. Writing conveys meaning but organisation is uneven."
+     },
+     {
+      "level": "Level 1",
+      "marks": "1–5",
+      "descriptor": "States isolated points about quality or certification with little use of the case and no supported judgement. Writing is brief or unclear."
+     }
+    ]
+   }
+  ],
+  "modelAnswer": "(a) One form of differentiation is that every office is made to order. A customer can have an office that fits the garden and the kind of work done there, whereas a flat-pack is likely to come in set designs. Buyers who value this may pay more, so Moylith does not have to match the retailer's price to win the sale.\n\nA second is that Moylith assembles the office in the garden. Flat-pack buyers must do this themselves, which takes time and skill, and mistakes could cause leaks or damage. Offering a finished building appeals to busy people working from home and gives them a reason to choose Moylith, so it can win orders that would otherwise go to the retailer.\n\nA third is its specialist insulated design. Because Moylith concentrates on workspaces, it can build offices that stay comfortable throughout the year. If buyers see this as better for daily work than a basic flat-pack, Moylith can strengthen its reputation in the niche and protect its share.\n\n(b) ISO certification shows that a business has a documented quality management system which an independent body has checked. For Moylith it would mean written methods for building panels, checking them and installing roofs, with records of faults and action taken.\n\nThe strongest argument for it is the repeat visits to repair leaking roofs. These use fitters' time, make new customers wait and can lead to public complaints. A recorded system could show where the leaks start and make sure that the correction is followed every time. It could also reassure buyers who are comparing Moylith with cheaper sellers.\n\nAgainst this, staff would need paid training away from production. This costs money and removes joiners from a workshop that is already busy in spring, so installations might slip past summer. There would also be fees and extra records, which some joiners dislike. A certificate would not guarantee a sound roof, because a documented method can still be a poor method, and households may not care whether Moylith holds it.\n\nI would not seek certification yet. The leaks are a serious and specific problem, so Moylith should first find their cause and improve roof checks, including at installation. This needs less training and paperwork than a whole certified system. Certification would become worthwhile if faults continued in several areas of the business, or if buyers began to ask for it, and preparation should then be done outside spring."
+ }
+]

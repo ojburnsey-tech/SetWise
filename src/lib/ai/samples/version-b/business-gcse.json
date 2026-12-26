@@ -1,0 +1,446 @@
+{
+ "plan": {
+  "title": "Starting a Business: ownership, stakeholders and product",
+  "instructions": [
+   "Answer all three questions.",
+   "Use the sources where a question refers to them.",
+   "You may use a calculator."
+  ],
+  "caseStudies": [
+   {
+    "title": "Source A: Bann Cycle Works",
+    "body": [
+     "Aoife and Marcus are partners who run Bann Cycle Works, a bicycle repair shop in Coleraine. They share decisions and profit equally.",
+     "They want to open a second shop in Portstewart, which would cost £45,000. The partners can find only £8,000 between them. They are thinking of forming a private limited company. Marcus's aunt, Helen, is willing to pay £25,000 for shares in the new company. Aoife is keen to grow, but she likes being able to settle things quickly with Marcus."
+    ]
+   },
+   {
+    "title": "Source B: Glenshane Dairy Ltd",
+    "body": [
+     "Glenshane Dairy Ltd makes ice cream on a farm at the edge of a village near Dungiven. It employs 18 people, and several of them belong to a trade union.",
+     "The shareholders want to borrow from a bank to build a visitor centre with a café and car park. It would open every weekend and create seasonal jobs. Some employees hope for promotion, but others do not want to work at weekends. Local residents are concerned about extra traffic on the narrow road, although the village shop owner expects more trade."
+    ]
+   },
+   {
+    "title": "Source C: Erneside Garden Furniture",
+    "body": [
+     "Erneside Garden Furniture is a small firm in Enniskillen. Its best-known product is a folding wooden chair, first sold six years ago in a natural wood finish. Most buyers are households, who order through the firm's website or visit its workshop.",
+     "The owner, Priya, plans to offer the chair in four painted colours with matching cushions, and to sell it to cafés for outdoor seating. This would cost £6,500 for new equipment and promotion. A large retailer sells plastic folding chairs at a much lower price."
+    ],
+    "tables": [
+     {
+      "caption": "Sales of the folding wooden chair",
+      "columns": [
+       "Year",
+       "Chairs sold (units)"
+      ],
+      "rows": [
+       [
+        "1",
+        "240"
+       ],
+       [
+        "2",
+        "690"
+       ],
+       [
+        "3",
+        "1280"
+       ],
+       [
+        "4",
+        "1310"
+       ],
+       [
+        "5",
+        "1060"
+       ],
+       [
+        "6",
+        "780"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Business ownership",
+      "commandWord": "State",
+      "focus": "Recall one change in personal circumstances that might lead someone to start a business."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Business ownership",
+      "commandWord": "Define",
+      "focus": "Recall the meaning of the term sole trader."
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Business ownership",
+      "commandWord": "Explain",
+      "focus": "Two benefits to a franchisor of expanding a business by selling franchises."
+     },
+     {
+      "label": "(d)",
+      "marks": 6,
+      "topic": "Business ownership",
+      "commandWord": "Analyse",
+      "focus": "Effects on finance, liability and control if the Source A partnership became a private limited company."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Stakeholders",
+      "commandWord": "Identify",
+      "focus": "Pick out two external stakeholder groups of Glenshane Dairy Ltd named in Source B."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Stakeholders",
+      "commandWord": "Explain",
+      "focus": "One aim a trade union would have for its members at Glenshane Dairy Ltd."
+     },
+     {
+      "label": "(c)",
+      "marks": 8,
+      "topic": "Stakeholders",
+      "commandWord": "Evaluate",
+      "focus": "The visitor centre proposal, weighing the aims of shareholders, employees and the local community."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": 2,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Product",
+      "commandWord": "Identify",
+      "focus": "Product life cycle stage of the folding wooden chair during years five and six."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Product",
+      "commandWord": "State",
+      "focus": "Two remedies a consumer may be entitled to when goods bought are faulty."
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Product",
+      "commandWord": "Explain",
+      "focus": "Two actions a furniture firm could take to make sure its goods meet consumer law."
+     },
+     {
+      "label": "(d)",
+      "marks": 7,
+      "topic": "Product",
+      "commandWord": "Evaluate",
+      "focus": "Priya's plan of new colours, cushions and café customers as a way of extending the product's life."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State one change in a person’s circumstances that might lead them to start their own business.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Define the term sole trader.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain two benefits to a franchisor of expanding its business by selling franchises.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "Analyse the effects that forming a private limited company would have on finance, liability and control for the owners of Bann Cycle Works.",
+     "marks": 6,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Any one valid change in circumstances, such as: being made redundant; receiving a redundancy payment, inheritance or other lump sum; being unable to find suitable employment; retiring from a previous job; family or caring responsibilities that call for flexible hours; moving to an area with few suitable jobs; gaining a new qualification or skill; accept any other valid change in personal circumstances. [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "A business owned by one person [1]",
+      "who makes the decisions, keeps all the profit after tax or has unlimited liability for its debts (any one) [1]",
+      "Accept a sole trader who employs staff. Do not credit the claim that a sole trader must work alone."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "First benefit identified, from any two of: faster growth; less of its own capital needed because franchisees pay for new outlets; income from initial fees; regular income from royalties; less risk if an outlet fails; motivated owners running outlets; less day-to-day management; use of franchisees’ local knowledge; wider brand recognition; accept any other valid benefit to the franchisor. [1]",
+      "Development of the first benefit, showing how it helps the franchisor. [1]",
+      "Second, different benefit identified from the same list; accept any other valid benefit to the franchisor. [1]",
+      "Development of the second benefit, showing how it helps the franchisor. [1]",
+      "Each benefit earns 1 mark for the point and 1 for its development; one developed benefit earns no more than 2.",
+      "Do not credit benefits to the franchisee, such as receiving training or selling an already known brand."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(d)",
+     "marks": 6,
+     "guidance": [
+      "Finance: Helen’s £25,000 added to the partners’ £8,000 gives £33,000, leaving £12,000 of the £45,000 still to be found; shares can be sold privately to family and friends but not to the general public; a company may find it easier to borrow; setting up and publishing accounts add costs.",
+      "Liability: the partners in an ordinary partnership have unlimited liability; shareholders in a private limited company have limited liability, so Aoife, Marcus and Helen could lose only what they invest; the company is a separate legal body; lenders may ask the owners for personal guarantees.",
+      "Control: Helen as a shareholder would have voting rights in proportion to shares; Aoife and Marcus keep control if they hold more than half of the voting shares; decisions may be slower or disputed; Aoife may no longer settle matters quickly with Marcus alone; directors must follow company rules.",
+      "Related effects on profit, such as dividends paid to Helen, may be credited as part of the analysis of finance or control.",
+      "Do not credit the claim that shares in a private limited company can be sold to the general public on the stock exchange."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Analyses effects on all of finance, liability and control, following each through to its result for Aoife, Marcus or the business, using facts from Source A."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Explains effects on at least two of finance, liability and control with some link to Bann Cycle Works; chains of reasoning are only partly developed."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Identifies one or more simple effects with little development or link to the business."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Being made redundant from their job.\n(b) A sole trader is a business owned by one person, who keeps all the profit after tax and has unlimited liability for its debts.\n(c) The franchisor can grow quickly, because each franchisee pays to set up a new outlet, so the franchisor needs much less of its own money.\nIt also receives royalties from each outlet, which gives it a regular income that rises as the franchisees sell more.\n(d) Finance: Helen's £25,000 and the partners' £8,000 give £33,000, so only £12,000 more is needed for the £45,000 shop. This makes opening in Portstewart much more likely, although there are costs in setting up a company.\nLiability: as partners, Aoife and Marcus have unlimited liability, so they could lose personal belongings to pay business debts. In a private limited company they could lose only what they invest, so expanding is less risky for them.\nControl: Helen would be a shareholder with a vote. If Aoife and Marcus keep over half the shares they still have control, but they may have to consult Helen, so Aoife could find decisions slower and there could be disagreements."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Identify two external stakeholder groups of Glenshane Dairy Ltd named in Source B.",
+     "marks": 2,
+     "answerLines": 3
+    },
+    {
+     "label": "(b)",
+     "text": "Explain one aim a trade union would have for its members at Glenshane Dairy Ltd.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Evaluate the proposal to build a visitor centre at Glenshane Dairy Ltd, considering the aims of its shareholders, its employees and the local community.",
+     "marks": 8,
+     "answerLines": 20
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: trade union; bank (lender); local residents (community); village shop owner (local business or community). [2]",
+      "One mark for each group, up to two.",
+      "Do not credit shareholders or employees, who are internal stakeholders."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "An aim identified, such as: better pay; fair working hours, including over weekends; job security; safe working conditions; fair chances of promotion and training; fair treatment and consultation about changes; accept any other valid aim for members. [1]",
+      "The aim developed, showing why it matters to the members. [1]",
+      "The aim linked to Glenshane Dairy Ltd, such as weekend opening of the visitor centre, seasonal jobs or chances of promotion. [1]",
+      "Do not credit an aim of the owners, such as making the largest possible profit, as the union’s aim."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 8,
+     "guidance": [
+      "Shareholders: may gain extra sales, profit, dividends, growth and publicity for the ice cream; may receive smaller dividends because the company has to meet building costs and loan repayments with interest, with the risk of too few visitors, especially outside the summer.",
+      "Employees: chances of promotion, new skills, more secure work if the business grows; some do not want weekend work; seasonal jobs may not be permanent; extra pressure on staff; the union may seek agreement on hours.",
+      "Local community: seasonal jobs and more trade for the village shop; extra traffic, noise and parking problems on a narrow road, with concerns about safety.",
+      "Judgement: may support, reject or support with conditions, such as voluntary weekend rotas, improved road access, limited opening hours or first checking likely demand and costs.",
+      "Do not credit the claim that all employees will be against weekend work, as Source B says only that some do not want it."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–8",
+       "descriptor": "Develops arguments for and against using Source B, covering the aims of shareholders, employees and the community, including where they conflict, and reaches a judgement supported by a reason."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Explains some effects on at least two of the groups with some use of Source B; argument may be uneven or one-sided, and any judgement is only partly supported."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Makes simple points about the proposal or one group, with little use of the business and no supported judgement."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The trade union and the local residents.\n(b) The union would aim for fair working hours for its members. Some employees do not want to work at weekends, so the union would try to make sure that weekend shifts at the visitor centre are agreed fairly and not forced on them.\n(c) The shareholders could gain from the centre, as the café would bring extra income and visitors would get to know the ice cream, which could raise profit and help the business grow. However, the company must repay the bank loan with interest even if few people visit in winter, which would leave less profit for dividends.\nSome employees may gain promotion, for example to manage the café, and growth could make their jobs more secure. Others do not want to work weekends, so they may become unhappy or leave.\nThe community would gain seasonal jobs and the village shop may get more trade. However, residents face more traffic on a narrow road, which could cause delays and safety worries.\nOverall I think the proposal should go ahead only if the company first checks that demand will cover the loan, offers weekend work on a voluntary rota and provides passing places or parking. This meets the shareholders' aim of growth while reducing the conflict with staff and residents."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Identify the stage of the product life cycle that the folding wooden chair was in during years five and six.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "State two remedies a consumer may be entitled to when goods they have bought are faulty.",
+     "marks": 2,
+     "answerLines": 3
+    },
+    {
+     "label": "(c)",
+     "text": "Explain two actions Erneside Garden Furniture could take to make sure the goods it sells meet consumer law.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "Evaluate Priya’s plan as a way of extending the life of the folding wooden chair.",
+     "marks": 7,
+     "answerLines": 18
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Decline. [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: refund; repair; replacement; price reduction; accept any other valid legal remedy, such as compensation for loss caused by the fault. [2]",
+      "One mark for each remedy, up to two.",
+      "Do not credit simply complaining to the shop, which is not a remedy."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "First action identified, from any two of: test chairs for strength and safety; inspect quality before dispatch; check materials from suppliers, including paint and cushion fabric; train staff; describe goods accurately on the website; give clear assembly, use and care instructions; review customer complaints to correct faults; accept any other valid action. [1]",
+      "Development showing how the first action helps goods to be of satisfactory quality, fit for purpose, as described or safe. [1]",
+      "Second, different action identified from the same list; accept any other valid action. [1]",
+      "Development showing how the second action helps the goods to meet the law. [1]",
+      "Each action earns 1 mark for the point and 1 for its development; one developed action earns no more than 2.",
+      "Do not credit actions that only increase sales, such as advertising or lowering the price."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(d)",
+     "marks": 7,
+     "guidance": [
+      "For: sales have fallen from 1310 in year four to 780 in year six, so action is needed; colours and cushions refresh the product and may bring repeat or new household buyers; cafés are a new market that may order several chairs at once; uses an existing design, so it may cost less and carry less risk than a new product.",
+      "Against: costs £6,500 with no certainty of extra sales; more colours and cushions mean more inventory and some may not sell; cafés may want tougher or cheaper chairs; the large retailer’s plastic chairs are much cheaper; paint and cushions may raise the price and need care outdoors.",
+      "Judgement: may support, reject or suggest changes, such as market research with cafés or trialling one or two colours first.",
+      "A one-sided answer with a judgement stays in Level 2.",
+      "Do not credit the claim that sales have been falling since year one, as they rose from 240 to 1310 up to year four."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "6–7",
+       "descriptor": "Develops points both for and against in detail, using the sales data or other facts in Source C, and reaches a supported judgement about extending the product’s life."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–5",
+       "descriptor": "Explains points with some use of Source C; may be one-sided or unevenly developed, with a weak or partly supported judgement."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Makes simple points about the plan with little use of the business."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Decline.\n(b) A refund or a replacement.\n(c) It could test each batch of chairs for strength before selling them, so that faulty joints are found and the chairs are safe and fit for purpose.\nIt could check that website descriptions of the wood, size and colours are correct, so that what customers receive is as described.\n(d) The plan could help because sales have fallen from 1310 chairs in year four to 780 in year six. New colours and cushions would make an old product look fresh, and cafés are a new market that might buy several chairs at once, so sales could rise without designing a whole new chair.\nHowever, it costs £6,500 and there is no certainty of more sales. Cafés may prefer the retailer's much cheaper plastic chairs, and four colours mean holding more inventory, some of which may not sell.\nOverall it is worth trying, but Priya should first ask local cafés whether they would buy and start with two colours. This lowers the risk of wasting money while still tackling the fall in sales."
+  }
+ ]
+}

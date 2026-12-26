@@ -1,0 +1,269 @@
+{
+ "plan": {
+  "title": "Rillavern: objectives, stakeholders and communication",
+  "instructions": [
+   "Answer all questions. You have 60 minutes and there are 45 marks.",
+   "Use the case study and tables to support your answers.",
+   "Quality of written communication is assessed in parts (c) and (d)."
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Business objectives",
+      "commandWord": "Calculate",
+      "focus": "Percentage change in revenue from Year 1 to Year 2 as a measure of the growth objective",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Communication",
+      "commandWord": "Explain",
+      "focus": "Two factors in choosing communication channels, using urgent route changes and private pay queries",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(c)",
+      "marks": 15,
+      "topic": "Stakeholder objectives",
+      "commandWord": "Evaluate",
+      "focus": "Compromise of a later first departure as a strategy for conflict between residents and early-collection customers, one advantage and one limitation",
+      "evidenceFor": "complaints from nearby residents",
+      "evidenceAgainst": "before their doors open"
+     },
+     {
+      "label": "(d)",
+      "marks": 20,
+      "topic": "Business objectives",
+      "commandWord": "Evaluate",
+      "focus": "Making a higher recycling rate the main objective for three years, weighing hotel contracts against borrowing and profit",
+      "evidenceFor": "recycle at least sixty per cent",
+      "evidenceAgainst": "need a large bank loan"
+     }
+    ]
+   }
+  ],
+  "caseStudies": [
+   {
+    "title": "Rillavern",
+    "body": [
+     "Rillavern is a private limited company in County Antrim that collects waste and recycling from shops, offices and hotels. Its mission statement promises to keep businesses clean while sending less waste to landfill. Fiona Magee, the managing director, wants to make a higher recycling rate the main objective for the next three years.",
+     "Two hotel groups, which are important customers, have said that future contracts will go only to collectors that recycle at least sixty per cent of what they collect. Some office customers care more about price. Reaching the target would require a new sorting line and more sorting staff. Rillavern would need a large bank loan, and repayments would begin before the line was working fully.",
+     "Gerard Magee, a director and the largest shareholder, argues that restoring profitability should come first. Fuel, disposal charges and overtime raised costs in Year 2. He also wants money for replacing two ageing lorries. The bank expects to see that loan repayments can be met if one hotel contract is lost.",
+     "The depot is beside a housing estate. Lorries leave at six o'clock so that rounds are finished before traffic builds up. Fiona has received more complaints from nearby residents about noise and reversing alarms. Many shop and hotel customers want bins emptied before their doors open. Fiona proposes a compromise: no lorry would leave before seven o'clock, and the busiest town rounds would be shared between more vehicles. Drivers are divided, because some value an early finish while others prefer a later start. A local councillor has asked for a reply within a month.",
+     "Communication has also caused problems. Route changes are sometimes urgent, and drivers cannot read messages while driving. The yard is noisy when shifts begin. Some employees have private questions about overtime pay, and several speak English as a second language. Office staff currently pin most notices to a board, which drivers may not see until the end of the day."
+    ],
+    "tables": [
+     {
+      "caption": "Rillavern financial results",
+      "columns": [
+       "Item",
+       "Year 1 (£)",
+       "Year 2 (£)"
+      ],
+      "rows": [
+       [
+        "Revenue",
+        "1850000",
+        "2031300"
+       ],
+       [
+        "Total operating costs",
+        "1665000",
+        "1889000"
+       ]
+      ]
+     },
+     {
+      "caption": "Rillavern service record",
+      "columns": [
+       "Measure",
+       "Year 1",
+       "Year 2"
+      ],
+      "rows": [
+       [
+        "Waste recycled (% of waste collected)",
+        "46",
+        "49"
+       ],
+       [
+        "Complaints from residents (number)",
+        "7",
+        "23"
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the percentage change in Rillavern's revenue from Year 1 to Year 2, as a measure of progress towards its business objectives. Show your working and give your answer to one decimal place.",
+     "marks": 4,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Explain two factors that Rillavern should consider when choosing channels of communication to use with its employees.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "Evaluate Fiona's proposed compromise, that no lorry leaves the depot before seven o'clock, as a strategy for dealing with the conflict between local residents and Rillavern's shop and hotel customers, weighing one advantage and one limitation.",
+     "marks": 15,
+     "answerLines": 30
+    },
+    {
+     "label": "(d)",
+     "text": "Evaluate Fiona's proposal to make a higher recycling rate Rillavern's main business objective for the next three years.",
+     "marks": 20,
+     "answerLines": 40
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "calculation": {
+      "formula": "change",
+      "cells": [
+       {
+        "table": 0,
+        "row": 0,
+        "column": 1
+       },
+       {
+        "table": 0,
+        "row": 0,
+        "column": 2
+       }
+      ],
+      "decimals": 1,
+      "answer": 9.8,
+      "unit": "%"
+     },
+     "guidance": [
+      "Select the revenue figures for both years from the financial results table [1]",
+      "Find the change in revenue by taking the first year figure from the second year figure [1]",
+      "Divide the change by the first year revenue and express the result as a percentage [1]",
+      "Accept the answer described as an increase or shown with a plus sign.",
+      "9.8% [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "calculation": null,
+     "guidance": [
+      "Urgency and safety: route changes must arrive quickly, but drivers cannot read messages while driving, so a spoken channel used when safely stopped, such as a radio call, may suit.",
+      "Confidentiality: private overtime pay questions call for a one-to-one meeting or private message rather than a notice board.",
+      "Language needs: employees who speak English as a second language may need plain wording, translation or a chance to ask questions.",
+      "Surroundings and access: a noisy yard weakens spoken briefings, and a notice board may not be seen until the end of the day.",
+      "Credit any other valid factor applied to Rillavern, such as cost or the need for feedback or a written record. Credit two factors only.",
+      "Do not credit a named channel on its own without the factor that makes it suitable or unsuitable."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Two factors are each explained and applied to a Rillavern situation, showing why the factor affects the choice of channel."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Two sound factors with little or no use of the case, or one factor fully explained and applied."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Simple points or a list of channels with little explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 15,
+     "calculation": null,
+     "guidance": [
+      "Advantage: a later start responds directly to complaints from nearby residents about early noise, which may improve community relations and lower the risk of formal action.",
+      "Limitation: many shop and hotel customers want bins emptied before their doors open, so later collections and busier roads may miss this need and lose contracts.",
+      "Sharing busy town rounds between more vehicles may protect some early collections but adds cost and depends on vehicles and drivers being available.",
+      "Judgement may consider how many customers and residents are affected, how likely lost contracts are, and whether a trial or different times for different rounds would work better.",
+      "Credit any other valid advantage or limitation of this compromise. Credit one of each only.",
+      "Do not credit a claim that the compromise will satisfy every stakeholder without any cost to either side."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "11–15",
+       "descriptor": "One advantage and one limitation are developed in depth with case evidence and weighed in a justified judgement using size, likelihood, time or who is affected. Writing is clear, well organised and uses terms precisely."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "Advantage and limitation are applied with some development, but weighing is limited. A one-sided answer can reach no higher than this level. Writing is generally clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "Basic points about conflict with little application or judgement. Writing is unclear or poorly organised."
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 20,
+     "calculation": null,
+     "guidance": [
+      "For: two hotel groups will give future contracts only to collectors that recycle at least sixty per cent, so reaching the target protects important revenue and may attract similar customers.",
+      "For: the objective supports the mission of sending less waste to landfill and may differentiate Rillavern.",
+      "Against: the company would need a large bank loan, with repayments starting before the sorting line works fully, while operating profit has already fallen.",
+      "Against: added sorting staff raise costs, some office customers care more about price, and money is also needed for lorries.",
+      "Constraint and stakeholders: Gerard wants profit restored first, and the bank expects repayments to be met if a hotel contract is lost.",
+      "Time: the recycling rate has risen only slightly and is well below the level the hotel groups require, so when the hotels need it matters.",
+      "Possible judgements include adopting the objective with profit limits, phasing the investment after hotel commitments, or putting profitability first in the short term.",
+      "Do not credit a claim that a higher recycling rate will automatically increase profit."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "16–20",
+       "descriptor": "Both sides are developed using the financial and service data and case facts, linking short-term and long-term effects. A supported judgement weighs the hotel contracts against borrowing, profit and stakeholder priorities. Writing is clear, well organised and uses terms precisely."
+      },
+      {
+       "level": "Level 3",
+       "marks": "11–15",
+       "descriptor": "Both sides are applied and analysed with a judgement that is only partly supported or uses the data unevenly. Writing is clear and mostly well organised."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "Some applied analysis. A one-sided answer can reach no higher than this level. Judgement is missing or asserted. Writing conveys meaning with lapses in organisation."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "Basic points about objectives with little use of the case. Writing is unclear or poorly organised."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The percentage change in Rillavern's revenue was an increase of 9.8%.\n\n(b) One factor is how urgent the message is and whether it can be received safely. A route change may be needed at once, but a driver cannot read it while driving. Rillavern could use a short radio call, or a phone call taken when the lorry is safely stopped, and ask the driver to confirm it.\n\nA second factor is confidentiality. Questions about an employee's overtime pay are private, so a notice board or a group briefing would be unsuitable. A private meeting would protect the information and let the employee check that they understand the answer, which is especially helpful for someone who speaks English as a second language.\n\n(c) A compromise means each side gives up part of what it wants.\n\nThe main advantage is that it acts on the complaints from nearby residents about noise and reversing alarms. Moving departures to seven o'clock removes the earliest disturbance. This may rebuild goodwill, give Fiona a clear reply for the councillor and reduce the risk of pressure that could restrict the depot more severely.\n\nThe main limitation is that many shop and hotel customers want bins emptied before their doors open. Lorries leaving later are more likely to meet traffic, so some rounds may finish late. Customers could move to another collector, and revenue matters because profit has already fallen. Sharing town rounds between more vehicles may help, but would add fuel and staff costs.\n\nOn balance, I would trial the compromise for a few months rather than adopt it permanently. Residents gain every working day, but the loss of a large hotel customer could be serious and hard to reverse. Fiona should identify which rounds truly need early collection and measure both late collections and complaints. If late collections rose sharply, a small number of quieter vehicles or a route away from houses for the earliest rounds would be worth considering.\n\n(d) A main objective guides where managers put money and time. The alternative here is to restore profitability first.\n\nThe case for recycling is that two important hotel groups will use only collectors that recycle at least sixty per cent. Missing this could lose a large share of work over several years. The target also matches the mission of sending less waste to landfill and could set Rillavern apart from collectors that compete on price. The recycling rate rose between the two years, but it remains well short of the requirement, so small improvements to current methods are unlikely to be enough.\n\nThe risk is that Rillavern would need a large bank loan for a sorting line. Repayments would start before the line worked fully, and extra sorting staff would add cost. Revenue grew in Year 2, but operating costs grew faster, so operating profit and the profit margin both fell. A weaker business may struggle to repay, replace its ageing lorries or satisfy Gerard. Office customers who care about price may leave if charges rise.\n\nOverall, I would make recycling a long-term aim but not yet the single main objective. In the first year Rillavern should restore its margin and seek written, lasting commitments from both hotel groups. It should then invest if the bank forecast shows that repayments can be met even with one group lost. This recognises that the hotel requirement is serious, but growth in recycling cannot help if cash runs short. If the hotels required the target very soon and signed long contracts, I would give it priority immediately."
+  }
+ ]
+}

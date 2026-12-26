@@ -1,8 +1,12 @@
 import { unitDefinition } from "@/lib/curriculum/catalogue";
 import type { PaperRequest } from "@/lib/papers/types";
+import { demoPlan } from "../demo";
 import { generalDemoPlan } from "../general/demo";
 import { drawnFigures } from "@/lib/figures/issues";
 import type { GeneratedQuestion, Plan } from "../schemas";
+import type { Original } from "../quality";
+import type { VersionBOptions } from "../prompts";
+import { getProfile } from "../profiles";
 import { sampleFor, type Sample } from ".";
 
 const MOST_QUESTIONS = 16;
@@ -60,8 +64,8 @@ function sourcesFor(sample: Sample, picked: Pick[]) {
 export function testedPlan(req: PaperRequest): Plan | null {
   const sample = sampleFor(req.subject, req.unit);
   const unit = unitDefinition(req.subject, req.unit);
-  if (!sample || !unit) return null;
-  const fullMock = req.kind === "mock" && unit.mock && req.marks === unit.marks;
+  if (!sample) return null;
+  const fullMock = req.kind === "mock" && unit?.mock && req.marks === unit.marks;
   const picked = choose(sample, req);
   const whole = picked.length === sample.questions.length && picked.every(({ from, parts }) => parts === sample.questions[from].parts.length) && req.marks === sample.marks && req.kind === sample.kind;
   if (!picked.length || (fullMock && !whole)) return null;
@@ -73,7 +77,8 @@ export function testedPlan(req: PaperRequest): Plan | null {
     return { ...q, parts: q.parts.slice(0, parts), number: i + 1, caseStudyIndex: kept.indexOf(q.caseStudyIndex) };
   });
   const left = req.marks - outline.reduce((sum, q) => sum + marksOf(q.parts), 0);
-  const plain = generalDemoPlan(left ? { ...req, marks: left } : req);
+  if (left && !unit) return null;
+  const plain = unit ? generalDemoPlan(left ? { ...req, marks: left } : req) : demoPlan(req);
   if (left) {
     outline.push(...plain.outline.map((q, i) => ({ ...q, number: outline.length + i + 1, caseStudyIndex: -1 })));
     if (outline.length > MOST_QUESTIONS) return null;
@@ -87,20 +92,116 @@ export function testedPlan(req: PaperRequest): Plan | null {
   };
 }
 
-export function testedQuestion(req: PaperRequest, plan: Plan, index: number, avoid: string[]): GeneratedQuestion | null {
-  const sample = sampleFor(req.subject, req.unit);
-  if (!sample) return null;
-  const kept = plan.caseStudies.map((source) => sample.plan.caseStudies.findIndex((s) => s.body.join() === source.body.join()));
-  const rename = renamer(sample, kept);
-  const wanted = plan.outline[index].parts;
-  const found = sample.plan.outline.findIndex((q) => q.parts.length >= wanted.length && wanted.every((p, i) => p.focus === rename(q.parts[i].focus) && p.marks === q.parts[i].marks));
-  if (found < 0) return null;
-  if (!standsAlone(sample, { from: found, parts: wanted.length })) return null;
-  const question = rename(sample.questions[found]);
-  const parts = question.parts.slice(0, wanted.length);
-  if (parts.some((p) => avoid.includes(p.text))) return null;
-  const rest = question.parts[wanted.length];
+function named(paper: Sample, title: string): Sample {
+  return JSON.parse(JSON.stringify(paper).replaceAll(paper.plan.caseStudies[0].title, title));
+}
+
+function editions(paper: Sample, remade?: GeneratedQuestion[]): Sample[] {
+  return remade ? [paper, { ...paper, questions: remade }] : [paper];
+}
+
+function firmNames(sample: Sample) {
+  const used = [sample, sample.versionB].map((paper) => paper?.plan.caseStudies[0].title);
+  return { first: used[0]!, spare: getProfile(sample.subject).names.find((name) => !used.includes(name))! };
+}
+
+function papersOf(sample: Sample): Sample[] {
+  const second = sample.versionB && { ...sample, ...sample.versionB };
+  const first = editions(sample, sample.remade);
+  if (!second) return first;
+  const others = editions(second, second.remade);
+  if (!sample.remade) return [...first, ...others];
+  const { first: name, spare } = firmNames(sample);
+  return [...first, ...others, ...first.map((p) => named(p, spare)), ...others.map((p) => named(p, name))];
+}
+
+function cut(sample: Sample, pick: Pick, kept: number[], withAnswer: boolean): GeneratedQuestion {
+  const question = renamer(sample, kept)(sample.questions[pick.from]);
+  const rest = question.parts[pick.parts];
   const answer = question.modelAnswer ?? "";
   const modelAnswer = rest ? answer.slice(0, answer.indexOf(rest.label)).trim() : answer;
-  return { ...question, parts, markScheme: question.markScheme.slice(0, wanted.length), modelAnswer: req.includeModelAnswers ? modelAnswer : null };
+  return { ...question, parts: question.parts.slice(0, pick.parts), markScheme: question.markScheme.slice(0, pick.parts), modelAnswer: withAnswer ? modelAnswer : null };
+}
+
+function sourcesOf(sample: Sample, sources: { body: string[] }[]) {
+  return sources.map((source) => sample.plan.caseStudies.findIndex((s) => s.body.join() === source.body.join()));
+}
+
+function missesSources(kept: number[]) {
+  return kept.length > 0 && kept.every((i) => i < 0);
+}
+
+export function testedQuestion(req: PaperRequest, plan: Plan, index: number, avoid: string[]): GeneratedQuestion | null {
+  const stored = sampleFor(req.subject, req.unit);
+  const wanted = plan.outline[index].parts;
+  for (const sample of stored ? papersOf(stored) : []) {
+    const kept = sourcesOf(sample, plan.caseStudies);
+    const rename = renamer(sample, kept);
+    const from = sample.plan.outline.findIndex((q) => q.parts.length >= wanted.length && wanted.every((p, i) => p.focus === rename(q.parts[i].focus) && p.marks === q.parts[i].marks));
+    const pick = { from, parts: wanted.length };
+    if (from < 0 || missesSources(kept) || !standsAlone(sample, pick)) continue;
+    const question = cut(sample, pick, kept, req.includeModelAnswers);
+    if (!question.parts.some((p) => avoid.includes(p.text))) return question;
+  }
+  return null;
+}
+
+function findQuestion(sample: Sample, texts: string[], kept: number[]) {
+  const rename = renamer(sample, kept);
+  return sample.questions.findIndex((q) => q.parts.length >= texts.length && texts.every((text, i) => text === rename(q.parts[i].text)));
+}
+
+function secondPaper(sample: Sample, options: VersionBOptions): Sample | null {
+  const { newBusiness, newFigures, newProducts } = options;
+  const second = sample.versionB && { ...sample, ...sample.versionB };
+  if (!sample.remade) return second && newBusiness && newFigures && !newProducts ? second : null;
+  const { first, spare } = firmNames(sample);
+  if (newFigures) return second && !newBusiness ? named(second, first) : second ?? null;
+  return newBusiness ? named(sample, spare) : sample;
+}
+
+export function testedVersionB(req: PaperRequest, { content, options }: Original): Plan | null {
+  const sample = sampleFor(req.subject, req.unit);
+  const second = sample && secondPaper(sample, options);
+  if (!sample || !second) return null;
+  const kept = sourcesOf(sample, content.caseStudies);
+  if (kept.includes(-1)) return null;
+  const rename = renamer(second, kept);
+  const known = editions(sample, sample.remade);
+  const outline: Plan["outline"] = [];
+  for (const [i, { number, parts }] of content.questions.entries()) {
+    const texts = parts.map((p) => p.originalText ?? p.text);
+    const inPlace = sample.remade && sample.questions[i]?.parts.map((p) => p.marks).join() === parts.map((p) => p.marks).join() ? i : -1;
+    const from = known.map((paper) => findQuestion(paper, texts, kept)).find((n) => n >= 0) ?? inPlace;
+    if (from < 0 || !standsAlone(second, { from, parts: parts.length })) return null;
+    const q = rename(second.plan.outline[from]);
+    outline.push({ ...q, number, parts: q.parts.slice(0, parts.length), caseStudyIndex: kept.indexOf(q.caseStudyIndex) });
+  }
+  const whole = content.title === sample.plan.title && outline.length === sample.questions.length;
+  return {
+    title: (whole ? second.plan.title : content.title) + " · Version B",
+    instructions: whole ? second.plan.instructions : [...content.instructions],
+    caseStudies: kept.map((i) => rename(second.plan.caseStudies[i])),
+    outline,
+  };
+}
+
+export function testedReplacement(req: PaperRequest, plan: Plan, index: number, avoid: string[]): GeneratedQuestion | null {
+  const stored = sampleFor(req.subject, req.unit);
+  const texts = plan.outline[index].parts.map((p) => p.focus);
+  const papers = stored ? papersOf(stored) : [];
+  for (const sample of papers) {
+    const kept = sourcesOf(sample, plan.caseStudies);
+    const from = missesSources(kept) ? -1 : findQuestion(sample, texts, kept);
+    if (from < 0) continue;
+    for (const other of papers) {
+      const sameCase = sourcesOf(other, sample.plan.caseStudies).every((n, i) => n === i);
+      const sourced = other.plan.outline[from].caseStudyIndex >= 0 || /\bSource [A-H]\b/.test(JSON.stringify(other.questions[from]));
+      const pick = { from, parts: texts.length };
+      if (other === sample || (sourced && !sameCase) || !standsAlone(other, pick)) continue;
+      const question = cut(other, pick, kept, req.includeModelAnswers);
+      if (!question.parts.some((p) => avoid.includes(p.text))) return question;
+    }
+  }
+  return null;
 }
