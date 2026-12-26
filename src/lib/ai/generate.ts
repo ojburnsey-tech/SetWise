@@ -23,6 +23,7 @@ import {
   versionBPlanPrompt,
   versionBQuestionPrompt,
 } from "./prompts";
+import { correction, findFaults } from "./review";
 import { QualityError, checked, planIssues, questionIssues, type Original } from "./quality";
 import { definition } from "@/lib/curriculum/catalogue";
 import { samplePlan, sampleQuestion } from "./checked-samples";
@@ -115,8 +116,9 @@ async function writeQuestion(req: PaperRequest, plan: Plan, i: number, usage: Us
   }
   const prompt = questionPrompt(req, plan, i) + "\n" + extra + layoutBrief(templateId, "question");
   const schema = definition(req.subject) ? generalQuestionSchema : questionSchema;
-  return checked<GeneratedQuestion>(
-    suffix => structured(schema, systemPrompt(req.subject), prompt + suffix, MAX_TOKENS, usage),
+  const write = (suffix: string) => structured(schema, systemPrompt(req.subject), prompt + suffix, MAX_TOKENS, usage);
+  const first: GeneratedQuestion = await checked<GeneratedQuestion>(
+    write,
     value => {
       const issues = questionIssues(req, plan, i, value, avoid);
       if (!issues.length) avoid.push(...value.parts.map(p => p.text));
@@ -124,6 +126,18 @@ async function writeQuestion(req: PaperRequest, plan: Plan, i: number, usage: Us
     },
     budget,
   );
+  const faults = await findFaults(req, plan, i, first, usage);
+  if (!faults.length) return first;
+  try {
+    const second: GeneratedQuestion = await write(correction(first, faults));
+    const own = new Set(first.parts.map(p => p.text));
+    if (questionIssues(req, plan, i, second, avoid.filter(text => !own.has(text))).length) throw new QualityError();
+    avoid.push(...second.parts.map(p => p.text));
+    return second;
+  } catch {
+    console.warn("[writer] A corrected question could not be used, so the first version was kept");
+    return first;
+  }
 }
 
 async function writerContent(id: string, content: PaperContent): Promise<PaperContent> {

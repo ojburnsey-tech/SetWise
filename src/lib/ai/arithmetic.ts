@@ -135,26 +135,30 @@ function display(answer: number, c: Calculation) {
 }
 
 function hasAnswer(text: string, answer: number, c: Calculation) {
-  const bare = text.replace(/\[\d+\]/g, "").replace(/(?<=\d),(?=\d{3}\b)/g, "").replaceAll("−", "-").trim().replace(/[.!]$/, "");
+  const bare = text.replace(/\[\d+\]/g, "").replace(/(?<=\d),(?=\d{3}\b)/g, "").replaceAll("−", "-").trim().replace(/[.!]$/, "").replace(/,? (?:correct )?to (?:(?:one|two|three) decimal places?|the nearest whole \w+)$/i, "");
   const expected = display(answer, c).replaceAll("−", "-");
   if (!bare.endsWith(expected)) return false;
   const prefix = bare.slice(0, -expected.length);
   return (!prefix || /[\s:=]$/.test(prefix)) && !/[\d£%×÷=]/.test(prefix);
 }
 
-export function validCalculation(source: Source, c: Calculation, text: string, guidance: string[], answer?: string) {
+export function calculationFault(source: Source, c: Calculation, text: string, guidance: string[], answer?: string) {
   const n = recompute(source, c);
-  if (!Number.isFinite(n) || n !== c.answer || !/^(?:£|%|[a-zA-Z]+(?: [a-zA-Z]+){0,2})$/.test(c.unit)) return false;
-  if (["percentage", "change", "margin"].includes(c.formula) !== (c.unit === "%")) return false;
-  if (/\b(?:pounds?|sterling|net present value)\b/i.test(text) && c.unit !== "£") return false;
-  if (/\b(?:percentage|per cent)\b/i.test(text) && c.unit !== "%") return false;
-  if (/\bbreak[- ]?even\b/i.test(text) && c.formula !== "breakEven") return false;
-  if (/\b(?:net present value|NPV)\b/i.test(text) && c.formula !== "netPresentValue") return false;
-  if (/\bpercentage (?:change|growth|increase|decrease)\b/i.test(text) && c.formula !== "change") return false;
-  if (!labelledInputs(source, c, text)) return false;
+  if (!Number.isFinite(n)) return "the cells must be separate numbers that suit the formula";
+  if (n !== c.answer) return "the answer does not follow from the chosen cells and rounding";
+  if (!/^(?:£|%|[a-zA-Z]+(?: [a-zA-Z]+){0,2})$/.test(c.unit)) return "use £, % or a short plain unit";
+  if (["percentage", "change", "margin"].includes(c.formula) !== (c.unit === "%")) return "use % only with percentage, change or margin";
+  if (/\b(?:pounds?|sterling|net present value)\b/i.test(text) && c.unit !== "£") return "the question asks for pounds";
+  if (/\b(?:percentage|per cent)\b/i.test(text) && c.unit !== "%") return "the question asks for a percentage";
+  if (/\bbreak[- ]?even\b/i.test(text) && c.formula !== "breakEven") return "use the breakEven formula";
+  if (/\b(?:net present value|NPV)\b/i.test(text) && c.formula !== "netPresentValue") return "use the netPresentValue formula";
+  if (/\bpercentage (?:change|growth|increase|decrease)\b/i.test(text) && c.formula !== "change") return "use the change formula";
+  if (!labelledInputs(source, c, text)) return "name the table row in the question and put the cells in the order the formula needs";
   const places = ["whole", "one decimal", "two decimal", "three decimal"].findIndex(term => text.toLowerCase().includes(term));
-  if (places < 0 || places !== c.decimals) return false;
-  return hasAnswer(guidance.join(" "), n, c) && (answer === undefined || hasAnswer(answer, n, c));
+  if (places < 0 || places !== c.decimals) return "the question must state the same rounding, such as one decimal place";
+  if (!hasAnswer(guidance.join(" "), n, c)) return `the guidance must end with ${display(n, c)} and no other digits`;
+  if (answer !== undefined && !hasAnswer(answer, n, c)) return `that model answer part must end with ${display(n, c)} and no other digits`;
+  return null;
 }
 
 export function workedAnswer(source: Source, c: Calculation) {

@@ -21,15 +21,15 @@ ${p.subjectRules.join("\n")}
 
 <task>
 ${p.commandWords.map(c => c.word + ": " + c.use).join("\n")}
-Start each part with its single command. In the question itself use the selected topic or at least two of its distinctive concepts. A correct label alone cannot put a question in scope. Ask one precise question in plain UK English. State the number of points if limited. Use words for counts and rounding. Avoid negatives, idioms, stereotypes and assumed local knowledge. Difficulty comes from reasoning, never from obscure wording.
+Start each part with its single command. In the question itself name the planned topic or use at least two of its distinctive concepts. A correct label alone cannot put a question in scope. Ask one precise question in plain UK English. State the number of points if limited. Use words for counts and rounding. Avoid negatives, idioms, stereotypes and assumed local knowledge. Difficulty comes from reasoning, never from obscure wording.
 Except for pure recall, name the business and make a case fact change a good answer. If another business could be substituted unchanged, revise the task. Keep questions independent. No answer clues in other tasks, table captions or the source. No markdown, numbering, labels or mark totals in question text.
 </task>
 
 <marking>
 ${p.objectives.join("\n")}
-Give one matching entry per part in order. Credit the requested number of points and accept valid alternatives. Limit each marking step to one testable idea.
-For short answers and calculations, use one creditworthy step per line ending in [n] with integer n. Add to the exact tariff. Leave levels empty by returning null.
-For levels, use best fit. Distinguish adjacent levels by observable performance on this decision. Show how a named fact becomes a causal link and then a developed consequence where analysis is tested. For evaluation distinguish a claim from a judgement that weighs competing evidence and explains what would change it. Never require one conclusion. Put possible case-linked points in guidance, separate from descriptors. Give both sides for Evaluate. Say in the descriptors, in words, what an incomplete or one-sided answer can reach. End levels guidance with one line starting "Do not credit", naming the likeliest wrong or vague answer to this question.
+Give one matching entry per part in order. Credit the requested number of points. Credit every valid alternative that fits the question as worded, and say so in the guidance. Never require something the question does not ask for, or cap marks for leaving it out. Limit each marking step to one testable idea.
+For short answers and calculations, use one creditworthy step per line ending in [n] with integer n. Add to the exact tariff. A note without marks goes on its own line, starts with "Accept", "Allow" or "Do not credit", and has no brackets. Leave levels empty by returning null.
+For levels, use best fit. Distinguish adjacent levels by observable performance on this decision. Show how a named fact becomes a causal link and then a developed consequence where analysis is tested. For evaluation distinguish a claim from a judgement that weighs competing evidence and explains what would change it. Never require one conclusion. Put possible case-linked points in guidance, separate from descriptors. Give both sides for Evaluate. Say in the descriptors, in words, what an incomplete or one-sided answer can reach. End levels guidance with one line starting "Do not credit", naming the likeliest wrong or vague answer to this question. Never refuse something the scheme credits.
 Only Calculate parts may require arithmetic. Use printed facts. Invent no further quantities in the stem, task, guidance or model answer. Express counts in words. For calculations give full credit for the right answer without working. Carry forward a pupil's own figure so a slip costs marks once. Round only the result.
 </marking>`;
 }
@@ -95,18 +95,18 @@ export function planPrompt(req: PaperRequest) {
 Exactly ${req.marks} marks in ${req.minutes} minutes. ${demand(req)}
 
 <topics>
-${req.topics.map(t => t + ": " + profile.content[t]).join("\n")}
+${req.topics.map(t => `<topic name="${t}">${profile.content[t]}</topic>`).join("\n")}
 </topics>
 <structure>
 ${structure(req)}
-Group related parts into at most six questions, with up to eight parts each. Number questions from 1 and label parts (a), (b) in order, even a single (a). Count caseStudyIndex from 0.
+Group related parts into at most six questions, with up to eight parts each. Number questions from 1. Every label is a letter in brackets, "(a)" then "(b)", even for a single part. Every part must pair a command with a mark size listed above. Count caseStudyIndex from 0.
 </structure>
 ${preference(req).length ? "<preference>" + data(preference(req)) + "</preference>" : ""}
-Plan the outline first. For each part copy one exact topic name, select commandWord, and write a distinct focus naming the skill and relevant evidence. Change topic between AS parts while unused choices remain within the question. With one topic vary the aspect. Cover as many choices as the marks allow.
+Plan the outline first. For each part copy one topic name exactly as it appears inside name="", select commandWord, and write a distinct focus naming the skill and relevant evidence. Change topic between AS parts while unused choices remain within the question. With one topic vary the aspect. Cover as many choices as the marks allow.
 For every Evaluate part choose two distinct phrases of at least three words each in evidenceFor and evidenceAgainst. One must support the decision, the other must create a genuine cost or risk. Place both phrases verbatim in different parts of the final source without identifying their sides. Use those facts to ground the judgement. Otherwise set both fields to null.
-Use no links, brands or additional named companies. Use distinct fictional titles chosen exactly from ${subject.names.join(", ")} unless retaining the original business for Version B. Give a factual account with named people, a decision and conflicting priorities. Spread the facts across paragraphs. Leave the conclusions to pupils.
+Use no links, brands or additional named companies. Each case title is only the business name, with no Ltd, plc or description, and the text uses that same name. Choose distinct names exactly from ${subject.names.join(", ")} unless retaining the original business for Version B. Give a factual account with named people, a decision and conflicting priorities. Spread the facts across paragraphs. Leave the conclusions to pupils.
 Length: ${req.kind === "quiz" ? "one shared scenario under 70 words" : caseStudyLength(req, profile.mockCaseWords)}. ${req.kind === "mock" ? profile.caseStudies : ""}
-${profile.figures} ${subject.calculationRules}
+${profile.figures} ${subject.calculationRules} Each Calculate part asks for one result only.
 Use up to three labelled tables per case, normally one for AS mocks and two or three for A2 mocks. Label every column including the first. Write rectangular rows with a label in column zero. Show units in headings, with no scaling. Give every input in a separate numeric cell. Use raw inputs without totals or equations. Label receipts and payments clearly. Use [] if no table is needed.
 Give a short descriptive title and two to four instructions including which extended answers assess written communication. Recheck the exact total.`;
 }
@@ -122,7 +122,7 @@ function partBrief(req: PaperRequest, part: ReturnType<typeof partDetails>) {
   if (tariff) lines.push(tariff.pattern, tariff.credit ? "How marks are won: " + tariff.credit : "", tariff.ao ? "Objective balance " + data(tariff.ao) : "");
   if (part.evidenceFor) lines.push("Weigh " + data(part.evidenceFor) + " against " + data(part.evidenceAgainst) + ". Include both exact phrases in the guidance and, if requested, the model answer. Explain why each bears on the decision.");
   if (part.commandWord === "Calculate") {
-    lines.push(unit.figures, profile.calculationRules, "Ask pupils for working. If all inputs come from one row of a multi-row table, name that row exactly. Specify whole units, one decimal place, two decimal places or three decimal places. In calculation give zero-based table, row and column indices (exclude headers, include row labels). Use distinct numeric cells outside column zero, decimals 0 to 3, answer and unit. Use £ before money and % after percentages. Setwise inserts the working from these cells. In guidance give the method in words only, then a final line containing just the result with unit, required precision and [n]. In that model answer part give the labelled result with unit and no other digits. No equations or intermediate totals.");
+    lines.push(unit.figures, profile.calculationRules, "Ask pupils for working. If all inputs come from one row of a multi-row table, name that row exactly. Specify whole units, one decimal place, two decimal places or three decimal places. In calculation give zero-based table, row and column indices (exclude headers, include row labels). Use distinct numeric cells outside column zero, decimals 0 to 3, answer and unit. Use £ before money and % after percentages. Setwise inserts the working from these cells. In guidance give each method step in words only, worth its own [n], then a last line holding just the result with its unit and [n]. Any Accept or Allow note goes before that last line. One Calculate part has one result. In that model answer part give the labelled result with unit and no other digits. No equations or intermediate totals.");
   } else if (usesLevels(part.marks, part.commandWord)) {
     lines.push("Exact levels highest first: " + levelBands(profile, part.marks).map(b => b.level + " [" + b.marks + "]").join(", "));
     if (profile.communication[req.level]?.includes(part.marks)) lines.push("Assess the clarity and coherence of written communication here.");
