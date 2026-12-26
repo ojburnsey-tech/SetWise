@@ -283,7 +283,7 @@ function PaperPages({ o, s }: { o: PdfOptions; s: S }) {
         </View>
         <View style={{ marginTop: 18 }}>
           {c.caseStudies.map((cs, i) => (
-            <View key={i} style={{ marginBottom: 14 }}>
+            <View key={i} style={{ marginBottom: i < c.caseStudies.length - 1 ? 14 : -10 }}>
               <Text style={s.csTitle}>{cs.title}</Text>
               {cs.body.map((p, j) => (
                 <Text key={j} style={s.para}>{p}</Text>
