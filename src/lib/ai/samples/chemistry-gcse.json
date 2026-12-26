@@ -1,0 +1,534 @@
+{
+ "subject": "ccea-gcse-chemistry",
+ "unit": "Unit 2 Higher",
+ "kind": "class-test",
+ "marks": 40,
+ "minutes": 40,
+ "plan": {
+  "title": "Unit 2 Higher class test: redox, equilibrium and calculations",
+  "instructions": [
+   "Answer all the questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Quality of written communication is assessed in Question 2 part (d)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Redox, rusting and iron",
+      "commandWord": "Name",
+      "focus": "Recall the two substances needed for iron to rust."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Redox, rusting and iron",
+      "commandWord": "Write",
+      "focus": "Write the balanced equation for reducing iron(III) oxide in the blast furnace."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Redox, rusting and iron",
+      "commandWord": "Explain",
+      "focus": "Apply electron transfer to identify oxidation in a metal displacement reaction."
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Redox, rusting and iron",
+      "commandWord": "Explain",
+      "focus": "Explain how blocks of a second metal protect a steel hull."
+     },
+     {
+      "label": "(e)",
+      "marks": 4,
+      "topic": "Redox, rusting and iron",
+      "commandWord": "Evaluate",
+      "focus": "Judge coatings for steel using described results from scratched and unscratched samples."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Equilibrium",
+      "commandWord": "Describe",
+      "focus": "Describe the features of a dynamic equilibrium."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Equilibrium",
+      "commandWord": "Predict",
+      "focus": "Predict and justify the effect of adding more reactant to an unfamiliar equilibrium."
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Equilibrium",
+      "commandWord": "Which",
+      "focus": "Decide from temperature data which direction of a gas equilibrium is exothermic, with reasons."
+     },
+     {
+      "label": "(d)",
+      "marks": 6,
+      "topic": "Equilibrium",
+      "commandWord": "Explain",
+      "focus": "Explain the temperature and pressure chosen for the Haber process as compromises."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Further quantitative chemistry",
+      "commandWord": "Calculate",
+      "focus": "Calculate a solution concentration in g/dm3 from mass and volume in cm3."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Further quantitative chemistry",
+      "commandWord": "Calculate",
+      "focus": "Calculate the atom economy for making iron or hydrogen from a balanced equation."
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Further quantitative chemistry",
+      "commandWord": "Calculate",
+      "focus": "Calculate the volume of gas produced from a mass of solid using molar volume."
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Further quantitative chemistry",
+      "commandWord": "Describe",
+      "focus": "Describe how to carry out an accurate acid and alkali titration."
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Further quantitative chemistry",
+      "commandWord": "Calculate",
+      "focus": "Calculate an unknown concentration in mol/dm3 from titration volumes."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "tables": [
+    {
+     "caption": "Steel samples after four weeks in the same rusting conditions",
+     "columns": [
+      "Coating",
+      "Unscratched sample",
+      "Scratched sample",
+      "Cost to coat one gate / £"
+     ],
+     "rows": [
+      [
+       "Paint",
+       "No rust",
+       "Rust at the scratch",
+       "6"
+      ],
+      [
+       "Grease",
+       "No rust",
+       "Rust at the scratch",
+       "2"
+      ],
+      [
+       "Zinc",
+       "No rust",
+       "No rust",
+       "15"
+      ],
+      [
+       "Tin",
+       "No rust",
+       "Much rust at the scratch",
+       "18"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the two substances needed for iron to rust.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(b)",
+     "text": "In the blast furnace, iron(III) oxide, Fe₂O₃, is reduced by carbon monoxide to form iron and carbon dioxide. Write a balanced symbol equation for this reaction.",
+     "marks": 2,
+     "answerLines": 3
+    },
+    {
+     "label": "(c)",
+     "text": "Copper reacts with silver ions: Cu + 2Ag⁺ → Cu²⁺ + 2Ag. Explain, in terms of electrons, which reactant is oxidised.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Blocks of magnesium are bolted to the steel hull of a ship. Explain how the blocks protect the hull from rusting.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "A company makes steel gates that are likely to be scratched. Using the results in the table, evaluate which coating the company should use.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Oxygen (allow air) [1]",
+      "Water (allow moisture) [1]",
+      "Do not credit 'rain and weather' as two separate substances, or salt."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Correct formulae: Fe₂O₃ + CO → Fe + CO₂ [1]",
+      "Correct balancing: Fe₂O₃ + 3CO → 2Fe + 3CO₂ [1]",
+      "Do not credit an equation with carbon as the reducing agent."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Copper is oxidised [1]",
+      "Because each copper atom loses two electrons [1]",
+      "Do not credit 'silver is oxidised' or an explanation using only gain of oxygen."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Magnesium is more reactive than iron [1]",
+      "So magnesium loses electrons (is oxidised or corrodes) in preference to iron [1]",
+      "So iron does not lose electrons and is not oxidised to rust [1]",
+      "Do not credit 'the magnesium forms a barrier that keeps water out'."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(e)",
+     "marks": 4,
+     "guidance": [
+      "Any four from: zinc is the only coating with no rust when scratched; paint and grease protect only while unbroken; tin gives much rust when scratched although it costs most; zinc costs more than paint or grease (£15 against £6 or £2); paint or grease would need renewing, adding cost; grease would rub off or be unsuitable on a gate; a judgement supported by the results, such as using zinc [4]",
+      "Another choice earns the judgement point if supported by a sensible reason.",
+      "Do not credit 'zinc is the best' with no result to support it."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Oxygen and water.\n(b) Fe₂O₃ + 3CO → 2Fe + 3CO₂\n(c) Copper is oxidised because each copper atom loses two electrons.\n(d) Magnesium is more reactive than iron, so it loses electrons instead of the iron. The iron is therefore not oxidised.\n(e) Zinc is the only coating that stops rust when scratched. Paint and grease let rust form at a scratch, and tin gives much rust although it costs £18. Zinc costs £15, more than paint at £6, but the gates are likely to be scratched, so the company should use zinc."
+  },
+  {
+   "stem": null,
+   "tables": [
+    {
+     "caption": "Equilibrium mixtures of N₂O₄ and NO₂ at the same pressure",
+     "columns": [
+      "Temperature / °C",
+      "Percentage of molecules that are NO₂ / %"
+     ],
+     "rows": [
+      [
+       "25",
+       "19"
+      ],
+      [
+       "50",
+       "40"
+      ],
+      [
+       "100",
+       "89"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe two features of a reaction that is at dynamic equilibrium.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Ethanoic acid and ethanol react reversibly: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O. Predict the effect on the yield of ethyl ethanoate, CH₃COOC₂H₅, of adding more ethanol to the equilibrium mixture. Give a reason.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "The table gives data for N₂O₄(g) ⇌ 2NO₂(g). Which direction of this reaction is exothermic? Give your reasons.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Ammonia is made by the Haber process: N₂(g) + 3H₂(g) ⇌ 2NH₃(g). The forward reaction is exothermic. A temperature of about 450 °C and a pressure of about 200 atmospheres are used. Explain why this temperature and this pressure are compromise conditions.",
+     "marks": 6,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The forward and reverse reactions happen at the same rate [1]",
+      "The amounts or concentrations of reactants and products stay constant [1]",
+      "A closed system is also creditworthy as one of the two features.",
+      "Do not credit 'the amounts of reactants and products are equal' or 'the reaction has stopped'."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "The yield of ethyl ethanoate increases [1]",
+      "The equilibrium moves to the right to use up some of the added ethanol [1]",
+      "Do not credit 'there are more reactants' with no mention of the equilibrium moving."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "The reverse reaction (forming N₂O₄) is exothermic [1]",
+      "The percentage of NO₂ rises as temperature rises, so the equilibrium moves to the right [1]",
+      "Heating favours the endothermic direction, so the forward reaction is endothermic [1]",
+      "Do not credit 'the forward reaction is exothermic because more NO₂ is made'."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(d)",
+     "marks": 6,
+     "guidance": [
+      "Creditworthy points:",
+      "1. A lower temperature gives a higher yield of ammonia.",
+      "2. This is because the forward reaction is exothermic, so cooling moves the equilibrium to the right.",
+      "3. A low temperature makes the rate too slow.",
+      "4. 450 °C gives an acceptable yield in a short time.",
+      "5. A higher pressure gives a higher yield.",
+      "6. This is because there are 4 moles of gas on the left and 2 on the right.",
+      "7. A higher pressure also increases the rate.",
+      "8. A very high pressure is expensive, as it needs more energy and stronger equipment.",
+      "9. A very high pressure brings a greater safety risk.",
+      "10. 200 atmospheres balances yield against cost and safety.",
+      "Do not credit '450 °C gives the highest yield'."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "6 or more correct points, covering both temperature and pressure. Clearly ordered, linked sentences and correct terms decide the mark within the level."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "4 or 5 correct points, or 4 or more points covering only temperature or only pressure. Some linking and mostly correct terms. Order, linking and terms decide the mark within the level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "1 to 3 correct points, mostly separate statements. Order, linking and terms decide the mark within the level."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The forward and reverse reactions happen at the same rate, and the concentrations stay constant.\n(b) The yield increases because the equilibrium moves to the right to use up the added ethanol.\n(c) The reverse reaction is exothermic. The percentage of NO₂ rises with temperature, so heating moves the equilibrium to the right. Heating favours the endothermic direction, so the forward reaction is endothermic.\n(d) The forward reaction is exothermic, so a low temperature would give a high yield. However, the rate would be too slow, so 450 °C gives a reasonable yield quickly. There are 4 moles of gas on the left and 2 on the right, so high pressure increases the yield and also the rate. Very high pressure costs more in energy and strong equipment and is more dangerous, so 200 atmospheres is a balance."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "2.65 g of sodium carbonate is dissolved in water to make 250 cm³ of solution. Calculate the concentration of the solution in g/dm³.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Hydrogen is made by the reaction CH₄ + H₂O → CO + 3H₂. Calculate the atom economy for making hydrogen. Give your answer to 3 significant figures. (Relative atomic masses: H = 1, C = 12, O = 16)",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "2.50 g of calcium carbonate reacts with excess hydrochloric acid: CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂. Calculate the volume, in dm³, of carbon dioxide formed at room temperature and pressure. One mole of any gas has a volume of 24 dm³ under these conditions. (Relative atomic masses: C = 12, O = 16, Ca = 40)",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Describe how to carry out an accurate titration to find the volume of hydrochloric acid that neutralises 25.0 cm³ of sodium hydroxide solution.",
+     "marks": 3,
+     "answerLines": 8
+    },
+    {
+     "label": "(e)",
+     "text": "25.0 cm³ of sodium hydroxide solution is exactly neutralised by 20.0 cm³ of sulfuric acid of concentration 0.150 mol/dm³. The equation is H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. Calculate the concentration of the sodium hydroxide solution in mol/dm³.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "2.65 ÷ 0.250, with the volume converted to dm³ [1]",
+      "10.6 g/dm³ [1]",
+      "A correct answer of 10.6 earns both marks without working.",
+      "Do not credit 0.0106, which comes from leaving the volume in cm³."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "2.65/(250/1000)",
+       "right": "10.6",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Mass of hydrogen wanted = 3 × 2 = 6 [1]",
+      "Total mass of reactants (or products) = 16 + 18 = 34 [1]",
+      "Atom economy = 6 ÷ 34 × 100 = 17.6% [1]",
+      "A correct answer of 17.6% earns all three marks. Carry errors forward.",
+      "Do not credit 5.88%, which uses only one molecule of hydrogen, for the final mark unless carried forward from the first step."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "6/34*100",
+       "right": "17.64706",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Moles of CaCO₃ = 2.50 ÷ 100 = 0.0250 [1]",
+      "The ratio is 1 : 1, so moles of CO₂ = 0.0250 [1]",
+      "Volume = 0.0250 × 24 = 0.600 dm³ [1]",
+      "A correct answer of 0.600 dm³ earns all three marks. Allow 0.6 dm³ and carry errors forward.",
+      "Do not credit 60 dm³, which multiplies the mass in grams by 24, for the final mark."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "2.50/100*24",
+       "right": "0.6",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: measure the 25.0 cm³ of sodium hydroxide with a pipette into a conical flask; add a named suitable indicator, such as phenolphthalein or methyl orange; add acid from a burette while swirling, dropwise near the end, until the indicator just changes colour; record the burette readings to find the volume added; repeat until results are concordant and find the mean [3]",
+      "Do not credit universal indicator, or 'repeat it' with no reason such as concordant results or a mean."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Moles of H₂SO₄ = 0.150 × 20.0 ÷ 1000 = 0.00300 [1]",
+      "Moles of NaOH = 2 × 0.00300 = 0.00600 [1]",
+      "Concentration = 0.00600 ÷ 0.0250 = 0.240 mol/dm³ [1]",
+      "A correct answer of 0.240 mol/dm³ earns all three marks. Carry errors forward.",
+      "Do not credit 0.120, which ignores the 1 : 2 ratio, for the final mark unless carried forward from that step."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "2*0.150*20.0/25.0",
+       "right": "0.24",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 250 cm³ = 0.250 dm³. 2.65 ÷ 0.250 = 10.6 g/dm³\n(b) Hydrogen mass = 6. Total mass = 34. 6 ÷ 34 × 100 = 17.6%\n(c) Moles CaCO₃ = 2.50 ÷ 100 = 0.0250. Moles CO₂ = 0.0250. Volume = 0.0250 × 24 = 0.600 dm³\n(d) Pipette 25.0 cm³ of sodium hydroxide into a conical flask and add phenolphthalein. Add acid from a burette, swirling, drop by drop near the end, until the pink just disappears. Read the burette before and after. Repeat until two volumes agree closely and take the mean.\n(e) Moles acid = 0.150 × 0.0200 = 0.00300. Moles NaOH = 0.00600. Concentration = 0.00600 ÷ 0.0250 = 0.240 mol/dm³"
+  }
+ ]
+}

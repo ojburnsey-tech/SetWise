@@ -1,0 +1,453 @@
+{
+ "subject": "ccea-gcse-business-studies",
+ "unit": "Unit 1",
+ "kind": "class-test",
+ "marks": 40,
+ "minutes": 40,
+ "plan": {
+  "title": "Starting a business: ownership, stakeholders and product",
+  "instructions": [
+   "Answer all questions in 40 minutes. The test is out of 40 marks.",
+   "Use the source named in each question where the question asks you to.",
+   "Quality of written communication is assessed in Question 1 part (d), Question 2 part (c) and Question 3 part (d)."
+  ],
+  "caseStudies": [
+   {
+    "title": "Source A: Fetch and Fluff",
+    "body": [
+     "Niamh runs Fetch and Fluff, a dog grooming business in Omagh. She started it four years ago and is its only owner. She has two part-time assistants.",
+     "Demand is now so high that customers wait five weeks for an appointment. Niamh would like to fit out a mobile grooming van but has little money saved. Her friend Ciaran, an experienced groomer, has offered to invest £12,000 and join her as a partner. Niamh is used to making every decision herself."
+    ],
+    "tables": []
+   },
+   {
+    "title": "Source B: Ternan Toys Ltd",
+    "body": [
+     "Ternan Toys Ltd makes wooden toys in a small industrial park beside a housing estate near Newry. It employs 24 people. The directors want to add an evening shift so that they can accept a large order from a toy shop chain.",
+     "The bank has been asked to lend money for another cutting machine. Some employees would welcome extra pay, while others do not want to work late. Residents are worried about noise and delivery lorries after 6 pm."
+    ],
+    "tables": []
+   },
+   {
+    "title": "Source C: Mourne Weatherwear",
+    "body": [
+     "Mourne Weatherwear is a small clothing firm in Kilkeel. Its best-known product is an adult rain jacket, first sold five years ago in three dark colours. Most buyers are walkers, and the jacket sells through the firm's own website and two local shops.",
+     "The owner, Declan, plans to launch a children's version of the jacket in bright colours. This would cost £9,000 for design and first inventory. Two rival firms already sell children's rain jackets at lower prices."
+    ],
+    "tables": [
+     {
+      "caption": "Sales of the adult rain jacket",
+      "columns": [
+       "Year",
+       "Jackets sold (units)"
+      ],
+      "rows": [
+       [
+        "1",
+        "300"
+       ],
+       [
+        "2",
+        "900"
+       ],
+       [
+        "3",
+        "1700"
+       ],
+       [
+        "4",
+        "1850"
+       ],
+       [
+        "5",
+        "1840"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Business ownership",
+      "commandWord": "State",
+      "focus": "Recall one reason why a person might start their own business."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Business ownership",
+      "commandWord": "Define",
+      "focus": "Recall the meaning of a franchise."
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Business ownership",
+      "commandWord": "Explain",
+      "focus": "Explain two benefits to a new owner of starting a business by buying a franchise."
+     },
+     {
+      "label": "(d)",
+      "marks": 6,
+      "topic": "Business ownership",
+      "commandWord": "Analyse",
+      "focus": "Analyse how taking a partner would affect finance, control and profit for the grooming business."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Stakeholders",
+      "commandWord": "Identify",
+      "focus": "Identify two internal stakeholder groups of the toy business from the source."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Stakeholders",
+      "commandWord": "Explain",
+      "focus": "Explain one aim the bank has as a lender to the toy business."
+     },
+     {
+      "label": "(c)",
+      "marks": 8,
+      "topic": "Stakeholders",
+      "commandWord": "Evaluate",
+      "focus": "Evaluate the evening shift proposal, weighing the conflicting aims of directors, employees and residents."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": 2,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Product",
+      "commandWord": "Identify",
+      "focus": "Use sales figures to identify the product life cycle stage of the adult jacket in years four and five."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Product",
+      "commandWord": "State",
+      "focus": "Recall two legal requirements that goods sold to consumers must meet."
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Product",
+      "commandWord": "Explain",
+      "focus": "Explain two effects on a clothing firm of selling goods that break consumer law."
+     },
+     {
+      "label": "(d)",
+      "marks": 7,
+      "topic": "Product",
+      "commandWord": "Evaluate",
+      "focus": "Evaluate launching a children's version as a way to extend the life of the rain jacket."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State one reason why a person might start their own business.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Define the term franchise.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain two benefits to a new business owner of starting a business by buying a franchise.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "Analyse the effects that taking Ciaran as a partner would have on finance, control and profit at Fetch and Fluff.",
+     "marks": 6,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: to be their own boss; to make a profit or earn more; to use a skill or follow an interest; to fill a gap in the market; flexible hours; after losing a job; to help the community [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "A business arrangement in which one business, the franchisee, is allowed to trade using the name, products and methods of another, the franchisor [1]",
+      "in return for payment, such as a starting fee and a share of sales or profits [1]",
+      "Do not credit \"a chain of shops\" or a named example with no explanation."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "First benefit, such as a well known name, a tried and tested product, training and support, national advertising or easier borrowing [1]",
+      "Development of the first benefit, such as customers already trust the name so sales may start quickly [1]",
+      "Second, different benefit [1]",
+      "Development of the second benefit, such as training means an owner with no experience makes fewer costly mistakes [1]",
+      "Each benefit earns 1 for the point and 1 for its development; one benefit alone earns no more than 2.",
+      "Do not credit \"the franchise is free\" or \"the owner keeps all the profit\"."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(d)",
+     "marks": 6,
+     "guidance": [
+      "Finance: £12,000 extra capital could help pay for the van, with no interest, so the waiting list could be cut; it may not cover the whole cost.",
+      "Control: decisions are shared, which Niamh is not used to, so there may be disagreements or slower decisions; Ciaran's experience may improve decisions and cover for Niamh.",
+      "Profit: profit must be shared with Ciaran, so Niamh may receive less unless the van and extra groomer raise total profit enough.",
+      "Credit other effects on finance, control or profit, including shared responsibility for debts.",
+      "An answer that leaves out one of finance, control or profit cannot go above Level 2.",
+      "No decision is required.",
+      "Do not credit general advantages of partnerships with no link to finance, control or profit at this business."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Analyses effects on all of finance, control and profit, following each through to its result for Fetch and Fluff."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Explains effects on at least two of the three with some use of the source; chains are partly developed."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Makes one or two simple points, such as that there is more money, with little development."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) To be their own boss.\n(b) A franchise is where a business pays for the right to trade using another business's name, products and methods, usually paying a fee and a share of sales.\n(c) First, the name is already known, so customers trust it and sales can start quickly. Second, the franchisor gives training and support, so a new owner is less likely to make expensive mistakes.\n(d) Finance: Ciaran's £12,000 would add capital without interest, helping Niamh buy the van, so she could serve more customers and shorten the five week wait.\nControl: Niamh would have to share decisions. As she is used to deciding alone, disagreements could slow choices, although Ciaran's grooming experience could improve them.\nProfit: profit would be shared with Ciaran, so Niamh would get a smaller share. If the van brings in enough extra work, her share of a larger profit could still be more than she earns now."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Identify two internal stakeholder groups of Ternan Toys Ltd named in Source B.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Explain one aim the bank would have as a lender to Ternan Toys Ltd.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Evaluate the proposal to add an evening shift at Ternan Toys Ltd, considering the aims of the directors, employees and residents.",
+     "marks": 8,
+     "answerLines": 18
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Directors [1]",
+      "Employees [1]",
+      "Accept workers or staff for employees.",
+      "Do not credit the bank, residents or the toy shop chain, which are external."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Identifies an aim, such as to be repaid in full and on time, or to earn interest [1]",
+      "Explains why the aim matters, such as the bank makes its income from interest and loses money if the loan is not repaid [1]",
+      "Applies it to the business, such as wanting evidence that the toy order will bring in enough cash to repay the loan for the cutting machine [1]",
+      "Do not credit \"the bank wants the business to make toys\" or the aims of the directors."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 8,
+     "guidance": [
+      "Directors: the large order could raise sales, profit and growth, and lead to repeat orders; there are risks of extra costs and reliance on one customer.",
+      "Employees: some gain extra pay; others do not want late work, which may lower motivation or make staff leave; extra jobs could be created.",
+      "Residents: noise and lorries after 6 pm could lead to complaints, objections and a poor local reputation.",
+      "Possible judgements: go ahead with volunteers or new staff and limits on delivery times; or reject or delay it.",
+      "An answer giving only one side, for or against, cannot reach Level 3. Leaving out directors, employees or residents keeps it in Level 2 or below.",
+      "Do not credit a list of stakeholders with no link between the evening shift and their aims."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–8",
+       "descriptor": "Weighs both sides, covering directors, employees and residents and tied to this business, and reaches a judgement with a reason. Well organised writing."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Explains some effects with use of the source; may be one-sided or miss a group; judgement weak or missing."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Makes one or two simple points with little link to the business."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Directors and employees.\n(b) The bank would want the loan repaid with interest. This is how it earns money, and it would lose if the money was not returned. So it would want to see that the toy shop order will bring Ternan Toys enough cash to pay for the cutting machine.\n(c) The directors would gain because the large order could raise sales and profit and help the business grow, perhaps leading to more orders from the chain. However, the firm would pay more wages and take on a loan, and would be in difficulty if the order ended.\nSome employees would benefit from extra pay, but others do not want to work late. Forcing them could lower motivation, cause mistakes or make skilled workers leave, so the order might be late.\nResidents would face noise and lorries after 6 pm next to their homes. Complaints could damage the firm's reputation in the area.\nOverall the shift should go ahead only if it is staffed by volunteers or new workers and deliveries are made during the day. This keeps the gain for the directors while reducing the harm to staff and neighbours. If too few people volunteer or lorries must come at night, the directors should not add the shift."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Identify the stage of the product life cycle that the adult rain jacket was in during years four and five.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "State two legal requirements that goods sold to consumers must meet.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Explain two effects on a clothing firm such as Mourne Weatherwear of selling goods that break consumer law.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "Evaluate Declan's plan to launch a children's version of the jacket as a way of extending the life of the product.",
+     "marks": 7,
+     "answerLines": 16
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Maturity; accept saturation [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: of satisfactory quality; fit for purpose; as described [2]",
+      "One mark for each requirement.",
+      "Do not credit \"good value\" or \"cheap\"."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "First effect, such as having to repair, replace or refund, facing legal action, or losing reputation [1]",
+      "Development for the firm, such as refunds and replacements raise costs and reduce profit [1]",
+      "Second, different effect [1]",
+      "Development, such as bad reviews mean walkers buy elsewhere and shops may stop stocking the jacket [1]",
+      "Each effect earns 1 for the point and 1 for its development; one effect alone earns no more than 2.",
+      "Do not credit effects on the consumer only, such as the buyer getting wet."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(d)",
+     "marks": 7,
+     "guidance": [
+      "For: sales have stopped growing; a new version and bright colours reach a new group of buyers; uses the known name, website and shops; parents who own the jacket may buy.",
+      "Against: £9,000 cost for a small firm; two rivals already sell at lower prices; walkers may not buy for children; unsold inventory; a separate product may not raise adult jacket sales.",
+      "Possible judgements: launch after market research or in small quantities; or use another extension strategy.",
+      "A one-sided answer with a judgement stays in Level 2.",
+      "Do not credit \"it will sell more because it is new\" with no use of the source."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "6–7",
+       "descriptor": "Weighs both sides in detail using the source and reaches a supported judgement. Well organised writing."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–5",
+       "descriptor": "Explains points with some use of the source; may be one-sided or have a weakly supported judgement."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Makes one or two simple points with little development."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Maturity.\n(b) Goods must be of satisfactory quality and fit for purpose.\n(c) First, the firm may have to refund or replace faulty jackets. This adds costs and reduces profit. Second, its reputation could be damaged. Walkers may leave bad reviews and buy from rivals, and the local shops may stop selling the jacket.\n(d) Adult jacket sales have levelled off at about 1,840, so Declan needs a way to stop them falling. A children's version in bright colours would reach new buyers and could use the known name, website and shops. Adults who already like the jacket may buy one for their children.\nHowever, it costs £9,000, a large sum for a small firm, and unsold jackets would tie up money. Two rivals already sell children's jackets at lower prices, so parents may choose them, especially as children soon outgrow clothes.\nOverall I think Declan should test the idea with a small first batch after asking current buyers. It is worth doing only if parents will pay more for the Mourne name and quality than for rival jackets. Without that evidence the £9,000 is too risky."
+  }
+ ]
+}

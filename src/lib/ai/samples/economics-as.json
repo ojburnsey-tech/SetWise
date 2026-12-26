@@ -1,0 +1,426 @@
+{
+ "subject": "ccea-economics",
+ "unit": "AS 1",
+ "kind": "class-test",
+ "marks": 40,
+ "minutes": 45,
+ "plan": {
+  "title": "AS 1 Markets and Market Failure: Class Test",
+  "instructions": [
+   "Answer all questions. There are 40 marks and you have 45 minutes.",
+   "You may use a calculator. Show your working in any calculation.",
+   "Quality of written communication will be assessed in Question 5."
+  ],
+  "caseStudies": [
+   {
+    "title": "Source A: Travel and tourism on Skerrin Island",
+    "body": [
+     "Skerrin is an invented island. All the people, organisations and figures in this source are invented. Visitors and residents reach the island on a ferry run by Skerrin Sea Links. In spring the company raised its adult return fare. The table shows what happened to day-trip bookings. Nothing else that affected day trips changed over this period.",
+     "More visitors now want to stay overnight, and the price of a room has risen sharply. The island has 40 guest rooms, and almost all are booked every night from June to August. Some residents have spare bedrooms that they have never let. A new guest house would take about two years to gain permission and build. Building materials and most workers have to be brought over by ferry. Outside the summer, many rooms stand empty.",
+     "The island council owns one flat field beside the harbour. A developer has offered to rent it for holiday cabins. Residents have also asked to use it for allotments, and the local school would like it as a playing field. Only one of these uses can go ahead."
+    ],
+    "tables": [
+     {
+      "caption": "Skerrin Sea Links day trips (invented data)",
+      "columns": [
+       "Period",
+       "Adult return fare (£)",
+       "Day-trip return journeys per month"
+      ],
+      "rows": [
+       [
+        "Before the fare change",
+        "8.00",
+        "6,000"
+       ],
+       [
+        "After the fare change",
+        "10.00",
+        "5,100"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Scarcity, choice and opportunity cost",
+      "commandWord": "Explain",
+      "focus": "Explain how division of labour can raise output per worker in a manufacturing business."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Scarcity, choice and opportunity cost",
+      "commandWord": "Explain",
+      "focus": "Use a production possibility frontier diagram to explain how an economy's productive capacity can increase."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Elasticity",
+      "commandWord": "Calculate",
+      "focus": "Calculate price elasticity of demand for ferry day trips from the fare and journey data."
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Scarcity, choice and opportunity cost",
+      "commandWord": "Explain",
+      "focus": "Apply opportunity cost to the council's choice over the use of its harbour field."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 9,
+      "topic": "Elasticity",
+      "commandWord": "Analyse",
+      "focus": "Analyse influences on the price elasticity of supply of overnight rooms on the island, in different time periods."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 15,
+      "topic": "Markets and equilibrium",
+      "commandWord": "Evaluate",
+      "focus": "Evaluate the claim that letting price rise is the best way to deal with a sudden increase in demand for a good."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain how division of labour can raise output per worker in a manufacturing business.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Division of labour means that production is broken down into separate tasks [1]",
+      "Each worker specialises in one task, or a small number of tasks [1]",
+      "Applies this to a manufacturing example, such as workers in a bicycle factory who each fit only wheels, brakes or saddles, or gives a second explained reason for higher output [1]",
+      "Explains why output per worker rises in the business: any one of repetition builds skill and speed, less time is lost moving between tasks or changing tools, workers can be matched to the tasks they do best, or specialist machinery can be used for each task, so each worker completes more units in a given time [1]",
+      "Do not credit 'it is more efficient' or 'more is produced' with no reason why each worker produces more."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Division of labour is where production is split into separate tasks, and each worker specialises in one of them. In a furniture factory, one worker might only cut the wood, another only assemble chairs and a third only paint them. By repeating the same task, each worker becomes quicker and makes fewer mistakes, so more chairs are produced per worker each hour.",
+   "stem": null
+  },
+  {
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain, using a production possibility frontier diagram drawn on the axes provided, how an economy can increase its productive capacity.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "figures": {
+    "drawings": [
+     {
+      "title": "Axes for your diagram",
+      "accurate": false,
+      "points": [
+       {
+        "name": "O",
+        "x": 0,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "X",
+        "x": 12,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "Y",
+        "x": 0,
+        "y": 10,
+        "labelled": false
+       }
+      ],
+      "lines": [
+       {
+        "from": "O",
+        "to": "X",
+        "label": "",
+        "style": "arrow"
+       },
+       {
+        "from": "O",
+        "to": "Y",
+        "label": "",
+        "style": "arrow"
+       }
+      ],
+      "circles": [],
+      "arcs": [],
+      "angles": [],
+      "shaded": [],
+      "notes": []
+     }
+    ]
+   },
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Labels the two axes with two goods or types of good, such as capital goods and consumer goods [1]",
+      "Draws a downward sloping production possibility frontier, either curved outwards from the origin or a straight line [1]",
+      "Draws a second frontier further from the origin, or pivoted outwards along one axis, with the direction of the change clear [1]",
+      "Identifies a cause: an increase in the quantity or the quality of factors of production, or an improvement in technology, for example investment in machinery, training or a larger labour force [1]",
+      "Explains the link: the cause allows more to be produced when all resources are fully and efficiently used, so combinations that were unattainable become attainable [1]",
+      "Do not credit a movement along the frontier, or from a point inside it towards it, as an increase in productive capacity."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Diagram: vertical axis labelled capital goods, horizontal axis labelled consumer goods. A curve PPF1, bowed out from the origin, with a second curve PPF2 to its right and an arrow from PPF1 to PPF2.\nProductive capacity increases if the quantity or quality of factors of production rises. For example, if workers are trained, each can produce more. With all resources fully used, the economy can now make more of both goods, so the frontier shifts outwards from PPF1 to PPF2 and combinations that could not be reached before become possible.",
+   "stem": "Draw your diagram on the axes."
+  },
+  {
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the price elasticity of demand for day-trip return journeys on the ferry, using the data in Source A.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Explain the opportunity cost to the island council of its decision about how to use the harbour field.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Percentage change in quantity demanded = (5,100 − 6,000) ÷ 6,000 × 100 = −15% [1]",
+      "Percentage change in price = (10 − 8) ÷ 8 × 100 = 25% [1]",
+      "Price elasticity of demand = −15% ÷ 25% = −0.6 [1]",
+      "Accept 0.6. A correct answer with no working earns 3 marks. A slip in either percentage is carried forward. A correct midpoint method, giving about −0.73, earns full marks.",
+      "Do not credit −1.67, which divides the percentage change in price by the percentage change in quantity, as the final answer."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "((5100-6000)/6000)/((10-8)/8)",
+       "right": "-0.6",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Opportunity cost is the next best alternative [1]",
+      "It is what is given up, or forgone, when a choice is made because resources are scarce [1]",
+      "Applies to the field: only one of holiday cabins, allotments or a school playing field can go ahead, so choosing one means giving up the others [1]",
+      "Identifies the opportunity cost of a particular choice as the single next best use and its benefit, for example if the council chooses cabins and ranks the playing field second, the cost is the school's lost playing field [1]",
+      "Any of the three uses may be chosen and any one of the other two treated as next best.",
+      "Do not credit the money spent on preparing the field, or both rejected uses added together, as the opportunity cost."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) % change in quantity = (5,100 − 6,000) ÷ 6,000 × 100 = −15%. % change in price = (10 − 8) ÷ 8 × 100 = 25%. PED = −15 ÷ 25 = −0.6.\n(b) Opportunity cost is the next best alternative forgone when a choice is made. The council can allow only one of cabins, allotments or a playing field. If it rents the field for cabins and the playing field was its second choice, the opportunity cost is the benefit the school would have had from the playing field.",
+   "stem": null
+  },
+  {
+   "stem": "Use Source A. Draw your diagram on the axes.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Analyse, using a supply and demand diagram drawn on the axes provided, the influences on the price elasticity of supply of overnight rooms on Skerrin Island in the short run and in the long run.",
+     "marks": 9,
+     "answerLines": 24
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 9,
+     "guidance": [
+      "Diagram: price of a room per night on the vertical axis and quantity of rooms per night on the horizontal axis. A steep (inelastic) short-period supply curve S and demand shifting right from D1 to D2, with equilibrium moving from P1, Q1 to P2, Q2: a large rise in price and a small rise in quantity. A flatter (more elastic) longer-period supply curve through the original equilibrium shows a smaller price rise to P3 and a larger quantity Q3. A supply curve that becomes vertical at full capacity, or two separate diagrams, is equally valid.",
+      "Short period: almost all of the 40 rooms are booked from June to August, so there is little spare capacity and supply is price inelastic in summer.",
+      "Spare bedrooms that have never been let could be offered fairly quickly as the price rises, making supply somewhat more elastic.",
+      "Longer period: a new guest house takes about two years for permission and building, after which supply can respond more, so it is more elastic.",
+      "Bringing materials and workers over by ferry can slow expansion and raise its cost, limiting elasticity.",
+      "Outside the summer, empty rooms give spare capacity, so supply is more elastic then.",
+      "The answer should cover both a short and a longer time period. An answer on one time period only cannot go above Level 2.",
+      "Use the diagram as part of the chain: the steeper the supply curve, the more the rise in demand raises price and the less it raises the number of rooms let.",
+      "Do not credit influences on the price elasticity of demand, such as substitutes for consumers, as influences on supply."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "A clear, connected chain of cause and effect. Explains more than one influence on price elasticity of supply using evidence from the source, contrasts the short period with a longer period, and uses an accurately labelled diagram to show how the response of price and quantity to higher demand depends on elasticity."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Explains at least one influence with some use of the source. The chain has gaps, or the time periods are only partly contrasted, or the diagram is incomplete or only loosely linked to the writing."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "States what price elasticity of supply means or lists influences, with little explanation or use of the source. A diagram, if drawn, is largely wrong or unused."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "figures": {
+    "drawings": [
+     {
+      "title": "Axes for your supply and demand diagram",
+      "accurate": false,
+      "points": [
+       {
+        "name": "O",
+        "x": 0,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "X",
+        "x": 12,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "Y",
+        "x": 0,
+        "y": 10,
+        "labelled": false
+       }
+      ],
+      "lines": [
+       {
+        "from": "O",
+        "to": "X",
+        "label": "",
+        "style": "arrow"
+       },
+       {
+        "from": "O",
+        "to": "Y",
+        "label": "",
+        "style": "arrow"
+       }
+      ],
+      "circles": [],
+      "arcs": [],
+      "angles": [],
+      "shaded": [],
+      "notes": []
+     }
+    ]
+   },
+   "modelAnswer": "(a) Diagram: price of a room on the vertical axis, quantity of rooms per night on the horizontal axis. Demand shifts right from D1 to D2. With steep supply S short, price rises from P1 to P2 and quantity only from Q1 to Q2. With flatter supply S long, price rises only to P3 and quantity rises to Q3.\nPrice elasticity of supply measures how responsive quantity supplied is to a change in price. In the short period in summer, supply is inelastic because almost all 40 rooms are already booked. There is little spare capacity, so higher demand mainly raises price, as at P2. Some residents could let spare bedrooms as the higher price gives them an incentive, which would make supply a little more elastic. Outside summer many rooms are empty, so supply is elastic then and extra demand can be met with little price rise.\nOver a longer period, a new guest house can be built, but this takes about two years. Materials and workers must come by ferry, which adds time and cost and limits how much owners expand. Once it opens, capacity is greater, so supply is more elastic. The same rise in demand then leads to more rooms being let (Q3) and a lower price (P3) than in the short period."
+  },
+  {
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Evaluate the claim that letting price rise is the best way to deal with a sudden increase in demand for a good.",
+     "marks": 15,
+     "answerLines": 36
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 15,
+     "guidance": [
+      "A rightward shift in demand creates excess demand at the original price; a rise in price leads to an extension in supply and a contraction in demand along the new demand curve until the market clears. A diagram showing this can support the explanation.",
+      "For the claim: the higher price rations the good to those willing and able to pay, signals that consumers want more, and the prospect of profit gives firms an incentive to move resources into the market, with no need for a central decision.",
+      "For the claim: queues and empty shelves are avoided; producer surplus rises and new firms may enter, which can later lower price.",
+      "Against: rationing by price reflects ability to pay, so people on low incomes may go without essentials; consumers may lose surplus.",
+      "Against: if supply is price inelastic in the short run, price may rise sharply with little extra output, mainly raising profit.",
+      "Alternatives that may be weighed: a limit per customer, queuing, a lottery, a price limit with rationing, or using stocks. Each has drawbacks, such as shortages, time costs or weaker incentives to produce.",
+      "Judgement may depend on whether the good is a necessity or a luxury, whether the rise in demand is temporary or lasting, how quickly supply can respond and what 'best' is taken to mean (efficiency or fairness). Any supported conclusion is valid.",
+      "An answer that argues only one side, or has no evaluation, cannot go above Level 2.",
+      "Do not credit the claim that the higher price shifts the demand curve or the supply curve; it causes movements along them."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "11–15",
+       "descriptor": "A sustained, two-sided evaluation in connected writing. Explains clearly how a higher price works and where it falls short, weighs the size, likelihood and timing of effects, who gains and loses and what the outcome depends on throughout, and reaches a supported judgement."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "Sound explanation of how a price rise responds to higher demand with some evaluation, but points are unevenly developed, mostly one-sided, or the judgement is only asserted or added at the end."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "Basic points about demand, supply or price, largely descriptive, with weak links and little or no evaluation."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) A sudden rise in demand shifts the demand curve to the right. At the old price there is excess demand, so price rises. Supply extends and demand contracts along the new curve until a new equilibrium is reached at a higher price and quantity.\nThis has strengths. The higher price rations the limited good and prevents shortages. It also signals that consumers want more of it, and the chance of higher profit gives firms an incentive to move resources into its production. In time new firms may enter, supply shifts right and the price falls back. No planner needs to decide who should produce more.\nHowever, much depends on how quickly supply can respond. If supply is price inelastic, for example because a crop takes a year to grow, price may rise steeply while output hardly changes. Existing producers gain producer surplus, while consumers pay more. If the increase in demand is very short-lived, firms may not invest at all, so the incentive effect is weak.\nFairness also matters. Price rations by ability to pay, not need. For a luxury such as a fashionable toy this is not very serious, but for bottled water during a supply emergency, poorer households could go without. A limit per customer would share the water more evenly. Yet limits and price controls do little to encourage extra supply, may cause queues and can lead to resale at higher prices.\nOverall, letting price rise is usually the best response when the rise in demand lasts, the good is not essential and firms can expand, because it both rations and increases supply. It is much weaker for essentials in the short run, where some limit or help for poorer households may be better. So the claim is too sweeping: the best method depends on the good, the time period and whether efficiency or fairness is the priority.",
+   "stem": null
+  }
+ ]
+}

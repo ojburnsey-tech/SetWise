@@ -1,0 +1,276 @@
+{
+ "subject": "ccea-economics",
+ "unit": "A2 1",
+ "kind": "class-test",
+ "marks": 45,
+ "minutes": 60,
+ "plan": {
+  "title": "A2 1 Business Economics: class test",
+  "instructions": [
+   "Answer all questions.",
+   "You may use a calculator. Show your working.",
+   "Quality of written communication is assessed in question 3 part (a)."
+  ],
+  "caseStudies": [
+   {
+    "title": "Source A: Watercress growing in the Vale of Arden Beck",
+    "body": [
+     "All places, firms and figures in this source are invented. The Vale of Arden Beck supplies a wholesale market in watercress. About three hundred growers sell there. Each cuts and washes a crop that buyers regard as identical from one grower to the next. Sales are made through an electronic auction, and the price of every completed sale is shown to all who trade.",
+     "Glasswater Beds is one of the smaller growers. Its owners, a family partnership, rent their gravel beds on a long lease and have installed a pump that cannot easily be sold. In the short run they can change the number of casual cutters they hire and the amount of packaging and fuel they use, but not the area of their beds. They say they have no influence over the auction price, which was £9 a crate throughout last season.",
+     "A run of mild weather and a rise in demand from salad packers had lifted that price well above the level of two years earlier. Local advisers report that growers have been discussing their returns openly. Suitable spring-fed land further down the valley is available to rent, the methods of cultivation are widely understood, and the equipment needed is modest. A grower who wishes to stop can usually let a lease lapse at the end of a season.",
+     "Table 1 shows the weekly costs of Glasswater Beds at different outputs. The figures include the return the partners could earn from their next best use of their time and money. The partners want to know which output suits them this season, and whether the returns they enjoy are likely to last. One of them argues that a good price is a reward for hard work and will continue for as long as the family keeps its standards high. Another is less sure and points out that the price is set by the whole market and not by anything that happens on their own beds. Advisers expect demand from the salad packers to stay at its new level for several years."
+    ],
+    "tables": [
+     {
+      "caption": "Table 1: Weekly costs of Glasswater Beds (invented data)",
+      "columns": [
+       "Output (crates per week)",
+       "Total cost (£)"
+      ],
+      "rows": [
+       [
+        "0",
+        "240"
+       ],
+       [
+        "100",
+        "900"
+       ],
+       [
+        "200",
+        "1360"
+       ],
+       [
+        "300",
+        "1980"
+       ],
+       [
+        "400",
+        "2860"
+       ],
+       [
+        "500",
+        "4100"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Perfect competition",
+      "commandWord": "Define",
+      "focus": "Define allocative efficiency with its price and cost condition."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Costs, revenue and profit",
+      "commandWord": "Calculate",
+      "focus": "Use marginal cost and price to find the profit maximising output and profit."
+     },
+     {
+      "label": "(b)",
+      "marks": 9,
+      "topic": "Perfect competition",
+      "commandWord": "Analyse",
+      "focus": "Analyse, with a diagram, how the market and the grower adjust in the long run."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 30,
+      "topic": "Business objectives and growth",
+      "commandWord": "Evaluate",
+      "focus": "Evaluate whether horizontal mergers benefit firms and consumers, linking scale, objectives and market power."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define allocative efficiency, including the condition relating price and cost.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Resources are used to produce the goods and services that consumers value most, so that no reallocation could raise total welfare [1]",
+      "It is achieved where price equals marginal cost [1]",
+      "Accept marginal social benefit equals marginal social cost for both marks if it is explained that price reflects the benefit of the last unit; the condition alone earns 1 mark.",
+      "Do not credit production at minimum average cost, which is productive efficiency."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Allocative efficiency occurs when resources are used to make the mix of goods that consumers value most, so no reallocation could increase total welfare. It is achieved where price equals marginal cost."
+  },
+  {
+   "stem": "Use Source A to answer both parts.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate Glasswater Beds' profit-maximising weekly output, chosen from the levels in Table 1, and its weekly profit at last season's price. Use marginal cost in your working.",
+     "marks": 4,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "Analyse, using diagrams of the market and of Glasswater Beds, how both are likely to adjust in the long run.",
+     "marks": 9,
+     "answerLines": 28
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Marginal cost per crate from 300 to 400 crates = (2860 − 1980) ÷ 100 = £8.80, which is below the price of £9 [1]",
+      "Marginal cost per crate from 400 to 500 crates = (4100 − 2860) ÷ 100 = £12.40, which is above the price [1]",
+      "Profit-maximising output = 400 crates per week [1]",
+      "Weekly profit = £9 × 400 − £2860 = £740 [1]",
+      "Accept marginal cost and marginal revenue worked per 100 crates (£880 and £1240 against £900). Carry forward an incorrect output into the profit. This profit is above normal profit.",
+      "Do not credit 500 crates on the grounds that it gives the most revenue."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(2860-1980)/100",
+       "right": "8.8",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "(4100-2860)/100",
+       "right": "12.4",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "9*400-2860",
+       "right": "740",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 9,
+     "guidance": [
+      "Diagrams: market with price and quantity axes, downward sloping demand, supply shifting right from S to S1, price falling from P (£9) to P1 and quantity rising from Q to Q1; firm with cost and revenue against output, U-shaped AC, MC cutting AC at its minimum, horizontal AR = MR falling from P to P1, output falling from q to q1, with the supernormal profit area at P removed.",
+      "Possible content: supernormal profit acts as a signal; good information and low barriers to entry and exit allow new growers to rent land; market supply rises; price falls until price equals minimum average cost and only normal profit remains; on Table 1 the lowest average cost shown is £6.60 at 300 crates, so price would tend towards about £6.60 if costs are unchanged; the grower's output falls while market output and the number of growers rise; fixed costs become variable in the long run.",
+      "Accept a reasoned note that the tabled minimum is approximate, or that higher rents or input costs would raise the final price. No judgement is needed. The diagrams must be used in the writing to earn credit.",
+      "Do not credit the grower itself cutting price to compete, as it is a price taker."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "A complete, ordered chain from supernormal profit through entry, supply, price and the grower's output to normal profit, with accurate linked diagrams of market and firm and use of the source."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Explains entry and the fall in price with some gaps; only the market or only the firm is developed well, or diagrams are partly accurate or little used."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Isolated points, such as that more firms join, with little linked analysis or basic diagrams."
+      }
+     ],
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "1980/300",
+       "right": "6.6",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) MC per crate from 300 to 400 crates = (2860 − 1980) ÷ 100 = £8.80. This is below the price of £9, so expanding adds to profit. MC from 400 to 500 = (4100 − 2860) ÷ 100 = £12.40. This is above £9, so it should not expand. Output = 400 crates a week. Profit = £9 × 400 − £2860 = £740.\n(b) Market diagram: price and quantity axes, demand D, supply S shifting right to S1, price falling from P = £9 to P1 and quantity rising from Q to Q1. Firm diagram: U-shaped AC with MC cutting it at its minimum, a horizontal AR = MR line at P, output q where MC = MR, and a lower line AR1 = MR1 at P1 touching minimum AC at q1.\nAt £9 the price exceeds average cost (£2860 ÷ 400 = £7.15), so Glasswater earns supernormal profit, shown by the rectangle between P and AC up to q, as its costs already include the partners' next best return. Growers are discussing returns openly, land can be rented, methods are known and equipment is modest, so information is good and barriers are low. New growers therefore enter. Market supply shifts from S to S1. With demand staying at its new level, price falls along D and quantity traded rises.\nEach grower is a price taker, so its AR = MR line moves down. Glasswater now finds MR = MC at a lower output and its profit shrinks. Entry continues while any supernormal profit remains. It stops when price equals minimum AC, about £6.60 at 300 crates on the figures given, assuming costs do not change. Glasswater then produces about 300 crates and earns only normal profit, while the market has more growers and a larger total output. If price overshot below average cost, losses would lead some growers to let leases lapse, shifting supply back until normal profit returned."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Evaluate the view that horizontal mergers benefit both firms and consumers.",
+     "marks": 30,
+     "answerLines": 60
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 30,
+     "guidance": [
+      "Possible content: horizontal integration joins firms at the same stage of production; economies of scale and reaching minimum efficient scale; removal of duplicated costs; greater market share and pricing power; revenue or sales maximisation and managerial motives from the divorce of ownership and control; satisficing; diseconomies of scale, culture clashes and integration costs; effects on price, output, choice, quality and innovation; role of competition authorities and contestability.",
+      "Judgement may depend on the size of the firms, the scale of cost savings, how far they are passed on, barriers to entry, managers' objectives, regulation and time period.",
+      "An answer covering only firms or only consumers can reach no higher than Level 2. An answer with no evaluation can reach no higher than Level 2. Diagrams are not required but credit them when used.",
+      "Do not credit benefits of vertical integration, such as control of suppliers, presented as benefits of a horizontal merger."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "24–30",
+       "descriptor": "Sustained, precise theory and application for both firms and consumers, linking scale, objectives and market power; weighs size, likelihood, timing and dependence throughout and reaches a supported judgement."
+      },
+      {
+       "level": "Level 3",
+       "marks": "16–23",
+       "descriptor": "Good analysis of effects on both groups with some evaluation and a judgement, though links or weighing are uneven."
+      },
+      {
+       "level": "Level 2",
+       "marks": "8–15",
+       "descriptor": "Explains some effects with limited chains of analysis; evaluation is slight or absent, or only one group is covered."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–7",
+       "descriptor": "Basic knowledge or assertions about mergers with little analysis or application."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) A horizontal merger joins two firms at the same stage of production in the same industry, for example two regional bus operators or two bakeries.\nThe clearest gain to firms is lower average cost. A larger firm may achieve technical economies from bigger, fully used equipment, purchasing economies from bulk buying and financial economies from cheaper borrowing. It can close duplicate depots and offices. If the separate firms were below minimum efficient scale, the merger could move them down the long-run average cost curve. It also removes a rival, raising market share. Demand for the merged firm is likely to be less price elastic, so it can raise price with a smaller loss of sales and earn higher profit, which may fund investment.\nThese gains are not automatic. Combining systems and cultures is costly, and savings often arrive later and are smaller than forecast. If both firms were already beyond minimum efficient scale, further growth may bring diseconomies of scale through poor communication, slow decisions and weaker motivation. Because owners and managers are different people, managers may pursue a merger to maximise revenue or sales, or to raise their own status and pay, even if profit falls. Others may satisfice and, with a rival gone, let costs drift upwards. So a merger can serve managers without serving shareholders.\nConsumers benefit if cost savings are passed on. With lower marginal cost, even a profit-maximising firm with market power will lower price and raise output somewhat, and a firm aiming at sales will pass on more. A larger firm may offer a wider network, common ticketing or more research that improves quality.\nAgainst this, less competition may mean a higher price, lower output and less choice. Price rises further above marginal cost, so allocative efficiency worsens and consumer surplus falls, part moving to the firm and part lost as deadweight welfare loss. With less pressure from rivals, quality and innovation may suffer. These harms are more likely when the merged share is large, demand is inelastic and barriers to entry are high. If the market is contestable, the threat of entry limits them. Competition authorities may block a merger or require assets to be sold, although they work with uncertain forecasts.\nTiming matters. Consumers may lose quickly, because market power is gained on the first day, while economies can take years. In the long run, high profits may attract entrants and erode the gain to the firm.\nMy judgement is that horizontal mergers do not reliably benefit both. They are most likely to do so when firms are below minimum efficient scale, strong rivals or potential entrants remain and managers are held to account by owners, so that savings are real and largely passed on. Where a merger creates a dominant firm in a protected market, the firm may gain while consumers lose. Where it is driven by managers' ambition and leads to diseconomies, both may lose. The burden should therefore be on the merging firms to show that savings are large, achievable only by merging and likely to reach consumers."
+  }
+ ]
+}

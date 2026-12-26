@@ -1,0 +1,193 @@
+{
+ "subject": "ccea-gcse-business-studies",
+ "unit": "Unit 2",
+ "kind": "quiz",
+ "marks": 10,
+ "minutes": 10,
+ "plan": {
+  "title": "Quick quiz: recruitment and motivation",
+  "instructions": [
+   "Answer all questions in 10 minutes. The quiz is out of 10 marks.",
+   "Keep your answers short."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Recruitment",
+      "commandWord": "State",
+      "focus": "Recall one method of internal recruitment."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Recruitment",
+      "commandWord": "Give",
+      "focus": "Recall two types of information found in a person specification."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Recruitment",
+      "commandWord": "Explain",
+      "focus": "Explain one benefit to a small gym of using social media to recruit a new instructor."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Motivation",
+      "commandWord": "Define",
+      "focus": "Recall the meaning of commission as a method of pay."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Motivation",
+      "commandWord": "Name",
+      "focus": "Recall two fringe benefits a business could offer its employees."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Motivation",
+      "commandWord": "Explain",
+      "focus": "Explain one way job rotation could motivate workers at a small furniture maker."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State one method a business could use to recruit internally.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Give two types of information that would be found in a person specification.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Explain one benefit to a small gym of using social media to recruit a new instructor.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: a notice on the staff noticeboard; an email to staff; the staff intranet; a staff newsletter; promotion of a current employee; asking current employees in a meeting [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: qualifications; experience; skills; personal qualities; knowledge [2]",
+      "One mark for each type; an example of a type, such as a fitness qualification, is accepted.",
+      "Do not credit job description details, such as duties, job title, pay or hours."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Identifies a benefit, such as it is free or cheap, reaches many people quickly, or reaches followers already interested in fitness [1]",
+      "Develops it for the gym, such as a small gym saves money on advertising, or followers may share the post so more suitable instructors apply [1]",
+      "Do not credit \"social media is popular\" with no benefit for recruiting."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Put the vacancy on the staff noticeboard.\n(b) Qualifications and experience.\n(c) The gym's followers are likely to be interested in fitness, so a post can quickly reach suitable people who may apply to be an instructor."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define commission as a method of paying employees.",
+     "marks": 1,
+     "answerLines": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Name two fringe benefits that a business could offer its employees.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Explain one way that job rotation could motivate workers at a small furniture maker.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Payment based on the amount or value of sales an employee makes, such as a percentage of each sale [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: company car; staff discount; private health insurance; free or cheap meals; gym membership; extra pension contributions; company phone; childcare help [2]",
+      "One mark for each benefit.",
+      "Do not credit wages, salary, bonus, commission or profit sharing."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Explains that workers move between different tasks, which reduces boredom or teaches new skills [1]",
+      "Links this to motivation at the furniture maker, such as moving between cutting, assembling and finishing keeps work interesting so workers make more effort [1]",
+      "Do not credit job rotation described as working different shifts or as a promotion."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Pay based on how much an employee sells, usually a percentage of the value of sales.\n(b) Staff discount and private health insurance.\n(c) Workers could move between cutting, assembling and finishing furniture. This reduces the boredom of repeating one task, so they feel more interested and work harder."
+  }
+ ]
+}

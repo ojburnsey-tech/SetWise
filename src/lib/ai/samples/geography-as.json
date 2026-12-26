@@ -1,0 +1,409 @@
+{
+ "subject": "ccea-geography",
+ "unit": "AS 2",
+ "kind": "class-test",
+ "marks": 40,
+ "minutes": 40,
+ "plan": {
+  "title": "AS 2 Human Geography: population and settlement",
+  "instructions": [
+   "Answer all questions.",
+   "You may use a calculator.",
+   "Quality of written communication is assessed in question 3 part (a)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Population change",
+      "commandWord": "Define",
+      "focus": "Define the dependency ratio, including the age groups compared."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Population change",
+      "commandWord": "Calculate",
+      "focus": "Calculate crude rates and natural change from invented births, deaths and population data."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Settlement change",
+      "commandWord": "Distinguish",
+      "focus": "Distinguish between nucleated and dispersed rural settlement patterns."
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Settlement change",
+      "commandWord": "Describe",
+      "focus": "Describe contrasts in population change across an invented rural district using tabled data."
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Settlement change",
+      "commandWord": "Explain",
+      "focus": "Explain how counterurbanisation changes the services and social character of villages."
+     },
+     {
+      "label": "(d)",
+      "marks": 8,
+      "topic": "Settlement change",
+      "commandWord": "Assess",
+      "focus": "Assess competing land use pressures in the rural-urban fringe."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 15,
+      "topic": "Population change",
+      "commandWord": "Evaluate",
+      "focus": "Evaluate a claim about migration's effects on source and destination, using located case study knowledge."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "tables": [
+    {
+     "caption": "Invented data for one district in one year",
+     "columns": [
+      "Measure",
+      "Number"
+     ],
+     "rows": [
+      [
+       "Mid-year population",
+       "48 000"
+      ],
+      [
+       "Live births",
+       "624"
+      ],
+      [
+       "Deaths",
+       "432"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define the term dependency ratio, including the age groups that it compares.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the district's rate of natural change per 1000 people, using the data in the table. Show the crude birth rate and crude death rate in your working.",
+     "marks": 3,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The ratio of dependants to the economically active or working-age population, often expressed per 100 [1]",
+      "Dependants are those aged under 15 and aged 65 and over, compared with those aged 15 to 64 [1]",
+      "Accept 0 to 15 or 0 to 14 for the young, and matching working-age limits.",
+      "Do not credit 'the number of people who depend on others' with no comparison with a working-age group."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Crude birth rate = 624 ÷ 48 000 × 1000 = 13 per 1000 [1]",
+      "Crude death rate = 432 ÷ 48 000 × 1000 = 9 per 1000 [1]",
+      "Natural change = 13 − 9 = 4 per 1000, a natural increase [1]",
+      "Accept (624 − 432) ÷ 48 000 × 1000 = 4 for full marks if both crude rates are also shown; the correct final answer alone earns 1 mark, as the question asks for both rates in the working. Carry forward an incorrect rate into the final step.",
+      "Do not credit 192, the number of people added, as the rate of natural change."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "624/48000*1000",
+       "right": "13",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "432/48000*1000",
+       "right": "9",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "(624-432)/48000*1000",
+       "right": "4",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The dependency ratio compares the number of dependants, those aged under 15 and those aged 65 and over, with the working-age population aged 15 to 64. It is usually given as the number of dependants per 100 people of working age.\n(b) Crude birth rate = 624 ÷ 48 000 × 1000 = 13 per 1000. Crude death rate = 432 ÷ 48 000 × 1000 = 9 per 1000. Natural change = 13 − 9 = an increase of 4 per 1000."
+  },
+  {
+   "stem": null,
+   "tables": [
+    {
+     "caption": "Population of settlements in an invented rural district",
+     "columns": [
+      "Settlement",
+      "Road distance from the main city (km)",
+      "Population in 2001",
+      "Population in 2021"
+     ],
+     "rows": [
+      [
+       "Ashvale",
+       "9",
+       "800",
+       "1400"
+      ],
+      [
+       "Brackenford",
+       "16",
+       "600",
+       "870"
+      ],
+      [
+       "Cloonbeg",
+       "28",
+       "500",
+       "540"
+      ],
+      [
+       "Drumhollow",
+       "47",
+       "400",
+       "330"
+      ],
+      [
+       "Elderglen",
+       "52",
+       "450",
+       "495"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Distinguish between a nucleated and a dispersed pattern of rural settlement.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Describe the contrasts in population change between the settlements shown in the table. Refer to distance from the city, and use figures in your answer.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how counterurbanisation can change both the services and the social character of villages.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(d)",
+     "text": "Assess the seriousness of the conflicts caused by competing demands for land in the rural-urban fringe.",
+     "marks": 8,
+     "answerLines": 18
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "In a nucleated pattern, buildings are clustered closely together, for example around a crossroads or church [1]",
+      "In a dispersed pattern, individual houses or farms are scattered across the countryside, separated by open land [1]",
+      "Do not credit 'one is big and one is small', as the distinction is about how buildings are arranged."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Overall pattern: growth is generally greatest in settlements nearer the city and weaker further away [1]",
+      "Figures for strong growth, for example Ashvale, 9 km away, grew by 600 people or 75% [1]",
+      "Contrast with figures, for example Drumhollow, 47 km away, fell by 70 people or 17.5%; or Brackenford grew by 270 or 45% and Cloonbeg by only 40 or 8% [1]",
+      "Exception: Elderglen is the furthest at 52 km but grew by 45 people or 10%, more than Cloonbeg in percentage terms and unlike the decline at Drumhollow [1]",
+      "Absolute or percentage figures are equally creditworthy.",
+      "Do not credit a list of populations with no comparison or pattern."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(1400-800)/800*100",
+       "right": "75",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "(400-330)/400*100",
+       "right": "17.5",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "(870-600)/600*100",
+       "right": "45",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "(540-500)/500*100",
+       "right": "8",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "(495-450)/450*100",
+       "right": "10",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Possible content on services: newcomers with cars use urban shops and services, so village shops, post offices and bus routes may decline; or new demand supports schools, pubs and cafés; broadband and service businesses may grow.",
+      "Possible content on social character: more commuters and retired people; higher house prices that price out young local people; an older or more affluent population; dormitory villages; tension between newcomers and longer-standing residents, or new energy in community groups.",
+      "Both services and social character are needed for Level 3; one alone can reach no higher than Level 2.",
+      "Do not credit a definition of the movement, or 'the village gets bigger', with no explained change."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Explains clear causal links from the arrival of urban people to changes in both services and social character, using precise terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Explains some changes, but links are partly developed or only services or social character is treated well."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Lists simple changes with little explanation of why they happen."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(d)",
+     "marks": 8,
+     "guidance": [
+      "Possible content: demands from housing, retail parks, industry, roads, recreation, waste disposal and farming; loss of farmland and habitats, trespass and damage to farms, congestion and local opposition; green belts and planning controls that reduce conflict; benefits such as jobs, homes and leisure; variation between places, groups and times. Located examples are creditworthy but not required.",
+      "A judgement on how serious the conflicts are is needed for Level 3. Any judgement that is supported is acceptable.",
+      "Do not credit a list of land uses with no conflict between them and no judgement."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "6–8",
+       "descriptor": "Explains several conflicts between users, weighs their seriousness, for example by group, place or the effect of planning, and reaches a supported judgement."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–5",
+       "descriptor": "Explains some conflicts with limited weighing of their seriousness; the judgement is brief or weakly supported."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Names land uses or problems in general terms with little explanation or assessment."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) In a nucleated pattern, houses and other buildings are clustered closely together, often round a crossroads. In a dispersed pattern, single houses and farms are scattered across the countryside with fields between them.\n(b) Growth is generally greatest near the city. Ashvale, 9 km away, grew from 800 to 1400, a rise of 75%, and Brackenford, 16 km away, grew by 45%. In contrast, Cloonbeg grew by only 8% and Drumhollow, 47 km away, fell from 400 to 330, a fall of 17.5%. The exception is Elderglen, the most distant at 52 km, which still grew by 10%.\n(c) Counterurbanisation brings urban people to villages. Many commute and do their weekly shopping near work, so village shops and bus services may lose custom and close. However, families can raise the school roll and support pubs or cafés. Socially, the village may gain more affluent commuters and retired people. Their demand pushes up house prices, so young local people may be unable to buy and move away. A village can become a dormitory settlement, quiet by day, with tension between newcomers and long-standing residents, although newcomers may also revive local groups.\n(d) The fringe attracts housing developers, retail parks, roads and leisure uses such as golf courses, while farmers still need the land. Building on fields removes farmland and habitats permanently, and nearby farms can suffer litter, trespass and dogs worrying livestock. Residents often oppose new estates or bypasses because of traffic, noise and lost views. These conflicts can be serious, especially where a city is growing quickly and land values give owners a strong reason to sell. They are not equally serious everywhere. Green belts and planning controls can limit sprawl, and some uses, such as country parks, can sit alongside farming. Development also provides homes and jobs that many people want. Overall I judge the conflicts to be serious where planning is weak or housing demand is high, because land once built on is rarely returned to farming, but manageable where clear zoning is enforced and local people are consulted."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Evaluate the view that migration brings more benefits to destination areas than it does to source areas. Use located case study knowledge in your answer.",
+     "marks": 15,
+     "answerLines": 34
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 15,
+     "guidance": [
+      "Possible content for destinations: labour for shortages, tax revenue, skills, a younger population and cultural variety; against these, pressure on housing and services and social tension. Possible content for sources: remittances, reduced unemployment and returning skills; against these, loss of young and skilled people, an ageing population and divided families.",
+      "Accept internal or international migration and any located examples with accurate detail. The answer may agree, disagree or argue that it depends on scale, time or group.",
+      "A generic answer that could apply anywhere can reach no higher than Level 2. An answer covering only destinations or only sources can reach no higher than Level 2. An answer with no evaluation can reach no higher than Level 2.",
+      "Do not credit a list of push and pull factors explaining why people move, with no weighing of effects."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "11–15",
+       "descriptor": "Uses exact, located detail to analyse benefits and costs for both source and destination, compares them directly and reaches a sustained, supported judgement on the view."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "Uses some located detail and explains effects, but coverage is uneven or evaluation is partial and the judgement is weakly supported."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "Gives general or listed points about migration with little or no located detail and little or no evaluation."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Migration from Poland to the United Kingdom after Poland joined the European Union in 2004 shows gains and costs at both ends. The UK destination gained mostly young workers. They filled vacancies in food processing, construction, agriculture and care, including in Northern Ireland towns such as Dungannon, where meat processing firms relied heavily on migrant labour. Workers paid taxes, spent money in local shops and, being young, lowered the average age of the workforce. There were costs: rapid arrival in particular towns put pressure on rented housing, school places needing English language support and health services, and some communities experienced tension. Poland, the source, also benefited. Unemployment there was close to 20 per cent in 2004, so emigration eased competition for jobs, and remittances worth billions of euros a year raised family incomes and spending. Some migrants later returned with savings, language skills and experience. However, the loss of young and often well qualified people reduced the labour force, contributed to shortages in sectors such as construction and health, and left some children and older relatives separated from family members. Because many emigrants were of child-bearing age, it may also have added to population ageing. On balance the view is largely supported in this case in the long term. The destination received workers whose education had been paid for elsewhere, while its main problems, housing and services, could be eased by investment. The source's loss of young adults is harder to reverse. Yet the balance shifted over time. As Poland's economy grew and unemployment fell, many returned, turning some of the loss into a gain, while destinations then faced their own shortages. So the view is true for many places and periods, but it depends on how long migrants stay, whether they return and how well destinations plan for their arrival."
+  }
+ ]
+}
