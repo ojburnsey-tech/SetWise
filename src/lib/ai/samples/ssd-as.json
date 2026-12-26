@@ -1,0 +1,480 @@
+{
+ "subject": "ccea-software-systems-development",
+ "unit": "AS 1",
+ "kind": "class-test",
+ "marks": 40,
+ "minutes": 45,
+ "plan": {
+  "title": "Bike hire software: AS 1 class test",
+  "instructions": [
+   "Answer all questions in the 45 minutes allowed. The test is out of 40 marks.",
+   "Write any code in either C# or Java.",
+   "Quality of written communication is assessed in Question 1 part (d) and Question 3 part (c)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Software and development platforms",
+      "commandWord": "State",
+      "focus": "Recall two features of application development software that help a programmer find logic errors in an object oriented program."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Software and development platforms",
+      "commandWord": "Give",
+      "focus": "Recall two good practices for managing the source files of a bike hire project worked on by several developers."
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Software and development platforms",
+      "commandWord": "Describe",
+      "focus": "Describe the stages from a saved program file to running instructions, including compilation and the role of the runtime."
+     },
+     {
+      "label": "(d)",
+      "marks": 6,
+      "topic": "Software and development platforms",
+      "commandWord": "Discuss",
+      "focus": "Judge keeping changeable hire prices and shop opening times in an XML file instead of writing them into program code."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Inheritance and polymorphism",
+      "commandWord": "Identify",
+      "focus": "Read an inheritance diagram given as a list to identify inherited members of a derived bike class."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Inheritance and polymorphism",
+      "commandWord": "Explain",
+      "focus": "Explain how the version of an overridden method is chosen at run time through a base type reference."
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Inheritance and polymorphism",
+      "commandWord": "Write",
+      "focus": "Write a derived class constructor that passes shared values to the base constructor and stores its own value."
+     },
+     {
+      "label": "(d)",
+      "marks": 5,
+      "topic": "Inheritance and polymorphism",
+      "commandWord": "Write",
+      "focus": "Write a method that processes an array of base type, calling a method on each and testing object type."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Program control structures",
+      "commandWord": "Explain",
+      "focus": "Explain why a particular repetition structure suits re-prompting until a hire length within stated limits is entered."
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Program control structures",
+      "commandWord": "Write",
+      "focus": "Write a method using selection to return a late return fee from minutes late, with exact boundaries."
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Program control structures",
+      "commandWord": "Evaluate",
+      "focus": "Judge a proposal to replace nested if statements with switch for choosing discounts from day ranges and membership."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "Harbour Spokes is a bike hire firm. A team of developers is writing an object oriented program to manage its bookings.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State two features of application development software that would help a developer find a logic error in the program.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Give two good practices for managing the source files when several developers work on them.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Describe how the saved source code becomes instructions that the computer can run.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Discuss the use of an XML file, instead of values written in the program code, to hold the hire prices and shop opening times, which often change.",
+     "marks": 6,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: breakpoints to pause the program at a chosen line; stepping through the code one line at a time; a watch or locals window to inspect variable values while paused; viewing the call stack to see the order of method calls; tools to run unit tests and show which fail [2]",
+      "Each feature earns one mark, up to two.",
+      "Do not credit syntax highlighting, code completion or simply \"debugging\", with no named feature."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: keep the files in a version control system or shared repository; commit small changes with meaningful messages; work on separate branches and merge after review; pull the latest version before making changes; give files clear, consistent names, such as one class in each file, in an organised folder structure; keep backups in a separate location [2]",
+      "Each practice earns one mark, up to two.",
+      "Do not credit \"save often\" or \"look after the files\" with no way of managing shared changes."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "The compiler checks the source code and translates it into intermediate code, such as CIL in C# or bytecode in Java [1]",
+      "The intermediate code is saved in a binary file, such as an .exe or .dll assembly, or a .class or .jar file [1]",
+      "The runtime, the CLR or Java Virtual Machine, translates the intermediate code into machine code for the computer as the program runs [1]",
+      "Checking the source code for syntax errors before it is translated, or just-in-time translation of each part as it is needed, may replace one of these points.",
+      "Do not credit \"the compiler turns the code straight into machine code and the runtime just opens it\"."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(d)",
+     "marks": 6,
+     "guidance": [
+      "Possible content for the XML file: prices and times can be edited without changing or recompiling the code; no new version of the program has to be released; each value is stored once and labelled with tags, so it is readable; other programs can read the same file.",
+      "Possible content against: code is needed to read and convert the values; a missing or badly formed file or wrong data type can cause run time errors, so validation is needed; the file must be distributed and backed up; anyone with access could change a price unless it is protected.",
+      "Possible content for values in code: simple and checked by the compiler, but every change needs a developer, recompilation and redistribution.",
+      "A supported judgement may favour either approach.",
+      "The answer must deal with both the XML file and the alternative of values in the code to reach Level 3; an answer about one only reaches Level 2 at most.",
+      "Do not credit \"XML is faster\" or \"XML is more secure\" without a valid reason."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Explains several linked benefits and at least one drawback, compares the XML file with values in the code, applies them to changing prices and opening times, and reaches a supported judgement. Clear, well organised writing with accurate terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Explains some benefits or drawbacks with limited comparison or application to the firm. Any judgement is weakly supported. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Makes one or two simple points, such as that the file is easy to change, with little explanation or application."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Breakpoints, to pause the program at a chosen line. A watch window, to inspect variable values while it is paused.\n(b) Keep the files in a shared version control repository. Commit small changes with meaningful messages.\n(c) The compiler checks the source code and translates it into intermediate code (CIL or bytecode). This is saved in a binary file such as a .dll or .class file. When the program runs, the runtime (CLR or JVM) translates it into machine code for that computer.\n(d) With an XML file, staff can have a price or opening time changed by editing one tagged value, without altering the code, recompiling or releasing a new version. This suits Harbour Spokes because these values change often, and the same file could be read by its website. However, the program needs extra code to read the file, and a missing tag or a price typed as text could cause a run time error, so the values must be validated. The file must also be protected so that prices cannot be changed by anyone. Writing the values in code is simpler and type errors are found by the compiler, but every change needs a developer and a new release. Overall the XML file is the better choice, provided it is validated and access is restricted."
+  },
+  {
+   "stem": "Harbour Spokes models its bikes with the classes described below. Method names are shown in C# style; Java answers may start them with a lower case letter.",
+   "tables": [
+    {
+     "caption": "Classes for Harbour Spokes",
+     "columns": [
+      "Class",
+      "Inherits from",
+      "Private attributes",
+      "Public methods"
+     ],
+     "rows": [
+      [
+       "Bike",
+       "None",
+       "hireCode (string), dailyRate (decimal number)",
+       "constructor (hireCode, dailyRate), GetDailyRate(), CalculateCharge(days)"
+      ],
+      [
+       "ElectricBike",
+       "Bike",
+       "batteryRange (integer)",
+       "constructor, CalculateCharge(days) which overrides the Bike method"
+      ],
+      [
+       "CargoBike",
+       "Bike",
+       "maxLoad (integer)",
+       "constructor, CalculateCharge(days) which overrides the Bike method"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Identify one attribute and one method, other than a constructor, that ElectricBike gets from Bike without declaring them again.",
+     "marks": 2,
+     "answerLines": 3
+    },
+    {
+     "label": "(b)",
+     "text": "A variable of type Bike refers to a CargoBike object. Explain how it is decided which version of CalculateCharge runs when the method is called using this variable.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Write the constructor for ElectricBike. It takes the hire code, the daily rate and the battery range, in that order. Bike already has a constructor that takes the hire code and the daily rate. Use double for the daily rate.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "Write a method TotalCharge that takes an array of Bike objects called fleet and a whole number of days, and returns the total charge as a double. Add the value of CalculateCharge for every bike, plus an extra £5 for each electric bike. The classes exist, CalculateCharge returns a double and every element of the array holds a bike.",
+     "marks": 5,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Attribute: hireCode or dailyRate [1]",
+      "Method: GetDailyRate [1]",
+      "One mark for the attribute and one for the method; only one of the two kinds earns at most 1.",
+      "Do not credit CalculateCharge, which ElectricBike declares again to override, or batteryRange."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "The decision is made while the program is running, known as late or dynamic binding [1]",
+      "It depends on the actual type of the object, CargoBike, and not on the declared type of the variable, Bike [1]",
+      "The CargoBike version runs because it overrides the method in Bike, which is virtual or abstract in C#, or an ordinary instance method that can be overridden in Java [1]",
+      "Do not credit \"the Bike version runs because the variable is a Bike\" or an answer about overloading."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Public constructor header named ElectricBike with no return type [1]",
+      "Three parameters of suitable types in the order hire code, daily rate, battery range: string or String, double, int [1]",
+      "Calls the base constructor with the hire code and daily rate: : base(hireCode, dailyRate) in C# or super(hireCode, dailyRate) as the first statement in Java [1]",
+      "Stores the battery range in the attribute: this.batteryRange = batteryRange [1]",
+      "Do not credit assigning hireCode or dailyRate directly in ElectricBike instead of calling the base constructor."
+     ],
+     "levels": null,
+     "listings": [
+      {
+       "title": "Sample constructor",
+       "language": "C#",
+       "code": "public ElectricBike(string hireCode, double dailyRate, int batteryRange)\n    : base(hireCode, dailyRate)\n{\n    this.batteryRange = batteryRange;\n}"
+      },
+      {
+       "title": "Sample constructor",
+       "language": "Java",
+       "code": "public ElectricBike(String hireCode, double dailyRate, int batteryRange) {\n    super(hireCode, dailyRate);\n    this.batteryRange = batteryRange;\n}"
+      }
+     ],
+     "checks": []
+    },
+    {
+     "label": "(d)",
+     "marks": 5,
+     "guidance": [
+      "Header returns double and takes a Bike array and an int number of days [1]",
+      "Total starts at 0 before the loop and is returned after the loop [1]",
+      "Loop visits every element of fleet once, using Length in C#, length in Java, or a foreach or enhanced for loop [1]",
+      "Adds CalculateCharge(days) of each bike to the total [1]",
+      "Tests for an electric bike with is in C# or instanceof in Java and adds 5 for each one [1]",
+      "Accept static or instance methods and any access modifier.",
+      "Do not credit printing the total instead of returning it, or separate calculations that do not call CalculateCharge."
+     ],
+     "levels": null,
+     "listings": [
+      {
+       "title": "Sample method",
+       "language": "C#",
+       "code": "public double TotalCharge(Bike[] fleet, int days)\n{\n    double total = 0;\n    foreach (Bike bike in fleet)\n    {\n        total += bike.CalculateCharge(days);\n        if (bike is ElectricBike)\n        {\n            total += 5;\n        }\n    }\n    return total;\n}"
+      },
+      {
+       "title": "Sample method",
+       "language": "Java",
+       "code": "public double totalCharge(Bike[] fleet, int days) {\n    double total = 0;\n    for (Bike bike : fleet) {\n        total += bike.calculateCharge(days);\n        if (bike instanceof ElectricBike) {\n            total += 5;\n        }\n    }\n    return total;\n}"
+      }
+     ],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Attribute: dailyRate. Method: GetDailyRate.\n(b) The choice is made at run time (late binding). It depends on the type of the object, CargoBike, not the type of the variable, Bike. CargoBike overrides the virtual method in Bike, so the CargoBike version runs.\n(c) public ElectricBike(string hireCode, double dailyRate, int batteryRange) : base(hireCode, dailyRate) { this.batteryRange = batteryRange; }\n(d) public double TotalCharge(Bike[] fleet, int days) { double total = 0; foreach (Bike bike in fleet) { total += bike.CalculateCharge(days); if (bike is ElectricBike) { total += 5; } } return total; }"
+  },
+  {
+   "stem": "The Harbour Spokes program records hires, late returns and discounts.",
+   "tables": [
+    {
+     "caption": "Discounts for a hire",
+     "columns": [
+      "Length of hire (days)",
+      "Non-member discount (%)",
+      "Member discount (%)"
+     ],
+     "rows": [
+      [
+       "1 to 2",
+       "0",
+       "5"
+      ],
+      [
+       "3 to 6",
+       "10",
+       "15"
+      ],
+      [
+       "7 to 14",
+       "20",
+       "25"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A clerk types the length of a hire, which must be from 1 to 14 days. The program must keep asking until a length in this range is typed. Explain which type of loop suits this task.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Write a method LateFee that takes a whole number of minutes late, 0 or more, and returns the fee in pounds as a whole number. The fee is 0 for up to 15 minutes, 4 for 16 to 60 minutes and 10 for more than 60 minutes.",
+     "marks": 4,
+     "answerLines": 10
+    },
+    {
+     "label": "(c)",
+     "text": "The program chooses the discount in the table using nested if statements. A developer proposes replacing them with switch statements. Evaluate this proposal.",
+     "marks": 6,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "A condition controlled loop, such as while or do while [1]",
+      "The number of attempts the clerk will need is not known in advance [1]",
+      "The loop repeats while the length is less than 1 or greater than 14, or a do while loop asks once before testing so the prompt always appears at least once; a while loop needs a first input before the test [1]",
+      "Do not credit a for loop with a fixed number of attempts, or \"a while loop because it repeats\" with no link to the unknown number of tries."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Header returns int and takes an int parameter for the minutes late [1]",
+      "Returns 0 for values up to and including 15 [1]",
+      "Returns 4 for 16 to 60 inclusive [1]",
+      "Returns 10 for values over 60, with every path returning a value [1]",
+      "Accept the tests in any correct order, else if or separate if statements with returns, or a variable returned at the end.",
+      "Do not credit tests such as < 15 or < 60 that put 15 or 60 in the wrong band; only the affected mark is lost."
+     ],
+     "levels": null,
+     "listings": [
+      {
+       "title": "Sample method",
+       "language": "C#",
+       "code": "public int LateFee(int minutesLate)\n{\n    if (minutesLate <= 15)\n    {\n        return 0;\n    }\n    else if (minutesLate <= 60)\n    {\n        return 4;\n    }\n    return 10;\n}"
+      },
+      {
+       "title": "Sample method",
+       "language": "Java",
+       "code": "public int lateFee(int minutesLate) {\n    if (minutesLate <= 15) {\n        return 0;\n    } else if (minutesLate <= 60) {\n        return 4;\n    }\n    return 10;\n}"
+      }
+     ],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Possible content for switch: a clear list of cases can be easier to read and extend; C# can test ranges with relational patterns such as case <= 2 or when clauses; either language can list exact values, such as 3, 4, 5 and 6 in one group.",
+      "Possible content against: a traditional switch matches single values, not ranges, so every day from 1 to 14 must be listed or grouped; membership still needs an if inside each case or a second switch; long lists are error prone if limits change; a missing break in a traditional switch falls through.",
+      "Possible content for keeping if: range tests such as days <= 6 show the boundaries directly and combine easily with a membership test.",
+      "A supported judgement may favour either choice; it may depend on the language used.",
+      "An answer that covers only the day ranges or only membership, or only one of switch and if, reaches Level 2 at most.",
+      "Do not credit \"switch cannot be used with numbers\" or \"switch is always faster\"."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Weighs switch against nested if for both the day ranges and the membership choice, with accurate detail about how switch handles cases, and gives a supported judgement. Well organised writing with accurate terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Explains some strengths or weaknesses with limited reference to the ranges or membership. Judgement is basic. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Makes one or two general points, such as that switch looks neater, with little reference to the discounts."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) A condition controlled loop, ideally do while. It is not known how many attempts the clerk will need. The clerk is asked once before the test, and the loop repeats while days < 1 || days > 14.\n(b) public int LateFee(int minutesLate) { if (minutesLate <= 15) { return 0; } else if (minutesLate <= 60) { return 4; } return 10; }\n(c) A switch could set out the three day bands as separate cases, which may be easier to read than several levels of nesting. In C# relational patterns such as case <= 2 can test ranges. A traditional switch, as often used in Java, matches single values, so all of the days 1 to 14 would have to be listed in groups. That is longer, and changing a band means moving values between cases; a missed break would also let one band fall into the next. Membership would still need an if inside each case, so some nesting remains. Nested ifs, or else if chains, test the limits directly, such as days <= 6, and are easy to change. I would keep if statements, perhaps tidied into an else if chain that sets the base discount and then adds 5 for members, since every member rate is 5 higher. A switch is only worthwhile if the language supports range patterns."
+  }
+ ]
+}

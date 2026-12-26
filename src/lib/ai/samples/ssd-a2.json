@@ -1,0 +1,453 @@
+{
+ "subject": "ccea-software-systems-development",
+ "unit": "A2 1",
+ "kind": "class-test",
+ "marks": 40,
+ "minutes": 45,
+ "plan": {
+  "title": "Fernbank Youth Theatre booking system: A2 1 class test",
+  "instructions": [
+   "Read Source A, then answer all questions. The test lasts 45 minutes and is out of 40 marks.",
+   "Base your answers on the Fernbank Youth Theatre where the question asks you to.",
+   "Quality of written communication is assessed in Question 1 part (d) and Question 3 part (c)."
+  ],
+  "caseStudies": [
+   {
+    "title": "Source A: Fernbank Youth Theatre",
+    "body": [
+     "The Fernbank Youth Theatre is a charity that stages four productions a year in a hall with 180 seats. Each production has several performances. The manager, Rhona, records seat bookings in a spreadsheet, and volunteers at the box office take them by telephone or in person.",
+     "A booking is made for one performance and holds between 1 and 8 tickets. A ticket has no meaning outside its booking. Every ticket is either adult or child, at the prices in the table. One person in each booking gives a name and telephone number, and that customer may book again for other performances.",
+     "Whenever a booking is taken, the number of free seats must be checked. If the performance is full, the customer may choose to join a waiting list. Payment by card is sent to an outside card payment service, which either accepts or declines it.",
+     "The spreadsheet causes problems. Two volunteers have sold the same seats, totals are added up wrongly and Rhona spends hours preparing the takings report for the trustees.",
+     "The trustees plan to pay a developer for a new booking system. Their grant is released in stages, and the funder asks for an agreed written description of the system and a fixed cost before any programming begins. The trustees meet only every two months. Rhona says the booking rules have not changed for years, although some parents have asked whether they could one day book from their phones."
+    ],
+    "tables": [
+     {
+      "caption": "Ticket prices",
+      "columns": [
+       "Ticket type",
+       "Price (£)"
+      ],
+      "rows": [
+       [
+        "Adult",
+        "9.00"
+       ],
+       [
+        "Child",
+        "5.00"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Traditional methodologies",
+      "commandWord": "State",
+      "focus": "Recall two purposes of obtaining formal sign-off at the end of a waterfall stage."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Traditional methodologies",
+      "commandWord": "Outline",
+      "focus": "Outline one way in which developments in technology have changed the way systems development methods are carried out."
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Traditional methodologies",
+      "commandWord": "Explain",
+      "focus": "Explain what one waterfall document from the analysis stage contains and how later stages rely on it."
+     },
+     {
+      "label": "(d)",
+      "marks": 6,
+      "topic": "Traditional methodologies",
+      "commandWord": "Evaluate",
+      "focus": "Judge the suitability of the waterfall model for the theatre's project, using funding, stability of rules and availability of trustees."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "UML modelling",
+      "commandWord": "Identify",
+      "focus": "Identify actors for a use case diagram of the booking system from the client's description."
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "UML modelling",
+      "commandWord": "Explain",
+      "focus": "Explain which use case relationship links seat checking and joining a waiting list to taking a booking."
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "UML modelling",
+      "commandWord": "Complete",
+      "focus": "Complete a table of class relationships, giving relationship type and multiplicity for bookings, tickets and customers."
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "UML modelling",
+      "commandWord": "Describe",
+      "focus": "Describe the lifelines, messages and alternative frame of a sequence diagram for paying a booking by card."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Testing",
+      "commandWord": "Contrast",
+      "focus": "Contrast white box and black box testing as applied to the code that totals a booking."
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Testing",
+      "commandWord": "Create",
+      "focus": "Create test table rows of normal, boundary and invalid data for the number of tickets in a booking."
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Testing",
+      "commandWord": "Discuss",
+      "focus": "Judge how user acceptance testing of the finished system should be organised with the theatre's manager and volunteers."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State two purposes of obtaining formal sign-off at the end of a waterfall stage.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Outline one way in which developments in technology have changed how systems are developed.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain what one document produced by the analysis stage of the waterfall model contains, and how a later stage would rely on it.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Evaluate the suitability of the waterfall model for the theatre's project. Refer to the way the project is funded, how stable the booking rules are and how available the trustees are.",
+     "marks": 6,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: confirms the client agrees that the work of the stage is correct and complete; fixes an agreed baseline that the next stage is built on; gives formal permission to start the next stage; provides a written record to settle later disputes or control changes; can release a payment or funding for that stage [2]",
+      "Each distinct purpose earns one mark, up to two.",
+      "Do not credit \"to show the stage is finished\" repeated in two forms, or \"the developer signs their own work\"."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Identifies a development in technology, such as CASE tools, rapid prototyping or screen design tools, automated testing tools, or cloud based shared repositories [1]",
+      "Outlines the change it brought to the method, such as diagrams and documents kept consistent automatically, users reviewing working prototypes early, frequent iterative releases or teams working in different places [1]",
+      "Do not credit \"computers are faster now\" with no effect on the way of developing."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Names an analysis document, such as the requirements specification (a feasibility report is accepted if the candidate places it in analysis) [1]",
+      "Describes its content, such as the agreed functional and non-functional requirements, for example that the same seat cannot be sold twice [1]",
+      "Explains how a later stage relies on it, such as designers basing data and screens on the requirements or testers checking the system against them [1]",
+      "Do not credit a design or test document, such as a class diagram or test plan, as the analysis document."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(d)",
+     "marks": 6,
+     "guidance": [
+      "Funding: the funder requires an agreed written description and fixed cost before programming, and releases the grant in stages, which fits documented, signed off stages.",
+      "Stability: the booking rules have not changed for years, so requirements can be fixed early; possible phone booking is a change that waterfall handles poorly unless planned for.",
+      "Trustees: meeting every two months suits approval at stage ends more than frequent feedback, but each sign-off could wait up to two months and delay the project.",
+      "Other limits: users see working software late, so misunderstandings are costly to correct.",
+      "A supported judgement may favour waterfall or another approach.",
+      "Leaving out any one of funding, rule stability or trustee availability keeps the answer in Level 2 or below.",
+      "Do not credit general lists of waterfall strengths and weaknesses with no link to the theatre."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Covers funding, stability of rules and trustee availability, each tied to the theatre, weighs strengths against limits and reaches a supported judgement. Well structured writing with accurate terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Covers some of the three factors, or all three thinly. Links to the theatre are partial and the judgement is weakly supported. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Makes one or two general points about waterfall with little reference to the theatre."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) To confirm that the trustees agree the work of the stage is correct. To fix an agreed baseline on which the next stage is built.\n(b) Screen design tools allow prototypes to be built quickly, so users can comment on working screens early and the design is improved over several iterations.\n(c) The requirements specification lists what the system must do and how well, for example it must stop the same seat being sold twice. The design stage relies on it to decide the data to be stored and the screens needed.\n(d) Waterfall fits the funding well: the funder wants an agreed written description and a fixed cost before programming, and staged grant payments can follow each signed off stage. The booking rules have not changed for years, so requirements can be captured early with little risk of rework. The exception is phone booking, which some parents want; it should be decided during analysis, because adding it later would be costly. The trustees meet only every two months, so they could not give the frequent feedback an agile method needs, and waterfall asks for them mainly at sign-off. However, each sign-off could stall work for up to two months, so meetings should be planned around stage ends. A further risk is that volunteers see working software late. Overall waterfall is suitable, provided volunteers review screen designs before sign-off."
+  },
+  {
+   "stem": null,
+   "tables": [
+    {
+     "caption": "Relationships between classes",
+     "columns": [
+      "Classes",
+      "Type of relationship",
+      "Multiplicity at the first class",
+      "Multiplicity at the second class"
+     ],
+     "rows": [
+      [
+       "Booking and Ticket",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Customer and Booking",
+       "",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Identify two actors for a use case diagram of the new booking system.",
+     "marks": 2,
+     "answerLines": 3
+    },
+    {
+     "label": "(b)",
+     "text": "A use case diagram contains Take booking, Check free seats and Join waiting list. Explain which relationship should link each of the last two use cases to Take booking.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Complete the table of relationships for a class diagram of the new system.",
+     "marks": 4,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Describe the lifelines, the messages in order and the alternative frame for a sequence diagram showing a booking being paid for by card.",
+     "marks": 4,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: box office volunteer; manager; card payment service; customer [2]",
+      "One mark for each actor. Credit customer as the person the booking is for, or as a direct user if phone booking is assumed.",
+      "Do not credit the booking system itself, the spreadsheet or data such as a ticket."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Check free seats is linked by an include relationship [1]",
+      "because seats must be checked every time a booking is taken [1]",
+      "Join waiting list is linked by an extend relationship [1]",
+      "because it happens only sometimes, when the performance is full and the customer chooses to join [1]",
+      "Arrow directions are not asked for; ignore them.",
+      "Do not credit include and extend the wrong way round, or reasons that only repeat the names of the relationships."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Booking and Ticket: composition [1]",
+      "Booking and Ticket: 1 at Booking and 1..8 at Ticket [1]",
+      "Customer and Booking: association [1]",
+      "Customer and Booking: 1 at Customer and 1..* at Booking; accept 0..* [1]",
+      "Both ends must be correct for each multiplicity mark.",
+      "Do not credit aggregation for Booking and Ticket, because a ticket cannot exist without its booking, or inheritance for either pair."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "Lifelines for the booking system and the card payment service, with the box office volunteer or customer as a further lifeline if wished [1]",
+      "A message from the booking system to the card payment service requesting payment of the amount, followed by a reply giving the result [1]",
+      "An alternative frame divided into two parts with guard conditions such as [accepted] and [declined] [1]",
+      "Suitable messages in both parts: the booking is confirmed if accepted, and a refusal is reported with the booking not confirmed if declined [1]",
+      "Accept any sensible message names.",
+      "Do not credit a flowchart decision or two separate diagrams in place of one frame with two guarded parts."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Box office volunteer and card payment service.\n(b) Check free seats is linked by include, because it always happens as part of taking a booking. Join waiting list is linked by extend, because it happens only in some cases, when the performance is full and the customer chooses it.\n(c) Booking and Ticket: composition, 1 at Booking, 1..8 at Ticket. Customer and Booking: association, 1 at Customer, 1..* at Booking.\n(d) Lifelines: box office volunteer, booking system and card payment service. The volunteer sends enterCardPayment to the system. The system sends requestPayment(amount) to the card service, which returns the result. An alt frame follows with two parts. [accepted]: the system records the booking as paid and returns a confirmation to the volunteer. [declined]: the system returns a message that payment failed and the booking is not confirmed."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Contrast white box testing with black box testing of the code that calculates the total price of a booking.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Create a test table for the number of tickets in a booking, with one row of normal data, one of boundary data and two of invalid data. For each row give the test data, the reason and the exact expected result.",
+     "marks": 4,
+     "answerLines": 10
+    },
+    {
+     "label": "(c)",
+     "text": "Discuss how user acceptance testing of the finished system should be organised, including the part played by the manager and by the volunteers.",
+     "marks": 6,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "White box testing uses knowledge of the code, choosing data so that each line, branch or path, such as those for adult and child tickets, is run [1]",
+      "Black box testing ignores the internal code and chooses inputs from the requirements, comparing the output with the expected total, such as £23.00 for two adult tickets and one child ticket [1]",
+      "A further contrast with both sides, such as white box being done by a programmer while black box can be done by a tester with no programming knowledge, or white box finding untested or faulty paths while black box finds missing or wrong behaviour [1]",
+      "Do not credit \"white box sees the code\" with nothing said about black box."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "2*9+5",
+       "right": "23",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Normal row: data such as 4, reason it is inside the range 1 to 8, expected result 4 tickets accepted [1]",
+      "Boundary row: 1 or 8, reason it is the lowest or highest number allowed, expected result accepted [1]",
+      "First invalid row: data such as 0 or 9, reason it is just outside the lowest or highest limit, expected result rejected with a message asking for 1 to 8 [1]",
+      "Second invalid row: a different fault, such as the word two, 2.5, a blank, the other limit or a larger number, with the rule broken and expected result rejected with a message [1]",
+      "A row earns its mark only with data, reason and expected result. Any wording of the error message is accepted.",
+      "Two numbers outside opposite limits, such as 0 and 9, or two different numbers above the highest limit, such as 12 and 20, earn both invalid marks.",
+      "Do not credit reasons that say only \"valid\" or \"invalid\", or expected results such as \"it works\"."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Manager: agrees acceptance criteria from the requirements, plans the sessions, judges results, reports to the trustees and signs off.",
+      "Volunteers: carry out everyday tasks such as telephone and in person bookings, a full performance, the waiting list and a declined card, and report problems and ease of use.",
+      "Organisation: after system testing, in realistic conditions, with copied or invented data, a written test plan, a log of faults, fixes and retesting, training beforehand, and two volunteers booking the same seats at once.",
+      "Practical issues: volunteers' limited time, a time between productions, and the wait for trustee approval.",
+      "Leaving out either the manager or the volunteers keeps the answer in Level 2 or below.",
+      "Do not credit a description of the developer's own unit or system testing as user acceptance testing."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Explains a realistic organisation covering timing, tasks, data and dealing with faults, gives distinct roles to both the manager and the volunteers and justifies the choices for the theatre. Well structured writing with accurate terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes some suitable activities with limited justification, or treats one of the two roles thinly. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Makes one or two simple points, such as that staff try the system, with little detail."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) White box testing uses knowledge of the code, so data is chosen to run every branch, for example the adult and child price lines. Black box testing ignores the code and checks outputs against the requirements, for example two adults and one child must give £23.00. White box testing is usually done by a programmer, whereas black box testing can be done by someone who cannot program.\n(b)\nNormal: data 4; reason: within 1 to 8; expected: accepted as 4 tickets.\nBoundary: data 8; reason: highest number allowed; expected: accepted as 8 tickets.\nInvalid: data 9; reason: one above the maximum; expected: rejected, message \"Enter 1 to 8 tickets\".\nInvalid: data two; reason: not a whole number typed in digits; expected: rejected, same message.\n(c) Testing should follow the developer's system testing and take place between productions, on the box office computer with invented bookings. Rhona should agree acceptance criteria with the developer from the requirements, such as no seat being sold twice, and write a test plan. Volunteers, after brief training, should carry out their normal tasks: telephone and in person bookings, filling a performance, using the waiting list and handling a declined card. Two of them should try to book the last seats at once, as this is a current problem. They understand the daily work, so they will find awkward screens. Every fault should be logged, fixed and retested. Rhona should check the totals and takings report against hand calculations, and sign off only when the criteria are met. Because trustees meet every two months, the sign-off date should be planned around a meeting."
+  }
+ ]
+}

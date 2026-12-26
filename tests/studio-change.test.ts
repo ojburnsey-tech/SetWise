@@ -1,6 +1,6 @@
 import { eq } from "drizzle-orm";
 import { beforeAll, beforeEach, expect, it, vi } from "vitest";
-import type { PaperRequest } from "@/lib/papers/types";
+import { partTotal, type PaperRequest } from "@/lib/papers/types";
 import { SAMPLE_PAPER } from "@/lib/sample-paper";
 
 const writer = vi.hoisted(() => ({ create: vi.fn() }));
@@ -185,6 +185,6 @@ it("can replace a standalone question using the unit’s own choices", async () 
   await changeQuestion(teacher, null, { ...choice(), id: created.id, version: digest(created.content), marks, topic: topics[1] });
   const [row] = await db.select().from(paper).where(eq(paper.id, created.id));
   expect(row.content?.questions[0]).toMatchObject({ commandWord: command, topic: topics[1], caseStudyIndex: -1 });
-  expect(row.request.marks).toBe(12 + marks);
+  expect(row.request.marks).toBe(24 - partTotal(content.questions[0]) + marks);
   expect(row.content?.questions[1]).toEqual(content.questions[1]);
 });

@@ -1,0 +1,906 @@
+{
+ "subject": "ccea-gcse-mathematics",
+ "unit": "M4 Higher",
+ "kind": "class-test",
+ "marks": 40,
+ "minutes": 45,
+ "plan": {
+  "title": "Percentages, Circles, Bounds and Quadratics: Higher Tier Class Test",
+  "instructions": [
+   "Answer all questions in 45 minutes. The total is 40 marks.",
+   "You may use a calculator. Use the π button or take π as 3.142.",
+   "Show your working clearly, and give reasons where a question asks for them."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Percentages, bounds and factors",
+      "commandWord": "Express",
+      "focus": "Writing a three-digit integer as a product of prime factors in index form."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Percentages, bounds and factors",
+      "commandWord": "Find",
+      "focus": "Lowest common multiple of two time intervals to find when two school fair announcements next coincide."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Circle geometry and mensuration",
+      "commandWord": "Calculate",
+      "focus": "Arc length of a sector-shaped flower bed edge from given radius and angle."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Circle theorems",
+      "commandWord": "Find",
+      "focus": "Angle at the circumference from a given angle at the centre, with a reason."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Percentages, bounds and factors",
+      "commandWord": "Calculate",
+      "focus": "Reverse percentage: original price of a bicycle from its reduced sale price."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Bounds and harder quadratics",
+      "commandWord": "Solve",
+      "focus": "Quadratic with leading coefficient above 1 by formula, answers to 2 decimal places."
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Percentages, bounds and factors",
+      "commandWord": "Calculate",
+      "focus": "Upper bound of the total mass of a crate and several tins from rounded measurements."
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Circle theorems",
+      "commandWord": "Work",
+      "focus": "Angle in a cyclic quadrilateral combined with an isosceles triangle, giving reasons."
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Circle geometry and mensuration",
+      "commandWord": "Calculate",
+      "focus": "Density of a solid metal ball from its radius and mass."
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Bounds and harder quadratics",
+      "commandWord": "Calculate",
+      "focus": "Lower bound of a cyclist's average speed in km/h from rounded distance and time."
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Circle theorems",
+      "commandWord": "Find",
+      "focus": "Multi-step angle using a tangent and the alternate segment theorem, with reasons."
+     }
+    ]
+   },
+   {
+    "number": 11,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Bounds and harder quadratics",
+      "commandWord": "Show",
+      "focus": "Forming and reducing a quadratic for the width of a path around a rectangular lawn, then solving it."
+     }
+    ]
+   },
+   {
+    "number": 12,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Circle geometry and mensuration",
+      "commandWord": "Work",
+      "focus": "Height of a cone made by melting down a solid metal hemisphere and cylinder, keeping volume."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Express 756 as a product of its prime factors. Give your answer in index form.",
+     "marks": 2,
+     "answerLines": 5
+    },
+    {
+     "label": "(b)",
+     "text": "At a school fair, a raffle announcement is made every 24 minutes and a games announcement every 42 minutes. Both are made together at 10:00. Find the next time at which both are made together.",
+     "marks": 2,
+     "answerLines": 5
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "M1 uses a factor tree or repeated division to reach the prime factors 2, 2, 3, 3, 3 and 7, allowing one slip [1]",
+      "A1 writes 756 = 2² × 3³ × 7 [1]",
+      "Do not credit 4 × 27 × 7, which includes numbers that are not prime."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "2^2*3^3*7",
+       "right": "756",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "M1 finds the lowest common multiple 168, for example from 24 = 2³ × 3 and 42 = 2 × 3 × 7, or by listing multiples of both [1]",
+      "A1 gives 12:48 [1]",
+      "Do not credit 168 minutes alone as the time."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "24*42/6",
+       "right": "168",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 756 = 2 × 378 = 2 × 2 × 189 = 2 × 2 × 3 × 3 × 3 × 7\n756 = 2² × 3³ × 7\n(b) 24 = 2³ × 3 and 42 = 2 × 3 × 7, so LCM = 2³ × 3 × 7 = 168 minutes\n168 minutes = 2 hours 48 minutes, so the time is 12:48"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A flower bed is a sector of a circle with radius 4.5 m and angle 110°. Calculate the length of the curved edge of the flower bed. Give your answer in metres, correct to 2 decimal places.",
+     "marks": 2,
+     "answerLines": 5
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "M1 calculates 110/360 × 2 × π × 4.5 [1]",
+      "A1 8.64 m [1]",
+      "Do not credit 17.64 m, the perimeter of the whole sector, or 19.44 m², its area."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "110/360*2*pi*4.5",
+       "right": "8.64",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Arc length = 110/360 × 2 × π × 4.5 = 8.64 m"
+  },
+  {
+   "stem": "The diagram shows points A, B and C on a circle with centre O.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the size of the angle marked x. Give a reason for your answer.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "MA1 x = 67° [1]",
+      "MA1 reason: the angle at the centre is twice the angle at the circumference standing on the same arc [1]",
+      "Do not credit a vague reason such as 'circle theorem' or 'it is half'."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "134/2",
+       "right": "67",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) x = 67°, because the angle at the centre is twice the angle at the circumference standing on the same arc.",
+   "figures": {
+    "drawings": [
+     {
+      "title": "Circle with centre O",
+      "accurate": false,
+      "points": [
+       {
+        "name": "O",
+        "x": 0,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "A",
+        "x": -4.603,
+        "y": -1.954,
+        "labelled": true
+       },
+       {
+        "name": "B",
+        "x": 4.603,
+        "y": -1.954,
+        "labelled": true
+       },
+       {
+        "name": "C",
+        "x": 0.868,
+        "y": 4.924,
+        "labelled": true
+       }
+      ],
+      "lines": [
+       {
+        "from": "O",
+        "to": "A",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "O",
+        "to": "B",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "C",
+        "to": "A",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "C",
+        "to": "B",
+        "label": "",
+        "style": "solid"
+       }
+      ],
+      "circles": [
+       {
+        "centre": "O",
+        "radius": 5
+       }
+      ],
+      "arcs": [],
+      "angles": [
+       {
+        "at": "O",
+        "from": "A",
+        "to": "B",
+        "label": "134°"
+       },
+       {
+        "at": "C",
+        "from": "A",
+        "to": "B",
+        "label": "x"
+       }
+      ],
+      "shaded": [],
+      "notes": []
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "In a sale, the price of a bicycle is reduced by 15%. The sale price is £357. Calculate the price of the bicycle before the sale.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "M1 recognises that £357 is 85% of the original price [1]",
+      "M1 calculates 357 ÷ 0.85, or 357 ÷ 85 × 100 [1]",
+      "A1 £420 [1]",
+      "Do not credit £410.55, which comes from increasing £357 by 15%."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "357/0.85",
+       "right": "420",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 100% − 15% = 85%, so 85% of the original price = £357\nOriginal price = 357 ÷ 0.85 = £420"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Solve the equation 3x² + 5x − 7 = 0. Give your answers correct to 2 decimal places.",
+     "marks": 3,
+     "answerLines": 7
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "M1 substitutes a = 3, b = 5 and c = −7 into the quadratic formula [1]",
+      "A1 simplifies to (−5 ± √109)/6 [1]",
+      "A1 x = 0.91 and x = −2.57 [1]",
+      "An equivalent method, such as completing the square, earns the same marks.",
+      "Do not credit only one solution, or answers from using c = +7."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(-5+sqrt(109))/6",
+       "right": "0.91",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "(-5-sqrt(109))/6",
+       "right": "-2.57",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) x = (−5 ± √(5² − 4 × 3 × (−7))) / (2 × 3)\nx = (−5 ± √109) / 6\nx = 0.91 or x = −2.57"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "An empty crate has a mass of 4.6 kg, correct to the nearest 0.1 kg. It is packed with 24 tins. Each tin has a mass of 415 g, correct to the nearest 5 g. Calculate the upper bound of the total mass of the packed crate. Give your answer in kilograms.",
+     "marks": 3,
+     "answerLines": 7
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "M1 uses an upper bound of 4.65 kg for the crate or 417.5 g for a tin [1]",
+      "M1 calculates their crate upper bound + 24 × their tin upper bound, in consistent units [1]",
+      "A1 14.67 kg [1]",
+      "Do not credit 14.56 kg, which uses the rounded values, or an answer found by rounding the total."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "4.65+24*0.4175",
+       "right": "14.67",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Upper bound of crate = 4.65 kg and upper bound of one tin = 417.5 g = 0.4175 kg\nUpper bound of total = 4.65 + 24 × 0.4175 = 14.67 kg"
+  },
+  {
+   "stem": "The diagram shows a quadrilateral ABCD with its vertices on a circle with centre O. AD = DC.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Work out the size of the angle marked y. Give a reason for each step of your working.",
+     "marks": 3,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "MA1 y = 52° [1]",
+      "MA1 reason: opposite angles of a cyclic quadrilateral add to 180°, used for angle ADC = 76° [1]",
+      "MA1 reason: the base angles of an isosceles triangle are equal, used in triangle ADC [1]",
+      "Angles in a triangle adding to 180° may be given as a further reason; it is not needed for a mark.",
+      "Do not credit vague reasons such as 'angles in a circle' or 'it is a cyclic shape'."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(180-(180-104))/2",
+       "right": "52",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Angle ADC = 180° − 104° = 76°, because opposite angles of a cyclic quadrilateral add to 180°.\nAD = DC, so angle DAC = angle DCA, because the base angles of an isosceles triangle are equal.\ny = (180° − 76°) ÷ 2 = 52°, because the angles in a triangle add to 180°.",
+   "figures": {
+    "drawings": [
+     {
+      "title": "Quadrilateral ABCD in a circle",
+      "accurate": false,
+      "points": [
+       {
+        "name": "O",
+        "x": 0,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "A",
+        "x": -4.851,
+        "y": -1.21,
+        "labelled": true
+       },
+       {
+        "name": "B",
+        "x": -1.294,
+        "y": -4.83,
+        "labelled": true
+       },
+       {
+        "name": "C",
+        "x": 4.851,
+        "y": -1.21,
+        "labelled": true
+       },
+       {
+        "name": "D",
+        "x": 0.0,
+        "y": 5.0,
+        "labelled": true
+       }
+      ],
+      "lines": [
+       {
+        "from": "A",
+        "to": "B",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "B",
+        "to": "C",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "C",
+        "to": "D",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "D",
+        "to": "A",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "A",
+        "to": "C",
+        "label": "",
+        "style": "solid"
+       }
+      ],
+      "circles": [
+       {
+        "centre": "O",
+        "radius": 5
+       }
+      ],
+      "arcs": [],
+      "angles": [
+       {
+        "at": "B",
+        "from": "A",
+        "to": "C",
+        "label": "104°"
+       },
+       {
+        "at": "A",
+        "from": "C",
+        "to": "D",
+        "label": "y"
+       }
+      ],
+      "shaded": [],
+      "notes": []
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A solid metal ball has a radius of 3.6 cm and a mass of 1.53 kg. The volume of a sphere with radius r is (4/3)πr³. Calculate the density of the metal in g/cm³, correct to 3 significant figures.",
+     "marks": 3,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "M1 calculates the volume (4/3) × π × 3.6³, about 195.4 cm³ [1]",
+      "M1 converts 1.53 kg to 1530 g and divides it by their volume [1]",
+      "A1 7.83 g/cm³ [1]",
+      "Do not credit 0.00783, which leaves the mass in kilograms."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "1530/(4/3*pi*3.6^3)",
+       "right": "7.83",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Volume = (4/3) × π × 3.6³ = 195.43 cm³\nMass = 1530 g\nDensity = 1530 ÷ 195.43 = 7.83 g/cm³"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Niamh cycles a distance of 18.4 km, correct to the nearest 0.1 km. The journey takes 47 minutes, correct to the nearest minute. Calculate the lower bound of Niamh's average speed in km/h. Give your answer correct to 2 decimal places.",
+     "marks": 4,
+     "answerLines": 9
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "MA1 uses the lower bound of the distance, 18.35 km [1]",
+      "MA1 uses the upper bound of the time, 47.5 minutes [1]",
+      "M1 calculates their distance ÷ their time, with the time converted to hours [1]",
+      "A1 23.18 km/h [1]",
+      "Do not credit 23.68 km/h, which divides the lower bound of the distance by the lower bound of the time."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "18.35/(47.5/60)",
+       "right": "23.18",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Lower bound of distance = 18.35 km\nUpper bound of time = 47.5 minutes = 47.5/60 hours\nLower bound of speed = 18.35 ÷ (47.5/60) = 23.18 km/h"
+  },
+  {
+   "stem": "The diagram shows a triangle ABC with its vertices on a circle with centre O. PAQ is the tangent to the circle at A. AC = BC.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the size of the angle marked w. Give a reason for each step of your working.",
+     "marks": 4,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "M1 angle ACB = 58° [1]",
+      "MA1 reason: the alternate segment theorem, the angle between a tangent and a chord equals the angle in the alternate segment [1]",
+      "MA1 reason: the base angles of an isosceles triangle are equal, used in triangle ABC [1]",
+      "A1 w = 61°, using the alternate segment theorem again or angles on a straight line adding to 180° [1]",
+      "Alternative: w = angle ABC by the alternate segment theorem, and angle ABC = angle BAC because the triangle is isosceles, so 2w + 58° = 180° as the angles on the line PAQ add to 180°. This earns full marks with the reasons given.",
+      "Do not credit 58° for w, or a reason such as 'tangent rule'."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(180-58)/2",
+       "right": "61",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Angle ACB = 58°, by the alternate segment theorem.\nAC = BC, so angle ABC = angle BAC = (180° − 58°) ÷ 2 = 61°, because the base angles of an isosceles triangle are equal and the angles in a triangle add to 180°.\nw = angle ABC = 61°, by the alternate segment theorem.",
+   "figures": {
+    "drawings": [
+     {
+      "title": "Triangle ABC and tangent PAQ",
+      "accurate": false,
+      "points": [
+       {
+        "name": "O",
+        "x": 0,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "A",
+        "x": -0.0,
+        "y": -5.0,
+        "labelled": true
+       },
+       {
+        "name": "B",
+        "x": 4.494,
+        "y": 2.192,
+        "labelled": true
+       },
+       {
+        "name": "C",
+        "x": -4.24,
+        "y": 2.65,
+        "labelled": true
+       },
+       {
+        "name": "P",
+        "x": -6,
+        "y": -5,
+        "labelled": true
+       },
+       {
+        "name": "Q",
+        "x": 6,
+        "y": -5,
+        "labelled": true
+       }
+      ],
+      "lines": [
+       {
+        "from": "P",
+        "to": "Q",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "A",
+        "to": "B",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "B",
+        "to": "C",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "C",
+        "to": "A",
+        "label": "",
+        "style": "solid"
+       }
+      ],
+      "circles": [
+       {
+        "centre": "O",
+        "radius": 5
+       }
+      ],
+      "arcs": [],
+      "angles": [
+       {
+        "at": "A",
+        "from": "Q",
+        "to": "B",
+        "label": "58°"
+       },
+       {
+        "at": "A",
+        "from": "C",
+        "to": "P",
+        "label": "w"
+       }
+      ],
+      "shaded": [],
+      "notes": []
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A rectangular lawn measures 12 m by 8 m. A path of width x metres goes all the way around the outside of the lawn. The area of the path is 69 m². Show that 4x² + 40x − 69 = 0, then use this equation to find the width of the path.",
+     "marks": 4,
+     "answerLines": 11
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "M1 writes the outer dimensions as (12 + 2x) and (8 + 2x), or splits the path into correct pieces [1]",
+      "M1 forms (12 + 2x)(8 + 2x) − 96 = 69, or an equivalent sum of the pieces [1]",
+      "A1 expands and simplifies with working shown to 4x² + 40x − 69 = 0 [1]",
+      "MA1 solves the given equation to get a width of 1.5 m, rejecting the negative solution −11.5 [1]",
+      "Do not credit checking x = 1.5 in the equation as a way of showing where the equation comes from, or both 1.5 and −11.5 given as widths."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "4*1.5^2+40*1.5-69",
+       "right": "0",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "(-40+sqrt(40^2+4*4*69))/8",
+       "right": "1.5",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The outer rectangle measures (12 + 2x) m by (8 + 2x) m.\nArea of path = (12 + 2x)(8 + 2x) − 12 × 8 = 69\n96 + 40x + 4x² − 96 = 69\n4x² + 40x − 69 = 0\n(2x − 3)(2x + 23) = 0, so x = 1.5 or x = −11.5\nA width cannot be negative, so the path is 1.5 m wide."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A solid metal hemisphere of radius 6 cm and a solid metal cylinder of radius 5 cm and height 12 cm are melted down. All of the metal is used to make one solid cone with a base radius of 9 cm. Work out the height of the cone, correct to 1 decimal place.\nVolume of a sphere = (4/3)πr³\nVolume of a cone = (1/3)πr²h",
+     "marks": 5,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "M1 volume of hemisphere = (1/2) × (4/3) × π × 6³ = 144π, about 452.4 cm³ [1]",
+      "M1 volume of cylinder = π × 5² × 12 = 300π, about 942.5 cm³ [1]",
+      "M1 adds their two volumes and sets the total equal to (1/3) × π × 9² × h [1]",
+      "M1 rearranges correctly, h = 3 × their total ÷ (π × 9²) [1]",
+      "A1 16.4 cm [1]",
+      "Do not credit 21.8 cm, which uses a whole sphere in place of the hemisphere."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "3*(144*pi+300*pi)/(pi*9^2)",
+       "right": "16.4",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Hemisphere: (1/2) × (4/3) × π × 6³ = 144π cm³\nCylinder: π × 5² × 12 = 300π cm³\nTotal = 444π cm³\n(1/3) × π × 9² × h = 444π\n27h = 444\nh = 16.4 cm"
+  }
+ ]
+}

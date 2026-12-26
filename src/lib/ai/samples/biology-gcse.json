@@ -1,0 +1,561 @@
+{
+ "subject": "ccea-gcse-biology",
+ "unit": "Unit 1 Foundation",
+ "kind": "class-test",
+ "marks": 30,
+ "minutes": 30,
+ "plan": {
+  "title": "Unit 1 class test: cells, food and breathing",
+  "instructions": [
+   "Answer all the questions in the spaces provided. You have 30 minutes; the test has 30 marks.",
+   "You may use a calculator. Show your working in calculations.",
+   "In Question 7(a) you will also be marked on your written communication."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Cells",
+      "commandWord": "Give",
+      "focus": "Recall one medical use and one risk of using stem cells."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Cells",
+      "commandWord": "Name",
+      "focus": "Recall a structure that plant cells have and animal cells lack."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Cells",
+      "commandWord": "Calculate",
+      "focus": "Work out the magnification of a drawing of a cheek cell from two given lengths."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Respiratory system and respiration",
+      "commandWord": "Write",
+      "focus": "Recall the word equation for anaerobic respiration in yeast."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Respiratory system and respiration",
+      "commandWord": "Explain",
+      "focus": "Say why a runner's breathing stays fast for a while after exercise stops."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Nutrition and food tests",
+      "commandWord": "Identify",
+      "focus": "Use a table of food test results to decide which food groups a snack contains."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Nutrition and food tests",
+      "commandWord": "Describe",
+      "focus": "Describe how to carry out the ethanol test on a crushed food sample."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Nutrition and food tests",
+      "commandWord": "Calculate",
+      "focus": "Use a given equation and burning-food results to find the energy released per gram of food."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Nutrition and food tests",
+      "commandWord": "Suggest",
+      "focus": "Suggest two improvements to the burning-food apparatus to reduce energy loss."
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Cells",
+      "commandWord": "Describe",
+      "focus": "Use a graph to describe how cube size affects time for dye to reach the centre of agar cubes."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Cells",
+      "commandWord": "Explain",
+      "focus": "Use surface area and volume ideas to explain why the smallest cube is coloured through first."
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Respiratory system and respiration",
+      "commandWord": "Describe",
+      "focus": "Describe the changes in muscles, ribs, chest volume and pressure that move air into and out of the lungs."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Stem cells can be used in medicine. Give one medical use of stem cells and one risk of using them.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Use: any one from: bone marrow transplant to treat leukaemia or other blood disorders; replacing or repairing damaged cells or tissues (e.g. growing new skin for burns) [1]",
+      "Risk: any one from: cells may divide out of control and form a tumour or cancer; the body may reject the cells; infection (e.g. a virus) may be passed on with the cells [1]",
+      "One mark for the use and one for the risk.",
+      "Do not credit \"to cure diseases\" with no disease, cell or tissue named, or ethical objections given as the risk."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Use: a bone marrow transplant to treat leukaemia.\nRisk: the stem cells may divide out of control and cause a tumour."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name one structure that is found in plant cells but not in animal cells.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "A student draws a cheek cell. The drawing is 40 mm wide. The real cell is 0.05 mm wide. Calculate the magnification of the drawing.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Cell wall, chloroplast or large (permanent) vacuole [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Magnification = drawing width ÷ real width, or 40 ÷ 0.05 [1]",
+      "= 800 (× 800) [1]",
+      "A correct answer of 800 earns both marks without working.",
+      "Do not credit 0.00125, from dividing the wrong way round, or an answer given in mm."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "40/0.05",
+       "right": "800",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Cell wall\n(b) Magnification = 40 ÷ 0.05 = × 800"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write the word equation for anaerobic respiration in yeast.",
+     "marks": 2,
+     "answerLines": 3
+    },
+    {
+     "label": "(b)",
+     "text": "A runner stops after a fast race. Their breathing stays fast for several minutes. Explain why.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Glucose on the left of the arrow [1]",
+      "→ alcohol (ethanol) + carbon dioxide on the right [1]",
+      "Energy may be shown as a product; it is not needed.",
+      "Do not credit oxygen as a reactant or lactic acid as a product."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Extra oxygen is needed after the race (an oxygen debt) [1]",
+      "To break down or remove the lactic acid that built up in the muscles during anaerobic respiration [1]",
+      "Do not credit \"to get their breath back\" or \"because they are tired\"."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) glucose → alcohol + carbon dioxide\n(b) Lactic acid built up in the muscles during the race. Extra oxygen is needed to break it down."
+  },
+  {
+   "stem": "A student tests three separate samples of a snack. The table shows the results.",
+   "tables": [
+    {
+     "caption": "Food test results",
+     "columns": [
+      "Test",
+      "Colour at start",
+      "Colour at end"
+     ],
+     "rows": [
+      [
+       "Iodine",
+       "Yellow-brown",
+       "Yellow-brown"
+      ],
+      [
+       "Benedict's (heated in a water bath)",
+       "Blue",
+       "Brick red"
+      ],
+      [
+       "Biuret",
+       "Blue",
+       "Purple"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Use the results to identify whether the snack contains each of these: starch, reducing sugar and protein.",
+     "marks": 3,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Describe how to carry out the emulsion test for fats on a crushed sample of the snack.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Starch is not present [1]",
+      "Reducing sugar is present [1]",
+      "Protein is present [1]",
+      "One mark for each correct decision.",
+      "Do not credit \"it contains starch because iodine was added\"."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Add ethanol (alcohol) to the sample and shake [1]",
+      "Pour the liquid into water (or add water) [1]",
+      "A description of the white, cloudy result is not needed.",
+      "Do not credit heating the sample with ethanol over a flame, or adding water only."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Starch: not present. Reducing sugar: present. Protein: present.\n(b) Add ethanol to the crushed sample and shake it. Then pour the liquid into a test tube of water."
+  },
+  {
+   "stem": "A student burns a piece of dry food under a boiling tube of water. The table shows the results.",
+   "tables": [
+    {
+     "caption": "Burning food results",
+     "columns": [
+      "Measurement",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Mass of food / g",
+       "0.50"
+      ],
+      [
+       "Mass of water / g",
+       "20"
+      ],
+      [
+       "Water temperature at start / °C",
+       "19"
+      ],
+      [
+       "Water temperature at end / °C",
+       "44"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the energy released per gram of the food. Use the equations:\nenergy released (J) = mass of water (g) × temperature rise (°C) × 4.2\nenergy per gram (J/g) = energy released (J) ÷ mass of food (g)",
+     "marks": 3,
+     "answerLines": 7
+    },
+    {
+     "label": "(b)",
+     "text": "Some energy from the burning food is lost to the surroundings. Suggest two changes to the apparatus that would reduce this loss.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Temperature rise = 44 − 19 = 25 °C [1]",
+      "Energy released = 20 × 25 × 4.2 = 2100 J [1]",
+      "Energy per gram = 2100 ÷ 0.50 = 4200 J/g [1]",
+      "A correct answer of 4200 J/g earns all three marks without working. Carry an error in an earlier step forward.",
+      "Do not credit 2100 J/g, which leaves out dividing by the mass of food."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "20*(44-19)*4.2/0.50",
+       "right": "4200",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: put a shield (draught screen) around the flame and tube; put a lid or cotton wool plug on the boiling tube; insulate the boiling tube (leaving the bottom open to the flame); hold the burning food closer to the tube (directly under it) [2]",
+      "Do not credit \"use more water\", \"repeat the experiment\" or \"be more careful\"."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Temperature rise = 44 − 19 = 25 °C\nEnergy = 20 × 25 × 4.2 = 2100 J\nEnergy per gram = 2100 ÷ 0.50 = 4200 J/g\n(b) Put a shield around the flame. Put a lid on the boiling tube."
+  },
+  {
+   "stem": "A student puts agar cubes of different sizes into dye. The graph shows the results.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how the size of the cube affects the time taken for the dye to reach its centre. Use values from the graph.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why cube size has this effect. Use ideas about surface area and volume.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "As the length of the side (size of cube) increases, the time taken increases [1]",
+      "Two times read correctly for two different cubes, e.g. 2 minutes for a 5 mm cube and 14 minutes for a 20 mm cube [1]",
+      "Values may be read to within half a small division.",
+      "Do not credit \"the size affects the time\" with no direction."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Dye moves into the cubes by diffusion [1]",
+      "A smaller cube has a larger surface area compared with its volume (surface area to volume ratio), or the reverse for a larger cube [1]",
+      "So in a smaller cube the dye has a shorter distance to travel to the centre, or dye enters fast enough for its volume, and the reverse for a larger cube [1]",
+      "Do not credit \"a smaller cube has a larger surface area\" with no link to volume."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) The bigger the cube, the longer the dye takes. A 5 mm cube takes 2 minutes but a 20 mm cube takes 14 minutes.\n(b) The dye moves in by diffusion. A small cube has a large surface area compared with its volume. The dye also has a shorter distance to travel to the centre.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Time for dye to reach the centre of agar cubes",
+      "x": {
+       "label": "Length of one side of cube / mm",
+       "min": 0,
+       "max": 25,
+       "step": 5
+      },
+      "y": {
+       "label": "Time / minutes",
+       "min": 0,
+       "max": 16,
+       "step": 2
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "plotted line",
+        "points": [
+         {
+          "x": 5,
+          "y": 2
+         },
+         {
+          "x": 10,
+          "y": 5
+         },
+         {
+          "x": 15,
+          "y": 9
+         },
+         {
+          "x": 20,
+          "y": 14
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how air is moved into the lungs and out of the lungs. Include the changes in the muscles, the ribs, the volume of the chest and the pressure.",
+     "marks": 6,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "listings": [],
+     "checks": [],
+     "guidance": [
+      "1. Breathing in: intercostal muscles contract.",
+      "2. Breathing in: diaphragm contracts and flattens (moves down).",
+      "3. Breathing in: ribs move up and out.",
+      "4. Breathing in: volume of the chest increases.",
+      "5. Breathing in: pressure in the chest (lungs) decreases, so air moves in.",
+      "6. Breathing out: intercostal muscles relax.",
+      "7. Breathing out: diaphragm relaxes and moves up (domes).",
+      "8. Breathing out: ribs move down and in.",
+      "9. Breathing out: volume of the chest decreases.",
+      "10. Breathing out: pressure in the chest (lungs) increases, so air moves out.",
+      "Both breathing in and breathing out are needed. An answer about only one of them can reach Level 2 at most.",
+      "Do not credit \"the lungs contract and pull the air in\" or \"the diaphragm moves\" with no direction."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "5 or more correct points, covering both breathing in and breathing out. For 6: clear order, linked sentences and correct terms. For 5: some weakness in order, linking or terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "3 or 4 correct points, or more points about only one of breathing in or out. For 4: clear order, linked sentences and correct terms. For 3: weaker order, linking or terms."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "1 or 2 correct points. For 2: clear order, linked sentences and correct terms. For 1: little order or linking and few correct terms."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) When we breathe in, the intercostal muscles contract, so the ribs move up and out. The diaphragm contracts and flattens. This makes the volume of the chest bigger, so the pressure falls and air moves into the lungs. When we breathe out, the intercostal muscles and diaphragm relax. The ribs move down and in and the diaphragm moves up. The volume of the chest gets smaller, so the pressure rises and air is pushed out."
+  }
+ ]
+}

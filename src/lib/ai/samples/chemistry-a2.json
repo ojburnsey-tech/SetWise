@@ -1,0 +1,614 @@
+{
+ "subject": "ccea-chemistry",
+ "unit": "A2 1",
+ "kind": "class-test",
+ "marks": 40,
+ "minutes": 45,
+ "plan": {
+  "title": "A2 1 class test: free energy, Kc and optical isomerism",
+  "instructions": [
+   "Answer all the questions.",
+   "In Question 1 choose one option, A to D, for each part.",
+   "You may use a calculator.",
+   "Quality of written communication is assessed in Question 4 part (c)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Enthalpy, entropy and free energy",
+      "commandWord": "Which",
+      "focus": "Multiple choice: pick the change with a negative entropy change."
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Enthalpy, entropy and free energy",
+      "commandWord": "Which",
+      "focus": "Multiple choice: recall signs of ΔH and ΔS giving feasibility at every temperature."
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Equilibrium constants",
+      "commandWord": "Which",
+      "focus": "Multiple choice: work out which equilibrium has a Kc without units."
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Equilibrium constants",
+      "commandWord": "What",
+      "focus": "Multiple choice: find Kc for a reversed equation from the forward value."
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Optical isomerism",
+      "commandWord": "Which",
+      "focus": "Multiple choice: pick the compound that shows optical isomerism."
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Optical isomerism",
+      "commandWord": "How",
+      "focus": "Multiple choice: count chiral centres in a given condensed formula."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Enthalpy, entropy and free energy",
+      "commandWord": "State",
+      "focus": "State what entropy measures and how it compares between two physical states."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Enthalpy, entropy and free energy",
+      "commandWord": "Calculate",
+      "focus": "Calculate the entropy change for steam reforming of methane from standard entropies."
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Enthalpy, entropy and free energy",
+      "commandWord": "Determine",
+      "focus": "Determine the minimum temperature for feasibility of steam reforming using ΔH and ΔS."
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Enthalpy, entropy and free energy",
+      "commandWord": "Evaluate",
+      "focus": "Judge a claim linking feasibility with speed and completeness of the reforming reaction."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Equilibrium constants",
+      "commandWord": "Write",
+      "focus": "Write the Kc expression for sulfur dioxide oxidation."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Equilibrium constants",
+      "commandWord": "Deduce",
+      "focus": "Deduce the sign of the enthalpy change from Kc values at two temperatures."
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Equilibrium constants",
+      "commandWord": "Explain",
+      "focus": "Explain the effect of higher pressure on equilibrium yield and on Kc."
+     },
+     {
+      "label": "(d)",
+      "marks": 5,
+      "topic": "Equilibrium constants",
+      "commandWord": "Calculate",
+      "focus": "Calculate Kc with units from initial moles, one equilibrium amount and volume."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Optical isomerism",
+      "commandWord": "Describe",
+      "focus": "Describe how separate enantiomers affect plane polarised light."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Optical isomerism",
+      "commandWord": "Explain",
+      "focus": "Explain why adding cyanide to an unsymmetrical ketone gives a racemic product."
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Optical isomerism",
+      "commandWord": "Discuss",
+      "focus": "Weigh selling a racemic drug against a single enantiomer using described trial data."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Which one of these changes has a negative entropy change?\nA CaCO₃(s) → CaO(s) + CO₂(g)\nB H₂O(l) → H₂O(g)\nC N₂(g) + 3H₂(g) → 2NH₃(g)\nD NH₄NO₃(s) → NH₄⁺(aq) + NO₃⁻(aq)",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Which signs of ΔH and ΔS mean that a reaction is feasible at every temperature?\nA ΔH positive and ΔS positive\nB ΔH positive and ΔS negative\nC ΔH negative and ΔS negative\nD ΔH negative and ΔS positive",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Which one of these equilibria has a Kc with no units?\nA 2SO₂(g) + O₂(g) ⇌ 2SO₃(g)\nB H₂(g) + I₂(g) ⇌ 2HI(g)\nC N₂O₄(g) ⇌ 2NO₂(g)\nD N₂(g) + 3H₂(g) ⇌ 2NH₃(g)",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "What is the value of Kc for C + D ⇌ A + B, if Kc for A + B ⇌ C + D is 4.0 at the same temperature?\nA 0.25\nB 4.0\nC −4.0\nD 16",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Which one of these compounds shows optical isomerism?\nA CH₃CH₂CH₂CH₂OH\nB CH₃CH₂CH(OH)CH₂CH₃\nC CH₃CH(OH)CH₂CH₃\nD (CH₃)₃COH",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "How many chiral centres are there in one molecule of CH₃CHBrCH(OH)CH₂CH₃?\nA 0\nB 1\nC 2\nD 3",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "C [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "D [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "B [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "A, 0.25 [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "1/4.0",
+       "right": "0.25",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "C [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "C, 2 [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) C\n(b) D\n(c) B\n(d) A, since 1 ÷ 4.0 = 0.25\n(e) C\n(f) C, 2"
+  },
+  {
+   "stem": "Methane reacts with steam in the industrial production of hydrogen.\nCH₄(g) + H₂O(g) ⇌ CO(g) + 3H₂(g)    ΔH = +206 kJ mol⁻¹",
+   "tables": [
+    {
+     "caption": "Standard entropy values",
+     "columns": [
+      "Substance",
+      "S / J K⁻¹ mol⁻¹"
+     ],
+     "rows": [
+      [
+       "CH₄(g)",
+       "186"
+      ],
+      [
+       "H₂O(g)",
+       "189"
+      ],
+      [
+       "CO(g)",
+       "198"
+      ],
+      [
+       "H₂(g)",
+       "131"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State what entropy measures, and state how the entropy of one mole of a substance as a gas compares with its entropy as a liquid.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the standard entropy change, in J K⁻¹ mol⁻¹, for the forward reaction.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Determine the minimum temperature at which the forward reaction is feasible. Assume that ΔH and ΔS do not change with temperature.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "A student claims: \"Once the temperature is high enough for the reaction to be feasible, methane and steam will react rapidly and completely.\" Evaluate this claim.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Entropy is a measure of disorder, or of the number of ways particles and energy can be arranged [1]",
+      "One mole of gas has a higher entropy than the same substance as a liquid [1]",
+      "Do not credit 'entropy is energy' or 'gases have more energy' as the meaning."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "(198 + 3 × 131) − (186 + 189) [1]",
+      "+216 J K⁻¹ mol⁻¹ [1]",
+      "A correct answer of 216 earns both marks without working.",
+      "Do not credit −46, which comes from using only one mole of hydrogen."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(198+3*131)-(186+189)",
+       "right": "216",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "At the minimum temperature ΔG = 0, so T = ΔH ÷ ΔS [1]",
+      "Consistent units: ΔS = 0.216 kJ K⁻¹ mol⁻¹, or ΔH = 206000 J mol⁻¹ [1]",
+      "T = 954 K [1]",
+      "A correct answer of 954 K earns all three marks. Allow 953.7 K, and carry forward an incorrect entropy change.",
+      "Do not credit 0.954 K, which comes from mixing kJ and J."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "206000/216",
+       "right": "953.7037",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "Any four from: the claim is not supported overall; feasible means only that ΔG is zero or negative, so the reaction is thermodynamically possible; feasibility says nothing about rate; the activation energy may be large, so a catalyst or a still higher temperature is needed; the reaction is reversible, so an equilibrium mixture forms and it is not complete; near the minimum temperature much methane and steam remain, though a higher temperature makes ΔG more negative and increases the yield [4]",
+      "Do not credit 'the claim is wrong because the reaction is endothermic' with no link to rate or extent."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Entropy measures the disorder of a system. One mole of a gas has a higher entropy than the liquid.\n(b) ΔS = (198 + 3 × 131) − (186 + 189) = +216 J K⁻¹ mol⁻¹\n(c) ΔG = 0, so T = ΔH ÷ ΔS. ΔH = 206000 J mol⁻¹. T = 206000 ÷ 216 = 954 K, which to more figures is 953.7037\n(d) The claim is not supported. Feasible only means that ΔG ≤ 0. It says nothing about rate, and a large activation energy may mean a catalyst is needed. The reaction is reversible, so it reaches equilibrium and is not complete. Raising the temperature further makes ΔG more negative and increases the yield."
+  },
+  {
+   "stem": "Sulfur dioxide and oxygen react in a closed vessel.\n2SO₂(g) + O₂(g) ⇌ 2SO₃(g)",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write the expression for Kc for this equilibrium.",
+     "marks": 1,
+     "answerLines": 2
+    },
+    {
+     "label": "(b)",
+     "text": "For this equilibrium, Kc is 3.0 × 10⁴ dm³ mol⁻¹ at 700 K and 40 dm³ mol⁻¹ at 900 K. Deduce the sign of the enthalpy change for the forward reaction. Explain your reasoning.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Explain the effect of increasing the pressure, at constant temperature, on the equilibrium yield of sulfur trioxide and on the value of Kc.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "In another experiment, 0.500 mol of SO₂ and 0.350 mol of O₂ were placed in a 2.00 dm³ vessel. At equilibrium there was 0.400 mol of SO₃. Calculate Kc at the temperature of this experiment. Give your answer to 3 significant figures, with units.",
+     "marks": 5,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Kc = [SO₃]² ÷ ([SO₂]²[O₂]) [1]"
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Kc decreases as temperature increases [1]",
+      "So the equilibrium moves to the left, the endothermic direction, on heating [1]",
+      "The forward reaction is exothermic, so ΔH is negative [1]",
+      "Do not credit 'negative' supported only by a statement about rate."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Equilibrium moves to the side with fewer moles of gas, 2 moles on the right against 3 on the left [1]",
+      "So the yield of sulfur trioxide increases [1]",
+      "Kc is unchanged because it changes only with temperature [1]",
+      "Do not credit 'Kc increases because more sulfur trioxide forms'."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(d)",
+     "marks": 5,
+     "guidance": [
+      "Moles of SO₂ at equilibrium = 0.500 − 0.400 = 0.100 [1]",
+      "Moles of O₂ at equilibrium = 0.350 − 0.200 = 0.150 [1]",
+      "Divides by 2.00 dm³: [SO₂] = 0.0500, [O₂] = 0.0750, [SO₃] = 0.200 mol dm⁻³ [1]",
+      "Kc = 0.200² ÷ (0.0500² × 0.0750) = 213 to 3 significant figures [1]",
+      "Units dm³ mol⁻¹ [1]",
+      "A correct answer of 213 dm³ mol⁻¹ earns all five marks without working. Carry errors forward.",
+      "Do not credit 107, which comes from using moles without dividing by the volume, for the concentration mark."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": [
+      {
+       "kind": "value",
+       "left": "0.200^2/(0.0500^2*0.0750)",
+       "right": "213.3333",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Kc = [SO₃]² ÷ ([SO₂]²[O₂])\n(b) Kc falls as temperature rises, so heating moves the equilibrium to the left. The left is therefore the endothermic direction, so the forward reaction is exothermic and ΔH is negative.\n(c) There are 3 moles of gas on the left and 2 on the right, so higher pressure moves the equilibrium right and the yield of SO₃ rises. Kc is unchanged as only temperature changes it.\n(d) SO₂ = 0.500 − 0.400 = 0.100 mol. O₂ = 0.350 − 0.200 = 0.150 mol. Concentrations: SO₂ 0.0500, O₂ 0.0750, SO₃ 0.200 mol dm⁻³. Kc = 0.200² ÷ (0.0500² × 0.0750) = 213 dm³ mol⁻¹"
+  },
+  {
+   "stem": null,
+   "tables": [
+    {
+     "caption": "Results of a trial of a pain-relief drug",
+     "columns": [
+      "Treatment",
+      "Dose / mg",
+      "Patients gaining relief / %",
+      "Patients with side effects / %",
+      "Cost of one course / £"
+     ],
+     "rows": [
+      [
+       "Racemic mixture",
+       "200",
+       "62",
+       "18",
+       "4"
+      ],
+      [
+       "Enantiomer P only",
+       "100",
+       "63",
+       "7",
+       "15"
+      ],
+      [
+       "Enantiomer Q only",
+       "100",
+       "5",
+       "16",
+       "14"
+      ]
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how separate samples of two enantiomers, of equal concentration, affect plane polarised light.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Butanone reacts with HCN, in the presence of KCN, to form 2-hydroxy-2-methylbutanenitrile. Explain why the product is a racemic mixture.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "A company could sell the drug in the table as the racemic mixture or as enantiomer P only. Discuss which it should sell. Use the trial results and your knowledge of how enantiomers act as drugs.",
+     "marks": 6,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Each enantiomer rotates the plane of plane polarised light [1]",
+      "The two rotate it by equal angles in opposite directions [1]",
+      "Do not credit 'they reflect or bend the light differently'."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "The carbonyl group of butanone is planar [1]",
+      "The cyanide ion can attack from either side with equal probability [1]",
+      "So equal amounts of the two enantiomers form [1]",
+      "Saying that the carbon attacked now has four different groups is a correct extra detail; it is not needed for a mark.",
+      "Do not credit 'the butanone is planar' as a whole molecule, or 'two products form' with no mention of equal amounts."
+     ],
+     "levels": null,
+     "listings": [],
+     "checks": []
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Creditworthy points:",
+      "1. P gives about the same relief as the racemate (63% and 62%).",
+      "2. P does this at half the dose.",
+      "3. Q gives very little relief (5%).",
+      "4. P alone has fewer side effects (7% against 18%).",
+      "5. Q appears to cause many of the side effects (16%).",
+      "6. Enantiomers act differently because receptors or enzyme active sites have a specific three-dimensional shape.",
+      "7. The racemate is much cheaper (£4 against £15).",
+      "8. Obtaining P alone needs separation or a stereospecific synthesis, which adds cost or waste.",
+      "9. The data are limited, for example trial size and long-term effects are not given.",
+      "10. P might change into Q in the body, which would need testing.",
+      "11. A judgement linked to the evidence, for either choice.",
+      "Do not credit 'P is better' with no figure or reason."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "5 or more correct points. A clearly ordered argument with linked sentences and correct terms, which decide the mark within the level."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "3 or 4 correct points. Some linking and mostly correct terms. Order, linking and terms decide the mark within the level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "1 or 2 correct points, mostly separate statements. Order, linking and terms decide the mark within the level."
+      }
+     ],
+     "listings": [],
+     "checks": []
+    }
+   ],
+   "modelAnswer": "(a) Each rotates the plane of plane polarised light. They rotate it by the same angle but in opposite directions.\n(b) The C=O group in butanone is planar, so CN⁻ can attack from either side with equal chance. The carbon gains four different groups, so equal amounts of both enantiomers form.\n(c) P relieves pain in 63% of patients at 100 mg, about the same as 62% for 200 mg of racemate. Q gives relief in only 5% but causes side effects in 16%, so P alone has far fewer side effects, 7% against 18%. This is because receptors have a specific shape that the enantiomers fit differently. However, P costs £15 rather than £4, as it must be separated or made stereospecifically. I would sell P because of its safety, provided larger, longer trials confirm this and show it does not change into Q in the body."
+  }
+ ]
+}
