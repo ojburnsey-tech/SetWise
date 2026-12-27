@@ -1,0 +1,537 @@
+{
+ "subject": "ccea-technology-and-design",
+ "unit": "AS 1 Paper 1",
+ "kind": "mock",
+ "marks": 40,
+ "minutes": 60,
+ "plan": {
+  "title": "Materials, processes and products: practice paper",
+  "instructions": [
+   "Answer all questions.",
+   "You may use labelled sketches in any answer.",
+   "Show your working in calculations."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Material selection",
+      "commandWord": "State",
+      "focus": "Meaning of a mechanical property such as ductility"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Material selection",
+      "commandWord": "Explain",
+      "focus": "Why toughness matters for a cycling helmet or claw hammer"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Wood",
+      "commandWord": "Name",
+      "focus": "A hardwood suited to a chopping board"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Wood",
+      "commandWord": "Give",
+      "focus": "One reason for the choice"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Wood",
+      "commandWord": "Explain",
+      "focus": "Why plywood is more stable than solid timber"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Metal",
+      "commandWord": "Name",
+      "focus": "The metals in brass"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Metal",
+      "commandWord": "State",
+      "focus": "Purpose of annealing"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Metal",
+      "commandWord": "Name",
+      "focus": "A coating that uses zinc to protect steel"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Metal",
+      "commandWord": "Give",
+      "focus": "One reason for choosing aluminium for a ladder"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Plastic",
+      "commandWord": "Describe",
+      "focus": "Main stages of injection moulding"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Modern and smart materials",
+      "commandWord": "What",
+      "focus": "Meaning of a smart material"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Modern and smart materials",
+      "commandWord": "Name",
+      "focus": "Smart material that returns to a set shape"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Modern and smart materials",
+      "commandWord": "Describe",
+      "focus": "Thermochromic use on a child's spoon"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Modern and smart materials",
+      "commandWord": "Explain",
+      "focus": "Why carbon fibre reinforced plastic suits a bicycle frame"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 8,
+      "topic": "Processing and manufacture",
+      "commandWord": "Compare",
+      "focus": "Batch laser cutting and hand methods for wooden toys"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Product analysis and communication",
+      "commandWord": "Discuss",
+      "focus": "Use of CAD models and physical prototypes in development"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Processing and manufacture",
+      "commandWord": "Calculate",
+      "focus": "Cost and waste of blanks cut from a strip"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State what is meant by the ductility of a metal.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why toughness is an important property for the head of a claw hammer.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Its ability to be drawn or stretched into a wire, or to deform under tension, without breaking [1]",
+      "Do not credit malleability, which is shaping by compression."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "The head receives repeated sudden impacts [1]",
+      "and a tough material absorbs the energy without cracking or shattering, which protects the user [1]",
+      "Do not credit \"it must be strong\" on its own."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Ductility is the ability of a metal to be stretched into a wire without breaking.\n(b) The head of a hammer is hit against nails again and again. A tough material absorbs these impacts without cracking, so pieces do not break off and injure the user."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name a hardwood that is suitable for a kitchen chopping board.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Give one reason why this wood is suitable.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why plywood is less likely to warp than a solid board of the same size.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Beech, maple or sycamore [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: close grain; hard-wearing surface; does not splinter easily; does not pass on taste or smell to food [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "It is made from an odd number of thin layers glued with the grain of each at 90° to the next [1]",
+      "so movement across the grain of one layer is resisted by the layers beside it [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Beech\n(b) It has a close grain, so it does not splinter easily.\n(c) Plywood is made of thin layers that are glued together with the grain of each one at right angles to the next. When one layer tries to swell across its grain, the layers on either side hold it in place."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the two main metals in brass.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "State the purpose of annealing a piece of copper that has been hammered into shape.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Name the process in which steel is dipped in molten zinc.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Give one reason why aluminium is used for ladders.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Copper and zinc [1]",
+      "Both are needed."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "To soften it, or restore its ductility, after work hardening [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Galvanising [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: light, so easy to carry; good strength for its weight; resists corrosion [1]",
+      "Do not credit \"cheap\"."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Copper and zinc\n(b) To make it soft again so that it can be shaped further without cracking.\n(c) Galvanising\n(d) It is light, so the ladder is easy to carry."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the process of injection moulding a plastic bottle cap.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Plastic granules, such as polypropylene, are fed from a hopper into a heated barrel [1]",
+      "A rotating screw moves the granules along, and heat and friction melt them [1]",
+      "The screw moves forward and forces the melted plastic into a closed mould under pressure [1]",
+      "The mould is cooled, and pressure is held while the plastic sets [1]",
+      "The mould opens and pins eject the cap, and then any sprue is removed [1]",
+      "Labelled sketches may earn any of these marks.",
+      "Do not credit a description of blow moulding or vacuum forming."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Polypropylene granules are placed in a hopper and fall into a heated barrel. A rotating screw carries them forward and they melt because of the heat and friction. The screw then acts like a ram and pushes the melted plastic into a closed steel mould under high pressure. Water channels cool the mould so that the plastic sets. The mould opens, pins push the cap out, and the small piece of waste from the injection point is removed."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is a smart material?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name a smart material that returns to its original shape when it is heated.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Describe how a thermochromic pigment could improve the safety of a spoon used to feed a baby.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why carbon fibre reinforced polymer is used for the frames of racing bicycles.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "A material with a property that changes in response to its surroundings, such as heat, light or force, and usually changes back [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Shape memory alloy, or nitinol [1]",
+      "Accept shape memory polymer."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "The pigment changes colour at a chosen temperature [1]",
+      "so the parent can see at a glance that the food is too hot before feeding the baby [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "High strength or stiffness for its weight [1]",
+      "so the bicycle accelerates more easily, or less of the rider's energy is lost as the frame bends [1]",
+      "Accept layers can be arranged to give strength where it is needed, with an effect on performance."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) A material that changes in response to something in its surroundings, such as temperature, and can change back again.\n(b) Shape memory alloy\n(c) The pigment would change colour when the food was hotter than a safe temperature. The parent would see the change and wait until the original colour came back before feeding the baby.\n(d) It is very stiff and strong for its weight. A light frame is easier to accelerate and to ride uphill, and a stiff one does not waste the rider's energy by bending."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A small company in Cookstown makes a plywood toy tractor. The parts are now cut by hand on a scroll saw. The company is thinking about buying a laser cutter to make batches of 200. Compare the two methods of cutting the parts.",
+     "marks": 8,
+     "answerLines": 16
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 8,
+     "guidance": [
+      "Accuracy: the laser repeats the same parts closely, so they fit together. Hand cutting varies with skill.",
+      "Speed: once the drawing is ready, the laser cuts many parts from a sheet without constant attention.",
+      "Cost: the laser has a high purchase price, plus extraction and maintenance. The saw is cheap but labour cost for each toy is high.",
+      "Flexibility: a change in design needs only a new file. Hand cutting is easily changed too, but templates must be remade.",
+      "Quality: the laser leaves scorched edges that may need sanding or may be used as a feature. It is limited by thickness, and some glues in plywood cut badly.",
+      "People: training in CAD is needed, and jobs may change. Safety differs, as fumes and fire replace a moving blade.",
+      "Comparison and application to 200 toys are needed for the top level."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "6–8",
+       "descriptor": "Several aspects, such as accuracy, speed, cost and finish, are compared directly and applied to batches of the toy, using correct technical terms. Writing is clear and organised."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–5",
+       "descriptor": "Some aspects are compared with some application, or the methods are described separately in detail. Technical terms are mostly correct."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "One or two simple differences are given with little technical detail."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The biggest difference for a batch of 200 is repeatability. A laser follows the same file every time, so every wheel and axle hole will be the same size and the tractors will fit together without extra work. On a scroll saw, even a skilled person will cut slightly to one side of the line, and the last fifty wheels on a Friday may not match the first fifty.\nThe laser is also faster. Parts can be fitted closely on one sheet, which reduces waste, and the operator can assemble one tractor while the next is being cut. By hand, each piece needs somebody's full attention. However, a laser cutter costs thousands of pounds, and the company would need an extractor for the fumes and someone who can use CAD. A scroll saw costs a small fraction of this. If the company sells only one batch a year, the machine might never pay for itself.\nThe finish differs too. The laser burns the edge of the plywood brown. Some customers like this, but on a toy it may need to be sanded, because soot comes off on small hands. A saw leaves a clean but rougher edge that also has to be sanded.\nBoth methods have dangers. A saw can cut fingers, and a laser can start a fire and must not be left alone.\nFor regular batches of 200, the laser is the better choice, as the saving in labour and the accuracy are repeated each time. Before buying one, the company could pay another workshop to cut its next batch. This would show whether customers like the finished toy without risking the price of the machine."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A designer is developing a new handle for a garden trowel for people with arthritis. Discuss the value of making simple physical models as well as CAD models.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "The trowel blade is pressed from a steel strip that is 120 mm wide. Each blank uses a 150 mm length of the strip, and the finished blade has an area of 13500 mm². Calculate the percentage of steel that is wasted, and the number of blanks that can be cut from a 30 m length of strip. Show your working.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Physical models can be held, so grip, size and comfort are tested by real users [1]",
+      "They are quick and cheap in foam or clay, and can be changed on the spot [1]",
+      "CAD models are accurate, can be edited and can be sent straight to a 3D printer or a manufacturer [1]",
+      "CAD allows testing of strength or appearance on screen before material is used, but gives no sense of how the handle feels [1]",
+      "Conclusion that both are needed, for example foam first to find the shape, then CAD to refine it [1]",
+      "Accept other valid points on either type of model. Points on only one type earn no more than three marks."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Area of strip for each blank: 120 × 150 = 18000 mm² [1]",
+      "Waste: 18000 − 13500 = 4500 mm² [1]",
+      "4500 ÷ 18000 × 100 = 25% [1]",
+      "30 m = 30000 mm [1]",
+      "30000 ÷ 150 = 200 blanks [1]",
+      "Follow through an incorrect area."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(120*150-13500)/(120*150)*100",
+       "right": "25",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "30*1000/150",
+       "right": "200",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A person with arthritis can only judge a handle by holding it. The designer could carve several from foam in an afternoon, ask users to try them and shave a little off the ones that were too thick. A CAD model cannot give this information. On the other hand, CAD gives exact sizes, and the shape can be checked for strength and sent to a 3D printer or a factory. A change can be made without starting again. The best approach is to use both, with foam to find a shape that feels right and CAD to turn it into something that can be manufactured.\n(b) The area of strip used for each blank is 120 × 150 = 18000 mm². The waste is 18000 − 13500 = 4500 mm², which is 4500 ÷ 18000 × 100 = 25%. The strip is 30 × 1000 = 30000 mm long, so it gives 30000 ÷ 150 = 200 blanks."
+  }
+ ]
+}

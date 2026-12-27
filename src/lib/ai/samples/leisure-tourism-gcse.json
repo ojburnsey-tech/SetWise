@@ -1,0 +1,830 @@
+{
+ "subject": "ccea-gcse-leisure-travel-and-tourism",
+ "unit": "Unit 1",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 90,
+ "plan": {
+  "title": "Understanding leisure, travel and tourism: practice paper",
+  "instructions": [
+   "Answer all questions.",
+   "Use the sources where a question tells you to.",
+   "Quality of written communication is assessed in the longer answers."
+  ],
+  "caseStudies": [
+   {
+    "title": "Source A: Four visitors to Ballyrone",
+    "body": [
+     "Ballyrone is a seaside town in County Down with a harbour, a long beach and a ruined castle.",
+     "Agnieszka lives in Lisburn. She drove to Ballyrone on Saturday with her two children, had chips on the wall and was home by seven.",
+     "Tom and Ravi flew from Manchester and stayed for three nights in a guest house. They walked in the Mournes and got wet twice.",
+     "Dr Lucy Hale came from Dublin for a conference on seaweed. She stayed for two nights in the hotel and saw the beach once, from a taxi.",
+     "The O'Hagans have a caravan nearby and spend every July there. Mr O'Hagan has not missed one since 1986."
+    ],
+    "tables": []
+   },
+   {
+    "title": "Source B: Ballyrone Leisure Centre",
+    "body": [
+     "The council's leisure centre was built in 1978. It has a pool, a sports hall and a small gym. The roof leaks above lane four. A private gym has opened beside the ring road. It is open all night and customers join by phone. The centre still takes bookings at the front desk between nine and five.",
+     "\"People like a friendly face,\" says the manager, Wilma Greer. However, the number of visits has fallen for three years in a row."
+    ],
+    "tables": [
+     {
+      "caption": "Table 1: Visits to Ballyrone Leisure Centre",
+      "columns": [
+       "Activity",
+       "2023",
+       "2024",
+       "2025"
+      ],
+      "rows": [
+       [
+        "Swimming",
+        "48000",
+        "45000",
+        "42000"
+       ],
+       [
+        "Gym",
+        "21000",
+        "15000",
+        "9000"
+       ],
+       [
+        "Sports hall",
+        "17000",
+        "17000",
+        "18000"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Leisure, travel and tourism concepts",
+      "commandWord": "Explain",
+      "focus": "Difference between a tourist and a day visitor"
+     },
+     {
+      "label": "(b)",
+      "marks": 8,
+      "topic": "Reasons and choices",
+      "commandWord": "Explain",
+      "focus": "Reasons for each visit and what influenced them"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Destinations",
+      "commandWord": "Describe",
+      "focus": "Two features of the town that would attract visitors"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Leisure, travel and tourism concepts",
+      "commandWord": "Explain",
+      "focus": "Meaning of domestic and inbound tourism with the source"
+     },
+     {
+      "label": "(e)",
+      "marks": 6,
+      "topic": "Types of holiday and customer",
+      "commandWord": "Analyse",
+      "focus": "What the two different guests expect from accommodation"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Components of leisure",
+      "commandWord": "Give",
+      "focus": "Three components of leisure"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Components of travel and tourism",
+      "commandWord": "Compare",
+      "focus": "Booking with a travel agent and booking online"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Components of travel and tourism",
+      "commandWord": "Explain",
+      "focus": "What a tour operator does"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Components of travel and tourism",
+      "commandWord": "Suggest",
+      "focus": "Three services of a tourist information centre"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": 1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Organisations and change",
+      "commandWord": "What",
+      "focus": "Sector of the council centre"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Organisations and change",
+      "commandWord": "Calculate",
+      "focus": "Change in total visits from 2023 to 2025"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Organisations and change",
+      "commandWord": "Which",
+      "focus": "Activity that has grown"
+     },
+     {
+      "label": "(d)",
+      "marks": 6,
+      "topic": "Organisations and change",
+      "commandWord": "Analyse",
+      "focus": "Reasons for the change in gym visits"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Technology in the industry",
+      "commandWord": "Explain",
+      "focus": "One way an app could help the centre"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Organisations and change",
+      "commandWord": "Explain",
+      "focus": "Why a council may keep a centre that loses money"
+     },
+     {
+      "label": "(g)",
+      "marks": 6,
+      "topic": "Organisations and change",
+      "commandWord": "Recommend",
+      "focus": "Two improvements and reasons"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Types of holiday and customer",
+      "commandWord": "Describe",
+      "focus": "Features of a package holiday and of a city break"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Reasons and choices",
+      "commandWord": "Explain",
+      "focus": "How age, income and time affect leisure choices"
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Technology in the industry",
+      "commandWord": "Explain",
+      "focus": "Benefits and problems of digital tickets"
+     },
+     {
+      "label": "(d)",
+      "marks": 9,
+      "topic": "Destinations",
+      "commandWord": "Discuss",
+      "focus": "Whether a cruise harbour would be good for a small town"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 9,
+      "topic": "Technology in the industry",
+      "commandWord": "Evaluate",
+      "focus": "Effect of online holiday rentals on a destination"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Destinations",
+      "commandWord": "Explain",
+      "focus": "How accessibility for disabled visitors can be improved"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain the difference between a tourist and a day visitor. Use an example from Source A.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why the four sets of visitors in Source A came to Ballyrone and what may have influenced their choice.",
+     "marks": 8,
+     "answerLines": 16
+    },
+    {
+     "label": "(c)",
+     "text": "Describe two features of Ballyrone that could attract different types of visitor.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why Tom and Ravi, who live in England, are domestic tourists in the United Kingdom, but Dr Hale is an inbound tourist.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Analyse how the expectations that Tom and Ravi have of their accommodation may differ from those of Dr Hale.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "A tourist stays away from home for at least one night, but a day visitor goes home on the same day [1]",
+      "An example, such as Agnieszka is a day visitor, or Tom and Ravi are tourists [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 8,
+     "guidance": [
+      "Agnieszka: leisure, a family day out. It is near, needs no booking and costs little.",
+      "Tom and Ravi: a holiday based on activity and scenery, with an airport within reach.",
+      "Dr Hale: business. The conference decided the place and not the beach.",
+      "The O'Hagans: habit, tradition and relaxation. They own a caravan, so accommodation costs little and they know people there.",
+      "Influences include cost, distance, time, age and stage of family life, interests, weather and past experience.",
+      "Credit the idea that one visit can have more than one purpose.",
+      "An answer that covers only one or two of the visits cannot reach the top level."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–8",
+       "descriptor": "Several points are developed clearly and applied to the situation, covering each part of the question. Writing is well organised."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Points are explained with some application. An answer on only one part of the question cannot go beyond this level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "One or two simple points with little explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "A feature, such as the beach [1]",
+      "who it attracts and why, such as families with young children, because it is free and they can play [1]",
+      "A second feature, such as the castle, harbour or nearby mountains [1]",
+      "who it attracts and why, such as people interested in history, or walkers [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Domestic tourism is travel within a person's own country [1]",
+      "Manchester and County Down are both in the United Kingdom [1]",
+      "Dr Hale lives in Dublin, which is in a different country, so she is visiting from abroad [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 6,
+     "guidance": [
+      "Tom and Ravi: a reasonable price, a filling breakfast, somewhere to dry wet clothes and boots, local advice on routes, a relaxed welcome.",
+      "Dr Hale: fast wifi, a desk, quiet, quick check-in, receipts for expenses, conference rooms on site, taxis arranged.",
+      "Shared: clean, safe and comfortable rooms.",
+      "Reason for each difference, such as who pays and how time is spent.",
+      "An answer on only one of the two cannot go beyond the middle level."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Two or more points are explained clearly and applied to the situation. Writing is clear."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Two points are explained with limited application, or one is explained well."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two simple points with little explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A tourist stays away for at least one night. A day visitor returns home the same day, as Agnieszka did when she drove back to Lisburn by seven.\n(b) Agnieszka came for leisure. Lisburn is close enough for a day out, and the beach and castle would keep two children busy without costing much. Having a car made it easy.\nTom and Ravi were on holiday. They wanted to walk in the Mournes, so their interest in outdoor activity influenced their choice. A short flight from Manchester meant that they could fit it into a long weekend.\nDr Hale came on business. She did not choose Ballyrone for its scenery, as she only saw the beach from a taxi. The conference was there, and the organisers may have picked the town because of its hotel.\nThe O'Hagans come every July. Habit is the strongest influence, because Mr O'Hagan has been coming since 1986. They already have a caravan, so the holiday is cheap, and they probably have friends there whom they look forward to seeing.\n(c) The long beach would attract families, because children can play there all day for nothing. The ruined castle would attract visitors who are interested in history, as well as photographers.\n(d) A domestic tourist travels inside the country where they live. Manchester and County Down are both in the United Kingdom. Dr Hale lives in Dublin, which is in the Republic of Ireland, so she has come into the United Kingdom from another country.\n(e) Tom and Ravi are paying for themselves, so price will matter to them. After a wet day in the mountains they would want a hot shower, somewhere to dry their boots and an owner who can tell them which path is not flooded. A large breakfast would be more useful than a meeting room.\nDr Hale is there to work, and her employer is probably paying. She would expect fast wifi, a desk and a quiet room where she can prepare her talk. She would want to check in quickly and be given a receipt. Having the conference in the same building would save her time.\nAll of them would expect a clean and safe room, but Tom and Ravi are likely to value a friendly welcome, while Dr Hale might care more about speed."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Give one example of each of these types of leisure activity: home-based leisure, arts and entertainment, and countryside recreation.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Compare booking a holiday through a travel agent with booking the same holiday online.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "Explain the difference between the work of a tour operator and that of a travel agent.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Suggest three ways in which a visitor information centre could help tourists who have just arrived in a town.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Home-based: such as gaming, reading, television, cooking or gardening [1]",
+      "Arts and entertainment: such as going to a concert, cinema, theatre or gallery [1]",
+      "Countryside recreation: such as hill walking, angling, orienteering or birdwatching [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Agent: personal advice, one person to contact if something goes wrong, help for people who are not confident online, but limited opening hours and perhaps a fee.",
+      "Online: open at all times, easy to compare prices and read reviews, but the customer has to check details and may have to solve problems alone.",
+      "Protection depends on the type of booking and not only on where it is made.",
+      "Suitability: a complicated trip or a nervous traveller may suit an agent, and a simple city break may suit online booking.",
+      "Two separate descriptions with no comparison cannot reach the top level."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Two or more points are explained clearly and applied to the situation. Writing is clear."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Two points are explained with limited application, or one is explained well."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two simple points with little explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "A tour operator puts together transport, accommodation and other parts into a package [1]",
+      "A travel agent sells holidays to the public, or gives advice, on behalf of operators [1]",
+      "Link between them, such as the agent earns commission on the packages that it sells [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: maps; opening times; booking accommodation or tickets; advice on transport; details of events; information in other languages; selling local gifts; help in an emergency [3]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Gaming at home, going to the cinema, and hill walking.\n(b) A travel agent offers personal service. The customer can explain what they want, and somebody with experience puts the holiday together. If a flight is cancelled, they have a person to ring. Booking online means doing this work yourself, but it can be done at midnight in your pyjamas, whereas the agent has opening hours.\nIt is usually easier to compare prices online, because dozens of companies can be checked in a few minutes. An agent may only offer holidays from certain operators. On the other hand, it is also easier to make a mistake online, such as entering the wrong date or missing a charge for luggage.\nA family planning a complicated trip to three countries might be better with an agent, while a couple who want two nights in Liverpool can easily book it themselves.\n(c) A tour operator creates the holiday by joining together flights, hotels and transfers. A travel agent sells that holiday to customers and advises them. The agent is usually paid a commission by the operator.\n(d) It could give them a map, book a room for them and tell them about events that are on that week."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "In what sector is Ballyrone Leisure Centre?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the fall in the total number of visits to the centre between 2023 and 2025. Show your working.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Which activity at the centre had more visits in 2025 than in 2023?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Analyse the reasons for the change in visits to the gym at the leisure centre.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(e)",
+     "text": "Explain how an app for bookings could help the leisure centre to win back customers.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Explain why the council might keep the centre open even if it loses money.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "Recommend two changes that Wilma should make to the leisure centre. Give reasons for your choices.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Public sector [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "2023: 48000 + 21000 + 17000 = 86000 and 2025: 42000 + 9000 + 18000 = 69000 [1]",
+      "86000 − 69000 = 17000 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "48000+21000+17000-42000-9000-18000",
+       "right": "17000",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Sports hall [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 6,
+     "guidance": [
+      "The gym has lost more than half of its visits, from 21,000 to 9,000, which is much faster than the pool.",
+      "Competition: the private gym is open all night and customers can join by phone.",
+      "Convenience: the centre takes bookings only at the desk from nine to five, when many people are at work.",
+      "Condition: the building is from 1978, the gym is small and the leaking roof gives a poor impression.",
+      "The sports hall and pool face less direct competition, which supports the view that the new gym is the main cause.",
+      "Credit wider reasons, such as exercising at home, if linked to the figures."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Two or more points are explained clearly and applied to the situation. Writing is clear."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Two points are explained with limited application, or one is explained well."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two simple points with little explanation."
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Customers can book at any time and from anywhere [1]",
+      "so people who work from nine to five are more likely to use the centre [1]",
+      "The centre can send reminders or offers, or collect data on what is popular, so that it can fill quiet times [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "A public sector organisation aims to provide a service and not only to make a profit [1]",
+      "Swimming lessons and sport improve health and safety in the community [1]",
+      "Low prices let people on low incomes, clubs or schools take part, and the private gym may not serve them [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 6,
+     "guidance": [
+      "Suitable changes: online booking; longer opening hours; repair of the roof; more use of the sports hall; classes for particular groups; joint tickets for pool and gym; a survey of former users; turning the gym into another use.",
+      "Reasons should link to the source, such as the fall in gym visits or the growth of the sports hall.",
+      "Credit awareness of cost and of keeping the friendly service.",
+      "Two changes with no reasons remain in the lowest level."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Two or more points are explained clearly and applied to the situation. Writing is clear."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Two points are explained with limited application, or one is explained well."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two simple points with little explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The public sector\n(b) In 2023 there were 48000 + 21000 + 17000 = 86000 visits. In 2025 there were 42000 + 9000 + 18000 = 69000. The fall was 86000 − 69000 = 17000.\n(c) Sports hall\n(d) Visits to the gym fell from 21,000 to 9,000 in two years, which is a loss of more than half. The most likely reason is the new private gym by the ring road. It is open all night, so somebody who works shifts can go at any time, and members can join on their phones. The council's centre takes bookings only at the front desk between nine and five, when most customers are at work or school.\nThe quality of the building may be another reason. It was built in 1978, its gym is small and the roof leaks. Customers who have seen modern equipment elsewhere may not want to come back.\nThe other figures support this. The sports hall gained visits, and swimming fell by much less. The private gym probably does not have a pool or a hall, so the centre has lost customers mainly where it has a rival.\n(e) With an app, customers could book a session at ten at night from their sofa. People who are at work during desk hours would find it easier to use the centre. The app could also send them an offer when the pool was quiet.\n(f) The council aims to provide a service and does not have to make a profit. Children in a seaside town need to learn to swim. If the centre closed, families who could not afford the private gym would have nowhere to go.\n(g) First, Wilma should introduce online booking. It would cost much less than a new building, and it deals with the biggest difference between the centre and its rival. She could keep the desk open as well, because some older customers do like a friendly face.\nSecond, she should build on what the private gym cannot offer. Sports hall visits rose to 18,000, so there is demand. Part of the old gym could become a room for classes, such as exercise for older people or parents with babies, who may not feel comfortable in an all-night gym. Trying to compete on equipment would be expensive, and she would probably lose.\nThe roof should be repaired before any of this is advertised, because new customers will not come back if it drips on them."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the main features of a package holiday and of a city break.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how age and income can affect the leisure activities that people choose.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "Explain one benefit and one problem for passengers of using digital tickets at an airport.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(d)",
+     "text": "A cruise company wants its ships to stop at a small town on the north coast. Discuss the advantages and disadvantages for the town.",
+     "marks": 9,
+     "answerLines": 18
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Package: transport and accommodation, at least, are sold together at one price [1]",
+      "often to a resort for a week or two, with transfers or a representative [1]",
+      "City break: a short stay, usually of one to four nights, in a city [1]",
+      "to see sights, shops, food or events, often booked in separate parts [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Age: energy, fitness, independence, family responsibilities and free time change through life. Retired people may have more time in the daytime.",
+      "Income: affects memberships, equipment, travel, tickets and holidays. Low income may lead to free or home-based activities.",
+      "The two can interact, for example a student with time but little money.",
+      "Avoid stereotypes. Credit examples showing that people of any age enjoy many activities.",
+      "An answer on only one factor cannot go beyond the middle level."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Two or more points are explained clearly and applied to the situation. Writing is clear."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Two points are explained with limited application, or one is explained well."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two simple points with little explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Benefit: no paper to lose or print, quicker check-in, and live updates on gates and delays.",
+      "Problem: a flat battery, no signal, a broken screen, or people without a smartphone who are excluded or have to pay to print.",
+      "Each point should be developed to show its effect on the passenger.",
+      "An answer on only the benefit or only the problem cannot go beyond the middle level."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Two or more points are explained clearly and applied to the situation. Writing is clear."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Two points are explained with limited application, or one is explained well."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two simple points with little explanation."
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 9,
+     "guidance": [
+      "Advantages: passengers spend in shops, cafés, taxis and tours. Jobs may be created, and some visitors may return for longer. Improvements to the harbour or roads benefit residents.",
+      "Disadvantages: crowds for a few hours, traffic, litter, pressure on toilets and paths. Many passengers have already paid for meals on board, so spend little.",
+      "Disadvantages: seasonal income, pollution from ships, and loss of character that may put off other tourists.",
+      "Ways to reduce the problems: limits on numbers, staggered visits, a charge for each passenger, local guides.",
+      "A conclusion supported by reasons is needed for the top level."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Points on both sides are developed and applied, and lead to a judgement supported by reasons. Writing is clear and well organised."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Points are explained with some application, or the judgement is brief. An answer with only one side cannot go beyond this level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "One or two simple points with little explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) In a package holiday, flights and accommodation are sold together for one price. It often lasts a week or two in a resort, and transfers from the airport may be included. A city break is a short stay of a few nights in a city such as Barcelona. People go to see the sights, to shop and to eat out.\n(b) Age affects how much free time and freedom people have. A child needs an adult to take them to swimming, while a teenager can go out with friends. Parents of young children may choose activities that suit the whole family. Many retired people have time during the day, so they can use a golf course or a leisure centre when it is quiet. Health can matter too, although there are plenty of people of seventy who could outrun a teenager.\nIncome decides what people can afford. Someone who earns a high wage might join a private gym or go skiing every winter. A family with little to spend may choose a walk in the park, a library or games at home. The two factors can work together. A student may have long summers but no money, and somebody in a demanding job may have money but no time to spend it.\n(c) A benefit is that passengers can check in at home and keep the ticket on their phone. They do not have to queue at a desk or worry about losing a piece of paper, and the app may tell them if the gate changes. This makes the journey through the airport quicker and less stressful.\nA problem is that the ticket depends on the phone. If the battery dies in the security queue, the passenger may have to go back to the desk and could miss the flight. It is also harder for people who do not own a smartphone. Some older travellers may need to ask a relative for help or pay to have a card printed.\n(d) A cruise ship could bring a thousand visitors to the town in one day. Some would buy gifts, have a coffee or take a taxi to the Giant's Causeway, so local businesses would earn money and might take on extra staff. The harbour would probably have to be improved, and this would also help fishing boats. A few passengers might like the place so much that they came back for a week.\nHowever, passengers have already paid for their meals on the ship, so they may spend very little on shore. They would all arrive together and leave together, which means that the streets would be crowded at noon and empty by five. A small town may not have enough toilets, parking for coaches or bins. Residents could find it hard to get to the shop or the doctor on those days. Ships cause pollution, and people who come to the north coast for peace and quiet might stay away.\nMuch depends on size and timing. One small ship a fortnight would be very different from two large ones on the same Saturday. I think that the town should accept only if it can limit the number of passengers and charge a small fee for each one, to be spent on paths and toilets. If the company will not agree to this, then the town would be giving away the thing that people come to see and getting a few coffees in return."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Many tourists now rent homes from their owners through websites rather than staying in hotels. Evaluate the effects of this change on tourists and on local people.",
+     "marks": 9,
+     "answerLines": 18
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how a visitor attraction, such as a castle, could improve access for disabled visitors.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 9,
+     "guidance": [
+      "Tourists: more choice, often lower cost for groups, kitchens, a feeling of living like a local. Standards may vary, and there is nobody at a reception desk.",
+      "Local people, benefits: owners earn income, and small shops and restaurants outside the centre gain customers. It provides beds where there are no hotels.",
+      "Local people, drawbacks: fewer homes to rent all year and higher rents, noise, and streets that are empty in winter. Hotels may lose trade and jobs.",
+      "Judgement may depend on the place, the number of rentals and how they are controlled.",
+      "Credit suggested controls, such as registration or a limit on nights."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Points on both sides are developed and applied, and lead to a judgement supported by reasons. Writing is clear and well organised."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Points are explained with some application, or the judgement is brief. An answer with only one side cannot go beyond this level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "One or two simple points with little explanation."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Physical access: ramps, handrails, lifts where possible, level paths, seating, accessible toilets and parking close to the entrance.",
+      "Information: large print, audio description, sign language tours, and clear details on the website so that people can plan.",
+      "Staff: training and a quiet hour for visitors who are sensitive to noise.",
+      "Limits: an old building may be protected, so a film or virtual tour of upper floors may be used.",
+      "Improvements should be linked to how they help. A list remains in the lower levels."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Two or more points are explained clearly and applied to the situation. Writing is clear."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Two points are explained with limited application, or one is explained well."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two simple points with little explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) For tourists, the change has brought more choice. A family of five may find a house with a garden and a kitchen for less than the price of two hotel rooms. They can cook for a child with allergies and feel that they are living in the place and not only visiting it. The risk is that the house may not match its photographs. If the shower breaks at night there is no receptionist, just a phone number.\nFor local people the effects are mixed. An owner can earn money from a spare room or an inherited cottage, and visitors who stay in ordinary streets use shops and cafés that tourists used to miss. In a village with no hotel, rentals may be the only reason that anybody stays overnight. But if owners can earn more from tourists in the summer than from a tenant all year, fewer homes are left for people who live and work there. Rents go up, young people move away, and in January half of the windows are dark. Hotels, which employ cleaners, cooks and receptionists, may lose business.\nOverall, I think that tourists have gained more than local people. A few rentals can help a place, but a great many can harm the community that made it attractive. The effect is worst in small, popular towns, where homes were already scarce. Rules that require owners to register and that limit the number of nights could keep most of the benefits, provided that somebody checks that they are followed.\n(b) A castle was built to keep people out, so access can be difficult. Ramps and firm, level paths would help visitors who use wheelchairs, and so would parking near the entrance and an accessible toilet. Handrails and seats would help people who can walk but get tired. It may not be possible to put a lift in an ancient tower, but a film of the view from the top could be shown on the ground floor.\nNot all disabilities affect movement. An audio guide that describes the rooms would help a blind visitor, and sign language tours or subtitles would help someone who is deaf. A quiet hour without music or school groups could suit an autistic child. The website should say honestly what is and is not accessible, so that nobody travels a long way and then finds that they cannot get past the gate."
+  }
+ ]
+}

@@ -1,0 +1,930 @@
+{
+ "subject": "ccea-gcse-science-single-award",
+ "unit": "Unit 1 Higher",
+ "kind": "mock",
+ "marks": 60,
+ "minutes": 60,
+ "plan": {
+  "title": "Biology: practice paper",
+  "instructions": [
+   "Answer all questions.",
+   "Quality of written communication is assessed in question three part (b).",
+   "Show your working in calculations."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Cells",
+      "commandWord": "Name",
+      "focus": "Part of a cell that controls it"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Cells",
+      "commandWord": "Give",
+      "focus": "Two structures found in a leaf cell but not a cheek cell"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Cells",
+      "commandWord": "State",
+      "focus": "Function of the cell membrane"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Cells",
+      "commandWord": "Why",
+      "focus": "Why a stain is used on cheek cells"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Food, diet and health",
+      "commandWord": "Explain",
+      "focus": "How a small intestine is adapted for absorption"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Food, diet and health",
+      "commandWord": "Calculate",
+      "focus": "Body mass index from mass and height"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Food, diet and health",
+      "commandWord": "Explain",
+      "focus": "Why a very active person may have a misleading BMI"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Ecological relationships",
+      "commandWord": "Describe",
+      "focus": "What the terms biodiversity and habitat mean"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Ecological relationships",
+      "commandWord": "Describe",
+      "focus": "Method to compare daisies on two parts of a school field"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Chromosomes and genes",
+      "commandWord": "What",
+      "focus": "What genes are made of"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Chromosomes and genes",
+      "commandWord": "Calculate",
+      "focus": "Probability of a child with cystic fibrosis from two carriers"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Chromosomes and genes",
+      "commandWord": "Explain",
+      "focus": "Why some couples choose genetic screening and one concern"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Co-ordination and control",
+      "commandWord": "Describe",
+      "focus": "How insulin controls blood glucose after a meal"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Co-ordination and control",
+      "commandWord": "Name",
+      "focus": "A long-term effect of diabetes"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Co-ordination and control",
+      "commandWord": "Compare",
+      "focus": "Differences between nervous and hormonal messages"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Disease and body defences",
+      "commandWord": "Name",
+      "focus": "Type of microorganism that causes flu"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Disease and body defences",
+      "commandWord": "Explain",
+      "focus": "How a vaccine gives immunity"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Disease and body defences",
+      "commandWord": "Explain",
+      "focus": "Why antibiotics do not help with flu"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Disease and body defences",
+      "commandWord": "State",
+      "focus": "Role of blood clotting in defence"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Disease and body defences",
+      "commandWord": "Describe",
+      "focus": "How phagocytes destroy bacteria"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Disease and body defences",
+      "commandWord": "Suggest",
+      "focus": "Two ways to reduce the spread of a cold in school"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Reproductive system",
+      "commandWord": "Describe",
+      "focus": "Path of a sperm to the egg"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Reproductive system",
+      "commandWord": "Name",
+      "focus": "Organ where the embryo implants"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Reproductive system",
+      "commandWord": "What",
+      "focus": "Function of the placenta"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Reproductive system",
+      "commandWord": "Name",
+      "focus": "Hormone that causes male secondary sexual characteristics"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Reproductive system",
+      "commandWord": "State",
+      "focus": "How a condom prevents pregnancy"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Reproductive system",
+      "commandWord": "Give",
+      "focus": "One advantage of a condom over the pill"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Variation and adaptation",
+      "commandWord": "What",
+      "focus": "Type of variation shown by height"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Variation and adaptation",
+      "commandWord": "Give",
+      "focus": "Two examples of discontinuous variation"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Variation and adaptation",
+      "commandWord": "Explain",
+      "focus": "Why identical twins may differ in mass"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Variation and adaptation",
+      "commandWord": "State",
+      "focus": "One adaptation of a cactus"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Variation and adaptation",
+      "commandWord": "What",
+      "focus": "Name for survival of the best adapted"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Variation and adaptation",
+      "commandWord": "Explain",
+      "focus": "How dark moths became more common in sooty woodland"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Variation and adaptation",
+      "commandWord": "Predict",
+      "focus": "Change after clean air laws"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Variation and adaptation",
+      "commandWord": "Give",
+      "focus": "Reason for the prediction"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the part of a cell that contains chromosomes.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Give two structures that are found in a leaf cell but not in a cheek cell.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "State the function of the cell membrane.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Why is a stain added to cheek cells before they are viewed with a microscope?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Nucleus [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: cell wall; chloroplasts; large permanent vacuole [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Controls what enters and leaves the cell [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "To make parts of the cell, such as the nucleus, easier to see [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Nucleus\n(b) Cell wall and chloroplasts\n(c) It controls which substances enter and leave the cell.\n(d) So that the nucleus can be seen clearly."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain how the lining of the small intestine is adapted to absorb digested food quickly.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the body mass index of a woman with a mass of 72 kg and a height of 1.5 m. Use the equation BMI = mass ÷ height². Show your working.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why body mass index may give a misleading picture of the health of a rugby player.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Villi give a large surface area [1]",
+      "The walls are thin, or one cell thick, so there is a short distance for diffusion [1]",
+      "A good blood supply carries food away and keeps the concentration gradient steep [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "72 ÷ (1.5 × 1.5), or 72 ÷ 2.25 [1]",
+      "32 [1]",
+      "The unit kg/m² is not needed."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "72/(1.5*1.5)",
+       "right": "32",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Muscle has a large mass, and BMI does not separate muscle from fat [1]",
+      "so the player may appear overweight although they have little body fat [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The lining is covered with villi, which give a very large surface area. Their walls are only one cell thick, so food does not have far to diffuse. A network of blood capillaries carries the food away, so more keeps diffusing in.\n(b) BMI = 72 ÷ (1.5 × 1.5) = 72 ÷ 2.25 = 32\n(c) A rugby player has a lot of muscle, which is heavy. BMI does not show whether mass is muscle or fat, so a fit player could be described as overweight."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe what is meant by the terms habitat and population.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Describe how pupils could compare the number of daisies on the football pitch with the number in the uncut grass beside it.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Habitat: the place where an organism lives [1]",
+      "Population: all the organisms of one species in an area [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Use a quadrat of known size.",
+      "Place it at random, for example with coordinates from random numbers, to avoid bias.",
+      "Count the daisies in each quadrat and record the results in a table.",
+      "Repeat, at least ten times in each area.",
+      "Calculate an average for each area and compare them.",
+      "Keep the quadrat size and number of samples the same, and work on the same day.",
+      "A count of the total number in each area by eye should not go beyond the lowest level."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes most steps in a sensible order with correct scientific terms, including how a fair or useful result is obtained. Spelling, punctuation and grammar are good."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes some steps with some scientific terms. The order or detail is incomplete."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two simple points. Writing may be hard to follow."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A habitat is the place where an organism lives. A population is all the members of one species that live in an area.\n(b) The pupils should mark out an area of the same size on the pitch and in the uncut grass. They should use random numbers as coordinates to decide where to place a quadrat, so that they do not just choose places with a lot of daisies. They count the daisies inside the quadrat and write the number in a table. This is repeated ten times in each area with the same quadrat. They then add up the results for each area, divide by ten to find the average and compare the two averages."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is a gene?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the probability that two parents who each carry one allele for cystic fibrosis will have a child with the condition. The parents are both Ff, and f is recessive. Show the possible genotypes of their children.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Explain one benefit and one concern about genetic screening before birth.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "A short section of DNA, or of a chromosome, that codes for a characteristic or protein [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Gametes F and f from each parent [1]",
+      "Offspring FF, Ff, Ff and ff [1]",
+      "Only ff has the condition, so the probability is 1 ÷ 4 = 0.25 [1]",
+      "Accept 1 in 4 or 25%."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1/4",
+       "right": "0.25",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Benefit, such as parents can prepare or make an informed decision [1]",
+      "Concern, such as a small risk of miscarriage from some tests, anxiety from the result, or difficult ethical decisions [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) A short section of DNA that controls a characteristic.\n(b) Each parent makes gametes F and f. The possible children are FF, Ff, Ff and ff. Only ff has cystic fibrosis, so the probability is 1 ÷ 4 = 0.25, or 25%.\n(c) Parents who learn about a condition early can prepare for the care that their child will need. However, some of the tests carry a small risk of miscarriage."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how the body lowers blood glucose after a meal.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Name one long-term effect of poorly controlled diabetes.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Compare the speed and duration of nervous and hormonal messages.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "The rise in glucose is detected by the pancreas [1]",
+      "which releases insulin into the blood [1]",
+      "Insulin causes the liver to take in glucose and store it as glycogen, or cells to use more in respiration [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: damage to eyes or sight loss; kidney damage; heart disease or stroke; nerve damage; poor circulation [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Nervous messages travel faster [1]",
+      "Hormonal effects usually last longer [1]",
+      "Both statements must be comparative."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The pancreas detects that blood glucose has risen and releases insulin. The insulin travels in the blood to the liver, which takes in glucose and changes it to glycogen.\n(b) Damage to the eyes\n(c) Nerve messages travel much faster than hormones. The effects of hormones usually last longer."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the type of microorganism that causes flu.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how a vaccine against measles protects a child from the disease.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why a doctor will not give antibiotics to a patient with flu.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "State how blood clotting helps to protect the body from disease.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Describe how a phagocyte destroys a bacterium.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Suggest two ways in which a school could reduce the spread of colds.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Virus [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "It contains dead or weakened microorganisms, with antigens [1]",
+      "Lymphocytes make antibodies and memory cells [1]",
+      "If the child meets the real virus, antibodies are made quickly enough to prevent illness [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Antibiotics kill bacteria but do not affect viruses [1]",
+      "Using them when they are not needed increases the chance that resistant bacteria develop [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "It seals a wound so that microorganisms cannot enter [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "It surrounds or engulfs the bacterium [1]",
+      "and digests it with enzymes [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: encourage pupils to cover coughs and sneezes; provide soap or hand gel; open windows; ask pupils who are ill to stay at home; clean shared surfaces [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Virus\n(b) The vaccine contains a weakened form of the virus. The child's lymphocytes respond by making antibodies, and some remain as memory cells. If the real virus enters the body later, they make antibodies so quickly that the child does not become ill.\n(c) Flu is caused by a virus, and antibiotics work only against bacteria. Using them without need also makes it more likely that bacteria will become resistant.\n(d) A clot seals the cut so that microorganisms cannot get in.\n(e) The phagocyte surrounds the bacterium and takes it in. Enzymes then digest it.\n(f) It could provide hand gel at the doors and ask teachers to open windows between classes."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the route of a sperm from the vagina to the place where fertilisation usually happens.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Name the organ in which an embryo implants.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What is one function of the placenta?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Name the hormone that causes the changes of puberty in boys.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "State how a condom helps to prevent pregnancy.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Give one advantage of using a condom rather than the contraceptive pill.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Through the cervix and the uterus [1]",
+      "to the oviduct [1]",
+      "Accept fallopian tube for oviduct."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Uterus [1]",
+      "Accept lining of the womb."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: passes oxygen or glucose to the fetus; removes carbon dioxide or urea; makes hormones [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Testosterone [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "It stops sperm from reaching the egg, or entering the vagina [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: protects against sexually transmitted infections; no hormones, so no side effects from them; does not have to be taken daily [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) It passes through the cervix and the uterus and into the oviduct, where it may meet an egg.\n(b) Uterus\n(c) It passes oxygen from the mother to the fetus.\n(d) Testosterone\n(e) It acts as a barrier, so sperm cannot reach the egg.\n(f) It also protects against sexually transmitted infections."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What type of variation is shown by height in humans?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Give two examples of discontinuous variation in humans.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why identical twins may have different masses.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "State one adaptation that helps a cactus to survive in a desert.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "What name is given to the process in which the best adapted organisms survive and breed?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Explain why dark moths became more common than pale moths in woods where the trees were covered with soot.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Predict what would happen to the number of pale moths after the air became cleaner.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Give a reason why this change would happen.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Continuous [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: blood group; ability to roll the tongue; attached or free ear lobes; fixed eye colour groups [2]",
+      "Do not credit height, mass or foot length."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Their environment differs, such as diet or exercise, although their genes are the same [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: spines in place of leaves reduce water loss; thick stem stores water; long or wide roots; thick waxy cuticle [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Natural selection [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Dark moths were harder for birds to see on dark bark, so more survived [1]",
+      "They bred and passed on the gene, or allele, for dark colour [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "It would increase [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "The bark becomes paler, or lichens return, so pale moths are better hidden from birds [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Continuous variation\n(b) Blood group and tongue rolling\n(c) They have the same genes, but one may eat more or take less exercise than the other.\n(d) Its thick stem stores water.\n(e) Natural selection\n(f) Birds could see pale moths easily against the dark bark and ate more of them. More dark moths survived, bred and passed on the allele for dark wings.\n(g) The number of pale moths would increase.\n(h) The bark would become lighter, so pale moths would be camouflaged again."
+  }
+ ]
+}
