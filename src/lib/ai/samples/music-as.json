@@ -1,0 +1,271 @@
+{
+ "subject": "ccea-music",
+ "unit": "AS 3",
+ "kind": "class-test",
+ "marks": 40,
+ "minutes": 50,
+ "plan": {
+  "title": "Styles and vocabulary: class test",
+  "instructions": [
+   "Answer all questions.",
+   "Refer to works that you have studied where a question asks for examples."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Musical elements and vocabulary",
+      "commandWord": "Define",
+      "focus": "Meaning of modulation"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Musical elements and vocabulary",
+      "commandWord": "Explain",
+      "focus": "Difference between homophonic and polyphonic texture"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Musical elements and vocabulary",
+      "commandWord": "Describe",
+      "focus": "What a suspension is"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Musical elements and vocabulary",
+      "commandWord": "Explain",
+      "focus": "How a perfect, a plagal and an interrupted cadence differ"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Music for orchestra 1700–1900",
+      "commandWord": "Describe",
+      "focus": "How ritornello form works in a Baroque concerto"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Music for orchestra 1700–1900",
+      "commandWord": "Explain",
+      "focus": "How the orchestra grew between Haydn and Brahms"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Sacred vocal music: anthems",
+      "commandWord": "Compare",
+      "focus": "How a verse anthem differs from a full anthem"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 20,
+      "topic": "Secular vocal music: musicals",
+      "commandWord": "Discuss",
+      "focus": "How songs in musicals reveal character and move the story"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define the term modulation.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Explain the difference between homophonic and polyphonic texture.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Describe what is meant by a suspension.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Explain the difference between a perfect, a plagal and an interrupted cadence.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "A change of key within a piece [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Homophonic: a melody with accompaniment, or parts moving together in chords [1]",
+      "Polyphonic: two or more independent melodic lines heard at once [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "A note is held over from one chord into the next, where it clashes [1]",
+      "and then resolves, usually by falling a step [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Perfect: dominant to tonic, which sounds finished [1]",
+      "Plagal: subdominant to tonic, often heard as an Amen [1]",
+      "Interrupted: dominant to a chord other than the tonic, usually the submediant, so the expected ending is avoided [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) A change from one key to another during a piece.\n(b) In homophonic texture there is one main melody supported by chords. In polyphonic texture several independent melodies are heard at the same time.\n(c) A note from one chord is held on while the harmony changes, so that it creates a dissonance. It then resolves by moving down a step.\n(d) A perfect cadence moves from the dominant to the tonic and sounds complete. A plagal cadence moves from the subdominant to the tonic, as in the Amen at the end of a hymn. In an interrupted cadence the dominant leads somewhere unexpected, usually to the submediant, so the music has to continue."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how ritornello form is used in the fast movement of a Baroque concerto.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how the orchestra changed between the early symphonies of Haydn and the symphonies of Brahms.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Compare a verse anthem with a full anthem.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "A main theme, the ritornello, is played by the full orchestra at the start [1]",
+      "It returns during the movement, often shortened and in different keys [1]",
+      "Between its appearances come episodes for the soloist, or solo group, with lighter accompaniment and more virtuosic writing [1]",
+      "It returns in the tonic to end the movement [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Size: strings grew in number, and wind was added to a small group of strings, oboes and horns [1]",
+      "Clarinets became regular members, and trombones and contrabassoon appear in some symphonies [1]",
+      "Valves let horns and trumpets play a full range of notes, although Brahms often wrote with the natural horn in mind [1]",
+      "The continuo disappeared and wind instruments gained independent melodies, giving more variety of colour [1]",
+      "Accept other accurate changes."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Both are sacred settings, usually in English, for use in Anglican worship [1]",
+      "A full anthem is sung by the whole choir throughout [1]",
+      "A verse anthem alternates solo voices with the full choir [1]",
+      "A verse anthem needs independent accompaniment from organ or viols, while a full anthem may be unaccompanied or have the organ doubling the voices [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The movement opens with a theme for the whole orchestra, called the ritornello. This theme comes back several times, often shortened and in a related key. Between these returns there are episodes in which the soloist plays more difficult music over a light accompaniment. The movement ends when the ritornello returns in the home key.\n(b) Haydn's early symphonies were written for a small group of strings with oboes and horns, often with a keyboard continuo. By the time of Brahms the string section was much larger. Clarinets were normal, and he used trombones and contrabassoon in his first symphony. Valves had made brass instruments more flexible. Wind players no longer just doubled the strings, but had melodies of their own, so there was a much wider range of colour.\n(c) Both are sacred pieces with English words, written for services in the Church of England. In a full anthem the whole choir sings throughout, and the organ often just doubles the voices. In a verse anthem, sections for soloists alternate with sections for the choir. The solo verses need an independent accompaniment, played on the organ or by viols, as in some works by Gibbons."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Discuss how composers of musicals have used songs to reveal character and to move the story forward. Refer to at least two songs that you have studied.",
+     "marks": 20,
+     "answerLines": 40
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 20,
+     "guidance": [
+      "Early shows and revues often placed songs for entertainment with only a loose link to the plot. Integrated musicals, from \"Show Boat\" and later \"Oklahoma!\", tied songs more closely to it.",
+      "Solo numbers: an \"I want\" song early in a show sets out a character's hopes. A soliloquy can show a change of mind.",
+      "Ensembles: several characters can express different feelings at once, which spoken drama cannot do.",
+      "Musical means: melody, range, rhythm, harmony, key changes, orchestration, underscoring, reprise and leitmotif. Styles such as jazz, rock or hip-hop can mark a character or place.",
+      "Word setting: natural speech rhythm, patter, or long notes on important words.",
+      "Reprise: a tune that returns with new words can show how a character has changed.",
+      "Songs must be accurately named and described in musical detail. A summary of plot with no musical comment should not go beyond the second level from the bottom.",
+      "Accept any musicals from 1900 to the present."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "16–20",
+       "descriptor": "Detailed and perceptive discussion of how music reveals character and advances the story, with accurate musical analysis of at least two songs. Fluent, well organised writing."
+      },
+      {
+       "level": "Level 3",
+       "marks": "11–15",
+       "descriptor": "Good discussion of both character and story, supported by relevant musical detail from at least two songs. Clear writing."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "Some relevant discussion with limited musical detail, or with only one song treated well. Writing is generally clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "General comments, or a summary of plot, with little reference to music."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) In many early musical comedies a song was a pause in the story. A singer came forward, the audience applauded, and the plot waited. In the integrated musical, the song does some of the work of the drama, and when it ends something has changed.\nSongs can reveal character in a way that speech cannot, because the music may tell us more than the words. \"Ol' Man River\" from Kern's \"Show Boat\" is a good early example. Joe's melody begins low in the voice and moves in steady, repeated patterns that suggest the river and the endless work beside it. As the song goes on the line climbs, until it reaches a high note near the end, and we hear a strength that his position in society does not allow him to show. The tune returns later in the show, so the river becomes a reminder of time passing while people's lives change around it.\nBernstein's \"West Side Story\" uses a small musical idea to reveal feeling. In \"Maria\", the name is set to a rising tritone, an unstable interval, that resolves up a semitone. The same interval is heard elsewhere in the score in connection with the gangs and their violence. When it resolves in Tony's song, the music seems to say that love might settle the conflict, and an audience that has heard it in a more threatening form may doubt whether it will last. The rhythm is free at the start, almost like recitative, as if he were trying out the word, and it becomes a broad melody as he grows more certain.\nThe \"Tonight\" ensemble from the same show moves the story forward. The two gangs, Anita, Tony and Maria all look ahead to the same evening, but for different reasons. The gangs sing short, hard phrases over a driving rhythm, while the lovers have the long, lyrical tune that they shared earlier. At the climax the lines are heard together. In a play, five people speaking at once would be noise, but here counterpoint makes each one clear, and the audience understands that these plans cannot all succeed. No scene of dialogue could have created that tension so quickly.\nIt should be admitted that not every song in a good musical advances the plot. Some of the best loved ones mainly entertain, or give the audience a rest after a serious scene, and a dance number may be there because the company can dance. It could also be argued that shows built around existing pop songs have gone back to an older idea, since the story is arranged to suit the songs. Even so, the choice of style still tells us something about who is singing.\nOverall, composers have revealed character through melody, harmony and rhythm as much as through words, and have used ensembles and reprises to carry the story forward. The most effective songs do both. By the end of \"Maria\" we know Tony better, and we also know that he cannot now walk away from the danger that is coming."
+  }
+ ]
+}

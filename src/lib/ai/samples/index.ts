@@ -52,6 +52,15 @@ import englishLiteratureAs from "./english-literature-as.json";
 import politicsGcse from "./politics-gcse.json";
 import professionalBusinessServicesAs from "./professional-business-services-as.json";
 import religiousStudiesAs from "./religious-studies-as.json";
+import hospitalityGcse from "./hospitality-gcse.json";
+import healthSocialCareGcse from "./health-social-care-gcse.json";
+import movingImageArtsAs from "./moving-image-arts-as.json";
+import movingImageArtsGcse from "./moving-image-arts-gcse.json";
+import musicAs from "./music-as.json";
+import artAndDesignAs from "./art-and-design-as.json";
+import artAndDesignGcse from "./art-and-design-gcse.json";
+import contemporaryCraftsGcse from "./contemporary-crafts-gcse.json";
+import musicGcse from "./music-gcse.json";
 import biologyGcseB from "./version-b/biology-gcse.json";
 import businessA2B from "./version-b/business-a2.json";
 import businessA22B from "./version-b/business-a22.json";
@@ -142,6 +151,15 @@ export const SAMPLES = [
   politicsGcse,
   professionalBusinessServicesAs,
   religiousStudiesAs,
+  hospitalityGcse,
+  healthSocialCareGcse,
+  movingImageArtsAs,
+  movingImageArtsGcse,
+  musicAs,
+  artAndDesignAs,
+  artAndDesignGcse,
+  contemporaryCraftsGcse,
+  musicGcse,
 ] as unknown as Sample[];
 
 export function samplesFor(subject: string, unit: string) {

@@ -1,0 +1,308 @@
+{
+ "subject": "ccea-gcse-music",
+ "unit": "Component 3",
+ "kind": "class-test",
+ "marks": 30,
+ "minutes": 45,
+ "plan": {
+  "title": "Styles, instruments and structure: class test",
+  "instructions": [
+   "Answer all questions.",
+   "Answer from your knowledge of the music that you have studied."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Musical elements",
+      "commandWord": "What",
+      "focus": "Meaning of forte"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Musical elements",
+      "commandWord": "Name",
+      "focus": "Term for gradually getting faster"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Musical elements",
+      "commandWord": "Which",
+      "focus": "Texture of a single line by multiple choice"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Musical elements",
+      "commandWord": "Describe",
+      "focus": "How a major key differs in sound from a minor key"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Western classical music 1600–1910",
+      "commandWord": "Explain",
+      "focus": "Structure of a rondo"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Musical traditions of Ireland",
+      "commandWord": "Name",
+      "focus": "Two instruments used in Irish traditional music"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Musical traditions of Ireland",
+      "commandWord": "Compare",
+      "focus": "Time signature of a jig and of a reel"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Musical traditions of Ireland",
+      "commandWord": "Explain",
+      "focus": "Meaning and purpose of ornamentation in a traditional tune"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Popular music 1980 to present",
+      "commandWord": "Explain",
+      "focus": "Two ways technology changed the sound of pop in the 1980s"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 12,
+      "topic": "Film music",
+      "commandWord": "Discuss",
+      "focus": "How a composer uses musical elements to support a chase and a farewell"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What does the marking f, or forte, tell a performer to do?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name the Italian term that means gradually getting faster.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Which word describes music with a single melody and no accompaniment?\n A homophonic\n B monophonic\n C polyphonic\n D antiphonal",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Describe the difference between a major and a minor scale.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Explain how rondo form works.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Play or sing loudly [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Accelerando [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "B, monophonic [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "The third note of a minor scale is a semitone lower than in the major scale [1]",
+      "so minor music often sounds darker or sadder, and major music brighter [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "A main theme, or A section, keeps returning [1]",
+      "with contrasting sections, called episodes, between its appearances, such as ABACA [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Play loudly\n(b) Accelerando\n(c) B\n(d) The third note of a minor scale is a semitone lower than in a major scale. This often makes minor music sound sadder.\n(e) In a rondo the main theme keeps coming back. Between each return there is a different section, so the pattern could be ABACA."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name two instruments that are often played in Irish traditional music.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Compare the time signatures of a double jig and a reel.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how a traditional fiddle player might use ornamentation in a tune.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Explain two ways in which technology changed the sound of popular music in the 1980s.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: fiddle; uilleann pipes; tin whistle; wooden flute; bodhrán; harp; button accordion; concertina; banjo [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "A double jig is in 6/8, with two groups of three quavers in each bar [1]",
+      "A reel is in 4/4 or 2/2, with quavers grouped in fours [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Extra notes, such as rolls, cuts or triplets, are added to the melody [1]",
+      "often when a section is repeated, so that it does not sound the same each time [1]",
+      "The choice is made by the player and not written down, so it shows personal or regional style [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "Synthesisers [1]",
+      "gave new electronic timbres and could replace a whole band with one or two players [1]",
+      "Drum machines and sequencers [1]",
+      "gave exact, repeated rhythms and bass patterns, which suited dance music [1]",
+      "Accept sampling, multitrack recording or effects such as gated reverb, with an explanation."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Fiddle and uilleann pipes\n(b) A double jig is in 6/8, so each bar has two groups of three quavers. A reel is in 4/4, and its quavers are in groups of four.\n(c) A fiddle player adds quick extra notes, such as rolls and triplets, to decorate the tune. They may do this when a part is repeated, so that it sounds different the second time. The ornaments are not usually written in the music, so each player can show their own style.\n(d) Synthesisers gave musicians electronic sounds that had not been heard before, and a duo could make as much sound as a full band. Drum machines and sequencers repeated rhythms and bass lines perfectly in time. This gave many songs from the period a steady, mechanical beat that was good for dancing."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A composer is writing music for two scenes in the same film. In the first, a girl on a bicycle is chased through a market. In the second, she says goodbye to her brother at a railway station. Discuss how the composer could use musical elements to suit each scene. You may refer to film music that you have studied.",
+     "marks": 12,
+     "answerLines": 24
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 12,
+     "guidance": [
+      "Chase: fast tempo, short repeated patterns or ostinato, percussion and brass, staccato, rising sequences, dissonance, sudden changes of dynamics, irregular accents.",
+      "Farewell: slow tempo, legato melody, strings, solo oboe, horn or piano, quiet dynamics, minor key or change between major and minor, thin texture, pauses.",
+      "Leitmotif: one theme for the girl could be used in both, fast and broken up in the chase, then slow and complete at the station.",
+      "Links to action: hits that match movements, a silence before a near miss, music fading under speech.",
+      "Reasons for each choice are needed, not only a list of elements.",
+      "Credit accurate reference to a film score that has been studied.",
+      "An answer on only one scene cannot go beyond the second level from the top."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "10–12",
+       "descriptor": "Detailed discussion of both scenes explains how several musical elements create suitable effects, with accurate vocabulary and a thoughtful link between the scenes or to a score studied."
+      },
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Both scenes are discussed with several elements and reasons for them, using mostly accurate vocabulary."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Some elements are suggested with simple reasons, or one scene is treated much more fully than the other."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "A few simple ideas, such as fast and loud or slow and quiet, with little explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) For the chase, I would expect a fast tempo and a strong pulse, so that the audience feels that the girl cannot stop. The low strings could play a short ostinato, repeated again and again like turning pedals. Percussion would add energy, and brass could come in with loud, sharp chords whenever the person behind gets closer. The composer could move the pattern up by a step each time it repeats, because rising pitch makes tension grow. Some accents in unexpected places would match the obstacles in the market. When she only just misses a cart, one beat of silence might be more exciting than another loud chord.\nThe farewell needs almost the opposite. The tempo would be slow and the dynamics quiet, so that we can hear what the two of them say. A solo instrument, such as an oboe or a horn, would sound lonely against soft, held strings. The melody should be legato, with long phrases that seem unwilling to finish. It could begin in a major key as they remember something happy, and move to the minor when the train arrives. The texture would be thin at first, and as the train pulls away the whole string section could take over the tune, because by then there is nothing left to say.\nThe two scenes belong to the same film, so I think that the best idea would be to connect them with a leitmotif. The girl could have a theme of five or six notes. In the chase we would hear it in the trumpets, fast and broken into pieces, so that we hardly noticed it. At the station we would hear it slowly and complete for the first time. John Williams often uses themes in this way, changing the instruments, speed or harmony to show what has happened to a character. The audience might not know why the station scene felt familiar, but it would remind them of how brave she had been."
+  }
+ ]
+}

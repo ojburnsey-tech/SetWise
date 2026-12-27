@@ -1,0 +1,830 @@
+{
+ "subject": "ccea-gcse-health-and-social-care",
+ "unit": "Unit 1",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 90,
+ "plan": {
+  "title": "Personal development, health and well-being: practice paper",
+  "instructions": [
+   "Answer all three questions.",
+   "Read each source before answering the question that uses it.",
+   "Quality of written communication is assessed in the longer answers."
+  ],
+  "caseStudies": [
+   {
+    "title": "Source A: Three generations",
+    "body": [
+     "Ruby is three. She lives in Larne with her dad, Stephen, who is thirty-four, and her granny, Pat, who is sixty-eight. Ruby goes to playgroup in the mornings. She can name most colours, but calls purple \"that other one\". Last week she cried when another child took her tractor, and then gave him a biscuit. Pat collects her at noon and says that she has not sat down since 1979."
+    ],
+    "tables": []
+   },
+   {
+    "title": "Source B: Marcus",
+    "body": [
+     "Marcus is fifteen. He moved from Belfast to Strabane in September, when his mum started a new job. At his old school he played in goal and had the same three friends since P1. At the new one he eats lunch in the library. Some boys in his class have set up a group chat with his photograph in it. He has stopped going to football and told his mum that he had grown out of it. He plays games online until after two in the morning and is often late for school."
+    ],
+    "tables": []
+   },
+   {
+    "title": "Source C: Helen",
+    "body": [
+     "Helen is fifty-two. She worked in a clothes shop for twenty years until it closed in the spring. Six weeks later her husband died suddenly. She smokes twenty cigarettes a day, up from ten, and lives on toast. Her flat is damp, and she has had two chest infections since Christmas. Her sister rings every night, and a neighbour leaves soup at the door. Helen says that she is fine, and that other people have it worse."
+    ],
+    "tables": []
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Human development",
+      "commandWord": "State",
+      "focus": "Life stage of a three year old"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Human development",
+      "commandWord": "State",
+      "focus": "Life stages of the father and grandmother"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Human development",
+      "commandWord": "What",
+      "focus": "Meaning of fine motor skills"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Human development",
+      "commandWord": "Give",
+      "focus": "One gross motor skill expected at three"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Human development",
+      "commandWord": "Identify",
+      "focus": "One example of intellectual development in the source"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Human development",
+      "commandWord": "Explain",
+      "focus": "What the incident with the tractor shows about development"
+     },
+     {
+      "label": "(g)",
+      "marks": 3,
+      "topic": "Human development",
+      "commandWord": "Explain",
+      "focus": "How playgroup supports language and social skills"
+     },
+     {
+      "label": "(h)",
+      "marks": 3,
+      "topic": "Human development",
+      "commandWord": "Describe",
+      "focus": "Physical changes in later adulthood"
+     },
+     {
+      "label": "(i)",
+      "marks": 3,
+      "topic": "Relationships",
+      "commandWord": "Explain",
+      "focus": "How the relationship between a child and grandparent benefits both"
+     },
+     {
+      "label": "(j)",
+      "marks": 3,
+      "topic": "Relationships",
+      "commandWord": "Explain",
+      "focus": "How caring every day could put pressure on the grandmother"
+     },
+     {
+      "label": "(k)",
+      "marks": 2,
+      "topic": "Sources of support",
+      "commandWord": "Give",
+      "focus": "Two kinds of informal support"
+     },
+     {
+      "label": "(l)",
+      "marks": 2,
+      "topic": "Sources of support",
+      "commandWord": "Describe",
+      "focus": "Role of a health visitor for a young child"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Major life changes",
+      "commandWord": "Describe",
+      "focus": "How the move has changed his life"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Major life changes",
+      "commandWord": "Explain",
+      "focus": "Difference between expected and unexpected change"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Self-concept",
+      "commandWord": "Explain",
+      "focus": "How being left out may affect his self-esteem"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Factors affecting health",
+      "commandWord": "Explain",
+      "focus": "Effect of lack of sleep on health"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Sources of support",
+      "commandWord": "Suggest",
+      "focus": "People at school or home who could help and how"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Relationships",
+      "commandWord": "Explain",
+      "focus": "Why he may have hidden the truth from his mother"
+     },
+     {
+      "label": "(g)",
+      "marks": 12,
+      "topic": "Relationships",
+      "commandWord": "Discuss",
+      "focus": "Effects of friendship and bullying on development in adolescence"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": 2,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Major life changes",
+      "commandWord": "Identify",
+      "focus": "Two unexpected changes"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Factors affecting health",
+      "commandWord": "Define",
+      "focus": "Definition of health as more than absence of illness"
+     },
+     {
+      "label": "(c)",
+      "marks": 9,
+      "topic": "Major life changes",
+      "commandWord": "Analyse",
+      "focus": "How the changes could affect her physically, emotionally and socially"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Factors affecting health",
+      "commandWord": "Explain",
+      "focus": "How damp housing can harm health"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Factors affecting health",
+      "commandWord": "Explain",
+      "focus": "Effect of smoking more on health and income"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Sources of support",
+      "commandWord": "Name",
+      "focus": "One statutory and one voluntary source"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Sources of support",
+      "commandWord": "Describe",
+      "focus": "How a GP could help her"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Sources of support",
+      "commandWord": "Give",
+      "focus": "Two kinds of informal support in the source"
+     },
+     {
+      "label": "(i)",
+      "marks": 12,
+      "topic": "Sources of support",
+      "commandWord": "Evaluate",
+      "focus": "How far informal support is enough and what else she needs"
+     },
+     {
+      "label": "(j)",
+      "marks": 4,
+      "topic": "Self-concept",
+      "commandWord": "Explain",
+      "focus": "How losing her job could affect how she sees herself"
+     },
+     {
+      "label": "(k)",
+      "marks": 5,
+      "topic": "Factors affecting health",
+      "commandWord": "Recommend",
+      "focus": "Three practical changes that would improve her health"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State the life stage that Ruby is in.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "State the life stages of Stephen and Pat.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "What is meant by fine motor skills?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Give one gross motor skill that a child of three would be expected to have.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Identify one example of intellectual development shown by Ruby in Source A.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Explain what the incident with the tractor shows about Ruby's emotional and social development.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "Explain how going to playgroup could support Ruby's development.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(h)",
+     "text": "Describe three physical changes that Pat might experience in later adulthood.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(i)",
+     "text": "Explain how the relationship between Ruby and Pat could benefit both of them.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(j)",
+     "text": "Explain how looking after Ruby every day could have a negative effect on Pat.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(k)",
+     "text": "Give two examples of informal support that a family like this one could receive.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(l)",
+     "text": "Describe how a health visitor supports families with young children.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Early childhood [1]",
+      "Accept childhood."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Stephen: adulthood, or early or young adulthood [1]",
+      "Pat: later adulthood, or old age [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Control of small movements, using the hands and fingers [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: running; jumping; climbing stairs; kicking a ball; pedalling a tricycle [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "She can name most colours [1]",
+      "Do not credit crying or sharing a biscuit."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "She shows strong feelings by crying, and is still learning to control them [1]",
+      "She offers a biscuit, which shows that she is beginning to share or to care about others [1]",
+      "Link to what is expected at her age, such as moving from playing alongside others to playing with them [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 3,
+     "guidance": [
+      "Talking, songs and stories increase her vocabulary [1]",
+      "Playing with others teaches her to take turns and make friends [1]",
+      "Being away from home for short periods builds confidence, or outdoor play improves physical skills [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: skin becomes thinner or more wrinkled; hair turns grey or thins; joints become stiffer; muscles weaken; eyesight or hearing declines; bones become less dense; reactions are slower [3]",
+      "Give one mark for each change."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 3,
+     "guidance": [
+      "A benefit to Ruby, such as love, security or learning from stories and play [1]",
+      "A benefit to Pat, such as feeling needed, company or staying active [1]",
+      "Development of either benefit, such as raising self-esteem or lowering the risk of loneliness [1]",
+      "Both people are needed for full marks."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 3,
+     "guidance": [
+      "She may be physically tired, as in \"has not sat down\" [1]",
+      "She has less time for friends or interests, so may feel isolated [1]",
+      "She may feel stress or resentment, which could cause arguments with Stephen [1]",
+      "Accept other developed effects."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(k)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: help from relatives; friends; neighbours [2]",
+      "Give one mark for each. Do not credit paid childminders or health visitors."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(l)",
+     "marks": 2,
+     "guidance": [
+      "Checks growth or development, at home or in a clinic [1]",
+      "Gives advice, for example on feeding, sleep, safety or immunisation [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Early childhood\n(b) Stephen is in adulthood and Pat is in later adulthood.\n(c) Small, careful movements made with the hands and fingers.\n(d) Kicking a ball\n(e) She can name most colours.\n(f) Ruby cried because she cannot yet control her feelings very well, which is normal at three. Giving the boy a biscuit shows that she is learning to share and to make friends. At this age, children are starting to play with others and not only beside them.\n(g) At playgroup Ruby hears stories and talks to other children, so she learns new words. She has to take turns with toys, which helps her to make friends. Spending the morning away from her family also makes her more confident before she starts school.\n(h) Her joints may become stiff. Her hearing may get worse. Her bones may become thinner and break more easily.\n(i) Ruby gets love and security from someone who has time for her. Pat feels needed, and looking after a small child keeps her active. This may raise her self-esteem and stop her from becoming lonely.\n(j) Running after a three year old every day could leave Pat very tired. She would have less time to see her own friends and could begin to feel cut off. If she felt that Stephen took her for granted, they might argue.\n(k) A friend could mind Ruby, or a neighbour could do some shopping.\n(l) A health visitor checks that a child is growing and developing well. They also give parents advice, for example about sleep."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe three ways in which moving house has changed Marcus's life.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Explain the difference between an expected and an unexpected life change.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how the way he is treated by the boys in his class could affect Marcus's self-esteem.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Explain how playing games until after two in the morning could affect Marcus's health.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Suggest three people or services that could support Marcus with bullying.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Explain why Marcus might have told his mum that he had \"grown out of\" football.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "Discuss how friendships and bullying can affect the development of an adolescent such as Marcus. Refer to physical, intellectual, emotional and social development.",
+     "marks": 12,
+     "answerLines": 24
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: he has lost daily contact with his friends; he is alone at lunch; he has given up football; he is being bullied; he sleeps less or is late for school [3]",
+      "Give one mark for each change taken from the source."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "An expected change is one that most people go through or can plan for, such as starting school [1]",
+      "An unexpected change is one that cannot be predicted, such as redundancy or an accident [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "He may believe the unkind messages or see himself as unpopular [1]",
+      "so his self-image becomes negative and he values himself less [1]",
+      "which may make him avoid others, as when he stops football, and this leaves him with fewer chances to feel good about himself [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Physical effect, such as tiredness, less exercise or a weaker immune system [1]",
+      "Intellectual effect, such as poor concentration at school [1]",
+      "Emotional or social effect, such as low mood, irritability or spending less time with others [1]",
+      "One effect from each of three areas is needed for full marks."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: his mum; a teacher or form tutor; school counsellor; pastoral care staff; an old friend; Childline; youth worker; police if threats are made [3]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "He may be embarrassed or ashamed about being bullied [1]",
+      "He may not want to worry her or make her feel guilty about the move [1]",
+      "He may fear that telling would make the bullying worse, or that he would not be believed [1]",
+      "Accept other reasonable explanations linked to the source."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 12,
+     "guidance": [
+      "Friendship, emotional: support, trust and a feeling of belonging raise self-esteem.",
+      "Friendship, social: practice in sharing, solving disagreements and communicating.",
+      "Friendship, intellectual and physical: studying together, trying new activities, playing sport. Friends can also encourage risks, such as smoking.",
+      "Bullying, emotional: fear, anxiety, low self-esteem, and in some cases self-harm. Treat this with care.",
+      "Bullying, social: withdrawal, and difficulty in trusting people later.",
+      "Bullying, intellectual: poor concentration, lateness or missing school, with an effect on results.",
+      "Bullying, physical: injury, loss of sleep or appetite, less exercise.",
+      "Use of the source: old friends since P1, the group chat, lunch in the library, giving up football, being late.",
+      "Effects may be shorter or longer depending on support.",
+      "An answer that covers only friendship or only bullying cannot go beyond the middle level."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Detailed and accurate knowledge is applied throughout, with several developed points that cover every part of the question. Writing is clear, well organised and uses correct terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Relevant points are explained with some application to the person, though coverage is uneven. An answer on only one part of the question cannot go beyond this level. Writing is generally clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "One or two basic points with little explanation or application. Writing may be hard to follow."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) He no longer sees his three old friends every day. He eats lunch by himself in the library. He has also stopped playing football.\n(b) An expected change is something that you know will happen, such as starting secondary school. An unexpected change happens without warning, such as a serious accident.\n(c) If the boys laugh at his photograph, Marcus may start to think that something is wrong with him. He will see himself in a negative way and his self-esteem will fall. He might then avoid people, as he has already done with football, so he has fewer chances to do things that he is good at.\n(d) Marcus will not get enough sleep, so he will feel tired and may catch more colds. He will find it hard to concentrate in class. He may also become moody and argue with his mum. On the other hand, the games may be his only contact with friends.\n(e) He could talk to his mum, his form teacher or a counsellor at Childline.\n(f) Marcus may be ashamed that he is being bullied and has no friends. He might not want his mum to feel guilty, because they moved for her job. He could also be afraid that she would contact the school and that the boys would become worse.\n(g) Friendships are very important in adolescence, because young people are becoming more independent of their families. Marcus had the same three friends since P1. Friends like these would give him emotional support, and someone to talk to when things went wrong. Feeling that you belong to a group raises your self-esteem. Friends also help social development, because you learn how to share, how to apologise and how to deal with an argument. There can be intellectual benefits, such as revising together, and physical ones, because it was with other people that Marcus played football. Friends do not always have a good influence, however. Some adolescents start to smoke or drink because they want to fit in.\nBullying can affect every part of development. Marcus's photograph has been used in a group chat, so the bullying may follow him home on his phone. Emotionally, he could feel afraid and ashamed. If it goes on for a long time, he could become depressed. Socially, he has already begun to withdraw. He spends lunch in the library and has given up his team, so he has less chance of making the new friends who could help him. He may find it hard to trust people when he is older. His intellectual development could suffer because it is difficult to concentrate when you are worried, and he is missing the start of school because he sleeps late. Physically, he is losing sleep and getting less exercise. Some people who are bullied stop eating properly or are injured.\nThe effects also influence each other. Because he has no friends at school, there is nobody to stand up for him, and because he is bullied he avoids places where he could find friends. This pattern can be broken. If an adult at school dealt with the group chat, and if he joined the football team in Strabane, he could make friends through something that he is good at. The move has been hard for him, but with the right support the effects do not have to last."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Identify two unexpected life changes that Helen has experienced.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Define the term health.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Analyse how the changes in her life could affect Helen's health and well-being.",
+     "marks": 9,
+     "answerLines": 18
+    },
+    {
+     "label": "(d)",
+     "text": "Explain how living in a damp flat could affect Helen's health.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Explain how smoking twenty cigarettes a day could affect Helen.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Name one statutory and one voluntary source of support that could help Helen.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Describe how a GP could support Helen.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "Give two examples of informal support that Helen receives in Source C.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(i)",
+     "text": "Evaluate whether informal support from her sister and neighbour is enough to meet Helen's needs.",
+     "marks": 12,
+     "answerLines": 24
+    },
+    {
+     "label": "(j)",
+     "text": "Explain how losing her job could affect Helen's self-concept.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(k)",
+     "text": "Recommend changes that Helen could make to her lifestyle to improve her health. Give reasons for your advice.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Losing her job, or redundancy [1]",
+      "The death of her husband, or bereavement [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Physical, mental or emotional, and social well-being [1]",
+      "and not only the absence of disease or illness [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 9,
+     "guidance": [
+      "Emotional: grief, shock, anger or loneliness. She says that she is fine, which may be a way of hiding her feelings.",
+      "Physical: she smokes more, eats poorly and has had chest infections. Loss of appetite and sleep is common after a bereavement.",
+      "Social: she has lost daily contact with colleagues and customers as well as her partner, so could become isolated.",
+      "Intellectual: she may find it hard to concentrate, or lose skills and routine without work.",
+      "Economic: less income makes healthy food, heating and repairs harder to afford.",
+      "Two changes so close together may have a greater effect than either alone.",
+      "Possible positive effects: closer contact with her sister, or in time a new job or interests.",
+      "Do not credit medical diagnosis."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Several points are developed in detail, applied to the situation and supported with accurate knowledge. Where a judgement is asked for, it follows from the points made. Writing is clear and well organised."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Some points are explained with some application. An answer on only one part of the question cannot go beyond this level. Writing is generally clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "One or two simple points with little explanation. Writing may be hard to follow."
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Damp encourages mould, which can irritate the lungs [1]",
+      "so breathing problems or infections are more likely, as shown by her chest infections [1]",
+      "Poor conditions may also cause stress, embarrassment or low mood [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Physical harm, such as greater risk of lung cancer, heart disease or bronchitis [1]",
+      "Link to her present state, such as more chest infections or breathlessness [1]",
+      "Cost, which leaves less for food or heating, or dependence on nicotine that makes her anxious without it [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Statutory, such as GP, practice nurse, social worker, Jobs and Benefits office or Housing Executive [1]",
+      "Voluntary, such as Cruse Bereavement Support, Samaritans, Citizens Advice or a local church group [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "Treat or investigate her chest infections, or prescribe medicine [1]",
+      "Refer her to another service, such as counselling or a stop smoking service, or listen and give advice [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "Her sister rings every night [1]",
+      "A neighbour leaves soup [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 12,
+     "guidance": [
+      "Strengths of informal support: they know her, it is free, regular and does not need an appointment. The calls reduce loneliness, and the soup may be her best meal of the day.",
+      "Strengths: she may accept help from them when she would not contact a service.",
+      "Limits: they are not trained to help with grief, addiction or infections, cannot repair the damp, and have lives of their own.",
+      "Limits: a telephone call may miss signs that she is getting worse, as she tells people that she is fine.",
+      "Other support needed: GP and stop smoking service, bereavement support, benefits and job advice, housing help.",
+      "Barriers to formal support: pride, waiting lists, not knowing what is available, travel.",
+      "The best answer sees that the two kinds work together, for example the sister could encourage her to see a GP.",
+      "An answer on only the strengths or only the limits cannot go beyond the middle level."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Detailed and accurate knowledge is applied throughout, with several developed points that cover every part of the question. Writing is clear, well organised and uses correct terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Relevant points are explained with some application to the person, though coverage is uneven. An answer on only one part of the question cannot go beyond this level. Writing is generally clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "One or two basic points with little explanation or application. Writing may be hard to follow."
+      }
+     ]
+    },
+    {
+     "label": "(j)",
+     "marks": 4,
+     "guidance": [
+      "Her work was part of her identity for twenty years, so her self-image changes [1]",
+      "She may feel less useful or valued without it, which lowers her self-esteem [1]",
+      "She may blame herself or fear that she is too old to be employed [1]",
+      "A contrasting point, such as knowing that the shop closed and that it was not her fault may protect her self-esteem, or pride in her skills [1]",
+      "Accept other developed links to self-image or self-esteem."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(k)",
+     "marks": 5,
+     "guidance": [
+      "Cut down or stop smoking with support from a pharmacist or a stop smoking service [1]",
+      "because her lungs would recover and infections would be less likely [1]",
+      "Eat more varied meals, for example adding eggs, vegetables or beans to toast [1]",
+      "because she needs protein and vitamins to recover and have more energy [1]",
+      "Walk with her sister or join a group, as activity and company improve mood [1]",
+      "Accept other sensible changes with reasons. Changes with no reasons earn no more than three marks."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) She lost her job, and her husband died.\n(b) Health is a state of physical, mental and social well-being, and not just being free from illness.\n(c) Losing her husband suddenly would cause Helen great emotional pain. She may feel shocked, lonely or even angry, and as it was unexpected she had no chance to prepare. She tells people that she is fine, which might mean that she does not know how to ask for help. If she hides her feelings for a long time, her mental health could get worse.\nThe changes also affect her physically. She now smokes twenty cigarettes a day, probably as a way of coping, and she eats little except toast. She has already had two chest infections. Smoking damages her lungs, a poor diet means that she lacks the vitamins which help her body to fight infection, and the damp in her flat adds to the problem.\nSocially, she has lost two important parts of her life at once. In the shop she would have talked to colleagues and customers all day. Now she could go from morning until her sister's phone call without speaking to anyone. Redundancy also reduces her income, so she may not be able to afford better food, more heating or a different flat. Money worries could increase her stress and make it harder to stop smoking.\nEach change would be difficult by itself, but together they are worse, because the job might have given her a routine and some company after her husband's death. There are some hopeful signs. Her sister and neighbour care about her, and in time she may feel ready to look for work, as she has twenty years of experience.\n(d) Mould grows in damp rooms, and breathing it in can irritate the lungs. This could be one reason why Helen has had two chest infections. She may also feel depressed by the state of the flat and be too embarrassed to invite anyone in.\n(e) Smoking raises her risk of lung cancer and heart disease. It is probably making her chest infections worse. It also costs a lot of money, which she could have spent on better food now that she has no wages.\n(f) Her GP is a statutory source. Cruse Bereavement Support is a voluntary one.\n(g) A GP could treat her chest infection and refer her to a counsellor or a stop smoking service.\n(h) Her sister rings her every night, and a neighbour leaves soup at her door.\n(i) The support that Helen receives from her sister and neighbour is valuable. Her sister rings every night, so Helen knows that there will be one friendly voice at the end of each day. As they grew up together, her sister can talk about the past and may notice from her voice when something is wrong. The neighbour's soup is important in a practical way, because Helen is living on toast and it may be the only healthy food that she has. This kind of support is free, there are no forms or waiting lists, and it comes from people who care about her. Helen says that other people have it worse, so she might refuse help from a professional but still take soup from a neighbour.\nHowever, there are many things that they cannot do. Neither of them, as far as we know, is trained to help somebody through a sudden death. A bereavement counsellor would have more experience, and Helen might be more honest with a stranger than with a sister whom she does not want to worry. Two chest infections since Christmas and twenty cigarettes a day need a GP and perhaps a stop smoking service. Soup will not cure damp, and she may need the landlord or the Housing Executive to deal with it. She has also lost her income, so she needs advice about benefits and, when she is ready, about finding work.\nThere is also a risk in depending on two people. If her sister became ill or the neighbour moved away, Helen would have almost nobody. They might become worn out themselves. A sister on the telephone cannot see that the flat is cold or that the ashtray is full, and Helen will tell her that everything is fine.\nOn the other hand, professional services have limits too. There may be a waiting list for counselling, and a GP appointment lasts only a few minutes. Between appointments, it is her sister and neighbour who will be there.\nOverall, I do not think that informal support is enough to meet her needs, because her physical health, housing and money problems need trained people. It is still essential, since without it she might never contact those people at all. The most useful thing that her sister could do now is to offer to go with her to the doctor. If that happened, the two kinds of support would work together, and each would make the other more effective.\n(j) Helen worked in the shop for twenty years, so it was part of who she was. Without it she may not know how to describe herself. She might feel that nobody needs her, and her self-esteem could fall. At fifty-two she may worry that she is too old to be hired. However, the shop closed for everyone, and if she remembers that it was not her fault, the effect may be smaller.\n(k) Helen could ask a pharmacist for help to cut down on smoking. This would protect her lungs, so she might have fewer infections. She could improve her meals in a simple way by putting eggs or beans on her toast. These would give her protein, and some fruit would add vitamins. A short daily walk, perhaps with her neighbour, would give her exercise and company and might help her to sleep."
+  }
+ ]
+}
