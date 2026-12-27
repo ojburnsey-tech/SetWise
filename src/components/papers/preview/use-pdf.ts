@@ -2,9 +2,10 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { PDFDocumentProxy, PDFWorker } from "pdfjs-dist";
+import { readFill } from "@/lib/papers/page-fill";
 
 export type PageSize = { width: number; height: number };
-export type PdfPages = { url: string; doc: PDFDocumentProxy; sizes: PageSize[] };
+export type PdfPages = { url: string; doc: PDFDocumentProxy; sizes: PageSize[]; filled: number[] };
 
 const KEPT = 4;
 const TROUBLE = "The pages couldn't be loaded. Check your connection and try again.";
@@ -40,7 +41,7 @@ async function openPdf(url: string, signal: AbortSignal): Promise<PdfPages> {
     void doc.loadingTask.destroy();
     signal.throwIfAborted();
   }
-  return { url, doc, sizes };
+  return { url, doc, sizes, filled: readFill(response.headers.get("x-page-fill")) };
 }
 
 export function usePdf(url: string) {

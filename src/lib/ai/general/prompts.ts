@@ -2,6 +2,7 @@ import { definition, unitDefinition } from "@/lib/curriculum/catalogue";
 import type { SubjectDefinition, UnitDefinition } from "@/lib/curriculum/define";
 import { KIND_LABEL, tablesFor, type PaperRequest } from "@/lib/papers/types";
 import { sourceVisualBrief, visualBoundary, visualBrief, visualKinds } from "./visuals";
+import { levelBrief, outlineBrief } from "../asked";
 import { partDetails, type Plan } from "../schemas";
 import { LEVELS_FROM, bandsFor, maxTariff, needsCheck, usesBands } from "./marking";
 import { figuresInWords } from "@/lib/figures/types";
@@ -78,6 +79,7 @@ function isMock(req: PaperRequest, unit: UnitDefinition) {
 
 function structure(req: PaperRequest, unit: UnitDefinition, subject: SubjectDefinition) {
   if (isMock(req, unit)) return `This is a full mock. Use exactly this structure:\n${unit.blueprint.map((q, i) => `Question ${i + 1}: ${labels(q)}`).join("\n")}`;
+  if (req.outline) return outlineBrief(req.outline);
   const max = maxTariff(subject, unit.code);
   const sizes = [...new Set(unit.blueprint.flat())].sort((a, b) => a - b);
   const usual = sizes.length ? `Prefer the mark sizes used in the live exam where they fit the total: ${sizes.map((n) => `[${n}]`).join(", ")}. No part may exceed [${max}].` : `No part may exceed [${max}].`;
@@ -100,13 +102,15 @@ function sourcesBrief(req: PaperRequest, unit: UnitDefinition) {
   const [min, max, what] = unit.sources;
   if (!max) return "Return [] for caseStudies and use -1 for every caseStudyIndex. Put any data a question needs in that question.";
   if (isMock(req, unit)) return `Write ${min === max ? min : `${min} to ${max}`} sources: ${what}.`;
+  if (req.sources === 0) return "The teacher wants no sources. Return [] for caseStudies and use -1 for every caseStudyIndex. Put any data a question needs in that question.";
+  if (req.sources) return `Write exactly ${req.sources} ${req.sources === 1 ? "source" : "sources"}, and rest at least one question on each. In a live exam they would be ${what}. Scale the length to ${req.marks} marks.`;
   const most = req.kind === "quiz" ? 1 : max;
   return `Use at most ${most} ${most === 1 ? "source" : "sources"}, and only what the questions need. In a live exam they would be ${what}. Scale the length to ${req.marks} marks.`;
 }
 
 export function generalPlanPrompt(req: PaperRequest, preference: string) {
   const { subject, unit } = required(req);
-  const balance = req.kind === "quiz" ? "" : balanceFor(subject.id, unit);
+  const balance = req.kind === "quiz" || (req.outline && !isMock(req, unit)) ? "" : balanceFor(subject.id, unit);
   return `Plan a ${KIND_LABEL[req.kind].toLowerCase()} for ${subject.qualification}, ${unit.code} ${unit.name} (${req.level}).
 Exactly ${req.marks} marks in ${req.minutes} minutes. ${demand(req)}
 
@@ -119,7 +123,7 @@ Only test content listed under topics, whatever the live format covers.
 </exam>
 <structure>
 ${structure(req, unit, subject)}
-${balance ? `Share the marks across the objectives roughly as the live paper does, as far as the topics allow: ${balance}.\n` : ""}Use at most 16 questions, with up to 14 parts each. Number questions from 1. Every label is a letter in brackets, "(a)" then "(b)", even for a single part.${levelsNote(subject, unit)}
+${balance ? `Share the marks across the objectives roughly as the live paper does, as far as the topics allow: ${balance}.\n` : ""}${req.outline ? "" : "Use at most 16 questions, with up to 14 parts each. "}Number questions from 1. Every label is a letter in brackets, "(a)" then "(b)", even for a single part.${levelsNote(subject, unit)}
 </structure>
 <sources>
 ${sourcesBrief(req, unit)}
@@ -127,7 +131,7 @@ Title sources plainly, with Source A, Source B and so on when there are several.
 </sources>
 ${preference}
 ${subject.contexts.length ? `Possible contexts, or invent others: ${subject.contexts.join(", ")}.` : ""}
-For each part copy one topic name exactly as it appears inside name="", with nothing added, choose one commandWord from the permitted list, and write a distinct focus of under 30 words naming the skill and content tested. Spread the chosen topics evenly. Match each command to its marks. If a part has pupils draw a graph or diagram, make it part (a) or a question of its own.
+For each part copy one topic name exactly as it appears inside name="", with nothing added, choose one commandWord from the permitted list, and write a distinct focus of under 30 words naming the skill and content tested. ${req.outline ? "" : "Spread the chosen topics evenly. Match each command to its marks. If a part has pupils draw a graph or diagram, make it part (a) or a question of its own."}
 Read the focuses together. No part, source or table may name or explain what another part asks pupils to recall.
 Give a short descriptive title and two to four instructions, including any rule on calculators or choice of answers. Mention written communication only when a part marked by levels rewards it, and name that part. Recheck the exact total.`;
 }
@@ -136,8 +140,9 @@ function sourceText(plan: Plan) {
   return plan.caseStudies.map((cs, i) => `<source index="${i}">${data({ title: cs.title, body: cs.body, tables: tablesFor(cs), ...figuresInWords(cs) })}</source>`).join("\n");
 }
 
-function partBrief(subject: SubjectDefinition, unit: UnitDefinition, part: ReturnType<typeof partDetails>) {
+function partBrief(subject: SubjectDefinition, unit: UnitDefinition, part: ReturnType<typeof partDetails>, level = "") {
   const lines = [`${part.label} [${part.marks}] ${part.commandWord}. ${part.topic}: ${unit.topics[part.topic] ?? ""}`, `Focus: ${part.focus}`];
+  if (level) lines.push(level);
   const levels = usesBands(subject, part.marks, part.commandWord);
   if (levels) {
     lines.push("Marked by levels. Exact levels, highest first: " + bandsFor(subject, part.marks).map((b) => `${b.level}, marks "${b.marks}"`).join(", "));
@@ -160,7 +165,7 @@ ${[background(req, unit), unit.tasks].filter(Boolean).join(" ")}
 The front page tells pupils: ${data(plan.instructions)}
 ${plan.caseStudies.length ? (q.caseStudyIndex < 0 ? "This question uses no source." : `This question rests on source ${q.caseStudyIndex}. It may also use earlier sources.`) : "There is no shared source."}
 <parts>
-${q.parts.map((p) => partBrief(subject, unit, partDetails(q, p))).join("\n\n")}
+${q.parts.map((p, i) => partBrief(subject, unit, partDetails(q, p), levelBrief(req, q.number, i, partDetails(q, p)))).join("\n\n")}
 </parts>
 <avoid>
 Other questions in this paper cover the points below. Do not repeat them, and print nothing that answers them.

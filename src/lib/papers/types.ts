@@ -1,3 +1,4 @@
+import type { AskedOutline } from "./outline";
 import { figuresOf, type Figures } from "@/lib/figures/types";
 import type { AnswerSpace } from "./space";
 import { plainWords } from "./wording";
@@ -18,6 +19,8 @@ export type PaperRequest = {
   minutes: number;
   marks: number;
   focus?: string;
+  outline?: AskedOutline;
+  sources?: number;
   includeModelAnswers: boolean;
   classId?: string | null;
   className?: string | null;

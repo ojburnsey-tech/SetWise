@@ -26,6 +26,21 @@ import { PAUSED_MESSAGE, writerPaused } from "@/lib/ops/writer-switch";
 import { putInBin } from "@/lib/papers/bin";
 import { requireTeacher } from "@/lib/session";
 import { builtInTemplate } from "@/lib/templates";
+import { outlineChoices } from "@/lib/ai/outline";
+import { outlineMarks, outlineProblem } from "@/lib/papers/outline";
+
+const outlineSchema = z.array(z.array(z.object({
+  topic: z.string().max(250),
+  command: z.string().max(60),
+  marks: z.number().int().min(1).max(160),
+  level: z.enum(["easier", "harder"]).optional(),
+})).max(14)).max(16);
+
+function readOutline(value: FormDataEntryValue | null) {
+  if (typeof value !== "string" || !value) return undefined;
+  if (value.length > 60_000) return null;
+  try { return JSON.parse(value) as unknown; } catch { return null; }
+}
 
 const createSchema = z.object({
   classId: z.string().optional(),
@@ -39,6 +54,8 @@ const createSchema = z.object({
   includeModelAnswers: z.boolean(),
   templateId: z.string().optional(),
   title: z.string().max(120).optional(),
+  outline: outlineSchema.optional(),
+  sources: z.coerce.number().int().min(0).max(8).optional(),
 });
 
 export type CreateState = { error?: string; limit?: { remaining: number; cost: number; most: number; resetsAt: string; plan: string }; pro?: boolean } | undefined;
@@ -60,7 +77,10 @@ export async function createPaper(_: CreateState, form: FormData): Promise<Creat
     includeModelAnswers: form.get("includeModelAnswers") === "on",
     templateId: (form.get("templateId") as string) || undefined,
     title: (form.get("title") as string) || undefined,
+    outline: readOutline(form.get("outline")),
+    sources: (form.get("sources") as string) || undefined,
   });
+  if (!p.success && p.error.issues[0]?.path[0] === "outline") return { error: "Check your questions, then try again." };
   if (!p.success) return { error: p.error.issues[0]?.message ?? "Check your choices" };
   const v = p.data;
   if (v.marks > mostMarks(v.kind)) return { error: `A quiz can have up to ${QUIZ_MARKS} marks. Choose a class test for more.` };
@@ -74,6 +94,13 @@ export async function createPaper(_: CreateState, form: FormData): Promise<Creat
   if (topics.length !== v.topics.length || new Set(topics).size !== topics.length) return { error:"Choose each topic once from this unit." };
   if (v.templateId && !(await validTemplate(v.templateId,user.id))) return {error:"Choose one of your templates."};
   if (!topics.length) return { error: "Pick at least one topic from this unit" };
+  const outline = v.kind === "mock" ? undefined : v.outline;
+  if (outline) {
+    if (outlineMarks(outline) !== v.marks) return { error: `Your questions add up to ${outlineMarks(outline)} marks, not ${v.marks}. Check them and try again.` };
+    const choices = outlineChoices({ board, subject, level, unit: unit.code, topics, kind: v.kind, marks: v.marks, minutes: v.minutes, includeModelAnswers: v.includeModelAnswers });
+    const problem = outlineProblem(outline, choices, topics, v.sources);
+    if (problem) return { error: problem };
+  }
 
   let className: string | null = null;
   let classId: string | null = null;
@@ -96,7 +123,7 @@ export async function createPaper(_: CreateState, form: FormData): Promise<Creat
     subject,
     level,
     unit: unit.code,
-    topics,
+    topics: outline ? topics.filter((topic) => outline.flat().some((part) => part.topic === topic)) : topics,
     kind,
     minutes: v.minutes,
     marks: v.marks,
@@ -104,9 +131,10 @@ export async function createPaper(_: CreateState, form: FormData): Promise<Creat
     includeModelAnswers: v.includeModelAnswers,
     classId,
     className,
+    ...(outline ? { outline, ...(v.sources === undefined ? {} : { sources: v.sources }) } : {}),
   };
   request.focus = preference(request).join(", ") || undefined;
-  const title = v.title?.trim() || `${topics.slice(0, 2).join(" and ")} ${KIND_LABEL[kind].toLowerCase()}`;
+  const title = v.title?.trim() || `${request.topics.slice(0, 2).join(" and ")} ${KIND_LABEL[kind].toLowerCase()}`;
   const res = await spend({ userId: user.id, organizationId: dept?.org.id, amount: cost, reason: `paper:${kind}` }, async (tx) => {
     const [created] = await tx
       .insert(paper)

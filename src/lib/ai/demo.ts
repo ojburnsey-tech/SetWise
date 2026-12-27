@@ -22,6 +22,10 @@ const perspectives = ["weekly production", "staff commitment", "buyer confidence
 
 function sizes(req: PaperRequest) {
   const unit = getUnitProfile(req);
+  if (req.outline && req.kind !== "mock") {
+    const cases = req.sources ?? 1;
+    return req.outline.map((parts, i) => ({ index: Math.min(cases - 1, Math.floor((i * cases) / req.outline!.length)), marks: parts.map(part => part.marks) }));
+  }
   if (req.kind === "mock" && unit.blueprint.flatMap(q => q.parts).reduce((s, n) => s + n, 0) === req.marks) {
     return unit.blueprint.map(q => ({ index: q.caseStudy, marks: q.parts }));
   }
@@ -99,7 +103,7 @@ export function demoPlan(req: PaperRequest, seed = 0, original?: Original): Samp
     const title = same && !original?.options.newBusiness ? same.title : names[(i+seed) % names.length];
     const product = (original?.options.newProducts ? ["tool rolls", "window blinds"] : ["cycle bags", "garden cushions"])[i];
     const order = shape.flatMap((q,j) => q.index === i ? [j] : []);
-    const source = sources(title, product, Boolean(original?.options.newFigures), req.kind === "quiz", order);
+    const source = sources(title, product, Boolean(original?.options.newFigures), req.kind === "quiz" && !req.outline?.flat().some(part => part.command === "Calculate"), order);
     if (same && !original?.options.newFigures) source.tables = tablesFor(same);
     return source;
   });
@@ -112,9 +116,10 @@ export function demoPlan(req: PaperRequest, seed = 0, original?: Original): Samp
     parts: q.marks.map((marks,j) => {
       const old = prior?.questions[i];
       const before = old?.parts[j];
-      const topic = before?.topic ?? old?.topic ?? options[n % options.length];
+      const asked = original || req.kind === "mock" ? undefined : req.outline?.[i]?.[j];
+      const topic = asked?.topic ?? before?.topic ?? old?.topic ?? options[n % options.length];
       const tariff = unit.tariffs.find(t => t.marks === marks && t.command !== "Calculate");
-      const commandWord = before?.commandWord ?? (before ? (before.originalText ?? before.text).split(" ")[0]
+      const commandWord = asked?.command ?? before?.commandWord ?? (before ? (before.originalText ?? before.text).split(" ")[0]
         : n < maths.length && marks === 2 ? "Calculate" : marks === 1 ? "State" : marks === 2 && req.kind === "quiz" ? "Identify" : tariff?.command ?? "Explain");
       const [action, yes, no] = decisions[i % decisions.length];
       const focus = [topic, commandWord, action, perspectives[j]].join(" ");
@@ -214,6 +219,9 @@ export function demoQuestion(plan: Sample, index: number, includeModel: boolean,
     let levels: GeneratedQuestion["markScheme"][number]["levels"] = null;
     if (word === "Calculate") {
       ({ text, answer, guidance, calculation } = numeric(cs, p, topic, variant));
+      const earlier = plan.outline.flatMap(other => other.parts.map((part, j) => ({ part, number: other.number, j })))
+        .filter(x => x.part.commandWord === "Calculate" && (x.number < q.number || (x.number === q.number && x.j < i))).length;
+      if (request?.outline && earlier) text += ` Rowan will use this to plan ${perspectives[(earlier - 1) % perspectives.length]}.`;
     } else if (word === "State" || word === "Identify") {
       const earlier = [...plan.outline.slice(0, index).flatMap(other => other.parts), ...q.parts.slice(0, i)]
         .filter(x => x.topic === topic && x.marks === marks).length;

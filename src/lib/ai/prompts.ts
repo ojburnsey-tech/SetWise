@@ -6,6 +6,7 @@ import { KIND_LABEL, tablesFor } from "@/lib/papers/types";
 import { getProfile, getUnitProfile, levelBands, usesLevels } from "./profiles";
 import { generalPlanPrompt, generalQuestionPrompt, generalSystem } from "./general/prompts";
 import { COMMON_PREFERENCES, readPreference } from "@/lib/studio/preferences";
+import { levelBrief, outlineBrief } from "./asked";
 import { partDetails, type Plan } from "./schemas";
 
 export type VersionBOptions = { newBusiness: boolean; newFigures: boolean; newProducts: boolean };
@@ -52,6 +53,8 @@ Design for a spread. At C demand signpost one familiar relationship with direct 
 
 function caseStudyLength(req: PaperRequest, wordsForMock: string) {
   if (req.kind === "mock") return wordsForMock;
+  if (req.sources === 2) return req.marks < 40 ? "two case studies of 120 to 200 words each" : "two case studies of 250 to 400 words each";
+  if (req.sources === 1 && req.marks >= 40) return "one case study of 250 to 400 words";
   if (req.marks <= 15) return "one case study of 80 to 150 words";
   if (req.marks < 40) return "one case study of 150 to 250 words";
   return "one or two case studies of 250 to 400 words each";
@@ -69,6 +72,7 @@ ${unit.variation}
 What each mark size asks for:
 ${tariffs}`;
   }
+  if (req.outline) return `${outlineBrief(req.outline)}\nWhat the exam mark sizes ask for:\n${tariffs}`;
   if (req.kind === "quiz") {
     return "For ten minutes use 5 to 8 independent retrieval parts, grouped by theme. Scale the count to the time and marks. Use short cues that require pupils to retrieve information without reading the answer elsewhere. Mix selected topics and revisit different aspects when only one is chosen. Prefer State or Identify for 1 or 2 marks, one applied Explain and optionally one simple Calculate for 2 to 4. No essays, trick wording or repeated cues. Keep answers short enough for rapid feedback.";
   }
@@ -95,6 +99,11 @@ export function preferenceNote(chosen: string[]) {
   return "<preference>" + data(chosen) + "</preference>" + (limits ? ' Where a preference starts with "no", leave that out entirely unless the structure above requires it. Where it starts with "less", use it sparingly.' : "");
 }
 
+export function askedBefore(texts: string[]) {
+  if (!texts.length) return "";
+  return `\n<asked_before>\n${data(texts)}\n</asked_before>\nThis teacher's recent papers asked the questions above. Plan fresh ones: do not repeat a question, its example or its figures. Where a topic comes up again, test another aspect of it.`;
+}
+
 export function planPrompt(req: PaperRequest) {
   if (definition(req.subject)) return generalPlanPrompt(req, preferenceNote(preference(req)));
   const unit = getUnit(req.subject, req.unit);
@@ -108,10 +117,10 @@ ${req.topics.map(t => `<topic name="${t}">${profile.content[t]}</topic>`).join("
 </topics>
 <structure>
 ${structure(req)}
-Group related parts into at most six questions, with up to eight parts each. Number questions from 1. Every label is a letter in brackets, "(a)" then "(b)", even for a single part. Every part must pair a command with a mark size listed above. Count caseStudyIndex from 0.
+${req.outline ? "" : "Group related parts into at most six questions, with up to eight parts each. "}Number questions from 1. Every label is a letter in brackets, "(a)" then "(b)", even for a single part. ${req.outline ? "" : "Every part must pair a command with a mark size listed above. "}Count caseStudyIndex from 0.
 </structure>
 ${preferenceNote(preference(req))}
-Plan the outline first. For each part copy one topic name exactly as it appears inside name="", select commandWord, and write a distinct focus naming the skill and relevant evidence. Change topic between AS parts while unused choices remain within the question. With one topic vary the aspect. Cover as many choices as the marks allow.
+Plan the outline first. For each part copy one topic name exactly as it appears inside name="", select commandWord, and write a distinct focus naming the skill and relevant evidence. ${req.outline ? "Where a topic comes up again, vary the aspect." : "Change topic between AS parts while unused choices remain within the question. With one topic vary the aspect. Cover as many choices as the marks allow."}
 For every Evaluate part choose two distinct phrases of at least three words each in evidenceFor and evidenceAgainst. One must support the decision, the other must create a genuine cost or risk. Place both phrases verbatim in different parts of the final source without identifying their sides. Use those facts to ground the judgement. Otherwise set both fields to null.
 Use no links, brands or additional named companies. Each case title is only the business name, with no Ltd, plc or description, and the text uses that same name. Choose distinct names exactly from ${subject.names.join(", ")} unless retaining the original business for Version B. Give a factual account with named people, a decision and conflicting priorities. Spread the facts across paragraphs. Leave the conclusions to pupils.
 Length: ${req.kind === "quiz" ? "one shared scenario under 70 words" : caseStudyLength(req, profile.mockCaseWords)}. ${req.kind === "mock" ? profile.caseStudies : ""}
@@ -120,7 +129,7 @@ Use up to three labelled tables per case, normally one for AS mocks and two or t
 Give a short descriptive title and two to four instructions including which extended answers assess written communication. Recheck the exact total.`;
 }
 
-function partBrief(req: PaperRequest, part: ReturnType<typeof partDetails>) {
+function partBrief(req: PaperRequest, part: ReturnType<typeof partDetails>, level = "") {
   const profile = getProfile(req.subject);
   const unit = getUnitProfile(req);
   const tariff = unit.tariffs.find(t => t.marks === part.marks && t.command === part.commandWord);
@@ -129,6 +138,7 @@ function partBrief(req: PaperRequest, part: ReturnType<typeof partDetails>) {
     `Focus: ${data(part.focus)}`,
   ];
   if (tariff) lines.push(tariff.pattern, tariff.credit ? "How marks are won: " + tariff.credit : "", tariff.ao ? "Objective balance " + data(tariff.ao) : "");
+  if (level) lines.push(level);
   if (part.evidenceFor) lines.push("Weigh " + data(part.evidenceFor) + " against " + data(part.evidenceAgainst) + ". Include both exact phrases in the guidance and, if requested, the model answer. Explain why each bears on the decision.");
   if (part.commandWord === "Calculate") {
     lines.push(unit.figures, profile.calculationRules, "Ask pupils for working. If all inputs come from one row of a multi-row table, name that row exactly. Specify whole units, one decimal place, two decimal places or three decimal places. In calculation give zero-based table, row and column indices (exclude headers, include row labels). Use distinct numeric cells outside column zero, decimals 0 to 3, answer and unit. Use £ before money and % after percentages. Setwise inserts the working from these cells. In guidance give each method step in words only, worth its own [n], then a last line holding just the result with its unit and [n]. Any Accept or Allow note goes before that last line. One Calculate part has one result. In that model answer part give the labelled result with unit and no other digits. No equations or intermediate totals.");
@@ -147,7 +157,7 @@ export function questionPrompt(req: PaperRequest, plan: Plan, index: number) {
   return `<case_study>${caseStudyText(plan.caseStudies[q.caseStudyIndex])}</case_study>
 Write question ${q.number} for a ${KIND_LABEL[req.kind].toLowerCase()} on ${req.unit}, ${req.marks} marks in ${req.minutes} minutes overall. ${demand(req)}
 <parts>
-${q.parts.map(p => partBrief(req, partDetails(q, p))).join("\n\n")}
+${q.parts.map((p, i) => partBrief(req, partDetails(q, p), levelBrief(req, q.number, i, partDetails(q, p)))).join("\n\n")}
 </parts>
 <avoid>
 ${plan.outline.filter(o => o !== q).map(o => "Question " + o.number + ": " + o.parts.map(p => p.focus).join(" / ")).join("\n")}

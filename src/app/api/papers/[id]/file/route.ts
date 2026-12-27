@@ -3,7 +3,7 @@ import { headers } from "next/headers";
 import { auth } from "@/lib/auth";
 import { renderDocx } from "@/lib/export/docx";
 import { fileDisposition, fileName } from "@/lib/export/file-name";
-import { renderPdf } from "@/lib/export/pdf";
+import { layOut } from "@/lib/export/pdf";
 import { countPaperDownload } from "@/lib/measurement/download";
 import { getBranding, getPaperFor, resolveTemplate } from "@/lib/queries";
 import { adaptPaper, copyName, copySettings } from "@/lib/studio/copies";
@@ -12,6 +12,7 @@ import { paper } from "@/lib/db/app-schema";
 import { eq } from "drizzle-orm";
 import { printTitle } from "@/lib/papers/code";
 import { codeOf, findPrinted, footnote, keepPrinted } from "@/lib/papers/printed";
+import { fillHeader } from "@/lib/papers/page-fill";
 import { digest } from "@/lib/studio/papers";
 import { getDepartment } from "@/lib/session";
 
@@ -53,12 +54,14 @@ export async function GET(req: Request, ctx: { params: Promise<{ id: string }> }
   const code = kept?.code ?? (preview ? await codeOf(printed) : await keepPrinted(printed));
   const opts = { footnote: footnote(p.variant, code), content: { ...content, title }, style, branding, levelLabel: p.request.level, subjectLabel: getSubject(p.request.subject)?.name ?? "", enlarged, what };
   const base = `${fileName(title)}${what === "markscheme" ? " mark scheme" : what === "both" ? " with mark scheme" : ""}${pupil ? " " + copyName(settings) : enlarged ? " enlarged" : ""}`;
-  const buf = format === "docx" ? await renderDocx(opts) : await renderPdf(opts);
+  const laid = format === "docx" ? null : await layOut(opts);
+  const buf = laid ? laid.file : await renderDocx(opts);
   const response = new Response(new Uint8Array(buf), {
     headers: {
       "content-type": format === "docx" ? "application/vnd.openxmlformats-officedocument.wordprocessingml.document" : "application/pdf",
       "content-disposition": fileDisposition(preview ? "inline" : "attachment", `${base}.${format}`),
       "cache-control": "private, no-store",
+      ...(preview && laid && what === "paper" ? { "x-page-fill": fillHeader(laid.sheets) } : {}),
     },
   });
   return preview ? response : countPaperDownload(req, response);
