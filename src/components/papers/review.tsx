@@ -10,7 +10,7 @@ import { calm } from "@/lib/motion";
 import { useItems } from "@/components/figures/use-items";
 import type { Item, ItemRef, ItemSet } from "@/lib/figures/items";
 import { lastCheck, type Finding } from "@/lib/papers/last-check";
-import { caseStudyFor, questionKey, type PaperContent } from "@/lib/papers/types";
+import { caseStudyFor, KIND_LABEL, QUIZ_MARKS, questionKey, type PaperContent, type PaperKind } from "@/lib/papers/types";
 import { plainWords } from "@/lib/papers/wording";
 import { printPaper } from "@/lib/print-paper";
 import { keepQuestion } from "@/app/actions/question-bank";
@@ -78,6 +78,7 @@ export function Review({
   topics,
   defaultTopic,
   content: incoming,
+  kind,
   levelLabel,
   branding,
   canEdit,
@@ -92,6 +93,7 @@ export function Review({
   topics: string[];
   defaultTopic: string;
   content: PaperContent;
+  kind: PaperKind;
   levelLabel: string;
   branding: { schoolName?: string | null; crest?: string | null; crestOnPapers?: boolean } | null;
   canEdit: boolean;
@@ -118,11 +120,12 @@ export function Review({
   const [signedOut, setSignedOut] = useState(false);
   const [said, setSaid] = useState("");
   const acting = useRef(false);
+  const kindNote = useRef("");
   const retry = useRef<{ input: string; token: string } | null>(null);
   const router = useRouter();
 
   const place = selected !== null ? `question-${selected}` : side ? sideId(side) : null;
-  const saver = usePaperSaver({ id, version, contentVersion, content: incoming, enabled: canEdit, active: place, onTurn: turned, onRenumber: (from, to) => setSelected((was) => (was === from ? to : was)) });
+  const saver = usePaperSaver({ id, version, contentVersion, content: incoming, kind, enabled: canEdit, active: place, onTurn: turned, onRenumber: (from, to) => setSelected((was) => (was === from ? to : was)), onKind: kindChanged });
   const { live, entries, status, steps, clash, dirty } = saver;
   const { content } = live;
   const q = content.questions.find((x) => x.number === selected);
@@ -272,6 +275,15 @@ export function Review({
     saver.edit({ kind: "source", index: side.index, value: next });
   }
 
+  function kindChanged(now: PaperKind, was: PaperKind) {
+    const name = KIND_LABEL[now].toLowerCase();
+    kindNote.current = was === "quiz" ? `This is now a ${name}, because a quick quiz stops at ${QUIZ_MARKS} marks.` : was === "mock" ? `This is now a ${name}, because a full mock has the same marks as the live exam.` : `This is a ${name} again.`;
+    window.setTimeout(() => {
+      if (kindNote.current) showToast({ text: kindNote.current });
+      kindNote.current = "";
+    }, 500);
+  }
+
   function reset() {
     setOpened(null);
     setSettled(new Set());
@@ -342,7 +354,9 @@ export function Review({
           if (result.ok) {
             reset();
             after?.();
-            showToast({ text: done, action: { label: "Undo", run: () => void step(true) } });
+            const also = kindNote.current;
+            kindNote.current = "";
+            showToast({ text: also ? `${done.replace(/\.$/, "")}. ${also}` : done, action: { label: "Undo", run: () => void step(true) } });
             return;
           }
           setSignedOut(result.why === "signedOut");

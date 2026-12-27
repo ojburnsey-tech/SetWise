@@ -3,29 +3,33 @@
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { GlassMenuSurface } from "@/components/glass/glass-root";
+import { Match, wordsOf } from "@/components/ui/match";
+import { useApple } from "@/lib/platform";
 
 type Hit = { group: string; title: string; sub: string; href: string };
 
 const OPEN = "sw-open-search";
 
 export function SearchButton() {
+  const apple = useApple();
   return (
     <button
       type="button"
       onClick={() => window.dispatchEvent(new Event(OPEN))}
       className="flex h-10 items-center gap-2 rounded-xl px-3 text-sm text-text-2 hover:bg-ink-soft"
-      aria-label="Search, shortcut Command K"
+      aria-label={`Search, shortcut ${apple ? "Command" : "Control"} K`}
     >
       <svg width="17" height="17" viewBox="0 0 18 18" fill="none" aria-hidden="true">
         <circle cx="8" cy="8" r="5.5" stroke="currentColor" strokeWidth="1.8" />
         <path d="M12.2 12.2L16 16" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
       </svg>
-      <kbd className="hidden rounded-md px-1.5 text-[11px] text-text-3 shadow-[inset_0_0_0_1px_rgb(21_23_28/0.16)] lg:inline">⌘K</kbd>
+      <kbd className="hidden rounded-md px-1.5 text-[11px] text-text-3 shadow-[inset_0_0_0_1px_rgb(21_23_28/0.16)] lg:inline">{apple ? "⌘K" : "Ctrl K"}</kbd>
     </button>
   );
 }
 
 export function CommandPalette() {
+  const apple = useApple();
   const router = useRouter();
   const [open, setOpen] = useState(false);
   const [q, setQ] = useState("");
@@ -113,8 +117,8 @@ export function CommandPalette() {
                 }
                 if (e.key === "Enter") go(hits[sel]);
               }}
-              placeholder="Search papers, classes and templates"
-              aria-label="Search papers, classes and templates"
+              placeholder="Search papers, questions, classes or a printed code"
+              aria-label="Search papers, questions, classes or a printed code"
               role="combobox"
               aria-expanded="true"
               aria-controls="sw-search-results"
@@ -144,8 +148,8 @@ export function CommandPalette() {
                         className={`flex cursor-pointer items-center justify-between gap-3 rounded-xl px-3 py-2 ${on ? "bg-ink text-white" : ""}`}
                       >
                         <span className="flex min-w-0 flex-col">
-                          <span className="truncate font-semibold">{h.title}</span>
-                          <span className={`text-[13px] ${on ? "text-white/80" : "text-text-3"}`}>{h.sub}</span>
+                          <span className="truncate font-semibold">{h.group === "Actions" ? h.title : <Match text={h.title} words={wordsOf(q)} />}</span>
+                          <span className={`text-[13px] ${on ? "text-white/80" : "text-text-3"}`}><Match text={h.sub} words={wordsOf(q)} /></span>
                         </span>
                         <span aria-hidden="true" className={on ? "" : "invisible"}>
                           ↵
@@ -160,7 +164,7 @@ export function CommandPalette() {
           <div className="flex gap-4 border-t border-line px-4 py-2.5 text-xs text-text-3">
             <span>↑ ↓ to move</span>
             <span>↵ to open</span>
-            <span>⌘K from anywhere</span>
+            <span>{apple ? "⌘K" : "Ctrl K"} from anywhere</span>
           </div>
         </div>
       </GlassMenuSurface>

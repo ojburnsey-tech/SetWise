@@ -2,7 +2,7 @@
 
 import { startTransition, useEffect, useEffectEvent, useMemo, useRef, useState } from "react";
 import { latestPaper, savePaperEdit, type PaperNow } from "@/app/actions/edit-paper";
-import { questionKey, type PaperContent } from "@/lib/papers/types";
+import { questionKey, type PaperContent, type PaperKind } from "@/lib/papers/types";
 import { keepDraft, readDraft } from "@/lib/studio/kept-draft";
 import { begin, placeOf, printOf, rebase, savedDraft, todoFor, type Draft, type Entries } from "@/lib/studio/pending";
 import type { PaperEdit } from "@/lib/studio/revise";
@@ -29,22 +29,23 @@ const TEXT = {
   changed: "This paper had changed somewhere else. It’s up to date now, so try that again.",
 };
 
-export function usePaperSaver({ id, version, contentVersion, content, enabled, active, onTurn, onRenumber }: PaperNow & {
+export function usePaperSaver({ id, version, contentVersion, content, kind, enabled, active, onTurn, onRenumber, onKind }: PaperNow & {
   id: string;
   enabled: boolean;
   active: string | null;
   onTurn: (before: PaperContent, after: PaperContent) => void;
   onRenumber: (from: number, to: number | null) => void;
+  onKind: (now: PaperKind, was: PaperKind) => void;
 }) {
   const [head, setHead] = useState<(PaperNow & { seen: string[] }) | null>(null);
-  const live: PaperNow = useMemo(() => (head?.seen.includes(version) ? head : { version, contentVersion, content }), [head, version, contentVersion, content]);
+  const live: PaperNow = useMemo(() => (head?.seen.includes(version) ? head : { version, contentVersion, content, kind }), [head, version, contentVersion, content, kind]);
   const [entries, setEntries] = useState<Entries>({});
   const [status, setStatus] = useState<SaveStatus>({ kind: "idle" });
   const [steps, setSteps] = useState<Steps>(NO_STEPS);
   const [clash, setClash] = useState<Clash | null>(null);
 
   const box = useRef({
-    truth: { version, contentVersion, content } as PaperNow,
+    truth: { version, contentVersion, content, kind } as PaperNow,
     seen: [version],
     entries: {} as Entries,
     steps: NO_STEPS,
@@ -97,6 +98,7 @@ export function usePaperSaver({ id, version, contentVersion, content, enabled, a
 
   function adopt(now: PaperNow) {
     const b = box.current;
+    if (now.kind !== b.truth.kind) onKind(now.kind, b.truth.kind);
     b.truth = now;
     if (!b.seen.includes(now.version)) b.seen = [...b.seen, now.version];
     const { seen } = b;
@@ -411,7 +413,7 @@ export function usePaperSaver({ id, version, contentVersion, content, enabled, a
   });
 
   useEffect(() => { box.current.active = active; }, [active]);
-  useEffect(() => arrived({ version, contentVersion, content }), [version, contentVersion, content]);
+  useEffect(() => arrived({ version, contentVersion, content, kind }), [version, contentVersion, content, kind]);
 
   useEffect(() => {
     if (!enabled) return;

@@ -35,7 +35,7 @@ export default async function Plans({ searchParams }: { searchParams: Promise<{ 
   const refundable = Boolean(contract && canWithdraw(contract));
   return (
     <>
-      <PageHead title="Plans and credits" lede={`You're on ${PLANS[plan.plan].label}.`} />
+      <PageHead title="Plans and credits" lede={`You're on ${PLANS[plan.plan].label}.`} actions={<ButtonLink href="/plans/credits" variant="outline">Credit history</ButtonLink>} />
       <div className="mb-4 flex flex-col gap-3">
         {sp.done ? <Notice tone="info">We’re checking your payment. Refresh to see your confirmed plan.</Notice> : null}
         {paused && personal.pausedUntil ? (

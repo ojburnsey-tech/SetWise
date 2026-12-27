@@ -87,6 +87,7 @@ export default async function PaperPage({ params }: { params: Promise<{ id: stri
       topics={owner ? getUnit(r.subject, r.unit)?.topics ?? r.topics : []}
       defaultTopic={r.topics[0]}
       content={{ ...p.content, title: p.title }}
+      kind={r.kind}
       levelLabel={levelLabel}
       branding={branding}
       canEdit={owner}
