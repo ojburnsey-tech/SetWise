@@ -27,10 +27,11 @@ export function generalDemoPlan(req: PaperRequest, original?: Original): Plan {
   const unit = unitDefinition(req.subject, req.unit);
   if (!subject || !unit) throw new Error(`No exam profile for ${req.subject} ${req.unit}`);
   const mock = req.kind === "mock" && unit.mock && req.marks === unit.marks;
-  const layout = mock ? unit.blueprint : split(req.marks, req.kind === "quiz" ? 4 : maxTariff(subject, unit.code));
+  const asked = mock ? undefined : req.outline;
+  const layout = mock ? unit.blueprint : asked ? asked.map((q) => q.map((part) => part.marks)) : split(req.marks, req.kind === "quiz" ? 4 : maxTariff(subject, unit.code));
   const prose = PROSE.filter((word) => subject.commands.includes(word));
   const words = prose.length ? prose : subject.commands.filter((word) => !needsCheck(word));
-  const sources = mock ? unit.sources[0] : Math.min(unit.sources[0], 1);
+  const sources = mock ? unit.sources[0] : asked && req.sources !== undefined ? req.sources : Math.min(unit.sources[0], 1);
   const replace = original?.options.newBusiness && !original.content.caseStudies.some((c) => c.title.includes("second sample"));
   const kept = original && !original.options.newBusiness && original.content.caseStudies.some((c) => c.title.includes("second sample"));
   const label = replace || kept ? "second sample source" : "sample source";
@@ -47,8 +48,8 @@ export function generalDemoPlan(req: PaperRequest, original?: Original): Plan {
       number: i + 1,
       caseStudyIndex: Math.min(i, sources - 1),
       parts: parts.map((marks, j) => {
-        const topic = req.topics[n % req.topics.length];
-        const commandWord = words[n % words.length];
+        const topic = asked?.[i][j].topic ?? req.topics[n % req.topics.length];
+        const commandWord = asked?.[i][j].command ?? words[n % words.length];
         n++;
         return { label: `(${"abcdefghijklmn"[j]})`, marks, topic, commandWord, focus: `${commandWord} an idea from ${topic}, aspect ${n}` };
       }),

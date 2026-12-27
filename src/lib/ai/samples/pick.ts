@@ -61,7 +61,7 @@ function sourcesFor(sample: Sample, picked: Pick[]) {
   });
 }
 
-export function testedPlan(req: PaperRequest): Plan | null {
+export function testedPlan(req: PaperRequest, complete = false): Plan | null {
   const sample = sampleFor(req.subject, req.unit);
   const unit = unitDefinition(req.subject, req.unit);
   if (!sample) return null;
@@ -77,8 +77,8 @@ export function testedPlan(req: PaperRequest): Plan | null {
     return { ...q, parts: q.parts.slice(0, parts), number: i + 1, caseStudyIndex: kept.indexOf(q.caseStudyIndex) };
   });
   const left = req.marks - outline.reduce((sum, q) => sum + marksOf(q.parts), 0);
-  if (left && !unit) return null;
-  const plain = unit ? generalDemoPlan(left ? { ...req, marks: left } : req) : demoPlan(req);
+  if (left && (!unit || complete)) return null;
+  const plain = unit ? generalDemoPlan({ ...req, outline: undefined, ...(left ? { marks: left } : {}) }) : demoPlan(req);
   if (left) {
     outline.push(...plain.outline.map((q, i) => ({ ...q, number: outline.length + i + 1, caseStudyIndex: -1 })));
     if (outline.length > MOST_QUESTIONS) return null;

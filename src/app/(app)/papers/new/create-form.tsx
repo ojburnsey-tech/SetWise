@@ -10,6 +10,8 @@ import { Button, ButtonLink } from "@/components/ui/button";
 import { Check, Field, Input, Notice, Textarea } from "@/components/ui/field";
 import { ProNote } from "@/components/app/pro-note";
 import { DraftCover } from "./draft-cover";
+import { MockSplit, QuestionMix } from "./question-mix";
+import { examPace, keepTopics, outlineMarks } from "@/lib/papers/outline";
 import { Panel } from "@/components/ui/panel";
 import { Popup } from "@/components/ui/popup";
 import { Segmented } from "@/components/ui/segmented";
@@ -33,7 +35,10 @@ export function CreateForm(p: Props) {
   const [requestId, setRequestId] = useState(p.requestId);
   useEffect(() => () => setRequestId(crypto.randomUUID()), []);
   const [form, setForm] = useState(() => paperChoices(p));
-  const { classId, subjectLevel: sl, unit: unitCode, topics, kind, marks, minutes, title, template, focus, includeModelAnswers } = form;
+  const { classId, subjectLevel: sl, unit: unitCode, topics, kind, minutes, title, template, focus, includeModelAnswers, outline, sources } = form;
+  const [choosing, setChoosing] = useState(Boolean(form.outline));
+  const own = choosing && kind !== "mock";
+  const marks = own && outline ? outlineMarks(outline) : form.marks;
   const cls = p.classes.find(c => c.id === classId);
   const [subjectId, level] = sl.split(":");
   const subject = p.subjects.find(s => s.id === subjectId)?.name ?? "";
@@ -42,6 +47,10 @@ export function CreateForm(p: Props) {
   const settings = useMemo(() => p.subjects.find(s => s.id === subjectId)?.settings ?? [], [p.subjects, subjectId]);
   const understood = useMemo(() => readPreference(focus, [...settings, ...topics]), [focus, settings, topics]);
   const cost = creditsFor(marks);
+  const pace = examPace(marks, unit);
+  const chosen = unit?.topics.filter(t => topics.includes(t)) ?? [];
+  const size = own && marks > mostMarks(kind) ? `That's ${marks} marks. ${kind === "quiz" ? "A quiz" : "A paper"} can have up to ${mostMarks(kind)}.` : own && outline && marks < 5 ? "A paper needs at least 5 marks." : "";
+  const waiting = own && !outline;
   const locked = needsPro(kind) && !p.pro;
 
   function patch(next: Partial<typeof form>) {
@@ -51,13 +60,25 @@ export function CreateForm(p: Props) {
   function chooseUnit(code: string) {
     const next = units.find(u => u.code === code);
     const nextKind = kind === "mock" && !next?.mock ? "class-test" : kind;
-    patch({ unit: code, topics: topicsFor(next, cls?.topics), source: "default",
+    patch({ outline: undefined, sources: undefined, marks, unit: code, topics: topicsFor(next, cls?.topics), source: "default",
       ...(kind === "mock" ? { kind: nextKind, ...sizeFor(nextKind, next) } : {}) });
   }
 
   function chooseKind(value: string) {
     const kind = value as PaperKind;
-    patch({ kind, ...sizeFor(kind, unit) });
+    patch({ kind, outline: undefined, sources: undefined, ...sizeFor(kind, unit) });
+  }
+
+  function chooseTopics(next: string[]) {
+    const known = unit?.topics.filter(t => next.includes(t)) ?? [];
+    patch({ topics: next, ...(outline ? { outline: keepTopics(outline, known) } : {}) });
+  }
+
+  function chooseWho(value: string) {
+    const mine = value === "own";
+    setChoosing(mine);
+    if (!mine) patch({ marks });
+    else if (outline && outlineMarks(outline) !== form.marks) patch({ outline: undefined, sources: undefined });
   }
 
   if (state?.limit && state !== dismissed) {
@@ -103,7 +124,7 @@ export function CreateForm(p: Props) {
             label="Who it's for"
             name="classId"
             value={classId}
-            onChange={id => setForm(paperChoices(p, { classId: id, subjectLevel: sl }))}
+            onChange={id => { setChoosing(false); setForm(paperChoices(p, { classId: id, subjectLevel: sl })); }}
             options={[{ value: "none", label: "No particular class" }, ...(p.classes.length ? (["-"] as const) : []), ...p.classes.map((c) => ({ value: c.id, label: c.name }))]}
           />
           <SubjectLevel
@@ -111,7 +132,9 @@ export function CreateForm(p: Props) {
             mine={[...p.mine, ...p.classes.map((c) => c.subjectLevel)]}
             value={sl}
             onChange={value => {
-              if (value !== sl) setForm(paperChoices(p, { classId: "none", subjectLevel: value }));
+              if (value === sl) return;
+              setChoosing(false);
+              setForm(paperChoices(p, { classId: "none", subjectLevel: value }));
             }}
           />
         </section>
@@ -126,7 +149,7 @@ export function CreateForm(p: Props) {
             </legend>
             <div className="grid gap-2 sm:grid-cols-2">
               {unit?.topics.map((t) => (
-                <Check key={t} name="topics" value={t} checked={topics.includes(t)} onChange={e => patch({ topics: e.target.checked ? [...topics,t] : topics.filter(x => x !== t) })} label={t} />
+                <Check key={t} name="topics" value={t} checked={topics.includes(t)} onChange={e => chooseTopics(e.target.checked ? [...topics,t] : topics.filter(x => x !== t))} label={t} />
               ))}
             </div>
           </fieldset>
@@ -158,13 +181,28 @@ export function CreateForm(p: Props) {
             </p>
           ) : <div className="grid gap-4 sm:grid-cols-2">
             <Field label="Total marks" hint={kind === "quiz" ? `up to ${QUIZ_MARKS}, 1 credit for every ${MARKS_PER_CREDIT}` : `1 credit for every ${MARKS_PER_CREDIT}`} htmlFor="marks">
-              <Input id="marks" name="marks" type="number" inputMode="numeric" required min={5} max={mostMarks(kind)} value={marks || ""} onChange={(e) => patch({ marks: Number(e.target.value) })} />
+              {own ? <output id="marks" className="flex h-11 items-center px-1 text-[15px] tabular-nums"><input type="hidden" name="marks" value={marks} />{outline ? `${marks}, added up from your questions` : "Adding up…"}</output> :
+              <Input id="marks" name="marks" type="number" inputMode="numeric" required min={5} max={mostMarks(kind)} value={marks || ""} onChange={(e) => patch({ marks: Number(e.target.value) })} />}
             </Field>
-            <Field label="Time in minutes" htmlFor="minutes">
+            <Field label="Time in minutes" hint={pace ? `about ${pace} at exam pace` : undefined} htmlFor="minutes">
               <Input id="minutes" name="minutes" type="number" inputMode="numeric" required min={5} max={180} value={minutes || ""} onChange={(e) => patch({ minutes: Number(e.target.value) })} />
             </Field>
           </div>}
         </section>
+
+        {kind === "mock" && unit ? <MockSplit key={unit.code} ask={{ subject: subjectId, unit: unit.code, kind, marks: unit.examMarks, topics: unit.topics }} /> : unit && (
+          <section className="flex flex-col gap-3">
+            <span className="text-sm font-semibold">Questions</span>
+            <Segmented label="Who chooses the questions" value={own ? "own" : "setwise"} onChange={chooseWho}
+              options={[{ value: "setwise", label: "Setwise chooses" }, { value: "own", label: "I'll choose" }]} />
+            {!own ? <p className="m-0 text-sm text-text-2">Setwise picks the mark sizes and command words the exam uses. Choose your own to see every question before you spend a credit.</p> :
+              !chosen.length ? <p className="m-0 text-sm text-text-2">Choose at least one topic first.</p> : <>
+              <QuestionMix ask={{ subject: subjectId, unit: unit.code, kind, marks: form.marks, topics: chosen }} outline={outline} sources={sources} onChange={mix => patch(mix)} />
+              {outline && <input type="hidden" name="outline" value={JSON.stringify(outline)} />}
+              {sources !== undefined && <input type="hidden" name="sources" value={sources} />}
+            </>}
+          </section>
+        )}
 
         <TemplatePicker templates={p.templates} subject={subject} kind={kind} preferred={form.preferredTemplate}
           value={template} onChange={template => patch({ template })} />
@@ -187,17 +225,18 @@ export function CreateForm(p: Props) {
       <div className="contents lg:sticky lg:top-20 lg:flex lg:flex-col lg:gap-4">
         <div role="region" aria-label="Your paper so far" className="mx-auto w-full max-w-[340px] lg:w-[clamp(236px,calc((100dvh-317px)/1.414),340px)]">
           <DraftCover subject={level + " " + subject} unit={unit} kind={kind}
-            marks={marks} minutes={minutes} topics={unit?.topics.filter(t => topics.includes(t))} title={title} design={p.templates.find(t => t.id === template)?.name} />
+            marks={marks} minutes={minutes} topics={unit?.topics.filter(t => topics.includes(t))} title={title} outline={own ? outline : undefined} design={p.templates.find(t => t.id === template)?.name} />
         </div>
         <div className="sticky bottom-21 z-20 flex flex-col gap-2 rounded-[20px] md:bottom-3 max-lg:bg-white max-lg:p-3 max-lg:shadow-lg">
           {state?.error && <Notice tone="danger">{state.error}</Notice>}
+          {size && <Notice>{size}</Notice>}
           {state?.pro && !locked && <ProNote>Revision booklets and full mocks are part of Pro and School.</ProNote>}
           <div className="flex items-center justify-between gap-3 lg:flex-col">
             <span className="min-w-0 text-sm leading-snug text-text-2">
               <strong className="block text-text lg:hidden">{marks || "…"} marks · {minutes || "…"} min</strong>
               {topics.length === 0 ? "Choose at least one topic" : <>Uses {countCredits(cost)} · {p.remaining} left</>}
             </span>
-            <Button type="submit" size="lg" className="shrink-0 rounded-full! lg:w-full" disabled={pending || locked || topics.length === 0}>
+            <Button type="submit" size="lg" className="shrink-0 rounded-full! lg:w-full" disabled={pending || locked || waiting || Boolean(size) || topics.length === 0}>
               {pending ? "Starting…" : "Write my paper"}
             </Button>
           </div>

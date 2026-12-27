@@ -35,8 +35,8 @@ export function requestForContent(req: PaperRequest, content: PaperContent) {
   const marks = paperTotal(content);
   const made = req.madeAs ?? req.kind;
   const kind = (made === "quiz" && marks > QUIZ_MARKS) || (made === "mock" && marks !== getUnit(req.subject, req.unit)?.examMarks) ? "class-test" : made;
-  const { madeAs: _, ...rest } = req;
-  void _;
+  const { madeAs: _made, outline: _outline, sources: _sources, ...rest } = req;
+  void [_made, _outline, _sources];
   return {
     ...rest, kind, ...(kind === made ? {} : { madeAs: made }), marks, minutes: content.minutes,
     topics: [...new Set(content.questions.flatMap(questionTopics))],

@@ -3,6 +3,7 @@ import { tablesFor, type DataTable, type PaperRequest } from "@/lib/papers/types
 import { describe, figureTitle, figuresOf } from "@/lib/figures";
 import { drawnFigures, figureIssues, printsVisual, unusedLetters } from "@/lib/figures/issues";
 import type { Original } from "../quality";
+import { outlineIssues } from "../asked";
 import { partDetails, type GeneratedQuestion, type Plan } from "../schemas";
 import { visualKinds, type Kind } from "./visuals";
 import { bandsFor, maxTariff, needsCheck, usesBands } from "./marking";
@@ -43,6 +44,7 @@ export function generalPlanIssues(req: PaperRequest, plan: Plan, original?: Orig
   if (a && (a.questions.length !== outline.length || a.caseStudies.length !== caseStudies.length)) errors.add("Match Version A counts");
   if (mock && !a && outline.length !== unit.blueprint.length) errors.add("Match the mock structure");
   if (req.kind === "mock" && !a && req.marks !== unit.marks) errors.add("A full mock needs the marks of the live exam");
+  if (!a && !mock && req.outline) for (const issue of outlineIssues(req, plan)) errors.add(issue);
   const titles = new Set<string>();
   for (const [i, cs] of caseStudies.entries()) {
     const words = sourceWords(cs);

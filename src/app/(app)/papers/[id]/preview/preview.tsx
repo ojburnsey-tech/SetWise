@@ -11,6 +11,7 @@ import { Button, ButtonLink } from "@/components/ui/button";
 import { Notice } from "@/components/ui/field";
 import { Segmented } from "@/components/ui/segmented";
 import { PageControls, type PageSetup } from "@/components/papers/preview/page-controls";
+import { pageNotes } from "@/lib/papers/page-fill";
 import type { PaperRequest } from "@/lib/papers/types";
 import type { TemplateChoice } from "@/lib/studio/template-choices";
 
@@ -28,6 +29,7 @@ export function Preview({ paper, subject, designs, chosen, hasScheme, pages: set
   const [what, setWhat] = useState("paper");
   const [design, setDesign] = useState(chosen);
   const [unsaved, setUnsaved] = useState("");
+  const sheets = useRef<HTMLDivElement>(null);
   const wanted = useRef(chosen);
   const saved = useRef(chosen);
   const saving = useRef<Promise<void> | null>(null);
@@ -35,6 +37,13 @@ export function Preview({ paper, subject, designs, chosen, hasScheme, pages: set
   const { pages, problem, busy, retry } = usePdf(url);
   const name = designs.find((d) => d.id === design)?.name;
   const noun = what === "paper" ? "Question paper" : "Mark scheme";
+
+  const notes = setup && what === "paper" && pages && !busy ? pageNotes(pages.filled, setup) : [];
+
+  function showPage(page: number) {
+    const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    sheets.current?.children[page - 1]?.scrollIntoView({ block: "center", behavior: calm ? "auto" : "smooth" });
+  }
 
   async function save() {
     while (wanted.current !== saved.current) {
@@ -78,6 +87,16 @@ export function Preview({ paper, subject, designs, chosen, hasScheme, pages: set
             <p role="status" className="m-0 text-sm text-text-2">{status}</p>
           </div>
           {setup && what === "paper" ? <PageControls id={paper.id} setup={setup} count={busy || !pages ? null : pages.sizes.length} /> : null}
+          {notes.length ? (
+            <ul role="status" className="m-0 mb-4 grid list-none gap-1 rounded-2xl bg-warn-bg px-4 py-2 text-sm text-warn-ink">
+              {notes.map(({ page, text }) => (
+                <li key={page} className="flex items-center justify-between gap-3">
+                  <span>{text}</span>
+                  <button type="button" onClick={() => showPage(page)} aria-label={`Show page ${page}`} className="sw-press min-h-9 shrink-0 rounded-full px-3 font-semibold hover:bg-white/60">Show</button>
+                </li>
+              ))}
+            </ul>
+          ) : null}
           {unsaved ? <div className="mb-4"><Notice tone="danger">{unsaved}</Notice></div> : null}
           {problem ? (
             <div className="mb-4 grid justify-items-start gap-3">
@@ -86,7 +105,7 @@ export function Preview({ paper, subject, designs, chosen, hasScheme, pages: set
             </div>
           ) : null}
           {pages ? (
-            <div aria-busy={busy} className={`grid gap-5 transition-opacity duration-200 ${busy || problem ? "opacity-45" : ""}`}>
+            <div ref={sheets} aria-busy={busy} className={`grid gap-5 transition-opacity duration-200 ${busy || problem ? "opacity-45" : ""}`}>
               {pages.sizes.map((_, index) => (
                 <PdfPage key={index} pages={pages} index={index} label={`${noun}, page ${index + 1} of ${pages.sizes.length}`} />
               ))}

@@ -42,7 +42,7 @@ export function GlassMenuSurface({ children, className = "", style }: { children
     return attachUnlessFlat(root.current, canvas.current, true);
   }, []);
   return (
-    <div ref={root} data-glass-menu className={`sw-menu relative isolate overflow-hidden ${className}`} style={style}>
+    <div ref={root} data-glass-menu className={`sw-menu isolate overflow-hidden ${className}`} style={style}>
       <canvas ref={canvas} aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 h-full w-full" />
       <div data-glass aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 rounded-[inherit]" />
       {children}

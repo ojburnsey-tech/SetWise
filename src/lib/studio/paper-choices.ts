@@ -1,5 +1,6 @@
 import type { SubjectLite, UnitLite } from "@/lib/curriculum/lite";
 import type { TemplateChoice } from "./template-choices";
+import { outlineMarks } from "@/lib/papers/outline";
 import { KIND_LABEL, mostMarks, type PaperKind, type PaperRequest } from "@/lib/papers/types";
 
 export const PRESETS: Record<PaperKind, { marks: number; minutes: number }> = {
@@ -9,7 +10,7 @@ export const PRESETS: Record<PaperKind, { marks: number; minutes: number }> = {
   mock: { marks: 80, minutes: 90 },
 };
 
-export type PaperChoices = Pick<PaperRequest, "unit" | "kind" | "topics" | "marks" | "minutes" | "includeModelAnswers"> & {
+export type PaperChoices = Pick<PaperRequest, "unit" | "kind" | "topics" | "marks" | "minutes" | "includeModelAnswers" | "outline" | "sources"> & {
   subjectLevel: string;
   classId: string;
   title: string;
@@ -36,12 +37,13 @@ export type Options = {
 export function choicesFrom({ classId, title, templateId, request }: {
   classId: string | null; title: string; templateId: string | null; request: PaperRequest;
 }): PaperChoices {
-  const { subject, level, unit, kind, topics, minutes, marks, focus, includeModelAnswers } = request;
+  const { subject, level, unit, kind, topics, minutes, marks, focus, includeModelAnswers, outline, sources } = request;
   const automatic = topics.slice(0,2).join(" and ") + " " + KIND_LABEL[kind].toLowerCase();
   return {
     subjectLevel: subject + ":" + level, unit, topics, minutes, marks, kind, includeModelAnswers,
     classId: classId ?? "none", template: templateId ?? "minimal", focus: focus?.slice(0,400) ?? "",
     title: title === automatic ? "" : title.slice(0,120),
+    ...(outline && kind !== "mock" && outlineMarks(outline) === marks ? { outline, sources } : {}),
   };
 }
 
@@ -84,6 +86,7 @@ export function paperChoices(p: Options, selection?: { classId: string; subjectL
     minutes: keepSize ? Math.max(5, Math.min(180,prior.minutes)) : size.minutes,
     title: suggestion ? "" : saved?.title ?? "", focus: suggestion ? "" : saved?.focus ?? "",
     template, preferredTemplate: template, includeModelAnswers: saved?.includeModelAnswers ?? true,
+    outline: repeat && prior ? prior.outline : undefined, sources: repeat && prior ? prior.sources : undefined,
     source: repeat ? "repeat" : suggestion ? "coverage" : saved ? "recent" : "default",
   };
 }

@@ -13,7 +13,7 @@ vi.mock("@/lib/auth", () => ({ auth: { api: { getSession: mocks.getSession } } }
 vi.mock("@/lib/session", () => ({ getDepartment: async () => null }));
 vi.mock("@/lib/queries", () => ({ getPaperFor: mocks.getPaperFor, resolveTemplate: mocks.style, getBranding: async () => null }));
 vi.mock("@/lib/export/docx", () => ({ renderDocx: mocks.render }));
-vi.mock("@/lib/export/pdf", () => ({ renderPdf: mocks.render }));
+vi.mock("@/lib/export/pdf", () => ({ layOut: async (options: object) => ({ file: await mocks.render(options), sheets: [{ filled: 0.9 }, { filled: 0.3 }] }) }));
 vi.mock("@/lib/studio/papers", () => ({ digest: () => "current" }));
 vi.mock("@/lib/papers/printed", async (load) => ({ ...await load<typeof import("@/lib/papers/printed")>(), codeOf: async () => null, keepPrinted: async () => "ABC234" }));
 vi.mock("@/lib/measurement/download", () => ({ countPaperDownload: mocks.count }));

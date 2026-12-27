@@ -1,6 +1,6 @@
 import "server-only";
 import { plainContent } from "@/lib/papers/wording";
-import { and, asc, eq, sql } from "drizzle-orm";
+import { and, asc, desc, eq, isNull, ne, sql } from "drizzle-orm";
 import { watchFailures } from "@/lib/ops/failures";
 import { db } from "@/lib/db";
 import { creditEvent, paper, paperVersion, profile } from "@/lib/db/app-schema";
@@ -17,6 +17,7 @@ import { WriterError, isDemoMode, structured, type Usage } from "./claude";
 import { sleep } from "./demo";
 import { assemble, draftPaper, publicationIssues, toQuestion } from "./assembly";
 import {
+  askedBefore,
   planPrompt,
   questionPrompt,
   remakePrompt,
@@ -35,6 +36,9 @@ import { planSchema, questionSchema, type GeneratedQuestion, type Plan } from ".
 const MAX_TOKENS = 16_000;
 const WRITERS = 8;
 const REWRITE_MS = 45_000;
+const RECENT_PAPERS = 6;
+const RECENT_QUESTIONS = 40;
+const RECENT_LENGTH = 220;
 
 type Written = { question: GeneratedQuestion; check?: AnswerCheck };
 
@@ -102,13 +106,13 @@ async function pool<T>(items: number[], limit: number, fn: (i: number) => Promis
   return out;
 }
 
-async function writePlan(req: PaperRequest, usage: Usage, budget: { repairs: number }, original?: Original, templateId?: string | null) {
+async function writePlan(req: PaperRequest, usage: Usage, budget: { repairs: number }, original?: Original, templateId?: string | null, before: string[] = []) {
   if (isDemoMode()) {
     await sleep(1400);
     return samplePlan(req, original);
   }
   const system = systemPrompt(req.subject);
-  const prompt = planPrompt(req) + (original ? "\n" + versionBPlanPrompt(original.options, original.content, Boolean(definition(req.subject))) : "") + layoutBrief(templateId, "plan");
+  const prompt = planPrompt(original ? { ...req, outline: undefined, sources: undefined } : req) + askedBefore(before) + (original ? "\n" + versionBPlanPrompt(original.options, original.content, Boolean(definition(req.subject))) : "") + layoutBrief(templateId, "plan");
   const schema = definition(req.subject) ? planSchemaFor(req.subject) : planSchema;
   return checked<Plan>(suffix => structured(schema, system, prompt + suffix, MAX_TOKENS, usage), p => planIssues(req,p,original), budget);
 }
@@ -166,6 +170,19 @@ export async function writerContent(id: string, content: PaperContent): Promise<
   };
 }
 
+export async function recentlyAsked(row: Pick<typeof paper.$inferSelect, "id" | "userId" | "request">) {
+  const { subject, unit, topics } = row.request;
+  const rows = await db.select({ content: paper.content }).from(paper).where(and(
+    eq(paper.userId, row.userId), eq(paper.status, "ready"), ne(paper.id, row.id), isNull(paper.originShareId), eq(paper.demo, false),
+    sql`${paper.request} ->> 'subject' = ${subject}`, sql`${paper.request} ->> 'unit' = ${unit}`,
+  )).orderBy(desc(paper.createdAt)).limit(RECENT_PAPERS).catch(() => []);
+  const texts = rows.flatMap(({ content }) => (content ? plainContent(content).questions : []).flatMap((q) => (q.sharedFrom ? [] : q.parts.flatMap((p) => {
+    const text = (p.originalText ?? p.text).trim();
+    return p.commandWord && p.topic && topics.includes(p.topic) && text !== `${p.commandWord} ${p.topic}` ? [text.slice(0, RECENT_LENGTH)] : [];
+  }))));
+  return [...new Set(texts)].slice(0, RECENT_QUESTIONS);
+}
+
 export async function runGeneration(paperId: string) {
   const deadline = Date.now() + 270000;
   const workerId = crypto.randomUUID();
@@ -190,7 +207,7 @@ export async function runGeneration(paperId: string) {
     const avoid = versionA?.questions.flatMap(q => q.parts.map(p => p.originalText ?? p.text)) ?? [];
     const questionExtra = (i: number) => (opts.versionB && versionA ? versionBQuestionPrompt(opts.versionB, versionA, i, Boolean(definition(req.subject))) : "");
     const original = opts.versionB && versionA ? { content: versionA, options: opts.versionB } : undefined;
-    const plan = await writePlan(req, usage, { repairs: 1 }, original, row.templateId);
+    const plan = await writePlan(req, usage, { repairs: 1 }, original, row.templateId, original || isDemoMode() ? [] : await recentlyAsked(row));
     const n = plan.outline.length;
     const written: Question[] = [];
     const checks = new Map<number, AnswerCheck>();

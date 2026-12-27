@@ -3,6 +3,7 @@ import { refusesCalculation } from "@/lib/studio/preferences";
 import { WriterError } from "./writer-error";
 import { calculationFault, totalsAgree } from "./arithmetic";
 import { tablesFor, type PaperContent, type PaperRequest } from "@/lib/papers/types";
+import { outlineIssues } from "./asked";
 import { getProfile, getUnitProfile, levelBands, usesLevels } from "./profiles";
 import { definition } from "@/lib/curriculum/catalogue";
 import { generalPlanIssues, generalQuestionIssues } from "./general/quality";
@@ -30,7 +31,7 @@ function containsWorking(text: string) {
   return /\d\s*[%£]?\s*(?:=|[+−×÷*/]|-(?=\s*£))\s*[-−£]?\s*\d/.test(text);
 }
 
-function validTariff(req: PaperRequest, command: string, marks: number) {
+export function validTariff(req: PaperRequest, command: string, marks: number) {
   if (!Number.isInteger(marks) || marks < 1) return false;
   if (/^(Identify|State)$/.test(command)) return marks <= 2 && req.kind !== "mock";
   if (req.kind === "quiz" && marks > 4) return false;
@@ -75,7 +76,9 @@ export function planIssues(req: PaperRequest, plan: Plan, original?: Original) {
     }
   }
   if (!a && req.kind === "mock" && info && req.marks !== info.examMarks) errors.add("A full mock needs the marks of the live exam");
-  if (!a && !mock && refusesCalculation(req.focus) && outline.some(q => q.parts.some(p => partDetails(q, p).commandWord === "Calculate"))) errors.add("Use no Calculate parts, as the teacher asked");
+  const asked = a || mock ? undefined : req.outline;
+  for (const issue of asked ? outlineIssues(req, plan) : []) errors.add(issue);
+  if (!a && !mock && !asked && refusesCalculation(req.focus) && outline.some(q => q.parts.some(p => partDetails(q, p).commandWord === "Calculate"))) errors.add("Use no Calculate parts, as the teacher asked");
   let total = 0;
   const seen = new Set<string>();
   for (const [i,q] of outline.entries()) {
@@ -95,7 +98,7 @@ export function planIssues(req: PaperRequest, plan: Plan, original?: Original) {
       total += p.marks;
       if (p.label !== "(" + "abcdefgh"[j] + ")" || !validTariff(req,commandWord,p.marks)) errors.add("Check label, command and tariff at Q" + q.number + " part " + (j+1));
       if (!req.topics.includes(topic) || !unit.content[topic]) errors.add("Use only selected topic names");
-      if (!a && req.level === "AS" && topics.has(topic) && topics.size < req.topics.length) errors.add("Vary AS topics within each question");
+      if (!a && !asked && req.level === "AS" && topics.has(topic) && topics.size < req.topics.length) errors.add("Vary AS topics within each question");
       topics.add(topic);
       if (!p.focus.trim() || seen.has(normal(p.focus))) errors.add("Give distinct focuses");
       seen.add(normal(p.focus));
@@ -105,7 +108,7 @@ export function planIssues(req: PaperRequest, plan: Plan, original?: Original) {
       if (prev && (prev.label !== p.label || prev.marks !== p.marks || (prev.topic ?? old?.topic) !== topic || (prev.commandWord ?? (prev.originalText ?? prev.text).split(" ")[0]) !== commandWord)) errors.add("Keep Version A labels, marks, topics and commands");
     }
   }
-  if (!a && req.kind === "quiz" && req.minutes === 10 && req.marks === 10 && (outline.flatMap(q => q.parts).length < 5 || outline.flatMap(q => q.parts).length > 8)) errors.add("Use five to eight retrieval parts");
+  if (!a && !asked && req.kind === "quiz" && req.minutes === 10 && req.marks === 10 && (outline.flatMap(q => q.parts).length < 5 || outline.flatMap(q => q.parts).length > 8)) errors.add("Use five to eight retrieval parts");
   if (total !== req.marks) errors.add("Total was " + total + ". Require " + req.marks);
   return [...errors];
 }

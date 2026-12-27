@@ -1,9 +1,12 @@
 "use client";
 
-import { useEffect, useId, useRef, useState } from "react";
+import { useEffect, useId, useLayoutEffect, useRef, useState } from "react";
 import { GlassMenuSurface } from "@/components/glass/glass-root";
 
 export type PopupOption = { value: string; label: string; hint?: string; disabled?: boolean } | "-";
+
+const EDGE = 12;
+const HEADER = 72;
 
 export function Popup({
   label,
@@ -14,6 +17,7 @@ export function Popup({
   onChange,
   placeholder = "Choose",
   className = "",
+  hideLabel = false,
 }: {
   label?: string;
   name?: string;
@@ -23,6 +27,7 @@ export function Popup({
   onChange?: (v: string) => void;
   placeholder?: string;
   className?: string;
+  hideLabel?: boolean;
 }) {
   const [inner, setInner] = useState(defaultValue ?? "");
   const value = controlled ?? inner;
@@ -40,6 +45,19 @@ export function Popup({
     setActive(i >= 0 ? i : 0);
     setOpen(true);
   }
+
+  useLayoutEffect(() => {
+    const menu = list.current?.closest<HTMLElement>("[data-glass-menu]");
+    if (!open || !menu || !btn.current) return;
+    const { top, bottom, right } = btn.current.getBoundingClientRect();
+    const covered = parseFloat(getComputedStyle(list.current!).scrollMarginBottom) || 0;
+    const below = window.innerHeight - bottom - covered - EDGE;
+    const up = menu.offsetHeight > below && top - HEADER > below;
+    const left = menu.getBoundingClientRect().left + menu.offsetWidth > document.documentElement.clientWidth - EDGE && right - menu.offsetWidth > 0;
+    if (up) Object.assign(menu.style, { top: "auto", bottom: "100%" });
+    if (left) Object.assign(menu.style, { left: "auto", right: "0" });
+    menu.style.setProperty("--sw-origin", `${up ? "bottom" : "top"} ${left ? "right" : "left"}`);
+  }, [open]);
 
   useEffect(() => {
     if (!open) return;
@@ -112,7 +130,7 @@ export function Popup({
   return (
     <div className={`relative flex flex-col gap-1.5 ${className}`}>
       {label ? (
-        <span id={`${id}-l`} className="text-sm font-semibold">
+        <span id={`${id}-l`} className={hideLabel ? "sr-only" : "text-sm font-semibold"}>
           {label}
         </span>
       ) : null}
@@ -139,7 +157,7 @@ export function Popup({
         </svg>
       </button>
       {open ? (
-        <GlassMenuSurface className="sw-pop absolute top-full left-0 z-50 mt-1.5 max-w-[min(88vw,640px)] min-w-full rounded-[14px] p-1.5" style={{ ["--sw-origin" as string]: "top left" }}>
+        <GlassMenuSurface className="sw-pop absolute top-full left-0 z-50 my-1.5 max-w-[min(88vw,640px)] min-w-full rounded-[14px] p-1.5" style={{ ["--sw-origin" as string]: "top left" }}>
           <div
             ref={list}
             role="listbox"
