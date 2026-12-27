@@ -100,3 +100,9 @@ it("prepares a fresh form from a readable paper without creating a paper or spen
   expect(await db.select({ id: paper.id }).from(paper)).toEqual(before);
   expect(await db.select().from(creditEvent)).toEqual([]);
 });
+
+it("brings an old oversized quiz back at the most a quiz can have", () => {
+  const repeat = choicesFrom({ classId: null, title: "Big quiz", templateId: null, request: { ...request, marks: 90 } });
+  expect(paperChoices({ ...options, repeat })).toMatchObject({ kind: "quiz", marks: 40 });
+  expect(paperChoices({ ...options, repeat: { ...repeat, kind: "class-test" } })).toMatchObject({ marks: 90 });
+});

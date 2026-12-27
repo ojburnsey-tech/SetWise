@@ -124,6 +124,10 @@ export const KIND_CREDITS: Record<PaperKind, number> = {
   mock: 4,
 };
 
+export const QUIZ_MARKS = 40;
+
+export const mostMarks = (kind: PaperKind) => (kind === "quiz" ? QUIZ_MARKS : 160);
+
 export function partTotal(q: Question) {
   return q.parts.reduce((a, p) => a + p.marks, 0);
 }
