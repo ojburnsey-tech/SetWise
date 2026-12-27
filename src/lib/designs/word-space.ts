@@ -35,7 +35,7 @@ function filled(columns: number, rows: { height: number; names?: string[] }[], w
     indent: indent ? { size: Math.round(indent * PT), type: WidthType.DXA } : undefined,
     width: { size: each * columns, type: WidthType.DXA },
     columnWidths: Array.from({ length: columns }, () => each),
-    rows: rows.map(({ height, names }) => new TableRow({
+    rows: rows.map(({ height, names }, r) => new TableRow({
       cantSplit: true,
       height: { value: Math.round(height * PT), rule: HeightRule.ATLEAST },
       children: Array.from({ length: columns }, (_, i) => new TableCell({
@@ -43,7 +43,7 @@ function filled(columns: number, rows: { height: number; names?: string[] }[], w
         borders: EDGES,
         shading: WHITE,
         margins: { marginUnitType: WidthType.DXA, top: 60, bottom: 60, left: 100, right: 100 },
-        children: [new Paragraph({ alignment: AlignmentType.LEFT, children: names?.[i] ? [new TextRun({ text: names[i], size: 20 })] : [] })],
+        children: [new Paragraph({ keepNext: r < rows.length - 1, alignment: AlignmentType.LEFT, children: names?.[i] ? [new TextRun({ text: names[i], size: 20 })] : [] })],
       })),
     })),
   });
