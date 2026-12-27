@@ -120,9 +120,8 @@ export function useSheet(sheetRef: RefObject<HTMLElement | null>, open: boolean,
         now.current.tall = !now.current.tall;
         return glide(now.current.tall ? tall : half);
       }
-      if (rest < half * 0.6) {
-        if (await close.current()) return;
-      }
+      const lets = !now.current.tall || shown < half * 0.85;
+      if (rest < half * 0.6 && lets && (await close.current())) return;
       now.current.tall = Math.abs(rest - tall) < Math.abs(rest - half);
       glide(now.current.tall ? tall : half, velocity);
     };

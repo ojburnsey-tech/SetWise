@@ -34,13 +34,13 @@ const arrow = <path d="M4 2.5L1.5 5.5 4 8.5M1.8 5.5h7.7a4 4 0 010 8H6" stroke="c
 export function UndoRedo({ past, future, busy, undo, redo, className = "" }: { past?: string; future?: string; busy: boolean; undo: () => void; redo: () => void; className?: string }) {
   const apple = useApple();
   const key = apple ? "⌘" : "Ctrl+";
-  const button = "sw-press flex size-10 items-center justify-center rounded-full hover:bg-[rgb(21_23_28/0.08)] disabled:opacity-30 disabled:hover:bg-transparent";
+  const button = "sw-press flex size-10 items-center justify-center rounded-full hover:bg-[rgb(21_23_28/0.08)] aria-disabled:opacity-30 aria-disabled:hover:bg-transparent";
   return (
     <span className={`inline-flex shrink-0 ${className}`}>
-      <button type="button" aria-label={past ? `Undo ${past}` : "Undo"} title={past ? `Undo ${past} (${key}Z)` : "Nothing to undo"} disabled={busy || !past} onClick={undo} className={button}>
+      <button type="button" aria-label={past ? `Undo ${past}` : "Undo"} title={past ? `Undo ${past} (${key}Z)` : "Nothing to undo"} aria-disabled={busy || !past} onClick={() => { if (!busy && past) undo(); }} className={button}>
         <svg width="16" height="16" viewBox="0 0 15 15" fill="none" aria-hidden="true">{arrow}</svg>
       </button>
-      <button type="button" aria-label={future ? `Redo ${future}` : "Redo"} title={future ? `Redo ${future} (${apple ? "⇧⌘Z" : "Ctrl+Y"})` : "Nothing to redo"} disabled={busy || !future} onClick={redo} className={button}>
+      <button type="button" aria-label={future ? `Redo ${future}` : "Redo"} title={future ? `Redo ${future} (${apple ? "⇧⌘Z" : "Ctrl+Y"})` : "Nothing to redo"} aria-disabled={busy || !future} onClick={() => { if (!busy && future) redo(); }} className={button}>
         <svg width="16" height="16" viewBox="0 0 15 15" fill="none" aria-hidden="true" className="-scale-x-100">{arrow}</svg>
       </button>
     </span>
@@ -49,7 +49,7 @@ export function UndoRedo({ past, future, busy, undo, redo, className = "" }: { p
 
 export function ClashCard({ clash, name, looking, look, mine, theirs, words }: { clash: Clash; name: string; looking: boolean; look: (on: boolean) => void; mine: () => void; theirs: () => void; words: string }) {
   return (
-    <div role="alertdialog" aria-label={`${name} changed somewhere else`} className="sw-toast fixed inset-x-3 top-[76px] z-[70] mx-auto grid max-w-[460px] gap-3 rounded-[22px] bg-white p-4 shadow-[0_0_0_0.5px_rgb(21_23_28/0.14),0_18px_50px_rgb(20_30_60/0.28)]">
+    <div role="alertdialog" aria-label={`${name} changed somewhere else`} className="sw-toast fixed inset-x-3 top-[76px] z-[70] mx-auto grid max-w-[520px] gap-3 rounded-[22px] bg-white p-4 shadow-[0_0_0_0.5px_rgb(21_23_28/0.14),0_18px_50px_rgb(20_30_60/0.28)]">
       <div>
         <h2 className="m-0 text-[17px] font-[650]">{clash.gone ? `${name} isn’t on this paper any more` : `${name} was changed in two places`}</h2>
         <p className="m-0 mt-0.5 text-sm text-text-2">{clash.gone ? "It was removed in another tab or on another device. Copy your words first if you want to keep them." : "It was also changed in another tab or on another device. Which one do you want?"}</p>

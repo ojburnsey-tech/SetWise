@@ -737,7 +737,7 @@ export function Review({
             event.preventDefault();
             stops[event.shiftKey ? stops.length - 1 : 0]?.focus();
           }
-        }} style={{ ["--at" as string]: `${top}px` }} className="sw-panel fixed inset-x-0 bottom-0 z-50 flex max-h-[78dvh] min-w-0 flex-col gap-3 overflow-hidden rounded-t-[24px] bg-white px-5 pb-5 shadow-[0_0_0_0.5px_rgb(21_23_28/0.1),0_16px_50px_rgb(20_30_60/0.24)] max-lg:will-change-transform lg:sticky lg:inset-x-auto lg:top-20 lg:bottom-auto lg:mt-(--at) lg:z-10 lg:max-h-[calc(100dvh-7rem)] lg:w-[320px] lg:rounded-[22px]">
+        }} style={{ ["--at" as string]: `${top}px` }} className="sw-panel fixed inset-x-0 bottom-0 z-50 flex max-h-[78dvh] min-w-0 flex-col gap-3 overflow-clip rounded-t-[24px] bg-white px-5 pb-5 shadow-[0_0_0_0.5px_rgb(21_23_28/0.1),0_16px_50px_rgb(20_30_60/0.24)] max-lg:will-change-transform lg:sticky lg:inset-x-auto lg:top-20 lg:bottom-auto lg:mt-(--at) lg:z-10 lg:max-h-[calc(100dvh-7rem)] lg:w-[320px] lg:rounded-[22px]">
               <div onPointerDown={grabSheet} className="-mx-5 shrink-0 touch-none px-5 pt-2 max-lg:cursor-grab lg:pt-5">
               <div aria-hidden="true" className="mx-auto mb-2 h-1.5 w-10 rounded-full bg-[rgb(21_23_28/0.18)] lg:hidden" />
               <div className="flex items-center gap-2">

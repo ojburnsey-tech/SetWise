@@ -9,7 +9,7 @@ export type Finding = { id: string; place: string; where: string; text: string; 
 
 const words = (text: string) => plainWords(text).toLowerCase().replace(/[^\p{L}\d]+/gu, " ").trim();
 const list = (items: string[]) => (items.length < 2 ? items.join("") : `${items.slice(0, -1).join(", ")} and ${items.at(-1)}`);
-const SHOWS = /\b(?:the|this|that|using|use)\s+(?:above\s+|following\s+)?(table|graph|chart|diagram|circuit|map|photograph|picture)\b(?!\s+(?:below\s+)?(?:to|you|with your|in your answer|by))/i;
+const SHOWS = /\b(?:the|this|that|using|use)\s+(?:above\s+|following\s+)?(table|graph|chart|diagram|circuit|map|photograph|picture)\b(?!\s+(?:you|by hand)\b)/i;
 const MAKES = /\b(?:draw|sketch|plot|construct|complete|label|add|produce|create|design)\b/i;
 
 function pictured(question: Question, content: PaperContent) {
@@ -47,7 +47,9 @@ export function lastCheck(content: PaperContent): Finding[] {
     }
     const said = [question.stem ?? "", ...parts.map((part) => part.text)].map(plainWords);
     const shows = said.map((text) => (MAKES.test(text) ? null : SHOWS.exec(text))).find(Boolean);
-    if (shows && !pictured(question, content)) add("missing", `Question ${number}`, `This mentions a ${shows[1].toLowerCase()}, but there isn’t one on the paper.`);
+    const noun = shows?.[1].toLowerCase();
+    const met = noun && [...said, ...content.caseStudies.flatMap((source) => [source.title, ...source.body])].some((text) => new RegExp(`\\b(?:an?|one|photo) ${noun}|\\[[^\\]]*${noun}`, "i").test(text));
+    if (shows && !met && !pictured(question, content)) add("missing", `Question ${number}`, `This mentions a ${noun}, but there isn’t one on the paper.`);
     if (check?.state === "doubt") add("doubt", `Question ${number}`, "Our second check got a different answer. Read the mark scheme before you use this one.", { answer: true });
     if (check?.state === "unchecked") add("unchecked", `Question ${number}`, "Our second check couldn’t finish on this one. Give the mark scheme a quick read.", { answer: true });
     for (const figure of figuresOf(question)) {
@@ -59,7 +61,9 @@ export function lastCheck(content: PaperContent): Finding[] {
     const place = `source-${i}`;
     const add = (id: string, text: string, must = false) => found.push({ id: `${place}:${id}`, place, where: source.title.trim() || `Source ${i + 1}`, text, must });
     if (!source.body.some((line) => plainWords(line).trim()) && !tablesFor(source).length && !figuresOf(source).length) add("empty", "This source is empty.", true);
-    if (!content.questions.some((question) => caseStudyFor(content, question) === i)) add("unused", "No question uses this source.");
+    const named = /^\s*(?:source|text|extract|item|figure)\s+\w+/i.exec(source.title)?.[0].trim().toLowerCase();
+    const asked = content.questions.some((question) => caseStudyFor(content, question) === i || (named && [question.stem ?? "", ...question.parts.map((part) => part.text)].some((text) => plainWords(text).toLowerCase().includes(named))));
+    if (!asked) add("unused", "No question uses this source.");
     for (const figure of figuresOf(source)) {
       const [fault] = figureFaults(figure).stop;
       if (fault) add("figure", `A graph or diagram can’t be printed yet. ${fault}`, true);
