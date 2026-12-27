@@ -26,6 +26,7 @@ const nextConfig: NextConfig = {
   serverExternalPackages: ["@react-pdf/renderer", "@electric-sql/pglite", "pg", "fontkit"],
   outputFileTracingIncludes: {
     "/api/papers/[id]/file": ["./assets/fonts/**"],
+    "/api/reviews/[id]/file": ["./assets/fonts/**"],
     "/api/export": ["./assets/fonts/**"],
     "/papers/[id]/share": ["./assets/fonts/**"],
     "/*": ["./drizzle/**"],

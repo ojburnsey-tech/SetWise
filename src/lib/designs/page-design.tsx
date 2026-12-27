@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { Page, Text, View } from "@react-pdf/renderer";
 import type { Style } from "@react-pdf/stylesheet";
-import { Flow, Hold, QuestionFlow, Ruled, face, plainLabel, shortPart, type Design, type DesignContext, type PrintPart, type PrintQuestion } from "./kit";
+import { Flow, Hold, QuestionFlow, Ruled, face, plainLabel, shortPart, type Design, type DesignContext, type PrintPart, type PrintQuestion, heldLines } from "./kit";
 import { Choices, Extras, PageFoot, SchemeParts, SourceTexts, type PageLook } from "./page-parts";
 
 export type PagePlan = {
@@ -47,7 +47,7 @@ export function pageDesign(plan: PagePlan): Design {
         </View>
         <View style={{ width: look.marks, alignItems: "flex-end" }}>{look.worth(p.marks)}</View>
       </View>
-      {lines(Math.min(held, p.lines), c, look)}
+      {lines(heldLines(p.lines, held), c, look)}
     </Hold>
   );
   const sheet = (c: DesignContext, scheme: boolean, children: ReactNode) => (
@@ -78,7 +78,7 @@ export function pageDesign(plan: PagePlan): Design {
               </View>
             )}
             part={(p, q) => (plan.part ? plan.part(p, c, look, q) : part(p, c, look))}
-            tail={(p, q) => (plan.tail ? plan.tail(p, c, look, q) : p.lines > held ? lines(p.lines - held, c, look) : null)}
+            tail={(p, q) => (plan.tail ? plan.tail(p, c, look, q) : p.lines > heldLines(p.lines, held) ? lines(p.lines - heldLines(p.lines, held), c, look) : null)}
           />
         </>
       ));

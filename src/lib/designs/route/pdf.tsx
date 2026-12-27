@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Circle, Page, Path, Svg, Text, View } from "@react-pdf/renderer";
-import { bulk, A4, Crest, Flow, Gap, Hold, Listings, Ruled, Tables, face, fit, NewPage, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, plainLabel, printQuestion, schedule, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
+import { bulk, A4, Crest, Flow, Gap, Hold, Listings, Ruled, Tables, face, fit, NewPage, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, plainLabel, printQuestion, schedule, splitCredit, type Design, type DesignContext, type PrintPart, heldLines } from "../kit";
 
 const INK = "#101418";
 export const LINES = ["#D3202F", "#0058A8", "#00823F", "#7B2A8C", "#B45309", "#0A7E8C"];
@@ -183,7 +183,7 @@ function Part({ p, colour, k }: { p: PrintPart; colour: string; k: number }) {
           </View>
           <Pill marks={p.marks} colour={colour} k={k} />
         </View>
-        <Ruled n={Math.min(HELD, p.lines)} height={23 * k} color={FEINT} weight={0.8} />
+        <Ruled n={heldLines(p.lines, HELD)} height={23 * k} color={FEINT} weight={0.8} />
       </Hold>
   );
 }
@@ -193,7 +193,7 @@ const HELD = 3;
 function PartTail({ p, k }: { p: PrintPart; k: number }) {
   return (
     <>
-      <Ruled n={p.lines - HELD} height={23 * k} color={FEINT} weight={0.8} />
+      <Ruled n={p.lines - heldLines(p.lines, HELD)} height={23 * k} color={FEINT} weight={0.8} />
       <Gap size={17} />
     </>
   );

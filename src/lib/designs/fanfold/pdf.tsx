@@ -1,7 +1,7 @@
 import { Fragment } from "react";
 import { Circle, Line, Page, Svg, Text, View } from "@react-pdf/renderer";
 import { codeLines, listingTitle, type Listing } from "@/lib/papers/types";
-import { bulk, A4, Gap, Crest, EndMark, Flow, Hold, QuestionFlow, SchemeFlow, Tables, clip, face, fit, markWord, paragraphs, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion } from "../kit";
+import { bulk, A4, Gap, Crest, EndMark, Flow, Hold, QuestionFlow, SchemeFlow, Tables, clip, face, fit, markWord, paragraphs, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion, heldLines } from "../kit";
 
 const INK = "#10241A";
 const GREEN = "#0B6B3A";
@@ -144,13 +144,13 @@ function Part({ p, q, k }: { p: PrintPart; q: PrintQuestion; k: number }) {
         </View>
         <Text style={{ ...mono, width: 46 * k, textAlign: "right", fontWeight: "bold", fontSize: 10.6 * k }}>{`[${p.marks}]`}</Text>
       </View>
-      <Bars from={0} to={Math.min(HELD, p.lines)} k={k} />
+      <Bars from={0} to={heldLines(p.lines, HELD)} k={k} />
     </Hold>
   );
 }
 
 function Tail({ p, k }: { p: PrintPart; k: number }) {
-  return p.lines > HELD ? <Bars from={HELD} to={p.lines} k={k} /> : null;
+  return p.lines > heldLines(p.lines, HELD) ? <Bars from={heldLines(p.lines, HELD)} to={p.lines} k={k} /> : null;
 }
 
 function Tear() {

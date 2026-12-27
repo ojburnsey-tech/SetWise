@@ -1,0 +1,87 @@
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { strFromU8, unzipSync } from "fflate";
+import { SAMPLES } from "@/lib/ai/samples";
+import { assemble } from "@/lib/ai/assembly";
+import { getSubject } from "@/lib/curriculum";
+import { heldLines } from "@/lib/designs/kit";
+import { renderDocx } from "@/lib/export/docx";
+import { layOut } from "@/lib/export/pdf";
+import { trimmed } from "@/lib/export/settle";
+import { answerRoom, writtenLines } from "@/lib/papers/space";
+import { MINIMAL } from "@/lib/templates";
+
+vi.mock("server-only", () => ({}));
+
+const printed = (sample: (typeof SAMPLES)[number]) => {
+  const subject = getSubject(sample.subject)!;
+  const level = subject.units.find((unit) => unit.code === sample.unit)!.level;
+  const topics = [...new Set(sample.plan.outline.flatMap((q) => q.parts.map((p) => p.topic!)))];
+  const content = assemble({ board: "CCEA", subject: sample.subject, level, unit: sample.unit, topics, kind: sample.kind, marks: sample.marks, minutes: sample.minutes, includeModelAnswers: true }, sample.plan, sample.questions);
+  return { content, style: MINIMAL, levelLabel: level, subjectLabel: subject.name };
+};
+
+const sampleOf = (subject: string, unit: string) => printed(SAMPLES.find((s) => s.subject === subject && s.unit.startsWith(unit))!);
+
+const words = async (o: ReturnType<typeof printed>, what: "paper" | "markscheme" = "paper") => strFromU8(unzipSync(new Uint8Array(await renderDocx({ ...o, what })))["word/document.xml"]);
+
+const squashed: string[] = [];
+
+beforeEach(() => {
+  squashed.length = 0;
+  for (const name of ["log", "warn", "error"] as const) vi.spyOn(console, name).mockImplementation((...said) => { squashed.push(said.join(" ")); });
+});
+afterEach(() => { vi.restoreAllMocks(); });
+
+describe("printed pages", () => {
+  it.each(SAMPLES.map((sample) => [`${sample.subject} ${sample.unit}`, sample] as const))("fills its pages: %s", async (_, sample) => {
+    for (const what of ["paper", "markscheme"] as const) {
+      const { sheets } = await layOut({ ...printed(sample), what });
+      for (const sheet of sheets.slice(0, -1)) expect(sheet.filled).toBeGreaterThan(0.3);
+      expect(sheets.at(-1)!.filled).toBeGreaterThan(0.05);
+    }
+    expect(squashed).toEqual([]);
+  }, 60000);
+});
+
+describe("answer room", () => {
+  it("never leaves one answer line on its own", () => {
+    for (let n = 0; n < 40; n++) expect(n - heldLines(n, 3)).not.toBe(1);
+  });
+
+  it("gives multiple choice no lines unless it asks for a reason", () => {
+    const options = "\nA one\nB two\nC three\nD four";
+    expect(writtenLines({ text: `Which is correct?${options}`, marks: 1, answerLines: 2 })).toBe(0);
+    expect(writtenLines({ text: `Which is correct? Explain your choice.${options}`, marks: 3, answerLines: 4 })).toBe(4);
+  });
+
+  it("gives working space to maths sums only", () => {
+    expect(answerRoom("GCSE Mathematics", "Calculate the area.")).toBe("working");
+    expect(answerRoom("GCSE Mathematics", "Show that x = 4.")).toBe("proof");
+    expect(answerRoom("GCSE Mathematics", "Explain why the mean is misleading.")).toBe("lines");
+    expect(answerRoom("Business Studies", "Calculate the profit.")).toBe("lines");
+  });
+
+  it("trims long answers by a sixth at most and leaves a teacher's own space alone", () => {
+    const { content } = sampleOf("ccea-business", "A2 1");
+    content.questions[0].parts[0].space = { kind: "box" };
+    const before = content.questions.flatMap((q) => q.parts);
+    const after = trimmed(content, 0.17).questions.flatMap((q) => q.parts);
+    expect(after[0].answerLines).toBe(before[0].answerLines);
+    after.forEach((part, i) => expect(before[i].answerLines - part.answerLines).toBeLessThanOrEqual(before[i].answerLines / 6 + 0.1));
+  });
+});
+
+describe("Word copy", () => {
+  it("carries the name box, page numbers and end line", async () => {
+    const xml = await words(sampleOf("ccea-business", "A2 1"));
+    for (const term of ["Name", "Class", "Date", "Instructions to candidates", "THIS IS THE END OF THE QUESTION PAPER"]) expect(xml).toContain(term);
+  });
+
+  it("gives maths questions an answer line and no model answers", async () => {
+    const paper = sampleOf("ccea-gcse-mathematics", "M4");
+    const xml = await words(paper);
+    expect(xml).toContain("Answer");
+    const model = paper.content.questions.find((q) => q.modelAnswer)!.modelAnswer!;
+    expect(xml).not.toContain(model.split("\n")[0].slice(0, 40));
+  });
+});

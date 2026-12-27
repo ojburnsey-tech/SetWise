@@ -227,7 +227,7 @@ export function listings(of: Listing[] | undefined, title: RunLook, look: { fill
     new Paragraph({
       shading: look.fill ? { fill: hex(look.fill) } : undefined,
       border: look.border ? { top: { ...look.border, space: 5 }, bottom: { ...look.border, space: 5 } } : undefined,
-      spacing: { before: 60, after: 160, line: 264 },
+      spacing: { before: 60, after: 160, line: 264, lineRule: LineRuleType.AUTO },
       children: codeLines(listing).map((line, i) => new TextRun({ text: line, font: "Courier New", size: Math.round(look.size * 2), break: i ? 1 : 0 })),
     }),
   ]);

@@ -1,6 +1,6 @@
 import { Fragment, type ReactNode } from "react";
 import { Page, Text, View } from "@react-pdf/renderer";
-import { A4, Crest, EndMark, Flow, Hold, Listings, QuestionFlow, Ruled, SchemeFlow, Tables, clip, face, fit, markWord, paragraphs, plainLabel, quoted, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion } from "../kit";
+import { A4, Crest, EndMark, Flow, Hold, Listings, QuestionFlow, Ruled, SchemeFlow, Tables, clip, face, fit, markWord, paragraphs, plainLabel, quoted, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion, heldLines } from "../kit";
 import { breakLines } from "../measure";
 
 const INK = "#141414";
@@ -177,13 +177,13 @@ function Part({ p, q, first, k }: { p: PrintPart; q: PrintQuestion; first: boole
         </View>
         <Text style={{ width: 58 * k, textAlign: "right", fontWeight: "bold", fontSize: 11 * k }}>{`${p.marks} ${markWord(p.marks)}`}</Text>
       </View>
-      <Ruled n={Math.min(HELD, p.lines)} height={LINE.height * k} color={LINE.color} style={{ marginLeft: NUMBER }} />
+      <Ruled n={heldLines(p.lines, HELD)} height={LINE.height * k} color={LINE.color} style={{ marginLeft: NUMBER }} />
     </Hold>
   );
 }
 
 function Tail({ p, k }: { p: PrintPart; k: number }) {
-  return p.lines > HELD ? <Ruled n={p.lines - HELD} height={LINE.height * k} color={LINE.color} style={{ marginLeft: NUMBER }} /> : null;
+  return p.lines > heldLines(p.lines, HELD) ? <Ruled n={p.lines - heldLines(p.lines, HELD)} height={LINE.height * k} color={LINE.color} style={{ marginLeft: NUMBER }} /> : null;
 }
 
 function Scheme({ c }: { c: DesignContext }) {

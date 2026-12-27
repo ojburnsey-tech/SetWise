@@ -28,7 +28,7 @@ export function typesetPaper(c: PaperContent): PaperContent {
       tables: tables(q.tables),
       parts: q.parts.map((p) => ({ ...p, text: typeset(p.text) })),
       markScheme: q.markScheme.map((m) => ({ ...m, guidance: m.guidance.map(typeset), levels: m.levels?.map((l) => ({ ...l, descriptor: typeset(l.descriptor) })) })),
-      modelAnswer: q.modelAnswer && typeset(q.modelAnswer),
+      modelAnswer: q.modelAnswer && typeset(q.parts.length === 1 && q.modelAnswer.startsWith(q.parts[0].label) ? q.modelAnswer.slice(q.parts[0].label.length).trimStart() : q.modelAnswer),
     })),
   };
 }

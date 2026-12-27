@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Page, Text, View } from "@react-pdf/renderer";
-import { bulk, A4, Crest, EndMark, Flow, Gap, Hold, Listings, Ruled, Tables, face, fit, NewPage, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, plainLabel, printQuestion, schedule, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
+import { bulk, A4, Crest, EndMark, Flow, Gap, Hold, Listings, Ruled, Tables, face, fit, NewPage, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, plainLabel, printQuestion, schedule, splitCredit, type Design, type DesignContext, type PrintPart, heldLines } from "../kit";
 
 const INK = "#16211D";
 const GREEN = "#17493A";
@@ -210,7 +210,7 @@ function MarkBox({ marks, k }: { marks: number; k: number }) {
 const HELD = 3;
 
 function PartTail({ p, k }: { p: PrintPart; k: number }) {
-  return <Ruled n={p.lines - HELD} height={24 * k} color={LINE} style={{ marginLeft: HANG, marginRight: RAIL + 20 }} />;
+  return <Ruled n={p.lines - heldLines(p.lines, HELD)} height={24 * k} color={LINE} style={{ marginLeft: HANG, marginRight: RAIL + 20 }} />;
 }
 
 function Part({ p, number, first, k }: { p: PrintPart; number: number; first: boolean; k: number }) {
@@ -233,7 +233,7 @@ function Part({ p, number, first, k }: { p: PrintPart; number: number; first: bo
           </View>
           <Rail><MarkBox marks={p.marks} k={k} /></Rail>
         </View>
-        <Ruled n={Math.min(HELD, p.lines)} height={24 * k} color={LINE} style={{ marginLeft: HANG, marginRight: RAIL + 20 }} />
+        <Ruled n={heldLines(p.lines, HELD)} height={24 * k} color={LINE} style={{ marginLeft: HANG, marginRight: RAIL + 20 }} />
       </Hold>
   );
 }
@@ -323,9 +323,9 @@ function Scheme({ c }: { c: DesignContext }) {
 export const chambers: Design = {
   paper: (c) => {
     const compact = c.content.totalMarks <= 20 && c.content.questions.length <= 8;
-    const apart = !compact && c.content.caseStudies.length > 0 && !c.content.fit;
+    const apart = !compact && c.content.caseStudies.length > 0 && c.apart;
     const flow = (
-      <Page size="A4" style={pageStyle(c.k)}>
+      <Page size="A4" id={apart ? "sources" : "questions"} style={pageStyle(c.k)}>
         <Running c={c} label={compact ? "" : c.content.title} end={!apart} />
         <Flow size={12 * c.k} lineHeight={1.38}>
           {compact ? <CompactHead c={c} heading={c.content.title} /> : null}

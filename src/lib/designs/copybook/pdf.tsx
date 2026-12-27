@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Circle, Page, Path, Svg, Text, View } from "@react-pdf/renderer";
-import { bulk, A4, Crest, EndMark, Flow, Gap, Hold, Listings, Ruled, Tables, face, fit, NewPage, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, plainLabel, printQuestion, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
+import { bulk, A4, Crest, EndMark, Flow, Gap, Hold, Listings, Ruled, Tables, face, fit, NewPage, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, plainLabel, printQuestion, splitCredit, type Design, type DesignContext, type PrintPart, heldLines } from "../kit";
 import { breakLines } from "../measure";
 
 const INK = "#1A1917";
@@ -185,7 +185,7 @@ function Part({ p, number, k }: { p: PrintPart; number: number; k: number }) {
             </View>
           ) : null}
         </View>
-        <Lines n={Math.min(HELD, p.lines)} k={k} />
+        <Lines n={heldLines(p.lines, HELD)} k={k} />
       </Hold>
   );
 }
@@ -195,7 +195,7 @@ const HELD = 3;
 function PartTail({ p, k }: { p: PrintPart; k: number }) {
   return (
     <>
-      <Lines n={p.lines - HELD} k={k} />
+      <Lines n={p.lines - heldLines(p.lines, HELD)} k={k} />
       <Gap size={20} />
     </>
   );
@@ -292,11 +292,11 @@ function Scheme({ c }: { c: DesignContext }) {
 export const copybook: Design = {
   paper: (c) => {
     const compact = c.content.totalMarks <= 20 && c.content.questions.length <= 8;
-    const apart = !compact && c.content.caseStudies.length > 0 && !c.content.fit;
+    const apart = !compact && c.content.caseStudies.length > 0 && c.apart;
     return (
       <>
         {compact ? null : <CoverPage c={c} />}
-        <Page size="A4" style={pageStyle(c.k)}>
+        <Page size="A4" id={apart ? "sources" : "questions"} style={pageStyle(c.k)}>
           <Leaf label={compact ? "" : c.content.title} end={!apart} />
           <Flow size={11.2 * c.k} lineHeight={1.5}>
             {compact ? <SmallCover c={c} /> : null}

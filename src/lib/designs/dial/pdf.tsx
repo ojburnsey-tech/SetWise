@@ -1,5 +1,5 @@
 import { Page, Text, View } from "@react-pdf/renderer";
-import { A4, Crest, Flow, Gap, Hold, QuestionFlow, Ruled, face as family, fit, plainLabel, shortPart, type Design, type DesignContext, type PrintPart } from "../kit";
+import { A4, Crest, Flow, Gap, Hold, QuestionFlow, Ruled, face as family, fit, plainLabel, shortPart, type Design, type DesignContext, type PrintPart, heldLines } from "../kit";
 import { Choices, Extras, Fields, PageFoot, Picture, SchemeParts, SourceTexts, spokenMarks, type Head, type PageLook } from "../page-parts";
 import { INK, RED, face, hours, small, turns, type Turn } from "./clock";
 
@@ -103,7 +103,7 @@ function Part({ p, k }: { p: PrintPart; k: number }) {
         </View>
         <Text style={{ width: 54 * k, textAlign: "right", ...bold, fontSize: 9.8 * k, lineHeight: 1.62 }}>{spokenMarks(p.marks)}</Text>
       </View>
-      <Ruled n={Math.min(HELD, p.lines)} height={24.5 * k} color={LINE} weight={0.8} style={{ marginLeft: LABEL }} />
+      <Ruled n={heldLines(p.lines, HELD)} height={24.5 * k} color={LINE} weight={0.8} style={{ marginLeft: LABEL }} />
     </Hold>
   );
 }
@@ -127,7 +127,7 @@ export const dial: Design = {
               {q.stem ? <Text style={{ marginBottom: 8 }}>{q.stem}</Text> : null}
               <Extras q={q} look={l} large={c.large} />
             </View>
-          )} part={(p) => <Part p={p} k={c.k} />} tail={(p) => (p.lines > HELD ? <Ruled n={p.lines - HELD} height={24.5 * c.k} color={LINE} weight={0.8} style={{ marginLeft: LABEL }} /> : null)} />
+          )} part={(p) => <Part p={p} k={c.k} />} tail={(p) => (p.lines > heldLines(p.lines, HELD) ? <Ruled n={p.lines - heldLines(p.lines, HELD)} height={24.5 * c.k} color={LINE} weight={0.8} style={{ marginLeft: LABEL }} /> : null)} />
         </Flow>
       </Page>
     );

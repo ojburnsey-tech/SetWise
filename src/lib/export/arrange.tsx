@@ -90,7 +90,7 @@ function expand(node: ReactNode, look: Look): ReactNode {
     if (!isNode(child)) return child;
     const type = typeOf(child);
     if (type === NewPage) return <View id={BREAK} />;
-    if (type === EndMark) return cloneElement(EndMark(child.props as Parameters<typeof EndMark>[0]) as Node, { id: END });
+    if (type === EndMark) return cloneElement(EndMark(child.props as Parameters<typeof EndMark>[0]) as Node, { id: END, turn: (child.props as { turn?: string }).turn } as Partial<Props>);
     if (type === Gap && look.fit) return Gap({ size: (child.props as { size: number }).size * 0.45 });
     if (typeof type === "function") return expand((type as (props: object) => ReactNode)(child.props), look);
     if (type === Fragment) return expand(child.props.children, look);
@@ -108,11 +108,16 @@ function count(node: ReactNode): number {
   return found;
 }
 
+function turned(node: Node): ReactNode {
+  const { turn } = node.props as Props & { turn?: string };
+  return turn ? cloneElement(node, { render: () => turn } as Partial<Props>) : null;
+}
+
 function withoutEnd(node: Node): ReactNode {
   if (typeof node.props.children !== "object") return node;
   return cloneElement(node, undefined, Children.map(node.props.children, (child) => {
     if (!isNode(child)) return child;
-    return child.props.id === END ? null : withoutEnd(child);
+    return child.props.id === END ? turned(child) : withoutEnd(child);
   }));
 }
 
@@ -128,7 +133,7 @@ function pages(page: Node): ReactNode {
         at++;
         return null;
       }
-      if (child.props.id === END) return wanted === breaks ? child : null;
+      if (child.props.id === END) return wanted === breaks ? child : turned(child);
       if (child.props.fixed) return wanted === breaks ? child : withoutEnd(child);
       if (count(child.props.children)) return cloneElement(child, undefined, keep(child.props.children));
       if (at !== wanted) return null;
