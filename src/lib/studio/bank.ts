@@ -32,9 +32,11 @@ export async function saveQuestions(userId: string, paperId: string, numbers: nu
     const [row] = await tx.select().from(paper).where(and(eq(paper.id, paperId), eq(paper.userId, userId), eq(paper.status, "ready"))).for("share");
     if (!row?.content || (expected && digest(row.content) !== expected)) throw new StudioError("The paper has changed or is unavailable. Reopen it first.");
     const values = numbers.map(number => {
-      const snapshot = snapshotOf(row, number);
+      const found = snapshotOf(row, number);
+      const { sharedFrom, ...question } = found.question;
+      const snapshot = { ...found, question };
       const fingerprint = digest(snapshot);
-      return { userId, tags, snapshot, fingerprint, originShareId: row.originShareId };
+      return { userId, tags, snapshot, fingerprint, originShareId: sharedFrom ?? row.originShareId };
     }).sort((a,b) => a.fingerprint.localeCompare(b.fingerprint));
     for (const value of values) {
       const insert = tx.insert(bankQuestion).values(value);

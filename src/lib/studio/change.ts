@@ -79,7 +79,7 @@ async function replace(tx: DB, row: Existing, number: number, replacement: Snaps
   const content = { ...row.content, caseStudies: next.content.caseStudies, questions: next.content.questions.map((q, i) => (row.content.questions[i].newPage ? { ...q, newPage: true } : q)), totalMarks: next.content.totalMarks };
   const request = requestForContent(row.request, content);
   if (request.marks !== content.totalMarks || digest(row.content) === digest(content)) throw new StudioError("Choose a different question.");
-  await tx.update(paper).set({ request, content, demo: row.demo || replacement.demo, updatedAt: new Date() }).where(eq(paper.id, row.id));
+  await tx.update(paper).set({ request, content, demo: row.demo || replacement.demo, originShareId: row.originShareId ?? replacement.question.sharedFrom, updatedAt: new Date() }).where(eq(paper.id, row.id));
   await tx.insert(paperVersion).values({ paperId: row.id, content, label, byUser: true });
   return row.id;
 }

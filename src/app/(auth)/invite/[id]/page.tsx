@@ -4,6 +4,7 @@ import { Suspense } from "react";
 import { eq } from "drizzle-orm";
 import { connection } from "next/server";
 import { acceptInvite } from "@/app/actions/department";
+import { ConfirmAddress } from "./confirm-address";
 import { Button, ButtonLink } from "@/components/ui/button";
 import { Notice } from "@/components/ui/field";
 import { Panel } from "@/components/ui/panel";
@@ -83,6 +84,14 @@ async function Body({ params }: { params: Promise<{ id: string }> }) {
         <Notice>
           All {seats.seats} of the department's seats are in use. Ask {inviter} to add a seat from Plans, then open this invite again.
         </Notice>
+      </>
+    );
+  }
+  if (!s.user.emailVerified) {
+    return (
+      <>
+        {heading}
+        <ConfirmAddress email={s.user.email} invite={id} />
       </>
     );
   }

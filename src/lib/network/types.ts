@@ -1,6 +1,6 @@
 import { plainWords } from "@/lib/papers/wording";
 import type { Snapshot } from "@/lib/studio/types";
-import type { PaperContent, PaperRequest, Question } from "@/lib/papers/types";
+import type { PaperContent, PaperRequest } from "@/lib/papers/types";
 
 export const ROLES = ["Teacher", "Head of department", "Senior leader", "Trainee teacher", "Tutor", "Other school staff"] as const;
 export const AREAS = ["Belfast", "County Antrim", "County Armagh", "County Down", "County Fermanagh", "County Londonderry", "County Tyrone", "Elsewhere in the UK"] as const;
@@ -34,16 +34,28 @@ export function plainText(value: string) {
 }
 
 function addresses(value: string) {
-  return new Set((plainWords(value).match(ADDRESS) ?? []).map(found => found.toLowerCase()));
+  return new Set((plainWords(value).match(ADDRESS) ?? []).map(found => found.toLowerCase().replace(/[^\p{L}\d/]+$/u, "")));
 }
 
-function added(before: string, after: string) {
-  const known = addresses(before);
-  return [...addresses(after)].some(found => !known.has(found));
+const UNSEEN = new Set(["originalText", "topic", "commandWord", "image", "sharedFrom", "language"]);
+const HARMLESS = /^(?:(?:java|javax|system)\.(?:io|net)|(?:asp|ado|vb)\.net|(?:[\w-]+\.)*example\.(?:com|org|net))$/;
+const LINK = /^(?:https?:|www\.)/;
+
+function addressesIn(value: unknown, found = new Set<string>(), key = ""): Set<string> {
+  if (typeof value === "string") {
+    for (const address of addresses(value)) if (!HARMLESS.test(address) && (key !== "code" || LINK.test(address))) found.add(address);
+  } else if (Array.isArray(value)) {
+    for (const item of value) addressesIn(item, found, key);
+  } else if (value && typeof value === "object") {
+    for (const [name, item] of Object.entries(value)) if (!UNSEEN.has(name)) addressesIn(item, found, name);
+  }
+  return found;
 }
 
-export function addedAddress(title: string, questions: Question[]) {
-  return addresses(title).size > 0 || questions.some(q => q.parts.some(part => part.originalText !== undefined && added(part.originalText, part.text)));
+export function addedAddress(title: string, content: Partial<PaperContent>, written?: PaperContent | null) {
+  const known = addressesIn(written);
+  for (const q of content.questions ?? []) for (const part of q.parts) addressesIn(part.originalText ?? part.text, known);
+  return [...addressesIn([title])].length > 0 || [...addressesIn({ ...content, title: "" })].some(address => !known.has(address));
 }
 
 export function pairOf(a: string, b: string) {

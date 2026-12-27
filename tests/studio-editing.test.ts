@@ -256,7 +256,7 @@ it("changes a name in the title, the paper and the mark scheme, and puts all of 
   version = result.version;
   const changed = await fresh();
   expect(changed.title).toBe("Bryndale practice");
-  expect(JSON.stringify(changed.content)).not.toContain("Zorvex");
+  expect(JSON.stringify(changed.content, (key, value) => key === "originalText" ? undefined : value)).not.toContain("Zorvex");
   expect(changed.content!.questions[0].markScheme[0].guidance.at(-1)).toBe("Bryndale’s costs");
   await revisePaper(teacher, submit({ kind: "restore", previous: result.previous }));
   expect((await fresh()).title).toBe(title);

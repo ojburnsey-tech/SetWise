@@ -14,7 +14,7 @@ import { plainWords, roomWithStyle, tidyWords } from "@/lib/papers/wording";
 import { requestForContent } from "./change";
 import { blankPart, draftFor, type QuestionDraft } from "./editing";
 import { checkPictures, countPictures, TOO_MANY } from "./pictures";
-import { attachSource, checkQuestion, checkUnit, digest, recordId, StudioError, writeOnce } from "./papers";
+import { attachSource, checkQuestion, checkUnit, digest, fromBank, recordId, StudioError, writeOnce } from "./papers";
 
 const text = (max: number) => z.string().max(max).refine(s => !s.includes("\0"));
 const styled = (max: number) => text(roomWithStyle(max)).refine(s => plainWords(s).length <= max);
@@ -232,7 +232,7 @@ export async function revisePaper(userId: string, input: z.infer<typeof submissi
     } else if (edit.kind === "bank") {
       const [item] = await tx.select().from(bankQuestion)
         .where(and(eq(bankQuestion.id, edit.saved), eq(bankQuestion.userId, userId))).for("share");
-      const saved = item?.snapshot;
+      const saved = item && fromBank(item);
       const { subject, unit, board, level } = row.request;
       if (!saved || saved.subject !== subject || saved.unit !== unit || saved.board !== board || saved.level !== level) {
         throw new StudioError("Choose a question from your own bank for this unit.");

@@ -1,14 +1,14 @@
 import { connection } from "next/server";
 import { alertAdmins } from "@/lib/ops/alerts";
 import { recordRun } from "@/lib/ops/jobs";
+import { fromScheduler } from "@/lib/sign-in-safety";
 import { sweepStalled } from "@/lib/papers/stalled";
 
 export const maxDuration = 300;
 
 export async function GET(req: Request) {
   await connection();
-  const secret = process.env.CRON_SECRET;
-  if (!secret || req.headers.get("authorization") !== `Bearer ${secret}`) return new Response("Not allowed", { status: 401 });
+  if (!fromScheduler(req)) return new Response("Not allowed", { status: 401 });
   let failed: number;
   try {
     failed = await sweepStalled();
