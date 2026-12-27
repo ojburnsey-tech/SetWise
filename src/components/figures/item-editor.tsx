@@ -7,12 +7,13 @@ import { Segmented } from "@/components/ui/segmented";
 import type { Figure, View } from "@/lib/figures";
 import { drawingSpot, pointAt, type Handle, type Spot } from "@/lib/figures/handles";
 import { canDraw, figureFaults } from "@/lib/figures/issues";
-import { ITEM_NAMES, type Item } from "@/lib/figures/items";
+import { itemName, type Item } from "@/lib/figures/items";
 import { Canvas } from "./canvas";
 import { CHART_TABS, ChartFields } from "./chart-fields";
 import { CircuitFields } from "./circuit-fields";
 import { DRAWING_TABS, DrawingFields, freeName } from "./drawing-fields";
 import { EquationFields } from "./equation-fields";
+import { ExtraFields, extraTabs, tabOf } from "./extra-fields";
 import { GRAPH_TABS, GraphFields } from "./graph-fields";
 import { TableFields, TableGrid } from "./table-editor";
 
@@ -53,7 +54,7 @@ export function ItemEditor({ item: first, fresh, origin, onDone, onClose }: { it
   const panel = useRef<HTMLDivElement>(null);
   const [state, step] = useReducer(record, { past: [], now: first, future: [], base: null, key: "", at: 0 });
   const [selected, select] = useState<string | null>(null);
-  const tabs = TABS[first.kind];
+  const tabs = first.kind === "extra" ? extraTabs(first.of.type) : TABS[first.kind];
   const [tab, setTab] = useState(tabs?.[0] ?? "");
   const [line, setLine] = useState(0);
   const [mode, setMode] = useState<"" | "point" | "join">("");
@@ -79,9 +80,10 @@ export function ItemEditor({ item: first, fresh, origin, onDone, onClose }: { it
     select(id);
     if (!id) return;
     const [kind, set] = id.split("-");
-    if (HOME[kind] && tabs) setTab(HOME[kind]);
+    if (now.kind === "extra") setTab(tabOf(now.of.type, kind));
+    else if (HOME[kind] && tabs) setTab(HOME[kind]);
     if (kind === "point") setLine(Number(set));
-    requestAnimationFrame(() => panel.current?.querySelector(`[data-row="${id}"]`)?.scrollIntoView({ block: "nearest" }));
+    requestAnimationFrame(() => panel.current?.querySelector(`[data-row="${id}"], [data-row="${kind}-${set}"]`)?.scrollIntoView({ block: "nearest" }));
   }
 
   const change = (of: unknown, key = "") => {
@@ -131,7 +133,7 @@ export function ItemEditor({ item: first, fresh, origin, onDone, onClose }: { it
   }
 
   const shared = { change, selected, select, tab };
-  const title = `${fresh ? "Add" : "Edit"} ${now.kind === "equations" ? "equations" : ITEM_NAMES[now.kind]}`;
+  const title = `${fresh ? "Add" : "Edit"} ${itemName(now)}`;
   const tool = (on: boolean) => `sw-press inline-flex h-10 items-center rounded-full px-3.5 text-[13px] font-semibold whitespace-nowrap disabled:opacity-35 ${on ? "bg-white text-[#15171c]" : "text-white hover:bg-white/15"}`;
   const says = mode === "point" ? "Tap the picture to add a point" : mode === "join" ? (joining ? `Now tap the other end. From ${joining}` : "Tap the first point") : "";
 
@@ -169,7 +171,7 @@ export function ItemEditor({ item: first, fresh, origin, onDone, onClose }: { it
                   onNudge={(item) => change(item.of, `nudge-${selected}`)}
                   placing={mode !== ""}
                   onPlace={place}
-                  hint={ITEM_NAMES[now.kind]}
+                  hint={itemName(now)}
                 />
               ) : null}
             </div>
@@ -188,7 +190,7 @@ export function ItemEditor({ item: first, fresh, origin, onDone, onClose }: { it
           </div>
         </div>
         <div className="flex min-h-0 flex-1 flex-col border-line max-lg:border-t lg:w-[350px] lg:flex-none lg:border-l">
-          {tabs ? <div className="shrink-0 px-4 pt-3"><Segmented size="sm" label="What to change" value={tab} onChange={setTab} options={tabs.map((value) => ({ value, label: value }))} /></div> : null}
+          {tabs && tabs.length > 1 ? <div className="shrink-0 px-4 pt-3"><Segmented size="sm" label="What to change" value={tab} onChange={setTab} options={tabs.map((value) => ({ value, label: value }))} /></div> : null}
           {discard || faults.stop.length || faults.warn.length ? (
             <div className="grid shrink-0 gap-2 px-4 pt-3">
               {discard && <Notice>Your changes here will be lost. Choose Discard to leave them, or Done to keep them.</Notice>}
@@ -202,6 +204,7 @@ export function ItemEditor({ item: first, fresh, origin, onDone, onClose }: { it
             {now.kind === "drawing" && <DrawingFields of={now.of} {...shared} />}
             {now.kind === "circuit" && <CircuitFields of={now.of} {...shared} />}
             {now.kind === "equations" && <EquationFields of={now.of} {...shared} />}
+            {now.kind === "extra" && <ExtraFields key={now.of.type} of={now.of} {...shared} />}
             {now.kind === "table" && <TableFields of={now.of} {...shared} />}
           </div>
         </div>

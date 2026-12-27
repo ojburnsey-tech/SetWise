@@ -1,7 +1,7 @@
 import { describe, figureArt, figureTitle, figuresOf } from "@/lib/figures";
 import { typeset } from "@/lib/figures/typeset";
 import { hasExtras, listingTitle, tablesFor, type Exhibits } from "@/lib/papers/types";
-import { ITEM_NAMES, type Item, type ItemRef } from "@/lib/figures/items";
+import { itemName, type Item, type ItemRef } from "@/lib/figures/items";
 import type { ReactNode } from "react";
 import type { CaseStudy, Listing, PaperContent, Question, QuestionPart } from "@/lib/papers/types";
 
@@ -51,7 +51,7 @@ function tapped(ref: ItemRef, item: Item, onItem: Tap["onItem"]) {
         }}
         className="sw-press absolute top-1 right-1 z-1 rounded-full bg-ink px-3 py-1.5 font-sans text-[12px] font-semibold text-white shadow-[0_2px_8px_rgb(20_30_60/0.2)] lg:opacity-0 lg:group-hover/item:opacity-100 lg:focus-visible:opacity-100"
       >
-        Edit {item.kind === "equations" ? "equations" : ITEM_NAMES[item.kind]}
+        Edit {itemName(item)}
       </button>
     ),
   };

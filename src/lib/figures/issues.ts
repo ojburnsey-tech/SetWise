@@ -1,5 +1,6 @@
 import { balanced, equationWidth } from "./equation";
 import { sheetOf } from "./index";
+import { extraFaults, extraFits } from "./extras";
 import { degrees, drawnAngle } from "./drawing";
 import { groupLabel, groupWidth, steps } from "./plot";
 import type { Axis, Chart, Circuit, Drawing, Figure, Figures, Graph } from "./types";
@@ -126,13 +127,14 @@ function circuitIssues(circuit: Circuit) {
 }
 
 export function figureIssues(figures: Partial<Figures> | undefined | null, most = 2) {
-  const { graphs = [], charts = [], drawings = [], circuits = [], equations = [] } = figures ?? {};
+  const { graphs = [], charts = [], drawings = [], circuits = [], equations = [], extras = [] } = figures ?? {};
   const out: string[] = [];
   const all = [
     ...graphs.map((f) => ({ f, name: "graph", issues: graphIssues(f) })),
     ...charts.map((f) => ({ f, name: "bar chart", issues: chartIssues(f) })),
     ...drawings.map((f) => ({ f, name: "diagram", issues: drawingFaults(f) })),
     ...circuits.map((f) => ({ f, name: "circuit", issues: circuitIssues(f) })),
+    ...extras.map((f) => ({ f, name: "diagram", issues: extraFaults(f) })),
   ];
   if (all.length > most) out.push(`Print at most ${most} figures`);
   for (const { f, name, issues } of all) {
@@ -171,10 +173,12 @@ export function figureFaults(figure: Figure): { stop: string[]; warn: string[] }
         return { stop: circuitIssues(figure.of), warn: [] };
       case "equations":
         return { stop: figure.of.length > 6 ? ["use at most 6 equations"] : [...new Set(figure.of.map(equationFault).filter(Boolean))], warn: [] };
+      case "extra":
+        return { stop: extraFaults(figure.of), warn: [] };
     }
   })();
-  const stop = figure.kind !== "equations" && !short(figure.of.title, 120) ? [...found.stop, "keep the title under 120 characters"] : found.stop;
-  return { stop: [...new Set(stop)].map(plain), warn: found.warn.map(plain) };
+  const stop = figure.kind !== "equations" && !short(figure.of.title, 120) ? [...found.stop, "Keep the title under 120 characters"] : found.stop;
+  return { stop: [...new Set(stop)].map((issue) => (figure.kind === "extra" ? `${issue}.` : plain(issue))), warn: found.warn.map(plain) };
 }
 
 const NOUNS: [keyof Figures, RegExp][] = [
@@ -182,6 +186,7 @@ const NOUNS: [keyof Figures, RegExp][] = [
   ["charts", /chart|graph|figure|diagram/i],
   ["drawings", /diagram|drawing|figure|sketch|graph|illustration/i],
   ["circuits", /circuit|diagram|figure/i],
+  ["extras", /diagram|drawing|figure|chart|graph|sketch|picture/i],
 ];
 
 export function printsVisual(phrase: string, printed: (Partial<Figures> | undefined | null)[]) {
@@ -200,8 +205,8 @@ export function drawnFigures(figures: Partial<Figures> | undefined | null) {
   return NOUNS.some(([kind]) => figures?.[kind]?.length);
 }
 
-
 export function canDraw(figure: Figure) {
+  if (figure.kind === "extra") return !extraFaults(figure.of).length && extraFits(figure.of);
   if (figure.kind === "graph" && [figure.of.x, figure.of.y, ...(figure.of.right ? [figure.of.right] : [])].some((axis) => badAxis(axis, false).startsWith("needs min") || badAxis(axis, false).startsWith("needs 2"))) return false;
   if (figure.kind === "chart" && badAxis(figure.of.y, false).startsWith("needs") && !badAxis(figure.of.y, false).startsWith("needs a label")) return false;
   try {

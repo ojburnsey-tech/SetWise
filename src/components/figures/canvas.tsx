@@ -213,8 +213,8 @@ export function Canvas({ figure, selected, onSelect, onDrag, onDrop, onNudge, pl
               className="figure-handle outline-none"
               style={{ cursor: placing ? "crosshair" : h.move ? "grab" : "pointer" }}
             >
-              <circle cx={x} cy={y} r={14 / scale} fill={on ? "rgb(35 67 154 / 0.16)" : "transparent"} />
-              <circle cx={x} cy={y} r={(on ? 7.5 : 5.5) / scale} fill={on ? "#23439a" : "#fff"} fillOpacity={on ? 1 : 0.9} stroke={on ? "#fff" : "#23439a"} strokeWidth={2 / scale} />
+              <circle cx={x} cy={y} r={(h.move ? 14 : 18) / scale} fill={on ? "rgb(35 67 154 / 0.16)" : "transparent"} className={h.move ? undefined : "hover:fill-[rgb(35_67_154/0.1)]"} />
+              <circle cx={x} cy={y} r={(on ? 7.5 : 5.5) / scale} fill={on ? "#23439a" : "#fff"} fillOpacity={h.move ? (on ? 1 : 0.9) : 0} stroke={on ? "#fff" : "#23439a"} strokeWidth={h.move ? 2 / scale : 0} />
             </g>
           );
         })}

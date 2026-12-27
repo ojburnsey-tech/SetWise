@@ -1,13 +1,17 @@
 import type { DataTable } from "@/lib/papers/types";
+import { EXTRA_NAMES } from "./extras/types";
+import { EXTRA_STARTERS } from "./extras/starters";
 import { figureTitle, type Figure, type Figures } from "./types";
 
 export type Item = Figure | { kind: "table"; of: DataTable };
 export type ItemRef = { kind: Item["kind"]; index: number };
 export type ItemSet = { tables: DataTable[]; figures: Partial<Figures> };
 
-const LISTS = { graph: "graphs", chart: "charts", drawing: "drawings", circuit: "circuits" } as const;
+const LISTS = { graph: "graphs", chart: "charts", drawing: "drawings", circuit: "circuits", extra: "extras" } as const;
 
-export const ITEM_NAMES: Record<Item["kind"], string> = { table: "table", graph: "graph", chart: "bar chart", drawing: "diagram", circuit: "circuit", equations: "equations" };
+const NAMES: Record<Exclude<Item["kind"], "extra">, string> = { table: "table", graph: "graph", chart: "bar chart", drawing: "diagram", circuit: "circuit", equations: "equations" };
+
+export const itemName = (item: Item) => (item.kind === "extra" ? EXTRA_NAMES[item.of.type] : NAMES[item.kind]);
 
 export function itemAt({ tables, figures }: ItemSet, { kind, index }: ItemRef): Item | undefined {
   if (kind === "table") return tables[index] && { kind, of: tables[index] };
@@ -34,7 +38,7 @@ export function itemRefs(set: ItemSet): ItemRef[] {
   return [
     ...tables.map((_, index) => ({ kind: "table" as const, index })),
     ...(figures.equations?.length ? [{ kind: "equations" as const, index: 0 }] : []),
-    ...(["graph", "chart", "drawing", "circuit"] as const).flatMap((kind) => (figures[LISTS[kind]] ?? []).map((_, index) => ({ kind, index }))),
+    ...(["graph", "chart", "drawing", "circuit", "extra"] as const).flatMap((kind) => (figures[LISTS[kind]] ?? []).map((_, index) => ({ kind, index }))),
   ];
 }
 
@@ -45,7 +49,7 @@ export function itemTitle(item: Item) {
 
 const axis = (label: string, max: number, step: number) => ({ label, min: 0, max, step });
 
-export const STARTERS: { id: string; label: string; make: () => Item }[] = [
+const PLAIN: { id: string; label: string; make: () => Item }[] = [
   { id: "table", label: "Table", make: () => ({ kind: "table", of: { caption: "Table 1", columns: ["Item", "Value"], rows: [["", ""], ["", ""], ["", ""]] } }) },
   { id: "line", label: "Line graph", make: () => ({ kind: "graph", of: { title: "Line graph", x: axis("Time (s)", 10, 2), y: axis("Distance (m)", 20, 5), series: [{ name: "", join: "line", points: [{ x: 0, y: 0 }, { x: 4, y: 10 }, { x: 10, y: 15 }] }] } }) },
   { id: "scatter", label: "Scatter graph", make: () => ({ kind: "graph", of: { title: "Scatter graph", x: axis("Hours", 10, 2), y: axis("Score", 50, 10), series: [{ name: "Results", join: "points", points: [{ x: 1, y: 12 }, { x: 3, y: 20 }, { x: 5, y: 26 }, { x: 6, y: 35 }, { x: 9, y: 44 }] }] } }) },
@@ -56,4 +60,16 @@ export const STARTERS: { id: string; label: string; make: () => Item }[] = [
   { id: "drawing", label: "Diagram with lines and angles", make: () => ({ kind: "drawing", of: { title: "Triangle ABC", accurate: false, points: [{ name: "A", x: 0, y: 0, labelled: true }, { name: "B", x: 8, y: 0, labelled: true }, { name: "C", x: 3, y: 5, labelled: true }], lines: [{ from: "A", to: "B", label: "", style: "solid" }, { from: "B", to: "C", label: "", style: "solid" }, { from: "C", to: "A", label: "", style: "solid" }], circles: [], arcs: [], angles: [], shaded: [], notes: [] } }) },
   { id: "circuit", label: "Circuit", make: () => ({ kind: "circuit", of: { title: "Circuit", supply: "battery", supplyLabel: "6 V", components: [{ kind: "closed switch", label: "", branch: 0, voltmeter: "" }, { kind: "ammeter", label: "", branch: 0, voltmeter: "" }, { kind: "lamp", label: "", branch: 0, voltmeter: "V" }] } }) },
   { id: "equations", label: "Equation", make: () => ({ kind: "equations", of: ["f(x) = (x² + 1)/(2x)"] }) },
+];
+
+const more = EXTRA_STARTERS.map(({ id, label, of }) => ({ id, label, make: (): Item => ({ kind: "extra", of: structuredClone(of) }) }));
+export const STARTERS = [...PLAIN, ...more];
+
+const pickOut = (...ids: string[]) => ids.map((id) => STARTERS.find((s) => s.id === id)!);
+export const STARTER_GROUPS = [
+  { title: "Most used", starters: pickOut("table", "line", "bars", "scatter", "blank", "equations") },
+  { title: "Graphs and charts", starters: pickOut("curve", "sketch", "pie", "histogram", "box", "stem", "pyramid", "pictogram") },
+  { title: "Lines and shapes", starters: pickOut("drawing", "solid", "numbers", "venn") },
+  { title: "Boxes and arrows", starters: pickOut("flow", "web", "tree", "network", "gates", "timeline", "gantt") },
+  { title: "Science", starters: pickOut("apparatus", "circuit", "scale", "dial", "atom", "bond") },
 ];

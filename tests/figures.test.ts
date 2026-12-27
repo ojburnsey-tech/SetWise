@@ -18,7 +18,7 @@ import { FIGURES } from "./figure-samples";
 vi.mock("server-only", () => ({}));
 afterEach(() => vi.unstubAllEnvs());
 
-const KEY: Record<Figure["kind"], keyof Figures> = { graph: "graphs", chart: "charts", drawing: "drawings", circuit: "circuits", equations: "equations" };
+const KEY: Record<Figure["kind"], keyof Figures> = { graph: "graphs", chart: "charts", drawing: "drawings", circuit: "circuits", equations: "equations", extra: "extras" };
 const holding = (f: Figure): Partial<Figures> => ({ [KEY[f.kind]]: f.kind === "equations" ? f.of : [f.of] });
 const named = (title: string) => FIGURES.find((f) => f.kind !== "equations" && f.of.title === title)!;
 const triangle = () => structuredClone(named("Triangle ABC").of) as Drawing;
