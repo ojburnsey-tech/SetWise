@@ -1,7 +1,7 @@
 import type { ISectionOptions } from "docx";
 import { figuresOf } from "@/lib/figures/types";
 import { markWord, paragraphs, plainLabel, printQuestion, schedule, schemeEntry, splitCredit, type DesignContext } from "../kit";
-import { cell, dataTables, fieldRow, footer, gap, grid, lines, listings, options, para, picture, row, rule, runs, text, topMargin, type Block, type RunLook, type WordDesign } from "../word-kit";
+import { BREAK, pagedGrid, cell, dataTables, fieldRow, footer, gap, grid, lines, listings, options, para, picture, row, rule, runs, text, topMargin, type Block, type RunLook, type WordDesign } from "../word-kit";
 
 const F = "STIX Two Text";
 const INK = "#16211D";
@@ -62,7 +62,7 @@ function headBlock(c: DesignContext, scheme: boolean): Block[] {
 function flow(c: DesignContext, top = false): Block[] {
   const { body, bold, green, table } = looks(c.k);
   const w = MAIN - 48;
-  const rows = top ? [topMargin(34, COLS)] : [];
+  const rows: Parameters<typeof pagedGrid>[0] = top ? [topMargin(34, COLS)] : [];
   for (const cs of c.content.caseStudies) {
     rows.push(split([text(cs.title, { ...bold, size: 17 * c.k }, { indent: 26, after: 8 })], [], true));
     cs.body.flatMap(paragraphs).forEach((p, i) => rows.push(split([para([...runs(`${i + 1}\t`, { ...body, size: 9 * c.k, color: GREEN }), ...runs(p, body)], { indent: 26, hanging: 26, after: 7, tabs: [{ type: "left", position: 520 }] })], [])));
@@ -70,6 +70,7 @@ function flow(c: DesignContext, top = false): Block[] {
   }
   for (const q of c.content.questions.map(printQuestion)) {
     const lead = Boolean(q.stem || q.hasExtras);
+    if (q.newPage) rows.push(BREAK);
     if (lead) rows.push(split([para([...runs(`${q.number}\t`, { ...bold, size: 15 * c.k }), ...runs(q.stem ?? "", body)], { before: 14, indent: 26, hanging: 26, after: 6, keep: true, tabs: [{ type: "left", position: 520 }] }), ...dataTables(q.source, w, table, c.large), ...listings(q.source.listings, bold, { border: rule(1.2, INK), size: 9 * c.k })], []));
     q.parts.forEach((p, i) => {
       const number = !lead && !i ? `${q.number}` : "";
@@ -82,7 +83,7 @@ function flow(c: DesignContext, top = false): Block[] {
     });
   }
   rows.push(split([text("End of questions", { ...green, size: 10 }, { before: 8 })], []));
-  return [grid(rows, COLS)];
+  return pagedGrid(rows, COLS);
 }
 
 function marking(c: DesignContext): Block[] {

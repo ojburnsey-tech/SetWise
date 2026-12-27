@@ -108,7 +108,7 @@ const handWritten = () => ({
 
 it("renumbers typed questions through moves and removal, with one undo for every step", async () => {
   const originals = [];
-  const steps: PaperEdit[] = [handWritten(), { kind: "move", number: 2, by: -1 }, { kind: "move", number: 1, by: 1 }, { kind: "remove", number: 1 }];
+  const steps: PaperEdit[] = [handWritten(), { kind: "move", number: 2, to: 1 }, { kind: "move", number: 1, to: 2 }, { kind: "remove", number: 1 }];
   for (const step of steps) {
     const previous = (await fresh()).content;
     const result = await revisePaper(teacher, submit(step));
@@ -116,7 +116,7 @@ it("renumbers typed questions through moves and removal, with one undo for every
     originals.push({ previous, id: result.previous });
     const updated = (await fresh()).content!;
     expect(updated.questions.map(q => q.number)).toEqual(step.kind === "remove" ? [1] : [1,2]);
-    const own = updated.questions[step.kind === "remove" || (step.kind === "move" && step.by < 0) ? 0 : 1];
+    const own = updated.questions[step.kind === "remove" || (step.kind === "move" && step.to < 2) ? 0 : 1];
     expect(own.parts[0].text).toBe(handWritten().draft.parts[0].text);
     expect(own.parts[0].originalText).not.toContain("financial incentive");
     expect(own.markScheme[0].guidance).toEqual(["Pay rise [1]"]);
@@ -135,7 +135,7 @@ it("renumbers typed questions through moves and removal, with one undo for every
 
 it("keeps the final question and validates movement, topic, source and typed part labels", async () => {
   const invalid: PaperEdit[] = [
-    { kind: "move", number: 1, by: -1 }, { kind: "move", number: 1, by: 1 },
+    { kind: "move", number: 1, to: 1 }, { kind: "move", number: 1, to: 2 },
     { kind: "remove", number: 1 }, { kind: "remove", number: 99 },
     { ...handWritten(), source: 15 }, { ...handWritten(), topic: "Outside this unit" },
   ];
@@ -208,4 +208,57 @@ it("saves the title, instructions, a source and its graph, and undoes them", asy
   const back = await revisePaper(teacher, submit({ kind: "restore", previous: result.previous }, result.version));
   expect((await fresh()).content!.caseStudies).toEqual(content.caseStudies);
   expect(back.version).toBeTruthy();
+});
+
+it("saves styled wording and answer spaces, and keeps the original wording only when the words change", async () => {
+  const draft = draftFor(content.questions[0]);
+  const words = draft.parts[0].text;
+  draft.parts[0].text = "\u2061" + words + "\u2062";
+  draft.parts[0].space = { kind: "axes", x: "Price", y: "Demand", cross: false };
+  const result = await revisePaper(teacher, submit({ kind: "edit", number: 1, draft }));
+  version = result.version;
+  const [part] = (await fresh()).content!.questions[0].parts;
+  expect(part.space).toEqual(draft.parts[0].space);
+  expect(part.text).toContain("\u2061");
+  expect(part.originalText).toBe(content.questions[0].parts[0].originalText);
+  delete draft.parts[0].space;
+  await revisePaper(teacher, submit({ kind: "edit", number: 1, draft }));
+  expect((await fresh()).content!.questions[0].parts[0]).not.toHaveProperty("space");
+  draft.parts[0].text = "\u2061\u2062 ";
+  await expect(revisePaper(teacher, submit({ kind: "edit", number: 1, draft }))).rejects.toThrow();
+});
+
+it("adds a question in the middle, sets page breaks, fits the pages and undoes each step", async () => {
+  version = (await revisePaper(teacher, submit({ ...handWritten(), at: 1 }))).version;
+  expect((await fresh()).content!.questions.map((q) => q.parts[0].text.slice(0, 9))).toEqual(["State one", content.questions[0].parts[0].text.slice(0, 9)]);
+  const paged = await revisePaper(teacher, submit({ kind: "pages", starts: [2], fit: false }));
+  version = paged.version;
+  expect((await fresh()).content!.questions.map((q) => q.newPage)).toEqual([undefined, true]);
+  await expect(revisePaper(teacher, submit({ kind: "pages", starts: [2], fit: false }))).rejects.toThrow("Make a change");
+  version = (await revisePaper(teacher, submit({ kind: "pages", starts: [], fit: true }))).version;
+  const tight = (await fresh()).content!;
+  expect([tight.fit, tight.questions[1].newPage]).toEqual([true, undefined]);
+  await revisePaper(teacher, submit({ kind: "restore", previous: paged.previous }));
+  expect((await fresh()).content!.questions[1].newPage).toBeUndefined();
+});
+
+it("changes a name in the title, the paper and the mark scheme, and puts all of them back", async () => {
+  const title = "Zorvex practice";
+  const named = structuredClone(content);
+  named.questions[0].parts[0].text += " Use Zorvex.";
+  named.questions[0].markScheme[0].guidance.push("Zorvex’s costs");
+  const [row] = await db.insert(paper).values({ ...source, title, content: named }).returning();
+  id = row.id;
+  version = editorVersion(row);
+  for (const edit of [{ find: "zorvex", to: "Bryndale" }, { find: "Zorvex", to: "Zorvex" }]) await expect(revisePaper(teacher, submit({ kind: "swap", ...edit }))).rejects.toThrow();
+  await expect(revisePaper(other, submit({ kind: "swap", find: "Zorvex", to: "Bryndale" }))).rejects.toThrow();
+  const result = await revisePaper(teacher, submit({ kind: "swap", find: "Zorvex", to: "Bryndale" }));
+  version = result.version;
+  const changed = await fresh();
+  expect(changed.title).toBe("Bryndale practice");
+  expect(JSON.stringify(changed.content)).not.toContain("Zorvex");
+  expect(changed.content!.questions[0].markScheme[0].guidance.at(-1)).toBe("Bryndale’s costs");
+  await revisePaper(teacher, submit({ kind: "restore", previous: result.previous }));
+  expect((await fresh()).title).toBe(title);
+  expect(JSON.stringify((await fresh()).content)).toContain("Zorvex’s costs");
 });

@@ -10,6 +10,7 @@ import { usePdf } from "@/components/papers/preview/use-pdf";
 import { Button, ButtonLink } from "@/components/ui/button";
 import { Notice } from "@/components/ui/field";
 import { Segmented } from "@/components/ui/segmented";
+import { PageControls, type PageSetup } from "@/components/papers/preview/page-controls";
 import type { PaperRequest } from "@/lib/papers/types";
 import type { TemplateChoice } from "@/lib/studio/template-choices";
 
@@ -19,9 +20,10 @@ type Props = {
   designs: TemplateChoice[];
   chosen: string;
   hasScheme: boolean;
+  pages: PageSetup | null;
 };
 
-export function Preview({ paper, subject, designs, chosen, hasScheme }: Props) {
+export function Preview({ paper, subject, designs, chosen, hasScheme, pages: setup }: Props) {
   const router = useRouter();
   const [what, setWhat] = useState("paper");
   const [design, setDesign] = useState(chosen);
@@ -29,7 +31,7 @@ export function Preview({ paper, subject, designs, chosen, hasScheme }: Props) {
   const wanted = useRef(chosen);
   const saved = useRef(chosen);
   const saving = useRef<Promise<void> | null>(null);
-  const url = `/api/papers/${paper.id}/file?format=pdf&preview=1&what=${what}${designs.length ? `&design=${encodeURIComponent(design)}` : ""}`;
+  const url = `/api/papers/${paper.id}/file?format=pdf&preview=1${setup ? `&v=${setup.version.slice(0, 12)}` : ""}&what=${what}${designs.length ? `&design=${encodeURIComponent(design)}` : ""}`;
   const { pages, problem, busy, retry } = usePdf(url);
   const name = designs.find((d) => d.id === design)?.name;
   const noun = what === "paper" ? "Question paper" : "Mark scheme";
@@ -75,6 +77,7 @@ export function Preview({ paper, subject, designs, chosen, hasScheme }: Props) {
             ) : null}
             <p role="status" className="m-0 text-sm text-text-2">{status}</p>
           </div>
+          {setup && what === "paper" ? <PageControls id={paper.id} setup={setup} count={busy || !pages ? null : pages.sizes.length} /> : null}
           {unsaved ? <div className="mb-4"><Notice tone="danger">{unsaved}</Notice></div> : null}
           {problem ? (
             <div className="mb-4 grid justify-items-start gap-3">

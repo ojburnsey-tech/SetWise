@@ -1,3 +1,4 @@
+import { plainWords } from "@/lib/papers/wording";
 import type { Snapshot } from "@/lib/studio/types";
 import type { PaperContent, PaperRequest, Question } from "@/lib/papers/types";
 
@@ -33,7 +34,7 @@ export function plainText(value: string) {
 }
 
 function addresses(value: string) {
-  return new Set((value.match(ADDRESS) ?? []).map(found => found.toLowerCase()));
+  return new Set((plainWords(value).match(ADDRESS) ?? []).map(found => found.toLowerCase()));
 }
 
 function added(before: string, after: string) {

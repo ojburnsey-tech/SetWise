@@ -1,4 +1,5 @@
 import "server-only";
+import { plainContent } from "@/lib/papers/wording";
 import { and, asc, eq, sql } from "drizzle-orm";
 import { watchFailures } from "@/lib/ops/failures";
 import { db } from "@/lib/db";
@@ -180,7 +181,7 @@ export async function runGeneration(paperId: string) {
     if (isDemoMode()) await sleep(200);
     await progress({ stage: "planning" });
     const parent = opts.versionB && row.parentId ? (await db.select({ c: paper.content }).from(paper).where(and(eq(paper.id, row.parentId),eq(paper.userId,row.userId))).limit(1))[0]?.c : null;
-    const versionA = parent && row.parentId ? await writerContent(row.parentId, parent) : null;
+    const versionA = parent && row.parentId ? await writerContent(row.parentId, plainContent(parent)) : null;
     if (row.parentId && (!versionA || !opts.versionB)) throw new Error("Missing original");
     const avoid = versionA?.questions.flatMap(q => q.parts.map(p => p.originalText ?? p.text)) ?? [];
     const questionExtra = (i: number) => (opts.versionB && versionA ? versionBQuestionPrompt(opts.versionB, versionA, i, Boolean(definition(req.subject))) : "");
@@ -261,11 +262,12 @@ export async function remakeQuestion(paperId: string, number: number, way: strin
     JSON.stringify(other.questions[idx]) === JSON.stringify(q) &&
     JSON.stringify(other.caseStudies) === JSON.stringify(content.caseStudies);
   if (!unchanged(expected)) throw new Error("Question changed");
-  const source = await writerContent(paperId, content);
+  const bare = plainContent(content);
+  const source = await writerContent(paperId, bare);
   const plan: Plan = {
-    title: content.title,
-    instructions: content.instructions,
-    caseStudies: content.caseStudies.map((c) => ({ title: c.title, body: c.body, data: c.data ?? null, tables: c.tables, ...keepFigures(c) })),
+    title: bare.title,
+    instructions: bare.instructions,
+    caseStudies: bare.caseStudies.map((c) => ({ title: c.title, body: c.body, data: c.data ?? null, tables: c.tables, ...keepFigures(c) })),
     outline: source.questions.map((x) => ({
       number: x.number,
       topic: x.topic,
@@ -282,14 +284,14 @@ export async function remakeQuestion(paperId: string, number: number, way: strin
   let g: GeneratedQuestion;
   if (isDemoMode()) {
     await sleep(900);
-    const avoid = content.questions.flatMap(x => x.parts.map(p => p.text));
+    const avoid = bare.questions.flatMap(x => x.parts.map(p => p.text));
     g = sampleQuestion(row.request, plan, idx, avoid, way);
   } else {
-    g = await writeQuestion(row.request, plan, idx, usage, remakePrompt(way, current, Boolean(definition(row.request.subject))), { repairs: 1 }, content.questions.flatMap(x => x.parts.map(p => p.text)), row.templateId);
+    g = await writeQuestion(row.request, plan, idx, usage, remakePrompt(way, current, Boolean(definition(row.request.subject))), { repairs: 1 }, bare.questions.flatMap(x => x.parts.map(p => p.text)), row.templateId);
   }
-  const otherTasks = (c: PaperContent) => c.questions.flatMap(x => x.parts.map(p => p.text));
+  const otherTasks = (c: PaperContent) => plainContent(c).questions.flatMap(x => x.parts.map(p => p.text));
   if (questionIssues(row.request, plan, idx, g, otherTasks(content)).length) throw new QualityError();
-  const next = toQuestion(row.request.subject, plan, idx, g);
+  const next = { ...toQuestion(row.request.subject, plan, idx, g), ...(q.newPage ? { newPage: true } : {}) };
   return db.transaction(async tx => {
     const [latest] = await tx.select().from(paper).where(and(eq(paper.id,paperId),eq(paper.status,"ready"))).for("update");
     const snapshot = latest?.content;

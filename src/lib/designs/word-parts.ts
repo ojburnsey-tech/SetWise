@@ -1,7 +1,7 @@
 import { AlignmentType, type IBorderOptions } from "docx";
 import type { MarkPoint, Question } from "@/lib/papers/types";
 import { markWord, paragraphs, printQuestion, schemeEntry, splitCredit, type DesignContext, type PrintPart, type PrintQuestion } from "./kit";
-import { NONE, cell, dataTables, gap, grid, lines, listings, options, picture, para, row, rule, text, type Block, type RunLook, type WordTable } from "./word-kit";
+import { NONE, cell, dataTables, gap, grid, lines, listings, newPage, options, picture, para, row, rule, text, type Block, type RunLook, type WordTable } from "./word-kit";
 
 export const RIGHT = { align: AlignmentType.RIGHT };
 
@@ -87,6 +87,7 @@ export function questionBlocks(c: DesignContext, look: PartLook): Block[] {
     const heading = [...look.head(q), gap(5, true)];
     const stem = look.stem ? look.stem(q) : q.stem ? [text(q.stem, look.body, { after: 6, line: 1.25, keep: q.hasExtras })] : [];
     return [
+      ...(q.newPage ? [newPage()] : []),
       ...(q.hasExtras ? [whole([...heading, ...stem], width), gap(1, true), ...dataTables(q.source, width, look.table, c.large), ...listings(q.source.listings, look.title, look.code), gap(4)] : []),
       ...q.parts.flatMap((p, i) => askPart(p, q, look, i || q.hasExtras ? [] : [...heading, ...stem])),
       gap(6),

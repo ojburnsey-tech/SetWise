@@ -18,7 +18,11 @@ import {
 } from "docx";
 import { drawFigures, figureBlocks } from "@/lib/figures/word";
 import { typesetPaper } from "@/lib/figures/typeset";
-import type { Exhibits, Listing, PaperContent, Question } from "@/lib/papers/types";
+import { newPage } from "@/lib/designs/word-kit";
+import { spaceBlocks } from "@/lib/designs/word-space";
+import { printedSpace } from "@/lib/papers/space";
+import { plainWords, styledRuns } from "@/lib/papers/wording";
+import type { Exhibits, Listing, PaperContent, Question, QuestionPart } from "@/lib/papers/types";
 import { NOT_OFFICIAL, codeLines, hasExtras, listingTitle, partTotal, printTables } from "@/lib/papers/types";
 import { fontDocx, type TemplateStyle } from "@/lib/templates";
 import { designContext } from "@/lib/designs/context";
@@ -77,7 +81,11 @@ export async function renderDocx(o: Opts) {
   const text = (t: string, extra: Partial<{ bold: boolean; italics: boolean }> = {}) =>
     new TextRun({ text: t, size, font: bodyFont, ...extra });
 
-  const lines = (t: string) => t.split("\n").map((line, i) => new TextRun({ text: line, size, font: bodyFont, break: i ? 1 : 0 }));
+  const lines = (t: string) => t.split("\n").flatMap((line, i) => {
+    const pieces = styledRuns(line);
+    return (pieces.length ? pieces : [{ text: "", bold: false, underline: false }]).map((piece, k) =>
+      new TextRun({ text: piece.text, size, font: bodyFont, bold: piece.bold || undefined, underline: piece.underline ? {} : undefined, break: i && !k ? 1 : 0 }));
+  });
 
   const tableBlocks = (of: Exhibits) => [
     ...printTables(of, o.enlarged ? 4 : 5).flatMap((table) => [
@@ -111,6 +119,11 @@ export async function renderDocx(o: Opts) {
       children: [text(`${prefix}\t`, { bold: true }), ...lines(body), text(`\t[${marks}]`, { bold: true })],
     });
 
+  const answerSpace = (p: QuestionPart, indent = 400) => {
+    const space = printedSpace(p);
+    return space ? spaceBlocks({ space, lines: p.answerLines }, 420) : answerLines(p.answerLines, indent);
+  };
+
   const answerLines = (n: number, indent = 400) =>
     Array.from(
       { length: n },
@@ -124,13 +137,13 @@ export async function renderDocx(o: Opts) {
     );
 
   const questionBlocks = (q: Question) => {
-    if (q.parts.length === 1 && !q.stem && !hasExtras(q)) return [markLine(`${q.number}`, q.parts[0].text, q.parts[0].marks), ...answerLines(q.parts[0].answerLines)];
+    if (q.parts.length === 1 && !q.stem && !hasExtras(q)) return [markLine(`${q.number}`, q.parts[0].text, q.parts[0].marks), ...answerSpace(q.parts[0])];
     const out: (Paragraph | Table)[] = [
       new Paragraph({ keepNext: true, spacing: { before: 200 }, indent: { left: 400, hanging: 400 }, children: [text(`${q.number}\t`, { bold: true }), ...lines(q.stem ?? "")] }),
       ...tableBlocks(q),
       ...listingBlocks(q.listings),
     ];
-    for (const p of q.parts) out.push(markLine(p.label, p.text, p.marks, 400), ...answerLines(p.answerLines, 800));
+    for (const p of q.parts) out.push(markLine(p.label, p.text, p.marks, 400), ...answerSpace(p, 800));
     return out;
   };
 
@@ -144,14 +157,17 @@ export async function renderDocx(o: Opts) {
     for (const p of cs.body) paperChildren.push(new Paragraph({ spacing: { after: 120 }, children: lines(p) }));
     paperChildren.push(...tableBlocks(cs));
   }
-  if (c.caseStudies.length) paperChildren.push(new Paragraph({ pageBreakBefore: true, children: [] }));
-  for (const q of c.questions) paperChildren.push(...questionBlocks(q));
+  if (c.caseStudies.length && !c.fit) paperChildren.push(newPage());
+  for (const [i, q] of c.questions.entries()) {
+    if (q.newPage && (i || c.fit || !c.caseStudies.length)) paperChildren.push(newPage());
+    paperChildren.push(...questionBlocks(q));
+  }
   paperChildren.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { before: 400 }, children: [text("THIS IS THE END OF THE QUESTION PAPER", { bold: true })] }));
 
   const msChildren: (Paragraph | Table)[] = [...cover(`Mark scheme: ${c.title}`)];
   for (const q of c.questions) {
     for (const m of q.markScheme) {
-      const partText = q.parts.find((p) => p.label === m.label)?.text ?? "";
+      const partText = plainWords(q.parts.find((p) => p.label === m.label)?.text ?? "");
       msChildren.push(markLine(q.parts.length > 1 ? `${q.number} ${m.label}` : `${q.number}`, partText, m.marks));
       if (m.levels?.length) {
         msChildren.push(

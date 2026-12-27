@@ -1,6 +1,6 @@
 import { PageOrientation } from "docx";
 import { markWord, paragraphs, plainLabel, printQuestion, schemeEntry, splitCredit, type DesignContext, type PrintPart } from "../kit";
-import { cell, dataTables, footer, gap, grid, lines, listings, options, para, picture, row, rule, runs, text, type Block, type RunLook, type WordDesign } from "../word-kit";
+import { newPage, cell, dataTables, footer, gap, grid, lines, listings, options, para, picture, row, rule, runs, text, type Block, type RunLook, type WordDesign } from "../word-kit";
 
 const F = "Rubik";
 const INK = "#2A1A14";
@@ -75,6 +75,7 @@ function paper(c: DesignContext): Block[] {
       return [text(cs.title, { ...hot, size: 16 * c.k }, { after: 6, keep: true }), grid([row([cell(text1, { width: main + 24, pad: { right: 24 } }), cell([notes, gap(1)], { width: 212 })])], [main + 24, 212]), gap(1), ...dataTables(cs, WIDTH, table, c.large), gap(10)];
     }),
     ...c.content.questions.map(printQuestion).flatMap((q) => [
+      ...(q.newPage ? [newPage()] : []),
       ...(q.stem || q.hasExtras ? [para([...runs(`${q.number}   `, { ...hot, size: 18 }), ...runs(q.stem ?? "", body)], { after: 6, keep: true }), ...dataTables(q.source, WIDTH, table, c.large), ...listings(q.source.listings, bold, { fill: PEACH, size: 8.6 * c.k })] : []),
       ...q.parts.flatMap((p) => part(p, q.number, c.k)),
     ]),

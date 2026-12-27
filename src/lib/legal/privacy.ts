@@ -131,6 +131,7 @@ We use only what Setwise needs to work, so we don't ask for cookie consent.
 | --- | --- | --- |
 | better-auth.session_token | Keeps you signed in | 30 days, renewed while you use Setwise |
 | better-auth.state and similar | Protects sign-in with Google or Microsoft | A few minutes |
+| Unsaved edits and class averages you type | Kept in your browser tab so a refresh doesn't lose them. Class averages are never sent to us | Until you close the tab |
 
 Browsers may add "__Secure-" to the start of these names. Stripe, Google and Microsoft set their own cookies when you visit their pages. If visit counting is switched on, it uses no cookies and stores nothing on your device.
 

@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Page, Text, View } from "@react-pdf/renderer";
-import { A4, Crest, EndMark, clip, Flow, Listings, Ruled, Tables, face, fit, holdsLead, leadRoom, NeedsRoom, markWord, paragraphs, plainLabel, printQuestion, schemeEntry, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
+import { A4, Crest, EndMark, clip, Flow, Listings, Ruled, Tables, face, fit, holdsLead, leadRoom, NeedsRoom, NewPage, markWord, paragraphs, plainLabel, printQuestion, schemeEntry, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
 
 const INK = "#171114";
 const PINK = "#D4145F";
@@ -54,26 +54,30 @@ function Ticket({ number, letter, foot, children, style, wrap = false, solid = t
   );
 }
 
-type Slip = { key: string; wide: boolean; room?: number; node: (style: object) => React.ReactNode };
+type Slip = { key: string; wide: boolean; room?: number; newPage?: boolean; node: (style: object) => React.ReactNode };
 
 function lay(slips: Slip[], columns: number, width: number) {
   const rows: Slip[][] = [];
   for (const slip of slips) {
     const last = rows.at(-1);
-    if (!slip.wide && last && !last[0].wide && last.length < columns) last.push(slip);
+    if (!slip.newPage && !slip.wide && last && !last[0].wide && last.length < columns) last.push(slip);
     else rows.push([slip]);
   }
   const half = (width - GAP * (columns - 1)) / columns;
   return rows.map((row) =>
     row[0].wide ? (
       <Fragment key={row[0].key}>
+        {row[0].newPage ? <NewPage /> : null}
         <NeedsRoom height={row[0].room ?? 110} />
         <View style={{ marginBottom: GAP }}>{row[0].node({ width })}</View>
       </Fragment>
     ) : (
-      <View key={row[0].key} wrap={false} style={{ flexDirection: "row", alignItems: "stretch", marginBottom: GAP }}>
-        {row.map((slip, i) => <View key={slip.key} style={{ marginLeft: i ? GAP : 0, flexDirection: "row" }}>{slip.node({ width: row.length === 1 && columns > 1 ? width : half })}</View>)}
-      </View>
+      <Fragment key={row[0].key}>
+        {row[0].newPage ? <NewPage /> : null}
+        <View wrap={false} style={{ flexDirection: "row", alignItems: "stretch", marginBottom: GAP }}>
+          {row.map((slip, i) => <View key={slip.key} style={{ marginLeft: i ? GAP : 0, flexDirection: "row" }}>{slip.node({ width: row.length === 1 && columns > 1 ? width : half })}</View>)}
+        </View>
+      </Fragment>
     ),
   );
 }
@@ -130,6 +134,7 @@ function questionSlips(c: DesignContext, columns: number): Slip[] {
         ),
       });
     }
+    slips[0].newPage = q.newPage;
     return slips;
   });
 }

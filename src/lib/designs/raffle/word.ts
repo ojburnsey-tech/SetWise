@@ -1,6 +1,6 @@
 import { AlignmentType, BorderStyle, PageOrientation } from "docx";
 import { markWord, paragraphs, plainLabel, printQuestion, schemeEntry, splitCredit, type DesignContext } from "../kit";
-import { cell, dataTables, fieldRow, footer, gap, grid, lines, listings, options, para, picture, row, rule, runs, text, type Block, type CellLook, type RunLook, type WordDesign } from "../word-kit";
+import { newPage, cell, dataTables, fieldRow, footer, gap, grid, lines, listings, options, para, picture, row, rule, runs, text, type Block, type CellLook, type RunLook, type WordDesign } from "../word-kit";
 
 const F = "Lexend";
 const BIG = "Bowlby One";
@@ -18,7 +18,7 @@ function looks(k: number) {
   return { body, bold, big, table };
 }
 
-type Slip = { number: string; foot?: string; solid: boolean; wide: boolean; body: (width: number) => Block[] };
+type Slip = { number: string; foot?: string; solid: boolean; wide: boolean; newPage?: boolean; body: (width: number) => Block[] };
 
 function ticket(slip: Slip, width: number): ReturnType<typeof cell>[] {
   const { bold, big } = looks(1);
@@ -39,7 +39,8 @@ function lay(slips: Slip[], width: number, columns: number): Block[] {
   for (let i = 0; i < slips.length; i++) {
     const a = slips[i];
     const b = slips[i + 1];
-    if (columns > 1 && !a.wide && b && !b.wide) {
+    if (a.newPage) out.push(newPage());
+    if (columns > 1 && !a.wide && b && !b.wide && !b.newPage) {
       out.push(grid([row([...ticket(a, half), cell([], { width: GAP }), ...ticket(b, half)], { whole: true })], [STUB, half - STUB, GAP, STUB, half - STUB]), gap(9));
       i++;
     } else out.push(grid([row(ticket(a, width))], [STUB, width - STUB]), gap(9));
@@ -49,7 +50,8 @@ function lay(slips: Slip[], width: number, columns: number): Block[] {
 
 function questionSlips(c: DesignContext): Slip[] {
   const { body, bold, table } = looks(c.k);
-  return c.content.questions.map(printQuestion).flatMap((q) => [
+  return c.content.questions.map(printQuestion).flatMap((q) => {
+    const slips: Slip[] = [
     ...(q.stem || q.hasExtras ? [{ number: `${q.number}`, solid: false, wide: true, body: (w: number) => [...(q.stem ? [text(q.stem, body, { keep: true })] : []), ...dataTables(q.source, w, table, c.large), ...listings(q.source.listings, bold, { fill: BLUSH, size: 9 * c.k })] }] : []),
     ...q.parts.map((p) => ({
       number: `${q.number}${plainLabel(p.label)}`,
@@ -58,7 +60,10 @@ function questionSlips(c: DesignContext): Slip[] {
       wide: p.lines > 7 || p.ask.length > 280 || p.options.some((o) => o.text.length > 80),
       body: (w: number) => [text(p.ask, body), ...options(p, body, { ...bold, color: PINK }), ...lines(p.lines, w, "#B98A9B", 22 * c.k, F)],
     })),
-  ]);
+    ];
+    slips[0].newPage = q.newPage;
+    return slips;
+  });
 }
 
 function schemeSlips(c: DesignContext): Slip[] {

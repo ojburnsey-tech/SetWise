@@ -1,7 +1,7 @@
 import { AlignmentType } from "docx";
 import { printTables } from "@/lib/papers/types";
 import { markWord, paragraphs, plainLabel, printQuestion, schemeEntry, splitCredit, topicShares, type DesignContext, type PrintPart } from "../kit";
-import { cell, dataTables, footer, gap, grid, lines, listings, options, para, picture, row, rule, runs, text, type Block, type RunLook, type WordDesign } from "../word-kit";
+import { newPage, cell, dataTables, footer, gap, grid, lines, listings, options, para, picture, row, rule, runs, text, type Block, type RunLook, type WordDesign } from "../word-kit";
 
 const F = "Archivo";
 const H = "Archivo Black";
@@ -98,6 +98,7 @@ function paper(c: DesignContext): Block[] {
       const tables = dataTables(q.source, WIDTH, table, c.large);
       const held = printTables(q.source).reduce((sum, t) => sum + t.rows.length, 0) <= 12;
       return [
+        ...(q.newPage ? [newPage()] : []),
         ...(led ? [together([title, gap(1), ...(q.stem ? [text(q.stem, body, { before: 5, after: 5 })] : []), ...(held ? tables : [])])] : []),
         ...(held ? [] : tables),
         ...listings(q.source.listings, bold, { border: rule(4, INK), size: 8.6 * c.k }),

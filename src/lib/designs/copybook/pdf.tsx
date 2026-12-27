@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Circle, Page, Path, Svg, Text, View } from "@react-pdf/renderer";
-import { A4, Crest, EndMark, Flow, Gap, Hold, Listings, Ruled, Tables, face, fit, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, plainLabel, printQuestion, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
+import { A4, Crest, EndMark, Flow, Gap, Hold, Listings, Ruled, Tables, face, fit, NewPage, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, plainLabel, printQuestion, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
 import { breakLines } from "../measure";
 
 const INK = "#1A1917";
@@ -207,6 +207,7 @@ function Questions({ c }: { c: DesignContext }) {
     <>
       {c.content.questions.map(printQuestion).map((q) => (
         <Fragment key={q.number}>
+          {q.newPage ? <NewPage /> : null}
           <OpenTogether q={q} lead={q.stem || q.hasExtras ? (
             <View style={{ marginBottom: 14 }}>
               <Margin top={-1}><Number k={k}>{`${q.number}`}</Number></Margin>
@@ -291,19 +292,19 @@ function Scheme({ c }: { c: DesignContext }) {
 export const copybook: Design = {
   paper: (c) => {
     const compact = c.content.totalMarks <= 20 && c.content.questions.length <= 8;
-    const sources = c.content.caseStudies.length > 0;
+    const apart = !compact && c.content.caseStudies.length > 0 && !c.content.fit;
     return (
       <>
         {compact ? null : <CoverPage c={c} />}
         <Page size="A4" style={pageStyle(c.k)}>
-          <Leaf label={compact ? "" : c.content.title} end={compact || !sources} />
+          <Leaf label={compact ? "" : c.content.title} end={!apart} />
           <Flow size={11.2 * c.k} lineHeight={1.5}>
             {compact ? <SmallCover c={c} /> : null}
             <Reading c={c} />
-            {compact || !sources ? <Questions c={c} /> : null}
+            {!apart ? <Questions c={c} /> : null}
           </Flow>
         </Page>
-        {!compact && sources ? (
+        {apart ? (
           <Page size="A4" style={pageStyle(c.k)}>
             <Leaf label={c.content.title} end />
             <Flow size={11.2 * c.k} lineHeight={1.5}><Questions c={c} /></Flow>

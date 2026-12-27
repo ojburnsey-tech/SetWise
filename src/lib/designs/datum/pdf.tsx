@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Line, Page, Path, Svg, Text, View } from "@react-pdf/renderer";
-import { A4, Crest, EndMark, Flow, Gap, Hold, Listings, Ruled, Tables, face, fit, NeedsRoom, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, plainLabel, printQuestion, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
+import { A4, Crest, EndMark, Flow, Gap, Hold, Listings, Ruled, Tables, face, fit, NeedsRoom, NewPage, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, plainLabel, printQuestion, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
 
 const INK = "#0E1B26";
 const BLUE = "#14568C";
@@ -252,6 +252,7 @@ function Questions({ c }: { c: DesignContext }) {
     <>
       {c.content.questions.map(printQuestion).map((q) => (
         <Fragment key={q.number}>
+          {q.newPage ? <NewPage /> : null}
           <OpenTogether q={q} first={!answerPlan(q.parts[0], k).drawing} lead={q.stem || q.hasExtras ? (
             <View style={{ borderTopWidth: 1.4, borderColor: INK, paddingTop: 9, marginBottom: 8 }}>
               <View style={{ flexDirection: "row" }}>

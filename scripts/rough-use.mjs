@@ -86,7 +86,7 @@ try {
   await page.waitForURL(url + "/library");
   await page.goForward();
   await says(/We kept the changes you hadn't saved/);
-  assert.equal(await page.getByLabel("Wording (a)").inputValue(), "Words I have not saved yet.");
+  assert.equal(await page.getByLabel("Wording (a)").innerText(), "Words I have not saved yet.");
   let asked = 0;
   page.on("dialog", dialog => { asked++; void dialog.accept(); });
   await page.getByLabel("Wording (a)").press("End");
@@ -114,7 +114,7 @@ try {
   await says(/Saved. Your change/);
   await button("Save changes", other).click();
   await other.locator("aside [role=alert]").waitFor();
-  assert.equal(await other.getByLabel("Wording (a)").inputValue(), "From the second tab.");
+  assert.equal(await other.getByLabel("Wording (a)").innerText(), "From the second tab.");
   await other.close();
   await page.reload();
   await sheet.getByText("From the first tab.").waitFor();

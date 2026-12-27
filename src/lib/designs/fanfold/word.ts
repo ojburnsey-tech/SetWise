@@ -1,7 +1,7 @@
 import { AlignmentType, BorderStyle, Header, HorizontalPositionRelativeFrom, ImageRun, PageBorderDisplay, PageBorderOffsetFrom, Paragraph, VerticalPositionRelativeFrom } from "docx";
 import { codeLines, listingTitle, type Listing } from "@/lib/papers/types";
 import { markWord, paragraphs, plainLabel, printQuestion, schemeEntry, splitCredit, type DesignContext, type PrintPart } from "../kit";
-import { cell, dataTables, footer, gap, grid, hex, para, picture, row, rule, runs, text, type Block, type RunLook, type WordDesign } from "../word-kit";
+import { newPage, cell, dataTables, footer, gap, grid, hex, para, picture, row, rule, runs, text, type Block, type RunLook, type WordDesign } from "../word-kit";
 import { STRIP } from "./strip";
 
 const F = "Spline Sans";
@@ -94,6 +94,7 @@ function paper(c: DesignContext): Block[] {
     ...head(c, false),
     ...c.content.caseStudies.flatMap((cs) => [text(cs.title, { ...strong, size: 14 * c.k }, { after: 6, keep: true }), ...cs.body.flatMap(paragraphs).map((p) => text(p, body, { after: 7, line: 1.3 })), ...dataTables(cs, WIDTH, table, c.large), gap(8)]),
     ...c.content.questions.map(printQuestion).flatMap((q) => [
+      ...(q.newPage ? [newPage()] : []),
       tear(),
       ...(q.stem || q.hasExtras ? [para([...runs(`${q.number}   `, { ...strong, size: 13 * c.k }), ...runs(q.stem ?? "", body)], { after: 6, keep: true }), ...dataTables(q.source, WIDTH, table, c.large), ...code(q.source.listings, c.k)] : []),
       ...q.parts.flatMap((p) => part(p, q.number, c.k)),

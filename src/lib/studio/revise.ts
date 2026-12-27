@@ -9,13 +9,15 @@ import { figureFaults } from "@/lib/figures/issues";
 import { MOST_PICTURES } from "@/lib/figures/limits";
 import { figuresSchema, tablesSchema } from "@/lib/figures/schema";
 import { caseStudyFor, paperTotal, type DataTable, type PaperContent, type Question } from "@/lib/papers/types";
+import { LONGEST, SHORTEST, countUses, swapWords } from "@/lib/papers/swap";
+import { plainWords, tidyWords } from "@/lib/papers/wording";
 import { requestForContent } from "./change";
 import { blankPart, draftFor, type QuestionDraft } from "./editing";
 import { checkPictures, countPictures, TOO_MANY } from "./pictures";
 import { attachSource, checkQuestion, checkUnit, digest, recordId, StudioError, writeOnce } from "./papers";
 
 const text = (max: number) => z.string().max(max).refine(s => !s.includes("\0"));
-const required = (max: number) => text(max).refine(s => s.trim().length > 0);
+const required = (max: number) => text(max).refine(s => plainWords(s).trim().length > 0);
 const part = z.object({
   label: text(30),
   text: required(2000),
@@ -23,6 +25,12 @@ const part = z.object({
   answerLines: z.number().int().min(0).max(60),
   guidance: z.array(text(4000)).max(60),
   levels: z.array(z.object({ level: required(40), marks: required(40), descriptor: required(4000) })).max(20),
+  space: z.discriminatedUnion("kind", [
+    z.object({ kind: z.literal("box") }),
+    z.object({ kind: z.literal("squares") }),
+    z.object({ kind: z.literal("axes"), x: text(40), y: text(40), cross: z.boolean() }),
+    z.object({ kind: z.literal("table"), columns: z.array(text(60)).min(1).max(6), rows: z.number().int().min(1).max(15) }),
+  ]).optional(),
 });
 const draft = z.object({
   parts: z.array(part).min(1).max(40), modelAnswer: text(16000),
@@ -32,12 +40,14 @@ const source = z.object({ title: required(160), body: z.array(text(8000)).max(40
 const number = z.number().int().positive();
 const edit = z.discriminatedUnion("kind", [
   z.object({ kind: z.literal("edit"), number, draft }),
-  z.object({ kind: z.literal("move"), number, by: z.union([z.literal(-1), z.literal(1)]) }),
+  z.object({ kind: z.literal("move"), number, to: number }),
   z.object({ kind: z.literal("remove"), number }),
-  z.object({ kind: z.literal("bank"), saved: recordId }),
-  z.object({ kind: z.literal("add"), topic: required(250), source: z.number().int().min(-1), draft }),
+  z.object({ kind: z.literal("bank"), saved: recordId, at: number.optional() }),
+  z.object({ kind: z.literal("add"), topic: required(250), source: z.number().int().min(-1), draft, at: number.optional() }),
   z.object({ kind: z.literal("front"), title: required(120), instructions: z.array(text(400)).max(12) }),
   z.object({ kind: z.literal("source"), index: z.number().int().min(0), source, questions: z.array(z.object({ number, draft })).max(60) }),
+  z.object({ kind: z.literal("pages"), starts: z.array(number).max(200), fit: z.boolean() }),
+  z.object({ kind: z.literal("swap"), find: required(LONGEST).refine(s => s.trim().length >= SHORTEST), to: required(LONGEST) }),
   z.object({ kind: z.literal("restore"), previous: recordId }),
 ]);
 const submission = z.object({
@@ -74,7 +84,7 @@ function applySource(content: PaperContent, edit: Extract<PaperEdit, { kind: "so
   const title = edit.source.title.trim();
   if (content.caseStudies.some((cs, i) => i !== edit.index && cs.title.trim().toLowerCase() === title.toLowerCase())) throw new StudioError("Give each source its own title.");
   for (const q of content.questions) q.caseStudyIndex ??= caseStudyFor(content, q);
-  const next = withItems({ ...old, title, body: edit.source.body.filter(p => p.trim()) }, edit.source.tables, edit.source.figures);
+  const next = withItems({ ...old, title, body: edit.source.body.filter(p => plainWords(p).trim()).map(tidyWords) }, edit.source.tables, edit.source.figures);
   if (edit.source.tables) delete next.data;
   const unchanged = JSON.stringify(next) === JSON.stringify(old);
   if (unchanged && !edit.questions.length) throw new StudioError("Make a change before saving.");
@@ -99,10 +109,13 @@ function applyDraft(question: Question, data: QuestionDraft): Question {
     throw new StudioError("The parts have changed. Reopen the paper before editing.");
   }
   const parts = question.parts.map((p,i) => {
-    const { text, marks, answerLines } = data.parts[i];
+    const { marks, answerLines, space } = data.parts[i];
+    const text = tidyWords(data.parts[i].text);
+    const kept = { ...p };
+    delete kept.space;
     return {
-      ...p, text, marks, answerLines,
-      ...(text !== p.text ? { originalText: p.originalText ?? p.text } : {}),
+      ...kept, ...(space ? { space } : {}), text, marks, answerLines,
+      ...(plainWords(text) !== plainWords(p.text) ? { originalText: p.originalText ?? p.text } : {}),
     };
   });
   const markScheme = data.parts.map(p => {
@@ -114,7 +127,7 @@ function applyDraft(question: Question, data: QuestionDraft): Question {
     return point;
   });
   const result = withItems({ ...question, parts, markScheme }, data.tables, data.figures);
-  if (data.stem?.trim()) result.stem = data.stem;
+  if (data.stem && plainWords(data.stem).trim()) result.stem = tidyWords(data.stem);
   else if (data.stem !== undefined) delete result.stem;
   if (data.modelAnswer.trim()) result.modelAnswer = data.modelAnswer;
   else delete result.modelAnswer;
@@ -140,6 +153,23 @@ function writtenQuestion(content: PaperContent, subject: string, edit: Extract<P
 }
 
 const clipped = (name: string) => (name.length > 60 ? name.slice(0, 57) + "…" : name);
+
+function insert(content: PaperContent, question: Question, at = content.questions.length + 1) {
+  const index = Math.min(at, content.questions.length + 1) - 1;
+  content.questions.splice(index, 0, question);
+  return index + 1;
+}
+
+function setPages(content: PaperContent, { starts, fit }: Extract<PaperEdit, { kind: "pages" }>) {
+  const before = JSON.stringify(content);
+  for (const q of content.questions) {
+    if (starts.includes(q.number)) q.newPage = true;
+    else delete q.newPage;
+  }
+  if (fit) content.fit = true;
+  else delete content.fit;
+  if (JSON.stringify(content) === before) throw new StudioError("Make a change before saving.");
+}
 
 function removeQuestion(content: PaperContent, index: number, subject: string) {
   if (content.questions.length <= 1) throw new StudioError("Add a question before removing the last one.");
@@ -211,14 +241,28 @@ export async function revisePaper(userId: string, input: z.infer<typeof submissi
       if (content.questions.some(q => sameText(q) === sameText(saved.question))) throw new StudioError("That question is already on the paper. Choose another one.");
       for (const q of content.questions) q.caseStudyIndex ??= caseStudyFor(content, q);
       const caseStudyIndex = attachSource(content.caseStudies, saved);
-      content.questions.push({ ...saved.question, caseStudyIndex });
+      const added = insert(content, { ...saved.question, caseStudyIndex }, edit.at);
       demo ||= saved.demo;
       originShareId ??= item.originShareId;
-      label = "Added question " + content.questions.length + " from the bank";
+      label = "Added question " + added + " from the bank";
     } else if (edit.kind === "add") {
       if (!checkUnit(row.request).topics.includes(edit.topic)) throw new StudioError("Choose a topic from this unit.");
-      content.questions.push(writtenQuestion(content, row.request.subject, edit));
-      label = "Added question " + content.questions.length;
+      for (const q of content.questions) q.caseStudyIndex ??= caseStudyFor(content, q);
+      label = "Added question " + insert(content, writtenQuestion(content, row.request.subject, edit), edit.at);
+    } else if (edit.kind === "pages") {
+      setPages(content, edit);
+      label = "Changed where pages end";
+    } else if (edit.kind === "swap") {
+      const find = edit.find.trim();
+      const to = edit.to.trim();
+      const uses = countUses({ ...content, title }, find);
+      if (!uses) throw new StudioError("“" + find + "” isn’t on this paper. Check the spelling and capital letters.");
+      if (find === to) throw new StudioError("Make a change before saving.");
+      for (const q of content.questions) q.caseStudyIndex ??= caseStudyFor(content, q);
+      content = swapWords({ ...content, title }, find, to);
+      if (content.title.length > 120 || content.questions.some(q => q.parts.some(p => p.text.length > 2000))) throw new StudioError("That makes some of the wording too long. Choose something shorter.");
+      title = content.title;
+      label = "Changed “" + clipped(find) + "” to “" + clipped(to) + "”";
     } else {
       const index = content.questions.findIndex(q => q.number === edit.number);
       if (index < 0) throw new StudioError("Choose a question on this paper.");
@@ -232,8 +276,8 @@ export async function revisePaper(userId: string, input: z.infer<typeof submissi
         removeQuestion(content, index, row.request.subject);
         label = "Removed question " + edit.number;
       } else {
-        const to = index + edit.by;
-        if (!content.questions[to]) throw new StudioError("This question can’t move any further.");
+        const to = edit.to - 1;
+        if (!content.questions[to] || to === index) throw new StudioError("This question can’t move any further.");
         const [moving] = content.questions.splice(index, 1);
         content.questions.splice(to, 0, moving);
         label = "Moved question " + edit.number + " to " + (to+1);
@@ -244,7 +288,7 @@ export async function revisePaper(userId: string, input: z.infer<typeof submissi
     if (edit.kind !== "restore" && content.totalMarks > Math.max(160, row.content.totalMarks)) throw new StudioError("Keep the paper within 160 marks.");
     if (countPictures(content) > Math.max(MOST_PICTURES, countPictures(row.content))) throw new StudioError(TOO_MANY);
     const request = requestForContent(row.request, content);
-    const previous = await previousVersion(tx, id, edit.kind === "front" ? { ...row.content, title: row.title } : row.content);
+    const previous = await previousVersion(tx, id, edit.kind === "front" || edit.kind === "swap" ? { ...row.content, title: row.title } : row.content);
     const updatedAt = new Date(Math.max(Date.now(), previous.createdAt.getTime()+1, row.updatedAt.getTime()+1));
     const [saved] = await tx.update(paper).set({ content, request, updatedAt, demo, originShareId, title }).where(eq(paper.id, id))
       .returning({ content: paper.content, updatedAt: paper.updatedAt });

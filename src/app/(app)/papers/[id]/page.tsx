@@ -67,7 +67,9 @@ export default async function PaperPage({ params }: { params: Promise<{ id: stri
     ? [
         [
           { href: `${at}/share`, label: "Share", phone: true },
+          { href: `${at}/board`, label: "Show on the board" },
           { href: `${at}/mark-scheme`, label: "Full mark scheme" },
+          { href: `${at}/results`, label: "What did they find hard?" },
           { href: `${at}/version-b`, label: "Make a Version B" },
           { href: `${at}/tools`, label: "Save several questions" },
         ],
@@ -76,7 +78,7 @@ export default async function PaperPage({ params }: { params: Promise<{ id: stri
           { href: `${at}/settings`, label: "Rename or delete" },
         ],
       ]
-    : [];
+    : [[{ href: `${at}/board`, label: "Show on the board" }]];
   return (
     <Review
       id={p.id}

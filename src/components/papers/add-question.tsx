@@ -5,6 +5,7 @@ import { Input, inputClass, Notice } from "@/components/ui/field";
 import { Segmented } from "@/components/ui/segmented";
 import { blankPart, type QuestionDraft } from "@/lib/studio/editing";
 import type { PaperEdit } from "@/lib/studio/revise";
+import { plainWords } from "@/lib/papers/wording";
 import { searchBank, type BankItem } from "@/lib/studio/types";
 import { useItems } from "@/components/figures/use-items";
 import { useLeaveGuard } from "@/lib/use-leave-guard";
@@ -12,6 +13,7 @@ import { QuestionFields } from "./question-fields";
 
 type Props = {
   id: string;
+  at?: number;
   topics: string[];
   defaultTopic: string;
   sources: string[];
@@ -21,7 +23,7 @@ type Props = {
   close: () => void;
 };
 
-export function AddQuestion({ id, topics, defaultTopic, sources, pending, children, save, close }: Props) {
+export function AddQuestion({ id, at, topics, defaultTopic, sources, pending, children, save, close }: Props) {
   const box = useRef<HTMLDialogElement>(null);
   const [mode, setMode] = useState("write");
   const [topic, setTopic] = useState(topics.includes(defaultTopic) ? defaultTopic : topics[0]);
@@ -56,7 +58,7 @@ export function AddQuestion({ id, topics, defaultTopic, sources, pending, childr
     <dialog ref={box} aria-labelledby="add-heading" onCancel={e => { e.preventDefault(); dismiss(); }}
       className="sw-pop m-auto max-h-[90dvh] w-[min(94vw,540px)] max-w-none overflow-hidden rounded-[22px] border-0 bg-white p-0 text-text shadow-xl backdrop:bg-black/30 open:flex open:flex-col">
       <div className="flex shrink-0 items-center justify-between gap-2 px-5 pt-4">
-        <h2 className="m-0 text-xl font-semibold" id="add-heading">Add a question</h2>
+        <h2 className="m-0 text-xl font-semibold" id="add-heading">{at ? `Add a question before question ${at}` : "Add a question"}</h2>
         <Button size="sm" variant="ghost" disabled={pending} onClick={dismiss}>{discard ? "Discard and close" : "Cancel"}</Button>
       </div>
       <div className="grid shrink-0 gap-2 px-5 py-3">
@@ -77,7 +79,7 @@ export function AddQuestion({ id, topics, defaultTopic, sources, pending, childr
                 <Input type="search" aria-label="Find a saved question" placeholder="Search wording, topics or tags" value={query} onChange={e => setQuery(e.target.value)} />
                 {!matches.length && <Button variant="quiet" onClick={() => setQuery("")}>Clear search</Button>}
                 {matches.map(item => (
-                  <button key={item.id} type="button" disabled={pending} onClick={() => save({ kind: "bank", saved: item.id })}
+                  <button key={item.id} type="button" disabled={pending} onClick={() => save({ kind: "bank", saved: item.id, at })}
                     className="sw-press grid gap-1 rounded-xl border border-line p-3 text-left text-sm [overflow-wrap:anywhere] hover:bg-ink-soft">
                     <span className="font-semibold text-ink">Add question · {item.marks} {item.marks === 1 ? "mark" : "marks"}</span>
                     <span>{item.texts.join(" ")}</span>
@@ -114,7 +116,7 @@ export function AddQuestion({ id, topics, defaultTopic, sources, pending, childr
       </div>
       {mode === "write" && (
         <div className="grid shrink-0 border-t border-line p-4">
-          <Button disabled={pending || draft.parts.some(p => !p.text.trim())} onClick={() => save({ kind: "add", topic, source, draft })}>
+          <Button disabled={pending || draft.parts.some(p => !plainWords(p.text).trim())} onClick={() => save({ kind: "add", topic, source, draft, at })}>
             {pending ? "Adding…" : "Add to paper"}
           </Button>
         </div>

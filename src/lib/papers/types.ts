@@ -1,4 +1,6 @@
 import { figuresOf, type Figures } from "@/lib/figures/types";
+import type { AnswerSpace } from "./space";
+import { plainWords } from "./wording";
 
 export const NOT_OFFICIAL = "Practice paper, not an official exam paper";
 
@@ -27,6 +29,7 @@ export type QuestionPart = {
   text: string;
   marks: number;
   answerLines: number;
+  space?: AnswerSpace;
 };
 
 export type Listing = { title: string; language: string; code: string };
@@ -54,6 +57,7 @@ export type Question = {
   markScheme: MarkPoint[];
   modelAnswer?: string;
   caseStudyIndex?: number;
+  newPage?: boolean;
 };
 
 export type DataTable = { caption: string; columns: string[]; rows: string[][] };
@@ -74,6 +78,7 @@ export type PaperContent = {
   totalMarks: number;
   caseStudies: CaseStudy[];
   questions: Question[];
+  fit?: boolean;
 };
 
 export type PagePreview = {
@@ -129,7 +134,7 @@ export function paperTotal(c: PaperContent) {
 export function caseStudyFor(c: Pick<PaperContent, "caseStudies">, q: Question) {
   if (q.caseStudyIndex !== undefined) return q.caseStudyIndex;
   if (!c.caseStudies.length) return -1;
-  const text = [q.stem ?? "", ...q.parts.map((p) => p.text)].join(" ");
+  const text = plainWords([q.stem ?? "", ...q.parts.map((p) => p.text)].join(" "));
   return Math.max(0, c.caseStudies.findIndex((cs) => text.includes(cs.title)));
 }
 

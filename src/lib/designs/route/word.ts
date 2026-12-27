@@ -1,6 +1,6 @@
 import { AlignmentType } from "docx";
 import { markWord, paragraphs, plainLabel, printQuestion, schedule, schemeEntry, splitCredit, type DesignContext } from "../kit";
-import { cell, dataTables, fieldRow, footer, gap, grid, lines, listings, options, para, picture, row, rule, runs, text, type Block, type RunLook, type WordDesign } from "../word-kit";
+import { BREAK, pagedGrid, cell, dataTables, fieldRow, footer, gap, grid, lines, listings, options, para, picture, row, rule, runs, text, type Block, type RunLook, type WordDesign } from "../word-kit";
 import { lineColours } from "./pdf";
 
 const F = "Overpass";
@@ -88,6 +88,7 @@ function flow(c: DesignContext): Block[] {
   const rows = c.content.questions.map(printQuestion).flatMap((q, i) => {
     const colour = colours[i];
     return [
+      ...(q.newPage ? [BREAK] as const : []),
       station(q, colour, c.k, stops[i].by),
       ...(q.stem || q.hasExtras ? [track([], [...(q.stem ? [text(q.stem, body, { after: 5, keep: true })] : []), ...dataTables(q.source, MAIN, table, c.large), ...listings(q.source.listings, bold, { fill: GREY, size: 9 * c.k }), gap(4)], colour)] : []),
       ...q.parts.flatMap((p) => [track(
@@ -98,7 +99,7 @@ function flow(c: DesignContext): Block[] {
       ), track([], [...lines(p.lines - 2, MAIN, "#A5ABB2", 23 * c.k, F), gap(14)], colour)]),
     ];
   });
-  out.push(grid(rows, [TRACK, MAIN]), text("End of the questions", bold, { before: 6, border: { top: { ...rule(6, INK), space: 4 } } }));
+  out.push(...pagedGrid(rows, [TRACK, MAIN]), text("End of the questions", bold, { before: 6, border: { top: { ...rule(6, INK), space: 4 } } }));
   return out;
 }
 
