@@ -373,7 +373,7 @@ export function MarkSchemePages({ o, s }: { o: PdfOptions; s: S }) {
                           ))}
                         </View>
                       ) : null}
-                      {levelled && m.guidance.length ? <Text style={{ ...s.small, ...s.strong, marginBottom: 3 }}>Points the answer may include</Text> : null}
+                      {levelled && m.guidance.length ? <><NeedsRoom height={62 * s.scale} /><Text style={{ ...s.small, ...s.strong, marginBottom: 3 }}>Points the answer may include</Text></> : null}
                       {m.guidance.map((line, i) => {
                         const credit = splitCredit(line);
                         return (
