@@ -12,7 +12,7 @@ type Why = "refused" | "changed" | "same" | "failed" | "offline" | "signedOut" |
 export type Outcome = { ok: true } | { ok: false; why: Why; text: string };
 export type SaveStatus = { kind: "idle" | "saved" | "saving" | "offline" | "failed" | "signedOut" | "held" | "refused" | "clash"; text?: string; place?: string };
 export type Clash = { place: string; gone: boolean };
-type Job = { version: string; token: string; edit: PaperEdit; join: boolean; label: string; field?: string };
+type Job = { version: string; token: string; edit: PaperEdit; join: boolean; label: string; field?: string; reply?: ReturnType<typeof savePaperEdit> };
 type Step = { id: string; label: string };
 type Steps = { past: Step[]; future: Step[] };
 
@@ -21,6 +21,7 @@ const LONGEST_WAIT = 4000;
 const SAME_STEP = 12_000;
 const LONGEST_STEP = 60_000;
 const MOST_STEPS = 100;
+const LONGEST_SAVE = 20_000;
 const NO_STEPS: Steps = { past: [], future: [] };
 const RETRY = new Set(["offline", "failed", "signedOut"]);
 const TEXT = {
@@ -28,6 +29,14 @@ const TEXT = {
   failed: "That hasn’t saved yet. We’ll keep trying.",
   changed: "This paper had changed somewhere else. It’s up to date now, so try that again.",
 };
+
+const SLOW = new Error("Slow save");
+
+function inTime<T>(reply: Promise<T>) {
+  let timer = 0;
+  const late = new Promise<never>((_, reject) => { timer = window.setTimeout(() => reject(SLOW), LONGEST_SAVE); });
+  return Promise.race([reply, late]).finally(() => window.clearTimeout(timer));
+}
 
 export function usePaperSaver({ id, version, contentVersion, content, kind, enabled, active, onTurn, onRenumber, onKind }: PaperNow & {
   id: string;
@@ -164,7 +173,8 @@ export function usePaperSaver({ id, version, contentVersion, content, kind, enab
     const b = box.current;
     b.busy++;
     try {
-      const result = await savePaperEdit(id, job.version, job.token, job.edit, job.join);
+      job.reply ??= savePaperEdit(id, job.version, job.token, job.edit, job.join);
+      const result = await inTime(job.reply);
       b.unsure = null;
       if ("error" in result) return { ok: false, why: result.why, text: result.error };
       const { previous, saved, ...now } = result;
@@ -174,6 +184,7 @@ export function usePaperSaver({ id, version, contentVersion, content, kind, enab
       b.channel?.postMessage(now.version);
       return { ok: true, previous };
     } catch (error) {
+      if (error !== SLOW) job.reply = undefined;
       b.unsure = job;
       return missed(error);
     } finally {
@@ -214,68 +225,74 @@ export function usePaperSaver({ id, version, contentVersion, content, kind, enab
 
   async function settle(): Promise<boolean> {
     const b = box.current;
-    for (;;) {
-      if (b.clash) return false;
-      let next: { place: string; todo: Extract<NonNullable<ReturnType<typeof todoFor>>, { edit: PaperEdit }> } | null = null;
-      let stuck: SaveStatus | null = null;
-      const kept: Entries = {};
-      for (const [place, entry] of Object.entries(b.entries)) {
-        const todo = todoFor(b.truth.content, entry);
-        if (todo || place === b.active) kept[place] = entry;
-        if (!todo) continue;
-        if ("problem" in todo) stuck ??= { kind: "held", text: todo.problem, place };
-        else if (entry.refused?.value === JSON.stringify(entry.value)) stuck ??= { kind: "refused", text: entry.refused.text, place };
-        else next ??= { place, todo };
-      }
-      if (Object.keys(kept).length !== Object.keys(b.entries).length) write(kept);
-      if (!next) {
-        b.waiting = 0;
-        b.tries = 0;
-        if (stuck) {
-          tell(stuck);
+    await null;
+    try {
+      for (;;) {
+        if (b.clash) return false;
+        let next: { place: string; todo: Extract<NonNullable<ReturnType<typeof todoFor>>, { edit: PaperEdit }> } | null = null;
+        let stuck: SaveStatus | null = null;
+        const kept: Entries = {};
+        for (const [place, entry] of Object.entries(b.entries)) {
+          const todo = todoFor(b.truth.content, entry);
+          if (todo || place === b.active) kept[place] = entry;
+          if (!todo) continue;
+          if ("problem" in todo) stuck ??= { kind: "held", text: todo.problem, place };
+          else if (entry.refused?.value === JSON.stringify(entry.value)) stuck ??= { kind: "refused", text: entry.refused.text, place };
+          else next ??= { place, todo };
+        }
+        if (Object.keys(kept).length !== Object.keys(b.entries).length) write(kept);
+        if (!next) {
+          b.waiting = 0;
+          b.tries = 0;
+          if (stuck) {
+            tell(stuck);
+            return false;
+          }
+          if (Object.keys(b.entries).length) keepDraft(id, null);
+          if (b.status !== "idle") tell({ kind: "saved" });
+          return true;
+        }
+        if (!navigator.onLine) {
+          tell({ kind: "offline", text: TEXT.offline });
           return false;
         }
-        keepDraft(id, null);
-        if (b.status !== "idle") tell({ kind: "saved" });
-        return true;
-      }
-      if (!navigator.onLine) {
-        tell({ kind: "offline", text: TEXT.offline });
-        return false;
-      }
-      const { place, todo } = next;
-      const sent = JSON.stringify(b.entries[place].value);
-      if (b.status !== "failed" && b.status !== "offline") tell({ kind: "saving" });
-      const result = await run(todo.edit, todo.label, todo.field);
-      const entry = b.entries[place];
-      if (result.ok || result.why === "same") {
-        b.tries = 0;
-        b.waiting = 0;
-        if (entry) {
-          const was = savedDraft(b.truth.content, entry);
-          write({ ...b.entries, [place]: { ...entry, acked: sent, base: was ? printOf(was) : entry.base } });
+        const { place, todo } = next;
+        const sent = JSON.stringify(b.entries[place].value);
+        if (b.status !== "failed" && b.status !== "offline") tell({ kind: "saving" });
+        const result = await run(todo.edit, todo.label, todo.field);
+        const entry = b.entries[place];
+        if (result.ok || result.why === "same") {
+          b.tries = 0;
+          b.waiting = 0;
+          if (entry) {
+            const was = savedDraft(b.truth.content, entry);
+            write({ ...b.entries, [place]: { ...entry, acked: sent, base: was ? printOf(was) : entry.base } });
+          }
+          if (b.typing && !b.rush) return false;
+          continue;
         }
-        if (b.typing && !b.rush) return false;
-        continue;
-      }
-      if (result.why === "stale") continue;
-      if (result.why === "changed") {
-        const pulled = await pull();
-        if (pulled.ok) {
-          if (refit()) continue;
+        if (result.why === "stale") continue;
+        if (result.why === "changed") {
+          const pulled = await pull();
+          if (pulled.ok) {
+            if (refit()) continue;
+            return false;
+          }
+          tell({ kind: RETRY.has(pulled.why) ? (pulled.why as SaveStatus["kind"]) : "refused", text: pulled.text, place });
+          if (RETRY.has(pulled.why)) later();
           return false;
         }
-        tell({ kind: RETRY.has(pulled.why) ? (pulled.why as SaveStatus["kind"]) : "refused", text: pulled.text, place });
-        if (RETRY.has(pulled.why)) later();
+        if (result.why === "refused") {
+          if (entry) write({ ...b.entries, [place]: { ...entry, refused: { value: sent, text: result.text } } });
+          continue;
+        }
+        tell({ kind: result.why as SaveStatus["kind"], text: result.text, place });
+        later();
         return false;
       }
-      if (result.why === "refused") {
-        if (entry) write({ ...b.entries, [place]: { ...entry, refused: { value: sent, text: result.text } } });
-        continue;
-      }
-      tell({ kind: result.why as SaveStatus["kind"], text: result.text, place });
-      later();
-      return false;
+    } finally {
+      b.flushing = null;
+      b.rush = false;
     }
   }
 
@@ -284,7 +301,7 @@ export function usePaperSaver({ id, version, contentVersion, content, kind, enab
     window.clearTimeout(b.timer);
     b.typing = false;
     if (now) b.rush = true;
-    return (b.flushing ??= settle().finally(() => { b.flushing = null; b.rush = false; }));
+    return (b.flushing ??= settle());
   }
 
   function edit(draft: Draft) {

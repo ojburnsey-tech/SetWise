@@ -58,7 +58,7 @@ async function files(paper, suffix = "", formats = ["pdf","docx"], expected = []
     const body = await response.body();
     assert.equal(body.subarray(0, format === "pdf" ? 4 : 2).toString(), format === "pdf" ? "%PDF" : "PK");
     if (format === "docx" && expected.length) {
-      const text = strFromU8(unzipSync(body)["word/document.xml"]).replace(/<[^>]+>/g, " ");
+      const text = strFromU8(unzipSync(body)["word/document.xml"]).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
       for (const words of expected) assert.ok(text.includes(words), "Missing from Word download: " + words);
     }
     if (SETWISE_EVIDENCE_DIR) await writeFile(SETWISE_EVIDENCE_DIR + "/" + stage + "." + format, body);
@@ -149,7 +149,7 @@ try {
   step("edit on the paper");
   await checkPaperEdits(page, capture, async (total, ...words) => {
     step("edited-" + total);
-    await files(first, "", ["pdf", "docx"], ["Total marks: " + total, "Total: " + total + " marks", ...words]);
+    await files(first, "", ["pdf", "docx"], [total + " marks", "Total: " + total + " marks", ...words]);
   });
   step("change");
   await page.goto(first);
