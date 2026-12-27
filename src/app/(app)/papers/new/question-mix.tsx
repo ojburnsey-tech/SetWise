@@ -5,7 +5,7 @@ import { Popup } from "@/components/ui/popup";
 import { LETTERS, nearest, outlineMarks, partsOf, type AskedOutline, type AskedPart, type FixedOutline, type OutlineChoices } from "@/lib/papers/outline";
 import type { PaperKind } from "@/lib/papers/types";
 
-type Ask = { subject: string; unit: string; kind: PaperKind; marks: number; topics: string[] };
+type Ask = { subject: string; unit: string; kind: PaperKind; marks: number; topics: string[]; steps?: boolean };
 type Choices = Omit<OutlineChoices, "outline">;
 type Mix = { outline: AskedOutline; sources?: number };
 
@@ -24,8 +24,9 @@ function useAnswer<T>(ask: Ask, on: boolean) {
   useEffect(() => {
     if (!on) return;
     const control = new AbortController();
-    const { subject, unit, kind, marks, topics } = latest.current;
+    const { subject, unit, kind, marks, topics, steps } = latest.current;
     const query = new URLSearchParams({ subject, unit, kind, marks: String(Math.max(5, Math.min(160, Math.round(marks) || 5))) });
+    if (steps) query.set("steps", "1");
     for (const topic of topics) query.append("topics", topic);
     fetch(`/api/outline?${query}`, { signal: AbortSignal.any([control.signal, AbortSignal.timeout(15_000)]) })
       .then(async (response) => {

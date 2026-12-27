@@ -38,10 +38,11 @@ function FollowUp({ weak, more, classId, subject, unit }: { weak: string[]; more
     if (!next.delete(topic)) next.add(topic);
     return next;
   };
-  const link = (kind: string) => `/papers/new?${new URLSearchParams([...(classId ? [["class", classId]] : []), ["subject", subject], ["unit", unit], ["kind", kind], ...chosen.map((t) => ["topic", t])])}`;
+  const link = (kind: string, steps?: boolean) => `/papers/new?${new URLSearchParams([...(classId ? [["class", classId]] : []), ["subject", subject], ["unit", unit], ["kind", kind], ...(steps ? [["steps", "1"]] : []), ...chosen.map((t) => ["topic", t])])}`;
   const work = [
     { kind: "quiz", title: "Quick quiz", note: "Ten marks on just these topics" },
-    { kind: "class-test", title: "Follow-up test or homework", note: "Longer questions, to see if it has sunk in" },
+    { kind: "class-test", title: "Follow-up test", note: "Longer questions, to see if it has sunk in" },
+    { kind: "class-test", steps: true, title: "Homework in three steps", note: "Easier, usual and harder questions, so everyone can start somewhere" },
     { kind: "booklet", title: "Revision booklet", note: "Plenty of practice. Part of Pro and School" },
   ];
   return (
@@ -53,10 +54,10 @@ function FollowUp({ weak, more, classId, subject, unit }: { weak: string[]; more
         {more.map((topic) => <Check key={topic} checked={extra.has(topic)} onChange={() => setExtra(flip(extra, topic))} label={topic} />)}
       </div>
       {chosen.length ? (
-        <ul className="m-0 grid list-none gap-2 p-0 sm:grid-cols-3">
-          {work.map(({ kind, title, note }) => (
-            <li key={kind}>
-              <ButtonLink href={link(kind)} prefetch={false} variant="outline" className="h-full! w-full flex-col! items-start! gap-0.5! rounded-2xl! px-4! py-3! text-left">
+        <ul className="m-0 grid list-none gap-2 p-0 sm:grid-cols-2">
+          {work.map(({ kind, steps, title, note }) => (
+            <li key={title}>
+              <ButtonLink href={link(kind, steps)} prefetch={false} variant="outline" className="h-full! w-full flex-col! items-start! gap-0.5! rounded-2xl! px-4! py-3! text-left">
                 <span className="font-semibold">{title}</span>
                 <span className="text-[13px] font-normal whitespace-normal text-text-2">{note}</span>
               </ButtonLink>

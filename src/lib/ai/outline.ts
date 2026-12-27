@@ -1,6 +1,6 @@
 import { definition, unitDefinition } from "@/lib/curriculum/catalogue";
 import type { SubjectDefinition, UnitDefinition } from "@/lib/curriculum/define";
-import { LETTERS, type AskedOutline, type CommandChoice, type FixedOutline, type OutlineChoices } from "@/lib/papers/outline";
+import { LETTERS, nearest, type AskedOutline, type CommandChoice, type FixedOutline, type OutlineChoices } from "@/lib/papers/outline";
 import type { PaperRequest } from "@/lib/papers/types";
 import { demoPlan } from "./demo";
 import { maxTariff, needsCheck } from "./general/marking";
@@ -94,6 +94,21 @@ export function suggestOutline(request: PaperRequest): AskedOutline {
     return { marks, command: commandFor(req, subject, commands, marks, turn) };
   });
   return Array.from({ length: count }, (_, i) => picked.flatMap((part, n) => (n % count === i ? [{ ...part, topic: req.topics[n % req.topics.length] }] : [])));
+}
+
+const STEPS = [{ level: "easier", marks: 2 }, { level: undefined, marks: 4 }, { level: "harder", marks: 6 }] as const;
+const STEP_TOPICS = 4;
+
+export function steppedOutline(req: PaperRequest): AskedOutline {
+  const { commands } = outlineChoices(req);
+  const subject = definition(req.subject);
+  const topics = req.topics.length > 1 ? req.topics.slice(0, STEP_TOPICS) : [req.topics[0], req.topics[0]];
+  const possible = [...new Set(commands.flatMap((choice) => choice.marks))];
+  return STEPS.map(({ level, marks: wanted }, step) => topics.map((topic, turn) => {
+    const marks = nearest(possible, wanted);
+    const command = subject ? commandFor(req, subject, commands, marks, turn) : ["State", "Explain", "Analyse"].slice(0, step + 1).reverse().find((word) => commands.some((choice) => choice.word === word && choice.marks.includes(marks))) ?? "Explain";
+    return { topic, command, marks, ...(level ? { level } : {}) };
+  }));
 }
 
 export function fixedOutline(req: PaperRequest): FixedOutline {

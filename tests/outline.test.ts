@@ -5,7 +5,7 @@ import { fillHeader, pageNotes, readFill } from "@/lib/papers/page-fill";
 import type { PaperKind, PaperRequest } from "@/lib/papers/types";
 
 vi.mock("server-only", () => ({}));
-const { fixedOutline, outlineChoices, suggestOutline } = await import("@/lib/ai/outline");
+const { fixedOutline, outlineChoices, steppedOutline, suggestOutline } = await import("@/lib/ai/outline");
 const { samplePlan, sampleQuestion } = await import("@/lib/ai/checked-samples");
 const { planIssues, questionIssues } = await import("@/lib/ai/quality");
 const { planPrompt, questionPrompt, askedBefore } = await import("@/lib/ai/prompts");
@@ -43,6 +43,24 @@ it("suggests an outline for every unit that adds up and can be written", () => {
   }
   expect(faults).toEqual([]);
 }, 120000);
+
+it("sets out homework in three steps for every unit", () => {
+  for (const unit of units) {
+    for (const count of [1, 2, 6]) {
+      const base = ask(unit, "class-test", 40, unit.unit.topics.slice(0, count));
+      const outline = steppedOutline(base);
+      const name = `${unit.subject} ${unit.unit.code}`;
+      const topics = base.topics.filter(t => outline.flat().some(p => p.topic === t));
+      expect(outlineProblem(outline, outlineChoices(base), topics), name).toBeUndefined();
+      expect(outline.map(parts => parts[0].level), name).toEqual(["easier", undefined, "harder"]);
+      expect(outlineMarks(outline), name).toBeGreaterThanOrEqual(5);
+      const req = { ...base, topics, outline, marks: outlineMarks(outline) };
+      const plan = samplePlan(req);
+      const said: string[] = [];
+      for (const i of plan.outline.keys()) said.push(...sampleQuestion(req, plan, i, said).parts.map(p => p.text));
+    }
+  }
+}, 60000);
 
 it("writes any mix a teacher can pick", () => {
   let seed = 7;
