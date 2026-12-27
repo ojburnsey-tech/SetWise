@@ -4,8 +4,8 @@ import { figureArt, figureTitle, figuresOf, type HasFigures } from "./index";
 
 export const FIGURE_FONT = "Symbols";
 
-export function FigureViews({ of, caption, size, outer }: { of: HasFigures; caption: Style; size: number; outer?: Style }) {
-  const scale = Math.min(1.5, Math.max(0.95, size / 9.6));
+export function FigureViews({ of, caption, size, outer, shrink = 1 }: { of: HasFigures; caption: Style; size: number; outer?: Style; shrink?: number }) {
+  const scale = Math.min(1.5, Math.max(0.95, size / 9.6)) * shrink;
   return figuresOf(of).map((figure, index) => {
     const art = figureArt(figure);
     const title = figureTitle(figure);

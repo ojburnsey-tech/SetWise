@@ -5,7 +5,7 @@ import type { Outline } from "./art";
 import { FigureViews } from "@/lib/figures/print";
 import { figureArt, figuresOf } from "@/lib/figures";
 import { codeLines, hasExtras, listingTitle, printTables, tablesFor, type Exhibits, type Listing, type DataTable, type MarkPoint, type PaperContent, type Question } from "@/lib/papers/types";
-import { askedText, printedSpace, spaceHeight, takeSpace } from "@/lib/papers/space";
+import { askedText, printedSpace, spaceHeight, takeSpace, writtenLines } from "@/lib/papers/space";
 import { plainWords, splitOptions } from "@/lib/papers/wording";
 
 export { splitOptions };
@@ -17,6 +17,7 @@ export type DesignContext = {
   crest?: string;
   large: boolean;
   k: number;
+  apart: boolean;
 };
 
 export type Design = {
@@ -53,12 +54,14 @@ export type PrintQuestion = {
   parts: PrintPart[];
   marks: number;
   newPage: boolean;
+  scale: number;
 };
 
 const WORKING = /\b(calculate|work out|draw|sketch|plot|solve|show that|construct|simplify|factorise|expand|differentiate|integrate|prove|estimate|convert|find the)\b/i;
 
-export function printQuestion(q: Question): PrintQuestion {
+export function printQuestion(q: Question & { scale?: number }): PrintQuestion {
   return {
+    scale: q.scale ?? 1,
     number: q.number,
     topic: q.topic,
     stem: q.stem || undefined,
@@ -74,7 +77,7 @@ export function printQuestion(q: Question): PrintQuestion {
         ask,
         options,
         marks: p.marks,
-        lines: options.length || drawn ? 0 : Math.max(0, p.answerLines),
+        lines: drawn ? 0 : writtenLines(p),
         command: p.commandWord,
         working: !drawn && WORKING.test(`${p.commandWord ?? ""} ${plainWords(ask)}`),
       };
@@ -123,8 +126,36 @@ export function leadRoom(q: PrintQuestion, least: number) {
   return Math.max(least, Math.min(440, figureArt(first).height * 1.3 + 40 + (bulk(q.stem ?? "") / 80) * 18));
 }
 
-export function EndMark({ style, children = "End of questions" }: { style: Style; children?: string }) {
-  return <Text fixed style={{ position: "absolute", ...style }} render={({ subPageNumber, subPageTotalPages }) => (subPageNumber === subPageTotalPages ? children : "")} />;
+const LINE = 16;
+
+const drawnHeight = (q: Pick<PrintQuestion, "source">, k: number) => figuresOf(q.source).reduce((sum, figure) => {
+  const art = figureArt(figure);
+  const scale = Math.min(k > 1 ? 1.46 : 1.05, 460 / art.width);
+  return sum + art.height * scale + 34 * k;
+}, 0);
+
+export function leadHeight(q: Pick<PrintQuestion, "stem" | "source" | "scale">, k = q.scale) {
+  const across = 86 / k;
+  const stem = q.stem ? q.stem.split("\n").reduce((sum, line) => sum + Math.max(1, Math.ceil(line.length / across)), 0) * LINE * k + 7 : 0;
+  const tables = (q.source.tables ?? []).reduce((sum, table) => sum + (tableRows(table) + 1) * 18 * k, 0);
+  const code = (q.source.listings ?? []).reduce((sum, listing) => sum + codeRows(listing) * 12 * k + 40 * k, 0);
+  return stem + tables + code + drawnHeight(q, k);
+}
+
+export function openingHeight(q: PrintQuestion, k = q.scale) {
+  const [p] = q.parts;
+  const { text, placed } = takeSpace(p.ask);
+  const words = text.split("\n").reduce((sum, line) => sum + Math.max(1, Math.ceil(line.length / (74 / k))), 0) * LINE * k;
+  return words + p.options.length * 21 * k + Math.min(3, p.lines) * 24 * k + (placed ? spaceHeight(placed.space, placed.lines) + 12 : 0);
+}
+
+export const heldLines = (n: number, held: number) => (n - held === 1 ? n : Math.min(held, n));
+
+const OPENING_ROOM = 480;
+const LEAD_ROOM = 480;
+
+export function EndMark({ style, children = "End of questions", turn = "" }: { style: Style; children?: string; turn?: string }) {
+  return <Text fixed style={{ position: "absolute", ...style }} render={({ subPageNumber, subPageTotalPages }) => (subPageNumber === subPageTotalPages ? children : turn)} />;
 }
 
 export function Ruled({ n, height, color, weight = 0.7, style }: { n: number; height: number; color: string; weight?: number; style?: Style }) {
@@ -166,8 +197,11 @@ export function NeedsRoom({ height }: { height: number }) {
   return <View wrap={false} style={{ height, marginBottom: -height }} />;
 }
 
-export function OpenTogether({ q, first, room = 170, lead, children }: { q: PrintQuestion; first?: boolean; room?: number; lead: ReactNode; children: ReactNode }) {
-  const together = first !== false && !q.hasExtras && holdsLead(q) && shortPart(q.parts[0]);
+export function OpenTogether({ q, first, room = 170, holds, lead, children }: { q: PrintQuestion; first?: boolean; room?: number; holds?: boolean; lead: ReactNode; children: ReactNode }) {
+  const height = leadHeight(q) + 60;
+  const whole = holdsLead(q) || height <= LEAD_ROOM;
+  const fits = holds ?? (q.hasExtras ? height + openingHeight(q) <= OPENING_ROOM : holdsLead(q));
+  const together = first !== false && fits && shortPart(q.parts[0]);
   return (
     <>
       {together ? (
@@ -177,8 +211,8 @@ export function OpenTogether({ q, first, room = 170, lead, children }: { q: Prin
         </View>
       ) : (
         <>
-          {holdsLead(q) ? null : <NeedsRoom height={leadRoom(q, room)} />}
-          <View wrap={!holdsLead(q)}>{lead}</View>
+          {whole ? null : <NeedsRoom height={leadRoom(q, room)} />}
+          <View wrap={!whole}>{lead}</View>
           {children}
         </>
       )}
@@ -232,7 +266,7 @@ export function narrowEnough(of: Exhibits, room: number) {
   });
 }
 
-export function Tables({ of, look, columns = 5, room = 74 }: { of: Exhibits; look: TableLook; columns?: number; room?: number }) {
+export function Tables({ of, look, columns = 5, room = 74, shrink = 1 }: { of: Exhibits; look: TableLook; columns?: number; room?: number; shrink?: number }) {
   const limit = columns >= 5 && narrowEnough(of, room) ? 12 : columns;
   const tables = printTables(of, limit).map((table, index) => {
     const weights = columnWeights(table);
@@ -269,7 +303,7 @@ export function Tables({ of, look, columns = 5, room = 74 }: { of: Exhibits; loo
   return (
     <>
       {tables}
-      <FigureViews of={of} caption={look.caption} size={Number(look.cell.fontSize ?? 9)} outer={look.outer} />
+      <FigureViews of={of} caption={look.caption} size={Number(look.cell.fontSize ?? 9)} outer={look.outer} shrink={shrink} />
     </>
   );
 }
@@ -295,7 +329,7 @@ export function Listings({ of, title, frame, size, gutter, style }: { of?: Listi
 
 export const paragraphs = (text: string) => text.split(/\n+/).map((line) => line.trim()).filter(Boolean);
 
-export function QuestionFlow({ c, lead, part, tail, space, after = 0, room }: {
+export function QuestionFlow({ c, lead, part, tail, space, after = 0, room, holds }: {
   c: DesignContext;
   lead: (q: PrintQuestion) => ReactNode;
   part: (p: PrintPart, q: PrintQuestion, first: boolean) => ReactNode;
@@ -303,6 +337,7 @@ export function QuestionFlow({ c, lead, part, tail, space, after = 0, room }: {
   space: number;
   after?: number;
   room?: number;
+  holds?: (q: PrintQuestion) => boolean;
 }) {
   const questions = c.content.questions.map(printQuestion);
   return questions.map((q, n) => (
@@ -313,7 +348,7 @@ export function QuestionFlow({ c, lead, part, tail, space, after = 0, room }: {
         const ends = closes && n === questions.length - 1;
         return (
           <Fragment key={p.label}>
-            {i ? part(p, q, false) : <OpenTogether q={q} lead={lead(q)} room={room}>{part(p, q, true)}</OpenTogether>}
+            {i ? part(p, q, false) : <OpenTogether q={q} lead={lead(q)} room={room} holds={holds?.(q)}>{part(p, q, true)}</OpenTogether>}
             {tail(p, q)}
             {ends ? null : <Gap size={space + (closes ? after : 0)} />}
           </Fragment>

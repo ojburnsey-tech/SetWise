@@ -1,6 +1,7 @@
 import { Fragment } from "react";
 import { Page, Text, View } from "@react-pdf/renderer";
-import { A4, Crest, EndMark, bulk, clip, Flow, Listings, Ruled, Tables, face, fit, holdsLead, leadRoom, NeedsRoom, NewPage, markWord, paragraphs, plainLabel, printQuestion, schemeEntry, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
+import { A4, Crest, EndMark, bulk, clip, Flow, Listings, Ruled, Tables, face, fit, holdsLead, leadRoom, NeedsRoom, NewPage, markWord, paragraphs, plainLabel, printQuestion, schemeEntry, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion, leadHeight, openingHeight } from "../kit";
+import { figuresOf } from "@/lib/figures";
 
 const INK = "#171114";
 const PINK = "#D4145F";
@@ -104,6 +105,15 @@ function Answer({ p, k, half }: { p: PrintPart; k: number; half: boolean }) {
   );
 }
 
+const PAGE = 480;
+
+function openingRoom(q: PrintQuestion, k: number) {
+  const [p] = q.parts;
+  const lead = leadHeight(q) * (figuresOf(q.source).length ? 0.8 : 1) + 30;
+  const whole = lead + openingHeight(q) + Math.max(0, p.lines - 3) * 23 * k + 40;
+  return whole <= PAGE ? whole : leadRoom(q, 110);
+}
+
 function questionSlips(c: DesignContext, columns: number): Slip[] {
   const k = c.k;
   return c.content.questions.map(printQuestion).flatMap((q) => {
@@ -112,11 +122,11 @@ function questionSlips(c: DesignContext, columns: number): Slip[] {
       slips.push({
         key: `${q.number}-lead`,
         wide: true,
-        room: leadRoom(q, 110),
+        room: openingRoom(q, k),
         node: (style) => (
           <Ticket number={`${q.number}`} solid={false} style={style} wrap={!holdsLead(q)}>
             {q.stem ? <Text>{q.stem}</Text> : null}
-            <Tables of={q.source} look={table(k)} columns={columns === 1 ? 4 : 8} />
+            <Tables of={q.source} look={table(k)} columns={columns === 1 ? 4 : 8} shrink={0.75} />
             <Code of={q.source.listings} k={k} />
           </Ticket>
         ),

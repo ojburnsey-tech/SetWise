@@ -1,5 +1,4 @@
-import { printedSpace, spaceArt, spaceHeight, spaceInWords } from "@/lib/papers/space";
-import { splitOptions } from "@/lib/papers/wording";
+import { printedSpace, spaceArt, spaceHeight, spaceInWords, writtenLines } from "@/lib/papers/space";
 import type { QuestionPart } from "@/lib/papers/types";
 
 function AnswerLines({ count }: { count: number }) {
@@ -8,8 +7,7 @@ function AnswerLines({ count }: { count: number }) {
 
 export function AnswerSpaceView({ part }: { part: QuestionPart }) {
   const space = printedSpace(part);
-  if (splitOptions(part.text).options.length) return null;
-  if (!space) return <AnswerLines count={part.answerLines} />;
+  if (!space) return <AnswerLines count={writtenLines(part)} />;
   if (space.kind === "box") return <div role="img" aria-label={spaceInWords(space)} className="border border-[#111]" style={{ height: spaceHeight(space, part.answerLines) }} />;
   if (space.kind === "table") {
     return (

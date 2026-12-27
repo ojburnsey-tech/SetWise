@@ -1,5 +1,5 @@
 import { Text, View } from "@react-pdf/renderer";
-import { Crest, Gap, Hold, Ruled, fit, plainLabel, shortPart, type DesignContext, type PrintPart } from "../kit";
+import { Crest, Gap, Hold, Ruled, fit, plainLabel, shortPart, type DesignContext, type PrintPart, heldLines } from "../kit";
 import { Lines, pageDesign, subjectLine } from "../page-design";
 import { Choices, Fields, Picture, spokenMarks, type Head, type PageLook } from "../page-parts";
 import { crossword as laid } from "./art";
@@ -101,7 +101,7 @@ function Part({ p, k, look }: { p: PrintPart; k: number; look: PageLook }) {
         </View>
         <View style={{ width: look.marks, alignItems: "flex-end" }}>{look.worth(p.marks)}</View>
       </View>
-      {p.lines === 1 && p.marks === 1 && !p.working ? <Cells k={k} /> : <Ruled n={Math.min(HELD, p.lines)} height={24.5 * k} color={LINE} weight={0.8} style={{ marginLeft: LABEL }} />}
+      {p.lines === 1 && p.marks === 1 && !p.working ? <Cells k={k} /> : <Ruled n={heldLines(p.lines, HELD)} height={24.5 * k} color={LINE} weight={0.8} style={{ marginLeft: LABEL }} />}
     </Hold>
   );
 }

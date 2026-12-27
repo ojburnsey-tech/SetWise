@@ -1,5 +1,5 @@
 import { Text, View } from "@react-pdf/renderer";
-import { Crest, Gap, Hold, fit, plainLabel, shortPart, type DesignContext, type PrintPart } from "../kit";
+import { Crest, Gap, Hold, fit, plainLabel, shortPart, type DesignContext, type PrintPart, heldLines } from "../kit";
 import { pageDesign, subjectLine } from "../page-design";
 import { Choices, spokenMarks, type Head, type PageLook } from "../page-parts";
 
@@ -126,7 +126,7 @@ function Part({ p, k, look }: { p: PrintPart; k: number; look: PageLook }) {
         </View>
         <Marker n={p.marks} k={k} />
       </View>
-      <Answer n={Math.min(HELD, p.lines)} k={k} start end={p.lines <= HELD} />
+      <Answer n={heldLines(p.lines, HELD)} k={k} start end={p.lines <= heldLines(p.lines, HELD)} />
     </Hold>
   );
 }
@@ -142,6 +142,6 @@ export const form = pageDesign({
   look,
   opening,
   part: (p, c, l) => <Part p={p} k={c.k} look={l} />,
-  tail: (p, c) => (p.lines > HELD ? <><Answer n={Math.max(0, p.lines - HELD - 2)} k={c.k} /><View wrap={false}><Answer n={Math.min(2, p.lines - HELD)} k={c.k} end /></View></> : null),
+  tail: (p, c) => (p.lines > heldLines(p.lines, HELD) ? <><Answer n={Math.max(0, p.lines - heldLines(p.lines, HELD) - 2)} k={c.k} /><View wrap={false}><Answer n={Math.min(2, p.lines - heldLines(p.lines, HELD))} k={c.k} end /></View></> : null),
 });
 

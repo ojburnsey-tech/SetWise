@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Circle, Page, Path, Rect, Svg, Text, View } from "@react-pdf/renderer";
-import { bulk, A4, Crest, EndMark, Flow, Gap, Hold, Listings, QuestionFlow, Ruled, SchemeFlow, Tables, clip, face, fit, markWord, paragraphs, plainLabel, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion } from "../kit";
+import { bulk, A4, Crest, EndMark, Flow, Gap, Hold, Listings, QuestionFlow, Ruled, SchemeFlow, Tables, clip, face, fit, markWord, paragraphs, plainLabel, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion, heldLines } from "../kit";
 
 const INK = "#16233D";
 const BLUE = "#1B4C9C";
@@ -209,13 +209,13 @@ function Part({ p, k }: { p: PrintPart; k: number }) {
         </View>
         <Ring marks={p.marks} k={k} />
       </View>
-      <Ruled n={Math.min(HELD, p.lines)} height={24.5 * k} color={LINE} weight={0.8} style={{ marginLeft: LABEL }} />
+      <Ruled n={heldLines(p.lines, HELD)} height={24.5 * k} color={LINE} weight={0.8} style={{ marginLeft: LABEL }} />
     </Hold>
   );
 }
 
 function Tail({ p, k }: { p: PrintPart; k: number }) {
-  return p.lines > HELD ? <Ruled n={p.lines - HELD} height={24.5 * k} color={LINE} weight={0.8} style={{ marginLeft: LABEL }} /> : null;
+  return p.lines > heldLines(p.lines, HELD) ? <Ruled n={p.lines - heldLines(p.lines, HELD)} height={24.5 * k} color={LINE} weight={0.8} style={{ marginLeft: LABEL }} /> : null;
 }
 
 function Scheme({ c }: { c: DesignContext }) {

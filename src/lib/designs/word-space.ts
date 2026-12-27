@@ -28,10 +28,11 @@ export async function drawSpaces(content: PaperContent) {
   }
 }
 
-function filled(columns: number, rows: { height: number; names?: string[] }[], width: number) {
+function filled(columns: number, rows: { height: number; names?: string[] }[], width: number, indent = 0) {
   const each = Math.round((width * PT) / columns);
   return new Table({
     layout: TableLayoutType.FIXED,
+    indent: indent ? { size: Math.round(indent * PT), type: WidthType.DXA } : undefined,
     width: { size: each * columns, type: WidthType.DXA },
     columnWidths: Array.from({ length: columns }, () => each),
     rows: rows.map(({ height, names }) => new TableRow({
@@ -48,14 +49,14 @@ function filled(columns: number, rows: { height: number; names?: string[] }[], w
   });
 }
 
-export function spaceBlocks(placed: Placed, width: number): (Paragraph | Table)[] {
+export function spaceBlocks(placed: Placed, width: number, indent = 0): (Paragraph | Table)[] {
   const { space, lines } = placed;
   const after = new Paragraph({ children: [], spacing: { before: 0, after: 80, line: 40 } });
   const room = Math.max(60, width - 4);
-  if (space.kind === "box") return [filled(1, [{ height: spaceHeight(space, lines) }], room), after];
+  if (space.kind === "box") return [filled(1, [{ height: spaceHeight(space, lines) }], room, indent), after];
   if (space.kind === "table") {
     const headed = space.columns.some((name) => name.trim());
-    return [filled(space.columns.length, [...(headed ? [{ height: TABLE_ROW, names: space.columns }] : []), ...Array.from({ length: space.rows }, () => ({ height: TABLE_ROW }))], room), after];
+    return [filled(space.columns.length, [...(headed ? [{ height: TABLE_ROW, names: space.columns }] : []), ...Array.from({ length: space.rows }, () => ({ height: TABLE_ROW }))], room, indent), after];
   }
   const drawn = drawings.get(keyOf(placed));
   if (!drawn) throw new Error("Draw the answer spaces before laying out the pages");
@@ -63,6 +64,7 @@ export function spaceBlocks(placed: Placed, width: number): (Paragraph | Table)[
   const name = spaceInWords(space);
   return [new Paragraph({
     spacing: { before: 100, after: 120 },
+    indent: indent ? { left: Math.round(indent * PT) } : undefined,
     children: [new ImageRun({
       type: drawn.type, data: drawn.data,
       transformation: { width: Math.round(drawn.width * scale), height: Math.round(drawn.height * scale) },

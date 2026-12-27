@@ -1,5 +1,5 @@
 import { Page, Text, View } from "@react-pdf/renderer";
-import { A4, Crest, Flow, Gap, Hold, QuestionFlow, Ruled, face, fit, plainLabel, shortPart, type Design, type DesignContext, type PrintPart } from "../kit";
+import { A4, Crest, Flow, Gap, Hold, QuestionFlow, Ruled, face, fit, plainLabel, shortPart, type Design, type DesignContext, type PrintPart, heldLines } from "../kit";
 import { Choices, Extras, Fields, PageFoot, Picture, SchemeParts, SourceTexts, spokenMarks, type Head, type PageLook } from "../page-parts";
 import { BLUSH, INK, JADE, tile, wall } from "./tiles";
 
@@ -91,7 +91,7 @@ function Part({ p, k }: { p: PrintPart; k: number }) {
         </View>
         <Text style={{ width: 56 * k, textAlign: "right", ...bold, fontSize: 11 * k, lineHeight: 1.46 }}>{spokenMarks(p.marks)}</Text>
       </View>
-      <Ruled n={Math.min(HELD, p.lines)} height={24.5 * k} color={LINE} weight={0.9} style={{ marginLeft: LABEL }} />
+      <Ruled n={heldLines(p.lines, HELD)} height={24.5 * k} color={LINE} weight={0.9} style={{ marginLeft: LABEL }} />
     </Hold>
   );
 }
@@ -116,7 +116,7 @@ export const mosaic: Design = {
               {q.stem ? <Text style={{ marginBottom: 8 }}>{q.stem}</Text> : null}
               <Extras q={q} look={l} large={c.large} />
             </View>
-          )} part={(p) => <Part p={p} k={c.k} />} tail={(p) => (p.lines > HELD ? <Ruled n={p.lines - HELD} height={24.5 * c.k} color={LINE} weight={0.9} style={{ marginLeft: LABEL }} /> : null)} />
+          )} part={(p) => <Part p={p} k={c.k} />} tail={(p) => (p.lines > heldLines(p.lines, HELD) ? <Ruled n={p.lines - heldLines(p.lines, HELD)} height={24.5 * c.k} color={LINE} weight={0.9} style={{ marginLeft: LABEL }} /> : null)} />
         </Flow>
       </Page>
     );

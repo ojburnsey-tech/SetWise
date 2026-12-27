@@ -1,6 +1,6 @@
 import type { Art } from "@/lib/designs/art";
 import { splitOptions } from "./wording";
-import type { PaperContent, QuestionPart } from "./types";
+import type { QuestionPart } from "./types";
 
 export type AnswerSpace =
   | { kind: "box" }
@@ -22,6 +22,23 @@ export const spaceHeight = (space: AnswerSpace, lines: number) =>
 
 export function printedSpace(part: Pick<QuestionPart, "text" | "space">) {
   return part.space && !splitOptions(part.text).options.length ? part.space : undefined;
+}
+
+const REASONED = /\b(explain|justify|give (?:a|one|two|your) reasons?|show (?:your )?working)\b/i;
+
+export function writtenLines(part: Pick<QuestionPart, "text" | "marks" | "answerLines">) {
+  const { ask, options } = splitOptions(part.text);
+  return options.length && !(part.marks > 1 && REASONED.test(ask)) ? 0 : Math.max(0, part.answerLines);
+}
+
+export type AnswerRoom = "lines" | "working" | "proof";
+
+const SUMS = /\b(calculate|work out|find|solve|evaluate|simplify|factorise|expand|differentiate|integrate|estimate|convert|express|determine|how (?:many|much|long|far))\b/i;
+
+export function answerRoom(subject: string, ask: string): AnswerRoom {
+  if (!/math|statistic/i.test(subject)) return "lines";
+  if (/\b(show that|prove|verify)\b(?![\s\S]*\b(?:then|hence)\b)/i.test(ask)) return "proof";
+  return SUMS.test(ask) && !/^\s*(draw|sketch|plot|complete|explain|describe|compare|comment)\b/i.test(ask) ? "working" : "lines";
 }
 
 const OPEN = "\uE010";
@@ -48,13 +65,6 @@ export const askedText = (part: QuestionPart) => {
   const text = part.text.replace(/[\uE010\uE011]/g, "");
   return space ? text + spaceToken(space, part.answerLines) : text;
 };
-
-export function withSpaces(content: PaperContent): PaperContent {
-  return {
-    ...content,
-    questions: content.questions.map((q) => ({ ...q, parts: q.parts.map((part) => ({ ...part, text: askedText(part), ...(printedSpace(part) ? { answerLines: 0 } : {}) })) })),
-  };
-}
 
 const FAINT = "#C3CCD8";
 const DARK = "#2A2F38";

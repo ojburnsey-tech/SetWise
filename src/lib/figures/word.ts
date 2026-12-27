@@ -17,7 +17,7 @@ export async function drawFigures(content: PaperContent) {
   }));
 }
 
-export function figureBlocks(of: HasFigures, width: number, large: boolean, caption: (title: string) => Paragraph): Paragraph[] {
+export function figureBlocks(of: HasFigures, width: number, large: boolean, caption: (title: string) => Paragraph, place: { indent?: number; keepNext?: boolean } = {}): Paragraph[] {
   return figuresOf(of).flatMap((figure) => {
     const drawn = drawings.get(figure.of);
     if (!drawn) throw new Error("Draw the figures before laying out the pages");
@@ -29,6 +29,6 @@ export function figureBlocks(of: HasFigures, width: number, large: boolean, capt
       transformation: { width: Math.round(drawn.width * scale), height: Math.round(drawn.height * scale) },
       altText: { name: title || "Equation", title: title || "Equation", description: describe(figure) },
     });
-    return [...(title ? [caption(title)] : []), new Paragraph({ spacing: { before: 60, after: 160 }, children: [image] })];
+    return [...(title ? [caption(title)] : []), new Paragraph({ spacing: { before: 60, after: 160 }, indent: place.indent ? { left: place.indent } : undefined, keepNext: place.keepNext, children: [image] })];
   });
 }

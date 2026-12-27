@@ -1,6 +1,8 @@
 import { Fragment } from "react";
 import { Page, Path, Svg, Text, View } from "@react-pdf/renderer";
-import { bulk, A4, Crest, EndMark, Flow, Gap, Hold, Listings, NeedsRoom, QuestionFlow, Ruled, SchemeFlow, Tables, clip, face, fit, markWord, paragraphs, plainLabel, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion } from "../kit";
+import { bulk, A4, Crest, EndMark, Flow, Gap, Hold, Listings, NeedsRoom, QuestionFlow, Ruled, SchemeFlow, Tables, clip, face, fit, markWord, paragraphs, plainLabel, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion, heldLines, leadHeight, openingHeight } from "../kit";
+import { figureArt, figuresOf } from "@/lib/figures";
+import { tablesFor } from "@/lib/papers/types";
 
 const INK = "#2A1A14";
 const ORANGE = "#C73E14";
@@ -84,7 +86,8 @@ function Sources({ c }: { c: DesignContext }) {
   const k = c.k;
   const main = WIDTH - 236;
   return c.content.caseStudies.map((cs, i) => {
-    const short = bulk(cs.body.join("\n")) < 1900 / (k * k);
+    const rows = tablesFor(cs).reduce((sum, t) => sum + t.rows.length + 2, 0) * 24 * k + figuresOf(cs).reduce((sum, figure) => sum + figureArt(figure).height * 1.1 + 40, 0);
+    const short = (bulk(cs.body.join("\n")) / (84 / k)) * 17.1 * k + cs.body.flatMap(paragraphs).length * 18 * k + rows < 400;
     return (
       <Fragment key={i}>
         <View wrap={!short}>
@@ -117,7 +120,7 @@ function Lead({ q, c }: { q: PrintQuestion; c: DesignContext }) {
         <Text style={{ width: 34, fontWeight: "bold", fontSize: 20, lineHeight: 1.05, color: ORANGE }}>{q.number}</Text>
         <Text style={{ flex: 1, paddingTop: 3 }}>{q.stem ?? ""}</Text>
       </View>
-      <Tables of={q.source} look={table(k)} columns={c.large ? 5 : 8} />
+      <Tables of={q.source} look={table(k)} columns={c.large ? 5 : 8} shrink={0.8} />
       <Code of={q.source.listings} k={k} />
     </View>
   );
@@ -147,6 +150,13 @@ function Bubble({ p, q, k, width }: { p: PrintPart; q: PrintQuestion; k: number;
 }
 
 const HELD = 3;
+const PAGE = 500;
+
+function holds(q: PrintQuestion, k: number) {
+  const [p] = q.parts;
+  const lead = leadHeight(q) * (figuresOf(q.source).length ? 0.85 : 1) + 34;
+  return lead + (beside(p, k) ? Math.max(p.lines * 24 * k, openingHeight(q)) : openingHeight(q) + 40) <= PAGE;
+}
 
 function Part({ p, q, k }: { p: PrintPart; q: PrintQuestion; k: number }) {
   if (beside(p, k)) {
@@ -165,14 +175,14 @@ function Part({ p, q, k }: { p: PrintPart; q: PrintQuestion; k: number }) {
       <Hold when={shortPart(p)}>
         <Bubble p={p} q={q} k={k} width={WIDTH} />
         <Gap size={8} />
-        <Ruled n={Math.min(HELD, p.lines)} height={24 * k} color={LINE} weight={0.9} />
+        <Ruled n={heldLines(p.lines, HELD)} height={24 * k} color={LINE} weight={0.9} />
       </Hold>
     </>
   );
 }
 
 function More({ p, k }: { p: PrintPart; k: number }) {
-  return beside(p, k) ? null : <Ruled n={p.lines - HELD} height={24 * k} color={LINE} weight={0.9} />;
+  return beside(p, k) ? null : <Ruled n={p.lines - heldLines(p.lines, HELD)} height={24 * k} color={LINE} weight={0.9} />;
 }
 
 function Scheme({ c }: { c: DesignContext }) {
@@ -235,7 +245,7 @@ export const phrasebook: Design = {
           {c.content.instructions.map((t, i) => <Text key={i}>{t}</Text>)}
         </View>
         <Sources c={c} />
-        <QuestionFlow c={c} space={17} after={6} lead={(q) => <Lead q={q} c={c} />} part={(p, q) => <Part p={p} q={q} k={c.k} />} tail={(p) => <More p={p} k={c.k} />} />
+        <QuestionFlow c={c} space={17} after={6} holds={(q) => holds(q, c.k)} lead={(q) => <Lead q={q} c={c} />} part={(p, q) => <Part p={p} q={q} k={c.k} />} tail={(p) => <More p={p} k={c.k} />} />
       </Flow>
     </Page>
   ),
