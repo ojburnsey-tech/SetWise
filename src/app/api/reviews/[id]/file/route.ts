@@ -1,3 +1,8 @@
+import { eq } from "drizzle-orm";
+import { db } from "@/lib/db";
+import { paper, paperReview } from "@/lib/db/app-schema";
+import { printTitle } from "@/lib/papers/code";
+import { footnote, keepPrinted } from "@/lib/papers/printed";
 import { getSubject } from "@/lib/curriculum";
 import { renderDocx } from "@/lib/export/docx";
 import { renderPdf } from "@/lib/export/pdf";
@@ -26,11 +31,17 @@ export async function GET(req: Request, ctx: { params: Promise<{ id:string }> })
   if (query.get("what") === "marking") return markingFile(data.content, query, data.variant);
   if (answers && data.hidden) return new Response("Unavailable",{ status:404,headers });
   const format = query.get("format") === "docx" ? "docx" : "pdf";
+  const [row] = await db.select({ id: paper.id, title: paper.title, variant: paper.variant, content: paper.content })
+    .from(paperReview).innerJoin(paper, eq(paper.id, paperReview.paperId)).where(eq(paperReview.id, id));
+  if (!row?.content) return new Response("Unavailable",{ status:404,headers });
+  const title = printTitle(row.title, row.variant);
+  const code = await keepPrinted({ ...row, content: row.content });
   const options = {
-    content: answers ? data.content : pupilPaper(data.content), what: answers ? "markscheme" as const : "paper" as const,
+    footnote: footnote(row.variant, code),
+    content: { ...(answers ? data.content : pupilPaper(data.content)), title }, what: answers ? "markscheme" as const : "paper" as const,
     style: await resolveTemplate(data.templateId, data.authorId),
     branding: (await getBranding(data.authorId, dept.org.id)) ?? undefined, levelLabel:data.level, subjectLabel:getSubject(data.subject)?.name ?? "",
   };
   const bytes = format === "pdf" ? await renderPdf(options) : await renderDocx(options);
-  return fileResponse(bytes,format,data.title + (answers ? " answers" : " paper"));
+  return fileResponse(bytes,format,title + (answers ? " answers" : " paper"));
 }

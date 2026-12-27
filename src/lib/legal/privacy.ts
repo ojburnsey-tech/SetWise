@@ -26,7 +26,7 @@ Setwise is for adults who work in education. **We don't ask for pupils' names or
 | What | Why | Lawful basis |
 | --- | --- | --- |
 | Name, title, email, role, subjects, settings, and proof that you accepted our terms | To create and run your account | Contract with you. For proof of acceptance, our legitimate interest in showing what was agreed |
-| Classes, papers, edits, pictures you add to a paper, versions, templates, saved questions and their tags, school name and crest | To make, keep, reuse and print your papers | Contract with you |
+| Classes, papers, edits, pictures you add to a paper, versions, an exact copy of each version you print or download, templates, saved questions and their tags, school name and crest | To make, keep, reuse and print your papers | Contract with you |
 | Paper choices and generated paper text sent to Anthropic | To write papers and mark schemes | Contract with you |
 | Department membership, role, invitations, credit limits, usage and requests | To run a department and its shared credits | Our and the school's legitimate interest in managing the plan the school pays for |
 | Department folders, papers sent for review, review decisions and comments, with who made them and when | To let colleagues check a paper before the department uses it | Our and the school's legitimate interest in helping a department check its papers |
@@ -63,7 +63,7 @@ If you connect Google Classroom, Google asks you for four permissions. We use th
 - create the assignment or material you ask for
 - save the PDF you're posting in your Google Drive. We can see only files that Setwise created there.
 
-Google's permission for creating assignments also covers viewing pupils' work and grades, because Google doesn't offer a narrower one. **Setwise never asks Google for pupils' work, grades or class lists.** We don't store your list of classes. We keep the link to what you posted, so that it isn't posted twice.
+Google's permission for creating assignments also covers viewing pupils' work and grades, because Google doesn't offer a narrower one. **Setwise never asks Google for pupils' work, grades or class lists.** We don't store your list of classes. For each paper you post, we keep the class it went to, its title, the link, its Google file and post numbers, and when you posted it. This stops it being posted twice and lets you update it.
 
 Setwise's use and transfer of information received from Google APIs to any other app will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements. We don't send Google user data to Anthropic, use it to train AI models, use it for advertising, or let people read it unless you ask us to, the law requires it or it's needed for security.
 
@@ -101,6 +101,7 @@ Some of these companies use data outside the UK, including in the United States.
 | What | How long |
 | --- | --- |
 | Account, profile, classes, papers, saved questions, templates and reports about a question | Until you delete them or close your account |
+| Papers you delete | They stay in Recently deleted for 30 days, so you can get them back, and are then removed with their versions, printed copies and Classroom records. You can remove one sooner from there |
 | Reviews of a paper, with their decisions and comments | Until the paper or the department is deleted. Withdrawing a paper hides its review. Your comments are deleted if you close your account |
 | Department folders | Until the department is deleted |
 | Teacher profile, connections, blocks and lists | Until you change or remove them, or close your account. A connection that has ended or been declined is deleted after 90 days, and an unanswered request after 90 days |

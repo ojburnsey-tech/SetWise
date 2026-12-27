@@ -6,7 +6,9 @@ import { useCallback, useEffect, useLayoutEffect, useOptimistic, useRef, useStat
 import { toggleTopic } from "@/app/actions/classes";
 import { mixColour } from "@/lib/class-colours";
 import { dragScroll } from "@/lib/motion";
-import { PaperRail, type RailPaper } from "./paper-rail";
+import { PaperDesk } from "@/components/papers/desk/desk";
+import type { GridPaper } from "@/lib/papers/types";
+import { PaperRail } from "./paper-rail";
 import { TopicsDrawer, type DrawerUnit } from "./topics-drawer";
 
 export type HomeSection = {
@@ -19,7 +21,7 @@ export type HomeSection = {
   colour: string;
   units: DrawerUnit[];
   taught: string[];
-  papers: RailPaper[];
+  papers: GridPaper[];
   more: boolean;
 };
 
@@ -138,6 +140,7 @@ export function HomeStage({ sections, start, credits, newYear, firstRun }: { sec
   }
 
   return (
+    <PaperDesk>
     <div className="home-stage relative select-none">
       <h1 className="sr-only">Your classes</h1>
       <div ref={back} className="absolute inset-x-0 -top-16 bottom-0 overflow-hidden pt-16 text-white" style={{ backgroundColor: current.colour }}>
@@ -230,5 +233,6 @@ export function HomeStage({ sections, start, credits, newYear, firstRun }: { sec
         </div>
       ) : null}
     </div>
+    </PaperDesk>
   );
 }

@@ -1,14 +1,12 @@
 import type { Metadata } from "next";
 import { HomeStage, type HomeSection } from "@/components/home/home-stage";
-import type { RailPaper } from "@/components/home/paper-rail";
 import { classColours, NO_CLASS_COLOUR, shortClassName } from "@/lib/class-colours";
 import { getSubject, unitsForLevel } from "@/lib/curriculum";
 import { unitTitle } from "@/lib/curriculum/levels";
 import { pageUsage } from "@/lib/credits";
-import { paperHeading, paperMeta, paperNote } from "@/lib/papers/summary";
+import { gridPaper } from "@/lib/papers/grid";
 import { homePapers, listClasses } from "@/lib/queries";
 import { requireTeacher } from "@/lib/session";
-import { builtInTemplate } from "@/lib/templates";
 
 export const metadata: Metadata = { title: "Your classes" };
 
@@ -18,22 +16,14 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
   const { user, dept } = await requireTeacher();
   const start = (await searchParams).class ?? null;
   const [classes, usage] = await Promise.all([listClasses(user.id), pageUsage(user.id, dept?.org.id)]);
-  const papers = await homePapers(user.id, classes.map((c) => c.id));
+  const papers = await homePapers(user.id, classes.map((c) => c.id), SHOWN + 1);
   const colours = classColours(classes);
   const month = new Date().getUTCMonth();
   const shelf = (classId: string | null) => {
     const all = papers.filter((p) => p.classId === classId);
     return {
       more: all.length > SHOWN,
-      papers: all.slice(0, SHOWN).map((p): RailPaper => ({
-        id: p.id,
-        title: p.variant === "A" ? p.title : `${p.title}, version ${p.variant}`,
-        heading: paperHeading(p.request),
-        meta: paperMeta(p),
-        note: paperNote(p.status),
-        accent: builtInTemplate(p.templateId)?.accent ?? null,
-        preview: p.preview,
-      })),
+      papers: all.slice(0, SHOWN).map((p) => gridPaper(p)),
     };
   };
   const sections: HomeSection[] = classes.map((c) => ({

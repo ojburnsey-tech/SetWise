@@ -18,7 +18,8 @@ import { getProfile, getUnitProfile, levelBands, usesLevels } from "@/lib/ai/pro
 import { checked, questionIssues } from "@/lib/ai/quality";
 import { questionSchema, type GeneratedQuestion, type Plan } from "@/lib/ai/schemas";
 import { failRemake, spend } from "@/lib/credits";
-import { paperTotal, partTotal, type PaperContent, type PaperRequest } from "@/lib/papers/types";
+import { getUnit } from "@/lib/curriculum";
+import { paperTotal, partTotal, QUIZ_MARKS, type PaperContent, type PaperRequest } from "@/lib/papers/types";
 import { checkUnit, compile, digest, questionTopics, recordId, selectedSnapshots, snapshotOf, StudioError, writeOnce } from "./papers";
 import type { Snapshot } from "./types";
 
@@ -31,8 +32,13 @@ type Change = z.infer<typeof rewrite>;
 type Existing = typeof paper.$inferSelect & { content: PaperContent };
 
 export function requestForContent(req: PaperRequest, content: PaperContent) {
+  const marks = paperTotal(content);
+  const made = req.madeAs ?? req.kind;
+  const kind = (made === "quiz" && marks > QUIZ_MARKS) || (made === "mock" && marks !== getUnit(req.subject, req.unit)?.examMarks) ? "class-test" : made;
+  const { madeAs: _, ...rest } = req;
+  void _;
   return {
-    ...req, marks: paperTotal(content), minutes: content.minutes,
+    ...rest, kind, ...(kind === made ? {} : { madeAs: made }), marks, minutes: content.minutes,
     topics: [...new Set(content.questions.flatMap(questionTopics))],
     includeModelAnswers: content.questions.every(q => Boolean(q.modelAnswer)),
   };
@@ -79,7 +85,7 @@ async function replace(tx: DB, row: Existing, number: number, replacement: Snaps
   const content = { ...row.content, caseStudies: next.content.caseStudies, questions: next.content.questions.map((q, i) => (row.content.questions[i].newPage ? { ...q, newPage: true } : q)), totalMarks: next.content.totalMarks };
   const request = requestForContent(row.request, content);
   if (request.marks !== content.totalMarks || digest(row.content) === digest(content)) throw new StudioError("Choose a different question.");
-  await tx.update(paper).set({ request, content, demo: row.demo || replacement.demo, originShareId: row.originShareId ?? replacement.question.sharedFrom, updatedAt: new Date() }).where(eq(paper.id, row.id));
+  await tx.update(paper).set({ request, kind: request.kind, content, demo: row.demo || replacement.demo, originShareId: row.originShareId ?? replacement.question.sharedFrom, updatedAt: new Date() }).where(eq(paper.id, row.id));
   await tx.insert(paperVersion).values({ paperId: row.id, content, label, byUser: true });
   return row.id;
 }

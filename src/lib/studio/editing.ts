@@ -48,7 +48,7 @@ export function markProblem({ marks, levels, guidance }: PartDraft) {
     }
     if (next - 1 !== marks) return "The levels go up to " + (next - 1) + " but this part is worth " + marks + ".";
   } else {
-    const awards = Array.from(guidance.join(" ").matchAll(/\[\s*(\d+)\s*(?:marks?)?\s*\]/gi), m => Number(m[1]));
+    const awards = Array.from(guidance.filter(line => !/^\s*(?:alternative|or\b)/i.test(line)).join(" ").matchAll(/\[\s*(\d+)\s*(?:marks?)?\s*\]/gi), m => Number(m[1]));
     const sum = awards.reduce((a,b) => a+b, 0);
     if (awards.length && sum !== marks) return "The points add up to " + sum + " but this part is worth " + marks + ".";
   }

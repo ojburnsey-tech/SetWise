@@ -1,4 +1,5 @@
 import { getUnit } from "@/lib/curriculum";
+import { refusesCalculation } from "@/lib/studio/preferences";
 import { WriterError } from "./writer-error";
 import { calculationFault, totalsAgree } from "./arithmetic";
 import { tablesFor, type PaperContent, type PaperRequest } from "@/lib/papers/types";
@@ -73,6 +74,8 @@ export function planIssues(req: PaperRequest, plan: Plan, original?: Original) {
       if (original?.options.newFigures ? before && before === after : before !== after) errors.add("Respect the Version B figure choice");
     }
   }
+  if (!a && req.kind === "mock" && info && req.marks !== info.examMarks) errors.add("A full mock needs the marks of the live exam");
+  if (!a && !mock && refusesCalculation(req.focus) && outline.some(q => q.parts.some(p => partDetails(q, p).commandWord === "Calculate"))) errors.add("Use no Calculate parts, as the teacher asked");
   let total = 0;
   const seen = new Set<string>();
   for (const [i,q] of outline.entries()) {

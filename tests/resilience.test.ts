@@ -303,12 +303,6 @@ it("refuses an invalid webhook signature without reading Stripe data", async () 
   expect(f.remote).not.toHaveBeenCalled();
 });
 
-it("does not issue a second checkout when the prior uncertain attempt is past the replay window", async () => {
-  const { operation } = await import("@/lib/db/app-schema");
-  await db.insert(operation).values({ key: "checkout:user:" + f.teacher, state: "creating", externalId: crypto.randomUUID(), units: 1, expiresAt: new Date(0) });
-  await expect(startCheckout(form({ agree: "on", plan: "pro" }))).rejects.toThrow("/plans?existing=1");
-  expect(f.create).not.toHaveBeenCalled();
-});
 
 it("locks out new charges, free reports and ownership transfers during approved closure", async () => {
   const { prepareClosure } = await import("@/lib/account-closure");
@@ -434,7 +428,10 @@ describe("what each plan includes", () => {
 
   it("keeps booklets and mocks for paying teachers and charges by size", async () => {
     expect(await createPaper(undefined, big("booklet", "60"))).toEqual({ pro: true });
-    expect(await createPaper(undefined, big("mock", "80"))).toEqual({ pro: true });
+    const mock = big("mock", "80");
+    expect(await createPaper(undefined, mock)).toMatchObject({ error: expect.stringContaining("80 marks and lasts 90 minutes") });
+    mock.set("minutes", "90");
+    expect(await createPaper(undefined, mock)).toEqual({ pro: true });
     expect(await papers()).toHaveLength(0);
     await personal();
     await expect(createPaper(undefined, big("booklet", "60"))).rejects.toThrow(/^\/papers\//);

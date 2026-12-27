@@ -1,7 +1,9 @@
 import Link from "next/link";
+import { after } from "next/server";
 import { Suspense } from "react";
 import { LogoMark } from "@/components/brand/logo";
 import { pageUsage } from "@/lib/credits";
+import { rescueNow } from "@/lib/papers/stalled";
 import { networkOn } from "@/lib/network/flag";
 import { requireTeacher } from "@/lib/session";
 import { latestNewsDate } from "@/lib/whats-new";
@@ -10,6 +12,7 @@ import { SearchButton } from "./command-palette";
 
 async function Right() {
   const { user, profile, dept } = await requireTeacher();
+  after(() => rescueNow().catch(() => console.warn("[writer] The check for stopped papers didn't finish")));
   const usage = await pageUsage(user.id, dept?.org.id);
   const left = usage.remaining;
   const unseen = !profile.lastSeenWhatsNew || profile.lastSeenWhatsNew < latestNewsDate();

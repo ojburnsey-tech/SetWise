@@ -1,6 +1,7 @@
 "use client";
 
-import { ViewTransition, useEffect, useLayoutEffect, useRef, useState, useTransition } from "react";
+import { useRouter } from "next/navigation";
+import { startTransition, ViewTransition, useEffect, useEffectEvent, useLayoutEffect, useMemo, useRef, useState, useTransition } from "react";
 import { remake, report } from "@/app/actions/papers";
 import { Button, ButtonLink } from "@/components/ui/button";
 import { Notice, Textarea } from "@/components/ui/field";
@@ -8,13 +9,16 @@ import { Segmented } from "@/components/ui/segmented";
 import { calm } from "@/lib/motion";
 import { useItems } from "@/components/figures/use-items";
 import type { Item, ItemRef, ItemSet } from "@/lib/figures/items";
-import { caseStudyFor, type PaperContent } from "@/lib/papers/types";
+import { lastCheck, type Finding } from "@/lib/papers/last-check";
+import { caseStudyFor, KIND_LABEL, QUIZ_MARKS, questionKey, type PaperContent, type PaperKind } from "@/lib/papers/types";
+import { plainWords } from "@/lib/papers/wording";
+import { printPaper } from "@/lib/print-paper";
 import { keepQuestion } from "@/app/actions/question-bank";
-import { savePaperEdit } from "@/app/actions/edit-paper";
-import { draftFor, draftProblem, frontDraftFor, markProblem, slimDraft, sourceDraftFor, type FrontDraft, type QuestionDraft, type SourceDraft } from "@/lib/studio/editing";
+import { draftFor, frontDraftFor, markProblem, sourceDraftFor, type FrontDraft, type QuestionDraft, type SourceDraft } from "@/lib/studio/editing";
 import { answersToCheck, changesIn, withLine } from "@/lib/studio/keep-up";
+import { changedPlace, todoFor, type Side } from "@/lib/studio/pending";
 import type { PaperEdit } from "@/lib/studio/revise";
-import { keepDraft, readDraft, type Side } from "@/lib/studio/kept-draft";
+import { showToast } from "@/lib/toast";
 import { caughtTrouble } from "@/lib/trouble";
 import { useLeaveGuard } from "@/lib/use-leave-guard";
 import { AddQuestion } from "./add-question";
@@ -23,13 +27,17 @@ import { FrontFields, SourceFields } from "./place-fields";
 import { QuestionFields } from "./question-fields";
 import { Between } from "./between";
 import { MoreMenu } from "./more-menu";
+import { CheckPill, LastCheck } from "./last-check";
 import { PaperBar } from "./paper-bar";
 import { CaseStudyView, PaperHeader, QuestionView } from "./paper-view";
 import { QuestionMap } from "./question-map";
 import { RedPen } from "./red-pen";
 import { RichText } from "./rich-text";
+import { ClashCard, SaveState, UndoRedo } from "./save-state";
 import { SwapName } from "./swap-name";
+import { usePaperSaver } from "./use-paper-saver";
 import { useReorder } from "./use-reorder";
+import { useSheet } from "./use-sheet";
 import { Wording } from "./wording";
 
 const WAYS = [
@@ -69,7 +77,8 @@ export function Review({
   contentVersion,
   topics,
   defaultTopic,
-  content,
+  content: incoming,
+  kind,
   levelLabel,
   branding,
   canEdit,
@@ -84,6 +93,7 @@ export function Review({
   topics: string[];
   defaultTopic: string;
   content: PaperContent;
+  kind: PaperKind;
   levelLabel: string;
   branding: { schoolName?: string | null; crest?: string | null; crestOnPapers?: boolean } | null;
   canEdit: boolean;
@@ -99,33 +109,44 @@ export function Review({
   const [note, setNote] = useState("");
   const [msg, setMsg] = useState<{ tone: "info" | "danger"; text: string } | null>(null);
   const [pending, start] = useTransition();
-  const q = content.questions.find((x) => x.number === selected);
-  const [draft, setDraft] = useState<QuestionDraft | null>(null);
-  const [editingVersion, setEditingVersion] = useState(version);
-  const [undo, setUndo] = useState<{ previous: string; version: string } | null>(null);
   const [side, setSide] = useState<Side | null>(null);
-  const [front, setFront] = useState<FrontDraft | null>(null);
-  const [source, setSource] = useState<SourceDraft | null>(null);
+  const [opened, setOpened] = useState<{ place: string; content: PaperContent } | null>(null);
   const [settled, setSettled] = useState<ReadonlySet<string>>(new Set());
   const [offered, setOffered] = useState<ReadonlySet<string>>(new Set());
   const [adding, setAdding] = useState<{ at?: number } | null>(null);
   const [swapping, setSwapping] = useState(false);
+  const [checking, setChecking] = useState<"look" | "print" | null>(null);
+  const [looking, setLooking] = useState(false);
   const [signedOut, setSignedOut] = useState(false);
+  const [said, setSaid] = useState("");
+  const acting = useRef(false);
+  const kindNote = useRef("");
   const retry = useRef<{ input: string; token: string } | null>(null);
-  const saving = useRef(false);
+  const router = useRouter();
+
+  const place = selected !== null ? `question-${selected}` : side ? sideId(side) : null;
+  const saver = usePaperSaver({ id, version, contentVersion, content: incoming, kind, enabled: canEdit, active: place, onTurn: turned, onRenumber: (from, to) => setSelected((was) => (was === from ? to : was)), onKind: kindChanged });
+  const { live, entries, status, steps, clash, dirty } = saver;
+  const { content } = live;
+  const q = content.questions.find((x) => x.number === selected);
+  const mine = (at: string) => (looking && clash?.place === at ? undefined : entries[at]);
+  const questionDraft = (number: number) => { const entry = mine(`question-${number}`); return entry?.kind === "question" ? entry.value : null; };
+  const draft = q ? questionDraft(q.number) : null;
+  const frontEntry = mine("paper-front");
+  const front = frontEntry?.kind === "front" ? frontEntry.value : null;
+  const sourceDraft = (index: number) => { const entry = mine(`source-${index}`); return entry?.kind === "source" ? entry.value : null; };
+  const source = side?.kind === "source" ? sourceDraft(side.index) : null;
 
   const refocus = useRef<string | null>(null);
-  const undoButton = useRef<HTMLButtonElement>(null);
   const editor = useRef<HTMLElement>(null);
   const trigger = useRef<HTMLElement>(null);
-  const beforeEdit = useRef<number | null>(null);
   const column = useRef<HTMLDivElement>(null);
   const typing = useRef<string | null>(null);
   const [top, setTop] = useState(0);
   const [marked, setMarked] = useState(false);
   const hasScheme = content.questions.some((x) => x.markScheme.length);
 
-  const place = selected !== null ? `question-${selected}` : side ? sideId(side) : null;
+  const { grab: grabSheet, sink } = useSheet(editor, canEdit && place !== null, () => closeEditor());
 
   useLayoutEffect(() => {
     if (place === null || !column.current || !editor.current) return;
@@ -138,7 +159,7 @@ export function Review({
 
   useEffect(() => {
     if (place === null) return;
-    if (trigger.current?.id === "add-question") jump(place);
+    if (trigger.current?.id === "add-question" || (window.matchMedia("(max-width: 1023px)").matches && typing.current === null)) jump(place);
     if (typing.current !== null) {
       const field = document.querySelector<HTMLElement>(`#${place} [data-part="${CSS.escape(typing.current)}"]`);
       typing.current = null;
@@ -160,10 +181,6 @@ export function Review({
     refocus.current = null;
   }, [pending, version]);
 
-  useEffect(() => {
-    if (!pending && undo?.version === version && document.activeElement === document.body) undoButton.current?.focus({ preventScroll: true });
-  }, [pending, undo, version]);
-
   function jump(id: string) {
     const block = document.getElementById(id);
     if (!block) return;
@@ -174,8 +191,6 @@ export function Review({
   const fields = draft ?? original;
   const originalFront = frontDraftFor(content);
   const originalSource = side?.kind === "source" && content.caseStudies[side.index] ? sourceDraftFor(content.caseStudies[side.index]) : null;
-  const changed = (now: unknown, was: unknown) => now !== null && JSON.stringify(now) !== JSON.stringify(was);
-  const dirty = changed(draft, original) || changed(front, originalFront) || changed(source, originalSource);
   const sourceFields = originalSource && (source ?? originalSource);
   const asked = side?.kind === "source" ? content.questions.filter((x) => caseStudyFor(content, x) === side.index) : [];
   const items: ItemSet | null = fields ? { tables: fields.tables ?? [], figures: fields.figures ?? {} } : sourceFields && { tables: sourceFields.tables, figures: sourceFields.figures };
@@ -185,13 +200,23 @@ export function Review({
     else if (sourceFields) updateSource({ ...sourceFields, ...next });
   });
 
-  const checks = original && fields
-    ? answersToCheck(changesIn(original, fields), fields, original, { settled, offered }).map((check) => ({ ...check, question: q!.number }))
-    : originalSource && sourceFields
+  const baseline = opened && opened.place === place ? opened.content : content;
+  const baseQuestion = (number: number) => {
+    const now = content.questions.find((x) => x.number === number);
+    return now && baseline.questions.find((x) => questionKey(x) === questionKey(now));
+  };
+  const wasQuestion = q && baseQuestion(q.number);
+  const wasSource = side?.kind === "source" ? baseline.caseStudies[side.index] : null;
+  const wasFields = wasQuestion && draftFor(wasQuestion);
+  const wasSourceFields = wasSource && sourceDraftFor(wasSource);
+  const checks = wasFields && fields
+    ? answersToCheck(changesIn(wasFields, fields), fields, wasFields, { settled, offered }).map((check) => ({ ...check, question: q!.number }))
+    : wasSourceFields && sourceFields
       ? asked.flatMap((x) => {
-          const was = draftFor(x);
-          const now = sourceFields.questions.find((d) => d.number === x.number)?.draft ?? was;
-          return answersToCheck(changesIn(originalSource, sourceFields), now, was, { settled, offered }).map((check) => ({ ...check, question: x.number }));
+          const from = baseQuestion(x.number);
+          const was = draftFor(from ?? x);
+          const now = sourceFields.questions.find((d) => d.number === x.number)?.draft ?? draftFor(x);
+          return answersToCheck(changesIn(wasSourceFields, sourceFields), now, was, { settled, offered }).map((check) => ({ ...check, question: x.number }));
         })
       : [];
 
@@ -210,111 +235,149 @@ export function Review({
     updateSource({ ...sourceFields, questions: [...drafts].map(([number, draft]) => ({ number, draft })) });
   }
 
-  useLeaveGuard(dirty, () => {
-    setMsg({ tone: "danger", text: pending ? "Wait for the change to finish first." : "Save or discard your changes before leaving this page." });
+  useLeaveGuard(dirty, (link) => {
+    const to = link.href;
+    void saver.flush().then((ok) => {
+      if (!ok) return showToast({ text: "Your last change hasn’t saved yet.", tone: "problem", action: { label: "Leave anyway", run: () => go(to) } });
+      go(to);
+    });
   });
 
-  useEffect(() => {
-    const kept = readDraft(id, version);
-    if (!canEdit || !kept) return;
-    queueMicrotask(() => {
-      setSelected(kept.number);
-      setSide(kept.side ?? null);
-      setTab("edit");
-      setDraft(kept.draft);
-      setFront(kept.front ?? null);
-      setSource(kept.source ?? null);
-      setEditingVersion(version);
-      setMsg({ tone: "info", text: "We kept the changes you hadn't saved. Save or discard them." });
-    });
-  }, [id, version, canEdit]);
-
-  useEffect(() => {
-    keepDraft(id, dirty ? { version: editingVersion, number: selected, draft, side, front, source } : null);
-  }, [id, dirty, selected, draft, side, front, source, editingVersion]);
+  function go(to: string) {
+    const url = new URL(to);
+    if (url.origin === window.location.origin) router.push(url.pathname + url.search + url.hash);
+    else window.location.assign(to);
+  }
 
   function began() {
-    if (!draft && !front && !source) setEditingVersion(version);
     setMsg(null);
+    if (place && opened?.place !== place) {
+      setOpened({ place, content });
+      setSettled(new Set());
+      setOffered(new Set());
+    }
   }
 
   function update(next: QuestionDraft) {
+    if (!q) return;
     began();
-    setDraft(next);
+    saver.edit({ kind: "question", number: q.number, key: questionKey(q), value: next });
   }
 
   function updateFront(next: FrontDraft) {
     began();
-    setFront(next);
+    saver.edit({ kind: "front", value: next });
   }
 
   function updateSource(next: SourceDraft) {
+    if (side?.kind !== "source") return;
     began();
-    setSource(next);
+    saver.edit({ kind: "source", index: side.index, value: next });
   }
 
-  function discardAll() {
-    setDraft(null);
-    setFront(null);
-    setSource(null);
+  function kindChanged(now: PaperKind, was: PaperKind) {
+    const name = KIND_LABEL[now].toLowerCase();
+    kindNote.current = was === "quiz" ? `This is now a ${name}, because a quick quiz stops at ${QUIZ_MARKS} marks.` : was === "mock" ? `This is now a ${name}, because a full mock has the same marks as the live exam.` : `This is a ${name} again.`;
+    window.setTimeout(() => {
+      if (kindNote.current) showToast({ text: kindNote.current });
+      kindNote.current = "";
+    }, 500);
+  }
+
+  function reset() {
+    setOpened(null);
     setSettled(new Set());
     setOffered(new Set());
     setMsg(null);
   }
 
-  function commit(edit: PaperEdit, expected: string) {
-    if (pending || saving.current) return;
-    saving.current = true;
-    const input = JSON.stringify([expected, edit]);
-    if (retry.current?.input !== input) retry.current = { input, token: crypto.randomUUID() };
-    const token = retry.current.token;
+  function turned(before: PaperContent, after: PaperContent) {
+    reset();
+    const at = changedPlace(before, after);
+    setSelected((was) => (was === null ? null : at?.startsWith("question-") ? Number(at.slice(9)) : was > after.questions.length ? null : was));
+    if (at) window.setTimeout(() => show(at), 60);
+  }
+
+  function show(at: string) {
+    const block = document.getElementById(at);
+    if (!block) return;
+    const { top, bottom } = block.getBoundingClientRect();
+    if (top > window.innerHeight - 140 || bottom < 120) jump(at);
+    block.classList.remove("sw-changed");
+    void block.offsetWidth;
+    block.classList.add("sw-changed");
+    window.setTimeout(() => block.classList.remove("sw-changed"), 1200);
+  }
+
+  async function step(back: boolean) {
+    const result = back ? await saver.undo() : await saver.redo();
+    if (!result.ok) {
+      if (result.text) showToast({ text: result.text, tone: "problem" });
+      return;
+    }
+    if (result.label) setSaid(`${back ? "Undone" : "Redone"}: ${result.label}`);
+  }
+
+  const keys = useEffectEvent((event: KeyboardEvent) => {
+    const key = event.key.toLowerCase();
+    if (!canEdit || !(event.metaKey || event.ctrlKey) || event.altKey || (key !== "z" && key !== "y") || document.querySelector("dialog[open], [data-quick-look]")) return;
+    const back = key === "z" && !event.shiftKey;
+    const field = (event.target as HTMLElement).closest?.("input, textarea, [contenteditable]");
+    if (!field) {
+      event.preventDefault();
+      void step(back);
+      return;
+    }
+    let worked = false;
+    const heard = () => { worked = true; };
+    field.addEventListener("input", heard, { once: true });
+    window.setTimeout(() => {
+      field.removeEventListener("input", heard);
+      if (!worked) void step(back);
+    }, 30);
+  });
+  useEffect(() => {
+    const listen = (event: KeyboardEvent) => keys(event);
+    window.addEventListener("keydown", listen);
+    return () => window.removeEventListener("keydown", listen);
+  }, []);
+
+  function commit(edit: PaperEdit, label: string, done: string, after?: () => void) {
+    if (pending || acting.current) return;
+    acting.current = true;
     setMsg(null);
     setSignedOut(false);
     start(async () => {
       try {
-        const result = await savePaperEdit(id, expected, token, edit);
-        if ("error" in result) {
-          setSignedOut("signedOut" in result && Boolean(result.signedOut));
-          setMsg({ tone: "danger", text: result.error });
-          return;
-        }
-        retry.current = null;
-        discardAll();
-        setEditingVersion(result.version);
-        if (edit.kind !== "restore") beforeEdit.current = selected;
-        if (edit.kind === "add" || edit.kind === "bank") {
-          setAdding(null);
-          setSide(null);
-          setSelected(edit.at ?? content.questions.length+1);
-          setTab("edit");
-        } else if (edit.kind === "move") {
-          setSelected((was) => (was === null ? null : edit.to));
-        } else if (edit.kind === "remove") {
-          setSelected(Math.min(edit.number, content.questions.length-1));
-        } else if (edit.kind === "restore") {
-          setSelected(beforeEdit.current);
-          if (beforeEdit.current === null) trigger.current?.focus();
-        }
-        if (edit.kind === "swap") setSwapping(false);
-        setUndo(edit.kind === "restore" ? null : result);
-        const text = edit.kind === "remove" ? "Question removed." : edit.kind === "move" ? "Question moved." :
-          edit.kind === "bank" || edit.kind === "add" ? "Question added." :
-          edit.kind === "pages" ? "Page breaks changed. Preview shows the real pages." : edit.kind === "swap" ? `Changed to “${edit.to}” everywhere.` :
-          edit.kind === "restore" ? "Change undone." : "Saved. Your change is in the history.";
-        setMsg({ tone: "info", text });
-      } catch {
-        setMsg({ tone: "danger", text: "We couldn’t confirm the save. Check your connection and try again here." });
+        const result = await saver.act(edit, label);
+        startTransition(() => {
+          if (result.ok) {
+            reset();
+            after?.();
+            const also = kindNote.current;
+            kindNote.current = "";
+            showToast({ text: also ? `${done.replace(/\.$/, "")}. ${also}` : done, action: { label: "Undo", run: () => void step(true) } });
+            return;
+          }
+          setSignedOut(result.why === "signedOut");
+          const text = result.why === "held" ? "Finish or undo the change you’re making first." : result.text;
+          if (adding || swapping || place) setMsg({ tone: "danger", text });
+          else showToast({ text, tone: "problem" });
+        });
       } finally {
-        saving.current = false;
+        acting.current = false;
       }
     });
   }
 
   const list = useRef<HTMLDivElement>(null);
-  const grab = useReorder(!pending, (from, to) => commit({ kind: "move", number: from, to }, version));
+  const grab = useReorder(!pending, (from, to) => move(from, to));
+  function move(from: number, to: number) {
+    commit({ kind: "move", number: from, to }, `moving question ${from}`, `Question ${from} is now question ${to}`, () => setSelected((was) => (was === null ? null : to)));
+  }
   const startsPage = (x: PaperContent["questions"][number]) => !content.fit && x.newPage === true;
   const starts = content.questions.filter(startsPage).map((x) => x.number);
-  const breakPages = (next: number[]) => commit({ kind: "pages", starts: next, fit: false }, version);
+  const breakPages = (next: number[]) => commit({ kind: "pages", starts: next, fit: false }, "the page breaks", "Page breaks changed. Preview shows the real pages.");
 
   function moveBreak(from: number, to: number) {
     const first = content.caseStudies.length ? 1 : 2;
@@ -334,7 +397,8 @@ export function Review({
     setMsg(null);
     start(async () => {
       try {
-        const result = await keepQuestion(id, contentVersion, number);
+        if (!(await saver.flush())) return setMsg({ tone: "danger", text: "Finish the change you’re making first." });
+        const result = await keepQuestion(id, saver.now().contentVersion, number);
         setMsg(result?.error ? { tone: "danger", text: result.error } : { tone: "info", text: result?.message ?? "Saved." });
       } catch (e) {
         setMsg({ tone: "danger", text: explain(e) });
@@ -343,59 +407,41 @@ export function Review({
   }
 
   function beginAdding(button: HTMLElement, at?: number) {
-    if (dirty || pending) return;
+    if (pending || !leave()) return;
     trigger.current = button;
     setSelected(null);
     setSide(null);
-    setEditingVersion(version);
     setMsg(null);
     setSignedOut(false);
     setAdding({ at });
   }
 
-  function save() {
-    if (!dirty) return;
-    const refuse = (text: string) => setMsg({ tone: "danger", text });
-    if (q && draft && original) {
-      const problem = draftProblem(draft);
-      if (problem) return refuse(problem);
-      commit({ kind: "edit", number: q.number, draft: slimDraft(draft, original) }, editingVersion);
-    } else if (front) {
-      if (!front.title.trim()) return refuse("Give the paper a title.");
-      commit({ kind: "front", ...front }, editingVersion);
-    } else if (side?.kind === "source" && source && originalSource) {
-      if (!source.title.trim()) return refuse("Give this source a title.");
-      const questions = source.questions.flatMap(({ number, draft }) => {
-        const was = draftFor(content.questions.find((x) => x.number === number)!);
-        return changed(draft, was) ? [{ number, draft: slimDraft(draft, was) }] : [];
-      });
-      const { title, body, tables, figures } = source;
-      commit({ kind: "source", index: side.index, questions, source: {
-        title, body,
-        ...(changed(tables, originalSource.tables) ? { tables } : {}),
-        ...(changed(figures, originalSource.figures) ? { figures } : {}),
-      } }, editingVersion);
-    }
+  function unfinished() {
+    const entry = place ? entries[place] : null;
+    const todo = entry && todoFor(content, entry);
+    return todo && "problem" in todo ? todo.problem : entry?.refused?.value === JSON.stringify(entry?.value) ? entry?.refused?.text ?? null : null;
   }
 
-  function closeEditor() {
-    if (pending || dirty) return;
-    discardAll();
+  async function closeEditor() {
+    if (!leave()) return false;
+    const from = place;
+    await sink();
     setSelected(null);
     setSide(null);
-    const button = document.querySelector<HTMLButtonElement>(`#${place} button[aria-controls="question-editor"]`);
-    (button ?? trigger.current)?.focus();
+    const button = document.querySelector<HTMLButtonElement>(`#${from} button[aria-controls="question-editor"]`);
+    (button ?? trigger.current)?.focus({ preventScroll: true });
+    return true;
   }
 
   function leave() {
     if (pending) return false;
-    if (dirty) {
-      setMsg({ tone: "danger", text: "Save or discard your changes before moving on." });
+    if (unfinished() || (clash && clash.place === place)) {
+      document.querySelector("[data-unfinished]")?.animate([{ transform: "translateX(0)" }, { transform: "translateX(-6px)" }, { transform: "translateX(5px)" }, { transform: "translateX(0)" }], { duration: calm() ? 0 : 260 });
       return false;
     }
-    discardAll();
+    void saver.flush();
+    reset();
     setSignedOut(false);
-    setEditingVersion(version);
     return true;
   }
 
@@ -451,8 +497,56 @@ export function Review({
     return true;
   }
 
+  const findings = useMemo(() => (canEdit ? lastCheck(content) : []), [canEdit, content]);
+  const trust = (number: number) => commit({ kind: "trust", number }, `checking question ${number}`, `Question ${number} marked as checked`);
+
+  async function print() {
+    if (!(await saver.flush())) return showToast({ text: "Finish or save your last change before printing.", tone: "problem" });
+    setChecking(null);
+    void printPaper(id);
+  }
+
+  function askToPrint() {
+    if (findings.length) setChecking("print");
+    else void print();
+  }
+
+  function goTo(finding: Finding) {
+    setChecking(null);
+    const at: Side | null = finding.place === "paper-front" ? { kind: "front" } : finding.place.startsWith("source-") ? { kind: "source", index: Number(finding.place.slice(7)) } : null;
+    trigger.current = null;
+    if (finding.answer) setMarked(true);
+    if (at ? !pickSide(at) : !pick(finding.number!)) return;
+    window.setTimeout(() => show(finding.place), 80);
+  }
+
+  function askRemake(number: number) {
+    setChecking(null);
+    if (!pick(number)) return;
+    setTab("report");
+    setReasons(new Set(["Wrong fact"]));
+    window.setTimeout(() => jump(`question-${number}`), 80);
+  }
+
+  const past = steps.past.at(-1)?.label;
+  const future = steps.future.at(-1)?.label;
+  const stuck = unfinished();
+  const trouble = status.kind === "offline" || status.kind === "failed" || status.kind === "signedOut" ? status : null;
+  const clashed = clash ? entries[clash.place] : undefined;
+  const clashName = clashed?.kind === "question" ? `Question ${clashed.number}` : clashed?.kind === "source" ? "This source" : "The title and instructions";
+  const clashWords = clashed?.kind === "question" ? [clashed.value.stem ?? "", ...clashed.value.parts.flatMap((part) => [part.text, ...part.guidance]), clashed.value.modelAnswer].map(plainWords).filter(Boolean).join("\n\n")
+    : clashed?.kind === "source" ? [clashed.value.title, ...clashed.value.body].map(plainWords).join("\n\n") : clashed?.kind === "front" ? [clashed.value.title, ...clashed.value.instructions].join("\n") : "";
+  const history = (className: string) => canEdit && <UndoRedo className={className} past={past} future={future} busy={pending} undo={() => void step(true)} redo={() => void step(false)} />;
+
   const feedback = (
     <>
+      {stuck && (
+        <div data-unfinished className="flex shrink-0 items-center gap-2 rounded-2xl bg-warn-bg py-2 pr-2 pl-3.5 text-sm text-warn-ink">
+          <span className="min-w-0 flex-1" role="status">{stuck}</span>
+          <Button size="sm" variant="ghost" onClick={() => place && saver.drop(place)}>Put it back</Button>
+        </div>
+      )}
+      {trouble && <Notice>{trouble.text}{trouble.kind === "signedOut" ? <> <a href="/sign-in" target="_blank" rel="noreferrer" className="font-semibold underline">Sign in in another tab</a></> : null}</Notice>}
       {msg && <Notice tone={msg.tone}>{msg.text}</Notice>}
       {signedOut && <a href="/sign-in" target="_blank" rel="noreferrer" className="font-semibold underline">Sign in in another tab</a>}
     </>
@@ -462,16 +556,32 @@ export function Review({
     <>
       {adding && (
         <AddQuestion id={id} at={adding.at} topics={topics} defaultTopic={defaultTopic} sources={content.caseStudies.map(c => c.title)}
-          pending={pending} save={edit => commit(edit, editingVersion)} close={() => { setAdding(null); setMsg(null); }}>
+          pending={pending} save={edit => commit(edit, "adding a question", "Question added", () => {
+            setAdding(null);
+            setSide(null);
+            setTab("edit");
+            if (edit.kind === "add" || edit.kind === "bank") setSelected(edit.at ?? content.questions.length + 1);
+          })} close={() => { setAdding(null); setMsg(null); }}>
           {feedback}
         </AddQuestion>
       )}
       {swapping && (
-        <SwapName content={content} pending={pending} save={(find, to) => commit({ kind: "swap", find, to }, version)} close={() => { setSwapping(false); setMsg(null); }}>
+        <SwapName content={content} pending={pending} save={(find, to) => commit({ kind: "swap", find, to }, `changing “${find}”`, `Changed to “${to}” everywhere`, () => setSwapping(false))} close={() => { setSwapping(false); setMsg(null); }}>
           {feedback}
         </SwapName>
       )}
-      <PaperBar {...bar}>
+      {clash && clashed && (
+        <ClashCard clash={clash} name={clashName} words={clashWords} looking={looking} look={setLooking}
+          mine={() => { setLooking(false); saver.keepMine(); }}
+          theirs={() => { setLooking(false); reset(); saver.drop(clash.place); }} />
+      )}
+      {checking && (
+        <LastCheck findings={findings} printing={checking === "print"} go={goTo} trust={trust} remake={askRemake} print={() => void print()} close={() => setChecking(null)} />
+      )}
+      <p className="sr-only" role="status">{said}</p>
+      <PaperBar {...bar} crowded>
+        <SaveState status={status} className="max-lg:hidden" />
+        {history("max-md:hidden")}
         {hasScheme ? (
           <button
             type="button"
@@ -485,8 +595,9 @@ export function Review({
           <ButtonLink href={`/papers/${id}/mark-scheme`} variant="ghost" size="sm">Mark scheme</ButtonLink>
         )}
         <ButtonLink href={`/papers/${id}/preview`} variant="outline" className="h-10! px-4! text-sm! max-sm:hidden">Preview</ButtonLink>
-        {menu.length ? <MoreMenu groups={menu} /> : null}
+        {menu.length ? <MoreMenu groups={menu} actions={canEdit ? [{ label: "Print", run: askToPrint }, { label: "Print the mark scheme", run: () => void saver.flush().then((ok) => { if (ok) void printPaper(id, "markscheme"); }) }] : []} /> : null}
         {canEdit ? <ButtonLink href={`/papers/${id}/share`} variant="quiet" className="h-10! rounded-full! px-4! text-sm! max-sm:hidden">Share</ButtonLink> : null}
+        {canEdit ? <Button variant="quiet" className="h-10! rounded-full! px-4! text-sm! max-lg:hidden" onClick={askToPrint}>Print</Button> : null}
         <ButtonLink href={`/papers/${id}/download`} className="h-10! rounded-full! px-3.5! text-sm! sm:px-4!">Download</ButtonLink>
       </PaperBar>
       <div className="grid min-w-0 grid-cols-1 gap-6 px-3 pt-6 pb-32 sm:px-6 lg:grid-cols-[minmax(0,1fr)_330px] xl:grid-cols-[minmax(110px,1fr)_minmax(0,760px)_minmax(330px,1fr)] md:pb-16">
@@ -497,15 +608,15 @@ export function Review({
         {notice}
         <div className="mx-auto mb-4 flex max-w-[760px] flex-wrap items-center gap-2">
           <span className="mr-auto text-sm font-semibold">{content.questions.length} {content.questions.length === 1 ? "question" : "questions"} · {content.totalMarks} marks</span>
+          {canEdit && <SaveState status={status} className="lg:hidden" />}
+          {history("md:hidden -my-1")}
+          {canEdit && <CheckPill findings={findings} open={() => setChecking("look")} />}
           <ButtonLink href={`/papers/${id}/preview`} variant="outline" size="sm" className="sm:hidden">Preview</ButtonLink>
           <span className="basis-full sm:hidden" />
           <ButtonLink href={`/papers/new?like=${id}`} prefetch={false} variant="ghost" className="rounded-full! px-2!" size="sm">Make another like this</ButtonLink>
-          {canEdit && <Button id="add-question" variant="outline" size="sm" className="rounded-full!" disabled={pending || dirty} onClick={e => beginAdding(e.currentTarget)}>Add a question</Button>}
-          {canEdit && <Button variant="outline" size="sm" className="rounded-full!" disabled={pending || dirty} onClick={() => { setMsg(null); setSwapping(true); }}>Change a name</Button>}
-          {!q && !side && !adding && undo?.version === version && (
-            <Button ref={undoButton} size="sm" variant="quiet" disabled={pending} onClick={() => commit({ kind: "restore", previous: undo.previous }, undo.version)}>Undo</Button>
-          )}
-          {!q && !side && !adding && !swapping && msg && <div className="w-full">{feedback}</div>}
+          {canEdit && <Button id="add-question" variant="outline" size="sm" className="rounded-full!" disabled={pending} onClick={e => beginAdding(e.currentTarget)}>Add a question</Button>}
+          {canEdit && <Button variant="outline" size="sm" className="rounded-full!" disabled={pending} onClick={() => { setMsg(null); setSwapping(true); }}>Change a name</Button>}
+          {!q && !side && !adding && !swapping && (msg || trouble) && <div className="w-full">{feedback}</div>}
         </div>
         <ViewTransition name={`paper-${id}`} share="sheet" default="none">
         <article aria-label="Question paper" className="paper-sheet mx-auto w-full max-w-[760px] min-w-0 [overflow-wrap:anywhere] px-6 py-8 text-[15px] leading-[1.55] sm:px-14 sm:py-12">
@@ -523,26 +634,27 @@ export function Review({
                   </ul>
                 </div>
               </>
-            ))(side?.kind === "front" && front ? front : originalFront, canEdit && side?.kind === "front")}
+            ))(front ?? originalFront, canEdit && side?.kind === "front")}
           </div>
           {content.caseStudies.map((cs, i) => {
             const here: Side = { kind: "source", index: i };
             const on = sameSide(side, here);
-            const shown = on && sourceFields ? sourceFields : null;
+            const shown = on && sourceFields ? sourceFields : sourceDraft(i);
             return (
               <div key={i} id={sideId(here)} onClick={(event) => tapped(event, () => !on && pickSide(here))} className={`mt-2 ${block(on)}`}>
                 {opener("Edit this source", on, () => pickSide(here))}
                 <CaseStudyView
                   cs={shown ? { title: shown.title, body: shown.body, tables: shown.tables, figures: shown.figures } : cs}
                   onItem={canEdit ? (ref, item, from) => openItem(here, ref, item, from) : undefined}
-                  title={<Words plain name="title" label="Title of the source" max={160} value={shown?.title ?? cs.title} on={canEdit && shown !== null} pending={pending} onChange={(title) => shown && updateSource({ ...shown, title: title.replace(/\n/g, " ") })} />}
-                  paragraph={(text, k) => <Words name={`body-${k}`} label={`Paragraph ${k + 1} on the page`} max={8000} value={text} on={canEdit && shown !== null} pending={pending} onChange={(next) => shown && updateSource({ ...shown, body: shown.body.map((old, n) => (n === k ? next : old)) })} />}
+                  title={<Words plain name="title" label="Title of the source" max={160} value={shown?.title ?? cs.title} on={canEdit && on} pending={pending} onChange={(title) => shown && updateSource({ ...shown, title: title.replace(/\n/g, " ") })} />}
+                  paragraph={(text, k) => <Words name={`body-${k}`} label={`Paragraph ${k + 1} on the page`} max={8000} value={text} on={canEdit && on} pending={pending} onChange={(next) => shown && updateSource({ ...shown, body: shown.body.map((old, n) => (n === k ? next : old)) })} />}
                 />
               </div>
             );
           })}
           <div ref={list} className={canEdit ? "mt-3 flex flex-col" : "mt-6 flex flex-col gap-2"}>
-            {content.questions.map((x, i) => {
+              {content.questions.map((x, i) => {
+              const own = questionDraft(x.number);
               const on = x.number === selected;
               return (
                 <div key={x.number} data-row>
@@ -550,7 +662,7 @@ export function Review({
                   <Between
                     before={x.number}
                     starts={startsPage(x)}
-                    disabled={pending || dirty}
+                    disabled={pending}
                     onAdd={(from) => beginAdding(from, x.number)}
                     onStart={(start) => breakPages(start ? [...starts, x.number] : starts.filter((n) => n !== x.number))}
                     onMove={(to) => moveBreak(x.number, to)}
@@ -565,7 +677,7 @@ export function Review({
                     <button
                       type="button"
                       data-move
-                      disabled={pending || dirty}
+                      disabled={pending}
                       aria-label={`Move question ${x.number}. Drag it, or use the up and down arrow keys.`}
                       onPointerDown={(event) => grab(event, list.current)}
                       onKeyDown={(event) => {
@@ -574,7 +686,7 @@ export function Review({
                         event.preventDefault();
                         if (to < 1 || to > content.questions.length) return;
                         refocus.current = `#question-${to} [data-move]`;
-                        commit({ kind: "move", number: x.number, to }, version);
+                        move(x.number, to);
                       }}
                       className="absolute top-2 -left-0.5 hidden h-10 w-6 cursor-grab touch-none place-items-center rounded-md text-text-2 hover:bg-[rgb(21_23_28/0.08)] active:cursor-grabbing sm:grid pointer-fine:opacity-0 pointer-fine:group-hover:opacity-100 pointer-fine:focus-visible:opacity-100"
                     >
@@ -582,19 +694,19 @@ export function Review({
                     </button>
                   ) : null}
                   {opener(`Fix question ${x.number}`, on, () => pick(x.number))}
-                  {canEdit && draftFor(x).parts.map(part => {
+                  {canEdit && (own ?? draftFor(x)).parts.map(part => {
                     const issue = markProblem(part);
                     return issue ? <div key={part.label} className="mb-2 font-sans"><Notice>Question {x.number}{part.label} · {issue}</Notice></div> : null;
                   })}
                   <QuestionView
-                    q={on && fields ? { ...x, stem: fields.stem, tables: fields.tables, figures: fields.figures } : x}
+                    q={own ? { ...x, stem: own.stem, tables: own.tables, figures: own.figures } : x}
                     onItem={canEdit ? (ref, item, from) => openItem(x.number, ref, item, from) : undefined}
-                    opening={(stem) => <Words name="stem" label={`Introduction to question ${x.number}`} max={6000} value={stem} on={on && canEdit} pending={pending} onChange={(text) => fields && update({ ...fields, stem: text })} />}
+                    opening={(stem) => <Words name="stem" label={`Introduction to question ${x.number}`} max={6000} value={own?.stem ?? stem} on={on && canEdit} pending={pending} onChange={(text) => fields && update({ ...fields, stem: text })} />}
                     wording={(pt) => (
                       <Words
                         name={pt.label}
                         label={`Wording of question ${x.number}${x.parts.length > 1 ? ` part ${pt.label}` : ""}`}
-                        value={on && fields ? fields.parts.find((p) => p.label === pt.label)?.text ?? pt.text : pt.text}
+                        value={own?.parts.find((p) => p.label === pt.label)?.text ?? pt.text}
                         on={on && canEdit}
                         pending={pending}
                         onChange={(text) => fields && update({ ...fields, parts: fields.parts.map((p) => (p.label === pt.label ? { ...p, text } : p)) })}
@@ -606,6 +718,17 @@ export function Review({
                       </RedPen>
                     )}
                   />
+                  {canEdit && (x.check?.state === "doubt" || x.check?.state === "unchecked") ? (
+                    <div className="mt-3 grid gap-2.5 rounded-2xl bg-warn-bg p-3.5 font-sans text-sm text-warn-ink">
+                      <p className="m-0">{x.check.state === "doubt" ? <><b>Check this answer.</b> When we answered this question a second time, we didn’t agree with the mark scheme.</> : <><b>Not double-checked.</b> Our second check couldn’t finish on this question, so read its mark scheme before you use it.</>}</p>
+                      {x.check.notes?.length ? <ul className="m-0 grid gap-1 pl-4.5">{x.check.notes.map((line) => <li key={line}>{line}</li>)}</ul> : null}
+                      <div className="flex flex-wrap gap-2">
+                        <Button size="sm" variant="outline" disabled={pending} onClick={() => trust(x.number)}>The answer is right</Button>
+                        <Button size="sm" variant="ghost" disabled={pending} onClick={() => { setMarked(true); pick(x.number); }}>Edit it</Button>
+                        <Button size="sm" variant="ghost" disabled={pending} onClick={() => askRemake(x.number)}>Remake for free</Button>
+                      </div>
+                    </div>
+                  ) : null}
                   {marked && x.modelAnswer && <p className="red-pen whitespace-pre-line"><b>Model answer</b>{"\n"}{x.modelAnswer}</p>}
                 </div>
                 </div>
@@ -620,7 +743,7 @@ export function Review({
       {canEdit && !q && !side ? <p className="m-0 text-sm text-text-2 max-lg:hidden">Tap anything on the paper to change it: the title, a source, a question, a table or a graph. Point between two questions to add one or start a new page.</p> : null}
       {canEdit && (q || side) ? (
         <aside ref={editor} id="question-editor" aria-label={q ? "Fix a question" : "Edit this part"} onKeyDown={event => {
-          if (event.key === "Escape" && !dirty && !note) closeEditor();
+          if (event.key === "Escape" && !note) void closeEditor();
           if (event.key !== "Tab" || window.matchMedia("(min-width: 1024px)").matches) return;
           const stops = Array.from(event.currentTarget.querySelectorAll<HTMLElement>("button, input, textarea, summary, select, a, [contenteditable]"))
             .filter(el => el.tabIndex >= 0 && !el.matches(":disabled") && el.getClientRects().length);
@@ -628,12 +751,18 @@ export function Review({
             event.preventDefault();
             stops[event.shiftKey ? stops.length - 1 : 0]?.focus();
           }
-        }} style={{ ["--at" as string]: `${top}px` }} className="sw-pop fixed inset-x-0 bottom-0 z-50 flex max-h-[78dvh] min-w-0 flex-col gap-3 overflow-hidden rounded-t-[24px] bg-white p-5 shadow-[0_0_0_0.5px_rgb(21_23_28/0.1),0_16px_50px_rgb(20_30_60/0.24)] lg:sticky lg:inset-x-auto lg:top-20 lg:bottom-auto lg:mt-(--at) lg:z-10 lg:max-h-[calc(100dvh-7rem)] lg:w-[320px] lg:rounded-[22px]">
-              <div className="flex items-center justify-between">
+        }} style={{ ["--at" as string]: `${top}px` }} className="sw-panel fixed inset-x-0 bottom-0 z-50 flex max-h-[78dvh] min-w-0 flex-col gap-3 overflow-clip rounded-t-[24px] bg-white px-5 pb-5 shadow-[0_0_0_0.5px_rgb(21_23_28/0.1),0_16px_50px_rgb(20_30_60/0.24)] max-lg:will-change-transform lg:sticky lg:inset-x-auto lg:top-20 lg:bottom-auto lg:mt-(--at) lg:z-10 lg:max-h-[calc(100dvh-7rem)] lg:w-[320px] lg:rounded-[22px]">
+              <div onPointerDown={grabSheet} className="-mx-5 shrink-0 touch-none px-5 pt-2 max-lg:cursor-grab lg:pt-5">
+              <div aria-hidden="true" className="mx-auto mb-2 h-1.5 w-10 rounded-full bg-[rgb(21_23_28/0.18)] lg:hidden" />
+              <div className="flex items-center gap-2">
                 <h2 className="m-0 text-[20px] font-[680] tracking-[-0.02em] outline-none" tabIndex={-1}>{q ? `Question ${q.number}` : side?.kind === "front" ? "Title and instructions" : "Source"}</h2>
-                <Button variant="ghost" size="sm" disabled={pending || dirty} onClick={closeEditor}>
+                <SaveState status={status} className="mr-auto max-lg:pl-1 lg:hidden" />
+                <span className="max-lg:hidden lg:mr-auto" />
+                {history("md:hidden -my-1")}
+                <Button variant="ghost" size="sm" disabled={pending} onClick={() => void closeEditor()}>
                   Done
                 </Button>
+              </div>
               </div>
               {q && <Segmented
                 label="What to do"
@@ -646,10 +775,7 @@ export function Review({
                 ]}
               />}
               {feedback}
-              {!dirty && undo && undo.version === version && (
-                <Button ref={undoButton} className="shrink-0" variant="quiet" disabled={pending} onClick={() => commit({ kind: "restore", previous: undo.previous }, undo.version)}>Undo</Button>
-              )}
-              <div className="min-h-0 overflow-y-auto overscroll-contain px-1 py-1 -mx-1">
+              <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-1 py-1 -mx-1">
               {!q && (
                 <fieldset className="m-0 flex min-w-0 flex-col gap-4 border-0 p-0" disabled={pending}>
                   <AnswerChecks checks={checks} change={changeLines} settle={(texts) => setSettled(new Set([...settled, ...texts]))} />
@@ -674,17 +800,19 @@ export function Review({
                   ))}
                   <Button
                     size="lg"
-                    disabled={pending || dirty}
+                    disabled={pending}
                     onClick={() =>
                       start(async () => {
                         setMsg(null);
-                        const input = JSON.stringify(["remake", q.number, way, version]);
+                        if (!(await saver.flush())) return setMsg({ tone: "danger", text: "Finish the change you’re making first." });
+                        const now = saver.now().version;
+                        const input = JSON.stringify(["remake", q.number, way, now]);
                         if (retry.current?.input !== input) retry.current = { input, token: crypto.randomUUID() };
-                        const r = await remake(id, q.number, way, retry.current.token, version).then((answer) => {
+                        const r = await remake(id, q.number, way, retry.current.token, now).then((answer) => {
                           retry.current = null;
                           return answer;
                         }, (e) => ({ error: explain(e) }));
-                        if (!r?.error) setDraft(null);
+                        if (!r?.error) reset();
                         setMsg(r?.error ? { tone: "danger", text: r.error } : { tone: "info", text: "Done. The old version is in the history if you want it back." });
                       })
                     }
@@ -698,12 +826,12 @@ export function Review({
               {q && fields && tab === "edit" && (
                 <fieldset className="m-0 flex min-w-0 flex-col gap-4 border-0 p-0" disabled={pending}>
                   <div className="grid grid-cols-3 gap-1">
-                    <Button size="sm" className="px-1!" variant="quiet" aria-label={`Move question ${q.number} up`} disabled={dirty || q.number === 1}
-                      onClick={() => commit({ kind: "move", number: q.number, to: q.number - 1 }, version)}>↑ Up</Button>
-                    <Button size="sm" className="px-1!" variant="quiet" aria-label={`Move question ${q.number} down`} disabled={dirty || q.number === content.questions.length}
-                      onClick={() => commit({ kind: "move", number: q.number, to: q.number + 1 }, version)}>↓ Down</Button>
-                    <Button size="sm" className="px-1! text-danger-ink!" variant="ghost" aria-label={`Remove question ${q.number}`} disabled={dirty || content.questions.length === 1}
-                      onClick={() => commit({ kind: "remove", number: q.number }, version)}>Remove</Button>
+                    <Button size="sm" className="px-1!" variant="quiet" aria-label={`Move question ${q.number} up`} disabled={q.number === 1}
+                      onClick={() => move(q.number, q.number - 1)}>↑ Up</Button>
+                    <Button size="sm" className="px-1!" variant="quiet" aria-label={`Move question ${q.number} down`} disabled={q.number === content.questions.length}
+                      onClick={() => move(q.number, q.number + 1)}>↓ Down</Button>
+                    <Button size="sm" className="px-1! text-danger-ink!" variant="ghost" aria-label={`Remove question ${q.number}`} disabled={content.questions.length === 1}
+                      onClick={() => commit({ kind: "remove", number: q.number }, `removing question ${q.number}`, `Question ${q.number} removed`, () => setSelected(Math.min(q.number, content.questions.length - 1)))}>Remove</Button>
                   </div>
                   {content.questions.length === 1 && <p className="m-0 text-[13px] text-text-2">Add another question before removing this one.</p>}
                   <AnswerChecks checks={checks} change={changeLines} settle={(texts) => setSettled(new Set([...settled, ...texts]))} />
@@ -737,14 +865,15 @@ export function Review({
                   </div>
                   <Textarea rows={3} value={note} onChange={(e) => setNote(e.target.value)} placeholder="Anything else? Optional" aria-label="Anything else" />
                   <Button
-                    disabled={pending || dirty || reasons.size === 0}
+                    disabled={pending || reasons.size === 0}
                     onClick={() =>
                       start(async () => {
-                        const r = await report(id, q.number, [...reasons], note, true, version).catch(e => ({ error: explain(e) }));
+                        if (!(await saver.flush())) return setMsg({ tone: "danger", text: "Finish the change you’re making first." });
+                        const r = await report(id, q.number, [...reasons], note, true, saver.now().version).catch(e => ({ error: explain(e) }));
                         if (!r?.error) {
                           setReasons(new Set());
                           setNote("");
-                          setDraft(null);
+                          reset();
                         }
                         setMsg(r?.error ? { tone: "danger", text: r.error } : { tone: "info", text: "Thanks. We've remade the question for free." });
                       })
@@ -755,18 +884,12 @@ export function Review({
                 </div>
               ) : null}
               </div>
-              {q && !dirty && (
+              {q && (
                 <div className="shrink-0 border-t border-line pt-3">
                   <Button variant="ghost" size="sm" className="w-full" disabled={pending} onClick={() => keep(q.number)}>Save to question bank</Button>
                 </div>
               )}
               {checks.length > 0 && <p className="m-0 shrink-0 text-[13px] font-semibold text-warn-ink">{checks.length} {checks.length === 1 ? "line" : "lines"} still to check</p>}
-              {dirty && (
-                <div className="flex shrink-0 gap-2 border-t border-line pt-3">
-                  <Button disabled={pending || !dirty} onClick={save} className="flex-1">{pending ? "Saving…" : "Save changes"}</Button>
-                  {dirty && <Button variant="ghost" disabled={pending} onClick={discardAll}>Discard</Button>}
-                </div>
-              )}
         </aside>
       ) : null}
       {itemEditor}

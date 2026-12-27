@@ -25,7 +25,7 @@ export type Usage = {
   pence: number;
   deadline?: number;
   retries?: number;
-  reserve?: (maximum: number) => Promise<(actual: number) => Promise<void>>;
+  reserve?: (maximum: number) => Promise<(actual: number | null) => Promise<void>>;
 };
 
 function failure(e: unknown) {
@@ -69,7 +69,7 @@ export async function structured<T extends z.ZodType>(schema: T, system: string,
       const err = failure(cause);
       const http = cause as {status?:number;headers?:Headers};
       if (accountProblem(cause)) await (await import("@/lib/ops/alerts")).alertAdmins("writer-account", { title: "Setwise can't use its Claude account", lines: [`Claude refused a request with code ${http.status}. Papers will keep failing until it's fixed, and credits are returned each time.`, "Check the credit balance, the monthly spend limit, the API key and the model name in the Claude Console."] });
-      if (err.kind === "rate" || (http?.status && http.status < 500)) await settle?.(0);
+      await settle?.(err.kind === "rate" || http?.status ? 0 : null);
       const delay = Math.max(1,Number(http?.headers?.get?.("retry-after") ?? 1)) * 1000;
       if ((usage.retries ?? 0) > 0 && (err.kind === "rate" || http?.status === 503 || http?.status === 529) && delay <= 5000 && Date.now()+delay+10000 < deadline) {
         usage.retries = (usage.retries ?? 0) - 1;

@@ -45,6 +45,7 @@ try {
   const button = name => page.getByRole("button",{name,exact:true});
   const radio = name => page.getByRole("radio",{name,exact:true});
   const paper = page.getByRole("article",{name:"Question paper"});
+  const saved = () => page.locator('[data-save="saved"]:visible').first().waitFor();
   const guide = async (on, check = async () => {}) => {
     for (const title of ["Which exam is it for?","What have you taught them?","How long have you got?","How should it look?"]) {
       await on.getByRole("heading",{name:title,exact:true}).waitFor();
@@ -110,8 +111,7 @@ try {
     return rect.top >= 68 && rect.bottom <= innerHeight - 78;
   }), true);
   await page.getByLabel("Wording (a)").fill("Explain one specific effect on the workshop.");
-  await button("Save changes").click();
-  await page.getByText(/Saved. Your change/).waitFor();
+  await saved();
   await page.reload();
   await paper.getByText(/specific effect on the workshop/).waitFor();
   step("graph editor");
@@ -130,8 +130,7 @@ try {
   await fits("graph editor");
   await capture("graph-editor-phone");
   await editor.getByRole("button", { name: "Done" }).click();
-  await button("Save changes").click();
-  await page.getByText(/Saved. Your change/).waitFor();
+  await saved();
   await page.reload();
   await paper.getByRole("button", { name: "Edit graph" }).click();
   assert.equal(await point.getAttribute("aria-label"), after);

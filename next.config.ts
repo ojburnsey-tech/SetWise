@@ -12,7 +12,7 @@ const csp = [
   "img-src 'self' data: blob: https://lh3.googleusercontent.com",
   "font-src 'self' data:",
   `connect-src 'self'${analyticsOn ? ` ${analyticsHost}` : ""}${sentryOn ? " https://*.ingest.sentry.io https://*.ingest.de.sentry.io" : ""}${isDev ? " ws:" : ""}`,
-  "frame-src 'none'",
+  "frame-src blob:",
   "object-src 'none'",
   "base-uri 'self'",
   "form-action 'self' https://checkout.stripe.com https://billing.stripe.com https://accounts.google.com https://login.microsoftonline.com",

@@ -48,7 +48,7 @@ describe.each(SAMPLES.map((s) => [`${s.subject} ${s.unit}`, s] as const))("%s", 
 
   it("uses only the chosen topics", () => {
     for (const topic of request(sample).topics) {
-      const { issues, paper } = write(request(sample, { topics: [topic], marks: 20 }));
+      const { issues, paper } = write(request(sample, { topics: [topic], marks: 20, kind: "class-test" }));
       expect(issues).toEqual([]);
       expect(paper.questions.flatMap((q) => q.parts.map((p) => p.topic)).every((t) => t === topic)).toBe(true);
     }

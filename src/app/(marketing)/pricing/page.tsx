@@ -67,7 +67,7 @@ const billing = [
   },
   {
     q: "Can I cancel or pause?",
-    a: "Cancel Pro in two clicks and keep it until the end of the month you've paid for. You can pause billing over the summer holidays and pick up again in September.",
+    a: "Cancel Pro in two clicks and keep it until the end of the month you've paid for. From May to August you can pause Pro until September and pay nothing in between.",
   },
   {
     q: "Do failed papers use credits?",

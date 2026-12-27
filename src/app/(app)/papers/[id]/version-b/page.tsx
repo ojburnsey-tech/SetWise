@@ -6,6 +6,8 @@ import { PaperScreen } from "@/components/papers/paper-screen";
 import { Button } from "@/components/ui/button";
 import { Check, Notice } from "@/components/ui/field";
 import { Panel } from "@/components/ui/panel";
+import Link from "next/link";
+import { nextAllowance, pageUsage } from "@/lib/credits";
 import { countCredits, creditsFor } from "@/lib/credits-plans";
 import { definition } from "@/lib/curriculum/catalogue";
 import { getPaperFor } from "@/lib/queries";
@@ -19,20 +21,29 @@ export default async function VersionB({ params, searchParams }: { params: Promi
   const { id } = await params;
   const { limit } = await searchParams;
   const { paper: p, owner } = await getPaperFor(id, user.id, dept?.org.id);
-  if (!owner || !p.content) notFound();
+  const source = p.status === "ready" ? p.content : p.status === "failed" ? p.sourceContent : null;
+  if (!owner || !source) notFound();
+  const usage = await pageUsage(user.id, dept?.org.id);
   const general = Boolean(definition(p.request.subject));
-  const cost = creditsFor(p.content.totalMarks);
-  const marks = p.content.questions.map((q) => q.parts.reduce((a, x) => a + x.marks, 0)).join(", ");
+  const cost = creditsFor(source.totalMarks);
+  const marks = source.questions.map((q) => q.parts.reduce((a, x) => a + x.marks, 0)).join(", ");
   return (
     <PaperScreen paper={p} title="Make a Version B" lede="A matching paper with new questions, for absences, resits or another class.">
     <Panel as="section" className="flex flex-col gap-5">
+      {cost > usage.most ? (
+        <Notice tone="warn">
+          This paper needs {countCredits(cost)} and your plan gives {usage.most} at a time, so waiting won&rsquo;t be enough. {usage.plan === "free" ? <Link href="/plans">See what Pro allows</Link> : "Duplicate the paper, take out some questions, then make a Version B of the shorter one."}
+        </Notice>
+      ) : cost > usage.remaining && !limit ? (
+        <Notice tone="warn">This needs {countCredits(cost)} and you have {usage.remaining} left. More arrive on {nextAllowance(usage).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", timeZone: "Europe/London" })}.</Notice>
+      ) : null}
       {limit ? <Notice tone="danger">{limit === "retry" ? "This form has changed. Check your library before making another version." : limit === "seats" ? "Your department needs to check its paid seats." : limit === "busy" ? "Two papers are in progress. Wait for one to finish." : `You need ${countCredits(cost)} to make this Version B. Check Plans to see when yours refill.`}</Notice> : null}
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
           <p className="m-0 mb-2 text-[13px] font-semibold text-text-3">Stays the same</p>
           <ul className="m-0 flex list-none flex-col gap-1.5 p-0">
             <li>
-              ✓ {p.content.totalMarks} marks, {p.content.minutes} minutes, same template
+              ✓ {source.totalMarks} marks, {source.minutes} minutes, same template
             </li>
             <li>✓ Same topics, in the same order</li>
             <li>✓ Same question types: {marks} marks</li>
@@ -48,7 +59,7 @@ export default async function VersionB({ params, searchParams }: { params: Promi
       </div>
       <div className="flex flex-wrap items-center justify-between gap-3 border-t border-line pt-4">
         <span className="text-sm text-text-3">Uses {countCredits(cost)} · comes with its own mark scheme</span>
-        <Button type="submit" form="vb" size="lg">
+        <Button type="submit" form="vb" size="lg" disabled={cost > usage.remaining}>
           Make Version B
         </Button>
       </div>

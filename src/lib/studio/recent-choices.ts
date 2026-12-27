@@ -30,6 +30,7 @@ export async function repeatChoices(id: string | undefined, userId: string, orgI
   if (typeof id !== "string" || !/^[\w-]{1,128}$/.test(id)) notFound();
   const { paper: original } = await getPaperFor(id, userId, orgId);
   const { subject, unit, level } = original.request;
-  if (original.status !== "ready" || !original.content || getUnit(subject, unit)?.level !== level) notFound();
+  const usable = (original.status === "ready" && original.content) || (original.status === "failed" && original.userId === userId);
+  if (!usable || getUnit(subject, unit)?.level !== level) notFound();
   return choicesFrom(original);
 }

@@ -11,16 +11,16 @@ import { bankList } from "@/lib/studio/bank";
 
 export const metadata = { title: "Question bank" };
 
-export default async function Bank({ searchParams }: { searchParams: Promise<{ saved?: string }> }) {
+export default async function Bank({ searchParams }: { searchParams: Promise<{ saved?: string; q?: string }> }) {
   const { user } = await requireTeacher();
-  const [rows, classes, { saved }] = await Promise.all([bankList(user.id), listClasses(user.id), searchParams]);
+  const [rows, classes, { saved, q }] = await Promise.all([bankList(user.id), listClasses(user.id), searchParams]);
   return (
     <>
       <PageHead back={{ href: "/library", label: "All papers" }} title="Question bank" lede="Find a question you’ve used before and build a fresh paper." />
       {rows.length > 0 ? (
         <>
           {saved && <div className="mb-5"><Notice tone="info">Your selection is in the bank. Only you can see it.</Notice></div>}
-          <QuestionBank share={networkOn()} token={randomUUID()} rows={rows} classes={classes.map(({ id, name, subject, level }) => ({ id, name, subject, level }))} />
+          <QuestionBank find={typeof q === "string" ? q.slice(0, 80) : ""} share={networkOn()} token={randomUUID()} rows={rows} classes={classes.map(({ id, name, subject, level }) => ({ id, name, subject, level }))} />
         </>
       ) : (
         <Panel className="max-w-xl space-y-3">

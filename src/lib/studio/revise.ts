@@ -8,7 +8,7 @@ import { figuresOf, keepFigures, type Figures } from "@/lib/figures/types";
 import { figureFaults } from "@/lib/figures/issues";
 import { MOST_PICTURES } from "@/lib/figures/limits";
 import { figuresSchema, tablesSchema } from "@/lib/figures/schema";
-import { caseStudyFor, paperTotal, type DataTable, type PaperContent, type Question } from "@/lib/papers/types";
+import { caseStudyFor, paperTotal, questionKey, type DataTable, type PaperContent, type Question } from "@/lib/papers/types";
 import { LONGEST, SHORTEST, countUses, swapWords } from "@/lib/papers/swap";
 import { plainWords, roomWithStyle, tidyWords } from "@/lib/papers/wording";
 import { requestForContent } from "./change";
@@ -49,12 +49,15 @@ const edit = z.discriminatedUnion("kind", [
   z.object({ kind: z.literal("source"), index: z.number().int().min(0), source, questions: z.array(z.object({ number, draft })).max(60) }),
   z.object({ kind: z.literal("pages"), starts: z.array(number).max(200), fit: z.boolean() }),
   z.object({ kind: z.literal("swap"), find: required(LONGEST).refine(s => s.trim().length >= SHORTEST), to: required(LONGEST) }),
-  z.object({ kind: z.literal("restore"), previous: recordId }),
+  z.object({ kind: z.literal("trust"), number }),
+  z.object({ kind: z.literal("restore"), previous: recordId, step: z.boolean().optional() }),
 ]);
 const submission = z.object({
-  id: recordId, version: z.string().regex(/^[a-f0-9]{64}$/), token: z.uuid(), edit,
+  id: recordId, version: z.string().regex(/^[a-f0-9]{64}$/), token: z.uuid(), edit, join: z.boolean().optional(),
 });
 export type PaperEdit = z.infer<typeof edit>;
+const STEPPED = "Undid or redid a change";
+const JOIN_WITHIN = 2 * 60_000;
 type Saved = Pick<typeof paper.$inferSelect, "content" | "updatedAt">;
 
 export function editorVersion(row: Saved) {
@@ -88,7 +91,7 @@ function applySource(content: PaperContent, edit: Extract<PaperEdit, { kind: "so
   const next = withItems({ ...old, title, body: edit.source.body.filter(p => plainWords(p).trim()).map(tidyWords) }, edit.source.tables, edit.source.figures);
   if (edit.source.tables) delete next.data;
   const unchanged = JSON.stringify(next) === JSON.stringify(old);
-  if (unchanged && !edit.questions.length) throw new StudioError("Make a change before saving.");
+  if (unchanged && !edit.questions.length) throw new StudioError("Make a change before saving.", "same");
   content.caseStudies[edit.index] = next;
   for (const { number, draft } of edit.questions) {
     const index = content.questions.findIndex(q => q.number === number);
@@ -127,12 +130,12 @@ function applyDraft(question: Question, data: QuestionDraft): Question {
     delete point.calculation;
     return point;
   });
-  const result = withItems({ ...question, parts, markScheme }, data.tables, data.figures);
+  const result = withItems({ ...question, parts, markScheme, ...(question.check ? { check: { state: "teacher" as const } } : {}) }, data.tables, data.figures);
   if (data.stem && plainWords(data.stem).trim()) result.stem = tidyWords(data.stem);
   else if (data.stem !== undefined) delete result.stem;
   if (data.modelAnswer.trim()) result.modelAnswer = data.modelAnswer;
   else delete result.modelAnswer;
-  if (JSON.stringify(draftFor(result)) === JSON.stringify(draftFor(question))) throw new StudioError("Make a change before saving.");
+  if (JSON.stringify(draftFor(result)) === JSON.stringify(draftFor(question))) throw new StudioError("Make a change before saving.", "same");
   return result;
 }
 
@@ -157,7 +160,7 @@ const clipped = (name: string) => (name.length > 60 ? name.slice(0, 57) + "…" 
 
 function insert(content: PaperContent, question: Question, at = content.questions.length + 1) {
   const index = Math.min(at, content.questions.length + 1) - 1;
-  content.questions.splice(index, 0, question);
+  content.questions.splice(index, 0, { ...question, id: crypto.randomUUID() });
   return index + 1;
 }
 
@@ -169,7 +172,7 @@ function setPages(content: PaperContent, { starts, fit }: Extract<PaperEdit, { k
   }
   if (fit) content.fit = true;
   else delete content.fit;
-  if (JSON.stringify(content) === before) throw new StudioError("Make a change before saving.");
+  if (JSON.stringify(content) === before) throw new StudioError("Make a change before saving.", "same");
 }
 
 function removeQuestion(content: PaperContent, index: number, subject: string) {
@@ -208,9 +211,10 @@ export async function revisePaper(userId: string, input: z.infer<typeof submissi
     const [row] = await tx.select().from(paper)
       .where(and(eq(paper.id, id), eq(paper.userId, userId), eq(paper.status, "ready"))).for("update");
     if (!row?.content || editorVersion(row) !== data.version) {
-      throw new StudioError("This paper has changed or is unavailable. Copy any edits you want to keep, then reopen it.");
+      throw new StudioError("This paper has changed or is unavailable. Copy any edits you want to keep, then reopen it.", "changed");
     }
     let content = structuredClone(row.content);
+    for (const q of content.questions) q.id ??= questionKey(q);
     let label: string;
     let { demo, originShareId, title } = row;
     if (edit.kind === "restore") {
@@ -218,11 +222,11 @@ export async function revisePaper(userId: string, input: z.infer<typeof submissi
       if (!v) throw new StudioError("Choose a version of this paper from History.");
       content = v.content;
       if (row.content.title === row.title) title = content.title;
-      label = "Restored an earlier version";
+      label = edit.step ? STEPPED : "Restored an earlier version";
     } else if (edit.kind === "front") {
       const instructions = edit.instructions.map(line => line.trim()).filter(Boolean);
       const named = edit.title.trim();
-      if (named === row.title && JSON.stringify(instructions) === JSON.stringify(content.instructions)) throw new StudioError("Make a change before saving.");
+      if (named === row.title && JSON.stringify(instructions) === JSON.stringify(content.instructions)) throw new StudioError("Make a change before saving.", "same");
       title = named;
       Object.assign(content, { title: named, instructions });
       label = "Edited the title and instructions";
@@ -258,7 +262,7 @@ export async function revisePaper(userId: string, input: z.infer<typeof submissi
       const to = edit.to.trim();
       const uses = countUses({ ...content, title }, find);
       if (!uses) throw new StudioError("“" + find + "” isn’t on this paper. Check the spelling and capital letters.");
-      if (find === to) throw new StudioError("Make a change before saving.");
+      if (find === to) throw new StudioError("Make a change before saving.", "same");
       for (const q of content.questions) q.caseStudyIndex ??= caseStudyFor(content, q);
       content = swapWords({ ...content, title }, find, to);
       if (content.title.length > 120 || content.questions.some(q => q.parts.some(p => plainWords(p.text).length > 2000))) throw new StudioError("That makes some of the wording too long. Choose something shorter.");
@@ -273,6 +277,11 @@ export async function revisePaper(userId: string, input: z.infer<typeof submissi
         revised.caseStudyIndex ??= caseStudyFor(content, question);
         content.questions[index] = revised;
         label = "Edited question " + edit.number;
+      } else if (edit.kind === "trust") {
+        const question = content.questions[index];
+        if (!question.check || question.check.state === "teacher") throw new StudioError("You’ve already checked this question.");
+        question.check = { state: "teacher" };
+        label = "Checked the answer to question " + edit.number;
       } else if (edit.kind === "remove") {
         removeQuestion(content, index, row.request.subject);
         label = "Removed question " + edit.number;
@@ -291,14 +300,17 @@ export async function revisePaper(userId: string, input: z.infer<typeof submissi
     const request = requestForContent(row.request, content);
     const previous = await previousVersion(tx, id, edit.kind === "front" || edit.kind === "swap" ? { ...row.content, title: row.title } : row.content);
     const updatedAt = new Date(Math.max(Date.now(), previous.createdAt.getTime()+1, row.updatedAt.getTime()+1));
-    const [saved] = await tx.update(paper).set({ content, request, updatedAt, demo, originShareId, title }).where(eq(paper.id, id))
+    const [saved] = await tx.update(paper).set({ content, request, kind: request.kind, updatedAt, demo, originShareId, title }).where(eq(paper.id, id))
       .returning({ content: paper.content, updatedAt: paper.updatedAt });
-    await tx.insert(paperVersion).values({ paperId: id, label, content, createdAt: updatedAt, byUser: true });
+    const joins = previous.byUser && previous.label === label && (label === STEPPED || (data.join && Date.now() - previous.createdAt.getTime() < JOIN_WITHIN));
+    const [kept] = joins
+      ? await tx.update(paperVersion).set({ content, createdAt: updatedAt }).where(eq(paperVersion.id, previous.id)).returning({ id: paperVersion.id })
+      : await tx.insert(paperVersion).values({ paperId: id, label, content, createdAt: updatedAt, byUser: true }).returning({ id: paperVersion.id });
     await tx.update(paperReview).set({ revision: sql`'edited:' || ${paperReview.revision}`, updatedAt })
       .where(and(eq(paperReview.paperId, id), ne(paperReview.state, "withdrawn"), notLike(paperReview.revision, "edited:%")));
-    return previous.id + ":" + editorVersion(saved);
+    return [previous.id, editorVersion(saved), kept.id].join(":");
   }).then(receipt => {
-    const [previous, version] = receipt.split(":");
-    return { previous, version };
+    const [previous, version, saved] = receipt.split(":");
+    return { previous, version, saved };
   });
 }

@@ -2,7 +2,8 @@ import { expect, it } from "vitest";
 import { control } from "../scripts/faults";
 import { assemble, publicationIssues } from "@/lib/ai/assembly";
 import { demoPlan, demoQuestion } from "@/lib/ai/demo";
-import { SUBJECTS } from "@/lib/curriculum";
+import { planIssues } from "@/lib/ai/quality";
+import { getUnit, SUBJECTS } from "@/lib/curriculum";
 import type { PaperContent, PaperRequest } from "@/lib/papers/types";
 
 it("uses the verified working in the printed scheme and model answer without leaking it into the question", () => {
@@ -88,6 +89,10 @@ it("plans in-range totals without impossible tariffs or repeated questions", () 
     for (const kind of ["class-test", "booklet", "quiz", "mock"] as const) {
       for (const marks of [5, 6, 7, 9, 10, 12, 15, 20, 25, 30, 37, 40, 50, 55, 60, 80, 90, 100, 120]) {
         const req = { ...unit, kind, topics: [unit.topics[0]], marks, minutes: marks };
+        if (kind === "mock" && marks !== getUnit(unit.subject, unit.unit)!.examMarks) {
+          expect(planIssues(req, demoPlan(req))).toContain("A full mock needs the marks of the live exam");
+          continue;
+        }
         const plan = demoPlan(req);
         const qs = plan.outline.map((_, i) => demoQuestion(plan, i, true));
         const issues = publicationIssues(req, plan, qs, assemble(req, plan, qs));

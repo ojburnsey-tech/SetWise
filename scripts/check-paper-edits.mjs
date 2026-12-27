@@ -1,5 +1,7 @@
 import assert from "node:assert/strict";
 
+const saved = page => page.locator('[data-save="saved"]:visible').first().waitFor();
+
 export async function checkPaperEdits(page, capture, exportsFor) {
   const editor = page.locator("#question-editor");
   const paper = page.getByRole("article", { name: "Question paper" });
@@ -19,12 +21,16 @@ export async function checkPaperEdits(page, capture, exportsFor) {
   await press(editor.getByText("Mark scheme (a)", { exact: true }));
   await editor.getByLabel("Point 1 for part (a)").fill("Accept a relevant example [1]");
   await editor.getByLabel("Model answer").fill("Example from Gráinne.");
-  await press(button("Save changes"));
+  await saved(page);
   await total(12);
   await paper.getByText(/add up to 1 but this part is worth 3/).waitFor();
   await capture("edited-scheme");
   await exportsFor(12, "Accept a relevant example [1]", "Example from Gráinne.");
-  await press(button("Undo"));
+  const back = page.getByRole("button", { name: /^Undo ./ }).filter({ visible: true }).first();
+  for (let i = 0; i < 6 && await back.count(); i++) {
+    await press(back);
+    await saved(page);
+  }
   await total(10);
   assert.equal(await editor.getByLabel("Marks for part (a)", { exact: true }).inputValue(), "1");
   await press(button("Move question 1 down"));
@@ -43,7 +49,7 @@ export async function checkPaperEdits(page, capture, exportsFor) {
   await press(box.getByRole("radio", { name: "Question bank" }));
   await press(box.getByRole("button", { name: /Add question · 4 marks/ }));
   await total(10);
-  await page.getByText("Question added.").waitFor();
+  await page.getByText("Question added").waitFor();
   await press(button("Undo"));
   await total(6);
   await press(button("Add a question"));
@@ -79,8 +85,7 @@ export async function checkLevelEdit(page) {
   await page.getByRole("button", { name: "Fix question 1" }).press("Enter");
   await editor.getByText("Mark scheme (a)", { exact: true }).press("Enter");
   await editor.getByLabel("Level 3 descriptor").fill("A clear judgement with evidence from the case.");
-  await editor.getByRole("button", { name: "Save changes" }).press("Enter");
-  await editor.getByRole("button", { name: "Undo" }).waitFor();
+  await saved(page);
   await editor.getByRole("button", { name: "Done" }).press("Enter");
   await page.getByRole("button", { name: "Mark scheme", exact: true }).press("Enter");
   await page.getByText("A clear judgement with evidence from the case.", { exact: false }).waitFor();

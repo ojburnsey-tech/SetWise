@@ -1,48 +1,68 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useEffectEvent, useRef, useState } from "react";
 import { GlassMenuSurface } from "@/components/glass/glass-root";
+import { Match, wordsOf } from "@/components/ui/match";
+import { useApple } from "@/lib/platform";
 
 type Hit = { group: string; title: string; sub: string; href: string };
 
 const OPEN = "sw-open-search";
 
 export function SearchButton() {
+  const apple = useApple();
   return (
     <button
       type="button"
       onClick={() => window.dispatchEvent(new Event(OPEN))}
       className="flex h-10 items-center gap-2 rounded-xl px-3 text-sm text-text-2 hover:bg-ink-soft"
-      aria-label="Search, shortcut Command K"
+      aria-label={`Search, shortcut ${apple ? "Command" : "Control"} K`}
     >
       <svg width="17" height="17" viewBox="0 0 18 18" fill="none" aria-hidden="true">
         <circle cx="8" cy="8" r="5.5" stroke="currentColor" strokeWidth="1.8" />
         <path d="M12.2 12.2L16 16" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
       </svg>
-      <kbd className="hidden rounded-md px-1.5 text-[11px] text-text-3 shadow-[inset_0_0_0_1px_rgb(21_23_28/0.16)] lg:inline">⌘K</kbd>
+      <kbd className="hidden rounded-md px-1.5 text-[11px] text-text-3 shadow-[inset_0_0_0_1px_rgb(21_23_28/0.16)] lg:inline">{apple ? "⌘K" : "Ctrl K"}</kbd>
     </button>
   );
 }
 
 export function CommandPalette() {
+  const apple = useApple();
   const router = useRouter();
   const [open, setOpen] = useState(false);
   const [q, setQ] = useState("");
-  const [hits, setHits] = useState<Hit[]>([]);
+  const [found, setFound] = useState<{ q: string | null; hits: Hit[]; failed?: boolean }>({ q: null, hits: [] });
   const [sel, setSel] = useState(0);
+  const { hits } = found;
+  const current = found.q === q;
+  const eager = useRef(false);
+  const list = useRef<HTMLDivElement>(null);
+  const opened = useRef(false);
   const input = useRef<HTMLInputElement>(null);
   const back = useRef<HTMLElement | null>(null);
 
+  const hide = useEffectEvent(() => close());
+  const arrived = useEffectEvent((next: { q: string; hits: Hit[]; failed?: boolean }) => {
+    setFound(next);
+    setSel(0);
+    if (eager.current) go(next.hits[0]);
+    eager.current = false;
+  });
+
   useEffect(() => {
     const show = () => {
+      if (opened.current) return;
+      opened.current = true;
       back.current = document.activeElement as HTMLElement;
       setOpen(true);
     };
     const key = (e: KeyboardEvent) => {
-      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+      if ((e.metaKey || e.ctrlKey) && !e.altKey && !e.shiftKey && e.key.toLowerCase() === "k") {
         e.preventDefault();
-        show();
+        if (opened.current) hide();
+        else show();
       }
     };
     window.addEventListener(OPEN, show);
@@ -59,12 +79,9 @@ export function CommandPalette() {
     const ctrl = new AbortController();
     const t = setTimeout(() => {
       fetch(`/api/search?q=${encodeURIComponent(q)}`, { signal: ctrl.signal })
-        .then((r) => (r.ok ? r.json() : []))
-        .then((h: Hit[]) => {
-          setHits(h);
-          setSel(0);
-        })
-        .catch(() => {});
+        .then((r) => (r.ok ? r.json() : Promise.reject(new Error("Search failed"))))
+        .then((h: Hit[]) => arrived({ q, hits: h }))
+        .catch(() => { if (!ctrl.signal.aborted) arrived({ q, hits: [], failed: true }); });
     }, 120);
     return () => {
       clearTimeout(t);
@@ -73,8 +90,11 @@ export function CommandPalette() {
   }, [q, open]);
 
   function close() {
+    opened.current = false;
+    eager.current = false;
     setOpen(false);
     setQ("");
+    setSel(0);
     back.current?.focus();
   }
 
@@ -82,6 +102,11 @@ export function CommandPalette() {
     if (!h) return;
     close();
     router.push(h.href);
+  }
+
+  function move(to: number) {
+    setSel(to);
+    list.current?.querySelector(`#sw-hit-${to}`)?.scrollIntoView({ block: "nearest" });
   }
 
   if (!open) return null;
@@ -100,21 +125,25 @@ export function CommandPalette() {
             <input
               ref={input}
               value={q}
-              onChange={(e) => setQ(e.target.value)}
+              onChange={(e) => { eager.current = false; setQ(e.target.value); }}
               onKeyDown={(e) => {
                 if (e.key === "Escape") close();
                 if (e.key === "ArrowDown") {
                   e.preventDefault();
-                  setSel((s) => Math.min(s + 1, hits.length - 1));
+                  if (hits.length) move((sel + 1) % hits.length);
                 }
                 if (e.key === "ArrowUp") {
                   e.preventDefault();
-                  setSel((s) => Math.max(s - 1, 0));
+                  if (hits.length) move((sel - 1 + hits.length) % hits.length);
                 }
-                if (e.key === "Enter") go(hits[sel]);
+                if (e.key === "Tab") e.preventDefault();
+                if (e.key === "Enter" && !e.nativeEvent.isComposing) {
+                  if (current) go(hits[sel]);
+                  else eager.current = true;
+                }
               }}
-              placeholder="Search papers, classes and templates"
-              aria-label="Search papers, classes and templates"
+              placeholder="Search papers, questions, classes or a printed code"
+              aria-label="Search papers, questions, classes or a printed code"
               role="combobox"
               aria-expanded="true"
               aria-controls="sw-search-results"
@@ -123,7 +152,7 @@ export function CommandPalette() {
             />
             <kbd className="rounded-md px-1.5 text-xs text-text-3 shadow-[inset_0_0_0_1px_rgb(21_23_28/0.16)]">esc</kbd>
           </div>
-          <div id="sw-search-results" role="listbox" aria-label="Results" className="max-h-[60vh] overflow-auto p-2">
+          <div ref={list} id="sw-search-results" role="listbox" aria-label="Results" className="max-h-[60vh] overflow-auto p-2">
             {groups.map((g) => (
               <div key={g} role="group" aria-label={g}>
                 <div className="px-3 pt-2.5 pb-1 text-xs font-semibold text-text-3">{g}</div>
@@ -139,13 +168,13 @@ export function CommandPalette() {
                         id={`sw-hit-${idx}`}
                         role="option"
                         aria-selected={on}
-                        onMouseEnter={() => setSel(idx)}
+                        onMouseMove={() => { if (!on) setSel(idx); }}
                         onClick={() => go(h)}
                         className={`flex cursor-pointer items-center justify-between gap-3 rounded-xl px-3 py-2 ${on ? "bg-ink text-white" : ""}`}
                       >
                         <span className="flex min-w-0 flex-col">
-                          <span className="truncate font-semibold">{h.title}</span>
-                          <span className={`text-[13px] ${on ? "text-white/80" : "text-text-3"}`}>{h.sub}</span>
+                          <span className="truncate font-semibold"><Match text={h.title} words={wordsOf(found.q ?? "")} /></span>
+                          <span className={`text-[13px] ${on ? "text-white/80" : "text-text-3"}`}><Match text={h.sub} words={wordsOf(found.q ?? "")} /></span>
                         </span>
                         <span aria-hidden="true" className={on ? "" : "invisible"}>
                           ↵
@@ -155,12 +184,12 @@ export function CommandPalette() {
                   })}
               </div>
             ))}
-            {!hits.length ? <p className="m-0 px-4 py-7 text-center text-text-2">Nothing matches yet.</p> : null}
+            {!hits.length && found.q !== null ? <p role="status" className="m-0 px-4 py-7 text-center text-text-2">{found.failed ? "Search isn’t working right now. Check your connection and type again." : `Nothing matches “${found.q}”.`}</p> : null}
           </div>
           <div className="flex gap-4 border-t border-line px-4 py-2.5 text-xs text-text-3">
             <span>↑ ↓ to move</span>
             <span>↵ to open</span>
-            <span>⌘K from anywhere</span>
+            <span>{apple ? "⌘K" : "Ctrl K"} from anywhere</span>
           </div>
         </div>
       </GlassMenuSurface>

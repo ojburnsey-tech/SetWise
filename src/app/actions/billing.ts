@@ -5,6 +5,7 @@ import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import type Stripe from "stripe";
 import { checkAction } from "@/lib/action-input";
+import { ATTEMPT_MS, findCheckout, settled, subscriptionOf } from "@/lib/checkout-recovery";
 import { recordAgreement } from "@/lib/agreements";
 import { currentContract, settleRefund, withdraw } from "@/lib/contracts";
 import { db, type DB } from "@/lib/db";
@@ -13,6 +14,7 @@ import { operation, subscription } from "@/lib/db/app-schema";
 import { LEGAL_VERSION } from "@/lib/legal/identity";
 import { pounds, PRICE_NOTICE_DAYS, PRO_PENCE } from "@/lib/legal/offer";
 import { salesOpen } from "@/lib/ops/sales";
+import { pausedNow, pauseOf, summerPause } from "@/lib/pause";
 import { appUrl } from "@/lib/site";
 import { stripe, stripeConfigured } from "@/lib/stripe";
 import { isDepartmentAdmin, requireTeacher } from "@/lib/session";
@@ -23,8 +25,8 @@ type Tx = Parameters<Parameters<DB["transaction"]>[0]>[0];
 type Payer = "user" | "organization";
 const unavailable = "/plans?unavailable=1";
 const existing = "/plans?existing=1";
+const checking = "/plans?checking=1";
 const ended = ["canceled", "incomplete_expired"];
-const ATTEMPT_MS = 23 * 3600000;
 
 function payer(type: Payer, id: string) {
   return and(eq(subscription.referenceType, type), eq(subscription.referenceId, id));
@@ -49,6 +51,12 @@ export async function startCheckout(form: FormData) {
   if (!price || !Number.isSafeInteger(quantity) || quantity < 1 || quantity > 200) redirect("/plans?setup=1");
   if (form.get("agree") !== "on") redirect(`/plans/order?plan=${plan}${school ? `&seats=${quantity}` : ""}&agree=1`);
   const key = "checkout:" + type + ":" + id;
+  const begin = async (tx: Tx) => {
+    const attempt = crypto.randomUUID();
+    const intent = { state: "creating", externalId: attempt, units: quantity, expiresAt: new Date(Date.now() + ATTEMPT_MS) };
+    await tx.insert(operation).values({ key, ...intent }).onConflictDoUpdate({ target: operation.key, set: intent });
+    return { attempt };
+  };
   const prepare = async (tx: Tx) => {
     await lock(tx, key);
     const [sub] = await tx.select().from(subscription).where(payer(type, id));
@@ -67,19 +75,19 @@ export async function startCheckout(form: FormData) {
     const [receipt] = await tx.select().from(operation).where(eq(operation.key, key));
     if (receipt?.state === "closing" && receipt.expiresAt && receipt.expiresAt > new Date()) return unavailable;
     if (receipt?.state === "creating") {
-      if (!receipt.externalId || !receipt.expiresAt || receipt.expiresAt <= new Date() || receipt.units !== quantity) return existing;
-      return { attempt: receipt.externalId };
+      if (!receipt.externalId || !receipt.expiresAt) return existing;
+      if (receipt.expiresAt > new Date() && receipt.units === quantity) return { attempt: receipt.externalId };
+      if (!settled(receipt)) return checking;
     }
     if (receipt?.externalId) {
-      const prior = await stripe().checkout.sessions.retrieve(receipt.externalId);
+      const prior = receipt.state === "creating" ? (await findCheckout(receipt)).session : await stripe().checkout.sessions.retrieve(receipt.externalId);
+      if (!prior) return begin(tx);
+      if (receipt.state === "creating") await tx.update(operation).set({ state: "checkout", externalId: prior.id, expiresAt: null }).where(eq(operation.key, key));
       if (prior.status === "open") return prior.url && receipt.units === quantity ? prior.url : existing;
-      const linked = typeof prior.subscription === "string" ? prior.subscription : prior.subscription?.id;
+      const linked = subscriptionOf(prior);
       if (prior.status !== "expired" && (!linked || linked !== sub?.stripeSubscriptionId)) return existing;
     }
-    const attempt = crypto.randomUUID();
-    const intent = { state: "creating", externalId: attempt, units: quantity, expiresAt: new Date(Date.now() + ATTEMPT_MS) };
-    await tx.insert(operation).values({ key, ...intent }).onConflictDoUpdate({ target: operation.key, set: intent });
-    return { attempt };
+    return begin(tx);
   };
   const intent = await db.transaction(prepare).catch(() => unavailable);
   if (typeof intent === "string") redirect(intent);
@@ -129,9 +137,11 @@ async function changePro(userId: string, change: Stripe.SubscriptionUpdateParams
     if (!sub?.stripeSubscriptionId || ended.includes(sub.status)) return "/plans";
     const updated = await stripe().subscriptions.update(sub.stripeSubscriptionId, change);
     if (updated.id !== sub.stripeSubscriptionId) return unavailable;
+    const renews = updated.items?.data[0]?.current_period_end;
     await tx.update(subscription).set({
       cancelAtPeriodEnd: updated.cancel_at_period_end,
-      pausedUntil: updated.pause_collection?.resumes_at ? new Date(updated.pause_collection.resumes_at * 1000) : null,
+      ...pauseOf(updated),
+      ...(renews ? { periodEnd: new Date(renews * 1000) } : {}),
       status: updated.status,
       updatedAt: new Date(),
     }).where(eq(subscription.id, sub.id));
@@ -169,10 +179,23 @@ export async function undoCancel() {
 
 export async function pauseForSummer() {
   const { user } = await requireTeacher();
-  const now = new Date();
-  const year = now.getUTCMonth() >= 8 ? now.getUTCFullYear() + 1 : now.getUTCFullYear();
-  const resumes = new Date(Date.UTC(year, 8, 1));
+  const [sub] = await db.select().from(subscription).where(payer("user", user.id));
+  const offer = sub && summerPause(sub);
+  if (!offer) redirect("/plans/cancel?late=1");
   return changePro(user.id, {
-    pause_collection: { behavior: "void", resumes_at: Math.floor(resumes.getTime() / 1000) },
+    pause_collection: { behavior: "void", resumes_at: Math.floor(offer.until.getTime() / 1000) },
+    metadata: { pausedFrom: String(Math.floor(offer.from.getTime() / 1000)) },
   }, "/plans?paused=1");
+}
+
+export async function resumePro(form: FormData) {
+  const { user } = await requireTeacher();
+  checkAction([], form);
+  const [sub] = await db.select().from(subscription).where(payer("user", user.id));
+  if (!sub?.pausedUntil || sub.pausedUntil <= new Date()) redirect("/plans");
+  const charged = pausedNow(sub);
+  if (charged !== (form.get("charge") === "yes")) redirect("/plans?check=1");
+  const change: Stripe.SubscriptionUpdateParams = { pause_collection: "", metadata: { pausedFrom: "" } };
+  if (charged) Object.assign(change, { billing_cycle_anchor: { type: "now" }, proration_behavior: "none", payment_behavior: "error_if_incomplete" } satisfies Stripe.SubscriptionUpdateParams);
+  return changePro(user.id, change, "/plans?resumed=1");
 }

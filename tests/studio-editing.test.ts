@@ -262,3 +262,49 @@ it("changes a name in the title, the paper and the mark scheme, and puts all of 
   expect((await fresh()).title).toBe(title);
   expect(JSON.stringify((await fresh()).content)).toContain("Zorvex’s costs");
 });
+
+it("keeps one history entry for a burst of typing, and separate ones for separate changes", async () => {
+  const typed = (text: string, expected: string, join: boolean) => {
+    const draft = draftFor(content.questions[0]);
+    draft.modelAnswer = text;
+    return revisePaper(teacher, { ...submit({ kind: "edit", number: 1, draft }, expected), join });
+  };
+  const first = await typed("O", version, false);
+  const second = await typed("On", first.version, true);
+  const third = await typed("One", second.version, true);
+  expect(second.saved).toBe(first.saved);
+  expect(third.saved).toBe(first.saved);
+  expect(await history()).toHaveLength(2);
+  expect((await history())[1].content.questions[0].modelAnswer).toBe("One");
+  const front = await revisePaper(teacher, { ...submit({ kind: "front", title: "Another title", instructions: content.instructions }, third.version), join: true });
+  expect(front.saved).not.toBe(first.saved);
+  await db.update(paperVersion).set({ createdAt: new Date(Date.now() - 10 * 60_000) }).where(eq(paperVersion.paperId, id));
+  const late = await revisePaper(teacher, { ...submit({ kind: "front", title: "A later title", instructions: content.instructions }, front.version), join: true });
+  expect(late.saved).not.toBe(front.saved);
+});
+
+it("walks back and forwards through several changes without losing one or filling the history", async () => {
+  const states = [content.questions[0].modelAnswer ?? ""];
+  let now = { version, saved: "" };
+  const ids: string[] = [];
+  for (const text of ["First", "Second", "Third"]) {
+    const draft = draftFor((await fresh()).content!.questions[0]);
+    draft.modelAnswer = text;
+    const result = await revisePaper(teacher, submit({ kind: "edit", number: 1, draft }, now.version));
+    if (!ids.length) ids.push(result.previous);
+    ids.push(result.saved);
+    states.push(text);
+    now = result;
+  }
+  const at = async () => (await fresh()).content!.questions[0].modelAnswer ?? "";
+  for (const i of [2, 1, 0, 1, 2, 3, 2]) {
+    now = await revisePaper(teacher, submit({ kind: "restore", previous: ids[i], step: true }, now.version));
+    expect(await at()).toBe(states[i]);
+  }
+  expect(await history()).toHaveLength(5);
+  const draft = draftFor((await fresh()).content!.questions[0]);
+  draft.modelAnswer = "Fourth";
+  const after = await revisePaper(teacher, submit({ kind: "edit", number: 1, draft }, now.version));
+  await revisePaper(teacher, submit({ kind: "restore", previous: ids[2], step: true }, after.version));
+  expect(await at()).toBe("Second");
+});

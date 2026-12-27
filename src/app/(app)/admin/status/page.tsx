@@ -6,7 +6,7 @@ import { PageHead } from "@/components/app/page-head";
 import { Button } from "@/components/ui/button";
 import { Notice } from "@/components/ui/field";
 import { Meter, Panel, Pill } from "@/components/ui/panel";
-import { dailyBudget } from "@/lib/ai/budget";
+import { dailyBudget, unsureKey } from "@/lib/ai/budget";
 import { db } from "@/lib/db";
 import { operation } from "@/lib/db/app-schema";
 import { pendingMigrations } from "@/lib/ops/health";
@@ -25,11 +25,12 @@ export default async function Status({ searchParams }: { searchParams: Promise<{
   await requireAdmin();
   const { test } = await searchParams;
   const budget = dailyBudget();
-  const [paused, jobs, pending, [spent]] = await Promise.all([
+  const [paused, jobs, pending, [spent], [unsure]] = await Promise.all([
     writerPaused(),
     jobStates(),
     pendingMigrations().catch(() => null),
     db.select({ units: operation.units }).from(operation).where(eq(operation.key, budget.key)),
+    db.select({ units: operation.units }).from(operation).where(eq(operation.key, unsureKey(budget.key))),
   ]);
   const locked = process.env.AI_DISABLED === "1";
   const pence = (spent?.units ?? 0) / 1000;
@@ -57,7 +58,7 @@ export default async function Status({ searchParams }: { searchParams: Promise<{
         </Panel>
         <Panel className="flex flex-col gap-3">
           <h2 className="m-0 text-[19px] font-[650]">AI spending today</h2>
-          <p className="m-0 text-text-2">About £{(pence / 100).toFixed(2)} of £{(budget.cap / 100).toFixed(2)}, an estimate that includes papers being written now.</p>
+          <p className="m-0 text-text-2">About £{(pence / 100).toFixed(2)} of £{(budget.cap / 100).toFixed(2)}, an estimate that includes papers being written now.{unsure ? ` Up to £${(unsure.units / 100000).toFixed(2)} of it is held for requests that were cut off, so Claude may have charged less.` : ""}</p>
           <Meter value={pence} max={budget.cap} label="AI spending today" tone={pence >= budget.cap * 0.8 ? "danger" : "ink"} />
           <SafeForm action={testAlert} className="mt-auto">
             <Button type="submit" variant="outline">Send me a test alert</Button>

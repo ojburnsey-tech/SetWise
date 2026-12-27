@@ -21,7 +21,17 @@ export const FAQ: { q: string; a: string; group: FaqGroup }[] = [
   {
     group: "Papers",
     q: "Can I edit a paper before I print it?",
-    a: "Yes. You can remake any single question, make it easier or harder, go back to an earlier version, and download a Word file to edit however you like.",
+    a: "Yes. Tap anything on the paper to change it. Your changes save as you type, and you can undo them. You can also remake a single question, make it easier or harder, go back to an earlier version, or download a Word file.",
+  },
+  {
+    group: "Papers",
+    q: "I deleted a paper by mistake. Can I get it back?",
+    a: "Yes, for 30 days. Open All papers, choose Recently deleted and press Put back. Its mark scheme and earlier versions come back too.",
+  },
+  {
+    group: "Papers",
+    q: "What is the code at the bottom of a printed paper?",
+    a: "It matches the printed pages to their mark scheme. Type it into search and Setwise opens the exact questions and answers from that day, even if you've changed the paper since.",
   },
   {
     group: "Papers",
@@ -51,7 +61,7 @@ export const FAQ: { q: string; a: string; group: FaqGroup }[] = [
   {
     group: "Plans and credits",
     q: "Can I cancel or pause Pro?",
-    a: "Yes. You can cancel in two clicks and keep Pro until the end of the month you've paid for. You can also pause billing over the summer holidays and pick up again in September.",
+    a: "Yes. You can cancel in two clicks and keep Pro until the end of the month you've paid for. From May to August you can also pause Pro until September and pay nothing in between.",
   },
   {
     group: "Your data",

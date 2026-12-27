@@ -83,6 +83,8 @@ export const paper = pgTable(
     }),
     classId: text("class_id").references(() => schoolClass.id, { onDelete: "set null" }),
     parentId: text("parent_id"),
+    familyId: text("family_id"),
+    sourceContent: jsonb("source_content").$type<PaperContent>(),
     variant: text("variant").notNull().default("A"),
     title: text("title").notNull(),
     kind: text("kind").notNull(),
@@ -99,10 +101,11 @@ export const paper = pgTable(
     hideMarkSchemeUntil: timestamp("hide_mark_scheme_until"),
     demo: boolean("demo").notNull().default(false),
     originShareId: text("origin_share_id"),
+    deletedAt: timestamp("deleted_at"),
     createdAt: created(),
     updatedAt: timestamp("updated_at").notNull().defaultNow(),
   },
-  (t) => [index("paper_user_idx").on(t.userId), index("paper_org_idx").on(t.organizationId), index("paper_origin_share_idx").on(t.originShareId)],
+  (t) => [index("paper_user_idx").on(t.userId, t.createdAt), index("paper_family_idx").on(t.familyId), index("paper_deleted_idx").on(t.deletedAt).where(sql`${t.deletedAt} is not null`), index("paper_org_idx").on(t.organizationId), index("paper_origin_share_idx").on(t.originShareId)],
 );
 
 export const paperVersion = pgTable(
@@ -118,6 +121,46 @@ export const paperVersion = pgTable(
     createdAt: created(),
   },
   (t) => [index("paper_version_paper_idx").on(t.paperId)],
+);
+
+export const printedCopy = pgTable(
+  "printed_copy",
+  {
+    code: text("code").primaryKey(),
+    paperId: text("paper_id")
+      .notNull()
+      .references(() => paper.id, { onDelete: "cascade" }),
+    revision: text("revision").notNull(),
+    content: jsonb("content").$type<PaperContent>().notNull(),
+    createdAt: created(),
+  },
+  (t) => [uniqueIndex("printed_copy_revision").on(t.paperId, t.revision)],
+);
+
+export const classroomPost = pgTable(
+  "classroom_post",
+  {
+    id: id(),
+    userId: text("user_id")
+      .notNull()
+      .references(() => user.id, { onDelete: "cascade" }),
+    paperId: text("paper_id")
+      .notNull()
+      .references(() => paper.id, { onDelete: "cascade" }),
+    courseId: text("course_id").notNull(),
+    kind: text("kind").$type<"assignment" | "material">().notNull(),
+    state: text("state").$type<"sending" | "unsure" | "draft" | "posted">().notNull(),
+    title: text("title").notNull(),
+    revision: text("revision").notNull(),
+    fileId: text("file_id"),
+    itemId: text("item_id"),
+    link: text("link"),
+    schemeFileId: text("scheme_file_id"),
+    schemeItemId: text("scheme_item_id"),
+    updatedAt: timestamp("updated_at").notNull().defaultNow(),
+    createdAt: created(),
+  },
+  (t) => [uniqueIndex("classroom_post_place").on(t.paperId, t.courseId, t.kind)],
 );
 
 export const questionReport = pgTable("question_report", {
@@ -180,6 +223,7 @@ export const subscription = pgTable(
     seats: integer("seats"),
     periodEnd: timestamp("period_end"),
     cancelAtPeriodEnd: boolean("cancel_at_period_end").notNull().default(false),
+    pausedFrom: timestamp("paused_from"),
     pausedUntil: timestamp("paused_until"),
     createdAt: created(),
     updatedAt: timestamp("updated_at").notNull().defaultNow(),

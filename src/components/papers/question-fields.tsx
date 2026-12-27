@@ -54,7 +54,7 @@ export function QuestionFields({ draft, onChange, children }: Props) {
   return (
     <>
       {children}
-      <div className="grid gap-1.5 text-sm font-semibold">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-1.5 text-sm font-semibold">
         <span aria-hidden="true">Introduction</span>
         <RichText still look={`${inputClass} h-auto! py-2.5 font-normal`} label="Introduction" max={6000} value={draft.stem ?? ""} placeholder="Optional. Printed before the first part." onChange={stem => onChange({ ...draft, stem })} />
       </div>
@@ -64,9 +64,9 @@ export function QuestionFields({ draft, onChange, children }: Props) {
         });
         const problem = markProblem(part);
         return (
-          <fieldset key={part.label} className="m-0 grid min-w-0 gap-3 border-0 p-0 border-t border-line pt-4">
+          <fieldset key={part.label} className="m-0 grid min-w-0 grid-cols-[minmax(0,1fr)] gap-3 border-0 p-0 border-t border-line pt-4">
             <legend className="sr-only">Part {part.label}</legend>
-            <div className="grid gap-1.5 text-sm font-semibold">
+            <div className="grid grid-cols-[minmax(0,1fr)] gap-1.5 text-sm font-semibold">
               <span aria-hidden="true">Wording {part.label}</span>
               <RichText still look={`${inputClass} h-auto! min-h-20 py-2.5 font-normal`} label={`Wording ${part.label}`} max={2000} value={part.text} onChange={text => change({ text })} />
             </div>

@@ -2,7 +2,7 @@
 
 import { ActionForm, useSafeAction } from "@/components/ui/action-form";
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { createPaper } from "@/app/actions/papers";
 import { TemplatePicker } from "@/components/papers/template-picker";
 import { SubjectLevel } from "@/components/app/subject-level";
@@ -14,6 +14,7 @@ import { Panel } from "@/components/ui/panel";
 import { Popup } from "@/components/ui/popup";
 import { Segmented } from "@/components/ui/segmented";
 import { unitTitle } from "@/lib/curriculum/levels";
+import { readPreference } from "@/lib/studio/preferences";
 import { paperChoices, sizeFor, topicsFor, unitsFor, type Options } from "@/lib/studio/paper-choices";
 import { countCredits, creditsFor, MARKS_PER_CREDIT, needsPro } from "@/lib/credits-plans";
 import { pounds, PRO_PENCE } from "@/lib/legal/offer";
@@ -38,6 +39,8 @@ export function CreateForm(p: Props) {
   const subject = p.subjects.find(s => s.id === subjectId)?.name ?? "";
   const units = unitsFor(p.subjects, sl);
   const unit = units.find(u => u.code === unitCode);
+  const settings = useMemo(() => p.subjects.find(s => s.id === subjectId)?.settings ?? [], [p.subjects, subjectId]);
+  const understood = useMemo(() => readPreference(focus, [...settings, ...topics]), [focus, settings, topics]);
   const cost = creditsFor(marks);
   const locked = needsPro(kind) && !p.pro;
 
@@ -147,14 +150,20 @@ export function CreateForm(p: Props) {
           {unit?.mock === false ? (
             <p className="m-0 text-sm text-text-2">There's no full mock here, because this unit is assessed by coursework, practical or performance work, or by a paper that relies on recordings or pictures. Quizzes, class tests and booklets still work.</p>
           ) : null}
-          <div className="grid gap-4 sm:grid-cols-2">
+          {kind === "mock" && unit ? (
+            <p className="m-0 rounded-2xl bg-ink-soft px-4 py-3 text-sm">
+              <input type="hidden" name="marks" value={unit.examMarks} />
+              <input type="hidden" name="minutes" value={unit.examMinutes} />
+              <strong>{unit.examMarks} marks in {unit.examMinutes} minutes</strong>, the same as the real {unit.code} exam. For any other length, choose a class test.
+            </p>
+          ) : <div className="grid gap-4 sm:grid-cols-2">
             <Field label="Total marks" hint={kind === "quiz" ? `up to ${QUIZ_MARKS}, 1 credit for every ${MARKS_PER_CREDIT}` : `1 credit for every ${MARKS_PER_CREDIT}`} htmlFor="marks">
               <Input id="marks" name="marks" type="number" inputMode="numeric" required min={5} max={mostMarks(kind)} value={marks || ""} onChange={(e) => patch({ marks: Number(e.target.value) })} />
             </Field>
             <Field label="Time in minutes" htmlFor="minutes">
               <Input id="minutes" name="minutes" type="number" inputMode="numeric" required min={5} max={180} value={minutes || ""} onChange={(e) => patch({ minutes: Number(e.target.value) })} />
             </Field>
-          </div>
+          </div>}
         </section>
 
         <TemplatePicker templates={p.templates} subject={subject} kind={kind} preferred={form.preferredTemplate}
@@ -165,8 +174,11 @@ export function CreateForm(p: Props) {
             <Field label="Title" hint="Optional" htmlFor="title">
               <Input id="title" name="title" maxLength={120} value={title} onChange={e => patch({ title: e.target.value })} placeholder="We'll name it from the topics" />
             </Field>
-            <Field label="Context or skill to practise" hint="Optional. Use a topic or setting from your subject, or a word such as harder. Leave out pupil details." htmlFor="focus">
-              <Textarea id="focus" name="focus" rows={3} maxLength={400} value={focus} onChange={e => patch({ focus: e.target.value })} placeholder="For example: include one calculation, and make it harder" />
+            <Field label="Context or skill to practise" hint="Optional. Use a topic or setting from your subject, or words such as harder or no calculations. Leave out pupil details." htmlFor="focus">
+              <Textarea id="focus" name="focus" rows={3} maxLength={400} value={focus} onChange={e => patch({ focus: e.target.value })} placeholder="For example: set it in a bakery, no calculations" aria-describedby="focus-read" />
+              <span id="focus-read" role="status" className="mt-1.5 block text-[13px] text-text-2 empty:hidden">
+                {!focus.trim() ? null : understood.length ? <>Setwise will read this as: {understood.map((value, i) => <span key={value}>{i ? ", " : ""}<strong className="font-semibold text-text">{value}</strong></span>)}. Anything else is left out.</> : `Setwise didn't recognise this, so it won't change the paper. Try a topic, harder${settings.length ? `, or a setting such as ${settings[0]}` : ""}.`}
+              </span>
             </Field>
             <Check name="includeModelAnswers" checked={includeModelAnswers} onChange={e => patch({ includeModelAnswers: e.target.checked })} label="Include model answers in the mark scheme" />
           </div>

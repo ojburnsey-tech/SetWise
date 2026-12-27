@@ -28,6 +28,7 @@ type Props = {
   connected: boolean;
   courses: { id: string; name: string; section?: string }[];
   courseError: string | null;
+  posts: { courseId: string; kind: string; state: string; link: string | null; old: boolean }[];
   hasDepartment: boolean;
   departmentName: string | null;
   shared: boolean;
@@ -43,7 +44,14 @@ export function ShareTabs(p: Props) {
   const canPost = p.googleAvailable && p.connected && p.courses.length > 0 && !p.courseError;
   const [tab, setTab] = useState(p.saved ? "department" : canPost ? "classroom" : p.hasDepartment ? "department" : "file");
   const [state, action, pending] = useSafeAction(p.post, undefined);
-  const [kind, setKind] = useState("assignment");
+  const last = p.posts.find((x) => p.courses.some((c) => c.id === x.courseId));
+  const [kind, setKind] = useState(last?.kind ?? "assignment");
+  const [course, setCourse] = useState(last?.courseId ?? (p.courses.length === 1 ? p.courses[0].id : ""));
+  const [draft, setDraft] = useState(false);
+  const [separate, setSeparate] = useState(false);
+  const there = p.posts.find((x) => x.courseId === course && x.kind === kind);
+  const place = p.courses.find((c) => c.id === course)?.name;
+  const updating = there && !separate;
   const [connecting, setConnecting] = useState(false);
   const [failed, setFailed] = useState(false);
 
@@ -98,29 +106,42 @@ export function ShareTabs(p: Props) {
           <Notice tone="info">You have no classes in Google Classroom. Create a class there or choose Paper file to download the questions.</Notice>
         ) : state?.link ? (
           <div className="flex flex-col gap-3">
-            <Notice tone="info">Posted to Google Classroom.</Notice>
-            <div className="flex gap-2">
+            <Notice tone="info">{state.state === "draft" ? "Draft saved in Google Classroom. Pupils can't see it until you post it." : state.again ? "Google Classroom now has the latest pages." : "Posted to Google Classroom."}</Notice>
+            {state.schemeFailed ? <Notice tone="danger">The mark scheme wasn’t scheduled. Come back to this page and update the post to try again.</Notice> : null}
+            <div className="flex gap-4">
               <a href={state.link} target="_blank" rel="noreferrer" className="font-semibold">
                 Open it in Classroom
               </a>
+              <a href={`/papers/${p.paperId}/share`} className="font-semibold">Back to sharing</a>
             </div>
           </div>
         ) : (
           <ActionForm failed={Boolean(state?.error)} action={action} className="flex flex-col gap-4">
             {state?.error ? <Notice tone="danger">{state.error}</Notice> : null}
             <div className="grid gap-3 sm:grid-cols-2">
-              <Popup label="Class" name="courseId" placeholder={p.courses.length ? "Choose a class" : "No classes found"} options={p.courses.map((c) => ({ value: c.id, label: c.section ? `${c.name} · ${c.section}` : c.name }))} />
+              <Popup label="Class" name="courseId" value={course} onChange={(next) => { setCourse(next); setSeparate(false); }} placeholder={p.courses.length ? "Choose a class" : "No classes found"} options={p.courses.map((c) => ({ value: c.id, label: c.section ? `${c.name} · ${c.section}` : c.name }))} />
               <Popup
                 label="Post as"
                 name="kind"
                 value={kind}
-                onChange={setKind}
+                onChange={(next) => { setKind(next); setSeparate(false); }}
                 options={[
                   { value: "assignment", label: "Assignment" },
                   { value: "material", label: "Material" },
                 ]}
               />
             </div>
+            {there ? (
+              <div role="status" className="flex flex-col gap-2 rounded-2xl bg-ink-soft px-4 py-3 text-sm">
+                <p className="m-0">
+                  {there.state === "unsure" ? `Google didn't confirm the last post to ${place}. We'll check Classroom before sending anything.`
+                    : there.state === "draft" ? `There's a draft of this paper in ${place}. Pupils can't see it yet.` : `This paper is already in ${place}.`}
+                  {there.old && there.state !== "unsure" ? " You've changed the paper since, so Classroom has the older pages." : ""}
+                </p>
+                {there.link ? <a href={there.link} target="_blank" rel="noreferrer" className="w-fit font-semibold">Open it in Classroom</a> : null}
+                {there.state === "unsure" ? null : <Check name="separate" checked={separate} onChange={(e) => setSeparate(e.target.checked)} label="Leave that one alone and add a separate copy" />}
+              </div>
+            ) : null}
             <Field label="Title" htmlFor="title">
               <Input id="title" name="title" defaultValue={p.title} />
             </Field>
@@ -138,11 +159,11 @@ export function ShareTabs(p: Props) {
               </div>
             ) : null}
             <Check name="markSchemeAfterDue" defaultChecked label="Schedule the mark scheme for published assignments with a due date" />
-            <Check name="draft" label="Save as a draft in Classroom instead of posting now" />
+            {updating && there.state === "posted" ? null : <Check name="draft" checked={draft} onChange={(e) => setDraft(e.target.checked)} label="Save as a draft in Classroom instead of posting now" />}
             <div className="flex flex-wrap items-center justify-between gap-3 border-t border-line pt-4">
               <span className="text-[13px] text-text-3">Connected as {p.email}</span>
               <Button type="submit" size="lg" disabled={pending || !p.courses.length}>
-                {pending ? "Posting…" : "Post to Google Classroom"}
+                {pending ? "Sending…" : updating && there.state === "posted" ? "Update the post" : draft ? (updating ? "Update the draft" : "Save as a draft") : updating && there.state === "draft" ? "Post the draft" : "Post to Google Classroom"}
               </Button>
             </div>
           </ActionForm>

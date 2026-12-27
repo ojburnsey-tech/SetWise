@@ -73,7 +73,9 @@ Paste in [the note for IT teams](#for-school-it-teams).
 
 ### 11. "I've lost my earlier version"
 
-**Check:** deleting a paper deletes its history too. Getting a deleted paper back means restoring the whole database, which would undo everyone else's work, so don't offer it.
+**Check:** a deleted paper stays in Recently deleted for 30 days, with its history. After that, getting it back means restoring the whole database, which would undo everyone else's work, so don't offer it.
+
+> If the paper was deleted, open All papers, choose Recently deleted and press Put back. That works for 30 days.
 
 > Every change is saved. Open the paper's menu, choose Version history, pick the version you want and choose Go back to this version. It's free, and you can switch back again.
 
@@ -105,7 +107,7 @@ Paste in [the note for IT teams](#for-school-it-teams).
 
 ### 16. "I'm not sure whether it posted"
 
-> Please look in Classroom and in your Google Drive before trying again, so your class doesn't get it twice. If it isn't in either, you can safely post again. If only the mark scheme is missing, please don't repost the paper. You can add the mark scheme in Classroom yourself.
+> Open the paper's Share page, choose the same class and press the button again. Setwise looks in Classroom first and updates the post if it's there, so your class won't get it twice. If only the mark scheme is missing, pressing the button again adds it.
 
 ## Plans and credits
 

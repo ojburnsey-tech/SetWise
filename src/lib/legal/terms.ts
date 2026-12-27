@@ -78,7 +78,7 @@ The price, what Pro includes and the payment dates are shown before you subscrib
 
 Pro renews every month, and we take the payment from your card on the same date each month, until you end it. Stripe handles the payment and we never see your full card number. If a payment fails, we may try it again. If it still fails we may move you to the free plan. We don't charge late fees.
 
-You can pause Pro over the summer holidays. We don't take payments during a pause, and your account works as a free account. Payments start again on the first payment date after the pause ends, and we email you before that.
+From May to August you can pause Pro until 1 September. Pro stays on until the end of the month you've already paid for. After that your account works as a free account and we don't take payments. Payments start again on the first payment date after the pause ends, and we email you before that. You can start Pro again sooner from Plans. If the pause has begun, we take a payment that day and it becomes your new payment date.
 
 We may change the price of Pro if our costs, taxes or the features we offer change. We'll email you at least ${PRICE_NOTICE_DAYS} days before a new price applies. It never affects a month you've already paid for, and you can cancel before it starts.
 

@@ -3,6 +3,7 @@ import type { AnswerSpace } from "./space";
 import { plainWords } from "./wording";
 
 export const NOT_OFFICIAL = "Practice paper, not an official exam paper";
+export const footLine = (note?: string) => (note ? `${NOT_OFFICIAL}   ·   ${note}` : NOT_OFFICIAL);
 
 export type PaperKind = "quiz" | "class-test" | "booklet" | "mock";
 
@@ -13,6 +14,7 @@ export type PaperRequest = {
   unit: string;
   topics: string[];
   kind: PaperKind;
+  madeAs?: PaperKind;
   minutes: number;
   marks: number;
   focus?: string;
@@ -45,7 +47,11 @@ export type MarkPoint = {
   levels?: { level: string; marks: string; descriptor: string }[];
 };
 
+export type AnswerCheck = { state: "passed" | "doubt" | "unchecked" | "teacher"; notes?: string[] };
+
 export type Question = {
+  id?: string;
+  check?: AnswerCheck;
   number: number;
   topic: string;
   commandWord: string;
@@ -119,6 +125,13 @@ export const KIND_LABEL: Record<PaperKind, string> = {
 
 export const QUIZ_MARKS = 40;
 
+export function questionKey(q: Question) {
+  if (q.id) return q.id;
+  let hash = 7;
+  for (const letter of q.parts.map((p) => p.originalText ?? p.text).join("\n")) hash = (hash * 31 + letter.codePointAt(0)!) >>> 0;
+  return `q${q.number}-${hash.toString(36)}`;
+}
+
 export const mostMarks = (kind: PaperKind) => (kind === "quiz" ? QUIZ_MARKS : 160);
 
 export function partTotal(q: Question) {
@@ -168,3 +181,19 @@ export function codeLines(listing: Listing) {
     .split("\n")
     .map((line) => line.replace(/^ +/, (spaces) => "\u00a0".repeat(spaces.length)) || "\u00a0");
 }
+
+export type GridPaper = {
+  id: string;
+  name: string;
+  title: string;
+  heading: string;
+  meta: string;
+  note: string | null;
+  status: string;
+  accent: string | null;
+  preview: PagePreview | null;
+  classId: string | null;
+  className: string | null;
+  shared: boolean;
+  found: { number: number; text: string } | null;
+};

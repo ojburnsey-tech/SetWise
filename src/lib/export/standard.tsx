@@ -5,7 +5,7 @@ import { FigureViews } from "@/lib/figures/print";
 import { EndMark, Gap, NeedsRoom, NewPage, Ruled, bulk, clip, columnWeights, leadHeight, narrowEnough, numeric, openingHeight, paragraphs, printQuestion, schemeEntry, splitCredit, type PrintPart, type PrintQuestion } from "@/lib/designs/kit";
 import { asParagraph, marksBeside, tableShare, withCommas } from "@/lib/papers/unit";
 import { answerRoom, spaceHeight, takeSpace, type AnswerRoom } from "@/lib/papers/space";
-import { NOT_OFFICIAL, codeLines, listingTitle, partTotal, printTables, type Exhibits, type Listing } from "@/lib/papers/types";
+import { footLine, codeLines, listingTitle, partTotal, printTables, type Exhibits, type Listing } from "@/lib/papers/types";
 import { MINIMAL, type TemplateStyle } from "@/lib/templates";
 import type { PdfOptions } from "./pdf";
 
@@ -33,6 +33,7 @@ export function makeStyles(o: PdfOptions, tight = 0) {
   const type: Type = { scale: s, body: { fontFamily: body }, strong, head, narrow: house, accent };
   return {
     type,
+    note: o.footnote,
     scale: s,
     ease,
     leading: LEADING[tight],
@@ -80,7 +81,7 @@ function Footer({ s, label, more }: { s: S; label: string; more?: boolean }) {
       <Frame t={s.type} total={more !== undefined} />
       {more === undefined ? null : <EndMark style={line} turn={TURN}>{more ? TURN : "End of questions"}</EndMark>}
       <Text fixed style={{ ...s.footer, bottom: 37, right: FRAME.edge + 100 * s.scale }}>{clip(label, s.scale > 1 ? 52 : 90)}</Text>
-      <Text fixed style={{ ...s.footer, bottom: 37 - 11 * s.scale }}>{NOT_OFFICIAL}</Text>
+      <Text fixed style={{ ...s.footer, bottom: 37 - 11 * s.scale }}>{footLine(s.note)}</Text>
       <Text fixed style={{ ...s.footer, bottom: 37 - 11 * s.scale, left: undefined, width: 100 * s.scale, textAlign: "right" }} render={({ pageNumber, totalPages }) => `Page ${pageNumber} of ${totalPages}`} />
     </>
   );

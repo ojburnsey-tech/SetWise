@@ -13,6 +13,9 @@
   --color-danger-ink: #8a1c13;
   --color-warn-bg: #fff4e5;
   --color-warn-ink: #6b3a00;
+  --color-danger-bg: #fdecea;
+  --color-ok-bg: #e6f4ea;
+  --color-ok-ink: #14532d;
   --color-page: #f7f7f8;
   --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
   --font-paper: Arial, Helvetica, sans-serif;
@@ -413,5 +416,133 @@ a:active > .page-lift {
   .figure-tools {
     background: #15171c;
     backdrop-filter: none;
+  }
+}
+
+[aria-selected="true"] > * > * > .sw-match {
+  background: none;
+  box-shadow: none;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.sw-match {
+  background: #ffe38a;
+  color: inherit;
+  border-radius: 3px;
+  box-shadow: 0 0 0 1px #ffe38a;
+}
+
+@media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
+  .sw-panel {
+    animation: sw-in 160ms cubic-bezier(0.2, 0.9, 0.3, 1);
+    transform-origin: top left;
+  }
+}
+
+.sw-tick path {
+  stroke-dasharray: 16;
+  animation: sw-tick 260ms ease-out;
+}
+
+@keyframes sw-tick {
+  from {
+    stroke-dashoffset: 16;
+  }
+}
+
+.sw-pulse {
+  animation: sw-pulse 900ms ease-in-out infinite alternate;
+}
+
+@keyframes sw-pulse {
+  to {
+    opacity: 0.3;
+  }
+}
+
+.sw-changed {
+  animation: sw-changed 1200ms ease-out;
+}
+
+@keyframes sw-changed {
+  from {
+    background-color: #ffeeb0;
+  }
+}
+
+.sw-toast {
+  animation: sw-toast-in 380ms cubic-bezier(0.2, 1.1, 0.3, 1);
+}
+
+.sw-toast-out {
+  opacity: 0;
+  transform: translateY(10px) scale(0.97);
+  transition: opacity 160ms ease-in, transform 160ms ease-in;
+}
+
+@keyframes sw-toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(28px) scale(0.94);
+  }
+}
+
+.sw-dialog {
+  box-shadow: 0 30px 80px rgb(10 15 30 / 0.34);
+  animation: sw-in 200ms cubic-bezier(0.2, 0.9, 0.3, 1);
+}
+
+.sw-dialog::backdrop {
+  background: rgb(21 23 28 / 0.32);
+}
+
+.sw-turn {
+  animation: sw-turn 260ms cubic-bezier(0.2, 0.9, 0.3, 1);
+}
+
+.sw-turn-prev {
+  --turn: -48px;
+}
+
+@keyframes sw-turn {
+  from {
+    opacity: 0;
+    transform: translateX(var(--turn, 48px));
+  }
+}
+
+[data-paper] a {
+  -webkit-touch-callout: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  [data-paper] .paper-more {
+    opacity: 0;
+    transition: opacity 120ms ease-out;
+  }
+
+  [data-paper]:is(:hover, :focus-within) .paper-more {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sw-tick path,
+  .sw-pulse,
+  .sw-toast,
+  .sw-dialog,
+  .sw-turn {
+    animation: none;
+  }
+
+  .sw-toast-out {
+    transform: none;
+  }
+}
+
+@media (prefers-contrast: more) {
+  .sw-match {
+    outline: 1px solid currentColor;
   }
 }

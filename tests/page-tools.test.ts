@@ -93,12 +93,25 @@ describe("class averages", () => {
     expect(["", "5", "-1", "1e1", "two", "1.2.3"].map((text) => readAverage(text, 4))).toEqual(Array(6).fill(null));
   });
   it("adds up topics by marks, weakest first", () => {
-    const rows = [{ number: 1, topic: "Force", marks: 2 }, { number: 2, topic: "Force", marks: 8 }, { number: 3, topic: "Motion", marks: 4 }, { number: 4, topic: "Energy", marks: 5 }];
-    expect(topicResults(rows, { 1: "2", 2: "2", 3: "3", 4: "" })).toEqual([
-      { topic: "Force", share: 0.4, numbers: [1, 2], verdict: "again" },
-      { topic: "Motion", share: 0.75, numbers: [3], verdict: "secure" },
+    const rows = [{ key: "a", number: 1, topic: "Force", marks: 2 }, { key: "b", number: 2, topic: "Force", marks: 8 }, { key: "c", number: 3, topic: "Motion", marks: 4 }, { key: "d", number: 4, topic: "Energy", marks: 5 }];
+    expect(topicResults(rows, { a: "2", b: "2", c: "3", d: "" })).toEqual([
+      { topic: "Force", share: 0.4, numbers: ["1", "2"], verdict: "again" },
+      { topic: "Motion", share: 0.75, numbers: ["3"], verdict: "secure" },
     ]);
     expect(resultRows(SAMPLE_PAPER).reduce((sum, row) => sum + row.marks, 0)).toBe(SAMPLE_PAPER.totalMarks);
+  });
+  it("gives each part's marks to its own topic, and says when a total mixes topics", () => {
+    const rows = [{ key: "m", number: 1, topic: "Finance, People", marks: 10, parts: [{ label: "(a)", topic: "Finance", marks: 4 }, { label: "(b)", topic: "People", marks: 6 }] }];
+    expect(topicResults(rows, { "m (a)": "4", "m (b)": "1.5" })).toEqual([
+      { topic: "People", share: 0.25, numbers: ["1(b)"], verdict: "again" },
+      { topic: "Finance", share: 1, numbers: ["1(a)"], verdict: "secure" },
+    ]);
+    expect(topicResults(rows, { m: "5" })).toEqual([{ topic: "Mixed topics", share: 0.5, numbers: ["1"], verdict: "mixed", topics: ["Finance", "People"] }]);
+  });
+  it("keeps averages with their question when questions move", () => {
+    const before = resultRows(SAMPLE_PAPER);
+    const moved = resultRows({ ...SAMPLE_PAPER, questions: SAMPLE_PAPER.questions.map((q) => ({ ...q, id: before.find((row) => row.number === q.number)!.key })).reverse().map((q, i) => ({ ...q, number: i + 1 })) });
+    expect(moved.map((row) => row.key)).toEqual(before.map((row) => row.key).reverse());
   });
   it("separates what to accept from what to refuse", () => {
     expect(splitCredit("Do not accept weight [1]")).toEqual({ text: "Do not accept weight", marks: 1, denied: true });

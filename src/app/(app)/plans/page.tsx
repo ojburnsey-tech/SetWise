@@ -1,7 +1,7 @@
 import { SafeForm } from "@/components/ui/action-form";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { openPortal } from "@/app/actions/billing";
+import { openPortal, resumePro } from "@/app/actions/billing";
 import { PageHead } from "@/components/app/page-head";
 import { Button, ButtonLink } from "@/components/ui/button";
 import { Input, Notice } from "@/components/ui/field";
@@ -9,7 +9,8 @@ import { Meter, Panel, Pill } from "@/components/ui/panel";
 import { PLANS, demoOpen, getPlan, pageUsage } from "@/lib/credits";
 import { MARKS_PER_CREDIT } from "@/lib/credits-plans";
 import { pounds, PRO_PENCE, SEAT_PENCE } from "@/lib/legal/offer";
-import { canWithdraw, currentContract } from "@/lib/contracts";
+import { canWithdraw, currentContract, longDate } from "@/lib/contracts";
+import { firstPayment, pausedNow } from "@/lib/pause";
 import { salesOpen } from "@/lib/ops/sales";
 import { isDepartmentAdmin, requireTeacher } from "@/lib/session";
 import { schoolsEmail } from "@/lib/site";
@@ -20,7 +21,7 @@ function d(x: Date) {
   return x.toLocaleDateString("en-GB", { day: "numeric", month: "long" });
 }
 
-export default async function Plans({ searchParams }: { searchParams: Promise<{ done?: string; existing?: string; seats?: string; unavailable?: string; setup?: string; paused?: string }> }) {
+export default async function Plans({ searchParams }: { searchParams: Promise<{ done?: string; existing?: string; seats?: string; unavailable?: string; setup?: string; checking?: string; check?: string; resumed?: string }> }) {
   const { user, dept } = await requireTeacher();
   const sp = await searchParams;
   const [plan, usage, personal] = await Promise.all([getPlan(user.id, dept?.org.id), pageUsage(user.id, dept?.org.id), getPlan(user.id)]);
@@ -28,13 +29,24 @@ export default async function Plans({ searchParams }: { searchParams: Promise<{ 
   const admin = dept ? await isDepartmentAdmin(user.id, dept.org.id) : false;
   const ready = salesOpen();
   const contract = await currentContract(user.id);
+  const price = pounds(contract?.pricePence ?? PRO_PENCE);
+  const paused = Boolean(personal.pausedUntil && personal.pausedUntil > new Date() && hasPersonal && !personal.cancelAtPeriodEnd);
+  const offNow = paused && pausedNow(personal);
   const refundable = Boolean(contract && canWithdraw(contract));
   return (
     <>
-      <PageHead title="Plans and credits" lede={`You're on ${PLANS[plan.plan].label}.`} />
+      <PageHead title="Plans and credits" lede={`You're on ${PLANS[plan.plan].label}.`} actions={<ButtonLink href="/plans/credits" variant="outline">Credit history</ButtonLink>} />
       <div className="mb-4 flex flex-col gap-3">
         {sp.done ? <Notice tone="info">We’re checking your payment. Refresh to see your confirmed plan.</Notice> : null}
-        {sp.paused && personal.pausedUntil && personal.pausedUntil > new Date() ? <Notice tone="info">Pro is paused until September. You won't be charged over the summer.</Notice> : null}
+        {paused && personal.pausedUntil ? (
+          <Notice tone="info">
+            {offNow ? `Pro is paused until ${longDate(personal.pausedUntil)}.` : `Pro stays on until ${longDate(personal.pausedFrom!)}. It's then paused until ${longDate(personal.pausedUntil)}.`} You won&apos;t be charged while it&apos;s paused.
+            {personal.periodEnd ? ` Your next payment is ${price} on ${longDate(firstPayment(personal.periodEnd, personal.pausedUntil))}.` : ""}
+          </Notice>
+        ) : null}
+        {sp.resumed && !paused ? <Notice tone="info">Pro is running again.</Notice> : null}
+        {sp.check ? <Notice>Your plan changed while this page was open. Check the details below, then try again.</Notice> : null}
+        {sp.checking ? <Notice>We&apos;re still checking a payment you started. Wait 10 minutes, then try again. You won&apos;t be charged twice.</Notice> : null}
         {plan.status === "past_due" ? <Notice>Payment is overdue. Check your payment method in billing.</Notice> : null}
         {sp.existing ? <Notice>A subscription or checkout is already open. Check your plan before trying again.</Notice> : null}
         {sp.seats ? <Notice>Include your team and outstanding invitations in the seat count.</Notice> : null}
@@ -92,6 +104,13 @@ export default async function Plans({ searchParams }: { searchParams: Promise<{ 
                     Card and receipts
                   </Button>
                 </SafeForm>
+                {paused ? (
+                  <SafeForm action={resumePro}>
+                    <input type="hidden" name="charge" value={offNow ? "yes" : "no"} />
+                    <Button type="submit" className="w-full">{offNow ? `Pay ${price} and start Pro now` : "Keep Pro over the summer"}</Button>
+                    <p className="m-0 mt-1.5 text-[13px] text-text-3">{offNow ? "You then pay on today's date each month." : "Payments carry on as normal."}</p>
+                  </SafeForm>
+                ) : null}
                 {!personal.cancelAtPeriodEnd || refundable ? (
                   <Link href="/plans/cancel" className="text-center text-sm">
                     {personal.cancelAtPeriodEnd ? "Get a refund" : "Cancel Pro"}
