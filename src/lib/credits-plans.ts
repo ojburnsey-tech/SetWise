@@ -1,7 +1,24 @@
 export type PlanName = "free" | "pro" | "school";
 
-export const PLANS: Record<PlanName, { label: string; weekly: number; window: number; price: string }> = {
-  free: { label: "Free", weekly: 20, window: 8, price: "£0" },
-  pro: { label: "Pro", weekly: 120, window: 40, price: "£7.99 a month" },
-  school: { label: "School", weekly: 0, window: 40, price: "£5 per teacher a month" },
-};
+export const PLANS = {
+  free: { label: "Free", weekly: 3 },
+  pro: { label: "Pro", weekly: 15 },
+  school: { label: "School", monthlyPerSeat: 40 },
+} as const;
+
+export const DEMO_WEEKLY = 120;
+export const MARKS_PER_CREDIT = 20;
+
+export function creditsFor(marks: number) {
+  return Math.max(1, Math.ceil(marks / MARKS_PER_CREDIT));
+}
+
+export function countCredits(n: number) {
+  return `${n} credit${n === 1 ? "" : "s"}`;
+}
+
+export const PRO_KINDS = ["booklet", "mock"] as const;
+
+export function needsPro(kind: string) {
+  return PRO_KINDS.some((k) => k === kind);
+}

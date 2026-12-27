@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHead } from "@/components/app/page-head";
 import { Notice } from "@/components/ui/field";
-import { pageUsage } from "@/lib/credits";
+import { hasPro, pageUsage } from "@/lib/credits";
 import { subjectsLite } from "@/lib/curriculum/lite";
 import { hasPapers, listClasses, listTemplates } from "@/lib/queries";
 import { PAUSED_MESSAGE, writerPaused } from "@/lib/ops/writer-switch";
@@ -21,8 +21,8 @@ const GUIDE_DESIGNS = ["minimal", "datum", "copybook", "highlighter", "broadshee
 export default async function NewPaper({ searchParams }: { searchParams: Promise<{ class?: string; welcome?: string; like?: string; unit?: string; topic?: string }> }) {
   const { user, profile, dept } = await requireTeacher();
   const sp = await searchParams;
-  const [classes, templates, usage, made, paused, recent, repeat] = await Promise.all([
-    listClasses(user.id), listTemplates(user.id), pageUsage(user.id, dept?.org.id), hasPapers(user.id), writerPaused(),
+  const [classes, templates, usage, pro, made, paused, recent, repeat] = await Promise.all([
+    listClasses(user.id), listTemplates(user.id), pageUsage(user.id, dept?.org.id), hasPro(user.id, dept?.org.id), hasPapers(user.id), writerPaused(),
     recentChoices(user.id), repeatChoices(sp.like, user.id, dept?.org.id),
   ]);
   const preferred = subjectLevelOptions().find((o) => profile.subjects.includes(o.value))?.value ?? "ccea-business:A2";
@@ -35,6 +35,7 @@ export default async function NewPaper({ searchParams }: { searchParams: Promise
         defaultSubjectLevel={preferred}
         designs={BUILT_IN.filter((t) => GUIDE_DESIGNS.includes(t.id)).map((t) => ({ id: t.id, name: t.name }))}
         remaining={usage.remaining}
+        pro={pro}
       />
     );
   }
@@ -63,6 +64,7 @@ export default async function NewPaper({ searchParams }: { searchParams: Promise
         recent={recent}
         welcome={!made}
         remaining={usage.remaining}
+        pro={pro}
         defaultTemplate={profile.defaultTemplateId ?? "minimal"}
       />
     </div>

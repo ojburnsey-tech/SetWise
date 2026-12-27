@@ -165,11 +165,12 @@ it("B1.9 derives subject labels in each paper delivery path", () => {
 });
 
 it("uses UK midnight across both clock changes and the April term boundary", async () => {
-  const {weekStart,nextWeekStart,currentTerm} = await import("@/lib/credits");
+  const {weekStart,nextWeekStart,currentMonth} = await import("@/lib/credits");
   expect(weekStart(new Date("2026-03-29T23:10Z")).toISOString()).toBe("2026-03-29T23:00:00.000Z");
   expect(nextWeekStart(new Date("2026-10-24T15:00Z")).toISOString()).toBe("2026-10-26T00:00:00.000Z");
-  expect(currentTerm(new Date("2026-04-15T22:59Z")).name).toBe("Spring term");
-  expect(currentTerm(new Date("2026-04-15T23:00Z")).name).toBe("Summer term");
+  expect(currentMonth(new Date("2026-06-30T22:59Z")).name).toBe("June");
+  const july = currentMonth(new Date("2026-06-30T23:00Z"));
+  expect([july.name,july.start.toISOString(),july.end.toISOString()]).toEqual(["July","2026-06-30T23:00:00.000Z","2026-07-31T23:00:00.000Z"]);
 });
 
 it("redacts both keys and model answers before serialising a held paper",async()=>{
@@ -245,6 +246,7 @@ it("repairs an invalid label once using the real generation and accounting path"
 it("prevents duplicate Classroom posts and reports a failed second stage",async()=>{
   const {postToClassroom} = await import("@/app/actions/classroom");
   const {id} = await setup();
+  await db.insert(subscription).values({referenceId:f.id,referenceType:"user",plan:"pro",status:"active"});
   await runGeneration(id);
   const form = new FormData();
   form.set("kind","assignment");

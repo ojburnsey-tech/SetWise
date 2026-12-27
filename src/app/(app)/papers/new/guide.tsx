@@ -12,7 +12,8 @@ import { Panel } from "@/components/ui/panel";
 import { Popup } from "@/components/ui/popup";
 import { unitTitle } from "@/lib/curriculum/levels";
 import type { SubjectLite, UnitLite } from "@/lib/curriculum/lite";
-import { KIND_CREDITS, KIND_LABEL, type PaperKind } from "@/lib/papers/types";
+import { countCredits, creditsFor, needsPro } from "@/lib/credits-plans";
+import { KIND_LABEL, type PaperKind } from "@/lib/papers/types";
 import { DraftCover } from "./draft-cover";
 import { PRESETS } from "@/lib/studio/paper-choices";
 
@@ -23,6 +24,7 @@ type Props = {
   defaultSubjectLevel: string;
   designs: { id: string; name: string }[];
   remaining: number;
+  pro: boolean;
 };
 
 const STEPS = [
@@ -40,7 +42,6 @@ const KINDS: { kind: PaperKind; use: string }[] = [
   { kind: "mock", use: "As long as the real exam" },
 ];
 
-const credits = (n: number) => `${n} credit${n === 1 ? "" : "s"}`;
 const startingTopics = (unit?: UnitLite) => new Set(unit?.topics.slice(0, 2));
 
 export function Guide(p: Props) {
@@ -165,20 +166,21 @@ export function Guide(p: Props) {
                   <legend className="sr-only">What to make</legend>
                   {KINDS.filter((k) => k.kind !== "mock" || unit?.mock).map(({ kind: k, use }) => {
                     const s = k === "mock" && unit ? { marks: unit.examMarks, minutes: unit.examMinutes } : PRESETS[k];
-                    const cost = KIND_CREDITS[k];
+                    const cost = creditsFor(s.marks);
+                    const locked = needsPro(k) && !p.pro;
                     return (
                       <label
                         key={k}
                         className="flex cursor-pointer items-center gap-3 rounded-2xl px-4 py-3 shadow-[inset_0_0_0_1px_rgb(21_23_28/0.14)] hover:bg-ink-soft has-checked:bg-ink-soft has-checked:shadow-[inset_0_0_0_2px_var(--color-ink)] has-disabled:cursor-not-allowed has-disabled:text-text-3"
                       >
-                        <input type="radio" checked={kind === k} disabled={cost > p.remaining} onChange={() => setKind(k)} className="size-[18px] shrink-0 accent-[var(--color-ink)]" />
+                        <input type="radio" checked={kind === k} disabled={locked || cost > p.remaining} onChange={() => setKind(k)} className="size-[18px] shrink-0 accent-[var(--color-ink)]" />
                         <span className="min-w-0 flex-1">
                           <span className="block font-semibold">{KIND_LABEL[k]}</span>
                           <span className="block text-sm text-text-2">{use}</span>
                         </span>
                         <span className="shrink-0 text-right text-sm text-text-2">
                           <span className="block">{s.minutes} min</span>
-                          <span className="block">{credits(cost)}</span>
+                          <span className="block">{locked ? "Pro" : countCredits(cost)}</span>
                         </span>
                       </label>
                     );
@@ -207,12 +209,12 @@ export function Guide(p: Props) {
                   {state?.error ? <Notice tone="danger">{state.error}</Notice> : null}
                   {state?.limit ? (
                     <Notice>
-                      This needs {credits(state.limit.cost)} and you have {state.limit.remaining} left. Go back and pick something shorter, or <Link href="/plans">see the plans</Link>.
+                      This needs {countCredits(state.limit.cost)} and you have {state.limit.remaining} left. Go back and pick something shorter, or <Link href="/plans">see the plans</Link>.
                     </Notice>
                   ) : null}
                   <Check checked={answers} onChange={(e) => setAnswers(e.target.checked)} label="Add model answers to the mark scheme, so you can show pupils what full marks looks like" />
                   <p className="m-0 text-sm text-text-2">
-                    Uses {credits(KIND_CREDITS[kind])} of your {p.remaining}. {designName} design.
+                    Uses {countCredits(creditsFor(kind === "mock" && unit ? unit.examMarks : PRESETS[kind].marks))} of your {p.remaining}. {designName} design.
                   </p>
                 </div>
               ) : null}

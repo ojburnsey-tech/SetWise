@@ -111,9 +111,9 @@ Paste in [the note for IT teams](#for-school-it-teams).
 
 ### 17. "I've run out of credits"
 
-**Check:** there are two limits. Free is 20 a week and 8 in any five hours. Pro is 120 a week and 40 in five hours. On a School plan the department shares a pool each term.
+**Check:** Free is 3 credits a week and Pro is 15. On a School plan the department shares a pool of 40 a month for each paid teacher. Every 20 marks uses 1 credit, so an 80-mark class test needs 4 and never fits on Free.
 
-> Free gives you 20 credits a week, and up to 8 in any five hours. The weekly credits come back on Monday. The Plans page shows how many you've used. Editing wording, downloading and the ten-minute starter quizzes don't use any. If your department has a School plan, your head can raise your share.
+> Free gives you 3 credits a week, enough for a 40-mark class test and a quiz. They come back on Monday. The Plans page shows how many you've used. Editing wording, downloading and the ten-minute starter quizzes don't use any. If your department has a School plan, your head can raise your share.
 
 ### 18. "I paid but I'm still on Free"
 

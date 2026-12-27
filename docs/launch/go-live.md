@@ -191,6 +191,7 @@ Prices also appear in `src/lib/legal/offer.ts`. Change both together, and give t
 - [ ] A teacher of each subject you're promoting has read a real paper in it
 - [ ] Someone on a C2k computer has signed in by email and downloaded a paper
 - [ ] You know your cost per paper from `/admin` and are happy with the daily limit
+- [ ] A 40-mark paper costs you about 25p or less on average. The allowances in `src/lib/credits-plans.ts` were set on an estimate of about 12p a credit. If real papers cost much more, lower the allowances there before you open sales
 - [ ] The support inbox works, and you've read the [support guide](support.md)
 
 ## Smoke test

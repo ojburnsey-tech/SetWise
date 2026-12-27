@@ -1,7 +1,7 @@
 import "server-only";
 import { and, eq, gt, gte, inArray, isNotNull, sql } from "drizzle-orm";
 import { APIError } from "better-auth";
-import { currentTerm } from "@/lib/credits";
+import { currentMonth } from "@/lib/credits";
 import { db } from "@/lib/db";
 import { member } from "@/lib/db/auth-schema";
 import { creditEvent, operation, paper, subscription } from "@/lib/db/app-schema";
@@ -36,19 +36,19 @@ export async function prepareClosure(userId: string) {
         block("Wait for your checkout to expire or contact support to check its status.");
       }
     }
-    const term = currentTerm();
+    const month = currentMonth();
     const totals = await tx.select({
       org: creditEvent.organizationId, spent: sql<number>`sum(${creditEvent.amount})::int`,
     }).from(creditEvent).where(and(
-      eq(creditEvent.userId, userId), isNotNull(creditEvent.organizationId), gte(creditEvent.createdAt, term.start),
+      eq(creditEvent.userId, userId), isNotNull(creditEvent.organizationId), gte(creditEvent.createdAt, month.start),
     )).groupBy(creditEvent.organizationId);
     for (const { org, spent } of totals) {
       if (!org) continue;
       const [marker] = await tx.select().from(operation).where(and(
-        eq(operation.userId, userId), eq(operation.state, "pool-member"), eq(operation.externalId, org), eq(operation.expiresAt, term.end),
+        eq(operation.userId, userId), eq(operation.state, "pool-member"), eq(operation.externalId, org), eq(operation.expiresAt, month.end),
       ));
       const receiptKey = marker ? marker.key.slice("member:".length) : "usage:" + crypto.randomUUID();
-      const saved = { externalId: org, expiresAt: term.end };
+      const saved = { externalId: org, expiresAt: month.end };
       if (!marker) await tx.insert(operation).values({ key: "member:" + receiptKey, state: "pool-member", userId, ...saved });
       await tx.insert(operation).values({ key: receiptKey, state: "closed-pool", ...saved, units: spent })
         .onConflictDoUpdate({ target: operation.key, set: { units: spent } });

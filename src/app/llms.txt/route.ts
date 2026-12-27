@@ -1,3 +1,5 @@
+import { PLANS } from "@/lib/credits-plans";
+import { pounds, PRO_PENCE, SEAT_PENCE } from "@/lib/legal/offer";
 import { getSubject, unitSlug } from "@/lib/curriculum";
 import { FAQ } from "@/lib/faq";
 import { AS1_GUIDES } from "@/lib/guides";
@@ -22,7 +24,7 @@ Setwise is a web app for teachers in Northern Ireland. It writes class tests, qu
 - [Home](${base}/): sign in or create an account
 - [How it works](${base}/how-it-works): what Setwise does, with a sample question
 - [About](${base}/about): how a paper is written and what Setwise won't do
-- [Pricing](${base}/pricing): Free (20 credits a week), Pro (£7.99 a month, 120 credits a week), School (£5 per teacher a month, 1,200 credits a term)
+- [Pricing](${base}/pricing): Free (${PLANS.free.weekly} credits a week), Pro (${pounds(PRO_PENCE)} a month, ${PLANS.pro.weekly} credits a week), School (£${SEAT_PENCE / 100} per teacher a month, a shared pool of ${PLANS.school.monthlyPerSeat} credits a month for each teacher)
 - [Pricing in plain text](${base}/pricing.md): plans, limits and what each paper costs in credits
 - [Help and FAQs](${base}/help): answers about papers, Google Classroom, credits and data
 

@@ -27,13 +27,13 @@ export default async function DepartmentFolders({ searchParams }: { searchParams
         <h2 className="text-lg font-semibold">Team usage</h2>
         <dl className="mt-3 grid grid-cols-2 gap-4 sm:grid-cols-4">
           {[
-            ["Awaiting review",usage.waiting],["Changes requested",usage.changes],["Approved papers",usage.approved],[usage.term + " credits used",usage.credits],
+            ["Awaiting review",usage.waiting],["Changes requested",usage.changes],["Approved papers",usage.approved],[`Credits used in ${usage.month}`,usage.credits],
           ].map(([label,count]) => <div key={label} className="flex flex-col-reverse">
             <dt className="text-sm text-text-2">{label}</dt>
             <dd className="text-2xl font-semibold text-ink tabular-nums">{count}</dd>
           </div>)}
         </dl>
-        <p className="mt-3 text-sm text-text-3">Paper counts include all current folders. Credits are for the department this term, after refunds. <Link href="/department">See use by teacher</Link></p>
+        <p className="mt-3 text-sm text-text-3">Paper counts include all current folders. Credits are for the department this month, after refunds. <Link href="/department">See use by teacher</Link></p>
       </Panel>}
       <div className="grid min-w-0 items-start gap-5 lg:grid-cols-[18rem_minmax(0,1fr)]">
         <Panel as="aside" className="min-w-0 space-y-4">

@@ -6,7 +6,7 @@ import { ButtonLink } from "@/components/ui/button";
 import { Panel } from "@/components/ui/panel";
 import { getSubject, unitBySlug, unitSlug } from "@/lib/curriculum";
 import { guideForTopic } from "@/lib/guides";
-import { KIND_CREDITS } from "@/lib/papers/types";
+import { creditsFor } from "@/lib/credits-plans";
 import { SITE, appUrl, authorLd, breadcrumbLd, ORG_ID, pageMeta } from "@/lib/site";
 import { UNIT_PAGES } from "@/lib/unit-pages";
 
@@ -37,10 +37,10 @@ export default async function UnitPage({ params }: PageProps<"/ccea-business/[un
   const title = `CCEA ${u.code} ${u.name}: class tests and mark schemes`;
   const others = subject.units.filter((o) => o.code !== u.code);
   const papers = [
-    { name: "Quiz", detail: "10 marks in about 10 minutes, on one or two topics", credits: KIND_CREDITS.quiz },
-    { name: "Class test", detail: "40 marks in about 30 minutes, on the topics you choose", credits: KIND_CREDITS["class-test"] },
-    { name: "Mock paper", detail: `${u.examMinutes} minutes and ${u.examMarks} marks, like the real ${u.code} exam`, credits: KIND_CREDITS.mock },
-    { name: "Revision booklet", detail: "About 60 marks of practice questions across the unit", credits: KIND_CREDITS.booklet },
+    { name: "Quiz", detail: "10 marks in about 10 minutes, on one or two topics", credits: creditsFor(10) },
+    { name: "Class test", detail: "40 marks in about 30 minutes, on the topics you choose", credits: creditsFor(40) },
+    { name: "Mock paper", detail: `${u.examMinutes} minutes and ${u.examMarks} marks, like the real ${u.code} exam`, credits: creditsFor(u.examMarks) },
+    { name: "Revision booklet", detail: "About 60 marks of practice questions across the unit", credits: creditsFor(60) },
   ];
 
   return (

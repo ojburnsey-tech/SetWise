@@ -50,7 +50,7 @@ export function RequestForm() {
   return (
     <ActionForm failed={Boolean(state?.error)} action={action} className="flex flex-col gap-3">
       <Field label="How many more credits?" htmlFor="amount">
-        <Input id="amount" name="amount" type="number" min={10} max={500} step={10} defaultValue={50} />
+        <Input id="amount" name="amount" type="number" min={1} max={200} defaultValue={10} />
       </Field>
       <Field label="What for?" hint="Optional" htmlFor="reason">
         <Input id="reason" name="reason" placeholder="Year 14 mock papers" />

@@ -44,9 +44,9 @@ beforeAll(async () => {
 describe("spending credits", () => {
   it("never lets parallel requests spend past the limit", async () => {
     const id = await makeUser();
-    const results = await Promise.all(Array.from({ length: 10 }, () => spend({ userId: id, amount: 2, reason: "test" }, async () => ({ result: null }))));
-    expect(results.filter((r) => r.ok)).toHaveLength(4);
-    expect((await getUsage(id)).window.used).toBe(8);
+    const results = await Promise.all(Array.from({ length: 10 }, () => spend({ userId: id, amount: 1, reason: "test" }, async () => ({ result: null }))));
+    expect(results.filter((r) => r.ok)).toHaveLength(3);
+    expect((await getUsage(id)).weekly.used).toBe(3);
   });
 
   it("creates the paper and charges for it together", async () => {
@@ -61,7 +61,7 @@ describe("spending credits", () => {
 
   it("refuses without creating anything when credits run out", async () => {
     const id = await makeUser();
-    await spend({ userId: id, amount: 8, reason: "test" }, async () => ({ result: null }));
+    await spend({ userId: id, amount: 3, reason: "test" }, async () => ({ result: null }));
     const create = vi.fn(async () => ({ result: null }));
     const res = await spend({ userId: id, amount: 1, reason: "test" }, create);
     expect(res.ok).toBe(false);
@@ -70,9 +70,9 @@ describe("spending credits", () => {
 
   it("gives refunded credits back", async () => {
     const id = await makeUser();
-    await spend({ userId: id, amount: 8, reason: "test" }, async () => ({ result: null }));
-    await refund({ userId: id, amount: 8, reason: "refund:failed" });
-    expect((await getUsage(id)).remaining).toBe(8);
+    await spend({ userId: id, amount: 3, reason: "test" }, async () => ({ result: null }));
+    await refund({ userId: id, amount: 3, reason: "refund:failed" });
+    expect((await getUsage(id)).remaining).toBe(3);
   });
 });
 

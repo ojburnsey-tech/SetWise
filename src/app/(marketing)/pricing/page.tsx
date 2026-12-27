@@ -1,15 +1,20 @@
 import { JsonLd } from "@/components/json-ld";
 import { ButtonLink } from "@/components/ui/button";
 import { Panel } from "@/components/ui/panel";
-import { KIND_CREDITS } from "@/lib/papers/types";
+import { creditsFor, MARKS_PER_CREDIT, PLANS } from "@/lib/credits-plans";
+import { pounds, PRO_PENCE, SEAT_PENCE } from "@/lib/legal/offer";
+import { BUILT_IN } from "@/lib/templates";
 import { SITE, appUrl, authorLd, breadcrumbLd, ORG_ID, pageMeta } from "@/lib/site";
 
-const TITLE = "Pricing: Free, Pro at £7.99 a month, and School plans";
+const PRO = pounds(PRO_PENCE);
+const SEAT = `£${SEAT_PENCE / 100}`;
+const POOL = PLANS.school.monthlyPerSeat;
+const TITLE = `Pricing: Free, Pro at ${PRO} a month, and School plans`;
 
 export const metadata = pageMeta(
   "/pricing",
   TITLE,
-  "Start with 20 credits a week at no cost. Pro is £7.99 a month for 120 credits a week. School is £5 per teacher a month for a shared department pool.",
+  `Start with ${PLANS.free.weekly} credits a week at no cost. Pro is ${PRO} a month for ${PLANS.pro.weekly} credits a week. School is ${SEAT} per teacher a month for a shared department pool.`,
 );
 
 const plans = [
@@ -18,17 +23,17 @@ const plans = [
     price: "£0",
     amount: "0",
     per: "",
-    summary: "20 credits a week, about 10 class tests",
-    lines: ["The Minimal template", "PDF and Word downloads", "Mark schemes included"],
+    summary: `${PLANS.free.weekly} credits a week: a class test and a quiz`,
+    lines: ["Quizzes and class tests with mark schemes", `All ${BUILT_IN.length} built-in designs`, "Edit anything on the page", "PDF and Word downloads"],
     cta: "Start now",
     href: "/sign-in",
   },
   {
     name: "Pro",
-    price: "£7.99",
-    amount: "7.99",
+    price: PRO,
+    amount: (PRO_PENCE / 100).toFixed(2),
     per: "a month",
-    summary: "120 credits a week, about 60 class tests",
+    summary: `${PLANS.pro.weekly} credits a week, about 7 class tests`,
     lines: ["Revision booklets and full mocks", "Your own templates and school crest", "Post to Google Classroom", "Cancel in two clicks"],
     cta: "Try it, upgrade later",
     href: "/sign-in",
@@ -36,29 +41,29 @@ const plans = [
   },
   {
     name: "School",
-    price: "£5",
-    amount: "5",
+    price: SEAT,
+    amount: String(SEAT_PENCE / 100),
     per: "per teacher a month",
-    summary: "A shared pool of 1,200 credits a term",
-    lines: ["Set a fair limit for each teacher", "Shared library and school template", "Pay by card or invoice"],
+    summary: `${POOL} credits a month for each teacher, in one shared pool`,
+    lines: ["Everything in Pro for every teacher", "Set a fair limit for each teacher", "Shared library and school template", "Pay by card or invoice"],
     cta: "Set up a department",
     href: "/sign-in",
   },
 ];
 
 const costs = [
-  ["Quiz", "10 marks, about 10 minutes", KIND_CREDITS.quiz],
-  ["Class test", "40 marks, about 30 minutes", KIND_CREDITS["class-test"]],
-  ["Mock paper", "The full length and marks of the unit exam", KIND_CREDITS.mock],
-  ["Revision booklet", "About 60 marks of practice questions", KIND_CREDITS.booklet],
+  ["Quiz", "10 marks, about 10 minutes", creditsFor(10)],
+  ["Class test", "40 marks, about 30 minutes", creditsFor(40)],
+  ["Mock paper", "The full length and marks of the unit exam, such as 80 or 120 marks", `${creditsFor(80)} or ${creditsFor(120)}`],
+  ["Revision booklet", "About 60 marks of practice questions", creditsFor(60)],
   ["Remake one question", "Easier, harder or just different", 1],
-  ["Version B", "A parallel paper for absent pupils", 1],
+  ["Version B", "A parallel paper for absent pupils", "Same as the original"],
 ] as const;
 
 const billing = [
   {
     q: "What happens when I run out of credits?",
-    a: "Free and Pro credits refresh every Monday. There is also a short-term limit of 8 credits every five hours on Free and 40 on Pro, so one busy evening can't use the whole week.",
+    a: "Free and Pro credits refill every Monday, and a School pool refills on the 1st of each month. You can still open, edit and download everything you've made.",
   },
   {
     q: "Can I cancel or pause?",
@@ -70,7 +75,7 @@ const billing = [
   },
   {
     q: "Can the school pay by invoice?",
-    a: "Yes. The School plan can be paid by card or invoice, and the department lead decides how the term's credits are shared.",
+    a: "Yes. The School plan can be paid by card or invoice, and the department lead decides how the month's credits are shared.",
   },
 ];
 
@@ -115,8 +120,8 @@ export default function Pricing() {
       <header className="mb-8 px-1">
         <h1 className="tracking-display text-[34px] leading-[1.1] font-[680] sm:text-[40px]">Simple pricing</h1>
         <p className="mt-3 max-w-[62ch] text-[17px] text-text-2">
-          Setwise has three plans. Free gives each teacher 20 credits a week, enough for about 10 class tests. Pro costs £7.99 a month for 120 credits a week. School costs £5
-          per teacher a month and gives the department a shared pool of 1,200 credits a term.
+          Setwise has three plans. Free gives each teacher {PLANS.free.weekly} credits a week, enough for a class test and a quiz. Pro costs {PRO} a month for {PLANS.pro.weekly} credits a week.
+          School costs {SEAT} per teacher a month and adds {POOL} credits a month to a shared department pool for each one.
         </p>
       </header>
       <div className="grid gap-4 md:grid-cols-3">
@@ -151,7 +156,7 @@ export default function Pricing() {
         <h2 id="credits" className="tracking-display px-1 text-[28px] font-[680]">
           What a credit buys
         </h2>
-        <p className="mt-2 max-w-[62ch] px-1 text-text-2">Credits measure how much writing a paper takes. Longer papers use more.</p>
+        <p className="mt-2 max-w-[62ch] px-1 text-text-2">Every {MARKS_PER_CREDIT} marks uses 1 credit, rounded up. Editing and downloading never use any.</p>
         <div className="mt-4 overflow-x-auto">
           <table className="w-full min-w-[480px] border-collapse text-left">
             <thead>
