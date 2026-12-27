@@ -30,14 +30,20 @@ export function PaperMenu({ title, groups, place, close }: Props) {
     const outside = (event: Event) => {
       if (!box.current?.contains(event.target as Node)) close();
     };
+    const opened = performance.now();
+    const from = window.scrollY;
+    const scrolled = (event: Event) => {
+      const settling = performance.now() - opened < 250 && Math.abs(window.scrollY - from) < 60;
+      if (!settling) outside(event);
+    };
     const away = () => close();
     window.addEventListener("pointerdown", outside, true);
-    window.addEventListener("scroll", outside, true);
+    window.addEventListener("scroll", scrolled, true);
     window.addEventListener("resize", away);
     window.addEventListener("blur", away);
     return () => {
       window.removeEventListener("pointerdown", outside, true);
-      window.removeEventListener("scroll", outside, true);
+      window.removeEventListener("scroll", scrolled, true);
       window.removeEventListener("resize", away);
       window.removeEventListener("blur", away);
     };
