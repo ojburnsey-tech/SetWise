@@ -3,7 +3,7 @@ import type { Setting } from "./standard";
 
 export type LaidOut = { type?: string; props?: { id?: string; fixed?: boolean }; box?: { top: number; height: number }; style?: Record<string, unknown>; children?: LaidOut[] };
 export type Sheet = { id?: string; filled: number };
-export type Paged = { file: Buffer; sheets: Sheet[] };
+export type Paged = { file: Buffer; sheets: Sheet[]; setting?: Setting };
 
 const DRAWN = new Set(["TEXT", "IMAGE", "SVG"]);
 const RULES = ["borderTopWidth", "borderBottomWidth", "borderLeftWidth", "borderRightWidth"];

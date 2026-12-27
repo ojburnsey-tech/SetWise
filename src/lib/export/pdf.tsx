@@ -111,6 +111,7 @@ export async function layOut(input: PdfOptions): Promise<Paged> {
     const best = await settle((setting) => paged(paper(setting)), { ...plan, tightest: 1 });
     return scheme ? paged(paper(best.setting), scheme) : best;
   }
+  registerDesignFonts();
   const paper = ({ tight, apart, trim }: Setting) => {
     const s = makeStyles(o, tight);
     const content = trimmed(o.content, trim);

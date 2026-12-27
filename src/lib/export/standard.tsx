@@ -1,16 +1,16 @@
 import { Fragment, type ReactNode } from "react";
-import { Image as PdfImage, Page, StyleSheet, Text, View } from "@react-pdf/renderer";
-import { Fields } from "./fields";
+import { Page, StyleSheet, Text, View } from "@react-pdf/renderer";
+import { FRAME, Frame, Heading, RailHeading, RailMark, railWidth, INK, type Type } from "./frame";
 import { FigureViews } from "@/lib/figures/print";
 import { EndMark, Gap, NeedsRoom, NewPage, Ruled, bulk, clip, columnWeights, leadHeight, narrowEnough, numeric, openingHeight, paragraphs, printQuestion, schemeEntry, splitCredit, type PrintPart, type PrintQuestion } from "@/lib/designs/kit";
+import { asParagraph, marksBeside, tableShare, withCommas } from "@/lib/papers/unit";
 import { answerRoom, spaceHeight, takeSpace, type AnswerRoom } from "@/lib/papers/space";
 import { NOT_OFFICIAL, codeLines, listingTitle, partTotal, printTables, type Exhibits, type Listing } from "@/lib/papers/types";
-import type { TemplateStyle } from "@/lib/templates";
+import { MINIMAL, type TemplateStyle } from "@/lib/templates";
 import type { PdfOptions } from "./pdf";
 
 export type Setting = { tight: number; apart: boolean; trim: number };
 
-const INK = "#111111";
 const LINE_HEIGHT = [23, 21.5, 20];
 const LEADING = [1.42, 1.36, 1.3];
 const EASE = [1, 0.8, 0.65];
@@ -24,12 +24,15 @@ export function makeStyles(o: PdfOptions, tight = 0) {
   const s = o.enlarged ? 16 / 11 : 1;
   const ease = EASE[tight];
   const stack = (font: TemplateStyle["bodyFont"]) => [FAMILY[font] ?? font, "Symbols"];
-  const body = stack(o.style.bodyFont);
-  const head = { fontFamily: stack(o.style.headingFont), fontWeight: o.style.headingWeight } as const;
+  const house = o.style.id === MINIMAL.id;
+  const body = house ? ["Barlow", "Symbols"] : stack(o.style.bodyFont);
+  const head = { fontFamily: house ? ["BarlowCondensed", "Symbols"] : stack(o.style.headingFont), fontWeight: house ? "bold" : o.style.headingWeight } as const;
   const strong = { fontFamily: body, fontWeight: "bold" } as const;
   const accent = o.style.accent;
   const cell = { borderRightWidth: 0.9, borderBottomWidth: 0.9, borderColor: INK, paddingTop: 4.5, paddingBottom: 3.5, paddingHorizontal: 6, fontSize: 10 * s, lineHeight: 1.25 } as const;
+  const type: Type = { scale: s, body: { fontFamily: body }, strong, head, narrow: house, accent };
   return {
+    type,
     scale: s,
     ease,
     leading: LEADING[tight],
@@ -39,26 +42,23 @@ export function makeStyles(o: PdfOptions, tight = 0) {
     marks: 36 * s,
     strong,
     ...StyleSheet.create({
-      page: { paddingTop: 46, paddingBottom: 66, paddingHorizontal: 54, fontFamily: body, fontSize: 11 * s, color: INK },
+      page: { paddingTop: FRAME.edge + FRAME.pad + 2, paddingBottom: FRAME.foot + 12, paddingLeft: FRAME.edge + FRAME.pad, paddingRight: FRAME.edge + railWidth(s) + FRAME.gutter, fontFamily: body, fontSize: 11 * s, color: INK },
       flow: { fontSize: 11 * s, lineHeight: LEADING[tight] },
-      school: { ...strong, fontSize: 10 * s, lineHeight: 1.3, marginBottom: 6 },
-      kicker: { fontSize: 9 * s, lineHeight: 1.3, letterSpacing: 0.6, color: accent },
-      title: { ...head, fontSize: 20 * s, lineHeight: 1.2, marginTop: 4, color: accent },
-      unit: { ...head, fontSize: 13 * s, lineHeight: 1.3, marginTop: 2 },
-      meta: { ...strong, fontSize: 10.5 * s, lineHeight: 1.3, marginTop: 6 },
-      rule: { height: 1.5, backgroundColor: INK, marginTop: 10, marginBottom: 12 },
-      box: { borderWidth: 0.9, borderColor: INK, paddingTop: 9, paddingBottom: 7, paddingHorizontal: 11, marginTop: 10 },
-      boxHead: { ...strong, marginBottom: 3 },
       point: { flexDirection: "row", marginBottom: 2 },
       dot: { width: 12 * s },
-      sourceTitle: { ...head, fontSize: 13 * s, lineHeight: 1.25, marginBottom: 6, color: accent },
+      sourceTitle: { ...head, fontSize: (house ? 16 : 13) * s, lineHeight: 1.25, marginBottom: 6, color: accent },
       para: { marginBottom: 7 * ease },
       caption: { ...strong, fontSize: 10 * s, lineHeight: 1.3, marginBottom: 5 },
       table: { borderTopWidth: 0.9, borderLeftWidth: 0.9, borderColor: INK, marginBottom: 10 },
       row: { flexDirection: "row" },
+      open: { borderTopWidth: 1.1, borderColor: INK, marginBottom: 10 },
+      openHead: { flexDirection: "row", borderBottomWidth: 1.1, borderColor: INK },
+      openRow: { flexDirection: "row", borderBottomWidth: 0.6, borderColor: "#8A8F98" },
+      openCell: { ...cell, borderRightWidth: 0, borderBottomWidth: 0 },
+      openHeadCell: { ...cell, ...strong, borderRightWidth: 0, borderBottomWidth: 0 },
       cell,
       headCell: { ...cell, ...strong },
-      footer: { position: "absolute", left: 54, right: 54, fontSize: 8 * s, color: "#4A4F58" },
+      footer: { position: "absolute", left: FRAME.edge, right: FRAME.edge, fontSize: 8 * s, color: "#4A4F58" },
       listing: { borderWidth: 0.6, borderColor: "#999999", padding: 7, marginBottom: 8 },
       code: { fontFamily: "Code", fontSize: 8.5 * s, lineHeight: 1.35 },
       small: { fontSize: 10 * s, lineHeight: LEADING[tight] - 0.04 },
@@ -74,37 +74,15 @@ type S = ReturnType<typeof makeStyles>;
 const TURN = "[Turn over";
 
 function Footer({ s, label, more }: { s: S; label: string; more?: boolean }) {
+  const line = { ...s.footer, ...s.strong, bottom: 37, textAlign: "right", color: INK } as const;
   return (
     <>
-      {more === undefined ? null : <EndMark style={{ ...s.footer, ...s.strong, bottom: 42, textAlign: "right", color: INK }} turn={TURN}>{more ? TURN : ""}</EndMark>}
-      {more === false ? <EndMark style={{ ...s.footer, ...s.strong, bottom: 42, textAlign: "center", color: INK }}>THIS IS THE END OF THE QUESTION PAPER</EndMark> : null}
-      <View style={{ ...s.footer, bottom: 26, flexDirection: "row" }} fixed>
-        <Text style={{ flex: 1, paddingRight: 16 }}>{clip(label, s.scale > 1 ? 60 : 90)}</Text>
-        <Text style={{ width: s.footer.fontSize * 9, textAlign: "right" }} render={({ pageNumber, totalPages }) => `Page ${pageNumber} of ${totalPages}`} />
-      </View>
-      <Text fixed style={{ ...s.footer, bottom: 13, fontSize: 7 * s.scale }}>{NOT_OFFICIAL}</Text>
+      <Frame t={s.type} total={more !== undefined} />
+      {more === undefined ? null : <EndMark style={line} turn={TURN}>{more ? TURN : "End of questions"}</EndMark>}
+      <Text fixed style={{ ...s.footer, bottom: 37, right: FRAME.edge + 100 * s.scale }}>{clip(label, s.scale > 1 ? 52 : 90)}</Text>
+      <Text fixed style={{ ...s.footer, bottom: 37 - 11 * s.scale }}>{NOT_OFFICIAL}</Text>
+      <Text fixed style={{ ...s.footer, bottom: 37 - 11 * s.scale, left: undefined, width: 100 * s.scale, textAlign: "right" }} render={({ pageNumber, totalPages }) => `Page ${pageNumber} of ${totalPages}`} />
     </>
-  );
-}
-
-function Cover({ o, s, heading, pupil }: { o: PdfOptions; s: S; heading: string; pupil?: boolean }) {
-  const c = o.content;
-  const crest = o.branding?.crestOnPapers !== false && o.branding?.crest;
-  return (
-    <View>
-      <View style={{ flexDirection: "row", justifyContent: "space-between", alignItems: "flex-start" }}>
-        <View style={{ flex: 1, paddingRight: crest ? 16 : 0 }}>
-          {o.branding?.schoolName ? <Text style={s.school}>{o.branding.schoolName}</Text> : null}
-          <Text style={s.kicker}>{`${o.levelLabel} ${o.subjectLabel}`.toUpperCase()}</Text>
-          <Text style={s.unit}>{c.unitLabel}</Text>
-          <Text style={s.title}>{heading}</Text>
-          <Text style={s.meta}>{`Time: ${c.minutes} minutes      Total marks: ${c.totalMarks}`}</Text>
-        </View>
-        {crest ? <PdfImage style={{ width: 50, height: 50, objectFit: "contain" }} src={crest} /> : null}
-      </View>
-      <View style={s.rule} />
-      {pupil ? <Fields total={c.totalMarks} scale={s.scale} strong={s.strong} /> : null}
-    </View>
   );
 }
 
@@ -139,22 +117,22 @@ function Tables({ of, s, columns }: { of: Exhibits; s: S; columns: number }) {
     <>
       {printTables(of, limit).map((table, index) => {
         const weights = columnWeights(table);
-        const centred = table.columns.map((_, i) => i > 0 && table.rows.every((row) => numeric(row[i] ?? "")));
+        const figures = table.columns.map((_, i) => i > 0 && table.rows.every((row) => numeric(row[i] ?? "")));
         const blank = table.rows.some((row) => row.some((cell) => !cell.trim()));
-        const place = (i: number) => ({ flexGrow: weights[i], flexShrink: 1, flexBasis: 0, textAlign: centred[i] ? "center" as const : "left" as const });
+        const place = (i: number) => ({ flexGrow: weights[i], flexShrink: 1, flexBasis: 0, textAlign: figures[i] ? (blank ? "center" as const : "right" as const) : "left" as const });
         return (
           <View key={index} wrap={table.rows.length > 12}>
             <NeedsRoom height={90} />
             {table.caption ? <Text style={s.caption}>{table.caption}</Text> : null}
-            <View style={s.table}>
+            <View style={blank ? s.table : { ...s.open, width: `${Math.round(tableShare(table, s.scale) * 100)}%` }}>
               {table.columns.some(Boolean) ? (
-                <View wrap={false} style={s.row}>
-                  {table.columns.map((head, i) => <Text key={i} style={{ ...s.headCell, ...place(i) }}>{head}</Text>)}
+                <View wrap={false} style={blank ? s.row : s.openHead}>
+                  {table.columns.map((head, i) => <Text key={i} style={{ ...(blank ? s.headCell : s.openHeadCell), ...place(i) }}>{head}</Text>)}
                 </View>
               ) : null}
               {table.rows.map((row, r) => (
-                <View key={r} wrap={false} style={{ ...s.row, minHeight: blank ? 24 * s.scale : 0 }}>
-                  {table.columns.map((_, i) => <Text key={i} style={{ ...s.cell, ...place(i) }}>{row[i] ?? ""}</Text>)}
+                <View key={r} wrap={false} style={blank ? { ...s.row, minHeight: 24 * s.scale } : s.openRow}>
+                  {table.columns.map((_, i) => <Text key={i} style={{ ...(blank ? s.cell : s.openCell), ...place(i) }}>{withCommas(row[i] ?? "")}</Text>)}
                 </View>
               ))}
             </View>
@@ -224,7 +202,7 @@ function Part({ p, s, number, loose }: { p: Ask; s: S; number?: number; loose?: 
           <Wording text={p.ask} s={s} />
           <Choices p={p} s={s} />
         </View>
-        <Text style={{ ...s.strong, width: s.marks, textAlign: "right", alignSelf: placed ? "flex-start" : "flex-end" }}>{`[${p.marks}]`}</Text>
+        <RailMark t={s.type} marks={p.marks} />
       </View>
       {p.lines && p.room !== "lines" ? <Working p={p} s={s} inset={inset} loose={loose ? "start" : undefined} /> : <Lines n={opening(p.lines)} s={s} inset={inset} />}
     </View>
@@ -283,6 +261,8 @@ export function PaperPages({ o, s, apart: wanted }: { o: PdfOptions; s: S; apart
   const columns = o.enlarged ? 4 : 5;
   const apart = wanted && c.caseStudies.length > 0;
   const questions = c.questions.map(printQuestion);
+  const instructions = marksBeside(c.instructions);
+  const running = asParagraph(instructions);
   const asked = questions.map((q, i) => (
     <Fragment key={q.number}>
       {q.newPage ? <NewPage /> : null}
@@ -294,11 +274,9 @@ export function PaperPages({ o, s, apart: wanted }: { o: PdfOptions; s: S; apart
       <Page size="A4" id={apart ? "sources" : "questions"} style={s.page}>
         <Footer s={s} label={c.title} more={apart} />
         <View style={s.flow}>
-          <Cover o={o} s={s} heading={c.title} pupil />
-          <View style={s.box} wrap={false}>
-            <Text style={s.boxHead}>Instructions to candidates</Text>
-            <Points of={c.instructions} s={s} />
-          </View>
+          <Heading o={o} t={s.type} />
+          <RailHeading t={s.type}>Teacher</RailHeading>
+          {running ? <Text>{running}</Text> : <Points of={instructions} s={s} />}
           <Gap size={18 * s.ease} />
           {c.caseStudies.map((cs, i) => {
             const body = cs.body.flatMap(paragraphs);
@@ -328,12 +306,12 @@ export function PaperPages({ o, s, apart: wanted }: { o: PdfOptions; s: S; apart
   );
 }
 
-function SchemeRow({ s, name, marks, children }: { s: S; name?: string; marks?: string; children: ReactNode }) {
+function SchemeRow({ s, name, marks, children }: { s: S; name: string; marks: number; children: ReactNode }) {
   return (
     <View style={{ flexDirection: "row" }}>
-      <Text style={{ ...s.strong, width: s.number + s.label }}>{name ?? ""}</Text>
+      <Text style={{ ...s.strong, width: s.number + s.label }}>{name}</Text>
       <View style={{ flex: 1 }}>{children}</View>
-      <Text style={{ ...s.strong, width: s.marks, textAlign: "right" }}>{marks ?? ""}</Text>
+      <RailMark t={s.type} marks={marks} given />
     </View>
   );
 }
@@ -342,10 +320,12 @@ export function MarkSchemePages({ o, s }: { o: PdfOptions; s: S }) {
   const c = o.content;
   const inset = s.number + s.label;
   return (
-    <Page size="A4" id="scheme" style={{ ...s.page, paddingBottom: 56 }}>
+    <Page size="A4" id="scheme" style={s.page}>
       <Footer s={s} label={`Mark scheme: ${c.title}`} />
       <View style={s.flow}>
-        <Cover o={o} s={s} heading={`Mark scheme: ${c.title}`} />
+        <Heading o={o} t={s.type} scheme />
+        <RailHeading t={s.type}>Marks</RailHeading>
+        <Gap size={16 * s.scale} />
         {c.questions.map((q) => (
           <Fragment key={q.number}>
             {q.markScheme.map((m) => {
@@ -355,7 +335,7 @@ export function MarkSchemePages({ o, s }: { o: PdfOptions; s: S }) {
                 <Fragment key={m.label}>
                   <NeedsRoom height={levelled ? 170 : 110} />
                   <View wrap={levelled || !held}>
-                    <SchemeRow s={s} name={`${q.number}${q.parts.length > 1 ? ` ${m.label}` : ""}`} marks={`[${m.marks}]`}>
+                    <SchemeRow s={s} name={`${q.number}${q.parts.length > 1 ? ` ${m.label}` : ""}`} marks={m.marks}>
                       <Text style={s.strong}>{text}</Text>
                     </SchemeRow>
                     <View style={{ marginLeft: inset, marginTop: 5 }}>

@@ -8,6 +8,7 @@ import { renderDocx } from "@/lib/export/docx";
 import { layOut } from "@/lib/export/pdf";
 import { trimmed } from "@/lib/export/settle";
 import { answerRoom, writtenLines } from "@/lib/papers/space";
+import { asParagraph, marksBeside, unitCode, withCommas } from "@/lib/papers/unit";
 import { MINIMAL } from "@/lib/templates";
 
 vi.mock("server-only", () => ({}));
@@ -74,7 +75,7 @@ describe("answer room", () => {
 describe("Word copy", () => {
   it("carries the name box, page numbers and end line", async () => {
     const xml = await words(sampleOf("ccea-business", "A2 1"));
-    for (const term of ["Name", "Class", "Date", "Instructions to candidates", "THIS IS THE END OF THE QUESTION PAPER"]) expect(xml).toContain(term);
+    for (const term of ["Name", "Class", "Date", "Teacher", "/ 15", "End of questions"]) expect(xml).toContain(term);
   });
 
   it("gives maths questions an answer line and no model answers", async () => {
@@ -83,5 +84,30 @@ describe("Word copy", () => {
     expect(xml).toContain("Answer");
     const model = paper.content.questions.find((q) => q.modelAnswer)!.modelAnswer!;
     expect(xml).not.toContain(model.split("\n")[0].slice(0, 40));
+  });
+});
+
+describe("the front of the paper", () => {
+  it.each([
+    ["Assessment Unit A2 1: Strategic Decision Making", { word: "", code: "A2 1", rest: "Strategic Decision Making" }],
+    ["M4 Higher: Higher Tier with calculator", { word: "", code: "M4", rest: "Higher Tier with calculator" }],
+    ["Unit B1 Higher: Cells", { word: "Unit", code: "B1", rest: "Higher: Cells" }],
+    ["Mixed topics", { word: "", code: "", rest: "Mixed topics" }],
+  ])("splits %s", (label, expected) => {
+    expect(unitCode(label)).toEqual(expected);
+  });
+
+  it("runs short instructions together and leaves long ones as a list", () => {
+    expect(asParagraph(["Answer all questions", "You have 40 minutes."])).toBe("Answer all questions. You have 40 minutes.");
+    expect(asParagraph(["One\nTwo"])).toBeNull();
+    expect(asParagraph(["A long line. ".repeat(40)])).toBeNull();
+  });
+
+  it("says where the marks are printed", () => {
+    expect(marksBeside(["The marks for each part are shown in brackets.", "Write units in brackets."])).toEqual(["The marks for each part are shown on the right.", "Write units in brackets."]);
+  });
+
+  it("adds commas only to whole large numbers", () => {
+    expect(["2400000", "£12500.50", "1968", "10 000", "0.12345"].map(withCommas)).toEqual(["2,400,000", "£12,500.50", "1968", "10 000", "0.12345"]);
   });
 });
