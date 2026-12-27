@@ -14,7 +14,7 @@ import { Popup } from "@/components/ui/popup";
 import { Segmented } from "@/components/ui/segmented";
 import { unitTitle } from "@/lib/curriculum/levels";
 import { paperChoices, sizeFor, topicsFor, unitsFor, type Options } from "@/lib/studio/paper-choices";
-import { KIND_CREDITS, type PaperKind } from "@/lib/papers/types";
+import { KIND_CREDITS, mostMarks, QUIZ_MARKS, type PaperKind } from "@/lib/papers/types";
 
 type Props = Options & { requestId: string; mine: string[]; remaining: number };
 
@@ -143,8 +143,8 @@ export function CreateForm(p: Props) {
             <p className="m-0 text-sm text-text-2">There's no full mock here, because this unit is assessed by coursework, practical or performance work, or by a paper that relies on recordings or pictures. Quizzes, class tests and booklets still work.</p>
           ) : null}
           <div className="grid gap-4 sm:grid-cols-2">
-            <Field label="Total marks" htmlFor="marks">
-              <Input id="marks" name="marks" type="number" inputMode="numeric" required min={5} max={160} value={marks || ""} onChange={(e) => patch({ marks: Number(e.target.value) })} />
+            <Field label="Total marks" hint={kind === "quiz" ? `up to ${QUIZ_MARKS}` : undefined} htmlFor="marks">
+              <Input id="marks" name="marks" type="number" inputMode="numeric" required min={5} max={mostMarks(kind)} value={marks || ""} onChange={(e) => patch({ marks: Number(e.target.value) })} />
             </Field>
             <Field label="Time in minutes" htmlFor="minutes">
               <Input id="minutes" name="minutes" type="number" inputMode="numeric" required min={5} max={180} value={minutes || ""} onChange={(e) => patch({ minutes: Number(e.target.value) })} />

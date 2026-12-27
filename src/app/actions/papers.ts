@@ -18,7 +18,7 @@ import { WriterError } from "@/lib/ai/claude";
 import { getSubject, getUnit } from "@/lib/curriculum";
 import { SUBJECT_LEVEL } from "@/lib/curriculum/levels";
 import { remakeQuestion, runGeneration } from "@/lib/ai/generate";
-import { KIND_CREDITS, KIND_LABEL, type PaperKind, type PaperRequest } from "@/lib/papers/types";
+import { KIND_CREDITS, KIND_LABEL, mostMarks, QUIZ_MARKS, type PaperKind, type PaperRequest } from "@/lib/papers/types";
 import { PAUSED_MESSAGE, writerPaused } from "@/lib/ops/writer-switch";
 import { requireTeacher } from "@/lib/session";
 import { builtInTemplate } from "@/lib/templates";
@@ -59,6 +59,7 @@ export async function createPaper(_: CreateState, form: FormData): Promise<Creat
   });
   if (!p.success) return { error: p.error.issues[0]?.message ?? "Check your choices" };
   const v = p.data;
+  if (v.marks > mostMarks(v.kind)) return { error: `A quiz can have up to ${QUIZ_MARKS} marks. Choose a class test for more.` };
   const [subject, level] = v.subjectLevel.split(":");
   const board = getSubject(subject)?.board;
   const unit = getUnit(subject, v.unit);

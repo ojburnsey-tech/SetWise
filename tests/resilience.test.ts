@@ -397,6 +397,21 @@ it("rejects a mixed invalid invitation list before sending and only invites each
   expect(f.invite).toHaveBeenCalledTimes(1);
 });
 
+it("keeps a 1-credit quiz to 40 marks, and charges nothing for a bigger one", async () => {
+  const quiz = (marks: string) => {
+    const data = choices();
+    data.set("kind", "quiz");
+    data.set("marks", marks);
+    return data;
+  };
+  await expect(createPaper(undefined, quiz("41"))).resolves.toMatchObject({ error: expect.stringMatching(/up to 40 marks/) });
+  expect(await papers()).toHaveLength(0);
+  await expect(createPaper(undefined, quiz("40"))).rejects.toThrow(/^\/papers\//);
+  const bigger = quiz("41");
+  bigger.set("kind", "class-test");
+  await expect(createPaper(undefined, bigger)).rejects.toThrow(/^\/papers\//);
+});
+
 it("does not report an earlier paper as the result of a different request in the same form", async () => {
   const choicesA = choices();
   await expect(createPaper(undefined, choicesA)).rejects.toThrow(/^\/papers\//);

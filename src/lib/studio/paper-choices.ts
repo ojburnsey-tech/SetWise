@@ -1,6 +1,6 @@
 import type { SubjectLite, UnitLite } from "@/lib/curriculum/lite";
 import type { TemplateChoice } from "./template-choices";
-import { KIND_LABEL, type PaperKind, type PaperRequest } from "@/lib/papers/types";
+import { KIND_LABEL, mostMarks, type PaperKind, type PaperRequest } from "@/lib/papers/types";
 
 export const PRESETS: Record<PaperKind, { marks: number; minutes: number }> = {
   quiz: { marks: 10, minutes: 10 },
@@ -75,7 +75,7 @@ export function paperChoices(p: Options, selection?: { classId: string; subjectL
   const topics = suggestion ? [p.suggestedTopic!] : topicsFor(unit, saved?.topics ?? cls?.topics);
   return {
     classId: cls?.id ?? "none", subjectLevel, unit: unit?.code ?? "", topics, kind,
-    marks: prior ? Math.max(5, Math.min(160,prior.marks)) : size.marks,
+    marks: prior ? Math.max(5, Math.min(mostMarks(kind),prior.marks)) : size.marks,
     minutes: prior ? Math.max(5, Math.min(180,prior.minutes)) : size.minutes,
     title: suggestion ? "" : saved?.title ?? "", focus: suggestion ? "" : saved?.focus ?? "",
     template, preferredTemplate: template, includeModelAnswers: saved?.includeModelAnswers ?? true,
