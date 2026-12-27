@@ -6,10 +6,12 @@ import { definition } from "@/lib/curriculum/catalogue";
 import { bankQuestion, paper, paperReview, paperVersion } from "@/lib/db/app-schema";
 import { figuresOf, keepFigures, type Figures } from "@/lib/figures/types";
 import { figureFaults } from "@/lib/figures/issues";
+import { MOST_PICTURES } from "@/lib/figures/limits";
 import { figuresSchema, tablesSchema } from "@/lib/figures/schema";
 import { caseStudyFor, paperTotal, type DataTable, type PaperContent, type Question } from "@/lib/papers/types";
 import { requestForContent } from "./change";
 import { blankPart, draftFor, type QuestionDraft } from "./editing";
+import { checkPictures, countPictures, TOO_MANY } from "./pictures";
 import { attachSource, checkQuestion, checkUnit, digest, recordId, StudioError, writeOnce } from "./papers";
 
 const text = (max: number) => z.string().max(max).refine(s => !s.includes("\0"));
@@ -160,8 +162,16 @@ async function previousVersion(tx: DB, id: string, content: PaperContent) {
   return saved;
 }
 
+async function withSafePictures(data: z.infer<typeof submission>) {
+  const { edit } = data;
+  if (edit.kind === "edit" || edit.kind === "add") return { ...data, edit: { ...edit, draft: await checkPictures(edit.draft) } };
+  if (edit.kind !== "source") return data;
+  const questions = await Promise.all(edit.questions.map(async (q) => ({ ...q, draft: await checkPictures(q.draft) })));
+  return { ...data, edit: { ...edit, source: await checkPictures(edit.source), questions } };
+}
+
 export async function revisePaper(userId: string, input: z.infer<typeof submission>) {
-  const data = submission.parse(input);
+  const data = await withSafePictures(submission.parse(input));
   const { id, edit } = data;
   return writeOnce(userId, data.token, data, async tx => {
     const [row] = await tx.select().from(paper)
@@ -232,6 +242,7 @@ export async function revisePaper(userId: string, input: z.infer<typeof submissi
     content.questions.forEach((q,i) => { q.number = i+1; });
     content.totalMarks = paperTotal(content);
     if (edit.kind !== "restore" && content.totalMarks > Math.max(160, row.content.totalMarks)) throw new StudioError("Keep the paper within 160 marks.");
+    if (countPictures(content) > Math.max(MOST_PICTURES, countPictures(row.content))) throw new StudioError(TOO_MANY);
     const request = requestForContent(row.request, content);
     const previous = await previousVersion(tx, id, edit.kind === "front" ? { ...row.content, title: row.title } : row.content);
     const updatedAt = new Date(Math.max(Date.now(), previous.createdAt.getTime()+1, row.updatedAt.getTime()+1));

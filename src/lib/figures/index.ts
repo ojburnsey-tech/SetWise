@@ -3,6 +3,7 @@ import { circuitSheet } from "./circuit";
 import { drawingSheet } from "./drawing";
 import { equationSheet } from "./equation";
 import { describeExtra, drawExtra } from "./extras";
+import { describePicture, pictureSheet } from "./picture";
 import { chartSheet, graphSheet, type Sheet, type View } from "./plot";
 import type { Figure } from "./types";
 import { widthOf } from "./widths";
@@ -26,6 +27,8 @@ export function sheetOf(figure: Figure, view?: View): Sheet {
       return equationSheet(figure.of);
     case "extra":
       return drawExtra(figure.of).sheet;
+    case "picture":
+      return pictureSheet(figure.of);
   }
 }
 
@@ -63,14 +66,15 @@ export function figureArt(figure: Figure): Art {
   const old = kept.get(figure.of);
   if (old) return old;
   const sheet = sheetOf(figure);
-  const { shapes, letters } = sheet;
+  const { shapes, letters, image } = sheet;
   const { left, right, top, bottom } = boundsOf(sheet);
   const [dx, dy] = [PAD - left, PAD - top];
   const [width, height] = [Math.ceil(right - left + PAD * 2), Math.ceil(bottom - top + PAD * 2)];
   const art = {
     width,
     height,
-    shapes: [{ d: `M0 0 L${width} 0 L${width} ${height} L0 ${height} Z`, fill: "#FFFFFF" }, ...shapes.map((s) => ({ ...s, d: shift(s.d, dx, dy) }))],
+    ...(image ? { image: { ...image, x: image.x + dx, y: image.y + dy } } : {}),
+    shapes: [...(image ? [] : [{ d: `M0 0 L${width} 0 L${width} ${height} L0 ${height} Z`, fill: "#FFFFFF" }]), ...shapes.map((s) => ({ ...s, d: shift(s.d, dx, dy) }))],
     letters: letters.map((l) => ({ ...l, x: Number((l.x + dx).toFixed(2)), y: Number((l.y + dy).toFixed(2)) })),
   };
   kept.set(figure.of, art);
@@ -120,5 +124,7 @@ export function describe(figure: Figure): string {
       return figure.of.join("; ");
     case "extra":
       return describeExtra(figure.of);
+    case "picture":
+      return describePicture(figure.of);
   }
 }

@@ -4,7 +4,7 @@ import { KIND_LABEL, tablesFor, type PaperRequest } from "@/lib/papers/types";
 import { sourceVisualBrief, visualBoundary, visualBrief, visualKinds } from "./visuals";
 import { partDetails, type Plan } from "../schemas";
 import { LEVELS_FROM, bandsFor, maxTariff, needsCheck, usesBands } from "./marking";
-import { keepFigures } from "@/lib/figures/types";
+import { figuresInWords } from "@/lib/figures/types";
 import { TECHNIQUES, balanceFor, tipsFor } from "./techniques";
 
 const STYLE: Record<SubjectDefinition["style"], string> = {
@@ -133,7 +133,7 @@ Give a short descriptive title and two to four instructions, including any rule 
 }
 
 function sourceText(plan: Plan) {
-  return plan.caseStudies.map((cs, i) => `<source index="${i}">${data({ title: cs.title, body: cs.body, tables: tablesFor(cs), ...keepFigures(cs) })}</source>`).join("\n");
+  return plan.caseStudies.map((cs, i) => `<source index="${i}">${data({ title: cs.title, body: cs.body, tables: tablesFor(cs), ...figuresInWords(cs) })}</source>`).join("\n");
 }
 
 function partBrief(subject: SubjectDefinition, unit: UnitDefinition, part: ReturnType<typeof partDetails>) {

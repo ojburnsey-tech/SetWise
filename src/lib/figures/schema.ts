@@ -1,5 +1,6 @@
 import * as z from "zod/v4";
 import { extrasSchema } from "./extras/spec";
+import { MOST_DATA, MOST_IN_ONE_PLACE } from "./limits";
 import { COMPONENTS, EDITABLE_JOINS, type Figures } from "./types";
 
 const words = (max: number) => z.string().max(max).refine((s) => !s.includes("\0"));
@@ -51,6 +52,18 @@ const circuit = z.strictObject({
   components: z.array(z.strictObject({ kind: z.enum(COMPONENTS), label: words(22), branch: z.number().int().min(0).max(3), voltmeter: words(22) })).min(1).max(9),
 });
 
+const part = z.number().min(0).max(1);
+const picture = z.strictObject({
+  title,
+  shows: words(300),
+  credit: words(160),
+  size: z.enum(["small", "medium", "large"]),
+  width: z.number().int().min(1).max(4000),
+  height: z.number().int().min(1).max(4000),
+  data: z.string().max(MOST_DATA).regex(/^data:image\/jpeg;base64,[A-Za-z0-9+/]+={0,2}$/),
+  labels: z.array(z.strictObject({ text: name, x: part, y: part, target: z.strictObject({ x: part, y: part }).optional() })).max(12),
+});
+
 export const figuresSchema = z.strictObject({
   graphs: z.array(graph).max(6).optional(),
   charts: z.array(chart).max(6).optional(),
@@ -58,6 +71,7 @@ export const figuresSchema = z.strictObject({
   circuits: z.array(circuit).max(6).optional(),
   equations: z.array(words(200)).max(6).optional(),
   extras: extrasSchema.optional(),
+  pictures: z.array(picture).max(MOST_IN_ONE_PLACE).optional(),
 }) satisfies z.ZodType<Partial<Figures>>;
 
 export const tablesSchema = z.array(z.strictObject({

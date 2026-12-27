@@ -1,6 +1,6 @@
 import "server-only";
 import * as z from "zod/v4";
-import { keepFigures } from "@/lib/figures/types";
+import { figuresInWords } from "@/lib/figures/types";
 import { definition } from "@/lib/curriculum/catalogue";
 import { tablesFor, type PaperRequest } from "@/lib/papers/types";
 import { structured, type Usage } from "./claude";
@@ -48,12 +48,12 @@ function data(value: unknown) {
 
 export function reviewPrompt(plan: Plan, index: number, g: GeneratedQuestion) {
   const q = plan.outline[index];
-  const sources = plan.caseStudies.map((cs) => ({ title: cs.title, body: cs.body, tables: tablesFor(cs), ...keepFigures(cs) }));
+  const sources = plan.caseStudies.map((cs) => ({ title: cs.title, body: cs.body, tables: tablesFor(cs), ...figuresInWords(cs) }));
   const parts = q.parts.map((p, i) => ({ label: p.label, marks: p.marks, topic: partDetails(q, p).topic, text: g.parts[i]?.text }));
   const scheme = g.markScheme.map(({ label, marks, guidance, levels, listings, calculation }) => ({ label, marks, guidance, levels, listings, calculation }));
   return `<front_page>${data(plan.instructions)}</front_page>
 <sources>${data(sources)}</sources>
-<question>${data({ stem: g.stem, tables: g.tables, ...keepFigures(g), listings: g.listings, parts })}</question>
+<question>${data({ stem: g.stem, tables: g.tables, ...figuresInWords(g), listings: g.listings, parts })}</question>
 <mark_scheme>${data(scheme)}</mark_scheme>
 <model_answer>${data(g.modelAnswer)}</model_answer>
 Check question ${q.number}. Return one entry for each part, in order. Any calculation field holds cell positions that the app turns into printed working, so check its answer and not its layout.`;

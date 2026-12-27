@@ -1,4 +1,4 @@
-import type { Letter, Shape } from "@/lib/designs/art";
+import type { Art, Letter, Shape } from "@/lib/designs/art";
 import { box, circle, line } from "@/lib/designs/art";
 import type { Axis, Chart, Graph } from "./types";
 import { widthOf } from "./widths";
@@ -15,7 +15,7 @@ const DASHES = [undefined, "6 3", "2 2.5", "8 3 2 3"];
 const FILLS = ["#8C8C8C", "#FFFFFF", "#D9D9D9", "#4A4A4A"];
 
 export type View = { minX: number; maxY: number; scale: number };
-export type Sheet = { shapes: Shape[]; letters: Letter[]; view?: View; spots?: { x: number; y: number }[] };
+export type Sheet = { shapes: Shape[]; letters: Letter[]; view?: View; spots?: { x: number; y: number }[]; image?: Art["image"] };
 
 export const letter = (text: string, x: number, y: number, extra: Partial<Letter> = {}): Letter => ({ text, x, y, size: TEXT, fill: INK, anchor: "middle", ...extra });
 

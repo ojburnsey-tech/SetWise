@@ -15,6 +15,7 @@ import { DRAWING_TABS, DrawingFields, freeName } from "./drawing-fields";
 import { EquationFields } from "./equation-fields";
 import { ExtraFields, extraTabs, tabOf } from "./extra-fields";
 import { GRAPH_TABS, GraphFields } from "./graph-fields";
+import { PICTURE_TABS, PictureDrop, PictureFields, usePictureFile } from "./picture-fields";
 import { TableFields, TableGrid } from "./table-editor";
 
 type History = { past: Item[]; now: Item; future: Item[]; base: Item | null; key: string; at: number };
@@ -44,8 +45,8 @@ function record(state: History, step: Step): History {
   }
 }
 
-const TABS: Partial<Record<Item["kind"], string[]>> = { graph: GRAPH_TABS, chart: CHART_TABS, drawing: DRAWING_TABS };
-const HOME: Record<string, string> = { point: "Points", label: "Labels", guide: "Labels", bar: "Bars", corner: "Points", note: "Words", radius: "Shapes" };
+const TABS: Partial<Record<Item["kind"], string[]>> = { graph: GRAPH_TABS, chart: CHART_TABS, drawing: DRAWING_TABS, picture: PICTURE_TABS };
+const HOME: Record<string, string> = { point: "Points", label: "Labels", guide: "Labels", bar: "Bars", corner: "Points", note: "Words", target: "Labels", radius: "Shapes" };
 
 export type Origin = { x: number; y: number } | null;
 
@@ -132,6 +133,8 @@ export function ItemEditor({ item: first, fresh, origin, onDone, onClose }: { it
     onClose();
   }
 
+  const upload = usePictureFile(now.kind === "picture" ? now.of : null, change);
+  const empty = now.kind === "picture" && !now.of.data;
   const shared = { change, selected, select, tab };
   const title = `${fresh ? "Add" : "Edit"} ${itemName(now)}`;
   const tool = (on: boolean) => `sw-press inline-flex h-10 items-center rounded-full px-3.5 text-[13px] font-semibold whitespace-nowrap disabled:opacity-35 ${on ? "bg-white text-[#15171c]" : "text-white hover:bg-white/15"}`;
@@ -141,6 +144,9 @@ export function ItemEditor({ item: first, fresh, origin, onDone, onClose }: { it
     <dialog
       ref={box}
       aria-labelledby="item-heading"
+      onPaste={upload.onPaste}
+      onDragOver={upload.onDragOver}
+      onDrop={upload.onDrop}
       onCancel={(event) => {
         event.preventDefault();
         dismiss();
@@ -161,7 +167,7 @@ export function ItemEditor({ item: first, fresh, origin, onDone, onClose }: { it
         <div className="relative h-[42dvh] shrink-0 bg-[#f1f2f5] lg:h-auto lg:min-w-0 lg:flex-1">
           <div className="absolute inset-0 overflow-hidden p-2 pb-15 sm:p-5 sm:pb-18">
             <div className="size-full overflow-hidden rounded-[14px] bg-white shadow-[0_1px_4px_rgb(20_30_60/0.12)]">
-              {now.kind === "table" ? <TableGrid of={now.of} {...shared} /> : drawn ? (
+              {now.kind === "table" ? <TableGrid of={now.of} {...shared} /> : now.kind === "picture" && empty ? <PictureDrop upload={upload} /> : drawn ? (
                 <Canvas
                   figure={state.base ? (now as Figure) : drawn}
                   selected={selected}
@@ -190,12 +196,12 @@ export function ItemEditor({ item: first, fresh, origin, onDone, onClose }: { it
           </div>
         </div>
         <div className="flex min-h-0 flex-1 flex-col border-line max-lg:border-t lg:w-[350px] lg:flex-none lg:border-l">
-          {tabs && tabs.length > 1 ? <div className="shrink-0 px-4 pt-3"><Segmented size="sm" label="What to change" value={tab} onChange={setTab} options={tabs.map((value) => ({ value, label: value }))} /></div> : null}
-          {discard || faults.stop.length || faults.warn.length ? (
+          {tabs && tabs.length > 1 && !empty ? <div className="shrink-0 px-4 pt-3"><Segmented size="sm" label="What to change" value={tab} onChange={setTab} options={tabs.map((value) => ({ value, label: value }))} /></div> : null}
+          {discard || (!empty && (faults.stop.length || faults.warn.length)) ? (
             <div className="grid shrink-0 gap-2 px-4 pt-3">
               {discard && <Notice>Your changes here will be lost. Choose Discard to leave them, or Done to keep them.</Notice>}
-              {faults.stop.map((fault) => <Notice key={fault} tone="danger">{fault}</Notice>)}
-              {faults.warn.slice(0, 2).map((fault) => <Notice key={fault}>{fault}</Notice>)}
+              {!empty && faults.stop.map((fault) => <Notice key={fault} tone="danger">{fault}</Notice>)}
+              {!empty && faults.warn.slice(0, 2).map((fault) => <Notice key={fault}>{fault}</Notice>)}
             </div>
           ) : null}
           <div ref={panel} className="grid min-h-0 flex-1 content-start gap-4 overflow-y-auto overscroll-contain px-4 py-4">
@@ -205,6 +211,7 @@ export function ItemEditor({ item: first, fresh, origin, onDone, onClose }: { it
             {now.kind === "circuit" && <CircuitFields of={now.of} {...shared} />}
             {now.kind === "equations" && <EquationFields of={now.of} {...shared} />}
             {now.kind === "extra" && <ExtraFields key={now.of.type} of={now.of} {...shared} />}
+            {now.kind === "picture" && <PictureFields of={now.of} {...shared} upload={upload} />}
             {now.kind === "table" && <TableFields of={now.of} {...shared} />}
           </div>
         </div>
