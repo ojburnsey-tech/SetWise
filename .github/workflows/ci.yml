@@ -43,7 +43,7 @@ jobs:
       - run: npm run db:generate && git diff --exit-code -- drizzle && test -z "$(git ls-files --others --exclude-standard drizzle)"
   demo:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     permissions:
       contents: read
     env:
@@ -64,3 +64,4 @@ jobs:
       - run: npm install --prefix "$RUNNER_TEMP/journey" --ignore-scripts --no-audit --no-fund playwright-core@1.56.1
       - run: NODE_PATH="$RUNNER_TEMP/journey/node_modules" node scripts/demo-journey.mjs
       - run: NODE_PATH="$RUNNER_TEMP/journey/node_modules" node scripts/rough-use.mjs
+      - run: NODE_PATH="$RUNNER_TEMP/journey/node_modules" node scripts/teacher-tools.mjs
