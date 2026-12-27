@@ -232,9 +232,9 @@ it("exports the teacher’s own bank, decisions and comments without a colleague
 
 it("counts the current term's anonymous receipt from a teacher who left", async () => {
   const { operation } = await import("@/lib/db/app-schema");
-  const { currentTerm } = await import("@/lib/credits");
+  const { currentMonth } = await import("@/lib/credits");
   const before = (await departmentFolders(head)).usage!.credits;
-  await db.insert(operation).values({ key:token(),state:"closed-pool",units:4,externalId:org,expiresAt:currentTerm().end });
+  await db.insert(operation).values({ key:token(),state:"closed-pool",units:4,externalId:org,expiresAt:currentMonth().end });
   expect((await departmentFolders(head)).usage!.credits).toBe(before+4);
 });
 

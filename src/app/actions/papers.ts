@@ -12,13 +12,14 @@ import { after } from "next/server";
 import * as z from "zod/v4";
 import { db } from "@/lib/db";
 import { creditEvent, paper, questionReport, schoolClass, template } from "@/lib/db/app-schema";
-import { closing, failRemake, nextAllowance, spend } from "@/lib/credits";
+import { closing, failRemake, hasPro, nextAllowance, spend } from "@/lib/credits";
+import { creditsFor, needsPro } from "@/lib/credits-plans";
 import { preference } from "@/lib/ai/prompts";
 import { WriterError } from "@/lib/ai/claude";
 import { getSubject, getUnit } from "@/lib/curriculum";
 import { SUBJECT_LEVEL } from "@/lib/curriculum/levels";
 import { remakeQuestion, runGeneration } from "@/lib/ai/generate";
-import { KIND_CREDITS, KIND_LABEL, mostMarks, QUIZ_MARKS, type PaperKind, type PaperRequest } from "@/lib/papers/types";
+import { KIND_LABEL, mostMarks, QUIZ_MARKS, type PaperKind, type PaperRequest } from "@/lib/papers/types";
 import { PAUSED_MESSAGE, writerPaused } from "@/lib/ops/writer-switch";
 import { requireTeacher } from "@/lib/session";
 import { builtInTemplate } from "@/lib/templates";
@@ -37,7 +38,7 @@ const createSchema = z.object({
   title: z.string().max(120).optional(),
 });
 
-export type CreateState = { error?: string; limit?: { remaining: number; cost: number; resetsAt: string; plan: string } } | undefined;
+export type CreateState = { error?: string; limit?: { remaining: number; cost: number; most: number; resetsAt: string; plan: string }; pro?: boolean } | undefined;
 
 export async function createPaper(_: CreateState, form: FormData): Promise<CreateState> {
   const { user, dept } = await requireTeacher();
@@ -82,9 +83,10 @@ export async function createPaper(_: CreateState, form: FormData): Promise<Creat
   }
 
   if (await writerPaused()) return { error: PAUSED_MESSAGE };
+  if (needsPro(v.kind) && !(await hasPro(user.id, dept?.org.id))) return { pro: true };
 
   const kind = v.kind as PaperKind;
-  const cost = KIND_CREDITS[kind];
+  const cost = creditsFor(v.marks);
   const request: PaperRequest = {
     board,
     subject,
@@ -121,8 +123,7 @@ export async function createPaper(_: CreateState, form: FormData): Promise<Creat
   if (!res.ok) {
     if (res.error) return {error:res.error};
     const usage = res.usage;
-    const resetsAt = nextAllowance(usage, cost);
-    return { limit: { remaining: usage.remaining, cost, resetsAt: resetsAt.toISOString(), plan: usage.plan } };
+    return { limit: { remaining: usage.remaining, cost, most: usage.most, resetsAt: nextAllowance(usage).toISOString(), plan: usage.plan } };
   }
   const row = res.result;
   if (res.replayed) {
@@ -253,7 +254,7 @@ export async function makeVersionB(id: string, form: FormData) {
   const requestId = z.uuid().safeParse(form.get("requestId"));
   if (!requestId.success) redirect("/papers/" + id + "/version-b?limit=retry");
   const options = { newBusiness: form.get("newBusiness") === "on", newFigures: form.get("newFigures") === "on", newProducts: form.get("newProducts") === "on" };
-  const res = await spend({ userId: user.id, organizationId: dept?.org.id, amount: 1, reason: "version-b" }, async (tx) => {
+  const res = await spend({ userId: user.id, organizationId: dept?.org.id, amount: creditsFor(row.content.totalMarks), reason: "version-b" }, async (tx) => {
     const siblings = await tx.select({ v: paper.variant }).from(paper).where(eq(paper.parentId, row.parentId ?? row.id));
     const letters = new Set(["A", ...siblings.map((s) => s.v)]);
     const variant = "BCDEFGH".split("").find((l) => !letters.has(l)) ?? "B";

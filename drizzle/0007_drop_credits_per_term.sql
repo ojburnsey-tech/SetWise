@@ -1,0 +1,1 @@
+ALTER TABLE "department_settings" DROP COLUMN "credits_per_term";

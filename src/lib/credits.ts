@@ -4,11 +4,10 @@ import { cache } from "react";
 import { member } from "@/lib/db/auth-schema";
 import { db, type DB } from "@/lib/db";
 import { creditEvent, departmentSettings, operation, paper, subscription } from "@/lib/db/app-schema";
-import { PLANS, type PlanName } from "@/lib/credits-plans";
+import { DEMO_WEEKLY, PLANS, type PlanName } from "@/lib/credits-plans";
+import { isDemoMode } from "@/lib/ai/demo-mode";
 
 export { PLANS, type PlanName };
-
-const FIVE_HOURS = 5 * 60 * 60 * 1000;
 
 type Tx = Parameters<Parameters<DB["transaction"]>[0]>[0];
 type Exec = DB | Tx;
@@ -38,13 +37,10 @@ export function nextWeekStart(now = new Date()) {
   return monday(now,7);
 }
 
-export function currentTerm(now = new Date()) {
+export function currentMonth(now = new Date()) {
   const day = londonDay(now);
-  const year = day.getUTCFullYear();
-  const boundary = (month: number, date = 1) => midnight(new Date(Date.UTC(year,month,date)));
-  if (now >= boundary(8)) return { start:boundary(8),end:boundary(12),name:"Autumn term" };
-  if (now < boundary(3,16)) return { start:boundary(0),end:boundary(3,16),name:"Spring term" };
-  return { start:boundary(3,16),end:boundary(8),name:"Summer term" };
+  const first = (add: number) => midnight(new Date(Date.UTC(day.getUTCFullYear(), day.getUTCMonth() + add, 1)));
+  return { start: first(0), end: first(1), name: day.toLocaleDateString("en-GB", { month: "long", timeZone: "UTC" }) };
 }
 
 async function together<A, B, C>(exec: Exec, [a, b, c]: [() => Promise<A>, () => Promise<B>, () => Promise<C>]): Promise<[A, B, C]> {
@@ -67,19 +63,19 @@ export async function closing(userId: string, exec: Exec) {
   return Boolean(receipt);
 }
 
-export async function teamSpend(organizationId: string, term: ReturnType<typeof currentTerm>, exec: Exec = db) {
+export async function teamSpend(organizationId: string, month: ReturnType<typeof currentMonth>, exec: Exec = db) {
   const [row] = await exec.select({
     total: sql<number>`(coalesce(sum(${creditEvent.amount}), 0) + (
       select coalesce(sum(saved.units), 0) from operation saved
       where saved.state = 'closed-pool' and saved.external_id = ${organizationId}
-        and saved.expires_at = ${term.end.toISOString()}::timestamp
+        and saved.expires_at = ${month.end.toISOString()}::timestamp
         and not exists (select 1 from operation marker where marker.key = 'member:' || saved.key)
     ))::int`,
-  }).from(creditEvent).where(and(eq(creditEvent.organizationId, organizationId), gte(creditEvent.createdAt, term.start)));
+  }).from(creditEvent).where(and(eq(creditEvent.organizationId, organizationId), gte(creditEvent.createdAt, month.start)));
   return Number(row.total);
 }
 
-export async function getPlan(userId: string, organizationId?: string | null, exec: Exec = db): Promise<{ plan: PlanName; status?: string; cancelAtPeriodEnd?: boolean; periodEnd?: Date | null; pausedUntil?: Date | null }> {
+export async function getPlan(userId: string, organizationId?: string | null, exec: Exec = db): Promise<{ plan: PlanName; status?: string; cancelAtPeriodEnd?: boolean; periodEnd?: Date | null; pausedUntil?: Date | null; seats?: number }> {
   const mine = and(eq(subscription.referenceType, "user"), eq(subscription.referenceId, userId));
   const rows = await exec
     .select()
@@ -87,7 +83,7 @@ export async function getPlan(userId: string, organizationId?: string | null, ex
     .where(organizationId ? or(mine, and(eq(subscription.referenceType, "organization"), eq(subscription.referenceId, organizationId))) : mine);
   const org = rows.find((r) => r.referenceType === "organization");
   if (org && ["active", "trialing", "past_due"].includes(org.status)) {
-    return { plan: "school", status: org.status, cancelAtPeriodEnd: org.cancelAtPeriodEnd, periodEnd: org.periodEnd };
+    return { plan: "school", seats: org.seats ?? 0, status: org.status, cancelAtPeriodEnd: org.cancelAtPeriodEnd, periodEnd: org.periodEnd };
   }
   const s = rows.find((r) => r.referenceType === "user");
   if (s && ["active", "trialing", "past_due"].includes(s.status) && !(s.pausedUntil && s.pausedUntil > new Date())) {
@@ -96,81 +92,63 @@ export async function getPlan(userId: string, organizationId?: string | null, ex
   return { plan: "free", status: s?.status, cancelAtPeriodEnd: s?.cancelAtPeriodEnd, periodEnd: s?.periodEnd, pausedUntil: s?.pausedUntil };
 }
 
+export function demoOpen() {
+  return isDemoMode() && process.env.DEMO_LIMITS !== "on";
+}
+
+export async function hasPro(userId: string, organizationId?: string | null) {
+  return demoOpen() || (await getPlan(userId, organizationId)).plan !== "free";
+}
+
+export async function schoolPool(organizationId: string, exec: Exec = db) {
+  const [sub] = await exec.select({ status: subscription.status, seats: subscription.seats }).from(subscription)
+    .where(and(eq(subscription.referenceType, "organization"), eq(subscription.referenceId, organizationId)));
+  return sub && ["active", "trialing", "past_due"].includes(sub.status) ? (sub.seats ?? 0) * PLANS.school.monthlyPerSeat : 0;
+}
+
 export type Usage = {
   plan: PlanName;
-  window: { used: number; limit: number; resetsAt: Date };
   weekly: { used: number; limit: number; resetsAt: Date };
-  department?: { used: number; limit: number; mine: number; myLimit: number; termEnds: Date; termName: string };
+  department?: { used: number; limit: number; mine: number; myLimit: number; resetsAt: Date };
   remaining: number;
+  most: number;
 };
 
-export async function getUsage(userId: string, organizationId?: string | null, exec: Exec = db, needed = 1): Promise<Usage> {
+export async function getUsage(userId: string, organizationId?: string | null, exec: Exec = db): Promise<Usage> {
   const now = new Date();
-  const windowStart = new Date(now.getTime() - FIVE_HOURS);
-  const [{ plan }, charges, weeklyUsed] = await together(exec, [
-    () => getPlan(userId, organizationId, exec),
-    async () => exec
-      .select({ at: creditEvent.createdAt, net: sql<number>`sum(${creditEvent.amount})::int` })
-      .from(creditEvent)
-      .where(and(eq(creditEvent.userId, userId), gt(creditEvent.createdAt, windowStart),
-        gt(creditEvent.amount, 0),
-        sql`not exists (select 1 from credit_event reversed where reversed.id = 'refund:' || ${creditEvent.id})`))
-      .groupBy(creditEvent.createdAt)
-      .having(sql`sum(${creditEvent.amount}) > 0`)
-      .orderBy(creditEvent.createdAt),
-    () => sumSince(and(eq(creditEvent.userId, userId), gte(creditEvent.createdAt, weekStart(now))), exec),
-  ]);
-  const p = PLANS[plan];
-  const windowUsed = charges.reduce((n, row) => n + row.net, 0);
-  let released = 0;
-  const frees = charges.find(row => {
-    released += row.net;
-    return windowUsed - released + needed <= p.window;
-  });
-  const windowReset = new Date((frees?.at ?? now).getTime() + FIVE_HOURS);
-
+  const { plan, seats = 0 } = await getPlan(userId, organizationId, exec);
+  const resetsAt = nextWeekStart(now);
   if (plan === "school" && organizationId) {
-    const term = currentTerm(now);
-    const [[settings], deptUsed, mine] = await together(exec, [
+    const month = currentMonth(now);
+    const [[settings], used, mine] = await together(exec, [
       async () => exec.select().from(departmentSettings).where(eq(departmentSettings.organizationId, organizationId)).limit(1),
-      () => teamSpend(organizationId, term, exec),
+      () => teamSpend(organizationId, month, exec),
       () => sumSince(
-        and(eq(creditEvent.organizationId, organizationId), eq(creditEvent.userId, userId), gte(creditEvent.createdAt, term.start)),
+        and(eq(creditEvent.organizationId, organizationId), eq(creditEvent.userId, userId), gte(creditEvent.createdAt, month.start)),
         exec,
       ),
     ]);
-    const pool = settings?.creditsPerTerm ?? 1200;
-    const myLimit = settings?.memberLimits?.[userId] ?? pool;
-    const remaining = Math.max(0, Math.min(pool - deptUsed, myLimit - mine, p.window - windowUsed));
+    const pool = seats * PLANS.school.monthlyPerSeat;
+    const myLimit = Math.min(pool, settings?.memberLimits?.[userId] ?? pool);
     return {
       plan,
-      window: { used: windowUsed, limit: p.window, resetsAt: windowReset },
-      weekly: { used: weeklyUsed, limit: 0, resetsAt: nextWeekStart(now) },
-      department: { used: deptUsed, limit: pool, mine, myLimit, termEnds: term.end, termName: term.name },
-      remaining,
+      weekly: { used: 0, limit: 0, resetsAt },
+      department: { used, limit: pool, mine, myLimit, resetsAt: month.end },
+      remaining: Math.max(0, Math.min(pool - used, myLimit - mine)),
+      most: myLimit,
     };
   }
-
-  const remaining = Math.max(0, Math.min(p.weekly - weeklyUsed, p.window - windowUsed));
-  return {
-    plan,
-    window: { used: windowUsed, limit: p.window, resetsAt: windowReset },
-    weekly: { used: weeklyUsed, limit: p.weekly, resetsAt: nextWeekStart(now) },
-    remaining,
-  };
+  const used = await sumSince(and(eq(creditEvent.userId, userId), gte(creditEvent.createdAt, weekStart(now))), exec);
+  const limit = demoOpen() ? DEMO_WEEKLY : PLANS[plan === "pro" ? "pro" : "free"].weekly;
+  return { plan, weekly: { used, limit, resetsAt }, remaining: Math.max(0, limit - used), most: limit };
 }
 
 export const pageUsage = cache((userId: string, organizationId?: string | null) => getUsage(userId, organizationId));
 
 export type Spend = { userId: string; organizationId?: string | null; amount: number; reason: string };
 
-export function nextAllowance(usage: Usage, cost: number) {
-  const { window, weekly, department } = usage;
-  const rolling = window.limit - window.used < cost ? window.resetsAt.getTime() : 0;
-  const resets = department
-    ? Math.min(department.limit - department.used, department.myLimit - department.mine) < cost ? department.termEnds.getTime() : 0
-    : weekly.limit - weekly.used < cost ? weekly.resetsAt.getTime() : 0;
-  return new Date(Math.max(rolling, resets));
+export function nextAllowance(usage: Usage) {
+  return (usage.department ?? usage.weekly).resetsAt;
 }
 
 export async function spend<T>(
@@ -194,7 +172,7 @@ export async function spend<T>(
       }
     }
     if (opts.organizationId) await tx.execute(sql`select pg_advisory_xact_lock(hashtext(${"pool:" + opts.organizationId}))`);
-    const usage = await getUsage(opts.userId, opts.organizationId, tx, opts.amount);
+    const usage = await getUsage(opts.userId, opts.organizationId, tx);
     if (opts.organizationId && usage.plan === "school") {
       const members = await tx.select({uid:member.userId}).from(member).where(eq(member.organizationId,opts.organizationId));
       const [sub] = await tx.select().from(subscription).where(and(eq(subscription.referenceType,"organization"),eq(subscription.referenceId,opts.organizationId)));

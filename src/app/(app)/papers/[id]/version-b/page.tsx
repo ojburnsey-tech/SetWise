@@ -6,6 +6,7 @@ import { PaperScreen } from "@/components/papers/paper-screen";
 import { Button } from "@/components/ui/button";
 import { Check, Notice } from "@/components/ui/field";
 import { Panel } from "@/components/ui/panel";
+import { countCredits, creditsFor } from "@/lib/credits-plans";
 import { definition } from "@/lib/curriculum/catalogue";
 import { getPaperFor } from "@/lib/queries";
 import { requireTeacher } from "@/lib/session";
@@ -20,11 +21,12 @@ export default async function VersionB({ params, searchParams }: { params: Promi
   const { paper: p, owner } = await getPaperFor(id, user.id, dept?.org.id);
   if (!owner || !p.content) notFound();
   const general = Boolean(definition(p.request.subject));
+  const cost = creditsFor(p.content.totalMarks);
   const marks = p.content.questions.map((q) => q.parts.reduce((a, x) => a + x.marks, 0)).join(", ");
   return (
     <PaperScreen paper={p} title="Make a Version B" lede="A matching paper with new questions, for absences, resits or another class.">
     <Panel as="section" className="flex flex-col gap-5">
-      {limit ? <Notice tone="danger">{limit === "retry" ? "This form has changed. Check your library before making another version." : limit === "seats" ? "Your department needs to check its paid seats." : limit === "busy" ? "Two papers are in progress. Wait for one to finish." : "You need 1 credit to make a Version B."}</Notice> : null}
+      {limit ? <Notice tone="danger">{limit === "retry" ? "This form has changed. Check your library before making another version." : limit === "seats" ? "Your department needs to check its paid seats." : limit === "busy" ? "Two papers are in progress. Wait for one to finish." : `You need ${countCredits(cost)} to make this Version B. Check Plans to see when yours refill.`}</Notice> : null}
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
           <p className="m-0 mb-2 text-[13px] font-semibold text-text-3">Stays the same</p>
@@ -45,7 +47,7 @@ export default async function VersionB({ params, searchParams }: { params: Promi
         </SafeForm>
       </div>
       <div className="flex flex-wrap items-center justify-between gap-3 border-t border-line pt-4">
-        <span className="text-sm text-text-3">Uses 1 credit · comes with its own mark scheme</span>
+        <span className="text-sm text-text-3">Uses {countCredits(cost)} · comes with its own mark scheme</span>
         <Button type="submit" form="vb" size="lg">
           Make Version B
         </Button>

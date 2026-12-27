@@ -6,7 +6,7 @@ import { cancelInvite, leaveDepartment, makeAdmin, removeTeacher, transferDepart
 import { PageHead } from "@/components/app/page-head";
 import { Button, ButtonLink } from "@/components/ui/button";
 import { Panel, Pill } from "@/components/ui/panel";
-import { currentTerm } from "@/lib/credits";
+import { currentMonth } from "@/lib/credits";
 import { db } from "@/lib/db";
 import { creditEvent } from "@/lib/db/app-schema";
 import { invitation, member, organization, user as userTable } from "@/lib/db/auth-schema";
@@ -35,7 +35,7 @@ export default async function Department() {
     );
   }
   const admin = await isDepartmentAdmin(user.id, dept.org.id);
-  const term = currentTerm();
+  const month = currentMonth();
   const members = await db
     .select({ id: member.id, userId: member.userId, role: member.role, name: userTable.name, email: userTable.email })
     .from(member)
@@ -44,13 +44,13 @@ export default async function Department() {
   const used = await db
     .select({ userId: creditEvent.userId, total: sql<number>`coalesce(sum(${creditEvent.amount}),0)::int` })
     .from(creditEvent)
-    .where(and(eq(creditEvent.organizationId, dept.org.id), gte(creditEvent.createdAt, term.start)))
+    .where(and(eq(creditEvent.organizationId, dept.org.id), gte(creditEvent.createdAt, month.start)))
     .groupBy(creditEvent.userId);
   const usedBy = new Map(used.map((u) => [u.userId, Number(u.total)]));
   const invites = admin ? await db.select().from(invitation).where(and(eq(invitation.organizationId, dept.org.id), eq(invitation.status, "pending"))) : [];
   return (
     <>
-      <PageHead back={{ href: "/school", label: "School" }} title={dept.org.name} lede={`${members.length} teacher${members.length === 1 ? "" : "s"} · ${term.name}`} actions={
+      <PageHead back={{ href: "/school", label: "School" }} title={dept.org.name} lede={`${members.length} teacher${members.length === 1 ? "" : "s"} · ${month.name}`} actions={
         <>
           <ButtonLink href="/library?scope=department" variant="outline">Shared papers</ButtonLink>
           <ButtonLink href="/department/folders">Department folders</ButtonLink>
@@ -72,7 +72,7 @@ export default async function Department() {
                     {showDetails && m.name ? <span className="block text-sm text-text-3">{m.email}</span> : null}
                   </div>
                   <Pill tone={m.role === "member" ? "grey" : "ink"}>{m.role === "owner" ? "Head" : m.role === "admin" ? "Admin" : "Teacher"}</Pill>
-                  {showDetails ? <span className="text-sm tabular-nums">Credits used this term {usedBy.get(m.userId) ?? 0}</span> : null}
+                  {showDetails ? <span className="text-sm tabular-nums">Credits used this month {usedBy.get(m.userId) ?? 0}</span> : null}
                   {dept.role === "owner" && m.role === "admin" && user.id !== m.userId ? (
                     <SafeForm action={transferDepartment.bind(null, m.id)} className="flex flex-wrap items-center gap-2">
                       <label className="text-sm"><input name="confirm" type="checkbox" required /> Make {m.name || m.email} head and keep me as admin</label>

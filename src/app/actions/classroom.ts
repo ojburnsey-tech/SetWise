@@ -5,6 +5,7 @@ import { getSubject } from "@/lib/curriculum";
 import { createHash } from "node:crypto";
 import { and, eq } from "drizzle-orm";
 import * as z from "zod/v4";
+import { hasPro } from "@/lib/credits";
 import { db } from "@/lib/db";
 import { paper, operation } from "@/lib/db/app-schema";
 import { renderPdf } from "@/lib/export/pdf";
@@ -26,8 +27,9 @@ const schema = z.object({
 export type ClassroomState = { error?: string; link?: string } | undefined;
 
 export async function postToClassroom(id: string, _: ClassroomState, form: FormData): Promise<ClassroomState> {
-  const { user } = await requireTeacher();
+  const { user, dept } = await requireTeacher();
   checkAction([id], form);
+  if (!(await hasPro(user.id, dept?.org.id))) return { error: "Posting to Google Classroom is part of Pro and School. You can still download the paper and add it yourself." };
   const row = (await db.select().from(paper).where(and(eq(paper.id, id), eq(paper.userId, user.id))).limit(1))[0];
   if (!row?.content) return { error: "This paper isn't ready yet." };
   const p = schema.safeParse({

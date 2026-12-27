@@ -2,7 +2,8 @@ import { describe, expect, it } from "vitest";
 import { demoPlan, demoQuestion } from "../src/lib/ai/demo";
 import { SUBJECTS, allTopics, getUnit } from "../src/lib/curriculum";
 import { normaliseTemplate } from "../src/lib/templates";
-import { KIND_CREDITS, paperTotal, type PaperRequest } from "../src/lib/papers/types";
+import { creditsFor } from "../src/lib/credits-plans";
+import { paperTotal, type PaperRequest } from "../src/lib/papers/types";
 
 const req = (marks: number): PaperRequest => ({
   board: "CCEA",
@@ -63,8 +64,7 @@ describe("templates and credits", () => {
   });
 
   it("charges more for longer papers", () => {
-    expect(KIND_CREDITS.quiz).toBeLessThan(KIND_CREDITS["class-test"]);
-    expect(KIND_CREDITS["class-test"]).toBeLessThan(KIND_CREDITS.booklet);
+    expect([5, 20, 21, 40, 60, 80, 120, 160].map(creditsFor)).toEqual([1, 1, 2, 2, 3, 4, 6, 8]);
   });
 
   it("totals a paper", () => {

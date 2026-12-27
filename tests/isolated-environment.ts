@@ -3,6 +3,7 @@ delete process.env.RESEND_API_KEY;
 delete process.env.STRIPE_SECRET_KEY;
 process.env.PGLITE_DIR = "memory://";
 process.env.ANTHROPIC_API_KEY = "dummy";
+process.env.DEMO_LIMITS = "on";
 
 const { SETWISE_ISOLATED_PG: name, PGHOST, PGPORT } = process.env;
 if (name) {

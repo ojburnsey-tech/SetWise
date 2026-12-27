@@ -20,7 +20,7 @@ It takes about two minutes. You'll get a CCEA-style paper and a full mark scheme
 
 Setwise is told to write new questions about fictional businesses. AI can still get things wrong, so please read each paper before you use it. If a question isn't right, press **Report a problem** and we'll remake it for free.
 
-Free accounts get 20 credits a week, which is about 10 class tests.
+Free accounts get 3 credits a week, which is a class test and a quiz.
 
 Reply to this email if anything's unclear. A person reads every reply.
 
@@ -38,7 +38,7 @@ Hi [Name],
 I'm building Setwise, a tool that writes CCEA-style A-level Business class tests and mark schemes in about two minutes. Before it launches properly, I'm looking for five Business teachers in Northern Ireland to use it with real classes this term.
 
 What you'd get:
-- Free Pro (120 credits a week) until the end of the school year. [Adjust the offer if you like.]
+- Free Pro (15 credits a week, about 7 class tests) until the end of the school year. [Adjust the offer if you like.]
 - Papers for AS 1, AS 2, A2 1 and A2 2, with levels-based mark schemes.
 - A say in what gets built next.
 
@@ -65,7 +65,7 @@ Setwise writes original CCEA-style class tests, revision booklets and mock paper
 
 For a department it means:
 - **A shared library**, so a test one teacher makes can be reused by the rest.
-- **One bill**: £5 per teacher a month, with a shared pool of 1,200 credits a term (about 600 class tests) and a limit you set for each teacher.
+- **One bill**: £5 per teacher a month, with a shared pool of 40 credits a month for each teacher (about 20 class tests each) and a limit you set for each teacher.
 - **No pupil data.** Classes are a year group and a list of topics. We never ask for pupils' names.
 - **Version B papers** to cut copying, and enlarged copies for access arrangements.
 

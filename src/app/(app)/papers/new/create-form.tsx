@@ -8,15 +8,18 @@ import { TemplatePicker } from "@/components/papers/template-picker";
 import { SubjectLevel } from "@/components/app/subject-level";
 import { Button, ButtonLink } from "@/components/ui/button";
 import { Check, Field, Input, Notice, Textarea } from "@/components/ui/field";
+import { ProNote } from "@/components/app/pro-note";
 import { DraftCover } from "./draft-cover";
 import { Panel } from "@/components/ui/panel";
 import { Popup } from "@/components/ui/popup";
 import { Segmented } from "@/components/ui/segmented";
 import { unitTitle } from "@/lib/curriculum/levels";
 import { paperChoices, sizeFor, topicsFor, unitsFor, type Options } from "@/lib/studio/paper-choices";
-import { KIND_CREDITS, mostMarks, QUIZ_MARKS, type PaperKind } from "@/lib/papers/types";
+import { countCredits, creditsFor, MARKS_PER_CREDIT, needsPro } from "@/lib/credits-plans";
+import { pounds, PRO_PENCE } from "@/lib/legal/offer";
+import { mostMarks, QUIZ_MARKS, type PaperKind } from "@/lib/papers/types";
 
-type Props = Options & { requestId: string; mine: string[]; remaining: number };
+type Props = Options & { requestId: string; mine: string[]; remaining: number; pro: boolean };
 
 function fmt(iso: string) {
   const d = new Date(iso);
@@ -35,7 +38,8 @@ export function CreateForm(p: Props) {
   const subject = p.subjects.find(s => s.id === subjectId)?.name ?? "";
   const units = unitsFor(p.subjects, sl);
   const unit = units.find(u => u.code === unitCode);
-  const cost = KIND_CREDITS[kind];
+  const cost = creditsFor(marks);
+  const locked = needsPro(kind) && !p.pro;
 
   function patch(next: Partial<typeof form>) {
     setForm(previous => ({ ...previous, ...next }));
@@ -56,9 +60,9 @@ export function CreateForm(p: Props) {
   if (state?.limit && state !== dismissed) {
     return (
       <div className="flex flex-col gap-4">
-        <h2 className="m-0 text-[24px] font-[680] tracking-[-0.025em]">You've used your allowance for now</h2>
+        <h2 className="m-0 text-[24px] font-[680] tracking-[-0.025em]">{state.limit.cost > state.limit.most ? "This paper is bigger than your allowance" : "You've used your allowance for now"}</h2>
         <p className="m-0 text-text-2">
-          This paper needs {state.limit.cost} credit{state.limit.cost === 1 ? "" : "s"} and you have {state.limit.remaining} left. More frees up on {fmt(state.limit.resetsAt)}.
+          This paper needs {countCredits(state.limit.cost)} and you have {state.limit.remaining} left. {state.limit.cost > state.limit.most ? `Your plan allows ${state.limit.most} at a time, so choose fewer marks.` : `Your credits refill on ${fmt(state.limit.resetsAt)}.`}
         </p>
         <div className="flex flex-col gap-2">
           {state.limit.remaining >= 1 ? (
@@ -70,7 +74,7 @@ export function CreateForm(p: Props) {
           {state.limit.plan === "free" ? (
             <Link href="/plans" className="rounded-2xl p-4 text-text no-underline shadow-[inset_0_0_0_1px_rgb(21_23_28/0.12)] hover:bg-ink-soft">
               <span className="block font-semibold">Move to Pro for more each week</span>
-              <span className="text-sm text-text-2">£7.99 a month. Cancel in two clicks.</span>
+              <span className="text-sm text-text-2">{pounds(PRO_PENCE)} a month. Cancel in two clicks.</span>
             </Link>
           ) : null}
         </div>
@@ -139,11 +143,12 @@ export function CreateForm(p: Props) {
               ...(unit?.mock === false ? [] : [{ value: "mock", label: "Full mock" }]),
             ]}
           />
+          {locked ? <ProNote>Revision booklets and full mocks are part of Pro and School. Quizzes and class tests are free.</ProNote> : null}
           {unit?.mock === false ? (
             <p className="m-0 text-sm text-text-2">There's no full mock here, because this unit is assessed by coursework, practical or performance work, or by a paper that relies on recordings or pictures. Quizzes, class tests and booklets still work.</p>
           ) : null}
           <div className="grid gap-4 sm:grid-cols-2">
-            <Field label="Total marks" hint={kind === "quiz" ? `up to ${QUIZ_MARKS}` : undefined} htmlFor="marks">
+            <Field label="Total marks" hint={kind === "quiz" ? `up to ${QUIZ_MARKS}, 1 credit for every ${MARKS_PER_CREDIT}` : `1 credit for every ${MARKS_PER_CREDIT}`} htmlFor="marks">
               <Input id="marks" name="marks" type="number" inputMode="numeric" required min={5} max={mostMarks(kind)} value={marks || ""} onChange={(e) => patch({ marks: Number(e.target.value) })} />
             </Field>
             <Field label="Time in minutes" htmlFor="minutes">
@@ -174,12 +179,13 @@ export function CreateForm(p: Props) {
         </div>
         <div className="sticky bottom-21 z-20 flex flex-col gap-2 rounded-[20px] md:bottom-3 max-lg:bg-white max-lg:p-3 max-lg:shadow-lg">
           {state?.error && <Notice tone="danger">{state.error}</Notice>}
+          {state?.pro && !locked && <ProNote>Revision booklets and full mocks are part of Pro and School.</ProNote>}
           <div className="flex items-center justify-between gap-3 lg:flex-col">
             <span className="min-w-0 text-sm leading-snug text-text-2">
               <strong className="block text-text lg:hidden">{marks || "…"} marks · {minutes || "…"} min</strong>
-              {topics.length === 0 ? "Choose at least one topic" : <>Uses {cost} credit{cost === 1 ? "" : "s"} · {p.remaining} left</>}
+              {topics.length === 0 ? "Choose at least one topic" : <>Uses {countCredits(cost)} · {p.remaining} left</>}
             </span>
-            <Button type="submit" size="lg" className="shrink-0 rounded-full! lg:w-full" disabled={pending || topics.length === 0}>
+            <Button type="submit" size="lg" className="shrink-0 rounded-full! lg:w-full" disabled={pending || locked || topics.length === 0}>
               {pending ? "Starting…" : "Write my paper"}
             </Button>
           </div>

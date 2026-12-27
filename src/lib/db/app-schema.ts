@@ -249,7 +249,6 @@ export const departmentSettings = pgTable("department_settings", {
     .primaryKey()
     .references(() => organization.id, { onDelete: "cascade" }),
   schoolName: text("school_name"),
-  creditsPerTerm: integer("credits_per_term").notNull().default(1200),
   termEndsOn: text("term_ends_on"),
   memberLimits: jsonb("member_limits").$type<Record<string, number>>().notNull().default({}),
   crest: text("crest"),
