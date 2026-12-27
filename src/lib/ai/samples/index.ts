@@ -4,8 +4,12 @@ import biologyAs from "./biology-as.json";
 import biologyGcse from "./biology-gcse.json";
 import businessA2 from "./business-a2.json";
 import businessA22 from "./business-a22.json";
+import businessA2Mock from "./business-a2-mock.json";
+import businessA22Mock from "./business-a22-mock.json";
 import businessAs from "./business-as.json";
 import businessAs2 from "./business-as2.json";
+import businessAs2Mock from "./business-as2-mock.json";
+import businessAsMock from "./business-as-mock.json";
 import businessGcse from "./business-gcse.json";
 import businessGcseQuiz from "./business-gcse-quiz.json";
 import chemistryA2 from "./chemistry-a2.json";
@@ -86,6 +90,10 @@ export const SAMPLES = [
   { ...businessA22, versionB: { ...businessA22B, remade: businessA22BRemade }, remade: businessA22Remade },
   { ...businessAs, versionB: { ...businessAsB, remade: businessAsBRemade }, remade: businessAsRemade },
   { ...businessAs2, versionB: { ...businessAs2B, remade: businessAs2BRemade }, remade: businessAs2Remade },
+  businessA2Mock,
+  businessA22Mock,
+  businessAsMock,
+  businessAs2Mock,
   { ...businessGcse, versionB: businessGcseB },
   businessGcseQuiz,
   chemistryA2,
@@ -124,6 +132,10 @@ export const SAMPLES = [
   ssdAs,
 ] as unknown as Sample[];
 
+export function samplesFor(subject: string, unit: string) {
+  return SAMPLES.filter((s) => s.subject === subject && s.unit === unit);
+}
+
 export function sampleFor(subject: string, unit: string) {
-  return SAMPLES.find((s) => s.subject === subject && s.unit === unit);
+  return samplesFor(subject, unit).at(0);
 }

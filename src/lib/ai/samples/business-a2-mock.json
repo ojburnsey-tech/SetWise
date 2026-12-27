@@ -1,0 +1,495 @@
+{
+ "subject": "ccea-business",
+ "unit": "A2 1",
+ "kind": "mock",
+ "marks": 90,
+ "minutes": 120,
+ "plan": {
+  "title": "Ternacraig: full practice paper",
+  "instructions": [
+   "Answer all questions. You have two hours.",
+   "Every question is based on the case study about Ternacraig.",
+   "Quality of written communication is assessed in questions two, three, four and five.",
+   "You are advised to spend about fifteen minutes reading the case study."
+  ],
+  "caseStudies": [
+   {
+    "title": "Ternacraig",
+    "body": [
+     "Ternacraig designs and makes playground equipment. If you grew up in the north of Ireland, you have probably fallen off something that was welded in its factory outside Dungannon, County Tyrone. The company was started in 1976 by two brothers, Sean and Malachy Toner, who had been asked by a priest to mend a broken swing. They told him that it would be cheaper to make a new one. It is now a private limited company with 164 employees. The founders' children own 70% of the shares, and the rest belong to a former managing director and an investment fund that joined in 2019.",
+     "About half of its sales are to councils and schools in Northern Ireland and Great Britain. The rest go to housebuilders, holiday parks and, since 2021, to local authorities in Norway and Denmark. Its best-known product is a climbing frame made of galvanised steel and larch that carries a twenty-year guarantee. Councils like it because they do not have to think about it again. Every new design is tested by the pupils of a primary school two miles away, who once broke a prototype roundabout in eleven minutes.",
+     "The company's mission statement is \"to make places where every child can play\". It has three objectives for the next five years: to raise revenue to £30 million, to earn a return on capital employed of at least 15 per cent, and to make equipment that disabled children can use in every range that it sells. The last of these was proposed by the design team. A wheelchair swing sells in small numbers and takes three times as long to make as an ordinary one, but it has appeared on the front page of four newspapers.",
+     "Aine Toner, Sean's daughter, has been managing director since 2020. People who worked for her father say that the company has changed. Sean knew everybody's name, made every decision that mattered and settled arguments in the canteen. Aine has built up departments with written procedures, job descriptions and monthly targets. The change was needed, she says, when an audit found that three people had been ordering the same bolts from three different suppliers. The design team has kept its own way of working. Its nine members move from project to project, choose who will lead each one and take little notice of job titles. They were responsible for the wheelchair swing. They also missed the deadline for a £400,000 contract in Leeds last year because nobody had noticed that it was theirs to meet.",
+     "Growth has brought savings. Ternacraig now buys steel by the lorry load, at 9 per cent less for each tonne than it paid when it was half the size. It owns a galvanising bath, which small rivals cannot afford, and it can spread the cost of safety certificates over many more units. There have been difficulties as well. Lorries queue at the single gate, two shifts share one paint line, and the warehouse manager admits that he sometimes finds out about a large order when it is already late.",
+     "The last two years have been hard. The price of steel rose by almost a third before settling, and Ternacraig had already agreed fixed prices with many councils. To win its first contracts in Norway it accepted a lower margin than usual, and it borrowed to extend the factory. A cold spring held up installation, so that finished equipment stood in the yard waiting to be paid for. Table 1 shows extracts from the accounts, and Table 2 compares some ratios with those of the company's nearest rival. That rival, which is based in Yorkshire, has never exported and buys its steel under contracts lasting two years.",
+     "\"The figures look worse than the business is,\" Aine told the board in January. Her cousin Conall, who is finance director, replied that the bank would only see the figures. The investment fund's representative asked when the dividend would return to the level of 2023. An older shareholder wanted to know why the company was selling swings to Norwegians at all, when it had yet to sell any in Cork.",
+     "The board now has to choose between two projects, as it cannot afford both. The first is a robotic welding and painting line in Dungannon, costing £2.4 million. It would double the output of the standard ranges, cut the number of faulty welds and end the queue for the paint line. About 20 welders would have to be retrained or would lose their jobs, in a town where Ternacraig is one of the largest employers. The technology is well tested, and the supplier has fitted 60 lines in Europe.",
+     "The second is to buy a factory near Gdansk in Poland for £3.6 million. Its owner is retiring. It makes wooden play equipment, has 55 experienced staff and already sells to councils in Poland and Germany. Wages are lower than in Dungannon, and lorries could reach Denmark within a day. It would give Ternacraig new products and new customers at the same time. Nobody on the board speaks Polish. The factory's sales figures were prepared by the owner, and Conall has noticed that a third of them came from a single customer whose contract ends next year.",
+     "Table 3 sets out the results of an appraisal carried out by Conall. He used a discount rate of 8 per cent for both projects. The forecasts for Dungannon were based on the factory's own records. Those for Gdansk were based on two visits and the owner's estimates. Neither includes the cost of redundancy or the chance of the exchange rate moving.",
+     "There is also the question of how to pay. Ternacraig had £310,000 in the bank at the end of the year. Three sources have been suggested. The first is a bank loan over ten years, at a rate that is fixed for the first three. The second is to sell more shares to the investment fund, which would pay £2.5 million and raise its holding from 18 to 34 per cent. It would also expect a second seat on the board. The third is to sell and lease back the Dungannon site, which the company owns outright and which was valued at £4.1 million last summer. Malachy, who is 81 and still walks through the factory on most Fridays, was asked what he thought of that. He said that he had once sold a van and rented it back, and had been a tenant in his own van until it fell apart.",
+     "The board meets again on the twentieth of the month. The owner in Gdansk has had another enquiry, and the price of the welding line will go up in the new year."
+    ],
+    "tables": [
+     {
+      "caption": "Table 1: Extracts from the accounts of Ternacraig for the year ending 31 December",
+      "columns": [
+       "Item",
+       "2024 (£)",
+       "2025 (£)"
+      ],
+      "rows": [
+       [
+        "Revenue",
+        "18600000",
+        "21400000"
+       ],
+       [
+        "Gross profit",
+        "7254000",
+        "7704000"
+       ],
+       [
+        "Net profit before interest and tax",
+        "1674000",
+        "1498000"
+       ],
+       [
+        "Long-term loans",
+        "3125000",
+        "5576000"
+       ],
+       [
+        "Dividends paid",
+        "420000",
+        "180000"
+       ]
+      ]
+     },
+     {
+      "caption": "Table 2: Selected ratios for Ternacraig and its nearest rival",
+      "columns": [
+       "Ratio",
+       "Ternacraig 2024",
+       "Ternacraig 2025",
+       "Rival 2025"
+      ],
+      "rows": [
+       [
+        "Gross profit margin (%)",
+        "39.0",
+        "36.0",
+        "41.0"
+       ],
+       [
+        "Net profit margin (%)",
+        "9.0",
+        "7.0",
+        "10.2"
+       ],
+       [
+        "Return on capital employed (%)",
+        "15.0",
+        "11.0",
+        "16.5"
+       ],
+       [
+        "Current ratio",
+        "1.9",
+        "1.4",
+        "1.8"
+       ],
+       [
+        "Gearing (%)",
+        "28.0",
+        "41.0",
+        "30.0"
+       ],
+       [
+        "Earnings per share (pence)",
+        "22.4",
+        "17.6",
+        "25.1"
+       ]
+      ]
+     },
+     {
+      "caption": "Table 3: Appraisal of the two projects over five years",
+      "columns": [
+       "Measure",
+       "Welding line in Dungannon",
+       "Factory in Gdansk"
+      ],
+      "rows": [
+       [
+        "Initial cost (£)",
+        "2400000",
+        "3600000"
+       ],
+       [
+        "Total net cash inflow (£)",
+        "4000000",
+        "6500000"
+       ],
+       [
+        "Payback period",
+        "3 years 2 months",
+        "3 years 6 months"
+       ],
+       [
+        "Net present value at 8% (£)",
+        "762100",
+        "1338300"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Economies and diseconomies of scale",
+      "commandWord": "Explain",
+      "focus": "One diseconomy of scale shown by the queue, the paint line or late warnings to the warehouse",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Organisational culture",
+      "commandWord": "Explain",
+      "focus": "Two of Handy's cultures as shown by the company under Aine and by the design team",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 15,
+      "topic": "Sources of finance",
+      "commandWord": "Evaluate",
+      "focus": "Whether to raise finance by selling more shares to the investment fund",
+      "evidenceFor": "would pay £2.5 million",
+      "evidenceAgainst": "expect a second seat on the board"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 20,
+      "topic": "Investment appraisal",
+      "commandWord": "Evaluate",
+      "focus": "How useful payback and net present value are to the board in choosing between the projects",
+      "evidenceFor": "based on the factory's own records",
+      "evidenceAgainst": "the owner's estimates"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 20,
+      "topic": "Business strategy and planning",
+      "commandWord": "Evaluate",
+      "focus": "How useful the Ansoff matrix is for judging the purchase of the factory in Gdansk",
+      "evidenceFor": "new products and new customers at the same time",
+      "evidenceAgainst": "Nobody on the board speaks Polish"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 25,
+      "topic": "Company accounts",
+      "commandWord": "Evaluate",
+      "focus": "Financial performance over two years compared with the rival, and the limits of the figures",
+      "evidenceFor": "to raise revenue to £30 million",
+      "evidenceAgainst": "fixed prices with many councils"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain one diseconomy of scale that Ternacraig has experienced as it has grown.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Explain two of the types of organisational culture in Handy's model that can be seen at Ternacraig.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "calculation": null,
+     "guidance": [
+      "A diseconomy of scale is a rise in the average cost of each unit as a business grows beyond the size at which it runs most efficiently, for example because communication or coordination becomes harder [2]",
+      "The warehouse manager sometimes learns about a large order when it is already late, so work is rushed and the cost of each unit goes up. Lorries queuing at one gate, or two shifts sharing one paint line, are equally good examples [2]",
+      "Accept any accurate diseconomy matched to a fact from the case.",
+      "Allow one mark within either step for a partial explanation or an undeveloped example.",
+      "Do not credit a general rise in costs, such as dearer steel, which is not caused by the size of the business."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "calculation": null,
+     "guidance": [
+      "Role culture: Aine has introduced departments, written procedures, job descriptions and monthly targets. Authority comes from a person's position, and duplication such as the three suppliers of bolts is removed.",
+      "Task culture: the design team forms around projects, chooses its own leaders and ignores job titles. Expertise matters more than rank, which suits new ideas such as the wheelchair swing.",
+      "Power culture: under Sean, decisions came from one person at the centre, who settled arguments himself. Credit this as one of the two types if it is presented as the earlier culture.",
+      "Two sound descriptions with no use of the case stay in the middle level.",
+      "Do not credit names of cultures without a feature that matches the model."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Two types of culture from the model are explained accurately, and each is applied to evidence from Ternacraig."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Two types are explained with no use of the case, or one is explained and applied with a second only named. An answer on only one type cannot go beyond this level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two types are named or described loosely, with little understanding of the model."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A diseconomy of scale is something that makes the average cost of each unit rise because a business has become larger. At Ternacraig, communication has suffered. As the number of departments has grown, the warehouse manager sometimes finds out about a large order only when it is already late. Staff may then need overtime or extra lorries to catch up, so each item costs more to deliver than it did when the company was small.\n(b) One type is a role culture. In this culture people work in departments with clear rules, and authority depends on the position that someone holds. Aine has created this by bringing in written procedures, job descriptions and monthly targets. It has made the company more consistent. Under the new system, three people should no longer be ordering the same bolts from three suppliers.\nA second type is a task culture, which can be seen in the design team. Its nine members form a group for each project, choose who will lead it and take little notice of job titles. What counts is the skill that each person brings. This has helped the team to be creative and led to the wheelchair swing, although with nobody clearly in charge it also missed the deadline for the contract in Leeds."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Evaluate the suitability of selling more shares to the investment fund as a source of finance for Ternacraig's chosen project.",
+     "marks": 15,
+     "answerLines": 30
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 15,
+     "calculation": null,
+     "guidance": [
+      "Advantage: there is no interest or repayment. Gearing has already risen from 28.0 to 41.0 per cent and the current ratio has fallen, so money that is never repaid matters when returns take more than three years to arrive. The fund 'would pay £2.5 million'.",
+      "Limitation: control. The fund's holding would rise from 18 to 34 per cent, and it would 'expect a second seat on the board'. It may press for dividends at the expense of the longer-term or social objectives.",
+      "Limitation: the amount covers the welding line but not the factory in Gdansk, so more finance would be needed for that.",
+      "Alternatives: a ten-year loan keeps ownership in the family but raises gearing, and the rate is fixed for only three years. Sale and leaseback releases a large sum but adds rent for ever and removes the main asset that could secure a later loan.",
+      "Judgement may rest on which project is chosen, on how far control matters to the family or on the state of the bank balance.",
+      "Do not credit a claim that share capital has no cost, as dividends and control are given up."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "11–15",
+       "descriptor": "One advantage and one limitation are developed in depth with evidence from the case and accounts, then weighed against an alternative source in a supported judgement that uses size, time, likelihood or who is affected. Writing is clear, coherent and precise."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "An advantage and a limitation are applied with some development, but the comparison or the judgement is limited. An answer with only one side cannot go beyond this level. Writing is generally clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "General statements about shares or loans with little use of the case and no supported judgement. Expression may hinder meaning."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Selling shares to the investment fund is a form of external equity. The fund would pay £2.5 million, which would not have to be repaid. This is its main advantage, and it suits the present position of the company. Gearing rose from 28.0 to 41.0 per cent in one year, while the rival's is 30.0. The current ratio has fallen to 1.4 and there is only £310,000 in the bank. Neither project pays back in less than three years, so a loan would mean paying interest and capital during a period when the project had not yet recovered its cost. With shares, the directors can pay a smaller dividend in a poor year, as they did in 2025.\nThe main limitation is the loss of control. The fund's holding would rise from 18 to 34 per cent and it would expect a second seat on the board. The Toner family would remain in charge, but they would have to listen to an investor whose representative has already asked when the dividend will recover. A fund usually wants a good return within a few years. It might oppose spending on the wheelchair swing, which sells in small numbers but is close to the mission of the company. The family would also give up a share of profits permanently, which could turn out to be more expensive than interest.\nThe alternatives have weaknesses of their own. A bank loan would keep ownership unchanged, but gearing would climb even further and the rate is fixed for only three of its ten years. Sale and leaseback would raise more than either project needs. It would also mean paying rent for as long as the factory stayed there, and the company would lose the best security that it could offer a lender in future.\nOverall, selling shares is the most suitable source for the welding line, since the sum covers the whole cost and leaves the company able to borrow later. The family would still hold a majority, so the loss of control is real but limited. It is less suitable for Gdansk, where the money would fall well short of the price. My view would change if the fund insisted on a veto over new products or on a fixed dividend, because the shares would then bring the pressure of a loan as well as the loss of independence."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Evaluate the usefulness of the investment appraisal in Table 3 to Ternacraig's board in choosing between the two projects.",
+     "marks": 20,
+     "answerLines": 40
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 20,
+     "calculation": null,
+     "guidance": [
+      "Useful: it compares two very different projects on the same basis. Payback favours Dungannon by four months, which matters when liquidity is weak. Net present value allows for the time value of money and favours Gdansk by a wide margin.",
+      "Useful: both values are positive at 8 per cent, so either project should earn more than the cost of the money used.",
+      "Limited: the results are only as good as the forecasts. Dungannon's are 'based on the factory's own records', while Gdansk's rest on 'the owner's estimates', and he wants to sell. A third of his sales come from one customer whose contract is ending.",
+      "Limited: redundancy costs and exchange rates are left out, and the same discount rate is used although the risk in Gdansk is greater.",
+      "Limited: payback ignores what happens afterwards, and the two methods disagree, so the board still has to decide what matters most.",
+      "Qualitative factors include jobs in Dungannon, the lack of Polish on the board, new products and markets, and the mission.",
+      "Do not credit an answer that only recommends a project without judging the appraisal as a tool."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "16–20",
+       "descriptor": "Accurate knowledge, used throughout with evidence drawn from different parts of the case and its tables. Arguments for and against are developed into strategic consequences, and the judgement weighs their size, timing or likelihood. It may say what would change it. Writing is fluent, well structured and precise."
+      },
+      {
+       "level": "Level 3",
+       "marks": "11–15",
+       "descriptor": "Both sides are developed and applied, with a supported judgement that weighs some but not all of the key evidence. Writing is clear and ordered."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "Some applied points with limited development. A one-sided answer can reach no higher than this level. Any judgement is weak or repeats points. Writing is generally understandable."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "Basic statements with little use of the case and no supported judgement. Expression may hinder meaning."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Investment appraisal uses forecasts of costs and cash flows to judge whether a project is worthwhile. Conall has used two methods, payback and net present value.\nThe appraisal is useful in several ways. It lets the board compare a machine in Dungannon with a whole factory in Poland, which would be very difficult by opinion alone. Payback shows that the welding line would recover its cost in 3 years 2 months, four months sooner than Gdansk. This is important to a company with £310,000 in the bank and a falling current ratio, because the sooner the money returns, the shorter the time during which it is at risk. Net present value goes further. It allows for the fact that money received in five years' time is worth less than money today. At 8 per cent, both projects have a positive value, so both should be worth more than they cost. Gdansk is worth £1,338,300 and Dungannon £762,100. The board can therefore see that neither is a foolish idea.\nHowever, these figures look more exact than they are. The forecasts for Dungannon were based on the factory's own records, and the supplier has fitted 60 similar lines. Those for Gdansk rely on two visits and the owner's estimates. He is trying to sell, so he has every reason to be hopeful. A third of his sales come from one customer whose contract ends next year, and losing it could remove much of the advantage shown in the table. Conall also used the same discount rate for both. A riskier project should be tested at a higher rate, which would reduce the value of Gdansk. The cost of redundancies and changes in the exchange rate have been left out altogether.\nThe two methods also point in opposite directions, so the table cannot make the decision. Nor does it show what cannot be measured. Ternacraig is one of the largest employers in its town, and replacing 20 welders would affect morale and its reputation. Nobody on the board speaks Polish, which would make it harder to manage 55 people there. On the other side, Gdansk offers new products and customers, which would help the company towards its target for revenue.\nIn conclusion, the appraisal is a useful first test but a weak basis for a final choice. It is most reliable for Dungannon, where the evidence is good, and least reliable for Gdansk, which is exactly where the risk is greatest. Its best use now would be to repeat it with the Polish contract removed and a higher discount rate. If Gdansk still had the larger net present value after that, the board could trust the result far more. If it did not, the apparent gap between the projects would have been created by one man's guesses."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Evaluate the usefulness of the Ansoff matrix to Ternacraig in planning its strategy for growth.",
+     "marks": 20,
+     "answerLines": 40
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 20,
+     "calculation": null,
+     "guidance": [
+      "Useful: it sorts the choices by risk. The welding line supports market penetration, selling more of the standard ranges to existing kinds of customer. Exports to Norway and Denmark were market development, the wheelchair swing was product development, and Gdansk 'would give Ternacraig new products and new customers at the same time', which is diversification, the riskiest box.",
+      "Useful: it is quick and easy to explain to shareholders, and it raises the question of what is still possible at home, such as sales in Cork.",
+      "Limited: Gdansk does not fit neatly. The products are still play equipment and the customers are still councils, so the risk may be lower than the box suggests.",
+      "Limited: it says nothing about cost, finance, rivals or whether the company has the skills. 'Nobody on the board speaks Polish' is a risk that the matrix does not show.",
+      "Limited: it is a picture of one moment, and does not show how a choice affects objectives for return on capital or access for disabled children.",
+      "Judgement may favour using it with SWOT, a decision tree or the appraisal.",
+      "Do not credit a completed matrix alone. Without judging the model, an answer stays in the lower levels."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "16–20",
+       "descriptor": "Accurate knowledge, used throughout with evidence drawn from different parts of the case and its tables. Arguments for and against are developed into strategic consequences, and the judgement weighs their size, timing or likelihood. It may say what would change it. Writing is fluent, well structured and precise."
+      },
+      {
+       "level": "Level 3",
+       "marks": "11–15",
+       "descriptor": "Both sides are developed and applied, with a supported judgement that weighs some but not all of the key evidence. Writing is clear and ordered."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "Some applied points with limited development. A one-sided answer can reach no higher than this level. Any judgement is weak or repeats points. Writing is generally understandable."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "Basic statements with little use of the case and no supported judgement. Expression may hinder meaning."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The Ansoff matrix sets out four strategies for growth, according to whether a business uses existing or new products and existing or new markets. The risk increases as it moves away from what it knows.\nIt helps Ternacraig to see its choices clearly. The welding line would double the output of the standard ranges, which would mostly be sold to the councils, schools and housebuilders that already buy from it. This is market penetration, and the matrix suggests that it is the safest route. Selling to Norway and Denmark was market development. The accounts show the cost of that, because the company accepted a lower margin to win its first contracts. The wheelchair swing was product development. The factory in Gdansk would give Ternacraig new products and new customers at the same time, so the matrix would place it under diversification and warn the board to be careful. That warning seems right, since a third of the factory's sales depend on a single contract. The matrix is also simple. Shareholders who have never studied business could follow it in a few minutes, and the one who asked about Cork would find that his question belongs in it.\nThere are important limits, though. First, the boxes are too neat. Wooden play equipment for German councils is new to Ternacraig, but it is much closer to its present work than, say, garden furniture would be. The 55 staff in Gdansk already know the products and the customers. Calling the purchase diversification may therefore make it look more dangerous than it is. Second, the matrix leaves out the things that are most likely to decide whether the strategy works. It does not mention that nobody on the board speaks Polish, that gearing has reached 41.0 per cent or that the rival in Yorkshire earns a higher margin without exporting at all. Third, it ignores objectives. Ternacraig wants a return on capital of 15 per cent and equipment for disabled children in every range. The matrix cannot show which option would bring either of these closer.\nOverall, the Ansoff matrix is useful to Ternacraig at the start of its planning, as a way of listing options and beginning a discussion about risk. It is not enough to choose between them. A decision that will cost millions of pounds also needs the investment appraisal, a SWOT analysis and proper research in Poland. I would rate it more highly if the board were still looking for ideas. As it has already narrowed the choice to two, what it lacks is evidence about each one, and this is what the matrix does not provide."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Evaluate the financial performance of Ternacraig, using the company accounts in Table 1, the ratios in Table 2 and other information in the case study.",
+     "marks": 25,
+     "answerLines": 50
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 25,
+     "calculation": null,
+     "guidance": [
+      "Growth: revenue rose from £18,600,000 to £21,400,000, helped by exports, which is progress towards the objective 'to raise revenue to £30 million'.",
+      "Profitability: gross margin fell from 39.0 to 36.0 per cent because steel became dearer while 'fixed prices with many councils' had been agreed, and first contracts in Norway were priced low. Net margin fell to 7.0 per cent, so net profit fell although revenue rose.",
+      "Return: ROCE fell from 15.0 to 11.0 per cent, below the objective. Part of this comes from borrowing to extend the factory, which adds capital before it adds profit.",
+      "Liquidity: the current ratio fell to 1.4. Equipment standing in the yard ties up cash.",
+      "Gearing: 41.0 per cent against 28.0 shows more risk and less room to borrow.",
+      "Shareholders: earnings per share and dividends both fell.",
+      "Rival: stronger on almost every ratio, but it does not export and has contracts for steel, so the comparison has limits.",
+      "Limits: two years only, an unusual rise in steel prices, late installation, and nothing on quality, staff or inclusion.",
+      "Do not credit an answer that lists changes in each ratio with no overall view beyond the middle levels."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "20–25",
+       "descriptor": "Profitability, liquidity, gearing and return are brought together into an overall view, using the accounts, the comparison with the rival and causes found in the case. The limits of the figures are considered, and the judgement weighs what matters most. Writing is fluent, well structured and precise."
+      },
+      {
+       "level": "Level 3",
+       "marks": "14–19",
+       "descriptor": "Several areas of performance are developed and explained from the case, with a supported judgement, but the overall view or the limits of the figures are only partly considered. Writing is clear and ordered."
+      },
+      {
+       "level": "Level 2",
+       "marks": "8–13",
+       "descriptor": "Ratios are taken one by one with some explanation. An answer with no overall view, or that considers only strengths or only weaknesses, can reach no higher than this level. Writing is generally understandable."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–7",
+       "descriptor": "Figures are copied or described with little explanation and no supported judgement. Expression may hinder meaning."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Financial performance should be judged by looking at growth, profitability, liquidity, gearing and the return to shareholders together.\nThe clearest success is growth. Revenue rose from £18,600,000 to £21,400,000 in one year. Much of this came from outside the company's traditional market, and it is a real step towards the objective to raise revenue to £30 million. Few businesses manage to enter two new countries while their main material is rising in price.\nGrowth has not produced profit, however. Gross profit rose slightly, but the gross margin fell from 39.0 to 36.0 per cent. The case explains why. Steel went up by almost a third after Ternacraig had agreed fixed prices with many councils, so it could not pass the cost on, and it accepted a lower margin to win its first contracts in Norway. The net margin fell further, from 9.0 to 7.0 per cent, and net profit dropped from £1,674,000 to £1,498,000. The company sold more and earned less. ROCE fell from 15.0 to 11.0 per cent, which is now well below its own target of 15. Some of this is a matter of timing, because the factory extension has added to capital employed but may take a year or two to add to profit.\nLiquidity and gearing are more worrying. The current ratio has fallen from 1.9 to 1.4. That is not a crisis, but finished equipment has been standing in the yard unpaid for, and there is only £310,000 in the bank. Gearing rose from 28.0 to 41.0 per cent as long-term loans increased from £3,125,000 to £5,576,000. Interest has to be paid before dividends, and this helps to explain why earnings per share fell from 22.4 to 17.6 pence and why dividends were cut to £180,000. Shareholders have reason to be disappointed.\nThe rival in Yorkshire is ahead on every ratio in the table. Its net margin is 10.2 per cent and its ROCE is 16.5. This shows that 2025 was not a bad year for the whole industry, and that better management was possible. The rival had protected itself with two-year contracts for steel. Even so, it is not a perfect comparison. It has never exported, so it has not paid the cost of entering new markets, and it may have less room to grow.\nThe figures also have limits. They cover only two years, and one of them included an unusual jump in the price of steel and a cold spring that delayed installation. The accounts do not show the value of a twenty-year guarantee, a loyal group of customers or a wheelchair swing that serves the mission of the company but sells in small numbers.\nOverall, I would describe the performance in 2025 as disappointing but recoverable. Aine is partly right that the figures look worse than the business is, as dear steel and slow installation should not happen every year. Conall is right about the consequences, because a lender will see weaker profitability, less cash and more debt all at once. The fall in the gross margin matters most. If it was caused mainly by old fixed-price contracts, it should recover as they end. If Ternacraig can win work abroad only by charging less, then growing towards £30 million will make its performance worse and not better. The board should find out which of these is true before it spends millions on either project."
+  }
+ ]
+}

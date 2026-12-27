@@ -61,7 +61,7 @@ function progressWriter(id: string, workerId: string, startedAt: string) {
 }
 
 function rewritable(e: unknown) {
-  return e instanceof QualityError || (e instanceof WriterError && e.kind !== "limit" && e.kind !== "refusal");
+  return e instanceof QualityError || (e instanceof WriterError && !["limit", "refusal", "sample"].includes(e.kind));
 }
 
 async function writeAll(

@@ -1,0 +1,563 @@
+{
+ "subject": "ccea-business",
+ "unit": "AS 2",
+ "kind": "mock",
+ "marks": 80,
+ "minutes": 90,
+ "plan": {
+  "title": "Verrowen and Corravane: full practice paper",
+  "instructions": [
+   "Answer both questions. You have ninety minutes.",
+   "Use Case Study 1, Verrowen, for question one and Case Study 2, Corravane, for question two.",
+   "Show your working in the calculation.",
+   "Quality of written communication is assessed in the two answers worth eighteen marks."
+  ],
+  "caseStudies": [
+   {
+    "title": "Verrowen",
+    "body": [
+     "Verrowen makes ice cream on a dairy farm near Portaferry, County Down. Helen Magowan milked 90 cows there until 2016, when the price paid by the creamery fell below what it cost to feed them. She sold half of the herd, turned the old calf house into a small factory and began to make ice cream from the milk of the rest. The first flavour was honeycomb. Her son dropped a tray of it on the floor, and the broken pieces turned out to be better than the neat ones.",
+     "The company sells one-litre tubs to 46 farm shops, delicatessens and restaurants. It has no shop of its own. In summer a converted horsebox sells cones at agricultural shows, where people often ask Helen where they can buy a tub to take home. She did not have a good answer for people from Armagh or Derry, so last year she began to look for a larger customer.",
+     "A supermarket with 38 stores in Northern Ireland has now offered to stock three flavours. It would take about 2,000 tubs a month at first. The buyer wants to pay £3.10 for a tub, which is less than the £3.90 paid by the farm shops, and would sell it for £5.50. She has also asked Verrowen to share the cost of a \"half price\" promotion in the first month of every summer. Table 1 shows Helen's planning figures.",
+     "Helen has done some research. She stood beside the freezer in a farm shop in Comber for two Saturdays and asked 80 customers what they would pay for a tub. Most said around £6. She also handed out samples of a new gooseberry flavour, and everybody was very kind about it. Her daughter Ruth, who is studying marketing in Belfast, pointed out that people eating free ice cream in front of the woman who made it are unlikely to complain. The supermarket sent a report of its own, taken from loyalty card records. It shows that sales of luxury ice cream in its stores have risen for three years, that most of it is bought by households without children, and that one tub in three is sold at a reduced price. It cost Helen nothing, but it does not say which flavours people chose, or why.",
+     "The packaging has not changed since the first week. It is a plain white tub with a label showing a cow called Marguerite. Ruth thinks that it will disappear on a supermarket shelf beside brands that spend more on one advertisement than Verrowen earns in a year. A designer in Lisburn has quoted £2,400 for a new one. Ruth would like to print the name of the field where the cows grazed on every tub, and to put a short film of the farm on social media each week. The last one, in which Marguerite ate Helen's hat, was watched 61,000 times.",
+     "Not everyone is pleased about the supermarket. The owner of the largest farm shop, who buys nearly 300 tubs a month, told Helen that he stocks Verrowen because people cannot get it anywhere else. If it is on sale down the road for less than he charges, he will find another supplier. Four restaurants have said that they do not mind either way.",
+     "The factory can make 5,200 tubs a month if two people work on Saturdays. It now sells about 2,600. The supermarket wants an answer by the first of March, so that the tubs can be in its freezers by Easter. Helen has written the letter of acceptance twice. Both copies are still in the kitchen drawer."
+    ],
+    "tables": [
+     {
+      "caption": "Table 1: Planning figures for one-litre tubs",
+      "columns": [
+       "Item",
+       "Amount (£)"
+      ],
+      "rows": [
+       [
+        "Fixed costs per month",
+        "4320"
+       ],
+       [
+        "Selling price per tub to farm shops",
+        "3.90"
+       ],
+       [
+        "Variable cost per tub",
+        "2.10"
+       ]
+      ]
+     },
+     {
+      "caption": "Table 2: Sales of Verrowen tubs by customer last month",
+      "columns": [
+       "Customer",
+       "Tubs sold (number)"
+      ],
+      "rows": [
+       [
+        "Farm shops",
+        "1540"
+       ],
+       [
+        "Delicatessens",
+        "620"
+       ],
+       [
+        "Restaurants",
+        "440"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Corravane",
+    "body": [
+     "Corravane repairs and sells bicycles in Strabane, County Tyrone. Its owner, Kieran Devlin, was a postman who fixed colleagues' bicycles in his kitchen until his wife asked him to choose between the bicycles and the kitchen table. He rented a former bakery on the main street in 2018 and has traded as a sole trader ever since. He employs two mechanics and, on Saturdays, a student who serves in the shop.",
+     "Repairs bring people through the door. A basic service costs £45 and is usually done on the same day. The shop also sells new bicycles, helmets, lights and tyres. In the past two years electric bicycles have become the most valuable thing that Kieran sells. A typical one costs a customer £2,300. He sold 31 of them last year, many to people over sixty who had not cycled since they were at school. One couple now ride to Lifford every morning for their newspaper.",
+     "The electric bicycles have made the business look successful. They have also made it short of cash. Kieran has to pay the manufacturer when he orders, and a bicycle may stand in the shop for three months before it is sold. He likes to have six on show, because people will not spend that much on something they have not sat on. Three of the six now on the shop floor are last year's model. About a third of buyers use a government scheme through their employer, and Corravane does not receive the money until eight weeks after the customer has ridden away. \"On paper I've never had a better year,\" Kieran says. \"In the bank I've never had a worse one.\"",
+     "His accountant prepares the final accounts each spring. Extracts are shown in Table 1, and she has worked out a few ratios for Kieran in Table 2. When he saw the net profit margin, he was disappointed. She told him that a bicycle shop in Omagh, one of her other clients, had a margin of 9% and a current ratio of 1.9. She also reminded him that the Omagh shop owns its building and does not sell electric bicycles.",
+     "Kieran has never made a budget. Orders are written on the back of envelopes that hang on a nail behind the till. When a box of forty winter jackets arrived in October, he had forgotten that he had asked for them, and 26 are still in the storeroom. The accountant wants him to set a budget for each month's spending on stock, wages and advertising, and to compare it with what was actually spent. Kieran does not see how he could. Repairs depend on the weather, and a single dry week in March can bring in more work than the whole of February. \"I'd be making up the numbers,\" he said. She answered that he was making them up already, but without writing them down.",
+     "He now wants to open a second shop. A unit has become free in Letterkenny, across the border in County Donegal, beside a new cycle path along the river. The rent is reasonable and there is no other bicycle shop within three miles. Kieran would need £60,000 to fit it out, to buy a van and to fill it with stock. His own savings come to £12,000.",
+     "The bank would lend the rest over seven years, at a rate of interest that can change, with Kieran's house as security. His repayments would start a month after the money arrived. There is another possibility. Oonagh Farren, a regular customer who sold her own engineering company three years ago, has offered to put in £48,000 as a partner. She would take 40% of the profits and would want a say in the important decisions. She has already asked to see the envelopes. The business still owes £21,000 on a loan that Kieran took out in 2018.",
+     "Both of the mechanics have told him that they would not travel to Letterkenny every day. The landlord there wants a decision within six weeks."
+    ],
+    "tables": [
+     {
+      "caption": "Table 1: Extracts from Corravane's final accounts",
+      "columns": [
+       "Item",
+       "Last year (£)",
+       "This year (£)"
+      ],
+      "rows": [
+       [
+        "Revenue",
+        "318000",
+        "402000"
+       ],
+       [
+        "Net profit",
+        "25440",
+        "24120"
+       ],
+       [
+        "Stock",
+        "38000",
+        "67000"
+       ],
+       [
+        "Cash at bank",
+        "14500",
+        "2100"
+       ]
+      ]
+     },
+     {
+      "caption": "Table 2: Ratios for Corravane",
+      "columns": [
+       "Ratio",
+       "Last year",
+       "This year"
+      ],
+      "rows": [
+       [
+        "Net profit margin (%)",
+        "8.0",
+        "6.0"
+       ],
+       [
+        "Current ratio",
+        "1.7",
+        "1.2"
+       ],
+       [
+        "ROCE (%)",
+        "21.2",
+        "16.8"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Product life cycle",
+      "commandWord": "Explain",
+      "focus": "The growth stage applied to the ice cream using sales and new customers",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Break-even analysis",
+      "commandWord": "Calculate",
+      "focus": "Break-even output each month from sales to farm shops",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "E-business and e-commerce",
+      "commandWord": "Analyse",
+      "focus": "Two ways social media could benefit the ice cream business",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(d)",
+      "marks": 10,
+      "topic": "Market research",
+      "commandWord": "Analyse",
+      "focus": "Two drawbacks of the primary research and one benefit of the secondary research used",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(e)",
+      "marks": 18,
+      "topic": "Marketing mix",
+      "commandWord": "Evaluate",
+      "focus": "Whether to change the place element of the mix by selling through the supermarket",
+      "evidenceFor": "would take about 2,000 tubs a month",
+      "evidenceAgainst": "people cannot get it anywhere else"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Financial statements",
+      "commandWord": "Explain",
+      "focus": "Meaning of a current asset, shown by the stock or money owed at the shop",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(b)",
+      "marks": 8,
+      "topic": "Cash flow",
+      "commandWord": "Analyse",
+      "focus": "Two reasons why the shop is short of cash although it is profitable",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(c)",
+      "marks": 10,
+      "topic": "Budgeting",
+      "commandWord": "Analyse",
+      "focus": "Two benefits and one drawback of introducing monthly budgets",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(d)",
+      "marks": 18,
+      "topic": "Sources of finance",
+      "commandWord": "Evaluate",
+      "focus": "Whether to fund the second shop with a bank loan or a new partner",
+      "evidenceFor": "would want a say in the important decisions",
+      "evidenceAgainst": "His repayments would start a month after"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain the growth stage of the product life cycle, using an example from Verrowen's ice cream.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the number of tubs that Verrowen must sell to farm shops in a month to break even. Break-even output = fixed costs ÷ (selling price per tub − variable cost per tub). Show your working and give your answer in whole tubs.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Analyse two ways in which Verrowen could benefit from digital marketing through social media.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(d)",
+     "text": "Analyse two drawbacks of Verrowen's primary market research and one benefit of the secondary market research that it received.",
+     "marks": 10,
+     "answerLines": 20
+    },
+    {
+     "label": "(e)",
+     "text": "Evaluate the decision to change place in Verrowen's marketing mix by selling its ice cream through the supermarket.",
+     "marks": 18,
+     "answerLines": 36
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "calculation": null,
+     "guidance": [
+      "In the growth stage sales rise quickly as more customers learn about the product and more outlets agree to stock it, and it begins to make a profit [2]",
+      "Verrowen started with one flavour and now sells through 46 outlets, and a supermarket with 38 stores has offered to stock it, so its sales are still expanding [2]",
+      "Allow one mark within either step for a partial explanation or an undeveloped example.",
+      "Accept a reasoned view that places one product, such as gooseberry, in a different stage and contrasts it with growth.",
+      "Do not credit a description of the introduction stage, when sales are low and few people know the product."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "calculation": {
+      "formula": "breakEven",
+      "cells": [
+       {
+        "table": 0,
+        "row": 0,
+        "column": 1
+       },
+       {
+        "table": 0,
+        "row": 1,
+        "column": 1
+       },
+       {
+        "table": 0,
+        "row": 2,
+        "column": 1
+       }
+      ],
+      "decimals": 0,
+      "answer": 2400,
+      "unit": "tubs"
+     },
+     "guidance": [
+      "Subtract the variable cost from the selling price to find the contribution from each tub, and divide the fixed costs by it [1]",
+      "Accept the correct answer without working for full marks.",
+      "2400 tubs [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "calculation": null,
+     "guidance": [
+      "Reach: a short film was watched 61,000 times, far more people than Helen meets at shows, so more customers may ask for the brand in shops that stock it.",
+      "Low cost: a film made on the farm costs almost nothing, while large brands spend heavily on advertisements, so a small company can promote itself without raising its fixed costs.",
+      "Brand image: showing the cows and the fields makes the origin of the product clear, which supports a price above that of ordinary ice cream.",
+      "Feedback: comments from viewers could show which flavours people want, including people who are not being given a free sample.",
+      "Credit any other valid benefit that is developed for the company.",
+      "Do not credit a claim that views are the same as sales."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Two ways are each developed from a fact about Verrowen, through a clear link, to an effect such as demand, cost or brand image."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Two ways are applied but the links are incomplete, or one way is fully developed. An answer with only one way cannot go beyond this level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two ways are identified with little or no link to an effect on Verrowen."
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 10,
+     "calculation": null,
+     "guidance": [
+      "Primary drawback: bias. People eating free samples in front of the maker are unlikely to criticise them, so Helen may launch gooseberry and find that it does not sell.",
+      "Primary drawback: the sample. The 80 people were all shoppers in one farm shop on two Saturdays. They already pay farm shop prices, so they do not represent supermarket customers, and the answer of around £6 may be misleading.",
+      "Primary drawback: people were asked what they would pay, not observed paying it.",
+      "Secondary benefit: the supermarket's loyalty card records show what a large number of people really bought over three years, at no cost, so the trend in luxury ice cream is more reliable evidence of demand.",
+      "Secondary benefit: it shows who buys, mainly households without children, which could guide flavours and promotion.",
+      "Only two drawbacks and one benefit can be credited. An extra drawback does not replace a missing benefit.",
+      "Do not credit drawbacks of the secondary research, such as its silence on flavours."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "8–10",
+       "descriptor": "Two drawbacks and one benefit are each developed from a fact about the research, through a clear chain, to an effect on a decision at Verrowen."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–7",
+       "descriptor": "Points are applied with some cause and effect, but the development is uneven or part of the mix is missing. An answer with no benefit, or with only one drawback, cannot go beyond this level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Points about research are listed or described with little application and little or no explanation of their effect."
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 18,
+     "calculation": null,
+     "guidance": [
+      "For: the supermarket 'would take about 2,000 tubs a month' at first, and there is spare capacity, since the factory can make 5,200 and sells about 2,600. Each tub sold at £3.10 still earns more than its variable cost.",
+      "For: the product would be easy to find in towns where people now ask for it in vain, in a market that is growing.",
+      "Against: the largest farm shop stocks it because 'people cannot get it anywhere else' and may leave. Farm shops pay a higher price and buy most of the tubs.",
+      "Against: the supermarket pays less, wants help with a half price promotion, sells one tub in three at a reduced price and could damage the image of a luxury product. The company would depend on one powerful buyer.",
+      "Other elements of the mix matter too: the plain tub may be overlooked, and new packaging costs money.",
+      "Possible judgements include accepting with different flavours or tub sizes for the supermarket, agreeing a trial, or refusing and finding more farm shops. Credit any other judgement supported by the case.",
+      "Do not credit a view that a lower price must mean a loss, since each tub still makes a contribution."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "14–18",
+       "descriptor": "Accurate knowledge of place and the wider mix, with sustained use of the case. Arguments on both sides are developed, and the judgement weighs them, for example volume against price and image. It is fully supported and may say what would change it. Writing is clear, well organised and precise."
+      },
+      {
+       "level": "Level 3",
+       "marks": "10–13",
+       "descriptor": "Both sides are developed and applied, with a supported judgement that weighs only some of the evidence. Writing is mostly clear and ordered."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–9",
+       "descriptor": "Some applied points with short chains of reasoning. A one-sided answer can reach no higher than this level. Any judgement is asserted or repeats earlier points. Meaning is generally clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "Basic statements about selling or supermarkets with little use of the case and no supported judgement. Expression may hinder meaning."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Growth is the stage at which a product's sales rise rapidly, because more people know about it and more shops are willing to stock it. The business usually starts to make a profit. Verrowen's ice cream appears to be in this stage. It began with one flavour made in a calf house and is now sold by 46 shops and restaurants, and a supermarket with 38 stores has asked to stock three flavours.\n(b) Break-even output: 2400 tubs\n(c) First, social media lets Verrowen reach many more people than Helen can meet in person. One film of the farm was watched 61,000 times, while she sells only from a horsebox at summer shows. Viewers in places such as Armagh or Derry would learn the name and might ask for it in their local shop. This would increase demand and help to persuade new shops to stock it.\nSecond, it is very cheap. The films are made on the farm by the family, so there is little to pay beyond their time. Larger brands spend more on one advertisement than Verrowen earns in a year. Being able to promote itself without a large budget keeps its costs down, so the contribution from each tub is not used up by advertising.\n(d) One drawback of the primary research is bias. Helen gave out free samples of gooseberry ice cream and then listened to what people said. Few customers would tell the person who made it that they did not like it. The praise may therefore be politeness and not a sign of real demand. If Verrowen made a large batch on the strength of it, tubs might be left unsold in the freezer, and the ingredients and storage would have been wasted.\nA second drawback is that the sample was not representative. All 80 people were in one farm shop in Comber on a Saturday, and so were used to paying farm shop prices. Shoppers in 38 supermarkets may have less to spend and more brands to choose from. The finding that most would pay around £6 could lead Helen to expect more sales than she will get, and her decision about the supermarket would then rest on the wrong figures.\nOne benefit of the secondary research is that it records what people did instead of what they said. The supermarket's report comes from loyalty cards, covers three years and includes far more customers than Helen could ever interview. It shows that sales of luxury ice cream are rising and that most buyers do not have children at home. This gives stronger evidence that there is a growing market to sell to, and it cost her nothing. Verrowen could use it to choose flavours and advertising aimed at adults, which should make the launch more likely to succeed.\n(e) Place is about how and where a product reaches its customers. At present Verrowen uses small shops and restaurants, which suit a luxury product but are few in number. The supermarket would change this completely.\nThe main argument for it is volume. The supermarket would take about 2,000 tubs a month, and the factory can make 5,200 but sells only about 2,600. The fixed costs are already being paid, so each extra tub sold for £3.10 with a variable cost of £2.10 would still add to profit. Customers who now ask at shows where they can buy a tub would have an answer, and the supermarket's report shows that sales of luxury ice cream have been rising for three years.\nHowever, there are risks for the rest of the mix. The owner of the largest farm shop stocks Verrowen because people cannot get it anywhere else. If he and others left, the company would lose customers who pay £3.90 and would replace them with one who pays less. The supermarket also wants help to pay for a half price promotion. A tub that is often sold cheaply may stop looking like a luxury, and then even the farm shops will find it hard to charge their price. Helen would depend on one large buyer who could ask for a lower price each year.\nOverall, I think that Verrowen should sell through the supermarket, but not with the same product. If it supplied smaller tubs or flavours made only for the supermarket, the farm shops would still have something that shoppers could not find elsewhere. It would need the new packaging first, because a plain white tub would be overlooked beside famous brands, and £2,400 is small compared with the value of the order. My judgement depends on how many farm shops would really leave. The 1,540 tubs that they bought last month earned a higher contribution on each tub, so if most of them left, the extra supermarket sales would do little more than replace them. Helen should therefore speak to all of them before she posts the letter."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain the term current asset in a statement of financial position, using an example from Corravane.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Analyse two reasons why Corravane is short of cash even though it makes a profit.",
+     "marks": 8,
+     "answerLines": 16
+    },
+    {
+     "label": "(c)",
+     "text": "Analyse two benefits and one drawback to Corravane of introducing monthly budgets.",
+     "marks": 10,
+     "answerLines": 20
+    },
+    {
+     "label": "(d)",
+     "text": "Evaluate whether Corravane should use a bank loan, and not capital from a new partner, as the source of finance for its second shop.",
+     "marks": 18,
+     "answerLines": 36
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "calculation": null,
+     "guidance": [
+      "A current asset is something that a business owns, or is owed, that it expects to turn into cash or use up within a year [2]",
+      "Corravane's stock of bicycles and jackets is a current asset, valued at £67,000 this year, because Kieran bought it to sell. Money owed by employers under the scheme, or cash at bank, is an equally good example [2]",
+      "Allow one mark within either step for a partial explanation or an undeveloped example.",
+      "Do not credit a van, tools or shop fittings, which are kept for longer than a year."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 8,
+     "calculation": null,
+     "guidance": [
+      "Payment before sale: Kieran pays the manufacturer when he orders, but an electric bicycle may stand for three months. Cash leaves long before it returns, and with six on show a large sum is tied up.",
+      "Late receipts: about a third of buyers use the employer scheme, and the money arrives eight weeks after the sale. The sale counts towards profit at once, although no cash has come in.",
+      "Overstocking: stock has risen from £38,000 to £67,000 and includes last year's models and unsold jackets. Buying it used cash but does not reduce profit until it is sold.",
+      "Loan repayments use cash without being counted as a cost in full.",
+      "Credit any other valid reason that separates cash from profit.",
+      "Do not credit the fall in net profit on its own as a reason for the shortage."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–8",
+       "descriptor": "Two reasons are each followed through, step by step, from a fact about Corravane to the gap between profit and the cash in the bank."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Two reasons are applied but the chains are incomplete, or one reason is fully developed. An answer with only one reason, however good, cannot go beyond this level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "One or two reasons are stated in general terms, or cash and profit are treated as the same thing."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 10,
+     "calculation": null,
+     "guidance": [
+      "Benefit: control of spending. A limit on stock would make Kieran check before he orders, so mistakes such as the forgotten jackets are less likely and less cash is tied up.",
+      "Benefit: comparison of the budget with actual spending shows problems early, for example stock running above plan, so that he can act before the bank balance runs low.",
+      "Benefit: a budget is evidence of planning that a bank or a possible partner would want to see before providing money for a second shop.",
+      "Drawback: repairs depend on the weather, so forecasts may be wrong. A budget set too low could leave the shop without parts in a busy week, and one set too high gives no control.",
+      "Drawback: preparing and checking it takes time from an owner who also runs the shop.",
+      "Only two benefits and one drawback can be credited. An extra benefit does not replace a missing drawback.",
+      "Do not credit a statement that a budget will increase sales, with no explanation."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "8–10",
+       "descriptor": "Two benefits and one drawback are each developed from a fact about Corravane, through a clear chain, to an effect on the business."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–7",
+       "descriptor": "Points are applied with some cause and effect, but the development is uneven or part of the mix is missing. An answer with no drawback, or with only one benefit, cannot go beyond this level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Points about budgets are listed or described with little application and little or no explanation of their effect."
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 18,
+     "calculation": null,
+     "guidance": [
+      "For the loan: Kieran keeps all of the profit and full control, whereas Oonagh 'would want a say in the important decisions' and take 40% of the profits for as long as she remains.",
+      "For the loan: the cost ends when it is repaid after seven years, and interest reduces taxable profit.",
+      "Against the loan: 'His repayments would start a month after' the money arrived, when the shop has earned little, the bank balance is £2,100 and the current ratio has fallen to 1.2.",
+      "Against the loan: the rate can change, £21,000 is still owed on an earlier loan, which raises gearing, and Kieran's house is at risk.",
+      "For the partner: no repayments, and experience of running a company, which could improve control of stock and budgets. A partner would share the losses as well.",
+      "Possible judgements include choosing the partner because of the cash position, choosing the loan if stock is sold first, or delaying the shop. Credit any other judgement supported by the case.",
+      "Do not credit a claim that a partner's money is free, since a share of the profit is given up."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "14–18",
+       "descriptor": "Accurate knowledge of debt and equity, with sustained use of the case and the accounts. Arguments on both sides are developed, and the judgement compares the two sources, for example control against cash flow. It is fully supported and may say what would change it. Writing is clear, well organised and precise."
+      },
+      {
+       "level": "Level 3",
+       "marks": "10–13",
+       "descriptor": "Both sources are considered and applied, with a supported judgement that weighs only some of the evidence. Writing is mostly clear and ordered."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–9",
+       "descriptor": "Some applied points with short chains of reasoning. A one-sided answer, or one on a single source, can reach no higher than this level. Any judgement is asserted or repeats earlier points. Meaning is generally clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "Basic statements about borrowing with little use of the case and no supported judgement. Expression may hinder meaning."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A current asset is something that a business owns or is owed and expects to turn into cash within twelve months. Corravane's stock is an example. The electric bicycles on the shop floor and the winter jackets in the storeroom were bought to be sold to customers, and the accounts value the stock at £67,000 this year.\n(b) One reason is that Corravane pays for electric bicycles long before it sells them. Kieran has to pay the manufacturer when he places the order, and a bicycle can stand in the shop for three months. He keeps six on show at a time, so thousands of pounds have left the bank and will not return until each one is sold. The bicycles will earn a profit in the end, but in the meantime there may be too little cash for wages and rent. Stock has risen to £67,000 while cash has fallen to £2,100, which suggests that this is exactly what has happened.\nA second reason is that some customers pay late. About a third of buyers use the scheme run through their employers, and Corravane waits eight weeks for the money. In the accounts the sale is recorded, and the profit is counted, on the day the customer rides away. The bank balance does not change until two months later. The more bicycles Kieran sells in this way, the more money he is owed, so a rise in sales can make the shortage worse. He may have to delay paying his own suppliers, and they could refuse to send more stock.\n(c) One benefit is that a budget would control spending on stock. At present orders are written on envelopes, and Kieran forgot that he had asked for forty jackets. If he had set a limit for each month, he would have had to check what had been spent before ordering more. Fewer unwanted goods would arrive, so less cash would be tied up in the storeroom. This would help a business with only £2,100 in the bank.\nA second benefit is that he could compare what he planned with what really happened. If spending on electric bicycles went above the budget in April, he would see it at the end of that month and not when the accountant prepares the accounts in spring. He could then cut the next order or offer a discount on last year's models. Acting early makes it less likely that he will be unable to pay his mechanics.\nOne drawback is that the figures may be unreliable. Repairs depend on the weather, and one dry week in March can bring in more work than all of February. If Kieran budgeted for a quiet month and then kept strictly to it, he could run out of tyres and parts just when customers needed them. They might go to another shop, and a service that is usually done on the same day would lose its good name. A budget that takes no account of the season could therefore cost him sales.\n(d) Kieran needs £60,000 and has £12,000 of his own, so he must find £48,000. A bank loan is external debt, which has to be repaid with interest. Capital from Oonagh would be external equity, which is not repaid but gives her a share of the business.\nThe loan has clear advantages. Kieran would keep all of the profit, and after seven years the debt would be gone. Oonagh would take 40% of the profits every year, including those from the first shop, and would want a say in the important decisions. If Letterkenny did well, she could cost him far more than the interest. He has run Corravane alone since 2018 and may find it hard to share control.\nThe loan would be dangerous now, though. His repayments would start a month after the money arrived, before the new shop had built up any trade. Corravane has only £2,100 in the bank. Its current ratio has fallen from 1.7 to 1.2, and much of what it owns is stock that is slow to sell. It still owes £21,000 from an earlier loan, so its gearing would rise steeply, and the rate of interest could go up. As the loan is secured on his house, his family could lose their home.\nOonagh's money would not need to be repaid each month. She also has something that the bank cannot offer. She has built and sold a company, and it seems likely that she would insist on budgets and better control of stock, which is where Corravane is weakest. The fall in the net profit margin, from 8.0 to 6.0 per cent, suggests that Kieran needs that help, although selling more electric bicycles may explain part of it.\nOn balance, Corravane should not use the loan at present. Giving up 40% of the profits is expensive, but the shop's problem is a shortage of cash, and the loan would make that worse from the first month. The partnership is the safer choice, provided that the two of them write down who decides what before she pays anything in. I would change my mind if Kieran first sold the old stock and rebuilt his bank balance. With a year of steady cash flow behind him, he could afford the repayments and keep the whole business for himself."
+  }
+ ]
+}

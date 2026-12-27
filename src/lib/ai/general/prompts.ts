@@ -4,6 +4,7 @@ import { KIND_LABEL, tablesFor, type PaperRequest } from "@/lib/papers/types";
 import { sourceVisualBrief, visualBoundary, visualBrief, visualKinds } from "./visuals";
 import { levelBrief, outlineBrief } from "../asked";
 import { partDetails, type Plan } from "../schemas";
+import { SOURCE_CRAFT } from "../source-craft";
 import { LEVELS_FROM, bandsFor, maxTariff, needsCheck, usesBands } from "./marking";
 import { figuresInWords } from "@/lib/figures/types";
 import { TECHNIQUES, balanceFor, tipsFor } from "./techniques";
@@ -98,14 +99,23 @@ function levelsNote(subject: SubjectDefinition, unit: UnitDefinition) {
   return `\nWritten parts of ${[...sizes.map((n) => `[${n}]`), `[${LEVELS_FROM}] or more`].join(" and ")} are marked by levels, and other sizes by points. Give them a command that asks for connected writing.`;
 }
 
-function sourcesBrief(req: PaperRequest, unit: UnitDefinition) {
+function sourceCraft(subject: SubjectDefinition) {
+  return ["applied", "essay"].includes(subject.style) ? SOURCE_CRAFT : "Meet the stated length in full, with exact, natural detail.";
+}
+
+function sourceLength(req: PaperRequest) {
+  if (req.marks >= 30) return "Print them at that full length, because longer questions need the detail.";
+  return "Print about half that length for a paper this short.";
+}
+
+function sourcesBrief(req: PaperRequest, unit: UnitDefinition, subject: SubjectDefinition) {
   const [min, max, what] = unit.sources;
   if (!max) return "Return [] for caseStudies and use -1 for every caseStudyIndex. Put any data a question needs in that question.";
-  if (isMock(req, unit)) return `Write ${min === max ? min : `${min} to ${max}`} sources: ${what}.`;
+  if (isMock(req, unit)) return `Write ${min === max ? min : `${min} to ${max}`} ${max === 1 ? "source" : "sources"}: ${what}. ${sourceCraft(subject)}`;
   if (req.sources === 0) return "The teacher wants no sources. Return [] for caseStudies and use -1 for every caseStudyIndex. Put any data a question needs in that question.";
-  if (req.sources) return `Write exactly ${req.sources} ${req.sources === 1 ? "source" : "sources"}, and rest at least one question on each. In a live exam they would be ${what}. Scale the length to ${req.marks} marks.`;
+  if (req.sources) return `Write exactly ${req.sources} ${req.sources === 1 ? "source" : "sources"}, and rest at least one question on each. In a live exam they would be ${what}. ${sourceLength(req)} ${sourceCraft(subject)}`;
   const most = req.kind === "quiz" ? 1 : max;
-  return `Use at most ${most} ${most === 1 ? "source" : "sources"}, and only what the questions need. In a live exam they would be ${what}. Scale the length to ${req.marks} marks.`;
+  return `Use at most ${most} ${most === 1 ? "source" : "sources"}, and only what the questions need. In a live exam they would be ${what}. ${sourceLength(req)} ${sourceCraft(subject)}`;
 }
 
 export function generalPlanPrompt(req: PaperRequest, preference: string) {
@@ -126,7 +136,7 @@ ${structure(req, unit, subject)}
 ${balance ? `Share the marks across the objectives roughly as the live paper does, as far as the topics allow: ${balance}.\n` : ""}${req.outline ? "" : "Use at most 16 questions, with up to 14 parts each. "}Number questions from 1. Every label is a letter in brackets, "(a)" then "(b)", even for a single part.${levelsNote(subject, unit)}
 </structure>
 <sources>
-${sourcesBrief(req, unit)}
+${sourcesBrief(req, unit, subject)}
 Title sources plainly, with Source A, Source B and so on when there are several. Use tables for data, with units in the headings and rectangular rows.${unit.sources[1] ? sourceVisualBrief(visualKinds(subject)) : ""} caseStudyIndex counts from 0 and names the last source a question needs. Use -1 when it needs none. Order questions so sources are used in turn.
 </sources>
 ${preference}

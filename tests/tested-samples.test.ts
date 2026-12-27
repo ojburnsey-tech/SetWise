@@ -58,6 +58,10 @@ describe.each(SAMPLES.map((s) => [`${s.subject} ${s.unit}`, s] as const))("%s", 
     const req = request(sample);
     const { paper, text } = write(req);
     const business = sample.subject === "ccea-business";
+    if (business && !sample.remade) {
+      expect(() => samplePlan(req, { content: paper, options: { newBusiness: true, newFigures: true, newProducts: true } })).toThrow("no second version");
+      return;
+    }
     for (const n of [0, 1, 2, 3, 4, 5, 6, 7]) {
       const options = { newBusiness: Boolean(n & 1), newFigures: Boolean(n & 2), newProducts: Boolean(n & 4) };
       const original = { content: paper, options };
@@ -87,6 +91,10 @@ describe.each(SAMPLES.map((s) => [`${s.subject} ${s.unit}`, s] as const))("%s", 
     const req = request(sample);
     const { plan, paper, text } = write(req);
     const row = { ...plan, outline: plan.outline.map((q, i) => ({ ...q, parts: q.parts.map((p, j) => ({ ...p, focus: paper.questions[i].parts[j].text })) })) };
+    if (sample.subject === "ccea-business" && !sample.remade) {
+      for (const way of ["same", "different", "easier", "harder"]) expect(() => sampleQuestion(req, row, 0, text, way)).toThrow("no second version");
+      return;
+    }
     for (const [i, q] of row.outline.entries()) {
       for (const way of ["same", "different"]) {
         const made = sampleQuestion(req, row, i, text, way);

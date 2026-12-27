@@ -6,7 +6,7 @@ import { demoPlan } from "./demo";
 import { maxTariff, needsCheck } from "./general/marking";
 import { getUnitProfile } from "./profiles";
 import { validTariff } from "./quality";
-import { sampleFor } from "./samples";
+import { samplesFor } from "./samples";
 import { testedPlan } from "./samples/pick";
 import { partDetails, type Plan } from "./schemas";
 
@@ -59,7 +59,7 @@ function fill(total: number, sizes: number[], most: number) {
 
 function commandFor(req: PaperRequest, subject: SubjectDefinition, choices: CommandChoice[], marks: number, turn: number) {
   const allowed = choices.filter((choice) => choice.marks.includes(marks)).map((choice) => choice.word);
-  const seen = sampleFor(req.subject, req.unit)?.plan.outline.flatMap((q) => q.parts.map((p) => ({ marks: p.marks, word: partDetails(q, p).commandWord }))) ?? [];
+  const seen = samplesFor(req.subject, req.unit).flatMap((sample) => sample.plan.outline).flatMap((q) => q.parts.map((p) => ({ marks: p.marks, word: partDetails(q, p).commandWord })));
   const real = [...new Set(seen.filter((part) => part.marks === marks && allowed.includes(part.word)).map((part) => part.word))];
   if (real.length) return real[turn % real.length];
   const usual = subject.style === "maths" ? ["Calculate", "Solve", "Work out", "Find"]

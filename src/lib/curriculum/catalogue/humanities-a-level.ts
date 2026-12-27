@@ -25,7 +25,7 @@ export const ECONOMICS = subject({
       "Labour markets": "Demand and supply of labour; wage differentials; economic rent and transfer earnings; minimum wage and other intervention.",
       "Market failure": "Externalities; merit and demerit goods; public goods; market power; information failure; inequality and poverty.",
       "Government intervention": "Taxes, subsidies, regulation, provision, information, permits and price controls; government failure.",
-    }, { sources: [1, 1, "a data response source of 250 to 400 words with one or two tables"], format: "Section A has short questions, Section B is a data response and Section C is one essay. Live papers give a choice of essay; print one without the choice.", tasks: "Section A is unlinked to the source. The [20] essay evaluates a policy or claim." }),
+    }, { sources: [1, 1, "a data response source of 500 to 700 words, set out as two or three titled extracts such as a news report, an industry comment and official figures, with one or two tables"], format: "Section A has short questions, Section B is a data response and Section C is one essay. Live papers give a choice of essay; print one without the choice.", tasks: "Section A is unlinked to the source. The [20] essay evaluates a policy or claim." }),
     unit("AS 2", "Managing the National Economy", "AS", [90, 80], "4|4|2,2|4,3,6|5,6,9,15|20", {
       "Circular flow and national income": "Injections and withdrawals; output, income and expenditure; GDP, GNP and GNI; limits as a measure of living standards.",
       "Aggregate demand and supply": "Components, shifts and movements; short-run and long-run supply; Keynesian and neoclassical views; equilibrium and the multiplier.",
@@ -36,7 +36,7 @@ export const ECONOMICS = subject({
       "Fiscal and monetary policy": "Government spending, direct and indirect tax, interest rates and money supply; effects shown through AD and AS.",
       "Supply-side policies": "Tax, deregulation, competition, training and infrastructure; productivity and evaluation.",
       "Exchange rates": "Meaning, effects of changes on AD and AS, and reasons for influencing them.",
-    }, { sources: [1, 1, "a data response source of 250 to 400 words with one or two tables"], format: "Section A has short questions, Section B is a data response and Section C is one essay. Live papers give a choice of essay; print one without the choice.", tasks: "Section A is unlinked to the source. The [20] essay evaluates a policy or claim." }),
+    }, { sources: [1, 1, "a data response source of 500 to 700 words, set out as two or three titled extracts such as a news report, an industry comment and official figures, with one or two tables"], format: "Section A has short questions, Section B is a data response and Section C is one essay. Live papers give a choice of essay; print one without the choice.", tasks: "Section A is unlinked to the source. The [20] essay evaluates a policy or claim." }),
     unit("A2 1", "Business Economics", "A2", [120, 90], "4|4|4|2,6|4,9,12,15|30", {
       "Costs, revenue and profit": "Short and long run; diminishing returns; fixed, variable, average and marginal cost; profit maximisation; shutdown; economies and diseconomies of scale; minimum efficient scale.",
       Efficiency: "Allocative, productive, dynamic and X-inefficiency; normal and supernormal profit.",
@@ -48,7 +48,7 @@ export const ECONOMICS = subject({
       Oligopoly: "Interdependence; collusion; kinked demand; game theory; price and non-price competition.",
       "Contestable markets": "Sunk costs, entry and exit; effect on behaviour.",
       "Competition policy": "Regulation, price controls, mergers, nationalisation and privatisation; evaluation of effectiveness.",
-    }, { sources: [1, 1, "a data response source of 350 to 500 words with one or two tables"], format: "Section A has short questions, Section B is a data response and Section C is one essay. Live papers give a choice of essay; print one without the choice.", tasks: "The [30] essay needs sustained theory, application and a supported judgement in four levels." }),
+    }, { sources: [1, 1, "a data response source of 850 to 1,100 words, set out as three or four titled extracts that do not all agree, with two or three tables"], format: "Section A has short questions, Section B is a data response and Section C is one essay. Live papers give a choice of essay; print one without the choice.", tasks: "The [30] essay needs sustained theory, application and a supported judgement in four levels." }),
     unit("A2 2", "Managing the Economy in a Global World", "A2", [120, 90], "2,2|4|2,2|2,6|4,9,12,15|30", {
       "Trade and globalisation": "Absolute and comparative advantage; terms of trade; causes, benefits and costs of globalisation; protectionism; trading blocs; foreign direct investment.",
       "Economic development": "Measures including HDI; barriers; aid, debt relief, trade and investment.",
@@ -58,7 +58,7 @@ export const ECONOMICS = subject({
       "Monetary policy and the financial sector": "Central bank role; quantity theory; regulation; moral hazard; quantitative easing.",
       "Fiscal policy": "Deficit and debt; cyclical and structural; financing; crowding out; austerity and stimulus.",
       "Macroeconomic policy in a global economy": "Global shocks; policy conflicts and constraints; comparing policy effectiveness.",
-    }, { sources: [1, 1, "a data response source of 350 to 500 words with one or two tables"], format: "Section A has short questions, Section B is a data response and Section C is one essay. Live papers give a choice of essay; print one without the choice.", tasks: "The [30] essay needs sustained theory, application and a supported judgement in four levels." }),
+    }, { sources: [1, 1, "a data response source of 850 to 1,100 words, set out as three or four titled extracts that do not all agree, with two or three tables"], format: "Section A has short questions, Section B is a data response and Section C is one essay. Live papers give a choice of essay; print one without the choice.", tasks: "The [30] essay needs sustained theory, application and a supported judgement in four levels." }),
   ],
 });
 
@@ -138,7 +138,7 @@ export const GEOGRAPHY = subject({
       "Interpreting resources": "Maps in words, data tables, reports and views; processing data and judging its limits.",
       "Conflicting values": "Stakeholders, scale, short-term and long-term interests; social, economic and environmental views.",
       "Justifying a decision": "Weighing options against evidence; adopting a role; choosing, rejecting and explaining overall benefit.",
-    }, { sources: [1, 1, "a resource pack of 600 to 900 words on an invented development proposal in an invented place, with tables and opposing stakeholder views"], format: "One decision-making exercise based on a resource pack, set here as linked questions.", tasks: "Every part uses the resource pack. The final [18] part justifies a decision for overall benefit from a stated role." }),
+    }, { sources: [1, 1, "a resource pack of 1,800 to 2,400 words on an invented development proposal in an invented place, set out as six to eight numbered resources: the place and its people, the proposal, data tables, a technical report, news coverage and the views of stakeholders who disagree"], format: "One decision-making exercise based on a resource pack, set here as linked questions.", tasks: "Every part uses the resource pack. The final [18] part justifies a decision for overall benefit from a stated role." }),
   ],
 });
 
