@@ -97,7 +97,7 @@ it("blocks closure during active billing, a pending checkout or department owner
   const key = "checkout:user:" + f.id;
   await db.insert(operation).values({ key, state: "checkout", externalId: "cs_test" });
   f.stripe.mockResolvedValue({ status: "open" });
-  await expect(prepareClosure(f.id)).rejects.toThrow(/checkout/i);
+  await expect(prepareClosure(f.id)).rejects.toThrow(/payment/i);
   f.stripe.mockResolvedValue({ status: "expired" });
   const [m] = await db.insert(member).values({ id: "owner", organizationId: "dept", userId: f.id, role: "owner", createdAt: new Date() }).returning();
   await expect(prepareClosure(f.id)).rejects.toThrow(/ownership/i);

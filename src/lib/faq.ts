@@ -51,7 +51,7 @@ export const FAQ: { q: string; a: string; group: FaqGroup }[] = [
   {
     group: "Plans and credits",
     q: "Can I cancel or pause Pro?",
-    a: "Yes. You can cancel in two clicks and keep Pro until the end of the month you've paid for. You can also pause billing over the summer holidays and pick up again in September.",
+    a: "Yes. You can cancel in two clicks and keep Pro until the end of the month you've paid for. From May to August you can also pause Pro until September and pay nothing in between.",
   },
   {
     group: "Your data",

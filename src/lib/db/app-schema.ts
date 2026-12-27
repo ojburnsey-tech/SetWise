@@ -180,6 +180,7 @@ export const subscription = pgTable(
     seats: integer("seats"),
     periodEnd: timestamp("period_end"),
     cancelAtPeriodEnd: boolean("cancel_at_period_end").notNull().default(false),
+    pausedFrom: timestamp("paused_from"),
     pausedUntil: timestamp("paused_until"),
     createdAt: created(),
     updatedAt: timestamp("updated_at").notNull().defaultNow(),

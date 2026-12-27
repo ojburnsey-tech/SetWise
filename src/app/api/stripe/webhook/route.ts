@@ -5,6 +5,7 @@ import { user, organization } from "@/lib/db/auth-schema";
 import { operation, subscription } from "@/lib/db/app-schema";
 import { noteContract } from "@/lib/contracts";
 import { alertAdmins } from "@/lib/ops/alerts";
+import { pauseOf } from "@/lib/pause";
 import { stripe } from "@/lib/stripe";
 
 async function sync(id: string) {
@@ -50,7 +51,7 @@ async function sync(id: string) {
       seats: item?.quantity ?? null,
       periodEnd,
       cancelAtPeriodEnd: sub.cancel_at_period_end,
-      pausedUntil: sub.pause_collection?.resumes_at ? new Date(sub.pause_collection.resumes_at * 1000) : null,
+      ...pauseOf(sub),
       updatedAt: new Date(),
     };
     await tx

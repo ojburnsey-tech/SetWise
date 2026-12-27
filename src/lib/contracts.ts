@@ -5,6 +5,7 @@ import { londonDay, midnight } from "@/lib/credits";
 import { db } from "@/lib/db";
 import { contract, legalNotice, subscription } from "@/lib/db/app-schema";
 import { user } from "@/lib/db/auth-schema";
+import { addMonths } from "@/lib/dates";
 import { sendEmail } from "@/lib/email/send";
 import { endedEmail, orderEmail, reminderEmail } from "@/lib/email/templates";
 import { cancellingText } from "@/lib/legal/cancelling";
@@ -15,6 +16,8 @@ import { dataAgreementText, schoolTermsText } from "@/lib/legal/school";
 import { termsText } from "@/lib/legal/terms";
 import { appUrl } from "@/lib/site";
 import { stripe } from "@/lib/stripe";
+
+export { addMonths };
 
 export type Contract = typeof contract.$inferSelect;
 
@@ -33,15 +36,6 @@ export function coolingOffEnds(startedAt: Date) {
 
 export function canWithdraw(row: Pick<Contract, "plan" | "startedAt" | "withdrawnAt">, now = new Date()) {
   return row.plan === "pro" && !row.withdrawnAt && now < coolingOffEnds(row.startedAt);
-}
-
-export function addMonths(date: Date, months: number) {
-  const next = new Date(date);
-  next.setUTCDate(1);
-  next.setUTCMonth(next.getUTCMonth() + months);
-  const last = new Date(Date.UTC(next.getUTCFullYear(), next.getUTCMonth() + 1, 0)).getUTCDate();
-  next.setUTCDate(Math.min(date.getUTCDate(), last));
-  return next;
 }
 
 export function reminderDue(row: Pick<Contract, "startedAt" | "remindedFor" | "pausedUntil">, payment: Date, pausedUntil: Date | null, now = new Date()) {

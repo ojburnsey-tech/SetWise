@@ -1,11 +1,12 @@
 import "server-only";
-import { and, desc, eq, gt, gte, inArray, or, sql } from "drizzle-orm";
+import { and, desc, eq, gt, gte, inArray, isNull, or, sql } from "drizzle-orm";
 import { cache } from "react";
 import { member } from "@/lib/db/auth-schema";
 import { db, type DB } from "@/lib/db";
 import { creditEvent, departmentSettings, operation, paper, subscription } from "@/lib/db/app-schema";
 import { DEMO_WEEKLY, PLANS, type PlanName } from "@/lib/credits-plans";
 import { isDemoMode } from "@/lib/ai/demo-mode";
+import { pausedNow } from "@/lib/pause";
 
 export { PLANS, type PlanName };
 
@@ -75,7 +76,7 @@ export async function teamSpend(organizationId: string, month: ReturnType<typeof
   return Number(row.total);
 }
 
-export async function getPlan(userId: string, organizationId?: string | null, exec: Exec = db): Promise<{ plan: PlanName; status?: string; cancelAtPeriodEnd?: boolean; periodEnd?: Date | null; pausedUntil?: Date | null; seats?: number }> {
+export async function getPlan(userId: string, organizationId?: string | null, exec: Exec = db): Promise<{ plan: PlanName; status?: string; cancelAtPeriodEnd?: boolean; periodEnd?: Date | null; pausedFrom?: Date | null; pausedUntil?: Date | null; seats?: number }> {
   const mine = and(eq(subscription.referenceType, "user"), eq(subscription.referenceId, userId));
   const rows = await exec
     .select()
@@ -86,10 +87,10 @@ export async function getPlan(userId: string, organizationId?: string | null, ex
     return { plan: "school", seats: org.seats ?? 0, status: org.status, cancelAtPeriodEnd: org.cancelAtPeriodEnd, periodEnd: org.periodEnd };
   }
   const s = rows.find((r) => r.referenceType === "user");
-  if (s && ["active", "trialing", "past_due"].includes(s.status) && !(s.pausedUntil && s.pausedUntil > new Date())) {
-    return { plan: "pro", status: s.status, cancelAtPeriodEnd: s.cancelAtPeriodEnd, periodEnd: s.periodEnd };
+  if (s && ["active", "trialing", "past_due"].includes(s.status) && !pausedNow(s)) {
+    return { plan: "pro", status: s.status, cancelAtPeriodEnd: s.cancelAtPeriodEnd, periodEnd: s.periodEnd, pausedFrom: s.pausedFrom, pausedUntil: s.pausedUntil };
   }
-  return { plan: "free", status: s?.status, cancelAtPeriodEnd: s?.cancelAtPeriodEnd, periodEnd: s?.periodEnd, pausedUntil: s?.pausedUntil };
+  return { plan: "free", status: s?.status, cancelAtPeriodEnd: s?.cancelAtPeriodEnd, periodEnd: s?.periodEnd, pausedFrom: s?.pausedFrom, pausedUntil: s?.pausedUntil };
 }
 
 export function demoOpen() {
@@ -138,7 +139,7 @@ export async function getUsage(userId: string, organizationId?: string | null, e
       most: myLimit,
     };
   }
-  const used = await sumSince(and(eq(creditEvent.userId, userId), gte(creditEvent.createdAt, weekStart(now))), exec);
+  const used = await sumSince(and(eq(creditEvent.userId, userId), isNull(creditEvent.organizationId), gte(creditEvent.createdAt, weekStart(now))), exec);
   const limit = demoOpen() ? DEMO_WEEKLY : PLANS[plan === "pro" ? "pro" : "free"].weekly;
   return { plan, weekly: { used, limit, resetsAt }, remaining: Math.max(0, limit - used), most: limit };
 }

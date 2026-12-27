@@ -1,11 +1,11 @@
 import "server-only";
 import { and, eq, gt, gte, inArray, isNotNull, sql } from "drizzle-orm";
 import { APIError } from "better-auth";
+import { mayStillBuy, settled } from "@/lib/checkout-recovery";
 import { currentMonth } from "@/lib/credits";
 import { db } from "@/lib/db";
 import { member } from "@/lib/db/auth-schema";
 import { creditEvent, operation, paper, subscription } from "@/lib/db/app-schema";
-import { stripe, stripeConfigured } from "@/lib/stripe";
 
 function block(message: string): never {
   throw new APIError("BAD_REQUEST", { message });
@@ -28,13 +28,10 @@ export async function prepareClosure(userId: string) {
       .where(and(eq(creditEvent.userId, userId), eq(creditEvent.pending, true))).limit(1);
     if (writing || pending) block("Wait for writing to finish before deleting your account.");
     const [receipt] = await tx.select().from(operation).where(eq(operation.key, key));
-    if (receipt?.state === "creating") block("We need to confirm your checkout first. Contact support.");
-    if (receipt?.state === "checkout" && receipt.externalId) {
-      const session = stripeConfigured() ? await stripe().checkout.sessions.retrieve(receipt.externalId).catch(() => null) : null;
-      const linked = typeof session?.subscription === "string" ? session.subscription : session?.subscription?.id;
-      if (session?.status !== "expired" && !(session?.status === "complete" && linked && linked === sub?.stripeSubscriptionId)) {
-        block("Wait for your checkout to expire or contact support to check its status.");
-      }
+    if (receipt && await mayStillBuy(receipt, sub?.stripeSubscriptionId ? [sub.stripeSubscriptionId] : [])) {
+      block(receipt.state === "creating" && !settled(receipt)
+        ? "You started a payment a moment ago. Wait 10 minutes, then try again."
+        : "A payment you started may still go through. Try again tomorrow, or contact support.");
     }
     const month = currentMonth();
     const totals = await tx.select({

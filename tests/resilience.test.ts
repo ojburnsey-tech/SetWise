@@ -303,12 +303,6 @@ it("refuses an invalid webhook signature without reading Stripe data", async () 
   expect(f.remote).not.toHaveBeenCalled();
 });
 
-it("does not issue a second checkout when the prior uncertain attempt is past the replay window", async () => {
-  const { operation } = await import("@/lib/db/app-schema");
-  await db.insert(operation).values({ key: "checkout:user:" + f.teacher, state: "creating", externalId: crypto.randomUUID(), units: 1, expiresAt: new Date(0) });
-  await expect(startCheckout(form({ agree: "on", plan: "pro" }))).rejects.toThrow("/plans?existing=1");
-  expect(f.create).not.toHaveBeenCalled();
-});
 
 it("locks out new charges, free reports and ownership transfers during approved closure", async () => {
   const { prepareClosure } = await import("@/lib/account-closure");

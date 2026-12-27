@@ -4,16 +4,19 @@ import { redirect } from "next/navigation";
 import { cancelPro, pauseForSummer, undoCancel, withdrawPro } from "@/app/actions/billing";
 import { Button, ButtonLink } from "@/components/ui/button";
 import { Panel } from "@/components/ui/panel";
+import { Notice } from "@/components/ui/field";
 import { Popup } from "@/components/ui/popup";
 import { getPlan } from "@/lib/credits";
 import { canWithdraw, coolingOffEnds, currentContract, longDate } from "@/lib/contracts";
+import { pounds, PRO_PENCE } from "@/lib/legal/offer";
+import { pausedNow, summerPause } from "@/lib/pause";
 import { requireTeacher } from "@/lib/session";
 
 export const metadata: Metadata = { title: "Cancel Pro" };
 
-export default async function CancelPage({ searchParams }: { searchParams: Promise<{ done?: string }> }) {
+export default async function CancelPage({ searchParams }: { searchParams: Promise<{ done?: string; late?: string }> }) {
   const { user } = await requireTeacher();
-  const { done } = await searchParams;
+  const { done, late } = await searchParams;
   const [plan, contract] = await Promise.all([getPlan(user.id), currentContract(user.id)]);
   if (contract?.withdrawnAt) {
     return (
@@ -41,12 +44,14 @@ export default async function CancelPage({ searchParams }: { searchParams: Promi
       </SafeForm>
     </section>
   ) : null;
+  const pause = summerPause(plan);
+  const paused = pausedNow(plan);
   const until = plan.periodEnd?.toLocaleDateString("en-GB", { day: "numeric", month: "long" }) ?? "the end of this period";
   if (done && plan.cancelAtPeriodEnd) {
     return (
       <Panel as="section" role="status" className="mx-auto flex max-w-[560px] flex-col gap-4 p-8">
         <h1 className="m-0 text-[30px] leading-[1.12] font-[720] tracking-[-0.03em] sm:text-[34px]">Pro is cancelled</h1>
-        <p className="m-0 text-text-2">You keep Pro until {until}. You can keep using your saved papers after that. We&apos;ll email you to confirm.</p>
+        <p className="m-0 text-text-2">{paused ? "It won't start again in September." : `You keep Pro until ${until}.`} You can keep using your saved papers after that. We&apos;ll email you to confirm.</p>
         {refund}
         <div className="flex gap-2">
           <ButtonLink href="/dashboard">Back to your classes</ButtonLink>
@@ -63,22 +68,28 @@ export default async function CancelPage({ searchParams }: { searchParams: Promi
     <Panel as="section" className="mx-auto flex max-w-[560px] flex-col gap-5 p-8">
       <div>
         <h1 className="m-0 text-[30px] leading-[1.12] font-[720] tracking-[-0.03em] sm:text-[34px]">Cancel Setwise Pro</h1>
-        <p className="m-0 mt-2 text-text-2">Pro stays on until {until}. After that you move to the free plan and you won't be charged again.</p>
+        <p className="m-0 mt-2 text-text-2">{paused ? "Pro is paused. If you cancel, it won't start again in September and you won't be charged again." : `Pro stays on until ${until}. After that you move to the free plan and you won't be charged again.`}</p>
       </div>
+      {late ? <Notice>Pro can only be paused from May to August, and only if a payment is due before September. Nothing has changed.</Notice> : null}
       {refund}
       <ul className="m-0 flex list-none flex-col gap-2 p-0">
         <li>✓ Your papers, classes and templates stay. You can open, edit and download them on Free.</li>
         <li>✓ You'll make fewer new papers each week.</li>
         <li>✓ You can come back to Pro whenever you like.</li>
       </ul>
-      <div className="flex flex-wrap items-center gap-3 rounded-2xl p-4 shadow-[inset_0_0_0_1px_rgb(21_23_28/0.12)]">
-        <span className="min-w-60 flex-1 text-sm text-text-2">Only need a break? Pause Pro over the summer holidays instead, until September.</span>
-        <SafeForm action={pauseForSummer}>
-          <Button type="submit" variant="quiet" size="sm">
-            Pause instead
-          </Button>
-        </SafeForm>
-      </div>
+      {pause ? (
+        <section aria-labelledby="pause" className="flex flex-col gap-3 rounded-2xl p-4 shadow-[inset_0_0_0_1px_rgb(21_23_28/0.12)]">
+          <h2 id="pause" className="m-0 text-[17px] font-[650]">Only need a break for the summer?</h2>
+          <p className="m-0 text-sm text-text-2">
+            Keep Pro until {longDate(pause.from)}, then use the free plan until {longDate(pause.until)}, when Pro comes back. You pay nothing in between. Your next payment is {pounds(contract?.pricePence ?? PRO_PENCE)} on {longDate(pause.next)}.
+          </p>
+          <SafeForm action={pauseForSummer}>
+            <Button type="submit" variant="quiet" size="sm">
+              Pause until September
+            </Button>
+          </SafeForm>
+        </section>
+      ) : null}
       <SafeForm action={cancelPro} className="flex flex-col gap-4">
         <Popup
           label="Why are you leaving? Optional"
