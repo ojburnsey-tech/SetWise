@@ -2,22 +2,23 @@ import type { Art, Letter } from "@/lib/designs/art";
 import { circuitSheet } from "./circuit";
 import { drawingSheet } from "./drawing";
 import { equationSheet } from "./equation";
-import { chartSheet, graphSheet, type Sheet } from "./plot";
+import { chartSheet, graphSheet, type Sheet, type View } from "./plot";
 import type { Figure } from "./types";
 import { widthOf } from "./widths";
 
 export * from "./types";
+export type { Sheet, View } from "./plot";
 
 const PAD = 8;
 
-function sheetOf(figure: Figure): Sheet {
+export function sheetOf(figure: Figure, view?: View): Sheet {
   switch (figure.kind) {
     case "graph":
       return graphSheet(figure.of);
     case "chart":
       return chartSheet(figure.of);
     case "drawing":
-      return drawingSheet(figure.of);
+      return drawingSheet(figure.of, view);
     case "circuit":
       return circuitSheet(figure.of);
     case "equations":
@@ -42,10 +43,7 @@ function spread(l: Letter) {
 
 const kept = new WeakMap<object, Art>();
 
-export function figureArt(figure: Figure): Art {
-  const old = kept.get(figure.of);
-  if (old) return old;
-  const { shapes, letters } = sheetOf(figure);
+export function boundsOf({ shapes, letters }: Sheet) {
   const spots = [
     ...letters.flatMap(spread),
     ...shapes.flatMap((s) => {
@@ -55,7 +53,15 @@ export function figureArt(figure: Figure): Art {
   ];
   const [xs, ys] = [spots.map((s) => s[0]), spots.map((s) => s[1])];
   const edge = (values: number[], pick: (a: number, b: number) => number) => values.reduce((a, b) => pick(a, b), values[0] ?? 0);
-  const [left, right, top, bottom] = [edge(xs, Math.min), edge(xs, Math.max), edge(ys, Math.min), edge(ys, Math.max)];
+  return { left: edge(xs, Math.min), right: edge(xs, Math.max), top: edge(ys, Math.min), bottom: edge(ys, Math.max) };
+}
+
+export function figureArt(figure: Figure): Art {
+  const old = kept.get(figure.of);
+  if (old) return old;
+  const sheet = sheetOf(figure);
+  const { shapes, letters } = sheet;
+  const { left, right, top, bottom } = boundsOf(sheet);
   const [dx, dy] = [PAD - left, PAD - top];
   const [width, height] = [Math.ceil(right - left + PAD * 2), Math.ceil(bottom - top + PAD * 2)];
   const art = {
@@ -75,12 +81,20 @@ export function describe(figure: Figure): string {
     case "graph": {
       const { x, y, series } = figure.of;
       const axes = `${x.label || "x"} runs from ${x.min} to ${x.max} and ${y.label || "y"} from ${y.min} to ${y.max}`;
-      if (!series.length) return `Blank graph grid. ${axes}.`;
-      return `Graph. ${axes}. ${series.map((s) => `${s.name || (s.join === "points" ? "Plotted points" : s.join.startsWith("plotted") ? "Plotted points, joined" : "Line")}: ${s.points.map(pair).join(", ")}`).join(". ")}.`;
+      const names = x.names ? ` The bottom axis reads ${x.names.join(", ")}.` : "";
+      const extra = [
+        ...(figure.of.guides ?? []).map((g) => `Dashed line at ${g.axis} = ${g.at}${g.label ? `, ${g.label}` : ""}`),
+        ...(figure.of.bands ?? []).map((b) => `Shaded from ${b.from} to ${b.to}`),
+        ...(figure.of.labels ?? []).map((l) => `${l.text || "Marked point"} at ${pair(l)}`),
+        ...(figure.of.right ? [`Second axis on the right, ${figure.of.right.label}, from ${figure.of.right.min} to ${figure.of.right.max}`] : []),
+      ];
+      const also = `${names}${extra.length ? ` ${extra.join(". ")}.` : ""}`;
+      if (!series.length) return `Blank graph grid. ${axes}.${also}`;
+      return `Graph. ${axes}. ${series.map((s) => `${s.name || (s.join === "points" ? "Plotted points" : s.join.startsWith("plotted") ? "Plotted points, joined" : "Line")}: ${s.points.map(pair).join(", ")}`).join(". ")}.${also}`;
     }
     case "chart": {
       const { y, groups, series } = figure.of;
-      return `Bar chart of ${y.label}. ${series.map((s) => `${s.name ? `${s.name}: ` : ""}${groups.map((g, i) => `${g} ${s.values[i]}`).join(", ")}`).join(". ")}.`;
+      return `${figure.of.layout === "sideways" ? "Sideways bar" : figure.of.layout === "stacked" ? "Stacked bar" : "Bar"} chart of ${y.label}. ${series.map((s) => `${s.name ? `${s.name}: ` : ""}${groups.map((g, i) => `${g} ${s.values[i]}`).join(", ")}`).join(". ")}.`;
     }
     case "drawing": {
       const { lines, angles, circles, notes } = figure.of;

@@ -1,13 +1,16 @@
-import type { QuestionDraft } from "./editing";
+import type { FrontDraft, QuestionDraft, SourceDraft } from "./editing";
 
-export type KeptDraft = { version: string; number: number; draft: QuestionDraft | null };
+export type Side = { kind: "front" } | { kind: "source"; index: number };
+export type KeptDraft = { version: string; number: number | null; draft: QuestionDraft | null; side?: Side | null; front?: FrontDraft | null; source?: SourceDraft | null };
 
 const place = (id: string) => `setwise:draft:${id}`;
 
-export function readDraft(id: string, version: string): (KeptDraft & { draft: QuestionDraft }) | null {
+export function readDraft(id: string, version: string): KeptDraft | null {
   try {
     const kept = JSON.parse(sessionStorage.getItem(place(id)) ?? "null") as KeptDraft | null;
-    return kept?.version === version && Array.isArray(kept.draft?.parts) && kept.draft ? { ...kept, draft: kept.draft } : null;
+    if (kept?.version !== version) return null;
+    const usable = Array.isArray(kept.draft?.parts) || Array.isArray(kept.front?.instructions) || Array.isArray(kept.source?.body);
+    return usable ? kept : null;
   } catch {
     return null;
   }

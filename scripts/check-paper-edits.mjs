@@ -14,7 +14,6 @@ export async function checkPaperEdits(page, capture, exportsFor) {
   const start = page.url();
   await total(10);
   await press(button("Fix question 1"));
-  await page.getByRole("radio", { name: "Remake" }).press("ArrowRight");
   await editor.getByLabel("Marks for part (a)", { exact: true }).fill("3");
   await editor.getByLabel("Answer lines for part (a)").fill("8");
   await press(editor.getByText("Mark scheme (a)", { exact: true }));
@@ -78,7 +77,6 @@ export async function checkPaperEdits(page, capture, exportsFor) {
 export async function checkLevelEdit(page) {
   const editor = page.locator("#question-editor");
   await page.getByRole("button", { name: "Fix question 1" }).press("Enter");
-  await page.getByRole("radio", { name: "Remake" }).press("ArrowRight");
   await editor.getByText("Mark scheme (a)", { exact: true }).press("Enter");
   await editor.getByLabel("Level 3 descriptor").fill("A clear judgement with evidence from the case.");
   await editor.getByRole("button", { name: "Save changes" }).press("Enter");

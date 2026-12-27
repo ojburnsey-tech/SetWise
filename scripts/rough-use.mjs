@@ -70,8 +70,7 @@ try {
 
   const openEditor = async (words, on = page) => {
     await button("Fix question 1", on).click();
-    await on.getByRole("radio", { name: "Edit", exact: true }).click();
-    await on.locator("aside textarea:visible").first().fill(words);
+    await on.getByLabel("Wording (a)").fill(words);
   };
   step("unsaved edits survive links, the back button and reloading");
   await page.goto(url + "/library");
@@ -87,10 +86,10 @@ try {
   await page.waitForURL(url + "/library");
   await page.goForward();
   await says(/We kept the changes you hadn't saved/);
-  assert.equal(await page.locator("aside textarea:visible").first().inputValue(), "Words I have not saved yet.");
+  assert.equal(await page.getByLabel("Wording (a)").inputValue(), "Words I have not saved yet.");
   let asked = 0;
   page.on("dialog", dialog => { asked++; void dialog.accept(); });
-  await page.locator("aside textarea:visible").first().press("End");
+  await page.getByLabel("Wording (a)").press("End");
   await page.reload();
   assert.equal(asked, 1);
   await says(/We kept the changes you hadn't saved/);
@@ -115,13 +114,14 @@ try {
   await says(/Saved. Your change/);
   await button("Save changes", other).click();
   await other.locator("aside [role=alert]").waitFor();
-  assert.equal(await other.locator("aside textarea:visible").first().inputValue(), "From the second tab.");
+  assert.equal(await other.getByLabel("Wording (a)").inputValue(), "From the second tab.");
   await other.close();
   await page.reload();
   await sheet.getByText("From the first tab.").waitFor();
 
   step("remaking without a connection or a sign-in");
   await button("Fix question 1").click();
+  await page.getByRole("radio", { name: "Remake" }).click();
   await drop(new URL(paper).pathname);
   await button("Remake question 1").click();
   await says(/couldn't confirm that went through/);

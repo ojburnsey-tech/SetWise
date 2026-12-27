@@ -1,12 +1,13 @@
 import { describe, figureArt, figureTitle, figuresOf } from "@/lib/figures";
 import { typeset } from "@/lib/figures/typeset";
 import { hasExtras, listingTitle, tablesFor, type Exhibits } from "@/lib/papers/types";
+import { ITEM_NAMES, type Item, type ItemRef } from "@/lib/figures/items";
 import type { ReactNode } from "react";
-import type { Listing, PaperContent, Question, QuestionPart } from "@/lib/papers/types";
+import type { CaseStudy, Listing, PaperContent, Question, QuestionPart } from "@/lib/papers/types";
 
 type Branding = { schoolName?: string | null; crest?: string | null; crestOnPapers?: boolean } | null;
 
-export function PaperHeader({ c, levelLabel, branding, heading }: { c: PaperContent; levelLabel: string; branding?: Branding; heading?: string }) {
+export function PaperHeader({ c, levelLabel, branding, heading }: { c: PaperContent; levelLabel: string; branding?: Branding; heading?: ReactNode }) {
   const crest = branding?.crestOnPapers !== false ? branding?.crest : null;
   return (
     <div>
@@ -27,12 +28,44 @@ export function PaperHeader({ c, levelLabel, branding, heading }: { c: PaperCont
   );
 }
 
-function Figures({ of }: { of: Exhibits }) {
-  return figuresOf(of).map((figure, index) => {
+type Tap = { onItem?: (ref: ItemRef, item: Item, from: HTMLElement) => void };
+
+const FRAME = "group/item relative -mx-2 cursor-pointer rounded-lg px-2 py-1 transition-shadow hover:shadow-[0_0_0_2px_rgb(35_67_154/0.45)] focus-within:shadow-[0_0_0_2px_rgb(35_67_154/0.45)]";
+
+function tapped(ref: ItemRef, item: Item, onItem: Tap["onItem"]) {
+  if (!onItem) return { frame: "", pill: null, onClick: undefined };
+  const open = (from: HTMLElement) => onItem(ref, item, from);
+  return {
+    frame: FRAME,
+    onClick: (event: React.MouseEvent<HTMLElement>) => {
+      if (window.getSelection()?.toString()) return;
+      event.stopPropagation();
+      open(event.currentTarget);
+    },
+    pill: (
+      <button
+        type="button"
+        onClick={(event) => {
+          event.stopPropagation();
+          open(event.currentTarget);
+        }}
+        className="sw-press absolute top-1 right-1 z-1 rounded-full bg-ink px-3 py-1.5 font-sans text-[12px] font-semibold text-white shadow-[0_2px_8px_rgb(20_30_60/0.2)] lg:opacity-0 lg:group-hover/item:opacity-100 lg:focus-visible:opacity-100"
+      >
+        Edit {item.kind === "equations" ? "equations" : ITEM_NAMES[item.kind]}
+      </button>
+    ),
+  };
+}
+
+function Figures({ of, onItem }: { of: Exhibits } & Tap) {
+  const all = figuresOf(of);
+  return all.map((figure, index) => {
     const art = figureArt(figure);
     const title = figureTitle(figure);
+    const { frame, pill, onClick } = tapped({ kind: figure.kind, index: all.slice(0, index).filter((f) => f.kind === figure.kind).length }, figure, onItem);
     return (
-      <figure key={index} className="m-0 mt-3">
+      <figure key={index} onClick={onClick} className={`m-0 mt-3 ${frame}`}>
+        {pill}
         {title ? <figcaption className="text-[13px] font-bold">{title}</figcaption> : null}
         <svg viewBox={`0 0 ${art.width} ${art.height}`} role="img" aria-label={describe(figure)} className="mt-1 block h-auto max-w-full" style={{ width: art.width * 1.3 }}>
           {art.shapes.map((s, i) => <path key={i} d={s.d} fill={s.fill ?? "none"} stroke={s.stroke} strokeWidth={s.stroke ? (s.width ?? 1) : undefined} strokeDasharray={s.dash} />)}
@@ -45,9 +78,13 @@ function Figures({ of }: { of: Exhibits }) {
   });
 }
 
-function Tables({ of }: { of: Exhibits }) {
-  const tables = tablesFor(of).map((table, index) => (
-    <figure key={index} tabIndex={0} aria-label={table.caption} className="m-0 mt-3 overflow-x-auto">
+export function Tables({ of, onItem }: { of: Exhibits } & Tap) {
+  const tables = tablesFor(of).map((table, index) => {
+    const { frame, pill, onClick } = tapped({ kind: "table", index }, { kind: "table", of: table }, onItem);
+    return (
+    <div key={index} onClick={onClick} className={frame || undefined}>
+    {pill}
+    <figure tabIndex={0} aria-label={table.caption} className="m-0 mt-3 overflow-x-auto">
       <figcaption className="text-[13px] font-bold">{table.caption}</figcaption>
       <table className="mt-1 w-full border-collapse text-[13px]">
         <thead>
@@ -72,11 +109,13 @@ function Tables({ of }: { of: Exhibits }) {
         </tbody>
       </table>
     </figure>
-  ));
+    </div>
+    );
+  });
   return (
     <>
       {tables}
-      <Figures of={of} />
+      <Figures of={of} onItem={onItem} />
     </>
   );
 }
@@ -92,31 +131,33 @@ export function Listings({ of }: { of?: Listing[] }) {
   ));
 }
 
-export function CaseStudies({ c }: { c: PaperContent }) {
+type CaseSlots = { title?: ReactNode; paragraph?: (text: string, index: number) => ReactNode } & Tap;
+
+export function CaseStudyView({ cs, title = cs.title, paragraph = (text) => typeset(text), onItem }: { cs: CaseStudy } & CaseSlots) {
   return (
-    <>
-      {c.caseStudies.map((cs, i) => (
-        <section key={i} className="mt-5">
-          <h2 className="m-0 mb-2 text-[16px] font-bold">{cs.title}</h2>
-          {cs.body.map((p, j) => (
-            <p key={j} className="m-0 mb-2.5 whitespace-pre-line">
-              {typeset(p)}
-            </p>
-          ))}
-          <Tables of={cs} />
-        </section>
+    <section className="mt-5">
+      <h2 className="m-0 mb-2 text-[16px] font-bold">{title}</h2>
+      {cs.body.map((p, j) => (
+        <p key={j} className="m-0 mb-2.5 whitespace-pre-line">
+          {paragraph(p, j)}
+        </p>
       ))}
-    </>
+      <Tables of={cs} onItem={onItem} />
+    </section>
   );
+}
+
+export function CaseStudies({ c }: { c: PaperContent }) {
+  return c.caseStudies.map((cs, i) => <CaseStudyView key={i} cs={cs} />);
 }
 
 function AnswerLines({ count }: { count: number }) {
   return Array.from({ length: Math.min(count, 6) }, (_, i) => <div key={i} className="answer-line" />);
 }
 
-type Slots = { wording?: (part: QuestionPart) => ReactNode; answer?: (part: QuestionPart, lines: ReactNode) => ReactNode };
+type Slots = { opening?: (stem: string) => ReactNode; wording?: (part: QuestionPart) => ReactNode; answer?: (part: QuestionPart, lines: ReactNode) => ReactNode } & Tap;
 
-export function QuestionView({ q, lines = true, wording = (p) => typeset(p.text), answer = (_, blank) => blank }: { q: Question; lines?: boolean } & Slots) {
+export function QuestionView({ q, lines = true, onItem, opening = (stem) => typeset(stem), wording = (p) => typeset(p.text), answer = (_, blank) => blank }: { q: Question; lines?: boolean } & Slots) {
   const extras = hasExtras(q);
   const single = q.parts.length === 1 && !q.stem && !extras;
   const space = (p: QuestionPart) => answer(p, lines ? <AnswerLines count={p.answerLines} /> : null);
@@ -131,12 +172,12 @@ export function QuestionView({ q, lines = true, wording = (p) => typeset(p.text)
       ) : (
         <div className="flex gap-3">
           <b className="w-5">{q.number}</b>
-          <span className="flex-1 whitespace-pre-line">{q.stem && typeset(q.stem)}</span>
+          <span className="flex-1 whitespace-pre-line">{q.stem && opening(q.stem)}</span>
         </div>
       )}
       {extras ? (
         <div className="pl-8">
-          <Tables of={q} />
+          <Tables of={q} onItem={onItem} />
           <Listings of={q.listings} />
         </div>
       ) : null}

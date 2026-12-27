@@ -377,3 +377,22 @@ a:active > .page-lift {
     animation: none !important;
   }
 }
+
+.figure-tools {
+  background: rgb(21 23 28 / 0.86);
+  backdrop-filter: blur(18px) saturate(160%);
+  box-shadow: 0 6px 24px rgb(20 30 60 / 0.28);
+}
+
+.figure-handle:focus-visible circle:first-child {
+  stroke: #23439a;
+  stroke-width: 2px;
+  vector-effect: non-scaling-stroke;
+}
+
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  .figure-tools {
+    background: #15171c;
+    backdrop-filter: none;
+  }
+}

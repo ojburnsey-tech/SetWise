@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { Button } from "@/components/ui/button";
 import { Input, Notice, Textarea } from "@/components/ui/field";
 import { markProblem, type PartDraft, type QuestionDraft } from "@/lib/studio/editing";
@@ -5,6 +6,7 @@ import { markProblem, type PartDraft, type QuestionDraft } from "@/lib/studio/ed
 type Props = {
   draft: QuestionDraft;
   onChange: (draft: QuestionDraft) => void;
+  children?: ReactNode;
 };
 
 function SchemeFields({ part, change }: { part: PartDraft; change: (patch: Partial<PartDraft>) => void }) {
@@ -46,16 +48,21 @@ function SchemeFields({ part, change }: { part: PartDraft; change: (patch: Parti
   );
 }
 
-export function QuestionFields({ draft, onChange }: Props) {
+export function QuestionFields({ draft, onChange, children }: Props) {
   return (
     <>
+      {children}
+      <label className="grid gap-1.5 text-sm font-semibold">
+        Introduction
+        <Textarea rows={2} maxLength={6000} value={draft.stem ?? ""} placeholder="Optional. Printed before the first part." onChange={e => onChange({ ...draft, stem: e.target.value })} className="font-normal" />
+      </label>
       {draft.parts.map((part, index) => {
         const change = (patch: Partial<PartDraft>) => onChange({
           ...draft, parts: draft.parts.map((p,i) => i === index ? { ...p, ...patch } : p),
         });
         const problem = markProblem(part);
         return (
-          <fieldset key={part.label} className="m-0 grid min-w-0 gap-3 border-0 p-0 not-first:border-t not-first:border-line not-first:pt-4">
+          <fieldset key={part.label} className="m-0 grid min-w-0 gap-3 border-0 p-0 border-t border-line pt-4">
             <legend className="sr-only">Part {part.label}</legend>
             <label className="grid gap-1.5 text-sm font-semibold">
               Wording {part.label}
