@@ -36,7 +36,8 @@ export function CreateForm(p: Props) {
   useEffect(() => () => setRequestId(crypto.randomUUID()), []);
   const [form, setForm] = useState(() => paperChoices(p));
   const { classId, subjectLevel: sl, unit: unitCode, topics, kind, minutes, title, template, focus, includeModelAnswers, outline, sources } = form;
-  const [choosing, setChoosing] = useState(Boolean(form.outline));
+  const [steps, setSteps] = useState(() => Boolean(p.suggestedSteps) && form.source === "coverage" && form.kind === "class-test");
+  const [choosing, setChoosing] = useState(Boolean(form.outline) || steps);
   const own = choosing && kind !== "mock";
   const marks = own && outline ? outlineMarks(outline) : form.marks;
   const cls = p.classes.find(c => c.id === classId);
@@ -58,6 +59,7 @@ export function CreateForm(p: Props) {
   }
 
   function chooseUnit(code: string) {
+    setSteps(false);
     const next = units.find(u => u.code === code);
     const nextKind = kind === "mock" && !next?.mock ? "class-test" : kind;
     patch({ outline: undefined, sources: undefined, marks, unit: code, topics: topicsFor(next, cls?.topics), source: "default",
@@ -66,6 +68,7 @@ export function CreateForm(p: Props) {
 
   function chooseKind(value: string) {
     const kind = value as PaperKind;
+    setSteps(false);
     patch({ kind, outline: undefined, sources: undefined, ...sizeFor(kind, unit) });
   }
 
@@ -77,6 +80,7 @@ export function CreateForm(p: Props) {
   function chooseWho(value: string) {
     const mine = value === "own";
     setChoosing(mine);
+    setSteps(false);
     if (!mine) patch({ marks });
     else if (outline && outlineMarks(outline) !== form.marks) patch({ outline: undefined, sources: undefined });
   }
@@ -116,6 +120,7 @@ export function CreateForm(p: Props) {
     <ActionForm failed={Boolean(state?.error)} action={action} className="grid min-w-0 grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(300px,350px)] lg:items-start lg:gap-12 max-lg:[&_:focus]:scroll-mb-48">
       <Panel className="flex min-w-0 flex-col gap-6 max-sm:p-4">
         <input type="hidden" name="requestId" value={requestId} />
+        {steps && <Notice tone="info">This homework has three steps: question 1 is easier, question 2 is the usual level and question 3 is harder. Pupils can start wherever suits them. Change anything you like.</Notice>}
         {form.source === "repeat" && (
           <Notice tone="info">Your choices are filled in. Press Write my paper to ask for fresh questions. The original stays as it is.</Notice>
         )}
@@ -124,7 +129,7 @@ export function CreateForm(p: Props) {
             label="Who it's for"
             name="classId"
             value={classId}
-            onChange={id => { setChoosing(false); setForm(paperChoices(p, { classId: id, subjectLevel: sl })); }}
+            onChange={id => { setChoosing(false); setSteps(false); setForm(paperChoices(p, { classId: id, subjectLevel: sl })); }}
             options={[{ value: "none", label: "No particular class" }, ...(p.classes.length ? (["-"] as const) : []), ...p.classes.map((c) => ({ value: c.id, label: c.name }))]}
           />
           <SubjectLevel
@@ -133,7 +138,7 @@ export function CreateForm(p: Props) {
             value={sl}
             onChange={value => {
               if (value === sl) return;
-              setChoosing(false);
+              setChoosing(false); setSteps(false);
               setForm(paperChoices(p, { classId: "none", subjectLevel: value }));
             }}
           />
@@ -197,7 +202,7 @@ export function CreateForm(p: Props) {
               options={[{ value: "setwise", label: "Setwise chooses" }, { value: "own", label: "I'll choose" }]} />
             {!own ? <p className="m-0 text-sm text-text-2">Setwise picks the mark sizes and command words the exam uses. Choose your own to see every question before you spend a credit.</p> :
               !chosen.length ? <p className="m-0 text-sm text-text-2">Choose at least one topic first.</p> : <>
-              <QuestionMix ask={{ subject: subjectId, unit: unit.code, kind, marks: form.marks, topics: chosen }} outline={outline} sources={sources} onChange={mix => patch(mix)} />
+              <QuestionMix ask={{ subject: subjectId, unit: unit.code, kind, marks: form.marks, topics: chosen, steps }} outline={outline} sources={sources} onChange={mix => patch(mix)} />
               {outline && <input type="hidden" name="outline" value={JSON.stringify(outline)} />}
               {sources !== undefined && <input type="hidden" name="sources" value={sources} />}
             </>}

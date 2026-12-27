@@ -31,6 +31,7 @@ export type Options = {
   suggestedTopics?: string[];
   suggestedKind?: string;
   suggestedUnit?: string;
+  suggestedSteps?: boolean;
   welcome: boolean;
 };
 
@@ -84,7 +85,7 @@ export function paperChoices(p: Options, selection?: { classId: string; subjectL
     classId: cls?.id ?? "none", subjectLevel, unit: unit?.code ?? "", topics, kind,
     marks: keepSize ? Math.max(5, Math.min(mostMarks(kind),prior.marks)) : size.marks,
     minutes: keepSize ? Math.max(5, Math.min(180,prior.minutes)) : size.minutes,
-    title: suggestion ? "" : saved?.title ?? "", focus: suggestion ? "" : saved?.focus ?? "",
+    title: suggestion ? (p.suggestedSteps && kind === "class-test" ? `${topics.slice(0, 2).join(" and ")} homework`.slice(0, 120) : "") : saved?.title ?? "", focus: suggestion ? "" : saved?.focus ?? "",
     template, preferredTemplate: template, includeModelAnswers: saved?.includeModelAnswers ?? true,
     outline: repeat && prior ? prior.outline : undefined, sources: repeat && prior ? prior.sources : undefined,
     source: repeat ? "repeat" : suggestion ? "coverage" : saved ? "recent" : "default",

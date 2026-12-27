@@ -18,7 +18,7 @@ export const maxDuration = 300;
 
 const GUIDE_DESIGNS = ["minimal", "datum", "copybook", "highlighter", "broadsheet", "tartan"];
 
-export default async function NewPaper({ searchParams }: { searchParams: Promise<{ class?: string; welcome?: string; like?: string; unit?: string; topic?: string | string[]; subject?: string; kind?: string }> }) {
+export default async function NewPaper({ searchParams }: { searchParams: Promise<{ class?: string; welcome?: string; like?: string; unit?: string; topic?: string | string[]; subject?: string; kind?: string; steps?: string }> }) {
   const { user, profile, dept } = await requireTeacher();
   const sp = await searchParams;
   const [classes, templates, usage, pro, made, paused, recent, repeat] = await Promise.all([
@@ -50,7 +50,7 @@ export default async function NewPaper({ searchParams }: { searchParams: Promise
         </p>
       )}
       <CreateForm
-        key={[sp.like, sp.class, sp.unit, sp.topic, sp.subject, sp.kind].join("|")}
+        key={[sp.like, sp.class, sp.unit, sp.topic, sp.subject, sp.kind, sp.steps].join("|")}
         repeat={repeat}
         requestId={crypto.randomUUID()}
         classes={classes.map((c) => ({ id: c.id, name: c.name, subjectLevel: `${c.subject}:${c.level}`, topics: c.topicsCovered }))}
@@ -62,6 +62,7 @@ export default async function NewPaper({ searchParams }: { searchParams: Promise
         suggestedUnit={sp.unit}
         suggestedTopics={[sp.topic ?? []].flat()}
         suggestedKind={sp.kind}
+        suggestedSteps={sp.steps === "1"}
         defaultSubjectLevel={lastSubject ?? preferred}
         recent={recent}
         welcome={!made}

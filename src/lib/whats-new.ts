@@ -1,4 +1,5 @@
 export const NEWS = [
+  { date: "2026-12-27", title: "Homework in three steps", body: "After a test, open What did they find hard? and type your class averages. Setwise can now set out homework on the weakest topics, with easier, usual and harder questions, for you to check before it's written." },
   { date: "2026-12-27", title: "Choose the questions yourself", body: "When you create a paper, press I'll choose to set the marks, command word, topic and difficulty of every part, and how many case studies or sources there are. You see the whole outline and what it costs before you spend a credit. New papers also steer clear of questions your recent papers asked, and Preview points out pages that are mostly empty." },
   { date: "2026-12-27", title: "Papers save as you type", body: "There's no save button any more. If the internet drops, your words are kept and saved when it comes back. Undo and redo work with the buttons at the top or the keyboard." },
   { date: "2026-12-27", title: "A last check before you print", body: "Setwise looks for marks that don't add up, missing mark schemes, repeated questions and cramped answers, and takes you straight to each one." },

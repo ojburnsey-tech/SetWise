@@ -1,5 +1,5 @@
 import * as z from "zod/v4";
-import { fixedOutline, outlineChoices, suggestOutline } from "@/lib/ai/outline";
+import { fixedOutline, outlineChoices, steppedOutline, suggestOutline } from "@/lib/ai/outline";
 import { getSubject, getUnit } from "@/lib/curriculum";
 import { mostMarks, type PaperRequest } from "@/lib/papers/types";
 import { getSession } from "@/lib/session";
@@ -9,6 +9,7 @@ const asked = z.object({
   unit: z.string().max(100),
   kind: z.enum(["quiz", "class-test", "booklet", "mock"]),
   marks: z.coerce.number().int().min(5).max(160),
+  steps: z.literal("1").optional(),
   topics: z.array(z.string().max(250)).min(1).max(60),
 });
 
@@ -20,7 +21,7 @@ export async function GET(request: Request) {
   const search = new URL(request.url).searchParams;
   const parsed = asked.safeParse({ ...Object.fromEntries(search), topics: search.getAll("topics") });
   if (!parsed.success) return refuse(400);
-  const { subject: id, unit: code, kind, marks, topics } = parsed.data;
+  const { subject: id, unit: code, kind, marks, topics, steps } = parsed.data;
   const subject = getSubject(id);
   const unit = getUnit(id, code);
   if (!subject?.available || !unit || topics.some((topic) => !unit.topics.includes(topic)) || (kind === "mock" && !unit.mock)) return refuse(400);
@@ -29,5 +30,5 @@ export async function GET(request: Request) {
     marks: kind === "mock" ? unit.examMarks : Math.min(marks, mostMarks(kind)),
     topics: unit.topics.filter((topic) => topics.includes(topic)),
   };
-  return Response.json(kind === "mock" ? fixedOutline(req) : { outline: suggestOutline(req), ...outlineChoices(req) }, { headers });
+  return Response.json(kind === "mock" ? fixedOutline(req) : { outline: steps ? steppedOutline(req) : suggestOutline(req), ...outlineChoices(req) }, { headers });
 }
