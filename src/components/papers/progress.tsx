@@ -3,6 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { STAGES, type PaperContent, type ProgressState } from "@/lib/papers/types";
+import { Notice } from "@/components/ui/field";
 import { CaseStudies, PaperHeader, QuestionView } from "./paper-view";
 
 type Status = { status: string; progress: ProgressState | null; draft?: PaperContent | null; error?: string | null };
@@ -38,35 +39,69 @@ export function GenerationProgress({ id, initial, title, levelLabel }: { id: str
   const [elapsed, setElapsed] = useState(0);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const shown = useRef(initial.draft?.questions.length ?? -1);
+  const [trouble, setTrouble] = useState<"signed-out" | "gone" | "slow" | null>(null);
+  const [round, setRound] = useState(0);
   const step = useRef({ key: "", at: 0 });
 
   useEffect(() => {
     let alive = true;
+    let misses = 0;
     const tick = async () => {
+      let wait = 1000;
       try {
         const r = await fetch(`/api/papers/${id}/status?shown=${shown.current}`, { cache: "no-store" });
-        if (r.ok) {
-          const next: Status = await r.json();
-          if (!alive) return;
-          if (next.draft) shown.current = next.draft.questions.length;
-          const key = `${next.progress?.stage}:${next.progress?.done}`;
-          if (step.current.key !== key) step.current = { key, at: Date.now() };
-          setElapsed(Date.now() - step.current.at);
-          setS((now) => ({ ...next, draft: next.draft ?? now.draft }));
-          if (next.status === "ready" || next.status === "failed") {
-            router.refresh();
-            return;
-          }
+        if (r.status === 401 || r.status === 404) {
+          if (alive) setTrouble(r.status === 401 ? "signed-out" : "gone");
+          return;
         }
-      } catch {}
-      if (alive) timer.current = setTimeout(tick, 1000);
+        if (!r.ok) throw new Error("Not ready");
+        misses = 0;
+        if (alive) setTrouble(null);
+        const next: Status = await r.json();
+        if (!alive) return;
+        if (next.draft) shown.current = next.draft.questions.length;
+        const key = `${next.progress?.stage}:${next.progress?.done}`;
+        if (step.current.key !== key) step.current = { key, at: Date.now() };
+        setElapsed(Date.now() - step.current.at);
+        setS((now) => ({ ...next, draft: next.draft ?? now.draft }));
+        if (next.status === "ready" || next.status === "failed") {
+          router.refresh();
+          return;
+        }
+      } catch {
+        misses++;
+        wait = Math.min(30_000, 1000 * 2 ** misses);
+        if (alive && misses >= 3) setTrouble("slow");
+      }
+      if (alive) timer.current = setTimeout(tick, wait);
     };
     timer.current = setTimeout(tick, 700);
     return () => {
       alive = false;
       if (timer.current) clearTimeout(timer.current);
     };
-  }, [id, router]);
+  }, [id, router, round]);
+
+  useEffect(() => {
+    if (!trouble || trouble === "gone") return;
+    const again = () => { if (document.visibilityState === "visible") setRound((n) => n + 1); };
+    window.addEventListener("online", again);
+    document.addEventListener("visibilitychange", again);
+    return () => {
+      window.removeEventListener("online", again);
+      document.removeEventListener("visibilitychange", again);
+    };
+  }, [trouble]);
+
+  const notice = trouble ? (
+    <div className="w-full">
+      <Notice>
+        {trouble === "signed-out" ? <>You&apos;ve been signed out. Your paper is still being written. <a href="/sign-in" className="font-semibold">Sign in again</a> to see it.</>
+          : trouble === "gone" ? <>This paper isn&apos;t here any more. <a href="/library" className="font-semibold">Go to All papers</a></>
+          : <>We can&apos;t reach Setwise right now. Your paper is still being written, and we&apos;ll keep checking. <button type="button" className="font-semibold underline" onClick={() => setRound((n) => n + 1)}>Check now</button></>}
+      </Notice>
+    </div>
+  ) : null;
 
   const p = s.progress;
   const pct = s.status === "ready" ? 100 : percent(p, elapsed);
@@ -82,6 +117,7 @@ export function GenerationProgress({ id, initial, title, levelLabel }: { id: str
     const waiting = Math.max(0, (p?.total || draft.questions.length) - draft.questions.length);
     return (
       <div className="mx-auto flex max-w-[800px] flex-col gap-5">
+        {notice}
         <div className="sticky top-[76px] z-10 flex flex-col gap-2.5 rounded-[22px] bg-white px-5 py-4 shadow-md">
           <div className="flex items-baseline justify-between gap-3">
             <p aria-live="polite" className="m-0 text-[17px] font-semibold">
@@ -120,6 +156,7 @@ export function GenerationProgress({ id, initial, title, levelLabel }: { id: str
   return (
     <div className="mx-auto flex max-w-[560px] flex-col items-center gap-6 rounded-[30px] bg-white shadow-md px-6 py-9 sm:px-10">
       <p className="m-0 text-center text-sm font-semibold text-text-3">{title}</p>
+      {notice}
       <div className="relative size-[200px]">
         <svg width="200" height="200" viewBox="0 0 220 220" aria-hidden="true">
           <circle cx="110" cy="110" r="96" fill="none" stroke="rgb(35 67 154 / 0.12)" strokeWidth="14" />

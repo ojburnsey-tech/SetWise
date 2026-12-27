@@ -3,15 +3,16 @@
 import Link from "next/link";
 import { ViewTransition, useEffect, useRef } from "react";
 import { PageThumb } from "@/components/papers/page-thumb";
+import { PaperMore, shownTitle, useDesk } from "@/components/papers/desk/desk";
 import { dragScroll } from "@/lib/motion";
-import type { PagePreview } from "@/lib/papers/types";
-
-export type RailPaper = { id: string; title: string; heading: string; meta: string; note: string | null; accent: string | null; preview: PagePreview | null };
+import type { GridPaper } from "@/lib/papers/types";
 
 const slot = "block w-(--page) no-underline text-white";
 
-export function PaperRail({ papers, createHref, createLabel, colour, moreHref }: { papers: RailPaper[]; createHref: string; createLabel: string; colour: string; moreHref: string | null }) {
+export function PaperRail({ papers: all, createHref, createLabel, colour, moreHref }: { papers: GridPaper[]; createHref: string; createLabel: string; colour: string; moreHref: string | null }) {
   const rail = useRef<HTMLUListElement>(null);
+  const desk = useDesk();
+  const papers = all.filter((p) => !desk.gone.has(p.id));
 
   useEffect(() => {
     const el = rail.current;
@@ -74,8 +75,8 @@ export function PaperRail({ papers, createHref, createLabel, colour, moreHref }:
         </Link>
       </li>
       {papers.map((p) => (
-        <li key={p.id} className="sticky left-0 shrink-0">
-          <div>
+        <li key={p.id} data-paper={p.id} className="sticky left-0 shrink-0" {...desk.bind(p, papers)}>
+          <div className="relative">
             <Link href={`/papers/${p.id}`} className={slot}>
               <ViewTransition name={`paper-${p.id}`} share="sheet" default="none">
                 <span className="page-lift block">
@@ -83,10 +84,11 @@ export function PaperRail({ papers, createHref, createLabel, colour, moreHref }:
                 </span>
               </ViewTransition>
               <span data-caption className="mt-3 block">
-                <span className="line-clamp-1 text-[15px] font-semibold">{p.title}</span>
+                <span className="mr-9 line-clamp-1 text-[15px] font-semibold">{shownTitle(p, desk.names)}</span>
                 <span className="line-clamp-1 text-sm text-white/85">{p.meta}</span>
               </span>
             </Link>
+            <span className="absolute right-0 flex" style={{ top: "calc(var(--page) * 1.414 + 9px)" }}><PaperMore paper={p} list={papers} onColour /></span>
           </div>
         </li>
       ))}

@@ -72,7 +72,7 @@ async function run() {
     if (calls >= 147 || reserved + maximum > 2500) throw new Error("Comparison limit reached");
     calls++;
     reserved += maximum;
-    return async (actual: number) => { reserved += actual - maximum; };
+    return async (actual: number | null) => { if (actual !== null) reserved += actual - maximum; };
   };
   const summary = [];
   const sizes: Size[] = [];

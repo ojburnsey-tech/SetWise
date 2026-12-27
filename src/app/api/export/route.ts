@@ -10,6 +10,8 @@ import { member, account, session } from "@/lib/db/auth-schema";
 import { paper, profile, schoolClass, template, paperVersion, creditEvent, creditRequest, questionReport, subscription, operation, agreement, contract, legalNotice } from "@/lib/db/app-schema";
 import { renderDocx } from "@/lib/export/docx";
 import { renderPdf } from "@/lib/export/pdf";
+import { printTitle } from "@/lib/papers/code";
+import { footnote } from "@/lib/papers/printed";
 import { getBranding, resolveTemplate } from "@/lib/queries";
 
 export const maxDuration = 300;
@@ -57,13 +59,13 @@ export async function GET() {
     while (used.has(base)) base = `${base} copy`;
     used.add(base);
     const style = await resolveTemplate(p.templateId, uid);
-    const opts = { content: { ...p.content, title: p.title }, style, branding, levelLabel: p.request.level, subjectLabel: getSubject(p.request.subject)?.name ?? "", what: "both" as const };
+    const opts = { footnote: footnote(p.variant, null), content: { ...p.content, title: printTitle(p.title, p.variant) }, style, branding, levelLabel: p.request.level, subjectLabel: getSubject(p.request.subject)?.name ?? "", what: "both" as const };
     files[`papers/${base}.pdf`] = new Uint8Array(await renderPdf(opts));
     files[`papers/${base}.docx`] = new Uint8Array(await renderDocx(opts));
   }
   files["classes.csv"] = strToU8(csv([["Name", "Board", "Level", "Year group", "Pupils", "Topics covered", "Archived"], ...classes.map((c) => [c.name, c.board, c.level, c.yearGroup, c.pupils, c.topicsCovered.join("; "), c.archivedAt ? "yes" : ""])]));
   files["templates.csv"] = strToU8(csv([["Name", "Heading font", "Text font", "Accent"], ...templates.map((t) => [t.name, t.headingFont, t.bodyFont, t.accent])]));
-  files["account.json"] = strToU8(JSON.stringify({ memberships,providers,versions,credits,requests,reports,billing,receipts,signIns,agreements,orders,notices,branding,classes,templates,email: s.user.email, name: s.user.name, profile: prof[0] ?? null, papers: papers.map((p) => ({ id: p.id, title: p.title, createdAt: p.createdAt, request: p.request, content: p.content })) }, null, 2));
+  files["account.json"] = strToU8(JSON.stringify({ memberships,providers,versions,credits,requests,reports,billing,receipts,signIns,agreements,orders,notices,branding,classes,templates,email: s.user.email, name: s.user.name, profile: prof[0] ?? null, papers: papers.map((p) => ({ id: p.id, title: p.title, createdAt: p.createdAt, deletedAt: p.deletedAt, request: p.request, content: p.content })) }, null, 2));
   const zip = zipSync(files, { level: 6 });
   return new Response(new Uint8Array(zip), {
     headers: { "content-type": "application/zip", "content-disposition": `attachment; filename="Setwise data ${new Date().toISOString().slice(0, 10)}.zip"`, "cache-control": "private, no-store" },

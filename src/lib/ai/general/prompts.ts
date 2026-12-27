@@ -104,7 +104,7 @@ function sourcesBrief(req: PaperRequest, unit: UnitDefinition) {
   return `Use at most ${most} ${most === 1 ? "source" : "sources"}, and only what the questions need. In a live exam they would be ${what}. Scale the length to ${req.marks} marks.`;
 }
 
-export function generalPlanPrompt(req: PaperRequest, preference: string[]) {
+export function generalPlanPrompt(req: PaperRequest, preference: string) {
   const { subject, unit } = required(req);
   const balance = req.kind === "quiz" ? "" : balanceFor(subject.id, unit);
   return `Plan a ${KIND_LABEL[req.kind].toLowerCase()} for ${subject.qualification}, ${unit.code} ${unit.name} (${req.level}).
@@ -125,7 +125,7 @@ ${balance ? `Share the marks across the objectives roughly as the live paper doe
 ${sourcesBrief(req, unit)}
 Title sources plainly, with Source A, Source B and so on when there are several. Use tables for data, with units in the headings and rectangular rows.${unit.sources[1] ? sourceVisualBrief(visualKinds(subject)) : ""} caseStudyIndex counts from 0 and names the last source a question needs. Use -1 when it needs none. Order questions so sources are used in turn.
 </sources>
-${preference.length ? `<preference>${data(preference)}</preference>` : ""}
+${preference}
 ${subject.contexts.length ? `Possible contexts, or invent others: ${subject.contexts.join(", ")}.` : ""}
 For each part copy one topic name exactly as it appears inside name="", with nothing added, choose one commandWord from the permitted list, and write a distinct focus of under 30 words naming the skill and content tested. Spread the chosen topics evenly. Match each command to its marks. If a part has pupils draw a graph or diagram, make it part (a) or a question of its own.
 Read the focuses together. No part, source or table may name or explain what another part asks pupils to recall.

@@ -5,6 +5,7 @@ import type { CaseStudy, PaperContent, PaperRequest } from "@/lib/papers/types";
 import { KIND_LABEL, tablesFor } from "@/lib/papers/types";
 import { getProfile, getUnitProfile, levelBands, usesLevels } from "./profiles";
 import { generalPlanPrompt, generalQuestionPrompt, generalSystem } from "./general/prompts";
+import { COMMON_PREFERENCES, readPreference } from "@/lib/studio/preferences";
 import { partDetails, type Plan } from "./schemas";
 
 export type VersionBOptions = { newBusiness: boolean; newFigures: boolean; newProducts: boolean };
@@ -81,14 +82,21 @@ You may also use Calculate parts of [2] to [6] where the topic suits them. Reach
 }
 
 export function preference(req: PaperRequest) {
-  const note = req.focus?.toLowerCase();
-  if (!note) return [];
-  const known = definition(req.subject)?.contexts ?? getProfile(req.subject).preferences;
-  return [...new Set([...known,...req.topics].filter(value => note.includes(value.toLowerCase())))];
+  return readPreference(req.focus, [...knownPreferences(req.subject), ...req.topics]);
+}
+
+export function knownPreferences(subject: string) {
+  return [...new Set([...(definition(subject)?.contexts ?? getProfile(subject).preferences), ...COMMON_PREFERENCES])];
+}
+
+export function preferenceNote(chosen: string[]) {
+  if (!chosen.length) return "";
+  const limits = chosen.some(value => /^(?:no|less) /.test(value));
+  return "<preference>" + data(chosen) + "</preference>" + (limits ? ' Where a preference starts with "no", leave that out entirely unless the structure above requires it. Where it starts with "less", use it sparingly.' : "");
 }
 
 export function planPrompt(req: PaperRequest) {
-  if (definition(req.subject)) return generalPlanPrompt(req, preference(req));
+  if (definition(req.subject)) return generalPlanPrompt(req, preferenceNote(preference(req)));
   const unit = getUnit(req.subject, req.unit);
   const profile = getUnitProfile(req);
   const subject = getProfile(req.subject);
@@ -102,7 +110,7 @@ ${req.topics.map(t => `<topic name="${t}">${profile.content[t]}</topic>`).join("
 ${structure(req)}
 Group related parts into at most six questions, with up to eight parts each. Number questions from 1. Every label is a letter in brackets, "(a)" then "(b)", even for a single part. Every part must pair a command with a mark size listed above. Count caseStudyIndex from 0.
 </structure>
-${preference(req).length ? "<preference>" + data(preference(req)) + "</preference>" : ""}
+${preferenceNote(preference(req))}
 Plan the outline first. For each part copy one topic name exactly as it appears inside name="", select commandWord, and write a distinct focus naming the skill and relevant evidence. Change topic between AS parts while unused choices remain within the question. With one topic vary the aspect. Cover as many choices as the marks allow.
 For every Evaluate part choose two distinct phrases of at least three words each in evidenceFor and evidenceAgainst. One must support the decision, the other must create a genuine cost or risk. Place both phrases verbatim in different parts of the final source without identifying their sides. Use those facts to ground the judgement. Otherwise set both fields to null.
 Use no links, brands or additional named companies. Each case title is only the business name, with no Ltd, plc or description, and the text uses that same name. Choose distinct names exactly from ${subject.names.join(", ")} unless retaining the original business for Version B. Give a factual account with named people, a decision and conflicting priorities. Spread the facts across paragraphs. Leave the conclusions to pupils.

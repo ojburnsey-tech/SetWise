@@ -38,11 +38,15 @@ export async function googleToken(userId: string) {
   return res.accessToken;
 }
 
+export class GoogleError extends Error {
+  constructor(readonly status: number) {
+    super("Google refused (" + status + ")");
+  }
+}
+
 async function g<T>(token: string, url: string, init: RequestInit = {}): Promise<T> {
   const r = await fetch(url, { signal:AbortSignal.timeout(12000), ...init, headers: { authorization: `Bearer ${token}`, ...(init.headers ?? {}) } });
-  if (!r.ok) {
-    throw new Error("Google refused (" + r.status + ")");
-  }
+  if (!r.ok) throw new GoogleError(r.status);
   return r.json() as Promise<T>;
 }
 
@@ -68,17 +72,18 @@ export async function listCourses(token: string) {
   return data.courses ?? [];
 }
 
-export async function uploadPdf(token: string, name: string, pdf: Uint8Array) {
+export async function uploadPdf(token: string, name: string, pdf: Uint8Array, replace?: string) {
   const boundary = `sw${crypto.randomUUID()}`;
   const meta = JSON.stringify({ name, mimeType: "application/pdf" });
   const head = `--${boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n${meta}\r\n--${boundary}\r\nContent-Type: application/pdf\r\n\r\n`;
   const tail = `\r\n--${boundary}--`;
   const body = new Uint8Array([...new TextEncoder().encode(head), ...pdf, ...new TextEncoder().encode(tail)]);
-  const file = await g<{ id: string }>(token, "https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart&fields=id", {
-    method: "POST",
+  const file = await g<{ id: string; trashed?: boolean }>(token, `https://www.googleapis.com/upload/drive/v3/files${replace ? `/${encodeURIComponent(replace)}` : ""}?uploadType=multipart&fields=id,trashed`, {
+    method: replace ? "PATCH" : "POST",
     headers: { "content-type": `multipart/related; boundary=${boundary}` },
     body,
   });
+  if (file.trashed) throw new GoogleError(404);
   return file.id;
 }
 
@@ -106,43 +111,74 @@ function dueParts(due: Due) {
   };
 }
 
-export async function postAssignment(
-  token: string,
-  courseId: string,
-  opts: { title: string; description: string; fileId: string; kind: "assignment" | "material"; due: Due; draft: boolean; maxPoints: number },
-) {
-  const materials = [{ driveFile: { driveFile: { id: opts.fileId }, shareMode: "VIEW" } }];
-  if (opts.kind === "material") {
-    return g<{ alternateLink: string }>(token, `https://classroom.googleapis.com/v1/courses/${courseId}/courseWorkMaterials`, {
-      method: "POST",
-      headers: { "content-type": "application/json" },
-      body: JSON.stringify({ title: opts.title, description: opts.description, materials, state: opts.draft ? "DRAFT" : "PUBLISHED" }),
-    });
-  }
-  return g<{ alternateLink: string }>(token, `https://classroom.googleapis.com/v1/courses/${courseId}/courseWork`, {
-    method: "POST",
-    headers: { "content-type": "application/json" },
-    body: JSON.stringify({
-      title: opts.title,
-      description: opts.description,
-      materials,
-      workType: "ASSIGNMENT",
-      state: opts.draft ? "DRAFT" : "PUBLISHED",
-      maxPoints: opts.maxPoints,
-      ...dueParts(opts.due),
-    }),
-  });
+export type ClassroomKind = "assignment" | "material";
+export type ClassroomItem = { id: string; alternateLink: string; state?: string; materials?: { driveFile?: { driveFile?: { id?: string } } }[] };
+
+const itemsUrl = (courseId: string, kind: ClassroomKind) =>
+  `https://classroom.googleapis.com/v1/courses/${courseId}/${kind === "material" ? "courseWorkMaterials" : "courseWork"}`;
+
+const json = (method: string, body: object): RequestInit => ({ method, headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
+
+type Post = { title: string; description: string; kind: ClassroomKind; due: Due; draft: boolean; maxPoints: number };
+
+export async function postItem(token: string, courseId: string, opts: Post & { fileId: string }) {
+  return g<ClassroomItem>(token, itemsUrl(courseId, opts.kind), json("POST", {
+    title: opts.title,
+    description: opts.description,
+    materials: [{ driveFile: { driveFile: { id: opts.fileId }, shareMode: "VIEW" } }],
+    state: opts.draft ? "DRAFT" : "PUBLISHED",
+    ...(opts.kind === "assignment" ? { workType: "ASSIGNMENT", maxPoints: opts.maxPoints, ...dueParts(opts.due) } : {}),
+  }));
 }
 
-export async function scheduleMaterial(token: string, courseId: string, opts: { title: string; fileId: string; at: Date }) {
-  return g(token, `https://classroom.googleapis.com/v1/courses/${courseId}/courseWorkMaterials`, {
-    method: "POST",
-    headers: { "content-type": "application/json" },
-    body: JSON.stringify({
-      title: opts.title,
-      materials: [{ driveFile: { driveFile: { id: opts.fileId }, shareMode: "VIEW" } }],
-      state: "DRAFT",
-      scheduledTime: opts.at.toISOString(),
-    }),
-  });
+export async function changeItem(token: string, courseId: string, itemId: string, opts: Post) {
+  const fields = {
+    title: opts.title,
+    description: opts.description,
+    ...(opts.draft ? {} : { state: "PUBLISHED" }),
+    ...(opts.kind === "assignment" ? { maxPoints: opts.maxPoints, ...dueParts(opts.due) } : {}),
+  };
+  const mask = opts.kind === "assignment" ? [...new Set([...Object.keys(fields), "dueDate", "dueTime"])] : Object.keys(fields);
+  return g<ClassroomItem>(token, `${itemsUrl(courseId, opts.kind)}/${itemId}?updateMask=${mask.join(",")}`, json("PATCH", fields));
+}
+
+export async function readItem(token: string, courseId: string, kind: ClassroomKind, itemId: string) {
+  try {
+    const item = await g<ClassroomItem>(token, `${itemsUrl(courseId, kind)}/${itemId}`);
+    return item.state === "DELETED" ? null : item;
+  } catch (error) {
+    if (error instanceof GoogleError && error.status === 404) return null;
+    throw error;
+  }
+}
+
+export async function findItem(token: string, courseId: string, kind: ClassroomKind, fileId: string) {
+  const states = kind === "material" ? "courseWorkMaterialStates" : "courseWorkStates";
+  let page = "";
+  for (let go = 0; go < 5; go++) {
+    const data = await g<{ courseWork?: ClassroomItem[]; courseWorkMaterial?: ClassroomItem[]; nextPageToken?: string }>(
+      token, `${itemsUrl(courseId, kind)}?${states}=PUBLISHED&${states}=DRAFT&orderBy=updateTime%20desc&pageSize=100${page ? `&pageToken=${encodeURIComponent(page)}` : ""}`,
+    );
+    const found = (data.courseWork ?? data.courseWorkMaterial ?? []).find((item) => item.materials?.some((m) => m.driveFile?.driveFile?.id === fileId));
+    if (found) return found;
+    if (!data.nextPageToken) return null;
+    page = data.nextPageToken;
+  }
+  return null;
+}
+
+export async function removeItem(token: string, courseId: string, kind: ClassroomKind, itemId: string) {
+  await g(token, `${itemsUrl(courseId, kind)}/${itemId}`, { method: "DELETE" });
+}
+
+export async function scheduleScheme(token: string, courseId: string, opts: { title: string; fileId: string; at: Date; itemId?: string | null }) {
+  const scheduledTime = opts.at.toISOString();
+  const url = itemsUrl(courseId, "material");
+  if (opts.itemId) return g<ClassroomItem>(token, `${url}/${opts.itemId}?updateMask=title,scheduledTime`, json("PATCH", { title: opts.title, scheduledTime }));
+  return g<ClassroomItem>(token, url, json("POST", {
+    title: opts.title,
+    materials: [{ driveFile: { driveFile: { id: opts.fileId }, shareMode: "VIEW" } }],
+    state: "DRAFT",
+    scheduledTime,
+  }));
 }

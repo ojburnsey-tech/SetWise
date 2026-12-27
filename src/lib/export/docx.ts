@@ -38,6 +38,7 @@ import { designFontPath } from "@/lib/designs/fonts";
 import { FRAME } from "./frame";
 import { drawFrame, framePage, frameHeaders, railHeading, railMark, textWidth, wordHeading, type WordType } from "./word-frame";
 import { layOut, type Branding } from "./pdf";
+import { noted } from "./footnote";
 import { trimmed } from "./settle";
 import { makeStyles } from "./standard";
 
@@ -55,6 +56,7 @@ type Opts = {
   subjectLabel: string;
   enlarged?: boolean;
   what: "paper" | "markscheme" | "both";
+  footnote?: string;
 };
 
 function hex(c: string) {
@@ -77,7 +79,7 @@ export async function renderDocx(o: Opts) {
   const input = o;
   o = { ...o, content: typesetPaper(o.content) };
   await drawFigures(o.content);
-  if (o.style.design) return renderDesignDocx(o.style.design, designContext(o), o.what);
+  if (o.style.design) return noted(await renderDesignDocx(o.style.design, designContext(o), o.what), o.footnote);
   const { setting = { tight: 0, apart: false, trim: 0 }, sheets } = o.what === "markscheme" ? { sheets: [] } : await layOut({ ...input, what: "paper" });
   const apart = setting.apart && o.content.caseStudies.length > 0;
   const tight = (sheets.at(-1)?.filled ?? 0) > NEARLY_FULL ? Math.min(2, setting.tight + 1) : setting.tight;
@@ -375,5 +377,5 @@ export async function renderDocx(o: Opts) {
     styles: { default: { document: { run: { font: bodyFont, size, language: { value: "en-GB" } } } } },
     sections,
   });
-  return Packer.toBuffer(doc);
+  return noted(await Packer.toBuffer(doc), o.footnote);
 }

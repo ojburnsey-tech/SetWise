@@ -8,6 +8,24 @@ function nameFrom(header: string | null) {
   return full ? decodeURIComponent(full) : header?.match(/filename="([^"]+)"/)?.[1] ?? "";
 }
 
+export async function saveFile(href: string) {
+  try {
+    const response = await fetch(href);
+    if (response.status === 401) return tellTrouble(readTrouble({ digest: "SIGNED_OUT" }));
+    if (response.status === 409) return tellTrouble({ text: await response.text(), signedOut: false });
+    if (!response.ok) return tellTrouble({ text: "We couldn't make that file. Try again in a moment.", signedOut: false });
+    const address = URL.createObjectURL(await response.blob());
+    const link = document.createElement("a");
+    link.href = address;
+    link.download = nameFrom(response.headers.get("content-disposition"));
+    link.click();
+    tellTrouble(null);
+    setTimeout(() => URL.revokeObjectURL(address), 60000);
+  } catch {
+    tellTrouble({ text: "The file didn't finish downloading. Check your connection, then try again.", signedOut: false });
+  }
+}
+
 export function DownloadLink({ href, children, ...props }: Omit<ComponentProps<"a">, "href" | "download" | "onClick"> & { href: string }) {
   const [busy, setBusy] = useState(false);
   const working = useRef(false);
@@ -18,24 +36,9 @@ export function DownloadLink({ href, children, ...props }: Omit<ComponentProps<"
     if (working.current) return;
     working.current = true;
     setBusy(true);
-    try {
-      const response = await fetch(href);
-      if (response.status === 401) return tellTrouble(readTrouble({ digest: "SIGNED_OUT" }));
-      if (response.status === 409) return tellTrouble({ text: await response.text(), signedOut: false });
-      if (!response.ok) return tellTrouble({ text: "We couldn't make that file. Try again in a moment.", signedOut: false });
-      const address = URL.createObjectURL(await response.blob());
-      const link = document.createElement("a");
-      link.href = address;
-      link.download = nameFrom(response.headers.get("content-disposition"));
-      link.click();
-      tellTrouble(null);
-      setTimeout(() => URL.revokeObjectURL(address), 60000);
-    } catch {
-      tellTrouble({ text: "The file didn't finish downloading. Check your connection, then try again.", signedOut: false });
-    } finally {
-      working.current = false;
-      setBusy(false);
-    }
+    await saveFile(href);
+    working.current = false;
+    setBusy(false);
   }
 
   return (

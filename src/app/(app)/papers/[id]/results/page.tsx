@@ -16,7 +16,7 @@ export default async function ResultsPage({ params }: { params: Promise<{ id: st
   if (!p.content || p.status !== "ready") notFound();
   return (
     <PaperScreen paper={p} title="What did they find hard?" lede="Type the class average for each question to see which topics to go over again. Use averages only, never a pupil’s name or mark.">
-      <Results id={p.id} classId={p.classId} unit={p.request.unit} topics={getUnit(p.request.subject, p.request.unit)?.topics ?? []} rows={resultRows(p.content)} />
+      <Results id={p.id} classId={p.classId} subject={`${p.request.subject}:${p.request.level}`} unit={p.request.unit} topics={getUnit(p.request.subject, p.request.unit)?.topics ?? []} rows={resultRows(p.content)} />
     </PaperScreen>
   );
 }

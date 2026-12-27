@@ -5,7 +5,7 @@ import { actionError } from "@/lib/studio/actions";
 import { draftFor } from "@/lib/studio/editing";
 import { editorVersion, revisePaper } from "@/lib/studio/revise";
 import { checkAction } from "@/lib/action-input";
-import { and, eq, gte, isNull, sql } from "drizzle-orm";
+import { and, eq, gte, isNull, ne, or, sql } from "drizzle-orm";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { after } from "next/server";
@@ -18,9 +18,12 @@ import { preference } from "@/lib/ai/prompts";
 import { WriterError } from "@/lib/ai/claude";
 import { getSubject, getUnit } from "@/lib/curriculum";
 import { SUBJECT_LEVEL } from "@/lib/curriculum/levels";
-import { remakeQuestion, runGeneration } from "@/lib/ai/generate";
+import { remakeQuestion, runGeneration, writerContent } from "@/lib/ai/generate";
+import { plainContent } from "@/lib/papers/wording";
+import { nextVariant } from "@/lib/papers/code";
 import { KIND_LABEL, mostMarks, QUIZ_MARKS, type PaperKind, type PaperRequest } from "@/lib/papers/types";
 import { PAUSED_MESSAGE, writerPaused } from "@/lib/ops/writer-switch";
+import { putInBin } from "@/lib/papers/bin";
 import { requireTeacher } from "@/lib/session";
 import { builtInTemplate } from "@/lib/templates";
 
@@ -66,6 +69,7 @@ export async function createPaper(_: CreateState, form: FormData): Promise<Creat
   const unit = getUnit(subject, v.unit);
   if (!board || !getSubject(subject)?.available || !unit || unit.level !== level) return { error: "That unit isn't available" };
   if (v.kind === "mock" && !unit.mock) return { error: "There's no full mock for this unit. Choose a quiz, class test or booklet." };
+  if (v.kind === "mock" && (v.marks !== unit.examMarks || v.minutes !== unit.examMinutes)) return { error: `A full mock for ${unit.code} has ${unit.examMarks} marks and lasts ${unit.examMinutes} minutes, like the real exam. Choose a class test for any other length.` };
   const topics = v.topics.filter((t) => unit.topics.includes(t));
   if (topics.length !== v.topics.length || new Set(topics).size !== topics.length) return { error:"Choose each topic once from this unit." };
   if (v.templateId && !(await validTemplate(v.templateId,user.id))) return {error:"Choose one of your templates."};
@@ -147,7 +151,7 @@ async function validTemplate(id: string, uid: string) {
 
 async function ownPaper(id: string) {
   const { user, dept } = await requireTeacher();
-  const row = (await db.select().from(paper).where(and(eq(paper.id, id), eq(paper.userId, user.id))).limit(1))[0];
+  const row = (await db.select().from(paper).where(and(eq(paper.id, id), eq(paper.userId, user.id), ne(paper.status, "deleted"))).limit(1))[0];
   if (!row) throw new Error("Not found");
   return { user, dept, row };
 }
@@ -250,14 +254,18 @@ export async function renamePaper(id: string, title: string) {
 export async function makeVersionB(id: string, form: FormData) {
   checkAction([id], form);
   const { user, dept, row } = await ownPaper(id);
-  if (!row.content || row.status !== "ready") redirect("/library");
+  const source = row.status === "ready" ? row.content : row.status === "failed" ? row.sourceContent : null;
+  if (!source) redirect("/library");
+  const from = row.status === "ready" ? row.id : row.parentId ?? row.id;
+  const family = row.familyId ?? row.parentId ?? row.id;
+  const sourceContent = row.status === "ready" ? await writerContent(row.id, plainContent(source)) : source;
   const requestId = z.uuid().safeParse(form.get("requestId"));
   if (!requestId.success) redirect("/papers/" + id + "/version-b?limit=retry");
   const options = { newBusiness: form.get("newBusiness") === "on", newFigures: form.get("newFigures") === "on", newProducts: form.get("newProducts") === "on" };
-  const res = await spend({ userId: user.id, organizationId: dept?.org.id, amount: creditsFor(row.content.totalMarks), reason: "version-b" }, async (tx) => {
-    const siblings = await tx.select({ v: paper.variant }).from(paper).where(eq(paper.parentId, row.parentId ?? row.id));
-    const letters = new Set(["A", ...siblings.map((s) => s.v)]);
-    const variant = "BCDEFGH".split("").find((l) => !letters.has(l)) ?? "B";
+  const res = await spend({ userId: user.id, organizationId: dept?.org.id, amount: creditsFor(source.totalMarks), reason: "version-b" }, async (tx) => {
+    await tx.execute(sql`select pg_advisory_xact_lock(hashtext(${"family:" + family}))`);
+    const siblings = await tx.select({ v: paper.variant }).from(paper).where(and(or(eq(paper.familyId, family), eq(paper.parentId, family)), ne(paper.status, "failed")));
+    const variant = nextVariant(siblings.map((s) => s.v));
     const [created] = await tx
       .insert(paper)
       .values({
@@ -265,7 +273,9 @@ export async function makeVersionB(id: string, form: FormData) {
         organizationId: dept?.org.id ?? null,
         versionOptions:options,
         classId: row.classId,
-        parentId: row.parentId ?? row.id,
+        parentId: from,
+        familyId: family,
+        sourceContent,
         variant,
         title: row.title,
         kind: row.kind,
@@ -281,7 +291,7 @@ export async function makeVersionB(id: string, form: FormData) {
   const child = res.result;
   if (res.replayed) {
     const [same] = await db.select({ id: paper.id }).from(paper).where(and(
-      eq(paper.id, child.id), eq(paper.userId, user.id), eq(paper.parentId, row.parentId ?? row.id), eq(paper.versionOptions, options),
+      eq(paper.id, child.id), eq(paper.userId, user.id), eq(paper.parentId, from), eq(paper.versionOptions, options),
     ));
     if (!same) redirect("/papers/" + id + "/version-b?limit=retry");
   }
@@ -303,10 +313,9 @@ export async function setSharing(id: string, form: FormData) {
 export async function deletePaper(id: string) {
   checkAction([id]);
   const {row} = await ownPaper(id);
-  if (row.status === "generating" || row.status === "queued") return;
-  await db.delete(paper).where(eq(paper.id, id));
+  if (!await putInBin(row)) return;
   revalidatePath("/library");
-  redirect("/library");
+  redirect(row.status === "failed" ? "/library" : `/library?deleted=${id}`);
 }
 
 export async function setTemplate(id: string, templateId: string): Promise<{ error?: string }> {

@@ -63,15 +63,19 @@ export function reviewFaults(review: Review) {
   return review.parts.filter((p) => p.verdict === "wrong" && p.fault?.trim()).map((p) => `${p.label} ${p.fault!.trim()}`);
 }
 
-export async function findFaults(req: PaperRequest, plan: Plan, index: number, g: GeneratedQuestion, usage: Usage) {
+export type Faults = { faults: string[]; checked: boolean };
+
+export async function findFaults(req: PaperRequest, plan: Plan, index: number, g: GeneratedQuestion, usage: Usage): Promise<Faults> {
   const end = usage.deadline ?? Date.now() + REVIEW_MS + REWRITE_MS;
-  if (!secondCheck() || end - Date.now() < REVIEW_MS + REWRITE_MS) return [];
+  if (!secondCheck() || end - Date.now() < REVIEW_MS + REWRITE_MS) return { faults: [], checked: false };
   const own: Usage = { ...usage, pence: 0, retries: 0, deadline: Date.now() + REVIEW_MS };
   try {
-    return reviewFaults(await structured(reviewSchema, reviewSystem(req.subject), reviewPrompt(plan, index, g), REVIEW_TOKENS, own));
+    const review = await structured(reviewSchema, reviewSystem(req.subject), reviewPrompt(plan, index, g), REVIEW_TOKENS, own);
+    const answered = plan.outline[index].parts.every((p) => review.parts.some((found) => found.label === p.label));
+    return { faults: reviewFaults(review), checked: answered };
   } catch {
     console.warn("[writer] The second check was skipped for one question");
-    return [];
+    return { faults: [], checked: false };
   } finally {
     usage.pence += own.pence;
   }

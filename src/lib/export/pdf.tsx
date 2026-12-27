@@ -4,7 +4,7 @@ import { Children, Fragment, cloneElement, isValidElement, type ReactNode } from
 import { Document, Font, Text, renderToBuffer } from "@react-pdf/renderer";
 import { typesetPaper } from "@/lib/figures/typeset";
 import type { PaperContent } from "@/lib/papers/types";
-import { NOT_OFFICIAL } from "@/lib/papers/types";
+import { footLine } from "@/lib/papers/types";
 import type { TemplateStyle } from "@/lib/templates";
 import { DESIGN_PAGES } from "@/lib/designs/pages";
 import { designContext } from "@/lib/designs/context";
@@ -60,6 +60,7 @@ export type PdfOptions = {
   subjectLabel: string;
   enlarged?: boolean;
   what: "paper" | "markscheme" | "both";
+  footnote?: string;
 };
 
 const SWAP: [RegExp, string][] = [
@@ -73,12 +74,12 @@ function clean<T>(v: T): T {
   ) as T;
 }
 
-function marked(node: ReactNode): ReactNode {
+function marked(node: ReactNode, foot: string): ReactNode {
   return Children.map(node, (child) => {
     if (!isValidElement<{ children?: ReactNode }>(child)) return child;
-    if (typeof child.type === "function") return marked((child.type as (props: object) => ReactNode)(child.props));
-    if ((child.type as unknown) === Fragment) return marked(child.props.children);
-    return cloneElement(child, undefined, child.props.children, <Text key="mark" fixed style={{ position: "absolute", left: 0, right: 0, bottom: 11, textAlign: "center", fontSize: 7, lineHeight: 1, color: "#4A4F58" }}>{NOT_OFFICIAL}</Text>);
+    if (typeof child.type === "function") return marked((child.type as (props: object) => ReactNode)(child.props), foot);
+    if ((child.type as unknown) === Fragment) return marked(child.props.children, foot);
+    return cloneElement(child, undefined, child.props.children, <Text key="mark" fixed style={{ position: "absolute", left: 0, right: 0, bottom: 11, textAlign: "center", fontSize: 7, lineHeight: 1, color: "#4A4F58" }}>{foot}</Text>);
   });
 }
 
@@ -99,14 +100,15 @@ export async function layOut(input: PdfOptions): Promise<Paged> {
     const file = await wrap(paper, scheme, (layout) => { sheets = measure(layout); });
     return { file, sheets };
   };
+  const foot = footLine(o.footnote);
   const plan = { sources: o.content.caseStudies.length > 0, fit: Boolean(o.content.fit) };
   if (design) {
     registerDesignFonts();
     const paper = ({ tight, apart, trim }: Setting) => {
       const content = trimmed(o.content, trim);
-      return marked(arrange(design.paper({ ...designContext({ ...o, content }), apart }), tight ? { ...content, fit: true } : content));
+      return marked(arrange(design.paper({ ...designContext({ ...o, content }), apart }), tight ? { ...content, fit: true } : content), foot);
     };
-    const scheme = o.what === "paper" ? null : marked(design.scheme(designContext(o)));
+    const scheme = o.what === "paper" ? null : marked(design.scheme(designContext(o)), foot);
     if (o.what === "markscheme") return paged(null, scheme);
     const best = await settle((setting) => paged(paper(setting)), { ...plan, tightest: 1 });
     return scheme ? paged(paper(best.setting), scheme) : best;

@@ -8,7 +8,7 @@ import { figuresOf, keepFigures, type Figures } from "@/lib/figures/types";
 import { figureFaults } from "@/lib/figures/issues";
 import { MOST_PICTURES } from "@/lib/figures/limits";
 import { figuresSchema, tablesSchema } from "@/lib/figures/schema";
-import { caseStudyFor, paperTotal, type DataTable, type PaperContent, type Question } from "@/lib/papers/types";
+import { caseStudyFor, paperTotal, questionKey, type DataTable, type PaperContent, type Question } from "@/lib/papers/types";
 import { LONGEST, SHORTEST, countUses, swapWords } from "@/lib/papers/swap";
 import { plainWords, roomWithStyle, tidyWords } from "@/lib/papers/wording";
 import { requestForContent } from "./change";
@@ -49,6 +49,7 @@ const edit = z.discriminatedUnion("kind", [
   z.object({ kind: z.literal("source"), index: z.number().int().min(0), source, questions: z.array(z.object({ number, draft })).max(60) }),
   z.object({ kind: z.literal("pages"), starts: z.array(number).max(200), fit: z.boolean() }),
   z.object({ kind: z.literal("swap"), find: required(LONGEST).refine(s => s.trim().length >= SHORTEST), to: required(LONGEST) }),
+  z.object({ kind: z.literal("trust"), number }),
   z.object({ kind: z.literal("restore"), previous: recordId }),
 ]);
 const submission = z.object({
@@ -127,7 +128,7 @@ function applyDraft(question: Question, data: QuestionDraft): Question {
     delete point.calculation;
     return point;
   });
-  const result = withItems({ ...question, parts, markScheme }, data.tables, data.figures);
+  const result = withItems({ ...question, parts, markScheme, ...(question.check ? { check: { state: "teacher" as const } } : {}) }, data.tables, data.figures);
   if (data.stem && plainWords(data.stem).trim()) result.stem = tidyWords(data.stem);
   else if (data.stem !== undefined) delete result.stem;
   if (data.modelAnswer.trim()) result.modelAnswer = data.modelAnswer;
@@ -157,7 +158,7 @@ const clipped = (name: string) => (name.length > 60 ? name.slice(0, 57) + "…" 
 
 function insert(content: PaperContent, question: Question, at = content.questions.length + 1) {
   const index = Math.min(at, content.questions.length + 1) - 1;
-  content.questions.splice(index, 0, question);
+  content.questions.splice(index, 0, { ...question, id: crypto.randomUUID() });
   return index + 1;
 }
 
@@ -211,6 +212,7 @@ export async function revisePaper(userId: string, input: z.infer<typeof submissi
       throw new StudioError("This paper has changed or is unavailable. Copy any edits you want to keep, then reopen it.");
     }
     let content = structuredClone(row.content);
+    for (const q of content.questions) q.id ??= questionKey(q);
     let label: string;
     let { demo, originShareId, title } = row;
     if (edit.kind === "restore") {
@@ -273,6 +275,11 @@ export async function revisePaper(userId: string, input: z.infer<typeof submissi
         revised.caseStudyIndex ??= caseStudyFor(content, question);
         content.questions[index] = revised;
         label = "Edited question " + edit.number;
+      } else if (edit.kind === "trust") {
+        const question = content.questions[index];
+        if (!question.check || question.check.state === "teacher") throw new StudioError("You’ve already checked this question.");
+        question.check = { state: "teacher" };
+        label = "Checked the answer to question " + edit.number;
       } else if (edit.kind === "remove") {
         removeQuestion(content, index, row.request.subject);
         label = "Removed question " + edit.number;
@@ -291,7 +298,7 @@ export async function revisePaper(userId: string, input: z.infer<typeof submissi
     const request = requestForContent(row.request, content);
     const previous = await previousVersion(tx, id, edit.kind === "front" || edit.kind === "swap" ? { ...row.content, title: row.title } : row.content);
     const updatedAt = new Date(Math.max(Date.now(), previous.createdAt.getTime()+1, row.updatedAt.getTime()+1));
-    const [saved] = await tx.update(paper).set({ content, request, updatedAt, demo, originShareId, title }).where(eq(paper.id, id))
+    const [saved] = await tx.update(paper).set({ content, request, kind: request.kind, updatedAt, demo, originShareId, title }).where(eq(paper.id, id))
       .returning({ content: paper.content, updatedAt: paper.updatedAt });
     await tx.insert(paperVersion).values({ paperId: id, label, content, createdAt: updatedAt, byUser: true });
     await tx.update(paperReview).set({ revision: sql`'edited:' || ${paperReview.revision}`, updatedAt })

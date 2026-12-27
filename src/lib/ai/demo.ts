@@ -1,4 +1,5 @@
 import { tablesFor, type PaperRequest } from "@/lib/papers/types";
+import { wantsCalculation } from "@/lib/studio/preferences";
 import { getProfile, getUnitProfile, levelBands, usesLevels } from "./profiles";
 import { partDetails, type GeneratedQuestion, type Plan, type PlannedPart } from "./schemas";
 import { recompute, type Calculation } from "./arithmetic";
@@ -25,7 +26,7 @@ function sizes(req: PaperRequest) {
     return unit.blueprint.map(q => ({ index: q.caseStudy, marks: q.parts }));
   }
   const counting = req.topics.filter(t => /cash flow|break-even analysis/i.test(t)).length;
-  const calculation = Boolean(counting && /calculation/i.test(req.focus ?? "") && req.marks >= 8 && req.kind !== "quiz");
+  const calculation = Boolean(counting && wantsCalculation(req.focus) && req.marks >= 8 && req.kind !== "quiz");
   const chunks: number[] = [];
   let remaining = req.marks;
   if (req.kind === "quiz") {
@@ -103,7 +104,7 @@ export function demoPlan(req: PaperRequest, seed = 0, original?: Original): Samp
     return source;
   });
   let n = 0;
-  const maths = /calculation/i.test(req.focus ?? "") && req.kind !== "quiz" && req.marks >= 8
+  const maths = wantsCalculation(req.focus) && req.kind !== "quiz" && req.marks >= 8
     ? req.topics.filter(t => /cash flow|break-even analysis/i.test(t)) : [];
   const options = [...maths, ...req.topics.filter(t => !maths.includes(t))];
   const outline = shape.map((q,i) => ({

@@ -17,7 +17,7 @@ const request: PaperRequest = {
 };
 const classes = ["A", "B"].map(name => ({ id: crypto.randomUUID(), name, subjectLevel: course, topics: ["Growth"] }));
 const options: Options = {
-  subjects: [{ id: school.subject, board: "CCEA", name: "Business Studies", units: [unit, { ...unit, code: "A2 2", topics: ["Export"], mock: false }] }],
+  subjects: [{ id: school.subject, board: "CCEA", name: "Business Studies", units: [unit, { ...unit, code: "A2 2", topics: ["Export"], mock: false }], settings: [] }],
   classes, templates: [{ id: "minimal", name: "Minimal" }, { id: "tally", name: "Tally" }],
   defaultSubjectLevel: course, defaultTemplate: "minimal", welcome: false, recent: {},
 };
@@ -58,7 +58,7 @@ it("respects a coverage gap and ignores a missing template, removed topics and a
   const recent = { [initialClass]: choicesFrom({ request: { ...request, kind: "mock", topics: ["Old"] }, templateId: "gone", classId: initialClass, title: "Previous" }) };
   const p = { ...options, initialClass, recent };
   expect(paperChoices(p)).toMatchObject({ topics: ["Growth","Profit"], template: "minimal" });
-  expect(paperChoices({ ...p, suggestedTopic: "Export", suggestedUnit: "A2 2" })).toMatchObject({
+  expect(paperChoices({ ...p, suggestedTopics: ["Export"], suggestedUnit: "A2 2" })).toMatchObject({
     unit: "A2 2", topics: ["Export"], kind: "class-test", title: "", focus: "", marks: 40,
   });
   expect(paperChoices({ ...options, welcome: true })).toMatchObject({ marks: 10, minutes: 10, kind: "quiz" });

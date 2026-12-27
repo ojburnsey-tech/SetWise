@@ -33,7 +33,7 @@ export default async function PaperSettings({ params }: { params: Promise<{ id: 
       </Panel>
       <Panel as={SafeForm} action={deletePaper.bind(null, id)} className="flex flex-col gap-2">
         <h2 className="m-0 text-[17px] font-[650]">Delete this paper</h2>
-        <p className="m-0 text-sm text-text-2">This removes the paper and its history. It can't be undone.</p>
+        <p className="m-0 text-sm text-text-2">It moves to Recently deleted in All papers. You can bring it back for 30 days, then it's removed for good.</p>
         <div>
           <Button type="submit" variant="danger">
             Delete paper

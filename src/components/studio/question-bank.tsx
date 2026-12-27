@@ -48,9 +48,9 @@ function Delete({ item, onDeleted }: { item: BankItem; onDeleted: () => void }) 
   );
 }
 
-export function QuestionBank({ rows, classes, token, share = false }: { rows: BankItem[]; classes: Class[]; token: string; share?: boolean }) {
+export function QuestionBank({ rows, classes, token, find = "", share = false }: { find?: string; rows: BankItem[]; classes: Class[]; token: string; share?: boolean }) {
   const [state, action, busy] = useSafeAction(makeFromBank, undefined);
-  const [query, setQuery] = useState("");
+  const [query, setQuery] = useState(find);
   const [ids, setIds] = useState<string[]>([]);
   const [title, setTitle] = useState("Revision test");
   const [minutes, setMinutes] = useState("20");

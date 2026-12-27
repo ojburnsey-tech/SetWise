@@ -18,7 +18,8 @@ import { getProfile, getUnitProfile, levelBands, usesLevels } from "@/lib/ai/pro
 import { checked, questionIssues } from "@/lib/ai/quality";
 import { questionSchema, type GeneratedQuestion, type Plan } from "@/lib/ai/schemas";
 import { failRemake, spend } from "@/lib/credits";
-import { paperTotal, partTotal, type PaperContent, type PaperRequest } from "@/lib/papers/types";
+import { getUnit } from "@/lib/curriculum";
+import { paperTotal, partTotal, QUIZ_MARKS, type PaperContent, type PaperRequest } from "@/lib/papers/types";
 import { checkUnit, compile, digest, questionTopics, recordId, selectedSnapshots, snapshotOf, StudioError, writeOnce } from "./papers";
 import type { Snapshot } from "./types";
 
@@ -31,8 +32,13 @@ type Change = z.infer<typeof rewrite>;
 type Existing = typeof paper.$inferSelect & { content: PaperContent };
 
 export function requestForContent(req: PaperRequest, content: PaperContent) {
+  const marks = paperTotal(content);
+  const made = req.madeAs ?? req.kind;
+  const kind = (made === "quiz" && marks > QUIZ_MARKS) || (made === "mock" && marks !== getUnit(req.subject, req.unit)?.examMarks) ? "class-test" : made;
+  const { madeAs: _, ...rest } = req;
+  void _;
   return {
-    ...req, marks: paperTotal(content), minutes: content.minutes,
+    ...rest, kind, ...(kind === made ? {} : { madeAs: made }), marks, minutes: content.minutes,
     topics: [...new Set(content.questions.flatMap(questionTopics))],
     includeModelAnswers: content.questions.every(q => Boolean(q.modelAnswer)),
   };

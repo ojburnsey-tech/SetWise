@@ -42,7 +42,10 @@ export default function Opening() {
             Class tests and mark schemes in the style of CCEA exams
           </h1>
           <SignInFields google={providers.google} microsoft={providers.microsoft} />
-          <p className="m-0 mt-5 text-[13px] text-text-3">
+          <p className="m-0 mt-5 text-[15px]">
+            3 free credits every week. No card needed. <a href="/samples/setwise-sample-as1-class-test.pdf" target="_blank" rel="noreferrer" className="font-semibold">See a sample paper</a>
+          </p>
+          <p className="m-0 mt-3 text-[13px] text-text-3">
             New here? The same button creates your account. You'll be asked to agree to the <Link href="/terms">terms</Link>. See our{" "}
             <Link href="/privacy">privacy notice</Link>.
           </p>

@@ -12,6 +12,8 @@ export function dailyBudget(now = new Date()) {
   return { key: "ai-day:" + day, cap: Number(process.env.AI_DAILY_LIMIT_PENCE || 1000) };
 }
 
+export const unsureKey = (day: string) => day + ":unsure";
+
 export function writerUsage(chargeId: string): Usage {
   return {
     pence:0, deadline:Date.now()+270_000, retries:1,
@@ -37,6 +39,11 @@ export function writerUsage(chargeId: string): Usage {
         await alertAdmins("ai-80", { title: "Setwise has used 80% of today's AI limit", lines: [`Papers will stop being written if today's estimate reaches ${pounds}.`] });
       }
       return async actual => {
+        if (actual === null) {
+          await db.insert(operation).values({ key: unsureKey(key), state: "budget-unsure", units })
+            .onConflictDoUpdate({ target: operation.key, set: { units: sql`${operation.units} + ${units}::int` } });
+          return;
+        }
         await recordCost(chargeId,actual);
         await db.update(operation).set({units:sql`${operation.units} + ${Math.ceil(actual*1000)-units}::int`}).where(eq(operation.key,key));
       };

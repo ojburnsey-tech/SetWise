@@ -42,6 +42,7 @@ export function generalPlanIssues(req: PaperRequest, plan: Plan, original?: Orig
   if (!a && (caseStudies.length > max || (mock && caseStudies.length < min))) errors.add(max ? `Use ${min} to ${max} sources` : "Use no sources");
   if (a && (a.questions.length !== outline.length || a.caseStudies.length !== caseStudies.length)) errors.add("Match Version A counts");
   if (mock && !a && outline.length !== unit.blueprint.length) errors.add("Match the mock structure");
+  if (req.kind === "mock" && !a && req.marks !== unit.marks) errors.add("A full mock needs the marks of the live exam");
   const titles = new Set<string>();
   for (const [i, cs] of caseStudies.entries()) {
     const words = sourceWords(cs);

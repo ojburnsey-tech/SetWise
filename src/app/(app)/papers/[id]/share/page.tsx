@@ -7,6 +7,9 @@ import { ButtonLink } from "@/components/ui/button";
 import { Panel } from "@/components/ui/panel";
 import { providers } from "@/lib/auth";
 import { classroomStatus, googleToken, listCourses, type Course } from "@/lib/google";
+import { classroomPosts } from "@/lib/classroom";
+import { codeOf } from "@/lib/papers/printed";
+import { printTitle } from "@/lib/papers/code";
 import { hasPro } from "@/lib/credits";
 import { networkOn } from "@/lib/network/flag";
 import { getPaperFor } from "@/lib/queries";
@@ -34,6 +37,7 @@ export default async function Share({ params, searchParams }: { params: Promise<
       courseError = "We couldn't load your Google Classroom classes. Connect Google again.";
     }
   }
+  const [posts, code] = await Promise.all([classroomPosts(id, user.id), codeOf({ ...p, content: p.content })]);
   return (
     <PaperScreen paper={p} title="Share" lede={p.request.className ? `Made for ${p.request.className}.` : undefined}>
     <Panel as="section" className="flex flex-col gap-5">
@@ -45,7 +49,8 @@ export default async function Share({ params, searchParams }: { params: Promise<
       ) : null}
       <ShareTabs
         paperId={id}
-        title={p.title}
+        title={printTitle(p.title, p.variant)}
+        posts={posts.filter((x) => x.state !== "sending").map(({ courseId, kind, state, link, revision }) => ({ courseId, kind, state, link, old: revision !== code }))}
         totalMarks={p.content.totalMarks}
         pro={pro}
         googleAvailable={providers.google}

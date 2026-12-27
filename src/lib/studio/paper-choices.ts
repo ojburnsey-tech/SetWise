@@ -26,7 +26,9 @@ export type Options = {
   defaultTemplate: string;
   defaultSubjectLevel: string;
   initialClass?: string;
-  suggestedTopic?: string;
+  suggestedSubject?: string;
+  suggestedTopics?: string[];
+  suggestedKind?: string;
   suggestedUnit?: string;
   welcome: boolean;
 };
@@ -61,22 +63,25 @@ export function paperChoices(p: Options, selection?: { classId: string; subjectL
   const repeat = selection ? undefined : p.repeat;
   const cls = p.classes.find(c => c.id === (selection?.classId ?? repeat?.classId ?? p.initialClass)
     && (!repeat || repeat.subjectLevel === c.subjectLevel));
-  const subjectLevel = cls?.subjectLevel ?? selection?.subjectLevel ?? repeat?.subjectLevel ?? p.defaultSubjectLevel;
+  const asked = !selection && !repeat && p.suggestedSubject && unitsFor(p.subjects, p.suggestedSubject).length ? p.suggestedSubject : undefined;
+  const subjectLevel = cls?.subjectLevel ?? selection?.subjectLevel ?? repeat?.subjectLevel ?? asked ?? p.defaultSubjectLevel;
   const units = unitsFor(p.subjects, subjectLevel);
   const previous = repeat ?? p.recent[cls?.id ?? subjectLevel];
   const saved = previous?.subjectLevel === subjectLevel && units.some(u => u.code === previous.unit) ? previous : undefined;
-  const suggestion = !selection && !repeat && cls && p.suggestedTopic ? units.find(u => u.code === p.suggestedUnit && u.topics.includes(p.suggestedTopic!)) : undefined;
+  const suggestion = !selection && !repeat && p.suggestedTopics?.length ? units.find(u => u.code === p.suggestedUnit && p.suggestedTopics!.some(t => u.topics.includes(t))) : undefined;
   const unit = suggestion ?? units.find(u => u.code === saved?.unit)
     ?? units.find(u => u.topics.some(t => cls?.topics.includes(t))) ?? units[0];
   const prior = saved && !(saved.kind === "mock" && !unit?.mock) ? saved : undefined;
-  const kind = prior?.kind ?? (p.welcome ? "quiz" : "class-test");
+  const wanted = suggestion && (["quiz", "class-test", "booklet"] as const).find(k => k === p.suggestedKind);
+  const kind = wanted ?? prior?.kind ?? (p.welcome ? "quiz" : "class-test");
   const size = sizeFor(kind, unit);
+  const keepSize = prior && !wanted && kind !== "mock";
   const template = [saved?.template, p.defaultTemplate].find(id => p.templates.some(t => t.id === id)) ?? "minimal";
-  const topics = suggestion ? [p.suggestedTopic!] : topicsFor(unit, saved?.topics ?? cls?.topics);
+  const topics = suggestion ? suggestion.topics.filter(t => p.suggestedTopics!.includes(t)) : topicsFor(unit, saved?.topics ?? cls?.topics);
   return {
     classId: cls?.id ?? "none", subjectLevel, unit: unit?.code ?? "", topics, kind,
-    marks: prior ? Math.max(5, Math.min(mostMarks(kind),prior.marks)) : size.marks,
-    minutes: prior ? Math.max(5, Math.min(180,prior.minutes)) : size.minutes,
+    marks: keepSize ? Math.max(5, Math.min(mostMarks(kind),prior.marks)) : size.marks,
+    minutes: keepSize ? Math.max(5, Math.min(180,prior.minutes)) : size.minutes,
     title: suggestion ? "" : saved?.title ?? "", focus: suggestion ? "" : saved?.focus ?? "",
     template, preferredTemplate: template, includeModelAnswers: saved?.includeModelAnswers ?? true,
     source: repeat ? "repeat" : suggestion ? "coverage" : saved ? "recent" : "default",

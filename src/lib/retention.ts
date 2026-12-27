@@ -1,6 +1,7 @@
 import "server-only";
 import { and, eq, inArray, lt, ne, or, sql } from "drizzle-orm";
 import { addMonths } from "@/lib/contracts";
+import { emptyBin } from "@/lib/papers/bin";
 import { mayStillBuy } from "@/lib/checkout-recovery";
 import { db } from "@/lib/db";
 import { connectLink, contract, networkReport, operation, sharedItem, subscription, teacherConnection } from "@/lib/db/app-schema";
@@ -27,6 +28,8 @@ export async function removeExpired(now = new Date()) {
   ));
   await db.delete(sharedItem).where(lt(sharedItem.createdAt, addMonths(now, -12)));
   await db.delete(networkReport).where(and(ne(networkReport.state, "open"), lt(sql`coalesce(${networkReport.appealDecidedAt}, ${networkReport.appealedAt}, ${networkReport.decidedAt})`, addMonths(now, -24))));
+
+  await emptyBin(now);
 
   const cutoff = daysAgo(DEPARTMENT_DAYS);
   const ended = await db.selectDistinct({ id: contract.referenceId }).from(contract).where(and(eq(contract.plan, "school"), lt(contract.endsAt, cutoff)));

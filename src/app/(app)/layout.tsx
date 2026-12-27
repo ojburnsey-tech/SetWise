@@ -3,10 +3,12 @@ import { AppStage } from "@/components/app/app-stage";
 import { TopBar } from "@/components/app/top-bar";
 import { TabBar } from "@/components/app/nav-links";
 import { CommandPalette } from "@/components/app/command-palette";
+import { Toasts } from "@/components/app/toasts";
 import { TroubleNotice } from "@/components/app/trouble-notice";
 
 export default function AppLayout({ children }: { children: React.ReactNode }) {
   return (
+    <>
     <div className="app-shell min-h-dvh">
       <Suspense fallback={null}>
         <AppStage />
@@ -22,7 +24,9 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
         <TabBar />
       </Suspense>
       <CommandPalette />
-      <TroubleNotice />
     </div>
+    <TroubleNotice />
+    <Toasts />
+    </>
   );
 }

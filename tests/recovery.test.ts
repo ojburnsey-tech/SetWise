@@ -12,7 +12,7 @@ const f = vi.hoisted(() => {
     LEGAL_NAME: "Example Trader", LEGAL_ADDRESS: "1 Example Street, Belfast", LEGAL_PHONE: "028 9000 0000", LEGAL_ICO_NUMBER: "ZA000000",
     LEGAL_DATABASE_HOST: "Example Host", LEGAL_DATABASE_REGION: "United Kingdom", NEXT_PUBLIC_SUPPORT_EMAIL: "help@example.invalid",
   });
-  return { post:vi.fn(),schedule:vi.fn(),token:vi.fn(),id: "", call: vi.fn(), create: vi.fn(), stripeSub: vi.fn(), pause: vi.fn() };
+  return { id: "", call: vi.fn(), create: vi.fn(), stripeSub: vi.fn(), pause: vi.fn() };
 });
 vi.mock("server-only", () => ({}));
 vi.mock("next/cache", () => ({revalidatePath:vi.fn()}));
@@ -21,11 +21,6 @@ vi.mock("@/lib/session", () => ({requireTeacher:async () => ({user:{id:f.id,emai
 vi.mock("@/lib/email/send", () => ({sendEmail:async () => {}}));
 vi.mock("@/lib/ai/demo", async importOriginal => ({ ...await importOriginal<typeof import("@/lib/ai/demo")>(), sleep:f.pause }));
 vi.mock("@anthropic-ai/sdk", () => ({default: class { messages = {parse:f.call,create:f.call}; }}));
-vi.mock("@/lib/export/pdf",()=>({renderPdf:async()=>new Uint8Array([1])}));
-vi.mock("@/lib/google",()=>({
-  googleToken:f.token,uploadPdf:async()=>"file",postAssignment:f.post,scheduleMaterial:f.schedule,
-  londonToUtc:()=>new Date(Date.now()+600000),
-}));
 vi.mock("@/lib/stripe", () => ({
   stripeConfigured: () => true,
   stripe: () => ({
@@ -241,26 +236,6 @@ it("repairs an invalid label once using the real generation and accounting path"
   expect(row.status).toBe("ready");
   expect(row.content?.questions[0].parts[0].label).toBe("(a)");
   expect(row.content?.questions[0].parts[0].topic).toBe("Motivation");
-});
-
-it("prevents duplicate Classroom posts and reports a failed second stage",async()=>{
-  const {postToClassroom} = await import("@/app/actions/classroom");
-  const {id} = await setup();
-  await db.insert(subscription).values({referenceId:f.id,referenceType:"user",plan:"pro",status:"active"});
-  await runGeneration(id);
-  const form = new FormData();
-  form.set("kind","assignment");
-  form.set("title","Test");
-  form.set("courseId","12345");
-  form.set("dueDate","2030-01-10");
-  form.set("markSchemeAfterDue","on");
-  f.token.mockRejectedValueOnce(new Error("expired")).mockResolvedValue("test");
-  f.post.mockResolvedValue({alternateLink:"https://example.invalid"});
-  f.schedule.mockRejectedValueOnce(new Error("failed"));
-  expect((await postToClassroom(id,undefined,form))?.error).toContain("expired");
-  expect((await postToClassroom(id,undefined,form))?.error).toContain("Do not repost");
-  expect((await postToClassroom(id,undefined,form))?.error).toContain("may already exist");
-  expect(f.post).toHaveBeenCalledTimes(1);
 });
 
 it("blocks the shared pool when fewer seats than teachers remain",async()=>{

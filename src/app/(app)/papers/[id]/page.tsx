@@ -51,7 +51,7 @@ export default async function PaperPage({ params }: { params: Promise<{ id: stri
         <h2 className="m-0 text-[26px] font-[680] tracking-[-0.025em]">This paper couldn't be written</h2>
         <p className="m-0 text-text-2">{p.error ?? "Something went wrong. Your credits have been returned."}</p>
         <div className="flex gap-2">
-          <ButtonLink href={`/papers/new${p.classId ? `?class=${p.classId}` : ""}`}>Try again</ButtonLink>
+          <ButtonLink href={p.parentId ? `/papers/${p.sourceContent ? p.id : p.parentId}/version-b` : `/papers/new?like=${p.id}`}>Try again</ButtonLink>
           <ButtonLink href="/dashboard" variant="ghost">
             Back to classes
           </ButtonLink>
