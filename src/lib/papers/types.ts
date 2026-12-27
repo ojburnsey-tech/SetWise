@@ -58,6 +58,7 @@ export type Question = {
   modelAnswer?: string;
   caseStudyIndex?: number;
   newPage?: boolean;
+  sharedFrom?: string;
 };
 
 export type DataTable = { caption: string; columns: string[]; rows: string[][] };

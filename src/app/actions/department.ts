@@ -11,6 +11,7 @@ import { db, type DB } from "@/lib/db";
 import { creditRequest, departmentSettings, operation } from "@/lib/db/app-schema";
 import { invitation, member } from "@/lib/db/auth-schema";
 import { closing } from "@/lib/credits";
+import { plainText } from "@/lib/network/types";
 import { seatsFor, seatsMessage } from "@/lib/seats";
 import { isDepartmentAdmin, requireTeacher, requireUser } from "@/lib/session";
 import type { FormState } from "./profile";
@@ -48,6 +49,7 @@ export async function createDepartment(_: FormState, form: FormData): Promise<Fo
     .object({ name: z.string().trim().min(2, "Name the department, for example Business").max(60), schoolName: z.string().trim().max(120).optional() })
     .safeParse({ name: form.get("name"), schoolName: (form.get("schoolName") as string) || undefined });
   if (!p.success) return { error: p.error.issues[0]?.message ?? "Check the form" };
+  if (!plainText(p.data.name)) return { error: "Leave web addresses, email addresses and phone numbers out of the department name." };
   const org = await withLease("joining:" + user.id, async () =>
     auth.api.createOrganization({ body: { name: p.data.name, slug: slugify(p.data.name) }, headers: await headers() }),
   user.id).catch(() => null);
@@ -149,6 +151,7 @@ export async function acceptInvite(invitationId: string) {
   checkAction([invitationId]);
   const inv = (await db.select().from(invitation).where(eq(invitation.id, invitationId)).limit(1))[0];
   if (!inv || inv.status !== "pending" || inv.expiresAt <= new Date() || inv.email.toLowerCase() !== s.user.email.toLowerCase()) redirect("/dashboard");
+  if (!s.user.emailVerified) redirect("/invite/" + invitationId);
   const accepted = await withLease("joining:" + s.user.id, () =>
     withLease("seats:" + inv.organizationId, async () => {
       const seats = await seatsFor(inv.organizationId);

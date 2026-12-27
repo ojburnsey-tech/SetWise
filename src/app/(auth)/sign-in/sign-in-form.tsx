@@ -10,6 +10,7 @@ const ERRORS: Record<string, string> = {
   link: "That sign-in link has expired or was already used. Links work once and last 15 minutes. Send yourself a new one below.",
   EXPIRED_TOKEN: "That sign-in link has expired. Send yourself a new one below.",
   INVALID_TOKEN: "That sign-in link isn't valid any more. Send yourself a new one below.",
+  account_not_linked: "You already have an account with that address. Sign in with an email link below, or the way you signed in before.",
   access_denied: "Sign-in was cancelled. You can try again, or use an email link instead.",
   blocked: "Your school's account settings blocked that sign-in. Ask your IT team to allow Setwise, or use an email link instead.",
 };
@@ -43,7 +44,7 @@ type Providers = { google: boolean; microsoft: boolean };
 
 export function SignInForm(providers: Providers) {
   const params = useSearchParams();
-  return <SignInFields {...providers} err={params.get("error")} target={params.get("next") ?? ""} />;
+  return <SignInFields {...providers} err={params.getAll("error").find((code) => code !== "blocked") ?? params.get("error")} target={params.get("next") ?? ""} />;
 }
 
 export function SignInFields({ google, microsoft, err = null, target = "" }: Providers & { err?: string | null; target?: string }) {

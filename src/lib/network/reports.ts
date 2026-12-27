@@ -60,7 +60,7 @@ const decision = z.object({
 
 async function removeItem(tx: DB, itemId: string) {
   await tx.update(sharedItem).set({ removedAt: new Date() }).where(eq(sharedItem.id, itemId));
-  await tx.delete(paper).where(eq(paper.originShareId, itemId));
+  await tx.delete(paper).where(or(eq(paper.originShareId, itemId), sql`${paper.content} @> ${JSON.stringify({ questions: [{ sharedFrom: itemId }] })}::jsonb`));
   await tx.delete(bankQuestion).where(eq(bankQuestion.originShareId, itemId));
   await tx.update(sharedRecipient).set({ savedAt: null, savedId: null }).where(eq(sharedRecipient.itemId, itemId));
 }

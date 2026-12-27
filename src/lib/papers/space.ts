@@ -45,13 +45,14 @@ export function takeSpace(text: string): { text: string; key?: string; placed?: 
 
 export const askedText = (part: QuestionPart) => {
   const space = printedSpace(part);
-  return space ? part.text + spaceToken(space, part.answerLines) : part.text;
+  const text = part.text.replace(/[\uE010\uE011]/g, "");
+  return space ? text + spaceToken(space, part.answerLines) : text;
 };
 
 export function withSpaces(content: PaperContent): PaperContent {
   return {
     ...content,
-    questions: content.questions.map((q) => ({ ...q, parts: q.parts.map((part) => (printedSpace(part) ? { ...part, text: askedText(part), answerLines: 0 } : part)) })),
+    questions: content.questions.map((q) => ({ ...q, parts: q.parts.map((part) => ({ ...part, text: askedText(part), ...(printedSpace(part) ? { answerLines: 0 } : {}) })) })),
   };
 }
 

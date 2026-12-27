@@ -34,6 +34,10 @@ export function swapWords(content: PaperContent, find: string, to: string): Pape
     ...next,
     questions: next.questions.map((q, i) => (JSON.stringify(q) === JSON.stringify(content.questions[i]) ? q : {
       ...q,
+      parts: q.parts.map((part, at) => {
+        const before = content.questions[i].parts[at];
+        return part.text === before.text ? part : { ...part, originalText: before.originalText ?? before.text };
+      }),
       markScheme: q.markScheme.map((point) => {
         const rest = { ...point };
         delete rest.calculation;

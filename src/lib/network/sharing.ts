@@ -39,7 +39,7 @@ export async function shareSource(userId: string, kind: "paper" | "question", id
     const [row] = await tx.select().from(bankQuestion).where(and(eq(bankQuestion.id, id), eq(bankQuestion.userId, userId)));
     if (!row) return null;
     if (row.originShareId) throw new StudioError("Another teacher sent you this, so it can't be passed on.");
-    if (addedAddress("", [row.snapshot.question])) throw new StudioError("Take the web address out of the question before you send it.");
+    if (addedAddress("", payloadContent({ kind, snapshot: row.snapshot }))) throw new StudioError("This question has a web address in it, so it can't be sent. Take the address out on the paper, then save the question again.");
     const { question, ...rest } = row.snapshot;
     const topic = question.topic || question.parts[0]?.topic || "Question";
     return {
@@ -50,7 +50,9 @@ export async function shareSource(userId: string, kind: "paper" | "question", id
   const [row] = await tx.select().from(paper).where(and(eq(paper.id, id), eq(paper.userId, userId), eq(paper.status, "ready")));
   if (!row?.content) return null;
   if (row.originShareId) throw new StudioError("Another teacher sent you this, so it can't be passed on.");
-  if (addedAddress(row.title, row.content.questions)) throw new StudioError("Take the web address out of the paper before you send it.");
+  const [first] = await tx.select({ content: paperVersion.content }).from(paperVersion)
+    .where(and(eq(paperVersion.paperId, id), eq(paperVersion.byUser, false))).orderBy(paperVersion.createdAt).limit(1);
+  if (addedAddress(row.title, row.content, first?.content)) throw new StudioError("Take the web address out of the paper before you send it.");
   const { board, subject, level, unit, topics, kind: type, minutes, marks, includeModelAnswers } = row.request;
   const hasAnswers = row.content.questions.some(q => q.markScheme.length > 0);
   return {

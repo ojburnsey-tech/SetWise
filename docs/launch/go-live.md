@@ -146,7 +146,9 @@ A school's Google admin may still need to allow Setwise. The steps to send them 
 2. Under **Authentication**, add a **Web** platform with `https://your-domain.co.uk/api/auth/callback/microsoft`.
 3. Under **Certificates & secrets**, make a client secret and copy its **Value** straight away.
 4. Add `MICROSOFT_CLIENT_ID` (the **Application (client) ID**) and `MICROSOFT_CLIENT_SECRET` in Vercel and deploy again.
-5. Put the secret's end date in your calendar with a reminder two weeks before. It lasts two years at most, and Microsoft sign-in stops working the day it ends.
+5. Under **Token configuration**, choose **Add optional claim**, then **ID**. Add `email` and `xms_edov`. If `xms_edov` isn't in the list, add it to `optionalClaims` in the **Manifest**. It tells Setwise that the school really owns the address. Without it, a teacher who already has an account must sign in with an email link instead.
+6. Leave the app's setting for unverified email addresses alone. Never set `removeUnverifiedEmailClaim` to `false`.
+7. Put the secret's end date in your calendar with a reminder two weeks before. It lasts two years at most, and Microsoft sign-in stops working the day it ends.
 
 Test with a real school account. Many schools make their IT team approve a new app first.
 

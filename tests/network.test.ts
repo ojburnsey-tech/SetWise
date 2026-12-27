@@ -1,5 +1,7 @@
 import { and, eq } from "drizzle-orm";
 import { beforeAll, beforeEach, expect, it, vi } from "vitest";
+import type { PaperContent } from "@/lib/papers/types";
+import { swapWords } from "@/lib/papers/swap";
 import { SAMPLE_PAPER } from "@/lib/sample-paper";
 
 vi.mock("server-only", () => ({}));
@@ -15,6 +17,8 @@ const { requireNetwork, openReports } = await import("@/lib/network/access");
 const { networkArchive } = await import("@/lib/network/archive");
 const { removeExpired } = await import("@/lib/retention");
 const { saveQuestions, buildFromBank, bankList } = await import("@/lib/studio/bank");
+const { swapSaved } = await import("@/lib/studio/change");
+const { digest } = await import("@/lib/studio/papers");
 const { addedAddress, pairOf, plainText } = await import("@/lib/network/types");
 
 const uuid = () => crypto.randomUUID();
@@ -205,11 +209,71 @@ it("stops a paper with an added web address, a stale preview and a repeated send
   expect(a).toBe(b);
   const content = structuredClone(row.content!);
   content.questions[0].parts[0].text += " See bad-site.com";
-  expect(addedAddress("", content.questions)).toBe(true);
+  expect(addedAddress("", content, row.content)).toBe(true);
   await db.update(paper).set({ content }).where(eq(paper.id, row.id));
   await expect(sharing.sendCopy(ann, { ...input, token: uuid() })).rejects.toThrow(/web address/);
   await db.update(paper).set({ content: row.content, title: "New title" }).where(eq(paper.id, row.id));
   await expect(sharing.sendCopy(ann, { ...input, token: uuid() })).rejects.toThrow(/changed/);
+});
+
+it("finds a web address wherever a teacher puts it, but allows ones the paper was written with", async () => {
+  const row = await newPaper(ann);
+  const base = row.content!;
+  const places: ((c: PaperContent) => void)[] = [
+    (c) => { c.questions[0].stem = "Read www.bad-site.com first."; },
+    (c) => { c.instructions.push("Go to bad-site.com"); },
+    (c) => { c.caseStudies[0].body.push("See https://bad-site.com/x"); },
+    (c) => { c.questions[0].markScheme[0].guidance.push("bad-site.co"); },
+    (c) => { c.questions[0].tables = [{ caption: "bad-site.com", columns: ["A"], rows: [["1"]] }]; },
+    (c) => { c.questions[0].listings = [{ title: "Code", language: "java", code: "get(\"https://bad-site.com\")" }]; },
+  ];
+  for (const place of places) {
+    const content = structuredClone(base);
+    place(content);
+    expect(addedAddress("", content, base)).toBe(true);
+    expect(addedAddress("", content, content)).toBe(false);
+  }
+  const code = structuredClone(base);
+  code.questions[0].listings = [{ title: "Code", language: "java", code: "import java.io.File;\norder.info();" }];
+  code.questions[0].stem = "The java.io package. Visit www.example.com.";
+  expect(addedAddress("", code)).toBe(false);
+});
+
+it("catches a web address put in by swapping a name", async () => {
+  const content = structuredClone(SAMPLE_PAPER);
+  const word = content.questions[0].parts[0].text.match(/[A-Za-z]{4,}/)![0];
+  const swapped = swapWords(content, word, "bad-site.com");
+  expect(swapped.questions[0].parts[0].originalText).toBe(content.questions[0].parts[0].originalText ?? content.questions[0].parts[0].text);
+  expect(addedAddress("", { questions: [{ ...swapped.questions[0], stem: undefined, markScheme: [], modelAnswer: undefined }] })).toBe(true);
+});
+
+it("keeps a received question marked after it is swapped into the teacher's own paper, and takes it down", async () => {
+  await connect(ann, ben);
+  const theirs = await newPaper(ann);
+  await saveQuestions(ann, theirs.id, [1], "");
+  const [banked] = await db.select().from(bankQuestion).where(eq(bankQuestion.userId, ann));
+  const source = (await sharing.shareSource(ann, "question", banked.id))!;
+  const shared = await sharing.sendCopy(ann, { kind: "question", id: banked.id, version: source.version, answers: true, recipients: [ben], token: uuid() });
+  const { id: saved } = await sharing.saveCopy(ben, shared);
+  const own = await newPaper(ben);
+  const content = structuredClone(own.content!);
+  content.questions = content.questions.map((q) => ({ ...q, parts: q.parts.map((p) => ({ ...p, text: p.text + " Give one reason." })) }));
+  await db.update(paper).set({ content }).where(eq(paper.id, own.id));
+  await swapSaved(ben, { id: own.id, version: digest(content), number: 1, token: uuid(), saved });
+  const [after] = await db.select().from(paper).where(eq(paper.id, own.id));
+  expect(after.originShareId).toBe(shared);
+  expect(after.content!.questions[0].sharedFrom).toBe(shared);
+  await expect(sharing.shareSource(ben, "paper", own.id)).rejects.toThrow(/passed on/);
+  await db.update(paper).set({ originShareId: "a-different-item" }).where(eq(paper.id, own.id));
+  await db.delete(bankQuestion).where(eq(bankQuestion.userId, ben));
+  await saveQuestions(ben, own.id, [1], "");
+  const [again] = await db.select().from(bankQuestion).where(eq(bankQuestion.userId, ben));
+  expect(again.originShareId).toBe(shared);
+  expect(again.snapshot.question.sharedFrom).toBeUndefined();
+  const reportId = await report(ben, "item", shared);
+  await reports.decideReport(cat, { id: reportId, action: "uphold", removeItem: true, pause: false, note: "Breaks the rules." });
+  expect(await db.select().from(paper).where(eq(paper.id, own.id))).toHaveLength(0);
+  expect(await db.select().from(bankQuestion).where(eq(bankQuestion.userId, ben))).toHaveLength(0);
 });
 
 it("takes back unsaved items when a connection ends, but leaves saved copies", async () => {

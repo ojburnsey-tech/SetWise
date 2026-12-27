@@ -49,7 +49,7 @@ export async function isAdmin(email: string) {
 
 export async function requireAdmin() {
   const s = await requireUser();
-  if (!(await isAdmin(s.user.email))) redirect("/dashboard");
+  if (!s.user.emailVerified || !(await isAdmin(s.user.email))) redirect("/dashboard");
   return s;
 }
 

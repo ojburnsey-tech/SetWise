@@ -108,10 +108,14 @@ export function compile(items: Snapshot[], title: string, minutes: number) {
   return { request, content, demo: items.some(item => item.demo) };
 }
 
+export function fromBank({ snapshot, originShareId }: Pick<typeof bankQuestion.$inferSelect, "snapshot" | "originShareId">): Snapshot {
+  return originShareId ? { ...snapshot, question: { ...snapshot.question, sharedFrom: originShareId } } : snapshot;
+}
+
 export async function selectedSnapshots(tx: DB, userId: string, ids: string[]) {
   selection.parse(ids);
   const rows = await tx.select().from(bankQuestion).where(and(eq(bankQuestion.userId, userId), inArray(bankQuestion.id, ids))).for("share");
-  const index = new Map(rows.map(row => [row.id, row.snapshot]));
+  const index = new Map(rows.map(row => [row.id, fromBank(row)]));
   return ids.map(id => {
     const snapshot = index.get(id);
     if (!snapshot) throw new StudioError("Choose questions from your own bank.");

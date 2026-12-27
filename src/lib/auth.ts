@@ -10,10 +10,14 @@ import { rateLimit, invitation } from "@/lib/db/auth-schema";
 import { sendEmail } from "@/lib/email/send";
 import { inviteEmail, signInEmail } from "@/lib/email/templates";
 import { prepareClosure } from "@/lib/account-closure";
+import { plainText } from "@/lib/network/types";
+import { checkSecret, microsoftVerified } from "@/lib/sign-in-safety";
 import { appUrl } from "@/lib/site";
 
 const googleOn = Boolean(process.env.GOOGLE_CLIENT_ID && process.env.GOOGLE_CLIENT_SECRET);
 const microsoftOn = Boolean(process.env.MICROSOFT_CLIENT_ID && process.env.MICROSOFT_CLIENT_SECRET);
+
+checkSecret(process.env);
 
 const LINKS_PER_EMAIL = 5;
 const LINK_WINDOW_MS = 60 * 60 * 1000;
@@ -48,7 +52,7 @@ export const auth = betterAuth({
     cookieCache: { enabled: false },
   },
   account: {
-    accountLinking: { enabled: true, trustedProviders: ["google", "microsoft"] },
+    accountLinking: { enabled: true, trustedProviders: [] },
     encryptOAuthTokens: true,
   },
   rateLimit: {
@@ -91,6 +95,7 @@ export const auth = betterAuth({
             clientId: process.env.MICROSOFT_CLIENT_ID!,
             clientSecret: process.env.MICROSOFT_CLIENT_SECRET!,
             tenantId: process.env.MICROSOFT_TENANT_ID ?? "common",
+            mapProfileToUser: (claims) => (microsoftVerified(claims) ? { emailVerified: true } : {}),
           },
         }
       : {}),
@@ -110,13 +115,14 @@ export const auth = betterAuth({
     organization({
       allowUserToCreateOrganization: true,
       organizationLimit: 1,
+      requireEmailVerificationOnInvitation: true,
       invitationExpiresIn: 60 * 60 * 24 * 14,
       sendInvitationEmail: async (data) => {
         const url = `${appUrl()}/invite/${data.id}`;
         const m = inviteEmail({
           url,
-          inviter: data.inviter.user.name || data.inviter.user.email,
-          department: data.organization.name,
+          inviter: data.inviter.user.name && plainText(data.inviter.user.name) ? data.inviter.user.name : data.inviter.user.email,
+          department: plainText(data.organization.name) ? data.organization.name : "their department",
           to: data.email,
         });
         await sendEmail({ to: data.email, ...m, devLink: url });

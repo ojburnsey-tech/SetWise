@@ -3,6 +3,7 @@ import { deliverPending, sendReminders, settleRefunds } from "@/lib/contracts";
 import { alertAdmins } from "@/lib/ops/alerts";
 import { jobStates, recordRun } from "@/lib/ops/jobs";
 import { removeExpired } from "@/lib/retention";
+import { fromScheduler } from "@/lib/sign-in-safety";
 import { stripeConfigured } from "@/lib/stripe";
 
 export const maxDuration = 300;
@@ -21,8 +22,7 @@ async function run() {
 
 export async function GET(req: Request) {
   await connection();
-  const secret = process.env.CRON_SECRET;
-  if (!secret || req.headers.get("authorization") !== `Bearer ${secret}`) return new Response("Not allowed", { status: 401 });
+  if (!fromScheduler(req)) return new Response("Not allowed", { status: 401 });
   const headers = { "cache-control": "no-store" };
   try {
     const result = await run();
