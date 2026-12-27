@@ -1,0 +1,462 @@
+{
+ "subject": "ccea-professional-business-services",
+ "unit": "AS 1",
+ "kind": "mock",
+ "marks": 80,
+ "minutes": 90,
+ "plan": {
+  "title": "Marlbank Advisory: practice paper",
+  "instructions": [
+   "Answer all questions.",
+   "Every question is based on the case study about Marlbank Advisory and its client.",
+   "Quality of written communication is assessed in the longer answers."
+  ],
+  "caseStudies": [
+   {
+    "title": "Marlbank Advisory and the Rowantree Theatre",
+    "body": [
+     "Marlbank Advisory is a consultancy in Enniskillen. It has two partners, Ciara Maguire and Dev Anand, and five employees. Ciara worked for a large accountancy firm in Dublin for eleven years, and Dev used to run hotels. They set up the partnership in 2018 after noticing that small organisations in the west of Ulster were being quoted prices meant for banks. Marlbank now advises about thirty clients a year on planning, marketing and finance. It charges a daily rate, and most of its work comes from people who have heard about it from somebody else.",
+     "Its newest client is the Rowantree, a theatre with 280 seats in a former cinema. The theatre is a charity. It has nine paid staff, sixty volunteers and a board of trustees, and it receives a grant that covers 38% of its costs. The grant will be cut by a third in April. Average audiences have fallen from 71% of seats to 54% in four years, although the Christmas pantomime still sells out in a weekend.",
+     "The chair of the trustees, a retired head teacher called Moira Lunny, asked Marlbank to find out what was going wrong. At the first meeting she said that people had simply lost the habit of going out. The manager, Pauric, thought that ticket prices were too low. The technician, who had not been invited to speak, said on the way out that the seats were agony.",
+     "Dev spent three evenings in the foyer. He noticed that hardly anybody in the audience was under forty, that the café closed before the interval, and that the website would not accept bookings from a mobile phone. Marlbank then surveyed 200 people. As this had to be done quickly, all of them were chosen from the theatre's own mailing list. They were asked how often they came, what they paid and what they would like to see. Four out of five said that they were satisfied. Ciara was not reassured by this. \"We have asked the people who come why other people don't,\" she told Dev.",
+     "In her interim report she suggested three possible changes. The first was to rent the building out for conferences on weekdays. The second was to replace some touring plays with comedy, music and films. The third was to replace the seats, at a cost of £90,000. She set out the likely costs and benefits of each one, including some that were hard to put a price on.",
+     "The report caused trouble before it had been discussed. It mentioned that two jobs might go if nothing changed, and a copy was left on a photocopier. By the evening the volunteers' group chat was discussing which two. Pauric telephoned Marlbank to say that he had been made to look a fool. He also asked Dev, as a favour, to leave the figures for the café out of the final report, because his sister ran it. Moira has asked both sides to a meeting on Thursday."
+    ],
+    "tables": [
+     {
+      "caption": "Table 1: Costs and benefits estimated by Marlbank for the first year",
+      "columns": [
+       "Proposal",
+       "Costs (£)",
+       "Benefits (£)"
+      ],
+      "rows": [
+       [
+        "Rent out for conferences",
+        "24000",
+        "41000"
+       ],
+       [
+        "Change the programme",
+        "35000",
+        "52000"
+       ],
+       [
+        "Replace the seats",
+        "90000",
+        "30000"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "The professional business services sector",
+      "commandWord": "Explain",
+      "focus": "Meaning of an intangible service with an example from the case"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Business planning techniques",
+      "commandWord": "Calculate",
+      "focus": "Net benefit of changing the programme"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "The business environment",
+      "commandWord": "State",
+      "focus": "Sector to which the charity belongs"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 8,
+      "topic": "The business environment",
+      "commandWord": "Explain",
+      "focus": "Two stakeholder groups of the theatre whose interests conflict"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 12,
+      "topic": "Understanding the client's market",
+      "commandWord": "Analyse",
+      "focus": "Weaknesses of the survey sample and how to improve the research"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Client relationships and ethics",
+      "commandWord": "Describe",
+      "focus": "What an ethical code is"
+     },
+     {
+      "label": "(b)",
+      "marks": 16,
+      "topic": "Client relationships and ethics",
+      "commandWord": "Analyse",
+      "focus": "Ethical and trust problems raised by the leak and the request about the café"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 16,
+      "topic": "The consultancy process",
+      "commandWord": "Discuss",
+      "focus": "How well Marlbank has carried out the entry and diagnosis stages"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 20,
+      "topic": "Business planning techniques",
+      "commandWord": "Evaluate",
+      "focus": "Whether cost-benefit analysis is a good basis for the choice of proposal"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why the advice given by Marlbank is described as an intangible service.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the net benefit in the first year of changing the programme. Use Table 1 and show your working.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "State the sector of the economy in which the Rowantree operates, according to who owns and controls it.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "It cannot be seen or touched before it is bought [1]",
+      "because the client pays for knowledge, skill or time and not for a physical product [1]",
+      "Application, such as the Rowantree receives recommendations about its programme, and the printed report is only a record of them [1]",
+      "Do not credit \"it is a service\" on its own."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "52000 − 35000 [1]",
+      "£17000 [1]",
+      "A correct final answer with no working earns both marks."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "52000-35000",
+       "right": "17000",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Third sector, or voluntary sector [1]",
+      "Do not credit public sector. The grant does not make it a public body."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The advice is intangible because it cannot be touched or tested before it is bought. The client is paying for the knowledge and time of the consultants. The Rowantree will receive a written report, but the value lies in the ideas about its programme and building and not in the paper.\n(b) 52000 − 35000 = £17000\n(c) The third (voluntary) sector."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain how the interests of two stakeholder groups of the Rowantree could conflict over the proposals in the interim report.",
+     "marks": 8,
+     "answerLines": 16
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 8,
+     "guidance": [
+      "First group identified with its interest, such as staff who want secure jobs [1]",
+      "Explanation of the interest from the case, such as two jobs may go if nothing changes, and rumours have already begun [1]",
+      "Second group identified with its interest, such as trustees who must keep the charity solvent [1]",
+      "Explanation from the case, such as the grant will fall by a third in April [1]",
+      "How a named proposal brings the two into conflict, such as conferences would bring income but change hours and duties [2]",
+      "A consequence for the theatre of the conflict, such as poor morale or volunteers leaving, or slower decisions [2]",
+      "For the last two steps, allow one mark for a simple statement and two for a developed one.",
+      "Accept volunteers, regular audiences, the funding body, the café owner and the local community.",
+      "Two groups with no conflict explained earn no more than four marks."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The trustees are responsible for keeping the charity going. The grant covers 38% of costs and will be cut by a third in April, so they need new income quickly. Regular audience members are another stakeholder group. Most of them are over forty and enjoy the touring plays, and in the survey four out of five were satisfied.\nThese interests conflict over the plan to replace some plays with comedy, music and films. The trustees may like it, because the table suggests a net benefit in the first year and it could attract younger people. Regular customers would find fewer of the plays that they value, and might feel that they were being pushed out of their own theatre. If they stopped coming before new customers arrived, seats would be even emptier than they are now. Some of them may also be volunteers, so the theatre could lose free help as well as ticket money."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Analyse the usefulness of the primary research that Marlbank carried out for the Rowantree.",
+     "marks": 12,
+     "answerLines": 24
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 12,
+     "guidance": [
+      "Survey useful: 200 replies give figures on satisfaction, spending and preferences directly from customers, quickly and at low cost.",
+      "Survey limited: everybody came from the mailing list, so the sample is biased towards people who already attend. It cannot explain why others stay away, as Ciara points out.",
+      "Observation useful: three evenings in the foyer showed the lack of young people, the early closing of the café and the fault on the website, none of which was mentioned by Moira or Pauric.",
+      "Observation limited: three evenings may not be typical, and it shows what happens but not always why.",
+      "Improvement: a random or quota sample of local residents, a focus group of under-thirties, or interviews with people who have stopped coming, such as lapsed bookers.",
+      "Secondary data on population or on other theatres could help, but the question is about primary research.",
+      "An answer on the survey alone cannot go beyond the middle level."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "The strengths and weaknesses of both the survey and the observation are analysed using the case, with their consequences for the advice given to the theatre."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Some strengths and weaknesses are explained with use of the case. An answer on only one method cannot go beyond this level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "General points about research with little link to the case."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Marlbank used two kinds of primary research, a survey and observation. The survey was useful because it collected answers from 200 people directly and quickly. The theatre now knows what its customers pay and would like to see, and this could help it to plan a new programme. The questions were written for this client, so the answers are more relevant than general figures about theatres.\nHowever, the sample was a serious weakness. All 200 people came from the theatre's own mailing list, so they were already interested in it. It is not surprising that four out of five were satisfied. The real problem is that the theatre fills only 54% of its seats, and the people who could explain this are the ones who no longer come or never did. If Marlbank relied on this result, it might tell the trustees that little needed to change, and the theatre would keep losing audiences. Ciara recognised the danger herself.\nThe observation was on a small scale but may have been more valuable. By spending three evenings in the foyer, Dev saw that there were hardly any young people, that the café shut before the interval, and that the website did not take bookings from phones. These things are connected, because younger people are likely to book by phone. Neither the chair nor the manager had mentioned any of them. Three evenings are not many, and they may have been unusual, so the findings need to be checked against ticket records.\nTaken together, the research gives a good picture of present customers and some useful clues about missing ones. It would be much stronger if Marlbank also questioned a quota sample of local people that included those under thirty, and spoke to some who had stopped booking."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe what is meant by an ethical code in a consultancy.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Analyse the ethical issues that face Marlbank in its work for the Rowantree and how they could affect the relationship with its client.",
+     "marks": 16,
+     "answerLines": 32
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "A written set of principles or rules about how staff should behave [1]",
+      "Development, such as covering honesty, confidentiality and conflicts of interest so that clients can trust the firm [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 16,
+     "guidance": [
+      "Confidentiality: the report was left on a photocopier, and sensitive information on jobs reached volunteers first. It is not stated who left it there, so Marlbank should find out before it accepts or denies blame.",
+      "Honesty and independence: Pauric has asked for the figures for the café to be left out because his sister runs it. Agreeing would mislead the trustees, who are the client.",
+      "Who is the client: the contract is with the charity through its chair, so the duty is to the trustees and not to the manager.",
+      "Respect: staff learned of possible job losses from a group chat, and the technician was not invited to speak.",
+      "Consequences: loss of trust, refusal to share information, a rejected report, and harm to a firm that depends on personal recommendation.",
+      "Responses: explain and apologise if at fault, mark and control documents, refuse the request politely and in private, tell Moira about the conflict of interest, and speak to staff directly.",
+      "A list of problems with no effect on the relationship cannot go beyond the second level from the bottom."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "13–16",
+       "descriptor": "Thorough and accurate analysis uses the case throughout, develops several points into consequences and brings them together. Writing is clear and well organised."
+      },
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Good analysis applies relevant knowledge to the case with some developed consequences. Writing is mostly clear."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Some explanation with limited use of the case or limited development. Writing is generally understandable."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Simple statements with little or no link to the case."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) An ethical code is a written set of rules about how consultants should behave. It covers matters such as honesty and keeping information private, so that clients know what to expect.\n(b) The first ethical issue is confidentiality. An interim report that mentioned possible job losses was left on a photocopier, and the volunteers were soon guessing who would go. It is not clear from the case whether somebody from Marlbank or from the theatre left it there. Even so, a consultancy has a duty to protect sensitive information, and it should have thought about who would receive copies and how. The effect on the relationship has already been felt. Pauric says that he was made to look a fool. If he and the other staff no longer trust Marlbank, they may hold back the information that it needs for the rest of the project, and the final report will be weaker.\nThe second issue is honesty. Pauric has asked Dev to leave out the figures for the café because his sister runs it. This may sound like a small favour, but the early closing of the café is one of the things that Dev noticed himself. If the figures were removed, the trustees would make decisions about the charity without knowing something important, and they would not know that anything was missing. It is also a conflict of interest that Pauric should have declared. Marlbank's client is the Rowantree, represented by its trustees, and not its manager. If the request were granted and later discovered, the firm would lose its reputation for independence, and that is what clients are paying for.\nRefusing carries a risk as well. Pauric manages the building every day and could make the work difficult. Dev should explain to him privately why the figures have to stay, and give him the chance to tell Moira himself about his sister. This would be fair to him while still protecting the client.\nA third issue is respect for the people affected. The staff heard about a threat to their jobs from a group chat, and the technician was not asked for an opinion although his remark about the seats turned out to be relevant. Clients are more likely to accept hard advice when they believe that they have been heard.\nThese issues matter especially to a small firm. Most of Marlbank's work comes from personal recommendation, and Fermanagh is a place where people know one another. One client who says that Marlbank leaks reports or hides figures could cost it several others. On the other hand, if Ciara and Dev use Thursday's meeting to explain what happened, correct their own mistakes and stand by the figures, the trustees may end up trusting them more than before."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Discuss how well Marlbank has carried out the entry and diagnosis stages of the consultancy process.",
+     "marks": 16,
+     "answerLines": 32
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 16,
+     "guidance": [
+      "Entry: first contact, understanding the brief, agreeing aims, roles, confidentiality and fees, and building trust.",
+      "Strengths at entry: Marlbank met the chair and the manager and listened to different explanations.",
+      "Weaknesses at entry: the technician was not invited to speak, and nothing seems to have been agreed about who would see the reports or how staff would be told.",
+      "Diagnosis: gathering and analysing information to find the real problem.",
+      "Strengths at diagnosis: Dev observed for himself and did not accept the explanations given to him. Ciara questioned the survey.",
+      "Weaknesses at diagnosis: the sample was biased, and proposals were made before the reasons of non-attenders were known.",
+      "The stages overlap, and pressure of time before the grant is cut helps to explain the short cuts.",
+      "Credit a view on which stage was handled better.",
+      "An answer on only one stage cannot go beyond the second level from the top."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "13–16",
+       "descriptor": "Thorough and accurate analysis uses the case throughout, develops several points into consequences and brings them together. Writing is clear and well organised."
+      },
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Good analysis applies relevant knowledge to the case with some developed consequences. Writing is mostly clear."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Some explanation with limited use of the case or limited development. Writing is generally understandable."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Simple statements with little or no link to the case."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The entry stage is when the consultant and client meet, agree what the problem is and decide how they will work together. Marlbank did some of this well. It met the chair and the manager, and heard two quite different explanations. Moira believed that people had lost the habit of going out, while Pauric blamed low prices. A weaker consultant might have accepted the view of the person who was paying.\nThere were gaps, however. The technician attended the first meeting but was not invited to speak, and he raised the problem with the seats only as he was leaving. With nine staff and sixty volunteers, the people who meet customers every night probably know things that trustees do not. More seriously, there is no sign that anybody agreed who would see the reports, how staff would be kept informed or what should happen if a manager had a personal interest. These are ordinary matters to settle at entry. Each of them became a problem later, when the report was found on the photocopier and Pauric asked for figures to be left out.\nDiagnosis involves collecting and analysing evidence to find out what is really wrong. Here Dev did good work. Sitting in a foyer for three evenings is simple and cheap, and it showed him a café that closed too early, a website that failed on phones and an audience with few people under forty. The survey was less successful, as all 200 people came from the mailing list. It was done quickly, and the cut to the grant in April may explain why. Ciara knew that the sample was weak, which is to her credit, but she still went on to write an interim report with three proposals. One of these, a new programme, assumes that the plays are what keeps people away. That may be true, but nobody who stays away has been asked. It could just as easily be the seats or the website.\nOverall, Marlbank handled diagnosis better than entry. Its consultants were curious and did not believe everything that they were told. The faults in the diagnosis can still be put right with a second survey before the final report. The faults at entry are harder to repair, because trust has been damaged. A single page agreed at the start on confidentiality, communication and conflicts of interest would have prevented most of the difficulties that now face Thursday's meeting."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Evaluate the use of cost-benefit analysis to help the trustees choose between the proposals in Ciara's report.",
+     "marks": 20,
+     "answerLines": 40
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 20,
+     "guidance": [
+      "Useful: it puts the proposals on the same basis. First-year net benefits are £17,000 for conferences and £17,000 for the programme, with a net cost of £60,000 for the seats.",
+      "Useful: it includes effects that are hard to price, such as community value, so suits a charity better than profit alone.",
+      "Useful: it gives trustees who are not experts a clear starting point for discussion.",
+      "Limited: it covers one year only. New seats would last for many years, so the table is unfair to them.",
+      "Limited: benefits are estimates based on weak research. The two best proposals come out equal, so it does not decide between them.",
+      "Limited: the proposals may depend on each other, as conferences may need better seats.",
+      "Limited: values placed on intangible effects depend on who is judging.",
+      "Other techniques, such as SWOT, PESTEL or risk assessment, could be used as well.",
+      "Do not credit a choice of proposal with no evaluation of the technique beyond the second level from the bottom."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "16–20",
+       "descriptor": "Balanced and well supported evaluation, using detailed evidence from the case, leads to a judgement that weighs the arguments against each other. Writing is fluent and well structured."
+      },
+      {
+       "level": "Level 3",
+       "marks": "11–15",
+       "descriptor": "Arguments on both sides are developed and applied, with a supported judgement that leaves out some important evidence. Writing is clear."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "Some applied points with limited development. An answer with only one side cannot go beyond this level. Any judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "Simple statements with little use of the case and no supported judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Cost-benefit analysis compares all the costs of a proposal with all its benefits, including those that do not appear in the accounts. This makes it more suitable for a charity than a method that looks only at profit.\nIt is helpful to the trustees in several ways. Three very different ideas can be compared in one small table. In the first year, renting the building out for conferences would bring a net benefit of £17,000, and so would changing the programme. New seats would leave the theatre £60,000 worse off. The trustees include people such as Moira, who was a head teacher and may not have a background in finance, and this gives them somewhere to start. The technique also asks them to think about effects on the community. A theatre that hosted conferences all week might have less space for school groups, and that loss should be counted even if no money changes hands.\nHowever, there are important weaknesses in the way it has been used. The first is that the table covers only one year. Seats might last for fifteen or twenty, so their cost is being compared with a small part of their benefit. The proposal looks foolish mainly because of the period that was chosen. The second is that the figures are estimates. The benefits of a new programme rest on guesses about how many people would come, and the survey asked only existing customers. If the estimate were wrong by a third, the net benefit would vanish. Thirdly, two proposals have exactly the same result, so the analysis cannot choose between them. The trustees would need to look at risk. Conferences may be easier to forecast, as the building is empty on weekdays, whereas a new programme might drive away the audience that remains.\nThe proposals are also treated as if they were separate. People attending a conference would sit in the seats for a whole day. If they are as bad as the technician says, companies may not book twice, and the benefits of £41,000 would depend on spending the £90,000 first. Nothing in the table shows this.\nFinally, there is the question of values. Someone has to decide what a young person's first visit to a play is worth. Two trustees could give honest but completely different answers, so the final total may look more scientific than it is.\nIn conclusion, cost-benefit analysis is a useful tool for the trustees but should not make the decision for them. It is most helpful in showing that conferences and the programme deserve attention first, given that the grant falls in April and cash is needed quickly. It is least helpful on the seats. Marlbank should repeat it over at least five years, show a best and a worst case for each proposal, and say clearly which effects could not be priced. With those changes it would be a sound basis for a decision, and without them it could lead the trustees to reject the one improvement that the audience can actually feel."
+  }
+ ]
+}
