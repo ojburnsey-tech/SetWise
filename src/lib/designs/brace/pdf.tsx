@@ -1,5 +1,5 @@
 import { Page, Path, Svg, Text, View } from "@react-pdf/renderer";
-import { Crest, Flow, Gap, Hold, QuestionFlow, face, fit, markWord, plainLabel, shortPart, type Design, type DesignContext, type PrintPart, type PrintQuestion } from "../kit";
+import { Crest, Flow, Gap, Hold, bulk, QuestionFlow, face, fit, markWord, plainLabel, shortPart, type Design, type DesignContext, type PrintPart, type PrintQuestion } from "../kit";
 import { Choices, Extras, Fields, PageFoot, SchemeParts, SourceTexts, spokenMarks, type Head, type PageLook } from "../page-parts";
 
 const INK = "#1C1A17";
@@ -178,7 +178,7 @@ export const brace: Design = {
           <SourceTexts c={c} look={l} title={{ ...bold, fontSize: 16 * c.k, lineHeight: 1.2, marginBottom: 6 }} />
           <QuestionFlow c={c} space={18} after={14} lead={(q: PrintQuestion) => (
             <View>
-              <Title q={q} k={c.k} text={q.stem && q.stem.length < 700 ? q.stem : undefined} />
+              <Title q={q} k={c.k} text={q.stem && bulk(q.stem) < 700 ? q.stem : undefined} />
               {q.stem && q.stem.length >= 700 ? <Text style={{ marginBottom: 8 }}>{q.stem}</Text> : null}
               <Extras q={q} look={l} large={c.large} />
             </View>

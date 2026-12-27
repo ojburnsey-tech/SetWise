@@ -26,6 +26,18 @@ describe("styled wording", () => {
     expect(tidyWords(tidyWords(text))).toBe(tidyWords(text));
   });
 
+  it("settles after one tidy, whatever order the marks come in", () => {
+    const pieces = [...BOLD, ...UNDERLINE, "a", " ", "\n", "A b", "\nA one\nB two\nC three"];
+    let seed = 7;
+    const next = () => (seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648;
+    for (let i = 0; i < 3000; i++) {
+      const text = Array.from({ length: 1 + Math.floor(next() * 12) }, () => pieces[Math.floor(next() * pieces.length)]).join("");
+      const tidy = tidyWords(text);
+      expect(tidyWords(tidy)).toBe(tidy);
+      expect(plainWords(tidy).replace(/\s/g, "")).toBe(plainWords(text).replace(/\s/g, ""));
+    }
+  });
+
   it("ignores marks that are never closed", () => {
     expect(styledLines(BOLD[0] + "Open").flat().some((run) => run.bold)).toBe(false);
     expect(plainWords(tidyWords(BOLD[0] + "Open" + UNDERLINE[1]))).toBe("Open");
@@ -138,5 +150,21 @@ describe("printed pages", () => {
     const xml = wordXml(await renderDocx({ content, style, levelLabel: "AS", subjectLabel: "Business", what: "paper" }));
     expect(xml).toContain("Benefit");
     expect(xml).not.toMatch(/[\u2061-\u2064\ue010\ue011]/);
+  }, 60000);
+
+  it.each(["minimal", "chambers", "datum", "raffle", "fanfold"])("never cuts off a long run of short lines in %s", async (id) => {
+    const style = id === "minimal" ? MINIMAL : builtInTemplate(id)!;
+    const content = sample();
+    const long = "short\n".repeat(150);
+    for (const q of content.questions) {
+      Object.assign(q, { stem: long, modelAnswer: long });
+      q.parts[0].text = long;
+      q.markScheme[0] = { ...q.markScheme[0], guidance: [long], levels: [{ level: "Level 1", marks: "1", descriptor: long }] };
+    }
+    const heard: string[] = [];
+    const spies = (["log", "warn", "error"] as const).map((name) => vi.spyOn(console, name).mockImplementation((...words) => { heard.push(words.join(" ")); }));
+    for (const what of ["paper", "markscheme"] as const) await renderPdf({ content, style, levelLabel: "AS", subjectLabel: "Business", what });
+    for (const spy of spies) spy.mockRestore();
+    expect(heard).toEqual([]);
   }, 60000);
 });

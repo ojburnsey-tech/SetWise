@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Circle, Page, Path, Svg, Text, View } from "@react-pdf/renderer";
-import { A4, Crest, Flow, Gap, Hold, Listings, Ruled, Tables, face, fit, NewPage, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, plainLabel, printQuestion, schedule, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
+import { bulk, A4, Crest, Flow, Gap, Hold, Listings, Ruled, Tables, face, fit, NewPage, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, plainLabel, printQuestion, schedule, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
 
 const INK = "#101418";
 export const LINES = ["#D3202F", "#0058A8", "#00823F", "#7B2A8C", "#B45309", "#0A7E8C"];
@@ -276,7 +276,7 @@ function Scheme({ c }: { c: DesignContext }) {
                 <Pill marks={m.marks} colour={colours[i]} k={k} />
               </View>
               {(m.levels ?? []).map((l) => (
-                <View key={l.level} wrap={false} style={{ flexDirection: "row", marginBottom: 4 }}>
+                <View key={l.level} wrap={bulk(l.descriptor) > 1000} style={{ flexDirection: "row", marginBottom: 4 }}>
                   <View style={{ width: 82 * k, backgroundColor: INK, borderTopLeftRadius: 5, borderBottomLeftRadius: 5, paddingHorizontal: 8, paddingVertical: 6 }}>
                     <Text style={{ color: "#FFFFFF", fontWeight: "bold", fontSize: 10.4 * k, lineHeight: 1.2 }}>{l.level}</Text>
                     <Text style={{ color: "#FFFFFF", fontSize: 10 * k, lineHeight: 1.25 }}>{`${l.marks} marks`}</Text>

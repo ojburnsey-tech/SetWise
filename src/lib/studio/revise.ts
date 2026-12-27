@@ -10,17 +10,18 @@ import { MOST_PICTURES } from "@/lib/figures/limits";
 import { figuresSchema, tablesSchema } from "@/lib/figures/schema";
 import { caseStudyFor, paperTotal, type DataTable, type PaperContent, type Question } from "@/lib/papers/types";
 import { LONGEST, SHORTEST, countUses, swapWords } from "@/lib/papers/swap";
-import { plainWords, tidyWords } from "@/lib/papers/wording";
+import { plainWords, roomWithStyle, tidyWords } from "@/lib/papers/wording";
 import { requestForContent } from "./change";
 import { blankPart, draftFor, type QuestionDraft } from "./editing";
 import { checkPictures, countPictures, TOO_MANY } from "./pictures";
 import { attachSource, checkQuestion, checkUnit, digest, recordId, StudioError, writeOnce } from "./papers";
 
 const text = (max: number) => z.string().max(max).refine(s => !s.includes("\0"));
+const styled = (max: number) => text(roomWithStyle(max)).refine(s => plainWords(s).length <= max);
 const required = (max: number) => text(max).refine(s => plainWords(s).trim().length > 0);
 const part = z.object({
   label: text(30),
-  text: required(2000),
+  text: styled(2000).refine(s => plainWords(s).trim().length > 0),
   marks: z.number().int().min(1).max(160),
   answerLines: z.number().int().min(0).max(60),
   guidance: z.array(text(4000)).max(60),
@@ -34,9 +35,9 @@ const part = z.object({
 });
 const draft = z.object({
   parts: z.array(part).min(1).max(40), modelAnswer: text(16000),
-  stem: text(6000).optional(), tables: tablesSchema.optional(), figures: figuresSchema.optional(),
+  stem: styled(6000).optional(), tables: tablesSchema.optional(), figures: figuresSchema.optional(),
 });
-const source = z.object({ title: required(160), body: z.array(text(8000)).max(40), tables: tablesSchema.optional(), figures: figuresSchema.optional() });
+const source = z.object({ title: required(160), body: z.array(styled(8000)).max(40), tables: tablesSchema.optional(), figures: figuresSchema.optional() });
 const number = z.number().int().positive();
 const edit = z.discriminatedUnion("kind", [
   z.object({ kind: z.literal("edit"), number, draft }),
@@ -260,7 +261,7 @@ export async function revisePaper(userId: string, input: z.infer<typeof submissi
       if (find === to) throw new StudioError("Make a change before saving.");
       for (const q of content.questions) q.caseStudyIndex ??= caseStudyFor(content, q);
       content = swapWords({ ...content, title }, find, to);
-      if (content.title.length > 120 || content.questions.some(q => q.parts.some(p => p.text.length > 2000))) throw new StudioError("That makes some of the wording too long. Choose something shorter.");
+      if (content.title.length > 120 || content.questions.some(q => q.parts.some(p => plainWords(p.text).length > 2000))) throw new StudioError("That makes some of the wording too long. Choose something shorter.");
       title = content.title;
       label = "Changed “" + clipped(find) + "” to “" + clipped(to) + "”";
     } else {

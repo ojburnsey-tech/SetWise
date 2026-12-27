@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Page, Path, Svg, Text, View } from "@react-pdf/renderer";
-import { A4, Crest, EndMark, Flow, Gap, Hold, Listings, NeedsRoom, QuestionFlow, Ruled, SchemeFlow, Tables, clip, face, fit, markWord, paragraphs, plainLabel, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion } from "../kit";
+import { bulk, A4, Crest, EndMark, Flow, Gap, Hold, Listings, NeedsRoom, QuestionFlow, Ruled, SchemeFlow, Tables, clip, face, fit, markWord, paragraphs, plainLabel, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion } from "../kit";
 
 const INK = "#2A1A14";
 const ORANGE = "#C73E14";
@@ -84,7 +84,7 @@ function Sources({ c }: { c: DesignContext }) {
   const k = c.k;
   const main = WIDTH - 236;
   return c.content.caseStudies.map((cs, i) => {
-    const short = cs.body.join("").length < 1900 / (k * k);
+    const short = bulk(cs.body.join("\n")) < 1900 / (k * k);
     return (
       <Fragment key={i}>
         <View wrap={!short}>
@@ -194,7 +194,7 @@ function Scheme({ c }: { c: DesignContext }) {
           </View>
           <View style={{ flex: 1, marginLeft: GAP, paddingTop: 7 }}>
             {(m.levels ?? []).map((l) => (
-              <View key={l.level} wrap={false} style={{ flexDirection: "row", marginBottom: 5 }}>
+              <View key={l.level} wrap={bulk(l.descriptor) > 1000} style={{ flexDirection: "row", marginBottom: 5 }}>
                 <Text style={{ width: 56 * k, fontWeight: "bold", ...small }}>{l.level}</Text>
                 <Text style={{ width: 42 * k, fontWeight: "bold", color: ORANGE, ...small }}>{l.marks}</Text>
                 <Text style={{ flex: 1, ...small }}>{l.descriptor}</Text>

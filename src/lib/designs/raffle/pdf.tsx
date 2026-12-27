@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Page, Text, View } from "@react-pdf/renderer";
-import { A4, Crest, EndMark, clip, Flow, Listings, Ruled, Tables, face, fit, holdsLead, leadRoom, NeedsRoom, NewPage, markWord, paragraphs, plainLabel, printQuestion, schemeEntry, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
+import { A4, Crest, EndMark, bulk, clip, Flow, Listings, Ruled, Tables, face, fit, holdsLead, leadRoom, NeedsRoom, NewPage, markWord, paragraphs, plainLabel, printQuestion, schemeEntry, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
 
 const INK = "#171114";
 const PINK = "#D4145F";
@@ -123,12 +123,12 @@ function questionSlips(c: DesignContext, columns: number): Slip[] {
       });
     }
     for (const p of q.parts) {
-      const wide = columns === 1 || p.lines > 7 || p.ask.length > 280 || p.options.some((o) => o.text.length > 80);
+      const wide = columns === 1 || p.lines > 7 || bulk(p.ask) > 280 || p.options.some((o) => o.text.length > 80);
       slips.push({
         key: `${q.number}${p.label}`,
         wide,
         node: (style) => (
-          <Ticket number={`${q.number}`} letter={plainLabel(p.label)} foot={`${p.marks} ${markWord(p.marks)}`} style={style} wrap={p.lines > 14 || p.ask.length > 900}>
+          <Ticket number={`${q.number}`} letter={plainLabel(p.label)} foot={`${p.marks} ${markWord(p.marks)}`} style={style} wrap={p.lines > 14 || bulk(p.ask) > 900}>
             <Answer p={p} k={k} half={!wide} />
           </Ticket>
         ),
@@ -144,7 +144,7 @@ function schemeSlips(c: DesignContext, columns: number): Slip[] {
   return c.content.questions.flatMap((q) => {
     const slips: Slip[] = q.markScheme.map((m, i) => {
       const { text, held } = schemeEntry(q, m);
-      const size = text.length + m.guidance.join("").length + (m.listings?.length ?? 0) * 400;
+      const size = bulk(text) + bulk(m.guidance.join("\n")) + (m.listings?.length ?? 0) * 400;
       const wide = columns === 1 || Boolean(m.levels?.length) || size > 620;
       return {
         key: `${q.number}-${i}`,
@@ -153,7 +153,7 @@ function schemeSlips(c: DesignContext, columns: number): Slip[] {
           <Ticket number={`${q.number}`} letter={q.parts.length > 1 ? plainLabel(m.label) : undefined} foot={`${m.marks} ${markWord(m.marks)}`} style={style} solid={false} wrap={!held}>
             <Text style={{ fontWeight: "bold", fontSize: 9.4 * k, marginBottom: 5 }}>{text}</Text>
             {(m.levels ?? []).map((l) => (
-              <View key={l.level} wrap={false} style={{ flexDirection: "row", borderTopWidth: 0.8, borderColor: PINK, paddingVertical: 4 }}>
+              <View key={l.level} wrap={bulk(l.descriptor) > 1000} style={{ flexDirection: "row", borderTopWidth: 0.8, borderColor: PINK, paddingVertical: 4 }}>
                 <Text style={{ width: 60 * k, fontWeight: "bold", fontSize: 9.4 * k }}>{l.level}</Text>
                 <Text style={{ width: 44 * k, fontWeight: "bold", color: PINK, fontSize: 9.4 * k }}>{l.marks}</Text>
                 <Text style={{ flex: 1, fontSize: 9.4 * k }}>{l.descriptor}</Text>
@@ -179,9 +179,9 @@ function schemeSlips(c: DesignContext, columns: number): Slip[] {
       const text = q.modelAnswer;
       slips.push({
         key: `${q.number}-model`,
-        wide: columns === 1 || text.length > 420,
+        wide: columns === 1 || bulk(text) > 420,
         node: (style) => (
-          <Ticket number={`${q.number}`} foot="Model" style={style} wrap={text.length > 1800}>
+          <Ticket number={`${q.number}`} foot="Model" style={style} wrap={bulk(text) > 1800}>
             {paragraphs(text).map((p, i) => <Text key={i} style={{ fontSize: 9.6 * k, marginBottom: 4 }}>{p}</Text>)}
           </Ticket>
         ),

@@ -73,6 +73,7 @@ export function Board({ back, content, held }: { back: string; content: PaperCon
 
   useEffect(() => {
     page.current?.focus({ preventScroll: true });
+    if (window.innerWidth < 640) queueMicrotask(() => setSize(0));
     const { overflow } = document.documentElement.style;
     document.documentElement.style.overflow = "hidden";
     return () => { document.documentElement.style.overflow = overflow; };

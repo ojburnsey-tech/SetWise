@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Circle, Page, Path, Svg, Text, View } from "@react-pdf/renderer";
-import { A4, Crest, EndMark, Flow, Gap, Hold, Listings, Ruled, Tables, face, fit, NewPage, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, plainLabel, printQuestion, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
+import { bulk, A4, Crest, EndMark, Flow, Gap, Hold, Listings, Ruled, Tables, face, fit, NewPage, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, plainLabel, printQuestion, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
 import { breakLines } from "../measure";
 
 const INK = "#1A1917";
@@ -254,7 +254,7 @@ function Scheme({ c }: { c: DesignContext }) {
             <Text style={{ fontWeight: "bold", fontSize: 10.8 * k }}>{schemeEntry(q, m).text}</Text>
           </View>
           {(m.levels ?? []).map((l) => (
-            <View key={l.level} wrap={false} style={{ marginBottom: 7 }}>
+            <View key={l.level} wrap={bulk(l.descriptor) > 1000} style={{ marginBottom: 7 }}>
               <Margin top={1}><Text style={{ ...clarendon, fontWeight: "bold", fontSize: 10.5 * k, lineHeight: 1.3, color: RED }}>{l.marks}</Text></Margin>
               <Text style={{ fontSize: 10.6 * k }}><Text style={{ ...clarendon, fontWeight: "bold" }}>{`${l.level}  `}</Text>{l.descriptor}</Text>
             </View>

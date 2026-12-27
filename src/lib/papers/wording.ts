@@ -7,6 +7,8 @@ export type Run = { text: string; bold: boolean; underline: boolean };
 
 export const plainWords = (text: string) => text.replace(MARKS, "");
 
+export const roomWithStyle = (max: number) => Math.round(max * 1.5);
+
 export const plainContent = <T>(content: T): T => JSON.parse(plainWords(JSON.stringify(content))) as T;
 
 export const isStyled = (text: string) => /[\u2061-\u2064]/.test(text);

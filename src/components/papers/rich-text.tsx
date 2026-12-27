@@ -2,7 +2,7 @@
 
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { placeSelection, readWords, selectedRange, toHtml } from "@/lib/papers/rich-dom";
-import { plainWords } from "@/lib/papers/wording";
+import { plainWords, roomWithStyle } from "@/lib/papers/wording";
 
 const RAISED: Record<string, string> = Object.fromEntries([..."0123456789+-n"].map((c, i) => [c, [..."⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻ⁿ"][i]]));
 const LOWERED: Record<string, string> = Object.fromEntries([..."0123456789+-"].map((c, i) => [c, [..."₀₁₂₃₄₅₆₇₈₉₊₋"][i]]));
@@ -70,10 +70,10 @@ export function RichText({ value, onChange, label, max, name, disabled, placehol
     onChange(text);
   }
 
-  const room = () => max - readWords(field.current!).length;
+  const room = () => max - plainWords(readWords(field.current!)).length;
 
   function style(which: "bold" | "underline") {
-    if (room() < 2 && !on[which]) return;
+    if (!on[which] && readWords(field.current!).length + 8 > roomWithStyle(max)) return;
     command("styleWithCSS", "false");
     command(which);
     tell();
@@ -101,7 +101,7 @@ export function RichText({ value, onChange, label, max, name, disabled, placehol
     });
     const off = lines.every((line, i) => !picked[i] || plainWords(line).startsWith("• "));
     const next = lines.map((line, i) => (!picked[i] ? line : off ? line.replace("• ", "") : plainWords(line).startsWith("• ") ? line : `• ${line}`)).join("\n");
-    if (next.length > max) return;
+    if (plainWords(next).length > max) return;
     const moved = (off ? -2 : 2) * picked.filter(Boolean).length;
     rewrite(next, Math.max(0, range[1] + moved), Math.max(0, range[1] + moved));
   }

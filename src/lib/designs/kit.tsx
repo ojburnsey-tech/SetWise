@@ -113,14 +113,14 @@ export function holdsLead(q: PrintQuestion) {
   const rows = (q.source.tables ?? []).reduce((sum, t) => sum + tableRows(t), 0);
   const code = (q.source.listings ?? []).reduce((sum, l) => sum + codeRows(l), 0);
   const drawn = figuresOf(q.source).reduce((sum, figure) => sum + figureArt(figure).height / 15 + 2, 0);
-  if (drawn && rows + code + drawn + (q.stem?.length ?? 0) / 90 > 24) return false;
-  return rows + code <= 26 && rows <= 16 && (q.stem?.length ?? 0) < 900;
+  if (drawn && rows + code + drawn + bulk(q.stem ?? "") / 90 > 24) return false;
+  return rows + code <= 26 && rows <= 16 && bulk(q.stem ?? "") < 900;
 }
 
 export function leadRoom(q: PrintQuestion, least: number) {
   const first = q.source.tables?.length ? undefined : figuresOf(q.source)[0];
   if (!first) return least;
-  return Math.max(least, Math.min(440, figureArt(first).height * 1.3 + 40 + ((q.stem?.length ?? 0) / 80) * 18));
+  return Math.max(least, Math.min(440, figureArt(first).height * 1.3 + 40 + (bulk(q.stem ?? "") / 80) * 18));
 }
 
 export function EndMark({ style, children = "End of questions" }: { style: Style; children?: string }) {
@@ -150,10 +150,12 @@ export function Hold({ when, children, style }: { when: boolean; children: React
   );
 }
 
+export const bulk = (text: string) => text.split("\n").reduce((sum, line, i) => sum + (i ? Math.max(50, line.length) : line.length), 0);
+
 export function shortPart(p: PrintPart) {
   const { text, placed } = takeSpace(p.ask);
   const room = placed ? spaceHeight(placed.space, placed.lines) * 2 : 0;
-  return text.length + room + p.options.reduce((sum, o) => sum + o.text.length, 0) < 700;
+  return bulk(text) + room + p.options.reduce((sum, o) => sum + o.text.length, 0) < 700;
 }
 
 export function NewPage() {
@@ -189,8 +191,9 @@ export function clip(text: string, limit: number) {
 }
 
 export function schemeEntry(q: Question, m: MarkPoint) {
-  const text = clip(plainWords(splitOptions(q.parts.find((p) => p.label === m.label)?.text ?? "").ask), 420);
-  const length = [text, ...m.guidance, ...(m.levels ?? []).map((l) => l.descriptor + " ".repeat(40))].join("").length;
+  const asked = plainWords(splitOptions(q.parts.find((p) => p.label === m.label)?.text ?? "").ask);
+  const text = clip(asked.split("\n").length > 8 ? asked.replace(/\s*\n\s*/g, " ") : asked, 420);
+  const length = bulk([text, ...m.guidance, ...(m.levels ?? []).map((l) => l.descriptor + " ".repeat(40))].join("\n"));
   return { text, held: length < 1500 && !m.listings?.length };
 }
 

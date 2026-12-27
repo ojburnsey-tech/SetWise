@@ -10,7 +10,7 @@ import { plainWords } from "@/lib/papers/wording";
 import { NOT_OFFICIAL, codeLines, hasExtras, listingTitle, partTotal, printTables } from "@/lib/papers/types";
 import type { TemplateStyle } from "@/lib/templates";
 import { DESIGN_PAGES } from "@/lib/designs/pages";
-import { Gap, NeedsRoom, NewPage, holdsLead, leadRoom, narrowEnough, printQuestion } from "@/lib/designs/kit";
+import { Gap, bulk, NeedsRoom, NewPage, holdsLead, leadRoom, narrowEnough, printQuestion } from "@/lib/designs/kit";
 import { designContext } from "@/lib/designs/context";
 import { registerDesignFonts } from "@/lib/designs/fonts";
 import { arrange } from "./arrange";
@@ -193,7 +193,7 @@ function AnswerLines({ from, to, s }: { from: number; to: number; s: S }) {
 
 const shortPart = (p: QuestionPart) => {
   const { text, placed } = takeSpace(p.text);
-  return text.length <= 1100 && (!placed || text.length / 85 + spaceHeight(placed.space, placed.lines) / 16 < 28);
+  return bulk(text) <= 1100 && (!placed || bulk(text) / 85 + spaceHeight(placed.space, placed.lines) / 16 < 28);
 };
 
 const opening = (p: QuestionPart) => Math.min(2, p.answerLines);
@@ -228,7 +228,7 @@ function QuestionBlock({ q, s, columns }: { q: Question; s: S; columns: number }
   const lead = printQuestion(q);
   const led = Boolean(q.stem || extras);
   const held = !led || holdsLead(lead);
-  const joined = led && held && q.parts[0].text.length < 400 && shortPart(q.parts[0]);
+  const joined = led && held && bulk(q.parts[0].text) < 400 && shortPart(q.parts[0]);
   const asked = (p: QuestionPart, i: number) => (
     <Asked p={p} s={s} row={
       <View style={i || led ? s.partRow : s.qRow}>
@@ -296,7 +296,7 @@ function PaperPages({ o, s }: { o: PdfOptions; s: S }) {
         <View style={{ marginTop: 18 }}>
           {c.caseStudies.map((cs, i) => (
             <View key={i} style={{ marginBottom: i < c.caseStudies.length - 1 || !apart ? 14 : -10 }}>
-              <View wrap={(cs.body[0]?.length ?? 0) > 900}>
+              <View wrap={bulk(cs.body[0] ?? "") > 900}>
                 <Text style={s.csTitle}>{cs.title}</Text>
                 {cs.body.slice(0, 1).map((p) => <Text key={p} style={s.para}>{p}</Text>)}
               </View>
@@ -336,7 +336,7 @@ function MarkSchemePages({ o, s }: { o: PdfOptions; s: S }) {
               {m.levels?.length ? (
                 <View style={{ marginTop: 4 }}>
                   {m.levels.map((l) => (
-                    <View key={l.level} wrap={false} style={s.level}>
+                    <View key={l.level} wrap={bulk(l.descriptor) > 1000} style={s.level}>
                       <Text style={s.levelName}>{l.level}</Text>
                       <Text style={s.levelMarks}>{l.marks}</Text>
                       <Text style={s.levelDesc}>{l.descriptor}</Text>
@@ -351,7 +351,7 @@ function MarkSchemePages({ o, s }: { o: PdfOptions; s: S }) {
             </Fragment>
           ))}
           {q.modelAnswer ? (
-            <View style={s.model} wrap={q.modelAnswer.length > 1600}>
+            <View style={s.model} wrap={bulk(q.modelAnswer) > 1600}>
               <Text style={s.boxHead}>Model answer</Text>
               <Text>{q.modelAnswer}</Text>
             </View>

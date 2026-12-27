@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Page, Path, Svg, Text, View } from "@react-pdf/renderer";
-import { A4, Crest, EndMark, Flow, Gap, Hold, Listings, NeedsRoom, QuestionFlow, Ruled, SchemeFlow, Tables, clip, face, fit, markWord, paragraphs, plainLabel, schedule, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion } from "../kit";
+import { bulk, A4, Crest, EndMark, Flow, Gap, Hold, Listings, NeedsRoom, QuestionFlow, Ruled, SchemeFlow, Tables, clip, face, fit, markWord, paragraphs, plainLabel, schedule, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion } from "../kit";
 
 const INK = "#10272D";
 const PETROL = "#0B4F5C";
@@ -192,7 +192,7 @@ function Scheme({ c }: { c: DesignContext }) {
           </View>
           <View style={{ marginLeft: LABEL }}>
             {(m.levels ?? []).map((l) => (
-              <View key={l.level} wrap={false} style={{ flexDirection: "row", backgroundColor: WASH, marginBottom: 2, paddingHorizontal: 9, paddingTop: 6, paddingBottom: 4 }}>
+              <View key={l.level} wrap={bulk(l.descriptor) > 1000} style={{ flexDirection: "row", backgroundColor: WASH, marginBottom: 2, paddingHorizontal: 9, paddingTop: 6, paddingBottom: 4 }}>
                 <Text style={{ width: 54 * k, ...small, ...bold }}>{l.level}</Text>
                 <Text style={{ flex: 1, ...small }}>{l.descriptor}</Text>
                 <Text style={{ width: 44 * k, textAlign: "right", ...small, ...bold }}>{l.marks}</Text>

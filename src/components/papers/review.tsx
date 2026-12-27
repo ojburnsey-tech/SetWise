@@ -114,6 +114,7 @@ export function Review({
   const retry = useRef<{ input: string; token: string } | null>(null);
   const saving = useRef(false);
 
+  const refocus = useRef<string | null>(null);
   const undoButton = useRef<HTMLButtonElement>(null);
   const editor = useRef<HTMLElement>(null);
   const trigger = useRef<HTMLElement>(null);
@@ -152,6 +153,12 @@ export function Review({
     const [first] = [...(editor.current?.querySelectorAll<HTMLElement>('[role="radio"][aria-checked="true"], h2') ?? [])].reverse();
     first?.focus({ preventScroll: true });
   }, [place]);
+
+  useEffect(() => {
+    if (pending || !refocus.current) return;
+    document.querySelector<HTMLElement>(refocus.current)?.focus();
+    refocus.current = null;
+  }, [pending, version]);
 
   useEffect(() => {
     if (!pending && undo?.version === version && document.activeElement === document.body) undoButton.current?.focus({ preventScroll: true });
@@ -312,6 +319,7 @@ export function Review({
   function moveBreak(from: number, to: number) {
     const first = content.caseStudies.length ? 1 : 2;
     if (to < first || to > content.questions.length || starts.includes(to)) return;
+    refocus.current = `[data-gap="${to}"] button`;
     breakPages(starts.map((n) => (n === from ? to : n)));
   }
 
@@ -495,7 +503,7 @@ export function Review({
           {canEdit && <Button id="add-question" variant="outline" size="sm" className="rounded-full!" disabled={pending || dirty} onClick={e => beginAdding(e.currentTarget)}>Add a question</Button>}
           {canEdit && <Button variant="outline" size="sm" className="rounded-full!" disabled={pending || dirty} onClick={() => { setMsg(null); setSwapping(true); }}>Change a name</Button>}
           {!q && !side && !adding && undo?.version === version && (
-            <Button size="sm" variant="quiet" disabled={pending} onClick={() => commit({ kind: "restore", previous: undo.previous }, undo.version)}>Undo</Button>
+            <Button ref={undoButton} size="sm" variant="quiet" disabled={pending} onClick={() => commit({ kind: "restore", previous: undo.previous }, undo.version)}>Undo</Button>
           )}
           {!q && !side && !adding && !swapping && msg && <div className="w-full">{feedback}</div>}
         </div>
@@ -556,6 +564,7 @@ export function Review({
                   {canEdit && content.questions.length > 1 ? (
                     <button
                       type="button"
+                      data-move
                       disabled={pending || dirty}
                       aria-label={`Move question ${x.number}. Drag it, or use the up and down arrow keys.`}
                       onPointerDown={(event) => grab(event, list.current)}
@@ -563,7 +572,9 @@ export function Review({
                         const to = x.number + (event.key === "ArrowUp" ? -1 : event.key === "ArrowDown" ? 1 : 0);
                         if (to === x.number) return;
                         event.preventDefault();
-                        if (to >= 1 && to <= content.questions.length) commit({ kind: "move", number: x.number, to }, version);
+                        if (to < 1 || to > content.questions.length) return;
+                        refocus.current = `#question-${to} [data-move]`;
+                        commit({ kind: "move", number: x.number, to }, version);
                       }}
                       className="absolute top-2 -left-0.5 hidden h-10 w-6 cursor-grab touch-none place-items-center rounded-md text-text-2 hover:bg-[rgb(21_23_28/0.08)] active:cursor-grabbing sm:grid pointer-fine:opacity-0 pointer-fine:group-hover:opacity-100 pointer-fine:focus-visible:opacity-100"
                     >

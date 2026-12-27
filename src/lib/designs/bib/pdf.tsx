@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Page, Text, View } from "@react-pdf/renderer";
-import { A4, Crest, EndMark, Flow, Gap, Hold, Listings, QuestionFlow, Ruled, SchemeFlow, Tables, clip, face, fit, markWord, paragraphs, plainLabel, printQuestion, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion } from "../kit";
+import { bulk, A4, Crest, EndMark, Flow, Gap, Hold, Listings, QuestionFlow, Ruled, SchemeFlow, Tables, clip, face, fit, markWord, paragraphs, plainLabel, printQuestion, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion } from "../kit";
 
 const INK = "#121212";
 const LIME = "#CBE600";
@@ -208,7 +208,7 @@ function Scheme({ c }: { c: DesignContext }) {
           </View>
           <View style={{ marginLeft: LABEL }}>
             {(m.levels ?? []).map((l) => (
-              <View key={l.level} wrap={false} style={{ flexDirection: "row", alignItems: "flex-start", borderTopWidth: 0.8, borderColor: INK, paddingVertical: 5 }}>
+              <View key={l.level} wrap={bulk(l.descriptor) > 1000} style={{ flexDirection: "row", alignItems: "flex-start", borderTopWidth: 0.8, borderColor: INK, paddingVertical: 5 }}>
                 <View style={{ backgroundColor: LIME, borderRadius: 4, paddingHorizontal: 6, width: 52 * k, marginRight: 10 }}><Text style={{ ...small, ...bold, textAlign: "center" }}>{l.marks}</Text></View>
                 <Text style={{ flex: 1, ...small }}><Text style={bold}>{`${l.level}. `}</Text>{l.descriptor}</Text>
               </View>
