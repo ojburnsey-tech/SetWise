@@ -30,8 +30,8 @@ export function PaperBar({ back, backLabel, title, detail, settled = false, crow
   }, [settled]);
   return (
     <header className="app-bar-paper sw-navigation sticky top-0 z-40 flex h-16 items-center gap-2 px-3 sm:px-6">
-      <div className="flex shrink-0 md:shrink md:flex-1">
-        <Link href={back} className="sw-press inline-flex h-10 max-w-44 items-center gap-1.5 rounded-full bg-[rgb(21_23_28/0.06)] pr-4 pl-3 text-sm font-semibold text-text no-underline hover:bg-[rgb(21_23_28/0.1)]">
+      <div className="flex min-w-0 md:min-w-fit md:flex-1">
+        <Link href={back} className="sw-press inline-flex h-10 min-w-0 max-w-44 items-center gap-1.5 rounded-full bg-[rgb(21_23_28/0.06)] pr-4 pl-3 text-sm font-semibold text-text no-underline hover:bg-[rgb(21_23_28/0.1)]">
           <svg width="8" height="14" viewBox="0 0 8 14" fill="none" aria-hidden="true" className="shrink-0">
             <path d="M6.5 1.5L1.5 7l5 5.5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
