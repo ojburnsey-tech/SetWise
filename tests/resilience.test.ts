@@ -428,7 +428,10 @@ describe("what each plan includes", () => {
 
   it("keeps booklets and mocks for paying teachers and charges by size", async () => {
     expect(await createPaper(undefined, big("booklet", "60"))).toEqual({ pro: true });
-    expect(await createPaper(undefined, big("mock", "80"))).toEqual({ pro: true });
+    const mock = big("mock", "80");
+    expect(await createPaper(undefined, mock)).toMatchObject({ error: expect.stringContaining("80 marks and lasts 90 minutes") });
+    mock.set("minutes", "90");
+    expect(await createPaper(undefined, mock)).toEqual({ pro: true });
     expect(await papers()).toHaveLength(0);
     await personal();
     await expect(createPaper(undefined, big("booklet", "60"))).rejects.toThrow(/^\/papers\//);

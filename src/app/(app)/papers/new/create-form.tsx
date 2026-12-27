@@ -39,7 +39,7 @@ export function CreateForm(p: Props) {
   const subject = p.subjects.find(s => s.id === subjectId)?.name ?? "";
   const units = unitsFor(p.subjects, sl);
   const unit = units.find(u => u.code === unitCode);
-  const settings = p.subjects.find(s => s.id === subjectId)?.settings ?? [];
+  const settings = useMemo(() => p.subjects.find(s => s.id === subjectId)?.settings ?? [], [p.subjects, subjectId]);
   const understood = useMemo(() => readPreference(focus, [...settings, ...topics]), [focus, settings, topics]);
   const cost = creditsFor(marks);
   const locked = needsPro(kind) && !p.pro;

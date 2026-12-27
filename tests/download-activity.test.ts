@@ -1,6 +1,7 @@
 import { beforeEach, expect, it, vi } from "vitest";
 import { SAMPLE_PAPER } from "@/lib/sample-paper";
 import { GET } from "@/app/api/papers/[id]/file/route";
+import { dbReady } from "@/lib/db";
 
 const mocks = vi.hoisted(() => ({
   getSession: vi.fn(), getPaperFor: vi.fn(), render: vi.fn(), style: vi.fn(),
@@ -14,6 +15,7 @@ vi.mock("@/lib/queries", () => ({ getPaperFor: mocks.getPaperFor, resolveTemplat
 vi.mock("@/lib/export/docx", () => ({ renderDocx: mocks.render }));
 vi.mock("@/lib/export/pdf", () => ({ renderPdf: mocks.render }));
 vi.mock("@/lib/studio/papers", () => ({ digest: () => "current" }));
+vi.mock("@/lib/papers/printed", async (load) => ({ ...await load<typeof import("@/lib/papers/printed")>(), codeOf: async () => null, keepPrinted: async () => "ABC234" }));
 vi.mock("@/lib/measurement/download", () => ({ countPaperDownload: mocks.count }));
 
 function serve(query: string) {
@@ -63,13 +65,17 @@ it("shows a preview in the chosen design without counting it as a download", asy
   expect(mocks.count).not.toHaveBeenCalled();
 });
 
-it("prints the same thing in the preview and the download", async () => {
+it("prints the same thing in the preview and the download, apart from the code a real copy gets", async () => {
   await serve("format=pdf&what=paper&preview=1");
   await serve("format=pdf&what=paper");
-  expect(mocks.render.mock.calls[0]).toEqual(mocks.render.mock.calls[1]);
+  const [[preview], [download]] = mocks.render.mock.calls;
+  expect(preview.footnote).toBe("");
+  expect(download.footnote).toBe("Code ABC-234");
+  expect({ ...preview, footnote: "" }).toEqual({ ...download, footnote: "" });
 });
 
 it("ignores a design on a real download, and on a colleague's preview", async () => {
+  await dbReady();
   const mine = { paper: { userId: "2", templateId: "minimal", title: "Synthetic paper", variant: "A", request: { subject: "ccea-business", level: "AS" }, content: SAMPLE_PAPER, hideMarkSchemeUntil: new Date(Date.now() + 86400000) } };
   mocks.getPaperFor.mockResolvedValue({ ...mine, owner: true });
   await serve("format=pdf&design=raffle");

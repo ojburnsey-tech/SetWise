@@ -1,5 +1,5 @@
 import "server-only";
-import { and, eq, inArray, lt, ne, or, sql } from "drizzle-orm";
+import { and, eq, inArray, like, lt, ne, or, sql } from "drizzle-orm";
 import { addMonths } from "@/lib/contracts";
 import { emptyBin } from "@/lib/papers/bin";
 import { mayStillBuy } from "@/lib/checkout-recovery";
@@ -19,6 +19,7 @@ export async function removeExpired(now = new Date()) {
   await db.delete(invitation).where(lt(invitation.expiresAt, daysAgo(30)));
   await db.delete(operation).where(and(inArray(operation.state, ["closed-pool", "pool-member"]), lt(operation.expiresAt, daysAgo(1))));
   await db.delete(operation).where(and(eq(operation.state, "alert"), lt(operation.expiresAt, now)));
+  await db.delete(operation).where(and(like(operation.key, "studio:%"), lt(operation.createdAt, daysAgo(2))));
   await db.delete(contract).where(and(ne(contract.refund, "due"), lt(contract.endsAt, addMonths(now, -72))));
 
   await db.delete(connectLink).where(or(lt(connectLink.expiresAt, daysAgo(30)), lt(connectLink.usedAt, daysAgo(30))));

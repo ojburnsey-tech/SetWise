@@ -9,7 +9,11 @@ import { getSubject, getUnit } from "@/lib/curriculum";
 import { caseStudyFor, paperTotal, type PaperContent, type PaperRequest, type Question } from "@/lib/papers/types";
 import type { Snapshot } from "./types";
 
-export class StudioError extends Error {}
+export class StudioError extends Error {
+  constructor(message: string, readonly why: "refused" | "changed" | "same" = "refused") {
+    super(message);
+  }
+}
 
 export function digest(data: unknown) {
   return createHash("sha256").update(JSON.stringify(data)).digest("hex");

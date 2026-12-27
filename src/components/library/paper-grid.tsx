@@ -22,12 +22,12 @@ export function PaperGrid(props: Props) {
   const changed = useCallback(() => reload.current(), []);
   return (
     <PaperDesk onChange={changed}>
-      <Grid {...props} reload={reload} />
+      <Grid {...props} reloadRef={reload} />
     </PaperDesk>
   );
 }
 
-function Grid({ page, classes, startClass, q, scope, scopes, deleted, reload }: Props & { reload: RefObject<() => void> }) {
+function Grid({ page, classes, startClass, q, scope, scopes, deleted, reloadRef }: Props & { reloadRef: RefObject<() => void> }) {
   const router = useRouter();
   const desk = useDesk();
   const [only, setOnly] = useState(startClass);
@@ -54,6 +54,10 @@ function Grid({ page, classes, startClass, q, scope, scopes, deleted, reload }: 
     if (view.find.trim()) to.set("q", view.find.trim());
     if (after) to.set("after", after);
     return String(to);
+  }
+
+  function remember() {
+    was.current = new Map(Array.from(list.current?.children ?? []).map((n) => [(n as HTMLElement).dataset.id!, n.getBoundingClientRect()]));
   }
 
   async function load(view: { only: string | null; find: string }, after?: string) {
@@ -92,8 +96,8 @@ function Grid({ page, classes, startClass, q, scope, scopes, deleted, reload }: 
   }, [only, find, settled]);
 
   useEffect(() => {
-    reload.current = () => void run({ only, find });
-  }, [reload, only, find]);
+    reloadRef.current = () => void run({ only, find });
+  }, [reloadRef, only, find]);
 
   useEffect(() => () => asked.current?.abort(), []);
 
@@ -114,15 +118,11 @@ function Grid({ page, classes, startClass, q, scope, scopes, deleted, reload }: 
       text: "Paper deleted.",
       action: { label: "Undo", run: () => void attempt(async () => {
         await restorePaper(deleted);
-        reload.current();
+        reloadRef.current();
         router.refresh();
       }) },
     });
-  }, [deleted, reload, router]);
-
-  function remember() {
-    was.current = new Map(Array.from(list.current?.children ?? []).map((n) => [(n as HTMLElement).dataset.id!, n.getBoundingClientRect()]));
-  }
+  }, [deleted, reloadRef, router]);
 
   useLayoutEffect(() => {
     const before = was.current;

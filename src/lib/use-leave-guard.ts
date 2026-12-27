@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 
-export function useLeaveGuard(active: boolean, warn: () => void) {
+export function useLeaveGuard(active: boolean, warn: (to: HTMLAnchorElement) => void) {
   const tell = useRef(warn);
   useEffect(() => { tell.current = warn; });
   useEffect(() => {
@@ -14,7 +14,7 @@ export function useLeaveGuard(active: boolean, warn: () => void) {
       if (!link?.href || link.target === "_blank" || link.hasAttribute("download") || link.getAttribute("href")?.startsWith("#")) return;
       event.preventDefault();
       event.stopPropagation();
-      tell.current();
+      tell.current(link);
     };
     window.addEventListener("beforeunload", leaving);
     document.addEventListener("click", clicked, true);
