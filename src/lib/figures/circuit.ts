@@ -69,7 +69,8 @@ export function circuitRows(circuit: Circuit) {
 }
 
 export function circuitSheet(circuit: Circuit): Sheet {
-  const sheet: Sheet = { shapes: [], letters: [] };
+  const spots: Sheet["spots"] = [];
+  const sheet: Sheet = { shapes: [], letters: [], spots };
   const { top, below } = circuitRows(circuit);
   const room = (c: Part) => Math.max(62, widthOf(c.label.trim(), 9) + 18, c.voltmeter.trim() ? 74 : 0);
   const length = (row: Part[], extra = 0) => row.reduce((sum, c) => sum + room(c), extra);
@@ -82,6 +83,7 @@ export function circuitSheet(circuit: Circuit): Sheet {
     for (const c of row) {
       const each = room(c) + spare;
       const cx = x + each / 2;
+      spots[circuit.components.indexOf(c)] = { x: cx, y };
       sheet.shapes.push(...symbol(c.kind, cx, y));
       if (meter(c.kind)) sheet.letters.push(letter(meter(c.kind), cx, y + 3.3));
       const text = c.label.trim();

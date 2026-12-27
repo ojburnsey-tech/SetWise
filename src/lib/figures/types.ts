@@ -1,13 +1,20 @@
-export type Axis = { label: string; min: number; max: number; step: number };
+export type Axis = { label: string; min: number; max: number; step: number; names?: string[] };
 
 export const JOINS = ["line", "curve", "points", "plotted line", "plotted curve"] as const;
-export type Join = (typeof JOINS)[number];
+export const EDITABLE_JOINS = [...JOINS, "steps"] as const;
+export type Join = (typeof EDITABLE_JOINS)[number];
 
 export type Graph = {
   title: string;
   x: Axis;
   y: Axis;
-  series: { name: string; join: Join; points: { x: number; y: number }[] }[];
+  series: { name: string; join: Join; points: { x: number; y: number }[]; right?: boolean }[];
+  right?: Axis;
+  labels?: { x: number; y: number; text: string; dot: boolean }[];
+  guides?: { axis: "x" | "y"; at: number; label: string }[];
+  bands?: { from: number; to: number }[];
+  grid?: "large" | "none";
+  plain?: boolean;
 };
 
 export type Chart = {
@@ -16,6 +23,8 @@ export type Chart = {
   y: Axis;
   groups: string[];
   series: { name: string; values: number[] }[];
+  layout?: "sideways" | "stacked";
+  values?: boolean;
 };
 
 export type Drawing = {

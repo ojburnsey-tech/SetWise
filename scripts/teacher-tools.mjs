@@ -156,6 +156,7 @@ try {
   await article.waitFor();
   await page.waitForLoadState("networkidle");
   await keyboard(button("Fix question 2"));
+  await keyboard(page.getByRole("radio", { name: "Remake" }), "Space");
   await keyboard(link("Swap for another question"));
   await heading("Swap a question").waitFor();
   assert.equal(await page.locator("#target").inputValue(), "2");

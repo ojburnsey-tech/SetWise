@@ -1,5 +1,5 @@
 import { circle, line, type Shape } from "@/lib/designs/art";
-import { INK, TEXT, letter, type Sheet } from "./plot";
+import { INK, TEXT, letter, type Sheet, type View } from "./plot";
 import type { Drawing } from "./types";
 import { widthOf } from "./widths";
 
@@ -73,7 +73,7 @@ function placer(edges: [Spot, Spot][], sheet: Sheet) {
   };
 }
 
-export function drawingSheet(drawing: Drawing): Sheet {
+export function drawingSheet(drawing: Drawing, view?: View): Sheet {
   const sheet: Sheet = { shapes: [], letters: [] };
   const raw = new Map(drawing.points.map((p) => [p.name, p]));
   const far = drawing.arcs.flatMap(({ centre, from, to }) => {
@@ -94,8 +94,9 @@ export function drawingSheet(drawing: Drawing): Sheet {
   ];
   const [minX, maxX] = [Math.min(...extent.map((p) => p.x)), Math.max(...extent.map((p) => p.x))];
   const [minY, maxY] = [Math.min(...extent.map((p) => p.y)), Math.max(...extent.map((p) => p.y))];
-  const scale = Math.min(240 / (maxX - minX || 1), 170 / (maxY - minY || 1));
-  const place = (p: Spot) => ({ x: (p.x - minX) * scale, y: (maxY - p.y) * scale });
+  sheet.view = view ?? { minX, maxY, scale: Math.min(240 / (maxX - minX || 1), 170 / (maxY - minY || 1)) };
+  const { scale } = sheet.view;
+  const place = (p: Spot) => ({ x: (p.x - sheet.view!.minX) * scale, y: (sheet.view!.maxY - p.y) * scale });
   const spot = (name: string) => place(raw.get(name)!);
   const used = drawing.points.filter((p) => drawing.lines.some((l) => l.from === p.name || l.to === p.name));
   const body = (used.length ? used : drawing.points).map(place);

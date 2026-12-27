@@ -1,7 +1,8 @@
 import { balanced, equationWidth } from "./equation";
+import { sheetOf } from "./index";
 import { degrees, drawnAngle } from "./drawing";
 import { groupLabel, groupWidth, steps } from "./plot";
-import type { Axis, Chart, Circuit, Drawing, Figures, Graph } from "./types";
+import type { Axis, Chart, Circuit, Drawing, Figure, Figures, Graph } from "./types";
 
 const short = (text: string, most: number) => text.trim().length <= most;
 const within = (value: number, axis: Axis) => value >= axis.min - 1e-9 && value <= axis.max + 1e-9;
@@ -22,11 +23,19 @@ function graphIssues(graph: Graph) {
     if (bad) out.push(`its ${name} axis ${bad}`);
   }
   if (out.length) return out;
+  const { right, labels = [], guides = [], bands = [], x, y } = graph;
+  const badRight = right && badAxis(right);
+  if (badRight) return [`its right-hand axis ${badRight}`];
+  if (x.names && x.names.length !== steps(x) + 1) out.push("give the x axis one name for each step");
+  if (labels.length > 12 || guides.length > 6 || bands.length > 4) out.push("use fewer labels, guide lines or shaded parts");
+  if (labels.some((l) => !within(l.x, x) || !within(l.y, y)) || guides.some((g) => !within(g.at, graph[g.axis])) || bands.some((b) => !within(b.from, x) || !within(b.to, x))) out.push("keep every label, guide line and shaded part inside the axes");
+  if ([...labels.map((l) => l.text), ...guides.map((g) => g.label), ...(x.names ?? [])].some((t) => !short(t, 40))) out.push("keep labels under 40 characters");
   if (graph.series.length > 4) out.push("use at most 4 series");
   if (graph.series.length > 1 && new Set(graph.series.map((s) => s.name.trim())).size !== graph.series.length) out.push("give each series its own name");
-  for (const { points, join, name } of graph.series) {
+  for (const { points, join, name, right: other } of graph.series) {
+    const side = other && right ? right : graph.y;
     if (!points.length || points.length > 40 || (join !== "points" && points.length < 2)) out.push("give each series 2 to 40 points");
-    if (points.some((p) => !Number.isFinite(p.x) || !Number.isFinite(p.y) || !within(p.x, graph.x) || !within(p.y, graph.y))) out.push("keep every point inside the axes");
+    if (points.some((p) => !Number.isFinite(p.x) || !Number.isFinite(p.y) || !within(p.x, graph.x) || !within(p.y, side))) out.push("keep every point inside the axes");
     if (join.endsWith("curve") && points.some((p, i) => i > 0 && p.x <= points[i - 1].x)) out.push("list the points of a curve with x rising");
     if (!short(name, 40)) out.push("keep series names under 40 characters");
   }
@@ -41,6 +50,7 @@ function chartIssues(chart: Chart) {
   if (!chart.groups.length || chart.groups.length > 12 || !chart.series.length || chart.series.length > 4) out.push("use 1 to 12 groups and 1 to 4 series");
   if (chart.series.some((s) => s.values.length !== chart.groups.length)) out.push("give each series one value for each group");
   if (chart.series.some((s) => s.values.some((v) => !Number.isFinite(v) || !within(v, chart.y)))) out.push("keep every bar inside the axis");
+  else if (chart.layout === "stacked" && chart.groups.some((_, g) => [1, -1].some((sign) => !within(chart.series.reduce((sum, { values }) => sum + (values[g] * sign > 0 ? values[g] : 0), 0), chart.y)))) out.push("make the axis tall enough for the stacked bars");
   if (chart.series.length > 1 && new Set(chart.series.map((s) => s.name.trim()).filter(Boolean)).size !== chart.series.length) out.push("name each series");
   if (!out.length && chart.groups.some((g) => !g.trim() || !groupLabel(g, groupWidth(chart) - 4).fits)) out.push("shorten the group names so they fit under the bars");
   return out;
@@ -71,7 +81,14 @@ function drawingIssues(drawing: Drawing) {
   if ([...lines.map((l) => l.label), ...angles.map((a) => a.label), ...notes.map((n) => n.text)].some((t) => !short(t, 40))) out.push("keep diagram labels under 40 characters");
   if (points.some((p) => p.labelled && !short(p.name, 24))) out.push("keep point names under 24 characters");
   if (notes.some((n) => !n.text.trim())) out.push("give every note some text");
-  if (out.length) return out;
+  return out;
+}
+
+function untrueLabels(drawing: Drawing) {
+  const out: string[] = [];
+  const { lines, angles } = drawing;
+  const names = new Map(drawing.points.map((p) => [p.name, p]));
+  const apart = (a: string, b: string) => Math.hypot(names.get(a)!.x - names.get(b)!.x, names.get(a)!.y - names.get(b)!.y);
   for (const a of angles) {
     const wanted = degrees(a.label);
     if (wanted === undefined) continue;
@@ -89,6 +106,11 @@ function drawingIssues(drawing: Drawing) {
   const odd = first && lengths.find((o) => o.unit === first.unit && Math.max(o.ratio / first.ratio, first.ratio / o.ratio) > most);
   if (odd) out.push(`the lines labelled ${first.l.label} and ${odd.l.label} are not drawn in proportion, so move the points`);
   return out;
+}
+
+function drawingFaults(drawing: Drawing) {
+  const broken = drawingIssues(drawing);
+  return broken.length ? broken : untrueLabels(drawing);
 }
 
 function circuitIssues(circuit: Circuit) {
@@ -109,7 +131,7 @@ export function figureIssues(figures: Partial<Figures> | undefined | null, most 
   const all = [
     ...graphs.map((f) => ({ f, name: "graph", issues: graphIssues(f) })),
     ...charts.map((f) => ({ f, name: "bar chart", issues: chartIssues(f) })),
-    ...drawings.map((f) => ({ f, name: "diagram", issues: drawingIssues(f) })),
+    ...drawings.map((f) => ({ f, name: "diagram", issues: drawingFaults(f) })),
     ...circuits.map((f) => ({ f, name: "circuit", issues: circuitIssues(f) })),
   ];
   if (all.length > most) out.push(`Print at most ${most} figures`);
@@ -124,6 +146,35 @@ export function figureIssues(figures: Partial<Figures> | undefined | null, most 
     else if (equationWidth(e) > 330) out.push(`Shorten the equation ${e.slice(0, 40)}`);
   }
   return [...new Set(out)];
+}
+
+export function equationFault(e: string) {
+  if (!e.trim() || !balanced(e)) return "balance the brackets";
+  if (/[\\{}$*]/.test(e)) return "use × or ÷ rather than *, and leave out \\, $ and curly brackets";
+  return equationWidth(e) > 330 ? "make it shorter, or split it in two" : "";
+}
+
+const plain = (issue: string) => issue.charAt(0).toUpperCase() + issue.slice(1).replace(/\bseries\b/g, "line") + ".";
+
+export function figureFaults(figure: Figure): { stop: string[]; warn: string[] } {
+  const found = (() => {
+    switch (figure.kind) {
+      case "graph":
+        return { stop: graphIssues(figure.of), warn: [] };
+      case "chart":
+        return { stop: chartIssues(figure.of).map((issue) => issue.replace(/\bseries\b/g, "set of bars")), warn: [] };
+      case "drawing": {
+        const stop = drawingIssues(figure.of);
+        return { stop, warn: stop.length ? [] : untrueLabels(figure.of) };
+      }
+      case "circuit":
+        return { stop: circuitIssues(figure.of), warn: [] };
+      case "equations":
+        return { stop: figure.of.length > 6 ? ["use at most 6 equations"] : [...new Set(figure.of.map(equationFault).filter(Boolean))], warn: [] };
+    }
+  })();
+  const stop = figure.kind !== "equations" && !short(figure.of.title, 120) ? [...found.stop, "keep the title under 120 characters"] : found.stop;
+  return { stop: [...new Set(stop)].map(plain), warn: found.warn.map(plain) };
 }
 
 const NOUNS: [keyof Figures, RegExp][] = [
@@ -149,3 +200,14 @@ export function drawnFigures(figures: Partial<Figures> | undefined | null) {
   return NOUNS.some(([kind]) => figures?.[kind]?.length);
 }
 
+
+export function canDraw(figure: Figure) {
+  if (figure.kind === "graph" && [figure.of.x, figure.of.y, ...(figure.of.right ? [figure.of.right] : [])].some((axis) => badAxis(axis, false).startsWith("needs min") || badAxis(axis, false).startsWith("needs 2"))) return false;
+  if (figure.kind === "chart" && badAxis(figure.of.y, false).startsWith("needs") && !badAxis(figure.of.y, false).startsWith("needs a label")) return false;
+  try {
+    const { shapes, letters } = sheetOf(figure);
+    return !shapes.some((s) => /NaN|Infinity/.test(s.d)) && letters.every((l) => Number.isFinite(l.x) && Number.isFinite(l.y));
+  } catch {
+    return false;
+  }
+}

@@ -1,7 +1,7 @@
 import { asc, eq } from "drizzle-orm";
 import { beforeAll, beforeEach, expect, it, vi } from "vitest";
 import { SAMPLE_PAPER } from "@/lib/sample-paper";
-import { draftFor, markProblem } from "@/lib/studio/editing";
+import { draftFor, markProblem, sourceDraftFor } from "@/lib/studio/editing";
 import { markingPack } from "@/lib/studio/marking";
 import type { PaperEdit } from "@/lib/studio/revise";
 
@@ -182,4 +182,30 @@ it("keeps an inferred second source after its title is removed from the wording"
   for (const part of draft.parts) part.text = "Explain an effect on the firm.";
   await revisePaper(teacher, submit({ kind: "edit", number: 1, draft }, editorVersion(row)));
   expect((await fresh()).content?.questions[0].caseStudyIndex).toBe(1);
+});
+
+it("saves the title, instructions, a source and its graph, and undoes them", async () => {
+  await revisePaper(teacher, submit({ kind: "front", title: "Spring test", instructions: ["Answer everything."] }));
+  let row = await fresh();
+  expect(row.title).toBe("Spring test");
+  expect(row.content).toMatchObject({ title: "Spring test", instructions: ["Answer everything."] });
+  await expect(revisePaper(teacher, submit({ kind: "front", title: " ", instructions: [] }, editorVersion(row)))).rejects.toThrow();
+
+  const { title, body } = sourceDraftFor(content.caseStudies[0]);
+  const graph = { title: "Sales", x: { label: "Year", min: 0, max: 4, step: 1 }, y: { label: "Sales", min: 0, max: 10, step: 2 }, series: [{ name: "", join: "line" as const, points: [{ x: 0, y: 2 }, { x: 4, y: 8 }] }] };
+  const draft = draftFor(content.questions[0]);
+  draft.modelAnswer = "Sales rose to 8.";
+  const edit = { kind: "source" as const, index: 0, source: { title, body: ["A new opening.", ...body], figures: { graphs: [graph] } }, questions: [{ number: 1, draft }] };
+  const result = await revisePaper(teacher, submit(edit, editorVersion(row)));
+  row = await fresh();
+  expect(row.content!.caseStudies[0]).toMatchObject({ body: ["A new opening.", ...body], figures: { graphs: [graph] } });
+  expect(row.content!.questions[0].modelAnswer).toBe("Sales rose to 8.");
+
+  const broken = structuredClone(edit);
+  broken.source.figures.graphs[0].y.max = 0;
+  await expect(revisePaper(teacher, submit(broken, result.version))).rejects.toThrow();
+  await expect(revisePaper(teacher, submit({ ...edit, index: 9 }, result.version))).rejects.toThrow();
+  const back = await revisePaper(teacher, submit({ kind: "restore", previous: result.previous }, result.version));
+  expect((await fresh()).content!.caseStudies).toEqual(content.caseStudies);
+  expect(back.version).toBeTruthy();
 });

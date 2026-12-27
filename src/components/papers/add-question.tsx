@@ -6,6 +6,7 @@ import { Segmented } from "@/components/ui/segmented";
 import { blankPart, type QuestionDraft } from "@/lib/studio/editing";
 import type { PaperEdit } from "@/lib/studio/revise";
 import { searchBank, type BankItem } from "@/lib/studio/types";
+import { useItems } from "@/components/figures/use-items";
 import { useLeaveGuard } from "@/lib/use-leave-guard";
 import { QuestionFields } from "./question-fields";
 
@@ -29,7 +30,8 @@ export function AddQuestion({ id, topics, defaultTopic, sources, pending, childr
   const [query, setQuery] = useState("");
   const [draft, setDraft] = useState<QuestionDraft>({ parts: [blankPart(0)], modelAnswer: "" });
   const [discard, setDiscard] = useState(false);
-  const dirty = draft.parts.some(p => p.text || p.guidance.some(Boolean) || p.levels.length) || draft.modelAnswer;
+  const { editor, list } = useItems({ tables: draft.tables ?? [], figures: draft.figures ?? {} }, items => { setDraft({ ...draft, ...items }); setDiscard(false); });
+  const dirty = draft.parts.some(p => p.text || p.guidance.some(Boolean) || p.levels.length) || draft.modelAnswer || draft.stem || draft.tables?.length || Object.keys(draft.figures ?? {}).length;
   useLeaveGuard(Boolean(dirty), () => setDiscard(true));
   function dismiss() {
     if (pending) return;
@@ -102,7 +104,7 @@ export function AddQuestion({ id, topics, defaultTopic, sources, pending, childr
                 </select>
               </label>
             )}
-            <QuestionFields draft={draft} onChange={next => { setDraft(next); setDiscard(false); }} />
+            <QuestionFields draft={draft} onChange={next => { setDraft(next); setDiscard(false); }}>{list}</QuestionFields>
             <div className="flex flex-wrap gap-1">
               <Button variant="outline" disabled={draft.parts.length >= 26} onClick={() => setDraft({ ...draft, parts: [...draft.parts, blankPart(draft.parts.length)] })}>Add a part</Button>
               {draft.parts.length > 1 && <Button variant="ghost" onClick={() => setDraft({ ...draft, parts: draft.parts.slice(0, -1) })}>Remove last part</Button>}
@@ -117,6 +119,7 @@ export function AddQuestion({ id, topics, defaultTopic, sources, pending, childr
           </Button>
         </div>
       )}
+      {editor}
     </dialog>
   );
 }

@@ -1,4 +1,5 @@
-import type { MarkPoint, Question } from "@/lib/papers/types";
+import type { Figures } from "@/lib/figures/types";
+import { tablesFor, type CaseStudy, type DataTable, type MarkPoint, type PaperContent, type Question } from "@/lib/papers/types";
 
 export type PartDraft = {
   label: string;
@@ -9,7 +10,12 @@ export type PartDraft = {
   levels: NonNullable<MarkPoint["levels"]>;
 };
 
-export type QuestionDraft = { parts: PartDraft[]; modelAnswer: string };
+export type QuestionDraft = { parts: PartDraft[]; modelAnswer: string; stem?: string; tables?: DataTable[]; figures?: Partial<Figures> };
+export type SourceDraft = { title: string; body: string[]; tables: DataTable[]; figures: Partial<Figures>; questions: { number: number; draft: QuestionDraft }[] };
+export type FrontDraft = { title: string; instructions: string[] };
+
+export const sourceDraftFor = (source: CaseStudy): SourceDraft => ({ title: source.title, body: source.body, tables: tablesFor(source), figures: source.figures ?? {}, questions: [] });
+export const frontDraftFor = (content: PaperContent): FrontDraft => ({ title: content.title, instructions: content.instructions });
 
 export function draftFor(q: Question): QuestionDraft {
   return {
@@ -18,6 +24,9 @@ export function draftFor(q: Question): QuestionDraft {
       return { label, text, marks, answerLines, guidance: [...(scheme?.guidance ?? [])], levels: scheme?.levels?.map(l => ({ ...l })) ?? [] };
     }),
     modelAnswer: q.modelAnswer ?? "",
+    stem: q.stem ?? "",
+    tables: q.tables ?? [],
+    figures: q.figures ?? {},
   };
 }
 
@@ -45,4 +54,20 @@ export function markProblem({ marks, levels, guidance }: PartDraft) {
 
 export function blankPart(index: number): PartDraft {
   return { label: "(" + String.fromCharCode(97 + index) + ")", text: "", marks: 1, answerLines: 2, guidance: [""], levels: [] };
+}
+
+export function slimDraft(draft: QuestionDraft, original: QuestionDraft): QuestionDraft {
+  const { stem, tables, figures, ...rest } = draft;
+  const changed = <T,>(now: T, was: T) => JSON.stringify(now) !== JSON.stringify(was);
+  return {
+    ...rest,
+    ...(changed(stem, original.stem) ? { stem } : {}),
+    ...(changed(tables, original.tables) ? { tables } : {}),
+    ...(changed(figures, original.figures) ? { figures } : {}),
+  };
+}
+
+export function draftProblem(draft: QuestionDraft) {
+  if (draft.parts.some(p => !p.text.trim() || !Number.isInteger(p.marks) || p.marks < 1 || p.marks > 160 ||
+    !Number.isInteger(p.answerLines) || p.answerLines < 0 || p.answerLines > 60)) return "Each part needs wording, 1 to 160 marks and 0 to 60 answer lines.";
 }
