@@ -1,0 +1,559 @@
+{
+ "subject": "ccea-gcse-economics",
+ "unit": "Paper 2",
+ "kind": "mock",
+ "marks": 60,
+ "minutes": 75,
+ "plan": {
+  "title": "The UK in the global economy: practice paper",
+  "instructions": [
+   "Answer both questions.",
+   "Use Source A for question one and Source B for question two.",
+   "Show your working in calculations.",
+   "All data in this paper is illustrative."
+  ],
+  "caseStudies": [
+   {
+    "title": "Source A: A stronger pound",
+    "body": [
+     "Hazelbank Oats is a family firm near Limavady that makes porridge, oatcakes and a breakfast bar. It started to export in 2015, when a hotel owner from Hamburg asked whether she could have a box posted home. Exports are now 40% of its sales, and most of them go to Germany and the Netherlands.",
+     "In January, £1 could be exchanged for €1.15. By June the pound had risen to €1.25, after interest rates in the UK went up and savers from abroad moved money into British banks. Hazelbank sells its breakfast bars to a Dutch supermarket for £2,000 a pallet. The supermarket pays in euro. \"We didn't change our price by a penny,\" says the sales manager, Orla Deeny, \"but the buyer rang to ask why we had put it up.\"",
+     "Not everything was worse. The firm buys almonds from Spain and packaging machines from Italy, and both became cheaper. A holiday company in the same town had its busiest summer in ten years, as families decided that their pounds would go further in Portugal than in Portrush.",
+     "National newspapers reported a wider problem. The value of goods bought from abroad was greater than the value of goods sold abroad, and the gap had grown. One politician called for taxes on foreign food \"to give our own farmers a chance\". Orla was less keen. If other countries did the same in return, she said, the first thing they would tax would be porridge."
+    ],
+    "tables": [
+     {
+      "caption": "Table 1: UK trade in one year (illustrative figures, £ billion)",
+      "columns": [
+       "Item",
+       "Exports",
+       "Imports"
+      ],
+      "rows": [
+       [
+        "Goods",
+        "360",
+        "540"
+       ],
+       [
+        "Services",
+        "450",
+        "290"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Source B: Beyond the bean",
+    "body": [
+     "Talora is an invented country on the coast of West Africa. It has 9 million people, and more than half of its workers grow cocoa on small family farms. Cocoa earns 62% of the money that Talora makes from exports. When the world price fell by a quarter in 2023, the government had to delay the building of two hospitals, and some farmers took their children out of school to help with the harvest.",
+     "Very little chocolate is made in Talora. The beans leave in sacks, and most of the value is added in European factories. Wealthy countries often charge a low tariff on raw beans and a much higher one on finished chocolate, so a factory in Talora starts at a disadvantage. The country also has power cuts on most days, and only one road to the port is surfaced.",
+     "Two offers are being discussed. A group of donor countries would give $120 million in aid over four years for schools, clinics and clean water. Part of the money would have to be spent on equipment made in the donor countries. A separate trade agreement would remove the tariff on chocolate and cocoa butter made in Talora. In return, Talora would have to open its own markets to imported food and clothing.",
+     "Esi Darko runs a co-operative of 340 farmers. It has bought a small machine that presses cocoa butter, and it now earns three times as much from each sack. \"A clinic would save lives this year,\" she says. \"But I would like my daughter to live in a country that can build its own.\""
+    ],
+    "tables": [
+     {
+      "caption": "Table 2: Talora and the UK compared (illustrative figures)",
+      "columns": [
+       "Measure",
+       "Talora",
+       "UK"
+      ],
+      "rows": [
+       [
+        "Income per person ($)",
+        "1900",
+        "48000"
+       ],
+       [
+        "Life expectancy (years)",
+        "61",
+        "81"
+       ],
+       [
+        "Adults who can read and write (%)",
+        "58",
+        "99"
+       ],
+       [
+        "Workers in farming (%)",
+        "54",
+        "1"
+       ]
+      ]
+     },
+     {
+      "caption": "Table 3: Exports from Talora in one year (illustrative figures)",
+      "columns": [
+       "Export",
+       "Value ($ million)"
+      ],
+      "rows": [
+       [
+        "Cocoa beans",
+        "620"
+       ],
+       [
+        "Timber",
+        "180"
+       ],
+       [
+        "Fish",
+        "130"
+       ],
+       [
+        "Cocoa butter and chocolate",
+        "20"
+       ],
+       [
+        "Other",
+        "50"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Exchange rates",
+      "commandWord": "What",
+      "focus": "Meaning of the term exchange rate"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Balance of payments",
+      "commandWord": "Calculate",
+      "focus": "Balance of trade in goods and services together from the table"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Exchange rates",
+      "commandWord": "Calculate",
+      "focus": "Price in euro of a pallet before and after the pound rose, and the increase"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Exchange rates",
+      "commandWord": "Explain",
+      "focus": "Two businesses that gained from the stronger pound and why"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Exchange rates",
+      "commandWord": "Explain",
+      "focus": "Why higher interest rates raised the pound"
+     },
+     {
+      "label": "(f)",
+      "marks": 6,
+      "topic": "Balance of payments",
+      "commandWord": "Analyse",
+      "focus": "How the stronger pound may affect the balance of trade"
+     },
+     {
+      "label": "(g)",
+      "marks": 9,
+      "topic": "Trade",
+      "commandWord": "Evaluate",
+      "focus": "Whether tariffs on imported food would help the UK"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Development",
+      "commandWord": "Identify",
+      "focus": "Two signs in the table that the country is developing"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Applying economic ideas",
+      "commandWord": "Calculate",
+      "focus": "Share of exports that come from all cocoa products and comparison with the figure for beans"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Development",
+      "commandWord": "Explain",
+      "focus": "Two problems of depending on one export"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Globalisation",
+      "commandWord": "Explain",
+      "focus": "How adding value helped the co-operative"
+     },
+     {
+      "label": "(e)",
+      "marks": 7,
+      "topic": "Trade",
+      "commandWord": "Explain",
+      "focus": "How tariffs and poor infrastructure hold back chocolate making"
+     },
+     {
+      "label": "(f)",
+      "marks": 9,
+      "topic": "Development",
+      "commandWord": "Discuss",
+      "focus": "Whether aid or trade would do more for the country"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is meant by the term exchange rate?",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the overall UK balance of trade in goods and services shown in Table 1. Show your working.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the increase, in euro, in the price that the Dutch supermarket paid for one pallet of breakfast bars between January and June. Show your working.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "Explain how a stronger pound could benefit two different businesses in Source A.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(e)",
+     "text": "Explain why a rise in UK interest rates led to a rise in the value of the pound.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Analyse how the change in the value of the pound between January and June might affect the UK balance of trade.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(g)",
+     "text": "Evaluate the view that the UK should put tariffs on imported food.",
+     "marks": 9,
+     "answerLines": 18
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The price or value of one currency [1]",
+      "expressed in terms of another currency [1]",
+      "Accept an example such as £1 being worth €1.15 for the second mark.",
+      "Do not credit \"changing money at a bank\" on its own."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Total exports 360 + 450 = 810 and total imports 540 + 290 = 830, or balances of −180 and 160 [1]",
+      "810 − 830 = −20, so a deficit of £20 billion [1]",
+      "Accept \"£20 billion deficit\" or −20 with the unit.",
+      "A correct final answer with no working earns both marks."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "360+450-540-290",
+       "right": "-20",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "January price: 2000 × 1.15 [1]",
+      "€2300 [1]",
+      "June price: 2000 × 1.25 = €2500 [1]",
+      "Increase: 2500 − 2300 = €200 [1]",
+      "Allow the shorter method 2000 × 0.10 = €200 for all four marks.",
+      "Follow through an arithmetic error in either price."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2000*1.25-2000*1.15",
+       "right": "200",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "Hazelbank Oats as a buyer: almonds or machines priced in euro cost fewer pounds [1]",
+      "so its costs fall and its profit on each item could rise [1]",
+      "The holiday company: UK families get more euro for each pound, so holidays abroad seem cheaper [1]",
+      "so more are booked and its revenue rises [1]",
+      "Each benefit must be linked to the rise in the pound.",
+      "Do not credit a benefit to the Dutch supermarket, which pays more."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Savers abroad can earn more on money placed in UK banks [1]",
+      "so they need to buy pounds, and demand for the pound increases [1]",
+      "A rise in demand, with supply unchanged, pushes up the price of the currency [1]",
+      "Accept a correctly labelled demand and supply diagram for the last two marks."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 6,
+     "guidance": [
+      "Exports become dearer for buyers abroad, as the Dutch supermarket found, so fewer may be bought and export earnings may fall.",
+      "Imports become cheaper in pounds, such as almonds, machines and holidays in Portugal, so more may be bought.",
+      "Both changes tend to increase a deficit, or reduce a surplus.",
+      "The size of the effect depends on how sensitive buyers are to price, on quality and on existing contracts.",
+      "Credit the point that spending on imports could fall if quantity does not change, since each item costs less.",
+      "Do not credit \"a strong pound is good for the country\" without an effect on exports or imports."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Effects on both exports and imports are analysed in a clear chain that ends with the balance of trade, using evidence from the source."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Effects on exports or imports are explained with some link to the balance of trade. An answer on only one of them stays at this level or below."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Simple statements about prices or trade with little explanation."
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 9,
+     "guidance": [
+      "For: imported food becomes dearer, so shoppers may switch to UK farmers, protecting incomes and rural jobs.",
+      "For: the tariff raises money for the government, may reduce the deficit in goods, and can protect food supplies.",
+      "Against: prices rise for shoppers, and families on low incomes spend a larger share of their money on food.",
+      "Against: other countries may retaliate, as Orla fears, which would hurt exporters. Protected firms may become less efficient.",
+      "Against: firms that use imported ingredients, such as almonds, face higher costs, and some foods cannot be grown here.",
+      "Judgement may depend on the size of the tariff, the foods chosen and the reaction of other countries.",
+      "Do not credit political opinion with no economic reason."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Developed arguments on both sides use the source and accurate economic terms. The judgement follows from the arguments and says what it depends on."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Some explained arguments, with some use of the source. An answer that gives only one side stays at this level or below. Any judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "One or two simple points, or information copied from the source, with little explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) An exchange rate is the price of one currency in terms of another. For example, one pound might buy 1.15 euro.\n(b) Exports are 360 + 450 = 810. Imports are 540 + 290 = 830. The balance is 810 − 830 = −20, which is a deficit of £20 billion.\n(c) In January the price was 2000 × 1.15 = €2300. In June it was 2000 × 1.25 = €2500. The increase was 2500 − 2300 = €200.\n(d) Hazelbank Oats buys almonds from Spain. When the pound is worth more euro, it needs fewer pounds to pay the same bill, so its costs fall. The holiday company gains because families can buy more euro with their money. Holidays in Portugal then seem better value than before, so more people book them and its sales increase.\n(e) When interest rates go up, savers in other countries can earn more by putting their money in British banks. To do this they must buy pounds, so demand for pounds rises. As with any product, when demand rises and supply stays the same, the price goes up, and here the price is the exchange rate.\n(f) A stronger pound makes British exports more expensive for people in other countries. The Dutch supermarket had to pay more euro for the same pallet although Hazelbank had not changed its price. It may buy fewer bars or switch to a supplier in its own country, so earnings from exports would fall. At the same time imports become cheaper. British firms may buy more materials from abroad, and more families may take a holiday in Portugal, which counts as an import of a service. With less money coming in and more going out, the deficit of £20 billion would probably grow. The effect might be small at first, because firms have contracts to finish and some customers care more about quality than about price.\n(g) A tariff is a tax on imports. If the UK put one on foreign food, imported cheese or beef would cost more in the shops, and some shoppers would buy food from UK farms in its place. Farmers would sell more and could keep more people in work, which matters in country areas where there are few other jobs. The government would also collect some revenue. Table 1 shows that the UK imports £540 billion of goods and exports only £360 billion, so supporters would say that something should be done about the gap.\nOn the other hand, food would become dearer. People on low incomes would feel this most, because they spend a bigger part of their money on it. Some products, such as almonds and bananas, cannot be grown here in large amounts, so the tariff would raise their price without helping any farmer. Hazelbank uses Spanish almonds, and its costs would go up. Its greater fear is retaliation. If Germany and the Netherlands taxed British food, the firm could lose customers who buy 40% of what it makes. Farmers who are protected from competition may also have less reason to become more efficient.\nOverall, I do not think that a tariff on all imported food would be a good idea, since every household would pay for it and exporters would probably suffer in return. A temporary tariff on one product might be justified if a sudden flood of cheap imports were about to close farms that could compete in the long run. Helping farmers with training or equipment would protect jobs without making the weekly shop more expensive."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Identify two pieces of evidence from Table 2 which suggest that Talora is a developing country.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the percentage of export earnings that comes from all cocoa products in Table 3. Then find how much Talora would earn if the value of cocoa beans fell by 25% and nothing else changed. Show your working.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(c)",
+     "text": "Explain two problems for Talora of depending on cocoa for most of its export earnings.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "Explain how making cocoa butter in place of selling raw beans benefits the farmers in Esi Darko's co-operative.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Explain why it is difficult for Talora to develop a chocolate industry. In your answer, refer to tariffs and to conditions inside the country.",
+     "marks": 7,
+     "answerLines": 14
+    },
+    {
+     "label": "(f)",
+     "text": "Discuss whether the aid or the trade agreement in Source B would do more to help Talora to develop.",
+     "marks": 9,
+     "answerLines": 18
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: low income per person of $1,900; life expectancy of 61 years; only 58% of adults can read and write; 54% of workers are in farming [2]",
+      "Give one mark for each piece of evidence. The figure or a comparison with the UK is needed."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Total exports: 620 + 180 + 130 + 20 + 50 = 1000 [1]",
+      "Cocoa products: 620 + 20 = 640 [1]",
+      "640 ÷ 1000 × 100 = 64% [1]",
+      "Fall in value of beans: 620 × 0.25 = 155 [1]",
+      "New total: 1000 − 155 = $845 million [1]",
+      "Follow through an incorrect total. The unit is needed for the final mark."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(620+20)/1000*100",
+       "right": "64",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "1000-620*0.25",
+       "right": "845",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "The world price can change suddenly, as it did in 2023 [1]",
+      "so government income falls and projects such as hospitals are delayed [1]",
+      "Farmers have few other sources of income when the price or harvest is poor [1]",
+      "so families become poorer and children may leave school, which harms future skills [1]",
+      "Accept disease or drought, or the low value added to raw beans, if developed.",
+      "Two problems with no development earn no more than two marks."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "The co-operative adds value to the bean before it is sold [1]",
+      "so it receives a higher price, three times as much from each sack [1]",
+      "which raises farmers' incomes or lets them invest, for example in more machines, schooling or better land [1]",
+      "Accept a wider market or less dependence on the price of beans for one of these marks."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 7,
+     "guidance": [
+      "Wealthy countries charge a much higher tariff on finished chocolate than on beans [1]",
+      "so chocolate from Talora is dearer for shoppers in those countries and demand for it is lower [1]",
+      "which makes it more profitable to send beans abroad and discourages firms from opening factories [1]",
+      "Power cuts stop machines and can spoil chocolate, raising the cost of each bar [1]",
+      "With one surfaced road to the port, transport is slow, costly and unreliable [1]",
+      "Fewer than six in ten adults can read and write, or incomes are low, so skilled workers or savings for investment are scarce [1]",
+      "European factories are large and well known, so they have economies of scale and brands that a new firm lacks [1]",
+      "Accept other valid points supported by the source. For full marks, both tariffs and conditions inside the country must be covered."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 9,
+     "guidance": [
+      "Aid: $120 million for schools, clinics and clean water meets urgent needs, improves health and skills, and could raise productivity later.",
+      "Limits of aid: it lasts four years, part must be spent on equipment from donors, and the country could come to depend on it.",
+      "Trade: removing the tariff encourages factories, adds value, creates jobs and tax revenue, and reduces dependence on raw beans.",
+      "Limits of trade: factories need reliable power, roads and skills, and local farmers and clothing makers would face cheap imports.",
+      "The two may support each other, as healthy and educated workers are needed by factories.",
+      "Judgement should compare them, for example over the short and long run.",
+      "Accept either choice, or both together, where reasons support it."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Developed arguments on both sides use the source and accurate economic terms. The judgement follows from the arguments and says what it depends on."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Some explained arguments, with some use of the source. An answer that gives only one side stays at this level or below. Any judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "One or two simple points, or information copied from the source, with little explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Income per person is only $1,900. More than half of workers, 54%, are in farming.\n(b) Total exports are 620 + 180 + 130 + 20 + 50 = 1000. Cocoa products are 620 + 20 = 640. The percentage is 640 ÷ 1000 × 100 = 64%. A fall of 25% in the value of beans is 620 × 0.25 = 155. The new total is 1000 − 155 = $845 million.\n(c) One problem is that Talora cannot control the world price. When it fell by a quarter, the country earned less from exports and the government had to delay two hospitals. Another problem is that farmers have nothing else to rely on. When cocoa earns less, families are short of money, and some took children out of school. Those children will find it harder to get skilled jobs, so the country may stay poor for longer.\n(d) By pressing the beans, the co-operative adds value to them. Cocoa butter sells for more than beans, so it earns three times as much from each sack. The farmers can share this extra income and spend some of it on their families or on another machine.\n(e) Tariffs are one reason. Rich countries charge a low tariff on beans but a much higher one on chocolate. A bar made in Talora would therefore cost more in a European shop, and fewer people would buy it. Business owners can see this, so they go on exporting beans and do not build factories.\nConditions inside Talora make it harder still. There are power cuts on most days, so machines would stop and chocolate could melt or be wasted, which would raise the cost of each bar. Only one road to the port is surfaced, so deliveries would be slow. Only 58% of adults can read and write, and a factory would need to spend money on training. New firms would also have to compete with large European companies that already have famous brands and lower average costs.\n(f) The aid would make a difference quickly. In a country where life expectancy is 61, clinics and clean water would save lives, and schools would help children to gain skills that 42% of adults do not have. Healthier and better educated people can also earn more, so aid can help the economy to grow. However, it would last for only four years. Part of it would have to be spent on equipment from the donor countries, which might cost more than equipment bought elsewhere. When the money ran out, Talora would still have to pay the nurses and teachers.\nThe trade agreement deals with the reason why Talora earns so little. Without the tariff, chocolate and cocoa butter could be sold abroad at a lower price. Esi's co-operative already earns three times as much from each sack by pressing cocoa butter. If more firms did this, there would be more jobs, better wages and more tax to spend on hospitals. On the other hand, a factory cannot work with power cuts every day. Talora would also have to let in more imported food and clothing, and this could put its own producers out of business.\nIn the short run, aid would help more people, because a sick child cannot wait for a chocolate industry. In the long run, I think that trade would do more, since it gives the country an income that does not depend on the kindness of others. The best result would come from accepting both and asking for some of the aid to be spent on roads and electricity, because without them the trade agreement might change very little."
+  }
+ ]
+}

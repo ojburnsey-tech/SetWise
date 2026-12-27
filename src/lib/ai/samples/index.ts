@@ -46,6 +46,12 @@ import religiousStudiesGcse from "./religious-studies-gcse.json";
 import spanishGcse from "./spanish-gcse.json";
 import ssdA2 from "./ssd-a2.json";
 import ssdAs from "./ssd-as.json";
+import agricultureGcse from "./agriculture-gcse.json";
+import economicsGcse from "./economics-gcse.json";
+import englishLiteratureAs from "./english-literature-as.json";
+import politicsGcse from "./politics-gcse.json";
+import professionalBusinessServicesAs from "./professional-business-services-as.json";
+import religiousStudiesAs from "./religious-studies-as.json";
 import biologyGcseB from "./version-b/biology-gcse.json";
 import businessA2B from "./version-b/business-a2.json";
 import businessA22B from "./version-b/business-a22.json";
@@ -130,6 +136,12 @@ export const SAMPLES = [
   spanishGcse,
   ssdA2,
   ssdAs,
+  agricultureGcse,
+  economicsGcse,
+  englishLiteratureAs,
+  politicsGcse,
+  professionalBusinessServicesAs,
+  religiousStudiesAs,
 ] as unknown as Sample[];
 
 export function samplesFor(subject: string, unit: string) {
