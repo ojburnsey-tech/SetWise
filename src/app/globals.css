@@ -419,6 +419,13 @@ a:active > .page-lift {
   }
 }
 
+[aria-selected="true"] > * > * > .sw-match {
+  background: none;
+  box-shadow: none;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .sw-match {
   background: #ffe38a;
   color: inherit;

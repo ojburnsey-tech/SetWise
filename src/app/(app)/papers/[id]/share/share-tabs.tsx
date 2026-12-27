@@ -44,8 +44,9 @@ export function ShareTabs(p: Props) {
   const canPost = p.googleAvailable && p.connected && p.courses.length > 0 && !p.courseError;
   const [tab, setTab] = useState(p.saved ? "department" : canPost ? "classroom" : p.hasDepartment ? "department" : "file");
   const [state, action, pending] = useSafeAction(p.post, undefined);
-  const [kind, setKind] = useState("assignment");
-  const [course, setCourse] = useState(p.courses.length === 1 ? p.courses[0].id : "");
+  const last = p.posts.find((x) => p.courses.some((c) => c.id === x.courseId));
+  const [kind, setKind] = useState(last?.kind ?? "assignment");
+  const [course, setCourse] = useState(last?.courseId ?? (p.courses.length === 1 ? p.courses[0].id : ""));
   const [draft, setDraft] = useState(false);
   const [separate, setSeparate] = useState(false);
   const there = p.posts.find((x) => x.courseId === course && x.kind === kind);

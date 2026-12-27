@@ -1,5 +1,5 @@
 import "server-only";
-import { and, eq, sql } from "drizzle-orm";
+import { and, eq, sql, desc } from "drizzle-orm";
 import { db } from "@/lib/db";
 import { classroomPost } from "@/lib/db/app-schema";
 import {
@@ -134,5 +134,5 @@ export async function classroomPosts(paperId: string, userId: string) {
   return db.select({
     courseId: classroomPost.courseId, kind: classroomPost.kind, state: classroomPost.state, link: classroomPost.link,
     revision: classroomPost.revision, updatedAt: classroomPost.updatedAt, title: classroomPost.title,
-  }).from(classroomPost).where(and(eq(classroomPost.paperId, paperId), eq(classroomPost.userId, userId)));
+  }).from(classroomPost).where(and(eq(classroomPost.paperId, paperId), eq(classroomPost.userId, userId))).orderBy(desc(classroomPost.updatedAt));
 }

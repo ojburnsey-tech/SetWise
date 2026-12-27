@@ -579,7 +579,7 @@ export function Review({
         <LastCheck findings={findings} printing={checking === "print"} go={goTo} trust={trust} remake={askRemake} print={() => void print()} close={() => setChecking(null)} />
       )}
       <p className="sr-only" role="status">{said}</p>
-      <PaperBar {...bar}>
+      <PaperBar {...bar} crowded>
         <SaveState status={status} className="max-lg:hidden" />
         {history("max-md:hidden")}
         {hasScheme ? (

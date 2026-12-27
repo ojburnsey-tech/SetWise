@@ -10,6 +10,7 @@ export type Finding = { id: string; place: string; where: string; text: string; 
 const words = (text: string) => plainWords(text).toLowerCase().replace(/[^\p{L}\d]+/gu, " ").trim();
 const list = (items: string[]) => (items.length < 2 ? items.join("") : `${items.slice(0, -1).join(", ")} and ${items.at(-1)}`);
 const SHOWS = /\b(?:the|this|that|using|use)\s+(?:above\s+|following\s+)?(table|graph|chart|diagram|circuit|map|photograph|picture)\b(?!\s+(?:you|by hand)\b)/i;
+const NAMED = /\b(Source|Extract|Item|Figure|Fig\.|Table|Appendix) ([A-Z]|\d{1,2})\b(?!\.\d)/g;
 const MAKES = /\b(?:draw|sketch|plot|construct|complete|label|add|produce|create|design)\b/i;
 
 function pictured(question: Question, content: PaperContent) {
@@ -21,6 +22,7 @@ function pictured(question: Question, content: PaperContent) {
 export function lastCheck(content: PaperContent): Finding[] {
   const found: Finding[] = [];
   const seen = new Map<string, string>();
+  const shown = JSON.stringify([content.caseStudies, content.instructions, content.questions.map((question) => [question.tables, question.figures, question.listings, question.stem, question.parts.map((part) => part.space)])]).toLowerCase();
   for (const question of content.questions) {
     const { number, parts, markScheme, check } = question;
     const place = `question-${number}`;
@@ -50,6 +52,8 @@ export function lastCheck(content: PaperContent): Finding[] {
     const noun = shows?.[1].toLowerCase();
     const met = noun && [...said, ...content.caseStudies.flatMap((source) => [source.title, ...source.body])].some((text) => new RegExp(`\\b(?:an?|one|photo) ${noun}|\\[[^\\]]*${noun}`, "i").test(text));
     if (shows && !met && !pictured(question, content)) add("missing", `Question ${number}`, `This mentions a ${noun}, but there isn’t one on the paper.`);
+    const lost = [...new Set(parts.flatMap((part) => [...plainWords(part.text).matchAll(NAMED)].map((match) => match[0])))].filter((item) => !new RegExp(`\\b${item.toLowerCase().replace(".", "\\.?")}\\b`).test(shown));
+    if (lost.length) add("lost", `Question ${number}`, `This mentions ${list(lost)}, but ${lost.length === 1 ? "it isn’t" : "they aren’t"} on the paper.`);
     if (check?.state === "doubt") add("doubt", `Question ${number}`, "Our second check got a different answer. Read the mark scheme before you use this one.", { answer: true });
     if (check?.state === "unchecked") add("unchecked", `Question ${number}`, "Our second check couldn’t finish on this one. Give the mark scheme a quick read.", { answer: true });
     for (const figure of figuresOf(question)) {

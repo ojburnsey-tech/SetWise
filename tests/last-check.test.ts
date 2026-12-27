@@ -31,6 +31,8 @@ it("finds missing marks, schemes, sources and pictures", () => {
   expect(ids((c) => { c.questions[0].parts[1].text = " "; })).toContain("question-1:blank(b)");
   expect(ids((c) => { c.caseStudies.push({ title: "Spare", body: ["Words"] }); })).toContain("source-1:unused");
   expect(ids((c) => { delete c.caseStudies[0].data; delete c.caseStudies[0].tables; c.questions[0].stem = "Use the graph to answer."; })).toContain("question-1:missing");
+  expect(ids((c) => { c.questions[0].parts[0].text = "Use Source Z to state one objective."; })).toContain("question-1:lost");
+  expect(ids((c) => { c.caseStudies[0].title = "Source Z: Rillavern"; c.questions[0].parts[0].text = "Use Source Z to state one objective."; })).not.toContain("question-1:lost");
   expect(ids((c) => { delete c.caseStudies[0].data; delete c.caseStudies[0].tables; c.questions[0].stem = "Draw the graph on the grid."; })).not.toContain("question-1:missing");
 });
 

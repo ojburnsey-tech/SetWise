@@ -16,12 +16,12 @@ const VERDICT = {
 function Average({ id, name, topic, marks, value, sub, onChange }: { id: string; name: string; topic: string; marks: number; value: string; sub?: boolean; onChange: (text: string) => void }) {
   const wrong = value.trim() !== "" && readAverage(value, marks) === null;
   return (
-    <div className={`grid grid-cols-[2.5rem_minmax(0,1fr)_auto] items-center gap-x-3 gap-y-1 py-2 ${sub ? "pl-3 sm:pl-6" : ""}`}>
+    <div className={`grid grid-cols-[1.75rem_minmax(0,1fr)_auto] items-center gap-x-2 sm:grid-cols-[2.5rem_minmax(0,1fr)_auto] sm:gap-x-3 gap-y-1 py-2 ${sub ? "pl-1 sm:pl-6" : ""}`}>
       <b className={`tabular-nums ${sub ? "text-sm font-semibold text-text-2" : ""}`}>{sub ? name.replace(/^\d+/, "") : name}</b>
       <label htmlFor={id} className="min-w-0 text-[15px]"><span className="sr-only">Class average for question {name}, </span>{topic}</label>
       <span className="flex items-center gap-2 text-sm whitespace-nowrap text-text-2">
         <Input id={id} inputMode="decimal" autoComplete="off" maxLength={6} value={value} aria-invalid={wrong || undefined} aria-describedby={wrong ? `${id}-wrong` : undefined}
-          onChange={(event) => onChange(event.target.value)} className="w-20! text-center tabular-nums" />
+          onChange={(event) => onChange(event.target.value)} className="w-16! text-center sm:w-20! tabular-nums" />
         <span className="w-14">out of {marks}</span>
       </span>
       {wrong ? <p id={`${id}-wrong`} className="col-span-3 m-0 text-right text-[13px] text-danger-ink">Type a number from 0 to {marks}.</p> : null}
