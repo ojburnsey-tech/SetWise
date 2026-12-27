@@ -7,6 +7,7 @@ import { ButtonLink } from "@/components/ui/button";
 import { Panel } from "@/components/ui/panel";
 import { providers } from "@/lib/auth";
 import { classroomStatus, googleToken, listCourses, type Course } from "@/lib/google";
+import { hasPro } from "@/lib/credits";
 import { networkOn } from "@/lib/network/flag";
 import { getPaperFor } from "@/lib/queries";
 import { activeReview } from "@/lib/studio/reviews";
@@ -22,7 +23,8 @@ export default async function Share({ params, searchParams }: { params: Promise<
   const { saved } = await searchParams;
   const { paper: p, owner } = await getPaperFor(id, user.id, dept?.org.id);
   if (!owner || !p.content) notFound();
-  const status = providers.google ? await classroomStatus(user.id) : { connected: false as const };
+  const pro = await hasPro(user.id, dept?.org.id);
+  const status = providers.google && pro ? await classroomStatus(user.id) : { connected: false as const };
   let courses: Course[] = [];
   let courseError: string | null = null;
   if (status.connected) {
@@ -45,6 +47,7 @@ export default async function Share({ params, searchParams }: { params: Promise<
         paperId={id}
         title={p.title}
         totalMarks={p.content.totalMarks}
+        pro={pro}
         googleAvailable={providers.google}
         connected={status.connected}
         courses={courses}

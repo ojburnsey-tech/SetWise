@@ -1,5 +1,5 @@
 import { eq, sql } from "drizzle-orm";
-import { beforeAll, beforeEach, expect, it, vi } from "vitest";
+import { beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
 
 const f = vi.hoisted(() => {
   delete process.env.DATABASE_URL;
@@ -49,7 +49,7 @@ const { db, dbReady } = await import("@/lib/db");
 const { user, member, organization, invitation } = await import("@/lib/db/auth-schema");
 const { paper, paperVersion, creditEvent, creditRequest, departmentSettings, subscription } = await import("@/lib/db/app-schema");
 const { createPaper, makeVersionB, remake, report, editPart } = await import("@/app/actions/papers");
-const { getUsage, spend, failRemake, refund, currentTerm } = await import("@/lib/credits");
+const { getUsage, spend, failRemake, currentMonth } = await import("@/lib/credits");
 const { runGeneration } = await import("@/lib/ai/generate");
 const { sweepStalled } = await import("@/lib/papers/stalled");
 const { startCheckout, openPortal, cancelPro } = await import("@/app/actions/billing");
@@ -63,7 +63,7 @@ function form(fields: Record<string, string> = {}) {
 }
 
 function choices() {
-  return form({ requestId: crypto.randomUUID(), subjectLevel: "ccea-business:AS", unit: "AS 1", topics: "Motivation", minutes: "30", marks: "20", kind: "class-test" });
+  return form({ requestId: crypto.randomUUID(), subjectLevel: "ccea-business:AS", unit: "AS 1", topics: "Motivation", minutes: "30", marks: "40", kind: "class-test" });
 }
 
 async function papers() {
@@ -112,17 +112,18 @@ it("returns the same paper and debit if the browser retries after a lost redirec
   const rows = await papers();
   expect(rows).toHaveLength(1);
   expect(new Set(result)).toEqual(new Set(["/papers/" + rows[0].id]));
-  expect((await getUsage(f.teacher)).window.used).toBe(2);
+  expect((await getUsage(f.teacher)).weekly.used).toBe(2);
 });
 
 it("replays a variant once and never remakes twice for the same action", async () => {
+  await personal();
   const p = await ready();
   const data = form({ requestId: crypto.randomUUID(), newBusiness: "on" });
   const result = await Promise.all([1, 2].map(() => makeVersionB(p.id, data).catch(e => e.message)));
   expect(new Set(result).size).toBe(1);
   const key = crypto.randomUUID();
   await Promise.all([1, 2].map(() => remake(p.id, 1, "same", key)));
-  expect((await getUsage(f.teacher)).window.used).toBe(4);
+  expect((await getUsage(f.teacher)).weekly.used).toBe(5);
   expect(await db.select().from(paperVersion).where(eq(paperVersion.paperId, p.id))).toHaveLength(2);
 });
 
@@ -141,14 +142,15 @@ it("refuses stale remake and report buttons before spending or replacing an edit
   const before = editorVersion(p);
   const part = p.content!.questions[0].parts[0];
   await editPart(p.id, 1, part.label, "Updated wording", part.text);
-  const used = (await getUsage(f.teacher)).window.used;
+  const used = (await getUsage(f.teacher)).weekly.used;
   await expect(remake(p.id, 1, "same", crypto.randomUUID(), before)).resolves.toMatchObject({ error: expect.stringMatching(/changed/) });
   await expect(report(p.id, 1, ["Wrong fact"], "", true, before)).resolves.toMatchObject({ error: expect.stringMatching(/changed/) });
-  expect((await getUsage(f.teacher)).window.used).toBe(used);
+  expect((await getUsage(f.teacher)).weekly.used).toBe(used);
   expect((await papers())[0].content!.questions[0].parts[0].text).toBe("Updated wording");
 });
 
 it("keeps publication and its history after Resend fails", async () => {
+  await personal();
   const p = await ready();
   const [copy] = await db.insert(paper).values({ userId: f.teacher, title: "Another", request: p.request, kind: p.kind }).returning();
   await db.insert(creditEvent).values({ userId: f.teacher, amount: 2, reason: "paper:class-test", paperId: copy.id });
@@ -157,7 +159,7 @@ it("keeps publication and its history after Resend fails", async () => {
   expect(f.email).toHaveBeenCalledOnce();
   expect((await papers()).find(x => x.id === copy.id)?.status).toBe("ready");
   expect(await db.select().from(paperVersion).where(eq(paperVersion.paperId, copy.id))).toHaveLength(1);
-  expect((await getUsage(f.teacher)).window.used).toBe(4);
+  expect((await getUsage(f.teacher)).weekly.used).toBe(4);
 });
 
 it("rolls back a database failure between saving a paper and charging it", async () => {
@@ -167,7 +169,7 @@ it("rolls back a database failure between saving a paper and charging it", async
     return { result: null };
   })).rejects.toThrow();
   expect(await papers()).toHaveLength(0);
-  expect((await getUsage(f.teacher)).remaining).toBe(8);
+  expect((await getUsage(f.teacher)).remaining).toBe(3);
 });
 
 it("rolls back a failed history write and returns only the remake debit", async () => {
@@ -177,7 +179,7 @@ it("rolls back a failed history write and returns only the remake debit", async 
   try {
     expect(await remake(p.id, 1, "same")).toHaveProperty("error");
     expect((await papers())[0].content).toEqual(p.content);
-    expect((await getUsage(f.teacher)).window.used).toBe(2);
+    expect((await getUsage(f.teacher)).weekly.used).toBe(2);
   } finally {
     await db.execute(sql`drop trigger reject_write on paper_version`);
   }
@@ -187,16 +189,8 @@ it("releases a stranded remake and ignores late duplicate failures", async () =>
   const p = await ready();
   const [debit] = await db.insert(creditEvent).values({ userId: f.teacher, amount: 1, reason: "remake", paperId: p.id, pending: true, createdAt: new Date(Date.now() - 420000) }).returning();
   await Promise.all([sweepStalled(), failRemake(debit.id), failRemake(debit.id)]);
-  expect((await getUsage(f.teacher)).window.used).toBe(2);
+  expect((await getUsage(f.teacher)).weekly.used).toBe(2);
   expect((await papers())[0].content).toEqual(p.content);
-});
-
-it("ignores a returned debit when reporting the next rolling release", async () => {
-  const now = Date.now();
-  const [old] = await db.insert(creditEvent).values({ userId: f.teacher, amount: 2, reason: "test", createdAt: new Date(now - 7200000) }).returning();
-  await refund({ userId: f.teacher, amount: 2, chargeId: old.id, reason: "refund:test" });
-  await db.insert(creditEvent).values({ userId: f.teacher, amount: 8, reason: "test", createdAt: new Date(now - 3600000) });
-  expect((await getUsage(f.teacher)).window.resetsAt.getTime()).toBe(now + 14400000);
 });
 
 it("never bills a department for personal work done before it subscribed", async () => {
@@ -208,6 +202,7 @@ it("never bills a department for personal work done before it subscribed", async
 
 it("applies a credit approval once and retains simultaneous head adjustments", async () => {
   await team();
+  await db.insert(subscription).values({ referenceId: f.dept, referenceType: "organization", plan: "school", status: "active", seats: 5 });
   const [r] = await db.insert(creditRequest).values({ organizationId: f.dept, userId: f.teacher, amount: 25 }).returning();
   await Promise.all([answerRequest(r.id, true), answerRequest(r.id, true), setMemberLimit(f.teacher, 20), setMemberLimit(f.teacher, 30)]);
   const [settings] = await db.select().from(departmentSettings).where(eq(departmentSettings.organizationId, f.dept));
@@ -271,24 +266,25 @@ it("shares the last two department credits among simultaneous requests without o
   await db.insert(user).values({ id: other, name: "Colleague", email: other + "@example.invalid" });
   await db.insert(member).values({ id: crypto.randomUUID(), userId: other, organizationId: f.dept, role: "member", createdAt: new Date() });
   await db.insert(subscription).values({ referenceId: f.dept, referenceType: "organization", plan: "school", status: "active", seats: 2 });
-  await db.insert(creditEvent).values({ userId: f.teacher, organizationId: f.dept, amount: 1198, reason: "fixture", createdAt: currentTerm().start });
+  await db.insert(creditEvent).values({ userId: f.teacher, organizationId: f.dept, amount: 78, reason: "fixture", createdAt: currentMonth().start });
   const requests = Array.from({ length: 12 }, (_, i) => spend({
     userId: i % 2 ? other : f.teacher, organizationId: f.dept, amount: 1, reason: "test",
   }, async () => ({ result: "accepted" })));
   const results = await Promise.all(requests);
   expect(results.filter(r => r.ok)).toHaveLength(2);
-  expect((await getUsage(other, f.dept)).department?.used).toBe(1200);
+  expect((await getUsage(other, f.dept)).department?.used).toBe(80);
 });
 
 it("refuses an invalid debit and keeps the allowance unchanged", async () => {
   for (const amount of [0, -2, 1.5, Infinity]) {
     await expect(spend({ userId: f.teacher, amount, reason: "bad" }, async () => ({ result: null }))).rejects.toThrow();
   }
-  expect((await getUsage(f.teacher)).remaining).toBe(8);
+  expect((await getUsage(f.teacher)).remaining).toBe(3);
 });
 
 it("rolls back a request approval with the limit change when the database write fails", async () => {
   await team();
+  await db.insert(subscription).values({ referenceId: f.dept, referenceType: "organization", plan: "school", status: "active", seats: 5 });
   const [r] = await db.insert(creditRequest).values({ organizationId: f.dept, userId: f.teacher, amount: 25 }).returning();
   await db.execute(sql`create function test_reject_limit() returns trigger language plpgsql as $$ begin raise exception 'simulated interruption'; end $$`);
   await db.execute(sql`create trigger reject_limit before update on department_settings for each row execute function test_reject_limit()`);
@@ -341,7 +337,7 @@ it("preserves only net team use on closure and never double counts a partial clo
   await db.insert(subscription).values({ referenceType: "organization", referenceId: f.dept, plan: "school", seats: 2, status: "active" });
   const retiring = crypto.randomUUID();
   await db.insert(user).values({ id: retiring, name: "Member", email: retiring + "@example.invalid" });
-  const now = currentTerm();
+  const now = currentMonth();
   await db.insert(creditEvent).values([3, 2, -2].map(amount => ({ userId: retiring, amount, organizationId: f.dept, reason: "fixture" })));
   await db.insert(creditEvent).values({ userId: retiring, amount: 4, reason: "personal" });
   await db.insert(creditEvent).values({ userId: retiring, amount: 9, reason: "previous term", organizationId: f.dept, createdAt: new Date(now.start.getTime() - 1) });
@@ -397,7 +393,8 @@ it("rejects a mixed invalid invitation list before sending and only invites each
   expect(f.invite).toHaveBeenCalledTimes(1);
 });
 
-it("keeps a 1-credit quiz to 40 marks, and charges nothing for a bigger one", async () => {
+it("keeps a quiz to 40 marks, and charges nothing for a bigger one", async () => {
+  await personal();
   const quiz = (marks: string) => {
     const data = choices();
     data.set("kind", "quiz");
@@ -419,14 +416,72 @@ it("does not report an earlier paper as the result of a different request in the
   await expect(createPaper(undefined, choicesA)).resolves.toMatchObject({ error: expect.stringMatching(/new form/) });
   const [row] = await papers();
   expect(row.title).not.toBe("Thursday practice");
-  expect((await getUsage(f.teacher)).window.used).toBe(2);
+  expect((await getUsage(f.teacher)).weekly.used).toBe(2);
 });
 
 it("does not reopen the wrong Version B after its choices change", async () => {
+  await personal();
   const p = await ready();
   const data = form({ requestId: crypto.randomUUID(), newBusiness: "on" });
   await expect(makeVersionB(p.id, data)).rejects.toThrow(/^\/papers\/[\w-]+$/);
   data.set("newFigures", "on");
   await expect(makeVersionB(p.id, data)).rejects.toThrow(/limit=retry/);
   expect(await papers()).toHaveLength(2);
+});
+
+describe("what each plan includes", () => {
+  const big = (kind: string, marks: string) => { const data = choices(); data.set("kind", kind); data.set("marks", marks); return data; };
+
+  it("keeps booklets and mocks for paying teachers and charges by size", async () => {
+    expect(await createPaper(undefined, big("booklet", "60"))).toEqual({ pro: true });
+    expect(await createPaper(undefined, big("mock", "80"))).toEqual({ pro: true });
+    expect(await papers()).toHaveLength(0);
+    await personal();
+    await expect(createPaper(undefined, big("booklet", "60"))).rejects.toThrow(/^\/papers\//);
+    expect((await getUsage(f.teacher)).weekly).toMatchObject({ used: 3, limit: 15 });
+  });
+
+  it("says when a paper is bigger than the whole allowance", async () => {
+    expect(await createPaper(undefined, big("class-test", "80"))).toMatchObject({ limit: { cost: 4, most: 3, remaining: 3 } });
+  });
+
+  it("charges a Version B the same as its original", async () => {
+    await personal();
+    await expect(createPaper(undefined, big("class-test", "40"))).rejects.toThrow(/^\/papers\//);
+    const [p] = await papers();
+    await runGeneration(p.id);
+    await expect(makeVersionB(p.id, form({ requestId: crypto.randomUUID(), newBusiness: "on" }))).rejects.toThrow(/^\/papers\//);
+    expect((await getUsage(f.teacher)).weekly.used).toBe(4);
+  });
+
+  it("sizes the School pool by paid places and ignores limits left above it", async () => {
+    await team();
+    await db.insert(subscription).values({ referenceId: f.dept, referenceType: "organization", plan: "school", status: "active", seats: 2 });
+    expect(await getUsage(f.teacher, f.dept)).toMatchObject({ plan: "school", remaining: 80, department: { limit: 80, myLimit: 80 } });
+    await db.update(subscription).set({ status: "canceled" }).where(eq(subscription.referenceId, f.dept));
+    expect(await getUsage(f.teacher, f.dept)).toMatchObject({ plan: "free", remaining: 3 });
+  });
+
+  it("refuses a template, a crest and Classroom posting on Free", async () => {
+    const { saveTemplate } = await import("@/app/actions/templates");
+    const { saveBranding } = await import("@/app/actions/school");
+    const { postToClassroom } = await import("@/app/actions/classroom");
+    const locked = { error: expect.stringMatching(/part of Pro and School/) };
+    expect(await saveTemplate(undefined, form({ name: "Mine" }))).toMatchObject(locked);
+    const crest = form({ scope: "personal", schoolName: "Test" });
+    crest.set("crest", new File([new Uint8Array(20)], "crest.png", { type: "image/png" }));
+    expect(await saveBranding(undefined, crest)).toMatchObject(locked);
+    expect(await saveBranding(undefined, form({ scope: "personal", schoolName: "Test" }))).toEqual({ ok: true });
+    expect(await postToClassroom("any", undefined, form())).toMatchObject(locked);
+  });
+
+  it("opens everything in a demo copy, where papers cost nothing", async () => {
+    vi.stubEnv("DEMO_LIMITS", "off");
+    try {
+      expect((await getUsage(f.teacher)).remaining).toBe(120);
+      await expect(createPaper(undefined, big("booklet", "60"))).rejects.toThrow(/^\/papers\//);
+    } finally {
+      vi.unstubAllEnvs();
+    }
+  });
 });

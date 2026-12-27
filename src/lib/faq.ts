@@ -41,12 +41,12 @@ export const FAQ: { q: string; a: string; group: FaqGroup }[] = [
   {
     group: "Plans and credits",
     q: "How much does it cost?",
-    a: "Setwise costs nothing to start, with 20 credits a week, enough for about 10 class tests. Pro is £7.99 a month for 120 credits a week. Schools pay £5 per teacher a month for a shared department pool, by card or invoice.",
+    a: "Setwise costs nothing to start, with 3 credits a week, enough for a class test and a quiz. Pro is £7.99 a month for 15 credits a week, with revision booklets, full mocks, your own templates, your crest and Google Classroom posting. Schools pay £5 per teacher a month, which adds 40 credits a month to a shared department pool, by card or invoice.",
   },
   {
     group: "Plans and credits",
     q: "What is a credit?",
-    a: "Credits measure how much writing a paper takes. A quiz uses 1 credit, a class test 2, a mock paper 4 and a revision booklet 6. Remaking one question or making a Version B uses 1. If a paper fails, the credits go back.",
+    a: "Credits measure how much writing a paper takes. Every 20 marks uses 1 credit, rounded up. A 10-mark quiz uses 1, a 40-mark class test uses 2 and a 120-mark mock uses 6. Remaking one question uses 1, and a Version B uses the same as the original. Editing and downloading are free. If a paper fails, the credits go back.",
   },
   {
     group: "Plans and credits",
@@ -76,7 +76,7 @@ export const FAQ: { q: string; a: string; group: FaqGroup }[] = [
   {
     group: "Papers",
     q: "What is a Version B paper for?",
-    a: "A Version B has the same topics, question types and mark split as the original, with different contexts, figures or examples. Use it to stop pupils copying from the person beside them, for a resit, or for a class that sits the test later. It uses 1 credit.",
+    a: "A Version B has the same topics, question types and mark split as the original, with different contexts, figures or examples. Use it to stop pupils copying from the person beside them, for a resit, or for a class that sits the test later. It uses the same number of credits as the original.",
   },
   {
     group: "Papers",

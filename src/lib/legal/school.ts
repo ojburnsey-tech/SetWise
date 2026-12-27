@@ -16,7 +16,7 @@ The contract starts when we confirm the payment or, if the school pays by invoic
 
 ## 2. What the school gets
 
-A department in Setwise with a set number of teacher places, a shared pool of credits each term, a shared library, and controls for admins. The order shows the number of places. The current size of the pool is shown on the [pricing page](/pricing). Unused credits don't carry over to the next term.
+A department in Setwise with a set number of teacher places, a shared pool of credits each month, a shared library, and controls for admins. The order shows the number of places. The pool grows with the number of places, and its current size for each place is shown on the [pricing page](/pricing). Unused credits don't carry over to the next month.
 
 We'll provide the service with reasonable care and skill, and keep to the law that applies to us in providing it. We aim to answer support emails within two working days.
 

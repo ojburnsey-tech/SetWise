@@ -1,6 +1,7 @@
 "use client";
 
 import { ActionForm, SafeForm, useSafeAction } from "@/components/ui/action-form";
+import { ProNote } from "@/components/app/pro-note";
 import { DownloadLink } from "@/components/ui/download-link";
 import { useState } from "react";
 import type { ClassroomState } from "@/app/actions/classroom";
@@ -22,6 +23,7 @@ type Props = {
   paperId: string;
   title: string;
   totalMarks: number;
+  pro: boolean;
   googleAvailable: boolean;
   connected: boolean;
   courses: { id: string; name: string; section?: string }[];
@@ -79,7 +81,9 @@ export function ShareTabs(p: Props) {
           </div>
         </div>
       ) : tab === "classroom" ? (
-        !p.connected || p.courseError ? (
+        !p.pro ? (
+          <ProNote>Posting to Google Classroom is part of Pro and School. On Free, choose Paper file and add the download to Classroom yourself.</ProNote>
+        ) : !p.connected || p.courseError ? (
           <div className="flex flex-col gap-3">
             {p.courseError && <Notice tone="danger">{p.courseError}</Notice>}
             {failed && <Notice tone="danger">Google couldn’t connect. Try again or choose Paper file.</Notice>}

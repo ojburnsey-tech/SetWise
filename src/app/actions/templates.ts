@@ -5,6 +5,7 @@ import { and, eq } from "drizzle-orm";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import * as z from "zod/v4";
+import { hasPro } from "@/lib/credits";
 import { db } from "@/lib/db";
 import { profile, template } from "@/lib/db/app-schema";
 import { FONTS, builtInTemplate } from "@/lib/templates";
@@ -22,8 +23,9 @@ const schema = z.object({
 });
 
 export async function saveTemplate(_: FormState, form: FormData): Promise<FormState> {
-  const { user } = await requireTeacher();
+  const { user, dept } = await requireTeacher();
   checkAction([], form);
+  if (!(await hasPro(user.id, dept?.org.id))) return { error: "Your own templates are part of Pro and School. Every built-in design is free." };
   const p = schema.safeParse(Object.fromEntries(form.entries()));
   if (!p.success) return { error: p.error.issues[0]?.message ?? "Check the form" };
   const [row] = await db.insert(template).values({ ...p.data, userId: user.id }).returning({ id: template.id });

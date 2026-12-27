@@ -6,6 +6,7 @@ import { Panel } from "@/components/ui/panel";
 import { db } from "@/lib/db";
 import { branding, departmentSettings } from "@/lib/db/app-schema";
 import { networkOn, outsideOff } from "@/lib/network/access";
+import { hasPro } from "@/lib/credits";
 import { OutsideForm } from "@/components/network/forms";
 import { isDepartmentAdmin, requireTeacher } from "@/lib/session";
 import { BrandingForm } from "./form";
@@ -18,6 +19,7 @@ export default async function School() {
   const current = dept
     ? (await db.select().from(departmentSettings).where(eq(departmentSettings.organizationId, dept.org.id)).limit(1))[0]
     : (await db.select().from(branding).where(eq(branding.userId, user.id)).limit(1))[0];
+  const pro = await hasPro(user.id, dept?.org.id);
   const outside = dept && networkOn() ? !await outsideOff(dept.org.id) : true;
   return (
     <>
@@ -28,6 +30,7 @@ export default async function School() {
             <p className="m-0 text-text-2">Your department admin looks after the school's branding.</p>
           ) : (
             <BrandingForm
+              pro={pro}
               scope={dept ? "department" : "personal"}
               initial={{ schoolName: current?.schoolName ?? "", crest: current?.crest ?? null, crestOnPapers: current?.crestOnPapers ?? true, headingColour: current?.headingColour ?? "" }}
             />

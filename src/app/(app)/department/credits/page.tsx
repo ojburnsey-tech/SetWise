@@ -1,12 +1,14 @@
 import { SafeForm } from "@/components/ui/action-form";
 import type { Metadata } from "next";
 import { and, eq, gte, sql } from "drizzle-orm";
+import Link from "next/link";
 import { redirect } from "next/navigation";
 import { answerRequest, setMemberLimit } from "@/app/actions/department";
 import { PageHead } from "@/components/app/page-head";
 import { Button } from "@/components/ui/button";
+import { Notice } from "@/components/ui/field";
 import { Meter, Panel } from "@/components/ui/panel";
-import { currentTerm, teamSpend } from "@/lib/credits";
+import { currentMonth, schoolPool, teamSpend } from "@/lib/credits";
 import { db } from "@/lib/db";
 import { creditEvent, creditRequest, departmentSettings } from "@/lib/db/app-schema";
 import { member, user as userTable } from "@/lib/db/auth-schema";
@@ -21,9 +23,9 @@ export default async function DepartmentCredits() {
   const { user, dept } = await requireTeacher();
   if (!dept) redirect("/department");
   const admin = await isDepartmentAdmin(user.id, dept.org.id);
-  const term = currentTerm();
+  const month = currentMonth();
   const settings = (await db.select().from(departmentSettings).where(eq(departmentSettings.organizationId, dept.org.id)).limit(1))[0];
-  const pool = settings?.creditsPerTerm ?? 1200;
+  const pool = await schoolPool(dept.org.id);
   const limits = settings?.memberLimits ?? {};
   const members = await db
     .select({ userId: member.userId, name: userTable.name, email: userTable.email })
@@ -33,10 +35,10 @@ export default async function DepartmentCredits() {
   const used = await db
     .select({ userId: creditEvent.userId, total: sql<number>`coalesce(sum(${creditEvent.amount}),0)::int`, papers: sql<number>`count(distinct ${creditEvent.paperId})::int` })
     .from(creditEvent)
-    .where(and(eq(creditEvent.organizationId, dept.org.id), gte(creditEvent.createdAt, term.start)))
+    .where(and(eq(creditEvent.organizationId, dept.org.id), gte(creditEvent.createdAt, month.start)))
     .groupBy(creditEvent.userId);
   const byUser = new Map(used.map((u) => [u.userId, { total: Number(u.total), papers: Number(u.papers) }]));
-  const totalUsed = await teamSpend(dept.org.id, term);
+  const totalUsed = await teamSpend(dept.org.id, month);
   const requests = admin
     ? await db
         .select({ id: creditRequest.id, amount: creditRequest.amount, reason: creditRequest.reason, name: userTable.name, email: userTable.email })
@@ -44,18 +46,26 @@ export default async function DepartmentCredits() {
         .innerJoin(userTable, eq(creditRequest.userId, userTable.id))
         .where(and(eq(creditRequest.organizationId, dept.org.id), eq(creditRequest.status, "open")))
     : [];
+  if (!pool) {
+    return (
+      <>
+        <PageHead back={{ href: "/department", label: "Department" }} title="Department credits" lede={dept.org.name} />
+        <Notice tone="info">The shared pool starts when your school joins the School plan. Until then, each teacher uses their own credits. <Link href="/plans">See the plans</Link></Notice>
+      </>
+    );
+  }
   return (
     <>
-      <PageHead back={{ href: "/department", label: "Department" }} title="Department credits" lede={`${dept.org.name} · ${term.name} ends ${new Date(term.end.getTime()-1).toLocaleDateString("en-GB", { day: "numeric", month: "long" })} · unused credits don't carry over`} />
+      <PageHead back={{ href: "/department", label: "Department" }} title="Department credits" lede={`${dept.org.name} · refills on 1 ${month.end.toLocaleDateString("en-GB", { month: "long", timeZone: "Europe/London" })} · unused credits don't carry over`} />
       <Panel className="mb-4">
         <div className="flex flex-wrap items-baseline justify-between gap-2">
           <h2 className="m-0 text-[19px] font-[650]">
-            {totalUsed.toLocaleString("en-GB")} of {pool.toLocaleString("en-GB")} credits used this term
+            {totalUsed.toLocaleString("en-GB")} of {pool.toLocaleString("en-GB")} credits used in {month.name}
           </h2>
         </div>
         <div role="img" aria-label={`Credits used by each teacher: ${members.map((m) => `${m.name || m.email} ${byUser.get(m.userId)?.total ?? 0}`).join(", ")}`} className="mt-3 flex h-2.5 overflow-hidden rounded-full bg-[rgb(35_67_154/0.12)]">
           {members.map((m, i) => (
-            <div key={m.userId} style={{ width: `${((byUser.get(m.userId)?.total ?? 0) / pool) * 100}%`, background: COLOURS[i % COLOURS.length] }} />
+            <div key={m.userId} style={{ width: `${((byUser.get(m.userId)?.total ?? 0) / Math.max(1, pool)) * 100}%`, background: COLOURS[i % COLOURS.length] }} />
           ))}
         </div>
         <div className="mt-2 flex flex-wrap gap-4 text-[13px] text-text-2">
@@ -73,7 +83,7 @@ export default async function DepartmentCredits() {
           <ul className="m-0 flex list-none flex-col p-0">
             {members.map((m) => {
               const u = byUser.get(m.userId) ?? { total: 0, papers: 0 };
-              const lim = limits[m.userId] ?? pool;
+              const lim = Math.min(pool, limits[m.userId] ?? pool);
               return (
                 <li key={m.userId} className="flex flex-wrap items-center gap-3 border-t border-line py-3 first:border-t-0">
                   <span className="min-w-40 flex-1">
@@ -87,7 +97,7 @@ export default async function DepartmentCredits() {
                   </div>
                   <span className="flex items-center gap-1">
                     {admin ? (
-                      <SafeForm action={setMemberLimit.bind(null, m.userId, -50)}>
+                      <SafeForm action={setMemberLimit.bind(null, m.userId, -10)}>
                         <Button type="submit" variant="ghost" size="sm" aria-label={`Lower ${m.name || m.email}'s limit`}>
                           −
                         </Button>
@@ -95,7 +105,7 @@ export default async function DepartmentCredits() {
                     ) : null}
                     <span className="min-w-16 text-center tabular-nums">{lim}</span>
                     {admin ? (
-                      <SafeForm action={setMemberLimit.bind(null, m.userId, 50)}>
+                      <SafeForm action={setMemberLimit.bind(null, m.userId, 10)}>
                         <Button type="submit" variant="ghost" size="sm" aria-label={`Raise ${m.name || m.email}'s limit`}>
                           +
                         </Button>

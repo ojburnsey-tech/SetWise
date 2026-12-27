@@ -4,12 +4,8 @@ import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod";
 import type * as z from "zod/v4";
 
 import { WriterError } from "./writer-error";
+export { isDemoMode } from "./demo-mode";
 export { WriterError };
-
-export function isDemoMode() {
-  const key = process.env.ANTHROPIC_API_KEY ?? "";
-  return !key || key.includes("dummy") || key.includes("replace-me");
-}
 
 const DEFAULT_MODEL = "claude-sonnet-5-6";
 const PRICED_MODELS = [DEFAULT_MODEL, "claude-sonnet-5-5"];

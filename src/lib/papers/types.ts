@@ -117,13 +117,6 @@ export const KIND_LABEL: Record<PaperKind, string> = {
   mock: "Full mock paper",
 };
 
-export const KIND_CREDITS: Record<PaperKind, number> = {
-  quiz: 1,
-  "class-test": 2,
-  booklet: 6,
-  mock: 4,
-};
-
 export const QUIZ_MARKS = 40;
 
 export const mostMarks = (kind: PaperKind) => (kind === "quiz" ? QUIZ_MARKS : 160);

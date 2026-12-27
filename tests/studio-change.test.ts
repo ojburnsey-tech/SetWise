@@ -9,7 +9,7 @@ vi.mock("@anthropic-ai/sdk", () => ({ default: class { messages = { create: writ
 
 const { db, dbReady } = await import("@/lib/db");
 const { user } = await import("@/lib/db/auth-schema");
-const { paper, paperVersion, creditEvent } = await import("@/lib/db/app-schema");
+const { paper, paperVersion, creditEvent, subscription } = await import("@/lib/db/app-schema");
 const { saveQuestions, bankList } = await import("@/lib/studio/bank");
 const { digest } = await import("@/lib/studio/papers");
 const { swapSaved, changeQuestion, requestForContent } = await import("@/lib/studio/change");
@@ -30,6 +30,7 @@ let version: string;
 beforeAll(async () => {
   await dbReady();
   for (const uid of [teacher, other]) await db.insert(user).values({ id: uid, name: "Teacher", email: uid + "@example.invalid" });
+  await db.insert(subscription).values({ referenceId: teacher, referenceType: "user", plan: "pro", status: "active" });
   const from = structuredClone(source);
   const q = from.content.questions[0];
   q.parts[0].text = "Explain how delegation could affect motivation at the bakery.";

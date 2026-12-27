@@ -10,7 +10,7 @@ import { auth } from "@/lib/auth";
 import { db, type DB } from "@/lib/db";
 import { creditRequest, departmentSettings, operation } from "@/lib/db/app-schema";
 import { invitation, member } from "@/lib/db/auth-schema";
-import { closing } from "@/lib/credits";
+import { schoolPool, closing } from "@/lib/credits";
 import { plainText } from "@/lib/network/types";
 import { seatsFor, seatsMessage } from "@/lib/seats";
 import { isDepartmentAdmin, requireTeacher, requireUser } from "@/lib/session";
@@ -178,9 +178,10 @@ async function adjustLimit(tx: Tx, organizationId: string, userId: string, delta
     .where(and(eq(member.organizationId, organizationId), eq(member.userId, userId))).for("share");
   if (!target) return false;
   const [settings] = await tx.select().from(departmentSettings).where(eq(departmentSettings.organizationId, organizationId)).for("update");
-  const pool = settings?.creditsPerTerm ?? 1200;
+  const pool = await schoolPool(organizationId, tx);
+  if (!pool) return false;
   const limits = { ...(settings?.memberLimits ?? {}) };
-  limits[userId] = Math.max(0, Math.min(pool, (limits[userId] ?? pool) + delta));
+  limits[userId] = Math.max(0, Math.min(pool, Math.min(pool, limits[userId] ?? pool) + delta));
   await tx.insert(departmentSettings).values({ organizationId, memberLimits: limits })
     .onConflictDoUpdate({ target: departmentSettings.organizationId, set: { memberLimits: limits } });
   return true;
@@ -200,8 +201,8 @@ export async function requestCredits(_: FormState, form: FormData): Promise<Form
   const { user, dept } = await requireTeacher();
   checkAction([], form);
   if (!dept) return { error: "You're not in a department." };
-  const amount = Number(form.get("amount") ?? 50);
-  if (!Number.isSafeInteger(amount) || amount < 10 || amount > 500) return {error:"Request between 10 and 500 credits."};
+  const amount = Number(form.get("amount") ?? 10);
+  if (!Number.isSafeInteger(amount) || amount < 1 || amount > 200) return {error:"Ask for between 1 and 200 credits."};
   await db.insert(creditRequest).values({ organizationId: dept.org.id, userId: user.id, amount, reason: String(form.get("reason") ?? "").slice(0, 300) || null });
   revalidatePath("/department/credits");
   return { ok: true };

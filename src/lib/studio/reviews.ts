@@ -1,7 +1,7 @@
 import "server-only";
 import { and, desc, eq, ne } from "drizzle-orm";
 import * as z from "zod/v4";
-import { currentTerm, teamSpend } from "@/lib/credits";
+import { currentMonth, teamSpend } from "@/lib/credits";
 import { db, type DB } from "@/lib/db";
 import { paper, paperReview, profile, reviewComment, reviewFolder } from "@/lib/db/app-schema";
 import { member } from "@/lib/db/auth-schema";
@@ -167,10 +167,10 @@ export async function departmentFolders(actor: TeamActor) {
       }];
     });
     if (!manager(person)) return { folders, items, usage:null };
-    const term = currentTerm();
-    const credits = await teamSpend(actor.organizationId,term,tx);
+    const month = currentMonth();
+    const credits = await teamSpend(actor.organizationId,month,tx);
     return { folders, items, usage:{
-      credits, term:term.name,
+      credits, month:month.name,
       approved:items.filter(i => i.state === "approved").length,
       waiting:items.filter(i => i.state === "submitted").length,
       changes:items.filter(i => i.state === "changes").length,

@@ -6,7 +6,9 @@ import { PageHead } from "@/components/app/page-head";
 import { Button, ButtonLink } from "@/components/ui/button";
 import { Input, Notice } from "@/components/ui/field";
 import { Meter, Panel, Pill } from "@/components/ui/panel";
-import { PLANS, getPlan, pageUsage } from "@/lib/credits";
+import { PLANS, demoOpen, getPlan, pageUsage } from "@/lib/credits";
+import { MARKS_PER_CREDIT } from "@/lib/credits-plans";
+import { pounds, PRO_PENCE, SEAT_PENCE } from "@/lib/legal/offer";
 import { canWithdraw, currentContract } from "@/lib/contracts";
 import { salesOpen } from "@/lib/ops/sales";
 import { isDepartmentAdmin, requireTeacher } from "@/lib/session";
@@ -40,11 +42,12 @@ export default async function Plans({ searchParams }: { searchParams: Promise<{ 
         {sp.setup || !ready ? <Notice>Paid plans aren't open yet. You can keep using the free plan.</Notice> : null}
         {personal.cancelAtPeriodEnd && personal.periodEnd ? <Notice>Pro is cancelled and stays on until {d(personal.periodEnd)}.</Notice> : null}
       </div>
-      <Panel className="mb-6 grid gap-5 sm:grid-cols-2">
+      {demoOpen() ? <div className="mb-4"><Notice tone="info">This is a demo copy, so everything is open and papers cost nothing to make.</Notice></div> : null}
+      <Panel className="mb-6">
         {usage.department ? (
           <div>
             <div className="flex justify-between text-sm">
-              <span>Your share this term</span>
+              <span>Your share this month</span>
               <span className="font-semibold">
                 {usage.department.mine} of {usage.department.myLimit}
               </span>
@@ -64,33 +67,22 @@ export default async function Plans({ searchParams }: { searchParams: Promise<{ 
             <div className="mt-1.5">
               <Meter value={usage.weekly.used} max={usage.weekly.limit} label="Weekly credits used" />
             </div>
-            <p className="m-0 mt-1 text-[13px] text-text-3">Resets on Monday</p>
+            <p className="m-0 mt-1 text-[13px] text-text-3">Refills on Monday</p>
           </div>
         )}
-        <div>
-          <div className="flex justify-between text-sm">
-            <span>Last 5 hours</span>
-            <span className="font-semibold">
-              {usage.window.used} of {usage.window.limit} used
-            </span>
-          </div>
-          <div className="mt-1.5">
-            <Meter value={usage.window.used} max={usage.window.limit} label="5-hour credits used" />
-          </div>
-        </div>
       </Panel>
       <div className="grid gap-4 md:grid-cols-3">
         <Panel className="flex flex-col gap-3">
           <h2 className="m-0 text-[20px] font-[680]">Free {plan.plan === "free" ? <Pill>Your plan</Pill> : null}</h2>
           <p className="m-0 text-[32px] font-[700] tracking-[-0.03em]">£0</p>
-          <p className="m-0 text-text-2">{PLANS.free.weekly} credits a week, about 10 class tests.</p>
+          <p className="m-0 text-text-2">{PLANS.free.weekly} credits a week, enough for a class test and a quiz. Every built-in design is included.</p>
         </Panel>
         <Panel className="flex flex-col gap-3 ring-2 ring-ink">
           <h2 className="m-0 text-[20px] font-[680]">Pro {plan.plan === "pro" ? <Pill>Your plan</Pill> : null}</h2>
           <p className="m-0">
-            <span className="text-[32px] font-[700] tracking-[-0.03em]">£7.99</span> <span className="text-text-3">a month</span>
+            <span className="text-[32px] font-[700] tracking-[-0.03em]">{pounds(PRO_PENCE)}</span> <span className="text-text-3">a month</span>
           </p>
-          <p className="m-0 text-text-2">{PLANS.pro.weekly} credits a week, your own templates, Classroom posting.</p>
+          <p className="m-0 text-text-2">{PLANS.pro.weekly} credits a week, about 7 class tests. Booklets, full mocks, your own templates, your crest and Classroom posting.</p>
           <div className="mt-auto">
             {hasPersonal ? (
               <div className="flex flex-col gap-2">
@@ -118,9 +110,9 @@ export default async function Plans({ searchParams }: { searchParams: Promise<{ 
         <Panel className="flex flex-col gap-3">
           <h2 className="m-0 text-[20px] font-[680]">School {plan.plan === "school" ? <Pill>Your plan</Pill> : null}</h2>
           <p className="m-0">
-            <span className="text-[32px] font-[700] tracking-[-0.03em]">£5</span> <span className="text-text-3">per teacher a month</span>
+            <span className="text-[32px] font-[700] tracking-[-0.03em]">£{SEAT_PENCE / 100}</span> <span className="text-text-3">per teacher a month</span>
           </p>
-          <p className="m-0 text-text-2">A shared pool for the department, with a fair limit for each teacher.</p>
+          <p className="m-0 text-text-2">Everything in Pro for the whole department, with a shared pool of {PLANS.school.monthlyPerSeat} credits a month for each teacher.</p>
           <div className="mt-auto">
             {plan.plan === "school" ? (
               admin ? (
@@ -156,7 +148,7 @@ export default async function Plans({ searchParams }: { searchParams: Promise<{ 
           </div>
         </Panel>
       </div>
-      <p className="mt-5 px-1 text-sm text-text-3">A quiz uses 1 credit, a class test 2, a mock paper 4 and a revision booklet 6. Remaking a question uses 1. Opening, editing and downloading is free.</p>
+      <p className="mt-5 px-1 text-sm text-text-3">Every {MARKS_PER_CREDIT} marks uses 1 credit, so a 40-mark class test uses 2. Remaking a question uses 1. Opening, editing and downloading is free.</p>
     </>
   );
 }
