@@ -1,4 +1,5 @@
 import * as z from "zod/v4";
+import { extrasSchema } from "./extras/spec";
 import { COMPONENTS, EDITABLE_JOINS, type Figures } from "./types";
 
 const words = (max: number) => z.string().max(max).refine((s) => !s.includes("\0"));
@@ -56,6 +57,7 @@ export const figuresSchema = z.strictObject({
   drawings: z.array(drawing).max(6).optional(),
   circuits: z.array(circuit).max(6).optional(),
   equations: z.array(words(200)).max(6).optional(),
+  extras: extrasSchema.optional(),
 }) satisfies z.ZodType<Partial<Figures>>;
 
 export const tablesSchema = z.array(z.strictObject({

@@ -2,6 +2,7 @@ import type { Art, Letter } from "@/lib/designs/art";
 import { circuitSheet } from "./circuit";
 import { drawingSheet } from "./drawing";
 import { equationSheet } from "./equation";
+import { describeExtra, drawExtra } from "./extras";
 import { chartSheet, graphSheet, type Sheet, type View } from "./plot";
 import type { Figure } from "./types";
 import { widthOf } from "./widths";
@@ -23,6 +24,8 @@ export function sheetOf(figure: Figure, view?: View): Sheet {
       return circuitSheet(figure.of);
     case "equations":
       return equationSheet(figure.of);
+    case "extra":
+      return drawExtra(figure.of).sheet;
   }
 }
 
@@ -115,5 +118,7 @@ export function describe(figure: Figure): string {
     }
     case "equations":
       return figure.of.join("; ");
+    case "extra":
+      return describeExtra(figure.of);
   }
 }

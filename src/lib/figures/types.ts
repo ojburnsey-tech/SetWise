@@ -1,3 +1,5 @@
+import type { Extra } from "./extras/types";
+
 export type Axis = { label: string; min: number; max: number; step: number; names?: string[] };
 
 export const JOINS = ["line", "curve", "points", "plotted line", "plotted curve"] as const;
@@ -48,7 +50,7 @@ export type Circuit = {
   components: { kind: (typeof COMPONENTS)[number]; label: string; branch: number; voltmeter: string }[];
 };
 
-export type Figures = { graphs: Graph[]; charts: Chart[]; drawings: Drawing[]; circuits: Circuit[]; equations: string[] };
+export type Figures = { graphs: Graph[]; charts: Chart[]; drawings: Drawing[]; circuits: Circuit[]; equations: string[]; extras: Extra[] };
 
 export type HasFigures = { figures?: Partial<Figures> | null };
 
@@ -57,7 +59,8 @@ export type Figure =
   | { kind: "chart"; of: Chart }
   | { kind: "drawing"; of: Drawing }
   | { kind: "circuit"; of: Circuit }
-  | { kind: "equations"; of: string[] };
+  | { kind: "equations"; of: string[] }
+  | { kind: "extra"; of: Extra };
 
 export function figuresOf({ figures }: HasFigures): Figure[] {
   if (!figures) return [];
@@ -67,6 +70,7 @@ export function figuresOf({ figures }: HasFigures): Figure[] {
     ...(figures.charts ?? []).map((of) => ({ kind: "chart" as const, of })),
     ...(figures.drawings ?? []).map((of) => ({ kind: "drawing" as const, of })),
     ...(figures.circuits ?? []).map((of) => ({ kind: "circuit" as const, of })),
+    ...(figures.extras ?? []).map((of) => ({ kind: "extra" as const, of })),
   ];
 }
 

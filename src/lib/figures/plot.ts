@@ -21,9 +21,9 @@ export const letter = (text: string, x: number, y: number, extra: Partial<Letter
 
 const tidy = (value: number) => Number(value.toPrecision(10));
 export const steps = (axis: Axis) => Math.round((axis.max - axis.min) / axis.step);
-const ticks = (axis: Axis) => Array.from({ length: steps(axis) + 1 }, (_, i) => tidy(axis.min + i * axis.step));
+export const ticks = (axis: Axis) => Array.from({ length: steps(axis) + 1 }, (_, i) => tidy(axis.min + i * axis.step));
 
-function ticklabel(value: number, axis: Axis) {
+export function ticklabel(value: number, axis: Axis) {
   const places = Math.min(6, Math.max(0, ...ticks(axis).map((tick) => (String(tick).split(".")[1] ?? "").length)));
   const fixed = Math.abs(value).toFixed(places);
   const [whole, part] = fixed.split(".");
@@ -113,7 +113,7 @@ function key(sheet: Sheet, items: { name: string; mark: (x: number, y: number) =
   }
 }
 
-const cross = (x: number, y: number): Shape => ({ d: `${line(x - 3, y - 3, x + 3, y + 3)} ${line(x - 3, y + 3, x + 3, y - 3)}`, stroke: INK, width: 1.2 });
+export const cross = (x: number, y: number): Shape => ({ d: `${line(x - 3, y - 3, x + 3, y + 3)} ${line(x - 3, y + 3, x + 3, y - 3)}`, stroke: INK, width: 1.2 });
 const ring = (x: number, y: number): Shape => ({ d: `${line(x - 3.2, y, x, y - 3.2)} L${x + 3.2} ${y} L${x} ${y + 3.2} Z`, stroke: INK, fill: "#FFFFFF", width: 1.1 });
 const MARKS = [cross, ring];
 

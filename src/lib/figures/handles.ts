@@ -1,5 +1,6 @@
 import type { Figure, View } from "./index";
 import { sheetOf } from "./index";
+import { drawExtra } from "./extras";
 import { chartBars, chartFrame, divisions, graphFrame, steps } from "./plot";
 import type { Axis, Chart, Circuit, Drawing, Graph } from "./types";
 
@@ -179,6 +180,12 @@ export function handlesOf(figure: Figure, view?: View): Handle[] {
       return circuitHandles(figure.of, sheetOf(figure).spots ?? []);
     case "equations":
       return [];
+    case "extra":
+      return drawExtra(figure.of).grips.map(({ set, nudge, ...grip }) => ({
+        ...grip,
+        move: set && ((to) => ({ kind: "extra", of: set(to) })),
+        nudge: nudge && ((dx, dy) => ({ kind: "extra", of: nudge(dx, dy) })),
+      }));
   }
 }
 
