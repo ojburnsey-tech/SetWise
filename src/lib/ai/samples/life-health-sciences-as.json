@@ -1,0 +1,1171 @@
+{
+ "subject": "ccea-life-and-health-sciences",
+ "unit": "AS 3",
+ "kind": "mock",
+ "marks": 75,
+ "minutes": 90,
+ "plan": {
+  "title": "Chemical aspects of industry: practice paper",
+  "instructions": [
+   "Answer all questions.",
+   "Show your working in calculations.",
+   "Relative atomic masses: H = 1, C = 12, N = 14, O = 16, Na = 23, Mg = 24, S = 32, Cl = 35.5, Ca = 40."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Chemical calculations",
+      "commandWord": "Write",
+      "focus": "Balanced equation for calcium carbonate and hydrochloric acid"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Chemical calculations",
+      "commandWord": "Calculate",
+      "focus": "Relative formula mass of calcium carbonate"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Chemical calculations",
+      "commandWord": "Define",
+      "focus": "Meaning of the mole"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Chemical calculations",
+      "commandWord": "Calculate",
+      "focus": "Moles of calcium carbonate in a tablet"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Chemical calculations",
+      "commandWord": "Calculate",
+      "focus": "Mass of hydrogen chloride neutralised by a tablet"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Chemical calculations",
+      "commandWord": "Suggest",
+      "focus": "Effect felt by the patient"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Chemical calculations",
+      "commandWord": "Name",
+      "focus": "Another antacid compound"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Chemical calculations",
+      "commandWord": "State",
+      "focus": "Type of reaction in the stomach"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Volumetric analysis",
+      "commandWord": "Describe",
+      "focus": "Procedure for an accurate titration"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Volumetric analysis",
+      "commandWord": "Explain",
+      "focus": "Choice of indicator"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Volumetric analysis",
+      "commandWord": "Calculate",
+      "focus": "Mean titre from concordant results"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Volumetric analysis",
+      "commandWord": "Calculate",
+      "focus": "Moles of sodium hydroxide in the mean titre"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Volumetric analysis",
+      "commandWord": "State",
+      "focus": "Moles of ethanoic acid in the sample"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Volumetric analysis",
+      "commandWord": "Calculate",
+      "focus": "Concentration of the diluted vinegar"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Volumetric analysis",
+      "commandWord": "Calculate",
+      "focus": "Concentration of the original vinegar in g/dm³"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Equilibrium",
+      "commandWord": "Explain",
+      "focus": "Conditions used in the Haber process as a compromise"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Energetics",
+      "commandWord": "Define",
+      "focus": "Standard enthalpy of combustion"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Energetics",
+      "commandWord": "Calculate",
+      "focus": "Temperature rise of the water"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Energetics",
+      "commandWord": "Calculate",
+      "focus": "Mass of ethanol burned"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Energetics",
+      "commandWord": "Calculate",
+      "focus": "Heat gained by the water"
+     },
+     {
+      "label": "(e)",
+      "marks": 4,
+      "topic": "Energetics",
+      "commandWord": "Determine",
+      "focus": "Enthalpy of combustion of ethanol from the results"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Energetics",
+      "commandWord": "Suggest",
+      "focus": "Reason for a low experimental value"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Energetics",
+      "commandWord": "Describe",
+      "focus": "Improvements to the method"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Kinetics",
+      "commandWord": "Explain",
+      "focus": "Effect of temperature on rate using collision theory"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Kinetics",
+      "commandWord": "Define",
+      "focus": "Meaning of activation energy"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Kinetics",
+      "commandWord": "What",
+      "focus": "Meaning of a heterogeneous catalyst"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Kinetics",
+      "commandWord": "Describe",
+      "focus": "Stages of catalysis on a solid surface"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Kinetics",
+      "commandWord": "Calculate",
+      "focus": "Mean rate of gas production from a graph"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Kinetics",
+      "commandWord": "Explain",
+      "focus": "Shape of the volume and time curve"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Kinetics",
+      "commandWord": "Suggest",
+      "focus": "Why a catalyst is used as a powder"
+     },
+     {
+      "label": "(h)",
+      "marks": 3,
+      "topic": "Kinetics",
+      "commandWord": "Explain",
+      "focus": "Benefits of catalysts to industry and the environment"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Kinetics",
+      "commandWord": "State",
+      "focus": "Mass of a catalyst after a reaction"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Industrial processes",
+      "commandWord": "Compare",
+      "focus": "Batch and continuous production"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Industrial processes",
+      "commandWord": "Discuss",
+      "focus": "Moving a medicine from laboratory to factory scale"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Chemical calculations",
+      "commandWord": "Calculate",
+      "focus": "Percentage yield of a batch"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Industrial processes",
+      "commandWord": "Identify",
+      "focus": "A fixed cost"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Industrial processes",
+      "commandWord": "Explain",
+      "focus": "Reducing waste through solvent recovery"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "A company makes indigestion tablets that contain calcium carbonate.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write a balanced equation for the reaction of calcium carbonate with hydrochloric acid.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the relative formula mass of calcium carbonate.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Define the term mole.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "An indigestion tablet contains 0.50 g of calcium carbonate. Calculate the number of moles of calcium carbonate in the tablet.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Calculate the mass of hydrogen chloride that would react with the calcium carbonate in one tablet.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Suggest why a patient may burp after taking the tablet.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Name one other compound that is used to neutralise excess stomach acid.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "State the type of reaction that takes place when the tablet acts on stomach acid.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Correct formulae: CaCO₃, HCl, CaCl₂, H₂O and CO₂ [1]",
+      "Correct balancing: CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "40 + 12 + (3 × 16) = 100 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "40+12+3*16",
+       "right": "100",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "The amount of substance that contains the same number of particles as there are atoms in 12 g of carbon-12, or that contains the Avogadro number of particles [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "0.50 ÷ 100 = 0.0050 mol [1]",
+      "Allow a value carried forward from the relative formula mass."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.5/100",
+       "right": "0.005",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Moles of HCl = 2 × 0.0050 = 0.010 mol [1]",
+      "Mass = 0.010 × 36.5 = 0.365 g [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*0.005*36.5",
+       "right": "0.365",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Carbon dioxide gas is produced in the stomach [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Magnesium hydroxide, aluminium hydroxide or sodium hydrogencarbonate [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "Neutralisation [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂\n(b) 40 + 12 + (3 × 16) = 100\n(c) One mole is the amount of a substance that contains the Avogadro number of particles.\n(d) 0.50 ÷ 100 = 0.0050 mol\n(e) The equation shows that 1 mole of calcium carbonate reacts with 2 moles of hydrogen chloride, so 2 × 0.0050 = 0.010 mol is needed. The mass is 0.010 × 36.5 = 0.365 g.\n(f) The reaction produces carbon dioxide gas in the stomach.\n(g) Magnesium hydroxide\n(h) Neutralisation"
+  },
+  {
+   "stem": "A technician in a food laboratory checks the concentration of ethanoic acid in vinegar. The vinegar is diluted by a factor of ten and titrated with 0.100 mol/dm³ sodium hydroxide solution.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how the technician should carry out the titration to obtain an accurate result, once the burette has been filled with sodium hydroxide solution.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why phenolphthalein is suitable for this titration.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the mean titre, using only the concordant results.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Calculate the number of moles of sodium hydroxide in the mean titre.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "One mole of ethanoic acid reacts with one mole of sodium hydroxide. State the number of moles of ethanoic acid in 25.0 cm³ of the diluted vinegar.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Calculate the concentration of ethanoic acid in the diluted vinegar, in mol/dm³.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "The original vinegar was ten times as concentrated. Calculate its concentration in g/dm³. The relative formula mass of ethanoic acid is 60.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Use a pipette and safety filler to transfer 25.0 cm³ of the vinegar solution to a conical flask [1]",
+      "Add two or three drops of phenolphthalein [1]",
+      "Add the alkali with swirling, drop by drop near the end point, until a pale pink colour remains [1]",
+      "Record the volume to 0.05 cm³ and repeat until results agree within 0.1 cm³ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Its colour changes in the pH range of the rapid change for a weak acid with a strong alkali [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Uses 24.10 and 24.20, and leaves out the rough result and 24.55 [1]",
+      "(24.10 + 24.20) ÷ 2 = 24.15 cm³ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(24.10+24.20)/2",
+       "right": "24.15",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "0.100 × 24.15 ÷ 1000 = 0.002415 mol [1]",
+      "Allow a value carried forward."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.1*24.15/1000",
+       "right": "0.002415",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "0.002415 mol [1]",
+      "Allow a value carried forward."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "0.002415 ÷ 0.0250 = 0.0966 mol/dm³ [1]",
+      "Allow a value carried forward."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.002415/0.025",
+       "right": "0.0966",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "0.0966 × 10 × 60 = 57.96 g/dm³ [1]",
+      "Accept 58.0. Allow a value carried forward."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.0966*10*60",
+       "right": "57.96",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Use a pipette and safety filler to put 25.0 cm³ of the diluted vinegar into a conical flask, and add a few drops of phenolphthalein. Run in the sodium hydroxide while swirling the flask. Near the end point add it one drop at a time, until a pale pink colour remains. Read the burette at the bottom of the meniscus to the nearest 0.05 cm³, and repeat until two results agree within 0.1 cm³.\n(b) It changes colour within the steep part of the pH change when a weak acid is titrated with a strong alkali.\n(c) The results 24.10 and 24.20 are concordant. The mean is (24.10 + 24.20) ÷ 2 = 24.15 cm³.\n(d) 0.100 × 24.15 ÷ 1000 = 0.002415 mol\n(e) 0.002415 mol\n(f) 0.002415 ÷ 0.0250 = 0.0966 mol/dm³\n(g) 0.0966 × 10 × 60 = 57.96 g/dm³",
+   "tables": [
+    {
+     "caption": "Titration results",
+     "columns": [
+      "",
+      "Rough",
+      "1",
+      "2",
+      "3"
+     ],
+     "rows": [
+      [
+       "Volume of sodium hydroxide (cm³)",
+       "24.90",
+       "24.10",
+       "24.55",
+       "24.20"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Ammonia is made in the Haber process: N₂ + 3H₂ ⇌ 2NH₃. The forward reaction is exothermic. Explain why a temperature of about 450 °C, a pressure of about 200 atmospheres and an iron catalyst are used.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Temperature: a lower temperature gives a higher yield, because the forward reaction is exothermic, but the rate would be too slow. 450 °C is a compromise between yield and rate.",
+      "Pressure: four moles of gas form two, so a high pressure moves the equilibrium to the right and increases the rate. Very high pressures need costly, strong equipment and more energy.",
+      "Catalyst: iron increases the rate in both directions by lowering the activation energy. It has no effect on the yield, but it allows a lower temperature to be used.",
+      "Unreacted gases are recycled."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Detailed and accurate explanation in a logical order, with correct scientific terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Several correct points, with some gaps in the explanation or order."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two correct points."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The forward reaction is exothermic, so a low temperature would give the highest yield of ammonia. At a low temperature, however, few particles have enough energy to react and the process would be too slow. A temperature of about 450 °C is a compromise that gives a reasonable yield in a short time.\nThe equation shows that four moles of gas form two moles. A high pressure therefore moves the equilibrium to the right and increases the yield. It also brings the particles closer together, which increases the rate. A pressure far above 200 atmospheres would need stronger and more expensive equipment and more energy for compression.\nThe iron catalyst lowers the activation energy. It does not change the yield, because it speeds up both directions equally, but the reaction reaches equilibrium sooner and can run at a lower temperature than would otherwise be needed. Unreacted nitrogen and hydrogen are recycled."
+  },
+  {
+   "stem": "Ethanol is used as a fuel in some camping stoves. A student burned ethanol in a spirit burner to heat 150 g of water.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define standard enthalpy of combustion.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the temperature rise of the water.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the mass of ethanol that was burned.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Calculate the heat gained by the water, in kJ. The specific heat capacity of water is 4.18 J/g/°C.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Determine the enthalpy of combustion of ethanol, in kJ/mol, from these results. The formula of ethanol is C₂H₅OH.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(f)",
+     "text": "The accepted value is −1367 kJ/mol. Suggest one reason why the experimental value is much less exothermic.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Describe two improvements that would give a more accurate result.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The enthalpy change when one mole of a substance is burned completely in oxygen [1]",
+      "under standard conditions, with all substances in their standard states [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "42.5 − 19.0 = 23.5 °C [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "42.5-19",
+       "right": "23.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "187.42 − 186.50 = 0.92 g [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "187.42-186.50",
+       "right": "0.92",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "q = 150 × 4.18 × 23.5 [1]",
+      "= 14734.5 J = 14.7 kJ [1]",
+      "Allow values carried forward."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "150*4.18*23.5",
+       "right": "14734.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 4,
+     "guidance": [
+      "Relative formula mass = 46 [1]",
+      "Moles = 0.92 ÷ 46 = 0.020 [1]",
+      "14.7 ÷ 0.020 = 735 [1]",
+      "Negative sign, because the reaction is exothermic: −735 kJ/mol [1]",
+      "Accept −737 from the unrounded value. Allow values carried forward."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.92/46",
+       "right": "0.02",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "14.7/0.02",
+       "right": "735",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: heat lost to the air; heat absorbed by the beaker; incomplete combustion; evaporation of ethanol from the wick [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: use a draught shield; put a lid on the container; use a copper can in place of glass; stir the water; reduce the distance between flame and container; cap the burner until it is weighed [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) It is the enthalpy change when one mole of a substance is completely burned in oxygen under standard conditions.\n(b) 42.5 − 19.0 = 23.5 °C\n(c) 187.42 − 186.50 = 0.92 g\n(d) q = mcΔT = 150 × 4.18 × 23.5 = 14734.5 J, which is 14.7 kJ.\n(e) The relative formula mass of ethanol is 46, so 0.92 ÷ 46 = 0.020 mol was burned. The heat released for each mole is 14.7 ÷ 0.020 = 735 kJ. The reaction is exothermic, so the enthalpy of combustion is −735 kJ/mol.\n(f) Some of the heat was lost to the surrounding air.\n(g) Place a draught shield around the flame, and put a lid on the container of water.",
+   "tables": [
+    {
+     "caption": "Results",
+     "columns": [
+      "Measurement",
+      "Start",
+      "End"
+     ],
+     "rows": [
+      [
+       "Mass of burner and ethanol (g)",
+       "187.42",
+       "186.50"
+      ],
+      [
+       "Temperature of water (°C)",
+       "19.0",
+       "42.5"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain, in terms of particles, why an increase in temperature increases the rate of a reaction.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Define activation energy.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What is a heterogeneous catalyst?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Describe how a solid catalyst speeds up a reaction between two gases.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "The graph shows the volume of oxygen that was released from hydrogen peroxide with a catalyst. Calculate the mean rate of reaction in the first 20 seconds.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Explain the shape of the graph.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "Suggest why the catalyst was used as a powder and not as a single lump.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "Explain why the use of catalysts can benefit both a company and the environment.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(i)",
+     "text": "State what happens to the mass of a catalyst during a reaction.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Particles move faster and collide more often [1]",
+      "More particles have energy equal to or greater than the activation energy [1]",
+      "so there are more successful collisions each second [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "The minimum energy that colliding particles need for a reaction to take place [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "A catalyst that is in a different physical state from the reactants [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "The gas particles are adsorbed onto active sites on the surface [1]",
+      "Bonds are weakened and the reaction takes place on the surface [1]",
+      "The products are desorbed, which leaves the sites free [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Reads 36 cm³ at 20 s [1]",
+      "36 ÷ 20 = 1.8 cm³/s [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "36/20",
+       "right": "1.8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "It is steepest at the start, when the concentration of hydrogen peroxide is highest [1]",
+      "It becomes less steep as the hydrogen peroxide is used up and collisions are less frequent [1]",
+      "It is level after 60 seconds, because the reaction has finished [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "A powder has a larger surface area [1]",
+      "so more active sites are available and the rate is higher [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 3,
+     "guidance": [
+      "A lower temperature can be used, so less energy is needed [1]",
+      "which reduces the cost to the company [1]",
+      "and reduces carbon dioxide from burning fuels [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "It does not change [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) At a higher temperature the particles move faster, so they collide more often. More of them have at least the activation energy, so there are more successful collisions each second.\n(b) The minimum energy that colliding particles must have in order to react\n(c) A catalyst in a different physical state from the reactants\n(d) The gas molecules are adsorbed onto active sites on the surface. Their bonds are weakened, so they react more easily there. The products then leave the surface, and the sites are free to be used again.\n(e) At 20 seconds the volume is 36 cm³, so the mean rate is 36 ÷ 20 = 1.8 cm³/s.\n(f) The curve is steepest at the start, when the concentration of hydrogen peroxide is highest. It becomes less steep as the hydrogen peroxide is used up, because there are fewer collisions each second. It is level from 60 seconds because all of the hydrogen peroxide has reacted.\n(g) A powder has a larger surface area, so more active sites are available and the reaction is faster.\n(h) A catalyst lets the reaction run at a lower temperature. The company spends less on energy, and less fuel is burned, so less carbon dioxide is released.\n(i) It stays the same.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Volume of oxygen released over time",
+      "x": {
+       "label": "Time (s)",
+       "min": 0,
+       "max": 80,
+       "step": 10
+      },
+      "y": {
+       "label": "Volume of oxygen (cm³)",
+       "min": 0,
+       "max": 60,
+       "step": 6
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "plotted curve",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 10,
+          "y": 22
+         },
+         {
+          "x": 20,
+          "y": 36
+         },
+         {
+          "x": 30,
+          "y": 44
+         },
+         {
+          "x": 40,
+          "y": 49
+         },
+         {
+          "x": 50,
+          "y": 52
+         },
+         {
+          "x": 60,
+          "y": 54
+         },
+         {
+          "x": 70,
+          "y": 54
+         },
+         {
+          "x": 80,
+          "y": 54
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Compare batch production with continuous production.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "A company has made 50 g of a new medicine in a laboratory. It now plans to make 200 kg batches. Discuss the problems that the company must solve when it scales up the process.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "The company expects to make 250 kg of the medicine in a batch, but makes 205 kg. Calculate the percentage yield, and give one reason why it is less than 100%.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Identify one fixed cost of the factory.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Explain why the company should recover the solvent used in the process.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Batch makes a fixed amount and then stops, while continuous production runs without a break [1]",
+      "Batch is flexible, because the same equipment can make different products, but continuous plant usually makes one product [1]",
+      "Continuous production has a high set-up cost but a lower cost for each tonne [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Heat: a large vessel has less surface area for its volume, so heat from an exothermic reaction is harder to remove. Cooling coils are needed.",
+      "Mixing: a large volume is harder to stir evenly, which affects the rate and purity.",
+      "Safety: larger amounts of flammable or toxic substances need controls, training and emergency plans.",
+      "Purity and method: a laboratory method such as filtering through a funnel may not work on a large scale. Each batch must be tested.",
+      "Cost and waste: solvents should be recovered, and a pilot plant tests the process first."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Detailed and accurate explanation in a logical order, with correct scientific terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Several correct points, with some gaps in the explanation or order."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two correct points."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "205 ÷ 250 × 100 [1]",
+      "= 82% [1]",
+      "Reason: product lost in transfer or purification, side reactions or an incomplete reaction [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "205/250*100",
+       "right": "82",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: rent; insurance; cost of equipment; permanent staff salaries [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Less new solvent has to be bought, so variable costs fall [1]",
+      "Less waste has to be treated or removed [1]",
+      "Less solvent escapes to air or water, where it could harm living things [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) In batch production a fixed amount is made and the equipment is then cleaned, while continuous production runs all the time. Batch equipment can be used for different products, but a continuous plant normally makes only one. A continuous plant costs more to build, but each tonne costs less to make.\n(b) Heat is likely to be the first problem. A large vessel has a small surface area for its volume, so heat from an exothermic reaction escapes slowly and the temperature could rise out of control. The company will need cooling coils and sensors. Stirring is also harder. If the reactants are not mixed evenly, some parts of the vessel will react faster than others, and the medicine may contain more impurities.\nHandling 200 kg of product also brings new risks. Solvents that are safe in a small flask could cause a serious fire in a factory, so ventilation, training and emergency plans are needed. The amount of waste increases too, and solvents should be recovered and used again to reduce cost and pollution.\nThe company should build a small pilot plant first. This would show whether the yield and purity can be kept up before money is spent on full-size equipment. Every batch will still need to be tested, because patients depend on its purity.\n(c) 205 ÷ 250 × 100 = 82%. Some product is lost when it is filtered and purified.\n(d) Rent\n(e) Recovered solvent can be used again, so the company buys less and its variable costs fall. It also pays less for waste treatment. Less solvent escapes into the air and water, where it could harm wildlife."
+  }
+ ]
+}

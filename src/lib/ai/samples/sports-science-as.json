@@ -1,0 +1,818 @@
+{
+ "subject": "ccea-sports-science",
+ "unit": "AS 2",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 120,
+ "plan": {
+  "title": "The active leisure industry: practice paper",
+  "instructions": [
+   "Answer all questions.",
+   "Quality of written communication is assessed in questions worth eight marks or more."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Lifestyle and health",
+      "commandWord": "Define",
+      "focus": "Meaning of physical fitness"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Lifestyle and health",
+      "commandWord": "Define",
+      "focus": "Meaning of exercise"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Lifestyle and health",
+      "commandWord": "Outline",
+      "focus": "Three social benefits of taking part in activity"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Lifestyle and health",
+      "commandWord": "Explain",
+      "focus": "How exercise can reduce stress"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Lifestyle and health",
+      "commandWord": "Describe",
+      "focus": "Effects of ageing on fitness"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Lifestyle and health",
+      "commandWord": "Identify",
+      "focus": "Two diseases linked to inactivity"
+     },
+     {
+      "label": "(g)",
+      "marks": 8,
+      "topic": "Lifestyle and health",
+      "commandWord": "Discuss",
+      "focus": "Effects of smoking and alcohol on health and performance"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Nutrition for health and exercise",
+      "commandWord": "Explain",
+      "focus": "Role of carbohydrate in endurance activity"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Nutrition for health and exercise",
+      "commandWord": "Describe",
+      "focus": "Functions of protein, iron and calcium"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Nutrition for health and exercise",
+      "commandWord": "Explain",
+      "focus": "Effects of dehydration on performance"
+     },
+     {
+      "label": "(d)",
+      "marks": 6,
+      "topic": "Nutrition for health and exercise",
+      "commandWord": "Compare",
+      "focus": "Food and fluid strategies before, during and after a half marathon"
+     },
+     {
+      "label": "(e)",
+      "marks": 4,
+      "topic": "Nutrition for health and exercise",
+      "commandWord": "Analyse",
+      "focus": "Energy intake and use of two people from supplied data"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "The active leisure industry",
+      "commandWord": "Describe",
+      "focus": "Three components of the active leisure industry"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "The active leisure industry",
+      "commandWord": "Explain",
+      "focus": "Aims and funding of a public sector leisure centre"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "The active leisure industry",
+      "commandWord": "Compare",
+      "focus": "Private and voluntary sector providers"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Safety in active leisure",
+      "commandWord": "Explain",
+      "focus": "Purpose of screening before exercise"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Safety in active leisure",
+      "commandWord": "Describe",
+      "focus": "Stages of a warm-up"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Safety in active leisure",
+      "commandWord": "Identify",
+      "focus": "Hazard, risk and control measure at a swimming pool"
+     },
+     {
+      "label": "(g)",
+      "marks": 3,
+      "topic": "Barriers to participation",
+      "commandWord": "Outline",
+      "focus": "Three barriers faced by a parent of young children"
+     },
+     {
+      "label": "(h)",
+      "marks": 3,
+      "topic": "Barriers to participation",
+      "commandWord": "Explain",
+      "focus": "Ways to improve access for wheelchair users"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Enhancing fitness",
+      "commandWord": "Define",
+      "focus": "Cardiovascular endurance, flexibility and muscular endurance"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Enhancing fitness",
+      "commandWord": "Explain",
+      "focus": "Skill-related components in badminton"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Enhancing fitness",
+      "commandWord": "Describe",
+      "focus": "Principle of progressive overload in a running programme"
+     },
+     {
+      "label": "(d)",
+      "marks": 8,
+      "topic": "Enhancing fitness",
+      "commandWord": "Evaluate",
+      "focus": "Interval and continuous training for a hockey player"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 10,
+      "topic": "Health of the nation",
+      "commandWord": "Discuss",
+      "focus": "Patterns of activity in supplied data and ways to increase activity"
+     },
+     {
+      "label": "(b)",
+      "marks": 10,
+      "topic": "Barriers to participation",
+      "commandWord": "Evaluate",
+      "focus": "Effectiveness of measures to increase teenage participation"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define physical fitness.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Define exercise.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Outline three social benefits of taking part regularly in physical activity.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Explain how physical activity can help a person to manage stress.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Describe two effects of ageing on physical fitness.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Identify two diseases that are linked to a lack of physical activity.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Discuss the effects of smoking and alcohol on the health and performance of a club footballer.",
+     "marks": 8,
+     "answerLines": 16
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The ability to meet the physical demands of daily life or sport without excessive tiredness [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Planned, structured and repeated physical activity that is done to maintain or improve fitness [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: meeting people and making friends; learning to work as a team; feeling part of a community; developing communication or leadership; spending time with family [3]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Endorphins are released, which improve mood [1]",
+      "Attention moves away from the cause of the stress [1]",
+      "Sleep improves, or muscle tension falls, so the person copes better [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: maximum heart rate falls; muscle mass and strength fall; joints become less flexible; bone density falls; reactions become slower; recovery takes longer [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: coronary heart disease; type 2 diabetes; stroke; osteoporosis; some cancers, such as bowel cancer [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 8,
+     "guidance": [
+      "Smoking: carbon monoxide combines with haemoglobin, so less oxygen reaches the muscles; tar and irritation narrow the airways; endurance falls; long-term risk of heart disease, cancer and lung disease.",
+      "Alcohol: slows reactions and affects judgement and coordination; increases urine output and so dehydration; disturbs sleep and slows recovery after a match; adds energy without useful nutrients; long-term liver damage and high blood pressure.",
+      "Discussion: an occasional drink well away from a match has less effect than regular smoking; club culture may encourage drinking after matches; effects may go unnoticed at a young age.",
+      "An answer on only one drug cannot go beyond 5 marks."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–8",
+       "descriptor": "Detailed, accurate points are explained and applied to the question. Technical terms are used correctly and writing is clear."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Relevant points with some explanation, though application or balance is limited."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic points with little explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The ability to meet the physical demands of daily life without becoming too tired\n(b) Planned and repeated physical activity that aims to improve or maintain fitness\n(c) A person can make new friends, learn to work with others in a team, and feel part of the local community.\n(d) Exercise releases endorphins, which improve mood. It takes the person's mind off the problem for a time. It also helps them to sleep, so they are better able to cope the next day.\n(e) Maximum heart rate falls with age, and muscle mass is gradually lost.\n(f) Coronary heart disease and type 2 diabetes\n(g) Smoking has a direct effect on endurance. Carbon monoxide in the smoke combines with haemoglobin, so the blood carries less oxygen to the working muscles. The airways also become narrower. A midfielder who smokes will tire earlier in the second half and take longer to recover between sprints. Over many years smoking greatly increases the risk of heart disease and lung cancer.\nAlcohol affects a player in a different way. It slows reactions and harms coordination and judgement, so drinking on the night before a match can lead to mistimed tackles. It also increases urine output and disturbs sleep. If a player drinks after a match, rehydration and muscle repair are slower, which reduces the quality of the next training session. Heavy drinking over a long period damages the liver and raises blood pressure.\nOne drink several days before a match is unlikely to change performance much, whereas regular smoking affects every match. The difficulty is that a young player may still feel fit and see no reason to stop, and drinking after a game may be part of life at the club. Coaches therefore need to explain the effects early."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why carbohydrate is important to a long-distance cyclist.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Describe the function of protein, of iron and of calcium in the body of a performer.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how dehydration affects performance in a warm sports hall.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Compare what a runner should eat and drink before, during and after a half marathon.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(e)",
+     "text": "Analyse the data in the table to show what is likely to happen to the body weight of each person.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "It is broken down to glucose and stored as glycogen in muscles and the liver [1]",
+      "Glycogen is a main source of energy in long rides at a steady, fairly high intensity [1]",
+      "When stores run low the cyclist tires and has to slow down [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Protein: growth and repair of muscle and other tissue [1]",
+      "Iron: forms haemoglobin, which carries oxygen [1]",
+      "Calcium: strong bones and teeth, or muscle contraction [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Blood volume falls, so the heart must beat faster to deliver oxygen [1]",
+      "Less sweat is produced, so body temperature rises [1]",
+      "Concentration and coordination fall, or fatigue starts earlier [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 6,
+     "guidance": [
+      "Before: a meal rich in carbohydrate about three hours before the start, low in fat and fibre [1]",
+      "with water taken in small amounts [1]",
+      "During: small amounts of water, or a sports drink with carbohydrate and salts [1]",
+      "which is absorbed quickly, while solid food may cause discomfort [1]",
+      "After: carbohydrate soon after finishing to refill glycogen stores [1]",
+      "with protein for repair and fluid to replace what was lost [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 4,
+     "guidance": [
+      "Aoife: 2250 − 2050 = 200 kcal more taken in than used each day [1]",
+      "so her weight is likely to rise slowly if this continues [1]",
+      "Martin: 2900 − 3150 = −250 kcal, so less is taken in than used [1]",
+      "so his weight is likely to fall [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2250-2050",
+       "right": "200",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "3150-2900",
+       "right": "250",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Carbohydrate is stored as glycogen in the muscles and liver. During a long ride, glycogen is one of the main fuels. If the stores run low, the cyclist becomes tired and has to slow down.\n(b) Protein repairs and builds muscle. Iron is needed to make haemoglobin, which carries oxygen in the blood. Calcium keeps bones strong.\n(c) As water is lost, blood volume falls and the heart has to beat faster. The body sweats less, so its temperature rises. The player tires earlier and finds it harder to concentrate.\n(d) About three hours before the race the runner should eat a meal that is rich in carbohydrate but low in fat and fibre, such as porridge, and should sip water. During the race the amounts are much smaller. A sports drink provides fluid, salts and some carbohydrate that is absorbed quickly, whereas solid food could cause stomach pain. Afterwards the runner can eat a full meal again. Carbohydrate refills the glycogen stores, and unlike the earlier meals this one should include plenty of protein to repair muscle. More fluid is needed at this stage than before the race, because sweat has to be replaced.\n(e) Aoife takes in 200 kcal a day more than she uses, because 2250 − 2050 = 200. If this continues, she is likely to gain weight slowly. Martin uses 250 kcal a day more than he takes in, because 3150 − 2900 = 250, so he is likely to lose weight.",
+   "tables": [
+    {
+     "caption": "Average daily energy for two adults (illustrative data)",
+     "columns": [
+      "Person",
+      "Energy taken in (kcal)",
+      "Energy used (kcal)"
+     ],
+     "rows": [
+      [
+       "Aoife",
+       "2250",
+       "2050"
+      ],
+      [
+       "Martin",
+       "2900",
+       "3150"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe three components of the active leisure industry.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how a public sector leisure centre is funded and what it aims to do.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Compare the private sector with the voluntary sector in active leisure.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why a new gym member should complete a health screening questionnaire before starting to exercise.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Describe the three stages of an effective warm-up for netball.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Identify one hazard at a public swimming pool, the harm that it could cause, and one way to control the risk.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "Outline three barriers that may prevent a parent of two young children from taking part in sport.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(h)",
+     "text": "Explain three ways in which a sports centre could increase participation by wheelchair users.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Any three, each with a brief description: sport and physical recreation; health and fitness clubs; outdoor activities; play and community recreation; sports clothing and equipment [3]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "It is run by or for a local council and funded partly by rates or taxes [1]",
+      "and partly by charges paid by users [1]",
+      "Its aim is to provide a service for the whole community, often with lower prices for some groups [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "A private gym aims to make a profit, but a voluntary club exists for its members or community [1]",
+      "Private providers are funded by owners, loans and fees, while voluntary clubs rely on subscriptions, grants and fundraising [1]",
+      "Private providers employ paid staff, while voluntary clubs depend mostly on volunteers [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "It can reveal a condition or injury, such as high blood pressure [1]",
+      "The instructor can refer the person to a doctor if there is a concern [1]",
+      "The programme can be set at a safe level for that person [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Pulse raiser, such as gentle jogging, which increases in pace [1]",
+      "Stretching or mobility work for the joints and muscles used [1]",
+      "Skill practice, such as passing and dodging [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "Hazard, such as a wet floor or deep water [1]",
+      "Matching harm, such as a head injury from a fall, or drowning [1]",
+      "Matching control, such as non-slip tiles and a no-running rule, or trained lifeguards [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: lack of time; cost of childcare; cost of membership; no crèche; sessions at unsuitable times; lack of confidence; no transport [3]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 3,
+     "guidance": [
+      "Ramps, lifts, wide doors and accessible changing rooms, so that users can enter and move around [1]",
+      "Adapted equipment or sessions, such as wheelchair basketball, so that there is a suitable activity [1]",
+      "Trained staff, or publicity that shows wheelchair users taking part, so that people feel welcome [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Sport and physical recreation includes clubs that play matches. The health and fitness sector includes gyms and exercise classes. Outdoor activities include climbing and canoeing centres.\n(b) A council leisure centre is paid for partly through rates and partly by the people who use it. It aims to serve the whole community, so it may offer lower prices to pensioners and people on low incomes.\n(c) A private gym aims to make a profit, while a voluntary club exists to serve its members. The gym is funded by its owners and membership fees, but the club relies on subscriptions, grants and fundraising. The gym has paid staff, and the club depends mostly on volunteers.\n(d) The answers may reveal a health condition or an old injury. The instructor can then ask the person to see a doctor first, or can plan a programme at a level that is safe for them.\n(e) The players first jog gently and build up the pace to raise the heart rate. They then stretch and move the joints that they will use, such as the shoulders and ankles. They finish with passing and dodging practice.\n(f) Hazard: a wet floor beside the pool. Harm: a swimmer could slip and break an arm. Control: lay non-slip tiles and enforce a rule against running.\n(g) The parent may have little free time, may be unable to pay for childcare, and may find that classes are held at bedtime.\n(h) Ramps and accessible changing rooms would allow wheelchair users to move around the building without help. Sports chairs and a weekly wheelchair basketball session would give them a suitable activity. Training for staff would make sure that they feel welcome and are supported properly."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define cardiovascular endurance, muscular endurance and flexibility.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why reaction time, agility and coordination are important to a badminton player.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Describe how progressive overload could be applied to a four-week running programme.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Evaluate the use of interval training and continuous training to improve the fitness of a hockey player.",
+     "marks": 8,
+     "answerLines": 16
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Cardiovascular endurance: ability of the heart and lungs to supply oxygen to working muscles over a long period [1]",
+      "Muscular endurance: ability of a muscle to contract repeatedly without tiring [1]",
+      "Flexibility: range of movement at a joint [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Reaction time: to respond quickly to a smash [1]",
+      "Agility: to change direction and reach the shuttle in any part of the court [1]",
+      "Coordination: to move the racket to meet the shuttle at the right moment [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "The body must work harder than it is used to [1]",
+      "The increase should be gradual, for example from 20 minutes in the first week to 23 minutes in the second [1]",
+      "The frequency, intensity or time can be changed, with rest to allow recovery [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 8,
+     "guidance": [
+      "Interval: periods of hard work with rest; matches the sprints and recovery of hockey; improves speed and the ability to recover; easy to overload by changing work or rest; demanding, with a higher risk of injury for beginners.",
+      "Continuous: steady work for at least 20 minutes; builds an aerobic base; helps recovery between sprints; little equipment; does not copy the changes of pace in a match and may become dull.",
+      "Judgement: continuous work in the early pre-season, then interval training nearer to and during the season, or a similar supported view.",
+      "An answer on only one method cannot go beyond 5 marks."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–8",
+       "descriptor": "Detailed, accurate points are explained and applied to the question. Technical terms are used correctly and writing is clear."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Relevant points with some explanation, though application or balance is limited."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic points with little explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Cardiovascular endurance is the ability of the heart and lungs to supply the muscles with oxygen for a long time. Muscular endurance is the ability of a muscle to work repeatedly without tiring. Flexibility is the range of movement at a joint.\n(b) A short reaction time helps the player to return a smash. Agility allows them to change direction quickly and reach a drop shot. Coordination lets them bring the racket to the shuttle at the right moment.\n(c) The runner must do slightly more than the body is used to. They could run for 20 minutes three times in the first week and add about three minutes to each run every week. Rest days should be kept so that the body can recover and adapt.\n(d) Hockey is played in short sprints separated by jogging or walking. Interval training copies this pattern. A player might sprint for 20 seconds and walk for 40 seconds, ten times. This improves speed and trains the body to recover quickly before the next sprint. The coach can make it harder by shortening the rest. It is demanding, though, and an unfit player who starts with hard intervals may be injured or give up.\nContinuous training, such as a steady 30-minute run, develops the aerobic system. A good aerobic base helps a player to recover between sprints and to keep going in the final quarter. It needs no equipment and is suitable for beginners. Its weakness is that it does not include the changes of speed and direction found in a match.\nThe two methods work best together. A player should use continuous running for the first few weeks of pre-season and then move to intervals as the season approaches. If time is limited during the season, interval training is the better choice, because it is closest to the demands of the game."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The table shows the percentage of adults in three areas who reached a recommended level of physical activity. Discuss what the data suggests, and how public health agencies could encourage more people to be active.",
+     "marks": 10,
+     "answerLines": 20
+    },
+    {
+     "label": "(b)",
+     "text": "Many teenagers stop taking part in sport when they leave school. Evaluate the measures that could be taken to prevent this.",
+     "marks": 10,
+     "answerLines": 20
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 10,
+     "guidance": [
+      "Data: Area A rose from 48% to 55%; Area B stayed almost the same at 41% and 42%; Area C fell from 52% to 46%.",
+      "Area A opened a path in the period, but other changes may explain the increase, so cause cannot be proved.",
+      "Limits: only two years are given; the size of the survey is unknown; people may overstate their own activity.",
+      "Agencies: media campaigns; free or cheap taster sessions; referral by a doctor to an exercise scheme; work with schools and employers; safer walking and cycling routes.",
+      "Discussion: information alone rarely changes behaviour; places, cost and time matter; actions should suit the area.",
+      "An answer that does not use the data cannot go beyond 7 marks."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "8–10",
+       "descriptor": "A thorough and balanced answer. Accurate points are fully explained, with examples and a supported conclusion where one is needed."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–7",
+       "descriptor": "A sound answer with several relevant points, some of them developed."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Basic points, mostly described and not explained."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 10,
+     "guidance": [
+      "Reasons for stopping: loss of school facilities and compulsory PE; exams, work and new interests; cost; lack of confidence; few links between schools and clubs.",
+      "Measures: links between schools and clubs; student discounts; less competitive activities; sessions chosen by teenagers; role models; phone reminders or social media; free transport.",
+      "Evaluation: discounts help those who want to take part but cannot pay; they do little for people who disliked sport at school; links with clubs depend on volunteers; fun sessions may attract new people but need funding.",
+      "A judgement should identify the most effective measure or combination, with a reason."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "8–10",
+       "descriptor": "A thorough and balanced answer. Accurate points are fully explained, with examples and a supported conclusion where one is needed."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–7",
+       "descriptor": "A sound answer with several relevant points, some of them developed."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Basic points, mostly described and not explained."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The data shows different patterns in the three areas. In Area A, the percentage of active adults rose by 7 points, from 48% to 55%. Area B hardly changed, moving from 41% to 42%, and it had the lowest figure in both years. In Area C the figure fell by 6 points to 46%.\nArea A opened a traffic-free path between the surveys, while Area C closed a leisure centre. This suggests that places to exercise affect how active people are. It does not prove it, because there may have been other changes, such as a rise in prices. People may also overstate how active they are, and two years are not enough to show a trend.\nPublic health agencies could run media campaigns to explain the benefits of activity. A campaign reaches many people cheaply, but most adults already know that exercise is good for them. It is more likely to work if it is linked to something practical, such as free taster sessions or a walking group that starts at a local health centre. Doctors can also refer inactive patients to a supervised exercise scheme, which gives support to people who lack confidence.\nAgencies should work with councils as well. In Area A a safe path seems to have helped, and similar routes would allow people to walk to work without paying for a gym. In Area C the first step could be to use school halls in the evening to replace the lost centre. The best approach would combine information, low cost and somewhere to go, and would be measured again after several years.\n(b) Teenagers lose several things when they leave school. PE lessons end, school teams stop, and pitches that were free now have to be booked. At the same time many of them start work or college and have less spare time.\nOne measure is to build links between schools and clubs before pupils leave. A club coach could lead sessions in the final year, so that pupils know someone when they first go to the club. This deals with the lack of confidence that stops many people from walking into a new place. It depends on volunteers who are free during the school day, however, and it helps mainly those who already enjoy sport.\nCheaper membership for people under 21 would help those who have little money. It is simple to introduce, but a discount will not attract somebody who disliked PE. For that group, the activity itself needs to change. Sessions without competition, such as dance, gym classes or casual five-a-side, may appeal to teenagers who were never picked for a team. Asking them what they want is likely to give better results than guessing.\nSocial media can spread news about sessions at a low cost, although seeing a post is not the same as turning up.\nIn my view, links between schools and clubs should come first, because the habit is easier to keep than to restart. They should be combined with informal sessions, since clubs alone would reach only the pupils who are already keen. A discount is useful support, but it should not be the main measure.",
+   "tables": [
+    {
+     "caption": "Adults reaching a recommended level of activity (illustrative data)",
+     "columns": [
+      "Area",
+      "First survey",
+      "Second survey, four years later",
+      "Change between the surveys"
+     ],
+     "rows": [
+      [
+       "A",
+       "48%",
+       "55%",
+       "Traffic-free path opened"
+      ],
+      [
+       "B",
+       "41%",
+       "42%",
+       "None"
+      ],
+      [
+       "C",
+       "52%",
+       "46%",
+       "Leisure centre closed"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

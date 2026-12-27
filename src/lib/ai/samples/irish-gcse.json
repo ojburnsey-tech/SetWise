@@ -1,0 +1,457 @@
+{
+ "subject": "ccea-gcse-irish",
+ "unit": "Unit 4 Higher",
+ "kind": "mock",
+ "marks": 60,
+ "minutes": 75,
+ "plan": {
+  "title": "Irish writing: practice paper",
+  "instructions": [
+   "Answer all questions in Irish unless you are told otherwise.",
+   "Check spelling, accents and lenition."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Write",
+      "focus": "Daily routine"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Write",
+      "focus": "A hobby"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Write",
+      "focus": "Last weekend"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "School life, studies and work",
+      "commandWord": "Write",
+      "focus": "A school rule"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Local, national and global areas",
+      "commandWord": "Write",
+      "focus": "Plan for next summer"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Home area with a description"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "School life, studies and work",
+      "commandWord": "Answer",
+      "focus": "Favourite subject and reason"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Last birthday"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Action to protect the environment"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "School life, studies and work",
+      "commandWord": "Answer",
+      "focus": "Future job and reason"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Comparison of adjectives"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Past tense and genitive"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Numbers and mutation"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Conditional clause"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Preposition with the article"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 30,
+      "topic": "Local, national and global areas",
+      "commandWord": "Write",
+      "focus": "Email about home area in past, present and future"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "Write one full sentence for each part.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write one sentence in Irish about when you get up on a school day.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Write one sentence in Irish about something that you enjoy doing with friends.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Write one sentence in Irish about something that you did last weekend.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(d)",
+     "text": "Write one sentence in Irish about a rule at your school.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(e)",
+     "text": "Write one sentence in Irish about what you will do next summer.",
+     "marks": 2,
+     "answerLines": 2
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: a time or routine [1]",
+      "Correct present tense and time phrase [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: an activity [1]",
+      "Correct structure for liking, with the verbal noun [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: an activity in the past [1]",
+      "Correct past tense form [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: a rule [1]",
+      "Correct expression for what is or is not allowed [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: a plan [1]",
+      "Correct future tense form [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Éirím ar a seacht a chlog gach lá scoile.\n(b) Is maith liom bheith ag imirt peile le mo chairde.\n(c) Chuaigh mé chuig an phictiúrlann Dé Sathairn.\n(d) Níl cead againn fón póca a úsáid sa rang.\n(e) Rachaidh mé go dtí an Spáinn le mo theaghlach an samhradh seo chugainn."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Answer in Irish: Cá bhfuil tú i do chónaí agus cad é mar atá an áit?",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Answer in Irish: Cad é an t-ábhar scoile is fearr leat agus cén fáth?",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Answer in Irish: Cad é a rinne tú ar do bhreithlá anuraidh?",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(d)",
+     "text": "Answer in Irish: Cad é a dhéanann tú leis an timpeallacht a chosaint?",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(e)",
+     "text": "Answer in Irish: Cén post ba mhaith leat a bheith agat amach anseo?",
+     "marks": 2,
+     "answerLines": 2
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: a place with a description [1]",
+      "Correct verbs and mutation [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: a subject with a reason [1]",
+      "Correct use of the copula and a linking word [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: how it was spent [1]",
+      "Correct past tense [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: one action [1]",
+      "Correct present tense [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: a job [1]",
+      "Correct conditional phrase and structure [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Tá mé i mo chónaí i nDún Geanainn agus is baile gnóthach é.\n(b) Is í an stair an t-ábhar is fearr liom mar tá sí suimiúil.\n(c) Bhí cóisir agam sa bhaile agus d'ith mé barraíocht cáca.\n(d) Déanaim athchúrsáil ar phlaisteach agus siúlaim ar scoil.\n(e) Ba mhaith liom bheith i mo bhanaltra mar is breá liom cuidiú le daoine."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Translate into Irish: My sister is older than me.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Translate into Irish: We had a history test yesterday.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Translate into Irish: There are three shops in the village.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(d)",
+     "text": "Translate into Irish: I would buy a new car if I had money.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(e)",
+     "text": "Translate into Irish: He gave the book to the teacher.",
+     "marks": 2,
+     "answerLines": 2
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Tá mo dheirfiúr, with lenition [1]",
+      "níos sine ná mé [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Bhí scrúdú staire, with the genitive [1]",
+      "againn inné [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Tá trí shiopa, with lenition and the singular form [1]",
+      "sa sráidbhaile [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Cheannóinn carr nua [1]",
+      "dá mbeadh airgead agam [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Thug sé an leabhar [1]",
+      "don mhúinteoir, with lenition [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Tá mo dheirfiúr níos sine ná mé.\n(b) Bhí scrúdú staire againn inné.\n(c) Tá trí shiopa sa sráidbhaile.\n(d) Cheannóinn carr nua dá mbeadh airgead agam.\n(e) Thug sé an leabhar don mhúinteoir."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write an email in Irish to your friend Sinéad about where you live. You must include:\n - what your town or village is like\n - something that you did there recently\n - a problem in the area\n - what you would change\n - your plans for the summer",
+     "marks": 30,
+     "answerLines": 60
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 30,
+     "guidance": [
+      "Content: all five bullets, with detail, opinions and reasons.",
+      "Time: present for the description, past for the recent event, conditional for the change and future for the plans.",
+      "Range: linking words, prepositional pronouns, verbal nouns, relative clauses, and \"dá\" with the conditional.",
+      "Accuracy: verb endings, lenition and eclipsis, accents, and the genitive in common phrases.",
+      "Accept the official standard and Ulster forms, such as \"fosta\", \"barraíocht\" and \"tig leat\".",
+      "An answer that leaves out two or more bullets cannot go beyond the middle level."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "25–30",
+       "descriptor": "All five bullets are covered in detail, with opinions and reasons. A wide range of vocabulary and structures, including past, present and future, is used with very few errors."
+      },
+      {
+       "level": "Level 4",
+       "marks": "19–24",
+       "descriptor": "All bullets are covered, most with some detail and opinion. Good range of vocabulary and tenses, and mostly accurate."
+      },
+      {
+       "level": "Level 3",
+       "marks": "13–18",
+       "descriptor": "Most bullets are covered with some detail. Some variety of language and more than one time frame. Errors rarely prevent understanding."
+      },
+      {
+       "level": "Level 2",
+       "marks": "7–12",
+       "descriptor": "Some bullets are covered in simple sentences. Limited range, with errors that sometimes make the meaning unclear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–6",
+       "descriptor": "A few relevant words or phrases, with little accurate language."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A Shinéad, a chara,\nGo raibh maith agat as do ríomhphost. Tá mé i mo chónaí i Machaire Fíolta, baile i gContae Dhoire. Tá cúpla siopa, leabharlann agus páirc dheas ann. Is maith liom an áit mar tá na daoine cairdiúil, ach bíonn sé ciúin san oíche.\nAn deireadh seachtaine seo caite bhí féile bheag ar an bhaile. Sheinn mé an fheadóg stáin le grúpa ón scoil. Bhí mé neirbhíseach ar dtús, ach bhain mé an-sult as. Ina dhiaidh sin d'ith muid sceallóga agus d'éist muid leis an cheol go dtí a deich a chlog.\nIs é an trácht an fhadhb is mó anseo. Bíonn barraíocht carranna ar an phríomhshráid gach maidin, agus níl sé sábháilte rothaíocht ar scoil. Bíonn bruscar sa pháirc fosta.\nDá mbeinn i mo mhéara, chuirfinn lána rothar ar an bhóthar. Thógfainn club óige fosta, mar níl áit ar bith ag daoine óga le bualadh le chéile nuair a bhíonn sé ag cur fearthainne.\nAn samhradh seo chugainn beidh post páirtaimseartha agam i gcaife. Ba mhaith liom airgead a shábháil le dul go dtí an Ghaeltacht. An mbeidh tú saor i mí Lúnasa? Tig leat fanacht linn, agus taispeánfaidh mé an baile duit.\nSlán go fóill,\nEoin"
+  }
+ ]
+}

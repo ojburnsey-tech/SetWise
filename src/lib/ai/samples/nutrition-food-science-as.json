@@ -1,0 +1,564 @@
+{
+ "subject": "ccea-nutrition-and-food-science",
+ "unit": "AS 2",
+ "kind": "mock",
+ "marks": 80,
+ "minutes": 90,
+ "plan": {
+  "title": "Diet, lifestyle and health: practice paper",
+  "instructions": [
+   "Answer all questions.",
+   "Section A is questions one to four. Section B is questions five to seven.",
+   "Quality of written communication is assessed in Section B."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Eating patterns",
+      "commandWord": "Identify",
+      "focus": "Age group that eats out most often"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Eating patterns",
+      "commandWord": "Compare",
+      "focus": "Differences between two age groups in the table"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Eating patterns",
+      "commandWord": "Explain",
+      "focus": "Effect of working patterns on eating"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Eating patterns",
+      "commandWord": "Discuss",
+      "focus": "Income as a barrier to healthy choice"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Energy balance",
+      "commandWord": "Define",
+      "focus": "Basal metabolic rate"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Energy balance",
+      "commandWord": "Explain",
+      "focus": "Reasons why basal metabolic rate differs"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Physical activity",
+      "commandWord": "Describe",
+      "focus": "Health benefits of regular activity"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Obesity",
+      "commandWord": "State",
+      "focus": "Two measures of body fatness"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Obesity",
+      "commandWord": "Evaluate",
+      "focus": "Usefulness of body mass index"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Alcohol",
+      "commandWord": "Explain",
+      "focus": "Nutritional effects of heavy drinking"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 15,
+      "topic": "Cardiovascular disease",
+      "commandWord": "Discuss",
+      "focus": "Diet and lifestyle in reducing the risk of cardiovascular disease"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 15,
+      "topic": "Type 2 diabetes",
+      "commandWord": "Examine",
+      "focus": "Causes and consequences of type 2 diabetes and its management"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 15,
+      "topic": "Cancer",
+      "commandWord": "Assess",
+      "focus": "Extent to which diet and lifestyle affect cancer risk"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Identify the age group that bought the most meals away from home.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Compare the eating patterns of people aged 18 to 29 with those of people aged 65 and over.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how changes in working patterns have affected what people eat.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "Discuss how a low income can be a barrier to a healthy diet.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "18 to 29 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Younger adults bought 4.6 meals a week away from home, compared with 1.2 for older people [1]",
+      "They cooked from basic ingredients on 2.9 days, while older people did so on 5.3 days [1]",
+      "Older people were more likely to eat at a table with others or to a routine, shown by 5.8 days with a regular evening meal compared with 3.4 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Longer hours or shift work leave less time to cook [1]",
+      "so ready meals and takeaways are used more often [1]",
+      "Shift workers eat at different times from their families [1]",
+      "so there are fewer shared meals and more snacks [1]",
+      "Accept: working from home, with an effect on cooking or snacking."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "Fruit, vegetables, fish and lean meat can cost more for each calorie than processed foods [1]",
+      "so families may choose cheap, filling foods that are high in fat, sugar or salt [1]",
+      "Without a car, a family may depend on a small local shop with less choice and higher prices [1]",
+      "Careful planning, frozen vegetables and pulses can reduce the cost, but need time, equipment and skill [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 18 to 29\n(b) People aged 18 to 29 bought 4.6 meals a week away from home, but people aged 65 and over bought only 1.2. The older group cooked from basic ingredients on 5.3 days a week, compared with 2.9 for the younger group. They also kept to a regular evening meal more often, on 5.8 days instead of 3.4.\n(c) Many people work long hours or have a long journey, so they have less time to cook and rely more on ready meals and takeaways. Shift work means that members of a family are at home at different times. They share fewer meals and may snack instead of eating a balanced meal.\n(d) Fresh fruit, fish and lean meat often cost more for the energy that they provide, so a family on a low income may choose cheap, filling foods that are high in fat or sugar. A family without a car may depend on a local shop with little choice. Frozen vegetables and pulses are good value, but using them well takes cooking skills, equipment and time, which not every household has.",
+   "tables": [
+    {
+     "caption": "Eating patterns by age group, average for each person each week (illustrative data)",
+     "columns": [
+      "Age group",
+      "Meals bought away from home",
+      "Days cooking from basic ingredients",
+      "Days with a regular evening meal"
+     ],
+     "rows": [
+      [
+       "18 to 29",
+       "4.6",
+       "2.9",
+       "3.4"
+      ],
+      [
+       "30 to 49",
+       "3.1",
+       "3.8",
+       "4.7"
+      ],
+      [
+       "50 to 64",
+       "2.0",
+       "4.6",
+       "5.2"
+      ],
+      [
+       "65 and over",
+       "1.2",
+       "5.3",
+       "5.8"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define the term basal metabolic rate.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why two adults of the same age may have different basal metabolic rates.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Describe three benefits to health of regular physical activity.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "The rate at which the body uses energy [1]",
+      "at complete rest, in a warm place and after fasting [1]",
+      "to keep vital functions going, such as breathing and heartbeat [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "A person with more muscle has a higher rate, because muscle uses more energy than fat at rest [1]",
+      "A larger body has more tissue to maintain [1]",
+      "Men usually have a higher rate than women, because they tend to have more lean tissue [1]",
+      "Accept: thyroid hormones, pregnancy, illness or genetics, explained."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Strengthens the heart and helps to control blood pressure [1]",
+      "Maintains bone density and muscle strength [1]",
+      "Improves mood and sleep and can reduce stress [1]",
+      "Accept: helps to maintain a healthy weight; improves insulin sensitivity."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Basal metabolic rate is the rate at which the body uses energy when it is at complete rest, warm and has not recently eaten. The energy keeps vital functions such as breathing and circulation going.\n(b) One adult may have more muscle, which uses more energy at rest than fat does. A taller and heavier adult has more tissue to maintain. Sex also matters, since men tend to carry more lean tissue than women.\n(c) Regular activity strengthens the heart and helps to control blood pressure. Weight-bearing exercise maintains bone density. Activity can also improve mood and help a person to sleep."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State two measures that are used to assess whether an adult is a healthy weight.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Evaluate the use of body mass index as a measure of obesity.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Body mass index [1]",
+      "Waist circumference, or waist to height ratio [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Useful: quick, cheap and needs only height and weight; allows large groups to be compared; linked to risk of disease across a population.",
+      "Limits: does not separate muscle from fat, so a rugby player may be classed as overweight; does not show where fat is stored; risk differs between ethnic groups; adult ranges do not suit children or pregnant women.",
+      "Judgement: useful as a first check, but better with waist measurement and other information."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Accurate points are explained in detail and linked to the question."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Some accurate points, with limited explanation."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two basic points."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Body mass index and waist circumference\n(b) Body mass index needs only height and weight, so it is quick and cheap. It allows a health service to compare large groups and follow changes over time, and across a population a higher figure is linked to a higher risk of disease.\nIt is less reliable for one person. It cannot tell muscle from fat, so a muscular athlete may be classed as overweight. It also gives no information on where fat is stored, although fat around the waist carries more risk. The adult ranges do not suit children or pregnant women, and risk begins at a lower figure in some ethnic groups.\nIt is a useful first check, but a waist measurement should be used with it before any conclusion is reached about an individual."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain how drinking large amounts of alcohol over a long period can affect a person's nutritional status.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Alcohol provides energy (7 kcal per gram) but almost no nutrients, so it can replace food or add to weight.",
+      "It can reduce appetite and damage the lining of the stomach and intestine, which lowers absorption.",
+      "Thiamin is particularly at risk, because intake, absorption and storage all fall. Folate may also be low.",
+      "Liver damage reduces the storage and use of vitamins.",
+      "Alcohol increases urine output, so water and some minerals are lost."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Accurate points are explained in detail and linked to the question."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Some accurate points, with limited explanation."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two basic points."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Alcohol supplies energy but almost no vitamins or minerals. A heavy drinker may eat less food and so take in fewer nutrients, or may gain weight if the alcohol is added to a normal diet.\nAlcohol also affects how nutrients are used. It irritates the stomach and the lining of the intestine, so absorption is poorer. Thiamin is a particular concern, because heavy drinkers often eat little of it, absorb less of it and store less of it, and a severe deficiency damages the brain and nerves. Folate can fall as well.\nOver many years the liver may be damaged, which reduces its ability to store vitamins."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Discuss the diet and lifestyle changes that can reduce the risk of cardiovascular disease.",
+     "marks": 15,
+     "answerLines": 30
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 15,
+     "guidance": [
+      "Risk factors that cannot be changed: age, sex, family history and ethnic background. These place the advice in context.",
+      "Fat: replace saturated fat with unsaturated fat to lower LDL cholesterol. Practical swaps should be given.",
+      "Salt: a lower intake helps to control blood pressure. Much salt is already in bread, sauces and processed meat.",
+      "Fibre, fruit and vegetables: soluble fibre helps to lower cholesterol, and potassium helps with blood pressure. Oily fish supplies omega-3 fatty acids.",
+      "Smoking: damages the lining of arteries and makes blood more likely to clot. Stopping brings a large benefit.",
+      "Activity, weight and alcohol: effects on blood pressure, cholesterol and insulin.",
+      "Discussion: the factors interact; small lasting changes may do more than strict diets; cost, habit and food labels affect whether advice is followed.",
+      "An answer that only lists changes, without explaining how they reduce risk, cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "12–15",
+       "descriptor": "Detailed and accurate knowledge is developed throughout. The points are linked to the question and lead to a supported view. Writing is well structured, with precise terms."
+      },
+      {
+       "level": "Level 3",
+       "marks": "8–11",
+       "descriptor": "Good knowledge with sound explanation. Most points are linked to the question, though some need more depth. Writing is clear."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–7",
+       "descriptor": "Some accurate knowledge, but explanation is general or uneven. Structure is limited."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "A few basic points with little explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Cardiovascular disease develops when fatty deposits narrow the arteries that supply the heart and brain. Some risk factors, such as age, sex and family history, cannot be changed. This makes it more important to act on those that can, particularly for a person whose parent had heart disease at an early age.\nThe type of fat eaten matters. Saturated fat, found in butter, pastry and fatty meat, raises the level of LDL cholesterol in the blood. LDL cholesterol contributes to the deposits in the artery wall. Replacing saturated fat with unsaturated fat, for example by cooking with rapeseed oil in place of butter, lowers it. Cutting saturated fat and eating more sugar instead brings little benefit, so what replaces the fat is as important as the reduction.\nSalt affects risk through blood pressure. High blood pressure strains the heart and damages the artery walls. Taking the salt cellar off the table is only part of the answer, because most salt is already in foods such as bread, sauces, bacon and ready meals. A person has to compare labels or cook more often, and both take time.\nA diet with plenty of fruit, vegetables and whole grains also helps. Soluble fibre, found in oats and pulses, reduces the absorption of cholesterol, while the potassium in fruit and vegetables helps to control blood pressure. Oily fish provides omega-3 fatty acids, which help to keep the heart healthy.\nLifestyle is as important as diet. Smoking damages the lining of the arteries and makes blood clot more easily, so for a smoker, stopping is probably the most useful single change. Regular activity strengthens the heart, helps to control weight and improves the balance of cholesterol. Drinking less alcohol lowers blood pressure and removes a source of energy.\nThese factors work together. An inactive person who gains weight is more likely to develop high blood pressure and type 2 diabetes, and each of these raises the risk further. For the same reason one change can bring several benefits.\nThe difficulty lies in keeping the changes up. A strict diet is often abandoned in weeks, and advice to eat more fish and fruit may be unrealistic on a low income. Small changes that fit a person's budget and habits are more likely to last. In my view, stopping smoking should come first for those who smoke, and for everyone else the greatest benefit will come from a gradual change in the whole diet with regular activity, not from cutting out a single food."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Examine the reasons for the increase in type 2 diabetes, and how the condition can be managed through diet and lifestyle.",
+     "marks": 15,
+     "answerLines": 30
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 15,
+     "guidance": [
+      "Type 2 diabetes: cells respond less well to insulin, or too little insulin is made, so blood glucose stays high.",
+      "Reasons for the increase: more obesity, especially fat around the waist; less activity; energy-dense diets and larger portions; an ageing population; more diagnosis. Family history and ethnic background affect individual risk.",
+      "Consequences: heart disease, stroke, kidney damage, loss of sight, and nerve damage that affects the feet.",
+      "Management: weight loss where needed; regular meals with controlled portions of carbohydrate; high-fibre and slowly digested carbohydrate; less sugar, saturated fat and salt; activity; stopping smoking; medication and regular checks.",
+      "Examination: early weight loss may bring blood glucose back to the normal range for some people; support matters; people may have no symptoms for years.",
+      "An answer on only causes or only management cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "12–15",
+       "descriptor": "Detailed and accurate knowledge is developed throughout. The points are linked to the question and lead to a supported view. Writing is well structured, with precise terms."
+      },
+      {
+       "level": "Level 3",
+       "marks": "8–11",
+       "descriptor": "Good knowledge with sound explanation. Most points are linked to the question, though some need more depth. Writing is clear."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–7",
+       "descriptor": "Some accurate knowledge, but explanation is general or uneven. Structure is limited."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "A few basic points with little explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) In type 2 diabetes, the body either makes too little insulin or its cells respond poorly to it. Glucose then stays in the blood when it should be entering the cells. The condition often develops slowly, so a person may have it for years without knowing.\nThe main reason for its increase is the rise in obesity. Fat stored around the waist and in the liver makes cells more resistant to insulin. Energy-dense foods are cheap and widely available, and portions have grown, so it is easy to take in more energy than the body uses. At the same time, daily life involves less movement. Many people drive to work and sit at a desk, and active muscles, which would take glucose from the blood, are used less.\nOther reasons have little to do with behaviour. Risk rises with age, and people are living longer. It is higher for those with a close relative who has the condition, and for people of South Asian and Black African or Caribbean background. Better screening also finds cases that would once have been missed, so part of the increase is an increase in diagnosis.\nThe consequences can be serious. High blood glucose damages blood vessels and nerves. It increases the risk of heart disease and stroke and can harm the kidneys and eyes. Loss of feeling in the feet means that a small wound may go unnoticed and become infected.\nDiet is central to management. Carbohydrate does not have to be removed, but portions should be controlled, and slowly digested, high-fibre choices such as oats, beans and wholegrain bread cause a smaller rise in blood glucose than white bread or sugary drinks. As the risk of heart disease is higher, saturated fat and salt should also be reduced. Special diabetic foods are not needed.\nWeight loss has the greatest effect for many people. For some, losing a substantial amount soon after diagnosis can return blood glucose to the normal range, although it may rise again if the weight is regained. Activity helps even without weight loss, because working muscles take up glucose. Many people also need medication, and regular checks of the eyes, feet and blood pressure allow damage to be treated early.\nAdvice alone is rarely enough. A person who works shifts or cooks for a family may struggle to change meals, so support from a dietitian and from others at home makes success more likely. Overall, the increase has several causes, but the largest of them can be changed. This makes prevention and early action more effective than treatment after damage has been done."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Assess how far a person can reduce the risk of cancer through diet and lifestyle.",
+     "marks": 15,
+     "answerLines": 30
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 15,
+     "guidance": [
+      "Lifestyle: tobacco is the largest preventable cause; alcohol raises the risk of several cancers, including breast, bowel and mouth; excess weight is linked to several types; activity lowers the risk of bowel and breast cancer.",
+      "Diet: processed meat, and large amounts of red meat, raise the risk of bowel cancer; fibre and whole grains lower it.",
+      "Limits: age, inherited genes, chance errors in cell division, infections and exposure at work or to sunlight.",
+      "Evidence: much comes from studies of large groups, where habits overlap, so cause is hard to prove; no food prevents or cures cancer.",
+      "Assessment: risk can be reduced but not removed. A person who develops cancer should not be assumed to be at fault.",
+      "An answer without any assessment of limits cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "12–15",
+       "descriptor": "Detailed and accurate knowledge is developed throughout. The points are linked to the question and lead to a supported view. Writing is well structured, with precise terms."
+      },
+      {
+       "level": "Level 3",
+       "marks": "8–11",
+       "descriptor": "Good knowledge with sound explanation. Most points are linked to the question, though some need more depth. Writing is clear."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–7",
+       "descriptor": "Some accurate knowledge, but explanation is general or uneven. Structure is limited."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "A few basic points with little explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Cancer begins when cells grow and divide out of control because their DNA has been damaged. Diet and lifestyle can affect how much damage occurs, but they are only part of the picture.\nThe strongest evidence concerns smoking. Tobacco smoke contains many substances that damage DNA. It is the largest preventable cause of cancer and affects the mouth, throat, bladder and other organs as well as the lungs. No change to the diet could make up for continuing to smoke.\nAlcohol is also a clear cause. The body breaks it down into a substance that damages cells, and the risk of breast, bowel and mouth cancer rises with the amount drunk. Many people are less aware of this than of the link with smoking, so there is room for improvement.\nBody weight matters too. Excess fat tissue releases hormones and other signals that encourage cells to divide, and obesity is linked to several cancers, including bowel cancer and breast cancer after the menopause. Regular activity helps to control weight and appears to lower the risk of bowel cancer in its own right.\nAmong foods, the evidence is best for bowel cancer. Processed meats such as bacon and ham increase the risk, and large amounts of red meat probably do. Fibre reduces it, partly because waste passes through the bowel more quickly. Replacing a daily ham sandwich with a bean or chicken filling in wholegrain bread is therefore a sensible change. Claims about single foods are much weaker. Berries or green tea do not prevent cancer, and such claims can distract from advice that works.\nThere are limits to what a person can do. Risk increases with age, because errors in DNA build up over time. Some people inherit faulty genes that greatly raise their risk. Certain infections and exposure to harmful substances at work also play a part, and some cancers arise by chance. A person who has never smoked and eats well can still become ill.\nThe evidence also needs care. Most of it comes from studies that follow large groups. People who eat plenty of vegetables also tend to smoke less and exercise more, so it is hard to separate one habit from another.\nOverall, a person can reduce the risk by a worthwhile amount, mainly by not smoking, drinking less alcohol, keeping to a healthy weight and eating more fibre and less processed meat. The risk cannot be removed. Advice should be given in a way that encourages change without suggesting that people with cancer have caused their own illness."
+  }
+ ]
+}

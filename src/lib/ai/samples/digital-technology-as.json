@@ -1,0 +1,886 @@
+{
+ "subject": "ccea-digital-technology",
+ "unit": "AS 1",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 90,
+ "plan": {
+  "title": "Approaches to systems development: practice paper",
+  "instructions": [
+   "Answer all questions.",
+   "Quality of written communication is assessed in the questions worth six marks.",
+   "You may use a calculator."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Reasons for systems development",
+      "commandWord": "Describe",
+      "focus": "Two features of the software crisis"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Reasons for systems development",
+      "commandWord": "Give",
+      "focus": "Two organisational reasons for replacing a system"
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Reasons for systems development",
+      "commandWord": "Compare",
+      "focus": "Roles of the systems analyst and the programmer"
+     },
+     {
+      "label": "(d)",
+      "marks": 6,
+      "topic": "Analysis",
+      "commandWord": "Explain",
+      "focus": "Interviews and observation as fact-finding methods"
+     },
+     {
+      "label": "(e)",
+      "marks": 6,
+      "topic": "Analysis",
+      "commandWord": "Distinguish",
+      "focus": "Functional and non-functional requirements"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Analysis",
+      "commandWord": "Describe",
+      "focus": "Purpose of a context diagram and what it shows"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Analysis",
+      "commandWord": "Identify",
+      "focus": "Components of a level 1 data flow diagram for a library"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Analysis",
+      "commandWord": "State",
+      "focus": "Two rules for drawing data flow diagrams"
+     },
+     {
+      "label": "(d)",
+      "marks": 6,
+      "topic": "Design and development",
+      "commandWord": "Evaluate",
+      "focus": "Use of prototyping in interface design"
+     },
+     {
+      "label": "(e)",
+      "marks": 4,
+      "topic": "Design and development",
+      "commandWord": "Outline",
+      "focus": "Use of a storyboard and what it contains"
+     },
+     {
+      "label": "(f)",
+      "marks": 6,
+      "topic": "Design and development",
+      "commandWord": "Discuss",
+      "focus": "Choice of input methods for a library system"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Testing",
+      "commandWord": "Define",
+      "focus": "Meaning of alpha testing"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Testing",
+      "commandWord": "Describe",
+      "focus": "Normal, boundary and erroneous test data for a mark field"
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Testing",
+      "commandWord": "Explain",
+      "focus": "Beta testing and acceptance testing"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Implementation and maintenance",
+      "commandWord": "Describe",
+      "focus": "Parallel and direct changeover"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Implementation and maintenance",
+      "commandWord": "State",
+      "focus": "Type of maintenance that removes errors"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Implementation and maintenance",
+      "commandWord": "State",
+      "focus": "Type of maintenance that responds to change"
+     },
+     {
+      "label": "(d)",
+      "marks": 6,
+      "topic": "Alternative development approaches",
+      "commandWord": "Evaluate",
+      "focus": "Suitability of the waterfall approach"
+     },
+     {
+      "label": "(e)",
+      "marks": 6,
+      "topic": "Alternative development approaches",
+      "commandWord": "Discuss",
+      "focus": "Agile development for a phone application"
+     },
+     {
+      "label": "(f)",
+      "marks": 4,
+      "topic": "Security and recovery",
+      "commandWord": "Explain",
+      "focus": "Differential and incremental backup"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Software projects",
+      "commandWord": "Calculate",
+      "focus": "Shortest completion time from a table of tasks"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Programming environment and structure",
+      "commandWord": "What",
+      "focus": "Tracing a loop that finds the largest value"
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Programming environment and structure",
+      "commandWord": "Explain",
+      "focus": "Bubble sort and linear search"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe two problems that were associated with the software crisis.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "A ferry company takes bookings on a system that was written 18 years ago. Give two reasons why the company may need to replace it.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Compare the role of a systems analyst with the role of a programmer in the development of the new booking system.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(d)",
+     "text": "Explain how interviews and observation could be used to find out about the current booking system.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(e)",
+     "text": "Distinguish between functional and non-functional requirements, using examples from the booking system.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Projects ran over budget or were delivered late [1]",
+      "because the size of the task was badly estimated as programs grew larger [1]",
+      "Software was unreliable or did not do what users needed [1]",
+      "because requirements were not recorded properly and testing was weak [1]",
+      "Accept: code that was difficult to maintain, with a reason."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: it no longer runs on supported hardware; it cannot take online or mobile bookings; it is slow with more passengers; it cannot meet new legal rules; few staff understand the code; competitors offer a better service [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Analyst: investigates the current system, interviews booking staff, records requirements, models data flows and produces the design specification.",
+      "Programmer: turns the design into code, tests each unit, corrects errors and writes technical documentation.",
+      "The analyst works mostly with users and managers, while the programmer works mostly from the specification.",
+      "Both must communicate. An unclear specification leads to code that does the wrong thing.",
+      "Both may be involved in testing and in later maintenance.",
+      "An answer about only one role cannot go beyond 3 marks."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Clear, accurate explanation of several points, applied to the system in the question. Technical terms are used correctly."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Some accurate points with limited development or application."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two simple statements, with few technical terms."
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 6,
+     "guidance": [
+      "Interviews: questions put to booking staff and managers in person; follow-up questions possible; reveal opinions and problems; slow to carry out, and staff may say what they think is wanted.",
+      "Observation: the analyst watches bookings being made; shows what really happens, including short cuts and delays; no reliance on memory; staff may behave differently when watched, and rare events may be missed.",
+      "Good answers apply both to the ferry company, for example by observing the busy hour before a sailing.",
+      "An answer on only one method cannot go beyond 4 marks."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Clear, accurate explanation of several points, applied to the system in the question. Technical terms are used correctly."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Some accurate points with limited development or application."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two simple statements, with few technical terms."
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 6,
+     "guidance": [
+      "Functional: what the system must do, such as store a booking, calculate a fare, prevent a deck from being overbooked or send a confirmation.",
+      "Non-functional: how well it must work or the limits on it, such as response time, availability, security, ease of use or the devices supported.",
+      "A functional requirement can usually be tested as done or not done. A non-functional requirement needs a measure, such as a search in under two seconds.",
+      "Both are needed. A system that does everything but takes a minute to load will not be used.",
+      "An answer without examples cannot go beyond 4 marks."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Clear, accurate explanation of several points, applied to the system in the question. Technical terms are used correctly."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Some accurate points with limited development or application."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two simple statements, with few technical terms."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Many projects were finished late and cost far more than planned, because managers had no reliable way to estimate large programs. Software also failed to do what users needed, because requirements were not written down and agreed before coding began.\n(b) The old system cannot take bookings from a phone, and few programmers still understand its code.\n(c) The systems analyst finds out what the ferry company needs. They would interview booking staff, study how a booking is made now, and record the requirements. From this they produce a design specification with data flow diagrams and screen designs. The programmer starts from that specification. They write the code, test each module and correct errors, and they add technical documentation so that others can maintain it.\nThe analyst therefore spends more time with users and managers, while the programmer spends more time with the code. They still depend on each other. If the analyst does not record that a car over a certain height needs a different deck, the programmer will not build a check for it.\n(d) The analyst could interview a member of the booking team. Prepared questions would cover the main steps, and follow-up questions could explore a problem, such as how refunds are handled when a sailing is cancelled. Interviews take time, though, and a worker may describe the official steps instead of what they really do.\nObservation would fill that gap. The analyst could sit in the booking office in the hour before a sailing and see where queues form and which details are written on paper first. Staff may work more carefully while they are watched, and a rare event such as a storm might not happen that day. Using both methods lets the analyst check one set of findings against the other.\n(e) A functional requirement states something that the system must do. The booking system must calculate the fare for a car and its passengers, and it must refuse a booking when the car deck is full. Each of these can be tested by checking whether it happens.\nA non-functional requirement describes how well the system must work. For example, search results should appear within two seconds, and the site should be usable by a passenger with poor sight. These need a measure, or nobody can say if they have been met. The two kinds work together, because passengers will abandon a site that calculates fares correctly but takes a minute to do it."
+  },
+  {
+   "stem": "A school library is developing a new loans system.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the contents and purpose of a context diagram.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "The table lists items from a level 1 data flow diagram for a school library. Identify the type of component that each item represents.",
+     "marks": 4,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "State two rules that must be followed when a data flow diagram is drawn.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "The library wants pupils to renew books on a touch screen. Evaluate the use of a prototype in the design of this user interface.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(e)",
+     "text": "Outline how a storyboard could be used in the design of the touch screen system.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(f)",
+     "text": "Discuss the use of barcode scanning and typed entry as methods of input for identifying a book.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "The whole system as a single process [1]",
+      "The external entities that send or receive data [1]",
+      "The data flows between each entity and the system [1]",
+      "It shows the boundary of the system, with no data stores or internal processes [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "A is an external entity [1]",
+      "B is a process [1]",
+      "C is a data store [1]",
+      "D is a data flow [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: data cannot flow directly between two data stores; data cannot flow directly between an external entity and a data store; every process must have at least one input and one output; every data flow must be labelled [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 6,
+     "guidance": [
+      "For: pupils can try the screens early; misunderstandings are found before coding; pupils and the librarian feel involved; changes are cheap at this stage; helps to settle requirements that are hard to describe.",
+      "Against: takes time and may need special tools; users may think that the prototype is the finished system; repeated changes can delay the project; a prototype may ignore speed or security.",
+      "A judgement should be reached for this library, such as a simple paper or low-detail prototype being enough for a few screens."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Clear, accurate explanation of several points, applied to the system in the question. Technical terms are used correctly."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Some accurate points with limited development or application."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two simple statements, with few technical terms."
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 4,
+     "guidance": [
+      "It is a set of sketches of each screen [1]",
+      "showing the layout of buttons, text and images [1]",
+      "with links that show the order in which screens appear [1]",
+      "It can be discussed with users before any software is written [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 6,
+     "guidance": [
+      "Barcode: fast; very few errors, because of the check digit; needs a scanner and a printed label; a damaged label cannot be read.",
+      "Typed entry: no extra equipment; works when a label is damaged; slow; transcription errors are likely, so validation such as a check digit or length check is needed.",
+      "Good answers relate the methods to pupils at a touch screen and conclude that scanning is the main method, with typing as a backup.",
+      "An answer on only one method cannot go beyond 4 marks."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Clear, accurate explanation of several points, applied to the system in the question. Technical terms are used correctly."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Some accurate points with limited development or application."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two simple statements, with few technical terms."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A context diagram shows the whole system as one process. Around it are the external entities, such as a customer or a bank, and labelled arrows show the data that passes between them and the system. It marks the boundary of the system, so internal processes and data stores are left out.\n(b) A is an external entity, B is a process, C is a data store and D is a data flow.\n(c) Every process must have an input and an output. Data must not flow directly from one data store to another.\n(d) A prototype would let pupils try the renewal screens before the real system is built. If younger pupils cannot find the renew button, it can be moved in minutes, whereas a change after coding would cost far more. The librarian could also see at an early stage that overdue books need a separate message.\nThere are drawbacks. Pupils may keep asking for new features, which would delay the project, and the librarian may think that the work is almost finished because the screens look complete. The prototype would also show nothing about how fast the real system will be.\nOverall it is worth doing here, because the system stands or falls on whether pupils can use the screen without help. As there are only a few screens, a simple version is enough, with a limit of two rounds of changes.\n(e) The designer sketches each screen, showing where the buttons, text and images will go. Arrows between the sketches show which screen follows each choice. The librarian and pupils can discuss the sketches and suggest changes before any software is written.\n(f) Scanning a barcode is quick, which matters when a whole class returns books at the end of lunch. The scanner also checks the check digit, so a wrong number is very unlikely. The library would have to buy scanners and label every book, and a torn label cannot be read.\nTyping the number needs no extra equipment, but it is slow and pupils will make mistakes, such as swapping two digits. A check digit would catch most of these errors, although the pupil would then have to type the number again.\nScanning should be the main method. Typed entry should be kept for books with damaged labels, so that no pupil is left unable to return a book.",
+   "tables": [
+    {
+     "caption": "Items from the data flow diagram",
+     "columns": [
+      "Item",
+      "Description"
+     ],
+     "rows": [
+      [
+       "A",
+       "Pupil"
+      ],
+      [
+       "B",
+       "Issue book"
+      ],
+      [
+       "C",
+       "Loans file"
+      ],
+      [
+       "D",
+       "Book number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define the term alpha testing.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "A field in a school system accepts a whole number from 0 to 80 inclusive. Describe the test data that should be used to test this field.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "Explain the purposes of beta testing and acceptance testing.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Testing of a nearly complete system by the developer's own organisation [1]",
+      "before it is released to any real users [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Normal data: whole numbers inside the range, such as 45, which should be accepted.",
+      "Boundary data: 0 and 80, which should be accepted, and −1 and 81, which should be rejected.",
+      "Erroneous data: values of the wrong type or format, such as \"forty\", 45.5 or a blank, which should be rejected with a message.",
+      "Each test should be recorded in a test plan with its expected and actual result.",
+      "An answer that names the types of data without suitable values cannot go beyond 3 marks."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Clear, accurate explanation of several points, applied to the system in the question. Technical terms are used correctly."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Some accurate points with limited development or application."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two simple statements, with few technical terms."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Beta testing: a near-final version is given to a limited group of real users outside the developer's organisation, who use it in normal conditions and report faults.",
+      "It finds errors that depend on different devices, data and habits.",
+      "Acceptance testing: the client tests the finished system against the agreed requirements, often with real data, before signing it off and paying.",
+      "Beta testing suits software for general sale. Acceptance testing suits software made for one client.",
+      "An answer on only one type cannot go beyond 4 marks."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Clear, accurate explanation of several points, applied to the system in the question. Technical terms are used correctly."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Some accurate points with limited development or application."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two simple statements, with few technical terms."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Alpha testing is carried out within the organisation that developed the software, before it is released to outside users.\n(b) Normal data should be tried first. A value such as 45 is well inside the range and should be accepted. Boundary data comes next, because errors are common at the limits. The values 0 and 80 should be accepted, while −1 and 81 should be rejected.\nErroneous data checks that the field copes with input that makes no sense, such as the word \"forty\", the decimal 45.5 or an empty field. Each should be rejected with a clear message. The tester should write every value into a test plan with the expected result, then record what actually happened, so that any failure can be repeated and corrected.\n(c) In beta testing, a near-final version is released to a limited group of real users. They use it on their own devices and in their own way, so they find faults that the developers did not think of, such as a layout that breaks on an old tablet. The faults are reported and corrected before general sale.\nAcceptance testing is carried out by the client who ordered the system. The client checks it against the agreed requirements, usually with real data, and signs it off only when the requirements are met. It protects the client from paying for something unsuitable, and it protects the developer from demands that were never agreed."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe parallel changeover and direct changeover.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "State the type of maintenance that corrects errors found after a system is in use.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "State the type of maintenance that changes a system because of a new law.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "A hospital needs new software to control the dose given by a medical pump. Evaluate the use of the waterfall approach for this project.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(e)",
+     "text": "A small company is developing a phone app that recommends walking routes. Discuss the benefits and drawbacks of an agile approach for this company.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(f)",
+     "text": "Explain the difference between a differential backup and an incremental backup.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Parallel: the old and new systems run together for a period [1]",
+      "and results are compared until the new system is trusted [1]",
+      "Direct: the old system is stopped and the new one starts at once [1]",
+      "with nothing to fall back on if it fails [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Corrective maintenance [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Adaptive maintenance [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 6,
+     "guidance": [
+      "For: each stage is completed and signed off before the next; full documentation helps with safety checks; requirements are likely to be fixed and well understood; progress is easy to monitor.",
+      "Against: users see nothing until late; an error in the requirements found during testing is costly to correct; slow to respond to change.",
+      "A judgement should be based on the safety-critical nature of the pump, such as waterfall being suitable if requirements are carefully checked."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Clear, accurate explanation of several points, applied to the system in the question. Technical terms are used correctly."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Some accurate points with limited development or application."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two simple statements, with few technical terms."
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 6,
+     "guidance": [
+      "Benefits: working software at the end of each short cycle; feedback from walkers shapes the next cycle; easy to respond to new ideas or a rival app; faults found early.",
+      "Drawbacks: hard to predict the final cost and date; needs regular time from users; less documentation; the project may grow without control.",
+      "Good answers apply the points to a small team and an app whose requirements are uncertain.",
+      "An answer that covers only benefits or only drawbacks cannot go beyond 4 marks."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Clear, accurate explanation of several points, applied to the system in the question. Technical terms are used correctly."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Some accurate points with limited development or application."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two simple statements, with few technical terms."
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 4,
+     "guidance": [
+      "Differential: copies all data changed since the last full backup [1]",
+      "so it grows each day, but recovery needs only the full backup and the latest differential [1]",
+      "Incremental: copies only data changed since the last backup of any type [1]",
+      "so it is quick to make, but recovery needs the full backup and every incremental since [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) In parallel changeover the old and new systems run side by side, and their results are compared until the new one is trusted. In direct changeover the old system is switched off and the new one is used straight away, so there is no working system to return to if it fails.\n(b) Corrective maintenance\n(c) Adaptive maintenance\n(d) The waterfall approach completes and signs off each stage before the next begins. This suits a medical pump, because every requirement and test must be documented so that its safety can be checked. The rules for calculating a dose are known in advance and should not change halfway through the project.\nThe weakness is that nurses would not see working software until late. If the analyst has misunderstood how a nurse sets the pump, the mistake may only appear in testing, when it is expensive to correct.\nWaterfall is still a sound choice, since a careful record matters more than speed here. The hospital should reduce the risk by letting nurses test a model of the control screen during the design stage.\n(e) Agile development would suit an app whose features are still uncertain. The team could release a basic version with a few routes, then ask walkers what they want next. If they ask for routes suitable for a pram, this can go into the next short cycle. Faults are also found early, because working software is tested in every cycle.\nThe company would find it hard to say what the final app will cost or when it will be finished, which could worry an investor. Documentation is often thin, so a new programmer may struggle if one of the small team leaves. Walkers must also keep giving feedback.\nThe benefits are likely to be greater, provided that the company sets a limit on the number of cycles before the first launch.\n(f) A differential backup copies everything that has changed since the last full backup. It gets larger each day, but recovery needs only the full backup and the latest differential. An incremental backup copies only what has changed since the last backup of any type. It is faster to make, but recovery is slower because every incremental backup must be restored in order."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The table shows the tasks in a small software project. Calculate the shortest time in which the project can be completed, and state the critical path.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "The algorithm is run with the array Marks holding the values 12, 31, 27 and 40, in that order, starting at position 0. What value is output? Show the value of Best after each pass of the loop.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how a bubble sort puts a list into ascending order, and why sorting a list can make searching faster.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "A then B then D: 4 + 7 + 5 = 16 days [1]",
+      "A then C then D: 4 + 3 + 5 = 12 days [1]",
+      "The shortest time is the longest path, plus the 2 days for E: 16 + 2 = 18 days [1]",
+      "Critical path: A, B, D, E [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "4+7+5+2",
+       "right": "18",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "4+3+5",
+       "right": "12",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Best starts at 12 [1]",
+      "After pass 1 Best is 31 [1]",
+      "After pass 2 Best is still 31, and after pass 3 Best is 40 [1]",
+      "Output: 40 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Bubble sort: compares each pair of neighbouring items and swaps them if they are in the wrong order; one pass moves the largest item to the end; passes are repeated until no swaps are made.",
+      "Searching: an unsorted list needs a linear search, which may check every item.",
+      "A sorted list allows a binary search, which halves the part of the list still to be searched each time.",
+      "The time taken to sort is only worthwhile if the list will be searched often.",
+      "An answer on only one part cannot go beyond 4 marks."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Clear, accurate explanation of several points, applied to the system in the question. Technical terms are used correctly."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Some accurate points with limited development or application."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two simple statements, with few technical terms."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Through B the path takes 4 + 7 + 5 = 16 days. Through C it takes 4 + 3 + 5 = 12 days. D cannot start until both B and C are finished, so the longer path decides the time. Task E adds 2 days, so 16 + 2 = 18 days. The critical path is A, B, D, E.\n(b) Best starts at 12. After the first pass it is 31, because 31 is greater than 12. After the second pass it stays at 31, because 27 is smaller. After the third pass it is 40. The value output is 40.\n(c) A bubble sort compares the first two items and swaps them if the first is larger. It then compares the second and third, and continues to the end of the list. After one pass the largest item is in the last position. The passes are repeated until a pass makes no swaps, which shows that the list is in order.\nAn unsorted list can only be searched by checking the items one at a time, so a list of 1000 names may need 1000 checks. In a sorted list, a binary search looks at the middle item and discards the half that cannot contain the target. It needs about 10 checks for 1000 names. Sorting takes time as well, so it helps most when the same list is searched often.",
+   "tables": [
+    {
+     "caption": "Project tasks",
+     "columns": [
+      "Task",
+      "Description",
+      "Time (days)",
+      "Must follow"
+     ],
+     "rows": [
+      [
+       "A",
+       "Agree design",
+       "4",
+       "None"
+      ],
+      [
+       "B",
+       "Write code",
+       "7",
+       "A"
+      ],
+      [
+       "C",
+       "Prepare test data",
+       "3",
+       "A"
+      ],
+      [
+       "D",
+       "Test the system",
+       "5",
+       "B and C"
+      ],
+      [
+       "E",
+       "Install",
+       "2",
+       "D"
+      ]
+     ]
+    }
+   ],
+   "listings": [
+    {
+     "title": "Algorithm for part (b)",
+     "language": "pseudocode",
+     "code": "Best = Marks[0]\nFOR Index = 1 TO 3\n    IF Marks[Index] > Best THEN\n        Best = Marks[Index]\n    END IF\nNEXT Index\nOUTPUT Best"
+    }
+   ]
+  }
+ ]
+}

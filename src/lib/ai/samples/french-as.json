@@ -1,0 +1,87 @@
+{
+ "subject": "ccea-french",
+ "unit": "AS 3",
+ "kind": "mock",
+ "marks": 75,
+ "minutes": 60,
+ "plan": {
+  "title": "French essay: un personnage qui change",
+  "instructions": [
+   "Answer the question in the language that you are studying.",
+   "You have one hour. You should write about 300 words.",
+   "Refer closely to the film or text that you have studied."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 75,
+      "topic": "Set film",
+      "commandWord": "Discuss",
+      "focus": "How far the main character changes in the work studied"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Discuss this title in an essay in French: « Dans quelle mesure le personnage principal change-t-il au cours du film ou du texte que vous avez étudié ? »",
+     "marks": 75,
+     "answerLines": 60
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 75,
+     "guidance": [
+      "The answer should judge how far the character changes, and not only list events.",
+      "Relevant points: what the character is like at the start, what causes change, what stays the same, and how the ending should be understood.",
+      "Evidence should be specific, such as a scene, a gesture, a friendship or a decision.",
+      "Comment on technique, such as framing, colour, silence, narrative voice or structure, supports higher levels.",
+      "Range of language: relative clauses, past tenses used correctly, the subjunctive, linking words and vocabulary for analysis.",
+      "The model answer discusses \"Au revoir les enfants\". Any film or text from the class's course is acceptable.",
+      "An answer that ignores the title cannot go beyond Level 2, however accurate its language is."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "61–75",
+       "descriptor": "A perceptive and sustained argument answers the title directly, with precise evidence from the work and comment on technique. Language is fluent and highly accurate, with a wide range of complex structures."
+      },
+      {
+       "level": "Level 4",
+       "marks": "46–60",
+       "descriptor": "A well organised argument with relevant evidence and some comment on technique. Language is mostly accurate, with varied vocabulary and structures."
+      },
+      {
+       "level": "Level 3",
+       "marks": "31–45",
+       "descriptor": "A relevant response with some argument and evidence, though parts retell the story. Language communicates clearly, with some complex structures and a number of errors."
+      },
+      {
+       "level": "Level 2",
+       "marks": "16–30",
+       "descriptor": "Limited relevance or mostly description of the plot. Language is simple, and errors sometimes hinder communication."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–15",
+       "descriptor": "Very little relevant knowledge or argument. Frequent errors make much of the answer hard to follow."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) « Au revoir les enfants », de Louis Malle, raconte quelques semaines de la vie de Julien Quentin, un garçon de presque douze ans qui est pensionnaire dans un collège catholique en janvier 1944. À la fin du film, il n'est plus le même enfant, mais ce changement est lent et parfois invisible.\nAu début, Julien a l'air sûr de lui. Il est bon élève, il se bat dans la cour et il fait du marché noir avec Joseph, l'aide-cuisinier. Pourtant, la première scène nous montre déjà un autre Julien. Sur le quai de la gare, il ne veut pas quitter sa mère. C'est donc un enfant qui joue au dur parce qu'il a peur d'être seul.\nL'arrivée de Jean Bonnet transforme sa vie. Julien est d'abord jaloux de ce nouveau qui joue bien du piano et qui a de meilleures notes que lui. Il est curieux aussi, et il fouille dans son casier jusqu'à ce qu'il découvre son vrai nom. À partir de ce moment, il aurait pu le trahir. Il choisit de se taire. La scène où les deux garçons se perdent dans la forêt est très importante, car ils partagent la même peur et leur amitié devient réelle. Plus tard, Julien pose à son frère des questions sur les Juifs, ce qui prouve qu'il commence à réfléchir au monde des adultes.\nLe moment le plus terrible dure à peine une seconde. Quand l'homme de la Gestapo entre dans la classe, Julien se retourne vers Jean. Ce regard suffit. Malle le filme sans musique, et c'est au spectateur de décider si Julien est coupable. À mon avis, il ne l'est pas, puisque la dénonciation vient de Joseph, mais Julien portera ce souvenir toute sa vie.\nOn pourrait dire que Julien reste un enfant jusqu'à la fin, car il ne peut rien faire pour sauver son ami. C'est vrai qu'il n'agit pas en héros. Cependant, il a compris que le mal existe et qu'il peut entrer dans une salle de classe un matin ordinaire.\nLa voix du réalisateur, que l'on entend dans la dernière scène, confirme cette idée. Quarante ans après, il se souvient encore de chaque seconde. Julien a donc profondément changé, non pas parce qu'il est devenu plus fort, mais parce qu'il a perdu son innocence."
+  }
+ ]
+}

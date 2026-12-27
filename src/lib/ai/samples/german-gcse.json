@@ -1,0 +1,457 @@
+{
+ "subject": "ccea-gcse-german",
+ "unit": "Unit 4 Higher",
+ "kind": "mock",
+ "marks": 60,
+ "minutes": 75,
+ "plan": {
+  "title": "German writing: practice paper",
+  "instructions": [
+   "Answer all questions in German unless you are told otherwise.",
+   "Check spelling, capital letters and word order."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Write",
+      "focus": "Appearance or character of a friend"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Write",
+      "focus": "Use of a phone"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Local, national and global areas",
+      "commandWord": "Write",
+      "focus": "Something done in the town last weekend"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "School life, studies and work",
+      "commandWord": "Write",
+      "focus": "A school rule"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "School life, studies and work",
+      "commandWord": "Write",
+      "focus": "Plan for next year"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Where the pupil lives and an opinion"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Action to help the environment"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Last birthday"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "School life, studies and work",
+      "commandWord": "Answer",
+      "focus": "Favourite subject and reason"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "School life, studies and work",
+      "commandWord": "Answer",
+      "focus": "Opinion on part-time jobs"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Comparison"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Perfect tense with a time phrase"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Subordinate clause with weil"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Separable verb"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Conditional"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 30,
+      "topic": "Local, national and global areas",
+      "commandWord": "Write",
+      "focus": "Email about a town festival in past, present and future"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "Write one full sentence for each part.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write one sentence in German to describe a friend.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Write one sentence in German about how you use your mobile phone.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Write one sentence in German about something that you did in your area last weekend.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(d)",
+     "text": "Write one sentence in German about a rule at your school.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(e)",
+     "text": "Write one sentence in German about what you will do next year.",
+     "marks": 2,
+     "answerLines": 2
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: one detail about a friend [1]",
+      "Correct verb and adjective, with any noun given a capital letter [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: a use of the phone [1]",
+      "Correct verb form and word order [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: an activity in the past [1]",
+      "Correct past tense, with the right auxiliary where one is needed [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: a rule [1]",
+      "Correct use of a modal verb with the infinitive at the end [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: a plan [1]",
+      "Correct future tense, or present tense with a time phrase [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Meine Freundin Lena ist sehr lustig und hat lockige Haare.\n(b) Ich benutze mein Handy jeden Tag, um Musik zu hören.\n(c) Am Samstag bin ich mit meinem Bruder ins Schwimmbad gegangen.\n(d) Man darf im Klassenzimmer nicht essen.\n(e) Nächstes Jahr werde ich Biologie und Kunst lernen."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Answer in German: Wo wohnst du und wie gefällt es dir dort?",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Answer in German: Was machst du für die Umwelt?",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Answer in German: Wie hast du deinen letzten Geburtstag gefeiert?",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(d)",
+     "text": "Answer in German: Welches Fach magst du am liebsten und warum?",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(e)",
+     "text": "Answer in German: Was hältst du von Nebenjobs für Schüler?",
+     "marks": 2,
+     "answerLines": 2
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: where they live, with an opinion [1]",
+      "Correct verbs and preposition [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: one action [1]",
+      "Correct verb form and word order [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: how it was celebrated [1]",
+      "Correct past tense [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: a subject with a reason [1]",
+      "Correct word order after the linking word [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: an opinion with a reason [1]",
+      "Correct word order and verb form [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Ich wohne in einem Dorf bei Omagh, und es gefällt mir gut, weil es ruhig ist.\n(b) Ich fahre mit dem Rad zur Schule und kaufe keine Plastikflaschen.\n(c) Ich habe mit meiner Familie zu Hause gegessen, und meine Oma hat einen Kuchen gebacken.\n(d) Ich mag Geschichte am liebsten, weil unser Lehrer spannende Geschichten erzählt.\n(e) Ich finde sie gut, denn man verdient Geld und lernt, pünktlich zu sein."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Translate into German: My sister is older than me.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Translate into German: Yesterday we played football in the park.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Translate into German: I am staying at home because I am ill.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(d)",
+     "text": "Translate into German: The train arrives at half past eight.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(e)",
+     "text": "Translate into German: I would like to work in a hospital in the future.",
+     "marks": 2,
+     "answerLines": 2
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Meine Schwester ist [1]",
+      "älter als ich [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Gestern haben wir, with the verb in second place [1]",
+      "im Park Fußball gespielt [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Ich bleibe zu Hause [1]",
+      "weil ich krank bin, with the verb at the end [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Der Zug kommt … an, with the prefix at the end [1]",
+      "um halb neun [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Ich möchte in der Zukunft, or Ich würde in Zukunft gern [1]",
+      "in einem Krankenhaus arbeiten [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Meine Schwester ist älter als ich.\n(b) Gestern haben wir im Park Fußball gespielt.\n(c) Ich bleibe zu Hause, weil ich krank bin.\n(d) Der Zug kommt um halb neun an.\n(e) Ich möchte in der Zukunft in einem Krankenhaus arbeiten."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write an email in German to your friend Jonas about where you live. You must include:\n - what your town or village is like\n - something that you did there recently\n - a problem in the area\n - what you would change\n - an invitation to visit, with plans",
+     "marks": 30,
+     "answerLines": 60
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 30,
+     "guidance": [
+      "Content: all five bullets, with detail, opinions and reasons.",
+      "Time: present for the description, a past tense for the recent event, and the future or conditional for the last two bullets.",
+      "Range: linking words, adjectives, subordinate clauses with the verb at the end, modal verbs, and \"wenn\" clauses with \"würde\" or \"wäre\".",
+      "Accuracy: word order, agreement, cases after common prepositions, capital letters for nouns, umlauts and ß.",
+      "The form of an informal email, with \"du\", should be used. A lapse into \"Sie\" is a minor error.",
+      "An answer that leaves out two or more bullets cannot go beyond the middle level."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "25–30",
+       "descriptor": "All five bullets are covered in detail, with opinions and reasons. A wide range of vocabulary and structures, including past, present and future, is used with very few errors."
+      },
+      {
+       "level": "Level 4",
+       "marks": "19–24",
+       "descriptor": "All bullets are covered, most with some detail and opinion. Good range of vocabulary and tenses, and mostly accurate."
+      },
+      {
+       "level": "Level 3",
+       "marks": "13–18",
+       "descriptor": "Most bullets are covered with some detail. Some variety of language and more than one time frame. Errors rarely prevent understanding."
+      },
+      {
+       "level": "Level 2",
+       "marks": "7–12",
+       "descriptor": "Some bullets are covered in simple sentences. Limited range, with errors that sometimes make the meaning unclear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–6",
+       "descriptor": "A few relevant words or phrases, with little accurate language."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Hallo Jonas,\ndanke für deine E-Mail! Ich wohne in Ballycastle, einer kleinen Stadt an der Küste. Es gibt einen langen Strand, einen Hafen und eine Eisdiele, die im ganzen Land berühmt ist. Ich wohne gern hier, obwohl es im Winter ein bisschen langweilig ist.\nLetzten August war ich mit meiner Cousine auf einem großen Markt in der Stadtmitte. Wir haben alte Bücher gekauft und viel zu viele Süßigkeiten gegessen. Danach war mir schlecht, aber es hat sich gelohnt! Am Abend haben wir einer Band zugehört, die traditionelle Musik gespielt hat.\nLeider gibt es auch Probleme. Im Sommer kommen so viele Autos, dass man kaum über die Straße gehen kann. Außerdem lassen manche Touristen ihren Müll am Strand liegen. Das ärgert mich, weil Vögel und Fische darunter leiden.\nWenn ich Bürgermeisterin wäre, würde ich einen großen Parkplatz außerhalb der Stadt bauen und kostenlose Busse anbieten. Ich würde auch ein Kino eröffnen, denn für Jugendliche gibt es abends fast nichts.\nMöchtest du mich in den Osterferien besuchen? Wir werden mit dem Schiff zur Insel Rathlin fahren und dort hoffentlich Robben sehen. Vergiss deine Regenjacke nicht!\nSchreib bald zurück!\nDeine Orla"
+  }
+ ]
+}

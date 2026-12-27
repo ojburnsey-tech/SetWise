@@ -1,0 +1,87 @@
+{
+ "subject": "ccea-spanish",
+ "unit": "AS 3",
+ "kind": "mock",
+ "marks": 75,
+ "minutes": 60,
+ "plan": {
+  "title": "Spanish essay: la desobediencia",
+  "instructions": [
+   "Answer the question in the language that you are studying.",
+   "You have one hour. You should write about 300 words.",
+   "Refer closely to the film or text that you have studied."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 75,
+      "topic": "Set film",
+      "commandWord": "Discuss",
+      "focus": "Importance of disobedience in the work studied"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Discuss this title in an essay in Spanish: «¿Qué importancia tiene la desobediencia en la película o el texto que has estudiado?»",
+     "marks": 75,
+     "answerLines": 60
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 75,
+     "guidance": [
+      "The answer should explain why disobedience matters in the work, and not only give examples of it.",
+      "Relevant points: who disobeys and whom, the reasons, the consequences, the contrast with characters who obey, and the message of the director or writer.",
+      "Evidence should be specific, such as a scene, an object, a colour or a choice.",
+      "Comment on technique, such as parallel plots, lighting, symbols or structure, supports higher levels.",
+      "Range of language: contrast of past tenses, the subjunctive, relative clauses, linking words and vocabulary for analysis.",
+      "The model answer discusses \"El laberinto del fauno\". Any film or text from the class's course is acceptable.",
+      "An answer that ignores the title cannot go beyond Level 2, however accurate its language is."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "61–75",
+       "descriptor": "A perceptive and sustained argument answers the title directly, with precise evidence from the work and comment on technique. Language is fluent and highly accurate, with a wide range of complex structures."
+      },
+      {
+       "level": "Level 4",
+       "marks": "46–60",
+       "descriptor": "A well organised argument with relevant evidence and some comment on technique. Language is mostly accurate, with varied vocabulary and structures."
+      },
+      {
+       "level": "Level 3",
+       "marks": "31–45",
+       "descriptor": "A relevant response with some argument and evidence, though parts retell the story. Language communicates clearly, with some complex structures and a number of errors."
+      },
+      {
+       "level": "Level 2",
+       "marks": "16–30",
+       "descriptor": "Limited relevance or mostly description of the plot. Language is simple, and errors sometimes hinder communication."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–15",
+       "descriptor": "Very little relevant knowledge or argument. Frequent errors make much of the answer hard to follow."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) En «El laberinto del fauno», de Guillermo del Toro, casi todos los personajes reciben órdenes. La película se desarrolla en 1944, poco después de la Guerra Civil, y nos pregunta qué debe hacer una persona buena cuando la orden es injusta. Por eso creo que la desobediencia es el tema central de la obra.\nOfelia, la protagonista, es una niña que desobedece desde el principio. No quiere llamar «padre» al capitán Vidal, aunque su madre se lo pide. También sigue a un insecto hasta el laberinto cuando debería estar en la cama. Sin embargo, su desobediencia no siempre es buena. En la segunda prueba come dos uvas de la mesa del Hombre Pálido, y a causa de este error mueren dos hadas. El director no presenta a Ofelia como una niña perfecta, y esto hace que sus decisiones parezcan más humanas.\nEn el mundo real, Mercedes y el doctor desobedecen en secreto. Mercedes trabaja en la casa del capitán, pero lleva comida y medicinas a los rebeldes del monte. El doctor acaba con el sufrimiento de un prisionero torturado y, cuando Vidal le pide una explicación, le responde que obedecer sin pensar es algo que solo hacen personas como él. Sabe que va a morir y se aleja caminando despacio. Para mí es la escena más valiente de la película.\nEl capitán representa lo contrario. Exige que todos obedezcan y está obsesionado con el reloj de su padre, como si las personas fueran también máquinas. Del Toro usa colores fríos y líneas rectas en su mundo, mientras que el laberinto tiene curvas y tonos dorados. Así entendemos, sin palabras, dónde está la libertad.\nTodo se une al final. El fauno ordena a Ofelia que le entregue a su hermano para derramar unas gotas de su sangre. Si obedece, podrá volver a su reino, pero ella se niega. Esta vez no desobedece por curiosidad ni por hambre, sino para proteger a un inocente, y descubrimos que esa era la verdadera prueba.\nSe podría decir que la desobediencia no sirve de nada, ya que tanto Ofelia como el doctor mueren. No estoy de acuerdo. Gracias a ellos y a Mercedes, el hijo del capitán crecerá sin saber siquiera el nombre de su padre. En conclusión, la película sugiere que obedecer es fácil y que decir que no, en el momento justo, puede ser lo único que nos salva."
+  }
+ ]
+}
