@@ -188,6 +188,7 @@ export function Canvas({ figure, selected, onSelect, onDrag, onDrop, onNudge, pl
         className={`block size-full touch-none select-none ${placing ? "cursor-crosshair" : drag?.moved ? "cursor-grabbing" : ""}`}
       >
         <g aria-hidden="true">
+          {sheet.image ? <image href={sheet.image.data} x={sheet.image.x} y={sheet.image.y} width={sheet.image.width} height={sheet.image.height} preserveAspectRatio="none" /> : null}
           {sheet.shapes.map((s, i) => <path key={i} d={s.d} fill={s.fill ?? "none"} stroke={s.stroke} strokeWidth={s.stroke ? (s.width ?? 1) : undefined} strokeDasharray={s.dash} />)}
           {sheet.letters.map((l, i) => (
             <text key={`t${i}`} x={l.x} y={l.y} textAnchor={l.anchor ?? "middle"} fill={l.fill} fontSize={l.size} fontWeight={l.heavy ? 700 : 400} fontFamily="Verdana, 'DejaVu Sans', Geneva, sans-serif">{l.text}</text>

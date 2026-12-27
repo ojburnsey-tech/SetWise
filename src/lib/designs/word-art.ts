@@ -6,12 +6,13 @@ import { outline } from "./measure";
 const PIXELS = 96 / 72;
 const EMU = 12700;
 
-export type Drawn = { data: Buffer; width: number; height: number };
+export type Drawn = { data: Buffer; width: number; height: number; type: "png" | "jpg" };
 
 export async function draw(art: Art, fonts?: { regular: string; heavy: string }): Promise<Drawn> {
   const letters = (art.letters ?? []).map((l) => (fonts ? outline(l.text, l.heavy ? fonts.heavy : fonts.regular, l.size, l.x, l.y, l.anchor) : ""));
-  const data = await sharp(Buffer.from(artSvg(art, letters)), { density: 72 * 3.5 }).png({ compressionLevel: 9 }).toBuffer();
-  return { data, width: art.width, height: art.height };
+  const drawn = sharp(Buffer.from(artSvg(art, letters)), { density: 72 * 3.5 });
+  const data = art.image ? await drawn.flatten({ background: "#FFFFFF" }).jpeg({ quality: 86 }).toBuffer() : await drawn.png({ compressionLevel: 9 }).toBuffer();
+  return { data, width: art.width, height: art.height, type: art.image ? "jpg" : "png" };
 }
 
 export async function drawAll<K>(wanted: Iterable<readonly [K, Art]>) {
@@ -20,11 +21,11 @@ export async function drawAll<K>(wanted: Iterable<readonly [K, Art]>) {
 
 const size = (d: Drawn) => ({ width: Math.round(d.width * PIXELS), height: Math.round(d.height * PIXELS) });
 
-export const placed = (d: Drawn) => new ImageRun({ type: "png", data: d.data, transformation: size(d) });
+export const placed = (d: Drawn) => new ImageRun({ type: d.type, data: d.data, transformation: size(d) });
 
 export function pinned(d: Drawn, below = 0) {
   return new ImageRun({
-    type: "png",
+    type: d.type,
     data: d.data,
     transformation: size(d),
     floating: {

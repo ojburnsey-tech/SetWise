@@ -116,7 +116,7 @@ try {
   await paper.getByText(/specific effect on the workshop/).waitFor();
   step("graph editor");
   await button("Fix question 1").click();
-  await button("Add a graph, table or diagram").click();
+  await button("Add a graph, table or picture").click();
   await button("Line graph").click();
   const editor = page.locator("dialog[open]");
   const point = editor.locator('[data-handle="point-0-1"]');

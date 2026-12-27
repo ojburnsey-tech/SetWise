@@ -30,6 +30,7 @@ const nextConfig: NextConfig = {
     "/papers/[id]/share": ["./assets/fonts/**"],
     "/*": ["./drizzle/**"],
   },
+  experimental: { serverActions: { bodySizeLimit: "3mb" } },
   poweredByHeader: false,
   async headers() {
     return [

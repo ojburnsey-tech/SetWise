@@ -1,6 +1,6 @@
 export type Shape = { d: string; fill?: string; stroke?: string; width?: number; dash?: string };
 export type Letter = { x: number; y: number; text: string; size: number; fill: string; anchor?: "start" | "middle" | "end"; heavy?: boolean };
-export type Art = { width: number; height: number; shapes: Shape[]; letters?: Letter[] };
+export type Art = { width: number; height: number; shapes: Shape[]; letters?: Letter[]; image?: { data: string; x: number; y: number; width: number; height: number } };
 
 const at = (value: number) => Number(value.toFixed(2));
 
@@ -37,7 +37,8 @@ export function wedge(cx: number, cy: number, r: number, from: number, to: numbe
 export function artSvg(art: Art, letters: string[] = []) {
   const shapes = art.shapes.map((s) => `<path d="${s.d}" fill="${s.fill ?? "none"}"${s.stroke ? ` stroke="${s.stroke}" stroke-width="${s.width ?? 1}"${s.dash ? ` stroke-dasharray="${s.dash}"` : ""}` : ""}/>`);
   const text = letters.map((d, i) => `<path d="${d}" fill="${art.letters?.[i].fill ?? "#000000"}"/>`);
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${art.width}" height="${art.height}" viewBox="0 0 ${art.width} ${art.height}">${shapes.join("")}${text.join("")}</svg>`;
+  const image = art.image ? `<image href="${art.image.data}" x="${art.image.x}" y="${art.image.y}" width="${art.image.width}" height="${art.image.height}" preserveAspectRatio="none"/>` : "";
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${art.width}" height="${art.height}" viewBox="0 0 ${art.width} ${art.height}">${image}${shapes.join("")}${text.join("")}</svg>`;
 }
 
 export type Outline = { title: string; minutes: number; questions: { marks: number; parts: number[] }[] };

@@ -3,6 +3,7 @@
 import { useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { itemAt, itemName, itemRefs, itemTitle, nextRef, putItem, STARTER_GROUPS, type Item, type ItemRef, type ItemSet } from "@/lib/figures/items";
+import { MOST_IN_ONE_PLACE } from "@/lib/figures/limits";
 import { Remove } from "./fields";
 import { ItemEditor, type Origin } from "./item-editor";
 
@@ -56,14 +57,14 @@ export function useItems(items: ItemSet | null, onChange: (items: ItemSet) => vo
           </div>
         );
       })}
-      <Button size="sm" variant="outline" aria-expanded={adding} onClick={() => setAdding(!adding)}>Add a graph, table or diagram</Button>
+      <Button size="sm" variant="outline" aria-expanded={adding} onClick={() => setAdding(!adding)}>Add a graph, table or picture</Button>
       {adding ? (
         <div className="grid gap-3 rounded-2xl bg-[rgb(21_23_28/0.03)] p-3">
           {STARTER_GROUPS.map(({ title, starters }) => (
             <div key={title} role="group" aria-label={title}>
               <p className="m-0 mb-1.5 text-[13px] font-semibold text-text-2">{title}</p>
               <div className="grid grid-cols-2 gap-1.5">
-                {starters.filter(({ id }) => id !== "equations" || !items.figures.equations?.length).map(({ id, label, make }) => (
+                {starters.filter(({ id }) => (id !== "equations" || !items.figures.equations?.length) && (id !== "picture" || (items.figures.pictures?.length ?? 0) < MOST_IN_ONE_PLACE)).map(({ id, label, make }) => (
                   <button key={id} type="button" className="sw-press min-h-11 rounded-xl bg-white px-3 py-2 text-left text-[13px] font-semibold shadow-[inset_0_0_0_1px_rgb(21_23_28/0.1)] hover:bg-ink-soft" onClick={(event) => {
                     const item = make();
                     setAdding(false);

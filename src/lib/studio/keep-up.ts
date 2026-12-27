@@ -8,7 +8,7 @@ export type Check = { id: string; where: string; text: string; next?: string };
 type Leaf = string | number;
 type Pair = [Leaf | undefined, Leaf | undefined];
 
-const SCALE = new Set(["min", "max", "step", "join", "style", "kind", "layout", "grid", "plain", "accurate", "labelled", "dot", "values:shown", "axis", "branch", "supply", "type", "across", "up", "shape", "what", "liquid", "look", "parts", "show", "shown", "symbol", "outer", "numbers", "open", "start", "end", "top", "rise"]);
+const SCALE = new Set(["min", "max", "step", "join", "style", "kind", "layout", "grid", "plain", "accurate", "labelled", "dot", "values:shown", "axis", "branch", "supply", "type", "across", "up", "shape", "what", "liquid", "look", "parts", "show", "shown", "symbol", "outer", "numbers", "open", "start", "end", "top", "rise", "pictures"]);
 const same = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b);
 
 function pairs(old: unknown, now: unknown, key = ""): Pair[] {

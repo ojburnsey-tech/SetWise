@@ -1,4 +1,4 @@
-import { Path, Svg, Text, View } from "@react-pdf/renderer";
+import { Image as Photo, Path, Svg, Text, View } from "@react-pdf/renderer";
 import type { Style } from "@react-pdf/stylesheet";
 import { figureArt, figureTitle, figuresOf, type HasFigures } from "./index";
 
@@ -13,6 +13,7 @@ export function FigureViews({ of, caption, size, outer }: { of: HasFigures; capt
       <View key={index} wrap={false} style={{ marginBottom: 10, ...outer }}>
         {title ? <Text style={caption}>{title}</Text> : null}
         <View style={{ width: art.width * scale, maxWidth: "100%", aspectRatio: art.width / art.height, marginTop: title ? 4 : 0 }}>
+          {art.image ? <Photo src={art.image.data} style={{ position: "absolute", left: `${(art.image.x / art.width) * 100}%`, top: `${(art.image.y / art.height) * 100}%`, width: `${(art.image.width / art.width) * 100}%`, height: `${(art.image.height / art.height) * 100}%` }} /> : null}
           <Svg viewBox={`0 0 ${art.width} ${art.height}`} style={{ width: "100%", height: "100%" }}>
             {art.shapes.map((s, i) => <Path key={i} d={s.d} fill={s.fill ?? "none"} stroke={s.stroke} strokeWidth={s.stroke ? (s.width ?? 1) : 0} strokeDasharray={s.dash} />)}
             {(art.letters ?? []).map((l, i) => (

@@ -3,6 +3,7 @@ import { sheetOf } from "./index";
 import { extraFaults, extraFits } from "./extras";
 import { degrees, drawnAngle } from "./drawing";
 import { groupLabel, groupWidth, steps } from "./plot";
+import { pictureFaults } from "./picture";
 import type { Axis, Chart, Circuit, Drawing, Figure, Figures, Graph } from "./types";
 
 const short = (text: string, most: number) => text.trim().length <= most;
@@ -175,6 +176,8 @@ export function figureFaults(figure: Figure): { stop: string[]; warn: string[] }
         return { stop: figure.of.length > 6 ? ["use at most 6 equations"] : [...new Set(figure.of.map(equationFault).filter(Boolean))], warn: [] };
       case "extra":
         return { stop: extraFaults(figure.of), warn: [] };
+      case "picture":
+        return pictureFaults(figure.of);
     }
   })();
   const stop = figure.kind !== "equations" && !short(figure.of.title, 120) ? [...found.stop, "Keep the title under 120 characters"] : found.stop;
@@ -187,6 +190,7 @@ const NOUNS: [keyof Figures, RegExp][] = [
   ["drawings", /diagram|drawing|figure|sketch|graph|illustration/i],
   ["circuits", /circuit|diagram|figure/i],
   ["extras", /diagram|drawing|figure|chart|graph|sketch|picture/i],
+  ["pictures", /picture|photo|photograph|image|map|cartoon|diagram|drawing|figure|chart|graph|sketch|poster|painting|illustration/i],
 ];
 
 export function printsVisual(phrase: string, printed: (Partial<Figures> | undefined | null)[]) {
@@ -206,6 +210,7 @@ export function drawnFigures(figures: Partial<Figures> | undefined | null) {
 }
 
 export function canDraw(figure: Figure) {
+  if (figure.kind === "picture") return Boolean(figure.of.data);
   if (figure.kind === "extra") return !extraFaults(figure.of).length && extraFits(figure.of);
   if (figure.kind === "graph" && [figure.of.x, figure.of.y, ...(figure.of.right ? [figure.of.right] : [])].some((axis) => badAxis(axis, false).startsWith("needs min") || badAxis(axis, false).startsWith("needs 2"))) return false;
   if (figure.kind === "chart" && badAxis(figure.of.y, false).startsWith("needs") && !badAxis(figure.of.y, false).startsWith("needs a label")) return false;

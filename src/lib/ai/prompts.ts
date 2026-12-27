@@ -1,4 +1,4 @@
-import { describe, figuresOf, keepFigures } from "@/lib/figures";
+import { describe, figuresOf, figuresInWords } from "@/lib/figures";
 import { getUnit } from "@/lib/curriculum";
 import { definition } from "@/lib/curriculum/catalogue";
 import type { CaseStudy, PaperContent, PaperRequest } from "@/lib/papers/types";
@@ -41,7 +41,7 @@ function data(value: unknown) {
 
 function caseStudyText(cs: CaseStudy | Plan["caseStudies"][number] | undefined) {
   if (!cs) return "";
-  return data({ title: cs.title, body: cs.body, tables: tablesFor(cs), ...keepFigures(cs) });
+  return data({ title: cs.title, body: cs.body, tables: tablesFor(cs), ...figuresInWords(cs) });
 }
 
 function demand(req: PaperRequest) {

@@ -4,7 +4,7 @@ import type { SubjectDefinition } from "@/lib/curriculum/define";
 import { COMPONENTS, JOINS, type Figures } from "@/lib/figures";
 import { generalPlanSchema, generalQuestionSchema } from "./schemas";
 
-export type Kind = Exclude<keyof Figures, "extras">;
+export type Kind = Exclude<keyof Figures, "extras" | "pictures">;
 
 const DATA: Kind[] = ["graphs", "charts"];
 const SHAPES: Kind[] = [...DATA, "drawings"];

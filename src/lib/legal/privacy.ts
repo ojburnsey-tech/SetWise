@@ -26,7 +26,7 @@ Setwise is for adults who work in education. **We don't ask for pupils' names or
 | What | Why | Lawful basis |
 | --- | --- | --- |
 | Name, title, email, role, subjects, settings, and proof that you accepted our terms | To create and run your account | Contract with you. For proof of acceptance, our legitimate interest in showing what was agreed |
-| Classes, papers, edits, versions, templates, saved questions and their tags, school name and crest | To make, keep, reuse and print your papers | Contract with you |
+| Classes, papers, edits, pictures you add to a paper, versions, templates, saved questions and their tags, school name and crest | To make, keep, reuse and print your papers | Contract with you |
 | Paper choices and generated paper text sent to Anthropic | To write papers and mark schemes | Contract with you |
 | Department membership, role, invitations, credit limits, usage and requests | To run a department and its shared credits | Our and the school's legitimate interest in managing the plan the school pays for |
 | Department folders, papers sent for review, review decisions and comments, with who made them and when | To let colleagues check a paper before the department uses it | Our and the school's legitimate interest in helping a department check its papers |

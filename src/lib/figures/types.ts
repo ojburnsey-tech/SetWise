@@ -50,7 +50,20 @@ export type Circuit = {
   components: { kind: (typeof COMPONENTS)[number]; label: string; branch: number; voltmeter: string }[];
 };
 
-export type Figures = { graphs: Graph[]; charts: Chart[]; drawings: Drawing[]; circuits: Circuit[]; equations: string[]; extras: Extra[] };
+export const PICTURE_WIDTHS = { small: 170, medium: 290, large: 430 } as const;
+
+export type Picture = {
+  title: string;
+  shows: string;
+  credit: string;
+  size: keyof typeof PICTURE_WIDTHS;
+  width: number;
+  height: number;
+  data: string;
+  labels: { text: string; x: number; y: number; target?: { x: number; y: number } }[];
+};
+
+export type Figures = { graphs: Graph[]; charts: Chart[]; drawings: Drawing[]; circuits: Circuit[]; equations: string[]; extras: Extra[]; pictures: Picture[] };
 
 export type HasFigures = { figures?: Partial<Figures> | null };
 
@@ -60,7 +73,8 @@ export type Figure =
   | { kind: "drawing"; of: Drawing }
   | { kind: "circuit"; of: Circuit }
   | { kind: "equations"; of: string[] }
-  | { kind: "extra"; of: Extra };
+  | { kind: "extra"; of: Extra }
+  | { kind: "picture"; of: Picture };
 
 export function figuresOf({ figures }: HasFigures): Figure[] {
   if (!figures) return [];
@@ -71,11 +85,18 @@ export function figuresOf({ figures }: HasFigures): Figure[] {
     ...(figures.drawings ?? []).map((of) => ({ kind: "drawing" as const, of })),
     ...(figures.circuits ?? []).map((of) => ({ kind: "circuit" as const, of })),
     ...(figures.extras ?? []).map((of) => ({ kind: "extra" as const, of })),
+    ...(figures.pictures ?? []).map((of) => ({ kind: "picture" as const, of })),
   ];
 }
 
 export function keepFigures({ figures }: HasFigures): { figures?: Partial<Figures> } {
   return figures && figuresOf({ figures }).length ? { figures } : {};
+}
+
+export function figuresInWords(of: HasFigures) {
+  const { figures } = keepFigures(of);
+  if (!figures?.pictures?.length) return figures ? { figures } : {};
+  return { figures: { ...figures, pictures: figures.pictures.map(({ title, shows, labels }) => ({ title, shows, labels: labels.map((l) => l.text) })) } };
 }
 
 export const figureTitle = (figure: Figure) => (figure.kind === "equations" ? "" : figure.of.title.trim());

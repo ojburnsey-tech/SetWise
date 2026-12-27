@@ -68,6 +68,7 @@ function Figures({ of, onItem }: { of: Exhibits } & Tap) {
         {pill}
         {title ? <figcaption className="text-[13px] font-bold">{title}</figcaption> : null}
         <svg viewBox={`0 0 ${art.width} ${art.height}`} role="img" aria-label={describe(figure)} className="mt-1 block h-auto max-w-full" style={{ width: art.width * 1.3 }}>
+          {art.image ? <image href={art.image.data} x={art.image.x} y={art.image.y} width={art.image.width} height={art.image.height} preserveAspectRatio="none" /> : null}
           {art.shapes.map((s, i) => <path key={i} d={s.d} fill={s.fill ?? "none"} stroke={s.stroke} strokeWidth={s.stroke ? (s.width ?? 1) : undefined} strokeDasharray={s.dash} />)}
           {(art.letters ?? []).map((l, i) => (
             <text key={`t${i}`} x={l.x} y={l.y} textAnchor={l.anchor ?? "middle"} fill={l.fill} fontSize={l.size} fontWeight={l.heavy ? 700 : 400} fontFamily="Verdana, 'DejaVu Sans', Geneva, sans-serif">{l.text}</text>
@@ -86,7 +87,7 @@ export function Tables({ of, onItem }: { of: Exhibits } & Tap) {
     {pill}
     <figure tabIndex={0} aria-label={table.caption} className="m-0 mt-3 overflow-x-auto">
       <figcaption className="text-[13px] font-bold">{table.caption}</figcaption>
-      <table className="mt-1 w-full border-collapse text-[13px]">
+      <table className="mt-1 w-full border-collapse text-[13px] [overflow-wrap:break-word]">
         <thead>
           <tr>
             {table.columns.map((h, k) => (

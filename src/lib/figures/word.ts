@@ -22,7 +22,7 @@ export function figureBlocks(of: HasFigures, width: number, large: boolean, capt
     const scale = Math.min(large ? 1.35 : 1.05, width / drawn.width) * PIXELS;
     const title = figureTitle(figure);
     const image = new ImageRun({
-      type: "png",
+      type: drawn.type,
       data: drawn.data,
       transformation: { width: Math.round(drawn.width * scale), height: Math.round(drawn.height * scale) },
       altText: { name: title || "Equation", title: title || "Equation", description: describe(figure) },

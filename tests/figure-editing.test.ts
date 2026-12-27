@@ -95,7 +95,7 @@ describe("editing a picture", () => {
   });
 
   it("offers starters that are ready to use", () => {
-    for (const { label, make } of STARTERS) {
+    for (const { label, make } of STARTERS.filter(({ id }) => id !== "picture")) {
       const item: Item = make();
       if (item.kind === "table") expect(tablesSchema.safeParse([item.of]).success, label).toBe(true);
       else {
