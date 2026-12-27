@@ -1,4 +1,6 @@
 import type { Figures } from "@/lib/figures/types";
+import type { AnswerSpace } from "@/lib/papers/space";
+import { plainWords } from "@/lib/papers/wording";
 import { tablesFor, type CaseStudy, type DataTable, type MarkPoint, type PaperContent, type Question } from "@/lib/papers/types";
 
 export type PartDraft = {
@@ -8,6 +10,7 @@ export type PartDraft = {
   answerLines: number;
   guidance: string[];
   levels: NonNullable<MarkPoint["levels"]>;
+  space?: AnswerSpace;
 };
 
 export type QuestionDraft = { parts: PartDraft[]; modelAnswer: string; stem?: string; tables?: DataTable[]; figures?: Partial<Figures> };
@@ -19,9 +22,9 @@ export const frontDraftFor = (content: PaperContent): FrontDraft => ({ title: co
 
 export function draftFor(q: Question): QuestionDraft {
   return {
-    parts: q.parts.map(({ label, text, marks, answerLines }) => {
+    parts: q.parts.map(({ label, text, marks, answerLines, space }) => {
       const scheme = q.markScheme.find(m => m.label === label);
-      return { label, text, marks, answerLines, guidance: [...(scheme?.guidance ?? [])], levels: scheme?.levels?.map(l => ({ ...l })) ?? [] };
+      return { label, text, marks, answerLines, guidance: [...(scheme?.guidance ?? [])], levels: scheme?.levels?.map(l => ({ ...l })) ?? [], ...(space ? { space } : {}) };
     }),
     modelAnswer: q.modelAnswer ?? "",
     stem: q.stem ?? "",
@@ -68,6 +71,6 @@ export function slimDraft(draft: QuestionDraft, original: QuestionDraft): Questi
 }
 
 export function draftProblem(draft: QuestionDraft) {
-  if (draft.parts.some(p => !p.text.trim() || !Number.isInteger(p.marks) || p.marks < 1 || p.marks > 160 ||
+  if (draft.parts.some(p => !plainWords(p.text).trim() || !Number.isInteger(p.marks) || p.marks < 1 || p.marks > 160 ||
     !Number.isInteger(p.answerLines) || p.answerLines < 0 || p.answerLines > 60)) return "Each part needs wording, 1 to 160 marks and 0 to 60 answer lines.";
 }

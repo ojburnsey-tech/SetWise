@@ -90,7 +90,9 @@ export function compile(items: Snapshot[], title: string, minutes: number) {
       used.add(key);
     }
     const caseStudyIndex = attachSource(caseStudies, item);
-    return { ...question, number: i + 1, caseStudyIndex };
+    const placed = { ...question, number: i + 1, caseStudyIndex };
+    delete placed.newPage;
+    return placed;
   });
   const topics = [...new Set(questions.flatMap(questionTopics))];
   const content: PaperContent = {

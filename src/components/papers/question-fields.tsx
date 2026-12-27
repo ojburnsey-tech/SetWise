@@ -1,7 +1,9 @@
 import type { ReactNode } from "react";
 import { Button } from "@/components/ui/button";
-import { Input, Notice, Textarea } from "@/components/ui/field";
+import { Input, inputClass, Notice, Textarea } from "@/components/ui/field";
 import { markProblem, type PartDraft, type QuestionDraft } from "@/lib/studio/editing";
+import { RichText } from "./rich-text";
+import { SpaceFields } from "./space-fields";
 
 type Props = {
   draft: QuestionDraft;
@@ -52,10 +54,10 @@ export function QuestionFields({ draft, onChange, children }: Props) {
   return (
     <>
       {children}
-      <label className="grid gap-1.5 text-sm font-semibold">
-        Introduction
-        <Textarea rows={2} maxLength={6000} value={draft.stem ?? ""} placeholder="Optional. Printed before the first part." onChange={e => onChange({ ...draft, stem: e.target.value })} className="font-normal" />
-      </label>
+      <div className="grid gap-1.5 text-sm font-semibold">
+        <span aria-hidden="true">Introduction</span>
+        <RichText still look={`${inputClass} h-auto! py-2.5 font-normal`} label="Introduction" max={6000} value={draft.stem ?? ""} placeholder="Optional. Printed before the first part." onChange={stem => onChange({ ...draft, stem })} />
+      </div>
       {draft.parts.map((part, index) => {
         const change = (patch: Partial<PartDraft>) => onChange({
           ...draft, parts: draft.parts.map((p,i) => i === index ? { ...p, ...patch } : p),
@@ -64,22 +66,16 @@ export function QuestionFields({ draft, onChange, children }: Props) {
         return (
           <fieldset key={part.label} className="m-0 grid min-w-0 gap-3 border-0 p-0 border-t border-line pt-4">
             <legend className="sr-only">Part {part.label}</legend>
-            <label className="grid gap-1.5 text-sm font-semibold">
-              Wording {part.label}
-              <Textarea rows={3} maxLength={2000} value={part.text} onChange={e => change({ text: e.target.value })} className="font-normal" />
-            </label>
-            <div className="grid grid-cols-2 gap-2">
+            <div className="grid gap-1.5 text-sm font-semibold">
+              <span aria-hidden="true">Wording {part.label}</span>
+              <RichText still look={`${inputClass} h-auto! min-h-20 py-2.5 font-normal`} label={`Wording ${part.label}`} max={2000} value={part.text} onChange={text => change({ text })} />
+            </div>
               <label className="grid gap-1 text-sm font-semibold">
                 Marks <span className="sr-only">for part {part.label}</span>
                 <Input type="number" inputMode="numeric" min={1} max={160} value={Number.isFinite(part.marks) ? part.marks : ""}
                   onChange={e => change({ marks: e.target.valueAsNumber })} />
               </label>
-              <label className="grid gap-1 text-sm font-semibold">
-                Answer lines <span className="sr-only">for part {part.label}</span>
-                <Input type="number" inputMode="numeric" min={0} max={60} value={Number.isFinite(part.answerLines) ? part.answerLines : ""}
-                  onChange={e => change({ answerLines: e.target.valueAsNumber })} />
-              </label>
-            </div>
+            <SpaceFields part={part} change={change} />
             {problem && <Notice>{problem}</Notice>}
             <SchemeFields part={part} change={change} />
           </fieldset>

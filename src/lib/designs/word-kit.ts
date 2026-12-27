@@ -24,6 +24,9 @@ import {
 } from "docx";
 import { figureBlocks } from "@/lib/figures/word";
 import { NOT_OFFICIAL, codeLines, listingTitle, printTables, type Exhibits, type Listing } from "@/lib/papers/types";
+import { spaceBlocks } from "./word-space";
+import { styledRuns } from "@/lib/papers/wording";
+import { takeSpace, type Placed } from "@/lib/papers/space";
 import { designFontPath } from "./fonts";
 import type { DesignContext, PrintPart } from "./kit";
 
@@ -50,14 +53,37 @@ export const hex = (colour: string) => colour.replace("#", "");
 
 export type RunLook = { font: string; size: number; color?: string; bold?: boolean };
 
-export function runs(text: string, look: RunLook) {
-  return text.split("\n").map((line, i) => new TextRun({ text: line, font: look.font, size: Math.round(look.size * 2), color: look.color ? hex(look.color) : undefined, bold: look.bold, break: i ? 1 : 0 }));
+const held = new WeakMap<object, Placed>();
+
+export function runs(value: string, look: RunLook) {
+  const { text, placed } = takeSpace(value);
+  const out = text.split("\n").flatMap((line, i) => {
+    const pieces = styledRuns(line);
+    return (pieces.length ? pieces : [{ text: "", bold: false, underline: false }]).map((piece, k) => new TextRun({
+      text: piece.text,
+      font: look.font,
+      size: Math.round(look.size * 2),
+      color: look.color ? hex(look.color) : undefined,
+      bold: piece.bold || look.bold,
+      underline: piece.underline ? {} : undefined,
+      break: i && !k ? 1 : 0,
+    }));
+  });
+  if (placed) held.set(out[0], placed);
+  return out;
+}
+
+function withSpace(children: Block[], width: number) {
+  return children.flatMap((block) => {
+    const placed = held.get(block);
+    return placed ? [block, ...spaceBlocks(placed, width)] : [block];
+  });
 }
 
 export type ParaLook = { before?: number; after?: number; line?: number; align?: (typeof AlignmentType)[keyof typeof AlignmentType]; keep?: boolean; indent?: number; hanging?: number; border?: IParagraphOptions["border"]; shade?: string; pageBreak?: boolean; tabs?: IParagraphOptions["tabStops"] };
 
 export function para(children: IParagraphOptions["children"], look: ParaLook = {}) {
-  return new Paragraph({
+  const made = new Paragraph({
     children,
     alignment: look.align,
     keepNext: look.keep,
@@ -68,6 +94,22 @@ export function para(children: IParagraphOptions["children"], look: ParaLook = {
     indent: look.indent || look.hanging ? { left: (look.indent ?? 0) * PT, hanging: (look.hanging ?? 0) * PT } : undefined,
     spacing: { before: (look.before ?? 0) * PT, after: (look.after ?? 0) * PT, line: Math.round((look.line ?? 1.15) * 240), lineRule: LineRuleType.AUTO },
   });
+  const placed = children?.flatMap((child) => (typeof child === "object" && held.get(child)) || []) ?? [];
+  if (placed.length) held.set(made, placed[0]);
+  return made;
+}
+
+export const newPage = () => new Paragraph({ children: [], pageBreakBefore: true, spacing: { before: 0, after: 0, line: 20, lineRule: LineRuleType.EXACT } });
+
+export const BREAK = "break";
+
+export function pagedGrid(rows: (TableRow | typeof BREAK)[], widths: number[], options: Parameters<typeof grid>[2] = {}): Block[] {
+  const parts = rows.reduce<TableRow[][]>((out, item) => {
+    if (item === BREAK) out.push([]);
+    else out.at(-1)!.push(item);
+    return out;
+  }, [[]]);
+  return parts.flatMap((part, i) => [...(i ? [newPage()] : []), ...(part.length ? [grid(part, widths, options)] : [])]);
 }
 
 export const text = (value: string, run: RunLook, look?: ParaLook) => para(runs(value, run), look);
@@ -81,8 +123,9 @@ export type Side = "top" | "bottom" | "left" | "right";
 export type CellLook = { width: number; fill?: string; borders?: Partial<Record<Side, IBorderOptions>>; pad?: Partial<Record<Side, number>>; middle?: boolean; span?: number };
 
 export function cell(children: Block[], look: CellLook) {
+  const inside = withSpace(children, look.width - (look.pad?.left ?? 0) - (look.pad?.right ?? 0));
   const options: ITableCellOptions = {
-    children: children.length ? children : [gap(1)],
+    children: inside.length ? inside : [gap(1)],
     width: { size: Math.round(look.width * PT), type: WidthType.DXA },
     columnSpan: look.span,
     verticalAlign: look.middle ? VerticalAlign.CENTER : undefined,

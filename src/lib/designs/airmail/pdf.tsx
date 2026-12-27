@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Circle, Page, Path, Rect, Svg, Text, View } from "@react-pdf/renderer";
-import { A4, Crest, EndMark, Flow, Gap, Hold, Listings, QuestionFlow, Ruled, SchemeFlow, Tables, clip, face, fit, markWord, paragraphs, plainLabel, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion } from "../kit";
+import { bulk, A4, Crest, EndMark, Flow, Gap, Hold, Listings, QuestionFlow, Ruled, SchemeFlow, Tables, clip, face, fit, markWord, paragraphs, plainLabel, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion } from "../kit";
 
 const INK = "#16233D";
 const BLUE = "#1B4C9C";
@@ -234,7 +234,7 @@ function Scheme({ c }: { c: DesignContext }) {
           </View>
           <View style={{ marginLeft: LABEL }}>
             {(m.levels ?? []).map((l) => (
-              <View key={l.level} wrap={false} style={{ flexDirection: "row", borderTopWidth: 0.7, borderColor: LINE, paddingVertical: 5 }}>
+              <View key={l.level} wrap={bulk(l.descriptor) > 1000} style={{ flexDirection: "row", borderTopWidth: 0.7, borderColor: LINE, paddingVertical: 5 }}>
                 <Text style={{ width: 54 * k, ...small, ...bold, color: BLUE }}>{l.level}</Text>
                 <Text style={{ flex: 1, ...small }}>{l.descriptor}</Text>
                 <Text style={{ width: 44 * k, textAlign: "right", ...small, ...bold }}>{l.marks}</Text>

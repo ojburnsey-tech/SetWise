@@ -5,12 +5,15 @@ import { Document, Font, Image as PdfImage, Page, StyleSheet, Text, View, render
 import { FigureViews } from "@/lib/figures/print";
 import { typesetPaper } from "@/lib/figures/typeset";
 import type { Exhibits, Listing, PaperContent, Question, QuestionPart } from "@/lib/papers/types";
+import { spaceHeight, takeSpace, withSpaces } from "@/lib/papers/space";
+import { plainWords } from "@/lib/papers/wording";
 import { NOT_OFFICIAL, codeLines, hasExtras, listingTitle, partTotal, printTables } from "@/lib/papers/types";
 import type { TemplateStyle } from "@/lib/templates";
 import { DESIGN_PAGES } from "@/lib/designs/pages";
-import { Gap, NeedsRoom, holdsLead, leadRoom, narrowEnough, printQuestion } from "@/lib/designs/kit";
+import { Gap, bulk, NeedsRoom, NewPage, holdsLead, leadRoom, narrowEnough, printQuestion } from "@/lib/designs/kit";
 import { designContext } from "@/lib/designs/context";
 import { registerDesignFonts } from "@/lib/designs/fonts";
+import { arrange } from "./arrange";
 
 let registered = false;
 
@@ -188,11 +191,16 @@ function AnswerLines({ from, to, s }: { from: number; to: number; s: S }) {
   return Array.from({ length: Math.max(0, to - from) }, (_, i) => <View key={i} style={s.line} />);
 }
 
+const shortPart = (p: QuestionPart) => {
+  const { text, placed } = takeSpace(p.text);
+  return bulk(text) <= 1100 && (!placed || bulk(text) / 85 + spaceHeight(placed.space, placed.lines) / 16 < 28);
+};
+
 const opening = (p: QuestionPart) => Math.min(2, p.answerLines);
 
 function Asked({ p, s, row }: { p: QuestionPart; s: S; row: ReactNode }) {
   return (
-    <View wrap={p.text.length > 1100}>
+    <View wrap={!shortPart(p)}>
       {row}
       <AnswerLines from={0} to={opening(p)} s={s} />
     </View>
@@ -220,7 +228,7 @@ function QuestionBlock({ q, s, columns }: { q: Question; s: S; columns: number }
   const lead = printQuestion(q);
   const led = Boolean(q.stem || extras);
   const held = !led || holdsLead(lead);
-  const joined = led && held && q.parts[0].text.length < 400;
+  const joined = led && held && bulk(q.parts[0].text) < 400 && shortPart(q.parts[0]);
   const asked = (p: QuestionPart, i: number) => (
     <Asked p={p} s={s} row={
       <View style={i || led ? s.partRow : s.qRow}>
@@ -260,12 +268,16 @@ function QuestionBlock({ q, s, columns }: { q: Question; s: S; columns: number }
 }
 
 function PaperPages({ o, s }: { o: PdfOptions; s: S }) {
-  const c = o.content;
+  const c = withSpaces(o.content);
   const columns = o.enlarged ? 4 : 5;
+  const apart = c.caseStudies.length > 0 && !c.fit;
   const questions = (
     <>
       {c.questions.map((q) => (
-        <QuestionBlock key={q.number} q={q} s={s} columns={columns} />
+        <Fragment key={q.number}>
+          {q.newPage ? <NewPage /> : null}
+          <QuestionBlock q={q} s={s} columns={columns} />
+        </Fragment>
       ))}
       <Text style={{ marginTop: 24, textAlign: "center", fontSize: 10 }}>THIS IS THE END OF THE QUESTION PAPER</Text>
     </>
@@ -283,8 +295,8 @@ function PaperPages({ o, s }: { o: PdfOptions; s: S }) {
         </View>
         <View style={{ marginTop: 18 }}>
           {c.caseStudies.map((cs, i) => (
-            <View key={i} style={{ marginBottom: i < c.caseStudies.length - 1 ? 14 : -10 }}>
-              <View wrap={(cs.body[0]?.length ?? 0) > 900}>
+            <View key={i} style={{ marginBottom: i < c.caseStudies.length - 1 || !apart ? 14 : -10 }}>
+              <View wrap={bulk(cs.body[0] ?? "") > 900}>
                 <Text style={s.csTitle}>{cs.title}</Text>
                 {cs.body.slice(0, 1).map((p) => <Text key={p} style={s.para}>{p}</Text>)}
               </View>
@@ -295,11 +307,11 @@ function PaperPages({ o, s }: { o: PdfOptions; s: S }) {
             </View>
           ))}
         </View>
-        {c.caseStudies.length ? null : questions}
+        {apart ? null : questions}
         </View>
         <Footer s={s} label={c.title} />
       </Page>
-      {c.caseStudies.length ? (
+      {apart ? (
         <Page size="A4" style={s.page}>
           <View style={s.flow}>{questions}</View>
           <Footer s={s} label={c.title} />
@@ -320,11 +332,11 @@ function MarkSchemePages({ o, s }: { o: PdfOptions; s: S }) {
           {q.markScheme.map((m) => (
             <Fragment key={m.label}>
               <NeedsRoom height={110} />
-              <Text style={s.msHead}>{`${q.number}${q.parts.length > 1 ? ` ${m.label}` : ""}   [${m.marks}]   ${q.parts.find((p) => p.label === m.label)?.text ?? ""}`}</Text>
+              <Text style={s.msHead}>{`${q.number}${q.parts.length > 1 ? ` ${m.label}` : ""}   [${m.marks}]   ${plainWords(q.parts.find((p) => p.label === m.label)?.text ?? "")}`}</Text>
               {m.levels?.length ? (
                 <View style={{ marginTop: 4 }}>
                   {m.levels.map((l) => (
-                    <View key={l.level} wrap={false} style={s.level}>
+                    <View key={l.level} wrap={bulk(l.descriptor) > 1000} style={s.level}>
                       <Text style={s.levelName}>{l.level}</Text>
                       <Text style={s.levelMarks}>{l.marks}</Text>
                       <Text style={s.levelDesc}>{l.descriptor}</Text>
@@ -339,7 +351,7 @@ function MarkSchemePages({ o, s }: { o: PdfOptions; s: S }) {
             </Fragment>
           ))}
           {q.modelAnswer ? (
-            <View style={s.model} wrap={q.modelAnswer.length > 1600}>
+            <View style={s.model} wrap={bulk(q.modelAnswer) > 1600}>
               <Text style={s.boxHead}>Model answer</Text>
               <Text>{q.modelAnswer}</Text>
             </View>
@@ -383,15 +395,16 @@ export async function renderPdf(input: PdfOptions) {
     const context = designContext(o);
     return renderToBuffer(
       <Document title={o.content.title} author="Setwise" creator="Setwise" language="en-GB">
-        {o.what !== "markscheme" ? marked(design.paper(context)) : null}
+        {o.what !== "markscheme" ? marked(arrange(design.paper(context), o.content)) : null}
         {o.what !== "paper" ? marked(design.scheme(context)) : null}
       </Document>,
     );
   }
   const s = makeStyles(o);
+  const strong = { fontFamily: s.boxHead.fontFamily, fontWeight: s.boxHead.fontWeight };
   const doc = (
     <Document title={o.content.title} author="Setwise" creator="Setwise" language="en-GB">
-      {o.what !== "markscheme" ? <PaperPages o={o} s={s} /> : null}
+      {o.what !== "markscheme" ? arrange(<PaperPages o={o} s={s} />, o.content, strong) : null}
       {o.what !== "paper" ? <MarkSchemePages o={o} s={s} /> : null}
     </Document>
   );

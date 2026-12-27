@@ -1,6 +1,6 @@
 import { AlignmentType } from "docx";
 import { markWord, paragraphs, plainLabel, printQuestion, schemeEntry, splitCredit, type DesignContext, type PrintPart } from "../kit";
-import { cell, dataTables, fieldRow, footer, gap, grid, lines, listings, options, para, picture, row, rule, text, type Block, type RunLook, type WordDesign } from "../word-kit";
+import { BREAK, pagedGrid, cell, dataTables, fieldRow, footer, gap, grid, lines, listings, options, para, picture, row, rule, text, type Block, type RunLook, type WordDesign } from "../word-kit";
 
 const F = "Schibsted Grotesk";
 const H = "Schibsted Grotesk Black";
@@ -73,6 +73,7 @@ function paper(c: DesignContext): Block[] {
     ...c.content.questions.map(printQuestion).flatMap((q) => {
       const led = Boolean(q.stem || q.hasExtras);
       return [
+        ...(q.newPage ? [BREAK] as const : []),
         ...(led ? [band([numeral(q.number)], [], [...(q.stem ? [text(q.stem, body, { after: 5, keep: true })] : []), ...dataTables(q.source, MAIN, table, true), ...listings(q.source.listings, bold, code), gap(6)])] : []),
         ...q.parts.flatMap((p, i) => part(p, !i && !led ? q.number : null, c.k)),
         band([], [], [gap(10)]),
@@ -80,7 +81,7 @@ function paper(c: DesignContext): Block[] {
     }),
     band([], [], [text("End of questions", quiet)], true),
   ];
-  return [grid(rows, COLS)];
+  return pagedGrid(rows, COLS);
 }
 
 function marking(c: DesignContext): Block[] {

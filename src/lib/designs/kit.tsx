@@ -5,6 +5,10 @@ import type { Outline } from "./art";
 import { FigureViews } from "@/lib/figures/print";
 import { figureArt, figuresOf } from "@/lib/figures";
 import { codeLines, hasExtras, listingTitle, printTables, tablesFor, type Exhibits, type Listing, type DataTable, type MarkPoint, type PaperContent, type Question } from "@/lib/papers/types";
+import { askedText, printedSpace, spaceHeight, takeSpace } from "@/lib/papers/space";
+import { plainWords, splitOptions } from "@/lib/papers/wording";
+
+export { splitOptions };
 
 export type DesignContext = {
   content: PaperContent;
@@ -28,27 +32,7 @@ export function fit(text: string, steps: [number, number][], smallest: number) {
   return steps.find(([length]) => text.length <= length)?.[1] ?? smallest;
 }
 
-const OPTION = /^\s*\(?([A-H])[).:]?\s+(\S.*)$/;
-
-export function splitOptions(text: string) {
-  const lines = text.split("\n").map((line) => line.trimEnd()).filter((line) => line.trim());
-  let start = lines.length;
-  while (start > 0 && OPTION.test(lines[start - 1])) start--;
-  const options = lines.slice(start).map((line) => {
-    const found = OPTION.exec(line)!;
-    return { letter: found[1], text: found[2] };
-  });
-  const ordered = options.length >= 3 && options.every((option, i) => option.letter === "ABCDEFGH"[i]);
-  return ordered && start > 0 ? { ask: lines.slice(0, start).join("\n"), options } : { ask: text, options: [] };
-}
-
-export function splitCredit(line: string) {
-  const all = line.match(/\[\d+\]/g) ?? [];
-  const last = /^([\s\S]*?)\s*\[(\d+)\]\.?\s*$/.exec(line);
-  const denied = /^do not (credit|accept|award)/i.test(line);
-  if (all.length === 1 && last?.[1]) return { text: last[1], marks: Number(last[2]), denied };
-  return { text: line, marks: undefined, denied };
-}
+export { splitCredit } from "@/lib/papers/credit";
 
 export type PrintPart = {
   label: string;
@@ -68,6 +52,7 @@ export type PrintQuestion = {
   hasExtras: boolean;
   parts: PrintPart[];
   marks: number;
+  newPage: boolean;
 };
 
 const WORKING = /\b(calculate|work out|draw|sketch|plot|solve|show that|construct|simplify|factorise|expand|differentiate|integrate|prove|estimate|convert|find the)\b/i;
@@ -79,17 +64,19 @@ export function printQuestion(q: Question): PrintQuestion {
     stem: q.stem || undefined,
     source: { tables: q.tables, figures: q.figures, listings: q.listings },
     hasExtras: hasExtras(q),
+    newPage: Boolean(q.newPage),
     marks: q.parts.reduce((sum, p) => sum + p.marks, 0),
     parts: q.parts.map((p) => {
-      const { ask, options } = splitOptions(p.text);
+      const { ask, options } = splitOptions(askedText(p));
+      const drawn = Boolean(printedSpace(p));
       return {
         label: q.parts.length === 1 ? "" : p.label,
         ask,
         options,
         marks: p.marks,
-        lines: options.length ? 0 : Math.max(0, p.answerLines),
+        lines: options.length || drawn ? 0 : Math.max(0, p.answerLines),
         command: p.commandWord,
-        working: WORKING.test(`${p.commandWord ?? ""} ${ask}`),
+        working: !drawn && WORKING.test(`${p.commandWord ?? ""} ${plainWords(ask)}`),
       };
     }),
   };
@@ -126,14 +113,14 @@ export function holdsLead(q: PrintQuestion) {
   const rows = (q.source.tables ?? []).reduce((sum, t) => sum + tableRows(t), 0);
   const code = (q.source.listings ?? []).reduce((sum, l) => sum + codeRows(l), 0);
   const drawn = figuresOf(q.source).reduce((sum, figure) => sum + figureArt(figure).height / 15 + 2, 0);
-  if (drawn && rows + code + drawn + (q.stem?.length ?? 0) / 90 > 24) return false;
-  return rows + code <= 26 && rows <= 16 && (q.stem?.length ?? 0) < 900;
+  if (drawn && rows + code + drawn + bulk(q.stem ?? "") / 90 > 24) return false;
+  return rows + code <= 26 && rows <= 16 && bulk(q.stem ?? "") < 900;
 }
 
 export function leadRoom(q: PrintQuestion, least: number) {
   const first = q.source.tables?.length ? undefined : figuresOf(q.source)[0];
   if (!first) return least;
-  return Math.max(least, Math.min(440, figureArt(first).height * 1.3 + 40 + ((q.stem?.length ?? 0) / 80) * 18));
+  return Math.max(least, Math.min(440, figureArt(first).height * 1.3 + 40 + (bulk(q.stem ?? "") / 80) * 18));
 }
 
 export function EndMark({ style, children = "End of questions" }: { style: Style; children?: string }) {
@@ -163,7 +150,17 @@ export function Hold({ when, children, style }: { when: boolean; children: React
   );
 }
 
-export const shortPart = (p: PrintPart) => p.ask.length + p.options.reduce((sum, o) => sum + o.text.length, 0) < 700;
+export const bulk = (text: string) => text.split("\n").reduce((sum, line, i) => sum + (i ? Math.max(50, line.length) : line.length), 0);
+
+export function shortPart(p: PrintPart) {
+  const { text, placed } = takeSpace(p.ask);
+  const room = placed ? spaceHeight(placed.space, placed.lines) * 2 : 0;
+  return bulk(text) + room + p.options.reduce((sum, o) => sum + o.text.length, 0) < 700;
+}
+
+export function NewPage() {
+  return null;
+}
 
 export function NeedsRoom({ height }: { height: number }) {
   return <View wrap={false} style={{ height, marginBottom: -height }} />;
@@ -194,8 +191,9 @@ export function clip(text: string, limit: number) {
 }
 
 export function schemeEntry(q: Question, m: MarkPoint) {
-  const text = clip(splitOptions(q.parts.find((p) => p.label === m.label)?.text ?? "").ask, 420);
-  const length = [text, ...m.guidance, ...(m.levels ?? []).map((l) => l.descriptor + " ".repeat(40))].join("").length;
+  const asked = plainWords(splitOptions(q.parts.find((p) => p.label === m.label)?.text ?? "").ask);
+  const text = clip(asked.split("\n").length > 8 ? asked.replace(/\s*\n\s*/g, " ") : asked, 420);
+  const length = bulk([text, ...m.guidance, ...(m.levels ?? []).map((l) => l.descriptor + " ".repeat(40))].join("\n"));
   return { text, held: length < 1500 && !m.listings?.length };
 }
 
@@ -309,6 +307,7 @@ export function QuestionFlow({ c, lead, part, tail, space, after = 0, room }: {
   const questions = c.content.questions.map(printQuestion);
   return questions.map((q, n) => (
     <Fragment key={q.number}>
+      {q.newPage ? <NewPage /> : null}
       {q.parts.map((p, i) => {
         const closes = i === q.parts.length - 1;
         const ends = closes && n === questions.length - 1;

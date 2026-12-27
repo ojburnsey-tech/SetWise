@@ -1,4 +1,5 @@
 import "server-only";
+import { plainContent } from "@/lib/papers/wording";
 import { and, eq } from "drizzle-orm";
 import * as z from "zod/v4";
 import { db, type DB } from "@/lib/db";
@@ -75,7 +76,7 @@ async function replace(tx: DB, row: Existing, number: number, replacement: Snaps
   }
   const items = row.content.questions.map(q => q.number === number ? replacement : snapshotOf(row, q.number));
   const next = compile(items, row.title, row.content.minutes);
-  const content = { ...row.content, caseStudies: next.content.caseStudies, questions: next.content.questions, totalMarks: next.content.totalMarks };
+  const content = { ...row.content, caseStudies: next.content.caseStudies, questions: next.content.questions.map((q, i) => (row.content.questions[i].newPage ? { ...q, newPage: true } : q)), totalMarks: next.content.totalMarks };
   const request = requestForContent(row.request, content);
   if (request.marks !== content.totalMarks || digest(row.content) === digest(content)) throw new StudioError("Choose a different question.");
   await tx.update(paper).set({ request, content, demo: row.demo || replacement.demo, updatedAt: new Date() }).where(eq(paper.id, row.id));
@@ -176,12 +177,12 @@ export async function changeQuestion(userId: string, organizationId: string | nu
       focus: "Test " + data.topic + (original.source ? " with a fresh application to a specific detail in this source." : " using a new self-contained task."),
     }] }],
   };
-  const avoid = row.content.questions.flatMap(q => q.parts.map(p => p.text));
+  const avoid = plainContent(row.content).questions.flatMap(q => q.parts.map(p => p.text));
   const charge = await chargeFor(userId, organizationId, data);
   try {
     const usage = writerUsage(charge.chargeId);
     const demo = isDemoMode();
-    const prompt = questionPrompt(req, plan, 0) + layoutBrief(row.templateId, "question");
+    const prompt = questionPrompt(req, plainContent(plan), 0) + layoutBrief(row.templateId, "question");
     const schema = general ? questionSchemaFor(req.subject) : questionSchema;
     const result = await checked<GeneratedQuestion>(
       suffix => demo

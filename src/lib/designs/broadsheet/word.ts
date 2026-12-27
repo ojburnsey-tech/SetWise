@@ -1,6 +1,6 @@
 import { AlignmentType, SectionType, type ISectionOptions } from "docx";
 import { markWord, paragraphs, plainLabel, printQuestion, schemeEntry, splitCredit, type DesignContext, type PrintPart, type PrintQuestion } from "../kit";
-import { cell, dataTables, fieldRow, footer, gap, grid, lines, listings, options, para, picture, row, rule, runs, text, type Block, type RunLook, type WordDesign } from "../word-kit";
+import { newPage, cell, dataTables, fieldRow, footer, gap, grid, lines, listings, options, para, picture, row, rule, runs, text, type Block, type RunLook, type WordDesign } from "../word-kit";
 
 const F = "Newsreader";
 const H = "Frank Ruhl Libre Black";
@@ -75,6 +75,7 @@ function paper(c: DesignContext) {
     { columns: false, children: [...dataTables(cs, WIDTH, table, c.large), gap(8)] },
   ]);
   const questions = c.content.questions.map(printQuestion).flatMap((q): Block[] => [
+    ...(q.newPage ? [newPage()] : []),
     ...(q.stem || q.hasExtras ? [para([...runs(`${q.number}   `, head), ...runs(q.stem ?? "", body)], { after: 6, keep: true, border: { top: { ...rule(2.4, INK), space: 6 } } }), ...dataTables(q.source, WIDTH, table, c.large), ...listings(q.source.listings, { ...looks(c.k).bold, size: 11 * c.k }, { fill: SALMON, size: 8.6 * c.k }), gap(4)] : []),
     ...q.parts.flatMap((p, i) => [...part(p, q, !i, c.k), gap(1)]),
   ]);

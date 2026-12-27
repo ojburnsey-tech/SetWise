@@ -10,14 +10,18 @@ export function copyName(settings: CopySettings) {
   return [settings.large && "large print", settings.plain && "plain wording", settings.scaffold && "with prompts"].filter(Boolean).join(" - ") || "pupil copy";
 }
 
+export function pupilPart({ label, marks, text, answerLines, topic, commandWord, space }: QuestionPart): QuestionPart {
+  return { label, marks, text, answerLines, topic, commandWord, ...(space ? { space } : {}) };
+}
+
 export function pupilPaper(content: PaperContent): PaperContent {
   return {
-    title: content.title, unitLabel: content.unitLabel, minutes: content.minutes, totalMarks: content.totalMarks,
+    title: content.title, unitLabel: content.unitLabel, minutes: content.minutes, totalMarks: content.totalMarks, ...(content.fit ? { fit: true } : {}),
     instructions: content.instructions, caseStudies: content.caseStudies,
     questions: content.questions.map(q => ({
       number: q.number, topic: q.topic, commandWord: q.commandWord, stem: q.stem, caseStudyIndex: q.caseStudyIndex, markScheme: [],
-      tables: q.tables, figures: q.figures, listings: q.listings,
-      parts: q.parts.map(({ label, marks, text, answerLines, topic, commandWord }) => ({ label, marks, text, answerLines, topic, commandWord })),
+      tables: q.tables, figures: q.figures, listings: q.listings, ...(q.newPage ? { newPage: true } : {}),
+      parts: q.parts.map(pupilPart),
     })),
   };
 }

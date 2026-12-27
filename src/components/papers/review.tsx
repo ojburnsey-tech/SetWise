@@ -8,7 +8,6 @@ import { Segmented } from "@/components/ui/segmented";
 import { calm } from "@/lib/motion";
 import { useItems } from "@/components/figures/use-items";
 import type { Item, ItemRef, ItemSet } from "@/lib/figures/items";
-import { typeset } from "@/lib/figures/typeset";
 import { caseStudyFor, type PaperContent } from "@/lib/papers/types";
 import { keepQuestion } from "@/app/actions/question-bank";
 import { savePaperEdit } from "@/app/actions/edit-paper";
@@ -22,11 +21,16 @@ import { AddQuestion } from "./add-question";
 import { AnswerChecks, type NewLine } from "./answer-checks";
 import { FrontFields, SourceFields } from "./place-fields";
 import { QuestionFields } from "./question-fields";
+import { Between } from "./between";
 import { MoreMenu } from "./more-menu";
 import { PaperBar } from "./paper-bar";
 import { CaseStudyView, PaperHeader, QuestionView } from "./paper-view";
 import { QuestionMap } from "./question-map";
 import { RedPen } from "./red-pen";
+import { RichText } from "./rich-text";
+import { SwapName } from "./swap-name";
+import { useReorder } from "./use-reorder";
+import { Wording } from "./wording";
 
 const WAYS = [
   { id: "same", title: "Same topic, new wording", note: "Keeps the marks and the skill tested" },
@@ -38,11 +42,11 @@ const WAYS = [
 const sideId = (side: Side) => (side.kind === "front" ? "paper-front" : `source-${side.index}`);
 const sameSide = (a: Side | null, b: Side) => a !== null && sideId(a) === sideId(b);
 
-function Words({ name, label, value, on, pending, max = 2000, onChange }: { name: string; label: string; value: string; on: boolean; pending: boolean; max?: number; onChange: (text: string) => void }) {
-  if (!on) return <span data-wording={name}>{typeset(value)}</span>;
+function Words({ name, label, value, on, pending, max = 2000, plain, onChange }: { name: string; label: string; value: string; on: boolean; pending: boolean; max?: number; plain?: boolean; onChange: (text: string) => void }) {
+  if (!on) return <span data-wording={name}><Wording text={value} /></span>;
   return (
     <>
-      <textarea
+      {plain ? <textarea
         data-part={name}
         rows={1}
         maxLength={max}
@@ -51,8 +55,8 @@ function Words({ name, label, value, on, pending, max = 2000, onChange }: { name
         value={value}
         onChange={(event) => onChange(event.target.value)}
         className="wording m-0 hidden w-full border-0 p-0 text-inherit [font:inherit] lg:block"
-      />
-      <span className="lg:hidden">{typeset(value)}</span>
+      /> : <RichText name={name} label={label} max={max} disabled={pending} value={value} onChange={onChange} look="wording" className="max-lg:hidden" />}
+      <span className="lg:hidden"><Wording text={value} /></span>
     </>
   );
 }
@@ -104,11 +108,13 @@ export function Review({
   const [source, setSource] = useState<SourceDraft | null>(null);
   const [settled, setSettled] = useState<ReadonlySet<string>>(new Set());
   const [offered, setOffered] = useState<ReadonlySet<string>>(new Set());
-  const [adding, setAdding] = useState(false);
+  const [adding, setAdding] = useState<{ at?: number } | null>(null);
+  const [swapping, setSwapping] = useState(false);
   const [signedOut, setSignedOut] = useState(false);
   const retry = useRef<{ input: string; token: string } | null>(null);
   const saving = useRef(false);
 
+  const refocus = useRef<string | null>(null);
   const undoButton = useRef<HTMLButtonElement>(null);
   const editor = useRef<HTMLElement>(null);
   const trigger = useRef<HTMLElement>(null);
@@ -134,11 +140,12 @@ export function Review({
     if (place === null) return;
     if (trigger.current?.id === "add-question") jump(place);
     if (typing.current !== null) {
-      const field = document.querySelector<HTMLTextAreaElement>(`#${place} textarea[data-part="${CSS.escape(typing.current)}"]`);
+      const field = document.querySelector<HTMLElement>(`#${place} [data-part="${CSS.escape(typing.current)}"]`);
       typing.current = null;
       if (field && field.offsetWidth) {
         field.focus({ preventScroll: true });
-        field.setSelectionRange(field.value.length, field.value.length);
+        if (field instanceof HTMLTextAreaElement) field.setSelectionRange(field.value.length, field.value.length);
+        else window.getSelection()?.setPosition(field, field.childNodes.length);
         return;
       }
     }
@@ -146,6 +153,12 @@ export function Review({
     const [first] = [...(editor.current?.querySelectorAll<HTMLElement>('[role="radio"][aria-checked="true"], h2') ?? [])].reverse();
     first?.focus({ preventScroll: true });
   }, [place]);
+
+  useEffect(() => {
+    if (pending || !refocus.current) return;
+    document.querySelector<HTMLElement>(refocus.current)?.focus();
+    refocus.current = null;
+  }, [pending, version]);
 
   useEffect(() => {
     if (!pending && undo?.version === version && document.activeElement === document.body) undoButton.current?.focus({ preventScroll: true });
@@ -270,21 +283,23 @@ export function Review({
         setEditingVersion(result.version);
         if (edit.kind !== "restore") beforeEdit.current = selected;
         if (edit.kind === "add" || edit.kind === "bank") {
-          setAdding(false);
+          setAdding(null);
           setSide(null);
-          setSelected(content.questions.length+1);
+          setSelected(edit.at ?? content.questions.length+1);
           setTab("edit");
         } else if (edit.kind === "move") {
-          setSelected(edit.number + edit.by);
+          setSelected((was) => (was === null ? null : edit.to));
         } else if (edit.kind === "remove") {
           setSelected(Math.min(edit.number, content.questions.length-1));
         } else if (edit.kind === "restore") {
           setSelected(beforeEdit.current);
           if (beforeEdit.current === null) trigger.current?.focus();
         }
+        if (edit.kind === "swap") setSwapping(false);
         setUndo(edit.kind === "restore" ? null : result);
         const text = edit.kind === "remove" ? "Question removed." : edit.kind === "move" ? "Question moved." :
           edit.kind === "bank" || edit.kind === "add" ? "Question added." :
+          edit.kind === "pages" ? "Page breaks changed. Preview shows the real pages." : edit.kind === "swap" ? `Changed to “${edit.to}” everywhere.` :
           edit.kind === "restore" ? "Change undone." : "Saved. Your change is in the history.";
         setMsg({ tone: "info", text });
       } catch {
@@ -293,6 +308,19 @@ export function Review({
         saving.current = false;
       }
     });
+  }
+
+  const list = useRef<HTMLDivElement>(null);
+  const grab = useReorder(!pending, (from, to) => commit({ kind: "move", number: from, to }, version));
+  const startsPage = (x: PaperContent["questions"][number]) => !content.fit && x.newPage === true;
+  const starts = content.questions.filter(startsPage).map((x) => x.number);
+  const breakPages = (next: number[]) => commit({ kind: "pages", starts: next, fit: false }, version);
+
+  function moveBreak(from: number, to: number) {
+    const first = content.caseStudies.length ? 1 : 2;
+    if (to < first || to > content.questions.length || starts.includes(to)) return;
+    refocus.current = `[data-gap="${to}"] button`;
+    breakPages(starts.map((n) => (n === from ? to : n)));
   }
 
   function explain(error: unknown) {
@@ -314,7 +342,7 @@ export function Review({
     });
   }
 
-  function beginAdding(button: HTMLButtonElement) {
+  function beginAdding(button: HTMLElement, at?: number) {
     if (dirty || pending) return;
     trigger.current = button;
     setSelected(null);
@@ -322,7 +350,7 @@ export function Review({
     setEditingVersion(version);
     setMsg(null);
     setSignedOut(false);
-    setAdding(true);
+    setAdding({ at });
   }
 
   function save() {
@@ -385,7 +413,7 @@ export function Review({
   }
 
   function tapped(event: React.MouseEvent<HTMLElement>, open: () => boolean) {
-    if (!canEdit || (event.target as HTMLElement).closest("button, a, textarea") || window.getSelection()?.toString()) return;
+    if (!canEdit || (event.target as HTMLElement).closest("button, a, textarea, [contenteditable]") || window.getSelection()?.toString()) return;
     const block = event.currentTarget;
     const wording = (event.target as HTMLElement).closest<HTMLElement>("[data-wording]")?.dataset.wording ?? null;
     if (open()) {
@@ -433,10 +461,15 @@ export function Review({
   return (
     <>
       {adding && (
-        <AddQuestion id={id} topics={topics} defaultTopic={defaultTopic} sources={content.caseStudies.map(c => c.title)}
-          pending={pending} save={edit => commit(edit, editingVersion)} close={() => { setAdding(false); setMsg(null); }}>
+        <AddQuestion id={id} at={adding.at} topics={topics} defaultTopic={defaultTopic} sources={content.caseStudies.map(c => c.title)}
+          pending={pending} save={edit => commit(edit, editingVersion)} close={() => { setAdding(null); setMsg(null); }}>
           {feedback}
         </AddQuestion>
+      )}
+      {swapping && (
+        <SwapName content={content} pending={pending} save={(find, to) => commit({ kind: "swap", find, to }, version)} close={() => { setSwapping(false); setMsg(null); }}>
+          {feedback}
+        </SwapName>
       )}
       <PaperBar {...bar}>
         {hasScheme ? (
@@ -468,10 +501,11 @@ export function Review({
           <span className="basis-full sm:hidden" />
           <ButtonLink href={`/papers/new?like=${id}`} prefetch={false} variant="ghost" className="rounded-full! px-2!" size="sm">Make another like this</ButtonLink>
           {canEdit && <Button id="add-question" variant="outline" size="sm" className="rounded-full!" disabled={pending || dirty} onClick={e => beginAdding(e.currentTarget)}>Add a question</Button>}
+          {canEdit && <Button variant="outline" size="sm" className="rounded-full!" disabled={pending || dirty} onClick={() => { setMsg(null); setSwapping(true); }}>Change a name</Button>}
           {!q && !side && !adding && undo?.version === version && (
-            <Button size="sm" variant="quiet" disabled={pending} onClick={() => commit({ kind: "restore", previous: undo.previous }, undo.version)}>Undo</Button>
+            <Button ref={undoButton} size="sm" variant="quiet" disabled={pending} onClick={() => commit({ kind: "restore", previous: undo.previous }, undo.version)}>Undo</Button>
           )}
-          {!q && !side && !adding && msg && <div className="w-full">{feedback}</div>}
+          {!q && !side && !adding && !swapping && msg && <div className="w-full">{feedback}</div>}
         </div>
         <ViewTransition name={`paper-${id}`} share="sheet" default="none">
         <article aria-label="Question paper" className="paper-sheet mx-auto w-full max-w-[760px] min-w-0 [overflow-wrap:anywhere] px-6 py-8 text-[15px] leading-[1.55] sm:px-14 sm:py-12">
@@ -479,12 +513,12 @@ export function Review({
             {opener("Edit title and instructions", side?.kind === "front", () => pickSide({ kind: "front" }))}
             {(({ title, instructions }: FrontDraft, on: boolean) => (
               <>
-                <PaperHeader c={content} levelLabel={levelLabel} branding={branding} heading={<Words name="title" label="Title of the paper" max={120} value={title} on={on} pending={pending} onChange={(text) => updateFront({ title: text.replace(/\n/g, " "), instructions })} />} />
+                <PaperHeader c={content} levelLabel={levelLabel} branding={branding} heading={<Words plain name="title" label="Title of the paper" max={120} value={title} on={on} pending={pending} onChange={(text) => updateFront({ title: text.replace(/\n/g, " "), instructions })} />} />
                 <div className="rounded border border-[#111] p-3 text-[14px]">
                   <p className="m-0 mb-1 font-bold">Instructions to candidates</p>
                   <ul className="m-0 pl-5">
                     {instructions.map((line, i) => (
-                      <li key={i}><Words name={`line-${i}`} label={`Instruction ${i + 1} on the page`} max={400} value={line} on={on} pending={pending} onChange={(text) => updateFront({ title, instructions: instructions.map((old, k) => (k === i ? text : old)) })} /></li>
+                      <li key={i}><Words plain name={`line-${i}`} label={`Instruction ${i + 1} on the page`} max={400} value={line} on={on} pending={pending} onChange={(text) => updateFront({ title, instructions: instructions.map((old, k) => (k === i ? text : old)) })} /></li>
                     ))}
                   </ul>
                 </div>
@@ -501,22 +535,52 @@ export function Review({
                 <CaseStudyView
                   cs={shown ? { title: shown.title, body: shown.body, tables: shown.tables, figures: shown.figures } : cs}
                   onItem={canEdit ? (ref, item, from) => openItem(here, ref, item, from) : undefined}
-                  title={<Words name="title" label="Title of the source" max={160} value={shown?.title ?? cs.title} on={canEdit && shown !== null} pending={pending} onChange={(title) => shown && updateSource({ ...shown, title: title.replace(/\n/g, " ") })} />}
+                  title={<Words plain name="title" label="Title of the source" max={160} value={shown?.title ?? cs.title} on={canEdit && shown !== null} pending={pending} onChange={(title) => shown && updateSource({ ...shown, title: title.replace(/\n/g, " ") })} />}
                   paragraph={(text, k) => <Words name={`body-${k}`} label={`Paragraph ${k + 1} on the page`} max={8000} value={text} on={canEdit && shown !== null} pending={pending} onChange={(next) => shown && updateSource({ ...shown, body: shown.body.map((old, n) => (n === k ? next : old)) })} />}
                 />
               </div>
             );
           })}
-          <div className="mt-6 flex flex-col gap-2">
+          <div ref={list} className={canEdit ? "mt-3 flex flex-col" : "mt-6 flex flex-col gap-2"}>
             {content.questions.map((x, i) => {
               const on = x.number === selected;
               return (
+                <div key={x.number} data-row>
+                {canEdit && (i > 0 || content.caseStudies.length > 0) ? (
+                  <Between
+                    before={x.number}
+                    starts={startsPage(x)}
+                    disabled={pending || dirty}
+                    onAdd={(from) => beginAdding(from, x.number)}
+                    onStart={(start) => breakPages(start ? [...starts, x.number] : starts.filter((n) => n !== x.number))}
+                    onMove={(to) => moveBreak(x.number, to)}
+                  />
+                ) : null}
                 <div
-                  key={x.number}
                   id={`question-${x.number}`}
                   onClick={(event) => tapped(event, () => !on && pick(x.number))}
                   className={block(on)}
                 >
+                  {canEdit && content.questions.length > 1 ? (
+                    <button
+                      type="button"
+                      data-move
+                      disabled={pending || dirty}
+                      aria-label={`Move question ${x.number}. Drag it, or use the up and down arrow keys.`}
+                      onPointerDown={(event) => grab(event, list.current)}
+                      onKeyDown={(event) => {
+                        const to = x.number + (event.key === "ArrowUp" ? -1 : event.key === "ArrowDown" ? 1 : 0);
+                        if (to === x.number) return;
+                        event.preventDefault();
+                        if (to < 1 || to > content.questions.length) return;
+                        refocus.current = `#question-${to} [data-move]`;
+                        commit({ kind: "move", number: x.number, to }, version);
+                      }}
+                      className="absolute top-2 -left-0.5 hidden h-10 w-6 cursor-grab touch-none place-items-center rounded-md text-text-2 hover:bg-[rgb(21_23_28/0.08)] active:cursor-grabbing sm:grid pointer-fine:opacity-0 pointer-fine:group-hover:opacity-100 pointer-fine:focus-visible:opacity-100"
+                    >
+                      <svg width="8" height="16" viewBox="0 0 8 16" fill="currentColor" aria-hidden="true">{[2, 8, 14].flatMap((y) => [1.5, 6.5].map((cx) => <circle key={`${cx}-${y}`} cx={cx} cy={y} r="1.4" />))}</svg>
+                    </button>
+                  ) : null}
                   {opener(`Fix question ${x.number}`, on, () => pick(x.number))}
                   {canEdit && draftFor(x).parts.map(part => {
                     const issue = markProblem(part);
@@ -544,6 +608,7 @@ export function Review({
                   />
                   {marked && x.modelAnswer && <p className="red-pen whitespace-pre-line"><b>Model answer</b>{"\n"}{x.modelAnswer}</p>}
                 </div>
+                </div>
               );
             })}
           </div>
@@ -552,12 +617,12 @@ export function Review({
         </div>
 
       <div ref={column} className="relative min-w-0">
-      {canEdit && !q && !side ? <p className="m-0 text-sm text-text-2 max-lg:hidden">Tap anything on the paper to change it: the title, a source, a question, a table or a graph.</p> : null}
+      {canEdit && !q && !side ? <p className="m-0 text-sm text-text-2 max-lg:hidden">Tap anything on the paper to change it: the title, a source, a question, a table or a graph. Point between two questions to add one or start a new page.</p> : null}
       {canEdit && (q || side) ? (
         <aside ref={editor} id="question-editor" aria-label={q ? "Fix a question" : "Edit this part"} onKeyDown={event => {
           if (event.key === "Escape" && !dirty && !note) closeEditor();
           if (event.key !== "Tab" || window.matchMedia("(min-width: 1024px)").matches) return;
-          const stops = Array.from(event.currentTarget.querySelectorAll<HTMLElement>("button, input, textarea, summary, select, a"))
+          const stops = Array.from(event.currentTarget.querySelectorAll<HTMLElement>("button, input, textarea, summary, select, a, [contenteditable]"))
             .filter(el => el.tabIndex >= 0 && !el.matches(":disabled") && el.getClientRects().length);
           if (event.target === stops[event.shiftKey ? 0 : stops.length - 1]) {
             event.preventDefault();
@@ -634,9 +699,9 @@ export function Review({
                 <fieldset className="m-0 flex min-w-0 flex-col gap-4 border-0 p-0" disabled={pending}>
                   <div className="grid grid-cols-3 gap-1">
                     <Button size="sm" className="px-1!" variant="quiet" aria-label={`Move question ${q.number} up`} disabled={dirty || q.number === 1}
-                      onClick={() => commit({ kind: "move", number: q.number, by: -1 }, version)}>↑ Up</Button>
+                      onClick={() => commit({ kind: "move", number: q.number, to: q.number - 1 }, version)}>↑ Up</Button>
                     <Button size="sm" className="px-1!" variant="quiet" aria-label={`Move question ${q.number} down`} disabled={dirty || q.number === content.questions.length}
-                      onClick={() => commit({ kind: "move", number: q.number, by: 1 }, version)}>↓ Down</Button>
+                      onClick={() => commit({ kind: "move", number: q.number, to: q.number + 1 }, version)}>↓ Down</Button>
                     <Button size="sm" className="px-1! text-danger-ink!" variant="ghost" aria-label={`Remove question ${q.number}`} disabled={dirty || content.questions.length === 1}
                       onClick={() => commit({ kind: "remove", number: q.number }, version)}>Remove</Button>
                   </div>

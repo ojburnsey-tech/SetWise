@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Page, Text, View } from "@react-pdf/renderer";
-import { A4, Crest, EndMark, Flow, Gap, Hold, Listings, QuestionFlow, Ruled, SchemeFlow, Tables, clip, face, fit, markWord, paragraphs, plainLabel, schedule, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion } from "../kit";
+import { bulk, A4, Crest, EndMark, Flow, Gap, Hold, Listings, QuestionFlow, Ruled, SchemeFlow, Tables, clip, face, fit, markWord, paragraphs, plainLabel, schedule, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion } from "../kit";
 import { inkOn, pigment, strip } from "./paint";
 
 const INK = "#1A1A1A";
@@ -212,7 +212,7 @@ function Scheme({ c }: { c: DesignContext }) {
               {(m.levels ?? []).map((l, i, levels) => {
                 const shade = strip(q.number, levels.length)[i];
                 return (
-                  <View key={l.level} wrap={false} style={{ flexDirection: "row", marginBottom: 4 }}>
+                  <View key={l.level} wrap={bulk(l.descriptor) > 1000} style={{ flexDirection: "row", marginBottom: 4 }}>
                     <View style={{ width: 62 * k, backgroundColor: shade, paddingHorizontal: 7, paddingVertical: 4, marginRight: 10 }}>
                       <Text style={{ ...small, ...bold, color: inkOn(shade) }}>{l.level}</Text>
                       <Text style={{ ...small, color: inkOn(shade) }}>{l.marks}</Text>

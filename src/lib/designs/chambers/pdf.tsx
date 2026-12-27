@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Page, Text, View } from "@react-pdf/renderer";
-import { A4, Crest, EndMark, Flow, Gap, Hold, Listings, Ruled, Tables, face, fit, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, plainLabel, printQuestion, schedule, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
+import { bulk, A4, Crest, EndMark, Flow, Gap, Hold, Listings, Ruled, Tables, face, fit, NewPage, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, plainLabel, printQuestion, schedule, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
 
 const INK = "#16211D";
 const GREEN = "#17493A";
@@ -246,6 +246,7 @@ function Questions({ c }: { c: DesignContext }) {
         const lead = Boolean(q.stem || q.hasExtras);
         return (
           <Fragment key={q.number}>
+            {q.newPage ? <NewPage /> : null}
             <OpenTogether q={q} lead={lead ? (
               <View style={{ marginBottom: 12 }}>
                 <View style={{ flexDirection: "row" }}>
@@ -289,7 +290,7 @@ function Scheme({ c }: { c: DesignContext }) {
           {m.levels?.length ? (
             <View style={{ marginLeft: HANG + 8, borderTopWidth: 1.4, borderColor: INK, marginBottom: 8, marginRight: 20 }}>
               {m.levels.map((l) => (
-                <View key={l.level} wrap={false} style={{ flexDirection: "row", borderBottomWidth: 0.4, borderColor: HAIR, paddingVertical: 5 }}>
+                <View key={l.level} wrap={bulk(l.descriptor) > 1000} style={{ flexDirection: "row", borderBottomWidth: 0.4, borderColor: HAIR, paddingVertical: 5 }}>
                   <Text style={{ width: 54 * k, fontSize: 11 * k, fontWeight: "bold" }}>{l.level}</Text>
                   <Text style={{ flex: 1, fontSize: 11 * k, paddingRight: 20 }}>{l.descriptor}</Text>
                   <Text style={{ width: RAIL - 20, paddingLeft: 15, fontSize: 11 * k, fontWeight: "bold", color: GREEN }}>{l.marks}</Text>
@@ -322,13 +323,14 @@ function Scheme({ c }: { c: DesignContext }) {
 export const chambers: Design = {
   paper: (c) => {
     const compact = c.content.totalMarks <= 20 && c.content.questions.length <= 8;
+    const apart = !compact && c.content.caseStudies.length > 0 && !c.content.fit;
     const flow = (
       <Page size="A4" style={pageStyle(c.k)}>
-        <Running c={c} label={compact ? "" : c.content.title} end={compact || !c.content.caseStudies.length} />
+        <Running c={c} label={compact ? "" : c.content.title} end={!apart} />
         <Flow size={12 * c.k} lineHeight={1.38}>
           {compact ? <CompactHead c={c} heading={c.content.title} /> : null}
           <Sources c={c} />
-          {compact || !c.content.caseStudies.length ? <Questions c={c} /> : null}
+          {!apart ? <Questions c={c} /> : null}
         </Flow>
       </Page>
     );
@@ -336,7 +338,7 @@ export const chambers: Design = {
       <>
         {compact ? null : <CoverPage c={c} />}
         {flow}
-        {!compact && c.content.caseStudies.length ? (
+        {apart ? (
           <Page size="A4" style={pageStyle(c.k)}>
             <Running c={c} label={c.content.title} end />
             <Flow size={12 * c.k} lineHeight={1.38}><Questions c={c} /></Flow>

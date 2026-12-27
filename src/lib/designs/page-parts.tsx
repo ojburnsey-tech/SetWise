@@ -3,7 +3,7 @@ import { Path, Svg, Text, View } from "@react-pdf/renderer";
 import type { Style } from "@react-pdf/stylesheet";
 import type { Listing } from "@/lib/papers/types";
 import type { Art } from "./art";
-import { EndMark, Listings, SchemeFlow, Tables, clip, face, markWord, paragraphs, splitCredit, type DesignContext, type PrintPart, type PrintQuestion, type TableLook } from "./kit";
+import { bulk, EndMark, Listings, SchemeFlow, Tables, clip, face, markWord, paragraphs, splitCredit, type DesignContext, type PrintPart, type PrintQuestion, type TableLook } from "./kit";
 
 export type Head = { number: number; topic: string; marks: number };
 
@@ -114,7 +114,7 @@ export function SchemeParts({ c, look }: { c: DesignContext; look: PageLook }) {
           </View>
           <View style={{ marginLeft: inset }}>
             {(m.levels ?? []).map((l) => (
-              <View key={l.level} wrap={false} style={{ flexDirection: "row", alignItems: "flex-start", paddingVertical: 5, ...look.level }}>
+              <View key={l.level} wrap={bulk(l.descriptor) > 1000} style={{ flexDirection: "row", alignItems: "flex-start", paddingVertical: 5, ...look.level }}>
                 <Text style={{ width: 52 * c.k, ...small, ...strong, ...look.levelName }}>{l.level}</Text>
                 <Text style={{ flex: 1, ...small }}>{l.descriptor}</Text>
                 <Text style={{ width: 44 * c.k, textAlign: "right", ...small, ...strong }}>{l.marks}</Text>

@@ -1,3 +1,4 @@
+import { plainWords } from "@/lib/papers/wording";
 import type { CaseStudy, PaperRequest, Question } from "@/lib/papers/types";
 
 export type Snapshot = Pick<PaperRequest, "board" | "level" | "unit" | "subject"> & {
@@ -24,7 +25,7 @@ export type StudioState = { error?: string; message?: string } | undefined;
 export function searchBank(rows: BankItem[], query: string) {
   const terms = query.trim().toLocaleLowerCase("en-GB").split(/\s+/).filter(Boolean);
   return rows.filter(r => {
-    const text = [r.subject, r.unit, r.context, ...r.texts, ...r.tags, ...r.topics].join(" ").toLocaleLowerCase("en-GB");
+    const text = [r.subject, r.unit, r.context, ...r.texts, ...r.tags, ...r.topics].map(plainWords).join(" ").toLocaleLowerCase("en-GB");
     return terms.every(term => text.includes(term));
   });
 }

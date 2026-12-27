@@ -1,7 +1,7 @@
 import { Fragment } from "react";
 import { Circle, Line, Page, Svg, Text, View } from "@react-pdf/renderer";
 import { codeLines, listingTitle, type Listing } from "@/lib/papers/types";
-import { A4, Gap, Crest, EndMark, Flow, Hold, QuestionFlow, SchemeFlow, Tables, clip, face, fit, markWord, paragraphs, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion } from "../kit";
+import { bulk, A4, Gap, Crest, EndMark, Flow, Hold, QuestionFlow, SchemeFlow, Tables, clip, face, fit, markWord, paragraphs, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion } from "../kit";
 
 const INK = "#10241A";
 const GREEN = "#0B6B3A";
@@ -189,7 +189,7 @@ function Scheme({ c }: { c: DesignContext }) {
               <Text style={{ ...mono, width: 50 * k, textAlign: "right", fontWeight: "bold", fontSize: 10.6 * k }}>{`[${m.marks}]`}</Text>
             </View>
             {rows.map((r, i) => (
-              <View key={i} wrap={false} style={{ flexDirection: "row", backgroundColor: i % 2 ? "#FFFFFF" : BAR, paddingVertical: 4 }}>
+              <View key={i} wrap={bulk(r.body) > 1000} style={{ flexDirection: "row", backgroundColor: i % 2 ? "#FFFFFF" : BAR, paddingVertical: 4 }}>
                 <Text style={{ ...mono, width: r.left ? 66 * k : NUMBER, paddingLeft: r.left ? 6 : 0, fontSize: 9 * k, lineHeight: 1.5, color: GREEN }}>{r.left}</Text>
                 <Text style={{ flex: 1, ...cell, fontWeight: r.strong ? "bold" : "normal" }}>{r.body}</Text>
                 <Text style={{ ...mono, width: 50 * k, paddingRight: 6, textAlign: "right", fontWeight: "bold", fontSize: 9.4 * k, color: GREEN }}>{r.right}</Text>

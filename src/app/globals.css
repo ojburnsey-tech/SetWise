@@ -321,6 +321,25 @@ a:active > .page-lift {
   box-shadow: 0 0 0 5px rgb(255 255 255 / 0.85);
 }
 
+.sw-lifted > [id] {
+  background: rgb(255 255 255 / 0.94);
+  box-shadow: 0 0 0 0.5px rgb(21 23 28 / 0.12), 0 18px 44px rgb(20 30 60 / 0.24);
+}
+
+.rich-text {
+  display: block;
+  min-height: 1.5em;
+  outline: none;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  cursor: text;
+}
+
+.rich-text:empty::before {
+  content: attr(data-placeholder);
+  color: #6b7280;
+}
+
 @keyframes sw-pen {
   from {
     clip-path: inset(-4px 100% -4px 0);

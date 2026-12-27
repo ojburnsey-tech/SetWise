@@ -1,7 +1,7 @@
 import { AlignmentType, BorderStyle, ImageRun, LineRuleType, PageBorderDisplay, PageBorderOffsetFrom, Paragraph } from "docx";
 import { deflateSync } from "node:zlib";
 import { paragraphs, plainLabel, printQuestion, schemeEntry, splitCredit, type DesignContext } from "../kit";
-import { cell, dataTables, footer, gap, grid, lines, listings, options, para, picture, row, rule, runs, text, type Block, type RunLook, type WordDesign } from "../word-kit";
+import { newPage, cell, dataTables, footer, gap, grid, lines, listings, options, para, picture, row, rule, runs, text, type Block, type RunLook, type WordDesign } from "../word-kit";
 
 const F = "B612";
 const INK = "#0E1B26";
@@ -88,6 +88,7 @@ function flow(c: DesignContext): Block[] {
   }
   const tag = 44 * c.k;
   for (const q of c.content.questions.map(printQuestion)) {
+    if (q.newPage) out.push(newPage());
     out.push(para([], { border: { bottom: { ...rule(1.4, INK), space: 1 } }, before: 4, after: 6, line: 0.3, keep: true }));
     if (q.stem || q.hasExtras) {
       out.push(grid([row([cell([text(`${q.number}`, { ...bold, color: "#FFFFFF" }, { align: AlignmentType.CENTER, keep: true })], { width: 22 * c.k, fill: INK }), cell([text(q.stem ?? "", body, { line: 1.25, keep: true })], { width: WIDTH - 22 * c.k, pad: { left: 20 } })])], [22 * c.k, WIDTH - 22 * c.k]));

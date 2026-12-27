@@ -1,7 +1,7 @@
 import { AlignmentType } from "docx";
 import { markWord, paragraphs, plainLabel, printQuestion, schemeEntry, splitCredit, type DesignContext } from "../kit";
 import { breakLines } from "../measure";
-import { cell, dataTables, footer, gap, grid, lines, listings, options, para, picture, row, rule, runs, text, topMargin, type Block, type RunLook, type WordDesign } from "../word-kit";
+import { BREAK, pagedGrid, cell, dataTables, footer, gap, grid, lines, listings, options, para, picture, row, rule, runs, text, topMargin, type Block, type RunLook, type WordDesign } from "../word-kit";
 
 const F = "Literata";
 const HEAD = "Besley";
@@ -70,7 +70,7 @@ function cover(c: DesignContext, scheme: boolean, full: boolean): Block[] {
 function flow(c: DesignContext, top = false): Block[] {
   const { body, bold, head, slab, table } = looks(c.k);
   const w = MAIN - 13;
-  const rows = c.content.caseStudies.flatMap((cs) => {
+  const rows: Parameters<typeof pagedGrid>[0] = c.content.caseStudies.flatMap((cs) => {
     let count = 0;
     return [
       leaf([], [text(cs.title, { ...slab, size: 19 * c.k }, { after: 8, keep: true })], true),
@@ -85,6 +85,7 @@ function flow(c: DesignContext, top = false): Block[] {
     ];
   });
   for (const q of c.content.questions.map(printQuestion)) {
+    if (q.newPage) rows.push(BREAK);
     if (q.stem || q.hasExtras) rows.push(leaf([text(`${q.number}`, slab, { align: AlignmentType.RIGHT })], [text(q.stem ?? q.topic, body, { after: 6, keep: true }), ...dataTables(q.source, w, table, c.large), ...listings(q.source.listings, bold, { border: rule(1.2, RED), size: 9 * c.k }), gap(6)]));
     for (const p of q.parts) {
       rows.push(leaf(marginNote(`${q.number}${plainLabel(p.label)}`, p.marks, c.k), [text(p.ask, body, { after: 4 }), ...options(p, body, bold), ...lines(Math.min(2, p.lines), w - 4, FEINT, 24 * c.k, F)], true), leaf([], [...lines(p.lines - 2, w - 4, FEINT, 24 * c.k, F), gap(18)]));
@@ -92,7 +93,7 @@ function flow(c: DesignContext, top = false): Block[] {
   }
   if (top) rows.unshift(topMargin(36, COLS));
   rows.push(leaf([], [text("The end", { ...head, size: 10 })], true));
-  return [grid(rows, COLS)];
+  return pagedGrid(rows, COLS);
 }
 
 function marking(c: DesignContext): Block[] {

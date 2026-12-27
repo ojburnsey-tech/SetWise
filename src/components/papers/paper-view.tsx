@@ -1,5 +1,6 @@
 import { describe, figureArt, figureTitle, figuresOf } from "@/lib/figures";
-import { typeset } from "@/lib/figures/typeset";
+import { AnswerSpaceView } from "./answer-space";
+import { Wording } from "./wording";
 import { hasExtras, listingTitle, tablesFor, type Exhibits } from "@/lib/papers/types";
 import { itemName, type Item, type ItemRef } from "@/lib/figures/items";
 import type { ReactNode } from "react";
@@ -134,7 +135,7 @@ export function Listings({ of }: { of?: Listing[] }) {
 
 type CaseSlots = { title?: ReactNode; paragraph?: (text: string, index: number) => ReactNode } & Tap;
 
-export function CaseStudyView({ cs, title = cs.title, paragraph = (text) => typeset(text), onItem }: { cs: CaseStudy } & CaseSlots) {
+export function CaseStudyView({ cs, title = cs.title, paragraph = (text) => <Wording text={text} />, onItem }: { cs: CaseStudy } & CaseSlots) {
   return (
     <section className="mt-5">
       <h2 className="m-0 mb-2 text-[16px] font-bold">{title}</h2>
@@ -152,16 +153,12 @@ export function CaseStudies({ c }: { c: PaperContent }) {
   return c.caseStudies.map((cs, i) => <CaseStudyView key={i} cs={cs} />);
 }
 
-function AnswerLines({ count }: { count: number }) {
-  return Array.from({ length: Math.min(count, 6) }, (_, i) => <div key={i} className="answer-line" />);
-}
-
 type Slots = { opening?: (stem: string) => ReactNode; wording?: (part: QuestionPart) => ReactNode; answer?: (part: QuestionPart, lines: ReactNode) => ReactNode } & Tap;
 
-export function QuestionView({ q, lines = true, onItem, opening = (stem) => typeset(stem), wording = (p) => typeset(p.text), answer = (_, blank) => blank }: { q: Question; lines?: boolean } & Slots) {
+export function QuestionView({ q, lines = true, onItem, opening = (stem) => <Wording text={stem} />, wording = (p) => <Wording text={p.text} />, answer = (_, blank) => blank }: { q: Question; lines?: boolean } & Slots) {
   const extras = hasExtras(q);
   const single = q.parts.length === 1 && !q.stem && !extras;
-  const space = (p: QuestionPart) => answer(p, lines ? <AnswerLines count={p.answerLines} /> : null);
+  const space = (p: QuestionPart) => answer(p, lines ? <AnswerSpaceView part={p} /> : null);
   return (
     <div>
       {single ? (

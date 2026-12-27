@@ -5,7 +5,7 @@ import { db, type DB } from "@/lib/db";
 import { bankQuestion, departmentSettings, networkProfile, paper, paperVersion, sharedItem, sharedRecipient, teacherConnection } from "@/lib/db/app-schema";
 import { member } from "@/lib/db/auth-schema";
 import type { PaperContent, Question } from "@/lib/papers/types";
-import { pupilPaper } from "@/lib/studio/copies";
+import { pupilPaper, pupilPart } from "@/lib/studio/copies";
 import { digest, recordId, StudioError, writeOnce } from "@/lib/studio/papers";
 import { activeMember, blocked, checkNetwork, hold, membership, outsideOff } from "./access";
 import { addedAddress, LIMITS, pairOf, payloadContent, type SharedPayload } from "./types";
@@ -22,7 +22,7 @@ const sending = z.object({
 });
 
 function cleanQuestion(q: Question): Question {
-  return { ...q, parts: q.parts.map(({ label, marks, text, answerLines, topic, commandWord }) => ({ label, marks, text, answerLines, topic, commandWord })) };
+  return { ...q, parts: q.parts.map(pupilPart) };
 }
 
 function cleanContent(content: PaperContent, title: string, answers: boolean): PaperContent {

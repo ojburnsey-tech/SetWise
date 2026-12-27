@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Line, Page, Path, Svg, Text, View } from "@react-pdf/renderer";
-import { A4, Crest, EndMark, Flow, Gap, Hold, Listings, Ruled, Tables, face, fit, NeedsRoom, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, plainLabel, printQuestion, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
+import { bulk, A4, Crest, EndMark, Flow, Gap, Hold, Listings, Ruled, Tables, face, fit, NeedsRoom, NewPage, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, plainLabel, printQuestion, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
 
 const INK = "#0E1B26";
 const BLUE = "#14568C";
@@ -252,6 +252,7 @@ function Questions({ c }: { c: DesignContext }) {
     <>
       {c.content.questions.map(printQuestion).map((q) => (
         <Fragment key={q.number}>
+          {q.newPage ? <NewPage /> : null}
           <OpenTogether q={q} first={!answerPlan(q.parts[0], k).drawing} lead={q.stem || q.hasExtras ? (
             <View style={{ borderTopWidth: 1.4, borderColor: INK, paddingTop: 9, marginBottom: 8 }}>
               <View style={{ flexDirection: "row" }}>
@@ -292,7 +293,7 @@ function Scheme({ c }: { c: DesignContext }) {
             <Text style={{ ...mark, fontSize: 11 * k, paddingVertical: 6, lineHeight: 1.3 }}>{m.marks}</Text>
           </View>
           {(m.levels ?? []).map((l) => (
-            <View key={l.level} wrap={false} style={{ flexDirection: "row", borderTopWidth: 0.6, borderColor: BLUE }}>
+            <View key={l.level} wrap={bulk(l.descriptor) > 1000} style={{ flexDirection: "row", borderTopWidth: 0.6, borderColor: BLUE }}>
               <Text style={{ width: 62 * k, padding: 6, fontSize: 9 * k, lineHeight: 1.35, fontWeight: "bold" }}>{l.level}</Text>
               <Text style={{ flex: 1, padding: 6, paddingLeft: 0, fontSize: 9 * k, lineHeight: 1.45 }}>{l.descriptor}</Text>
               <Text style={{ ...mark, fontSize: 9 * k }}>{l.marks}</Text>
@@ -301,7 +302,7 @@ function Scheme({ c }: { c: DesignContext }) {
           {m.guidance.map((g, j) => {
             const line = splitCredit(g);
             return (
-              <View key={j} style={{ flexDirection: "row", borderTopWidth: 0.6, borderColor: BLUE }} wrap={false}>
+              <View key={j} style={{ flexDirection: "row", borderTopWidth: 0.6, borderColor: BLUE }} wrap={bulk(g) > 1000}>
                 <Text style={{ flex: 1, paddingVertical: 4, paddingHorizontal: 6, marginLeft: 40, paddingLeft: 0, fontSize: 9 * k, lineHeight: 1.45, color: line.denied ? BLUE : INK }}>{line.text}</Text>
                 <Text style={{ ...mark, fontSize: 9 * k }}>{line.marks ?? ""}</Text>
               </View>

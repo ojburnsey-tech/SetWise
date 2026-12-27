@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { getSubject } from "@/lib/curriculum";
 import { getPaperFor, listTemplates } from "@/lib/queries";
 import { requireTeacher } from "@/lib/session";
+import { editorVersion } from "@/lib/studio/revise";
 import { templateChoices } from "@/lib/studio/template-choices";
 import { BUILT_IN } from "@/lib/templates";
 import { Preview } from "./preview";
@@ -25,6 +26,12 @@ export default async function PreviewPage({ params }: { params: Promise<{ id: st
       subject={subject}
       designs={[...first, ...all.filter((t) => !first.includes(t))]}
       chosen={chosen}
+      pages={owner ? {
+        version: editorVersion(p),
+        fit: p.content.fit === true,
+        starts: p.content.questions.filter((q) => q.newPage).map((q) => q.number),
+        questions: p.content.questions.map((q) => q.number).slice(p.content.caseStudies.length ? 0 : 1),
+      } : null}
       hasScheme={!held && p.content.questions.some((q) => q.markScheme.length)}
     />
   );

@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Page, Text, View } from "@react-pdf/renderer";
-import { A4, Gap, Crest, EndMark, Flow, Hold, Listings, QuestionFlow, Ruled, SchemeFlow, Tables, clip, face, fit, markWord, paragraphs, plainLabel, shortPart, splitCredit, topicShares, type Design, type DesignContext, type PrintPart, type PrintQuestion } from "../kit";
+import { bulk, A4, Gap, Crest, EndMark, Flow, Hold, Listings, QuestionFlow, Ruled, SchemeFlow, Tables, clip, face, fit, markWord, paragraphs, plainLabel, shortPart, splitCredit, topicShares, type Design, type DesignContext, type PrintPart, type PrintQuestion } from "../kit";
 
 const INK = "#000000";
 const LINE = "#8A8A8A";
@@ -202,7 +202,7 @@ function Scheme({ c }: { c: DesignContext }) {
             <Text style={{ width: 44 * k, textAlign: "right", ...black, fontSize: 13 * k, lineHeight: 1.1 }}>{m.marks}</Text>
           </View>
           {(m.levels ?? []).map((l) => (
-            <View key={l.level} wrap={false} style={{ ...row, marginLeft: LABEL }}>
+            <View key={l.level} wrap={bulk(l.descriptor) > 1000} style={{ ...row, marginLeft: LABEL }}>
               <Text style={{ width: 58 * k, fontWeight: "bold", ...small }}>{l.level}</Text>
               <Text style={{ flex: 1, ...small }}>{l.descriptor}</Text>
               <Text style={{ width: 44 * k, textAlign: "right", fontWeight: "bold", ...small }}>{l.marks}</Text>
@@ -211,7 +211,7 @@ function Scheme({ c }: { c: DesignContext }) {
           {m.guidance.map((g, i) => {
             const line = splitCredit(g);
             return (
-              <View key={i} wrap={false} style={{ ...row, marginLeft: LABEL }}>
+              <View key={i} wrap={bulk(g) > 1000} style={{ ...row, marginLeft: LABEL }}>
                 <Text style={{ flex: 1, ...small, fontWeight: line.denied ? "bold" : "normal" }}>{line.text}</Text>
                 <Text style={{ width: 44 * k, textAlign: "right", fontWeight: "bold", ...small }}>{line.marks ?? ""}</Text>
               </View>
