@@ -24,7 +24,7 @@ export const CCEA_BUSINESS: ExamProfile = {
     AS: "Use familiar decisions about one business. A developed link from one fact to one operational consequence should usually be possible.",
     A2: "Connect evidence across the source. Require strategic trade-offs, effects over time and consideration of a constraint or competing stakeholder when judging.",
   },
-  names: ["Rillavern", "Bannowick", "Keldoran", "Brannivale", "Ternacraig", "Finnoweth", "Moylith", "Lurnevan", "Drumavell", "Clonareve", "Tullinor", "Verrowen"],
+  names: ["Rillavern", "Bannowick", "Keldoran", "Brannivale", "Ternacraig", "Finnoweth", "Moylith", "Lurnevan", "Drumavell", "Clonareve", "Tullinor", "Verrowen", "Corravane", "Glenmurrin"],
   preferences: ["café","bakery","hotel","retail","tourism","technology","engineering","manufacturing","construction","healthcare","transport","charity","social enterprise","farm","services","factory","sports","textiles","sustainable","renewable energy","rural","family business","start-up","exporter","calculation","data table","percentages","decision trees","cash flow","break-even","payback","net present value","ratios","more challenging","harder","easier","short sentences","accessible language","extra practice","extended writing"],
   calculationRules: "For Calculate use table cells in actual units. With inputs a,b use difference a-b, sum a+b, product a*b, ratio a/b, percentage 100*a/b, change 100*(b-a)/a or margin 100*(a-b)/a. For breakEven use fixed costs, selling price and variable cost per unit in order, with an exact whole result. For netPresentValue use initial cost then pairs of cash flow and discount factor. No other formula.",
   communication: { AS: [18], A2: [15, 20, 25] },
@@ -65,7 +65,7 @@ export const CCEA_BUSINESS: ExamProfile = {
       ],
       variation: "If suitable, one question may split [8] into Calculate [2] and Analyse [6], or [4] into two Explain [2] parts. Relabel in sequence. Assess written communication only in the final evaluated part of each question.",
       caseStudies: "Two separate businesses, one for each question.",
-      mockCaseWords: "350 to 550 words each",
+      mockCaseWords: "550 to 750 words each, about a page and a half in print with its table",
       figures: "Figures are light: percentages, percentage changes, productivity per worker and simple pay calculations.",
       content: {
         "Enterprise and entrepreneurship": "Business enterprise; factors of production; motives for becoming an entrepreneur; traits of successful entrepreneurs, such as determination, innovation and calculated risk-taking.",
@@ -88,7 +88,7 @@ export const CCEA_BUSINESS: ExamProfile = {
       ],
       variation: "If suitable, one question may split [8] into Calculate [2] and Analyse [6], or [4] into two Explain [2] parts. Relabel in sequence. Assess written communication only in the final evaluated part of each question.",
       caseStudies: "Two separate businesses, one for each question.",
-      mockCaseWords: "350 to 550 words each",
+      mockCaseWords: "550 to 750 words each, about a page and a half in print with its table",
       figures: "Give the formula in the question when pupils must calculate a ratio. Break-even, contribution, margin of safety, elasticity, cash flow and budget figures suit this unit.",
       content: {
         "Spectrum of competition": "Market share, growth and size; market structures; factors that decide how competitive a market is; how competition affects a business.",
@@ -116,7 +116,7 @@ export const CCEA_BUSINESS: ExamProfile = {
       ],
       variation: "When the topics suit it, question 1 (a) may be a Calculate [4] part.",
       caseStudies: "One extended case study that every question draws on.",
-      mockCaseWords: "1,000 to 1,200 words",
+      mockCaseWords: "1,000 to 1,300 words, about two pages in print with its tables",
       figures: "Do not give formulae. Include comparative accounts, ratios or investment figures covering at least two years or two options when the chosen topics allow it.",
       content: {
         "Business objectives": "Mission statements, aims and objectives; survival, growth, profitability and non-financial objectives; internal and external influences; short-term and long-term objectives, and conflicts between them.",
@@ -142,7 +142,7 @@ export const CCEA_BUSINESS: ExamProfile = {
       ],
       variation: "When the topics suit it, question 1 may be a Calculate [6] part.",
       caseStudies: "One case study with data that every question draws on.",
-      mockCaseWords: "1,000 to 1,200 words",
+      mockCaseWords: "1,000 to 1,300 words, about two pages in print with its tables",
       figures: "Do not give formulae. Include business or economic data that pupils must interpret, such as sales by market, costs, exchange rates or interest rates.",
       content: {
         "Macroeconomic framework": "Mixed economies, including social enterprise and the voluntary sector; business cycles; business confidence.",

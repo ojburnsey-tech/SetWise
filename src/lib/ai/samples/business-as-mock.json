@@ -1,0 +1,479 @@
+{
+ "subject": "ccea-business",
+ "unit": "AS 1",
+ "kind": "mock",
+ "marks": 80,
+ "minutes": 90,
+ "plan": {
+  "title": "Clonareve and Lurnevan: full practice paper",
+  "instructions": [
+   "Answer both questions. You have ninety minutes.",
+   "Use Case Study 1, Clonareve, for question one and Case Study 2, Lurnevan, for question two.",
+   "Show your working in the calculation.",
+   "Quality of written communication is assessed in the two answers worth eighteen marks."
+  ],
+  "caseStudies": [
+   {
+    "title": "Clonareve",
+    "body": [
+     "Clonareve makes hurls, the ash sticks used in hurling and camogie. It began in 1984 in a cowshed outside Loughgiel, County Antrim, where Dessie McKeown shaped sticks by hand for his own club. For twenty years he sold them from the boot of his car on match days. The business is now a partnership between his daughter Grainne and her cousin Patrick, who each put in £15,000 when Dessie retired. It employs eight makers, a delivery driver and a part-time bookkeeper.",
+     "Under their partnership agreement, Grainne looks after the workshop and Patrick deals with clubs and shops. They share the profit equally. In 2023 a batch of sticks split and Clonareve had to refund two schools. The partners paid the last £4,000 of the bill from their own savings, because there was not enough in the business account. Patrick's wife has asked more than once whether they ought to become a limited company.",
+     "A good hurl takes skill to make. The maker chooses a plank, looks for the place where the grain bends with the curve of the stick, cuts it out on a bandsaw and then planes it by hand until the weight feels right. County players often ask for a maker by name. Children's sticks are simpler and sell in greater numbers, but the work is the same each time and nobody enjoys a week of them.",
+     "Ash has become difficult to buy. A disease called ash dieback has killed trees across Ireland, and Clonareve now brings most of its timber from abroad at almost twice the price it paid five years ago. Some rivals have switched to bamboo or to plastic composites. One of them, which has a factory in Asia, sells a composite stick that will not break in the wet. Many parents like it. Table 1 shows how the local market has changed.",
+     "The makers are paid £13.80 an hour. Those with more than ten years at the bench take home the same as those with two. Grainne has tried to make the work more interesting in other ways. Every maker now spends one week in four on made-to-measure sticks. A pair of experienced makers chose the new bandsaw themselves, without asking her to approve it. On Friday afternoons the whole workshop meets for half an hour to talk about what went wrong that week, and last autumn their idea of storing planks on end cut the number that warped. Even so, two makers left in the past year. One went to a kitchen company for another £1.50 an hour.",
+     "Patrick wants to buy a computer-controlled cutting machine. It would cost £68,000 and would cut a rough hurl from a plank in under two minutes. A maker takes about fifteen. The supplier says that output could rise by half without taking on more staff, and Clonareve has turned away orders worth £22,000 since January because it could not make enough sticks. The machine also wastes less wood, which matters more with every delivery.",
+     "Grainne is not convinced. The machine cannot see a knot or a bend in the grain, so somebody would still have to choose and mark every plank. She has watched one running in a factory in Kilkenny and thought the sticks looked \"like chair legs\". The partnership would have to borrow most of the money, at a time when its best timber supplier has warned of another price rise. Older customers buy from Clonareve because the sticks are made by hand, and a sign saying so has hung above the door since 1984.",
+     "Three of the makers have told Grainne that they would be glad to stop cutting children's sticks. Two others have asked, quietly, whether there will still be eight jobs in a year's time. The supplier will hold its price until the end of the month."
+    ],
+    "tables": [
+     {
+      "caption": "Table 1: Hurls sold in the area served by Clonareve",
+      "columns": [
+       "Type of hurl",
+       "2023 (number)",
+       "2025 (number)"
+      ],
+      "rows": [
+       [
+        "Ash hurls",
+        "21500",
+        "18200"
+       ],
+       [
+        "Bamboo and composite hurls",
+        "6400",
+        "11300"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Lurnevan",
+    "body": [
+     "Lurnevan is a private limited company in Newry that hires out sound and lighting equipment. It supplies concerts, school shows, weddings and party conferences. When a customer books, Lurnevan delivers the equipment, puts it up, runs it during the event and takes it away again, often at two in the morning.",
+     "Its owner, Marty Sloan, left school at sixteen to work in a car parts shop and spent his weekends helping bands to carry their amplifiers. In 2011 he heard that a hotel in Warrenpoint was selling the lighting from its ballroom. He borrowed £9,000 against his car and his mother's savings, bought the lot and stored it in a friend's garage. He had already asked eleven hotels and four schools what they paid to hire lights, and had worked out that he needed only thirty bookings to repay the loan. It took him seven months. \"People tell me I was brave,\" he says. \"I'd done the sums. My mother was brave.\"",
+     "The company has 14 full-time technicians and can call on about twenty freelance workers in the summer. It is not the cheapest. A band can hire a pair of speakers for half the price from a shop in Belfast, but they have to collect them and work out for themselves how to use them. Lurnevan sends a technician to look at the hall first and gives the customer a drawing showing where everything will go. It carries a spare of every important item in the van. Its website lets customers walk through pictures of past events and choose a style of lighting, and the technicians will match the colours to a school badge or a bride's flowers. Marty says that he does not hire out lights at all. He hires out \"nobody having to think about it\".",
+     "Until last year Lurnevan took on trained technicians from other companies. They were expensive, and several did things in their own way. It has now begun to train its own. Four school leavers joined in September. Each works beside an experienced technician at real events, starting with coiling cables and moving on to the sound desk when their partner thinks that they are ready. Aoibhinn, who is eighteen, ran the lights for a primary school nativity play in her tenth week. The technicians who teach them are not paid any extra. One has complained that he now does two jobs, and at a wedding in November a trainee unplugged the wrong cable during the speeches.",
+     "Marty has always made the decisions himself. He sets the rota, chooses the equipment and tells each crew what to load and where to park. At an event this works well. When a storm brought down part of a stage roof in Dundalk two summers ago, he had 300 people out of the tent and the power off within four minutes, and nobody argued. In the warehouse it works less well. The crews wait to be told what to do next, and if Marty is on the phone, they stand about. Last spring he bought a £16,000 lighting desk without asking anyone. It would not connect to half of the lights, as any of the technicians could have told him, and it is still in its box.",
+     "His operations manager, Bronagh Keating, came from a theatre in Derry where crews planned their own work. She wants Marty to do the same: to hold a meeting every Monday, to let each crew plan its own jobs and to ask the technicians before buying equipment. Three technicians resigned last year, and all of them told her that nobody listened to them. Marty has agreed to think about it. He is worried that meetings will take up the one quiet morning of the week, that newer staff do not know enough to plan a job, and that customers ring him because they want an answer straight away. \"If I have to ask six people,\" he said, \"I'll still be asking when the band comes on.\""
+    ],
+    "tables": []
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Forms of business ownership",
+      "commandWord": "Explain",
+      "focus": "Meaning of a partnership shown by how Grainne and Patrick run and fund the business",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Markets and market forces",
+      "commandWord": "Calculate",
+      "focus": "Percentage change in the number of ash hurls sold between the two years",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Stakeholder groups",
+      "commandWord": "Analyse",
+      "focus": "Two ways the interests of suppliers and customers as stakeholders affect the business",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(d)",
+      "marks": 10,
+      "topic": "Motivation",
+      "commandWord": "Analyse",
+      "focus": "Three non-monetary methods of motivation used in the workshop and their effect on makers",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(e)",
+      "marks": 18,
+      "topic": "Productivity and investment",
+      "commandWord": "Evaluate",
+      "focus": "Whether to invest in the computer-controlled cutting machine to raise productivity",
+      "evidenceFor": "turned away orders worth £22,000",
+      "evidenceAgainst": "The partnership would have to borrow"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Enterprise and entrepreneurship",
+      "commandWord": "Explain",
+      "focus": "Calculated risk-taking as a trait, shown by how Marty started the business",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(b)",
+      "marks": 8,
+      "topic": "Investing in people",
+      "commandWord": "Analyse",
+      "focus": "Two benefits of on-the-job training for the school leavers",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(c)",
+      "marks": 10,
+      "topic": "Central purpose of business activity",
+      "commandWord": "Analyse",
+      "focus": "Three ways the business adds value and gains a differentiation advantage",
+      "evidenceFor": null,
+      "evidenceAgainst": null
+     },
+     {
+      "label": "(d)",
+      "marks": 18,
+      "topic": "Principles of management and leadership",
+      "commandWord": "Evaluate",
+      "focus": "Whether Marty should move from an authoritarian to a democratic style",
+      "evidenceFor": "nobody listened to them",
+      "evidenceAgainst": "the power off within four minutes"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain the term partnership as a form of business ownership, using an example from Clonareve.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the percentage change in consumer demand for ash hurls in the market served by Clonareve, from 2023 to 2025. Show your working and give your answer to one decimal place.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Analyse two ways in which the actions of its customers or suppliers, as stakeholder groups, could affect Clonareve.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(d)",
+     "text": "Analyse three non-monetary methods of motivation that Grainne uses with the makers at Clonareve.",
+     "marks": 10,
+     "answerLines": 20
+    },
+    {
+     "label": "(e)",
+     "text": "Evaluate Patrick's proposal that Clonareve should use investment in a computer-controlled cutting machine to increase productivity.",
+     "marks": 18,
+     "answerLines": 36
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "calculation": null,
+     "guidance": [
+      "A partnership is a business owned by two or more people who put in capital and share the decisions, the profits and, in an ordinary partnership, unlimited liability for the debts [2]",
+      "Grainne and Patrick each put in £15,000, share the profit equally and divide the running of the business between them, or had to pay part of the refunds from their own savings [2]",
+      "Accept any accurate feature of a partnership, such as a partnership agreement, matched to a fact from the case.",
+      "Allow one mark within either step for a partial explanation or an undeveloped example.",
+      "Do not credit a statement that partners own shares or are protected by limited liability."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "calculation": {
+      "formula": "change",
+      "cells": [
+       {
+        "table": 0,
+        "row": 0,
+        "column": 1
+       },
+       {
+        "table": 0,
+        "row": 0,
+        "column": 2
+       }
+      ],
+      "decimals": 1,
+      "answer": -15.3,
+      "unit": "%"
+     },
+     "guidance": [
+      "Subtract the earlier number of ash hurls from the later number, divide by the earlier number and express the result as a percentage [1]",
+      "Accept a fall written in words in place of the minus sign.",
+      "Accept the correct answer without working for full marks.",
+      "-15.3% [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "calculation": null,
+     "guidance": [
+      "Suppliers: timber now costs almost twice what it did, and another rise has been warned of. Materials take a larger part of the price of each stick, so profit falls or prices rise and some buyers are lost.",
+      "Customers: parents are choosing composite sticks that do not break in the wet, so sales of ash sticks to children, which sell in the greatest numbers, may fall.",
+      "Customers: older buyers value sticks made by hand, so the partners may be held back from changing their methods or may use the tradition in promotion.",
+      "Customers: county players who ask for a maker by name give repeat business, but it depends on that maker staying.",
+      "Credit any other valid effect that follows from an action or interest of customers or suppliers.",
+      "Do not credit a list of what stakeholders want with no effect on the business."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Two ways are each developed from an action of customers or suppliers, through a clear link, to an effect on Clonareve such as cost, sales or methods."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Two ways are applied but the links are incomplete, or one way is fully developed. An answer with only one way cannot go beyond this level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two ways are identified with little or no link to an effect on Clonareve."
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 10,
+     "calculation": null,
+     "guidance": [
+      "Job rotation: each maker spends one week in four on made-to-measure sticks, which breaks up the repetition of children's sticks, so concentration and interest hold up and fewer faults are made.",
+      "Empowerment: two experienced makers chose the new bandsaw without approval, which shows trust and responsibility. This meets esteem needs, or acts as one of Herzberg's motivators, so they care more about the results.",
+      "Quality circle or teamwork: the Friday meeting lets makers solve problems, and their idea for storing planks reduced warping. Being heard gives recognition and a sense of belonging.",
+      "Job enrichment may be credited where made-to-measure work is explained as more demanding work that uses a maker's full skill.",
+      "A theory may support the points but is not required.",
+      "Pay is a possible limit, since a maker left for a better hourly rate, but no judgement is needed.",
+      "Do not credit the hourly wage, or any other payment, as a method."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "8–10",
+       "descriptor": "Three non-monetary methods are each identified in the case and developed, step by step, into an effect on the makers and then on Clonareve."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–7",
+       "descriptor": "Methods are applied with some cause and effect, but the development is uneven. An answer with only one or two developed methods, however strong, cannot go beyond this level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Methods are listed or described with little application and little or no explanation of how they motivate."
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 18,
+     "calculation": null,
+     "guidance": [
+      "For: the partners have 'turned away orders worth £22,000' because they could not make enough sticks. A machine that cuts in under two minutes, not fifteen, raises output per worker and lets them meet that demand.",
+      "For: less timber is wasted, which saves more as the price of ash rises. Makers are freed from the dullest work, which could help to keep them.",
+      "Against: 'the partnership would have to borrow' most of the cost. Repayments are fixed while timber prices are rising and sales of ash sticks in the area are falling, and the partners have unlimited liability.",
+      "Against: customers value sticks made by hand and the machine cannot read the grain, so quality and reputation may suffer. Worried makers may leave.",
+      "The orders turned away are sales, not profit, so they do not show on their own that the machine would pay for itself.",
+      "Possible judgements include buying it for children's sticks only, leasing it or waiting until timber supply is settled. Credit any other judgement supported by the case.",
+      "Do not credit a point that treats productivity as the same thing as total output, but credit the rest of the answer."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "14–18",
+       "descriptor": "Accurate knowledge of productivity and investment, with sustained use of the case. Arguments on both sides are developed, and the judgement weighs them, for example extra output against debt and reputation. It is fully supported and may say what would change it. Writing is clear, well organised and precise."
+      },
+      {
+       "level": "Level 3",
+       "marks": "10–13",
+       "descriptor": "Both sides are developed and applied, with a supported judgement that weighs only some of the evidence. Writing is mostly clear and ordered."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–9",
+       "descriptor": "Some applied points with short chains of reasoning. A one-sided answer can reach no higher than this level. Any judgement is asserted or repeats earlier points. Meaning is generally clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "Basic statements about machines or output with little use of the case and no supported judgement. Expression may hinder meaning."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A partnership is a business owned by two or more people, who provide the capital, make decisions together and share the profits. Ordinary partners have unlimited liability, so they are personally responsible for its debts. Grainne and Patrick each put £15,000 into Clonareve and split the profit equally. When the business could not cover the refunds to two schools, they had to pay the last £4,000 out of their own savings.\n(b) Percentage change in ash hurls sold: -15.3%\n(c) First, the timber suppliers have raised their prices, so that Clonareve pays almost twice what it did five years ago. Timber is its main material, so each hurl now costs much more to make. If Grainne and Patrick keep the same prices, they earn less on every stick. If they raise them, clubs and schools may turn to bamboo or composite sticks.\nSecond, many parents are choosing composite sticks because they do not break in the wet. Children's sticks sell in greater numbers than any others, so losing these buyers would leave the workshop with less regular work between orders from adult players. Clonareve might then find it harder to keep all eight makers busy.\n(d) One method is job rotation. Every maker spends one week in four on made-to-measure hurls instead of children's sticks, which are the same each time. The change means that makers are less likely to become bored, so they concentrate better and make fewer mistakes. This matters when timber is so expensive that every spoiled plank is a real loss.\nA second method is empowerment. Two experienced makers were allowed to choose the new bandsaw without asking Grainne to approve it. This shows that she trusts their judgement, which would meet what Maslow called esteem needs. Makers who feel respected are more likely to take responsibility for their work and to stay with Clonareve, so their skill is not lost to a rival or a kitchen company.\nA third method is the Friday meeting, which works like a quality circle. The makers discuss what went wrong and suggest changes. Their idea of storing planks on end cut the number that warped. Seeing their own idea used gives them a sense of achievement and makes them more willing to look for the next improvement. It also builds a team, because problems are shared instead of blamed on one person. Waste falls as a result, and each maker finishes more good sticks in a day.\n(e) Productivity measures how much each worker produces in a given time. The machine would raise it sharply, since a rough hurl would take under two minutes to cut and not about fifteen. The case for buying it is strong because demand is there. Clonareve has turned away orders worth £22,000 since January. With the same eight makers it could accept that work, and its fixed costs would be spread over more sticks. The machine also wastes less wood. With ash almost twice the price it was five years ago, saving even a small part of each plank would lower the cost of every hurl. Three makers would be glad to give up cutting children's sticks, so the change might even help with labour turnover.\nHowever, the partnership would have to borrow most of the £68,000. The repayments must be met every month, whatever happens to sales. This is a serious risk when a supplier has warned of another price rise and more local players are buying bamboo and composite sticks. As partners, Grainne and Patrick have unlimited liability, and they have already had to use their savings once. The £22,000 is also the value of sales and not profit, so it overstates what they would have earned.\nThere is a risk to quality too. The machine cannot see a knot or a bend in the grain, so a maker still has to mark each plank and finish it by hand. The real gain in output may therefore be less than the supplier claims. Older customers buy because the sticks are handmade, and Clonareve could lose the one thing that a factory in Asia cannot copy.\nOverall, I think that Patrick is right, but only if the machine is used for children's hurls. These are simple, sell in the largest numbers and face the strongest competition on price, so saving time matters most there. County players' sticks should still be cut by hand, which protects the reputation of the business and gives makers the work that they enjoy. The decision depends on the loan. If the bank asked for repayments that could not be met in a poor season, or if the timber price rose again before the orders were confirmed, the partners would be wiser to wait, because the debt would fall on them personally."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain the term calculated risk-taking as a trait of an entrepreneur, using an example from Lurnevan.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Analyse two benefits to Lurnevan of using on-the-job training for its new technicians.",
+     "marks": 8,
+     "answerLines": 16
+    },
+    {
+     "label": "(c)",
+     "text": "Analyse three ways in which Lurnevan adds value to the equipment that it hires out.",
+     "marks": 10,
+     "answerLines": 20
+    },
+    {
+     "label": "(d)",
+     "text": "Evaluate Bronagh's view that Marty should change from an authoritarian to a democratic style of leadership at Lurnevan.",
+     "marks": 18,
+     "answerLines": 36
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "calculation": null,
+     "guidance": [
+      "A calculated risk is one taken after weighing the possible loss against the likely reward, using information gathered beforehand, not acting on a guess [2]",
+      "Marty borrowed £9,000 against his car and his mother's savings to buy the hotel's lights, but only after asking hotels and schools what they paid and working out how many bookings would repay the loan [2]",
+      "Allow one mark within either step for a partial explanation or an undeveloped example.",
+      "Accept any accurate wording that shows that the risk was considered first.",
+      "Do not credit an answer that says only that entrepreneurs take risks or are brave."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 8,
+     "calculation": null,
+     "guidance": [
+      "Trainees learn the way Lurnevan works from its own technicians. Experienced recruits did things in their own way, so service to customers should become more consistent.",
+      "Trainees are useful while they learn, coiling cables and later running lights, so the company gets some output in return for their wages and pays no course fees.",
+      "Learning at real events builds confidence and skill with the actual equipment, so trainees can take on small jobs early, as in the nativity play, which frees senior staff.",
+      "Opportunities to progress may increase loyalty, reducing the cost of hiring trained technicians from other companies.",
+      "Credit any other valid benefit that is developed for the company.",
+      "Do not credit drawbacks, such as the mistake at the wedding, or benefits that belong to courses held away from work."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–8",
+       "descriptor": "Two benefits are each followed through, step by step, from a fact about the training to an effect on Lurnevan such as service, cost or capacity."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Two benefits are applied but the chains are incomplete, or one benefit is fully developed. An answer with only one benefit, however good, cannot go beyond this level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "One or two benefits are stated or described in general terms with little or no link to Lurnevan."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 10,
+     "calculation": null,
+     "guidance": [
+      "Service: technicians deliver, set up, run and remove the equipment. Customers with no technical knowledge pay for that work and for peace of mind, so Lurnevan can charge more than a shop that only hires out speakers.",
+      "Planning and design: a visit to the hall and a drawing show the customer what they will get, which lowers the risk of disappointment and makes the booking worth more to them.",
+      "Reliability: a spare of every important item goes in the van, so a wedding or concert is not stopped by a fault. Customers cannot repeat the event, so they will pay for this.",
+      "Tailoring and convenience: matching colours to a school badge or flowers, and choosing a style on the website, make the service different from rivals.",
+      "Credit reputation or skilled staff where they are linked to a higher price or repeat bookings.",
+      "Do not credit buying cheaper equipment or cutting costs, unless it is linked to a gap between the price and the cost of inputs."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "8–10",
+       "descriptor": "Three ways are each developed from a fact about Lurnevan, through what customers value, to its effect on price, bookings or competitive advantage."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–7",
+       "descriptor": "Ways are applied with some explanation, but the development is uneven. An answer with only one or two developed ways, however strong, cannot go beyond this level."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Features of the service are listed with little or no explanation of how they add value."
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 18,
+     "calculation": null,
+     "guidance": [
+      "For: three technicians left because 'nobody listened to them'. Being consulted could raise motivation, reduce labour turnover and protect the cost of training.",
+      "For: technicians know the equipment. Asking them would have avoided the lighting desk that does not connect and is still in its box. Crews who plan their own jobs would not stand waiting for instructions.",
+      "Against: at an event quick orders matter. Marty had 'the power off within four minutes' after the storm, when discussion could have put people in danger.",
+      "Against: meetings take time, newer staff lack the knowledge to plan jobs, and customers want an immediate answer. Marty may also find it hard to change, so staff may not believe in it.",
+      "A judgement may favour a style that changes with the situation, a trial with one crew, or keeping control of safety while consulting on rotas and equipment. Credit any other judgement supported by the case.",
+      "Do not credit a description of democratic leadership as letting staff do as they like, which is laissez-faire."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "14–18",
+       "descriptor": "Accurate knowledge of both styles, with sustained use of the case. Arguments on both sides are developed, and the judgement weighs them, for example by separating events from the warehouse. It is fully supported and may say what would change it. Writing is clear, well organised and precise."
+      },
+      {
+       "level": "Level 3",
+       "marks": "10–13",
+       "descriptor": "Both sides are developed and applied, with a supported judgement that weighs only some of the evidence. Writing is mostly clear and ordered."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–9",
+       "descriptor": "Some applied points with short chains of reasoning. A one-sided answer can reach no higher than this level. Any judgement is asserted or repeats earlier points. Meaning is generally clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "Basic statements about leadership with little use of the case and no supported judgement. Expression may hinder meaning."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Calculated risk-taking means being willing to risk money or security after finding out what could be lost and gained, so that the decision is based on evidence. Marty borrowed £9,000 against his car and his mother's savings to buy lighting. It was a calculated risk because he had already asked eleven hotels and four schools what they paid, and knew that thirty bookings would repay the loan.\n(b) One benefit is that trainees learn how Lurnevan itself does things. Technicians hired from other companies were expensive and several worked in their own way. A school leaver who learns beside one of the company's own technicians picks up its methods, such as looking at the hall first and carrying a spare of every important item. As more staff work in the same way, customers get the same reliable service whichever crew arrives. That protects the reputation which allows Lurnevan to charge more than a shop in Belfast.\nA second benefit is that trainees do useful work while they are learning. They begin by coiling cables and move on to the sound desk when their partner thinks that they are ready. The company does not lose them to a course or pay a college, and it gets something back for their wages from the first day. Aoibhinn was running the lights for a school show in her tenth week. This meant that a senior technician could be sent to a larger event, so Lurnevan can accept more bookings without paying for as many freelance workers.\n(c) Adding value means increasing the difference between what a customer will pay and the cost of what is bought in. The first way in which Lurnevan does this is through service. Its technicians deliver the equipment, put it up, run it and take it away. A school or a couple getting married would not know how to do this. They are therefore willing to pay far more than the price of hiring the same speakers from the shop in Belfast.\nThe second way is reliability. Lurnevan carries a spare of every important item in the van. A wedding or a concert happens once, so a failure cannot be put right the next day. Customers will pay extra to avoid that risk, and events that go well lead to recommendations. The spare equipment is already owned by the company, so it raises the value of the service much more than it raises the cost of each booking.\nThe third way is by fitting the service to the customer. A technician visits the hall and provides a drawing, and the lights can be matched to a school badge or a bride's flowers. This turns ordinary lamps into something made for that event. Rivals that hire out standard equipment cannot offer the same thing, so Lurnevan is harder to compare on price. It gains a differentiation advantage, which helps it to keep its prices above those of cheaper firms.\n(d) An authoritarian leader makes decisions alone and expects them to be carried out. A democratic leader keeps the final say but consults staff first and delegates some decisions. Marty is clearly authoritarian, as he sets the rota, chooses the equipment and tells crews where to park.\nThere are good reasons for him to change. Three technicians resigned last year, and all said that nobody listened to them. Skilled technicians are expensive to replace, and Lurnevan has just begun to spend time on training its own. Asking for their views would give them recognition and responsibility, which should improve motivation and persuade more of them to stay. It would lead to better decisions as well. Marty spent £16,000 on a desk that would not connect to half of the lights, and his own staff could have told him so. Crews who planned their own jobs would also be able to start work without waiting for Marty to finish a phone call.\nOn the other hand, his present style has real strengths. When the stage roof came down, he had the tent cleared and the power off within four minutes, and nobody argued. In an emergency people need one clear voice. Meetings would also use up a quiet morning, and four of the staff are school leavers who do not yet know enough to plan a job safely. Customers ring Marty because he gives them an answer at once, and slower replies might send some of them to a competitor.\nIn my view, Bronagh is right about the warehouse but not about the events themselves. The resignations and the wasted desk both came from decisions made in the week, when there was time to ask. The storm happened on site, where there was none. Marty should therefore consult the crews on rotas, planning and buying equipment, and let experienced technicians lead the planning, while he or a named technician stays in charge during an event. The cost of a Monday meeting is small beside the cost of another £16,000 mistake or of losing three more people. It will only work if he acts on some of what he hears. If he holds the meetings and then decides everything himself, the technicians will feel even less valued than they do now."
+  }
+ ]
+}

@@ -7,7 +7,7 @@ import type { GeneratedQuestion, Plan } from "../schemas";
 import type { Original } from "../quality";
 import type { VersionBOptions } from "../prompts";
 import { getProfile } from "../profiles";
-import { sampleFor, type Sample } from ".";
+import { samplesFor, type Sample } from ".";
 
 const MOST_QUESTIONS = 16;
 const QUIZ_PART = 4;
@@ -61,15 +61,20 @@ function sourcesFor(sample: Sample, picked: Pick[]) {
   });
 }
 
+type Attempt = { plan: Plan; whole: boolean; left: number };
+
 export function testedPlan(req: PaperRequest, complete = false): Plan | null {
-  const sample = sampleFor(req.subject, req.unit);
+  const attempts = samplesFor(req.subject, req.unit).flatMap((sample) => attempt(sample, req, complete) ?? []);
+  return attempts.sort((a, b) => Number(b.whole) - Number(a.whole) || a.left - b.left).at(0)?.plan ?? null;
+}
+
+function attempt(sample: Sample, req: PaperRequest, complete: boolean): Attempt | null {
   const unit = unitDefinition(req.subject, req.unit);
-  if (!sample) return null;
   const fullMock = req.kind === "mock" && unit?.mock && req.marks === unit.marks;
   const picked = choose(sample, req);
   const whole = picked.length === sample.questions.length && picked.every(({ from, parts }) => parts === sample.questions[from].parts.length) && req.marks === sample.marks && req.kind === sample.kind;
   if (!picked.length || (fullMock && !whole)) return null;
-  if (whole && req.minutes === sample.minutes) return structuredClone(sample.plan);
+  if (whole && req.minutes === sample.minutes) return { plan: structuredClone(sample.plan), whole, left: 0 };
   const kept = sourcesFor(sample, picked);
   const rename = renamer(sample, kept);
   const outline = picked.map(({ from, parts }, i) => {
@@ -84,12 +89,13 @@ export function testedPlan(req: PaperRequest, complete = false): Plan | null {
     if (outline.length > MOST_QUESTIONS) return null;
   }
   const kinds = sample.plan.instructions.filter((line) => !WHOLE_PAPER.test(line) && (kept.length || !/\bsources?\b/i.test(line)));
-  return {
+  const plan = {
     title: plain.title,
     instructions: ["Answer all questions.", ...rename(kinds)],
     caseStudies: kept.map((i) => rename(sample.plan.caseStudies[i])),
     outline,
   };
+  return { plan, whole, left };
 }
 
 function named(paper: Sample, title: string): Sample {
@@ -132,9 +138,8 @@ function missesSources(kept: number[]) {
 }
 
 export function testedQuestion(req: PaperRequest, plan: Plan, index: number, avoid: string[]): GeneratedQuestion | null {
-  const stored = sampleFor(req.subject, req.unit);
   const wanted = plan.outline[index].parts;
-  for (const sample of stored ? papersOf(stored) : []) {
+  for (const sample of samplesFor(req.subject, req.unit).flatMap(papersOf)) {
     const kept = sourcesOf(sample, plan.caseStudies);
     const rename = renamer(sample, kept);
     const from = sample.plan.outline.findIndex((q) => q.parts.length >= wanted.length && wanted.every((p, i) => p.focus === rename(q.parts[i].focus) && p.marks === q.parts[i].marks));
@@ -160,10 +165,21 @@ function secondPaper(sample: Sample, options: VersionBOptions): Sample | null {
   return newBusiness ? named(sample, spare) : sample;
 }
 
-export function testedVersionB(req: PaperRequest, { content, options }: Original): Plan | null {
-  const sample = sampleFor(req.subject, req.unit);
-  const second = sample && secondPaper(sample, options);
-  if (!sample || !second) return null;
+function first<T>(samples: Sample[], find: (sample: Sample) => T | null): T | null {
+  for (const sample of samples) {
+    const found = find(sample);
+    if (found) return found;
+  }
+  return null;
+}
+
+export function testedVersionB(req: PaperRequest, original: Original): Plan | null {
+  return first(samplesFor(req.subject, req.unit), (sample) => versionBOf(sample, original));
+}
+
+function versionBOf(sample: Sample, { content, options }: Original): Plan | null {
+  const second = secondPaper(sample, options);
+  if (!second) return null;
   const kept = sourcesOf(sample, content.caseStudies);
   if (kept.includes(-1)) return null;
   const rename = renamer(second, kept);
@@ -186,10 +202,17 @@ export function testedVersionB(req: PaperRequest, { content, options }: Original
   };
 }
 
+export function onlyVersion(req: PaperRequest, sources: { body: string[] }[]) {
+  return samplesFor(req.subject, req.unit).some((sample) => !sample.remade && sources.length > 0 && !sourcesOf(sample, sources).includes(-1));
+}
+
 export function testedReplacement(req: PaperRequest, plan: Plan, index: number, avoid: string[]): GeneratedQuestion | null {
-  const stored = sampleFor(req.subject, req.unit);
+  return first(samplesFor(req.subject, req.unit), (stored) => replacementFrom(stored, req, plan, index, avoid));
+}
+
+function replacementFrom(stored: Sample, req: PaperRequest, plan: Plan, index: number, avoid: string[]): GeneratedQuestion | null {
   const texts = plan.outline[index].parts.map((p) => p.focus);
-  const papers = stored ? papersOf(stored) : [];
+  const papers = papersOf(stored);
   for (const sample of papers) {
     const kept = sourcesOf(sample, plan.caseStudies);
     const from = missesSources(kept) ? -1 : findQuestion(sample, texts, kept);

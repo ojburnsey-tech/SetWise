@@ -3,8 +3,9 @@ import { caseStudyFor, type PaperRequest } from "@/lib/papers/types";
 import { checkedDemo, demoPlan } from "./demo";
 import { generalDemoPlan, generalDemoQuestion } from "./general/demo";
 import { planIssues, QualityError, questionIssues, type Original } from "./quality";
-import { testedPlan, testedQuestion, testedReplacement, testedVersionB } from "./samples/pick";
+import { onlyVersion, testedPlan, testedQuestion, testedReplacement, testedVersionB } from "./samples/pick";
 import type { Plan } from "./schemas";
+import { WriterError } from "./writer-error";
 
 function parallelPlan(original: Original): Plan {
   const { content, options } = original;
@@ -29,6 +30,7 @@ function parallelPlan(original: Original): Plan {
 export function samplePlan(req: PaperRequest, original?: Original) {
   const tested = original ? testedVersionB(req, original) : testedPlan(req);
   if (tested && !planIssues(req, tested, original).length) return tested;
+  if (original && !definition(req.subject) && onlyVersion(req, original.content.caseStudies)) throw new WriterError("sample");
   const plan = definition(req.subject)
     ? original ? parallelPlan(original) : generalDemoPlan(req)
     : demoPlan(req, original ? 7 : 0, original);
@@ -46,6 +48,7 @@ export function sampleQuestion(req: PaperRequest, plan: Plan, index: number, avo
   const fresh = way === "same" || way === "different" || (way && !definition(req.subject));
   const tested = fresh ? testedReplacement(req, plan, index, avoid) : way ? null : testedQuestion(req, plan, index, avoid);
   if (tested && !questionIssues(req, plan, index, tested, avoid).length) return tested;
+  if (way && !definition(req.subject) && onlyVersion(req, plan.caseStudies)) throw new WriterError("sample");
   if (!definition(req.subject)) return checkedDemo(req, plan, index, avoid, way);
   const draft = generalDemoQuestion(req, plan, index, avoid);
   const hint = hints[way] ?? "";

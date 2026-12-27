@@ -56,7 +56,7 @@ export const SOFTWARE_SYSTEMS = subject({
       "Structured Query Language": "Create table with types and keys; insert, update and delete; select with where, order by, joins, aggregate functions, group by and having; predicting output; matching a query to a need.",
     }, {
       format: "About nine compulsory questions on one client. The live paper uses a pre-release case study; this paper prints its own shorter one.",
-      sources: [1, 1, "one case study of 450 to 700 words about an invented client whose paper or spreadsheet system is failing, naming the owners, staff, processes, charges and problems, with up to three tables such as a charges table, a sample document or an activity precedence table"],
+      sources: [1, 1, "one case study of 1,200 to 1,600 words about an invented client whose paper or spreadsheet system is failing. Use subheadings for the background, each process in turn, the problems and what the owners want. Name the owners and staff, follow a real transaction through the paperwork, state the business rules and charges exactly, and include up to three tables such as a charges table, a sample document or an activity precedence table"],
       tasks: "Every question applies to the client. Mix completing tables and word-list paragraphs, PERT calculations from a precedence table, test tables using the client's charges, normalisation of a sample document in table form, and SQL on listed tables. [6] and [8] discussion parts assess written communication in three levels. Lay out normalised tables as NAME (KEY, field, field*) in the guidance.",
     }),
   ],

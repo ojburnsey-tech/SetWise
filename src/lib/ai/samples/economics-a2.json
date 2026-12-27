@@ -15,10 +15,20 @@
    {
     "title": "Source A: Watercress growing in the Vale of Arden Beck",
     "body": [
-     "All places, firms and figures in this source are invented. The Vale of Arden Beck supplies a wholesale market in watercress. About three hundred growers sell there. Each cuts and washes a crop that buyers regard as identical from one grower to the next. Sales are made through an electronic auction, and the price of every completed sale is shown to all who trade.",
-     "Glasswater Beds is one of the smaller growers. Its owners, a family partnership, rent their gravel beds on a long lease and have installed a pump that cannot easily be sold. In the short run they can change the number of casual cutters they hire and the amount of packaging and fuel they use, but not the area of their beds. They say they have no influence over the auction price, which was £9 a crate throughout last season.",
-     "A rise in demand from salad packers had lifted that price well above the level of two years earlier. Local advisers report that growers have been discussing their returns openly. Suitable spring-fed land further down the valley is available to rent, the methods of cultivation are widely understood, and the equipment needed is modest. A grower who wishes to stop can usually let a lease lapse at the end of a season.",
-     "Table 1 shows the weekly costs of Glasswater Beds at different outputs. The figures include the return the partners could earn from their next best use of their time and money. The partners want to know which output suits them this season, and whether the returns they enjoy are likely to last. One of them argues that a good price is a reward for hard work and will continue for as long as the family keeps its standards high. Another is less sure and points out that the price is set by the whole market and not by anything that happens on their own beds. Advisers expect demand from the salad packers to stay at its new level for several years."
+     "All places, firms and figures in this source are invented.",
+     "Extract 1: A morning at the auction, from a trade magazine",
+     "The Vale of Arden Beck supplies a wholesale market in watercress. About three hundred growers sell there. Each cuts and washes a crop that buyers regard as identical from one grower to the next. Crates arrive before dawn, are stacked in rows and carry nothing but a number and a date. Sales are made through an electronic auction, and the price of every completed sale is shown to all who trade. A screen above the loading bay flickers every few seconds, and most growers can also follow it on their phones without leaving the farm.",
+     "I asked one buyer, who fills four lorries a day for a company that makes bagged salads, whether he had a favourite grower. He looked puzzled. \"It's watercress,\" he said. \"If the next man's is a penny dearer, I buy the man after him.\" The largest grower in the valley sells fewer than two crates in every hundred that pass through the hall.",
+     "Extract 2: Glasswater Beds",
+     "Glasswater Beds is one of the smaller growers. Its owners, a family partnership, rent their gravel beds on a long lease and have installed a pump that cannot easily be sold. In the short run they can change the number of casual cutters they hire and the amount of packaging and fuel they use, but not the area of their beds. When they try to cut more than usual, the cutters get in each other's way, start before it is properly light and have to be paid overtime. They say they have no influence over the auction price, which was £9 a crate throughout last season.",
+     "Table 1 shows the weekly costs of Glasswater Beds at different outputs. The figures include the return the partners could earn from their next best use of their time and money. The partners want to know which output suits them this season, and whether the returns they enjoy are likely to last. One of them, Edith Marlow, argues that a good price is a reward for hard work and will continue for as long as the family keeps its standards high. Her brother Joel is less sure. He points out that the price is set by the whole market and not by anything that happens on their own beds. \"We could wash every leaf twice,\" he said, \"and that screen wouldn't know.\"",
+     "Extract 3: Prospects for the crop, from an adviser's newsletter",
+     "A rise in demand from salad packers has lifted the price well above the level of two years earlier. The packers have won contracts with schools and hospitals as well as shops, and advisers expect their demand to stay at its new level for several years. The number of crates sold in the valley is shown in Table 2.",
+     "Local advisers report that growers have been discussing their returns openly. At the annual dinner in Beckford the talk was of new vans and kitchen extensions, and several of the guests were sheep farmers from the next valley. Suitable spring-fed land further down the valley is available to rent, the methods of cultivation are widely understood, and the equipment needed is modest. A short course at the agricultural college, which had nine students two years ago, has a waiting list. Planting to first harvest takes only a few months.",
+     "A grower who wishes to stop can usually let a lease lapse at the end of a season. During the poor years, when the price fell to £6, about forty did so. Some went into cut flowers and others let their beds go back to reeds. Few of them lost much apart from the cost of their pumps.",
+     "Extract 4: A letter to the magazine",
+     "Sir, your correspondent makes life in the valley sound easy. He did not mention that my beds froze for eleven days in January, or that a crate takes one person a quarter of an hour to cut, wash and pack with cold hands. If newcomers believe that nine pounds a crate is money for nothing, let them come. They will find out soon enough what the rest of us already know, which is that there is always somebody else willing to do it for a little less.",
+     "A grower, Upper Arden"
     ],
     "tables": [
      {
@@ -51,6 +61,31 @@
        [
         "500",
         "4100"
+       ]
+      ]
+     },
+     {
+      "caption": "Table 2: Watercress sold at the Arden Beck auction (invented data)",
+      "columns": [
+       "Season",
+       "Crates sold (thousands)",
+       "Average price per crate (£)"
+      ],
+      "rows": [
+       [
+        "Two years ago",
+        "5100",
+        "6.40"
+       ],
+       [
+        "One year ago",
+        "5240",
+        "7.90"
+       ],
+       [
+        "Last season",
+        "5410",
+        "9.00"
        ]
       ]
      }

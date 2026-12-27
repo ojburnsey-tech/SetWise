@@ -1,3 +1,4 @@
+import { SOURCE_CRAFT } from "./source-craft";
 import { describe, figuresOf, figuresInWords } from "@/lib/figures";
 import { getUnit } from "@/lib/curriculum";
 import { definition } from "@/lib/curriculum/catalogue";
@@ -51,13 +52,17 @@ function demand(req: PaperRequest) {
 Design for a spread. At C demand signpost one familiar relationship with direct evidence. At A demand require pupils to reconcile scattered facts, compare outcomes or test a limiting assumption. Preserve the command and tariff. Do not print grades.`;
 }
 
+const CASE_STUDY_CRAFT = `Give a factual account with named people, a decision and conflicting priorities. Spread the facts across paragraphs. Leave the conclusions to pupils.
+${SOURCE_CRAFT} Cover how the business began, what it sells and to whom, its staff, its rivals, its recent results and the choice it faces, giving each its own paragraph. Include plenty that no question asks about, so pupils must select.`;
+
 function caseStudyLength(req: PaperRequest, wordsForMock: string) {
   if (req.kind === "mock") return wordsForMock;
-  if (req.sources === 2) return req.marks < 40 ? "two case studies of 120 to 200 words each" : "two case studies of 250 to 400 words each";
-  if (req.sources === 1 && req.marks >= 40) return "one case study of 250 to 400 words";
-  if (req.marks <= 15) return "one case study of 80 to 150 words";
-  if (req.marks < 40) return "one case study of 150 to 250 words";
-  return "one or two case studies of 250 to 400 words each";
+  const full = req.level === "A2" ? "900 to 1,200 words" : "550 to 750 words";
+  if (req.sources === 2) return req.marks < 40 ? "two case studies of 250 to 350 words each" : "two case studies of 500 to 700 words each";
+  if (req.marks <= 15) return "one case study of 120 to 200 words";
+  if (req.marks < 30) return "one case study of 300 to 450 words";
+  if (req.sources === 1 || req.marks < 60) return `one case study of ${full}`;
+  return req.level === "A2" ? `one case study of ${full}` : `one or two case studies of ${full} each`;
 }
 
 function structure(req: PaperRequest) {
@@ -122,7 +127,7 @@ ${req.outline ? "" : "Group related parts into at most six questions, with up to
 ${preferenceNote(preference(req))}
 Plan the outline first. For each part copy one topic name exactly as it appears inside name="", select commandWord, and write a distinct focus naming the skill and relevant evidence. ${req.outline ? "Where a topic comes up again, vary the aspect." : "Change topic between AS parts while unused choices remain within the question. With one topic vary the aspect. Cover as many choices as the marks allow."}
 For every Evaluate part choose two distinct phrases of at least three words each in evidenceFor and evidenceAgainst. One must support the decision, the other must create a genuine cost or risk. Place both phrases verbatim in different parts of the final source without identifying their sides. Use those facts to ground the judgement. Otherwise set both fields to null.
-Use no links, brands or additional named companies. Each case title is only the business name, with no Ltd, plc or description, and the text uses that same name. Choose distinct names exactly from ${subject.names.join(", ")} unless retaining the original business for Version B. Give a factual account with named people, a decision and conflicting priorities. Spread the facts across paragraphs. Leave the conclusions to pupils.
+Use no links, brands or additional named companies. Each case title is only the business name, with no Ltd, plc or description, and the text uses that same name. Choose distinct names exactly from ${subject.names.join(", ")} unless retaining the original business for Version B. ${CASE_STUDY_CRAFT}
 Length: ${req.kind === "quiz" ? "one shared scenario under 70 words" : caseStudyLength(req, profile.mockCaseWords)}. ${req.kind === "mock" ? profile.caseStudies : ""}
 ${profile.figures} ${subject.calculationRules} Each Calculate part asks for one result only.
 Use up to three labelled tables per case, normally one for AS mocks and two or three for A2 mocks. Label every column including the first. Write rectangular rows with a label in column zero. Show units in headings, with no scaling. Give every input in a separate numeric cell. Use raw inputs without totals or equations. Label receipts and payments clearly. Use [] if no table is needed.
