@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Page, Path, Svg, Text, View } from "@react-pdf/renderer";
-import { bulk, A4, Crest, EndMark, Flow, Gap, Hold, Listings, NeedsRoom, QuestionFlow, Ruled, SchemeFlow, Tables, clip, face, fit, markWord, paragraphs, plainLabel, schedule, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion, heldLines } from "../kit";
+import { bulk, A4, Crest, EndMark, Flow, Gap, Hold, Listings, NeedsRoom, QuestionFlow, Ruled, SchemeFlow, Tables, clip, face, fit, markWord, passages, plainLabel, schedule, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion, heldLines } from "../kit";
 
 const INK = "#10272D";
 const PETROL = "#0B4F5C";
@@ -116,7 +116,7 @@ function Sources({ c }: { c: DesignContext }) {
       <NeedsRoom height={150} />
       <View style={{ backgroundColor: WASH, paddingHorizontal: 16, paddingTop: 15, paddingBottom: 9 }}>
         <Text style={{ ...bold, fontSize: 16 * c.k, lineHeight: 1.2, marginBottom: 5, color: PETROL }} minPresenceAhead={80}>{cs.title}</Text>
-        {cs.body.flatMap(paragraphs).map((p, j) => <Text key={j} style={{ marginBottom: 6 }}>{p}</Text>)}
+        {cs.body.flatMap(passages).map((p, j) => <Text key={j} style={{ marginBottom: 6 }}>{p}</Text>)}
         <Tables of={cs} look={table(c.k)} columns={c.large ? 3 : 5} room={66} />
       </View>
       <Gap size={24} />

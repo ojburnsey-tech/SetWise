@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Page, Path, Svg, Text, View } from "@react-pdf/renderer";
-import { bulk, A4, Crest, EndMark, Flow, Gap, Hold, Listings, NeedsRoom, QuestionFlow, Ruled, SchemeFlow, Tables, clip, face, fit, markWord, paragraphs, plainLabel, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion, heldLines, leadHeight, openingHeight } from "../kit";
+import { bulk, A4, Crest, EndMark, Flow, Gap, Hold, Listings, NeedsRoom, QuestionFlow, Ruled, SchemeFlow, Tables, clip, face, fit, markWord, passages, plainLabel, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion, heldLines, leadHeight, openingHeight } from "../kit";
 import { figureArt, figuresOf } from "@/lib/figures";
 import { tablesFor } from "@/lib/papers/types";
 
@@ -87,14 +87,14 @@ function Sources({ c }: { c: DesignContext }) {
   const main = WIDTH - 236;
   return c.content.caseStudies.map((cs, i) => {
     const rows = tablesFor(cs).reduce((sum, t) => sum + t.rows.length + 2, 0) * 24 * k + figuresOf(cs).reduce((sum, figure) => sum + figureArt(figure).height * 1.1 + 40, 0);
-    const short = (bulk(cs.body.join("\n")) / (84 / k)) * 17.1 * k + cs.body.flatMap(paragraphs).length * 18 * k + rows < 400;
+    const short = (bulk(cs.body.join("\n")) / (84 / k)) * 17.1 * k + cs.body.flatMap(passages).length * 18 * k + rows < 400;
     return (
       <Fragment key={i}>
         <View wrap={!short}>
           <Text style={{ fontWeight: "bold", fontSize: 16 * k, lineHeight: 1.2, color: ORANGE, marginBottom: 7 }} minPresenceAhead={225}>{cs.title}</Text>
           <View style={{ flexDirection: "row" }}>
             <View style={{ width: main }}>
-              {cs.body.flatMap(paragraphs).map((p, j) => <Text key={j} style={{ marginTop: j ? 8 : 0, fontSize: 11.4 * k, lineHeight: 1.5 }}>{p}</Text>)}
+              {cs.body.flatMap(passages).map((p, j) => <Text key={j} style={{ marginTop: j ? 8 : 0, fontSize: 11.4 * k, lineHeight: 1.5 }}>{p}</Text>)}
               <Tables of={cs} look={table(k)} columns={c.large ? 4 : 6} />
             </View>
             <View wrap={false} style={{ width: 212, height: 196, marginLeft: 24, borderWidth: 1.4, borderColor: ORANGE, borderStyle: "dashed", borderRadius: 14, paddingHorizontal: 14, paddingTop: 10 }}>

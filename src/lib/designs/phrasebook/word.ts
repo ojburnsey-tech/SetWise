@@ -1,5 +1,5 @@
 import { PageOrientation } from "docx";
-import { markWord, paragraphs, plainLabel, printQuestion, schemeEntry, splitCredit, type DesignContext, type PrintPart } from "../kit";
+import { markWord, paragraphs, passages, plainLabel, printQuestion, schemeEntry, splitCredit, type DesignContext, type PrintPart } from "../kit";
 import { newPage, cell, dataTables, footer, gap, grid, lines, listings, options, para, picture, row, rule, runs, text, type Block, type RunLook, type WordDesign } from "../word-kit";
 
 const F = "Rubik";
@@ -70,7 +70,7 @@ function paper(c: DesignContext): Block[] {
     ...c.content.instructions.map((t) => text(t, body, { after: 2 })),
     gap(12),
     ...c.content.caseStudies.flatMap((cs) => {
-      const text1 = cs.body.flatMap(paragraphs).map((p) => text(p, { ...body, size: 11.4 * c.k }, { after: 7, line: 1.3 }));
+      const text1 = cs.body.flatMap(passages).map((p) => text(p, { ...body, size: 11.4 * c.k }, { after: 7, line: 1.3 }));
       const notes = grid([row([cell([text("New words and notes", { ...looks(1).bold, size: 10 }), ...lines(6, 184, LINE, 25, F), gap(6)], { width: 212, pad: { top: 8, left: 13, right: 13 }, borders: { top: dash, bottom: dash, left: dash, right: dash } })], { whole: true })], [212]);
       return [text(cs.title, { ...hot, size: 16 * c.k }, { after: 6, keep: true }), grid([row([cell(text1, { width: main + 24, pad: { right: 24 } }), cell([notes, gap(1)], { width: 212 })])], [main + 24, 212]), gap(1), ...dataTables(cs, WIDTH, table, c.large), gap(10)];
     }),

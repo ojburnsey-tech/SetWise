@@ -44,7 +44,7 @@ export function lastCheck(content: PaperContent): Finding[] {
       else if (key) seen.set(key, where);
       if (!part.space && text) {
         const lines = writtenLines(part);
-        if (part.marks >= 4 && lines > 0 && lines < part.marks * 0.75) add(`room${part.label}`, where, `There ${lines === 1 ? "is 1 line" : `are ${lines} lines`} for ${part.marks} marks. Pupils may need more room.`);
+        if (part.marks >= 4 && lines > 0 && lines < Math.min(60, part.marks * 0.75)) add(`room${part.label}`, where, `There ${lines === 1 ? "is 1 line" : `are ${lines} lines`} for ${part.marks} marks. Pupils may need more room.`);
       }
     }
     const said = [question.stem ?? "", ...parts.map((part) => part.text)].map(plainWords);

@@ -1,6 +1,6 @@
 import { AlignmentType, BorderStyle, Header, HorizontalPositionRelativeFrom, ImageRun, PageBorderDisplay, PageBorderOffsetFrom, Paragraph, VerticalPositionRelativeFrom } from "docx";
 import { codeLines, listingTitle, type Listing } from "@/lib/papers/types";
-import { markWord, paragraphs, plainLabel, printQuestion, schemeEntry, splitCredit, type DesignContext, type PrintPart } from "../kit";
+import { markWord, paragraphs, passages, plainLabel, printQuestion, schemeEntry, splitCredit, type DesignContext, type PrintPart } from "../kit";
 import { newPage, cell, dataTables, footer, gap, grid, hex, para, picture, row, rule, runs, text, type Block, type RunLook, type WordDesign } from "../word-kit";
 import { STRIP } from "./strip";
 
@@ -92,7 +92,7 @@ function paper(c: DesignContext): Block[] {
   const { body, strong, table } = looks(c.k);
   return [
     ...head(c, false),
-    ...c.content.caseStudies.flatMap((cs) => [text(cs.title, { ...strong, size: 14 * c.k }, { after: 6, keep: true }), ...cs.body.flatMap(paragraphs).map((p) => text(p, body, { after: 7, line: 1.3 })), ...dataTables(cs, WIDTH, table, c.large), gap(8)]),
+    ...c.content.caseStudies.flatMap((cs) => [text(cs.title, { ...strong, size: 14 * c.k }, { after: 6, keep: true }), ...cs.body.flatMap(passages).map((p) => text(p, body, { after: 7, line: 1.3 })), ...dataTables(cs, WIDTH, table, c.large), gap(8)]),
     ...c.content.questions.map(printQuestion).flatMap((q) => [
       ...(q.newPage ? [newPage()] : []),
       tear(),

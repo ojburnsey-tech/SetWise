@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Circle, Page, Path, Svg, Text, View } from "@react-pdf/renderer";
-import { bulk, A4, Crest, Flow, Gap, Hold, Listings, Ruled, Tables, face, fit, NewPage, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, plainLabel, printQuestion, schedule, splitCredit, type Design, type DesignContext, type PrintPart, heldLines } from "../kit";
+import { bulk, A4, Crest, Flow, Gap, Hold, Listings, Ruled, Tables, face, fit, NewPage, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, passages, plainLabel, printQuestion, schedule, splitCredit, type Design, type DesignContext, type PrintPart, heldLines } from "../kit";
 
 const INK = "#101418";
 export const LINES = ["#D3202F", "#0058A8", "#00823F", "#7B2A8C", "#B45309", "#0A7E8C"];
@@ -144,7 +144,7 @@ function Sources({ c }: { c: DesignContext }) {
     <Fragment key={i}>
       <View style={{ marginLeft: 48, borderWidth: 2, borderColor: INK, borderRadius: 9, paddingHorizontal: 18, paddingTop: 15, paddingBottom: 8 }}>
         <Text style={{ ...black, fontSize: 17 * k, lineHeight: 1.15, marginBottom: 8 }} minPresenceAhead={70}>{cs.title}</Text>
-        {cs.body.flatMap(paragraphs).map((p, j) => <Text key={j} style={{ fontSize: 11.4 * k, marginTop: j ? 8 : 0 }} orphans={2} widows={2}>{p}</Text>)}
+        {cs.body.flatMap(passages).map((p, j) => <Text key={j} style={{ fontSize: 11.4 * k, marginTop: j ? 8 : 0 }} orphans={2} widows={2}>{p}</Text>)}
         <Tables of={cs} look={table(k, INK)} columns={c.large ? 4 : 5} />
       </View>
       <Gap size={20} />

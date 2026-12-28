@@ -1,6 +1,6 @@
 import { AlignmentType } from "docx";
 import { printTables } from "@/lib/papers/types";
-import { markWord, paragraphs, plainLabel, printQuestion, schemeEntry, splitCredit, topicShares, type DesignContext, type PrintPart } from "../kit";
+import { markWord, paragraphs, passages, plainLabel, printQuestion, schemeEntry, splitCredit, topicShares, type DesignContext, type PrintPart } from "../kit";
 import { newPage, cell, dataTables, footer, gap, grid, lines, listings, options, para, picture, row, rule, runs, text, type Block, type RunLook, type WordDesign } from "../word-kit";
 
 const F = "Archivo";
@@ -91,7 +91,7 @@ function paper(c: DesignContext): Block[] {
   const { body, black, bold, table } = looks(c.k);
   return [
     ...opening(c),
-    ...c.content.caseStudies.flatMap((cs) => [para(runs(cs.title, { ...black, size: 17 * c.k }), { after: 5, keep: true, border: { top: { ...rule(9, INK), space: 6 } } }), ...cs.body.flatMap(paragraphs).map((p) => text(p, body, { after: 7, line: 1.3 })), ...dataTables(cs, WIDTH, table, c.large), gap(12)]),
+    ...c.content.caseStudies.flatMap((cs) => [para(runs(cs.title, { ...black, size: 17 * c.k }), { after: 5, keep: true, border: { top: { ...rule(9, INK), space: 6 } } }), ...cs.body.flatMap(passages).map((p) => text(p, body, { after: 7, line: 1.3 })), ...dataTables(cs, WIDTH, table, c.large), gap(12)]),
     ...c.content.questions.map(printQuestion).flatMap((q) => {
       const title = heading(q.number, q.topic, q.marks, c.k);
       const led = Boolean(q.stem || q.hasExtras);

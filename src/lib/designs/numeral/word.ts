@@ -1,5 +1,5 @@
 import { AlignmentType } from "docx";
-import { markWord, paragraphs, plainLabel, printQuestion, schemeEntry, splitCredit, type DesignContext, type PrintPart } from "../kit";
+import { markWord, paragraphs, passages, plainLabel, printQuestion, schemeEntry, splitCredit, type DesignContext, type PrintPart } from "../kit";
 import { BREAK, pagedGrid, cell, dataTables, fieldRow, footer, gap, grid, lines, listings, options, para, picture, row, rule, text, type Block, type RunLook, type WordDesign } from "../word-kit";
 
 const F = "Schibsted Grotesk";
@@ -67,7 +67,7 @@ function paper(c: DesignContext): Block[] {
     opening(c, false),
     ...c.content.caseStudies.flatMap((cs) => [
       band([], [], [text(cs.title, { ...black, size: 19 * c.k }, { line: 1, after: 7, keep: true })], true),
-      ...cs.body.flatMap(paragraphs).map((p) => band([], [], [text(p, body, { after: 7, line: 1.3 })])),
+      ...cs.body.flatMap(passages).map((p) => band([], [], [text(p, body, { after: 7, line: 1.3 })])),
       band([], [], [...dataTables(cs, MAIN, table, c.large), gap(14)]),
     ]),
     ...c.content.questions.map(printQuestion).flatMap((q) => {

@@ -1,6 +1,6 @@
 import type { ISectionOptions } from "docx";
 import { figuresOf } from "@/lib/figures/types";
-import { markWord, paragraphs, plainLabel, printQuestion, schedule, schemeEntry, splitCredit, type DesignContext } from "../kit";
+import { markWord, paragraphs, passages, plainLabel, printQuestion, schedule, schemeEntry, splitCredit, type DesignContext } from "../kit";
 import { BREAK, pagedGrid, cell, dataTables, fieldRow, footer, gap, grid, lines, listings, options, para, picture, row, rule, runs, text, topMargin, type Block, type RunLook, type WordDesign } from "../word-kit";
 
 const F = "STIX Two Text";
@@ -65,7 +65,7 @@ function flow(c: DesignContext, top = false): Block[] {
   const rows: Parameters<typeof pagedGrid>[0] = top ? [topMargin(34, COLS)] : [];
   for (const cs of c.content.caseStudies) {
     rows.push(split([text(cs.title, { ...bold, size: 17 * c.k }, { indent: 26, after: 8 })], [], true));
-    cs.body.flatMap(paragraphs).forEach((p, i) => rows.push(split([para([...runs(`${i + 1}\t`, { ...body, size: 9 * c.k, color: GREEN }), ...runs(p, body)], { indent: 26, hanging: 26, after: 7, tabs: [{ type: "left", position: 520 }] })], [])));
+    cs.body.flatMap(passages).forEach((p, i) => rows.push(split([para([...runs(`${i + 1}\t`, { ...body, size: 9 * c.k, color: GREEN }), ...runs(p, body)], { indent: 26, hanging: 26, after: 7, tabs: [{ type: "left", position: 520 }] })], [])));
     if (cs.tables?.length || cs.data || figuresOf(cs).length) rows.push(split([...dataTables(cs, w, table, c.large), gap(16)], []));
   }
   for (const q of c.content.questions.map(printQuestion)) {

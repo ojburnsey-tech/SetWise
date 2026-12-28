@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Circle, Page, Path, Svg, Text, View } from "@react-pdf/renderer";
-import { bulk, A4, Crest, EndMark, Flow, Gap, Hold, Listings, Ruled, Tables, face, fit, NewPage, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, plainLabel, printQuestion, splitCredit, type Design, type DesignContext, type PrintPart, heldLines } from "../kit";
+import { bulk, A4, Crest, EndMark, Flow, Gap, Hold, Listings, Ruled, Tables, face, fit, NewPage, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, passages, plainLabel, printQuestion, splitCredit, type Design, type DesignContext, type PrintPart, heldLines } from "../kit";
 import { breakLines } from "../measure";
 
 const INK = "#1A1917";
@@ -133,7 +133,7 @@ function Reading({ c }: { c: DesignContext }) {
   const size = 11.4 * k;
   return c.content.caseStudies.map((cs, i) => {
     const lines: { text: string; last: boolean }[] = [];
-    for (const p of cs.body.flatMap(paragraphs)) {
+    for (const p of cs.body.flatMap(passages)) {
       const broken = breakLines(p, "Literata-Regular", size, WIDTH - 6);
       broken.forEach((text, j) => lines.push({ text, last: j === broken.length - 1 }));
     }

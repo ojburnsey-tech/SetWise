@@ -1,5 +1,5 @@
 import { AlignmentType, BorderStyle, PageOrientation } from "docx";
-import { markWord, paragraphs, plainLabel, printQuestion, schemeEntry, splitCredit, type DesignContext } from "../kit";
+import { markWord, paragraphs, passages, plainLabel, printQuestion, schemeEntry, splitCredit, type DesignContext } from "../kit";
 import { newPage, cell, dataTables, fieldRow, footer, gap, grid, lines, listings, options, para, picture, row, rule, runs, text, type Block, type CellLook, type RunLook, type WordDesign } from "../word-kit";
 
 const F = "Lexend";
@@ -107,7 +107,7 @@ function section(c: DesignContext, scheme: boolean) {
   ];
   if (!scheme) head.push(fieldRow([["Name", 2.4], ["Class", 1], [c.school ?? "Date", 1.2]], width, { ...bold, size: 9.6 }, INK), gap(6), ...c.content.instructions.map((t) => text(t, { ...body, size: 9.4 * c.k }, { after: 2 })), gap(6));
   const sources = scheme ? [] : c.content.caseStudies.flatMap((cs) => [
-    grid([row([cell([text(cs.title, { ...big, size: 14 * c.k }, { after: 4 }), ...cs.body.flatMap(paragraphs).map((p) => text(p, body, { after: 5 })), ...dataTables(cs, width - 32, table, c.large)], { width, fill: BLUSH, pad: { left: 16, right: 16, top: 10, bottom: 6 } })])], [width]),
+    grid([row([cell([text(cs.title, { ...big, size: 14 * c.k }, { after: 4 }), ...cs.body.flatMap(passages).map((p) => text(p, body, { after: 5 })), ...dataTables(cs, width - 32, table, c.large)], { width, fill: BLUSH, pad: { left: 16, right: 16, top: 10, bottom: 6 } })])], [width]),
     gap(9),
   ]);
   return {

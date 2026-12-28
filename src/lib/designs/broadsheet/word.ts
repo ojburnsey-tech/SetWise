@@ -1,5 +1,5 @@
 import { AlignmentType, SectionType, type ISectionOptions } from "docx";
-import { markWord, paragraphs, plainLabel, printQuestion, schemeEntry, splitCredit, type DesignContext, type PrintPart, type PrintQuestion } from "../kit";
+import { markWord, paragraphs, passages, plainLabel, printQuestion, schemeEntry, splitCredit, type DesignContext, type PrintPart, type PrintQuestion } from "../kit";
 import { newPage, cell, dataTables, fieldRow, footer, gap, grid, lines, listings, options, para, picture, row, rule, runs, text, type Block, type RunLook, type WordDesign } from "../word-kit";
 
 const F = "Newsreader";
@@ -71,7 +71,7 @@ function paper(c: DesignContext) {
   const story = { ...body, size: 10.8 * c.k };
   const sources = c.content.caseStudies.flatMap((cs) => [
     { columns: false, children: [para(runs(cs.title, { ...head, size: (cs.title.length > 40 ? 21 : 27) * Math.min(c.k, 1.2) }), { line: 0.95, before: 4, after: 7, keep: true, border: { top: { ...rule(0.7, INK), space: 8 } } })] },
-    { columns: true, children: cs.body.flatMap(paragraphs).map((p) => text(p, story, { after: 5, line: 1.15 })) },
+    { columns: true, children: cs.body.flatMap(passages).map((p) => text(p, story, { after: 5, line: 1.15 })) },
     { columns: false, children: [...dataTables(cs, WIDTH, table, c.large), gap(8)] },
   ]);
   const questions = c.content.questions.map(printQuestion).flatMap((q): Block[] => [

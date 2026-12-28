@@ -44,7 +44,7 @@ export const GERMAN = language("ccea-german", "German", "Schools choose from the
 export const SPANISH = language("ccea-spanish", "Spanish", "Schools choose from the specification's list.", "Preterite and imperfect; perfect, future and conditional; subjunctive; ser and estar; pronouns; por and para; agreement.");
 export const IRISH = language("ccea-irish", "Irish", "Schools choose from the specification's list.", "Aimsirí na mbriathra, including irregular verbs, conditional and autonomous forms; genitive case; initial mutation; prepositional pronouns; indirect speech; copula and substantive verb.");
 
-const LIT = { tasks: "Name set texts only by title and author. Never print a poem or extract still in copyright, and never invent lines. For a set poem or play, direct pupils to their own copy. For unseen poetry write a complete original poem of 14 to 28 lines, labelled as written for this paper." };
+const LIT = { tasks: "Name set texts only by title and author. Never print a poem or extract still in copyright, and never invent lines. For a set poem or play, direct pupils to their own copy. For unseen poetry write a complete original poem of 14 to 28 lines, labelled as written for this paper. Put each stanza in its own body entry, with a line break after every line." };
 
 export const ENGLISH_LITERATURE = subject({
   id: "ccea-english-literature",
