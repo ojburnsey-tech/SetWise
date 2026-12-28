@@ -102,6 +102,12 @@ import politicsAs2Mock from "./politics-as2-mock.json";
 import politicsGcseUnit2Mock from "./politics-gcse-unit2-mock.json";
 import politicsA21Mock from "./politics-a21-mock.json";
 import politicsA22Mock from "./politics-a22-mock.json";
+import geographyAs1Mock from "./geography-as1-mock.json";
+import geographyAs2Mock from "./geography-as2-mock.json";
+import geographyAs3Mock from "./geography-as3-mock.json";
+import geographyA21Mock from "./geography-a21-mock.json";
+import geographyA22Mock from "./geography-a22-mock.json";
+import geographyA23Mock from "./geography-a23-mock.json";
 import biologyGcseB from "./version-b/biology-gcse.json";
 import businessA2B from "./version-b/business-a2.json";
 import businessA22B from "./version-b/business-a22.json";
@@ -242,6 +248,12 @@ export const SAMPLES = [
   politicsGcseUnit2Mock,
   politicsA21Mock,
   politicsA22Mock,
+  geographyAs1Mock,
+  geographyAs2Mock,
+  geographyAs3Mock,
+  geographyA21Mock,
+  geographyA22Mock,
+  geographyA23Mock,
 ] as unknown as Sample[];
 
 export function samplesFor(subject: string, unit: string) {

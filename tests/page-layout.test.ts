@@ -111,6 +111,7 @@ describe("the front of the paper", () => {
 
   it("tells the title of an extract from an ordinary sentence", () => {
     expect(isSubheading("Extract 2: What the monitors show, from a report")).toBe(true);
+    expect(isSubheading("Resource 4: From the Kilsheean Herald, 14 March")).toBe(true);
     expect(["Extract 2: The price rose in May.", "Extract 2 shows a rise", "The firm sells shirts"].some(isSubheading)).toBe(false);
   });
 

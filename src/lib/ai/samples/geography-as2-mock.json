@@ -1,0 +1,551 @@
+{
+ "subject": "ccea-geography",
+ "unit": "AS 2",
+ "kind": "mock",
+ "marks": 75,
+ "minutes": 75,
+ "plan": {
+  "title": "Human geography: practice paper",
+  "instructions": [
+   "Answer all five questions.",
+   "Use the tables where you are told to. The data in them are illustrative.",
+   "You may use a calculator.",
+   "Quality of written communication is assessed in questions four and five."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Population data",
+      "commandWord": "Explain",
+      "focus": "Reason why a census may be inaccurate in a less developed country"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Population change",
+      "commandWord": "Using",
+      "focus": "Stage of the demographic transition from vital rates"
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Population and resources",
+      "commandWord": "Explain",
+      "focus": "Contrast between Malthus and Boserup"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Settlement change",
+      "commandWord": "Define",
+      "focus": "Meaning of counterurbanisation"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Planning in rural environments",
+      "commandWord": "Explain",
+      "focus": "Reasons for population loss in remote rural areas"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Urban challenges",
+      "commandWord": "State",
+      "focus": "Two indicators of deprivation"
+     },
+     {
+      "label": "(d)",
+      "marks": 8,
+      "topic": "Urban challenges",
+      "commandWord": "Discuss",
+      "focus": "Benefits and problems of gentrification for different groups"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Measuring development",
+      "commandWord": "Using",
+      "focus": "Limits of one indicator shown by data"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Emerging markets",
+      "commandWord": "Describe",
+      "focus": "Characteristics of an emerging market"
+     },
+     {
+      "label": "(c)",
+      "marks": 8,
+      "topic": "Reducing the development gap",
+      "commandWord": "Evaluate",
+      "focus": "Aid compared with trade"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 15,
+      "topic": "Population and resources",
+      "commandWord": "Assess",
+      "focus": "Success of a fertility policy"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 15,
+      "topic": "Urban challenges",
+      "commandWord": "Discuss",
+      "focus": "Management of informal settlements in a studied city"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "The table gives population data for three invented countries.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why a census may be less reliable in a less developed country.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Using the table, explain which country is at the latest stage of the demographic transition model.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how the ideas of Malthus and Boserup about population and resources are different.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Some people are hard to reach, for example in remote areas or informal settlements [1]",
+      "Many adults cannot read the form, or many languages are spoken [1]",
+      "High cost, conflict or fear of government means that people are missed or give false answers [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Hallin: birth rate 8 and death rate 12, so the population is falling naturally; Stage 5.",
+      "Ferrona: 14 and 8, late Stage 3 or Stage 4.",
+      "Sudai: 36 and 11, late Stage 2 or early Stage 3.",
+      "Evidence from fertility, 1.3 children for each woman, below replacement of about 2.1.",
+      "Death rate is high in Hallin because the population is old, with a median age of 48, and not because of poor health.",
+      "Explanation of low birth rate: careers, cost of children, contraception, later marriage."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Detailed and accurate knowledge. Processes are explained in a clear sequence and data are used where they are supplied. Terms are precise."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Sound knowledge with some explanation, but links are incomplete or data are used in a limited way."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic points that describe and do not explain. Few geographical terms."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Malthus: population grows geometrically and food supply arithmetically; it reaches a limit; preventive checks and positive checks, such as famine, disease and war.",
+      "Boserup: population growth is a stimulus; people find new ways to increase food supply; more intensive farming.",
+      "Contrast: resources control population, or population controls resources; pessimistic and optimistic.",
+      "Evidence for each, such as famine, or the Green Revolution and terraces."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Detailed and accurate knowledge. Processes are explained in a clear sequence and data are used where they are supplied. Terms are precise."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Sound knowledge with some explanation, but links are incomplete or data are used in a limited way."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic points that describe and do not explain. Few geographical terms."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) People who live in remote villages or informal settlements may be missed. Many adults may not be able to read the form, so mistakes are made. Some people may also give false answers because they fear that the government will use the information to tax them.\n(b) Hallin is at the latest stage. Its birth rate is only 8 per 1,000 and its death rate is 12, so its natural change is −4 per 1,000 and its population is falling. This matches Stage 5 of the model. In Ferrona, the birth rate of 14 is still higher than the death rate of 8, so it is at the end of Stage 3 or in Stage 4. Sudai has a high birth rate of 36 but a death rate that has already fallen to 11, which is typical of the end of Stage 2.\nHallin's fertility rate is 1.3, well below the level of about 2.1 that is needed to replace the population. In countries at this stage, many women have careers and marry later, contraception is easy to obtain, and children are expensive to raise.\nIts death rate is higher than that of Sudai, although it is likely to have better health care. The reason is age. The median age is 48, so a larger share of the population is old.\n(c) Thomas Malthus, who wrote in 1798, believed that population grows faster than food supply. Population can double again and again, but food supply increases only by a steady amount. In time there is not enough food. Population is then reduced by positive checks, such as famine, disease and war, unless people limit it themselves, for example by marrying later. In his view, resources set a limit on population.\nEster Boserup, who wrote in 1965, reversed this argument. She thought that pressure of numbers makes people find better ways to farm. They may shorten the fallow period, irrigate the land or use new tools. Population growth is therefore a cause of progress and not simply a problem.\nBoth ideas have some support. The Green Revolution greatly increased yields of rice and wheat in India, which fits Boserup's view. Soil erosion in areas that have been farmed too heavily suggests that there are limits, as Malthus believed.",
+   "tables": [
+    {
+     "caption": "Population data",
+     "columns": [
+      "",
+      "Sudai",
+      "Ferrona",
+      "Hallin"
+     ],
+     "rows": [
+      [
+       "Birth rate (per 1,000)",
+       "36",
+       "14",
+       "8"
+      ],
+      [
+       "Death rate (per 1,000)",
+       "11",
+       "8",
+       "12"
+      ],
+      [
+       "Children for each woman",
+       "4.9",
+       "1.9",
+       "1.3"
+      ],
+      [
+       "Median age (years)",
+       "18",
+       "35",
+       "48"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define the term counterurbanisation.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why some remote rural areas are losing population.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "State two indicators that can be used to measure deprivation in an inner city area.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Discuss the effects of gentrification on an inner city area and the people who live there.",
+     "marks": 8,
+     "answerLines": 16
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The movement of people from cities and large towns [1]",
+      "to smaller towns, villages or the countryside [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Few or low-paid jobs, as farms need fewer workers [1]",
+      "Services such as schools, shops and buses close [1]",
+      "Young people leave for university or work and do not return, so the birth rate also falls [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: unemployment; income or benefits claimed; poor health; low qualifications; overcrowded or poor housing; crime [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 8,
+     "guidance": [
+      "Meaning: wealthier people move into a poorer area and improve the housing.",
+      "Benefits: buildings repaired; higher property values; new shops and jobs; more tax; less crime; brownfield land used.",
+      "Problems: rents rise and residents are displaced; shops change; community divided or lost; schools and services may not benefit.",
+      "Different groups: owners and tenants, landlords, newcomers, council, small businesses.",
+      "Located example such as Islington, Brixton or the Cathedral Quarter in Belfast is good support.",
+      "An answer on only one side cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "6–8",
+       "descriptor": "Detailed and accurate knowledge. Processes are explained in a clear sequence and data are used where they are supplied. Terms are precise."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–5",
+       "descriptor": "Sound knowledge with some explanation, but links are incomplete or data are used in a limited way."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic points that describe and do not explain. Few geographical terms."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The movement of people from large towns and cities to smaller settlements in rural areas\n(b) Farms use more machines, so there are fewer jobs, and those that remain are often poorly paid. Young people leave to study or to find work. As numbers fall, schools and shops close, which encourages more families to go.\n(c) The unemployment rate and the percentage of adults with no qualifications\n(d) Gentrification happens when people with higher incomes move into a poorer area, buy older houses and improve them. In parts of London, such as Islington and later Brixton, large Victorian houses had been divided into cheap flats. They were close to the centre, so they attracted professional people who could not afford other districts.\nThe area can benefit in several ways. Buildings that were falling down are repaired, and empty shops are used again. New cafés and offices provide some jobs. The council may receive more from local taxes. People who already own a home may gain a great deal, because its value rises.\nTenants often have a very different experience. Landlords raise the rent or sell the property, and families who have lived there for years may have to move away from relatives, schools and work. In Brixton, there have been protests about rising rents for traders whose shops had served the Caribbean community since the 1950s. New shops may be too expensive for the people who stay. Two groups can end up living beside each other with little contact.\nThe effect therefore depends on who owns property. The physical environment usually improves, but the original problem of poverty may simply be moved to another part of the city. Gentrification is more likely to help existing residents if some of the homes are kept at a rent that they can afford."
+  },
+  {
+   "stem": "The table gives information about three invented countries.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Using the table, explain why GNI per person alone is not a good measure of development.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Describe three characteristics of an emerging market.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Evaluate the view that trade does more than aid to reduce the development gap.",
+     "marks": 8,
+     "answerLines": 16
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Country X has the highest GNI per person, at $14,200 [1]",
+      "but its life expectancy of 66 is lower than the 77 of Country Y, which has less than half of its income [1]",
+      "The Gini index of 58 shows that income in X is very unequal, so the average hides poverty [1]",
+      "GNI does not measure health, education or work that is not paid, so a composite indicator such as the HDI is better [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: rapid economic growth; growing manufacturing and exports; rising incomes and a larger middle class; growth of cities; foreign investment; continuing inequality; growing political influence [3]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 8,
+     "guidance": [
+      "Trade: jobs, income and foreign currency; skills; less dependence; growth in countries such as South Korea and China. Problems: low and changing prices of primary goods; tariffs; benefits may go to a few; environmental damage.",
+      "Aid: emergency help; vaccines, schools and wells; reaches the poorest; funds roads and ports that trade needs. Problems: tied aid, debt, corruption, dependence, projects that do not last.",
+      "Interaction: aid for trade; fair trade; debt relief.",
+      "Judgement depends on type of aid, type of trade and stage of development.",
+      "An answer on only one side cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "6–8",
+       "descriptor": "Detailed and accurate knowledge. Processes are explained in a clear sequence and data are used where they are supplied. Terms are precise."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–5",
+       "descriptor": "Sound knowledge with some explanation, but links are incomplete or data are used in a limited way."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic points that describe and do not explain. Few geographical terms."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Country X has the highest income, at $14,200 a person, but people there live to only 66 on average. In Country Y, income is $6,500, yet life expectancy is 77 and girls stay at school for longer. The Gini index of X is 58, which shows that income is shared very unequally, so the average hides a large number of poor people. GNI also tells us nothing about health or education.\n(b) An emerging market has rapid economic growth, which is often based on manufacturing for export. Its cities grow quickly and its middle class becomes larger. It also attracts investment from foreign companies.\n(c) Trade can change a whole economy. South Korea was one of the poorest countries in the world in the 1950s, but it built up industries that exported ships, cars and electronics, and it is now a donor of aid. China's exports of manufactured goods helped to raise the incomes of hundreds of millions of people. Trade creates jobs and tax revenue, and a country that earns its own income can choose its own priorities.\nThese gains are not shared by every country. Many of the least developed countries export one or two primary products, such as copper or coffee. Prices can fall suddenly, and most of the profit is made in other countries where the product is processed. Tariffs may also be higher on processed goods, which discourages new industries.\nAid can reach people whom trade ignores. Vaccination programmes have almost removed polio from the world, and emergency aid saves lives after earthquakes. Aid can also pay for roads, ports and schools, without which trade cannot grow. South Korea itself received a large amount of aid after its war. However, some aid is tied to buying goods from the donor, some has been stolen by officials, and a well is of little use if nobody has been trained to repair the pump.\nI agree with the view for the long term, because no country has become rich through aid alone. For the poorest countries, though, aid is often needed first. The two work best together, when aid is spent on health, skills and transport and trade rules allow poorer countries to sell processed goods.",
+   "tables": [
+    {
+     "caption": "Indicators for three countries",
+     "columns": [
+      "",
+      "Country X",
+      "Country Y",
+      "Country Z"
+     ],
+     "rows": [
+      [
+       "GNI per person (PPP, $)",
+       "14,200",
+       "6,500",
+       "2,100"
+      ],
+      [
+       "Life expectancy (years)",
+       "66",
+       "77",
+       "61"
+      ],
+      [
+       "Average years of schooling for girls",
+       "6.8",
+       "10.1",
+       "4.3"
+      ],
+      [
+       "Gini index (0 = equal, 100 = unequal)",
+       "58",
+       "31",
+       "42"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "With reference to a country that you have studied, assess the success of its policy to change the birth rate.",
+     "marks": 15,
+     "answerLines": 30
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 15,
+     "guidance": [
+      "A named country with dates and aims: anti-natalist, such as China, Iran or Mauritius, or pro-natalist, such as France or Singapore.",
+      "Methods, with accurate detail.",
+      "Outcomes: change in fertility and population; other causes, such as income and education.",
+      "Unintended effects: ageing, sex ratio, human rights, shortage of workers.",
+      "Judgement against the original aims and in the longer term.",
+      "An answer with no case study cannot go beyond Level 1. An answer that only describes the policy cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "11–15",
+       "descriptor": "Thorough answer with accurate, located case study detail. Each part of the question is developed and any judgement is supported by evidence."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "A named place with some accurate detail. The answer is uneven, or its discussion is not fully supported."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "General points that could apply to many places. Little or no case study detail."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) China introduced its one-child policy in 1979 and 1980. Its population was approaching one billion, and the government feared that food supply, jobs and services could not keep up. The aim was to reduce growth quickly. The policy lasted until the end of 2015, when all couples were allowed to have two children, and the limit was later raised to three.\nThe policy used both rewards and penalties. Couples who agreed to have one child could receive extra pay, better housing and priority for school places. Those who broke the rules could be fined several times their annual income or lose their jobs. In some areas, officials forced women to have abortions or to be sterilised. The rules were not the same everywhere. From the 1980s, many rural couples could have a second child if the first was a girl, and most ethnic minorities were allowed more.\nIn terms of its main aim, the policy appears to have been a success. The fertility rate fell from nearly 3 children for each woman at the end of the 1970s to about 1.6 or below by the 2000s. The government claimed that 400 million births had been prevented. Slower growth made it easier to raise incomes and improve education, and a larger share of the population was of working age for several decades.\nThere is good reason to question how much of this was due to the policy. Fertility had already fallen from almost 6 in 1970, under an earlier campaign that encouraged people to marry later and have fewer children. Rising incomes, the growth of cities and better education for women would probably have reduced the birth rate in any case. In South Korea and Thailand, it fell in a similar way without such strict laws. Many researchers therefore believe that the figure of 400 million is too high.\nThe costs have become clearer over time. A preference for sons led some couples to use abortion to avoid having a girl. At its worst, there were about 118 boys born for every 100 girls, so millions of men have been unable to find a wife. The population is now ageing quickly, and a single child may have to support two parents and four grandparents. The workforce has been shrinking since the 2010s, and the total population began to fall in 2022. Allowing more children has had little effect, because housing and education are expensive and small families have become normal. The suffering caused by forced abortions cannot be measured in figures.\nOverall, the policy was successful in the narrow sense that growth slowed and the government reached its aim. It was much less successful when it is judged over a longer period. It speeded up a change that was already happening, it did so at a high human cost, and it left a new problem that the government has not been able to solve. A policy based on education and choice might have achieved most of the benefit with far less harm."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "With reference to a city in a less developed country, discuss the challenges caused by rapid growth and how successfully they have been managed.",
+     "marks": 15,
+     "answerLines": 30
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 15,
+     "guidance": [
+      "A named city with accurate detail.",
+      "Causes of growth: rural to urban migration, natural increase.",
+      "Challenges: housing, water, sanitation, waste, health, jobs, traffic, land rights.",
+      "Management: clearance and rehousing; site and service; self-help; upgrading; work of charities and residents.",
+      "Success and limits, with evidence; who benefits.",
+      "Judgement about how successful management has been.",
+      "An answer with no case study cannot go beyond Level 1. An answer on only challenges or only management cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "11–15",
+       "descriptor": "Thorough answer with accurate, located case study detail. Each part of the question is developed and any judgement is supported by evidence."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "A named place with some accurate detail. The answer is uneven, or its discussion is not fully supported."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "General points that could apply to many places. Little or no case study detail."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Nairobi, the capital of Kenya, had fewer than 400,000 people in the mid-1960s. It now has more than four million. Many have come from rural areas because of a shortage of land, low farm incomes and the hope of work, and natural increase is high because most migrants are young. More than half of the population is thought to live in informal settlements, which cover only a small share of the land.\nKibera is the best known of these. It is about five kilometres from the city centre. Estimates of its population range from under 200,000 to a million, which itself shows how difficult it is to plan for. Most homes are single rooms with walls of mud or iron sheets. For many years there was almost no sewerage. Families shared a small number of pit latrines, and waste ran in open drains, so typhoid and diarrhoea were common. Water had to be bought from private sellers, often at a higher price than richer districts paid. Most of the land belongs to the government, and tenants had no legal security. They had little reason to improve their homes, because they could be evicted.\nMost people work in the informal economy, as street traders, builders or cleaners. Their income is irregular, but the settlement should not be seen only as a problem. It has schools, workshops and churches that residents have created themselves, and rents are low enough for new arrivals to pay.\nThe government has tried to rehouse people. Under a programme that began in the 2000s with support from UN-Habitat, residents were moved to temporary flats while new blocks were built on the site. The first new homes had water, toilets and electricity. Progress was very slow, however, and only a small part of Kibera was rebuilt. Rents and charges were too high for some families, and others let their flat to better-off people and moved back to a cheaper room. The programme improved buildings more than it helped the poorest.\nSmaller projects have often worked better. Charities and community groups have built toilet blocks where waste is turned into gas for cooking. Water pipes have been put overhead to prevent theft and pollution. A new road and street lights have made some areas safer. These schemes cost less and allow people to stay close to their work. The road also showed the conflict between aims, since thousands of people lost their homes when a route was cleared through the settlement in 2018.\nI think that the challenges have been managed with only limited success. Conditions in parts of Kibera are better than they were twenty years ago, mostly because of small projects in which residents took part. Large schemes have been slow and have not reached the people in greatest need. As the city is still growing, improvements will not keep up unless residents are given secure rights to land and services are planned before new districts develop."
+  }
+ ]
+}
