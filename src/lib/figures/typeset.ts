@@ -17,10 +17,11 @@ function exponent(found: string, inside: string) {
 }
 
 const UNIT = /(\d) (?=(?:°C|%|[kMGmµn]?(?:g|m|J|W|V|A|N|Pa|s|Ω|C|Hz|mol)|cm|dm|min|h|ml|l)(?:[²³/⁻]|(?![\p{L}\p{N}])))/gu;
+const FRENCH = /(?<=«) (?=\S)|(?<=[\p{L}\p{N}).…]) (?=»)|(?<=[\p{L}»]) (?=[?!;:](?:\s|$))/gu;
 const POWER = / (?=(?:kg|mol|dm|cm|[smAKCJN])⁻[¹²³])/g;
 
 export function typeset(text: string) {
-  return text.replace(EXPONENT, exponent).replace(UNIT, "$1\u00a0").replace(POWER, "\u00a0").replace(FRACTION, (found, top: string, bottom: string, at: number, whole: string) => {
+  return text.replace(EXPONENT, exponent).replace(UNIT, "$1\u00a0").replace(POWER, "\u00a0").replace(FRENCH, "\u00a0").replace(FRACTION, (found, top: string, bottom: string, at: number, whole: string) => {
     if (PLAIN.has(found) || Number(bottom) < 2 || top.startsWith("0") || bottom.startsWith("0") || METRE.test(whole.slice(Math.max(0, at - 24), at))) return found;
     return WHOLE[found] ?? `${raised(top)}⁄${lowered(bottom)}`;
   });

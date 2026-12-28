@@ -1,0 +1,1389 @@
+{
+ "subject": "ccea-gcse-spanish",
+ "unit": "Unit 3 Foundation",
+ "kind": "mock",
+ "marks": 60,
+ "minutes": 50,
+ "plan": {
+  "title": "Spanish Reading, Foundation Tier: practice paper",
+  "instructions": [
+   "Answer all questions in this paper.",
+   "Read each text before you answer the questions on it.",
+   "Answer in the language that each question asks for. Dictionaries are not allowed."
+  ],
+  "caseStudies": [
+   {
+    "title": "Message from Mateo",
+    "body": [
+     "¡Hola! Me llamo Mateo y tengo catorce años. Vivo en Cádiz, en un piso pequeño en el tercer piso, con mis padres y mi abuela.",
+     "Mi padre es conductor de autobús y mi madre trabaja en una farmacia. Mi abuela es muy divertida y canta todo el día.",
+     "Los martes y los jueves juego al baloncesto en el polideportivo. No soy muy alto, pero corro rápido. Los domingos comemos paella en la playa con mis tíos. Lo que no me gusta es ordenar mi habitación. ¡Es aburridísimo!"
+    ],
+    "tables": []
+   },
+   {
+    "title": "Visit the Almendro farm",
+    "body": [
+     "¡Pasa un día en la Granja El Almendro!",
+     "Abrimos todos los días, excepto los lunes, de diez de la mañana a seis de la tarde.",
+     "Aquí puedes dar de comer a las cabras, montar a caballo, hacer pan y recoger fruta. También hay una zona de picnic y una tienda con miel y queso de la granja.",
+     "La entrada cuesta ocho euros para adultos y cinco euros para niños. Los menores de tres años no pagan. Lleva botas si llueve."
+    ],
+    "tables": []
+   },
+   {
+    "title": "Lucía and the school orchestra",
+    "body": [
+     "Lucía tiene quince años y toca el violín en la orquesta de su instituto desde hace dos años. Ensayan los miércoles después de las clases, de cuatro a cinco y media.",
+     "A Lucía le encanta la música, pero a veces está cansada porque tiene muchos deberes. Su asignatura favorita es la biología. El profesor explica muy bien.",
+     "En mayo, la orquesta va a dar un concierto en Lisboa. Van a viajar en autocar. En el futuro, Lucía quiere ser médica, no músico, porque quiere ayudar a la gente."
+    ],
+    "tables": []
+   },
+   {
+    "title": "A wedding in the village",
+    "body": [
+     "El sábado pasado fui a la boda de mi prima Elena en un pueblo de la montaña. Salimos de casa muy temprano, a las seis y media, porque está a cuatro horas en coche.",
+     "La boda empezó a las doce. Mi prima llevaba un vestido blanco y unas zapatillas rojas. ¡Qué original! Después comimos en un jardín muy bonito. De primero tomé sopa de pescado, luego cordero con patatas y, de postre, tarta de limón.",
+     "Por la noche, mi hermano perdió las llaves del coche. Las buscamos durante una hora. ¡Estaban en el bolso de mi madre!",
+     "Irene, 15 años"
+    ],
+    "tables": []
+   },
+   {
+    "title": "Summer activities in Villaclara",
+    "body": [
+     "Verano en Villaclara: actividades gratis para jóvenes",
+     "Lunes: taller de cocina en el centro juvenil, a las once.\nMartes: clase de natación en la piscina municipal. Trae una toalla.\nMiércoles: excursión en bicicleta al castillo.\nJueves: cine al aire libre en la plaza mayor, a las diez de la noche.\nViernes: torneo de ajedrez en la biblioteca.",
+     "Para participar, manda un correo electrónico al ayuntamiento antes del 20 de junio."
+    ],
+    "tables": []
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Choose",
+      "focus": "Shop sign in a town"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Choose",
+      "focus": "Sign inside a building"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Choose",
+      "focus": "Notice in a park"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Choose",
+      "focus": "Notice in a school"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Home and floor of a building"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Members of a family"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Job of a parent"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Sport during the week"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Family meals"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Opinion of a household task"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": 1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Local, national and global areas",
+      "commandWord": "List",
+      "focus": "Activities at a farm"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Day when an attraction is closed"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Products in a shop"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Price for a child"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Advice for wet weather"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": 2,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Choose",
+      "focus": "Length of time in a group"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Choose",
+      "focus": "Time of an activity"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Choose",
+      "focus": "Reason for being tired"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Choose",
+      "focus": "Future plans"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Which",
+      "focus": "Healthy food"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Which",
+      "focus": "Sleep and health"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Which",
+      "focus": "Exercise outside"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Which",
+      "focus": "Unhealthy food"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Which",
+      "focus": "Injury and sport"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Which",
+      "focus": "Healthy drinks"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Present tense and frequency"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Preterite tense"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Near future"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Verbs of opinion"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": 3,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "List",
+      "focus": "Food at a wedding"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Relationship between people"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Time of departure"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Length of a journey"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Clothes at a celebration"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Problem at a celebration"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Solution to a problem"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Choose",
+      "focus": "Free time with technology"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Choose",
+      "focus": "Physical description"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Choose",
+      "focus": "Plans with friends"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Choose",
+      "focus": "Cancelled plans"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Complete",
+      "focus": "Vocabulary for a country region"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Complete",
+      "focus": "Vocabulary for accommodation"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Complete",
+      "focus": "Verb for the weather in the past"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Complete",
+      "focus": "Vocabulary for transport"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Complete",
+      "focus": "Adjective for food"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Complete",
+      "focus": "Vocabulary for future plans"
+     }
+    ]
+   },
+   {
+    "number": 11,
+    "caseStudyIndex": 4,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Price of activities"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Start time of a workshop"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Equipment for an activity"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Means of transport"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Place of an event"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Contact with the town hall"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Choose the correct answer. You see this sign in a Spanish town: «Panadería». What is sold here?\nA shoes\nB fish\nC bread\nD toys",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Choose the correct answer. You see this sign in a hotel: «Ascensor averiado». What does it tell you?\nA The lift is not working.\nB The pool is closed.\nC Reception is upstairs.\nD The restaurant is full.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "C, bread [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "A, The lift is not working. [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) C. A «panadería» is a baker's shop.\n(b) A. «Ascensor» is a lift, and «averiado» means broken."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Choose the correct answer. This notice is in a park: «Prohibido pisar el césped». What must you not do?\nA feed the birds\nB light a fire\nC bring a dog\nD walk on the grass",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Choose the correct answer. This notice is on a classroom door: «Examen: silencio, por favor». What are you asked to do?\nA wait outside\nB be quiet\nC close the door\nD bring a pen",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "D, walk on the grass [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "B, be quiet [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) D. «Prohibido» means not allowed, and «pisar el césped» is to walk on the grass.\n(b) B. «Silencio» means silence."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Answer in English: On which floor is Mateo's flat?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Answer in English: Who lives in the flat with Mateo and his parents?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Answer in English: What is his father's job?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Answer in English: Which sport does Mateo play on Tuesdays and Thursdays?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Answer in English: Where does the family eat on Sundays?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Answer in English: What does he not like doing?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The third (floor) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "His grandmother [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Bus driver [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Basketball [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "On the beach [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Tidying his bedroom [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The third floor\n(b) His grandmother\n(c) He is a bus driver.\n(d) Basketball\n(e) They eat on the beach.\n(f) He does not like tidying his bedroom."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "List in English three activities that visitors can do at the farm.",
+     "marks": 3,
+     "answerLines": 3
+    },
+    {
+     "label": "(b)",
+     "text": "Answer in English: On which day is the farm closed?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Answer in English: Name one thing that is sold in the farm shop.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Answer in English: How much does a ticket cost for a child of ten?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Answer in English: What should you bring if it rains?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: feed the goats; ride a horse; make bread; pick fruit; have a picnic [3]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Monday [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Honey, or cheese [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Five euros. Accept €5. [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Boots [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Feed the goats, ride a horse and make bread\n(b) Monday\n(c) Honey\n(d) Five euros\n(e) Boots"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Choose the correct answer. How long has Lucía played in the orchestra?\nA two weeks\nB two months\nC two years\nD twelve years",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Choose the correct answer. When does the rehearsal end?\nA at 4.00\nB at 4.30\nC at 5.00\nD at 5.30",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Choose the correct answer. Why is Lucía sometimes tired?\nA She has a lot of homework.\nB She gets up early.\nC She has a part-time job.\nD She lives far away.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Choose the correct answer. What does Lucía want to be?\nA a musician\nB a doctor\nC a biology teacher\nD a coach driver",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "C, two years [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "D, at 5.30 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "A, She has a lot of homework. [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "B, a doctor [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) C. «Desde hace dos años» means for two years.\n(b) D. It ends at «cinco y media», which is half past five.\n(c) A. «Tiene muchos deberes» means that she has a lot of homework.\n(d) B. She wants to be «médica», which is a doctor."
+  },
+  {
+   "stem": "Read what six young people say about their health.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Which person has fruit every morning?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Which person does not sleep enough?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Which person goes running with an animal?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Which person eats too many sweet things?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Which person cannot play sport at the moment?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Which person has stopped drinking something?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Pablo [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Nuria [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Iván [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Alba [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Hugo [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Sara [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Pablo, because he has «una manzana» for breakfast\n(b) Nuria, because she sleeps only five hours\n(c) Iván, because he runs with his dog\n(d) Alba, because she eats «demasiado chocolate»\n(e) Hugo, because his leg is broken\n(f) Sara, because she no longer has fizzy drinks",
+   "tables": [
+    {
+     "caption": "What they say",
+     "columns": [
+      "Name",
+      "Comment"
+     ],
+     "rows": [
+      [
+       "Pablo",
+       "Desayuno cereales y una manzana todos los días."
+      ],
+      [
+       "Nuria",
+       "Solo duermo cinco horas. ¡Es fatal!"
+      ],
+      [
+       "Iván",
+       "Corro por el bosque con mi perro."
+      ],
+      [
+       "Alba",
+       "Como demasiado chocolate."
+      ],
+      [
+       "Hugo",
+       "Tengo la pierna rota y no puedo jugar al fútbol."
+      ],
+      [
+       "Sara",
+       "Ya no bebo refrescos. Prefiero el agua."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Translate this sentence into English: Mi hermana lee un libro cada semana.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Translate this sentence into English: Anoche vimos una película de terror.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Translate this sentence into English: Mañana voy a comprar un regalo para mi madre.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(d)",
+     "text": "Translate this sentence into English: Me gustan las ciencias, pero odio el dibujo.",
+     "marks": 2,
+     "answerLines": 2
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "My sister reads a book [1]",
+      "every (or each) week [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Last night we saw (or watched) [1]",
+      "a horror film [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Tomorrow I am going to buy [1]",
+      "a present for my mother [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "I like science [1]",
+      "but I hate art (or drawing) [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) My sister reads a book every week.\n(b) Last night we watched a horror film.\n(c) Tomorrow I am going to buy a present for my mother.\n(d) I like science, but I hate art."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "List in English the three things that Irene ate at the wedding meal.",
+     "marks": 3,
+     "answerLines": 3
+    },
+    {
+     "label": "(b)",
+     "text": "Answer in English: Whose wedding was it?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Answer in English: At what time did Irene's family leave home?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Answer in English: How long did the journey take?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Answer in English: What was unusual about the bride's clothes?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Answer in English: What did Irene's brother lose?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Answer in English: Where were they found?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Fish soup [1]",
+      "Lamb with potatoes. Accept lamb. [1]",
+      "Lemon tart. Accept lemon cake. [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Her cousin's (Elena's) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Half past six. Accept 6.30. [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Four hours [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "She wore red trainers [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "The car keys. Do not accept keys alone. [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "In her mother's bag [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Fish soup, lamb with potatoes and lemon tart\n(b) Her cousin's\n(c) Half past six\n(d) Four hours\n(e) She wore red trainers.\n(f) The car keys\n(g) In her mother's bag"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Choose the correct answer. «Uso el móvil para escuchar música.» What does this person use the phone for?\nA taking photos\nB playing games\nC sending messages\nD listening to music",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Choose the correct answer. «Tengo el pelo rizado y los ojos verdes.» What does this person look like?\nA curly hair and green eyes\nB straight hair and green eyes\nC curly hair and brown eyes\nD short hair and blue eyes",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Choose the correct answer. «¿Quedamos en la estación a las siete y cuarto?» When does this person want to meet?\nA at 6.45\nB at 7.00\nC at 7.15\nD at 7.45",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Choose the correct answer. «Lo siento, no puedo salir porque estoy castigado.» Why can this person not go out?\nA They are ill.\nB They are being punished.\nC They are working.\nD They have no money.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "D, listening to music [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "A, curly hair and green eyes [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "C, at 7.15 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "B, They are being punished. [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) D. «Escuchar música» means to listen to music.\n(b) A. «Rizado» means curly, and «verdes» means green.\n(c) C. «Las siete y cuarto» is quarter past seven.\n(d) B. «Estoy castigado» means that the person is being punished, or is grounded."
+  },
+  {
+   "stem": "Read this text about a holiday. Write the word from the list that fits each numbered gap. You will not need all of the words.\n\nEn julio fui al (1) ________ de España con mi familia. Nos alojamos en un (2) ________ cerca de un lago. El primer día (3) ________ mucho, pero después hizo sol. Dimos un paseo en (4) ________ y sacamos fotos. La comida era muy (5) ________. El año (6) ________ vamos a volver con mis primos.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Complete gap 1 with a word from the list.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Complete gap 2 with a word from the list.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Complete gap 3 with a word from the list.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Complete gap 4 with a word from the list.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Complete gap 5 with a word from the list.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Complete gap 6 with a word from the list.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "norte [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "camping [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "llovió [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "barco [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "rica [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "próximo [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) norte\n(b) camping\n(c) llovió\n(d) barco\n(e) rica\n(f) próximo",
+   "tables": [
+    {
+     "caption": "Word list",
+     "columns": [
+      "",
+      "",
+      ""
+     ],
+     "rows": [
+      [
+       "barco",
+       "camping",
+       "lápiz"
+      ],
+      [
+       "llovió",
+       "nieve",
+       "norte"
+      ],
+      [
+       "próximo",
+       "rica",
+       "simpático"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Answer in Spanish: ¿Cuánto cuestan las actividades?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Answer in Spanish: ¿A qué hora es el taller de cocina?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Answer in Spanish: ¿Qué hay que traer el martes?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Answer in Spanish: ¿Cómo van al castillo?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Answer in Spanish: ¿Dónde es el cine?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Answer in Spanish: ¿Qué hay que hacer para participar?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Nada, or son gratis [1]",
+      "Do not take marks away for small errors if the meaning is clear."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "A las once [1]",
+      "Do not take marks away for small errors if the meaning is clear."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Una toalla [1]",
+      "Do not take marks away for small errors if the meaning is clear."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "En bicicleta [1]",
+      "Do not take marks away for small errors if the meaning is clear."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "En la plaza mayor. Accept al aire libre. [1]",
+      "Do not take marks away for small errors if the meaning is clear."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Mandar un correo electrónico (al ayuntamiento) [1]",
+      "Do not take marks away for small errors if the meaning is clear."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Son gratis.\n(b) A las once\n(c) Una toalla\n(d) En bicicleta\n(e) En la plaza mayor\n(f) Mandar un correo electrónico"
+  }
+ ]
+}

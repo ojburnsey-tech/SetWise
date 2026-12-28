@@ -1,0 +1,1389 @@
+{
+ "subject": "ccea-gcse-french",
+ "unit": "Unit 3 Foundation",
+ "kind": "mock",
+ "marks": 60,
+ "minutes": 50,
+ "plan": {
+  "title": "French Reading, Foundation Tier: practice paper",
+  "instructions": [
+   "Answer all questions in this paper.",
+   "Read each text before you answer the questions on it.",
+   "Answer in the language that each question asks for. Dictionaries are not allowed."
+  ],
+  "caseStudies": [
+   {
+    "title": "Message from Camille",
+    "body": [
+     "Salut ! Je m'appelle Camille et j'ai quinze ans. J'habite à Annecy, près d'un grand lac, avec ma mère, mon beau-père et mes deux petits frères.",
+     "Ma mère est infirmière et travaille souvent le week-end. Mon beau-père fait la cuisine tous les soirs, et ses crêpes sont délicieuses !",
+     "Après le collège, je promène notre chien, puis je fais mes devoirs. Le samedi matin, je fais de la natation avec ma meilleure amie, Inès. Je n'aime pas le football parce que c'est ennuyeux."
+    ],
+    "tables": []
+   },
+   {
+    "title": "Camping Les Pins Bleus",
+    "body": [
+     "Bienvenue au Camping Les Pins Bleus !",
+     "Notre camping est à cinq cents mètres de la plage. Il est ouvert du premier avril au trente septembre.",
+     "Sur place, il y a une piscine chauffée, un petit magasin, un restaurant et un terrain de jeux pour les enfants. Vous pouvez louer des vélos à dix euros par jour.",
+     "Les chiens sont acceptés, mais ils sont interdits près de la piscine. Pas de musique après vingt-deux heures, s'il vous plaît."
+    ],
+    "tables": []
+   },
+   {
+    "title": "Lucas and his part-time job",
+    "body": [
+     "Lucas a seize ans. Depuis six mois, il travaille dans une boulangerie près de chez lui. Il commence à sept heures le dimanche matin et finit à midi.",
+     "Il sert les clients et il range les pains. Le travail est fatigant, mais ses collègues sont très sympas. Il gagne sept euros par heure.",
+     "Avec son argent, il achète des vêtements, et il met de l'argent de côté pour des vacances au Portugal. Plus tard, il voudrait être cuisinier, comme son oncle."
+    ],
+    "tables": []
+   },
+   {
+    "title": "A family celebration",
+    "body": [
+     "Samedi dernier, nous avons fêté les soixante-dix ans de ma grand-mère. Toute la famille est venue chez nous, et il y avait vingt-cinq personnes !",
+     "Le matin, j'ai décoré le jardin avec mon cousin. Ma tante a préparé un énorme gâteau au chocolat. À midi, nous avons mangé du poulet, de la salade et beaucoup de fromage.",
+     "L'après-midi, mon grand-père a joué de l'accordéon et tout le monde a dansé. Nous avons offert à ma grand-mère un voyage à Venise. Elle a pleuré de joie. À six heures, il a commencé à pleuvoir, mais la fête a continué dans la maison.",
+     "Julien, 14 ans"
+    ],
+    "tables": []
+   },
+   {
+    "title": "Green week at our school",
+    "body": [
+     "Du lundi 12 au vendredi 16 mai, c'est la semaine verte au collège Jean-Moulin.",
+     "Lundi : venez à l'école à pied ou à vélo.\nMardi : la cantine sert un repas sans viande.\nMercredi : on ramasse les déchets dans le parc à quatorze heures. Apportez des gants !\nJeudi : on plante des arbres derrière le gymnase.\nVendredi : on échange des livres et des vêtements dans la grande salle.",
+     "Pour aider, parlez à Madame Roussel avant le 5 mai."
+    ],
+    "tables": []
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Choose",
+      "focus": "Shop sign in a town"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Choose",
+      "focus": "Direction sign in a town"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Choose",
+      "focus": "Notice about opening hours"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Choose",
+      "focus": "Notice in a school"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Place where a person lives"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Members of a family"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Job of a parent"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Household tasks"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Routine after school"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Opinion of a sport"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": 1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Local, national and global areas",
+      "commandWord": "List",
+      "focus": "Facilities at a campsite"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Distance from the beach"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Months when a campsite is open"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Rule about dogs"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Rule about noise"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": 2,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Choose",
+      "focus": "Length of time in a job"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Choose",
+      "focus": "Working hours"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Choose",
+      "focus": "Opinion of colleagues"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Choose",
+      "focus": "Future plans"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Which",
+      "focus": "Opinion of a subject"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Which",
+      "focus": "Travel to school"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Which",
+      "focus": "School lunch"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Which",
+      "focus": "Clubs at lunchtime"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Which",
+      "focus": "Difficult subject"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Which",
+      "focus": "School rules"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Present tense and a time phrase"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Perfect tense"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Near future"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Comparison"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": 3,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "List",
+      "focus": "Food at a family meal"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Age of a relative"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Number of guests"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Preparations for a party"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Food for a party"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Present for a relative"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Change of plan"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Choose",
+      "focus": "Free time on a phone"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Choose",
+      "focus": "Healthy habits"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Choose",
+      "focus": "Plans with friends"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Choose",
+      "focus": "Reason for being late"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Complete",
+      "focus": "Vocabulary for transport"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Complete",
+      "focus": "Adjective for the weather"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Complete",
+      "focus": "Verb for activities at the beach"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Complete",
+      "focus": "Vocabulary for accommodation"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Complete",
+      "focus": "Adjective for an opinion"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Complete",
+      "focus": "Vocabulary for future plans"
+     }
+    ]
+   },
+   {
+    "number": 11,
+    "caseStudyIndex": 4,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Way of travelling to school"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Food in the canteen"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Time of an activity"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Equipment for an activity"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Place for planting trees"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Person to contact"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Choose the correct answer. You see this sign in a French town: « Boucherie ». What is sold here?\nA bread\nB meat\nC books\nD flowers",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Choose the correct answer. You see this sign in the street: « Gare SNCF, 200 m, à gauche ». Where does it lead?\nA to the harbour\nB to the car park\nC to the railway station\nD to the town hall",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "B, meat [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "C, to the railway station [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) B. A « boucherie » is a butcher's shop.\n(b) C. « Gare » means railway station."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Choose the correct answer. This notice is on the door of a museum: « Fermé le mardi ». What does it mean?\nA closed on Tuesdays\nB open on Tuesdays\nC closed on Thursdays\nD free on Tuesdays",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Choose the correct answer. This notice is in a school corridor: « Défense de courir ». What must you not do here?\nA eat\nB use a phone\nC talk\nD run",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "A, closed on Tuesdays [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "D, run [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) A. « Fermé » means closed, and « mardi » is Tuesday.\n(b) D. « Défense de » means that something is not allowed, and « courir » is to run."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Answer in English: What is Camille's home near?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Answer in English: How many brothers does Camille have?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Answer in English: What is her mother's job?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Answer in English: What does her stepfather do every evening?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Answer in English: What does Camille do first after school?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Answer in English: Why does she not like football?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "A (big) lake [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Two [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Nurse [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "He cooks [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Walks the dog [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "It is boring [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) A big lake\n(b) Two\n(c) She is a nurse.\n(d) He cooks.\n(e) She walks the dog.\n(f) She thinks that it is boring."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "List in English three things that you can find on the campsite.",
+     "marks": 3,
+     "answerLines": 3
+    },
+    {
+     "label": "(b)",
+     "text": "Answer in English: How far is the campsite from the beach?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Answer in English: In which month does the campsite close for the winter?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Answer in English: Where are dogs not allowed?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Answer in English: What must guests not do after 10 pm?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: (heated) swimming pool; (small) shop; restaurant; playground for children; bicycles for hire [3]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "500 metres [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "(The end of) September [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Near the swimming pool [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Play music [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) A heated swimming pool, a shop and a restaurant\n(b) 500 metres\n(c) September\n(d) Near the swimming pool\n(e) They must not play music."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Choose the correct answer. How long has Lucas worked at the bakery?\nA six weeks\nB six months\nC one year\nD sixteen months",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Choose the correct answer. When does Lucas finish work on Sunday?\nA at 7 am\nB at 11 am\nC at noon\nD at midnight",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Choose the correct answer. What does Lucas think of the people he works with?\nA They are very nice.\nB They are tired.\nC They are strict.\nD They are lazy.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Choose the correct answer. What would Lucas like to be?\nA a baker\nB a waiter\nC a farmer\nD a cook",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "B, six months [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "C, at noon [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "A, They are very nice. [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "D, a cook [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) B. « Depuis six mois » means for six months.\n(b) C. He finishes « à midi ».\n(c) A. « Ses collègues sont très sympas » means that they are very nice.\n(d) D. « Cuisinier » means cook, which is also his uncle's job."
+  },
+  {
+   "stem": "Read what six pupils say about their school.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Which person likes a subject because the teacher is funny?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Which person goes to school by bus?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Which person does not eat in the canteen?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Which person sings at lunchtime?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Which person finds a science subject difficult?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Which person thinks that a rule is unfair?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Théo [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Manon [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Hugo [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Sarah [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Louis [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Emma [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Théo, because « le prof est drôle »\n(b) Manon, because « je prends le bus »\n(c) Hugo, because « je mange à la maison »\n(d) Sarah, because « je chante dans la chorale »\n(e) Louis, because « la chimie est trop difficile »\n(f) Emma, because « c'est injuste »",
+   "tables": [
+    {
+     "caption": "What the pupils say",
+     "columns": [
+      "Name",
+      "Comment"
+     ],
+     "rows": [
+      [
+       "Théo",
+       "J'adore l'histoire parce que le prof est drôle."
+      ],
+      [
+       "Manon",
+       "J'habite loin, alors je prends le bus à sept heures."
+      ],
+      [
+       "Hugo",
+       "À midi, je mange à la maison avec mon père."
+      ],
+      [
+       "Sarah",
+       "Pendant la pause, je chante dans la chorale."
+      ],
+      [
+       "Louis",
+       "Pour moi, la chimie est trop difficile."
+      ],
+      [
+       "Emma",
+       "On ne peut pas porter de baskets. C'est injuste !"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Translate this sentence into English: Je joue au tennis avec mon frère le mercredi.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Translate this sentence into English: Hier, nous avons mangé au restaurant.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Translate this sentence into English: Demain, je vais visiter le château.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(d)",
+     "text": "Translate this sentence into English: Ma chambre est plus petite que le salon.",
+     "marks": 2,
+     "answerLines": 2
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "I play tennis with my brother [1]",
+      "on Wednesdays [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Yesterday we ate [1]",
+      "at (or in) the restaurant [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Tomorrow I am going to visit [1]",
+      "the castle [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "My bedroom is smaller [1]",
+      "than the living room [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) I play tennis with my brother on Wednesdays.\n(b) Yesterday we ate at the restaurant.\n(c) Tomorrow I am going to visit the castle.\n(d) My bedroom is smaller than the living room."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "List in English three things that the family ate at midday.",
+     "marks": 3,
+     "answerLines": 3
+    },
+    {
+     "label": "(b)",
+     "text": "Answer in English: How old was Julien's grandmother on her birthday?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Answer in English: How many people were there?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Answer in English: What did Julien do in the morning?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Answer in English: Who made the cake?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Answer in English: What present did they give to his grandmother?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Answer in English: Why did the party move into the house?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Chicken [1]",
+      "Salad [1]",
+      "Cheese [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "70 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "25 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Decorated the garden (with his cousin) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "His aunt [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "A trip to Venice [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "It started to rain [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Chicken, salad and cheese\n(b) 70\n(c) 25\n(d) He decorated the garden.\n(e) His aunt\n(f) A trip to Venice\n(g) It started to rain."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Choose the correct answer. « Je passe trop de temps sur mon portable. » What does this person say?\nA I have lost my phone.\nB I spend too much time on my phone.\nC I need a new phone.\nD I never use my phone.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Choose the correct answer. « Je bois de l'eau et je ne mange jamais de bonbons. » What does this person never eat?\nA sweets\nB bread\nC fruit\nD crisps",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Choose the correct answer. « On se retrouve devant le cinéma à dix-neuf heures ? » When does this person want to meet?\nA at 5 pm\nB at 6 pm\nC at 7 pm\nD at 9 pm",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Choose the correct answer. « Désolé, j'ai manqué le train. » Why is this person sorry?\nA They forgot the tickets.\nB They are ill.\nC They have no money.\nD They missed the train.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "B, I spend too much time on my phone. [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "A, sweets [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "C, at 7 pm [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "D, They missed the train. [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) B. « Trop de temps » means too much time.\n(b) A. « Ne … jamais » means never, and « bonbons » are sweets.\n(c) C. « Dix-neuf heures » is 7 pm.\n(d) D. « Manquer le train » means to miss the train."
+  },
+  {
+   "stem": "Read this text about a holiday. Write the word from the list that fits each numbered gap. You will not need all of the words.\n\nL'été dernier, je suis allé à Nice en (1) ________. Il a fait très (2) ________ tous les jours. Le matin, j'ai (3) ________ dans la mer. Nous sommes restés dans un petit (4) ________ près du port. À mon avis, c'était (5) ________ ! L'année (6) ________, je voudrais aller en Espagne.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Complete gap 1 with a word from the list.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Complete gap 2 with a word from the list.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Complete gap 3 with a word from the list.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Complete gap 4 with a word from the list.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Complete gap 5 with a word from the list.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Complete gap 6 with a word from the list.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "train [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "beau [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "nagé [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "hôtel [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "super [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "prochaine [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) train\n(b) beau\n(c) nagé\n(d) hôtel\n(e) super\n(f) prochaine",
+   "tables": [
+    {
+     "caption": "Word list",
+     "columns": [
+      "",
+      "",
+      ""
+     ],
+     "rows": [
+      [
+       "beau",
+       "cheveux",
+       "hôtel"
+      ],
+      [
+       "nagé",
+       "prochaine",
+       "stylo"
+      ],
+      [
+       "super",
+       "train",
+       "triste"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Answer in French: Comment peut-on venir à l'école lundi ? Donnez une réponse.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Answer in French: Qu'est-ce qu'on ne mange pas à la cantine mardi ?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Answer in French: À quelle heure ramasse-t-on les déchets ?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Answer in French: Qu'est-ce qu'il faut apporter mercredi ?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Answer in French: Où plante-t-on les arbres ?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Answer in French: À qui faut-il parler pour aider ?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "À pied, or à vélo [1]",
+      "Do not take marks away for small errors if the meaning is clear."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "De la viande, or la viande [1]",
+      "Do not take marks away for small errors if the meaning is clear."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "À quatorze heures. Accept 14 h. [1]",
+      "Do not take marks away for small errors if the meaning is clear."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Des gants [1]",
+      "Do not take marks away for small errors if the meaning is clear."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Derrière le gymnase [1]",
+      "Do not take marks away for small errors if the meaning is clear."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "À Madame Roussel [1]",
+      "Do not take marks away for small errors if the meaning is clear."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) À pied\n(b) De la viande\n(c) À quatorze heures\n(d) Des gants\n(e) Derrière le gymnase\n(f) À Madame Roussel"
+  }
+ ]
+}

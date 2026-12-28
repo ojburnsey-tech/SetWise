@@ -1,0 +1,491 @@
+{
+ "subject": "ccea-gcse-gaeilge",
+ "unit": "Paper 1",
+ "kind": "mock",
+ "marks": 50,
+ "minutes": 60,
+ "plan": {
+  "title": "Gaeilge: léamhthuiscint agus aistriúchán",
+  "instructions": [
+   "Freagair gach ceist.",
+   "Léigh gach téacs go cúramach sula bhfreagraíonn tú na ceisteanna air.",
+   "Scríobh i nGaeilge, ach amháin nuair a iarrtar ort Béarla a scríobh."
+  ],
+  "caseStudies": [
+   {
+    "title": "An stáisiún raidió faoin staighre",
+    "body": [
+     "Ceithre bliana ó shin ní raibh i stiúideo Raidió na Cearnóige ach cófra folamh faoin staighre i nGaelcholáiste. Sa lá atá inniu ann éisteann breis agus dhá mhíle duine leis gach seachtain. Daltaí scoile a bhunaigh an stáisiún, agus daltaí scoile atá ina bhun go fóill.",
+     "Eimear Nic Eoin, atá seacht mbliana déag d'aois anois, a smaoinigh ar an phlean. Bhí sí i mBliain 10 nuair a bhris sí a cos ag imirt camógaíochta. “Bhí mé i mo shuí sa bhaile ar feadh sé seachtaine,” ar sise, “agus d'éist mé le gach podchraoladh a bhí le fáil. Thug mé faoi deara nach raibh mórán ann i nGaeilge do dhaoine de m'aois féin. Bhí cláir ann faoin stair agus faoin nuacht, ach ní raibh duine ar bith ag caint faoi scrúduithe, faoi chairde ná faoin cheol a thaitníonn linne.”",
+     "Nuair a d'fhill sí ar an scoil, labhair sí leis an phríomhoide. Níor gheall seisean airgead di, ach thug sé eochair an chófra di. Chroch Eimear agus triúr cairde seanchuirtíní ar na ballaí leis an fhuaim a dhéanamh níos fearr. Fuair siad dhá mhicreafón ar iasacht ó roinn an cheoil.",
+     "Ní raibh an tús furasta. Bhí an chéad chlár uair an chloig ar fad, agus níor éist ach dáréag leis. “Bhí mo mháthair ar dhuine acu, agus thit sise ina codladh!” a deir Eimear ag gáire. D'fhoghlaim an fhoireann go gasta gur fearr clár gearr. Anois ní mhaireann clár ar bith níos mó ná fiche bomaite.",
+     "Tháinig an t-athrú mór nuair a chuir siad agallamh ar sheanfhear as Rann na Feirste. D'inis sé scéalta faoin am a raibh sé ag obair ar na bóithre in Albain, agus chan sé amhrán a d'fhoghlaim sé óna mháthair. Roinneadh an clár sin na céadta uair, agus thosaigh daoine fásta ag éisteacht leis an stáisiún fosta.",
+     "Tá scór duine ar an fhoireann anois. Bíonn cruinniú acu gach Luan ag am lóin. Socraíonn siad na hábhair, agus ansin roinneann siad an obair eatarthu: taighde, agallaimh, eagarthóireacht agus na meáin shóisialta. Tá riail amháin ann nach mbristear riamh. Ní cheartaíonn duine ar bith Gaeilge duine eile agus clár á thaifeadadh. Dar le hEimear, ní labhraíonn daoine óga go nádúrtha má bhíonn siad buartha faoi bhotúin.",
+     "Tá deacrachtaí ann go fóill. Is minic a chluintear clog na scoile i lár agallaimh, agus bíonn brú ama ar gach duine roimh na scrúduithe. Fágfaidh Eimear an scoil sa samhradh, agus tá sí ag cuidiú le beirt ó Bhliain 9 na scileanna a fhoghlaim. “Ní liomsa an stáisiún,” ar sise. “Is leis an scoil é. Ba mhaith liom filleadh i gceann deich mbliana agus é a chluinstin go fóill.”"
+    ],
+    "tables": []
+   },
+   {
+    "title": "Codladh sámh: an dtosaíonn an scoil róluath?",
+    "body": [
+     "Buaileann an t-aláram ar a seacht. Tá sé dorcha amuigh. Múchann Dáithí é agus titeann sé ina chodladh arís. Faoin am a shroicheann sé an scoil, tá sé tuirseach, ocrach agus mall. Níl Dáithí falsa. De réir eolaithe, tá a chorp ag obair go díreach mar ba chóir.",
+     "Athraíonn clog an choirp le linn na ndéaga. Éiríonn daoine óga codlatach níos moille san oíche ná páistí agus daoine fásta. Deir dochtúirí go mbíonn idir ocht n-uaire agus deich n-uaire codlata de dhíth ar dhéagóirí gach oíche, ach is iomaí duine óg nach bhfaigheann an méid sin i rith na seachtaine.",
+     "Cuireann cuid daoine an milleán ar an teicneolaíocht, agus tá fírinne éigin ann. Coinníonn solas an scáileáin an intinn múscailte, agus is doiligh neamhaird a dhéanamh de theachtaireacht ó chara. Ach bhí déagóirí ina luí go meán lae i bhfad sular tháinig an fón póca ar an saol!",
+     "I roinnt scoileanna thar lear tosaíonn na ranganna ag leath i ndiaidh a naoi nó níos moille. Tá múinteoirí ann a deir go mbíonn na daltaí níos airdeallaí agus nach mbíonn an oiread sin acu as láthair. Tá ciall leis sin. Má tá duine ina leathchodladh i rang mata go luath ar maidin, is beag maith an rang sin dó.",
+     "Ní scéal simplí é, áfach. Dá dtosódh an scoil níos moille, chríochnódh sí níos moille fosta. Cad é a dhéanfadh na clubanna spóirt sa gheimhreadh, nuair a thiteann an oíche go luath? Cad é faoi na tuismitheoirí a mbíonn orthu bheith ag obair ar a naoi? Agus cé a d'íocfadh as na busanna breise?",
+     "Idir an dá linn, thig linn féin beagán a dhéanamh. Thug mo sheanmháthair comhairle dom an geimhreadh seo caite: fág an fón sa chistin agus tabhair leabhar chun na leapa. Shíl mé go raibh sí seanfhaiseanta. Rinne mé é ar feadh coicíse le suaimhneas a thabhairt di. Faoin deireadh bhí mé ag múscailt roimh an aláram, agus bhí dhá úrscéal léite agam. Níor admhaigh mé di go fóill go raibh an ceart aici.",
+     "Mar sin, seo mo mholadh. Ba chóir do scoil amháin i ngach contae tús níos moille a thriail ar feadh bliana. D'fhéadfadh na múinteoirí súil a choinneáil ar thorthaí na ndaltaí, ar an tinreamh agus ar an ghiúmar sa rang. Ansin bheadh fianaise againn in áit tuairimí. Idir an dá linn, a mhúinteoirí, bígí foighneach le Dáithí. Tá sé ag déanamh a dhíchill gach aon lá."
+    ],
+    "tables": []
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Mé féin",
+      "commandWord": "Cén",
+      "focus": "Áit an chéad stiúideo"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Mé féin",
+      "commandWord": "Cén",
+      "focus": "Aois duine óig"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Mé féin",
+      "commandWord": "Cad",
+      "focus": "Tacaíocht ón phríomhoide"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Mé féin",
+      "commandWord": "Cén",
+      "focus": "Fad cláir"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Mé féin",
+      "commandWord": "Luaigh",
+      "focus": "Riail na foirne"
+     },
+     {
+      "label": "(f)",
+      "marks": 4,
+      "topic": "Mé féin",
+      "commandWord": "Mínigh",
+      "focus": "Cúiseanna le stáisiún a bhunú"
+     },
+     {
+      "label": "(g)",
+      "marks": 4,
+      "topic": "Mé féin",
+      "commandWord": "Déan cur síos",
+      "focus": "Fadhbanna agus réitigh"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Mé féin agus an saol mór",
+      "commandWord": "Luaigh",
+      "focus": "Fadhbanna Dháithí ar maidin"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Mé féin agus an saol mór",
+      "commandWord": "Mínigh",
+      "focus": "Clog an choirp"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Mé féin agus an saol mór",
+      "commandWord": "Tabhair",
+      "focus": "Tionchar an fhóin ar chodladh"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Mé féin agus an saol mór",
+      "commandWord": "Luaigh",
+      "focus": "Buntáistí le tús níos moille"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Mé féin agus an saol mór",
+      "commandWord": "Tabhair",
+      "focus": "Míbhuntáistí le tús níos moille"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Mé féin agus an saol mór",
+      "commandWord": "Cad",
+      "focus": "Comhairle ó dhuine níos sine"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Mé féin agus an saol mór",
+      "commandWord": "Mínigh",
+      "focus": "Moladh an scríbhneora"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Gramadach agus aistriúchán",
+      "commandWord": "Scríobh",
+      "focus": "Foirmeacha cearta focal"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Gramadach agus aistriúchán",
+      "commandWord": "Mínigh",
+      "focus": "Ciall nathanna cainte"
+     },
+     {
+      "label": "(c)",
+      "marks": 15,
+      "topic": "Gramadach agus aistriúchán",
+      "commandWord": "Aistrigh",
+      "focus": "Sliocht faoi logainmneacha"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Cén áit a raibh an chéad stiúideo?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Cén aois atá Eimear anois?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Cad é a thug an príomhoide d'Eimear?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Cén fad is faide a mhaireann clár anois?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Luaigh an riail nach mbristear riamh.",
+     "marks": 1,
+     "answerLines": 2
+    },
+    {
+     "label": "(f)",
+     "text": "Mínigh cad chuige ar smaoinigh Eimear ar chláir a dhéanamh do dhaoine óga.",
+     "marks": 4,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "Déan cur síos ar dhá fhadhb a bhí ag an fhoireann ag an tús agus ar an dóigh ar réitigh siad iad.",
+     "marks": 4,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "I gcófra, nó faoin staighre [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Seacht mbliana déag. Glac le 17. [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Eochair (an chófra) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Fiche bomaite [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Ní cheartaítear Gaeilge duine eile (le linn taifeadta) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 4,
+     "guidance": [
+      "Bhris sí a cos agus bhí sí sa bhaile ar feadh sé seachtaine. [1]",
+      "D'éist sí le gach podchraoladh a bhí le fáil. [1]",
+      "Ní raibh mórán ann i nGaeilge do dhaoine dá haois féin. [1]",
+      "Ní raibh duine ar bith ag caint faoi scrúduithe, faoi chairde ná faoin cheol a thaitníonn le daoine óga. [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 4,
+     "guidance": [
+      "Ní raibh airgead ná trealamh acu. [1]",
+      "Chroch siad seanchuirtíní, nó fuair siad micreafóin ar iasacht. [1]",
+      "Bhí an chéad chlár rófhada, agus ní raibh ach dáréag ag éisteacht. [1]",
+      "Rinne siad cláir níos giorra. [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) I gcófra faoin staighre\n(b) Seacht mbliana déag d'aois\n(c) Eochair an chófra\n(d) Fiche bomaite\n(e) Ní cheartaíonn duine ar bith Gaeilge duine eile agus clár á thaifeadadh.\n(f) Bhris Eimear a cos, agus chaith sí sé seachtaine sa bhaile. D'éist sí le gach podchraoladh a bhí ann. Thuig sí nach raibh mórán ar fáil i nGaeilge do dhéagóirí. Bhí cláir ann faoin stair, ach níor labhair duine ar bith faoi scrúduithe, faoi chairde ná faoina gcuid ceoil.\n(g) Ní bhfuair an fhoireann airgead ar bith. Mar sin de, chroch siad seanchuirtíní ar na ballaí agus fuair siad dhá mhicreafón ar iasacht ó roinn an cheoil. Ina dhiaidh sin, bhí an chéad chlár rófhada, agus níor éist ach dáréag leis. D'fhoghlaim siad ón bhotún sin, agus rinne siad cláir nach raibh níos mó ná fiche bomaite iontu."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Luaigh dhá rud a léiríonn nach bhfuair Dáithí tús maith leis an lá.",
+     "marks": 2,
+     "answerLines": 3
+    },
+    {
+     "label": "(b)",
+     "text": "Mínigh an fáth a ndeir an scríbhneoir nach bhfuil Dáithí falsa.",
+     "marks": 2,
+     "answerLines": 3
+    },
+    {
+     "label": "(c)",
+     "text": "Tabhair dhá fháth a mbíonn sé deacair dul a chodladh má tá fón in aice leat.",
+     "marks": 2,
+     "answerLines": 3
+    },
+    {
+     "label": "(d)",
+     "text": "Luaigh dhá bhuntáiste a bhaineann le tús níos moille, de réir múinteoirí thar lear.",
+     "marks": 2,
+     "answerLines": 3
+    },
+    {
+     "label": "(e)",
+     "text": "Tabhair dhá fhadhb a d'fhéadfadh a bheith ann dá dtosódh an scoil níos moille.",
+     "marks": 2,
+     "answerLines": 3
+    },
+    {
+     "label": "(f)",
+     "text": "Cad í an chomhairle a thug an tseanmháthair, agus cad é an toradh a bhí uirthi?",
+     "marks": 2,
+     "answerLines": 3
+    },
+    {
+     "label": "(g)",
+     "text": "Mínigh an moladh atá ag an scríbhneoir sa pharagraf deireanach.",
+     "marks": 2,
+     "answerLines": 3
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Dhá cheann ar bith: thit sé ina chodladh arís; bhí sé tuirseach; bhí sé ocrach; bhí sé mall ag an scoil [2]",
+      "Tabhair marc amháin do gach ceann."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Athraíonn clog an choirp le linn na ndéaga [1]",
+      "Mar sin, éiríonn daoine óga codlatach níos moille san oíche [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Coinníonn solas an scáileáin an intinn múscailte [1]",
+      "Tá sé doiligh neamhaird a dhéanamh de theachtaireachtaí [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Bíonn na daltaí níos airdeallaí [1]",
+      "Bíonn níos lú daltaí as láthair [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Dhá cheann ar bith: chríochnódh an scoil níos moille; bheadh sé dorcha do na clubanna spóirt; bheadh tuismitheoirí ag obair ar a naoi; bheadh costas ar bhusanna breise [2]",
+      "Tabhair marc amháin do gach ceann."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "An fón a fhágáil sa chistin, nó leabhar a thabhairt chun na leapa [1]",
+      "Mhúscail an scríbhneoir roimh an aláram, nó léigh sé nó sí dhá úrscéal [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "Ba chóir do scoil amháin i ngach contae tús níos moille a thriail ar feadh bliana [1]",
+      "Bheadh fianaise ann in áit tuairimí [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Bhí sé tuirseach, agus bhí sé mall ag an scoil.\n(b) Athraíonn clog an choirp nuair a bhíonn duine ina dhéagóir. Ní éiríonn daoine óga codlatach go dtí go mbíonn sé mall san oíche.\n(c) Coinníonn solas an scáileáin an intinn múscailte, agus bíonn duine ag iarraidh teachtaireachtaí ó chairde a léamh.\n(d) Bíonn na daltaí níos airdeallaí sa rang, agus ní bhíonn an oiread sin acu as láthair.\n(e) Bheadh sé dorcha nuair a bheadh na clubanna spóirt ag traenáil, agus bheadh ar dhuine éigin íoc as busanna breise.\n(f) Dúirt sí gur chóir an fón a fhágáil sa chistin. I ndiaidh coicíse bhí an scríbhneoir ag múscailt roimh an aláram.\n(g) Ba mhaith leis an scríbhneoir go dtriailfeadh scoil amháin i ngach contae tús níos moille ar feadh bliana, sa dóigh go mbeadh fianaise ann in áit tuairimí."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Scríobh an fhoirm cheart den fhocal atá idir lúibíní i ngach abairt.\n(1) Tá doras an (teach) ar oscailt.\n(2) (Tar) mo chol ceathrar abhaile inné.\n(3) Dá (bí) an aimsir go maith, rachainn ag snámh.\n(4) Tá Nóra níos (óg) ná Séamas.",
+     "marks": 4,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Mínigh na nathanna seo i do chuid focal féin i nGaeilge.\n(1) ó am go chéile\n(2) ar bís\n(3) os íseal\n(4) gan mhoill",
+     "marks": 4,
+     "answerLines": 5
+    },
+    {
+     "label": "(c)",
+     "text": "Aistrigh an sliocht seo go Béarla.\n\nTá scéal taobh thiar de gach logainm in Éirinn. Nuair a bhí mé óg, shíl mé nach raibh i nDoire ach focal ar chomhartha bóthair. Ansin d'inis m'aintín dom gur coill darach atá i gceist leis an ainm, agus gur fhás crainn ansin i bhfad sular tógadh na ballaí cáiliúla.\n\nÓ shin i leith bím ag léamh na gcomharthaí gach uair a théann muid amach sa charr. Tá cuid acu furasta a thuiscint, ach is mór an spórt na cinn dheacra. Anuraidh bhuail mé le feirmeoir a raibh ainm aige ar gach páirc. Dá gcaillfí na hainmneacha sin, chaillfí cuid den stair fosta. Ba chóir dúinn iad a scríobh síos sula mbeidh sé rómhall.",
+     "marks": 15,
+     "answerLines": 18
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "(1) tí [1]",
+      "(2) Tháinig [1]",
+      "(3) mbeadh [1]",
+      "(4) óige [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "(1) uaireanta, nó anois is arís [1]",
+      "(2) ag dúil go mór le rud, nó corraithe [1]",
+      "(3) go ciúin, nó i nglór ciúin [1]",
+      "(4) go luath, nó go gasta [1]",
+      "Glac le míniú ar bith a léiríonn an chiall cheart."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 15,
+     "guidance": [
+      "Ba chóir an chiall a thabhairt go hiomlán. Níor chóir aistriúchán focal ar fhocal a éileamh.",
+      "“nach raibh i nDoire ach focal”: that Derry was only a word",
+      "“coill darach”: an oak wood",
+      "“i bhfad sular tógadh”: long before … were built",
+      "“Ó shin i leith”: since then",
+      "“is mór an spórt na cinn dheacra”: the difficult ones are great fun",
+      "“a raibh ainm aige ar gach páirc”: who had a name for every field",
+      "“Dá gcaillfí … chaillfí”: if … were lost, … would be lost",
+      "“sula mbeidh sé rómhall”: before it is too late",
+      "Glac le leagan ar bith a bhfuil an chiall chéanna leis."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "11–15",
+       "descriptor": "Tá an chiall uile, nó beagnach an chiall uile, tugtha go cruinn. Tá an Béarla nádúrtha, agus aistrítear na nathanna cainte de réir a gcéille."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "Tá an chuid is mó den chiall tugtha, ach tá roinnt míthuiscintí ann nó tá an Béarla róchóngarach don Ghaeilge in áiteanna."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "Tá focail nó frásaí ar leith aistrithe, ach tá cuid mhór den chiall ar iarraidh."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) (1) tí\n(2) Tháinig\n(3) mbeadh\n(4) óige\n(b) (1) uaireanta\n(2) ag dúil go mór le rud éigin\n(3) i nglór ciúin\n(4) go luath\n(c) There is a story behind every place name in Ireland. When I was young, I thought that Derry was only a word on a road sign. Then my aunt told me that the name refers to an oak wood, and that trees grew there long before the famous walls were built.\n\nSince then I read the signs every time we go out in the car. Some of them are easy to understand, but the difficult ones are great fun. Last year I met a farmer who had a name for every field. If those names were lost, part of our history would be lost too. We should write them down before it is too late."
+  }
+ ]
+}

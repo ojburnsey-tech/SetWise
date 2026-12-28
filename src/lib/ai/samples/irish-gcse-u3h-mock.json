@@ -1,0 +1,1386 @@
+{
+ "subject": "ccea-gcse-irish",
+ "unit": "Unit 3 Higher",
+ "kind": "mock",
+ "marks": 60,
+ "minutes": 60,
+ "plan": {
+  "title": "Irish Reading, Higher Tier: practice paper",
+  "instructions": [
+   "Answer all questions in this paper.",
+   "Read each text before you answer the questions on it.",
+   "Answer in the language that each question asks for. Dictionaries are not allowed."
+  ],
+  "caseStudies": [
+   {
+    "title": "Three young people on their health",
+    "body": [
+     "Cormac, 16: Anuraidh bhí mé ag ithe barraíocht mearbhia agus ní raibh fuinneamh ar bith agam. Thosaigh mé ag siúl ar scoil in áit dul ar an bhus. Anois codlaím i bhfad níos fearr.",
+     "Sorcha, 15: Níor ith mé feoil le trí bliana anuas. Ní thuigeann mo sheanathair é sin, agus cuireann sé sicín ar mo phláta i gcónaí! Bíonn orm é a thabhairt don chat.",
+     "Tiarnán, 17: Bíonn strus orm roimh na scrúduithe. Nuair a bhíonn an strus go holc, múchaim an ríomhaire agus téim amach ag rothaíocht. Dúirt mo dhochtúir liom gan caife a ól san oíche, agus tá an ceart aige."
+    ],
+    "tables": []
+   },
+   {
+    "title": "New life on the island",
+    "body": [
+     "Fiche bliain ó shin ní raibh ach tríocha duine ina gcónaí ar Inis Bhreac. Druideadh an bhunscoil agus d'imigh na teaghlaigh óga go tír mór. Bhí an bád costasach, agus ní raibh sé ag seoladh sa gheimhreadh.",
+     "Ansin shocraigh triúr ban áitiúil go raibh sé in am rud éigin a dhéanamh. D'oscail siad brú do thurasóirí i seanteach an tsagairt, agus chuir siad cúrsaí Gaeilge agus cniotála ar fáil. “Shíl daoine go raibh muid ar mire,” arsa Bríd Ní Ghallchóir. “Ach tháinig céad cuairteoir an chéad samhradh.”",
+     "Sa lá atá inniu ann tá seachtó duine ar an oileán, agus d'oscail an scoil arís anuraidh. Níl gach rud foirfe, áfach. Níl dochtúir ar bith ann, agus tá an t-idirlíon iontach mall. Mar sin féin, ní fhágfadh Bríd an áit ar ór ná ar airgead."
+    ],
+    "tables": []
+   },
+   {
+    "title": "Advice about examinations",
+    "body": [
+     "Tá na scrúduithe ag teacht! Seo cúpla moladh duit.",
+     "Déan amchlár staidéir, ach bí réadúil. Ná bí ag obair níos mó ná uair an chloig gan sos. Cuir an fón i seomra eile nuair a bhíonn tú ag staidéar.",
+     "Scríobh nótaí gairide agus bain úsáid as dathanna. Iarr ar chara ceisteanna a chur ort.",
+     "An oíche roimh an scrúdú, réitigh do mhála agus téigh a luí go luath. Ith bricfeasta maith ar maidin. Sa halla, léigh gach ceist faoi dhó sula scríobhann tú rud ar bith.",
+     "Má bhíonn imní ort, labhair le múinteoir. Níl tú i d'aonar."
+    ],
+    "tables": []
+   },
+   {
+    "title": "My summer job in the Gaeltacht",
+    "body": [
+     "Chaith mé mí Iúil seo caite ag obair i gcoláiste samhraidh i nGaoth Dobhair. Mo chol ceathrar a d'inis dom faoin phost.",
+     "Bhí eagla orm ar dtús nach mbeadh mo chuid Gaeilge maith go leor. An chéad mhaidin, chaill mé eochair na cistine, agus bhí caoga dalta ag fanacht leis an bhricfeasta! Rinne an cócaire gáire, buíochas le Dia.",
+     "Bhí orm na boird a réiteach, na hurláir a ghlanadh agus cluichí a eagrú tráthnóna. Oíche amháin bhí stoirm mhór ann agus d'imigh an leictreachas. Las muid coinnle agus chan muid amhráin go dtí meán oíche. Sin an chuimhne is fearr atá agam.",
+     "Shaothraigh mé sé chéad punt, ach d'fhoghlaim mé rud níos tábhachtaí. Níl eagla orm labhairt le daoine nua anois. Má fhaighim an seans, rachaidh mé ar ais an bhliain seo chugainn.",
+     "Gráinne"
+    ],
+    "tables": []
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Choose",
+      "focus": "Weather forecast"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Choose",
+      "focus": "Notice on a road"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Choose",
+      "focus": "Notice in a shop"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Choose",
+      "focus": "Announcement at a station"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Effect of an unhealthy diet"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Change of habit"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Choice of diet"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Problem at mealtimes"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Way of dealing with stress"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Advice from a doctor"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Which",
+      "focus": "Repeating an examination"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Which",
+      "focus": "Reason for a subject choice"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Which",
+      "focus": "Opinion of a school"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Which",
+      "focus": "Opinion of homework"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": 1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Population of an island"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Problem with transport"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "New business on an island"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Success of a business"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Present problem on an island"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Feelings about a home area"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Past habitual tense"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Ongoing action from the past"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Conditional with dá"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Obligation and the verbal noun"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Choose",
+      "focus": "Unfinished work"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Choose",
+      "focus": "Plans after school"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Complete",
+      "focus": "Verb in the past tense"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Complete",
+      "focus": "Singular noun after a number"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Complete",
+      "focus": "Noun in the genitive case"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Complete",
+      "focus": "Comparative form of an adjective"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Complete",
+      "focus": "Verbal noun with lenition"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": 2,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "School life, studies and work",
+      "commandWord": "Give",
+      "focus": "Advice about examinations"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": 2,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Answer",
+      "focus": "Place for a phone"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Answer",
+      "focus": "Preparation on the night before"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Answer",
+      "focus": "Reading the question"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Answer",
+      "focus": "Help with worries"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Choose",
+      "focus": "Opinion of a film"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Choose",
+      "focus": "Relationship in a family"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Choose",
+      "focus": "Reason for a hobby"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Choose",
+      "focus": "Success in a competition"
+     }
+    ]
+   },
+   {
+    "number": 11,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Reason for a closed swimming pool"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Length of a closure"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Choice for ticket holders"
+     }
+    ]
+   },
+   {
+    "number": 12,
+    "caseStudyIndex": 3,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Answer",
+      "focus": "Finding a summer job"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Answer",
+      "focus": "Worry about a new job"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Answer",
+      "focus": "Problem on the first morning"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Answer",
+      "focus": "Reaction of a colleague"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Answer",
+      "focus": "Tasks at work"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Answer",
+      "focus": "Effect of a storm"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Answer",
+      "focus": "Best memory of a job"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Answer",
+      "focus": "Pay for a summer job"
+     },
+     {
+      "label": "(i)",
+      "marks": 2,
+      "topic": "School life, studies and work",
+      "commandWord": "Describe",
+      "focus": "Change in confidence after a job"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Choose the correct answer. “Beidh sé gaofar ar an chósta anocht.” What will the weather be like on the coast?\nA wet\nB foggy\nC windy\nD frosty",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Choose the correct answer. “Tá an bóthar druidte mar gheall ar thimpiste.” Why is the road closed?\nA because of an accident\nB because of snow\nC because of a race\nD because of roadworks",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Choose the correct answer. “Ní ghlactar le cártaí sa siopa seo.” What does this tell customers?\nA Greeting cards are sold here.\nB The shop is closing down.\nC Gifts cannot be returned.\nD They cannot pay by card.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Choose the correct answer. “Beidh an chéad bhus eile go Béal Feirste ag imeacht i gceann ceathrú uaire.” When does the next bus leave?\nA in four minutes\nB in 15 minutes\nC in 40 minutes\nD in four hours",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "C, windy [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "A, because of an accident [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "D, They cannot pay by card. [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "B, in 15 minutes [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) C. “Gaofar” means windy.\n(b) A. “Timpiste” means accident.\n(c) D. “Ní ghlactar le cártaí” means that cards are not accepted.\n(d) B. “Ceathrú uaire” is a quarter of an hour."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Answer in English: How did Cormac feel when he was eating too much fast food?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Answer in English: What change did Cormac make to his journey to school?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Answer in English: For how long has Sorcha not eaten meat?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Answer in English: What does Sorcha do with the chicken that she is given?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Answer in English: What does Tiarnán do when he is very stressed? Give one detail.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Answer in English: What did the doctor tell Tiarnán?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "He had no energy [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "He walked instead of taking the bus [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Three years [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Gives it to the cat [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Turns off the computer, or goes cycling [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Not to drink coffee at night. Both parts are needed. [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) He had no energy.\n(b) He walked instead of taking the bus.\n(c) For three years\n(d) She gives it to the cat.\n(e) He goes out on his bicycle.\n(f) He told him not to drink coffee at night."
+  },
+  {
+   "stem": "Read what four young people say about school.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Which person has to sit an examination again?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Which person chose a subject with a career in mind?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Which person is happier now than at first?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Which person feels that there is too much homework?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Conall [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Nuala [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Fionn [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Eimear [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Conall, because he failed mathematics\n(b) Nuala, because she would like to be a lawyer\n(c) Fionn, because he was not happy at the start but has many friends now\n(d) Eimear, because she spends three hours on it every night and thinks it is terrible",
+   "tables": [
+    {
+     "caption": "What they say",
+     "columns": [
+      "Name",
+      "Comment"
+     ],
+     "rows": [
+      [
+       "Conall",
+       "Theip orm sa mhata. Beidh orm an scrúdú a dhéanamh arís."
+      ],
+      [
+       "Eimear",
+       "Caithim trí huaire ar an obair bhaile gach oíche. Tá sé millteanach!"
+      ],
+      [
+       "Fionn",
+       "Ní raibh mé sásta anseo ar dtús, ach tá a lán cairde agam anois."
+      ],
+      [
+       "Nuala",
+       "Roghnaigh mé stair mar ba mhaith liom bheith i mo dhlíodóir."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Answer in English: How many people lived on the island twenty years ago?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Answer in English: Give one problem with the boat at that time.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Answer in English: What did three local women open?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Answer in English: How many visitors came in the first summer?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Answer in English: Name one problem that the island still has.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Answer in English: How do we know that Bríd loves the island?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "30 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "It was expensive, or it did not sail in winter [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "A hostel (for tourists) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "100 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "No doctor, or (very) slow internet [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "She would not leave it for anything (or for gold or silver, for any money) [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 30\n(b) It did not sail in winter.\n(c) They opened a hostel for tourists.\n(d) 100\n(e) There is no doctor.\n(f) She would not leave it for any amount of money."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Translate this sentence into English: Nuair a bhí mé óg, bhíodh eagla orm roimh an dorchadas.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Translate this sentence into English: Tá mé ag foghlaim Gaeilge le ceithre bliana anuas.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Translate this sentence into English: Dá mbeadh an t-airgead agam, cheannóinn carr nua.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(d)",
+     "text": "Translate this sentence into English: Caithfidh muid an timpeallacht a chosaint.",
+     "marks": 2,
+     "answerLines": 2
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "When I was young [1]",
+      "I used to be (or was) afraid of the dark [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "I have been learning Irish [1]",
+      "for (the past) four years [1]",
+      "Do not accept \"I am learning\" for the first mark."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "If I had the money [1]",
+      "I would buy a new car [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "We must (or have to) protect [1]",
+      "the environment [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) When I was young, I used to be afraid of the dark.\n(b) I have been learning Irish for four years.\n(c) If I had the money, I would buy a new car.\n(d) We must protect the environment."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Choose the correct answer. “Níor éirigh liom an aiste a chríochnú in am.” What happened to this person?\nA They lost an essay.\nB They won an essay prize.\nC They did not finish an essay in time.\nD They forgot to write an essay.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Choose the correct answer. “Tá rún agam bliain a chaitheamh thar lear.” What does this person intend to do?\nA spend a year abroad\nB leave school in a year\nC repeat a year\nD work for a year at home",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "C, They did not finish an essay in time. [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "A, spend a year abroad [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) C. “Níor éirigh liom” means that this person did not succeed.\n(b) A. “Thar lear” means abroad."
+  },
+  {
+   "stem": "Read this text about a project. Write the word from the list that fits each numbered gap. You will not need all of the words.\n\nAn mhí seo caite (1) ________ ár rang an trá áitiúil. Bhí caoga (2) ________ ann. Bhí a lán (3) ________ ar an ghaineamh. Tá an trá i bhfad níos (4) ________ anois. Ba chóir do gach duine an fharraige a (5) ________.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Complete gap 1 with a word from the list.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Complete gap 2 with a word from the list.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Complete gap 3 with a word from the list.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Complete gap 4 with a word from the list.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Complete gap 5 with a word from the list.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "ghlan [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "duine [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "bruscair [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "glaine [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "chosaint [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) ghlan\n(b) duine\n(c) bruscair\n(d) glaine\n(e) chosaint",
+   "tables": [
+    {
+     "caption": "Word list",
+     "columns": [
+      "",
+      "",
+      ""
+     ],
+     "rows": [
+      [
+       "bruscar",
+       "bruscair",
+       "chosaint"
+      ],
+      [
+       "cosnaíonn",
+       "daoine",
+       "duine"
+      ],
+      [
+       "ghlan",
+       "glan",
+       "glaine"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Give in English four pieces of advice from the article for pupils who have examinations.",
+     "marks": 4,
+     "answerLines": 5
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Any four from: make a study timetable; be realistic; take a break after an hour; put your phone in another room; write short notes; use colours; ask a friend to question you; pack your bag the night before; go to bed early; eat a good breakfast; read each question twice; talk to a teacher if you are worried [4]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Make a study timetable. Put your phone in another room. Go to bed early the night before. Read each question twice."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Answer in Irish: Cá háit ar chóir duit an fón a chur?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Answer in Irish: Cad é ar chóir duit a réiteach an oíche roimh an scrúdú?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Answer in Irish: Cá mhéad uair ar chóir duit gach ceist a léamh?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Answer in Irish: Cé leis ar chóir duit labhairt má bhíonn imní ort?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "I seomra eile [1]",
+      "Do not take marks away for small errors if the meaning is clear."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Do mhála. Accept mála. [1]",
+      "Do not take marks away for small errors if the meaning is clear."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Faoi dhó, or dhá uair [1]",
+      "Do not take marks away for small errors if the meaning is clear."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "(Le) múinteoir [1]",
+      "Do not take marks away for small errors if the meaning is clear."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) I seomra eile\n(b) Do mhála\n(c) Faoi dhó\n(d) Le múinteoir"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Choose the correct answer. “Bhí an scannán chomh maith sin gur amharc mé air faoi dhó.” What did this person do?\nA fell asleep during the film\nB watched the film twice\nC left the film early\nD watched two films",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Choose the correct answer. “Níl mé ag caint le mo dheirfiúr faoi láthair.” What is true of this person?\nA They live with their sister.\nB They are waiting for their sister.\nC They have not met their sister.\nD They are not speaking to their sister at present.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Choose the correct answer. “Thosaigh mé ag péinteáil le mo scíth a ligean.” Why did this person start to paint?\nA to relax\nB to earn money\nC to win a prize\nD to help a friend",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Choose the correct answer. “Bronnadh duais ar mo chara as a cuid damhsa.” What did this person's friend do?\nA gave a dance class\nB missed a dance\nC won a prize for dancing\nD bought a dance dress",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "B, watched the film twice [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "D, They are not speaking to their sister at present. [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "A, to relax [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "C, won a prize for dancing [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) B. “Faoi dhó” means twice.\n(b) D. “Faoi láthair” means at present.\n(c) A. “Mo scíth a ligean” means to relax.\n(d) C. “Bronnadh duais ar” means that a prize was awarded to the friend."
+  },
+  {
+   "stem": "Read this notice from a leisure centre.\n\n“Beidh an linn snámha druidte ar feadh coicíse mar tá an díon á dheisiú. Is féidir ticéid a athrú go lá eile.”",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Answer in English: Why is the swimming pool closed?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Answer in English: For how long will it be closed?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Answer in English: What can people do with their tickets?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The roof is being repaired [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "A fortnight, or two weeks [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Change them to another day [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The roof is being repaired.\n(b) For a fortnight\n(c) They can change them to another day."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Answer in English: Who told Gráinne about the job?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Answer in English: What was she worried about at first?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Answer in English: What did she lose on the first morning?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Answer in English: How did the cook react?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Answer in English: Name one of the tasks that Gráinne had to do.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Answer in English: Why did they light candles one night?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Answer in English: What did they do until midnight that night?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Answer in English: How much money did she earn?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "Describe in English how Gráinne changed because of this job.",
+     "marks": 2,
+     "answerLines": 3
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Her cousin [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Her Irish would not be good enough [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "The key of the kitchen. Accept a key. [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "He or she laughed [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Set the tables, or clean the floors, or organise games [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "The electricity went off (in a storm) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Sang (songs) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "£600 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 2,
+     "guidance": [
+      "At first she was nervous or lacked confidence [1]",
+      "She is now not afraid to speak to new people, or she is confident enough to want to go back [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Her cousin\n(b) She was worried that her Irish would not be good enough.\n(c) The key of the kitchen\n(d) The cook laughed.\n(e) She had to clean the floors.\n(f) The electricity went off in a storm.\n(g) They sang songs.\n(h) £600\n(i) She was nervous at first about her Irish. Now she is not afraid to speak to new people."
+  }
+ ]
+}
