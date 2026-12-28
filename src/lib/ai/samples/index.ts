@@ -211,6 +211,14 @@ import digitalTechnologyAs2Mock from "./digital-technology-as2-mock.json";
 import digitalTechnologyA21Mock from "./digital-technology-a21-mock.json";
 import digitalGcseU1Mock from "./digital-gcse-u1-mock.json";
 import digitalGcseU2Mock from "./digital-gcse-u2-mock.json";
+import ssdAs1Mock from "./ssd-as1-mock.json";
+import ssdA21Mock from "./ssd-a21-mock.json";
+import technologyAs1p2Mock from "./technology-as1p2-mock.json";
+import technologyA21Mock from "./technology-a21-mock.json";
+import envTechA21Mock from "./env-tech-a21-mock.json";
+import technologyGcseU2aMock from "./technology-gcse-u2a-mock.json";
+import technologyGcseU2bMock from "./technology-gcse-u2b-mock.json";
+import technologyGcseU2cMock from "./technology-gcse-u2c-mock.json";
 import biologyGcseB from "./version-b/biology-gcse.json";
 import businessA2B from "./version-b/business-a2.json";
 import businessA22B from "./version-b/business-a22.json";
@@ -460,6 +468,14 @@ export const SAMPLES = [
   digitalTechnologyA21Mock,
   digitalGcseU1Mock,
   digitalGcseU2Mock,
+  ssdAs1Mock,
+  ssdA21Mock,
+  technologyAs1p2Mock,
+  technologyA21Mock,
+  envTechA21Mock,
+  technologyGcseU2aMock,
+  technologyGcseU2bMock,
+  technologyGcseU2cMock,
 ] as unknown as Sample[];
 
 export function samplesFor(subject: string, unit: string) {

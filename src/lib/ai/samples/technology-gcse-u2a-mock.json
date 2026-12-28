@@ -1,0 +1,1062 @@
+{
+ "subject": "ccea-gcse-technology-and-design",
+ "unit": "Unit 2 Option A",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 90,
+ "plan": {
+  "title": "Electronic and Microelectronic Control Systems: practice paper",
+  "instructions": [
+   "Answer all four questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Useful formulae: V = I × R; T = 1.1 × R × C for a 555 monostable; f = 1 ÷ T",
+   "The quality of your written communication is assessed in the questions worth 6 and 10 marks."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Electronic concepts",
+      "commandWord": "Calculate",
+      "focus": "Current from Ohm's law"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Electronic concepts",
+      "commandWord": "State",
+      "focus": "Units of resistance and capacitance"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Resistors and potential dividers",
+      "commandWord": "Calculate",
+      "focus": "Resistors in series"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Resistors and potential dividers",
+      "commandWord": "Calculate",
+      "focus": "Resistors in parallel"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Resistors and potential dividers",
+      "commandWord": "Explain",
+      "focus": "Tolerance of a resistor"
+     },
+     {
+      "label": "(f)",
+      "marks": 4,
+      "topic": "Inputs and outputs",
+      "commandWord": "Complete",
+      "focus": "Names and functions of components"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Electronic concepts",
+      "commandWord": "Name",
+      "focus": "Instrument for measuring voltage and resistance"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Electronic concepts",
+      "commandWord": "Describe",
+      "focus": "Measuring voltage across a component"
+     },
+     {
+      "label": "(i)",
+      "marks": 3,
+      "topic": "Resistors and potential dividers",
+      "commandWord": "Calculate",
+      "focus": "Series resistor for an LED"
+     },
+     {
+      "label": "(j)",
+      "marks": 3,
+      "topic": "Resistors and potential dividers",
+      "commandWord": "Calculate",
+      "focus": "Output of a potential divider"
+     },
+     {
+      "label": "(k)",
+      "marks": 4,
+      "topic": "Electronic concepts",
+      "commandWord": "Describe",
+      "focus": "Making a printed circuit board"
+     },
+     {
+      "label": "(l)",
+      "marks": 5,
+      "topic": "Transistors, thyristors, diodes and relays",
+      "commandWord": "Explain",
+      "focus": "Transistor switch in a night light"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Timers and time constants",
+      "commandWord": "Explain",
+      "focus": "Astable and monostable"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Timers and time constants",
+      "commandWord": "Calculate",
+      "focus": "Time period of a monostable"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Timers and time constants",
+      "commandWord": "Suggest",
+      "focus": "Changing the length of a time delay"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Timers and time constants",
+      "commandWord": "Explain",
+      "focus": "Variable resistor in a timer"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Electronic concepts",
+      "commandWord": "Name",
+      "focus": "Capacitor that must be connected the right way round"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Electronic concepts",
+      "commandWord": "Why",
+      "focus": "Danger of reversing a capacitor"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Timers and time constants",
+      "commandWord": "State",
+      "focus": "Period from a table of an output"
+     },
+     {
+      "label": "(h)",
+      "marks": 3,
+      "topic": "Timers and time constants",
+      "commandWord": "Calculate",
+      "focus": "Frequency and number of flashes"
+     },
+     {
+      "label": "(i)",
+      "marks": 10,
+      "topic": "Digital signals and microcontrollers",
+      "commandWord": "Discuss",
+      "focus": "Microcontroller or 555 timers in a toy"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Digital signals and microcontrollers",
+      "commandWord": "Explain",
+      "focus": "Analogue and digital signals"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Digital signals and microcontrollers",
+      "commandWord": "Convert",
+      "focus": "Binary to decimal"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Digital signals and microcontrollers",
+      "commandWord": "Convert",
+      "focus": "Decimal to binary"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Inputs and outputs",
+      "commandWord": "Give",
+      "focus": "Digital and analogue input components"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Digital signals and microcontrollers",
+      "commandWord": "Name",
+      "focus": "Shape of the decision symbol"
+     },
+     {
+      "label": "(f)",
+      "marks": 8,
+      "topic": "Digital signals and microcontrollers",
+      "commandWord": "Draw",
+      "focus": "Flowchart for a pedestrian crossing"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Robotics",
+      "commandWord": "Give",
+      "focus": "Reasons for using robots"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Transistors, thyristors, diodes and relays",
+      "commandWord": "Explain",
+      "focus": "Thyristor in an intruder alarm"
+     },
+     {
+      "label": "(c)",
+      "marks": 10,
+      "topic": "Robotics",
+      "commandWord": "Evaluate",
+      "focus": "Effects of robots in a biscuit factory"
+     },
+     {
+      "label": "(d)",
+      "marks": 5,
+      "topic": "Transistors, thyristors, diodes and relays",
+      "commandWord": "Explain",
+      "focus": "Relay and protective diode"
+     },
+     {
+      "label": "(e)",
+      "marks": 6,
+      "topic": "Robotics",
+      "commandWord": "Explain",
+      "focus": "Sensors on a robot arm"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A 240 Ω resistor is connected to a 12 V supply. Calculate the current in the resistor.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "State the unit of resistance and the unit of capacitance.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the total resistance when a 220 Ω resistor and a 470 Ω resistor are connected in series.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Calculate the total resistance when two 1000 Ω resistors are connected in parallel.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "A resistor is marked 200 Ω ± 5%. Explain what this means.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Complete the table of components.",
+     "marks": 4,
+     "answerLines": 0
+    },
+    {
+     "label": "(g)",
+     "text": "Name the one instrument that can measure voltage, current and resistance.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Describe how this instrument is set and connected to measure the voltage across a resistor in a working circuit.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(i)",
+     "text": "An LED needs 2 V and a current of 0.02 A. It is connected to a 9 V battery through a resistor. Calculate the value of the resistor.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(j)",
+     "text": "A potential divider has a 9 V supply. The top resistor is 10 kΩ and the bottom resistor is 5 kΩ. Calculate the voltage across the bottom resistor.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(k)",
+     "text": "Describe the main stages in making a printed circuit board from a design on a computer.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(l)",
+     "text": "In a night light, a potential divider made from a fixed resistor and an LDR is connected to the base of a transistor. The LDR is at the bottom of the potential divider. Explain how the circuit turns on a lamp when it gets dark.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "I = 12 ÷ 240 [1]",
+      "= 0.05 A [1]",
+      "Accept 50 mA."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "12/240",
+       "right": "0.05",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Ohm (Ω) [1]",
+      "Farad (F) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "220 + 470 [1]",
+      "= 690 Ω [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "220+470",
+       "right": "690",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "1000 × 1000 ÷ (1000 + 1000) [1]",
+      "= 500 Ω [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1000*1000/(1000+1000)",
+       "right": "500",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "The actual resistance may be up to 5%, or 10 Ω, above or below 200 Ω [1]",
+      "so it is between 190 Ω and 210 Ω [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "200*0.05",
+       "right": "10",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "200-10",
+       "right": "190",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "200+10",
+       "right": "210",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 4,
+     "guidance": [
+      "LDR, or light dependent resistor [1]",
+      "Changes electrical energy to sound, or makes a buzzing sound [1]",
+      "Diode [1]",
+      "Its resistance changes when the temperature changes [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Multimeter [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "Turn the dial to d.c. volts, with a range higher than the supply [1]",
+      "Touch the probes on each side of the resistor, so that the meter is in parallel with it [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 3,
+     "guidance": [
+      "Voltage across the resistor = 9 − 2 = 7 V [1]",
+      "R = 7 ÷ 0.02 [1]",
+      "= 350 Ω [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "9-2",
+       "right": "7",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "7/0.02",
+       "right": "350",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(j)",
+     "marks": 3,
+     "guidance": [
+      "Total resistance = 15 kΩ [1]",
+      "9 × 5 ÷ 15 [1]",
+      "= 3 V [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "10+5",
+       "right": "15",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "9*5/15",
+       "right": "3",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(k)",
+     "marks": 4,
+     "guidance": [
+      "The design is printed on a clear sheet, or mask, and placed on photosensitive copper board [1]",
+      "The board is exposed to ultraviolet light and developed [1]",
+      "It is etched to remove the copper that is not needed [1]",
+      "It is washed, and holes are drilled for the components [1]",
+      "Accept a method in which a CNC machine removes the copper."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(l)",
+     "marks": 5,
+     "guidance": [
+      "When it gets dark, the resistance of the LDR increases [1]",
+      "The voltage across the LDR rises [1]",
+      "When it reaches about 0.7 V at the base, the transistor switches on [1]",
+      "A small current flows into the base [1]",
+      "which allows a larger current to flow from collector to emitter, through the lamp [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) I = V ÷ R = 12 ÷ 240 = 0.05 A\n(b) Resistance is measured in ohms and capacitance is measured in farads.\n(c) 220 + 470 = 690 Ω\n(d) R = 1000 × 1000 ÷ (1000 + 1000) = 500 Ω\n(e) The actual value may be up to 5% more or less than 200 Ω. It is somewhere between 190 Ω and 210 Ω.\n(f) First row: LDR\nSecond row: makes a sound when a current flows\nThird row: diode\nFourth row: its resistance changes with temperature\n(g) Multimeter\n(h) Turn the dial to d.c. volts and choose a range above the supply voltage. Touch one probe on each side of the resistor, so that the meter is in parallel with it.\n(i) Voltage across the resistor = 9 − 2 = 7 V\nR = 7 ÷ 0.02 = 350 Ω\n(j) Total resistance = 10 + 5 = 15 kΩ\nOutput voltage = 9 × 5 ÷ 15 = 3 V\n(k) The circuit is printed on a clear sheet, which is placed on photosensitive copper board. The board is exposed to ultraviolet light and then developed. It is put into an etching tank, where the copper that is not needed is removed. The board is washed and dried, and holes are drilled for the components.\n(l) When it gets dark, the resistance of the LDR increases, so it takes a larger share of the supply voltage. The voltage at the base of the transistor rises. When it reaches about 0.7 V, a small current flows into the base and the transistor switches on. This allows a much larger current to flow from the collector to the emitter, and the lamp lights.",
+   "tables": [
+    {
+     "caption": "Components and their functions",
+     "columns": [
+      "Component",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "",
+       "Its resistance falls when light shines on it"
+      ],
+      [
+       "Buzzer",
+       ""
+      ],
+      [
+       "",
+       "Allows current to flow in one direction only"
+      ],
+      [
+       "Thermistor",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain the difference between the output of an astable timer and the output of a monostable timer.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "A 555 monostable has a 100 000 Ω resistor and a 0.000047 F capacitor. Calculate the time for which its output stays on.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Suggest two changes to the components that would each make the output stay on for longer.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why a variable resistor would be useful in a kitchen timer that is built from this circuit.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Name the type of capacitor that must be connected the correct way round.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Why is it dangerous to connect this capacitor the wrong way round?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "The table shows when the output of an astable timer changes. State the period of the output.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "A lamp is connected to the output of the astable timer in the table. Calculate the frequency of the output, and the number of times that the lamp flashes in one minute.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(i)",
+     "text": "A toy fire engine has flashing lights, a siren and a motor that runs for a few seconds when a button is pressed. Discuss whether the manufacturer should control it with 555 timer circuits or with a microcontroller (PIC).",
+     "marks": 10,
+     "answerLines": 20
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Astable: switches on and off continuously [1]",
+      "Monostable: switches on once for a set time after it is triggered [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "T = 1.1 × 100 000 × 0.000047 [1]",
+      "= 5.17 s [1]",
+      "Accept 5.2 s."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1.1*100000*0.000047",
+       "right": "5.17",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Use a resistor with a higher value [1]",
+      "Use a capacitor with a higher value [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "The user can change the resistance [1]",
+      "so the time can be set for different foods [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Electrolytic [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "It can overheat and burst, or explode [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "0.8 s [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 3,
+     "guidance": [
+      "f = 1 ÷ 0.8 [1]",
+      "= 1.25 Hz [1]",
+      "1.25 × 60 = 75 flashes [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1/0.8",
+       "right": "1.25",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "1.25*60",
+       "right": "75",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(i)",
+     "marks": 10,
+     "guidance": [
+      "Indicative content:",
+      "A 555 timer is cheap, simple and well known, and it does not need a program.",
+      "The toy would need several timers: astable circuits for the lights and siren, and a monostable for the motor.",
+      "Several circuits use more components, a larger board and more soldering, so there is more to go wrong.",
+      "To change a time, a resistor or capacitor must be replaced.",
+      "One microcontroller can control the lights, siren and motor together from one program.",
+      "Times and patterns can be changed in the program without changing the circuit.",
+      "A smaller circuit board is lighter, and there are fewer parts to assemble.",
+      "A person must be able to write and test the program, and equipment is needed to download it.",
+      "The outputs of a PIC supply a small current, so a transistor is needed for the motor.",
+      "In mass production, the cost of the program is spread over many toys.",
+      "A supported conclusion."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "9–10",
+       "descriptor": "Discusses both options fully, with accurate knowledge applied to the lights, siren and motor. Reaches a clear conclusion with good reasons. Well organised, with accurate spelling and use of terms."
+      },
+      {
+       "level": "Level 4",
+       "marks": "7–8",
+       "descriptor": "Discusses both options with mostly accurate knowledge applied to the toy. There is a conclusion with a reason. Clear, with few errors."
+      },
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes some advantages and disadvantages, with some application to the toy. The conclusion may be weak."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Gives a few simple points about one or both options, with little application."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Makes one or two basic statements about a timer or a microcontroller."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The output of an astable timer switches on and off continuously. The output of a monostable timer comes on once for a set time when it is triggered, and then goes off.\n(b) T = 1.1 × 100 000 × 0.000047 = 5.17 s\n(c) Use a resistor with a higher value, or use a capacitor with a higher value.\n(d) The user could turn the variable resistor to change the resistance. This would change the time, so it could be set for different foods.\n(e) Electrolytic capacitor\n(f) It can overheat and burst.\n(g) 0.8 s\n(h) f = 1 ÷ 0.8 = 1.25 Hz\nNumber of flashes in one minute = 1.25 × 60 = 75\n(i) The toy has three outputs that must do different things, so the choice affects the cost, the size and how easy it is to improve the toy.\n\nA 555 timer is a cheap integrated circuit that is easy to understand. An astable circuit could make the lights flash, and a monostable circuit could run the motor for a few seconds after the button is pressed. The manufacturer would not need anyone to write a program. However, one timer is not enough. The lights, the siren and the motor would need at least three circuits, each with its own resistors and capacitors. The board would be larger, there would be more joints to solder and more components could fail. If children thought that the motor stopped too soon, the company would have to change the components in every new toy.\n\nOne microcontroller could do all of this. The button would be connected to an input, and the lights, siren and motor to outputs. The program would decide when each one switches on. The circuit would be small, which is useful inside a toy, and there would be fewer parts to assemble. A change to the flashing pattern would need only a change in the program. The same circuit could even be used for a police car with a different siren.\n\nThere are some disadvantages. Someone has to write and test the program, and a programmer must be bought. The outputs of a microcontroller cannot supply enough current for a motor, so a transistor would be needed as well.\n\nI think that the microcontroller is the better choice. A toy is usually made in large numbers, so the cost of writing the program would be very small for each one, and the simpler board would save money on every toy.",
+   "tables": [
+    {
+     "caption": "Output of an astable timer",
+     "columns": [
+      "Time (s)",
+      "Change in the output"
+     ],
+     "rows": [
+      [
+       "0",
+       "Switches on"
+      ],
+      [
+       "0.4",
+       "Switches off"
+      ],
+      [
+       "0.8",
+       "Switches on"
+      ],
+      [
+       "1.2",
+       "Switches off"
+      ],
+      [
+       "1.6",
+       "Switches on"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain the difference between an analogue signal and a digital signal.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Convert the binary number 1011 to a decimal number.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Convert the decimal number 6 to a four-bit binary number.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Give one component that provides a digital input to a microcontroller and one that provides an analogue input.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Name the shape that is used for a decision in a flowchart.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "A microcontroller controls a pedestrian crossing. Draw a flowchart for the program. The green traffic light stays on until a button is pressed. The amber light then comes on for 3 seconds, followed by the red light. While the red light is on, a buzzer sounds for 10 seconds so that people can cross. The sequence then returns to the start. Only one traffic light is on at a time.",
+     "marks": 8,
+     "answerLines": 24
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Analogue: can have any value in a range and changes smoothly [1]",
+      "Digital: has only two values, on or off (1 or 0) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "11 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "8+2+1",
+       "right": "11",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "0110 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "4+2",
+       "right": "6",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Digital: push switch, tilt switch, reed switch or microswitch [1]",
+      "Analogue: LDR, thermistor or variable resistor, in a potential divider [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Diamond [1]",
+      "Accept rhombus."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 8,
+     "guidance": [
+      "Start symbol, and correct shapes for the other boxes [1]",
+      "Green light on [1]",
+      "Decision that asks whether the button is pressed [1]",
+      "No branch returns to the decision or to the green light [1]",
+      "Yes branch turns the green light off and the amber light on, with a wait of 3 seconds [1]",
+      "Amber light off and red light on [1]",
+      "Buzzer on, wait 10 seconds and buzzer off [1]",
+      "Red light off, and a line back to the start of the sequence [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) An analogue signal can have any value in a range, such as the signal from a thermistor. A digital signal has only two values, on or off.\n(b) 8 + 2 + 1 = 11\n(c) 6 = 4 + 2, so the binary number is 0110\n(d) A push switch provides a digital input. An LDR in a potential divider provides an analogue input.\n(e) Diamond\n(f) The boxes in the flowchart, in order:\nStart\nGreen on\nDecision: is the button pressed? If no, go back to the decision. If yes, continue.\nGreen off, amber on\nWait 3 seconds\nAmber off, red on\nBuzzer on\nWait 10 seconds\nBuzzer off, red off\nGo back to green on"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Give three reasons why a car manufacturer uses robots to paint cars.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "A pressure mat under a carpet is part of an intruder alarm. Explain how a thyristor makes the siren continue to sound after the intruder has stepped off the mat, and how the alarm is turned off.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(c)",
+     "text": "A factory plans to replace 20 of the people who pack its biscuits with robots. Evaluate the effects of this decision on the business and on its employees.",
+     "marks": 10,
+     "answerLines": 20
+    },
+    {
+     "label": "(d)",
+     "text": "The output of a transistor circuit must switch on a 230 V motor. Explain how a relay makes this possible, and why a diode is connected across the coil of the relay.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(e)",
+     "text": "Explain how sensors can make a robot arm more accurate and safer to work beside.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: people do not breathe in harmful fumes; the paint is applied evenly every time; robots can work for long hours without a break; less paint is wasted; they are faster [3]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Stepping on the mat closes a switch and sends a current to the gate of the thyristor [1]",
+      "The thyristor switches on and lets current flow from anode to cathode [1]",
+      "This current flows through the siren [1]",
+      "The thyristor latches, so it stays on when the gate current stops [1]",
+      "A reset switch breaks the main current and turns the thyristor off [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 10,
+     "guidance": [
+      "Indicative content:",
+      "Robots work quickly and at a steady speed, so more packets can be filled.",
+      "They can run at night without breaks, holidays or sick pay.",
+      "Quality is consistent, and food is handled less, so it is cleaner.",
+      "Robots are expensive to buy, install and program, and it may take years to recover the cost.",
+      "A breakdown can stop the whole line, and specialist repairs are needed.",
+      "They may find it hard to handle broken or unusual biscuits unless they have cameras.",
+      "Twenty people may lose their jobs, which affects their families and the local area.",
+      "Some may be trained for skilled work such as maintenance and programming.",
+      "Repetitive work that can injure wrists is removed.",
+      "Those who remain may feel less secure.",
+      "A balanced conclusion."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "9–10",
+       "descriptor": "Evaluates the effects on both the business and the employees fully, with accurate knowledge of robots applied to the factory, and reaches a balanced conclusion. Well organised, with accurate spelling and use of terms."
+      },
+      {
+       "level": "Level 4",
+       "marks": "7–8",
+       "descriptor": "Explains several effects on both groups, with application to the factory and a conclusion that has a reason. Clear, with few errors."
+      },
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Explains some positive and negative effects. One group may be covered better than the other."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Gives a few simple effects with little explanation."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Makes one or two basic statements about robots."
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 5,
+     "guidance": [
+      "A small current from the transistor flows through the coil [1]",
+      "and makes a magnetic field that closes the contacts [1]",
+      "The contacts switch on the separate 230 V circuit, so the two circuits are not connected [1]",
+      "When the coil is switched off, a high voltage is produced in it [1]",
+      "The diode protects the transistor from this voltage [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "A sensor on each joint measures its position and sends the information back to the controller.",
+      "The controller compares this with the position that is needed and corrects the motor. This is feedback.",
+      "A camera can find an object that is not in exactly the right place.",
+      "A pressure sensor in the gripper prevents a fragile object from being crushed or dropped.",
+      "A light beam or pressure mat around the arm detects a person who comes too close.",
+      "The controller then slows the arm down or stops it.",
+      "A switch on the gate of the guard prevents the arm from starting when the gate is open."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Explains clearly how sensors and feedback improve both accuracy and safety, with suitable examples and accurate terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Explains how sensors improve accuracy or safety, with at least one example, or both in outline."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Makes one or two simple statements about sensors."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) People do not have to breathe in the fumes from the paint. Every car receives an even coat. The robots can also work all day and night without a break.\n(b) When the intruder steps on the mat, a switch closes and a small current flows into the gate of the thyristor. The thyristor switches on, and current flows from its anode to its cathode through the siren. The thyristor latches, which means that it stays on even when the intruder steps off the mat and the gate current stops. To turn off the alarm, the owner presses a reset switch that breaks the current through the thyristor.\n(c) The decision has clear benefits for the business. A robot can pack biscuits at the same speed all day and all night. It does not need breaks, holidays or sick pay, so the factory could fill more packets each week. Every packet would contain the correct number of biscuits, and there would be less risk to hygiene because fewer people would touch the food.\n\nThere are also risks for the business. Robots are expensive to buy, and engineers must install and program them. It could take several years for the savings in wages to cover this cost. If a robot breaks down, the whole line may stop, whereas one person who is ill can be replaced. A robot may also struggle with a broken biscuit unless it has a camera and a good program.\n\nThe effect on the employees is more serious. Twenty people could lose their jobs. If the factory is the main employer in a small town, they might find it hard to get other work, and local shops would also lose customers. The people who stay might worry that they will be next.\n\nHowever, packing is repetitive, and doing the same movement thousands of times can injure the wrists and shoulders. Some of the employees could be trained to look after the robots, which is more skilled and better paid work.\n\nOverall, I think that the decision is good for the business if it sells enough biscuits to pay for the robots. It is only fair to the employees if the change is made gradually, so that as many of them as possible can be trained for other jobs in the factory.\n(d) The transistor sends a small current through the coil of the relay. The coil becomes a magnet and pulls the contacts together. The contacts are part of a separate circuit, so they switch on the 230 V motor without connecting it to the transistor circuit. When the coil is switched off, it produces a high voltage for a moment. The diode gives this a safe path, so it does not damage the transistor.\n(e) Sensors on the joints of the robot measure how far each one has turned. This information is sent back to the controller, which compares it with the position in the program. If the arm is not quite in the correct place, the controller moves the motor until it is. A camera can also show the controller where an object is, so the arm can pick it up even if it has moved. A pressure sensor in the gripper makes sure that a fragile object is held firmly but not crushed.\n\nOther sensors protect people. A light beam can be placed across the entrance to the area around the robot. If someone walks through the beam, the signal changes and the controller stops the arm at once. A switch on the gate of the safety cage can also prevent the robot from starting while the gate is open."
+  }
+ ]
+}

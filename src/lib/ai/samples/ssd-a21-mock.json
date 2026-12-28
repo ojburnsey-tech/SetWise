@@ -1,0 +1,1275 @@
+{
+ "subject": "ccea-software-systems-development",
+ "unit": "A2 1",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 120,
+ "plan": {
+  "title": "Systems Approaches and Database Concepts: practice paper",
+  "instructions": [
+   "Answer all nine questions.",
+   "Read the case study on Harkin Tool and Plant Hire before you begin. All questions refer to it.",
+   "The quality of your written communication is assessed in questions 2(e), 4(b), 6 and 7."
+  ],
+  "caseStudies": [
+   {
+    "title": "Harkin Tool and Plant Hire",
+    "body": [
+     "Background",
+     "Harkin Tool and Plant Hire rents equipment to builders, farmers and members of the public from a yard on the edge of the town of Ballyreagh. Maeve Harkin and her brother Declan took over the business from their father in 2011. It then had 60 items for hire and two staff. It now has 412 items and employs nine people. Maeve looks after customers and money. Declan buys the equipment and is responsible for its safety.",
+     "Priya Nair is the office manager. Josh Bell and Orla Keane serve at the hire counter. Tomás Reid is the yard foreman, and he has two mechanics who check and repair equipment. The other three employees are drivers. The business has about 1,300 customers on its books, of whom 240 are trade customers with an account.",
+     "The office has two computers. Priya uses a spreadsheet for customers and another for invoices. Everything else is on paper or on a whiteboard, much as it was in 2011.",
+     "Booking equipment",
+     "Bookings are taken in person or by telephone. Josh or Orla looks at the whiteboard behind the counter. It has a row for each of the most popular items and a column for each day of the next two weeks. If the square is empty, they write in the customer's surname. Less popular items are not on the board, so somebody has to walk out to the yard to see whether they are there.",
+     "Every item belongs to a category, such as mixing or access. The category has a two-letter code and a daily rate, so every item in the same category costs the same to hire. Each item also has its own equipment number, which is painted on it.",
+     "The hire contract",
+     "When the customer collects the equipment, a member of the counter staff completes a hire contract by hand. A contract has one customer, but it may list several items, and each item may be hired for a different number of days. The contract is on carbon paper in three colours. The customer signs it and keeps the white copy. The pink copy goes to Tomás in the yard, and the yellow copy goes into a tray for Priya.",
+     "The charge for each item is worked out on a calculator from the rules in Table 1. The shortest hire is one day and the longest is 28 days. Trade customers are sent an invoice at the end of the month. Everyone else pays in full before the equipment leaves the yard, and also pays a deposit of £50, which is refunded when everything is returned undamaged.",
+     "Harkin's delivers within 25 miles. The charge is £15 for a distance of up to 10 miles and £28 for a longer distance, and it is added once to each contract.",
+     "Returns and safety checks",
+     "Items are due back by 10 am on the day after the last day of the hire. Tomás finds the pink copy, ticks off the items and writes down any damage. He then puts the pink copy into Priya's tray. If an item is late, the customer should be charged the daily rate for each extra day.",
+     "There is no list of the items that are due back. Tomás walks round the yard on a Friday afternoon and tries to remember what is missing. If he thinks that something should have been returned, he asks Josh to look for the pink copy and to telephone the customer. In a quiet week this works well. In April and May, when up to 45 contracts are started in a day, it is often left until the following Friday.",
+     "An item must be checked by a mechanic before it goes out again. The mechanic signs a card that is kept on a hook beside the item. Electrical items also need a full test every six months. The dates of these tests are in a notebook in Declan's van.",
+     "One contract, start to finish",
+     "On Thursday 1 October 2026 Connor Lavery, a builder with a trade account, telephoned to book a cement mixer and a plate compactor for five days from Monday 5 October. Orla wrote his name on the whiteboard against mixer E112 and compactor E031. On Friday a delivery driver leaned a ladder against the board and rubbed out part of two rows.",
+     "On Saturday Josh saw an empty square and promised mixer E112 to a member of the public, Aoife Brennan, for the Monday. She arrived first, paid and took it away. When Connor's order was being loaded, the mixer could not be found. Tomás eventually sent an older mixer, E115, which had not been checked since its last hire. It stopped working on the second day, and a driver spent two hours taking a replacement to the site.",
+     "Contract 4417 still showed E112. Connor's five days for the mixer should have cost £64, the compactor £96 and the delivery £28, a total of £188. The yellow copy was misread, and he was sent an invoice for £288. It took three telephone calls to put this right. The compactor came back two days late, but the pink copy had been left in the yard office and nobody charged for the extra days.",
+     "The problems",
+     "Priya kept a list of problems for the month of October. There were 11 double bookings and 17 invoices with errors. She estimates that late returns worth £640 were never charged. She spends a day and a half each week typing details from the yellow copies into her two spreadsheets. If a customer changes a telephone number, it is corrected in one spreadsheet and often forgotten in the other. After one such mistake a driver could not reach a customer and waited 40 minutes at a locked gate.",
+     "Declan has a different worry. In September he found a hedge trimmer on hire that was seven weeks overdue for its electrical test. Nobody had been hurt, but he knows that the business could not have proved that the trimmer was safe.",
+     "The whiteboard causes arguments as well. A customer who telephones is told that an item is free, but the board shows nothing about repairs. In October four customers came to collect an item that was in pieces on a mechanic's bench.",
+     "Nobody can say which items earn the most money. When Declan wanted to know whether to buy a third mini digger, Priya needed two days to go through the old contracts.",
+     "What the owners want",
+     "Maeve and Declan have asked a local software company, Causeway Code, to develop a new system. The analyst is Niamh Doran. The system should show which items are free on any date, produce contracts and invoices, calculate every charge, and refuse to hire out an item that is overdue for a check or a test. Declan also wants a weekly report of the income from each category.",
+     "The two owners do not agree about everything. Maeve wants customers with accounts to be able to book from their phones. Declan would rather have a simple system for the counter that is ready before the spring, which is the busiest time. Tomás has seen no need for a computer in the yard and says that he has never lost a machine yet. Josh and Orla are keen, but they have asked for screens that can be used quickly when there is a queue. The owners have set a budget of £26,000, and they have agreed to give Niamh one afternoon each week to answer questions and to look at what has been built.",
+     "Niamh has drawn up the activities in Table 3 for the first release."
+    ],
+    "tables": [
+     {
+      "caption": "Table 1: Hire charges for each item",
+      "columns": [
+       "Length of hire",
+       "Charge"
+      ],
+      "rows": [
+       [
+        "1 to 3 days",
+        "Daily rate for each day"
+       ],
+       [
+        "4 to 7 days",
+        "Four times the daily rate"
+       ],
+       [
+        "8 to 28 days",
+        "Four times the daily rate for the first 7 days, then half the daily rate for each further day"
+       ]
+      ]
+     },
+     {
+      "caption": "Table 2: Details from two hire contracts",
+      "columns": [
+       "Detail",
+       "First contract",
+       "Second contract"
+      ],
+      "rows": [
+       [
+        "Contract number",
+        "4417",
+        "4418"
+       ],
+       [
+        "Hire date",
+        "05/10/2026",
+        "05/10/2026"
+       ],
+       [
+        "Customer number",
+        "C208",
+        "C951"
+       ],
+       [
+        "Customer name",
+        "C Lavery",
+        "R Adair"
+       ],
+       [
+        "Telephone",
+        "07700 900 114",
+        "07700 900 162"
+       ],
+       [
+        "Equipment number",
+        "E112, E031",
+        "E140"
+       ],
+       [
+        "Description",
+        "Cement mixer, Plate compactor",
+        "Paddle mixer"
+       ],
+       [
+        "Category code",
+        "MX, CP",
+        "MX"
+       ],
+       [
+        "Category name",
+        "Mixing, Compaction",
+        "Mixing"
+       ],
+       [
+        "Daily rate",
+        "£16, £24",
+        "£16"
+       ],
+       [
+        "Days",
+        "5, 5",
+        "2"
+       ]
+      ]
+     },
+     {
+      "caption": "Table 3: Activities for the first release",
+      "columns": [
+       "Activity",
+       "Description",
+       "Needs",
+       "Weeks"
+      ],
+      "rows": [
+       [
+        "A",
+        "Agree the requirements",
+        "–",
+        "2"
+       ],
+       [
+        "B",
+        "Design the database",
+        "A",
+        "3"
+       ],
+       [
+        "C",
+        "Design the screens",
+        "A",
+        "2"
+       ],
+       [
+        "D",
+        "Build the database",
+        "B",
+        "2"
+       ],
+       [
+        "E",
+        "Program the contracts and charges",
+        "B, C",
+        "4"
+       ],
+       [
+        "F",
+        "Enter equipment and customer records",
+        "D",
+        "3"
+       ],
+       [
+        "G",
+        "Test the system",
+        "E, F",
+        "2"
+       ],
+       [
+        "H",
+        "Train the staff",
+        "E",
+        "1"
+       ],
+       [
+        "I",
+        "User acceptance testing and start of use",
+        "G, H",
+        "1"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Systems development and the initiation phase",
+      "commandWord": "Identify",
+      "focus": "Reasons for starting the project"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Systems development and the initiation phase",
+      "commandWord": "State",
+      "focus": "Functional and non-functional requirements"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Systems development and the initiation phase",
+      "commandWord": "Explain",
+      "focus": "Observation as a fact-finding technique"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Systems development and the initiation phase",
+      "commandWord": "Describe",
+      "focus": "Purpose of a feasibility study"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Iterative and Agile methodologies",
+      "commandWord": "Name",
+      "focus": "Role that represents the client in Scrum"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Iterative and Agile methodologies",
+      "commandWord": "What",
+      "focus": "Purpose of the daily meeting"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Iterative and Agile methodologies",
+      "commandWord": "Explain",
+      "focus": "Product backlog and sprint backlog"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Iterative and Agile methodologies",
+      "commandWord": "Write",
+      "focus": "User story for a member of staff"
+     },
+     {
+      "label": "(e)",
+      "marks": 6,
+      "topic": "Traditional methodologies",
+      "commandWord": "Discuss",
+      "focus": "Waterfall or Agile for the client"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Project management",
+      "commandWord": "Complete",
+      "focus": "Earliest start and latest finish times"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Project management",
+      "commandWord": "State",
+      "focus": "Critical path"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Project management",
+      "commandWord": "Calculate",
+      "focus": "Total float"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Project management",
+      "commandWord": "Explain",
+      "focus": "Effect of a delay on the project"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 10,
+      "topic": "Testing",
+      "commandWord": "Complete",
+      "focus": "Test plan for hire charges"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Testing",
+      "commandWord": "Explain",
+      "focus": "System testing and user acceptance testing"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "UML modelling",
+      "commandWord": "Complete",
+      "focus": "Class diagram notation and relationships"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Entity relationship models",
+      "commandWord": "Identify",
+      "focus": "Relationships and a link entity"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Prototyping",
+      "commandWord": "Discuss",
+      "focus": "Prototypes for the counter screens"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Database concepts",
+      "commandWord": "Explain",
+      "focus": "Relational database compared with spreadsheets"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Normalisation",
+      "commandWord": "Transform",
+      "focus": "First normal form"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Normalisation",
+      "commandWord": "Transform",
+      "focus": "Second normal form"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Normalisation",
+      "commandWord": "Transform",
+      "focus": "Third normal form"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Normalisation",
+      "commandWord": "Explain",
+      "focus": "Insert anomaly in un-normalised data"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Structured Query Language",
+      "commandWord": "Write",
+      "focus": "Create a table with keys"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Structured Query Language",
+      "commandWord": "Write",
+      "focus": "Select with a join, a condition and an order"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Structured Query Language",
+      "commandWord": "Write",
+      "focus": "Grouping with an aggregate function"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Structured Query Language",
+      "commandWord": "Write",
+      "focus": "Update and delete statements"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Identify two problems with the way that equipment is booked at present.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "State one functional requirement and one non-functional requirement of the new system.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why Niamh should observe the staff at work as well as interview them.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Describe two matters that a feasibility study for Harkin's should consider.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: names can be rubbed off the whiteboard; the same item is promised to two customers; less popular items are not on the board, so staff must walk to the yard; the board covers only two weeks [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Functional, such as: show which items are free on a date; calculate each charge; refuse to hire out an item that is overdue for a check [1]",
+      "Non-functional, such as: screens must be quick to use when there is a queue; ready before the spring; cost no more than £26,000 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Observation shows what actually happens, not what staff say or remember [1]",
+      "Applied, such as: she would see contracts being completed in a queue, pink copies left in the yard office or items sent out without a check [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: whether the work can be done for £26,000 and will save more than it costs; whether it can be ready before the spring; whether the technology is suitable, such as a device in the yard; whether staff such as Tomás will use it; whether it meets duties on safety and personal data [2]",
+      "Give one mark for each. The point must be linked to the business."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Names can be rubbed off the whiteboard, as happened with Connor Lavery. Less popular items are not on the board, so staff must walk to the yard to look for them.\n(b) Functional: the system must calculate the charge for each item on a contract. Non-functional: the screens must be quick to use when there is a queue at the counter.\n(c) Observation shows what really happens, which may not be what staff describe. For example, Tomás may not mention that pink copies are left in the yard office, but Niamh would see this for herself.\n(d) It should consider whether the system can be built within the budget of £26,000. It should also consider whether staff will accept it, because Tomás sees no need for a computer in the yard."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Causeway Code is thinking of using Scrum. Name the Scrum role that decides the order of the work on behalf of the client.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "What is the purpose of the daily Scrum meeting?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Explain the difference between the product backlog and a sprint backlog.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Write a user story for Josh or Orla about checking whether an item is free, and include one acceptance test for it.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Discuss whether an Agile methodology or the waterfall model would be more suitable for this project.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Product owner [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "For the developers to share progress, plan the next day of work and raise any obstacles [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Product backlog: a list in priority order of everything that is wanted in the whole system [1]",
+      "Sprint backlog: the items chosen from it to be completed in one sprint [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Names the user: As a member of the counter staff [1]",
+      "States what is wanted and why: I want to see whether an item is free on a date, so that I do not promise it to two customers [1]",
+      "Acceptance test that can be checked, such as: when an item is already on a contract for that date, it is shown as not available [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Agile: the owners disagree about what they want, so requirements are likely to change.",
+      "The owners will meet Niamh every week, which gives the feedback that Agile needs.",
+      "A counter system could be released before the spring and online booking added in a later sprint.",
+      "Staff would see working software early, which may win over Tomás.",
+      "Drawbacks: the final cost and features are uncertain, and the budget is £26,000.",
+      "It needs the time of the owners throughout, and one afternoon may not be enough.",
+      "Waterfall: each stage is completed and signed off, with full documents, so cost and dates are easier to plan.",
+      "The rules for charges are clear and stable, which suits a full specification.",
+      "But mistakes in the requirements may be found only when the system is tested, close to the busy season.",
+      "A judgement that is based on this client."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Discusses both approaches in detail and applies them to the client, such as the disagreement between the owners, the budget or the spring deadline. Reaches a supported judgement. Well organised, with accurate use of terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes features of both approaches with some application to the client. The judgement may be weak."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Makes one or two general points about either approach, with little application."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Product owner\n(b) The developers check their progress, plan the day and mention anything that is holding them back.\n(c) The product backlog is a list, in order of priority, of everything that Harkin's wants in the system. A sprint backlog holds only the items that the team has chosen to finish in one sprint.\n(d) As a member of the counter staff, I want to see whether an item is free on a chosen date, so that I do not promise it to two customers. Acceptance test: if E112 is booked from 5 October for five days and I search for 7 October, it is shown as not available.\n(e) The waterfall model completes and signs off each stage before the next one begins. This would give Maeve and Declan a clear specification and a firm price, which matters with a budget of £26,000. Some of the requirements are also well understood, such as the rules for hire charges. However, the owners do not yet agree. Maeve wants customers to book from their phones, while Declan wants a simple system for the counter. With waterfall, they would not see working software until late in the project, and a misunderstanding could then be expensive to correct just before the spring.\n\nAn Agile methodology develops the system in short stages, and the client sees each one. The owners have agreed to give Niamh an afternoon every week, so she would receive regular feedback. The team could release availability and contracts first, which would give Declan his system before the busy season, and online booking could follow. Josh and Orla could also try the screens early. The risk is that new ideas keep being added and the money runs out before everything is finished.\n\nAgile is more suitable, because the requirements are not settled and the client is available. The owners should agree the order of the backlog at the start, so that the essential parts are paid for first."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Use Table 3 to complete the table for activities D to I. The times for A, B and C are given. All times are in weeks from the start of the project.",
+     "marks": 6,
+     "answerLines": 0
+    },
+    {
+     "label": "(b)",
+     "text": "State the critical path for the project.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the total float of activity E and of activity H.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Activity F takes five weeks instead of three. Explain the effect on the date when the project ends.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "D: 5 and 7 [1]",
+      "E: 5 and 10 [1]",
+      "F: 7 and 10 [1]",
+      "G: 10 and 12 [1]",
+      "H: 9 and 12 [1]",
+      "I: 12 and 13 [1]",
+      "Both values in a row are needed for the mark. Allow follow-through from one earlier error."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "A, B, D, F, G, I [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "E: 10 − 5 − 4 = 1 week [1]",
+      "H: 12 − 9 − 1 = 2 weeks [1]",
+      "Allow follow-through from part (a)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "10-5-4",
+       "right": "1",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "12-9-1",
+       "right": "2",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "F is on the critical path, so it has no float [1]",
+      "The project ends two weeks later, after 15 weeks instead of 13 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "13+5-3",
+       "right": "15",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) D: earliest start 5, latest finish 7\nE: 5 and 10\nF: 7 and 10\nG: 10 and 12\nH: 9 and 12\nI: 12 and 13\n(b) A, B, D, F, G, I\n(c) Activity E: 10 − 5 − 4 = 1 week\nActivity H: 12 − 9 − 1 = 2 weeks\n(d) F is on the critical path and has no float, so the whole project is delayed by two weeks. It ends after 15 weeks instead of 13.",
+   "tables": [
+    {
+     "caption": "Times for the first release",
+     "columns": [
+      "Activity",
+      "Weeks",
+      "Earliest start",
+      "Latest finish"
+     ],
+     "rows": [
+      [
+       "A",
+       "2",
+       "0",
+       "2"
+      ],
+      [
+       "B",
+       "3",
+       "2",
+       "5"
+      ],
+      [
+       "C",
+       "2",
+       "2",
+       "6"
+      ],
+      [
+       "D",
+       "2",
+       "",
+       ""
+      ],
+      [
+       "E",
+       "4",
+       "",
+       ""
+      ],
+      [
+       "F",
+       "3",
+       "",
+       ""
+      ],
+      [
+       "G",
+       "2",
+       "",
+       ""
+      ],
+      [
+       "H",
+       "1",
+       "",
+       ""
+      ],
+      [
+       "I",
+       "1",
+       "",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The part of the system that calculates hire charges is to be tested with an item in the category MX, which has a daily rate of £16. Use Table 1 to complete the test plan. For each test, write the type of test data (normal, boundary or invalid) and the expected result.",
+     "marks": 10,
+     "answerLines": 0
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how system testing and user acceptance testing would each help to make sure that the new system is ready for Harkin's to use.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 10,
+     "guidance": [
+      "Test 1: normal [1]",
+      "2 × 16 = £32 [1]",
+      "Test 2: boundary [1]",
+      "4 × 16 = £64 [1]",
+      "Test 3: normal [1]",
+      "64 + 3 × 8 = £88 [1]",
+      "Test 4: boundary [1]",
+      "64 + 21 × 8 = £232 [1]",
+      "Test 5: invalid [1]",
+      "The value is rejected, with a message that the longest hire is 28 days [1]",
+      "Accept extreme for boundary, and erroneous for invalid."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*16",
+       "right": "32",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "4*16",
+       "right": "64",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "64+3*8",
+       "right": "88",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "64+21*8",
+       "right": "232",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "System testing is carried out by the developers or testers at Causeway Code on the complete system.",
+      "It checks that the parts work together, such as a contract that updates availability and produces an invoice.",
+      "It compares the system with the specification, and it can include performance with 412 items and 1,300 customers.",
+      "User acceptance testing is carried out by the client, with real tasks and real data.",
+      "Counter staff could enter contract 4417 and check that the total is £188.",
+      "Tomás could record a return, and Declan could try to hire out an item that is overdue for a test.",
+      "It shows whether the system suits the way that people work, such as speed when there is a queue.",
+      "The client agrees to accept the system only when the tests are passed."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Explains both types of testing accurately, including who carries them out and what they find, with examples from the case study. Clear and well organised."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Explains both types with some accuracy, or one type well, with some application to the client."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Makes one or two simple statements about testing."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Test 1: normal, £32\nTest 2: boundary, £64\nTest 3: normal, £88\nTest 4: boundary, £232\nTest 5: invalid, the value is rejected with a message that the longest hire is 28 days\n(b) System testing is carried out by Causeway Code when all of the parts have been joined together. The testers check the complete system against the specification. For example, they would enter a contract and make sure that the item is then shown as not available, that the charge is correct and that an invoice is produced. They could also load all 412 items and 1,300 customers to see whether searches are still fast. This finds faults that do not appear when each part is tested separately.\n\nUser acceptance testing is carried out by the people who will use the system. Josh and Orla could enter real contracts, such as contract 4417, and check that the total is £188. They could judge whether the screens are quick enough when there is a queue. Declan could try to hire out a trimmer that is overdue for its electrical test and confirm that the system refuses. This shows whether the system meets the needs of the business, and not only the specification. Harkin's would sign to accept the system when these tests are passed.",
+   "tables": [
+    {
+     "caption": "Test plan for hire charges",
+     "columns": [
+      "Test",
+      "Number of days",
+      "Type of test data",
+      "Expected result"
+     ],
+     "rows": [
+      [
+       "1",
+       "2",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "4",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "10",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "28",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "29",
+       "",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The passage describes a class diagram for the new system. Complete it by writing the word, symbol or multiplicity for each number, 1 to 6.\n\nEach class is drawn as a rectangle with three parts, which hold its name, its attributes and its (1) ________. A private attribute has the symbol (2) ________ in front of it, and a public method has the symbol (3) ________.\n\nTradeCustomer and PublicCustomer have the same attributes as Customer, with some of their own. This relationship is called (4) ________. The end of the line at Customer has a hollow (5) ________.\n\nA HireContract is made up of one or more ContractLine objects, and these cannot exist without it. The multiplicity at the ContractLine end of the line is (6) ________.",
+     "marks": 6,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "An entity relationship model is needed for customers, contracts and equipment. Identify the type of relationship, or degree, between Customer and Contract, and between Contract and Equipment. Then name a link entity that removes the many to many relationship, and give its primary key, one other attribute and its relationship with Contract.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "1: methods, or operations [1]",
+      "2: − [1]",
+      "3: + [1]",
+      "4: inheritance, or generalisation [1]",
+      "5: triangle, or arrowhead [1]",
+      "6: 1..* [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Customer to Contract is one to many [1]",
+      "Contract to Equipment is many to many [1]",
+      "Link entity with a suitable name, such as ContractItem [1]",
+      "Primary key is the contract number and the equipment number together [1]",
+      "Number of days as the other attribute [1]",
+      "Contract to ContractItem is one to many [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 1 methods, 2 −, 3 +, 4 inheritance, 5 triangle, 6 1..*\n(b) Customer to Contract is one to many. Contract to Equipment is many to many, because a contract can list several items and an item is hired on many contracts over time. The link entity is ContractItem. Its primary key is made up of ContractNo and EquipmentNo, and it also holds Days. Contract to ContractItem is one to many."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Niamh suggests that prototypes of the screens should be made for Josh and Orla to try. Discuss the benefits and the risks of using prototypes in this project.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "A prototype is an early working model of part of the system, such as the contract screen.",
+      "Josh and Orla can say what slows them down when there is a queue, before the real screens are built.",
+      "Users find it easier to comment on something that they can see than on a written specification.",
+      "Misunderstandings are found early, when they are cheap to correct.",
+      "It may help Tomás to see that recording a return is simple.",
+      "Risks: the owners may think that the system is nearly finished, because the screens look complete.",
+      "Staff may ask for more and more changes, which uses the budget of £26,000 and delays the start before spring.",
+      "A throwaway prototype costs time and is not used again, and an evolutionary one may be built on hurried code.",
+      "A limit on the number of versions would reduce the risks."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Discusses benefits and risks in detail, with clear application to the staff, the budget or the timescale. Well organised, with accurate use of terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Explains some benefits and risks with some application, or one side in detail."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Makes one or two simple points about prototypes."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A prototype is an early model of part of the system. Niamh could build a contract screen that looks real but does not yet save any data. Josh and Orla could use it to enter an old contract while she watches. They would soon notice if they had to move through too many screens while customers were waiting. It is much easier to give an opinion about a screen than about a written specification, and a change at this point costs very little. Tomás might also be less doubtful if he could see how quickly a return can be recorded.\n\nThere are risks. Maeve and Declan may see a finished screen and believe that the system is almost ready, when the database and the calculations have not been written. Each session may also produce new requests. If these are all accepted, the project could go over its budget of £26,000 and miss the spring. If the prototype is thrown away, the time spent on it is paid for but not reused.\n\nThe benefits are greater here, because the staff have asked for screens that are quick to use and only they can judge this. Niamh should limit the work to the two or three busiest screens and agree the number of versions in advance."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain how a relational database would overcome the problems that Priya has with her two spreadsheets.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Details of a customer are held in both spreadsheets, so data is repeated and typed twice.",
+      "A change to a telephone number may be made in one place only, so the data becomes inconsistent.",
+      "In a relational database, each customer is stored once in a customer table.",
+      "A foreign key in the contract table links each contract to the customer, so every document uses the same telephone number.",
+      "Referential integrity prevents a contract for a customer who does not exist.",
+      "Validation and data types reduce errors in entry.",
+      "Contracts are entered once at the counter, so there is no need to type from the yellow copies for a day and a half each week.",
+      "Several users can use the database at the same time, with different access rights.",
+      "Queries can show the income from each category in seconds instead of two days."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Explains in detail how features of a relational database, such as keys and integrity, solve problems from the case study. Clear and well organised, with accurate terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Explains some features of a database and links at least one to a problem in the case study."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Makes one or two simple points about databases or spreadsheets."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Priya keeps customers in one spreadsheet and invoices in another. The same telephone number is stored twice, so a change made in one is often forgotten in the other. This is why a driver could not reach a customer and waited 40 minutes at a locked gate.\n\nIn a relational database, the details of each customer are stored once, in a customer table. The contract table holds only the customer number, as a foreign key. If a telephone number is changed in the customer table, every contract and invoice shows the new number, so the data stays consistent. Referential integrity also means that a contract cannot be saved for a customer number that does not exist.\n\nThe contract would be entered once, at the counter, and the invoice would be produced from the same data. Priya would no longer need to spend a day and a half each week typing from the yellow copies, and fewer mistakes would be made. Finally, the tables can be joined in a query. A report on the income from each category would take seconds, whereas Priya needed two days to answer the question about the mini digger."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Table 2 shows un-normalised data from two contracts. Transform the data to first normal form. Show each primary key and foreign key.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Transform your answer to part (a) to second normal form.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Transform your answer to part (b) to third normal form.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Explain one difficulty that would arise if Declan bought a new item and the data had not been normalised.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Separates the repeating group for the items from the contract [1]",
+      "CONTRACT (ContractNo, HireDate, CustomerNo, CustomerName, Phone), with ContractNo as the key [1]",
+      "CONTRACTITEM (ContractNo*, EquipmentNo, Description, CategoryCode, CategoryName, DailyRate, Days) [1]",
+      "The key of CONTRACTITEM is ContractNo and EquipmentNo together, with ContractNo as a foreign key [1]",
+      "Accept any clear way of showing keys, and any suitable names."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Removes the attributes that depend only on EquipmentNo, not on the whole key [1]",
+      "EQUIPMENT (EquipmentNo, Description, CategoryCode, CategoryName, DailyRate) [1]",
+      "CONTRACTITEM (ContractNo*, EquipmentNo*, Days), with CONTRACT unchanged [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "CUSTOMER (CustomerNo, CustomerName, Phone) [1]",
+      "CATEGORY (CategoryCode, CategoryName, DailyRate) [1]",
+      "CustomerNo is a foreign key in CONTRACT and CategoryCode is a foreign key in EQUIPMENT [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "The details of an item are stored only as part of a contract [1]",
+      "so the new item could not be recorded until it had been hired by a customer [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) CONTRACT (ContractNo, HireDate, CustomerNo, CustomerName, Phone)\nPrimary key: ContractNo\n\nCONTRACTITEM (ContractNo*, EquipmentNo, Description, CategoryCode, CategoryName, DailyRate, Days)\nPrimary key: ContractNo and EquipmentNo\n\n* shows a foreign key.\n(b) CONTRACT is unchanged.\nCONTRACTITEM (ContractNo*, EquipmentNo*, Days)\nEQUIPMENT (EquipmentNo, Description, CategoryCode, CategoryName, DailyRate)\n\nThe description and the category depend only on EquipmentNo, which is part of the key, so they are moved to a new table.\n(c) CONTRACT (ContractNo, HireDate, CustomerNo*)\nCUSTOMER (CustomerNo, CustomerName, Phone)\nCONTRACTITEM (ContractNo*, EquipmentNo*, Days)\nEQUIPMENT (EquipmentNo, Description, CategoryCode*)\nCATEGORY (CategoryCode, CategoryName, DailyRate)\n(d) The details of each item are stored only on contracts. The new item could not be added until a customer had hired it, because there would be no contract number to use as the key."
+  },
+  {
+   "stem": "The new system uses the tables that are listed here. Primary keys are shown first, and an asterisk (*) marks a foreign key. ContractNo and EquipmentNo together are the primary key of ContractItem.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write an SQL statement to create the table ContractItem. ContractNo and Days are whole numbers and EquipmentNo has four characters. Include the primary key and the foreign keys. The tables Contract and Equipment already exist.",
+     "marks": 4,
+     "answerLines": 9
+    },
+    {
+     "label": "(b)",
+     "text": "Write an SQL query to show the description and daily rate of every item in the category called Mixing, in alphabetical order of description.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Write an SQL query to show each equipment number with the total number of days for which it has been hired. Include only the items with a total of more than 100 days.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "The daily rate for the category with the code CP rises to £26. The customer with the number C951 has asked for their record to be removed, and has no contracts. Write one SQL statement for each change.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "CREATE TABLE ContractItem with brackets [1]",
+      "Three fields with suitable data types [1]",
+      "Primary key made from ContractNo and EquipmentNo [1]",
+      "Both foreign keys with references to the correct tables [1]"
+     ],
+     "levels": null,
+     "listings": [
+      {
+       "title": "Sample solution",
+       "language": "SQL",
+       "code": "CREATE TABLE ContractItem (\n    ContractNo INT NOT NULL,\n    EquipmentNo CHAR(4) NOT NULL,\n    Days INT NOT NULL,\n    PRIMARY KEY (ContractNo, EquipmentNo),\n    FOREIGN KEY (ContractNo) REFERENCES Contract(ContractNo),\n    FOREIGN KEY (EquipmentNo) REFERENCES Equipment(EquipmentNo)\n);"
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "SELECT Description, DailyRate [1]",
+      "FROM both tables, joined on CategoryCode [1]",
+      "WHERE CategoryName = 'Mixing' [1]",
+      "ORDER BY Description [1]"
+     ],
+     "levels": null,
+     "listings": [
+      {
+       "title": "Sample solution",
+       "language": "SQL",
+       "code": "SELECT Description, DailyRate\nFROM Equipment\nINNER JOIN Category ON Equipment.CategoryCode = Category.CategoryCode\nWHERE CategoryName = 'Mixing'\nORDER BY Description;"
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "SELECT EquipmentNo and SUM(Days) [1]",
+      "FROM ContractItem [1]",
+      "GROUP BY EquipmentNo [1]",
+      "HAVING SUM(Days) > 100 [1]",
+      "Do not accept WHERE for the condition on the total."
+     ],
+     "levels": null,
+     "listings": [
+      {
+       "title": "Sample solution",
+       "language": "SQL",
+       "code": "SELECT EquipmentNo, SUM(Days) AS TotalDays\nFROM ContractItem\nGROUP BY EquipmentNo\nHAVING SUM(Days) > 100;"
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "UPDATE Category SET DailyRate = 26 [1]",
+      "WHERE CategoryCode = 'CP' [1]",
+      "DELETE FROM Customer [1]",
+      "WHERE CustomerNo = 'C951' [1]"
+     ],
+     "levels": null,
+     "listings": [
+      {
+       "title": "Sample solution",
+       "language": "SQL",
+       "code": "UPDATE Category\nSET DailyRate = 26\nWHERE CategoryCode = 'CP';\n\nDELETE FROM Customer\nWHERE CustomerNo = 'C951';"
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) CREATE TABLE ContractItem (\n    ContractNo INT NOT NULL,\n    EquipmentNo CHAR(4) NOT NULL,\n    Days INT NOT NULL,\n    PRIMARY KEY (ContractNo, EquipmentNo),\n    FOREIGN KEY (ContractNo) REFERENCES Contract(ContractNo),\n    FOREIGN KEY (EquipmentNo) REFERENCES Equipment(EquipmentNo)\n);\n(b) SELECT Description, DailyRate\nFROM Equipment\nINNER JOIN Category ON Equipment.CategoryCode = Category.CategoryCode\nWHERE CategoryName = 'Mixing'\nORDER BY Description;\n(c) SELECT EquipmentNo, SUM(Days) AS TotalDays\nFROM ContractItem\nGROUP BY EquipmentNo\nHAVING SUM(Days) > 100;\n(d) UPDATE Category\nSET DailyRate = 26\nWHERE CategoryCode = 'CP';\n\nDELETE FROM Customer\nWHERE CustomerNo = 'C951';",
+   "tables": [
+    {
+     "caption": "Tables in the new system",
+     "columns": [
+      "Table",
+      "Fields"
+     ],
+     "rows": [
+      [
+       "Customer",
+       "CustomerNo, CustomerName, Phone"
+      ],
+      [
+       "Contract",
+       "ContractNo, HireDate, CustomerNo*"
+      ],
+      [
+       "ContractItem",
+       "ContractNo*, EquipmentNo*, Days"
+      ],
+      [
+       "Equipment",
+       "EquipmentNo, Description, CategoryCode*"
+      ],
+      [
+       "Category",
+       "CategoryCode, CategoryName, DailyRate"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

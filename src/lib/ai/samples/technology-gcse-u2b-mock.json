@@ -1,0 +1,1064 @@
+{
+ "subject": "ccea-gcse-technology-and-design",
+ "unit": "Unit 2 Option B",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 90,
+ "plan": {
+  "title": "Mechanical and Pneumatic Control Systems: practice paper",
+  "instructions": [
+   "Answer all six questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Useful formulae: mechanical advantage = load ÷ effort; efficiency = mechanical advantage ÷ velocity ratio × 100%; force = pressure × area.",
+   "The quality of your written communication is assessed in question 5(f)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 10,
+      "topic": "Conversion of motion",
+      "commandWord": "Complete",
+      "focus": "Mechanisms and the motion that they change"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Mechanical concepts",
+      "commandWord": "What",
+      "focus": "Meaning of velocity ratio"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Mechanical concepts",
+      "commandWord": "Calculate",
+      "focus": "Mechanical advantage of a pulley system"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Mechanical concepts",
+      "commandWord": "Calculate",
+      "focus": "Efficiency of a pulley system"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Mechanical concepts",
+      "commandWord": "Explain",
+      "focus": "Loss of energy in a machine"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Levers and linkages",
+      "commandWord": "State",
+      "focus": "Unit of moment"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Levers and linkages",
+      "commandWord": "Which",
+      "focus": "Class of a wheelbarrow"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Gears and transmission",
+      "commandWord": "Calculate",
+      "focus": "Speed of a simple gear train"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Gears and transmission",
+      "commandWord": "Calculate",
+      "focus": "Ratio of a compound gear train"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Gears and transmission",
+      "commandWord": "Explain",
+      "focus": "Purpose of an idler gear"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Gears and transmission",
+      "commandWord": "Name",
+      "focus": "Gears for shafts at a right angle"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Gears and transmission",
+      "commandWord": "Compare",
+      "focus": "Belt drive and chain drive"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Gears and transmission",
+      "commandWord": "Explain",
+      "focus": "Worm gear in a winch"
+     },
+     {
+      "label": "(g)",
+      "marks": 3,
+      "topic": "Gears and transmission",
+      "commandWord": "Calculate",
+      "focus": "Movement of a rack"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Conversion of motion",
+      "commandWord": "Name",
+      "focus": "Part that rests on a cam"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Conversion of motion",
+      "commandWord": "Describe",
+      "focus": "Purpose of a ratchet and pawl"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Conversion of motion",
+      "commandWord": "Give",
+      "focus": "Reducing wear on a cam"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Conversion of motion",
+      "commandWord": "Explain",
+      "focus": "Crank and slider in a power saw"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Conversion of motion",
+      "commandWord": "Calculate",
+      "focus": "Time for a screw to move a platform"
+     },
+     {
+      "label": "(f)",
+      "marks": 4,
+      "topic": "Conversion of motion",
+      "commandWord": "Compare",
+      "focus": "Shapes of cam in a moving toy"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Levers and linkages",
+      "commandWord": "Name",
+      "focus": "Linkage that reverses a movement"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Levers and linkages",
+      "commandWord": "Name",
+      "focus": "Linkage that keeps trays level"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Levers and linkages",
+      "commandWord": "What",
+      "focus": "Meaning of fulcrum"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Levers and linkages",
+      "commandWord": "Calculate",
+      "focus": "Moment of a force on a spanner"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Levers and linkages",
+      "commandWord": "Calculate",
+      "focus": "Effort on a lever in balance"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Pneumatic circuits",
+      "commandWord": "What",
+      "focus": "Meaning of 3/2"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Pneumatic circuits",
+      "commandWord": "State",
+      "focus": "Purpose of the exhaust port"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Pneumatic principles",
+      "commandWord": "Calculate",
+      "focus": "Force from a cylinder"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Pneumatic principles",
+      "commandWord": "Compare",
+      "focus": "Single-acting and double-acting cylinders"
+     },
+     {
+      "label": "(e)",
+      "marks": 5,
+      "topic": "Pneumatic circuits",
+      "commandWord": "Describe",
+      "focus": "Time delay with a reservoir"
+     },
+     {
+      "label": "(f)",
+      "marks": 6,
+      "topic": "Pneumatic circuits",
+      "commandWord": "Explain",
+      "focus": "Two-handed control of a press"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 9,
+      "topic": "Pneumatic circuits",
+      "commandWord": "Describe",
+      "focus": "Automatic reciprocation of a cylinder"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Robotics",
+      "commandWord": "Give",
+      "focus": "Reasons for using a robot to load a press"
+     },
+     {
+      "label": "(c)",
+      "marks": 8,
+      "topic": "Robotics",
+      "commandWord": "Describe",
+      "focus": "Pneumatic gripper on a robot arm"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Complete the table. Use the words rotary, linear, reciprocating or oscillating for the types of motion.",
+     "marks": 10,
+     "answerLines": 0
+    },
+    {
+     "label": "(b)",
+     "text": "What is meant by the velocity ratio of a machine?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "A pulley system lifts a load of 600 N with an effort of 150 N. Calculate its mechanical advantage.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "The effort moves 5 m when the load rises 1 m. Calculate the efficiency of the pulley system.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Explain why no real machine has an efficiency of 100%.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "State the unit that is used for the moment of a force.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Which class of lever is a wheelbarrow?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 10,
+     "guidance": [
+      "Rack and pinion: rotary to linear, with a use such as a pillar drill, gate or steering [2]",
+      "Cam and follower: rotary to reciprocating, with a use such as an engine valve or toy [2]",
+      "Crank and slider: use such as a power saw, pump or steam engine [1]",
+      "Crank and slider: output is reciprocating [1]",
+      "Screw thread: rotary to linear, with a use such as a vice, clamp or car jack [2]",
+      "Windscreen wiper linkage: input is rotary and output is oscillating [2]",
+      "In rows worth two marks, give one mark for each correct blank."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "The distance moved by the effort divided by the distance moved by the load [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "600 ÷ 150 [1]",
+      "= 4 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "600/150",
+       "right": "4",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Velocity ratio = 5 ÷ 1 = 5 [1]",
+      "4 ÷ 5 × 100 [1]",
+      "= 80% [1]",
+      "Allow follow-through from part (c)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "4/5*100",
+       "right": "80",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "There is friction between moving parts, or parts of the machine must be lifted as well as the load [1]",
+      "so some of the energy that is put in is wasted as heat or sound [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "N m, or N mm [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Second class [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Rack and pinion: linear, pillar drill\nCam and follower: reciprocating, engine valve\nCrank and slider: reciprocating, power saw\nScrew thread: linear, bench vice\nWindscreen wiper linkage: rotary, oscillating\n(b) The distance moved by the effort divided by the distance moved by the load\n(c) Mechanical advantage = 600 ÷ 150 = 4\n(d) Velocity ratio = 5 ÷ 1 = 5\nEfficiency = 4 ÷ 5 × 100 = 80%\n(e) There is always some friction between the moving parts. Some of the energy that is put in is wasted as heat and sound, so it does not move the load.\n(f) Newton metre (N m)\n(g) Second class",
+   "tables": [
+    {
+     "caption": "Mechanisms",
+     "columns": [
+      "Mechanism",
+      "Input motion",
+      "Output motion",
+      "One use"
+     ],
+     "rows": [
+      [
+       "Rack and pinion",
+       "Rotary",
+       "",
+       ""
+      ],
+      [
+       "Cam and follower",
+       "Rotary",
+       "",
+       ""
+      ],
+      [
+       "Crank and slider",
+       "Rotary",
+       "",
+       ""
+      ],
+      [
+       "Screw thread",
+       "Rotary",
+       "",
+       ""
+      ],
+      [
+       "Windscreen wiper linkage",
+       "",
+       "",
+       "Car windscreen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A driver gear with 15 teeth turns at 240 rev/min. It meshes with a driven gear with 60 teeth. Calculate the gear ratio and the speed of the driven gear.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "In a compound gear train, gear A (20 teeth) drives gear B (40 teeth). Gear C (10 teeth) is on the same shaft as B and drives gear D (50 teeth). Calculate the overall gear ratio.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Explain the effect of placing an idler gear between a driver gear and a driven gear.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Name the pair of gears, shaped like cones, that turn the direction of drive through 90°.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Compare a belt and pulley with a chain and sprocket.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "A hand winch uses a worm and worm wheel. Explain why the load does not fall when the handle is released.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "A pinion with 20 teeth drives a rack that has 4 teeth in each centimetre. Calculate how far the rack moves when the pinion makes 6 revolutions.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Ratio = 60 ÷ 15 = 4, or 4 : 1 [1]",
+      "240 ÷ 4 [1]",
+      "= 60 rev/min [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "60/15",
+       "right": "4",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "240/4",
+       "right": "60",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "40 ÷ 20 = 2 [1]",
+      "50 ÷ 10 = 5 [1]",
+      "2 × 5 = 10, or 10 : 1 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "40/20",
+       "right": "2",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "50/10",
+       "right": "5",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "2*5",
+       "right": "10",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "The driven gear turns in the same direction as the driver [1]",
+      "The gear ratio, or speed of the driven gear, does not change [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Bevel gears [1]",
+      "Accept mitre gears."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: a belt can slip, but a chain cannot; a belt is quieter; a chain needs oil and a belt does not; a chain can transmit a larger force; a belt slips if the machine jams, which can protect the motor [3]",
+      "Give one mark for each comparison."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "The worm can turn the wheel, but the wheel cannot turn the worm [1]",
+      "so the weight of the load cannot drive the winch backwards [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 3,
+     "guidance": [
+      "20 × 6 = 120 teeth [1]",
+      "120 ÷ 4 [1]",
+      "= 30 cm [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "20*6",
+       "right": "120",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "120/4",
+       "right": "30",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Gear ratio = 60 ÷ 15 = 4, or 4 : 1\nSpeed of the driven gear = 240 ÷ 4 = 60 rev/min\n(b) First pair: 40 ÷ 20 = 2\nSecond pair: 50 ÷ 10 = 5\nOverall ratio = 2 × 5 = 10, or 10 : 1\n(c) The driven gear turns in the same direction as the driver gear. The idler does not change the gear ratio, so the speed is the same as before.\n(d) Bevel gears\n(e) A belt can slip on its pulley, but a chain cannot slip on its sprocket. A belt runs quietly, whereas a chain is noisier. A chain needs to be oiled, and a belt does not.\n(f) The worm can turn the worm wheel, but the wheel cannot turn the worm. The weight of the load therefore cannot turn the handle, and the load stays where it is.\n(g) Teeth moved = 20 × 6 = 120\nDistance = 120 ÷ 4 = 30 cm"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the part that rests on a cam and is moved by it.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Describe what a ratchet and pawl does in a winch.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Give two ways to reduce the wear between a cam and its follower.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Explain how a crank and slider moves the blade of a power hacksaw.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "A screw with a pitch of 4 mm raises a platform. The screw turns at 30 rev/min. Calculate the time that it takes to raise the platform by 60 mm. Give your answer in seconds.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Compare the movement of a follower on a pear-shaped cam with its movement on an eccentric (round, off-centre) cam during one revolution.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Follower [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Allows the drum to turn in one direction [1]",
+      "The pawl drops into the teeth and prevents it from turning back [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: use a roller follower; add oil or grease; make them from hard materials such as hardened steel; use a weaker spring [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "A motor turns the crank [1]",
+      "A connecting rod joins the crank to the slider that holds the blade [1]",
+      "The slider moves in a guide, so the blade moves backwards and forwards in a straight line [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "60 ÷ 4 = 15 turns [1]",
+      "15 ÷ 30 = 0.5 minutes [1]",
+      "0.5 × 60 = 30 seconds [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "60/4",
+       "right": "15",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "15/30",
+       "right": "0.5",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "0.5*60",
+       "right": "30",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 4,
+     "guidance": [
+      "Pear: the follower stays still for about half of the turn [1]",
+      "then rises and falls [1]",
+      "Eccentric: the follower rises and falls smoothly all the time [1]",
+      "with no period when it is still [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Follower\n(b) It lets the drum turn in one direction only. The pawl drops into the teeth of the ratchet wheel and stops it from turning back.\n(c) Use a follower with a roller, and put oil or grease on the surface of the cam.\n(d) A motor turns the crank. The crank is joined to the slider by a connecting rod. The slider is held in a guide, so the blade is pushed and pulled backwards and forwards in a straight line.\n(e) Number of turns = 60 ÷ 4 = 15\nTime = 15 ÷ 30 = 0.5 minutes\n0.5 × 60 = 30 seconds\n(f) On a pear-shaped cam, the follower stays still for about half of the turn, and then it rises and falls again. On an eccentric cam, the follower rises smoothly for half of the turn and falls smoothly for the other half. It is never still for a period of time."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the linkage that changes a push into a pull in the opposite direction.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name the linkage that keeps the trays of a toolbox level when it is opened.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What is the fulcrum of a lever?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "A force of 40 N is applied to a spanner at a distance of 0.3 m from the nut. Calculate the moment of the force.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "A lever lifts a load of 80 N that is 0.15 m from the fulcrum. The effort is applied on the other side, 0.6 m from the fulcrum. Calculate the effort that is needed to balance the load.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Reverse motion linkage [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Parallel motion linkage [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "The point about which it turns, or the pivot [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "40 × 0.3 [1]",
+      "= 12 N m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "40*0.3",
+       "right": "12",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Moment of the load = 80 × 0.15 = 12 N m [1]",
+      "Effort = 12 ÷ 0.6 [1]",
+      "= 20 N [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "80*0.15",
+       "right": "12",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "12/0.6",
+       "right": "20",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Reverse motion linkage\n(b) Parallel motion linkage\n(c) The point about which the lever turns\n(d) Moment = 40 × 0.3 = 12 N m\n(e) Moment of the load = 80 × 0.15 = 12 N m\nEffort = 12 ÷ 0.6 = 20 N"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What do the numbers 3 and 2 mean in the name of a 3/2 valve?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "State the purpose of the exhaust port of a valve.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "A cylinder has a piston with a radius of 20 mm. The air pressure is 0.5 N/mm². Calculate the force on the piston. Use π = 3.14.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Compare the operation of a single-acting cylinder with that of a double-acting cylinder.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(e)",
+     "text": "A bus door must close a few seconds after the driver presses a button. Describe how a flow control valve and a reservoir can be used to produce this delay.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(f)",
+     "text": "A pneumatic press stamps metal badges. Two 3/2 push button valves are connected in series so that the press works only when both are pressed. Explain how this arrangement works and why it protects the operator.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "It has three ports and two positions [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "To let the used air out of the cylinder when the valve is released [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Area = 3.14 × 20 × 20 = 1256 mm² [1]",
+      "0.5 × 1256 [1]",
+      "= 628 N [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3.14*20*20",
+       "right": "1256",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "0.5*1256",
+       "right": "628",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "Single-acting: air pushes the piston in one direction only [1]",
+      "and a spring returns it [1]",
+      "Double-acting: air pushes the piston out and in, through two ports [1]",
+      "so there is a useful force in both directions, but it uses more air [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 5,
+     "guidance": [
+      "When the button is pressed, air passes through the flow control valve [1]",
+      "The valve restricts the flow, so air enters the reservoir slowly [1]",
+      "The pressure in the reservoir builds up over several seconds [1]",
+      "When the pressure is high enough, it operates a pilot valve that sends air to the cylinder and closes the door [1]",
+      "The delay is increased by closing the flow control valve further or by using a larger reservoir [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "The output of the first valve is connected to the input of the second.",
+      "If only one button is pressed, no air reaches the cylinder.",
+      "If both are pressed at the same time, air passes through both valves and the piston moves out.",
+      "This is an AND circuit.",
+      "The buttons are placed apart, so the operator must use both hands.",
+      "Neither hand can be under the press when it closes.",
+      "If one button is released, the air escapes through the exhaust and the spring returns the piston.",
+      "A guard could still be needed, because another person could reach into the press."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Explains clearly how the series circuit works and how it protects the operator, with accurate use of terms such as AND, exhaust or port."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Explains either the circuit or the safety benefit clearly, or both in outline."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Makes one or two simple statements about the valves or about safety."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The valve has three ports and two positions.\n(b) It lets the air out of the cylinder when the valve is released.\n(c) Area = 3.14 × 20 × 20 = 1256 mm²\nForce = 0.5 × 1256 = 628 N\n(d) In a single-acting cylinder, air pushes the piston out and a spring pushes it back when the air escapes. A double-acting cylinder has a port at each end, and air pushes the piston in both directions. It can therefore do work on both strokes, but it uses more air.\n(e) When the driver presses the button, air flows through the flow control valve. The valve lets only a little air through, so the reservoir fills slowly. The pressure in the reservoir rises for several seconds. When it is high enough, it operates a pilot valve, which sends main air to the cylinder, and the door closes. The delay can be made longer by closing the flow control valve a little more, or by using a larger reservoir.\n(f) The two valves are connected in series, so the output of the first is joined to the input of the second. If the operator presses only one button, the air cannot pass through both valves and the press does not move. When both buttons are pressed at the same time, air flows through both valves into the cylinder and the piston moves out to stamp the badge. This is called an AND circuit.\n\nThe buttons are placed some distance apart, so the operator has to use both hands. This means that neither hand can be under the press when it comes down. If the operator lets go of either button, the air in the cylinder escapes through the exhaust port and the piston moves back. The operator could not hold one button down and use the other hand to straighten a badge. A guard would still be sensible, because another person could reach in."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A machine polishes a tray by moving a pad backwards and forwards until a lever valve is turned off. It has a double-acting cylinder, a 5/2 pilot-operated valve and two roller trip valves. Describe how the parts are connected and how the machine works.",
+     "marks": 9,
+     "answerLines": 18
+    },
+    {
+     "label": "(b)",
+     "text": "Give three reasons why a robot might be used to load metal sheets into a press.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "A robot arm picks up glass bottles from a conveyor and puts them into a crate. Describe how the gripper could be operated by a pneumatic cylinder and how sensors and a controller would be used.",
+     "marks": 8,
+     "answerLines": 16
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 9,
+     "guidance": [
+      "Main air is connected to the 5/2 valve [1]",
+      "Its two outputs are connected to the two ends of the cylinder [1]",
+      "A roller valve is placed at each end of the stroke [1]",
+      "The output of each roller valve is connected to one of the pilot ports of the 5/2 valve [1]",
+      "When the lever valve is on, a signal makes the 5/2 valve change over and the piston moves out [1]",
+      "At the end of its stroke, the piston presses the second roller valve, which sends a signal to the other pilot port [1]",
+      "The 5/2 valve changes over and the piston moves back [1]",
+      "When it is fully in, it presses the first roller valve and the cycle repeats [1]",
+      "Turning off the lever valve, which is in series with the first roller valve, stops the machine at the end of the cycle [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: the edges are sharp and the press is dangerous; sheets are heavy; the work is repetitive and people become tired; each sheet is placed accurately; it can work all day and night [3]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 8,
+     "guidance": [
+      "A small double-acting cylinder is fixed at the end of the arm [1]",
+      "The piston moves a linkage that closes and opens the two fingers [1]",
+      "The fingers have rubber pads, so the glass is held firmly and not scratched [1]",
+      "A pressure regulator limits the force so that the bottle does not break [1]",
+      "A sensor, such as a light beam, detects a bottle on the conveyor and sends a signal to the controller [1]",
+      "The controller operates a solenoid valve, which sends air to close the gripper [1]",
+      "A pressure or touch sensor confirms that the bottle is held before the arm moves [1]",
+      "At the crate, the controller changes the valve over and the gripper opens [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Main air is connected to the 5/2 valve, and the two outputs of this valve are connected to the two ends of the cylinder. A roller trip valve is fixed at each end of the stroke. The output of each roller valve goes to one of the pilot ports of the 5/2 valve. The lever valve is connected in series with the roller valve at the start of the stroke.\n\nThe piston begins fully in, so it is pressing the first roller valve. When the lever valve is turned on, air passes through both valves to the pilot port. The 5/2 valve changes over and sends the piston out. At the end of the stroke, the piston presses the second roller valve. This sends a signal to the other pilot port, so the 5/2 valve changes over again and the piston moves back. When it is fully in, it presses the first roller valve, and the cycle begins again. If the lever valve is turned off, no signal can pass through the first roller valve, so the machine stops with the piston in.\n(b) The sheets are heavy and have sharp edges, so people could be injured. The robot places each sheet in exactly the same position. It can also work through the night without becoming tired.\n(c) A small double-acting cylinder is fixed at the end of the arm. Its piston moves a linkage that opens and closes two fingers. The fingers have rubber pads so that they grip the glass without scratching it. A pressure regulator keeps the air pressure low enough to prevent the bottle from breaking.\n\nA light beam across the conveyor detects a bottle and sends a signal to the controller. When the arm is in position, the controller switches on a solenoid valve, and air closes the gripper. A touch sensor in one finger tells the controller that the bottle is held, and only then does the arm move. When the bottle is in the crate, the controller changes the valve over and the gripper opens."
+  }
+ ]
+}
