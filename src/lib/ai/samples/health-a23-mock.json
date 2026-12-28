@@ -1,0 +1,632 @@
+{
+ "subject": "ccea-health-and-social-care",
+ "unit": "A2 3",
+ "kind": "mock",
+ "marks": 120,
+ "minutes": 120,
+ "plan": {
+  "title": "Providing services: practice paper",
+  "instructions": [
+   "Answer all three questions.",
+   "Read each source before you answer the question that follows it. Refer to the person or service it describes where you are asked to.",
+   "Quality of written communication is assessed in parts worth 6 marks or more."
+  ],
+  "caseStudies": [
+   {
+    "title": "Source A: The Harbour Hub",
+    "body": [
+     "The Harbour Hub opened three years ago in a former supermarket. A GP practice, a pharmacy, district nurses, a social work team and a physiotherapist share the building. Patients can also see an adviser from a debt charity on Tuesdays. The trust says that visits to the emergency department from this part of the town have fallen.",
+     "Not everyone is satisfied. The nurses and the social workers still use separate computer systems, and two of the four consulting rooms are empty because of vacancies. People from the villages say that there is only one bus a day."
+    ],
+    "tables": []
+   },
+   {
+    "title": "Source B: Amira and Yusuf",
+    "body": [
+     "Amira arrived in Northern Ireland eight months ago with her son Yusuf, who is five. They live in one room in a hostel. Amira has some English but finds official letters difficult. She has headaches and does not sleep. Yusuf hardly speaks at nursery and wets the bed.",
+     "A health visitor has asked the GP to refer Yusuf to speech and language therapy. The letter says that the waiting time is about a year. Amira missed one appointment because she did not understand that the clinic had moved."
+    ],
+    "tables": []
+   },
+   {
+    "title": "Source C: Oakmount House",
+    "body": [
+     "Oakmount House is a private nursing home with forty residents. At its last inspection the inspectors praised the food and the activities but found that medicine records were incomplete and that some call bells were not answered for twenty minutes. Four nurses had left within a year, and agency staff were on duty on most nights.",
+     "The new manager, Paul Hanna, has eight weeks to send the regulator an improvement plan. Several relatives have asked to meet him. A care assistant has told him in private that she is afraid to report mistakes."
+    ],
+    "tables": []
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Legislation and policy",
+      "commandWord": "Explain",
+      "focus": "Explain how the welfare state tried to deal with poor health after the Second World War."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Provision and funding",
+      "commandWord": "Describe",
+      "focus": "Describe the role of the voluntary sector in providing health and social care."
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Provision and funding",
+      "commandWord": "Explain",
+      "focus": "Explain what is meant by integrated care."
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Provision and funding",
+      "commandWord": "Explain",
+      "focus": "Explain how an ageing population affects the funding of care."
+     },
+     {
+      "label": "(e)",
+      "marks": 9,
+      "topic": "Team working",
+      "commandWord": "Analyse",
+      "focus": "Analyse how team working at the Harbour Hub may benefit service users, and what may prevent it from working well."
+     },
+     {
+      "label": "(f)",
+      "marks": 18,
+      "topic": "Provision and funding",
+      "commandWord": "Evaluate",
+      "focus": "Evaluate the move from hospital care to care in the community, making reference to the Harbour Hub."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Roles of practitioners",
+      "commandWord": "Describe",
+      "focus": "Describe the role of a health visitor in supporting children under five."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Access and barriers",
+      "commandWord": "Explain",
+      "focus": "Explain the difference between self-referral, professional referral and third-party referral."
+     },
+     {
+      "label": "(c)",
+      "marks": 9,
+      "topic": "Access and barriers",
+      "commandWord": "Analyse",
+      "focus": "Analyse the barriers that Amira and Yusuf face when they try to use services."
+     },
+     {
+      "label": "(d)",
+      "marks": 12,
+      "topic": "Roles of practitioners",
+      "commandWord": "Discuss",
+      "focus": "Discuss how different practitioners could work with Amira and Yusuf to meet their needs."
+     },
+     {
+      "label": "(e)",
+      "marks": 15,
+      "topic": "Legislation and policy",
+      "commandWord": "Discuss",
+      "focus": "Discuss how legislation and policy can protect service users from unfair treatment."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": 2,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Quality assurance",
+      "commandWord": "Explain",
+      "focus": "Explain the purpose of inspecting a nursing home."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Quality assurance",
+      "commandWord": "Explain",
+      "focus": "Explain why incomplete medicine records are dangerous for residents."
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Quality assurance",
+      "commandWord": "Describe",
+      "focus": "Describe how a code of practice guides the work of a nurse or a social care worker."
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Roles of practitioners",
+      "commandWord": "Explain",
+      "focus": "Explain why the care assistant may be afraid to report mistakes."
+     },
+     {
+      "label": "(e)",
+      "marks": 15,
+      "topic": "Quality assurance",
+      "commandWord": "Evaluate",
+      "focus": "Evaluate the actions that Paul Hanna could include in his improvement plan for Oakmount House."
+     },
+     {
+      "label": "(f)",
+      "marks": 12,
+      "topic": "Quality assurance",
+      "commandWord": "Discuss",
+      "focus": "Discuss how feedback from service users and their families can improve the quality of services."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain how the welfare state tried to deal with poor health after the Second World War.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Describe the role of the voluntary sector in providing health and social care.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Explain what is meant by integrated care.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Explain how an ageing population affects the funding of care.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Analyse how team working at the Harbour Hub may benefit service users, and what may prevent it from working well.",
+     "marks": 9,
+     "answerLines": 19
+    },
+    {
+     "label": "(f)",
+     "text": "Evaluate the move from hospital care to care in the community, making reference to the Harbour Hub.",
+     "marks": 18,
+     "answerLines": 37
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Beveridge Report of 1942 described five giants, including disease and want [1]",
+      "National Health Service set up in 1948, care free at the point of use [1]",
+      "Paid from taxation; or other measures, benefits, housing, improved health of the poor [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Non-profit organisations funded by donations, grants or contracts [1]",
+      "Provide services, for example advice, day care or helplines, often for a particular group [1]",
+      "Campaign, research or fill gaps left by statutory services [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Health and social care services work together or under one organisation [1]",
+      "Service users do not have to repeat information or go from one service to another [1]",
+      "Example or benefit, for example in Northern Ireland the trusts are responsible for both [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "More people with long-term illness need care for longer [1]",
+      "Higher cost of medicines, home care and beds [1]",
+      "Smaller share of working people to pay taxes, so harder choices or new ways of paying [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 9,
+     "guidance": [
+      "Benefits: one building, quick referral, shared knowledge, whole person (debt adviser), less duplication, fewer emergency visits; example of older patient seen by nurse, physiotherapist and social worker.",
+      "Barriers: separate computer systems, vacancies, different training and priorities, confidentiality, lack of leadership, heavy workloads.",
+      "Consequences: information lost, delay, risk to children or adults.",
+      "Ways to improve: shared records, joint meetings, key worker.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Accurate and detailed knowledge that is applied fully to the question or scenario. Points are developed and organised clearly, with correct specialist terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Adequate knowledge with some development. Application to the question or scenario is uneven."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic knowledge, listed or general, with little development or application."
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 18,
+     "guidance": [
+      "Policy: treat people as near home as possible; Transforming Your Care (2011), Bengoa report (2016) in general terms; earlier closure of long-stay hospitals.",
+      "Benefits for users: familiar surroundings, independence, less infection, contact with family, quicker access; evidence from Hub.",
+      "Benefits for system: frees beds, may cost less, prevention.",
+      "Problems: staff shortages, home care not available, burden on informal carers, isolation, rural access (one bus), IT systems, quality harder to monitor; hospital still needed for emergencies and specialist care; double running costs.",
+      "Different groups: older people, mental illness, children, disabled people.",
+      "Practitioners: new roles, travel, lone working.",
+      "Conditions for success; supported judgement.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "15–18",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 3",
+       "marks": "11–14",
+       "descriptor": "Good knowledge with more than one side developed and applied, leading to a judgement that has some support."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) In his report of 1942 Beveridge described five “giants” that had to be defeated, and disease was one of them. The National Health Service began in 1948 and offered treatment that was free when people needed it. It was paid for from taxes, so people no longer had to put off a visit to the doctor because of the cost.\n(b) Voluntary organisations do not aim to make a profit. They are paid for by donations, grants and contracts with the trusts. They offer services such as advice, support groups and transport for a particular group of people, and they also campaign for better treatment and pay for research.\n(c) Integrated care means that health and social services are planned and delivered together. In Northern Ireland the trusts are responsible for both. An older person who leaves hospital can therefore have nursing and home care arranged by one organisation and should not have to explain the same things to several people.\n(d) As more people live beyond the age of eighty, more of them have several illnesses and need help every day. This raises the cost of medicines, home care and nursing homes. At the same time there are fewer people of working age to pay taxes for each older person, so governments have to find more money or to limit services.\n(e) When several professions share a building they can deal with the whole person. A man who has fallen may see the physiotherapist after his GP on the same morning, and a district nurse can ask a social worker about home care simply by walking down the corridor. He does not have to tell his story three times or wait for letters. Even the adviser from the debt charity can improve health, because worry about money often causes stress and poor sleep. The fall in visits to the emergency department suggests that problems are being dealt with earlier, although the source does not prove that the Hub is the only reason.\n\nBeing in the same building is not the same as being a team, however. The nurses and the social workers use separate computer systems. A nurse may not know that a social worker is already concerned about a family, or both may arrange the same service. In a case of abuse such a gap could be dangerous, and inquiries into serious cases have often found that information was not shared.\n\nThe empty consulting rooms are a second problem. When posts are vacant, the other staff have more patients and less time for meetings, and it is usually the meetings that are cancelled first. Professionals have also been trained in different ways. A doctor may think first of treatment, while a social worker thinks of the person's rights. This can lead to better decisions if they respect one another, but it can also lead to conflict.\n\nThe Hub therefore offers good conditions for team working but does not guarantee it. A shared record system, a short joint meeting each week and a key worker for people with complicated needs would help to turn a shared building into a real team.\n(f) For many years governments have tried to move care out of hospitals. Large institutions for people with mental illness or learning disabilities have been closed, and in Northern Ireland several reports have recommended that people should be treated as close to home as possible. The Harbour Hub is an example of this policy.\n\nThere are good arguments for it. Most people prefer to be at home. They can keep their routines, see their families and stay more independent, and they are not exposed to hospital infections. Older people who lie in a hospital bed for weeks may lose the strength to walk. Care in the community may also prevent illness. If somebody with diabetes is seen regularly by a nurse, a foot ulcer can be treated before it becomes an emergency. At the Hub, GP, pharmacy, nurses and social workers are in one place, and the number of visits to the emergency department has fallen. The system benefits too, because a hospital bed is very expensive and is then free for somebody who really needs it.\n\nOn the other hand, the policy works only if the services really exist. Two of the four rooms at the Hub are empty because there are not enough staff. In many areas patients who are well enough to go home have to stay in hospital because no home care worker can be found. If they are sent home without enough support, relatives have to do the work. They may have to give up their jobs and may become ill themselves. In this way costs are not removed but moved from the state to families.\n\nAccess is another problem. A hospital is often in a city with good transport, while people in the villages have only one bus a day to the Hub. For them community care may be further away than the policy suggests. Somebody who lives alone may also be lonelier at home than on a ward. It is more difficult to check the quality of care behind hundreds of front doors than in one building, and nurses who visit alone may be at risk.\n\nThe effects are not the same for all groups. For people with learning disabilities the closure of institutions has generally been a great improvement, since they can live in ordinary houses and have more choice. Results for people with severe mental illness have been more mixed. Some have a much better life, but others have lost contact with services and have become homeless. Patients who need an operation or intensive care will always need hospitals, and if beds are closed too early the pressure on those that are left becomes too great.\n\nThe policy also changes the work of practitioners. District nurses now give treatment that used to be given on a ward, and they need training, equipment and time for this. As long as nurses and social workers cannot see each other's records, some of the advantages are lost.\n\nOverall I believe that the move to the community is right in principle, because it agrees with what most people want and may prevent serious illness. It should not be seen as a cheap solution, however. The Hub shows both sides. Where there are staff in the rooms, people are helped earlier, and where the rooms are empty the policy is only a promise. The money and the workers have to be in place in the community before hospital services are reduced, and rural transport has to be a part of the plan."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the role of a health visitor in supporting children under five.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Explain the difference between self-referral, professional referral and third-party referral.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Analyse the barriers that Amira and Yusuf face when they try to use services.",
+     "marks": 9,
+     "answerLines": 19
+    },
+    {
+     "label": "(d)",
+     "text": "Discuss how different practitioners could work with Amira and Yusuf to meet their needs.",
+     "marks": 12,
+     "answerLines": 25
+    },
+    {
+     "label": "(e)",
+     "text": "Discuss how legislation and policy can protect service users from unfair treatment.",
+     "marks": 15,
+     "answerLines": 31
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Qualified nurse or midwife who visits families at home and in clinics [1]",
+      "Checks growth and development; advises on feeding, sleep, safety, immunisation [1]",
+      "Identifies problems and refers, for example to speech therapy or social services [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Self: person contacts the service directly [1]",
+      "Professional: a practitioner such as a GP refers [1]",
+      "Third party: someone else, such as a relative, neighbour or teacher, contacts the service [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 9,
+     "guidance": [
+      "Language: letters, explaining symptoms; missed appointment.",
+      "Information: does not know the system, moved clinic, rights.",
+      "Waiting time: one year is a long time for a child of five; speech and school.",
+      "Emotional: trauma, tiredness, fear of officials; stigma about mental health.",
+      "Practical: transport, cost, hostel, no childcare, change of address.",
+      "Cultural: expectations, male doctor, attitudes to bed-wetting; discrimination.",
+      "Links and consequences.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Accurate and detailed knowledge that is applied fully to the question or scenario. Points are developed and organised clearly, with correct specialist terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Adequate knowledge with some development. Application to the question or scenario is uneven."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic knowledge, listed or general, with little development or application."
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 12,
+     "guidance": [
+      "GP: physical check, Amira's headaches and sleep, referral, mental health.",
+      "Health visitor: key contact, development, bed-wetting, parenting, link with others.",
+      "Speech and language therapist: assessment, activities for home and nursery while waiting.",
+      "Nursery teacher or early years worker: play, language, friends, observation.",
+      "Social worker: housing, support, safeguarding; asylum support in general.",
+      "Interpreter; counsellor or child mental health service; voluntary groups for refugees.",
+      "Team: shared plan, consent, confidentiality, one key worker.",
+      "Difficulties: waiting lists, trust, culture. Judgement on priority.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 15,
+     "guidance": [
+      "Examples in general terms: equality laws on race, sex, disability, age, sexual orientation, religion; Section 75 of the Northern Ireland Act 1998; Human Rights Act 1998; Children (NI) Order 1995; data protection; mental capacity and health and safety.",
+      "How they protect: rights, duties on providers, reasonable adjustments, complaints, courts, Equality Commission, Children's Commissioner; paramountcy of the child.",
+      "Effect on practice: policies, training, interpreters, consent, confidentiality, inspections.",
+      "Limits: people do not know rights, cost and stress of complaints, attitudes, lack of resources, laws differ or are out of date, enforcement; rights in conflict.",
+      "Judgement: necessary but not sufficient.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "13–15",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Good knowledge with more than one side developed and applied, leading to a judgement that has some support."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A health visitor is a nurse or midwife with extra training who visits families with young children. He or she checks how a child is growing and developing and gives advice on feeding, sleep and immunisation. If there is a concern the health visitor refers the child to another service, as happened with Yusuf.\n(b) In self-referral a person contacts the service, for example by making an appointment with a dentist. A professional referral is made by a practitioner, such as a GP who writes to a hospital. In a third-party referral somebody else, for example a neighbour or a teacher, asks for help for the person.\n(c) Language is the first barrier. Amira speaks some English, but a letter from a hospital is full of difficult words, and she missed an appointment because she did not understand that the clinic had moved. Some services take a person off the list after a missed appointment, so a simple misunderstanding could cost Yusuf many months. It is also hard to describe headaches or fears in a foreign language, and a doctor may not realise how serious they are.\n\nShe also does not know how the system works. In her own country people may go directly to a hospital, and here she has to be referred. She may not know that she can ask for an interpreter. Living in a hostel makes things worse, because post can be lost and the family may be moved at any time.\n\nThere are emotional barriers as well. Her headaches and lack of sleep and Yusuf's silence may be signs of what they have been through. A person who is exhausted finds it difficult to fill in forms and to keep asking. She may be afraid that a problem will be used against her, or she may be ashamed of the bed-wetting.\n\nFinally there is a barrier that has nothing to do with them. A waiting time of a year is long for anyone, but at five a child is about to start school, and if he cannot speak to others he may fall behind and have no friends. The barriers strengthen each other. The long wait increases her stress, stress makes it harder to deal with letters, and a missed letter may lead to an even longer wait.\n(d) The health visitor already knows the family and would be a good key worker. She can visit them in the hostel, talk to Amira about sleep and bed-wetting without blaming anyone, and make sure that appointments and letters are understood. Because she sees them regularly, Amira may slowly begin to trust her.\n\nThe GP should see Amira herself and not only her son. Her headaches might have a physical cause, but they may also be connected with stress or with what she has experienced. With an interpreter the GP can ask about this carefully and refer her for counselling if she wishes. It is not good practice to use a child or a friend as an interpreter for such a conversation.\n\nA speech and language therapist will have to find out why Yusuf hardly speaks. He may be shy, he may be learning a new language, or there may be a real delay. As the wait is long, the therapist could give the nursery some advice at once. The early years workers see him every day. They can use pictures, songs and play in small groups and can find another child to be his partner. They should tell the health visitor what they notice.\n\nA social worker could help the family to apply for better housing and could check that they receive the support to which they are entitled. Voluntary groups for refugees can offer English classes and company, and there Amira could meet people who speak her language.\n\nThese practitioners will help only if they work together. They need Amira's permission to share information, and one plan is better than five separate ones. There may be difficulties. Counselling and therapy have waiting lists, and Amira may be afraid of social workers. She should be asked what she needs most.\n\nI think that a safe home and somebody whom she trusts come first. If Amira begins to sleep and feels less alone, Yusuf will probably also become calmer, and then the work of the therapist and the nursery will have a better chance.\n(e) Laws give people rights and tell organisations what they have to do. In Northern Ireland there are separate laws against discrimination because of race, sex, disability, age, sexual orientation and religious belief. A clinic may not refuse a patient because of the colour of his skin, and it has to make reasonable adjustments for a person who uses a wheelchair or is deaf. Under Section 75 of the Northern Ireland Act 1998 public bodies must also think about equality of opportunity whenever they plan a service. For Amira this could mean that letters are available in her language or that an interpreter is provided.\n\nThe Human Rights Act 1998 protects, among other things, the right to respect for private and family life and the right not to be treated in a degrading way. This matters in care homes, for example when a resident is washed or when decisions are made about where a couple will live. The Children (NI) Order 1995 says that the welfare of the child must come first. Data protection laws mean that Yusuf's records may not be shown to people who have no reason to see them.\n\nLaws have an effect on everyday practice through the policies of each organisation. Staff are trained in equality, there are rules about consent and confidentiality, and there is a procedure for complaints. If somebody is still treated badly, he or she can ask for help from the Equality Commission or the ombudsman, or can go to court. The fact that this is possible makes managers more careful.\n\nThere are limits, however. A right is of little use to people who do not know that they have it. Someone who has been in the country for only a few months, or an older person with dementia, will probably not make a formal complaint. Going to court takes time, money and strength. Some people are afraid that they will be treated worse if they complain about the staff on whom they depend.\n\nA law can also not change attitudes by itself. A receptionist who sighs when a patient does not speak English well has broken no law, but the patient may not come back. Lack of money is another problem. A policy may promise interpreters or a quick assessment, but a waiting time of a year shows that a promise and a service are not the same thing. Rights may even conflict, for example when a social worker has to choose between a parent's right to family life and a child's safety.\n\nIn my view legislation is necessary, because without it people would depend on the goodwill of whoever happened to be on duty. It sets a minimum standard and gives victims a weapon. It is not sufficient. It protects people best when service users are told about their rights in a language that they understand, when staff are trained and when managers act on complaints. Good policy without resources and without the right attitude remains words on paper."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain the purpose of inspecting a nursing home.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why incomplete medicine records are dangerous for residents.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Describe how a code of practice guides the work of a nurse or a social care worker.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why the care assistant may be afraid to report mistakes.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Evaluate the actions that Paul Hanna could include in his improvement plan for Oakmount House.",
+     "marks": 15,
+     "answerLines": 31
+    },
+    {
+     "label": "(f)",
+     "text": "Discuss how feedback from service users and their families can improve the quality of services.",
+     "marks": 12,
+     "answerLines": 25
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Checks that minimum standards are met [1]",
+      "Protects residents from poor care or abuse [1]",
+      "Leads to improvement, or gives families information through published reports [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Staff cannot be sure what has been given [1]",
+      "Dose may be missed or given twice [1]",
+      "Harm, for example pain, collapse or death; greater with agency staff who do not know residents [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Sets out standards of behaviour and values, for example dignity, confidentiality [1]",
+      "Worker must be registered and keep to it, for example with the NMC or the Northern Ireland Social Care Council [1]",
+      "Breaking it may lead to discipline or removal from the register [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Fear of losing her job or being blamed [1]",
+      "Fear of colleagues' reaction or bullying [1]",
+      "Believes nothing will change, or does not know the whistle-blowing procedure [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 15,
+     "guidance": [
+      "Actions: medicine audit, training, double signatures or electronic records; call bell monitoring, staffing at busy times; recruit and keep permanent nurses, pay, supervision, exit interviews; fewer agency workers or the same ones; whistle-blowing policy and open culture; relatives' meeting, residents' committee, complaints; keep strengths in food and activities; timetable, responsible person, review.",
+      "Evaluate each: speed, cost, effect, risk; eight weeks.",
+      "Priorities: medicines and call bells are safety; staffing is the cause.",
+      "Evidence: how will he know? weekly data.",
+      "Judgement.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "13–15",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Good knowledge with more than one side developed and applied, leading to a judgement that has some support."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 12,
+     "guidance": [
+      "Methods: questionnaires, meetings, suggestion box, interviews, complaints, online reviews, advocates, residents' committee.",
+      "Benefits: shows what matters to users, early warning, empowers, better relationships, ideas, evidence for managers.",
+      "Limits: fear, illness, dementia, language, low response, only extremes reply, may be ignored; users cannot judge clinical quality.",
+      "Conditions: anonymous, easy to use, acted on, results reported; combine with inspection and audits.",
+      "Example from source or own. Judgement.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Inspectors check whether a home reaches the minimum standards, for example for staffing and medicines. This protects residents, many of whom cannot complain for themselves. The published report helps families to choose a home and tells the manager what has to be improved.\n(b) If a dose has not been recorded, the next nurse cannot know whether it was given. The resident may miss an important tablet or receive it twice. With drugs for the heart or for diabetes this can be fatal, and agency nurses who do not know the residents are more likely to make such a mistake.\n(c) A code of practice says how a professional should behave, for example by respecting dignity and keeping information confidential. Nurses are registered with the Nursing and Midwifery Council and social care workers with the Northern Ireland Social Care Council. Anyone who breaks the code may lose the right to work in the profession.\n(d) She may think that she will be blamed or will lose her job. Her colleagues might call her disloyal and stop speaking to her. If earlier reports were ignored she may also believe that nothing will change.\n(e) The most urgent point is medicine, because mistakes can kill. Paul could introduce a check at the end of every shift, in which two members of staff compare the records with the medicines that are left. This costs almost nothing and can start tomorrow. An electronic system would be safer still, since it gives a warning when a dose has not been signed for, but it is expensive, and staff have to be trained. It would probably not be ready within eight weeks. He could therefore start with the simple check and include the electronic system as a later goal.\n\nCall bells are also a question of safety. A resident who waits for twenty minutes may try to go to the toilet alone and fall. If the bell system records times, Paul can find out when the delays occur. Perhaps they happen mainly at night or when breakfast is served, and then he can change the rota. This is better than simply telling staff to be quicker, which would only make them more stressed.\n\nBehind both problems there is a shortage of permanent staff. Four nurses have left, and agency workers do not know the residents. Paul should ask why people leave. Higher pay would help but would be costly for the owners. Regular supervision, fair rotas and the chance to gain qualifications cost less and also matter to staff. Recruiting nurses takes months, so in the meantime he should ask the agency to send the same people each time. This action deals with the cause, although its effect will not be seen immediately.\n\nThe care assistant's words show that the culture of the home must change as well. If staff are afraid to report mistakes, Paul will hear of them only from inspectors. He should explain the whistle-blowing policy, thank people who report problems and treat an error first as something from which everybody can learn. Some staff may not believe him at the beginning, and it will take time to build trust. He also has to protect the care assistant's name.\n\nMeeting the relatives would show that he has nothing to hide. They may be angry, but they often notice things that inspectors do not see, and a monthly meeting would allow him to report on progress. He should not forget what is good. The food and activities were praised, and they should not be cut in order to pay for other changes.\n\nIn my judgement the plan should have two levels. In the first week he must introduce the medicine check and the monitoring of call bells, because residents are at risk now. Over the following months staffing and an open culture are the most important actions, because without them the same faults will come back after the inspectors have gone. A plan that dealt only with records might satisfy the regulator, but it would not solve the real problem.\n(f) People who use a service know things that managers do not. Records can show that a meal was served at one o'clock, but only the resident can say that it was cold. Feedback therefore tells an organisation what really matters to people, and it can be an early warning. If three families complain that bells are not answered, a manager can act before somebody falls.\n\nThere are many ways of collecting it. A questionnaire is cheap and can be anonymous. A residents' committee allows discussion and may produce new ideas, for example for the menu. Relatives' meetings are helpful in a home like Oakmount, where some residents have dementia. Complaints should also be seen as feedback and not as attacks. When people are asked for their opinion and see that something changes, they feel respected and have more control over their lives.\n\nThere are problems too. Residents may be afraid that staff will treat them badly if they criticise them. Others are too ill, do not speak English well or do not want to seem ungrateful. In surveys it is often only the very satisfied and the very angry who reply. A patient can say whether a nurse was kind but usually cannot judge whether the treatment was correct. For this reason feedback cannot replace inspections, audits and training.\n\nThe greatest danger is that nothing happens afterwards. If a suggestion box is never opened, people stop using it and trust the service even less than before. A good manager reports back, for example with a notice that says what residents asked for and what has been done.\n\nI believe that feedback is one of the most valuable tools for improving everyday care, because it starts from the experience of the person who receives it. It works best when several methods are used, when people can answer without fear and with help if they need it, and when managers combine it with professional checks. Without action it is worse than useless."
+  }
+ ]
+}
