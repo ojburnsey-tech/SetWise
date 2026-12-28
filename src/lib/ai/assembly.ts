@@ -22,7 +22,8 @@ export function toQuestion(subject: string, plan: Plan, index: number, g: Genera
     const part = g.parts[i];
     if (part.label !== p.label || part.marks !== p.marks) throw new QualityError();
     const { topic, commandWord } = partDetails(outline, p);
-    return { ...part, topic, commandWord };
+    const drawn = /^(Draw|Sketch)$/.test(commandWord ?? "") && part.answerLines >= 4;
+    return { ...part, topic, commandWord, ...(drawn ? { space: { kind: "box" as const } } : {}) };
   });
   let modelAnswer = g.modelAnswer ?? undefined;
   const markScheme = outline.parts.map((p, i) => {

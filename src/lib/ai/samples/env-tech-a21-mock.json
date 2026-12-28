@@ -1,0 +1,1198 @@
+{
+ "subject": "ccea-environmental-technology",
+ "unit": "A2 1",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 120,
+ "plan": {
+  "title": "Building and Managing a Sustainable Future: practice paper",
+  "instructions": [
+   "Answer all nine questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "The quality of your written communication is assessed in questions 3(d), 7 and 9."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Sustainability and future development",
+      "commandWord": "What",
+      "focus": "Sustainable development"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Sustainability and future development",
+      "commandWord": "Define",
+      "focus": "Ecological footprint"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Emerging technologies",
+      "commandWord": "Give",
+      "focus": "Advantages of tidal stream energy"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Emerging technologies",
+      "commandWord": "Describe",
+      "focus": "Electrochromic glass in a building"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Transport systems",
+      "commandWord": "Explain",
+      "focus": "Regenerative braking in a hybrid vehicle"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Waste management",
+      "commandWord": "Explain",
+      "focus": "Burning landfill gas"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Urban and rural development",
+      "commandWord": "State",
+      "focus": "Features of an eco-city"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Waste management",
+      "commandWord": "Calculate",
+      "focus": "Percentage recycled or composted"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Waste management",
+      "commandWord": "Explain",
+      "focus": "Effect of a landfill tax"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Waste management",
+      "commandWord": "Describe",
+      "focus": "Control of leachate at a landfill site"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Waste management",
+      "commandWord": "Describe",
+      "focus": "Stages of anaerobic digestion"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Waste management",
+      "commandWord": "Calculate",
+      "focus": "Volume of methane from a digester"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Waste management",
+      "commandWord": "Explain",
+      "focus": "Use of digestate on farmland"
+     },
+     {
+      "label": "(d)",
+      "marks": 6,
+      "topic": "Waste management",
+      "commandWord": "Compare",
+      "focus": "Anaerobic digestion and composting"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Managing contaminated land",
+      "commandWord": "Explain",
+      "focus": "Source, pathway and receptor"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Managing contaminated land",
+      "commandWord": "Name",
+      "focus": "Phytoextraction"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Managing contaminated land",
+      "commandWord": "Suggest",
+      "focus": "Disposal of plants that contain metals"
+     },
+     {
+      "label": "(d)",
+      "marks": 5,
+      "topic": "Managing contaminated land",
+      "commandWord": "Explain",
+      "focus": "Bioremediation of tar"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Hydrogen fuel cells",
+      "commandWord": "Name",
+      "focus": "Gas supplied to the cathode"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Hydrogen fuel cells",
+      "commandWord": "Suggest",
+      "focus": "Storage of hydrogen on a vehicle"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Hydrogen fuel cells",
+      "commandWord": "Calculate",
+      "focus": "Efficiency of a fuel cell"
+     },
+     {
+      "label": "(d)",
+      "marks": 7,
+      "topic": "Hydrogen fuel cells",
+      "commandWord": "Explain",
+      "focus": "Operation of a proton exchange membrane fuel cell"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Energy performance of buildings",
+      "commandWord": "Define",
+      "focus": "U-value"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Energy performance of buildings",
+      "commandWord": "State",
+      "focus": "Unit of U-value"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Energy performance of buildings",
+      "commandWord": "Calculate",
+      "focus": "Rate of heat loss before insulation"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Energy performance of buildings",
+      "commandWord": "Calculate",
+      "focus": "Rate of heat loss after insulation"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Energy performance of buildings",
+      "commandWord": "Explain",
+      "focus": "Ventilation in an airtight house"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 9,
+      "topic": "Transport systems",
+      "commandWord": "Evaluate",
+      "focus": "Battery electric and hydrogen buses"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Urban and rural development",
+      "commandWord": "Compare",
+      "focus": "Peak flow from two roofs"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Urban and rural development",
+      "commandWord": "Calculate",
+      "focus": "Percentage reduction in peak flow"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Urban and rural development",
+      "commandWord": "Why",
+      "focus": "Benefit of a lower peak flow"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Urban and rural development",
+      "commandWord": "Give",
+      "focus": "Other benefit of a green roof"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Urban and rural development",
+      "commandWord": "Name",
+      "focus": "Sustainable drainage feature"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Urban and rural development",
+      "commandWord": "Explain",
+      "focus": "Decentralised energy for a rural area"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 15,
+      "topic": "Emerging technologies",
+      "commandWord": "Discuss",
+      "focus": "Carbon capture and geo-engineering compared with cutting emissions"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is meant by sustainable development?",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Define the term ecological footprint.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Give two advantages of tidal stream turbines compared with wind turbines.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Describe how electrochromic glass can reduce the energy that an office building uses.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Explain why a hybrid car uses less fuel in town than a similar petrol car.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Explain why the methane from a landfill site is collected and burned.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "State two features of the design of an eco-city that reduce the use of cars.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Development that meets the needs of people today [1]",
+      "without reducing the ability of future generations to meet their own needs [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "The area of productive land and water that is needed [1]",
+      "to supply the resources that a person or population uses and to absorb its waste [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: tides can be predicted years ahead; water is much denser than air, so a smaller rotor can give the same power; the turbines are under water, so they are less visible [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "The glass becomes darker when a small voltage is applied [1]",
+      "so less heat from the Sun enters in summer and less energy is used for cooling [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "When it slows down, the motor acts as a generator and stores energy in the battery [1]",
+      "This energy is used when the car sets off, or the engine switches off in slow traffic [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Methane is a much stronger greenhouse gas than the carbon dioxide produced when it burns [1]",
+      "It can be used to generate electricity or heat, or it could explode if it built up [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: homes, shops and workplaces close together; frequent public transport; safe cycle routes and footpaths; limits on parking or car-free streets [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Development that meets the needs of people today without preventing future generations from meeting their own needs.\n(b) The area of productive land and water needed to supply the resources that a population uses and to absorb the waste that it produces.\n(c) Tides can be predicted years in advance, but wind cannot. Water is much denser than air, so a smaller rotor can give the same power.\n(d) When a small voltage is applied, the glass becomes darker. It lets in less heat from the Sun on hot days, so the building needs less air conditioning.\n(e) When the hybrid car slows down, its motor acts as a generator and charges the battery. The stored energy is used to set off again, so the engine does less work.\n(f) Methane has a much greater warming effect than the carbon dioxide that is formed when it burns. Burning it also releases energy, which can be used to generate electricity.\n(g) Homes, shops and workplaces are close together, so people can walk. There are also safe, separate cycle routes."
+  },
+  {
+   "stem": "The table shows how the household waste from the area of an invented council, Lisnadoran, was managed in one year.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the percentage of the household waste that was recycled or composted.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how a tax on each tonne of waste sent to landfill encourages councils to reduce it.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Describe how a modern landfill site is designed to prevent leachate from polluting groundwater.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Total = 50 000 tonnes [1]",
+      "21 400 + 9600 = 31 000 tonnes [1]",
+      "31 000 ÷ 50 000 × 100 = 62% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "21400+9600+12000+7000",
+       "right": "50000",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(21400+9600)/50000*100",
+       "right": "62",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Landfill becomes more expensive for each tonne that is sent [1]",
+      "so recycling, composting or energy recovery may cost less [1]",
+      "The council saves money by providing separate collections or advice to households, so less waste goes to landfill [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "The base and sides are lined with compacted clay and a strong plastic sheet [1]",
+      "Pipes in a layer of gravel collect the leachate, which is pumped out for treatment [1]",
+      "Each full cell is capped with clay or plastic to keep rain out, or boreholes are used to monitor the groundwater [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Total = 21 400 + 9600 + 12 000 + 7000 = 50 000 tonnes\nRecycled or composted = 31 000 tonnes\n31 000 ÷ 50 000 × 100 = 62%\n(b) The tax makes each tonne of landfill more expensive. Recycling or energy recovery may then be the cheaper choice. A council therefore has a reason to pay for separate food and recycling bins, because it saves the tax on every tonne that is kept out of landfill.\n(c) The site is lined with compacted clay and a thick plastic sheet. Above this, pipes in a layer of gravel collect the leachate, and it is pumped out and treated. When an area is full, it is covered with a cap that keeps rain out, so less leachate is formed.",
+   "tables": [
+    {
+     "caption": "Household waste in Lisnadoran",
+     "columns": [
+      "Method",
+      "Mass (tonnes)"
+     ],
+     "rows": [
+      [
+       "Recycling",
+       "21 400"
+      ],
+      [
+       "Composting",
+       "9600"
+      ],
+      [
+       "Energy recovery",
+       "12 000"
+      ],
+      [
+       "Landfill",
+       "7000"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how food waste is broken down by bacteria in the four stages of anaerobic digestion.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "A digester takes in 8 tonnes of food waste each day. Each tonne gives 120 m³ of biogas, which is 60% methane by volume. Calculate the volume of methane that is produced each day.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why digestate can replace some of the artificial fertiliser that is used on a farm.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "A council must choose how to treat the food waste that it collects from households. Compare anaerobic digestion with composting.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Hydrolysis: large molecules such as carbohydrates and proteins are broken down into sugars and amino acids [1]",
+      "Acidogenesis: these are changed to fatty acids and alcohols [1]",
+      "Acetogenesis: these are changed to acetic acid, hydrogen and carbon dioxide [1]",
+      "Methanogenesis: methane and carbon dioxide are produced [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "8 × 120 = 960 m³ [1]",
+      "960 × 0.60 = 576 m³ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "8*120",
+       "right": "960",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "8*120*0.60",
+       "right": "576",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "It contains nitrogen, phosphorus and potassium that plants can absorb [1]",
+      "so less artificial fertiliser is bought, and less energy is used to manufacture it [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Anaerobic digestion takes place in a sealed tank without oxygen, but composting needs a supply of air.",
+      "Digestion produces biogas for heat, electricity or vehicles, while composting releases its energy as low-temperature heat.",
+      "Both give a product that improves soil: liquid digestate or solid compost.",
+      "Food waste that includes meat must be composted in a closed vessel, which costs more than open rows.",
+      "A digester is expensive to build and needs skilled staff and a steady supply of waste.",
+      "Composting is simpler and can take woody garden waste, which digesters cannot break down.",
+      "Digestion takes a few weeks, and composting can take several months.",
+      "Leaks of methane from a digester would reduce the environmental benefit."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Makes several direct comparisons of the two methods, covering conditions, products and practical matters, with accurate science. Clear and well organised."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Makes some accurate comparisons, or describes both methods well with little comparison."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two simple facts about either method."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) In hydrolysis, large molecules such as carbohydrates, fats and proteins are broken down into smaller ones such as sugars. In acidogenesis, bacteria change these into fatty acids. In acetogenesis, the fatty acids are changed to acetic acid, hydrogen and carbon dioxide. Finally, in methanogenesis, other microorganisms use these to produce methane and carbon dioxide.\n(b) 8 × 120 = 960 m³ of biogas\n960 × 0.60 = 576 m³ of methane\n(c) Digestate still contains most of the nitrogen, phosphorus and potassium from the food waste. Plants need these nutrients, so the farmer can buy less artificial fertiliser.\n(d) Both methods use microorganisms to break down food waste, but the conditions are different. Anaerobic digestion takes place without oxygen in a sealed, heated tank. Composting needs oxygen, so the waste must be turned or have air blown through it.\n\nThe main advantage of digestion is that it produces biogas. The council could burn this to generate electricity and heat, and earn an income from it. In composting, the energy in the waste is lost as heat. Both methods also give a useful product. Digestate is mostly liquid and is spread on fields, while compost is solid and can be sold to gardeners.\n\nComposting is simpler and cheaper to set up, and it can deal with branches and other woody garden waste that a digester cannot break down. However, food waste may contain meat, so it must be composted in a closed vessel to kill harmful bacteria, and this adds to the cost. A digester is expensive to build and needs trained staff and a constant supply of waste. If methane leaked from it, the benefit to the climate would be smaller.\n\nFor a council that collects a large, steady amount of food waste, digestion makes better use of it because it recovers energy as well as nutrients."
+  },
+  {
+   "stem": "A developer plans to build houses on the site of an old gasworks beside a river. The soil contains tar and heavy metals.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain how the terms source, pathway and receptor could be applied to this site.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Name the process in which plants absorb metals through their roots and store them in their stems and leaves.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Suggest what should be done with these plants after they are harvested.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Explain how bioremediation could be used to treat the tar in the soil, and why the developer might prefer to dig out the soil instead.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Source: tar and heavy metals in the soil [1]",
+      "Pathway: the way in which they move, such as rain washing them through the soil or wind blowing dust [1]",
+      "Receptor: whatever may be harmed, such as the river, its wildlife or the future residents [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Phytoextraction [1]",
+      "Accept phytoremediation."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "They are burned in controlled conditions and the metal is recovered from the ash, or the ash is sent to a hazardous landfill site [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 5,
+     "guidance": [
+      "Bacteria or fungi use the hydrocarbons in the tar as food [1]",
+      "and break them down to less harmful substances such as carbon dioxide and water [1]",
+      "Conditions are improved, for example by adding air, nutrients or water, or the soil is turned [1]",
+      "It is slow, and may take months or years, so building would be delayed [1]",
+      "It does not break down heavy metals, but digging removes all of the pollution at once [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The source is the tar and heavy metals in the soil. A pathway is a route by which they can travel, such as rainwater that carries them through the soil. A receptor is something that could be harmed, such as fish in the river or children who play in the new gardens.\n(b) Phytoextraction\n(c) They should be burned in controlled conditions, so that the metals can be recovered from the ash.\n(d) Some bacteria can use the hydrocarbons in tar as food. They break them down to carbon dioxide and water, which are much less harmful. The process is faster if air and nutrients are added to the soil. However, it may still take many months, and the developer wants to start building. Bacteria cannot break down heavy metals either. Digging out the soil is expensive, but it removes both the tar and the metals in a few weeks."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the gas, other than hydrogen, that a fuel cell uses.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Suggest one reason why hydrogen is difficult to store on a vehicle.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "A fuel cell uses 1.0 kg of hydrogen, which stores 33 kWh of energy. The cell supplies 18 kWh of electrical energy. Calculate its efficiency.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Explain how a proton exchange membrane fuel cell produces an electric current from hydrogen.",
+     "marks": 7,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Oxygen [1]",
+      "Accept air."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "It has a very low density, so it must be kept at high pressure or very low temperature [1]",
+      "Accept it is highly flammable, or its small molecules leak easily."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Efficiency = 18 ÷ 33 × 100 [1]",
+      "= 54.5% [1]",
+      "Accept 55%."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "18/33*100",
+       "right": "54.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 7,
+     "guidance": [
+      "Hydrogen is supplied to the anode [1]",
+      "A platinum catalyst splits the hydrogen into protons and electrons [1]",
+      "The membrane allows protons to pass through it [1]",
+      "but it does not allow electrons to pass [1]",
+      "The electrons flow through an external circuit, which is the current [1]",
+      "Oxygen is supplied to the cathode [1]",
+      "Protons, electrons and oxygen combine there to form water [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Oxygen\n(b) It has a very low density, so it must be compressed to a high pressure in a strong tank.\n(c) Efficiency = 18 ÷ 33 × 100 = 54.5%\n(d) Hydrogen is supplied to the anode. A platinum catalyst splits each hydrogen molecule into protons and electrons. The membrane in the centre of the cell lets protons pass through, but it blocks electrons. The electrons therefore have to travel through an external circuit, and this flow is the electric current that drives the motor. Oxygen from the air is supplied to the cathode. The protons, the electrons and the oxygen combine there to form water, which is the only product."
+  },
+  {
+   "stem": "The walls of an old house have a total area of 96 m², not including doors and windows. Their U-value is 1.6. When insulation is added, the U-value falls to 0.30.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define the U-value of a wall.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "State the unit of U-value.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "The inside of the house is at 20 °C and the outside is at 5 °C. Calculate the rate of heat loss through the walls before the insulation is added.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Calculate the rate of heat loss through the walls after the insulation is added, for the same temperatures.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "The house is also made airtight. Explain why it should then have mechanical ventilation with heat recovery.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The rate of heat loss through one square metre of the wall [1]",
+      "when the temperature difference between its two sides is one degree [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "W/m²K [1]",
+      "Accept W m⁻² K⁻¹ or W/m²°C."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Heat loss = 1.6 × 96 × 15 [1]",
+      "= 2304 W [1]",
+      "Accept 2300 W."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1.6*96*15",
+       "right": "2304",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "0.30 × 96 × 15 = 432 W [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.30*96*15",
+       "right": "432",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Fresh air is needed to remove moisture and stale air, which would otherwise cause damp or poor health [1]",
+      "Heat from the air that leaves is transferred to the air that enters, so little energy is lost [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The rate at which heat is lost through one square metre of the wall for each degree of difference in temperature between the two sides.\n(b) W/m²K\n(c) Rate of heat loss = U × A × temperature difference\n= 1.6 × 96 × 15\n= 2304 W\n(d) 0.30 × 96 × 15 = 432 W\n(e) An airtight house has few draughts, so moisture and stale air build up and may cause mould. The system brings in fresh air and uses the warm air that is leaving to heat it, so little heat is wasted."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A bus company runs short routes in a city and long routes to country towns. It plans to replace all of its diesel buses. Evaluate whether it should choose battery electric buses or hydrogen fuel cell buses.",
+     "marks": 9,
+     "answerLines": 18
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 9,
+     "guidance": [
+      "Indicative content:",
+      "Neither type releases exhaust gases other than water vapour, so air quality in the city improves.",
+      "Battery buses use energy more efficiently, because making and compressing hydrogen wastes much of the electricity.",
+      "Running costs are therefore likely to be lower for battery buses.",
+      "The batteries are heavy, take hours to charge and limit the range, which matters on long routes and in cold weather.",
+      "Hydrogen buses can be refilled in minutes and travel further on one tank.",
+      "Hydrogen stations are expensive and few, but charging points can be fitted at the depot, although the electricity supply may need to be improved.",
+      "Most hydrogen is made from natural gas, which releases carbon dioxide. Hydrogen from electrolysis with renewable electricity avoids this.",
+      "The benefit of a battery bus also depends on how its electricity is generated.",
+      "Batteries need lithium and other metals from mines, and fuel cells need platinum.",
+      "A judgement that recognises the two types of route, such as battery buses in the city and hydrogen or a trial on long routes."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Evaluates both types in detail, with accurate science on energy, range, emissions and infrastructure, and reaches a judgement that takes account of the two kinds of route. Well organised, with accurate use of terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Explains several advantages and disadvantages of both types, with some application to the company and a simple judgement."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Describes one or two features of either type of bus, with little evaluation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Both types of bus would remove the soot and nitrogen oxides that diesel engines release. This is most valuable in the city, where many people breathe the air beside busy roads. The choice therefore depends on energy, cost and practical matters.\n\nBattery buses make better use of electricity. Most of the energy that is put into the battery reaches the wheels. If the same electricity is used to make hydrogen by electrolysis, energy is lost when the gas is made, when it is compressed and again in the fuel cell. A hydrogen bus may need two to three times as much electricity for each kilometre, so its running costs are likely to be higher. Much of the hydrogen that is sold today is also made from natural gas, which releases carbon dioxide. A hydrogen bus is only a low carbon choice if the gas comes from renewable energy.\n\nHydrogen has practical advantages. A tank can be filled in minutes, and the bus can travel a long way before it needs more. A battery bus has a heavy battery that takes hours to charge, and its range falls in cold weather when the passengers need heating. This is not a great problem on short city routes, because the buses return to the depot each night and can be charged there. It is more serious on a long route to a country town.\n\nThe company would also have to provide the infrastructure. Chargers at a depot are fairly simple, although the electricity supply may need to be improved. A hydrogen station costs much more, and it would be poor value for a small number of buses.\n\nI think that the company should choose battery buses for the city, where their short range does not matter and their efficiency saves money. For the country routes, it should test the newest battery buses first, with charging at the end of the route. Hydrogen would be sensible only if these buses could not manage the distance and a supply of renewable hydrogen was available nearby."
+  },
+  {
+   "stem": "Rain fell on two roofs of the same area, one with an ordinary surface and one with a green roof of soil and plants. The graph shows the flow of water from each roof during and after the storm.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Compare the flow of water from the two roofs during the first 30 minutes.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the percentage reduction in the peak flow that is achieved by the green roof.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Why does a lower peak flow help to protect a city?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Give one other benefit of a green roof.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Name one other feature that reduces the flow of rainwater into drains.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "A remote village plans to generate its own electricity with solar panels, a small wind turbine and a battery. Explain why this may be better for the village than depending only on the national grid.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The flow from the ordinary roof rises quickly to a peak of 40 litres per minute at 15 minutes [1]",
+      "The flow from the green roof rises more slowly to a lower peak of 14 litres per minute at 30 minutes [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "40 − 14 = 26 [1]",
+      "26 ÷ 40 × 100 = 65% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(40-14)/40*100",
+       "right": "65",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Drains and rivers are less likely to overflow, so there is less flooding [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "It provides a habitat for insects and birds, improves insulation, cools the air or absorbs pollution [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Permeable paving, a pond or wetland, a rain garden, a swale or a rainwater tank [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: less energy is lost in long cables; the village still has power if a long overhead line is damaged in a storm; solar and wind complement each other, and the battery stores energy for calm nights; income or savings stay in the village; lower carbon emissions than electricity from fossil fuels [3]",
+      "Give one mark for each point that is explained."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The flow from the ordinary roof rises quickly and reaches a peak of 40 litres per minute after 15 minutes. The flow from the green roof rises slowly and reaches only 14 litres per minute after 30 minutes.\n(b) 40 − 14 = 26 litres per minute\n26 ÷ 40 × 100 = 65%\n(c) The drains are less likely to overflow, so there is less risk of flooding.\n(d) It provides a habitat for insects and birds.\n(e) Permeable paving\n(f) Remote villages are often supplied by one long overhead line, so a storm can cut off the power. With its own supply and a battery, the village could keep its lights on. Less energy would be lost in long cables. The sun and wind also tend to balance each other, because winds are often stronger in winter when there is less sunlight.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Flow of water from two roofs",
+      "x": {
+       "label": "Time (minutes)",
+       "min": 0,
+       "max": 60,
+       "step": 10
+      },
+      "y": {
+       "label": "Flow (litres per minute)",
+       "min": 0,
+       "max": 50,
+       "step": 10
+      },
+      "series": [
+       {
+        "name": "Ordinary roof",
+        "join": "curve",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 5,
+          "y": 10
+         },
+         {
+          "x": 10,
+          "y": 28
+         },
+         {
+          "x": 15,
+          "y": 40
+         },
+         {
+          "x": 20,
+          "y": 31
+         },
+         {
+          "x": 25,
+          "y": 20
+         },
+         {
+          "x": 30,
+          "y": 12
+         },
+         {
+          "x": 40,
+          "y": 4
+         },
+         {
+          "x": 50,
+          "y": 1
+         },
+         {
+          "x": 60,
+          "y": 0
+         }
+        ]
+       },
+       {
+        "name": "Green roof",
+        "join": "curve",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 10,
+          "y": 2
+         },
+         {
+          "x": 15,
+          "y": 5
+         },
+         {
+          "x": 20,
+          "y": 9
+         },
+         {
+          "x": 25,
+          "y": 13
+         },
+         {
+          "x": 30,
+          "y": 14
+         },
+         {
+          "x": 40,
+          "y": 10
+         },
+         {
+          "x": 50,
+          "y": 6
+         },
+         {
+          "x": 60,
+          "y": 3
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "\"New technologies such as carbon capture and geo-engineering will solve climate change, so there is no need to use less energy.\" Discuss this statement.",
+     "marks": 15,
+     "answerLines": 30
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 15,
+     "guidance": [
+      "Indicative content:",
+      "Carbon capture removes carbon dioxide from the gases released by power stations and factories, or directly from the air, and stores it deep underground, for example in empty gas fields.",
+      "It can deal with industries such as cement, in which carbon dioxide comes from the raw material and not only from the fuel.",
+      "It uses extra energy, it is expensive, and only part of the carbon dioxide is captured. Stores must be monitored for leaks.",
+      "Geo-engineering includes adding reflective particles to the upper atmosphere, brightening clouds and adding iron to the ocean to increase the growth of plankton.",
+      "Reflecting sunlight could act quickly, but it does not remove carbon dioxide, so the oceans would continue to become more acidic.",
+      "Effects on rainfall and food production could be serious and unequal between countries, and it is not clear who would decide.",
+      "If it stopped suddenly, temperatures could rise rapidly.",
+      "Using less energy is possible now, through insulation, efficient appliances and public transport. It also lowers bills and air pollution.",
+      "Energy saving alone is not enough, because the world population and the demand for energy in poorer countries are growing.",
+      "Renewable energy, storage and new materials are also technologies, so technology is part of the answer.",
+      "Relying on future technology may be used as a reason for delay.",
+      "Judgement that technologies may support cuts in the use of energy and emissions but cannot replace them."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "11–15",
+       "descriptor": "Discusses both technologies and the need to use less energy in depth, with accurate science, benefits, limits and wider consequences. Reaches a judgement that is supported by the argument. Clear, well organised and with accurate use of terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "Explains benefits and limits of at least one technology and gives some reasons for using less energy. There is a judgement, but parts of the discussion are not developed."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "Makes a few simple points about climate change or technology, with little explanation or balance."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The statement contains two claims. The first is that new technology will solve climate change. The second is that people therefore do not have to change the way that they use energy. Both need to be examined with care.\n\nCarbon capture is the more developed of the two technologies. Carbon dioxide is separated from the waste gases of a power station or factory, compressed, and pumped into rock deep underground, such as an empty gas field. Its strongest use is in industries like cement. Much of the carbon dioxide from cement comes from the limestone itself, so it would be released even if the kiln were heated with renewable energy. Capture may be the only way to deal with it.\n\nHowever, there are limits. Capturing and compressing the gas uses energy, so a power station with this equipment has to burn more fuel to supply the same electricity. Not all of the carbon dioxide is caught, and the store must be watched for leaks for many years. The equipment is also expensive. It is difficult to see how it could be built quickly enough, and in enough places, to deal with all of the emissions in the world. It does nothing for the exhaust gases of millions of cars.\n\nGeo-engineering is a much larger risk. One proposal is to spray fine particles into the upper atmosphere to reflect some sunlight back into space. Large volcanic eruptions have cooled the Earth for a year or two in a similar way, so the idea has a scientific basis. It could act quickly, but it treats the symptom and not the cause. Carbon dioxide would continue to build up, and the oceans would become more acidic, which harms corals and shellfish. Patterns of rainfall might change, and a country that lost its rains would suffer from a decision that it had not made. If the spraying stopped after some years, the hidden warming would appear very quickly. Adding iron to the ocean to feed plankton also carries unknown risks for marine life.\n\nUsing less energy has none of these dangers. Insulating homes, choosing efficient appliances and travelling by bus or train all reduce emissions now, with technology that is already proven. They also lower bills and make the air cleaner. The statement is wrong to treat this as unnecessary.\n\nOn the other hand, saving energy will not be enough by itself. The world population is still growing, and people in poorer countries need more electricity for homes, hospitals and industry. They cannot be asked to use less. The energy has to come from cleaner sources, and wind turbines, solar cells, batteries and tidal turbines are technologies too. In this sense, technology is an essential part of the answer.\n\nThere is also a danger in the statement itself. If governments and companies believe that a future invention will repair the damage, they may delay the changes that they could make today. Carbon dioxide stays in the atmosphere for a very long time, so each year of delay makes the problem harder.\n\nI do not agree with the statement. Carbon capture will probably be needed for a few industries, and research into geo-engineering may be sensible in case of an emergency. They should support a rapid move to renewable energy and a lower demand for energy, and should not be used as an excuse to avoid either."
+  }
+ ]
+}

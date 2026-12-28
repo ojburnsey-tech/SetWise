@@ -1,3 +1,4 @@
+import { createElement } from "react";
 import { isSubheading } from "@/lib/papers/subheading";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { strFromU8, unzipSync } from "fflate";
@@ -8,7 +9,9 @@ import { heldLines, passages } from "@/lib/designs/kit";
 import { renderDocx } from "@/lib/export/docx";
 import { layOut } from "@/lib/export/pdf";
 import { trimmed } from "@/lib/export/settle";
-import { answerRoom, writtenLines } from "@/lib/papers/space";
+import { arrange } from "@/lib/export/arrange";
+import { Text } from "@/lib/export/text";
+import { answerRoom, askedText, writtenLines } from "@/lib/papers/space";
 import { asParagraph, marksBeside, unitCode, withCommas } from "@/lib/papers/unit";
 import { MINIMAL } from "@/lib/templates";
 
@@ -75,6 +78,23 @@ describe("answer room", () => {
   });
 });
 
+describe("answer spaces on the page", () => {
+  it("gives drawing questions a blank box", () => {
+    const { content } = sampleOf("ccea-gcse-technology-and-design", "Unit 2 Option A");
+    const parts = content.questions.flatMap((q) => q.parts);
+    expect(parts.filter((p) => p.space).map((p) => p.commandWord)).toEqual(["Draw"]);
+  });
+
+  it("draws the space and never prints its marker", () => {
+    const { content } = sampleOf("ccea-gcse-technology-and-design", "Unit 2 Option A");
+    const part = content.questions.flatMap((q) => q.parts).find((p) => p.space)!;
+    const tree = JSON.stringify(arrange(createElement(Text, null, askedText(part)), content));
+    expect(tree).toContain("Draw a flowchart");
+    expect(tree).toContain('"space":{"kind":"box"}');
+    expect(tree).not.toMatch(/[\uE010\uE011]|%7B/);
+  });
+});
+
 describe("Word copy", () => {
   it("carries the name box, page numbers and end line", async () => {
     const xml = await words(sampleOf("ccea-business", "A2 1"));
@@ -113,7 +133,8 @@ describe("the front of the paper", () => {
   it("tells the title of an extract from an ordinary sentence", () => {
     expect(isSubheading("Extract 2: What the monitors show, from a report")).toBe(true);
     expect(isSubheading("Resource 4: From the Kilsheean Herald, 14 March")).toBe(true);
-    expect(["Extract 2: The price rose in May.", "Extract 2 shows a rise", "The firm sells shirts"].some(isSubheading)).toBe(false);
+    expect(["Background", "One contract, start to finish", "What the owners want"].every(isSubheading)).toBe(true);
+    expect(["Extract 2: The price rose in May.", "The firm sells shirts.", "Extract 2 shows a rise in the price of milk since May", "When all the leaves are down,"].some(isSubheading)).toBe(false);
   });
 
   it("keeps the lines of a verse together and splits prose", () => {

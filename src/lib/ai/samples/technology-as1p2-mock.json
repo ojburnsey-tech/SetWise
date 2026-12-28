@@ -1,0 +1,668 @@
+{
+ "subject": "ccea-technology-and-design",
+ "unit": "AS 1 Paper 2",
+ "kind": "mock",
+ "marks": 40,
+ "minutes": 60,
+ "plan": {
+  "title": "Electronic systems: practice paper",
+  "instructions": [
+   "This paper is for candidates who have studied electronic systems. Answer both questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Time constant formula for a 555 monostable: T = 1.1 × R × C",
+   "The quality of your written communication is assessed in question 1(e)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Electronic components and calculations",
+      "commandWord": "Explain",
+      "focus": "Thermistor in a voltage divider"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Electronic components and calculations",
+      "commandWord": "Calculate",
+      "focus": "Output of a voltage divider"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Electronic components and calculations",
+      "commandWord": "Calculate",
+      "focus": "Current in a voltage divider"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Electronic components and calculations",
+      "commandWord": "Explain",
+      "focus": "Variable resistor in a sensing circuit"
+     },
+     {
+      "label": "(e)",
+      "marks": 6,
+      "topic": "Electronic systems",
+      "commandWord": "Explain",
+      "focus": "Comparator and thyristor in an alarm"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Electronic systems",
+      "commandWord": "Calculate",
+      "focus": "Current gain of a Darlington pair"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Electronic components and calculations",
+      "commandWord": "Calculate",
+      "focus": "Power of a siren"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Electronic components and calculations",
+      "commandWord": "Name",
+      "focus": "Protection from a relay coil"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Electronic systems",
+      "commandWord": "Why",
+      "focus": "Use of a relay"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Electronic systems",
+      "commandWord": "Name",
+      "focus": "Logic gate symbol"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Electronic systems",
+      "commandWord": "Complete",
+      "focus": "Truth table for two gates"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Electronic systems",
+      "commandWord": "Give",
+      "focus": "Boolean expression"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Electronic components and calculations",
+      "commandWord": "Calculate",
+      "focus": "Resistor for a 555 monostable"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Electronic components and calculations",
+      "commandWord": "Calculate",
+      "focus": "Time with a preferred value"
+     },
+     {
+      "label": "(f)",
+      "marks": 4,
+      "topic": "Electronic systems",
+      "commandWord": "Compare",
+      "focus": "Monostable and astable timers"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Electronic systems",
+      "commandWord": "Explain",
+      "focus": "Switch bounce"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Electronic systems",
+      "commandWord": "Describe",
+      "focus": "Action of a D-type flip-flop"
+     },
+     {
+      "label": "(i)",
+      "marks": 2,
+      "topic": "Electronic components and calculations",
+      "commandWord": "Explain",
+      "focus": "Smoothing capacitor"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "A grower wants an alarm that sounds when the temperature in a greenhouse falls too low. The circuit shows the sensing part of the system.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The thermistor has a negative temperature coefficient. Explain what happens to the voltage across it when the temperature falls.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "At 4 °C the resistance of the thermistor is 15 kΩ. Calculate the voltage across it.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the current in the voltage divider at 4 °C. Give the unit.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why the fixed 10 kΩ resistor should be replaced with a variable resistor in the finished product.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "The voltage across the thermistor is connected to a comparator. The output of the comparator is connected to the gate of a thyristor, which controls a siren. Explain how this system works, and why it is more suitable for the greenhouse than a transistor switch on its own.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(f)",
+     "text": "A Darlington pair is made from two transistors with current gains of 120 and 50. Calculate the collector current when the base current is 0.02 mA.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "The siren uses a current of 80 mA from the 9 V supply. Calculate its power.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "Name the component that is connected across a relay coil to protect the transistor that drives it.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "Why might the siren be switched by a relay if it needs a 230 V supply?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The resistance of the thermistor increases [1]",
+      "so it takes a larger share of the supply voltage, and the voltage across it rises [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "9 × 15 ÷ (10 + 15) [1]",
+      "= 5.4 V [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "9*15/(10+15)",
+       "right": "5.4",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Current = 9 ÷ 25 000 [1]",
+      "= 0.36 mA [1]",
+      "Accept 0.00036 A."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "9/25000*1000",
+       "right": "0.36",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "The grower can change the resistance and so change the voltage at a given temperature [1]",
+      "so the alarm can be set to sound at the temperature that the plants need [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "The comparator compares the voltage from the thermistor with a reference voltage, which is set by a second voltage divider.",
+      "When it is warm, the sensor voltage is below the reference, so the output of the comparator is low.",
+      "When the temperature falls, the sensor voltage rises above the reference and the output switches quickly to high.",
+      "A current flows into the gate, and the thyristor conducts between its anode and cathode, so the siren sounds.",
+      "The thyristor latches: it stays on even if the temperature rises again and the gate signal is removed.",
+      "A reset switch that breaks the supply to the thyristor turns the siren off.",
+      "A transistor alone would switch on gradually as the voltage rises, and the siren might be faint at first.",
+      "It would also turn off when the temperature rose, so the grower would not know that there had been a frost."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Explains accurately how the comparator and the thyristor work together, including switching at the reference voltage and latching, and gives reasons why the system is better than a transistor. Clear and well organised."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Explains the action of either device with some accuracy, or both in outline, with a simple reason why the system is suitable."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Makes one or two correct statements about a comparator, a thyristor or a transistor."
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Total gain = 120 × 50 = 6000 [1]",
+      "6000 × 0.02 = 120 mA [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "120*50",
+       "right": "6000",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "120*50*0.02",
+       "right": "120",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "P = 9 × 0.080 [1]",
+      "= 0.72 W [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "9*0.080",
+       "right": "0.72",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "Diode [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "The relay keeps the low voltage control circuit separate from the high voltage circuit [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The resistance of the thermistor increases as the temperature falls. It then has a larger share of the 9 V, so the voltage across it rises.\n(b) V = 9 × 15 ÷ (10 + 15) = 5.4 V\n(c) I = V ÷ R = 9 ÷ 25 000 = 0.00036 A = 0.36 mA\n(d) A variable resistor lets the grower change the temperature at which the voltage is high enough to start the alarm. Different plants need different settings.\n(e) The comparator has two inputs. One is the voltage across the thermistor, and the other is a fixed reference voltage from a second voltage divider. In a warm greenhouse, the voltage across the thermistor is lower than the reference, so the output of the comparator is low and the siren is off. As the temperature falls, the resistance of the thermistor increases and its voltage rises. When it goes just above the reference, the output changes quickly to high.\n\nThis output sends a current to the gate of the thyristor. The thyristor starts to conduct between its anode and its cathode, and the siren sounds. A thyristor latches, so it continues to conduct even if the greenhouse becomes warm again and the gate signal is lost. The siren stops only when the grower presses a reset switch that breaks the supply.\n\nA transistor on its own would not be as good. It turns on gradually as its base voltage rises, so the siren could be weak when the temperature is near the setting. It would also switch off as soon as the greenhouse became warmer. If there had been a frost during the night, the grower would have no way of knowing that the plants had been damaged.\n(f) Total gain = 120 × 50 = 6000\nCollector current = 6000 × 0.02 = 120 mA\n(g) P = V × I = 9 × 0.080 = 0.72 W\n(h) A diode\n(i) A relay keeps the 230 V circuit electrically separate from the low voltage control circuit.",
+   "figures": {
+    "circuits": [
+     {
+      "title": "Temperature sensing circuit",
+      "supply": "d.c. supply",
+      "supplyLabel": "9 V",
+      "components": [
+       {
+        "kind": "resistor",
+        "label": "10 kΩ",
+        "branch": 0,
+        "voltmeter": ""
+       },
+       {
+        "kind": "thermistor",
+        "label": "",
+        "branch": 0,
+        "voltmeter": "Output voltage"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "A car park barrier rises when a car is detected (A = 1) and a ticket has been paid (B = 1), or when an attendant turns an emergency key (C = 1). The logic system controls the barrier. The barrier rises when Q = 1.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the logic gate that has inputs A and B.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Complete the truth table for the system.",
+     "marks": 3,
+     "answerLines": 0
+    },
+    {
+     "label": "(c)",
+     "text": "Give the Boolean expression for Q in terms of A, B and C.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "A 555 timer in monostable mode holds the barrier up for 15 s. The capacitor has a value of 100 µF. Calculate the resistance that is needed. Give your answer in kΩ.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "The nearest available resistor that gives at least 15 s has a value of 150 kΩ. Calculate the time for which the barrier will stay up.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Compare the output of a monostable circuit with the output of an astable circuit, and give one use of each in a car park.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(g)",
+     "text": "The number of cars is counted with a mechanical switch and a digital counter. Explain why the count may be too high.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "Describe what happens to the output Q of a rising edge triggered D-type flip-flop when a clock pulse arrives.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(i)",
+     "text": "Explain why a large capacitor is connected across the d.c. supply of the control circuit.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "AND gate [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Column X: 0, 0, 1, 0 [1]",
+      "Column Q, first two rows: 0, 0 [1]",
+      "Column Q, last two rows: 1, 1 [1]",
+      "Allow follow-through from an error in column X."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Q = (A.B) + C [1]",
+      "Accept Q = (A AND B) OR C."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "R = T ÷ (1.1 × C) [1]",
+      "= 15 ÷ (1.1 × 0.0001) = 136 364 Ω [1]",
+      "= 136 kΩ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "15/(1.1*0.0001)/1000",
+       "right": "136",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "T = 1.1 × 150 000 × 0.0001 [1]",
+      "= 16.5 s [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1.1*150000*0.0001",
+       "right": "16.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 4,
+     "guidance": [
+      "Monostable: gives one pulse of a set length each time it is triggered [1]",
+      "Use, such as holding the barrier up for 15 s [1]",
+      "Astable: changes continuously between high and low without a trigger [1]",
+      "Use, such as a flashing warning lamp or a repeating beep [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "The contacts of the switch bounce when they close [1]",
+      "so several pulses are produced for one car, and each is counted [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "Q takes the value that is on the D input at the moment when the clock changes from low to high [1]",
+      "It keeps this value until the next rising edge, even if D changes [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 2,
+     "guidance": [
+      "It stores charge and releases it when the supply voltage dips, for example when the motor starts [1]",
+      "so the voltage stays steady and the timer or logic circuits are not triggered by mistake [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) AND gate\n(b) X: 0, 0, 1, 0\nQ: 0, 0, 1, 1\n(c) Q = (A.B) + C\n(d) R = T ÷ (1.1 × C) = 15 ÷ (1.1 × 0.0001) = 136 364 Ω\nR = 136 kΩ\n(e) T = 1.1 × 150 000 × 0.0001 = 16.5 s\n(f) A monostable circuit gives a single pulse of a fixed length each time it is triggered. It could hold the barrier up for 15 s. An astable circuit has no stable state, so its output switches between high and low again and again. It could make a warning lamp flash while the barrier is moving.\n(g) The contacts of a mechanical switch bounce when they close. The counter receives several quick pulses for one car and counts each of them.\n(h) When the clock goes from low to high, Q takes the value that is on the D input. It holds this value until the next rising edge, even if D changes.\n(i) The capacitor stores charge. When the barrier motor starts and the supply voltage dips, the capacitor releases charge and keeps the voltage steady, so the logic circuits do not switch by mistake.",
+   "tables": [
+    {
+     "caption": "Truth table",
+     "columns": [
+      "A",
+      "B",
+      "C",
+      "X",
+      "Q"
+     ],
+     "rows": [
+      [
+       "0",
+       "0",
+       "0",
+       "",
+       ""
+      ],
+      [
+       "1",
+       "0",
+       "0",
+       "",
+       ""
+      ],
+      [
+       "1",
+       "1",
+       "0",
+       "",
+       ""
+      ],
+      [
+       "0",
+       "1",
+       "1",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "figures": {
+    "extras": [
+     {
+      "type": "boxes",
+      "title": "Logic system for the barrier",
+      "boxes": [
+       {
+        "text": "A",
+        "shape": "words",
+        "across": 0,
+        "up": 60
+       },
+       {
+        "text": "B",
+        "shape": "words",
+        "across": 0,
+        "up": 10
+       },
+       {
+        "text": "",
+        "shape": "AND",
+        "across": 110,
+        "up": 35
+       },
+       {
+        "text": "C",
+        "shape": "words",
+        "across": 110,
+        "up": -35
+       },
+       {
+        "text": "",
+        "shape": "OR",
+        "across": 240,
+        "up": 10
+       },
+       {
+        "text": "Q",
+        "shape": "words",
+        "across": 340,
+        "up": 10
+       }
+      ],
+      "arrows": [
+       {
+        "from": 1,
+        "to": 3,
+        "text": "",
+        "style": "line"
+       },
+       {
+        "from": 2,
+        "to": 3,
+        "text": "",
+        "style": "line"
+       },
+       {
+        "from": 3,
+        "to": 5,
+        "text": "X",
+        "style": "line"
+       },
+       {
+        "from": 4,
+        "to": 5,
+        "text": "",
+        "style": "line"
+       },
+       {
+        "from": 5,
+        "to": 6,
+        "text": "",
+        "style": "line"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

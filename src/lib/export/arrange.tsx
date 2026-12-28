@@ -93,10 +93,10 @@ function expand(node: ReactNode, look: Look): ReactNode {
     if (type === NewPage) return <View id={BREAK} />;
     if (type === EndMark) return cloneElement(EndMark(child.props as Parameters<typeof EndMark>[0]) as Node, { id: END, turn: (child.props as { turn?: string }).turn } as Partial<Props>);
     if (type === Gap && look.fit) return Gap({ size: (child.props as { size: number }).size * 0.45 });
+    if (type === (Text as unknown) && !child.props.render) return writing(child, look, child.key);
     if (typeof type === "function") return expand((type as (props: object) => ReactNode)(child.props), look);
     if (type === Fragment) return expand(child.props.children, look);
     if (type === Svg || child.props.render) return child;
-    if (type === (Text as unknown)) return writing(child, look, child.key);
     return child.props.children === undefined ? child : cloneElement(child, undefined, expand(child.props.children, look));
   });
 }

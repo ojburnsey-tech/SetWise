@@ -1,0 +1,705 @@
+{
+ "subject": "ccea-technology-and-design",
+ "unit": "A2 1",
+ "kind": "mock",
+ "marks": 80,
+ "minutes": 120,
+ "plan": {
+  "title": "Mechanical and pneumatic systems: practice paper",
+  "instructions": [
+   "This paper is for candidates who have studied mechanical and pneumatic systems. Answer both questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Useful formulae: power = 2πNT ÷ 60, where N is in revolutions per minute; force = pressure × area.",
+   "The quality of your written communication is assessed in the questions worth 9 and 10 marks."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Advanced mechanisms",
+      "commandWord": "Name",
+      "focus": "Bearing for an axial load"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Advanced mechanisms",
+      "commandWord": "Calculate",
+      "focus": "Torque of a motor"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Advanced mechanisms",
+      "commandWord": "Calculate",
+      "focus": "Output speed of a worm drive"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Advanced mechanisms",
+      "commandWord": "Calculate",
+      "focus": "Output torque of a worm drive"
+     },
+     {
+      "label": "(e)",
+      "marks": 5,
+      "topic": "Advanced mechanisms",
+      "commandWord": "Explain",
+      "focus": "Operation of a plate clutch"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Advanced mechanisms",
+      "commandWord": "Give",
+      "focus": "Toothed belt compared with a V-belt"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Advanced mechanisms",
+      "commandWord": "Explain",
+      "focus": "Need for lubrication and seals"
+     },
+     {
+      "label": "(h)",
+      "marks": 5,
+      "topic": "Advanced mechanisms",
+      "commandWord": "Describe",
+      "focus": "Interpreting the displacement graph of a cam"
+     },
+     {
+      "label": "(i)",
+      "marks": 9,
+      "topic": "Advanced mechanisms",
+      "commandWord": "Discuss",
+      "focus": "Choice of plain or rolling bearings"
+     },
+     {
+      "label": "(j)",
+      "marks": 10,
+      "topic": "Advanced mechanisms",
+      "commandWord": "Evaluate",
+      "focus": "Electric or pneumatic drive for a pushing arm"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Advanced pneumatics",
+      "commandWord": "Calculate",
+      "focus": "Force on the outstroke"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Advanced pneumatics",
+      "commandWord": "Explain",
+      "focus": "Smaller force on the instroke"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Advanced pneumatics",
+      "commandWord": "Describe",
+      "focus": "Vacuum from a venturi"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Advanced pneumatics",
+      "commandWord": "Calculate",
+      "focus": "Load on a suction cup"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Advanced pneumatics",
+      "commandWord": "Describe",
+      "focus": "Magnetic proximity sensing"
+     },
+     {
+      "label": "(f)",
+      "marks": 4,
+      "topic": "Advanced pneumatics",
+      "commandWord": "Calculate",
+      "focus": "Consumption of free air"
+     },
+     {
+      "label": "(g)",
+      "marks": 4,
+      "topic": "Advanced pneumatics",
+      "commandWord": "Explain",
+      "focus": "5/3 valve with a closed centre"
+     },
+     {
+      "label": "(h)",
+      "marks": 3,
+      "topic": "Advanced pneumatics",
+      "commandWord": "Explain",
+      "focus": "Trapped signal in a sequential circuit"
+     },
+     {
+      "label": "(i)",
+      "marks": 5,
+      "topic": "Advanced pneumatics",
+      "commandWord": "Describe",
+      "focus": "Clamp and stamp sequence"
+     },
+     {
+      "label": "(j)",
+      "marks": 10,
+      "topic": "Advanced pneumatics",
+      "commandWord": "Discuss",
+      "focus": "Pneumatic logic compared with a microcontroller"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "A machine puts dates on boxes of cereal as they move along a conveyor. A 750 W motor runs at 1440 rev/min. It drives the conveyor shaft through a worm with a single start and a worm wheel with 40 teeth. The graph shows the displacement of a follower on the machine.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the type of bearing that is designed to support a load along the length of a shaft.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the torque of the motor.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the speed of the conveyor shaft.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "The worm drive has an efficiency of 70%. Calculate the torque at the conveyor shaft.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "A friction plate clutch is fitted between the motor and the worm. Explain how it allows the conveyor to be stopped and started while the motor keeps running.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(f)",
+     "text": "Give two reasons for choosing a toothed belt and not a V-belt to drive the printing head on the machine.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Explain why the worm drive is enclosed in a case that contains oil and has seals around the shafts.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "A cam and follower push each box sideways off the conveyor. Describe the motion of the follower during one revolution of the cam, using values from the graph.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(i)",
+     "text": "Discuss whether plain bearings or ball bearings should be used for the rollers of the conveyor, which must run for 16 hours a day in a food factory.",
+     "marks": 9,
+     "answerLines": 18
+    },
+    {
+     "label": "(j)",
+     "text": "The manufacturer may replace the cam and follower with a pneumatic cylinder, or with an electric servo motor and a rack and pinion. Evaluate the two options.",
+     "marks": 10,
+     "answerLines": 20
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Thrust bearing [1]",
+      "Accept tapered roller bearing."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "T = 750 × 60 ÷ (2 × π × 1440) [1]",
+      "= 4.97 N m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "750*60/(2*pi*1440)",
+       "right": "4.97",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Velocity ratio = 40 ÷ 1 = 40 [1]",
+      "1440 ÷ 40 = 36 rev/min [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1440/40",
+       "right": "36",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "4.97 × 40 × 0.70 [1]",
+      "= 139 N m [1]",
+      "Allow follow-through from parts (b) and (c)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "4.97*40*0.70",
+       "right": "139",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 5,
+     "guidance": [
+      "One plate is fixed to the motor shaft and the other slides on splines on the worm shaft [1]",
+      "Springs press the plates together, with friction material between them [1]",
+      "Friction transmits the torque, so both shafts turn at the same speed [1]",
+      "To stop the conveyor, the springs are compressed and the plates separate, so no torque is transmitted [1]",
+      "When the plates are brought together again they slip at first, so the load is taken up gradually without a shock [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: it does not slip, so the timing stays accurate; it needs less tension, so there is less load on the bearings; it is more efficient [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "The teeth slide against each other, so oil reduces friction and wear and carries heat away [1]",
+      "The seals keep the oil in, away from the food, and keep dust out [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 5,
+     "guidance": [
+      "Rises from 0 to 30 mm between 0° and 120° [1]",
+      "at constant velocity, because the line is straight [1]",
+      "Dwells at 30 mm between 120° and 180° [1]",
+      "Falls back to 0 between 180° and 300° at the same speed as the rise [1]",
+      "Dwells at 0 between 300° and 360° [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 9,
+     "guidance": [
+      "Indicative content:",
+      "Plain bearings are simple sleeves of bronze, nylon or PTFE in which the shaft slides.",
+      "They are cheap, quiet, compact and easy to replace, and they resist shock loads.",
+      "Nylon, PTFE or oil-filled bronze needs no added oil, which suits a food factory.",
+      "They have more friction, particularly when starting, so more energy is used and they wear over long hours.",
+      "Ball bearings have rolling contact, so friction is low and shafts turn easily at 16 hours a day.",
+      "They can support radial loads and some axial load, and keep the shaft in an accurate position.",
+      "They cost more, are noisier when worn and can be damaged by dirt, water and shock.",
+      "Sealed ball bearings are greased for life, which keeps out dust and washing water and protects the food.",
+      "There are many rollers, so the difference in cost and the time for replacement matter. The speed of the rollers is low.",
+      "A supported judgement, such as sealed ball bearings on the driven roller and polymer bearings on the lightly loaded rollers."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Discusses both types in detail with accurate technical knowledge, applied to long hours and the food factory, and reaches a supported judgement. Clear, well organised and with accurate use of terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Explains advantages and disadvantages of both types with some application. The judgement may be simple."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Gives one or two features of either type of bearing, with little discussion."
+      }
+     ]
+    },
+    {
+     "label": "(j)",
+     "marks": 10,
+     "guidance": [
+      "Indicative content:",
+      "A cylinder gives linear motion directly, so there are few moving parts and it is cheap and easy to replace.",
+      "It is fast, can be stalled without damage and is safe in wet conditions.",
+      "Flow control valves set the speed, but air is compressible, so the position between the ends of the stroke is difficult to control.",
+      "Compressed air is expensive because of losses in the compressor and leaks in pipes. The compressor is also noisy.",
+      "Exhaust air may carry oil or dust near food, so filters are needed.",
+      "A servo motor with feedback can stop at any position and change its speed smoothly, so different sizes of box can be pushed without damage.",
+      "It uses energy mainly when it moves, and it is quiet.",
+      "It costs more, needs a controller and skilled programming, and must be sealed against water.",
+      "The rack and pinion adds parts that wear and need lubrication.",
+      "The best choice depends on whether the size of the box changes and whether the factory already has compressed air.",
+      "A clear judgement that is supported."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–10",
+       "descriptor": "Evaluates both options in depth, with accurate knowledge of control, cost, energy and safety applied to the machine, and reaches a well supported recommendation. Clear, well organised and with accurate use of terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Explains several advantages and disadvantages of both options with some application. There is a simple recommendation."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Makes a few basic points about either option, with little evaluation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Thrust bearing\n(b) T = 60P ÷ (2πN) = 750 × 60 ÷ (2 × π × 1440) = 4.97 N m\n(c) Velocity ratio = 40\nSpeed = 1440 ÷ 40 = 36 rev/min\n(d) Torque = 4.97 × 40 × 0.70 = 139 N m\n(e) One plate is fixed to the motor shaft. The other can slide along splines on the worm shaft. Springs press the plates together, and the friction material between them transmits the torque, so the two shafts turn together. When the operator moves the lever, the springs are compressed and the plates separate. The motor continues to turn, but no torque reaches the worm and the conveyor stops. When the lever is released, the plates slip for a moment as they come together. The conveyor therefore gains speed gradually and the boxes do not fall over.\n(f) A toothed belt does not slip, so the date is always printed in the correct place. It also needs less tension, so there is less load on the bearings.\n(g) The worm slides against the teeth of the wheel, so oil is needed to reduce wear and to carry heat away. The seals prevent oil from leaking on to the food packets and stop dust from entering.\n(h) Between 0° and 120° the follower rises by 30 mm at a constant velocity, because the line is straight. It then stays still at 30 mm until the cam has turned through 180°. Between 180° and 300° it falls back to its lowest position at the same speed. It stays there for the last 60° of the revolution, until the next rise begins.\n(i) A plain bearing is a sleeve in which the shaft slides. A ball bearing separates the shaft from its housing with hardened steel balls that roll between two rings. Either could support a roller, but the long hours and the food factory affect the choice.\n\nPlain bearings are cheap, which is important because a conveyor may have dozens of rollers. They are compact and quiet, and they stand up well to a shock when a heavy box is dropped on the belt. A sleeve made from nylon or PTFE does not need any oil, so there is nothing to contaminate the food. The disadvantage is sliding friction. The motor has to work harder, especially when the conveyor starts, and at 16 hours a day the energy that is wasted would add up. The sleeves would also wear, and a roller with a worn bearing may let the belt drift to one side.\n\nBall bearings have much less friction because their contact is rolling and not sliding. They would reduce the load on the motor and hold each shaft accurately in line for a long time. They can also support a small axial load, which is useful if the belt pulls sideways. However, they cost more, and dust or water can damage the balls and rings. In a food factory the machine is washed often, so open ball bearings would soon fail. Sealed bearings solve this problem, because they are packed with grease and closed when they are made, although a leaking seal could still allow grease to escape.\n\nThe rollers do not all have the same job. The driven roller and the end roller carry the tension of the belt all day, so I would fit sealed ball bearings to these. The rollers between them turn slowly and carry only light packets. Nylon plain bearings would be good enough there, and they could be replaced cheaply during normal maintenance. This gives most of the saving in energy without the full cost of ball bearings on every roller.\n(j) The arm has a simple task. It must push each box about 30 mm sideways and return before the next box arrives. Both options could do this, but they differ in control, cost and energy.\n\nA pneumatic cylinder produces motion in a straight line without any other mechanism. There are few moving parts, so it is cheap to buy and quick to replace, and a jammed box would only stall the piston without damaging it. It is also safe when the machine is washed, because there is no electricity at the arm. Its speed can be set with flow control valves, and cushioning at the end of the stroke would reduce the shock to the box. The weakness of the cylinder is that air can be compressed, so it is difficult to stop the piston accurately part of the way along its stroke. If the factory changed to a wider box, somebody would have to move the cylinder or its stops by hand. Compressed air is also an expensive form of energy. Much of the electricity that is supplied to a compressor becomes heat, and leaks in the pipes waste more. The exhaust air must be filtered so that oil does not reach the food.\n\nA servo motor measures its own position and corrects any error. It could push gently at first, move faster and then slow down again, so light boxes would not fall over. A different size of box would need only a new setting in the program. It is quiet and uses most of its energy only when it is moving. On the other hand, the motor, its drive and the programming cost several times as much as a cylinder and a valve. The rack and pinion adds teeth that wear and need lubrication, and the motor must have a sealed case. The factory would also need a technician who understood the controller.\n\nIf the factory packs one size of box and already has a compressor, the cylinder is the better choice, because its low cost and simple maintenance matter more than precise control. If the size of the box changes several times a week, the time saved in setting the machine would soon pay for the servo motor. As the machine now uses a cam, which gives only one fixed movement, the boxes are probably all the same size. I would therefore recommend the cylinder, with flow control and cushioning to protect the contents.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Displacement of the follower",
+      "x": {
+       "label": "Angle of the cam (degrees)",
+       "min": 0,
+       "max": 360,
+       "step": 60
+      },
+      "y": {
+       "label": "Displacement (mm)",
+       "min": 0,
+       "max": 40,
+       "step": 10
+      },
+      "series": [
+       {
+        "name": "Follower",
+        "join": "line",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 120,
+          "y": 30
+         },
+         {
+          "x": 180,
+          "y": 30
+         },
+         {
+          "x": 300,
+          "y": 0
+         },
+         {
+          "x": 360,
+          "y": 0
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "Another part of the machine lifts lids on to boxes. A double-acting cylinder with a bore of 40 mm moves the arm, and a suction cup holds the lid. The pressure of the supply is 0.6 N/mm².",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the force on the piston when it moves outwards.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why the force is smaller when the piston moves inwards.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Describe how a vacuum is produced for the suction cup by a device that uses compressed air.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "The suction cup has a diameter of 50 mm. The pressure inside it is 0.06 N/mm² below atmospheric pressure. Calculate the greatest mass that should be lifted, if the holding force must be twice the weight. Use g = 9.8 N/kg.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(e)",
+     "text": "Describe how a reed switch can detect that the piston has reached the end of its stroke.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "The cylinder has a stroke of 150 mm and completes 12 cycles in each minute. The compression ratio is 7. Ignore the volume of the piston rod. Calculate the volume of free air that is used each minute, in litres.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(g)",
+     "text": "Explain the difference between a 5/2 valve and a 5/3 valve with a closed centre position, and why the 5/3 valve would be useful if the arm had to stop halfway.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(h)",
+     "text": "Explain what is meant by a trapped signal in the sequence A+, B+, B−, A−.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(i)",
+     "text": "Cylinder A clamps a box and cylinder B stamps it, in the sequence A+, B+, B−, A−. Describe how roller-operated valves at the ends of the strokes make the sequence run after the start button is pressed.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(j)",
+     "text": "The sequence could be controlled by pneumatic valves only, or by a microcontroller with solenoid valves. Discuss which would be more suitable for a machine that stamps several different products.",
+     "marks": 10,
+     "answerLines": 20
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Area = π × 20² = 1257 mm² [1]",
+      "Force = 0.6 × 1257 [1]",
+      "= 754 N [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "pi*20^2",
+       "right": "1257",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "0.6*pi*20^2",
+       "right": "754",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "The piston rod covers part of the piston on that side [1]",
+      "so the air acts on a smaller area at the same pressure [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Compressed air is forced through a narrow opening, or venturi, where it moves faster and its pressure falls [1]",
+      "This draws air out of the suction cup [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "Area = π × 25² = 1963 mm² [1]",
+      "Holding force = 0.06 × 1963 = 118 N [1]",
+      "Greatest weight = 118 ÷ 2 = 59 N [1]",
+      "Mass = 59 ÷ 9.8 = 6.0 kg [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "pi*25^2",
+       "right": "1963",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "0.06*pi*25^2",
+       "right": "118",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "0.06*pi*25^2/2/9.8",
+       "right": "6.0",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "A magnet is fitted to the piston [1]",
+      "The reed switch is fixed to the outside of the cylinder at the end of the stroke [1]",
+      "The magnetic field closes the contacts when the piston arrives, which sends an electrical signal [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 4,
+     "guidance": [
+      "Volume for one stroke = π × 2² × 15 = 188.5 cm³ [1]",
+      "For one cycle = 2 × 188.5 = 377 cm³ [1]",
+      "377 × 12 × 7 = 31 668 cm³ [1]",
+      "= 31.7 litres [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "pi*2^2*15",
+       "right": "188.5",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "pi*2^2*15*2*12*7/1000",
+       "right": "31.7",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 4,
+     "guidance": [
+      "A 5/2 valve has five ports and two positions [1]",
+      "so the piston always moves fully out or fully in [1]",
+      "A 5/3 valve has a third, central position in which all of the ports are blocked [1]",
+      "Air is trapped on both sides of the piston, so it is held part of the way along its stroke [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 3,
+     "guidance": [
+      "A valve receives a new signal while the earlier signal on its other side is still present [1]",
+      "For example, the piston of cylinder A holds down the valve that gives B+ while the signal for B− arrives [1]",
+      "so the 5/2 valve cannot change over and the sequence stops [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 5,
+     "guidance": [
+      "The start button sends a signal to the 5/2 valve for A, so A moves out and clamps the box [1]",
+      "At the end of its stroke, A presses a roller valve that sends a signal for B to move out [1]",
+      "When B is fully out, it presses a roller valve that sends a signal for B to return [1]",
+      "When B is fully in, it presses a roller valve that sends a signal for A to return [1]",
+      "A roller valve that shows that A is fully in must be pressed before a new cycle can start [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 10,
+     "guidance": [
+      "Indicative content:",
+      "A fully pneumatic circuit uses roller valves, 5/2 valves and logic valves, and needs only a supply of compressed air.",
+      "It is safe where there is water, dust or flammable vapour, because there are no sparks.",
+      "Maintenance staff can often find a fault by sight, and parts are strong.",
+      "A change in the sequence or a delay means that pipes and valves must be moved.",
+      "Long sequences need many valves and may have trapped signals.",
+      "A microcontroller with solenoid valves can hold several programs, so a new product needs only a new program or setting.",
+      "Time delays, counting and safety checks from sensors can be added without more valves.",
+      "Data can be sent to a computer for quality control.",
+      "It needs an electrical supply, protection from moisture and electrical noise, and staff who can program it.",
+      "If the program or the supply fails, the machine must stop safely.",
+      "The initial cost of programming is spread over many changes of product.",
+      "Judgement in favour of the microcontroller for several products, with cylinders kept for force."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–10",
+       "descriptor": "Discusses both methods in depth, with accurate knowledge of valves, sensors and programs applied to a machine with several products, and reaches a supported judgement. Clear, well organised and with accurate use of terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Explains advantages and disadvantages of both methods with some application. The judgement may be simple."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Makes a few basic points about either method, with little discussion."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Area = π × 20² = 1257 mm²\nForce = 0.6 × 1257 = 754 N\n(b) On the return stroke, the air acts on the side of the piston where the rod is fixed. The rod covers some of the area, so the same pressure gives a smaller force.\n(c) Compressed air passes through a narrow opening in a venturi. The air speeds up and its pressure falls below atmospheric pressure, so air is drawn out of the suction cup.\n(d) Area = π × 25² = 1963 mm²\nHolding force = 0.06 × 1963 = 118 N\nGreatest weight = 118 ÷ 2 = 59 N\nMass = 59 ÷ 9.8 = 6.0 kg\n(e) The piston contains a magnet, and a reed switch is clamped to the outside of the cylinder at the end of the stroke. When the piston arrives, its magnetic field closes the contacts in the switch, and an electrical signal is sent to the controller.\n(f) Volume for one stroke = π × 2² × 15 = 188.5 cm³\nVolume for one cycle = 2 × 188.5 = 377 cm³\nFree air in one minute = 377 × 12 × 7 = 31 668 cm³ = 31.7 litres\n(g) Both valves have five ports. A 5/2 valve has two positions, so the piston is always driven either fully out or fully in. A 5/3 valve has a third position in the centre. When the centre is closed, all of the ports are blocked and air is trapped on both sides of the piston. The arm would therefore stop and stay halfway along its stroke, for example in an emergency.\n(h) A 5/2 valve cannot change position if there is already a signal on its other side. In this sequence, piston A stays out and keeps pressing the valve that started B+. When the signal for B− arrives, the first signal is still trapped, so the valve cannot move and the sequence stops.\n(i) When the start button is pressed, a signal changes the 5/2 valve for cylinder A, and A moves out to clamp the box. At the end of its stroke it presses a roller valve, which sends air to the valve for cylinder B, and B moves out to stamp the box. When B is fully out it presses a second roller valve, and this signal makes B return. When B is fully in, it presses a third roller valve, which makes A return and release the box. A fourth valve is pressed when A is fully in. It is in series with the start button, so a new cycle cannot begin until the clamp is open.\n(j) In both designs, compressed air would still move the clamp and the stamp. The difference is in how the decisions are made.\n\nIn a fully pneumatic circuit, each movement presses a roller valve that starts the next one. This is simple and strong. It needs only a supply of air, and it is safe in a wet or dusty area because there is no electricity that could cause a spark or a shock. A fitter can follow the pipes and see which valve has failed. For a machine that repeats the same four steps for years, it would be a good choice.\n\nThis machine, however, must stamp several products. Each one may need a different height of stamp, a longer pressing time or an extra step. In a pneumatic circuit, a longer pressing time means adjusting a flow control valve and a reservoir, and an extra step means more valves and pipes. This work takes time, and the machine produces nothing while it is done. Longer sequences are also more likely to have trapped signals, and these have to be removed with further valves.\n\nWith a microcontroller, reed switches on the cylinders send electrical signals to the inputs, and the outputs operate solenoid valves. The sequence is stored in a program. The operator could choose a product from a list, and the correct times and order would be used at once. The controller could also count the boxes, check that a guard is closed before the clamp moves and send information to the office. These features would need very little extra hardware.\n\nThere are some disadvantages. The controller and solenoids need an electrical supply and must be protected from water. The electrical noise from motors can cause faults, so the wiring must be planned with care. A member of staff has to understand the program, and a fault cannot always be seen. The system must also be designed so that the clamp opens or holds safely if the power fails.\n\nThe microcontroller is more suitable here, because the products change. The time that is saved at each change would repay the extra cost of the controller. An emergency stop should still work without the program, by exhausting the air directly, so that the operator is protected if the controller fails."
+  }
+ ]
+}

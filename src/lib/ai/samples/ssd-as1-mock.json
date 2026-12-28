@@ -1,0 +1,928 @@
+{
+ "subject": "ccea-software-systems-development",
+ "unit": "AS 1",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 120,
+ "plan": {
+  "title": "Introduction to Object Oriented Development: practice paper",
+  "instructions": [
+   "Answer all seven questions.",
+   "Write code in either C# or Java. Each listing is given in both languages.",
+   "You do not have to write using or import statements.",
+   "The quality of your written communication is assessed in question 2(b)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 10,
+      "topic": "Classes and objects",
+      "commandWord": "Complete",
+      "focus": "Object oriented terms from a word list"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Software and development platforms",
+      "commandWord": "Describe",
+      "focus": "Source, intermediate and machine code"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Software and development platforms",
+      "commandWord": "Discuss",
+      "focus": "Features of an integrated development environment"
+     },
+     {
+      "label": "(c)",
+      "marks": 7,
+      "topic": "Classes and objects",
+      "commandWord": "Write",
+      "focus": "Writing a class with a constructor and methods"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Program control structures",
+      "commandWord": "State",
+      "focus": "Tracing a loop with an array"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Program control structures",
+      "commandWord": "What",
+      "focus": "Purpose of a loop"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Program control structures",
+      "commandWord": "What",
+      "focus": "Boundary condition in a loop"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Program control structures",
+      "commandWord": "Rewrite",
+      "focus": "Changing a for loop to a while loop"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Exception handling",
+      "commandWord": "Explain",
+      "focus": "Need for exception handling"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Exception handling",
+      "commandWord": "Describe",
+      "focus": "Purpose of catch and finally blocks"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Exception handling",
+      "commandWord": "Name",
+      "focus": "Exception for text that is not a number"
+     },
+     {
+      "label": "(d)",
+      "marks": 5,
+      "topic": "Exception handling",
+      "commandWord": "Write",
+      "focus": "Method that throws an exception for bad data"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Strings and arrays",
+      "commandWord": "Write",
+      "focus": "Method that finds the largest value"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Strings and arrays",
+      "commandWord": "Write",
+      "focus": "Method that makes a code from two strings"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Strings and arrays",
+      "commandWord": "Complete",
+      "focus": "Tracing a bubble sort"
+     },
+     {
+      "label": "(d)",
+      "marks": 8,
+      "topic": "Strings and arrays",
+      "commandWord": "Write",
+      "focus": "Method that uses a two-dimensional array"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Strings and arrays",
+      "commandWord": "Why",
+      "focus": "Fixed size of an array"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Testing object oriented applications",
+      "commandWord": "What",
+      "focus": "Purpose of null data"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Testing object oriented applications",
+      "commandWord": "What",
+      "focus": "Extreme test data for a range"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Testing object oriented applications",
+      "commandWord": "Give",
+      "focus": "Validation checks for a registration number"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Input, output and files",
+      "commandWord": "Compare",
+      "focus": "Text files and binary files"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Input, output and files",
+      "commandWord": "Explain",
+      "focus": "Purpose of serialisation"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 11,
+      "topic": "Inheritance and polymorphism",
+      "commandWord": "Write",
+      "focus": "Derived class with validation and an override"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Interfaces and abstract classes",
+      "commandWord": "Explain",
+      "focus": "Abstract class and interface for bookings"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Inheritance and polymorphism",
+      "commandWord": "State",
+      "focus": "Benefits of inheritance"
+     },
+     {
+      "label": "(d)",
+      "marks": 9,
+      "topic": "Inheritance and polymorphism",
+      "commandWord": "Write",
+      "focus": "Method that processes an array of a base type"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Complete the passage. For each number, 1 to 10, write one word or phrase from the list. Each item is used once.\n\nA class is a template from which (1) ________ are created. The data that an object holds is stored in its (2) ________, and the actions that it can carry out are its (3) ________. A special method called a (4) ________ runs when an object is created. It has the same name as the class, and it has no (5) ________.\n\nHiding the data of a class from other classes is called (6) ________. It is achieved by declaring the data as (7) ________. When one class is based on another, the new class is known as the (8) ________ class. It can replace a method of the original class, which is called (9) ________. A class that cannot be used to create objects directly is described as (10) ________.",
+     "marks": 10,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 10,
+     "guidance": [
+      "1: objects [1]",
+      "2: attributes [1]",
+      "3: methods [1]",
+      "4: constructor [1]",
+      "5: return type [1]",
+      "6: encapsulation [1]",
+      "7: private [1]",
+      "8: derived [1]",
+      "9: overriding [1]",
+      "10: abstract [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 1 objects, 2 attributes, 3 methods, 4 constructor, 5 return type, 6 encapsulation, 7 private, 8 derived, 9 overriding, 10 abstract",
+   "tables": [
+    {
+     "caption": "Word list",
+     "columns": [
+      "",
+      "",
+      ""
+     ],
+     "rows": [
+      [
+       "abstract",
+       "attributes",
+       "constructor"
+      ],
+      [
+       "derived",
+       "encapsulation",
+       "methods"
+      ],
+      [
+       "objects",
+       "overriding",
+       "private"
+      ],
+      [
+       "return type",
+       "–",
+       "–"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how a program that is written in C# or Java is translated so that it can be run on a computer.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "A college is choosing between a simple text editor and an integrated development environment (IDE) for students who are learning to program. Discuss which is more suitable.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "Write a class called Locker for a leisure centre. It has two private attributes, number (a whole number) and occupied (true or false). The constructor has one parameter, the locker number, and a new locker is not occupied. The method Assign takes no parameters. If the locker is free, it marks the locker as occupied and returns true. If it is already occupied, it returns false.",
+     "marks": 7,
+     "answerLines": 20
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "The compiler checks the source code and translates it into intermediate code, or bytecode [1]",
+      "The intermediate code is stored in a file, such as an .exe, .dll or .class file [1]",
+      "The runtime (CLR or JVM) translates it into machine code for the computer when the program is run [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "An IDE combines an editor, compiler, debugger and tools for managing a project in one program.",
+      "Syntax errors are underlined as the code is typed, with suggestions for correcting them.",
+      "Code completion shows the methods that are available and reduces typing errors.",
+      "The debugger has breakpoints, stepping and a watch window, which show how the values of variables change.",
+      "Files are organised into projects, and forms can be designed with drag and drop.",
+      "Drawbacks: an IDE is large, needs a fast computer and has many menus that may confuse beginners.",
+      "Students may rely on code completion and not learn the syntax.",
+      "A text editor is simple, starts quickly and runs on any computer.",
+      "Students must compile from a command line, so they see each stage of the process, but errors are harder to find.",
+      "Judgement that suits beginners, such as an IDE with a short introduction to its main features."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Discusses both tools in detail, with features that are explained and linked to students who are learning, and reaches a judgement that is supported. The answer is well organised, and technical terms are used accurately."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes several features of an IDE and compares them with a text editor, with some links to students. The judgement may be simple."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points, such as naming a feature of an IDE, with little discussion."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 7,
+     "guidance": [
+      "Class header with the correct name [1]",
+      "Both attributes are private and have suitable types [1]",
+      "Constructor has the name of the class and one whole number parameter [1]",
+      "Constructor sets both attributes [1]",
+      "Assign is public, has no parameters and returns a true or false value [1]",
+      "Tests whether the locker is occupied [1]",
+      "Sets occupied to true and returns the correct value in each case [1]",
+      "Accept any names for the parameters. In Java the method may be called assign."
+     ],
+     "levels": null,
+     "listings": [
+      {
+       "title": "Sample class",
+       "language": "C#",
+       "code": "public class Locker\n{\n    private int number;\n    private bool occupied;\n\n    public Locker(int number)\n    {\n        this.number = number;\n        occupied = false;\n    }\n\n    public bool Assign()\n    {\n        if (occupied)\n        {\n            return false;\n        }\n        occupied = true;\n        return true;\n    }\n}"
+      },
+      {
+       "title": "Sample class",
+       "language": "Java",
+       "code": "public class Locker {\n    private int number;\n    private boolean occupied;\n\n    public Locker(int number) {\n        this.number = number;\n        occupied = false;\n    }\n\n    public boolean assign() {\n        if (occupied) {\n            return false;\n        }\n        occupied = true;\n        return true;\n    }\n}"
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The compiler checks the source code for syntax errors and translates it into intermediate code. This is called CIL in C# and bytecode in Java, and it is stored in a file. When the program is run, the runtime translates the intermediate code into machine code for that computer.\n(b) An IDE brings together an editor, a compiler and a debugger, so a student can write, run and test a program without leaving it. This helps beginners in several ways. Syntax errors are underlined as the code is typed, so they can be corrected at once. Code completion lists the methods of an object, which saves time and helps students to explore a new class. The debugger is even more useful. A student can set a breakpoint and step through a loop one line at a time while they watch the values of the variables, and this helps them to understand how the code works.\n\nThere are drawbacks. An IDE has a large number of menus and windows, and a new student may spend the first lesson lost in them. It also needs a fairly powerful computer. Some teachers believe that code completion prevents students from learning the syntax properly, which matters in a written exam.\n\nA text editor avoids these problems, because it is simple and runs on any computer. Students compile from the command line, so they see each stage for themselves. However, they receive no help until they compile, and there is no debugger, so a logic error can take a long time to find.\n\nAn IDE is more suitable for a course that lasts a year or more, because the help with errors and the debugger save so much time. The college could begin with one or two lessons in a text editor, so that students understand what compilation is.\n(c) public class Locker\n{\n    private int number;\n    private bool occupied;\n\n    public Locker(int number)\n    {\n        this.number = number;\n        occupied = false;\n    }\n\n    public bool Assign()\n    {\n        if (occupied)\n        {\n            return false;\n        }\n        occupied = true;\n        return true;\n    }\n}"
+  },
+  {
+   "stem": "Study this code, which is given in C# and in Java.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State the value of total and the value of count when the loop has finished.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "What does the value of count represent?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What would happen if the condition in the loop were changed to i <= 5?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Rewrite the loop as a while loop that does the same job. You do not need to declare the array, total or count again.",
+     "marks": 4,
+     "answerLines": 11
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "total is 31 [1]",
+      "count is 3 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "12+9+10",
+       "right": "31",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "The number of values that are greater than 8 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "An exception, because there is no element with index 5 [1]",
+      "Accept index out of range or out of bounds."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "Declares i and sets it to 0 before the loop [1]",
+      "while with the condition i < 5, or the length of the array [1]",
+      "The same if statement in the body [1]",
+      "Increases i inside the loop, but outside the if statement [1]"
+     ],
+     "levels": null,
+     "listings": [
+      {
+       "title": "Sample loop",
+       "language": "C#",
+       "code": "int i = 0;\nwhile (i < 5)\n{\n    if (values[i] > 8)\n    {\n        total = total + values[i];\n        count++;\n    }\n    i++;\n}"
+      },
+      {
+       "title": "Sample loop",
+       "language": "Java",
+       "code": "int i = 0;\nwhile (i < 5) {\n    if (values[i] > 8) {\n        total = total + values[i];\n        count++;\n    }\n    i++;\n}"
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) total is 31 and count is 3, because only 12, 9 and 10 are more than 8.\n(b) The number of values in the array that are greater than 8\n(c) The program would throw an exception, because the last index of the array is 4.\n(d) int i = 0;\nwhile (i < 5)\n{\n    if (values[i] > 8)\n    {\n        total = total + values[i];\n        count++;\n    }\n    i++;\n}",
+   "listings": [
+    {
+     "title": "Loop with an array",
+     "language": "C#",
+     "code": "int[] values = { 12, 5, 9, 8, 10 };\nint total = 0;\nint count = 0;\nfor (int i = 0; i < 5; i++)\n{\n    if (values[i] > 8)\n    {\n        total = total + values[i];\n        count++;\n    }\n}"
+    },
+    {
+     "title": "Loop with an array",
+     "language": "Java",
+     "code": "int[] values = { 12, 5, 9, 8, 10 };\nint total = 0;\nint count = 0;\nfor (int i = 0; i < 5; i++) {\n    if (values[i] > 8) {\n        total = total + values[i];\n        count++;\n    }\n}"
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why a program should trap exceptions.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Describe the purpose of a catch block and of a finally block.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Name the exception class that is thrown in your chosen language when a program tries to convert the text \"ten\" to an integer.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Write a method called CheckAge that takes a whole number, age, and returns nothing. If age is less than 5 or more than 90, the method throws an exception with the message \"Age must be from 5 to 90\".",
+     "marks": 5,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Without it, an error at run time makes the program stop, or crash [1]",
+      "Trapping it allows a helpful message to be shown and the program to continue without loss of data [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "catch: contains the code that runs when an exception of a given type is thrown in the try block [1]",
+      "finally: contains code that always runs, whether or not there was an exception, for example to close a file [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "FormatException in C#, or NumberFormatException in Java [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 5,
+     "guidance": [
+      "Header with void and one integer parameter [1]",
+      "Tests age < 5 [1]",
+      "Tests age > 90, joined to the first test by OR, or in a separate if statement [1]",
+      "Uses throw new with a suitable exception class [1]",
+      "Passes the correct message to the exception [1]",
+      "Accept Exception or a more specific class, such as ArgumentException or IllegalArgumentException."
+     ],
+     "levels": null,
+     "listings": [
+      {
+       "title": "Sample method",
+       "language": "C#",
+       "code": "public void CheckAge(int age)\n{\n    if (age < 5 || age > 90)\n    {\n        throw new ArgumentException(\"Age must be from 5 to 90\");\n    }\n}"
+      },
+      {
+       "title": "Sample method",
+       "language": "Java",
+       "code": "public void checkAge(int age) {\n    if (age < 5 || age > 90) {\n        throw new IllegalArgumentException(\"Age must be from 5 to 90\");\n    }\n}"
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) An exception that is not trapped makes the program crash, and the user may lose data. If it is trapped, the program can show a helpful message and carry on.\n(b) The catch block runs only when an exception of the matching type occurs in the try block. The finally block always runs, whether or not there was an exception, so it is used for tasks such as closing a file.\n(c) FormatException in C#, or NumberFormatException in Java\n(d) public void CheckAge(int age)\n{\n    if (age < 5 || age > 90)\n    {\n        throw new ArgumentException(\"Age must be from 5 to 90\");\n    }\n}"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write a method called HighestScore that takes an array of integers called scores and returns the largest value in it. The array has at least one element. Do not use a built-in method that finds the maximum.",
+     "marks": 5,
+     "answerLines": 14
+    },
+    {
+     "label": "(b)",
+     "text": "Write a method called MakeCode that takes two strings, surname and year. It returns a string that is made of the first three letters of the surname in capitals, followed by a hyphen and the last two characters of the year. For example, \"Mullan\" and \"2027\" give \"MUL-27\". The surname has at least three letters and the year has four characters.",
+     "marks": 4,
+     "answerLines": 9
+    },
+    {
+     "label": "(c)",
+     "text": "The array 7, 3, 9, 1, 5 is sorted into ascending order with a bubble sort. Complete the trace by writing the contents of the array after each of the first, second and third passes, and then state how many passes the sort needs before it can stop, if it stops after a pass with no swaps.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "A cinema stores its bookings for one film in a two-dimensional array of integers called seats. Each row of the array is a row of seats. The value is 0 if the seat is free and 1 if it is booked. Write a method called PrintFreeSeats that takes the array, prints the number of free seats in each row in the form \"Row 1: 4 free\", with the first row as row 1, and returns the total number of free seats.",
+     "marks": 8,
+     "answerLines": 22
+    },
+    {
+     "label": "(e)",
+     "text": "Why might a list be more suitable than an array when the number of items is not known in advance?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Header returns an integer and takes an integer array [1]",
+      "Sets a variable to the first element [1]",
+      "Loops through the rest of the array with correct bounds [1]",
+      "Compares each element with the largest so far, and updates it when the element is greater [1]",
+      "Returns the largest value after the loop [1]",
+      "Do not accept a starting value of 0, which fails if all of the scores are negative."
+     ],
+     "levels": null,
+     "listings": [
+      {
+       "title": "Sample method",
+       "language": "C#",
+       "code": "public int HighestScore(int[] scores)\n{\n    int highest = scores[0];\n    for (int i = 1; i < scores.Length; i++)\n    {\n        if (scores[i] > highest)\n        {\n            highest = scores[i];\n        }\n    }\n    return highest;\n}"
+      },
+      {
+       "title": "Sample method",
+       "language": "Java",
+       "code": "public int highestScore(int[] scores) {\n    int highest = scores[0];\n    for (int i = 1; i < scores.length; i++) {\n        if (scores[i] > highest) {\n            highest = scores[i];\n        }\n    }\n    return highest;\n}"
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Header returns a string and takes two strings [1]",
+      "Takes the first three letters of the surname [1]",
+      "Changes them to capitals [1]",
+      "Takes the last two characters of the year, and returns the parts joined with a hyphen [1]"
+     ],
+     "levels": null,
+     "listings": [
+      {
+       "title": "Sample method",
+       "language": "C#",
+       "code": "public string MakeCode(string surname, string year)\n{\n    string start = surname.Substring(0, 3).ToUpper();\n    string end = year.Substring(2, 2);\n    return start + \"-\" + end;\n}"
+      },
+      {
+       "title": "Sample method",
+       "language": "Java",
+       "code": "public String makeCode(String surname, String year) {\n    String start = surname.substring(0, 3).toUpperCase();\n    String end = year.substring(2, 4);\n    return start + \"-\" + end;\n}"
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "First pass: 3, 7, 1, 5, 9 [1]",
+      "Second pass: 3, 1, 5, 7, 9 [1]",
+      "Third pass: 1, 3, 5, 7, 9 [1]",
+      "4 passes, because the fourth pass makes no swaps [1]",
+      "Allow follow-through for one error in an earlier pass."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 8,
+     "guidance": [
+      "Header returns an integer and takes a two-dimensional integer array [1]",
+      "Initialises a total before the loops [1]",
+      "Outer loop goes through every row [1]",
+      "Resets the count for the row to 0 inside the outer loop [1]",
+      "Inner loop goes through every seat in the row [1]",
+      "Tests for 0 with both indexes in the correct order, and adds 1 to the count [1]",
+      "After the inner loop, prints the message with the row number one more than the index [1]",
+      "Adds the count to the total and returns the total after the loops [1]"
+     ],
+     "levels": null,
+     "listings": [
+      {
+       "title": "Sample method",
+       "language": "C#",
+       "code": "public int PrintFreeSeats(int[,] seats)\n{\n    int total = 0;\n    for (int r = 0; r < seats.GetLength(0); r++)\n    {\n        int free = 0;\n        for (int s = 0; s < seats.GetLength(1); s++)\n        {\n            if (seats[r, s] == 0)\n            {\n                free++;\n            }\n        }\n        Console.WriteLine(\"Row \" + (r + 1) + \": \" + free + \" free\");\n        total = total + free;\n    }\n    return total;\n}"
+      },
+      {
+       "title": "Sample method",
+       "language": "Java",
+       "code": "public int printFreeSeats(int[][] seats) {\n    int total = 0;\n    for (int r = 0; r < seats.length; r++) {\n        int free = 0;\n        for (int s = 0; s < seats[r].length; s++) {\n            if (seats[r][s] == 0) {\n                free++;\n            }\n        }\n        System.out.println(\"Row \" + (r + 1) + \": \" + free + \" free\");\n        total = total + free;\n    }\n    return total;\n}"
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "The size of an array is fixed when it is created, but a list can grow [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) public int HighestScore(int[] scores)\n{\n    int highest = scores[0];\n    for (int i = 1; i < scores.Length; i++)\n    {\n        if (scores[i] > highest)\n        {\n            highest = scores[i];\n        }\n    }\n    return highest;\n}\n(b) public string MakeCode(string surname, string year)\n{\n    string start = surname.Substring(0, 3).ToUpper();\n    string end = year.Substring(2, 2);\n    return start + \"-\" + end;\n}\n(c) After the first pass: 3, 7, 1, 5, 9\nAfter the second pass: 3, 1, 5, 7, 9\nAfter the third pass: 1, 3, 5, 7, 9\nA fourth pass is needed to find that there are no more swaps, so there are 4 passes.\n(d) public int PrintFreeSeats(int[,] seats)\n{\n    int total = 0;\n    for (int r = 0; r < seats.GetLength(0); r++)\n    {\n        int free = 0;\n        for (int s = 0; s < seats.GetLength(1); s++)\n        {\n            if (seats[r, s] == 0)\n            {\n                free++;\n            }\n        }\n        Console.WriteLine(\"Row \" + (r + 1) + \": \" + free + \" free\");\n        total = total + free;\n    }\n    return total;\n}\n(e) An array has a fixed size, but a list grows as items are added."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is meant by null data in a test plan?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "What are the two values of extreme data for a mark that must be from 0 to 60?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "A vehicle registration must have seven characters. Give two types of validation check, other than a type check, that could be used, and state what each one would find.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Compare a text file with a binary file as a way of storing data from a program.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Explain what is meant by serialising an object, and why it is useful.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "No value, or an empty entry [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "0 and 60 [1]",
+      "Both are needed."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: presence check, which finds an empty entry; length check, which finds an entry that does not have seven characters; format check, which finds letters and digits in the wrong places [2]",
+      "Give one mark for each check with its purpose."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Text: stores characters, so it can be read and edited in any text editor, but values must be converted [1]",
+      "Binary: stores data in the same form as in memory, so it is smaller or faster to use, but people cannot read it [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "The state of the object is converted to a stream of bytes, or to text such as JSON or XML [1]",
+      "so that it can be saved in a file or sent across a network and rebuilt later [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) A test in which nothing is entered\n(b) 0 and 60\n(c) A presence check finds an entry that is empty. A length check finds an entry that does not have exactly seven characters.\n(d) A text file stores characters, so a person can read it in any editor, but numbers must be converted when they are read back. A binary file stores the data in the form that is used in memory, so it is smaller and faster to read, but it cannot be read by a person.\n(e) Serialising an object converts its data to a stream that can be saved in a file or sent over a network. The object can be rebuilt later with the same values."
+  },
+  {
+   "stem": "Whinmoor Kennels looks after dogs and cats while their owners are away. The program for its bookings has an abstract class called Booking. Two classes, DogBooking and CatBooking, are derived from it.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write the class CatBooking, which is derived from Booking. It has one private attribute, cats, which holds the number of cats as a whole number. Include:\na constructor that sets the owner, the nights and the number of cats, and uses the constructor of the base class;\na way to set the number of cats (a property in C# or a set method in Java) that accepts only 1, 2 or 3 and throws an exception for any other value;\na way to get the number of cats;\nan override of CalculateCost, which returns £11.50 for each night for the first cat and £6.00 for each night for every other cat.",
+     "marks": 11,
+     "answerLines": 30
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why Booking is declared as an abstract class, and explain one situation in which the kennels might use an interface instead.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "State two benefits of using inheritance in this program.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Write a method called DailySummary that takes an array of Booking objects called bookings. Some of the elements at the end of the array may be null. The method prints the owner and the cost of each booking, then prints the total cost of all of the bookings and the number that are cat bookings. It does not return a value.",
+     "marks": 9,
+     "answerLines": 24
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 11,
+     "guidance": [
+      "Class header shows that CatBooking inherits from Booking [1]",
+      "Private integer attribute for the number of cats [1]",
+      "Constructor has three parameters with suitable types [1]",
+      "Calls the base constructor with the owner and the nights [1]",
+      "Sets the number of cats through the property or set method, so that it is validated [1]",
+      "The value is returned by a property or get method [1]",
+      "Tests for a value below 1 or above 3 [1]",
+      "Throws an exception for a bad value, and stores a good one [1]",
+      "Overrides CalculateCost with the correct header [1]",
+      "Calculates 11.50 + (cats − 1) × 6.00 for each night [1]",
+      "Multiplies by the number of nights and returns the result [1]",
+      "Accept @Override left out in Java."
+     ],
+     "levels": null,
+     "listings": [
+      {
+       "title": "Sample class",
+       "language": "C#",
+       "code": "public class CatBooking : Booking\n{\n    private int cats;\n\n    public CatBooking(string owner, int nights, int cats) : base(owner, nights)\n    {\n        Cats = cats;\n    }\n\n    public int Cats\n    {\n        get { return cats; }\n        set\n        {\n            if (value < 1 || value > 3)\n            {\n                throw new ArgumentException(\"Number of cats must be 1, 2 or 3\");\n            }\n            cats = value;\n        }\n    }\n\n    public override double CalculateCost()\n    {\n        return Nights * (11.50 + (cats - 1) * 6.00);\n    }\n}"
+      },
+      {
+       "title": "Sample class",
+       "language": "Java",
+       "code": "public class CatBooking extends Booking {\n    private int cats;\n\n    public CatBooking(String owner, int nights, int cats) {\n        super(owner, nights);\n        setCats(cats);\n    }\n\n    public int getCats() {\n        return cats;\n    }\n\n    public void setCats(int cats) {\n        if (cats < 1 || cats > 3) {\n            throw new IllegalArgumentException(\"Number of cats must be 1, 2 or 3\");\n        }\n        this.cats = cats;\n    }\n\n    @Override\n    public double calculateCost() {\n        return getNights() * (11.50 + (cats - 1) * 6.00);\n    }\n}"
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Every booking is for a dog or a cat, so an object of type Booking itself should not be created [1]",
+      "CalculateCost has no general code, so it is abstract and each derived class must supply its own version [1]",
+      "An interface contains only the headers of methods that a class agrees to implement [1]",
+      "It suits classes that are not closely related, such as a booking and a shop sale that can both be printed as a receipt [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: code for owner and nights is written only once; changes are made in one place; new types of booking can be added easily; bookings of different types can be held in one array [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 9,
+     "guidance": [
+      "Header with void and an array of type Booking [1]",
+      "Initialises the total and the count of cat bookings [1]",
+      "Loops through the whole array [1]",
+      "Checks that the element is not null before it is used [1]",
+      "Gets the owner with the property or get method [1]",
+      "Calls CalculateCost once or more on the element and prints the owner with the cost [1]",
+      "Adds the cost to the total [1]",
+      "Tests the type of the object with is or instanceof, and adds 1 to the count [1]",
+      "Prints both results after the loop [1]",
+      "Accept a loop that stops at the first null element."
+     ],
+     "levels": null,
+     "listings": [
+      {
+       "title": "Sample method",
+       "language": "C#",
+       "code": "public void DailySummary(Booking[] bookings)\n{\n    double total = 0;\n    int catBookings = 0;\n    for (int i = 0; i < bookings.Length; i++)\n    {\n        if (bookings[i] != null)\n        {\n            double cost = bookings[i].CalculateCost();\n            Console.WriteLine(bookings[i].Owner + \" \" + cost);\n            total = total + cost;\n            if (bookings[i] is CatBooking)\n            {\n                catBookings++;\n            }\n        }\n    }\n    Console.WriteLine(\"Total: \" + total);\n    Console.WriteLine(\"Cat bookings: \" + catBookings);\n}"
+      },
+      {
+       "title": "Sample method",
+       "language": "Java",
+       "code": "public void dailySummary(Booking[] bookings) {\n    double total = 0;\n    int catBookings = 0;\n    for (int i = 0; i < bookings.length; i++) {\n        if (bookings[i] != null) {\n            double cost = bookings[i].calculateCost();\n            System.out.println(bookings[i].getOwner() + \" \" + cost);\n            total = total + cost;\n            if (bookings[i] instanceof CatBooking) {\n                catBookings++;\n            }\n        }\n    }\n    System.out.println(\"Total: \" + total);\n    System.out.println(\"Cat bookings: \" + catBookings);\n}"
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) public class CatBooking : Booking\n{\n    private int cats;\n\n    public CatBooking(string owner, int nights, int cats) : base(owner, nights)\n    {\n        Cats = cats;\n    }\n\n    public int Cats\n    {\n        get { return cats; }\n        set\n        {\n            if (value < 1 || value > 3)\n            {\n                throw new ArgumentException(\"Number of cats must be 1, 2 or 3\");\n            }\n            cats = value;\n        }\n    }\n\n    public override double CalculateCost()\n    {\n        return Nights * (11.50 + (cats - 1) * 6.00);\n    }\n}\n(b) A booking is always for dogs or for cats, so it makes no sense to create an object that is only a Booking. The cost depends on the type of animal, so CalculateCost is abstract and each derived class must provide it. An interface would be useful if the kennels also had a class for shop sales. Sales and bookings are not related, but both could implement an interface called IPrintable, with a method that prints a receipt.\n(c) The code for the owner and nights is written only once. A new type of booking, such as one for rabbits, can be added without changing the existing classes.\n(d) public void DailySummary(Booking[] bookings)\n{\n    double total = 0;\n    int catBookings = 0;\n    for (int i = 0; i < bookings.Length; i++)\n    {\n        if (bookings[i] != null)\n        {\n            double cost = bookings[i].CalculateCost();\n            Console.WriteLine(bookings[i].Owner + \" \" + cost);\n            total = total + cost;\n            if (bookings[i] is CatBooking)\n            {\n                catBookings++;\n            }\n        }\n    }\n    Console.WriteLine(\"Total: \" + total);\n    Console.WriteLine(\"Cat bookings: \" + catBookings);\n}",
+   "listings": [
+    {
+     "title": "Abstract class for bookings",
+     "language": "C#",
+     "code": "public abstract class Booking\n{\n    private string owner;\n    private int nights;\n\n    public Booking(string owner, int nights)\n    {\n        this.owner = owner;\n        this.nights = nights;\n    }\n\n    public string Owner { get { return owner; } }\n    public int Nights { get { return nights; } }\n\n    public abstract double CalculateCost();\n}"
+    },
+    {
+     "title": "Abstract class for bookings",
+     "language": "Java",
+     "code": "public abstract class Booking {\n    private String owner;\n    private int nights;\n\n    public Booking(String owner, int nights) {\n        this.owner = owner;\n        this.nights = nights;\n    }\n\n    public String getOwner() { return owner; }\n    public int getNights() { return nights; }\n\n    public abstract double calculateCost();\n}"
+    }
+   ]
+  }
+ ]
+}
