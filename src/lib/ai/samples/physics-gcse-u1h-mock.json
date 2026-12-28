@@ -1,0 +1,1254 @@
+{
+ "subject": "ccea-gcse-physics",
+ "unit": "Unit 1 Higher",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 90,
+ "plan": {
+  "title": "Motion, Force, Energy and Nuclear Physics: practice paper, Higher Tier",
+  "instructions": [
+   "Answer all five questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Take the weight of 1 kg to be 10 N and the acceleration of free fall to be 10 m/s².",
+   "The quality of your written communication is assessed in question 4(a)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Motion",
+      "commandWord": "What",
+      "focus": "Meaning of a vector"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Motion",
+      "commandWord": "Which",
+      "focus": "Vector quantities in a list"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Motion",
+      "commandWord": "Calculate",
+      "focus": "Acceleration from a velocity graph"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Motion",
+      "commandWord": "Calculate",
+      "focus": "Displacement from area under a graph"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Motion",
+      "commandWord": "Calculate",
+      "focus": "Average speed between two stops"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Force",
+      "commandWord": "Calculate",
+      "focus": "Driving force with friction"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Force",
+      "commandWord": "Explain",
+      "focus": "Newton's first law and constant velocity"
+     },
+     {
+      "label": "(h)",
+      "marks": 5,
+      "topic": "Force",
+      "commandWord": "Explain",
+      "focus": "Motion of a skydiver"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Force",
+      "commandWord": "What",
+      "focus": "Acceleration at the start of a fall"
+     },
+     {
+      "label": "(j)",
+      "marks": 1,
+      "topic": "Motion",
+      "commandWord": "What",
+      "focus": "Displacement for a return journey"
+     },
+     {
+      "label": "(k)",
+      "marks": 3,
+      "topic": "Force",
+      "commandWord": "Calculate",
+      "focus": "Force from the brakes"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Force",
+      "commandWord": "State",
+      "focus": "Principle of moments"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Force",
+      "commandWord": "Calculate",
+      "focus": "Force to balance a ruler"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Force",
+      "commandWord": "Calculate",
+      "focus": "Weight of a ruler from moments"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Force",
+      "commandWord": "Identify",
+      "focus": "Limit of proportionality in data"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Force",
+      "commandWord": "Calculate",
+      "focus": "Spring constant from data"
+     },
+     {
+      "label": "(f)",
+      "marks": 4,
+      "topic": "Force",
+      "commandWord": "Calculate",
+      "focus": "Mass from the length of a spring"
+     },
+     {
+      "label": "(g)",
+      "marks": 3,
+      "topic": "Density and kinetic theory",
+      "commandWord": "Calculate",
+      "focus": "Density of a stone by displacement"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "What",
+      "focus": "Composition of an alpha particle"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "Which",
+      "focus": "Most penetrating radiation"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "Which",
+      "focus": "Most ionising radiation"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "What",
+      "focus": "Meaning of background radiation"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "Give",
+      "focus": "Source of background radiation"
+     },
+     {
+      "label": "(f)",
+      "marks": 5,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "Calculate",
+      "focus": "Half-life with background activity"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "What",
+      "focus": "Alpha decay of radium"
+     },
+     {
+      "label": "(h)",
+      "marks": 4,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "Explain",
+      "focus": "Evidence from Rutherford's experiment"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Energy",
+      "commandWord": "Describe",
+      "focus": "Measuring personal power"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Energy",
+      "commandWord": "Calculate",
+      "focus": "Potential energy of a roller coaster car"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Energy",
+      "commandWord": "Calculate",
+      "focus": "Speed from energy conservation"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Energy",
+      "commandWord": "Explain",
+      "focus": "Energy lost to friction"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Energy",
+      "commandWord": "Calculate",
+      "focus": "Kinetic energy and efficiency"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Energy",
+      "commandWord": "State",
+      "focus": "Unit of power"
+     },
+     {
+      "label": "(g)",
+      "marks": 3,
+      "topic": "Energy",
+      "commandWord": "Calculate",
+      "focus": "Time to lift with an efficient motor"
+     },
+     {
+      "label": "(h)",
+      "marks": 4,
+      "topic": "Energy",
+      "commandWord": "Compare",
+      "focus": "Wind farm and gas power station"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "Describe",
+      "focus": "Nuclear fission"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "Name",
+      "focus": "Particles that cause a chain reaction"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "What",
+      "focus": "Meaning of nuclear fusion"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "Name",
+      "focus": "Fuel for nuclear fusion"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "Explain",
+      "focus": "High temperature for fusion"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "Give",
+      "focus": "Advantages of fusion over fission"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "What",
+      "focus": "Mass number in beta decay"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "What",
+      "focus": "Atomic number in beta decay"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "The graph shows how the velocity of a tram changes as it travels in a straight line between two stops.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is a vector quantity?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Which two quantities in this list are vectors?\nacceleration, distance, energy, mass, speed, weight",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the acceleration of the tram in the first 10 s.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Calculate the distance that the tram travels in the first 40 s.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Calculate the average speed of the tram for the whole journey of 46 s.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "The tram has a mass of 30 000 kg. A constant frictional force of 4000 N acts on it. Calculate the driving force of the motor in the first 10 s.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "What is the driving force between 10 s and 40 s? Explain your answer.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "A skydiver jumps from an aircraft and later opens a parachute. Explain, in terms of forces, how the speed changes from the jump until a steady speed is reached with the parachute open.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(i)",
+     "text": "What is the acceleration of the skydiver just after the jump, before there is any air resistance?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(j)",
+     "text": "The tram travels to the end of its route and returns to the place where it started. What is its displacement?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(k)",
+     "text": "Calculate the force from the brakes between 40 s and 46 s. The frictional force is still 4000 N.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "A quantity that has both size and direction [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Acceleration [1]",
+      "Weight [1]",
+      "Take off one mark for each extra quantity that is given."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Acceleration = change in velocity ÷ time [1]",
+      "12 ÷ 10 [1]",
+      "1.2 m/s² [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "12/10",
+       "right": "1.2",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Area under the graph, or ½ × 10 × 12 = 60 m [1]",
+      "30 × 12 = 360 m [1]",
+      "420 m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.5*10*12+30*12",
+       "right": "420",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "½ × 6 × 12 = 36 m [1]",
+      "Total distance = 456 m [1]",
+      "456 ÷ 46 = 9.9 m/s [1]",
+      "Follow through the value from part (d)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(420+36)/46",
+       "right": "9.9",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "Resultant force = 30 000 × 1.2 [1]",
+      "36 000 N [1]",
+      "36 000 + 4000 = 40 000 N [1]",
+      "Follow through the value from part (c)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "30000*1.2+4000",
+       "right": "40000",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "4000 N [1]",
+      "The velocity is constant, so the resultant force is zero, or the forces are balanced [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 5,
+     "guidance": [
+      "Weight is greater than air resistance at first, so the skydiver accelerates [1]",
+      "Air resistance increases with speed, so the acceleration becomes smaller [1]",
+      "When air resistance equals weight, the speed is constant, or terminal velocity is reached [1]",
+      "The parachute greatly increases the air resistance, so it is more than the weight and the skydiver slows down [1]",
+      "Air resistance falls until it equals the weight again, at a lower terminal velocity [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "10 m/s² [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 1,
+     "guidance": [
+      "Zero [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(k)",
+     "marks": 3,
+     "guidance": [
+      "Deceleration = 12 ÷ 6 = 2 m/s² [1]",
+      "Total force = 30 000 × 2 = 60 000 N [1]",
+      "60 000 − 4000 = 56 000 N [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "30000*12/6-4000",
+       "right": "56000",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A quantity that has size and direction\n(b) Acceleration and weight\n(c) Acceleration = (12 − 0) ÷ 10 = 1.2 m/s²\n(d) Distance = area under the graph\n= (½ × 10 × 12) + (30 × 12)\n= 60 + 360 = 420 m\n(e) Distance while slowing down = ½ × 6 × 12 = 36 m\nTotal distance = 420 + 36 = 456 m\nAverage speed = 456 ÷ 46 = 9.9 m/s\n(f) Resultant force = mass × acceleration = 30 000 × 1.2 = 36 000 N\nDriving force = 36 000 + 4000 = 40 000 N\n(g) It is 4000 N. The velocity is constant, so the forces are balanced and the driving force is equal to the friction.\n(h) At first, the weight is greater than the air resistance, so the skydiver accelerates. The air resistance increases as the speed increases, so the resultant force and the acceleration become smaller. When the air resistance is equal to the weight, the skydiver falls at a constant speed, called the terminal velocity.\nWhen the parachute opens, the air resistance suddenly becomes much greater than the weight, so the skydiver slows down. As the speed falls, the air resistance also falls. When it is equal to the weight again, the skydiver falls at a new, lower terminal velocity.\n(i) 10 m/s²\n(j) Zero\n(k) Deceleration = 12 ÷ 6 = 2 m/s²\nTotal backward force = 30 000 × 2 = 60 000 N\nForce from the brakes = 60 000 − 4000 = 56 000 N",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Motion of a tram",
+      "x": {
+       "label": "Time (s)",
+       "min": 0,
+       "max": 50,
+       "step": 10
+      },
+      "y": {
+       "label": "Velocity (m/s)",
+       "min": 0,
+       "max": 14,
+       "step": 2
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "line",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 10,
+          "y": 12
+         },
+         {
+          "x": 40,
+          "y": 12
+         },
+         {
+          "x": 46,
+          "y": 0
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "This question is about moments, springs and density. The table gives results for a spring that is used in parts (d) to (f).",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State the principle of moments.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "A uniform metre ruler is pivoted at its centre, the 50 cm mark. A force of 4.0 N acts downwards at the 20 cm mark. Calculate the downward force at the 90 cm mark that balances the ruler.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "The pivot is moved to the 35 cm mark. The ruler now balances when a weight of 0.90 N hangs at the 15 cm mark and there is no other load. Calculate the weight of the ruler.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "Identify the largest force in the table for which the spring obeys Hooke's law. Give a reason.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Calculate the spring constant in N/cm.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "The spring is 4.0 cm long when nothing hangs from it. When a stone hangs from it, its length is 10.0 cm. Calculate the mass of the stone in kg.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(g)",
+     "text": "The stone is lowered into a measuring cylinder that contains 50 cm³ of water. The reading rises to 140 cm³. Calculate the density of the stone in g/cm³.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "For an object in equilibrium, or balanced [1]",
+      "the total clockwise moment equals the total anticlockwise moment about any point [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "4.0 × 30 = 120 N cm [1]",
+      "Force × 40 = 120 [1]",
+      "3.0 N [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "4*30/40",
+       "right": "3",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "The weight of the ruler acts at the 50 cm mark, 15 cm from the pivot [1]",
+      "Anticlockwise moment = 0.90 × 20 = 18 N cm [1]",
+      "Weight × 15 = 18 [1]",
+      "1.2 N [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.9*20/15",
+       "right": "1.2",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "4.0 N [1]",
+      "The extension goes up by 2.5 cm for each extra 1.0 N up to this force, and by more after it [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "4.0 ÷ 10.0 [1]",
+      "0.4 N/cm [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "4/10",
+       "right": "0.4",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 4,
+     "guidance": [
+      "Extension = 10.0 − 4.0 = 6.0 cm [1]",
+      "Force = 0.4 × 6.0 [1]",
+      "2.4 N [1]",
+      "Mass = 2.4 ÷ 10 = 0.24 kg [1]",
+      "Follow through the value from part (e)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.4*(10-4)/10",
+       "right": "0.24",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 3,
+     "guidance": [
+      "Volume = 140 − 50 = 90 cm³ [1]",
+      "240 ÷ 90 [1]",
+      "2.7 g/cm³ [1]",
+      "Follow through the value from part (f)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "240/(140-50)",
+       "right": "2.7",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) When an object is balanced, the sum of the clockwise moments about any point is equal to the sum of the anticlockwise moments about that point.\n(b) 4.0 × 30 = force × 40\nForce = 120 ÷ 40 = 3.0 N\n(c) The ruler is uniform, so its weight acts at the 50 cm mark. This is 15 cm from the pivot.\nThe 0.90 N weight is 20 cm from the pivot.\nWeight × 15 = 0.90 × 20 = 18\nWeight = 18 ÷ 15 = 1.2 N\n(d) It is 4.0 N. Up to this force, each extra 1.0 N adds 2.5 cm to the extension. The next 1.0 N adds 3.5 cm.\n(e) Spring constant = force ÷ extension = 4.0 ÷ 10.0 = 0.4 N/cm\n(f) Extension = 10.0 − 4.0 = 6.0 cm\nForce = 0.4 × 6.0 = 2.4 N\nMass = 2.4 ÷ 10 = 0.24 kg\n(g) Volume = 140 − 50 = 90 cm³\nDensity = 240 ÷ 90 = 2.7 g/cm³",
+   "tables": [
+    {
+     "caption": "Extension of a spring",
+     "columns": [
+      "Force (N)",
+      "0",
+      "1.0",
+      "2.0",
+      "3.0",
+      "4.0",
+      "5.0",
+      "6.0"
+     ],
+     "rows": [
+      [
+       "Extension (cm)",
+       "0",
+       "2.5",
+       "5.0",
+       "7.5",
+       "10.0",
+       "13.5",
+       "18.0"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What does an alpha particle consist of?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Which type of nuclear radiation can pass through several centimetres of aluminium?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Which type of nuclear radiation is the most ionising?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "What is meant by background radiation?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Give one natural source of background radiation.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "A detector near a radioactive source records 340 counts per minute. After 24 hours, it records 60 counts per minute. The background is 20 counts per minute. Calculate the half-life of the source.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(g)",
+     "text": "A nucleus of radium-226 has 88 protons. It decays to radon by giving out an alpha particle. What are the mass number and the atomic number of the radon nucleus?",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "Alpha particles are fired at thin gold foil. Most pass straight through, some are deflected, and very few bounce back. Explain what each of these results shows about the atom.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Two protons and two neutrons [1]",
+      "Accept a helium nucleus."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Gamma [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Alpha [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Radiation that is always present in the surroundings [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: rocks; radon gas; cosmic rays; food or living things [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 5,
+     "guidance": [
+      "340 − 20 = 320 [1]",
+      "60 − 20 = 40 [1]",
+      "320 → 160 → 80 → 40 [1]",
+      "3 half-lives [1]",
+      "24 ÷ 3 = 8 hours [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "24/(ln((340-20)/(60-20))/ln(2))",
+       "right": "8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "Mass number: 222 [1]",
+      "Atomic number: 86 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 4,
+     "guidance": [
+      "Most pass straight through, so most of the atom is empty space [1]",
+      "Some are deflected, so the nucleus has a positive charge, which repels them [1]",
+      "Very few bounce back, so the nucleus is very small [1]",
+      "and contains most of the mass of the atom [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Two protons and two neutrons\n(b) Gamma\n(c) Alpha\n(d) The radiation that is around us all the time\n(e) Radon gas from rocks\n(f) Corrected count rate at the start = 340 − 20 = 320\nCorrected count rate after 24 hours = 60 − 20 = 40\n320 → 160 → 80 → 40, which is 3 half-lives.\nHalf-life = 24 ÷ 3 = 8 hours\n(g) The mass number is 226 − 4 = 222, and the atomic number is 88 − 2 = 86.\n(h) Most of the alpha particles pass straight through, so most of the atom must be empty space. Some are deflected because they are repelled by a positive charge in the nucleus. Only a very few bounce back, so the nucleus must be very small. It must also contain most of the mass of the atom, or it could not turn back a fast alpha particle."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how a student could find the power that they develop when they run up a flight of stairs. Include the measurements, the apparatus and the calculation.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "A roller coaster car has a mass of 500 kg. It is lifted to a height of 20 m. Calculate the gravitational potential energy that it gains.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "The car starts from rest at 20 m and runs down to ground level. Calculate its speed at the bottom if no energy is lost.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "The real speed of the car at the bottom is 18 m/s. Explain why it is less than the value in part (c).",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Calculate the kinetic energy of the car at 18 m/s. Use it to find the efficiency of the energy change from potential to kinetic.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "State the unit of power.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "The motor that lifts the car has an input power of 12 500 W and an efficiency of 0.80. Calculate the shortest time in which it can lift the car to 20 m.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(h)",
+     "text": "The electricity for the roller coaster could come from a wind farm or from a power station that burns natural gas. Compare the two. Give two advantages of each.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Measure the mass of the student with bathroom scales, and multiply it by 10 to find the weight in newtons.",
+      "Measure the vertical height of one step with a ruler, and multiply by the number of steps. Accept a tape measure for the total vertical height.",
+      "A second student uses a stopwatch to time the run from the bottom to the top.",
+      "Repeat the run and find the mean time, with a rest between runs.",
+      "Work done = weight × vertical height.",
+      "Power = work done ÷ time.",
+      "Safety: clear the stairs and wear suitable shoes."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes how to measure weight, vertical height and time with suitable apparatus, and gives both calculations correctly. The answer is well organised, with good use of scientific terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes at least two of the measurements with some apparatus, and part of the calculation. Some detail is missing, such as the use of vertical height."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points, such as timing the run. The power could not be found from the method as it stands."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Weight = 5000 N, or energy = mgh [1]",
+      "500 × 10 × 20 [1]",
+      "100 000 J [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "500*10*20",
+       "right": "100000",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "½mv² = 100 000 [1]",
+      "v² = 400 [1]",
+      "v = 20 m/s [1]",
+      "Follow through the value from part (b)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "sqrt(100000/(0.5*500))",
+       "right": "20",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Work is done against friction or air resistance [1]",
+      "Some of the energy is changed to heat, so less becomes kinetic energy [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "½ × 500 × 18² [1]",
+      "81 000 J [1]",
+      "81 000 ÷ 100 000 = 0.81 [1]",
+      "Follow through the value from part (b)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.5*500*18^2",
+       "right": "81000",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "81000/100000",
+       "right": "0.81",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Watt, or W [1]",
+      "Accept J/s."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 3,
+     "guidance": [
+      "Useful power = 0.80 × 12 500 = 10 000 W [1]",
+      "100 000 ÷ 10 000 [1]",
+      "10 s [1]",
+      "Follow through the value from part (b)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "100000/(0.8*12500)",
+       "right": "10",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(h)",
+     "marks": 4,
+     "guidance": [
+      "Wind farm, any two from: it is renewable; there is no fuel cost; it releases no carbon dioxide while it is running [2]",
+      "Gas power station, any two from: it does not depend on the weather; its output can be changed quickly to meet demand; it generates a lot of electricity from a small area [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The student stands on bathroom scales to measure their mass in kilograms. They multiply this by 10 to find their weight in newtons.\n\nThey use a metre ruler to measure the height of one step, and multiply it by the number of steps. This gives the total vertical height in metres.\n\nA partner uses a stopwatch to measure the time that the student takes to run from the bottom of the stairs to the top. After a rest, the student repeats the run twice, and the mean time is calculated. The stairs must be dry and clear, so that nobody trips.\n\nThe work done is equal to the weight multiplied by the vertical height. The power in watts is the work done divided by the mean time.\n(b) Energy = mgh = 500 × 10 × 20 = 100 000 J\n(c) ½ × 500 × v² = 100 000\nv² = 100 000 ÷ 250 = 400\nv = 20 m/s\n(d) Work is done against friction and air resistance as the car runs down. Some of its potential energy is changed to heat, so it gains less kinetic energy.\n(e) Kinetic energy = ½ × 500 × 18² = 81 000 J\nEfficiency = 81 000 ÷ 100 000 = 0.81\n(f) The watt\n(g) Useful power = 0.80 × 12 500 = 10 000 W\nTime = energy ÷ power = 100 000 ÷ 10 000 = 10 s\n(h) A wind farm uses a renewable resource, and it releases no carbon dioxide while it is running. A gas power station can generate electricity at any time, whatever the weather is like. It also takes up much less land than a wind farm with the same output."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe what happens to a uranium nucleus in nuclear fission.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Name the particles released in fission that can cause a chain reaction.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What is nuclear fusion?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Name the element whose isotopes are used as the fuel for fusion.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Explain why fusion needs a very high temperature.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Give three advantages that a fusion power station would have over a fission power station.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "What happens to the mass number of a nucleus when it gives out a beta particle?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "What happens to its atomic number?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "It absorbs a neutron and becomes unstable [1]",
+      "It splits into two smaller nuclei, and energy is released [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Neutrons [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "The joining of two light nuclei to form a heavier one [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Hydrogen [1]",
+      "Accept deuterium or tritium."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "The nuclei are positive, so they repel each other [1]",
+      "At a high temperature, they move fast enough to overcome the repulsion [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: fuel can be obtained from water, so there is a large supply; much less long-lived radioactive waste; no risk of an uncontrolled chain reaction; more energy from each kilogram of fuel [3]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "It does not change [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "It increases by 1 [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The uranium nucleus absorbs a slow neutron and becomes unstable. It splits into two smaller nuclei and releases energy and more neutrons.\n(b) Neutrons\n(c) Two small nuclei join together to make a larger nucleus.\n(d) Hydrogen\n(e) Both nuclei have a positive charge, so they repel each other. They must move very fast to get close enough to join, and this needs a very high temperature.\n(f) The fuel can be obtained from sea water, so there is a very large supply. There is much less long-lived radioactive waste, and there is no risk of an uncontrolled chain reaction.\n(g) It stays the same.\n(h) It increases by one."
+  }
+ ]
+}

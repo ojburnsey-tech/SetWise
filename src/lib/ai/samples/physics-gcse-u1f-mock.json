@@ -1,0 +1,1114 @@
+{
+ "subject": "ccea-gcse-physics",
+ "unit": "Unit 1 Foundation",
+ "kind": "mock",
+ "marks": 80,
+ "minutes": 75,
+ "plan": {
+  "title": "Motion, Force, Energy and Nuclear Physics: practice paper, Foundation Tier",
+  "instructions": [
+   "Answer all five questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Take the weight of 1 kg to be 10 N.",
+   "The quality of your written communication is assessed in question 5(d)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Motion",
+      "commandWord": "Describe",
+      "focus": "Reading a distance-time graph"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Motion",
+      "commandWord": "Calculate",
+      "focus": "Speed from a graph"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Motion",
+      "commandWord": "How",
+      "focus": "Gradient and speed"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Motion",
+      "commandWord": "Calculate",
+      "focus": "Average speed for the journey"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Motion",
+      "commandWord": "Calculate",
+      "focus": "Acceleration from rest"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Force",
+      "commandWord": "Calculate",
+      "focus": "Resultant force on a cyclist"
+     },
+     {
+      "label": "(g)",
+      "marks": 4,
+      "topic": "Force",
+      "commandWord": "Explain",
+      "focus": "Reaching a top speed"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Force",
+      "commandWord": "Calculate",
+      "focus": "Weight from mass"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Force",
+      "commandWord": "State",
+      "focus": "Hooke's law"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Force",
+      "commandWord": "What",
+      "focus": "Reading force from a graph"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Force",
+      "commandWord": "Calculate",
+      "focus": "Spring constant"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Force",
+      "commandWord": "Calculate",
+      "focus": "Moment of a child on a see-saw"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Force",
+      "commandWord": "Calculate",
+      "focus": "Balancing a see-saw"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Force",
+      "commandWord": "Calculate",
+      "focus": "Pressure under a box"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Force",
+      "commandWord": "Give",
+      "focus": "Design for stability"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Density and kinetic theory",
+      "commandWord": "Calculate",
+      "focus": "Density of a metal block"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Density and kinetic theory",
+      "commandWord": "Which",
+      "focus": "Identifying a metal by its density"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Density and kinetic theory",
+      "commandWord": "Describe",
+      "focus": "Volume of an irregular solid"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Density and kinetic theory",
+      "commandWord": "Explain",
+      "focus": "Particles and density"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Energy",
+      "commandWord": "State",
+      "focus": "Conservation of energy"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Energy",
+      "commandWord": "Name",
+      "focus": "Renewable energy resources"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Energy",
+      "commandWord": "Give",
+      "focus": "Wind turbines"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Energy",
+      "commandWord": "What",
+      "focus": "Useful energy from a motor"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Energy",
+      "commandWord": "Calculate",
+      "focus": "Efficiency of a motor"
+     },
+     {
+      "label": "(f)",
+      "marks": 4,
+      "topic": "Energy",
+      "commandWord": "Calculate",
+      "focus": "Work and power of a crane"
+     },
+     {
+      "label": "(g)",
+      "marks": 3,
+      "topic": "Energy",
+      "commandWord": "Calculate",
+      "focus": "Kinetic energy of a ball"
+     },
+     {
+      "label": "(h)",
+      "marks": 3,
+      "topic": "Energy",
+      "commandWord": "Explain",
+      "focus": "Loft insulation"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "What",
+      "focus": "Protons and neutrons in a nucleus"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "How",
+      "focus": "Difference between two isotopes"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "What",
+      "focus": "Charge on an electron"
+     },
+     {
+      "label": "(d)",
+      "marks": 6,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "Describe",
+      "focus": "Alpha, beta and gamma radiation"
+     },
+     {
+      "label": "(e)",
+      "marks": 4,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "Calculate",
+      "focus": "Activity after several half-lives"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "Give",
+      "focus": "Safety with radioactive sources"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "The graph shows how the distance travelled by a cyclist changes with time.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the motion of the cyclist from 0 to 20 s, and from 20 s to 30 s.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the speed of the cyclist in the first 20 s.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "How does the graph show that the cyclist is slower after 30 s than in the first 20 s?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Calculate the average speed for the whole journey of 60 s.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "On another journey, the cyclist accelerates from rest to 6 m/s in 4 s. Calculate the acceleration and give its unit.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "The cyclist and bicycle have a total mass of 80 kg. Calculate the resultant force that is needed for this acceleration.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "The cyclist pedals with a constant forward force. Explain, in terms of forces, why the bicycle accelerates at first but then reaches a steady top speed.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(h)",
+     "text": "The cyclist has a mass of 62 kg. Calculate the weight of the cyclist.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "0 to 20 s: moves at a constant, or steady, speed [1]",
+      "20 s to 30 s: is stationary, or has stopped [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Speed = distance ÷ time [1]",
+      "100 ÷ 20 [1]",
+      "5 m/s [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "100/20",
+       "right": "5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "The line is less steep, or has a smaller gradient [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "210 ÷ 60 [1]",
+      "3.5 m/s [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "210/60",
+       "right": "3.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "(6 − 0) ÷ 4 [1]",
+      "1.5 [1]",
+      "m/s² [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(6-0)/4",
+       "right": "1.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "Force = mass × acceleration [1]",
+      "80 × 1.5 [1]",
+      "120 N [1]",
+      "Follow through the value from part (e)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "80*1.5",
+       "right": "120",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 4,
+     "guidance": [
+      "At first, the forward force is greater than friction, or air resistance [1]",
+      "There is a resultant force forward, so the bicycle accelerates [1]",
+      "Air resistance increases as the speed increases [1]",
+      "When the forces are balanced, the speed is constant [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "62 × 10 [1]",
+      "620 N [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "62*10",
+       "right": "620",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) From 0 to 20 s the cyclist moves at a constant speed. From 20 s to 30 s the cyclist is not moving.\n(b) Speed = distance ÷ time\n= 100 ÷ 20\n= 5 m/s\n(c) The line is less steep after 30 s.\n(d) Average speed = total distance ÷ total time = 210 ÷ 60 = 3.5 m/s\n(e) Acceleration = change in speed ÷ time = (6 − 0) ÷ 4 = 1.5 m/s²\n(f) Force = mass × acceleration = 80 × 1.5 = 120 N\n(g) At first, the forward force is greater than the air resistance and friction. The forces are unbalanced, so the bicycle speeds up. As it moves faster, the air resistance becomes greater. In the end, the resistive forces are equal to the forward force. The forces are balanced, so the speed stays constant.\n(h) Weight = 62 × 10 = 620 N",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Journey of a cyclist",
+      "x": {
+       "label": "Time (s)",
+       "min": 0,
+       "max": 60,
+       "step": 10
+      },
+      "y": {
+       "label": "Distance (m)",
+       "min": 0,
+       "max": 250,
+       "step": 50
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "line",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 20,
+          "y": 100
+         },
+         {
+          "x": 30,
+          "y": 100
+         },
+         {
+          "x": 60,
+          "y": 210
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "A student hangs weights on a spring and measures the extension. The graph shows the results.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State Hooke's law.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "What force extends the spring by 8 cm?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the spring constant in N/cm.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "A child who weighs 300 N sits 1.5 m from the pivot of a see-saw. Calculate the moment of this force in N m.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "A second child weighs 250 N. How far from the pivot must this child sit to balance the first child? Calculate the distance.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "A box that weighs 600 N rests on a base that measures 0.5 m by 0.4 m. Calculate the pressure on the floor in N/m².",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "Give two features of a racing car that make it very stable.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The extension of a spring is proportional to the force on it [1]",
+      "up to a limit, called the limit of proportionality [1]",
+      "Accept elastic limit."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "4 N [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "6 ÷ 12 [1]",
+      "0.5 N/cm [1]",
+      "Accept any other pair of values from the line."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "6/12",
+       "right": "0.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "300 × 1.5 [1]",
+      "450 N m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "300*1.5",
+       "right": "450",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "450 ÷ 250 [1]",
+      "1.8 m [1]",
+      "Follow through the value from part (d)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "300*1.5/250",
+       "right": "1.8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "Area = 0.5 × 0.4 = 0.2 m² [1]",
+      "600 ÷ 0.2 [1]",
+      "3000 N/m² [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "600/(0.5*0.4)",
+       "right": "3000",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "Low centre of gravity [1]",
+      "Wide base, or wide wheel base [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The extension of a spring is directly proportional to the force, provided that the limit of proportionality is not passed.\n(b) 4 N\n(c) Spring constant = force ÷ extension = 6 ÷ 12 = 0.5 N/cm\n(d) Moment = force × distance = 300 × 1.5 = 450 N m\n(e) 250 × distance = 450\nDistance = 450 ÷ 250 = 1.8 m\n(f) Area = 0.5 × 0.4 = 0.2 m²\nPressure = force ÷ area = 600 ÷ 0.2 = 3000 N/m²\n(g) It has a low centre of gravity and a wide wheel base.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Extension of a spring",
+      "x": {
+       "label": "Force (N)",
+       "min": 0,
+       "max": 6,
+       "step": 1
+      },
+      "y": {
+       "label": "Extension (cm)",
+       "min": 0,
+       "max": 14,
+       "step": 2
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "plotted line",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 1,
+          "y": 2
+         },
+         {
+          "x": 2,
+          "y": 4
+         },
+         {
+          "x": 3,
+          "y": 6
+         },
+         {
+          "x": 4,
+          "y": 8
+         },
+         {
+          "x": 5,
+          "y": 10
+         },
+         {
+          "x": 6,
+          "y": 12
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "The table gives the densities of four metals.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A metal block has a mass of 540 g and a volume of 200 cm³. Calculate its density in g/cm³.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Which metal in the table is the block made from? Give a reason.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Describe how to find the volume of a small stone that has an irregular shape.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Explain, in terms of particles, why a solid has a much greater density than a gas.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "540 ÷ 200 [1]",
+      "2.7 g/cm³ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "540/200",
+       "right": "2.7",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Aluminium [1]",
+      "Its density is the same as the density of the block [1]",
+      "Follow through the value from part (a)."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Put water in a measuring cylinder and read the volume [1]",
+      "Lower the stone into the water, so that it is covered, and read the new volume [1]",
+      "The difference between the readings is the volume of the stone [1]",
+      "Accept the use of a displacement can."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "In a solid, the particles are very close together, or touching [1]",
+      "In a gas, they are far apart [1]",
+      "so a solid has more mass, or more particles, in the same volume [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Density = mass ÷ volume = 540 ÷ 200 = 2.7 g/cm³\n(b) It is aluminium, because the density of the block is the same as the density of aluminium.\n(c) Pour some water into a measuring cylinder and record the volume. Tie a thread to the stone and lower it gently until it is under the water. Record the new volume. Subtract the first reading from the second to find the volume of the stone.\n(d) The particles in a solid are packed closely together, but in a gas they are far apart. The same volume of solid therefore contains many more particles and has more mass.",
+   "tables": [
+    {
+     "caption": "Densities of metals",
+     "columns": [
+      "Metal",
+      "Aluminium",
+      "Zinc",
+      "Iron",
+      "Lead"
+     ],
+     "rows": [
+      [
+       "Density (g/cm³)",
+       "2.7",
+       "7.1",
+       "7.9",
+       "11.3"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "This question is about energy.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State the principle of conservation of energy.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name two renewable energy resources.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Give one advantage and one disadvantage of using wind turbines to generate electricity.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "An electric motor lifts a load. What form of energy is gained by the load as it is lifted at a steady speed?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "The input energy of the motor is 500 J. The useful output energy is 350 J. Calculate the efficiency of the motor.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "A crane lifts a load of weight 2000 N through a height of 12 m in 16 s. Calculate the work done and the power of the crane.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(g)",
+     "text": "A ball of mass 0.5 kg moves at 8 m/s. Calculate its kinetic energy.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(h)",
+     "text": "Fibre insulation in a loft contains trapped air. Explain how it reduces the heat that is lost through the roof of a house.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Energy cannot be created or destroyed, only changed from one form to another [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: wind; solar; waves; tides; hydroelectric; geothermal; biomass or wood [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Advantage, such as: no carbon dioxide or fuel cost when running; the wind will not run out [1]",
+      "Disadvantage, such as: no electricity when there is no wind; they can be noisy or spoil the view [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Gravitational potential energy [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Efficiency = useful output energy ÷ total input energy [1]",
+      "350 ÷ 500 [1]",
+      "0.7, or 70% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "350/500",
+       "right": "0.7",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 4,
+     "guidance": [
+      "Work = 2000 × 12 [1]",
+      "24 000 J [1]",
+      "Power = 24 000 ÷ 16 [1]",
+      "1500 W [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2000*12",
+       "right": "24000",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "24000/16",
+       "right": "1500",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 3,
+     "guidance": [
+      "Kinetic energy = ½ × mass × speed² [1]",
+      "½ × 0.5 × 8² [1]",
+      "16 J [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.5*0.5*8^2",
+       "right": "16",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(h)",
+     "marks": 3,
+     "guidance": [
+      "Air is a poor conductor, or a good insulator [1]",
+      "so less heat is lost by conduction [1]",
+      "The trapped air cannot move, so there is little convection [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Energy cannot be created or destroyed, but it can be changed from one form to another.\n(b) Wind and tides\n(c) They do not produce carbon dioxide when they are running, but they generate nothing when the wind does not blow.\n(d) Gravitational potential energy\n(e) Efficiency = useful output energy ÷ total input energy = 350 ÷ 500 = 0.7\n(f) Work = force × distance = 2000 × 12 = 24 000 J\nPower = work ÷ time = 24 000 ÷ 16 = 1500 W\n(g) Kinetic energy = ½ × 0.5 × 8² = 16 J\n(h) Air is a poor conductor, so very little heat passes through the insulation by conduction. The air is trapped between the fibres and cannot move around, so heat is not carried away by convection currents."
+  },
+  {
+   "stem": "The table shows two isotopes of carbon.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What are the numbers of protons and neutrons in an atom of carbon-14?",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "How is a nucleus of carbon-12 different from a nucleus of carbon-14?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What type of charge does an electron have?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Describe alpha, beta and gamma radiation. For each one, include what it is and what will stop it. Say which is the most ionising.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(e)",
+     "text": "A radioactive source has an activity of 800 Bq and a half-life of 6 hours. Calculate its activity after 18 hours.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(f)",
+     "text": "Give three safety precautions that a teacher should take when using a radioactive source.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "6 protons [1]",
+      "8 neutrons [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "It has fewer neutrons, or two fewer neutrons [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Negative [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Alpha: a particle made of two protons and two neutrons, or a helium nucleus. It has a positive charge.",
+      "Alpha is stopped by a sheet of paper, the skin or a few centimetres of air.",
+      "Beta: a fast electron that comes from the nucleus. It has a negative charge.",
+      "Beta is stopped by a few millimetres of aluminium.",
+      "Gamma: an electromagnetic wave with high energy. It has no charge and no mass.",
+      "Gamma is greatly reduced by several centimetres of lead or by thick concrete.",
+      "Alpha is the most ionising, and gamma is the least ionising.",
+      "The most ionising radiation has the shortest range."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes the nature of all three types of radiation and what stops each one, and identifies alpha as the most ionising. The answer is well organised, with good use of scientific terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes the nature and the absorption of at least two types of radiation, or gives one of these features for all three. Some detail is missing."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two correct facts about one or more types of radiation, with little detail."
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 4,
+     "guidance": [
+      "18 ÷ 6 = 3 half-lives [1]",
+      "800 → 400 [1]",
+      "→ 200 [1]",
+      "→ 100 Bq [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "800/2^(18/6)",
+       "right": "100",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: hold it with tongs; keep it far from the body; point it away from people; use it for as short a time as possible; keep it in a lead-lined box; wear gloves; stand behind a shield [3]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) It has 6 protons and 14 − 6 = 8 neutrons.\n(b) A carbon-12 nucleus has two fewer neutrons.\n(c) Negative\n(d) Alpha radiation is made of particles. Each one has two protons and two neutrons, which is the same as a helium nucleus, so it has a positive charge. It is stopped by a sheet of paper or by a few centimetres of air.\n\nBeta radiation is made of fast electrons that come from the nucleus of an atom, so it has a negative charge. It passes through paper but is stopped by a few millimetres of aluminium.\n\nGamma radiation is an electromagnetic wave with a lot of energy. It has no mass and no charge. It passes through paper and aluminium, and several centimetres of lead are needed to absorb most of it.\n\nAlpha is the most ionising of the three, and gamma is the least ionising.\n(e) Number of half-lives = 18 ÷ 6 = 3\n800 → 400 → 200 → 100\nThe activity is 100 Bq.\n(f) Hold the source with long tongs, point it away from people, and put it back in its lead-lined box as soon as possible.",
+   "tables": [
+    {
+     "caption": "Isotopes of carbon",
+     "columns": [
+      "Isotope",
+      "Atomic number",
+      "Mass number"
+     ],
+     "rows": [
+      [
+       "Carbon-12",
+       "6",
+       "12"
+      ],
+      [
+       "Carbon-14",
+       "6",
+       "14"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
