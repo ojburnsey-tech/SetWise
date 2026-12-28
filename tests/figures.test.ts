@@ -84,9 +84,18 @@ group("figures", () => {
     expect(unusedLetters(drawing, "Find the value of x.")).toEqual([]);
   });
 
+  it("stacks the limits of an integral", () => {
+    const limits = { kind: "script", down: { kind: "text", text: "−3" }, up: { kind: "text", text: "0" } };
+    expect(parse("∫₋₃⁰")).toMatchObject(limits);
+    expect(parse("∫₂^∞")).toMatchObject({ kind: "script", down: { text: "2" }, up: { text: "∞" } });
+  });
+
   it("sets fractions and leaves everything else alone", () => {
     expect(typeset("Find 3/4 of 7/12.")).toBe("Find ¾ of ⁷⁄₁₂.");
     for (const text of ["on 24/12/2026", "open 24/7", "m/s", "3/4/25", "2/3 marks", "x/2", "0/5", "a 3/2 valve", "a 5/2 way valve", "in 6/8 time", "The jig is in 6/8, with two beats", "a reel is in 4/4 or 2/2, with repeats"]) expect(typeset(text)).toBe(text);
+    expect(typeset("(1/2)(−3/2) and (5/2, 3/4)")).toBe("(½)(−³⁄₂) and (⁵⁄₂, ¾)");
+    expect(typeset("8x^(1/2) + 16x^(−1) and e^(2 ln x)")).toBe("8x¹⁄² + 16x⁻¹ and e²\u2009ˡⁿ\u2009ˣ");
+    expect(typeset("2^(π/4)")).toBe("2^(π/4)");
     expect(typeset("falls 4.5 m s⁻² for 60 cm in 5 stages")).toBe("falls 4.5\u00a0m\u00a0s⁻² for 60\u00a0cm in 5 stages");
     expect(balanced("(x + 1)/(x − 2)")).toBe(true);
     expect(parse("[3, −1; 2, 4]")).toMatchObject({ kind: "matrix", rows: [[{}, {}], [{}, {}]] });

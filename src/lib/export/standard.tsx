@@ -182,7 +182,7 @@ function Working({ p, s, inset, loose }: { p: Ask; s: S; inset: number; loose?: 
   const lines = workingLines(p);
   const room = loose === "start" ? LOOSE : loose === "rest" ? Math.max(0, lines - LOOSE) : lines;
   return (
-    <View wrap={false} style={{ marginLeft: inset, paddingTop: room * s.lineHeight }}>
+    <View id="working" wrap={false} style={{ marginLeft: inset, paddingTop: room * s.lineHeight }}>
       {p.room === "working" && loose !== "start" ? (
         <View style={{ flexDirection: "row", justifyContent: "flex-end", alignItems: "flex-end", height: s.lineHeight }}>
           <Text style={{ marginBottom: -2 }}>Answer</Text>

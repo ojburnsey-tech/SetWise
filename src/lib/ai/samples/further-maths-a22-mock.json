@@ -1,0 +1,1328 @@
+{
+ "subject": "ccea-further-mathematics",
+ "unit": "A2 2",
+ "kind": "mock",
+ "marks": 150,
+ "minutes": 135,
+ "plan": {
+  "title": "Applied mathematics: practice paper",
+  "instructions": [
+   "Answer all nine questions. Questions 1 to 5 are on Mechanics 1, and Questions 6 to 9 are on Statistics.",
+   "You should have a calculator that gives normal probabilities. Critical values for other tests are given in the questions.",
+   "Take g = 9.8 m s⁻².",
+   "Show enough working to support your answers. Give answers that are not exact to three significant figures."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 7,
+      "topic": "Mechanics 1: simple harmonic and damped motion",
+      "commandWord": "Find",
+      "focus": "Time from a cosine model of a tide"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Mechanics 1: simple harmonic and damped motion",
+      "commandWord": "Find",
+      "focus": "Greatest rate of change"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Mechanics 1: simple harmonic and damped motion",
+      "commandWord": "Find",
+      "focus": "Rate at a given displacement"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Mechanics 1: centre of mass and frameworks",
+      "commandWord": "Find",
+      "focus": "Centre of mass of a composite lamina"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Mechanics 1: centre of mass and frameworks",
+      "commandWord": "Find",
+      "focus": "Angle at which a suspended lamina hangs"
+     },
+     {
+      "label": "(c)",
+      "marks": 5,
+      "topic": "Mechanics 1: centre of mass and frameworks",
+      "commandWord": "Find",
+      "focus": "Mass needed to move the centre of mass"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Mechanics 1: simple harmonic and damped motion",
+      "commandWord": "Show",
+      "focus": "Equation of damped motion"
+     },
+     {
+      "label": "(b)",
+      "marks": 10,
+      "topic": "Mechanics 1: simple harmonic and damped motion",
+      "commandWord": "Find",
+      "focus": "Solution of the damped equation"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Mechanics 1: simple harmonic and damped motion",
+      "commandWord": "Describe",
+      "focus": "Type of damping"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Mechanics 1: centre of mass and frameworks",
+      "commandWord": "State",
+      "focus": "Assumptions about a framework"
+     },
+     {
+      "label": "(b)",
+      "marks": 9,
+      "topic": "Mechanics 1: centre of mass and frameworks",
+      "commandWord": "Find",
+      "focus": "Forces in the rods of a framework"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Mechanics 1: centre of mass and frameworks",
+      "commandWord": "Find",
+      "focus": "Greatest load on a framework"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 8,
+      "topic": "Mechanics 1: simple harmonic and damped motion",
+      "commandWord": "Show",
+      "focus": "Simple pendulum as simple harmonic motion"
+     },
+     {
+      "label": "(b)",
+      "marks": 7,
+      "topic": "Mechanics 1: simple harmonic and damped motion",
+      "commandWord": "Find",
+      "focus": "Greatest speed and a time in simple harmonic motion"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Statistics: sampling and estimation",
+      "commandWord": "Find",
+      "focus": "Mean and variance of a sum of normal variables"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Statistics: sampling and estimation",
+      "commandWord": "Find",
+      "focus": "Probability that a limit is exceeded"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Statistics: sampling and estimation",
+      "commandWord": "Explain",
+      "focus": "Difference between a multiple and a sum"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Statistics: sampling and estimation",
+      "commandWord": "Find",
+      "focus": "Comparison of two normal variables"
+     },
+     {
+      "label": "(e)",
+      "marks": 5,
+      "topic": "Statistics: sampling and estimation",
+      "commandWord": "Find",
+      "focus": "Central limit theorem"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Statistics: sampling and estimation",
+      "commandWord": "Find",
+      "focus": "Unbiased estimates from summary values"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Statistics: sampling and estimation",
+      "commandWord": "Find",
+      "focus": "95% confidence interval for a mean"
+     },
+     {
+      "label": "(c)",
+      "marks": 8,
+      "topic": "Statistics: sampling and estimation",
+      "commandWord": "Find",
+      "focus": "Sample size for a confidence interval of given width"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Statistics: t and chi-squared tests",
+      "commandWord": "Find",
+      "focus": "Sample mean and unbiased variance"
+     },
+     {
+      "label": "(b)",
+      "marks": 10,
+      "topic": "Statistics: t and chi-squared tests",
+      "commandWord": "Test",
+      "focus": "One-sample t-test"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Statistics: t and chi-squared tests",
+      "commandWord": "Explain",
+      "focus": "Choice between paired and two-sample tests"
+     },
+     {
+      "label": "(b)",
+      "marks": 7,
+      "topic": "Statistics: t and chi-squared tests",
+      "commandWord": "Test",
+      "focus": "Goodness of fit to a uniform distribution"
+     },
+     {
+      "label": "(c)",
+      "marks": 14,
+      "topic": "Statistics: t and chi-squared tests",
+      "commandWord": "Test",
+      "focus": "Chi-squared test of independence"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "The depth of water in a harbour changes with simple harmonic motion. One day, high tide is at noon, when the depth is 11 m. The next low tide is 6.2 hours later, when the depth is 3 m.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A ship needs a depth of at least 9 m to leave the harbour. Find the latest time in the afternoon at which it can leave before low tide.",
+     "marks": 7,
+     "answerLines": 14
+    },
+    {
+     "label": "(b)",
+     "text": "Find the greatest rate at which the depth changes, in metres per hour.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Find the rate at which the depth is falling when it is 9 m.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 7,
+     "guidance": [
+      "Amplitude = 4 m, and the centre of the motion is a depth of 7 m [1]",
+      "Period = 12.4 hours [1]",
+      "ω = 2π/12.4 = 0.507 [1]",
+      "Uses x = 4 cos ωt [1]",
+      "4 cos ωt = 2 [1]",
+      "ωt = π/3, so t = 2.07 hours [1]",
+      "2:04 pm [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "2*pi/12.4",
+       "right": "0.507",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "12.4/6",
+       "right": "2.07",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "The greatest rate is aω, at the centre of the motion [1]",
+      "4 × 0.5067 [1]",
+      "2.03 metres per hour [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "4*2*pi/12.4",
+       "right": "2.03",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Uses v² = ω²(a² − x²) [1]",
+      "v = 0.5067 × √(16 − 4) [1]",
+      "1.76 metres per hour [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "2*pi/12.4*sqrt(12)",
+       "right": "1.76",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The depth moves between 3 m and 11 m, so the amplitude is 4 m about a mean depth of 7 m.\nHigh to low tide takes 6.2 hours, so the period is 12.4 hours and ω = 2π/12.4 = 0.5067.\nThe displacement from the mean depth is x = 4 cos ωt. A depth of 9 m is x = 2.\ncos ωt = 1/2, so ωt = π/3 and t = 12.4/6 = 2.067 hours, or 2 hours and 4 minutes.\nThe ship must leave by 2:04 pm.\n(b) Greatest rate = aω = 4 × 0.5067 = 2.03 metres per hour\n(c) v = ω√(a² − x²) = 0.5067 × √12 = 1.76 metres per hour"
+  },
+  {
+   "stem": "The diagram shows a uniform lamina OABCDF, in the shape of a letter L. All the corners are right angles. OA = 10 cm, AB = 2 cm, CD = 4 cm and OF = 6 cm.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the distances of the centre of mass of the lamina from OF and from OA.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "The lamina is hung freely from F. Find the angle between OF and the vertical.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(c)",
+     "text": "The lamina has mass M. A particle of mass kM is fixed to it at A, so that the centre of mass of the whole body is 5 cm from OF. Find the value of k, and the distance of this centre of mass from OA.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Areas: rectangles of 60 and 24, or two suitable rectangles, with a total of 36 cm² [1]",
+      "Moments about OF: 60 × 5 − 24 × 7 = 132 [1]",
+      "Distance from OF = 132/36 = 11/3 cm [1]",
+      "Moments about OA: 60 × 3 − 24 × 4 = 84 [1]",
+      "Distance from OA = 84/36 = 7/3 cm [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(60*5-24*7)/36",
+       "right": "11/3",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(60*3-24*4)/36",
+       "right": "7/3",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "The centre of mass is vertically below F [1]",
+      "Vertical distance along FO from F = 6 − 7/3 = 11/3 cm [1]",
+      "tan θ = (11/3)/(11/3) [1]",
+      "tan θ = 1 [1]",
+      "θ = 45° [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "6-7/3",
+       "right": "11/3",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 5,
+     "guidance": [
+      "Moments about OF: M × 11/3 + kM × 10 = 5(M + kM) [1]",
+      "5k = 4/3 [1]",
+      "k = 4/15 [1]",
+      "Distance from OA = (7/3)/(19/15) [1]",
+      "1.84 cm [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "11/3+10*4/15",
+       "right": "5*(1+4/15)",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "(7/3)/(19/15)",
+       "right": "1.84",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The lamina is a 10 cm by 6 cm rectangle with a 6 cm by 4 cm rectangle removed. Its area is 60 − 24 = 36 cm².\nThe centre of the removed rectangle is 7 cm from OF and 4 cm from OA.\nDistance from OF = (60 × 5 − 24 × 7)/36 = 132/36 = 11/3 cm\nDistance from OA = (60 × 3 − 24 × 4)/36 = 84/36 = 7/3 cm\n(b) When the lamina hangs in equilibrium, its centre of mass G is vertically below F.\nMeasured along FO, G is 6 − 7/3 = 11/3 cm from F. It is 11/3 cm from the line OF.\nIf θ is the angle between OF and FG, tan θ = (11/3)/(11/3) = 1, so θ = 45°.\n(c) Taking moments about OF, 11/3 + 10k = 5(1 + k), so 5k = 4/3 and k = 4/15.\nThe particle is on OA, so the distance from OA is (7/3)/(1 + 4/15) = (7/3) × (15/19) = 35/19 = 1.84 cm.",
+   "figures": {
+    "drawings": [
+     {
+      "title": "Lamina OABCDF",
+      "accurate": false,
+      "points": [
+       {
+        "name": "O",
+        "x": 0,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "A",
+        "x": 10,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "B",
+        "x": 10,
+        "y": 2,
+        "labelled": true
+       },
+       {
+        "name": "C",
+        "x": 4,
+        "y": 2,
+        "labelled": true
+       },
+       {
+        "name": "D",
+        "x": 4,
+        "y": 6,
+        "labelled": true
+       },
+       {
+        "name": "F",
+        "x": 0,
+        "y": 6,
+        "labelled": true
+       }
+      ],
+      "lines": [
+       {
+        "from": "O",
+        "to": "A",
+        "label": "10 cm",
+        "style": "solid"
+       },
+       {
+        "from": "A",
+        "to": "B",
+        "label": "2 cm",
+        "style": "solid"
+       },
+       {
+        "from": "B",
+        "to": "C",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "C",
+        "to": "D",
+        "label": "4 cm",
+        "style": "solid"
+       },
+       {
+        "from": "D",
+        "to": "F",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "F",
+        "to": "O",
+        "label": "6 cm",
+        "style": "solid"
+       }
+      ],
+      "circles": [],
+      "arcs": [],
+      "angles": [],
+      "shaded": [],
+      "notes": []
+     }
+    ]
+   }
+  },
+  {
+   "stem": "A particle of mass 0.5 kg is attached to a spring of stiffness 6.5 N m⁻¹ and moves in a straight line on a smooth horizontal table. When its displacement from the equilibrium position O is x metres, its velocity is dx/dt, and it is resisted by a force of 2 dx/dt newtons. A differential equation is given.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Show that the motion satisfies the differential equation that is given.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "The particle is released from rest when x = 0.5. Find x in terms of t.",
+     "marks": 10,
+     "answerLines": 20
+    },
+    {
+     "label": "(c)",
+     "text": "Describe the motion, and state the type of damping.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Tension in the spring = 6.5x, towards O [1]",
+      "Resistance = 2 dx/dt, against the motion [1]",
+      "Uses Newton's second law with mass 0.5 kg [1]",
+      "0.5 d²x/dt² = −6.5x − 2 dx/dt, with both signs negative [1]",
+      "Multiplies by 2 and rearranges to the given form [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*6.5",
+       "right": "13",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "2*2",
+       "right": "4",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 10,
+     "guidance": [
+      "Auxiliary equation m² + 4m + 13 = 0 [1]",
+      "Uses the quadratic formula [1]",
+      "m = −2 ± 3i [1]",
+      "x = e⁻²ᵗ(A cos 3t + B sin 3t) [2]",
+      "Uses x = 0.5 when t = 0 to obtain A = 0.5 [1]",
+      "Differentiates with the product rule [1]",
+      "Uses dx/dt = 0 when t = 0: −2A + 3B = 0 [1]",
+      "B = 1/3 [1]",
+      "x = e⁻²ᵗ((1/2) cos 3t + (1/3) sin 3t) [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "derivative",
+       "left": "exp(-2*t)*(cos(3*t)/2+sin(3*t)/3)",
+       "right": "-13/6*exp(-2*t)*sin(3*t)",
+       "variable": "t"
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "The particle oscillates about O with an amplitude that decreases towards zero [1]",
+      "The damping is light, or underdamped [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The spring exerts a force of 6.5x towards O, and the resistance is 2 dx/dt against the motion.\nBy Newton's second law, 0.5 d²x/dt² = −6.5x − 2 dx/dt.\nMultiplying by 2 and rearranging, d²x/dt² + 4 dx/dt + 13x = 0.\n(b) m² + 4m + 13 = 0, so m = (−4 ± √(16 − 52))/2 = −2 ± 3i.\nx = e⁻²ᵗ(A cos 3t + B sin 3t)\nWhen t = 0, x = 0.5, so A = 0.5.\ndx/dt = −2e⁻²ᵗ(A cos 3t + B sin 3t) + e⁻²ᵗ(−3A sin 3t + 3B cos 3t)\nWhen t = 0, dx/dt = 0, so −2A + 3B = 0 and B = 1/3.\nx = e⁻²ᵗ((1/2) cos 3t + (1/3) sin 3t)\n(c) The particle oscillates about O, but the amplitude decreases and tends to zero. The damping is light.",
+   "figures": {
+    "equations": [
+     "d²x/dt² + 4 dx/dt + 13x = 0"
+    ]
+   }
+  },
+  {
+   "stem": "The diagram shows a framework of three light rods, AB, BC and AC, in a vertical plane. AB is horizontal and is 8 m long. The framework rests on supports at A and B, which exert vertical forces. A load of 600 N hangs from C.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State two assumptions that are made about the rods or the joints when the forces in the framework are found.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Find the reactions at A and B and the force in each rod. State whether each rod is in tension or in thrust.",
+     "marks": 9,
+     "answerLines": 18
+    },
+    {
+     "label": "(c)",
+     "text": "Rod AC will buckle if the thrust in it is greater than 800 N. The other rods are stronger. Find the greatest load that can be hung from C.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: the rods are light; the joints are smooth; the rods are rigid; loads act only at the joints [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 9,
+     "guidance": [
+      "Angle ACB = 90°, so AC = 8 sin 30° = 4 m, and C is 2 m horizontally from A [1]",
+      "Moments about A: 8 × reaction at B = 600 × 2 [1]",
+      "Reaction at B = 150 N [1]",
+      "Reaction at A = 450 N [1]",
+      "Resolves vertically at A: force in AC × sin 60° = 450 [1]",
+      "AC: 520 N, thrust [1]",
+      "AB: 520 cos 60° = 260 N, tension [1]",
+      "Resolves vertically at B: force in BC × sin 30° = 150 [1]",
+      "BC: 300 N, thrust [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "600*2/8",
+       "right": "150",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "450/sind(60)",
+       "right": "520",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "450/tand(60)",
+       "right": "260",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "The force in AC is proportional to the load [1]",
+      "Force in AC = 519.6/600 × load, or load × cos 30° [1]",
+      "Load = 800 × 600/519.6 [1]",
+      "924 N [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "800/cosd(30)",
+       "right": "924",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The rods are light, and the joints are smooth.\n(b) Angle ACB = 180° − 60° − 30° = 90°, so AC = 8 sin 30° = 4 m. C is 4 cos 60° = 2 m horizontally from A.\nTaking moments about A, 8 × R at B = 600 × 2, so the reaction at B is 150 N. The reaction at A is 600 − 150 = 450 N.\nAt A, vertically: the force in AC is 450/sin 60° = 519.6 N. It pushes down on the joint, so AC is in thrust.\nAt A, horizontally: the force in AB is 519.6 cos 60° = 259.8 N, and AB is in tension.\nAt B, vertically: the force in BC is 150/sin 30° = 300 N, in thrust.\nCheck at B, horizontally: 300 cos 30° = 259.8 N.\nTo three significant figures, AC is 520 N in thrust, AB is 260 N in tension and BC is 300 N in thrust.\n(c) The forces are proportional to the load. With a load of 600 N, the thrust in AC is 519.6 N.\nGreatest load = 800 × 600/519.6 = 924 N",
+   "figures": {
+    "drawings": [
+     {
+      "title": "Framework ABC",
+      "accurate": false,
+      "points": [
+       {
+        "name": "A",
+        "x": 0,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "B",
+        "x": 8,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "C",
+        "x": 2,
+        "y": 3.4641016151377544,
+        "labelled": true
+       },
+       {
+        "name": "L",
+        "x": 2,
+        "y": 1.0641016151377545,
+        "labelled": false
+       }
+      ],
+      "lines": [
+       {
+        "from": "A",
+        "to": "B",
+        "label": "8 m",
+        "style": "solid"
+       },
+       {
+        "from": "B",
+        "to": "C",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "A",
+        "to": "C",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "C",
+        "to": "L",
+        "label": "600 N",
+        "style": "arrow"
+       }
+      ],
+      "circles": [],
+      "arcs": [],
+      "angles": [
+       {
+        "at": "A",
+        "from": "B",
+        "to": "C",
+        "label": "60°"
+       },
+       {
+        "at": "B",
+        "from": "C",
+        "to": "A",
+        "label": "30°"
+       }
+      ],
+      "shaded": [],
+      "notes": []
+     }
+    ]
+   }
+  },
+  {
+   "stem": "A simple pendulum consists of a small bob on a light inextensible string of length 0.9 m. Air resistance can be ignored.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Show that the motion of the pendulum is approximately simple harmonic for small angles, and find its period.",
+     "marks": 8,
+     "answerLines": 16
+    },
+    {
+     "label": "(b)",
+     "text": "The pendulum is released from rest at an angle of 0.08 radians. Find the greatest speed of the bob, and the time that it takes to move from the point of release to an angle of 0.04 radians.",
+     "marks": 7,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 8,
+     "guidance": [
+      "Component of weight along the arc = mg sin θ [1]",
+      "Acceleration along the arc = 0.9 d²θ/dt² [1]",
+      "Equation of motion: 0.9 d²θ/dt² = −g sin θ, with a negative sign [1]",
+      "Uses sin θ ≈ θ for small θ [1]",
+      "d²θ/dt² = −(g/0.9)θ [1]",
+      "States that this is the equation of simple harmonic motion, with ω² = g/0.9 [1]",
+      "Period = 2π√(0.9/9.8) [1]",
+      "1.90 s [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "2*pi*sqrt(0.9/9.8)",
+       "right": "1.90",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 7,
+     "guidance": [
+      "ω = √(9.8/0.9) = 3.30 [1]",
+      "Greatest angular speed = 0.08 × 3.30 [1]",
+      "Multiplies by the length, 0.9 m [1]",
+      "0.238 m s⁻¹ [1]",
+      "θ = 0.08 cos ωt [1]",
+      "cos ωt = 1/2, so ωt = π/3 [1]",
+      "t = 0.317 s [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "0.9*0.08*sqrt(9.8/0.9)",
+       "right": "0.238",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "pi/3/sqrt(9.8/0.9)",
+       "right": "0.317",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) When the string makes an angle θ with the vertical, the component of the weight along the arc is mg sin θ, towards the lowest point.\nm × 0.9 d²θ/dt² = −mg sin θ\nFor small θ, sin θ ≈ θ, so d²θ/dt² ≈ −(g/0.9)θ.\nThis has the form d²θ/dt² = −ω²θ, so the motion is approximately simple harmonic, with ω² = 9.8/0.9.\nPeriod = 2π/ω = 2π√(0.9/9.8) = 1.90 s\n(b) ω = √(9.8/0.9) = 3.2998\nGreatest angular speed = 0.08 × 3.2998 = 0.26399 rad s⁻¹, so the greatest speed is 0.9 × 0.26399 = 0.238 m s⁻¹.\nθ = 0.08 cos ωt. When θ = 0.04, cos ωt = 1/2 and ωt = π/3.\nt = 1.0472/3.2998 = 0.317 s"
+  },
+  {
+   "stem": "The masses of adults who use a lift are normally distributed with a mean of 78 kg and a standard deviation of 9 kg. The masses of children are normally distributed with a mean of 34 kg and a standard deviation of 5 kg. All the masses are independent.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the mean and the variance of the total mass of 5 adults and 3 children, chosen at random.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "The lift has a safe limit of 530 kg. Find the probability that 5 adults and 3 children exceed this limit.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "A pupil says that the variance of the total mass of 5 adults is 5² × 9². Explain the mistake.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Find the probability that an adult chosen at random has more than twice the mass of a child chosen at random.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "The time that a passenger waits for the lift has a mean of 48 s and a standard deviation of 20 s, and is not normally distributed. Find the probability that the mean waiting time of a random sample of 50 passengers is more than 52 s. Explain where you use the central limit theorem.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Mean = 5 × 78 + 3 × 34 = 492 [1]",
+      "Variance = 5 × 9² + 3 × 5² [1]",
+      "480 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "5*78+3*34",
+       "right": "492",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "5*81+3*25",
+       "right": "480",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Total mass is normally distributed with mean 492 and variance 480 [1]",
+      "z = (530 − 492)/√480 [1]",
+      "z = 1.73 [1]",
+      "0.0414 [1]",
+      "Accept 0.0418 from z = 1.73."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "38/sqrt(480)",
+       "right": "1.73",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "5² × 9² is the variance of 5X, five times the mass of one adult [1]",
+      "The five adults are different and independent, so their variances are added [1]",
+      "Correct variance = 5 × 9² = 405 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "5*81",
+       "right": "405",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "A − 2C has mean 78 − 68 = 10 [1]",
+      "Variance = 81 + 4 × 25 = 181 [1]",
+      "z = −0.743, so P(A − 2C > 0) = 0.771 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "81+4*25",
+       "right": "181",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "10/sqrt(181)",
+       "right": "0.743",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 5,
+     "guidance": [
+      "Standard deviation of the sample mean = 20/√50 = 2.828 [1]",
+      "z = (52 − 48)/2.828 = 1.41 [1]",
+      "0.0786 [1]",
+      "The central limit theorem allows the sample mean to be treated as normal [1]",
+      "This is reasonable because the sample is large, although the times are not normally distributed [1]",
+      "Accept 0.0793 from z = 1.41."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "4/(20/sqrt(50))",
+       "right": "1.41",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Mean = 5 × 78 + 3 × 34 = 492 kg\nVariance = 5 × 81 + 3 × 25 = 480 kg²\n(b) z = (530 − 492)/√480 = 38/21.909 = 1.734\nP(total > 530) = 0.0414\n(c) 25 × 81 is the variance of five times the mass of a single adult. The masses of five different adults are independent, so heavy and light people tend to balance, and the variances are added. The variance is 5 × 81 = 405.\n(d) Let D = A − 2C. The mean of D is 78 − 68 = 10, and its variance is 81 + 4 × 25 = 181.\nz = (0 − 10)/√181 = −0.743, so P(D > 0) = 0.771.\n(e) The standard deviation of the sample mean is 20/√50 = 2.828 s.\nz = (52 − 48)/2.828 = 1.414, so the probability is 0.0786.\nThe waiting times are not normally distributed. The sample is large, so by the central limit theorem the sample mean is approximately normally distributed."
+  },
+  {
+   "stem": "A café records the time, x minutes, that each of 80 customers stays. The customers are a random sample. Σx = 1,976 and Σx² = 49,980.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find unbiased estimates of the mean and the variance of the time for all customers.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Find a 95% confidence interval for the mean time.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(c)",
+     "text": "The manager wants a 99% confidence interval that is no more than 1 minute wide. Find the smallest sample size that is needed, and explain one reason why the actual width may be different.",
+     "marks": 8,
+     "answerLines": 16
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Mean = 1976/80 = 24.7 [1]",
+      "Uses the divisor n − 1 = 79 [1]",
+      "(49,980 − 1976²/80)/79 [1]",
+      "14.8 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1976/80",
+       "right": "24.7",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "(49980-1976^2/80)/79",
+       "right": "14.8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Uses z = 1.96 [1]",
+      "Standard error = √(14.85/80) = 0.4308 [1]",
+      "24.7 ± 1.96 × 0.4308 [1]",
+      "Lower limit 23.9 [1]",
+      "Upper limit 25.5 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "24.7-1.96*sqrt(14.846/80)",
+       "right": "23.9",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "24.7+1.96*sqrt(14.846/80)",
+       "right": "25.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 8,
+     "guidance": [
+      "Uses z = 2.576 [1]",
+      "Width = 2 × 2.576 × s/√n [1]",
+      "Uses s = 3.853 [1]",
+      "2 × 2.576 × 3.853/√n ≤ 1 [1]",
+      "√n ≥ 19.85 [1]",
+      "n ≥ 394.1 [1]",
+      "n = 395 [1]",
+      "A new sample would give a different estimate of the variance, so the width would change [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(2*2.576)^2*14.846",
+       "right": "394.1",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Estimate of the mean = 1976/80 = 24.7 minutes\nEstimate of the variance = (49980 − 1976²/80)/79 = 1172.8/79 = 14.8\n(b) Standard error = √(14.846/80) = 0.4308\n24.7 ± 1.96 × 0.4308 = 24.7 ± 0.844\nThe interval is from 23.9 to 25.5 minutes.\n(c) The estimated standard deviation is √14.846 = 3.853.\nWidth = 2 × 2.576 × 3.853/√n ≤ 1, so √n ≥ 19.851 and n ≥ 394.06.\nThe smallest sample size is 395.\nThe calculation uses an estimate of the standard deviation from the first sample. A new sample would give a different estimate, so the width may be a little more or less than 1 minute."
+  },
+  {
+   "stem": "The volumes, in ml, of a random sample of 8 cans from a filling machine are 328, 331, 327, 329, 326, 330, 328 and 325.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the mean of the sample, and show that the unbiased estimate of the population variance is 4.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "The machine should fill each can with a mean of 330 ml. Test, at the 5% significance level, whether the mean has changed. The critical value of t for this two-tailed test is 2.365. State any assumption that you make.",
+     "marks": 10,
+     "answerLines": 20
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Mean = 2624/8 = 328 [1]",
+      "Finds the deviations from the mean [1]",
+      "Sum of squares of the deviations = 28 [1]",
+      "Divides by n − 1 = 7 [1]",
+      "Obtains 4 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(328+331+327+329+326+330+328+325)/8",
+       "right": "328",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(0+9+1+1+4+4+0+9)/7",
+       "right": "4",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 10,
+     "guidance": [
+      "H₀: μ = 330 [1]",
+      "H₁: μ ≠ 330 [1]",
+      "Assumes that the volumes are normally distributed [1]",
+      "Gives a reason for a t-test: the sample is small and the population variance is unknown [1]",
+      "Standard error = 2/√8 = 0.7071 [1]",
+      "t = (328 − 330)/0.7071 [1]",
+      "t = −2.83, with 7 degrees of freedom [1]",
+      "Compares 2.83 with 2.365 [1]",
+      "Rejects H₀ [1]",
+      "There is evidence at the 5% level that the mean volume has changed [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "2/(2/sqrt(8))",
+       "right": "2.83",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The sum of the eight values is 2,624, so the mean is 2624/8 = 328 ml.\nThe deviations are 0, 3, −1, 1, −2, 2, 0 and −3. The sum of their squares is 0 + 9 + 1 + 1 + 4 + 4 + 0 + 9 = 28.\nThe unbiased estimate of the variance is 28/7 = 4.\n(b) Let μ be the mean volume of all the cans that the machine fills now.\nH₀: μ = 330\nH₁: μ ≠ 330\nThe sample is small and the population variance is not known, so a t-test is used. I assume that the volumes are normally distributed.\nt = (328 − 330)/(2/√8) = −2.83, with 7 degrees of freedom.\n2.83 > 2.365, so H₀ is rejected.\nThere is evidence at the 5% level that the mean volume has changed. The sample suggests that it is now too low."
+  },
+  {
+   "stem": "The tables are for parts (b) and (c).",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Runners are timed over 5 km before and after a training course. Explain why a paired t-test is better than a two-sample t-test for these data, and state the hypotheses for a test of whether the times have improved.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "A die is thrown 120 times. The table shows the results. Test, at the 5% significance level, whether the die is fair. The critical value for 5 degrees of freedom is 11.07.",
+     "marks": 7,
+     "answerLines": 14
+    },
+    {
+     "label": "(c)",
+     "text": "The second table shows the age group and usual means of travel of a random sample of 300 people. Test, at the 1% significance level, whether means of travel is independent of age group. The critical value for 4 degrees of freedom is 13.28. Comment on the cells that contribute most to your result.",
+     "marks": 14,
+     "answerLines": 28
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "The same runners are measured twice, so the two sets of times are not independent [1]",
+      "Using the differences removes the variation between runners, so a change is easier to detect [1]",
+      "H₀: the mean difference (before − after) is 0 [1]",
+      "H₁: the mean difference is greater than 0 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 7,
+     "guidance": [
+      "H₀: the die is fair. H₁: the die is not fair [1]",
+      "Each expected frequency is 20 [1]",
+      "Uses the sum of (O − E)²/E [1]",
+      "(36 + 25 + 4 + 49 + 25 + 1)/20 [1]",
+      "7.0 [1]",
+      "7.0 < 11.07, so H₀ is not rejected [1]",
+      "There is not sufficient evidence at the 5% level that the die is unfair [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(36+25+4+49+25+1)/20",
+       "right": "7",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 14,
+     "guidance": [
+      "H₀: means of travel is independent of age group [1]",
+      "H₁: means of travel is not independent of age group [1]",
+      "Row totals 80, 120 and 100, and column totals 90, 150 and 60 [1]",
+      "Expected frequency = row total × column total/300 [1]",
+      "Under 18: 24, 40 and 16 [1]",
+      "18 to 40: 36, 60 and 24 [1]",
+      "Over 40: 30, 50 and 20 [1]",
+      "Uses the sum of (O − E)²/E [1]",
+      "Any five correct contributions from 13.5, 3.6, 2.25, 1, 0.07, 0.67, 4.8, 2 and 0.2 [1]",
+      "28.1 [1]",
+      "States that there are (3 − 1)(3 − 1) = 4 degrees of freedom, or compares 28.1 with 13.28 [1]",
+      "Rejects H₀ [1]",
+      "There is strong evidence that means of travel depends on age group [1]",
+      "The largest contribution is from people under 18 who travel by bus, with 42 observed and 24 expected, followed by people over 40 who travel by bus, with fewer than expected [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "18^2/24+12^2/40+6^2/16+1+4/60+16/24+144/30+2+4/20",
+       "right": "28.1",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The same people are timed twice, so the two samples are not independent, and a two-sample test would not be valid. A paired test uses the difference for each runner, which removes the large variation between fast and slow runners.\nLet d be the time before minus the time after, with population mean μ.\nH₀: μ = 0\nH₁: μ > 0\n(b) H₀: the die is fair. H₁: the die is not fair.\nEach expected frequency is 120/6 = 20.\nChi-squared = (6² + 5² + 2² + 7² + 5² + 1²)/20 = 140/20 = 7.0\nThere are 6 − 1 = 5 degrees of freedom. 7.0 < 11.07, so H₀ is not rejected.\nThere is not sufficient evidence at the 5% level that the die is unfair.\n(c) H₀: means of travel is independent of age group.\nH₁: means of travel is not independent of age group.\nThe row totals are 80, 120 and 100, and the column totals are 90, 150 and 60.\nExpected frequencies, for bus, car and bicycle:\nUnder 18: 24, 40, 16\n18 to 40: 36, 60, 24\nOver 40: 30, 50, 20\nChi-squared = 13.5 + 3.6 + 2.25 + 1 + 0.07 + 0.67 + 4.8 + 2 + 0.2 = 28.1\nThere are (3 − 1)(3 − 1) = 4 degrees of freedom. 28.1 > 13.28, so H₀ is rejected.\nThere is strong evidence, at the 1% level, that means of travel depends on age group.\nThe largest contribution, 13.5, is from people under 18 who travel by bus. There were 42 of them, and only 24 would be expected. People over 40 use the bus less than expected.",
+   "tables": [
+    {
+     "caption": "Results for the die",
+     "columns": [
+      "Score",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "rows": [
+      [
+       "Frequency",
+       "14",
+       "25",
+       "18",
+       "27",
+       "15",
+       "21"
+      ]
+     ]
+    },
+    {
+     "caption": "Age group and usual means of travel",
+     "columns": [
+      "",
+      "Bus",
+      "Car",
+      "Bicycle"
+     ],
+     "rows": [
+      [
+       "Under 18",
+       "42",
+       "28",
+       "10"
+      ],
+      [
+       "18 to 40",
+       "30",
+       "62",
+       "28"
+      ],
+      [
+       "Over 40",
+       "18",
+       "60",
+       "22"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

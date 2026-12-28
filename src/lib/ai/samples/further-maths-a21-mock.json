@@ -1,0 +1,1020 @@
+{
+ "subject": "ccea-further-mathematics",
+ "unit": "A2 1",
+ "kind": "mock",
+ "marks": 150,
+ "minutes": 135,
+ "plan": {
+  "title": "Pure mathematics: practice paper",
+  "instructions": [
+   "Answer all twelve questions.",
+   "You should have a graphic or scientific calculator.",
+   "Show enough working to support your answers. Answers without working may not gain full marks.",
+   "Angles are in radians. Give exact answers unless a question says otherwise."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 10,
+      "topic": "Proof by induction",
+      "commandWord": "Prove",
+      "focus": "Power of a matrix by induction"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Series and Maclaurin expansions",
+      "commandWord": "Express",
+      "focus": "Partial fractions for a difference series"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Series and Maclaurin expansions",
+      "commandWord": "Show",
+      "focus": "Sum of a series by differences"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 11,
+      "topic": "Series and Maclaurin expansions",
+      "commandWord": "Find",
+      "focus": "Maclaurin expansion of a composite function and a limit"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Complex numbers and de Moivre",
+      "commandWord": "Use",
+      "focus": "Power of a complex number"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Complex numbers and de Moivre",
+      "commandWord": "Show",
+      "focus": "Multiple angle identity from de Moivre"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Complex numbers and de Moivre",
+      "commandWord": "Hence",
+      "focus": "Roots of a quintic equation"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Further calculus",
+      "commandWord": "Evaluate",
+      "focus": "Improper integral with an inverse tangent"
+     },
+     {
+      "label": "(b)",
+      "marks": 8,
+      "topic": "Further calculus",
+      "commandWord": "Show",
+      "focus": "Reduction formula and its use"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 7,
+      "topic": "Polar coordinates",
+      "commandWord": "Find",
+      "focus": "Area enclosed by a polar curve"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 8,
+      "topic": "Hyperbolic functions",
+      "commandWord": "Solve",
+      "focus": "Hyperbolic equation that becomes a quadratic"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Hyperbolic functions",
+      "commandWord": "Find",
+      "focus": "Integral that leads to an inverse hyperbolic function"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Differential equations",
+      "commandWord": "Solve",
+      "focus": "First order equation with an integrating factor"
+     },
+     {
+      "label": "(b)",
+      "marks": 11,
+      "topic": "Differential equations",
+      "commandWord": "Solve",
+      "focus": "Second order equation with initial conditions"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Further calculus",
+      "commandWord": "Show",
+      "focus": "Derivative that gives the integral of an inverse tangent"
+     },
+     {
+      "label": "(b)",
+      "marks": 9,
+      "topic": "Further calculus",
+      "commandWord": "Find",
+      "focus": "Integration with a trigonometric substitution"
+     }
+    ]
+   },
+   {
+    "number": 11,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Differential equations",
+      "commandWord": "Show",
+      "focus": "Differential equation for a mixing problem"
+     },
+     {
+      "label": "(b)",
+      "marks": 10,
+      "topic": "Differential equations",
+      "commandWord": "Solve",
+      "focus": "Solution of the mixing equation"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Differential equations",
+      "commandWord": "Find",
+      "focus": "Concentration when the tank is full"
+     }
+    ]
+   },
+   {
+    "number": 12,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 10,
+      "topic": "Complex numbers and de Moivre",
+      "commandWord": "Solve",
+      "focus": "Fourth roots of a complex number"
+     },
+     {
+      "label": "(b)",
+      "marks": 12,
+      "topic": "Polar coordinates",
+      "commandWord": "Find",
+      "focus": "Area between two polar curves"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "The matrix M and a formula for its powers are given.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Prove by mathematical induction that Mⁿ has the form that is given, for all positive integers n. Hence find M⁵⁰.",
+     "marks": 10,
+     "answerLines": 20
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 10,
+     "guidance": [
+      "Shows that the result is true for n = 1 [1]",
+      "Assumes that the result is true for n = k, and states this [1]",
+      "Writes the matrix for n = k + 1 as the product of the matrix for n = k and M [1]",
+      "Top left: 3(2k + 1) − 4k = 2k + 3 [1]",
+      "Top right: −4(2k + 1) + 4k = −4k − 4 [1]",
+      "Bottom left: 3k + 1 − 2k = k + 1, and bottom right: −4k − (1 − 2k) = −2k − 1 [1]",
+      "Shows that these are the entries for n = k + 1 [1]",
+      "Conclusion: true for n = 1, and if true for n = k then true for n = k + 1, so true for all positive integers n [1]",
+      "Substitutes n = 50 [1]",
+      "[101, −200; 50, −99] [1]",
+      "The concluding mark needs the complete logical statement."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3*(2*k+1)-4*k",
+       "right": "2*(k+1)+1",
+       "variable": "k"
+      },
+      {
+       "kind": "equal",
+       "left": "-4*k-(1-2*k)",
+       "right": "1-2*(k+1)",
+       "variable": "k"
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) When n = 1, the formula gives 2 + 1 = 3, −4, 1 and 1 − 2 = −1, which are the entries of M. The result is true for n = 1.\nAssume that it is true for n = k. Then the matrix for n = k has rows 2k + 1, −4k and k, 1 − 2k.\nMultiply this by M.\nTop row: 3(2k + 1) − 4k = 2k + 3 = 2(k + 1) + 1, and −4(2k + 1) + 4k = −4k − 4 = −4(k + 1).\nBottom row: 3k + (1 − 2k) = k + 1, and −4k − (1 − 2k) = −2k − 1 = 1 − 2(k + 1).\nThese are the entries given by the formula with n = k + 1. So if the result is true for n = k, it is true for n = k + 1. It is true for n = 1, so by induction it is true for all positive integers n.\nWith n = 50, the rows are 101, −200 and 50, −99.",
+   "figures": {
+    "equations": [
+     "M = [3, −4; 1, −1]",
+     "Mⁿ = [2n + 1, −4n; n, 1 − 2n]"
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Express 1/(r(r + 2)) in partial fractions.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Hence show that the sum of 1/(r(r + 2)) from r = 1 to r = n is n(3n + 5)/(4(n + 1)(n + 2)).",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Uses the form A/r + B/(r + 2) [1]",
+      "1/(2r) − 1/(2(r + 2)) [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1/(r*(r+2))",
+       "right": "1/(2*r)-1/(2*(r+2))",
+       "variable": "r"
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Writes at least three terms at the start of the sum [1]",
+      "Writes the last two terms [1]",
+      "Cancels to obtain (1/2)(1 + 1/2 − 1/(n + 1) − 1/(n + 2)) [1]",
+      "Uses the common denominator 4(n + 1)(n + 2) [1]",
+      "Simplifies 3(n + 1)(n + 2) − 2(2n + 3) = 3n² + 5n to obtain the given result [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1/2*(3/2-1/(n+1)-1/(n+2))",
+       "right": "n*(3*n+5)/(4*(n+1)*(n+2))",
+       "variable": "n"
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 1 = A(r + 2) + Br. With r = 0, A = 1/2. With r = −2, B = −1/2.\nThe expression is 1/(2r) − 1/(2(r + 2)).\n(b) The sum is half of (1 − 1/3) + (1/2 − 1/4) + (1/3 − 1/5) + ... + (1/(n − 1) − 1/(n + 1)) + (1/n − 1/(n + 2)).\nAll the terms cancel except 1, 1/2, −1/(n + 1) and −1/(n + 2).\nSum = (1/2)(3/2 − (2n + 3)/((n + 1)(n + 2)))\n= (3(n + 1)(n + 2) − 2(2n + 3))/(4(n + 1)(n + 2))\n= (3n² + 5n)/(4(n + 1)(n + 2)) = n(3n + 5)/(4(n + 1)(n + 2))"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the Maclaurin expansion of ln(1 + sin x) as far as the term in x³. Hence find the limit of (ln(1 + sin x) − x)/x² as x tends to 0.",
+     "marks": 11,
+     "answerLines": 22
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 11,
+     "guidance": [
+      "f(0) = 0 [1]",
+      "f′(x) = cos x/(1 + sin x) [1]",
+      "f′(0) = 1 [1]",
+      "Uses the quotient rule for the second derivative [1]",
+      "Simplifies it to −1/(1 + sin x) [1]",
+      "f″(0) = −1 [1]",
+      "Third derivative = cos x/(1 + sin x)², which is 1 at x = 0 [1]",
+      "Uses f(0) + xf′(0) + x²f″(0)/2! + x³f‴(0)/3! [1]",
+      "x − x²/2 + x³/6 [1]",
+      "Substitutes to obtain −1/2 + x/6 + ... [1]",
+      "Limit = −1/2 [1]",
+      "Accept a correct method that combines the standard series for ln(1 + u) and sin x."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "derivative",
+       "left": "cos(x)/(1+sin(x))",
+       "right": "-1/(1+sin(x))",
+       "variable": null
+      },
+      {
+       "kind": "derivative",
+       "left": "-1/(1+sin(x))",
+       "right": "cos(x)/(1+sin(x))^2",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Let f(x) = ln(1 + sin x). Then f(0) = 0.\nf′(x) = cos x/(1 + sin x), so f′(0) = 1.\nf″(x) = (−sin x(1 + sin x) − cos² x)/(1 + sin x)² = −(1 + sin x)/(1 + sin x)² = −1/(1 + sin x), so f″(0) = −1.\nf‴(x) = cos x/(1 + sin x)², so f‴(0) = 1.\nln(1 + sin x) = x − x²/2 + x³/6 + ...\n(ln(1 + sin x) − x)/x² = −1/2 + x/6 + ..., so the limit is −1/2."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Use de Moivre's theorem to find the exact value of (√3 + i)⁹.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Modulus = 2 [1]",
+      "Argument = π/6 [1]",
+      "Uses de Moivre's theorem: 2⁹(cos(9π/6) + i sin(9π/6)) [1]",
+      "512(cos(3π/2) + i sin(3π/2)) [1]",
+      "−512i [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "512*sin(3*pi/2)",
+       "right": "-512",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) √3 + i has modulus √(3 + 1) = 2 and argument π/6.\n(√3 + i)⁹ = 2⁹(cos(9π/6) + i sin(9π/6)) = 512(cos(3π/2) + i sin(3π/2)) = −512i"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Use de Moivre's theorem to show that cos 5θ = 16 cos⁵ θ − 20 cos³ θ + 5 cos θ.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Hence find the five roots of the equation 32x⁵ − 40x³ + 10x − 1 = 0. Give each root in the form cos kπ, where k is a fraction between 0 and 1.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "cos 5θ + i sin 5θ = (cos θ + i sin θ)⁵ [1]",
+      "Uses the binomial expansion with correct coefficients [1]",
+      "Equates real parts [1]",
+      "cos 5θ = c⁵ − 10c³s² + 5cs⁴, where c = cos θ and s = sin θ [1]",
+      "Replaces s² with 1 − c² [1]",
+      "Expands and collects terms to obtain the given result [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "cos(5*x)",
+       "right": "16*cos(x)^5-20*cos(x)^3+5*cos(x)",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Divides by 2 to obtain 16x⁵ − 20x³ + 5x = 1/2 [1]",
+      "Lets x = cos θ, so cos 5θ = 1/2 [1]",
+      "5θ = π/3 [1]",
+      "5θ = 5π/3, 7π/3, 11π/3 and 13π/3 [1]",
+      "Any three correct roots [1]",
+      "x = cos(π/15), cos(π/3), cos(7π/15), cos(11π/15) and cos(13π/15) [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "32*cos(7*pi/15)^5-40*cos(7*pi/15)^3+10*cos(7*pi/15)-1",
+       "right": "0",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "32*cos(11*pi/15)^5-40*cos(11*pi/15)^3+10*cos(11*pi/15)-1",
+       "right": "0",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Let c = cos θ and s = sin θ.\ncos 5θ + i sin 5θ = (c + is)⁵ = c⁵ + 5ic⁴s − 10c³s² − 10ic²s³ + 5cs⁴ + is⁵\nEquating real parts, cos 5θ = c⁵ − 10c³s² + 5cs⁴\n= c⁵ − 10c³(1 − c²) + 5c(1 − 2c² + c⁴)\n= 16c⁵ − 20c³ + 5c\n(b) Dividing by 2, 16x⁵ − 20x³ + 5x = 1/2.\nLet x = cos θ. Then cos 5θ = 1/2, so 5θ = π/3, 5π/3, 7π/3, 11π/3 or 13π/3.\nθ = π/15, π/3, 7π/15, 11π/15 or 13π/15\nThe roots are cos(π/15), cos(π/3), cos(7π/15), cos(11π/15) and cos(13π/15). These are all different, so there are no others."
+  },
+  {
+   "stem": "Integral A is for part (a), and the definition of Iₙ is for part (b).",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Evaluate integral A, and show clearly how you deal with the infinite limit.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Show that Iₙ = e − nIₙ₋₁ for n ≥ 1. Hence find the exact value of I₄.",
+     "marks": 8,
+     "answerLines": 16
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "(1/2) arctan(x/2) [1]",
+      "Replaces the infinite limit with a, and lets a tend to infinity [1]",
+      "arctan(a/2) tends to π/2 [1]",
+      "(1/2)(π/2 − π/4) = π/8 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "derivative",
+       "left": "atan(x/2)/2",
+       "right": "1/(x^2+4)",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "1/2*(pi/2-pi/4)",
+       "right": "pi/8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 8,
+     "guidance": [
+      "Uses integration by parts with u = xⁿ and dv/dx = eˣ [1]",
+      "[xⁿeˣ] − ∫ nxⁿ⁻¹eˣ dx [1]",
+      "Substitutes the limits to obtain e, and completes the proof [1]",
+      "I₀ = e − 1 [1]",
+      "I₁ = e − (e − 1) = 1 [1]",
+      "I₂ = e − 2 [1]",
+      "I₃ = e − 3(e − 2) = 6 − 2e [1]",
+      "I₄ = e − 4(6 − 2e) = 9e − 24 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "e-4*(e-3*(e-2*(e-(e-1))))",
+       "right": "9*e-24",
+       "variable": null
+      },
+      {
+       "kind": "derivative",
+       "left": "(x^4-4*x^3+12*x^2-24*x+24)*exp(x)",
+       "right": "x^4*exp(x)",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) ∫ 1/(x² + 4) dx from 2 to a = (1/2)(arctan(a/2) − arctan 1)\nAs a tends to infinity, arctan(a/2) tends to π/2.\nA = (1/2)(π/2 − π/4) = π/8\n(b) By parts, Iₙ = [xⁿeˣ] from 0 to 1 − n ∫ xⁿ⁻¹eˣ dx = (e − 0) − nIₙ₋₁, for n ≥ 1.\nI₀ = ∫ eˣ dx from 0 to 1 = e − 1\nI₁ = e − (e − 1) = 1\nI₂ = e − 2\nI₃ = e − 3(e − 2) = 6 − 2e\nI₄ = e − 4(6 − 2e) = 9e − 24",
+   "figures": {
+    "equations": [
+     "A = ∫₂^∞ 1/(x² + 4) dx",
+     "Iₙ = ∫₀¹ xⁿ eˣ dx"
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the area enclosed by the curve with polar equation r = 3 + 2 cos θ, for 0 ≤ θ < 2π.",
+     "marks": 7,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 7,
+     "guidance": [
+      "Uses area = (1/2) ∫ r² dθ, with limits 0 and 2π [1]",
+      "Expands: 9 + 12 cos θ + 4 cos² θ [1]",
+      "Uses 4 cos² θ = 2 + 2 cos 2θ [1]",
+      "Integrates to obtain 11θ [1]",
+      "+ 12 sin θ + sin 2θ [1]",
+      "Substitutes the limits [1]",
+      "11π square units [1]",
+      "Accept twice the integral from 0 to π."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "derivative",
+       "left": "11*x+12*sin(x)+sin(2*x)",
+       "right": "(3+2*cos(x))^2",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Area = (1/2) ∫ (3 + 2 cos θ)² dθ = (1/2) ∫ (9 + 12 cos θ + 4 cos² θ) dθ from 0 to 2π\n4 cos² θ = 2 + 2 cos 2θ, so the area is (1/2)[11θ + 12 sin θ + sin 2θ] from 0 to 2π = (1/2) × 22π = 11π square units."
+  },
+  {
+   "stem": "The integral is for part (b).",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Use the definitions of sinh x and cosh x to show that cosh 2x = 1 + 2 sinh² x. Hence solve the equation cosh 2x + sinh x = 4, and give your answers as logarithms.",
+     "marks": 8,
+     "answerLines": 16
+    },
+    {
+     "label": "(b)",
+     "text": "Find the exact value of the integral that is printed above part (a). Give your answer in the form ln k.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 8,
+     "guidance": [
+      "Writes sinh x = (eˣ − e⁻ˣ)/2 and squares it [1]",
+      "1 + 2 sinh² x = (e²ˣ + e⁻²ˣ)/2 = cosh 2x [1]",
+      "2 sinh² x + sinh x − 3 = 0 [1]",
+      "(2 sinh x + 3)(sinh x − 1) = 0 [1]",
+      "sinh x = 1 or −3/2 [1]",
+      "Uses arsinh a = ln(a + √(a² + 1)), or a quadratic in eˣ [1]",
+      "x = ln(1 + √2) [1]",
+      "x = ln((√13 − 3)/2) [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "cosh(2*x)",
+       "right": "1+2*sinh(x)^2",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "cosh(2*ln((sqrt(13)-3)/2))+sinh(ln((sqrt(13)-3)/2))",
+       "right": "4",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Completes the square: x² + 6x + 25 = (x + 3)² + 16 [2]",
+      "Obtains arsinh((x + 3)/4) [1]",
+      "Substitutes the limits: arsinh(3/4) − arsinh 0 [1]",
+      "ln(3/4 + √(9/16 + 1)) = ln(3/4 + 5/4) [1]",
+      "ln 2 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "x^2+6*x+25",
+       "right": "(x+3)^2+16",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "ln(3/4+sqrt(9/16+1))",
+       "right": "ln(2)",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 2 sinh² x = 2(eˣ − e⁻ˣ)²/4 = (e²ˣ − 2 + e⁻²ˣ)/2 = cosh 2x − 1, so cosh 2x = 1 + 2 sinh² x.\nThe equation becomes 1 + 2 sinh² x + sinh x = 4, so 2 sinh² x + sinh x − 3 = 0.\n(2 sinh x + 3)(sinh x − 1) = 0, so sinh x = 1 or sinh x = −3/2.\nIf sinh x = 1, x = ln(1 + √(1 + 1)) = ln(1 + √2).\nIf sinh x = −3/2, x = ln(−3/2 + √(9/4 + 1)) = ln((√13 − 3)/2).\n(b) x² + 6x + 25 = (x + 3)² + 16\nThe integral is [arsinh((x + 3)/4)] from −3 to 0 = arsinh(3/4) − 0.\narsinh(3/4) = ln(3/4 + √(9/16 + 1)) = ln(3/4 + 5/4) = ln 2",
+   "figures": {
+    "equations": [
+     "∫₋₃⁰ 1/√(x² + 6x + 25) dx"
+    ]
+   }
+  },
+  {
+   "stem": "The equation is for part (b).",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Solve the differential equation dy/dx + 2y/x = 5x² for x > 0, given that y = 3 when x = 1.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "Solve the second order differential equation that is printed above part (a), given that y = 3 and dy/dx = 1 when x = 0.",
+     "marks": 11,
+     "answerLines": 22
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Integrating factor = e to the power 2 ln x = x² [1]",
+      "d/dx(x²y) = 5x⁴ [1]",
+      "x²y = x⁵ + c [1]",
+      "c = 2 [1]",
+      "y = x³ + 2/x² [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "derivative",
+       "left": "x^3+2/x^2",
+       "right": "5*x^2-2*(x^3+2/x^2)/x",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 11,
+     "guidance": [
+      "Auxiliary equation m² + 4m + 5 = 0 [1]",
+      "m = −2 ± i [1]",
+      "Complementary function e⁻²ˣ(A cos x + B sin x) [1]",
+      "Uses y = px + q for the particular integral [1]",
+      "4p + 5(px + q) = 10x + 13 [1]",
+      "p = 2 and q = 1 [1]",
+      "General solution y = e⁻²ˣ(A cos x + B sin x) + 2x + 1 [1]",
+      "Uses y = 3 when x = 0 to obtain A = 2 [1]",
+      "Differentiates the general solution with the product rule [1]",
+      "−2A + B + 2 = 1, so B = 3 [1]",
+      "y = e⁻²ˣ(2 cos x + 3 sin x) + 2x + 1 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "derivative",
+       "left": "exp(-2*x)*(2*cos(x)+3*sin(x))+2*x+1",
+       "right": "exp(-2*x)*(-cos(x)-8*sin(x))+2",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "4*2+5*1",
+       "right": "13",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The integrating factor is e^(2 ln x) = x².\nd/dx(x²y) = 5x⁴, so x²y = x⁵ + c.\nWhen x = 1, y = 3, so c = 2 and y = x³ + 2/x².\n(b) m² + 4m + 5 = 0, so m = −2 ± i. The complementary function is e⁻²ˣ(A cos x + B sin x).\nFor the particular integral, let y = px + q. Then 4p + 5px + 5q = 10x + 13, so p = 2 and 8 + 5q = 13, which gives q = 1.\ny = e⁻²ˣ(A cos x + B sin x) + 2x + 1\nWhen x = 0, y = 3, so A + 1 = 3 and A = 2.\ndy/dx = −2e⁻²ˣ(A cos x + B sin x) + e⁻²ˣ(−A sin x + B cos x) + 2\nWhen x = 0, dy/dx = 1, so −2A + B + 2 = 1 and B = 3.\ny = e⁻²ˣ(2 cos x + 3 sin x) + 2x + 1",
+   "figures": {
+    "equations": [
+     "d²y/dx² + 4 dy/dx + 5y = 10x + 13"
+    ]
+   }
+  },
+  {
+   "stem": "The integral is for part (b).",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Differentiate x arctan x − (1/2) ln(1 + x²), and hence show that the integral of arctan x from 0 to 1 is π/4 − (1/2) ln 2.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "Use the substitution x = 2 sin θ to find the exact value of the integral that is printed above part (a).",
+     "marks": 9,
+     "answerLines": 18
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Uses the product rule: arctan x + x/(1 + x²) [1]",
+      "Differentiates the logarithm: x/(1 + x²) [1]",
+      "Obtains arctan x [1]",
+      "Uses the result to write down the integral and substitutes the limits [1]",
+      "π/4 − (1/2) ln 2 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "derivative",
+       "left": "x*atan(x)-ln(1+x^2)/2",
+       "right": "atan(x)",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 9,
+     "guidance": [
+      "dx = 2 cos θ dθ [1]",
+      "Limits become 0 and π/3 [1]",
+      "√(4 − x²) = 2 cos θ [1]",
+      "Integral of 4 sin² θ [2]",
+      "Uses 4 sin² θ = 2 − 2 cos 2θ [1]",
+      "2θ − sin 2θ [1]",
+      "Substitutes the limits [1]",
+      "2π/3 − √3/2 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "derivative",
+       "left": "2*x-sin(2*x)",
+       "right": "4*sin(x)^2",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "2*pi/3-sin(2*pi/3)",
+       "right": "2*pi/3-sqrt(3)/2",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The derivative is arctan x + x/(1 + x²) − (1/2) × 2x/(1 + x²) = arctan x.\nTherefore, the integral of arctan x from 0 to 1 is [x arctan x − (1/2) ln(1 + x²)] = arctan 1 − (1/2) ln 2 = π/4 − (1/2) ln 2.\n(b) x = 2 sin θ, so dx = 2 cos θ dθ. When x = 0, θ = 0. When x = √3, sin θ = √3/2 and θ = π/3.\n√(4 − x²) = √(4 − 4 sin² θ) = 2 cos θ\nThe integral becomes ∫ (4 sin² θ/(2 cos θ)) × 2 cos θ dθ = ∫ 4 sin² θ dθ = ∫ (2 − 2 cos 2θ) dθ\n= [2θ − sin 2θ] from 0 to π/3 = 2π/3 − √3/2",
+   "figures": {
+    "equations": [
+     "∫₀^(√3) x²/√(4 − x²) dx"
+    ]
+   }
+  },
+  {
+   "stem": "A tank contains 200 litres of pure water. Salt water that contains 5 g of salt in each litre flows in at 4 litres per minute. The liquid is stirred so that it is always evenly mixed, and it flows out at 2 litres per minute. After t minutes, the tank contains x grams of salt.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Show that dx/dt = 20 − x/(100 + t).",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Solve the differential equation to find x in terms of t.",
+     "marks": 10,
+     "answerLines": 20
+    },
+    {
+     "label": "(c)",
+     "text": "The tank holds 300 litres. Find the concentration of salt, in grams per litre, when it is just full.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Salt enters at 5 × 4 = 20 g per minute [1]",
+      "Volume of liquid after t minutes = 200 + 4t − 2t = 200 + 2t [2]",
+      "Concentration = x/(200 + 2t) [1]",
+      "Salt leaves at 2x/(200 + 2t) = x/(100 + t) [1]",
+      "dx/dt = rate in − rate out, which gives the required result [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2/(200+2*t)",
+       "right": "1/(100+t)",
+       "variable": "t"
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 10,
+     "guidance": [
+      "Rearranges to dx/dt + x/(100 + t) = 20 [1]",
+      "Integrating factor = e to the power ∫ 1/(100 + t) dt [1]",
+      "e to the power ln(100 + t) [1]",
+      "100 + t [1]",
+      "d/dt((100 + t)x) = 20(100 + t) [1]",
+      "Integrates to obtain (100 + t)x = 2000t + 10t² + c [2]",
+      "Uses x = 0 when t = 0 [1]",
+      "c = 0 [1]",
+      "x = 10t(200 + t)/(100 + t) [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "derivative",
+       "left": "10*t*(200+t)/(100+t)",
+       "right": "20-10*t*(200+t)/(100+t)^2",
+       "variable": "t"
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "200 + 2t = 300, so t = 50 [1]",
+      "x = 10 × 50 × 250/150 [1]",
+      "x = 833 g [1]",
+      "Concentration = 833/300 = 2.78 g per litre [1]",
+      "The answer should be less than 5 g per litre."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "10*50*250/150/300",
+       "right": "2.78",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Salt enters at 5 × 4 = 20 g per minute.\nThe volume increases by 4 − 2 = 2 litres each minute, so after t minutes it is 200 + 2t litres.\nEach litre contains x/(200 + 2t) grams of salt, so salt leaves at 2x/(200 + 2t) = x/(100 + t) grams per minute.\ndx/dt = rate in − rate out = 20 − x/(100 + t)\n(b) dx/dt + x/(100 + t) = 20\nThe integrating factor is e^(ln(100 + t)) = 100 + t.\nd/dt((100 + t)x) = 20(100 + t) = 2000 + 20t\n(100 + t)x = 2000t + 10t² + c\nWhen t = 0, x = 0, so c = 0.\nx = (2000t + 10t²)/(100 + t) = 10t(200 + t)/(100 + t)\n(c) 200 + 2t = 300, so t = 50.\nx = 500 × 250/150 = 833.3 g\nConcentration = 833.3/300 = 2.78 g per litre. This is less than the 5 g per litre that enters, as expected."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Solve the equation z⁴ = −8 + 8√3 i, and give your answers in the form a + bi. The four roots are the corners of a square on an Argand diagram. Find its area.",
+     "marks": 10,
+     "answerLines": 20
+    },
+    {
+     "label": "(b)",
+     "text": "The curves r = 3 cos θ and r = 1 + cos θ, for −π/2 ≤ θ ≤ π/2, meet at P and Q. Find the polar coordinates of P and Q, and the exact area of the region that is inside the first curve and outside the second.",
+     "marks": 12,
+     "answerLines": 24
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 10,
+     "guidance": [
+      "Modulus = √(64 + 192) = 16 [1]",
+      "Argument = 2π/3 [1]",
+      "Uses arguments 2π/3 + 2kπ, divided by 4 [1]",
+      "Modulus of each root = 2 [1]",
+      "Arguments π/6, 2π/3, 7π/6 and 5π/3, or −π/3 and −5π/6 for the last two [1]",
+      "Any two correct roots [1]",
+      "√3 + i, −1 + √3 i, −√3 − i and 1 − √3 i [2]",
+      "Diagonal of the square = 4 [1]",
+      "Area = (1/2) × 4 × 4 = 8 square units [1]",
+      "Give one of the two marks for the roots if three are correct."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "sqrt(64+192)",
+       "right": "16",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "16*cos(2*pi/3)",
+       "right": "-8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 12,
+     "guidance": [
+      "Equates the curves: 3 cos θ = 1 + cos θ [1]",
+      "cos θ = 1/2 [1]",
+      "P and Q are (3/2, π/3) and (3/2, −π/3) [1]",
+      "Identifies the limits −π/3 and π/3, or twice the integral from 0 to π/3 [1]",
+      "Area = (1/2) ∫ (9 cos² θ − (1 + cos θ)²) dθ [1]",
+      "Simplifies to 8 cos² θ − 2 cos θ − 1 [1]",
+      "Uses 8 cos² θ = 4 + 4 cos 2θ [1]",
+      "Integrates to obtain 3θ [1]",
+      "+ 2 sin 2θ [1]",
+      "− 2 sin θ [1]",
+      "Substitutes the limits: π + √3 − √3 [1]",
+      "π square units [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "derivative",
+       "left": "3*x+2*sin(2*x)-2*sin(x)",
+       "right": "9*cos(x)^2-(1+cos(x))^2",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "3*pi/3+2*sin(2*pi/3)-2*sin(pi/3)",
+       "right": "pi",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) −8 + 8√3 i has modulus √(64 + 192) = 16. It is in the second quadrant, so its argument is π − π/3 = 2π/3.\nThe roots have modulus 2 and arguments (2π/3 + 2kπ)/4, which are π/6, 2π/3, 7π/6 and 5π/3.\nz = √3 + i, −1 + √3 i, −√3 − i or 1 − √3 i\nThe roots are all 2 units from the origin, so each diagonal of the square is 4 units long. The area is (1/2) × 4 × 4 = 8 square units.\n(b) 3 cos θ = 1 + cos θ gives cos θ = 1/2, so θ = ±π/3 and r = 3/2. The points are (3/2, π/3) and (3/2, −π/3).\nBetween these angles, the first curve is further from the origin. By symmetry, the area is\n2 × (1/2) ∫ (9 cos² θ − (1 + cos θ)²) dθ from 0 to π/3\n= ∫ (8 cos² θ − 2 cos θ − 1) dθ\n= ∫ (3 + 4 cos 2θ − 2 cos θ) dθ\n= [3θ + 2 sin 2θ − 2 sin θ] from 0 to π/3\n= π + √3 − √3 = π square units"
+  }
+ ]
+}

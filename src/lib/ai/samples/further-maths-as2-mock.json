@@ -1,0 +1,947 @@
+{
+ "subject": "ccea-further-mathematics",
+ "unit": "AS 2",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 90,
+ "plan": {
+  "title": "Applied mathematics: practice paper",
+  "instructions": [
+   "Answer all nine questions. Questions 1 to 5 are on Mechanics 1, and Questions 6 to 9 are on Statistics.",
+   "You should have a graphic or scientific calculator.",
+   "Take g = 9.8 m s⁻².",
+   "Show enough working to support your answers. Give answers that are not exact to three significant figures."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Mechanics 1: work, energy and power",
+      "commandWord": "Find",
+      "focus": "Extension of an elastic string in equilibrium"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Mechanics 1: work, energy and power",
+      "commandWord": "Find",
+      "focus": "Speed from conservation of energy"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Mechanics 1: work, energy and power",
+      "commandWord": "Find",
+      "focus": "Greatest speed on a level road"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Mechanics 1: work, energy and power",
+      "commandWord": "Find",
+      "focus": "Acceleration up a slope at a given speed"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Mechanics 1: work, energy and power",
+      "commandWord": "Find",
+      "focus": "Greatest speed up a slope"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 7,
+      "topic": "Mechanics 1: work, energy and power",
+      "commandWord": "Find",
+      "focus": "Work done by a variable force against friction"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Mechanics 1: work, energy and power",
+      "commandWord": "Find",
+      "focus": "Average power of a variable force"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Mechanics 1: circular motion",
+      "commandWord": "Find",
+      "focus": "Angular speed and acceleration of a coin"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Mechanics 1: circular motion",
+      "commandWord": "Find",
+      "focus": "Greatest radius before a coin slips"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Mechanics 1: circular motion",
+      "commandWord": "Find",
+      "focus": "Tension in a conical pendulum"
+     },
+     {
+      "label": "(b)",
+      "marks": 9,
+      "topic": "Mechanics 1: circular motion",
+      "commandWord": "Find",
+      "focus": "Period of a conical pendulum and its greatest angular speed"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Statistics: probability and distributions",
+      "commandWord": "Find",
+      "focus": "Arrangements of letters with repeats"
+     },
+     {
+      "label": "(b)",
+      "marks": 7,
+      "topic": "Statistics: probability and distributions",
+      "commandWord": "Find",
+      "focus": "Unknown probabilities and variance of a discrete variable"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Statistics: probability and distributions",
+      "commandWord": "Show",
+      "focus": "Constant in a probability density function"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Statistics: probability and distributions",
+      "commandWord": "State",
+      "focus": "Mean from symmetry"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Statistics: probability and distributions",
+      "commandWord": "Find",
+      "focus": "Probability from a density function"
+     },
+     {
+      "label": "(d)",
+      "marks": 7,
+      "topic": "Statistics: probability and distributions",
+      "commandWord": "Find",
+      "focus": "Probability within one standard deviation of the mean"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Statistics: probability and distributions",
+      "commandWord": "Find",
+      "focus": "Poisson probability of an exact value"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Statistics: probability and distributions",
+      "commandWord": "Find",
+      "focus": "Poisson probability with a changed interval"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Statistics: probability and distributions",
+      "commandWord": "Find",
+      "focus": "Geometric probability and mean"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Statistics: probability and distributions",
+      "commandWord": "State",
+      "focus": "Conditions for a Poisson model"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Statistics: bivariate distributions",
+      "commandWord": "Explain",
+      "focus": "Choice of the regression line of y on x"
+     },
+     {
+      "label": "(b)",
+      "marks": 7,
+      "topic": "Statistics: bivariate distributions",
+      "commandWord": "Find",
+      "focus": "Correlation coefficient and regression line from summary values"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "A light elastic string has a natural length of 0.8 m and a modulus of elasticity of 40 N. One end is fixed to a ceiling, and a particle of mass 1.5 kg hangs from the other end.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the extension of the string when the particle hangs in equilibrium.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "The particle is pulled down until the extension is 0.5 m, and is then released from rest. Find its speed as it passes through the equilibrium position.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Uses Hooke's law: T = 40x/0.8 = 50x [1]",
+      "T = 1.5g = 14.7 N [1]",
+      "x = 0.294 m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1.5*9.8/50",
+       "right": "0.294",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Elastic energy at release = 40 × 0.5²/(2 × 0.8) = 6.25 J [1]",
+      "Elastic energy at the equilibrium position = 25 × 0.294² = 2.161 J [1]",
+      "Gain in potential energy = 14.7 × 0.206 = 3.028 J [1]",
+      "Conserves energy: 6.25 = 2.161 + 3.028 + (1/2) × 1.5v² [1]",
+      "v = 1.19 m s⁻¹ [1]",
+      "Leaving out the gravitational energy earns at most three marks."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "sqrt((25*0.5^2-25*0.294^2-14.7*0.206)/0.75)",
+       "right": "1.19",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) T = λx/l = 40x/0.8 = 50x\nIn equilibrium, 50x = 1.5 × 9.8 = 14.7, so x = 0.294 m.\n(b) Elastic energy = λx²/(2l) = 25x².\nAt release: 25 × 0.5² = 6.25 J. At equilibrium: 25 × 0.294² = 2.161 J.\nThe particle rises 0.5 − 0.294 = 0.206 m, so it gains 14.7 × 0.206 = 3.028 J of potential energy.\n(1/2) × 1.5v² = 6.25 − 2.161 − 3.028 = 1.061, so v = 1.19 m s⁻¹."
+  },
+  {
+   "stem": "A car of mass 1,200 kg has a greatest power of 36 kW. The resistance to its motion is a constant 900 N. The engine works at its greatest power throughout the question.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the greatest speed of the car on a level road.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "The car climbs a road that is inclined at an angle α to the horizontal, where sin α = 1/20. Find its acceleration when its speed is 15 m s⁻¹.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(c)",
+     "text": "Find the greatest speed that the car can keep up on this hill.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "At the greatest speed, the driving force is 900 N [1]",
+      "v = 36,000/900 = 40 m s⁻¹ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "36000/900",
+       "right": "40",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Driving force = 36,000/15 = 2,400 N [1]",
+      "Component of weight down the slope = 1200 × 9.8 × 1/20 = 588 N [1]",
+      "2400 − 900 − 588 = 1200a [2]",
+      "a = 0.76 m s⁻² [1]",
+      "In the equation of motion, give one mark if one force is missing or has the wrong sign."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(36000/15-900-1200*9.8/20)/1200",
+       "right": "0.76",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "The acceleration is zero [1]",
+      "Driving force = 900 + 588 = 1,488 N [1]",
+      "v = 36,000/1488 [1]",
+      "24.2 m s⁻¹ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "36000/1488",
+       "right": "24.2",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) At the greatest speed, the driving force equals the resistance, 900 N.\nv = 36000/900 = 40 m s⁻¹\n(b) Driving force = 36000/15 = 2400 N\nComponent of weight = 1200 × 9.8 × 1/20 = 588 N\n2400 − 900 − 588 = 1200a, so a = 912/1200 = 0.76 m s⁻².\n(c) At the greatest speed, the acceleration is zero, so the driving force is 900 + 588 = 1488 N.\nv = 36000/1488 = 24.2 m s⁻¹"
+  },
+  {
+   "stem": "A block of mass 4 kg is at rest on a rough horizontal floor. A horizontal force pushes it in a straight line. When the block has moved x metres, the size of the force is (18 + 2x²) N. The coefficient of friction is 0.2.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the speed of the block when x = 3.",
+     "marks": 7,
+     "answerLines": 14
+    },
+    {
+     "label": "(b)",
+     "text": "The block takes 0.95 s to move this distance. Find the average power of the force.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 7,
+     "guidance": [
+      "Work done by the force = ∫ (18 + 2x²) dx, with limits 0 and 3 [1]",
+      "18x + 2x³/3 [1]",
+      "72 J [1]",
+      "Friction = 0.2 × 4 × 9.8 = 7.84 N [1]",
+      "Work done against friction = 23.52 J [1]",
+      "(1/2) × 4v² = 72 − 23.52 [1]",
+      "v = 4.92 m s⁻¹ [1]",
+      "Constant acceleration formulae are not valid here and earn no method marks."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "derivative",
+       "left": "18*x+2*x^3/3",
+       "right": "18+2*x^2",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "sqrt((72-23.52)/2)",
+       "right": "4.92",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Average power = work done/time [1]",
+      "72/0.95 [1]",
+      "75.8 W [1]",
+      "Use 72 J, the work done by the force, and not the gain in kinetic energy."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "72/0.95",
+       "right": "75.8",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Work done by the force = ∫ (18 + 2x²) dx from 0 to 3 = [18x + 2x³/3] = 54 + 18 = 72 J\nFriction = 0.2 × 4 × 9.8 = 7.84 N, so the work done against friction is 7.84 × 3 = 23.52 J.\n(1/2) × 4v² = 72 − 23.52 = 48.48, so v² = 24.24 and v = 4.92 m s⁻¹.\n(b) Average power = 72/0.95 = 75.8 W"
+  },
+  {
+   "stem": "A turntable is horizontal and rotates at 40 revolutions per minute about a vertical axis through its centre. A small coin rests on it and turns with it.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The coin is 0.12 m from the centre. Find its angular speed in rad s⁻¹ and its acceleration.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "The coefficient of friction between the coin and the turntable is 0.3. Find the greatest distance from the centre at which the coin can be placed without slipping.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "40 revolutions per minute = 40 × 2π/60 [1]",
+      "4.19 rad s⁻¹ [1]",
+      "Acceleration = rω² [1]",
+      "2.11 m s⁻² towards the centre [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "40*2*pi/60",
+       "right": "4.19",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "0.12*(40*2*pi/60)^2",
+       "right": "2.11",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Friction provides the force towards the centre: F = mrω² [1]",
+      "R = mg [1]",
+      "F ≤ 0.3mg [1]",
+      "r = 0.3g/ω² [1]",
+      "0.168 m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "0.3*9.8/(4*pi/3)^2",
+       "right": "0.168",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) ω = 40 × 2π/60 = 4.189 rad s⁻¹\nAcceleration = rω² = 0.12 × 4.189² = 2.11 m s⁻², towards the centre\n(b) F = mrω² and R = mg. When the coin is about to slip, F = 0.3mg.\nmrω² = 0.3mg, so r = 0.3 × 9.8/4.189² = 0.168 m."
+  },
+  {
+   "stem": "A particle of mass 0.5 kg is attached to one end of a light inextensible string of length 1.3 m. The other end is fixed. The particle moves at a constant speed in a horizontal circle of radius 0.5 m.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the tension in the string.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Find the time for one revolution. The string breaks if its tension is greater than 10 N. Find the greatest angular speed at which the particle can move in a horizontal circle.",
+     "marks": 9,
+     "answerLines": 18
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "cos θ = 1.2/1.3 = 12/13, where θ is the angle with the vertical [1]",
+      "T cos θ = 0.5g [1]",
+      "T = 5.31 N [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "4.9*13/12",
+       "right": "5.31",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 9,
+     "guidance": [
+      "T sin θ = mv²/r, or mrω² [1]",
+      "sin θ = 5/13 [1]",
+      "Substitutes: 5.308 × 5/13 = 0.5 × 0.5ω² [1]",
+      "ω = 2.86 rad s⁻¹ [1]",
+      "Time = 2π/ω = 2.20 s [1]",
+      "For any angle, T sin θ = mω² × 1.3 sin θ [1]",
+      "T = 0.65ω² [1]",
+      "10 = 0.65ω² [1]",
+      "ω = 3.92 rad s⁻¹ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "2*pi/sqrt(9.8/1.2)",
+       "right": "2.20",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "sqrt(10/0.65)",
+       "right": "3.92",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The vertical distance is √(1.3² − 0.5²) = 1.2 m, so cos θ = 12/13.\nT × 12/13 = 0.5 × 9.8 = 4.9, so T = 5.31 N.\n(b) Horizontally, T sin θ = mrω².\n5.308 × 5/13 = 0.5 × 0.5 × ω², so ω² = 8.167 and ω = 2.858 rad s⁻¹.\nTime for one revolution = 2π/2.858 = 2.20 s\nWhen the speed changes, the radius is 1.3 sin θ. Then T sin θ = 0.5 × 1.3 sin θ × ω², so T = 0.65ω².\nWhen T = 10, ω² = 15.38 and ω = 3.92 rad s⁻¹."
+  },
+  {
+   "stem": "The table is for part (b).",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the number of different arrangements of the ten letters in the word STATISTICS. Find also the number of these in which the three letters S are next to each other.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "The random variable X has the distribution in the table, and its mean is 1.7. Find the values of a and b, and then find Var(5 − 2X).",
+     "marks": 7,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Uses 10! divided by the factorials for repeated letters [1]",
+      "10!/(3! 3! 2!) [1]",
+      "50,400 [1]",
+      "Treats SSS as one letter: 8!/(3! 2!) [1]",
+      "3,360 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "fact(10)/(6*6*2)",
+       "right": "50400",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "fact(8)/(6*2)",
+       "right": "3360",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 7,
+     "guidance": [
+      "a + b = 0.7 [1]",
+      "a + 2b + 0.6 = 1.7 [1]",
+      "a = 0.3 and b = 0.4 [1]",
+      "E(X²) = 0.3 + 1.6 + 1.8 = 3.7 [1]",
+      "Var(X) = 3.7 − 1.7² = 0.81 [1]",
+      "Var(5 − 2X) = 4Var(X) [1]",
+      "3.24 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.3+0.4*2+0.2*3",
+       "right": "1.7",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "4*(0.3+0.4*4+0.2*9-1.7^2)",
+       "right": "3.24",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) S and T each appear three times, and I appears twice.\nNumber of arrangements = 10!/(3! 3! 2!) = 50,400\nIf SSS is treated as one letter, there are eight items, with T three times and I twice: 8!/(3! 2!) = 3,360.\n(b) The probabilities add to 1, so a + b = 0.7.\nThe mean is a + 2b + 0.6 = 1.7, so a + 2b = 1.1. Then b = 0.4 and a = 0.3.\nE(X²) = 0.3 × 1 + 0.4 × 4 + 0.2 × 9 = 3.7\nVar(X) = 3.7 − 1.7² = 0.81\nVar(5 − 2X) = (−2)² × 0.81 = 3.24",
+   "tables": [
+    {
+     "caption": "Distribution of X",
+     "columns": [
+      "x",
+      "0",
+      "1",
+      "2",
+      "3"
+     ],
+     "rows": [
+      [
+       "P(X = x)",
+       "0.1",
+       "a",
+       "b",
+       "0.2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The continuous random variable X has probability density function f(x) = kx(4 − x) for 0 ≤ x ≤ 4, and f(x) = 0 otherwise.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Show that k = 3/32.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "State the mean of X, and give a reason.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Find the probability that X is less than 1.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Find the probability that X is within one standard deviation of its mean.",
+     "marks": 7,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Total area = 1, so ∫ kx(4 − x) dx = 1 with limits 0 and 4 [1]",
+      "k[2x² − x³/3] [1]",
+      "k(32 − 64/3) = 32k/3 = 1, so k = 3/32 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3/32*(32-64/3)",
+       "right": "1",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "2, because the graph of f is symmetrical about x = 2 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "∫ (3/32)(4x − x²) dx, with limits 0 and 1 [1]",
+      "(3/32)(2 − 1/3) [1]",
+      "5/32 [1]",
+      "Accept 0.156."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3/32*(2-1/3)",
+       "right": "5/32",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 7,
+     "guidance": [
+      "E(X²) = ∫ (3/32)(4x³ − x⁴) dx, with limits 0 and 4 [1]",
+      "4.8 [1]",
+      "Var(X) = 4.8 − 4 = 0.8 [1]",
+      "Standard deviation = 0.894 [1]",
+      "Limits 1.106 and 2.894 [1]",
+      "Substitutes in (3/32)[2x² − x³/3] [1]",
+      "0.626 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3/32*(256-1024/5)",
+       "right": "4.8",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "3/16*(4*sqrt(0.8)-0.8*sqrt(0.8)/3)",
+       "right": "0.626",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) ∫ k(4x − x²) dx from 0 to 4 = k[2x² − x³/3] = k(32 − 64/3) = 32k/3\nThis equals 1, so k = 3/32.\n(b) The mean is 2, because the graph of f is symmetrical about x = 2.\n(c) (3/32)[2x² − x³/3] from 0 to 1 = (3/32)(5/3) = 5/32\n(d) E(X²) = (3/32)[x⁴ − x⁵/5] from 0 to 4 = (3/32)(256 − 204.8) = 4.8\nVar(X) = 4.8 − 2² = 0.8, so the standard deviation is 0.8944.\nThe limits are 2 − 0.8944 = 1.1056 and 2 + 0.8944 = 2.8944.\nP = (3/32)[2x² − x³/3] from 1.1056 to 2.8944 = 0.8130 − 0.1870 = 0.626"
+  },
+  {
+   "stem": "Calls arrive at a mountain rescue office at random, at a mean rate of 2.4 per hour.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the probability that exactly 3 calls arrive in one hour.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Find the probability that more than 4 calls arrive in 90 minutes.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "Each call has a probability of 0.15 of being urgent, independently of the others. Find the probability that the first urgent call is the fifth call of the day, and the mean number of calls up to and including the first urgent one.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "State two conditions that are needed for the Poisson distribution to be a suitable model for the number of calls.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Uses the Poisson formula with mean 2.4 [1]",
+      "e to the power −2.4, multiplied by 2.4³/3! [1]",
+      "0.209 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "exp(-2.4)*2.4^3/6",
+       "right": "0.209",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Mean = 2.4 × 1.5 = 3.6 [1]",
+      "Uses 1 − P(X ≤ 4) [1]",
+      "P(0) = 0.0273 and P(1) = 0.0984 [1]",
+      "P(2) = 0.1771, P(3) = 0.2125 and P(4) = 0.1912 [1]",
+      "Sum = 0.7064 [1]",
+      "0.294 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "1-exp(-3.6)*(1+3.6+3.6^2/2+3.6^3/6+3.6^4/24)",
+       "right": "0.294",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Uses the geometric distribution: 0.85⁴ × 0.15 [1]",
+      "0.0783 [1]",
+      "Mean = 1/0.15 [1]",
+      "6.67 calls [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "0.85^4*0.15",
+       "right": "0.0783",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "1/0.15",
+       "right": "6.67",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Calls arrive independently of each other [1]",
+      "Calls arrive at a constant average rate [1]",
+      "Accept that they arrive one at a time."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) P(X = 3) = e^(−2.4) × 2.4³/3! = 0.0907 × 2.304 = 0.209\n(b) The mean for 90 minutes is 2.4 × 1.5 = 3.6.\nP(X ≤ 4) = e^(−3.6)(1 + 3.6 + 3.6²/2 + 3.6³/6 + 3.6⁴/24) = 0.7064\nP(X > 4) = 1 − 0.7064 = 0.294\n(c) P(first urgent call is the fifth) = 0.85⁴ × 0.15 = 0.0783\nMean = 1/0.15 = 6.67 calls\n(d) The calls arrive independently of each other and at a constant average rate during the day."
+  },
+  {
+   "stem": "For a random sample of 8 pupils, x is the total number of hours that a pupil slept over the two nights before a test, and y is the score. The values of x are from 9 to 21. n = 8, Σx = 120, Σy = 356, Σx² = 2,040, Σy² = 16,266 and Σxy = 5,592.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why the regression line of y on x is suitable for estimating a pupil's score from the hours of sleep.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Find the product moment correlation coefficient and the equation of the regression line of y on x. Use the line to estimate the score of a pupil who sleeps for 18 hours over the two nights.",
+     "marks": 7,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "y is to be estimated from a known value of x [1]",
+      "The line of y on x makes the sum of the squares of the vertical distances, or errors in y, as small as possible [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 7,
+     "guidance": [
+      "Sxx = 2040 − 120²/8 = 240 [1]",
+      "Sxy = 5592 − 120 × 356/8 = 252 and Syy = 16,266 − 356²/8 = 424 [1]",
+      "r = 252/√(240 × 424) [1]",
+      "0.790 [1]",
+      "Gradient = 252/240 = 1.05 [1]",
+      "y = 28.75 + 1.05x [1]",
+      "Estimate = 47.65, or 48 marks [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2040-120^2/8",
+       "right": "240",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "252/sqrt(240*424)",
+       "right": "0.790",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "28.75+1.05*18",
+       "right": "47.65",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) We want to estimate y from a given value of x. The line of y on x makes the sum of the squared errors in y as small as possible.\n(b) Sxx = 2040 − 120²/8 = 240\nSxy = 5592 − 120 × 356/8 = 252\nSyy = 16266 − 356²/8 = 424\nr = 252/√(240 × 424) = 0.790\nGradient = 252/240 = 1.05. The means are 15 and 44.5, so the intercept is 44.5 − 1.05 × 15 = 28.75.\ny = 28.75 + 1.05x\nWhen x = 18, y = 28.75 + 18.9 = 47.65, or about 48 marks."
+  }
+ ]
+}

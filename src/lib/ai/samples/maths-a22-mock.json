@@ -1,0 +1,1006 @@
+{
+ "subject": "ccea-mathematics",
+ "unit": "A2 2",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 90,
+ "plan": {
+  "title": "Applied mathematics: practice paper",
+  "instructions": [
+   "Answer all nine questions. Questions 1 to 4 are on mechanics and Questions 5 to 9 are on statistics.",
+   "You should have a calculator that gives binomial and normal probabilities.",
+   "Take g = 9.8 m s⁻².",
+   "Show enough working to support your answers. Give answers that are not exact to three significant figures."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Kinematics with calculus",
+      "commandWord": "Find",
+      "focus": "Times at rest and the acceleration at one of them"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Kinematics with calculus",
+      "commandWord": "Find",
+      "focus": "Total distance when the direction of motion changes"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Projectiles",
+      "commandWord": "Find",
+      "focus": "Time of flight from the top of a cliff"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Projectiles",
+      "commandWord": "Find",
+      "focus": "Velocity of a projectile when it lands"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Projectiles",
+      "commandWord": "State",
+      "focus": "Assumption in a projectile model"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Moments",
+      "commandWord": "Show",
+      "focus": "Reaction at a smooth wall"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Moments",
+      "commandWord": "Find",
+      "focus": "Least coefficient of friction for equilibrium"
+     },
+     {
+      "label": "(c)",
+      "marks": 7,
+      "topic": "Moments",
+      "commandWord": "Find",
+      "focus": "Greatest safe distance up a ladder"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Impulse and momentum",
+      "commandWord": "Find",
+      "focus": "Impulse from a change in momentum"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Impulse and momentum",
+      "commandWord": "Find",
+      "focus": "Velocity after a collision and the energy lost"
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Impulse and momentum",
+      "commandWord": "Find",
+      "focus": "Second collision after a rebound from a wall"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Impulse and momentum",
+      "commandWord": "Explain",
+      "focus": "Use of conservation of momentum"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Conditional probability",
+      "commandWord": "Find",
+      "focus": "Total probability from two machines"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Conditional probability",
+      "commandWord": "Find",
+      "focus": "Conditional probability of the source of a fault"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Conditional probability",
+      "commandWord": "Find",
+      "focus": "At least one faulty item in two"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 10,
+      "topic": "Normal distribution",
+      "commandWord": "Find",
+      "focus": "Unknown mean and standard deviation, then a probability"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Normal distribution",
+      "commandWord": "Find",
+      "focus": "Upper tail probability"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Normal distribution",
+      "commandWord": "Find",
+      "focus": "Value that is exceeded with a given probability"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Normal distribution",
+      "commandWord": "Explain",
+      "focus": "Unsuitable use of a normal model"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Hypothesis testing",
+      "commandWord": "State",
+      "focus": "Hypotheses and model for a test of a proportion"
+     },
+     {
+      "label": "(b)",
+      "marks": 7,
+      "topic": "Hypothesis testing",
+      "commandWord": "Carry",
+      "focus": "Binomial test at the 5% level"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Hypothesis testing",
+      "commandWord": "Explain",
+      "focus": "Meaning of a significance level"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Hypothesis testing",
+      "commandWord": "State",
+      "focus": "Hypotheses for a correlation test"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Hypothesis testing",
+      "commandWord": "Complete",
+      "focus": "Conclusion of a correlation test"
+     },
+     {
+      "label": "(d)",
+      "marks": 8,
+      "topic": "Hypothesis testing",
+      "commandWord": "Test",
+      "focus": "Test of a normal mean with known standard deviation"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "A particle moves in a straight line. Its velocity, v m s⁻¹, at time t seconds is given by v = 3t² − 14t + 8, for t ≥ 0.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the times at which the particle is at rest, and its acceleration at the later of these times.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "Find the total distance travelled by the particle in the first 4 seconds.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Sets 3t² − 14t + 8 = 0 [1]",
+      "Factorises: (3t − 2)(t − 4) = 0 [1]",
+      "t = 2/3 and t = 4 [1]",
+      "Differentiates: a = 6t − 14 [1]",
+      "a = 10 m s⁻² when t = 4 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(3*t-2)*(t-4)",
+       "right": "3*t^2-14*t+8",
+       "variable": "t"
+      },
+      {
+       "kind": "equal",
+       "left": "6*4-14",
+       "right": "10",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Integrates: s = t³ − 7t² + 8t [1]",
+      "Recognises that the direction changes at t = 2/3 [1]",
+      "When t = 2/3, s = 68/27 = 2.52 [1]",
+      "When t = 4, s = −16 [1]",
+      "Total distance = 2 × 2.519 + 16 = 21.0 m [1]",
+      "An answer of 16 m earns at most two marks."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(2/3)^3-7*(2/3)^2+8*2/3",
+       "right": "68/27",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "2*68/27+16",
+       "right": "21.0",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 3t² − 14t + 8 = (3t − 2)(t − 4) = 0, so t = 2/3 or t = 4.\na = dv/dt = 6t − 14. When t = 4, a = 10 m s⁻².\n(b) s = t³ − 7t² + 8t, taking s = 0 when t = 0.\nThe particle changes direction when t = 2/3, where s = 8/27 − 28/9 + 16/3 = 68/27 = 2.519.\nWhen t = 4, s = 64 − 112 + 32 = −16.\nThe particle moves 2.519 m forwards and then 2.519 + 16 = 18.519 m back.\nTotal distance = 21.0 m"
+  },
+  {
+   "stem": "A stone is thrown from the top of a vertical cliff, 30 m above the sea. Its initial speed is 20 m s⁻¹, at an angle θ above the horizontal, where tan θ = 3/4.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the time that the stone takes to reach the sea.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "Find the speed and direction of the stone when it reaches the sea.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(c)",
+     "text": "State one assumption that you have made about the stone or its motion.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "sin θ = 3/5, so the vertical component of the velocity is 12 m s⁻¹ [1]",
+      "Uses s = ut + (1/2)at² vertically with s = −30 [1]",
+      "4.9t² − 12t − 30 = 0 [1]",
+      "Uses the quadratic formula [1]",
+      "t = 3.99 s, rejecting the negative value [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(12+sqrt(144+588))/9.8",
+       "right": "3.99",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Horizontal component = 16 m s⁻¹ [1]",
+      "Uses v² = 12² + 2 × 9.8 × 30, or v = 12 − 9.8t [1]",
+      "Vertical component = 27.1 m s⁻¹ downwards [1]",
+      "Speed = √(16² + 27.06²) = 31.4 m s⁻¹ [1]",
+      "Direction = 59.4° below the horizontal [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "sqrt(256+732)",
+       "right": "31.4",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "atand(sqrt(732)/16)",
+       "right": "59.4",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "There is no air resistance, or the stone is a particle, or it does not spin, or g is constant [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) tan θ = 3/4, so sin θ = 3/5 and cos θ = 4/5. The components of the velocity are 16 m s⁻¹ horizontally and 12 m s⁻¹ upwards.\nTaking upwards as positive, −30 = 12t − 4.9t², so 4.9t² − 12t − 30 = 0.\nt = (12 + √(144 + 588))/9.8 = 3.99 s\n(b) The horizontal component is still 16 m s⁻¹.\nVertically, v² = 144 + 588 = 732, so v = 27.06 m s⁻¹ downwards.\nSpeed = √(256 + 732) = 31.4 m s⁻¹\nThe angle below the horizontal is the inverse tangent of 27.06/16, which is 59.4°.\n(c) Air resistance is ignored."
+  },
+  {
+   "stem": "The diagram shows a uniform ladder AB of length 5 m and mass 18 kg. End A rests on rough horizontal ground, and end B rests against a smooth vertical wall. The ladder is at 65° to the ground. The decorator in part (c) should be modelled as a particle.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "No one is standing on the ladder. Show that the reaction of the wall on the ladder is 41.1 N, to three significant figures.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Find the least possible value of the coefficient of friction between the ladder and the ground.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(c)",
+     "text": "The coefficient of friction is in fact 0.35. A decorator of mass 72 kg climbs the ladder. Find how far up the ladder, from A, the decorator can go before it begins to slip.",
+     "marks": 7,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Takes moments about A, or another suitable point [1]",
+      "S × 5 sin 65° = 18g × 2.5 cos 65° [1]",
+      "S = 41.13 N, which is 41.1 N to three significant figures [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "18*9.8*2.5*cosd(65)/(5*sind(65))",
+       "right": "41.1",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Resolves vertically: R = 18g = 176.4 N [1]",
+      "Resolves horizontally: F = S = 41.13 N [1]",
+      "Uses F ≤ μR [1]",
+      "μ ≥ 41.13/176.4 [1]",
+      "Least value = 0.233 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "1/(2*tand(65))",
+       "right": "0.233",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 7,
+     "guidance": [
+      "R = 90g = 882 N [1]",
+      "When the ladder is about to slip, F = 0.35 × 882 = 308.7 N [1]",
+      "S = 308.7 N [1]",
+      "Takes moments about A with the decorator at a distance d from A [1]",
+      "308.7 × 5 sin 65° = 18g × 2.5 cos 65° + 72g × d cos 65° [1]",
+      "Divides by cos 65°: 3310 = 441 + 705.6d [1]",
+      "d = 4.07 m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(5*308.7*tand(65)-441)/705.6",
+       "right": "4.07",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Let S be the reaction at B. Taking moments about A:\nS × 5 sin 65° = 18g × 2.5 cos 65°\nS = 9g/tan 65° = 88.2/2.1445 = 41.13 N, which is 41.1 N to three significant figures.\n(b) Vertically, R = 18 × 9.8 = 176.4 N. Horizontally, F = S = 41.13 N.\nF ≤ μR, so μ ≥ 41.13/176.4 = 0.233.\n(c) Vertically, R = (18 + 72)g = 882 N. When the ladder is about to slip, F = 0.35 × 882 = 308.7 N, so S = 308.7 N.\nLet the decorator be d metres from A. Taking moments about A:\n308.7 × 5 sin 65° = 18g × 2.5 cos 65° + 72g × d cos 65°\nDividing by cos 65°, 1543.5 tan 65° = 441 + 705.6d\n3310.0 = 441 + 705.6d, so d = 4.07 m.",
+   "figures": {
+    "drawings": [
+     {
+      "title": "The ladder",
+      "accurate": false,
+      "points": [
+       {
+        "name": "A",
+        "x": 0,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "B",
+        "x": 2.1130913087034973,
+        "y": 4.531538935183249,
+        "labelled": true
+       },
+       {
+        "name": "W1",
+        "x": 2.1130913087034973,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "W2",
+        "x": 2.1130913087034973,
+        "y": 5.4,
+        "labelled": false
+       },
+       {
+        "name": "G1",
+        "x": -1.5,
+        "y": 0,
+        "labelled": false
+       }
+      ],
+      "lines": [
+       {
+        "from": "A",
+        "to": "B",
+        "label": "5 m",
+        "style": "solid"
+       },
+       {
+        "from": "W1",
+        "to": "W2",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "G1",
+        "to": "W1",
+        "label": "",
+        "style": "solid"
+       }
+      ],
+      "circles": [],
+      "arcs": [],
+      "angles": [
+       {
+        "at": "A",
+        "from": "W1",
+        "to": "B",
+        "label": "65°"
+       }
+      ],
+      "shaded": [],
+      "notes": []
+     }
+    ]
+   }
+  },
+  {
+   "stem": "Two particles, P and Q, are on a smooth horizontal floor. P has a mass of 3 kg and moves at 6 m s⁻¹ directly towards Q, which has a mass of 5 kg and is at rest. After they collide, Q moves at 3 m s⁻¹.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the magnitude of the impulse on Q in the collision.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Find the velocity of P after the collision and the kinetic energy that is lost.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Q then hits a fixed vertical wall at right angles. The wall exerts an impulse of 22.5 N s on Q, which rebounds and collides with P again. This time, P and Q join together. Find their common velocity after this collision.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why momentum is conserved when P and Q collide, but the momentum of Q is not conserved when it hits the wall.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Impulse = 5 × 3 − 0 [1]",
+      "15 N s [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "5*3",
+       "right": "15",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Conservation of momentum: 3 × 6 = 3v + 5 × 3 [1]",
+      "v = 1 m s⁻¹ in the original direction [1]",
+      "Kinetic energy before = 54 J, and after = 1.5 + 22.5 = 24 J [1]",
+      "Loss = 30 J [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(18-15)/3",
+       "right": "1",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "54-1.5-22.5",
+       "right": "30",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Uses impulse = change in momentum, with opposite signs for the velocities before and after [1]",
+      "5(w + 3) = 22.5 [1]",
+      "w = 1.5 m s⁻¹ away from the wall [1]",
+      "Conservation of momentum: 3 × 1 − 5 × 1.5 = 8u [1]",
+      "u = −0.5625 [1]",
+      "0.563 m s⁻¹, directed away from the wall [1]",
+      "A direction must be given for the final mark."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "22.5/5-3",
+       "right": "1.5",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "4.5/8",
+       "right": "0.563",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "When P and Q collide, no external horizontal force acts on the system, because the floor is smooth and the forces between them are equal and opposite [1]",
+      "The wall exerts an external force on Q, so its momentum changes [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Impulse = change in momentum = 5 × 3 − 5 × 0 = 15 N s\n(b) 18 = 3v + 15, so v = 1 m s⁻¹ in its original direction.\nKinetic energy before = 1/2 × 3 × 6² = 54 J.\nKinetic energy after = 1/2 × 3 × 1² + 1/2 × 5 × 3² = 1.5 + 22.5 = 24 J.\nThe loss is 30 J.\n(c) Take the direction towards the wall as positive. Q hits the wall at 3 m s⁻¹ and rebounds at w.\n5(w + 3) = 22.5, so w = 1.5 m s⁻¹.\nFor the second collision, 3 × 1 + 5 × (−1.5) = 8u, so 8u = −4.5 and u = −0.5625.\nTheir common velocity is 0.563 m s⁻¹, away from the wall.\n(d) When P and Q collide, the only horizontal forces are the equal and opposite ones between them, so the total momentum does not change. The wall exerts an external force on Q, and this changes its momentum."
+  },
+  {
+   "stem": "A factory makes a very large number of bolts. Machine A makes 60% of them, and 3% of its bolts are faulty. Machine B makes the rest, and 5% of its bolts are faulty.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the probability that a bolt chosen at random is faulty.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "A bolt is chosen at random and is faulty. Find the probability that it was made by machine A.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Two bolts are chosen at random. Find the probability that at least one is faulty.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "0.6 × 0.03 + 0.4 × 0.05 [1]",
+      "0.038 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.6*0.03+0.4*0.05",
+       "right": "0.038",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Uses P(A and faulty) ÷ P(faulty) [1]",
+      "0.018/0.038 [1]",
+      "0.474 [1]",
+      "Accept 9/19."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "0.018/0.038",
+       "right": "0.474",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "1 − 0.962² [1]",
+      "0.0746 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "1-0.962^2",
+       "right": "0.0746",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 0.6 × 0.03 + 0.4 × 0.05 = 0.018 + 0.02 = 0.038\n(b) 0.018/0.038 = 9/19 = 0.474\n(c) 1 − (1 − 0.038)² = 1 − 0.962² = 0.0746"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The mass of coffee in a jar is normally distributed. In a large batch, 5% of the jars contain less than 485 g and 10% contain more than 512 g. Find the mean and the standard deviation of the mass, and then find the probability that a jar contains less than 490 g.",
+     "marks": 10,
+     "answerLines": 20
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 10,
+     "guidance": [
+      "Standardises both values: (485 − μ)/σ and (512 − μ)/σ [1]",
+      "Uses z = −1.645 for the lower 5% [1]",
+      "Uses z = 1.282 for the upper 10% [1]",
+      "485 = μ − 1.645σ and 512 = μ + 1.282σ [1]",
+      "Subtracts: 27 = 2.927σ [1]",
+      "σ = 9.22 g [1]",
+      "μ = 500 g [1]",
+      "Standardises 490: z = −1.10 [1]",
+      "Uses the lower tail of the normal distribution [1]",
+      "0.135 [1]",
+      "Accept answers from 0.134 to 0.139, which allows for rounding."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "27/(1.645+1.282)",
+       "right": "9.22",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "(490-500.17)/9.224",
+       "right": "-1.103",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) P(X < 485) = 0.05, so (485 − μ)/σ = −1.645.\nP(X > 512) = 0.10, so (512 − μ)/σ = 1.282.\nμ − 1.645σ = 485 and μ + 1.282σ = 512.\nSubtracting, 2.927σ = 27, so σ = 9.224 g.\nμ = 485 + 1.645 × 9.224 = 500.2 g\nFor 490 g, z = (490 − 500.17)/9.224 = −1.103.\nP(X < 490) = 0.135"
+  },
+  {
+   "stem": "The time for a train journey is normally distributed, with a mean of 24 minutes and a standard deviation of 3 minutes.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the probability that a journey takes more than 28 minutes.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "The slowest 20% of journeys are described as delayed. Find the shortest journey time that is described as delayed.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "The number of messages that a passenger sends during a journey has a mean of 2.1 and a standard deviation of 2.4. Explain why a normal distribution is not a suitable model.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "z = (28 − 24)/3 = 1.333 [1]",
+      "Uses the upper tail [1]",
+      "0.0912 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(28-24)/3",
+       "right": "1.333",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "P(X > t) = 0.2, so P(X < t) = 0.8 [1]",
+      "z = 0.8416 [1]",
+      "t = 24 + 0.8416 × 3 [1]",
+      "26.5 minutes [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "24+0.8416*3",
+       "right": "26.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "The number of messages cannot be negative, or it is discrete [1]",
+      "Zero is less than one standard deviation below the mean, so the model would give a large probability to negative values [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) z = (28 − 24)/3 = 1.333\nP(X > 28) = 1 − 0.9088 = 0.0912\n(b) P(X < t) = 0.8, so z = 0.8416.\nt = 24 + 0.8416 × 3 = 26.5 minutes\n(c) A number of messages cannot be negative. Zero is less than one standard deviation below the mean, so a normal model would give a probability of about 0.19 to values below zero."
+  },
+  {
+   "stem": "In the past, 30% of the customers at a café ordered tea. The owner thinks that this proportion has decreased. In a random sample of 25 customers, 3 order tea.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State suitable hypotheses for the test, define any symbol that you use, and state the distribution of the number of customers who order tea if the null hypothesis is true.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Carry out the test at the 5% significance level, and state your conclusion in context.",
+     "marks": 7,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "H₀: p = 0.3 [1]",
+      "H₁: p < 0.3 [1]",
+      "p is the proportion of all customers who order tea [1]",
+      "X ~ B(25, 0.3) [1]",
+      "Hypotheses in terms of the sample proportion do not earn the first two marks."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 7,
+     "guidance": [
+      "Uses P(X ≤ 3), and not P(X = 3) [1]",
+      "Adds the four probabilities for 0, 1, 2 and 3 customers [1]",
+      "0.0001 + 0.0014 + 0.0074 + 0.0243 [1]",
+      "0.0332 [1]",
+      "Compares with 0.05 [1]",
+      "Rejects H₀ [1]",
+      "There is sufficient evidence at the 5% level that the proportion of customers who order tea has decreased [1]",
+      "Accept a critical region of X ≤ 3 with a correct comparison. The conclusion must not claim that the change is proved."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "0.7^25+25*0.3*0.7^24+ncr(25,2)*0.3^2*0.7^23+ncr(25,3)*0.3^3*0.7^22",
+       "right": "0.0332",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Let p be the proportion of all the customers who order tea.\nH₀: p = 0.3\nH₁: p < 0.3\nIf H₀ is true, the number who order tea is X ~ B(25, 0.3).\n(b) P(X ≤ 3) = P(X = 0) + P(X = 1) + P(X = 2) + P(X = 3)\n= 0.0001 + 0.0014 + 0.0074 + 0.0243 = 0.0332\n0.0332 < 0.05, so the result is significant and H₀ is rejected.\nThere is sufficient evidence at the 5% level that the proportion of customers who order tea has decreased."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain what is meant by the significance level of a hypothesis test.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "An engineer suspects that there is a positive correlation between the temperature of a battery and its rate of charge. State suitable hypotheses for a test, using ρ for the population correlation coefficient.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "For a random sample of 12 batteries, r = 0.61. The critical value for this test at the 5% level is 0.4973. Complete the test, and give your conclusion in context.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "The makers say that the mean life of a fully charged battery is 48 hours. Lives are normally distributed with a standard deviation of 3.5 hours. A random sample of 40 batteries has a mean life of 47.1 hours. Test, at the 5% significance level, whether the makers have overstated the mean life.",
+     "marks": 8,
+     "answerLines": 16
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The probability of rejecting the null hypothesis when it is true [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "H₀: ρ = 0 [1]",
+      "H₁: ρ > 0 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "0.61 > 0.4973, so H₀ is rejected [1]",
+      "There is evidence of a positive correlation between temperature and rate of charge [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 8,
+     "guidance": [
+      "H₀: μ = 48 and H₁: μ < 48 [1]",
+      "μ is the mean life of all the batteries [1]",
+      "The sample mean has standard deviation 3.5/√40 = 0.553 [1]",
+      "z = (47.1 − 48)/0.5534 [1]",
+      "z = −1.63 [1]",
+      "Critical value −1.645, or probability 0.0519 [1]",
+      "−1.63 > −1.645, or 0.0519 > 0.05, so H₀ is not rejected [1]",
+      "There is not sufficient evidence at the 5% level that the makers have overstated the mean life [1]",
+      "Dividing by 3.5 and not by 3.5/√40 earns at most four marks."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(47.1-48)/(3.5/sqrt(40))",
+       "right": "-1.63",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) It is the probability of rejecting the null hypothesis when it is in fact true.\n(b) H₀: ρ = 0\nH₁: ρ > 0\n(c) 0.61 is greater than 0.4973, so H₀ is rejected. There is evidence at the 5% level of a positive correlation between the temperature of a battery and its rate of charge.\n(d) Let μ be the mean life of all the batteries, in hours.\nH₀: μ = 48\nH₁: μ < 48\nIf H₀ is true, the sample mean is normally distributed with mean 48 and standard deviation 3.5/√40 = 0.5534.\nz = (47.1 − 48)/0.5534 = −1.63\nThe critical value at the 5% level is −1.645. As −1.63 is greater than −1.645, the result is not significant, and H₀ is not rejected.\nThere is not sufficient evidence at the 5% level that the makers have overstated the mean life. The result is close to the critical value, so a larger sample would be useful."
+  }
+ ]
+}

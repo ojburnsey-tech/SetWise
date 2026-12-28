@@ -11,7 +11,7 @@ const THIN = 0.2;
 const HALF = 0.5;
 const TRIMS = [0.1, 0.17];
 
-const shows = (node: LaidOut) => DRAWN.has(node.type ?? "") || Boolean(node.style?.backgroundColor) || RULES.some((side) => Number(node.style?.[side] ?? 0) > 0);
+const shows = (node: LaidOut) => DRAWN.has(node.type ?? "") || node.props?.id === "working" || Boolean(node.style?.backgroundColor) || RULES.some((side) => Number(node.style?.[side] ?? 0) > 0);
 
 function lowest(node: LaidOut, from: number): number {
   if (node.props?.fixed || node.style?.position === "absolute") return 0;

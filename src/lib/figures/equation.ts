@@ -23,6 +23,11 @@ export function balanced(text: string) {
   return !open.length;
 }
 
+const RAISED = "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻ⁿ";
+const LOWERED = "₀₁₂₃₄₅₆₇₈₉₊₋";
+const LIMITS = new RegExp(`^([${LOWERED}]*)([${RAISED}]*)$`);
+const plain = (text: string, set: string) => [...text].map((c) => "0123456789+−n"[set.indexOf(c)]).join("");
+
 const TOKEN = /[\p{L}′″]+|\d[\d.,]*|[²³¹⁰⁴⁵⁶⁷⁸⁹⁺⁻ⁿ⁽⁾₀₁₂₃₄₅₆₇₈₉₊₋]+|\s+|./gu;
 
 export function parse(text: string): Node {
@@ -51,8 +56,16 @@ export function parse(text: string): Node {
     return { kind: "text", text: token };
   }
 
+  function limits(base: Node): Node {
+    const found = base.kind === "text" && STACKED.test(base.text) && LIMITS.exec(tokens[at] ?? "");
+    if (!found) return base;
+    at++;
+    const [down, up] = [plain(found[1], LOWERED), plain(found[2], RAISED)].map((text): Node | undefined => (text ? { kind: "text", text } : undefined));
+    return { kind: "script", base, up, down };
+  }
+
   function scripted(): Node {
-    let base = atom();
+    let base = limits(atom());
     while (tokens[at] === "^" || tokens[at] === "_") {
       const up = tokens[at++] === "^";
       const sign = /^[-−+]$/.test(tokens[at] ?? "") ? tokens[at++] : "";
