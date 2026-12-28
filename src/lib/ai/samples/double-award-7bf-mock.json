@@ -1,0 +1,650 @@
+{
+ "subject": "ccea-gcse-science-double-award",
+ "unit": "Unit 7 Biology Foundation",
+ "kind": "mock",
+ "marks": 35,
+ "minutes": 30,
+ "plan": {
+  "title": "Practical Skills in Biology: practice paper, Foundation Tier",
+  "instructions": [
+   "Answer all four questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "The quality of your written communication is assessed in question 4(a)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Biology practical work",
+      "commandWord": "Name",
+      "focus": "Testing a leaf for starch"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Biology practical work",
+      "commandWord": "What",
+      "focus": "Green parts of a variegated leaf"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Biology practical work",
+      "commandWord": "What",
+      "focus": "White parts of a variegated leaf"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Explain",
+      "focus": "Conclusion about chlorophyll"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "Why",
+      "focus": "Leaving a plant in the light"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "Name",
+      "focus": "Measuring a volume of water"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "Name",
+      "focus": "Measuring temperature"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Results and calculations",
+      "commandWord": "Calculate",
+      "focus": "Energy released by a burning crisp"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Which",
+      "focus": "Food that releases the most energy"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "What",
+      "focus": "Controlled variable for burning foods"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "Give",
+      "focus": "Safety when burning food"
+     },
+     {
+      "label": "(g)",
+      "marks": 3,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Explain",
+      "focus": "Heat loss when burning food"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "What",
+      "focus": "Independent variable for light and transpiration"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "What",
+      "focus": "Dependent variable for water uptake"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Results and calculations",
+      "commandWord": "Calculate",
+      "focus": "Mean movement of a bubble"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "Name",
+      "focus": "Controlled variable for a potometer"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "Why",
+      "focus": "Cutting a shoot under water"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Explain",
+      "focus": "Light and water uptake"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Results and calculations",
+      "commandWord": "Predict",
+      "focus": "Water uptake in the dark"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "How",
+      "focus": "Making potometer results reliable"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Biology practical work",
+      "commandWord": "Describe",
+      "focus": "Quadrats at different distances from a path"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Give",
+      "focus": "Other factors near a path"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "The leaves of some plants have green parts and white parts. The white parts contain no chlorophyll. A student tests one of these leaves for starch.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the solution that is added to a leaf to test it for starch.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "What colour do the green parts of the leaf become in this test?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What colour do the white parts become?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Explain what the results show about chlorophyll and photosynthesis.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Why must the plant be left in bright light before the test?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Iodine [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Blue-black [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Yellow-brown [1]",
+      "Accept orange or brown."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Starch is made only in the green parts [1]",
+      "so chlorophyll is needed for photosynthesis [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "So that it can photosynthesise and make starch [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Iodine solution\n(b) Blue-black\n(c) Yellow-brown\n(d) Only the green parts contain chlorophyll, and only these parts make starch. This shows that chlorophyll is needed for photosynthesis.\n(e) So that it has time to photosynthesise and make starch"
+  },
+  {
+   "stem": "A student burns 1 g of each of three foods under a test tube that contains 20 cm³ of water.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name a suitable piece of apparatus to measure 20 cm³ of water.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name the piece of apparatus that is used to measure the temperature of the water.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the energy that is released by the crisp. Use energy = mass of water × 4.2 × rise in temperature. The 20 cm³ of water has a mass of 20 g.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Which food in the table causes the greatest rise in temperature?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "What must be the same for all three foods, apart from the volume of water, to make this a fair test?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Give one safety precaution for this experiment.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "The energy value on the packet of crisps is much higher than the value from this experiment. Explain why, and suggest one improvement.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Measuring cylinder [1]",
+      "Do not accept beaker."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Thermometer [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "48 − 18 = 30 °C [1]",
+      "20 × 4.2 × 30 [1]",
+      "2520 J [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "20*4.2*(48-18)",
+       "right": "2520",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Peanut [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "The mass of the food [1]",
+      "Accept the distance of the food from the tube."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: wear eye protection; hold the food on a mounted needle; tie back long hair; do not use nuts if anyone has an allergy [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 3,
+     "guidance": [
+      "Heat is lost to the air, or to the glass [1]",
+      "The food does not burn completely [1]",
+      "An improvement, such as: put a shield round the apparatus; move the food closer to the tube; use a food calorimeter [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) A measuring cylinder\n(b) A thermometer\n(c) Rise in temperature = 48 − 18 = 30 °C\nEnergy = 20 × 4.2 × 30 = 2520 J\n(d) The peanut\n(e) The mass of the food\n(f) Wear eye protection.\n(g) Some of the heat goes into the air and the glass, and not into the water. The crisp may not burn completely. A shield round the burning food and the tube would reduce the heat that is lost.",
+   "tables": [
+    {
+     "caption": "Temperature of the water",
+     "columns": [
+      "Food",
+      "At the start (°C)",
+      "At the end (°C)"
+     ],
+     "rows": [
+      [
+       "Crisp",
+       "18",
+       "48"
+      ],
+      [
+       "Bread",
+       "18",
+       "33"
+      ],
+      [
+       "Peanut",
+       "19",
+       "62"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "A student uses a potometer to measure how much water a leafy shoot takes in. The lamp is set to dim, medium and bright.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is the independent variable?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "What is the dependent variable?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the mean distance for the medium light.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Name one variable that must be kept the same.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Why is the shoot cut under water when the apparatus is set up?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Describe how light intensity affects water uptake, and explain why.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "Predict the distance that the bubble would move in five minutes in the dark.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "How could the results be made more reliable?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Light intensity [1]",
+      "Accept distance from the lamp."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "The distance moved by the bubble in five minutes [1]",
+      "Accept water uptake."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "30 mm [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(29+31)/2",
+       "right": "30",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: temperature; air movement; humidity; the same shoot; the time [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "To stop air from getting into the stem [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "Water uptake increases as the light becomes brighter [1]",
+      "More stomata open in bright light [1]",
+      "so more water vapour is lost from the leaves [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Any value from 0 to 9 mm [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "Do more trials and find the mean [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The light intensity\n(b) The distance that the bubble moves in five minutes\n(c) (29 + 31) ÷ 2 = 30 mm\n(d) Temperature\n(e) So that no air gets into the stem\n(f) Water uptake increases as the light becomes brighter. In bright light, more stomata open so that carbon dioxide can enter for photosynthesis. More water vapour is lost through them, so the shoot takes in more water.\n(g) About 5 mm\n(h) Do more trials for each light and find the mean.",
+   "tables": [
+    {
+     "caption": "Distance moved by the bubble in five minutes",
+     "columns": [
+      "Light",
+      "Trial 1 (mm)",
+      "Trial 2 (mm)",
+      "Mean (mm)"
+     ],
+     "rows": [
+      [
+       "Dim",
+       "11",
+       "9",
+       "10"
+      ],
+      [
+       "Medium",
+       "29",
+       "31",
+       "?"
+      ],
+      [
+       "Bright",
+       "44",
+       "46",
+       "45"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A student thinks that fewer daisies grow close to a path, because people step on them. Describe how the student could use quadrats to investigate this. Include the apparatus, the measurements and how to make the results reliable.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Give two other factors, apart from people, that could make the number of daisies near the path different.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Use a tape measure to mark distances from the path, such as 0 m, 2 m, 4 m, 6 m and 8 m.",
+      "Place a quadrat at each distance.",
+      "Count the daisies in the quadrat, or estimate the percentage cover.",
+      "Use the same size of quadrat each time.",
+      "Place several quadrats at each distance, at least five, along lines parallel to the path.",
+      "Choose their positions with random numbers.",
+      "Record the results in a table, and find the mean number at each distance.",
+      "Compare the means, or draw a graph of mean number against distance.",
+      "If the idea is correct, the mean number increases with distance from the path."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes a complete method with quadrats at measured distances, a count or percentage cover, repeats with a mean, and how the results would be used. The answer is well organised, with good use of scientific terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes the use of quadrats at different distances and a count, but some detail, such as repeats or random positions, is missing."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points, such as counting plants in a quadrat. The method would not test the idea as it stands."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: light; water in the soil; minerals in the soil; pH of the soil; other plants that compete; animals that eat them [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Lay a tape measure on the grass at right angles to the path. Mark distances of 0 m, 2 m, 4 m, 6 m and 8 m from the edge of the path.\n\nAt each distance, place a quadrat with sides of 0.5 m on the ground, and count the daisies inside it. Use the same quadrat each time, so that the area is always the same.\n\nTo make the results reliable, place five quadrats at each distance. Use random numbers to decide how far along the path to place each one, so that the choice is not biased. Record the numbers in a table and calculate the mean for each distance.\n\nDraw a graph of the mean number of daisies against the distance from the path. If the idea is correct, there will be fewer daisies close to the path and more of them farther away.\n(b) The amount of water in the soil and the amount of light"
+  }
+ ]
+}

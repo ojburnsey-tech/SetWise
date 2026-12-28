@@ -1,0 +1,862 @@
+{
+ "subject": "ccea-gcse-science-double-award",
+ "unit": "Unit P2 Higher",
+ "kind": "mock",
+ "marks": 80,
+ "minutes": 75,
+ "plan": {
+  "title": "Waves, Light, Electricity, Magnetism and Space: practice paper, Higher Tier",
+  "instructions": [
+   "Answer all eight questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "The quality of your written communication is assessed in question 2."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Waves",
+      "commandWord": "Calculate",
+      "focus": "Speed of ripples on a pond"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Light",
+      "commandWord": "Describe",
+      "focus": "Investigating refraction in glass"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Light",
+      "commandWord": "What",
+      "focus": "Meaning of focal length"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Light",
+      "commandWord": "Describe",
+      "focus": "Images as an object moves closer"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Light",
+      "commandWord": "Explain",
+      "focus": "Prism and white light"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Light",
+      "commandWord": "Explain",
+      "focus": "Rays through a diverging lens"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Electricity",
+      "commandWord": "Calculate",
+      "focus": "Resistance of a parallel pair"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Electricity",
+      "commandWord": "Calculate",
+      "focus": "Current from the supply"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Electricity",
+      "commandWord": "Calculate",
+      "focus": "Currents in parallel branches"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Electricity",
+      "commandWord": "Calculate",
+      "focus": "Power and energy in one resistor"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Electricity",
+      "commandWord": "Calculate",
+      "focus": "Choosing a fuse"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Electricity",
+      "commandWord": "Explain",
+      "focus": "Protection by the earth wire"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Electricity",
+      "commandWord": "Why",
+      "focus": "Appliance with no earth wire"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Electricity",
+      "commandWord": "Calculate",
+      "focus": "Length of a heating wire"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Space physics",
+      "commandWord": "Explain",
+      "focus": "Main sequence star to red giant"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Space physics",
+      "commandWord": "What",
+      "focus": "Final stage of the Sun"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Space physics",
+      "commandWord": "What",
+      "focus": "Cloud where stars form"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Space physics",
+      "commandWord": "Explain",
+      "focus": "Black holes and light"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Space physics",
+      "commandWord": "Describe",
+      "focus": "Birth of a star"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Space physics",
+      "commandWord": "Name",
+      "focus": "Elements in fusion"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Magnetism and electromagnetism",
+      "commandWord": "Describe",
+      "focus": "Magnetic field of a coil"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Magnetism and electromagnetism",
+      "commandWord": "Explain",
+      "focus": "Soft iron and steel cores"
+     },
+     {
+      "label": "(c)",
+      "marks": 5,
+      "topic": "Magnetism and electromagnetism",
+      "commandWord": "Describe",
+      "focus": "Current and the strength of an electromagnet"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Space physics",
+      "commandWord": "Explain",
+      "focus": "Evidence for an expanding universe"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Space physics",
+      "commandWord": "Calculate",
+      "focus": "Distance of one light-year"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Space physics",
+      "commandWord": "Describe",
+      "focus": "Finding an exoplanet"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Ripples spread out across a pond. A student counts 12 waves that pass a post in 8 s. The distance from the 1st crest to the 10th crest is 18 m. Calculate the speed of the ripples.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Frequency = 12 ÷ 8 = 1.5 Hz [1]",
+      "There are 9 wavelengths from the 1st crest to the 10th [1]",
+      "Wavelength = 18 ÷ 9 = 2 m [1]",
+      "1.5 × 2 [1]",
+      "3 m/s [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "12/8*18/(10-1)",
+       "right": "3",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Frequency = 12 ÷ 8 = 1.5 Hz\nThere are 9 wavelengths between the 1st and the 10th crest, so wavelength = 18 ÷ 9 = 2 m.\nSpeed = frequency × wavelength = 1.5 × 2 = 3 m/s"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe an experiment to find out how the angle of refraction in a glass block depends on the angle of incidence. Include the apparatus, the method, the measurements and the result that you expect.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Apparatus: ray box with a single slit, rectangular glass block, paper, ruler and protractor.",
+      "Place the block on the paper and draw round it.",
+      "Draw a normal at one point on its long side.",
+      "Shine a ray of light at that point, at a measured angle of incidence.",
+      "Mark the ray that enters the block and the ray that leaves it with crosses.",
+      "Remove the block, draw the rays, and join the points where they enter and leave the block.",
+      "Measure the angle of refraction from the normal with a protractor.",
+      "Repeat for at least five angles of incidence, and record the results in a table or on a graph.",
+      "The angle of refraction increases as the angle of incidence increases, and it is always smaller."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes a complete method with suitable apparatus, shows how the refracted ray is found, measures both angles from the normal for several rays, and gives the expected result. The answer is well organised, with good use of scientific terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes a method that would mostly work, with some apparatus and measurements. One important part is missing, such as how the ray in the glass is found."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points, such as shining a ray of light into a block. The method would not work as it stands."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Place a rectangular glass block on a sheet of white paper and draw round it with a sharp pencil. Remove the block and draw a normal at one point on its long side. Use a protractor to draw a line at 20° to the normal, and put the block back.\n\nShine a narrow ray of light from a ray box along the line, in a dark room. Mark two crosses on the ray that leaves the block on the other side. Take the block away, and draw this ray back to the edge of the block. Join the point where the light entered to the point where it left. This line is the path of the light in the glass.\n\nMeasure the angle between this line and the normal with a protractor. This is the angle of refraction. Repeat the experiment with angles of incidence of 30°, 40°, 50° and 60°, and record all of the angles in a table.\n\nThe angle of refraction should increase as the angle of incidence increases. It should always be smaller than the angle of incidence, because light slows down in glass and bends towards the normal."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is meant by the focal length of a converging lens?",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "An object is moved from far away to a point very close to a converging lens. Describe the image when the object is far beyond the focus, and when it is closer to the lens than the focus. Give one use of a lens in each position.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why white light spreads out into a spectrum when it passes through a prism. State which colour bends the most.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Explain what a diverging lens does to parallel rays of light, and why its focus is described as virtual.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The distance from the centre of the lens to the focus [1]",
+      "where rays that are parallel to the axis meet [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Far away: real and inverted [1]",
+      "and smaller than the object [1]",
+      "Use: camera, or the eye [1]",
+      "Closer than the focus: virtual, upright and larger than the object [1]",
+      "Use: magnifying glass [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "White light is made up of different colours [1]",
+      "Each colour has a different speed in glass, so it is refracted by a different amount [1]",
+      "Violet [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "It spreads the rays out [1]",
+      "The rays only appear to come from the focus, and do not pass through it [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) It is the distance from the centre of the lens to the point where rays parallel to the principal axis meet.\n(b) When the object is far away, the image is real, inverted and smaller than the object. A camera uses a lens in this way. When the object is closer to the lens than the focus, the image is virtual, upright and larger than the object. A magnifying glass works like this.\n(c) White light is a mixture of colours. Each colour travels at a different speed in glass, so each one is refracted by a different amount and the colours spread out. Violet bends the most.\n(d) A diverging lens spreads the rays out. They seem to come from a point on the same side of the lens as the object, but they do not really pass through it."
+  },
+  {
+   "stem": "The circuit diagram shows three resistors that are connected to a 12 V supply.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the total resistance of the 3 Ω and 6 Ω resistors in parallel.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the total resistance of the circuit and the current from the supply.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the voltage across the parallel resistors, and the current in each of them.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "Calculate the power in the 2 Ω resistor, and the energy that it transfers in 5 minutes.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "1 ÷ R = 1 ÷ 3 + 1 ÷ 6 [1]",
+      "1 ÷ R = 1 ÷ 2 [1]",
+      "2 Ω [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1/(1/3+1/6)",
+       "right": "2",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "2 + 2 = 4 Ω [1]",
+      "12 ÷ 4 [1]",
+      "3 A [1]",
+      "Follow through the value from part (a)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "12/(2+2)",
+       "right": "3",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "3 × 2 = 6 V, or 12 − 6 = 6 V [1]",
+      "6 ÷ 3 = 2 A in the 3 Ω resistor [1]",
+      "6 ÷ 6 = 1 A in the 6 Ω resistor [1]",
+      "The two currents add up to 3 A, or a correct method for both is shown [1]",
+      "Follow through the values from parts (a) and (b)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3*2/3",
+       "right": "2",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "3*2/6",
+       "right": "1",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "3² × 2 [1]",
+      "18 W [1]",
+      "18 × 300 [1]",
+      "5400 J [1]",
+      "Follow through the current from part (b)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3^2*2",
+       "right": "18",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "18*5*60",
+       "right": "5400",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 1 ÷ R = 1 ÷ 3 + 1 ÷ 6 = 1 ÷ 2\nR = 2 Ω\n(b) Total resistance = 2 + 2 = 4 Ω\nCurrent = 12 ÷ 4 = 3 A\n(c) Voltage = current × resistance = 3 × 2 = 6 V\nCurrent in the 3 Ω resistor = 6 ÷ 3 = 2 A\nCurrent in the 6 Ω resistor = 6 ÷ 6 = 1 A\nThese add up to 3 A, which is the current from the supply.\n(d) Power = current² × resistance = 3² × 2 = 18 W\nEnergy = power × time = 18 × 300 = 5400 J",
+   "figures": {
+    "circuits": [
+     {
+      "title": "Three resistors",
+      "supply": "d.c. supply",
+      "supplyLabel": "12 V",
+      "components": [
+       {
+        "kind": "resistor",
+        "label": "2 Ω",
+        "branch": 0,
+        "voltmeter": ""
+       },
+       {
+        "kind": "resistor",
+        "label": "3 Ω",
+        "branch": 1,
+        "voltmeter": ""
+       },
+       {
+        "kind": "resistor",
+        "label": "6 Ω",
+        "branch": 2,
+        "voltmeter": ""
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "An electric heater has a power of 2760 W and is used on the 230 V mains supply. Calculate the current in the heater. Then choose the most suitable fuse from 3 A, 5 A and 13 A.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "The heater has a metal case. Explain how the earth wire and the fuse protect the user if the live wire touches the case.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Why does a hairdryer with a plastic case not need an earth wire?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "A wire that is 0.50 m long has a resistance of 4.0 Ω. Calculate the length of the same wire that gives a current of 0.60 A when the voltage is 6.0 V.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "2760 ÷ 230 [1]",
+      "12 A [1]",
+      "13 A fuse [1]",
+      "Follow through the calculated current."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2760/230",
+       "right": "12",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "The earth wire has a very low resistance and is joined to the case [1]",
+      "so a large current flows to earth [1]",
+      "The fuse melts and disconnects the live wire [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "It is double insulated, or the case is an insulator and cannot become live [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "Resistance = 6.0 ÷ 0.60 [1]",
+      "10 Ω [1]",
+      "Length = 10 ÷ 4.0 × 0.50 [1]",
+      "1.25 m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(6/0.6)/4*0.5",
+       "right": "1.25",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Current = power ÷ voltage = 2760 ÷ 230 = 12 A\nThe 13 A fuse is the most suitable, because its rating is just above the normal current.\n(b) The earth wire joins the metal case to the ground and has a very low resistance. If the live wire touches the case, a large current flows through the earth wire. This melts the fuse, which cuts off the live supply, so the case is safe to touch.\n(c) It has a plastic case, which is an insulator, so the case cannot become live.\n(d) Resistance needed = 6.0 ÷ 0.60 = 10 Ω\nResistance is proportional to length.\nLength = 10 ÷ 4.0 × 0.50 = 1.25 m"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why the Sun is stable now, and why it will become a red giant when the hydrogen in its core runs out.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "What will be left when the outer layers of the red giant have drifted away?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What name is given to the cloud of gas and dust in which a star forms?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why a black hole cannot be seen directly.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Describe how gravity causes a star to form.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Name the element that is used up in the core of a main sequence star, and the element that is made.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Gravity pulls inwards [1]",
+      "Fusion of hydrogen causes an outward pressure, from radiation and hot gas [1]",
+      "The two are balanced, so its size does not change [1]",
+      "When the hydrogen in the core runs out, the core collapses and becomes hotter [1]",
+      "The outer layers expand and cool, so the star is larger and redder [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "A white dwarf [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Nebula [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Its gravity is so strong [1]",
+      "that even light cannot escape from it [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Gravity pulls the gas and dust together [1]",
+      "The cloud becomes so hot and dense that fusion starts [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Used: hydrogen [1]",
+      "Made: helium [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Gravity pulls the matter in the Sun inwards. Fusion of hydrogen in the core releases energy, which causes an outward pressure. These are balanced now, so the Sun is stable. When the hydrogen in the core runs out, fusion slows down there and gravity makes the core collapse. The core becomes hotter, and this makes the outer layers expand. As they expand, they cool and look red, so the Sun will become a red giant.\n(b) A white dwarf\n(c) A nebula\n(d) The gravity of a black hole is so strong that not even light can escape from it.\n(e) Gravity pulls the gas and dust in the cloud closer together. The centre becomes hotter and denser, until nuclear fusion begins.\n(f) Hydrogen is used up, and helium is made."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the shape of the magnetic field outside a long coil that carries a current, and the field inside it.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why the core of an electromagnet is made of soft iron and not steel.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Describe an experiment to find out how the strength of an electromagnet depends on the current in its coil. Include how the coil is connected, the measurements and the controlled variables.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Outside: like the field of a bar magnet [1]",
+      "Inside: strong and uniform, or parallel lines [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Soft iron loses its magnetism when the current is switched off [1]",
+      "Steel stays magnetised [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 5,
+     "guidance": [
+      "Connect the coil in series with a power supply, a variable resistor and an ammeter [1]",
+      "Measure the strength, such as by the number of paper clips that it picks up [1]",
+      "Change the current with the variable resistor, and take at least five readings [1]",
+      "Keep the number of turns and the core the same [1]",
+      "Repeat each reading and find the mean, or switch off between readings so that the coil does not overheat [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Outside the coil, the field has the same shape as the field of a bar magnet. Inside, it is strong and its field lines are parallel.\n(b) Soft iron is easy to magnetise and loses its magnetism when the current is switched off. Steel would stay magnetised, so the electromagnet could not be turned off.\n(c) Wind a coil of 50 turns of insulated wire round an iron nail. Connect it in series with a power supply, a variable resistor and an ammeter. Set the current to 0.5 A, and count the number of paper clips that the nail picks up. Repeat this twice and find the mean. Use the variable resistor to increase the current in steps of 0.5 A up to 2.5 A. Use the same nail and the same number of turns each time, and switch off between readings so that the coil does not overheat."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain how red shift and cosmic microwave background radiation support the Big Bang theory.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "Light travels at 3 × 10⁸ m/s, and there are about 3.2 × 10⁷ s in one year. Calculate the distance that light travels in 5 years, in metres.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Describe one way in which astronomers can find a planet that orbits another star.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Light from distant galaxies has a longer wavelength than expected [1]",
+      "so they are moving away from us [1]",
+      "More distant galaxies have a greater red shift, so the universe is expanding from a single point [1]",
+      "Microwave background radiation is detected from every direction [1]",
+      "It is radiation from the early universe, which has been stretched as the universe expanded [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "3 × 10⁸ × 3.2 × 10⁷ [1]",
+      "9.6 × 10¹⁵ m in one year [1]",
+      "4.8 × 10¹⁶ m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3*10^8*3.2*10^7*5/10^16",
+       "right": "4.8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "They measure the light from the star [1]",
+      "It becomes slightly dimmer at regular times, when the planet passes in front of the star [1]",
+      "Accept that the star is seen to wobble because of the gravity of the planet."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The light from distant galaxies is shifted to longer wavelengths, which shows that they are moving away from us. The more distant a galaxy is, the greater its red shift, so the faster it is moving. This means that the universe is expanding, and that it was once in a very small space. Microwave background radiation is detected from every direction in space. It is radiation from the hot, early universe, and its wavelength has been stretched as the universe has expanded.\n(b) Distance in one year = 3 × 10⁸ × 3.2 × 10⁷ = 9.6 × 10¹⁵ m\nDistance in 5 years = 5 × 9.6 × 10¹⁵ = 4.8 × 10¹⁶ m\n(c) They measure the brightness of the star for a long time. If a planet passes in front of it, the star becomes slightly dimmer at regular intervals."
+  }
+ ]
+}

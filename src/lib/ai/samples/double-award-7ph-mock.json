@@ -1,0 +1,441 @@
+{
+ "subject": "ccea-gcse-science-double-award",
+ "unit": "Unit 7 Physics Higher",
+ "kind": "mock",
+ "marks": 35,
+ "minutes": 30,
+ "plan": {
+  "title": "Practical Skills in Physics: practice paper, Higher Tier",
+  "instructions": [
+   "Answer all three questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Take the weight of 1 kg to be 10 N.",
+   "The quality of your written communication is assessed in question 1(b)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Results and calculations",
+      "commandWord": "Calculate",
+      "focus": "Personal power on the stairs"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Physics practical work",
+      "commandWord": "Describe",
+      "focus": "Verifying Hooke's law"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "Give",
+      "focus": "Safety on stairs"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Describe",
+      "focus": "Refraction pattern in results"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Explain",
+      "focus": "Testing two angles for proportion"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Physics practical work",
+      "commandWord": "Describe",
+      "focus": "Finding the refracted ray"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Suggest",
+      "focus": "Accuracy of refraction measurements"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "What",
+      "focus": "Dependent variable for a wire"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "Name",
+      "focus": "Changing the voltage across a wire"
+     },
+     {
+      "label": "(c)",
+      "marks": 5,
+      "topic": "Results and calculations",
+      "commandWord": "Describe",
+      "focus": "Plotting voltage against current"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Results and calculations",
+      "commandWord": "Calculate",
+      "focus": "Gradient and resistance"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "What",
+      "focus": "Law for a wire at constant temperature"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Explain",
+      "focus": "Effect of heating a wire"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A student of mass 55 kg runs up stairs with a total vertical height of 4.0 m in 5.0 s. Calculate the average power of the student.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Describe an experiment to test whether a spring obeys Hooke's law. Include the apparatus, the measurements, how to make the results accurate, and how a graph is used to reach a conclusion.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "Give one safety precaution for the experiment on the stairs in part (a).",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Weight = 55 × 10 = 550 N [1]",
+      "Work = 550 × 4.0 = 2200 J [1]",
+      "2200 ÷ 5.0 = 440 W [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "55*10*4/5",
+       "right": "440",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Apparatus: spring, clamp stand, weights, and a ruler fixed next to the spring.",
+      "Measure the original length of the spring with no weight on it.",
+      "Add a known weight, wait until the spring is at rest, and measure its length.",
+      "Extension = length − original length.",
+      "Repeat for at least six different weights.",
+      "Accuracy: use a pointer or set square, read the scale at eye level to avoid parallax, and repeat as the weights are removed.",
+      "Do not pass the limit of proportionality.",
+      "Plot force against extension.",
+      "A straight line through the origin shows that extension is proportional to force, so the spring obeys Hooke's law.",
+      "The gradient is the spring constant."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes a complete method with the extension found from the original length, a range of weights and at least one step for accuracy, and explains how a straight line through the origin supports Hooke's law. The answer is well organised, with good use of scientific terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes a method that would mostly work, with the main measurements and a graph or conclusion. Some detail, such as how accuracy is improved, is missing."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points, such as hanging weights on a spring. The law could not be tested from the method as it stands."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: make sure that the stairs are clear and dry; wear suitable shoes; stay near the handrail [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Weight = 55 × 10 = 550 N\nWork = 550 × 4.0 = 2200 J\nPower = work ÷ time = 2200 ÷ 5.0 = 440 W\n(b) Hang a spring from a clamp, and fix a metre ruler vertically next to it. Attach a small pointer to the bottom of the spring. Measure the length of the spring with no weight on it.\n\nHang a 1 N weight on the spring. When it is at rest, read the position of the pointer with the eye at the same level, to avoid parallax error. Subtract the original length to find the extension. Add weights of 1 N at a time, up to 6 N, and find the extension for each one. Then take the weights off one at a time and measure the lengths again. This gives a second set of readings, so mean values can be found. It also shows whether the spring returns to its original length.\n\nPlot a graph of force on the vertical axis against extension on the horizontal axis. If the points lie on a straight line through the origin, the extension is directly proportional to the force, and the spring obeys Hooke's law. The gradient of the line is the spring constant. If the line curves at high forces, the spring has passed its limit of proportionality.\n(c) Make sure that the stairs are dry and clear."
+  },
+  {
+   "stem": "A student measures the angle of refraction in a glass block for four angles of incidence.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the pattern in the results.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how the results show that the two angles are not directly proportional.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Describe how the student can find the path of the ray inside the glass block, although the inside of the block cannot be marked.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Suggest two causes of error in the angles, and how each one could be reduced.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The angle of refraction increases as the angle of incidence increases [1]",
+      "It increases by smaller amounts at larger angles, or is always smaller than the angle of incidence [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "If they were proportional, doubling one would double the other [1]",
+      "When the angle of incidence doubles from 30° to 60°, the angle of refraction goes from 19° to 35°, not to 38° [1]",
+      "Accept a comparison of ratios."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Draw round the block, and mark crosses on the rays that enter and leave [1]",
+      "Remove the block, and draw these rays to the edges of the outline [1]",
+      "Join the point of entry to the point of exit with a straight line [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "A cause, such as: the ray is wide [1]",
+      "A matching improvement: use a narrower slit, or mark the centre of the ray [1]",
+      "A second cause, such as: the block moves, or the protractor is hard to read [1]",
+      "A matching improvement: draw round the block and check its position, or use a larger protractor and a sharp pencil [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The angle of refraction increases as the angle of incidence increases, but by a smaller amount each time.\n(b) When the angle of incidence doubles from 30° to 60°, the angle of refraction increases from 19° to 35°. It would have to be 38° if the angles were directly proportional.\n(c) Draw round the block, and mark crosses on the ray that enters and on the ray that leaves. Remove the block and draw both rays as far as the outline. Join the point where the ray enters to the point where it leaves. This line is the path in the glass.\n(d) The ray may be wide, so its position is uncertain. A narrower slit would help, and the crosses should be marked at the centre of the ray. The block may also move during the experiment. The student should draw round it and check its position before each reading.",
+   "tables": [
+    {
+     "caption": "Angles for the glass block",
+     "columns": [
+      "Angle of incidence (°)",
+      "30",
+      "45",
+      "60",
+      "75"
+     ],
+     "rows": [
+      [
+       "Angle of refraction (°)",
+       "19",
+       "28",
+       "35",
+       "40"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "A student investigates how the current in a metal wire depends on the voltage across it.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is the dependent variable?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name the component that is used to change the voltage across the wire.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Describe in detail how the student should draw a graph of voltage against current, and how to find the resistance from it.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(d)",
+     "text": "Calculate the gradient of this graph from the first and last readings in the table, and give the resistance of the wire with its unit.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "What law do the results support?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Explain why the wire must be kept at a constant temperature, and give one way to do this.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The current [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Variable resistor [1]",
+      "Accept a variable power supply."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 5,
+     "guidance": [
+      "Voltage on the vertical axis and current on the horizontal axis, with units [1]",
+      "Even scales that use more than half of the paper [1]",
+      "Points plotted accurately with small crosses [1]",
+      "A straight line of best fit through the origin [1]",
+      "The resistance is the gradient of the line [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "(5.0 − 1.0) ÷ (0.40 − 0.08) [1]",
+      "12.5 [1]",
+      "12.5 Ω [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(5-1)/(0.4-0.08)",
+       "right": "12.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Ohm's law [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "The resistance of a metal increases when its temperature rises [1]",
+      "so the voltage and the current would not be proportional [1]",
+      "Use small currents, or switch off between readings [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The current in the wire\n(b) A variable resistor\n(c) Put the voltage in V on the vertical axis and the current in A on the horizontal axis. Choose even scales that use more than half of the paper. Plot the points with small crosses, and draw a straight line of best fit through the origin. Draw a large triangle on the line to find its gradient, which is the resistance.\n(d) Gradient = (5.0 − 1.0) ÷ (0.40 − 0.08) = 4.0 ÷ 0.32 = 12.5\nThe resistance is 12.5 Ω.\n(e) Ohm's law\n(f) The resistance of a metal increases as it becomes hotter. The current would then not be proportional to the voltage, and the graph would curve. The student should use small currents and switch off between readings, so that the wire stays cool.",
+   "tables": [
+    {
+     "caption": "Results for the wire",
+     "columns": [
+      "Voltage (V)",
+      "1.0",
+      "2.0",
+      "3.0",
+      "4.0",
+      "5.0"
+     ],
+     "rows": [
+      [
+       "Current (A)",
+       "0.08",
+       "0.16",
+       "0.24",
+       "0.32",
+       "0.40"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

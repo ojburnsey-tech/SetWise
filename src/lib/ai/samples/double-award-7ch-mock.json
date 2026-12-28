@@ -1,0 +1,662 @@
+{
+ "subject": "ccea-gcse-science-double-award",
+ "unit": "Unit 7 Chemistry Higher",
+ "kind": "mock",
+ "marks": 35,
+ "minutes": 30,
+ "plan": {
+  "title": "Practical Skills in Chemistry: practice paper, Higher Tier",
+  "instructions": [
+   "Answer all four questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "The quality of your written communication is assessed in question 3."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Planning investigations",
+      "commandWord": "Write",
+      "focus": "Hypothesis about reactivity and temperature"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Results and calculations",
+      "commandWord": "Identify",
+      "focus": "Anomalous temperature rise"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Results and calculations",
+      "commandWord": "Calculate",
+      "focus": "Mean temperature rise for zinc"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "Why",
+      "focus": "Insulated container for a reaction"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Why",
+      "focus": "Copper and dilute acid"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Planning investigations",
+      "commandWord": "Give",
+      "focus": "Controlled variables for temperature rise"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Chemistry practical work",
+      "commandWord": "Describe",
+      "focus": "Measuring loss of mass in a reaction"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Chemistry practical work",
+      "commandWord": "Why",
+      "focus": "Loss of mass from a flask"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "Why",
+      "focus": "Cotton wool in a flask"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Results and calculations",
+      "commandWord": "What",
+      "focus": "Total loss of mass"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Results and calculations",
+      "commandWord": "How",
+      "focus": "Comparing rates from a graph"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Results and calculations",
+      "commandWord": "Calculate",
+      "focus": "Mean rate of loss of mass"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Explain",
+      "focus": "Small chips and rate"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Explain",
+      "focus": "Same loss of mass at the end"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Chemistry practical work",
+      "commandWord": "Describe",
+      "focus": "Finding x in hydrated magnesium sulfate"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Chemistry practical work",
+      "commandWord": "Describe",
+      "focus": "Preparing carbon dioxide"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Chemistry practical work",
+      "commandWord": "What",
+      "focus": "Limewater test for carbon dioxide"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Chemistry practical work",
+      "commandWord": "Write",
+      "focus": "Formula of the white solid in limewater"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Explain",
+      "focus": "Too much carbon dioxide in limewater"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "A student adds powdered metals to dilute hydrochloric acid and measures the rise in temperature.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write a hypothesis for this investigation, and give a reason for it.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Identify the anomalous result.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the mean rise in temperature for zinc. Leave out the anomalous result.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Why is the experiment carried out in a polystyrene cup with a lid?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Why is there no rise in temperature with copper?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Give three variables that must be controlled.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The more reactive the metal, the greater the rise in temperature [1]",
+      "because a more reactive metal releases more energy when it reacts with the acid [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Zinc, trial 3, or 19 °C [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "(12 + 13) ÷ 2 [1]",
+      "12.5 °C [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(12+13)/2",
+       "right": "12.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "To reduce the heat that is lost to the surroundings [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Copper does not react with dilute hydrochloric acid, or is less reactive than hydrogen [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: the volume of the acid; the concentration of the acid; the mass, or moles, of metal; the size of the metal pieces; the starting temperature; the cup [3]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The more reactive the metal, the greater the rise in temperature. A more reactive metal gives out more energy when it reacts.\n(b) The value of 19 °C for zinc in trial 3\n(c) (12 + 13) ÷ 2 = 12.5 °C\n(d) Polystyrene is a good insulator, and the lid also reduces heat loss.\n(e) Copper is too unreactive to react with the acid.\n(f) The volume of the acid, the concentration of the acid, and the number of moles of metal",
+   "tables": [
+    {
+     "caption": "Rise in temperature (°C)",
+     "columns": [
+      "Metal",
+      "Trial 1",
+      "Trial 2",
+      "Trial 3"
+     ],
+     "rows": [
+      [
+       "Magnesium",
+       "45",
+       "47",
+       "46"
+      ],
+      [
+       "Zinc",
+       "12",
+       "13",
+       "19"
+      ],
+      [
+       "Copper",
+       "0",
+       "0",
+       "0"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "A student adds 4.5 g of marble chips to excess dilute hydrochloric acid and measures the loss of mass. The experiment is done with small chips and with large chips. The graph shows the results.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how the student could obtain these results. Name the apparatus that is needed.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Why does the mass of the flask and its contents decrease?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Why is cotton wool placed in the neck of the flask?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "What is the total loss of mass with small chips?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "How does the graph show which reaction is faster?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Calculate the mean rate of reaction in g/s for the small chips in the first 60 s.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Explain, in terms of particles, why the small chips react faster.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "Explain why the total loss of mass is the same for both sizes of chip.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Put the acid in a conical flask on a balance, and add the chips [1]",
+      "Place cotton wool in the neck of the flask [1]",
+      "Start a stopwatch and record the mass at regular times [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Carbon dioxide gas escapes [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "To stop acid from splashing out, while the gas can still escape [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "2.0 g [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "The curve for the small chips is steeper at the start [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "1.5 ÷ 60 [1]",
+      "0.025 g/s [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1.5/60",
+       "right": "0.025",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "They have a larger surface area [1]",
+      "so acid particles collide with them more often [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "The same mass of marble is used, and the acid is in excess [1]",
+      "so the same amount of carbon dioxide is given off [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Stand a conical flask that contains the acid on a balance. Add the marble chips and put cotton wool in the neck. Start a stopwatch at once, and record the mass every 30 seconds.\n(b) Carbon dioxide is given off and escapes from the flask.\n(c) It stops drops of acid from leaving the flask but lets the gas out.\n(d) 2.0 g\n(e) The curve for the small chips is steeper at the start.\n(f) Mean rate = 1.5 ÷ 60 = 0.025 g/s\n(g) The small chips have a larger total surface area. More marble is exposed, so there are more frequent collisions with the acid particles.\n(h) The same mass of marble was used in both experiments, and all of it reacted. The same amount of carbon dioxide was therefore given off.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Loss of mass with two sizes of marble chip",
+      "x": {
+       "label": "Time (s)",
+       "min": 0,
+       "max": 240,
+       "step": 60
+      },
+      "y": {
+       "label": "Loss of mass (g)",
+       "min": 0,
+       "max": 2.4,
+       "step": 0.4
+      },
+      "series": [
+       {
+        "name": "Small chips",
+        "join": "plotted curve",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 30,
+          "y": 1.0
+         },
+         {
+          "x": 60,
+          "y": 1.5
+         },
+         {
+          "x": 90,
+          "y": 1.8
+         },
+         {
+          "x": 120,
+          "y": 1.95
+         },
+         {
+          "x": 150,
+          "y": 2.0
+         },
+         {
+          "x": 180,
+          "y": 2.0
+         },
+         {
+          "x": 210,
+          "y": 2.0
+         },
+         {
+          "x": 240,
+          "y": 2.0
+         }
+        ]
+       },
+       {
+        "name": "Large chips",
+        "join": "curve",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 30,
+          "y": 0.5
+         },
+         {
+          "x": 60,
+          "y": 0.9
+         },
+         {
+          "x": 90,
+          "y": 1.25
+         },
+         {
+          "x": 120,
+          "y": 1.5
+         },
+         {
+          "x": 150,
+          "y": 1.7
+         },
+         {
+          "x": 180,
+          "y": 1.85
+         },
+         {
+          "x": 210,
+          "y": 1.95
+         },
+         {
+          "x": 240,
+          "y": 2.0
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how to find the value of x in hydrated magnesium sulfate, MgSO₄.xH₂O, by heating. Include the measurements, how to obtain an accurate result, and the calculation.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Find the mass of an empty crucible, then its mass with the hydrated crystals.",
+      "Heat it on a pipe-clay triangle, gently at first so that no solid spits out.",
+      "Let it cool, preferably in a desiccator, so that the solid does not take in water from the air.",
+      "Find the mass, and heat again to constant mass.",
+      "Mass of anhydrous solid = final mass − mass of empty crucible.",
+      "Mass of water = mass before heating − final mass.",
+      "Moles of MgSO₄ = mass ÷ 120, and moles of water = mass ÷ 18.",
+      "x = moles of water ÷ moles of MgSO₄, given as a whole number.",
+      "Use a balance that reads to 0.01 g, and repeat the experiment."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes a complete method with all of the masses, heating to constant mass and another step that improves accuracy, and explains how x is calculated from moles. The answer is well organised, with good use of scientific terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes how to heat the crystals and find the mass of water, with part of the calculation. Some detail, such as heating to constant mass, is missing."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points, such as measuring the mass before and after heating. The value of x could not be found from the method as it stands."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Find the mass of a clean, dry crucible on a balance that reads to 0.01 g. Add about 3 g of the hydrated crystals and find the mass again.\n\nPlace the crucible on a pipe-clay triangle and heat it, gently at first so that none of the solid spits out. After five minutes, let it cool in a desiccator, so that it does not take in water from the air. Find the mass. Heat it again for two minutes, cool it, and find the mass once more. Repeat this until the mass does not change, because all of the water has then been driven off.\n\nSubtract the final mass from the mass before heating to find the mass of water. Subtract the mass of the empty crucible from the final mass to find the mass of anhydrous magnesium sulfate.\n\nDivide the mass of water by 18 and the mass of magnesium sulfate by 120 to find the number of moles of each. The value of x is the moles of water divided by the moles of magnesium sulfate. Repeat the experiment to check that the value is reliable."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how a sample of carbon dioxide can be prepared and collected in the laboratory.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "What happens to limewater when carbon dioxide is passed through it?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Write the formula of the white solid that forms in this test.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "The student keeps passing the gas through the limewater, and it becomes clear again. Explain why.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Add dilute hydrochloric acid to marble chips, or calcium carbonate [1]",
+      "Collect the gas over water, or by downward delivery [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "It turns milky, or cloudy [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "CaCO₃ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "The calcium carbonate reacts with more carbon dioxide and water [1]",
+      "to form calcium hydrogencarbonate, which is soluble [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Add dilute hydrochloric acid to marble chips in a flask. Pass the gas through a delivery tube and collect it over water.\n(b) It turns milky.\n(c) CaCO₃\n(d) The white calcium carbonate reacts with more carbon dioxide and water. This forms calcium hydrogencarbonate, which is soluble, so the solid disappears."
+  }
+ ]
+}

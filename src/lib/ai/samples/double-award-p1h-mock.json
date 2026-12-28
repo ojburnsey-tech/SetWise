@@ -1,0 +1,855 @@
+{
+ "subject": "ccea-gcse-science-double-award",
+ "unit": "Unit P1 Higher",
+ "kind": "mock",
+ "marks": 70,
+ "minutes": 60,
+ "plan": {
+  "title": "Force and Motion, Energy, Moments and Radioactivity: practice paper, Higher Tier",
+  "instructions": [
+   "Answer all nine questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Take the weight of 1 kg to be 10 N.",
+   "The quality of your written communication is assessed in question 4(a)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Motion",
+      "commandWord": "Which",
+      "focus": "Scalar quantities in a list"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Motion",
+      "commandWord": "Calculate",
+      "focus": "Displacement and average velocity"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Motion",
+      "commandWord": "Calculate",
+      "focus": "Distance and speed from a velocity graph"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Force",
+      "commandWord": "Calculate",
+      "focus": "Two springs side by side"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Force",
+      "commandWord": "Calculate",
+      "focus": "Balancing a plank with its own weight"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Density and kinetic theory",
+      "commandWord": "Describe",
+      "focus": "Density of an irregular stone"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Density and kinetic theory",
+      "commandWord": "Calculate",
+      "focus": "Calculating the density of a stone"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Density and kinetic theory",
+      "commandWord": "Explain",
+      "focus": "Effect of air bubbles on density"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Energy",
+      "commandWord": "State",
+      "focus": "Unit of energy"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Energy",
+      "commandWord": "State",
+      "focus": "Conservation of energy"
+     },
+     {
+      "label": "(c)",
+      "marks": 7,
+      "topic": "Energy",
+      "commandWord": "Calculate",
+      "focus": "Friction on a skier"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "What",
+      "focus": "Nature of a beta particle"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "What",
+      "focus": "Alpha and beta decay numbers"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "What",
+      "focus": "Change in the nucleus in beta decay"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "Explain",
+      "focus": "Danger of alpha inside the body"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "Calculate",
+      "focus": "Half-life from count rates"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "Explain",
+      "focus": "Choosing a medical tracer"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Force",
+      "commandWord": "State",
+      "focus": "Unit of pressure"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Force",
+      "commandWord": "Calculate",
+      "focus": "Greatest and least pressure of a box"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Energy",
+      "commandWord": "Calculate",
+      "focus": "Input power of a pump"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "Compare",
+      "focus": "Fission and fusion as energy sources"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Which two quantities in this list are scalars?\nacceleration, displacement, distance, force, time, velocity",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "A girl walks 300 m north and then 400 m east in a total time of 250 s. Calculate the size of her displacement and of her average velocity.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Distance [1]",
+      "Time [1]",
+      "Take off one mark for each extra quantity that is given."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "300² + 400² [1]",
+      "500 m [1]",
+      "500 ÷ 250 [1]",
+      "2 m/s [1]",
+      "Accept a scale drawing for the first two marks."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "sqrt(300^2+400^2)",
+       "right": "500",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "500/250",
+       "right": "2",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Distance and time\n(b) Displacement = √(300² + 400²) = 500 m\nAverage velocity = displacement ÷ time = 500 ÷ 250 = 2 m/s"
+  },
+  {
+   "stem": "The graph shows how the velocity of a car changes with time.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the distance that the car travels in the 20 s, and its average speed.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Distance = area under the graph [1]",
+      "½ × 8 × 16 = 64 m [1]",
+      "12 × 16 = 192 m [1]",
+      "256 m [1]",
+      "256 ÷ 20 [1]",
+      "12.8 m/s [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.5*8*16+12*16",
+       "right": "256",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "256/20",
+       "right": "12.8",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Distance = area under the graph\n= (½ × 8 × 16) + (12 × 16)\n= 64 + 192 = 256 m\nAverage speed = 256 ÷ 20 = 12.8 m/s",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Motion of a car",
+      "x": {
+       "label": "Time (s)",
+       "min": 0,
+       "max": 20,
+       "step": 4
+      },
+      "y": {
+       "label": "Velocity (m/s)",
+       "min": 0,
+       "max": 18,
+       "step": 2
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "line",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 8,
+          "y": 16
+         },
+         {
+          "x": 20,
+          "y": 16
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Two identical springs, each with a spring constant of 0.5 N/cm, hang side by side and together support a weight of 6 N. Calculate the extension of each spring.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "A uniform plank is 3.0 m long and weighs 120 N. It is pivoted 1.0 m from its left end. Calculate the weight that must be placed at the left end to balance the plank.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Each spring supports 3 N [1]",
+      "3 ÷ 0.5 [1]",
+      "6 cm [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(6/2)/0.5",
+       "right": "6",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "The weight of the plank acts at its centre, 1.5 m from the left end [1]",
+      "so it is 0.5 m from the pivot [1]",
+      "Weight × 1.0 = 120 × 0.5 [1]",
+      "60 N [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "120*(3/2-1)/1",
+       "right": "60",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Each spring supports half of the weight, which is 3 N.\nExtension = force ÷ spring constant = 3 ÷ 0.5 = 6 cm\n(b) The weight of the plank acts at its centre, which is 1.5 m from the left end and 0.5 m from the pivot.\nWeight × 1.0 = 120 × 0.5\nWeight = 60 N"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how to find the density of a small stone with an irregular shape. Include the apparatus, the measurements, the calculation and how to make the result accurate.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Another stone has a mass of 75 g and a volume of 30 cm³. Calculate its density.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how air bubbles that stick to the stone under water would affect the value of its density.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Measure the mass of the dry stone with a balance. Check that the balance reads zero first.",
+      "Put enough water in a measuring cylinder to cover the stone, and record the volume.",
+      "Lower the stone in gently on a thread, so that no water splashes out.",
+      "Record the new volume. The volume of the stone is the difference between the readings.",
+      "Accept a displacement can with a measuring cylinder to collect the water.",
+      "Read the scale at eye level, at the bottom of the meniscus.",
+      "Tap the cylinder or stir to remove air bubbles.",
+      "Density = mass ÷ volume, in g/cm³.",
+      "Repeat the measurements and find the mean."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes a complete method for both mass and volume, gives the correct calculation, and includes at least two steps that improve accuracy. The answer is well organised, with good use of scientific terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes how to measure the mass and the volume, with most of the apparatus and the calculation. Little is said about accuracy."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points, such as measuring the mass with a balance. The density could not be found from the method as it stands."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "75 ÷ 30 [1]",
+      "2.5 g/cm³ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "75/30",
+       "right": "2.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "The measured volume would be too large [1]",
+      "so the calculated density would be too small [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Make sure that the stone is dry, and measure its mass in grams with a balance that has been set to zero.\n\nPour some water into a measuring cylinder. There must be enough to cover the stone. Read the volume with the eye level with the bottom of the meniscus. Tie a thin thread to the stone and lower it slowly into the water, so that no water splashes out. Make sure that no air bubbles are stuck to the stone. Read the new volume. The volume of the stone is the second reading minus the first.\n\nCalculate the density by dividing the mass by the volume. The unit is g/cm³.\n\nTo make the result more reliable, dry the stone, repeat the measurements twice, and find the mean. A narrow measuring cylinder with a fine scale gives a more accurate volume.\n(b) Density = mass ÷ volume = 75 ÷ 30 = 2.5 g/cm³\n(c) The bubbles take up space, so the measured volume is too large. The density is mass divided by volume, so the calculated value is too small."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State the unit of energy.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "State the principle of conservation of energy.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "A skier of mass 60 kg starts from rest and drops through a height of 45 m along a slope that is 300 m long. The speed at the bottom is 20 m/s. Calculate the average frictional force on the skier.",
+     "marks": 7,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Joule, or J [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Energy cannot be created or destroyed, only changed from one form to another [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 7,
+     "guidance": [
+      "Potential energy lost = 60 × 10 × 45 [1]",
+      "27 000 J [1]",
+      "Kinetic energy gained = ½ × 60 × 20² [1]",
+      "12 000 J [1]",
+      "Work done against friction = 27 000 − 12 000 = 15 000 J [1]",
+      "Force = 15 000 ÷ 300 [1]",
+      "50 N [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "60*10*45",
+       "right": "27000",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "0.5*60*20^2",
+       "right": "12000",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(27000-12000)/300",
+       "right": "50",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The joule\n(b) Energy cannot be created or destroyed, but it can be changed from one form to another.\n(c) Potential energy lost = 60 × 10 × 45 = 27 000 J\nKinetic energy gained = ½ × 60 × 20² = 12 000 J\nWork done against friction = 27 000 − 12 000 = 15 000 J\nForce = work ÷ distance = 15 000 ÷ 300 = 50 N"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is a beta particle?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "A nucleus of thorium-232 has atomic number 90. It gives out an alpha particle to form nucleus X. X then gives out a beta particle to form nucleus Y. What are the mass number and the atomic number of X and of Y?",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "What happens to a neutron in the nucleus during beta decay?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why a source of alpha radiation is very dangerous if it is swallowed but is a smaller risk outside the body.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "A fast electron from the nucleus [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "X: mass number 228 [1]",
+      "X: atomic number 88 [1]",
+      "Y: mass number 228 [1]",
+      "Y: atomic number 89 [1]",
+      "Follow through the values for X."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "It changes into a proton and an electron [1]",
+      "Accept a proton."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Outside the body, alpha is stopped by the skin, or by a few centimetres of air [1]",
+      "Inside the body, it is strongly ionising and damages cells [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) A fast electron that comes from the nucleus\n(b) An alpha particle removes 4 from the mass number and 2 from the atomic number, so X has mass number 228 and atomic number 88. A beta particle leaves the mass number the same and adds 1 to the atomic number, so Y has mass number 228 and atomic number 89.\n(c) It changes into a proton and an electron.\n(d) Alpha radiation is stopped by the outer layer of skin, so it does little harm from outside. If the source is swallowed, the radiation is absorbed by living cells. It is very strongly ionising, so it damages them."
+  },
+  {
+   "stem": "The table is for use in part (b).",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A detector gives a reading of 270 counts per minute near a source. The background is 30 counts per minute. After 15 days, the reading is 60 counts per minute. Calculate the half-life of the source.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "A doctor injects a radioactive tracer into the blood of a patient and follows it with a detector outside the body. Which isotope in the table is the most suitable? Explain your choice.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "270 − 30 = 240 and 60 − 30 = 30 [1]",
+      "240 → 120 → 60 → 30 [1]",
+      "3 half-lives [1]",
+      "15 ÷ 3 = 5 days [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "15/(ln((270-30)/(60-30))/ln(2))",
+       "right": "5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "S [1]",
+      "Gamma can pass out of the body to the detector [1]",
+      "It is less ionising than alpha, so it does less harm to cells [1]",
+      "A half-life of 6 hours is long enough for the test, but the activity soon falls to a low level [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Corrected readings: 270 − 30 = 240 and 60 − 30 = 30\n240 → 120 → 60 → 30, which is 3 half-lives.\nHalf-life = 15 ÷ 3 = 5 days\n(b) S is the most suitable. It gives out gamma radiation, which passes through the body and can be detected outside. Gamma is weakly ionising, so it does little damage to cells. The half-life of 6 hours gives enough time for the test, but the patient is not radioactive for long.",
+   "tables": [
+    {
+     "caption": "Four radioactive isotopes",
+     "columns": [
+      "Isotope",
+      "Radiation",
+      "Half-life"
+     ],
+     "rows": [
+      [
+       "R",
+       "Alpha",
+       "8 hours"
+      ],
+      [
+       "S",
+       "Gamma",
+       "6 hours"
+      ],
+      [
+       "U",
+       "Gamma",
+       "5 years"
+      ],
+      [
+       "V",
+       "Beta",
+       "2 seconds"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State a unit of pressure.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "A box that weighs 240 N measures 0.2 m by 0.4 m by 0.5 m. Calculate the greatest and the least pressure that it can exert when it rests on one of its faces.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "N/m², or pascal [1]",
+      "Accept N/cm²."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Smallest face = 0.2 × 0.4 = 0.08 m² [1]",
+      "240 ÷ 0.08 [1]",
+      "Greatest pressure = 3000 N/m² [1]",
+      "Largest face = 0.4 × 0.5 = 0.2 m² [1]",
+      "Least pressure = 240 ÷ 0.2 = 1200 N/m² [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "240/(0.2*0.4)",
+       "right": "3000",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "240/(0.4*0.5)",
+       "right": "1200",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) N/m²\n(b) Smallest face = 0.2 × 0.4 = 0.08 m²\nGreatest pressure = 240 ÷ 0.08 = 3000 N/m²\nLargest face = 0.4 × 0.5 = 0.2 m²\nLeast pressure = 240 ÷ 0.2 = 1200 N/m²"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A pump raises 90 kg of water through a height of 8 m every minute. Its efficiency is 0.60. Calculate its input power.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Compare nuclear fission and nuclear fusion as ways to generate electricity. Include what happens to the nuclei, the fuel, the waste and the difficulties of each method.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Useful work in one minute = 900 × 8 = 7200 J [1]",
+      "Useful power = 7200 ÷ 60 = 120 W [1]",
+      "120 ÷ 0.60 [1]",
+      "200 W [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "90*10*8/60/0.6",
+       "right": "200",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Fission: a large nucleus, such as uranium-235, absorbs a neutron and splits into two smaller nuclei.",
+      "Neutrons are released, which can cause a chain reaction that must be controlled.",
+      "Fusion: two light nuclei, isotopes of hydrogen, join to form a heavier nucleus, helium.",
+      "Both release a very large amount of energy and no carbon dioxide.",
+      "Fission fuel is limited and must be mined. Fusion fuel can be obtained from sea water.",
+      "Fission produces waste that stays radioactive for thousands of years. Fusion produces much less long-lived waste.",
+      "Fission is already used in power stations.",
+      "Fusion needs a temperature of many millions of degrees, because the positive nuclei repel each other.",
+      "It is very hard to contain the hot fuel, so fusion is not yet used to supply electricity."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Compares the two processes in terms of nuclei, fuel and waste, and explains why fusion is difficult. The answer is well organised, with good use of scientific terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes both processes and makes at least one comparison of fuel, waste or difficulty. Some detail is missing."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two correct points, such as that nuclei split in fission, with little comparison."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Useful work in one minute = 90 × 10 × 8 = 7200 J\nUseful power = 7200 ÷ 60 = 120 W\nInput power = 120 ÷ 0.60 = 200 W\n(b) In nuclear fission, a large nucleus such as uranium-235 absorbs a neutron and splits into two smaller nuclei. More neutrons are released, and these can split other nuclei in a chain reaction. In nuclear fusion, two light nuclei, which are isotopes of hydrogen, join to make a heavier nucleus of helium. Both processes release a very large amount of energy, and neither releases carbon dioxide.\n\nThe uranium for fission must be mined, and the supply is limited. The hydrogen isotope for fusion can be obtained from sea water, so there is a very large supply. Fission produces waste that is radioactive for thousands of years and must be stored safely. Fusion produces much less long-lived waste.\n\nFission is already used in many power stations, although the chain reaction must be carefully controlled. Fusion is much more difficult. The nuclei are positive and repel each other, so the fuel must be heated to many millions of degrees. It is very hard to contain fuel at this temperature, so fusion is not yet used to supply electricity."
+  }
+ ]
+}

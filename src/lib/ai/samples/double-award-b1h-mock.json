@@ -1,0 +1,937 @@
+{
+ "subject": "ccea-gcse-science-double-award",
+ "unit": "Unit B1 Higher",
+ "kind": "mock",
+ "marks": 70,
+ "minutes": 60,
+ "plan": {
+  "title": "Cells, Living Processes and Biodiversity: practice paper, Higher Tier",
+  "instructions": [
+   "Answer all nine questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "The quality of your written communication is assessed in question 2(c)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Photosynthesis and plants",
+      "commandWord": "Explain",
+      "focus": "Hydrogencarbonate indicator and pondweed"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Photosynthesis and plants",
+      "commandWord": "Write",
+      "focus": "Balanced equation for photosynthesis"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Photosynthesis and plants",
+      "commandWord": "Explain",
+      "focus": "Adaptations of a leaf"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Nervous system and hormones",
+      "commandWord": "Name",
+      "focus": "Organ that releases insulin"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Nervous system and hormones",
+      "commandWord": "Name",
+      "focus": "Storage form of glucose in the liver"
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Nervous system and hormones",
+      "commandWord": "Explain",
+      "focus": "Control of blood glucose and type 1 diabetes"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Enzymes and digestion",
+      "commandWord": "Calculate",
+      "focus": "Rate from the time of a reaction"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Enzymes and digestion",
+      "commandWord": "Explain",
+      "focus": "Temperature and enzyme action"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Enzymes and digestion",
+      "commandWord": "Explain",
+      "focus": "Action of an inhibitor"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Enzymes and digestion",
+      "commandWord": "How",
+      "focus": "Keeping pH constant"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Enzymes and digestion",
+      "commandWord": "Give",
+      "focus": "Commercial use of enzymes"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Cells",
+      "commandWord": "Calculate",
+      "focus": "Surface area and volume of a cube"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Cells",
+      "commandWord": "What",
+      "focus": "Ratio of surface area to volume"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Cells",
+      "commandWord": "Explain",
+      "focus": "Large animals and exchange surfaces"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Nervous system and hormones",
+      "commandWord": "Explain",
+      "focus": "Role of ADH on a hot day"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Nervous system and hormones",
+      "commandWord": "Describe",
+      "focus": "Urine of a dehydrated runner"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Cells",
+      "commandWord": "What",
+      "focus": "Meaning of a stem cell"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Cells",
+      "commandWord": "Name",
+      "focus": "Source of adult stem cells"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Cells",
+      "commandWord": "Give",
+      "focus": "Risk of stem cell treatment"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Cells",
+      "commandWord": "Give",
+      "focus": "Electron microscope and light microscope"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Cells",
+      "commandWord": "Calculate",
+      "focus": "Real size from a magnified image"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Respiratory system and respiration",
+      "commandWord": "Name",
+      "focus": "Gas from yeast"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Respiratory system and respiration",
+      "commandWord": "Write",
+      "focus": "Anaerobic respiration in yeast"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Respiratory system and respiration",
+      "commandWord": "Explain",
+      "focus": "Yeast with and without oxygen"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "What",
+      "focus": "Meaning of competition"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "Name",
+      "focus": "Resource that animals compete for"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "Explain",
+      "focus": "Effect of losing a competitor"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 7,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "Describe",
+      "focus": "Nitrogen cycle from dead leaf to new plant"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "What",
+      "focus": "Role of nitrogen-fixing bacteria"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "Explain",
+      "focus": "Waterlogged soil and nitrates"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "Red hydrogencarbonate indicator turns yellow if carbon dioxide is added, and purple if it is removed. Four tubes of the indicator are left for six hours.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain the results for all four tubes.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "Write the balanced symbol equation for photosynthesis.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Explain four ways in which the structure of a leaf helps it to photosynthesise.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "A: in bright light, photosynthesis is faster than respiration [1]",
+      "so carbon dioxide is removed from the indicator, which turns purple [1]",
+      "B: in the dark, there is respiration but no photosynthesis, so carbon dioxide is added and the indicator turns yellow [1]",
+      "C: the rates of photosynthesis and respiration are equal, so the level of carbon dioxide does not change [1]",
+      "D: this is a control, which shows that the changes are caused by the pondweed [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "6CO₂ + 6H₂O [1]",
+      "→ C₆H₁₂O₆ [1]",
+      "+ 6O₂ [1]",
+      "Take off one mark if the equation is not balanced."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Any four from: large surface area to absorb light; thin, so gases diffuse only a short distance; the upper epidermis is transparent, so light passes through; palisade cells near the top contain many chloroplasts; air spaces in the spongy mesophyll let gases move; stomata let carbon dioxide in; veins bring water [4]",
+      "Give one mark for each feature with its explanation."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) In tube A, the light is bright, so photosynthesis is faster than respiration. The plant removes carbon dioxide from the indicator, which turns purple. In tube B there is no light, so the plant respires but does not photosynthesise. Carbon dioxide is added, and the indicator turns yellow. In tube C, the plant uses carbon dioxide in photosynthesis at the same rate as it makes it in respiration, so the colour does not change. Tube D is a control. It shows that light alone does not change the indicator.\n(b) 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂\n(c) A leaf has a large surface area, so it absorbs a lot of light. It is thin, so carbon dioxide has only a short distance to diffuse. The palisade cells near the upper surface contain many chloroplasts. Stomata in the lower epidermis let carbon dioxide into the leaf.",
+   "tables": [
+    {
+     "caption": "Results after six hours",
+     "columns": [
+      "Tube",
+      "Contents",
+      "Light",
+      "Colour at the end"
+     ],
+     "rows": [
+      [
+       "A",
+       "Pondweed",
+       "Bright",
+       "Purple"
+      ],
+      [
+       "B",
+       "Pondweed",
+       "None",
+       "Yellow"
+      ],
+      [
+       "C",
+       "Pondweed",
+       "Dim",
+       "Red"
+      ],
+      [
+       "D",
+       "No pondweed",
+       "Bright",
+       "Red"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the organ that releases insulin into the blood.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name the substance that the liver makes from glucose.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how the body of a healthy person controls the blood glucose level after a meal. Then explain what is different in a person with type 1 diabetes, and how the condition is treated.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Pancreas [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Glycogen [1]",
+      "Do not accept glucagon."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Glucose is absorbed into the blood after a meal, so the blood glucose level rises.",
+      "The rise is detected by the pancreas, which releases more insulin.",
+      "Insulin travels in the blood to the liver.",
+      "The liver takes in glucose and changes it to glycogen for storage. Cells also take in more glucose for respiration.",
+      "The blood glucose level falls back to normal, and less insulin is released. This is negative feedback.",
+      "In type 1 diabetes, the pancreas does not make enough insulin, or makes none.",
+      "The blood glucose level stays too high after a meal, and glucose may be found in the urine.",
+      "It is treated with injections of insulin.",
+      "Diet and exercise must be managed, and the blood is tested regularly."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Explains the control of blood glucose in the correct order, with the roles of the pancreas, insulin and the liver, and explains both the cause and the treatment of type 1 diabetes. The answer is well organised, with good use of scientific terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Explains the main steps in the control of blood glucose, and gives either the cause or the treatment of type 1 diabetes. Some detail is missing."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points, such as that insulin lowers blood glucose, with little explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The pancreas\n(b) Glycogen\n(c) After a meal, glucose is absorbed into the blood, so the blood glucose level rises. The pancreas detects this and releases more insulin. The insulin travels in the blood to the liver, which takes in glucose and changes it to glycogen. Other cells also take in more glucose and use it in respiration. The blood glucose level falls. As it returns to normal, the pancreas releases less insulin. This is an example of negative feedback.\n\nIn a person with type 1 diabetes, the pancreas makes little or no insulin. The blood glucose level rises after a meal and stays high, and some glucose is lost in the urine.\n\nThe condition is treated with injections of insulin, which are usually given before a meal. The person must also test their blood, control how much carbohydrate they eat, and allow for exercise, because this uses glucose."
+  },
+  {
+   "stem": "A student measures the time that amylase takes to digest a fixed amount of starch at different temperatures.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the rate at 30 °C, using rate = 1 ÷ time. Give your answer to two decimal places, with a unit.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain the results at 10 °C to 40 °C, and the result at 60 °C.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "A chemical called an inhibitor is added at 40 °C, and digestion takes much longer. Explain how the inhibitor could cause this.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "How can the student keep the pH constant in this experiment?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Give one commercial use of enzymes.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "0.33 [1]",
+      "per minute, or min⁻¹ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "1/3",
+       "right": "0.33",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "From 10 °C to 40 °C, the molecules have more energy and move faster [1]",
+      "so the enzyme and the starch collide more often, and the reaction is faster [1]",
+      "At 60 °C, the enzyme is denatured, or its active site has changed shape [1]",
+      "so starch can no longer fit [1]",
+      "Do not accept that the enzyme is killed."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "It fits into, or blocks, the active site [1]",
+      "so fewer starch molecules can bind to the enzyme [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Add a buffer solution [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: biological washing powder; baby food; making fruit juice; making cheese [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Rate = 1 ÷ 3 = 0.33 per minute\n(b) From 10 °C to 40 °C, the time becomes shorter because the molecules gain energy and move faster. Amylase and starch collide more often, so starch is digested more quickly. At 60 °C, the enzyme is denatured. Its active site has changed shape, so starch does not fit into it and is not digested.\n(c) The inhibitor has a shape that fits the active site. It blocks the site, so fewer starch molecules can enter it.\n(d) By adding a buffer solution\n(e) Biological washing powder",
+   "tables": [
+    {
+     "caption": "Time to digest the starch",
+     "columns": [
+      "Temperature (°C)",
+      "Time (minutes)"
+     ],
+     "rows": [
+      [
+       "10",
+       "12"
+      ],
+      [
+       "20",
+       "6"
+      ],
+      [
+       "30",
+       "3"
+      ],
+      [
+       "40",
+       "2"
+      ],
+      [
+       "60",
+       "Not digested"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the surface area and the volume of a cube of agar with sides of 2 cm.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "What is the ratio of surface area to volume for this cube, in its simplest form?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "A single-celled organism gets enough oxygen by diffusion through its surface. Explain why a mammal needs lungs.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Surface area = 6 × 2 × 2 = 24 cm² [1]",
+      "Volume = 2 × 2 × 2 = 8 cm³ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "6*2*2",
+       "right": "24",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "2^3",
+       "right": "8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "3 : 1 [1]",
+      "Follow through the values from part (a)."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "A mammal has a small ratio of surface area to volume [1]",
+      "Diffusion through its outer surface could not supply enough oxygen, or the distance to the cells is too great [1]",
+      "Lungs have a very large surface area, a thin lining or a good blood supply, so enough oxygen can be absorbed [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Surface area = 6 × 2 × 2 = 24 cm²\nVolume = 2 × 2 × 2 = 8 cm³\n(b) 3 : 1\n(c) A mammal is large, so its ratio of surface area to volume is small. Not enough oxygen could diffuse through its skin to supply all of its cells, and most cells are too far from the surface. The alveoli in the lungs give a very large, thin surface with a good blood supply, so enough oxygen is absorbed."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A runner sweats a lot on a hot day. Explain how the hormone ADH helps to control the amount of water in the blood.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Describe how the urine of the runner is different from normal.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "The concentration of the blood rises because water is lost [1]",
+      "More ADH is released [1]",
+      "It travels in the blood to the kidneys [1]",
+      "The kidneys reabsorb more water into the blood [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Smaller volume [1]",
+      "More concentrated, or darker [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The runner loses water in sweat, so the blood becomes more concentrated. This is detected by the brain, and more ADH is released into the blood. The ADH travels to the kidneys and makes them reabsorb more water. This water returns to the blood, so less is lost from the body.\n(b) There is less of it, and it is more concentrated."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is a stem cell?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name a part of the adult human body that contains stem cells.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Give one risk of treating a patient with stem cells.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Give two advantages of an electron microscope compared with a light microscope.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "An image of a mitochondrion is 30 mm long. The magnification is ×15 000. Calculate the real length in micrometres (1 mm = 1000 µm).",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "A cell that can divide to form different types of cell [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Bone marrow [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: they may form a tumour; they may be rejected; they may carry a virus [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Higher magnification [1]",
+      "Higher resolution, or more detail can be seen [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "30 ÷ 15 000 = 0.002 mm [1]",
+      "2 µm [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "30/15000*1000",
+       "right": "2",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A cell that can divide and become different types of cell\n(b) Bone marrow\n(c) The cells could divide too much and form a tumour.\n(d) It has a higher magnification and a higher resolution, so much smaller details can be seen.\n(e) Real length = 30 ÷ 15 000 = 0.002 mm\n0.002 × 1000 = 2 µm"
+  },
+  {
+   "stem": "A student mixes yeast with warm glucose solution in a flask that contains no oxygen.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the gas that yeast gives off in this experiment.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Write the word equation for anaerobic respiration in yeast. Include energy.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "When oxygen is bubbled through the mixture, the yeast grows much faster. Explain why.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Carbon dioxide [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "glucose → alcohol, or ethanol [1]",
+      "+ carbon dioxide [1]",
+      "+ energy [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "The yeast can respire aerobically [1]",
+      "This releases more energy from each molecule of glucose [1]",
+      "More energy is available for growth and cell division [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Carbon dioxide\n(b) glucose → alcohol + carbon dioxide + energy\n(c) With oxygen, the yeast respires aerobically. The glucose is completely broken down, so much more energy is released from each molecule than in anaerobic respiration. The cells can use this energy to grow and divide."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is meant by competition between organisms?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name one resource that two species of bird in a wood might compete for.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Red squirrels and grey squirrels eat the same food. Explain what would happen to the number of red squirrels if the grey squirrels were removed.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "They need the same resource, which is in short supply [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Food, or nesting places or territory [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "It would increase [1]",
+      "because there would be more food, or less competition [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The organisms need the same resource, and there is not enough for all of them.\n(b) Food\n(c) The number of red squirrels would increase, because there would be less competition for food."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how nitrogen in the protein of a dead leaf becomes part of the protein in a new plant. Include the types of bacteria that take part and the conditions that they need.",
+     "marks": 7,
+     "answerLines": 14
+    },
+    {
+     "label": "(b)",
+     "text": "What do nitrogen-fixing bacteria in the root nodules of clover do?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why there is often a shortage of nitrates in soil that is full of water.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 7,
+     "guidance": [
+      "Decomposers, or bacteria and fungi, break down the dead leaf [1]",
+      "This produces ammonia, or ammonium compounds [1]",
+      "Nitrifying bacteria [1]",
+      "change ammonia to nitrates [1]",
+      "They need oxygen, or soil with plenty of air [1]",
+      "The roots of the new plant absorb nitrates, by active uptake [1]",
+      "The plant uses the nitrates to make amino acids and protein [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Change nitrogen gas to nitrates, or to compounds that the plant can use [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "There is little oxygen in the soil [1]",
+      "Denitrifying bacteria change nitrates to nitrogen gas [1]",
+      "Accept that nitrates are washed out, or leached, for one mark."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Decomposers such as bacteria and fungi break down the protein in the dead leaf and release ammonia into the soil. Nitrifying bacteria change the ammonia to nitrates. These bacteria need oxygen, so the soil must contain plenty of air. A warm soil also helps the bacteria to work quickly. The root hair cells of the new plant absorb the nitrates by active uptake. The plant uses the nitrates to make amino acids, which are joined to form protein.\n(b) They change nitrogen from the air into nitrates.\n(c) There is little oxygen in waterlogged soil. Denitrifying bacteria grow well in these conditions, and they change nitrates into nitrogen gas, which is lost to the air."
+  }
+ ]
+}
