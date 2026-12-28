@@ -1,0 +1,1331 @@
+{
+ "subject": "ccea-life-and-health-sciences",
+ "unit": "A2 5",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 105,
+ "plan": {
+  "title": "Genetics, Stem Cell Research and Cloning: practice paper",
+  "instructions": [
+   "Answer all nine questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "The quality of your written communication is assessed in question 7(d)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "DNA and the genetic code",
+      "commandWord": "Describe",
+      "focus": "Structure of a DNA nucleotide and double helix"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "DNA and the genetic code",
+      "commandWord": "Name",
+      "focus": "Enzyme for transcription"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "DNA and the genetic code",
+      "commandWord": "Write",
+      "focus": "Messenger RNA from a DNA template"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "DNA and the genetic code",
+      "commandWord": "Identify",
+      "focus": "Reading codons from a table"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "DNA and the genetic code",
+      "commandWord": "Describe",
+      "focus": "Role of transfer RNA in translation"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "DNA replication",
+      "commandWord": "Describe",
+      "focus": "Three models of DNA replication"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "DNA replication",
+      "commandWord": "Name",
+      "focus": "Enzyme that separates DNA strands"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "DNA replication",
+      "commandWord": "What",
+      "focus": "Role of DNA polymerase"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "DNA replication",
+      "commandWord": "Explain",
+      "focus": "Evidence from isotopes of nitrogen"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Inheritance and meiosis",
+      "commandWord": "What",
+      "focus": "Meaning of homologous chromosomes"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Inheritance and meiosis",
+      "commandWord": "Describe",
+      "focus": "Sources of variation in meiosis"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Inheritance and meiosis",
+      "commandWord": "How",
+      "focus": "Chromosome number after meiosis"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Inheritance and meiosis",
+      "commandWord": "Calculate",
+      "focus": "Number of chromosome combinations"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Inheritance and meiosis",
+      "commandWord": "Compare",
+      "focus": "Products of mitosis and meiosis"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Inheritance and meiosis",
+      "commandWord": "What",
+      "focus": "Meaning of autosomal"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Inheritance and meiosis",
+      "commandWord": "What",
+      "focus": "Meaning of dihybrid"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Inheritance and meiosis",
+      "commandWord": "State",
+      "focus": "Gametes of a double heterozygote"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Inheritance and meiosis",
+      "commandWord": "Deduce",
+      "focus": "Dihybrid test cross"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Inheritance and meiosis",
+      "commandWord": "Explain",
+      "focus": "Effect of linkage on a test cross"
+     },
+     {
+      "label": "(f)",
+      "marks": 4,
+      "topic": "Inheritance and meiosis",
+      "commandWord": "Explain",
+      "focus": "Epistasis in coat colour"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Genetic engineering",
+      "commandWord": "Define",
+      "focus": "Definition of recombinant DNA"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Genetic engineering",
+      "commandWord": "Describe",
+      "focus": "Role of restriction enzymes and ligase"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Genetic engineering",
+      "commandWord": "Explain",
+      "focus": "Using the same restriction enzyme twice"
+     },
+     {
+      "label": "(d)",
+      "marks": 5,
+      "topic": "Genetic engineering",
+      "commandWord": "Describe",
+      "focus": "Producing human insulin with bacteria"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Genetic engineering",
+      "commandWord": "Give",
+      "focus": "Benefit of recombinant insulin"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Genetic engineering",
+      "commandWord": "Discuss",
+      "focus": "Growing an insect-resistant crop"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Genetic engineering",
+      "commandWord": "What",
+      "focus": "Use of chymosin"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Gene therapy and genetic conditions",
+      "commandWord": "What",
+      "focus": "Type of inheritance in cystic fibrosis"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Gene therapy and genetic conditions",
+      "commandWord": "Explain",
+      "focus": "Effect of the faulty protein in cystic fibrosis"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Gene therapy and genetic conditions",
+      "commandWord": "Compare",
+      "focus": "Somatic and germ line therapy"
+     },
+     {
+      "label": "(d)",
+      "marks": 8,
+      "topic": "Gene therapy and genetic conditions",
+      "commandWord": "Evaluate",
+      "focus": "Gene therapy as a treatment for cystic fibrosis"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Gene cloning and genetic fingerprinting",
+      "commandWord": "State",
+      "focus": "Purpose of the polymerase chain reaction"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Gene cloning and genetic fingerprinting",
+      "commandWord": "Why",
+      "focus": "Heating DNA in PCR"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Gene cloning and genetic fingerprinting",
+      "commandWord": "Describe",
+      "focus": "Second and third stages of PCR"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Gene cloning and genetic fingerprinting",
+      "commandWord": "Calculate",
+      "focus": "Copies after ten cycles"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Gene cloning and genetic fingerprinting",
+      "commandWord": "What",
+      "focus": "Property used in electrophoresis"
+     },
+     {
+      "label": "(f)",
+      "marks": 5,
+      "topic": "Gene cloning and genetic fingerprinting",
+      "commandWord": "Describe",
+      "focus": "Making a genetic fingerprint"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Gene cloning and genetic fingerprinting",
+      "commandWord": "Which",
+      "focus": "Matching a suspect to a sample"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Gene cloning and genetic fingerprinting",
+      "commandWord": "Why",
+      "focus": "Identical twins and DNA evidence"
+     },
+     {
+      "label": "(i)",
+      "marks": 2,
+      "topic": "Gene cloning and genetic fingerprinting",
+      "commandWord": "Suggest",
+      "focus": "Possible errors in forensic DNA evidence"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Stem cell technology",
+      "commandWord": "Define",
+      "focus": "Properties of stem cells"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Stem cell technology",
+      "commandWord": "Compare",
+      "focus": "Embryonic and adult stem cells"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Stem cell technology",
+      "commandWord": "Name",
+      "focus": "Source of adult stem cells"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Stem cell technology",
+      "commandWord": "What",
+      "focus": "Induced pluripotent stem cells"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Stem cell technology",
+      "commandWord": "Explain",
+      "focus": "Benefit of cells from the patient"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Stem cell technology",
+      "commandWord": "Describe",
+      "focus": "Cloning a mammal by nuclear transfer"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Stem cell technology",
+      "commandWord": "Discuss",
+      "focus": "Ethical views on embryonic stem cells"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Stem cell technology",
+      "commandWord": "Give",
+      "focus": "Established use of stem cells"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the structure of a molecule of DNA. Refer to nucleotides, bonds and base pairs.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Each nucleotide is made of deoxyribose, a phosphate group and a base [1]",
+      "Nucleotides are joined by bonds between sugar and phosphate to form a strand, or backbone [1]",
+      "Two antiparallel strands form a double helix [1]",
+      "Hydrogen bonds join A to T and C to G [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) DNA is made of nucleotides. Each one contains the sugar deoxyribose, a phosphate group and one of four bases. The nucleotides are joined by bonds between the sugar of one and the phosphate of the next, which forms a sugar-phosphate backbone. Two strands run in opposite directions and are twisted into a double helix. They are held together by hydrogen bonds between the base pairs, A with T and C with G."
+  },
+  {
+   "stem": "The table shows some mRNA codons and the amino acids that they code for.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the enzyme that joins RNA nucleotides during transcription.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "A template strand of DNA has the base sequence TACGGTAAA. Write the base sequence of the mRNA that is made from it.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Use the table to identify the three amino acids that are coded for by this mRNA, in order.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Describe the role of transfer RNA in translation.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "RNA polymerase [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "AUGCCAUUU [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Methionine, proline, phenylalanine [2]",
+      "Award one mark if two are correct, or if all three are in the wrong order."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "It carries a specific amino acid to the ribosome [1]",
+      "Its anticodon pairs with the codon on the mRNA [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) RNA polymerase\n(b) AUGCCAUUU\n(c) Methionine, proline and phenylalanine\n(d) Each tRNA molecule carries a particular amino acid to the ribosome. Its anticodon pairs with the complementary codon on the mRNA, so the amino acids are placed in the correct order.",
+   "tables": [
+    {
+     "caption": "Some mRNA codons",
+     "columns": [
+      "Codon",
+      "Amino acid"
+     ],
+     "rows": [
+      [
+       "AUG",
+       "Methionine"
+      ],
+      [
+       "CCA",
+       "Proline"
+      ],
+      [
+       "GGU",
+       "Glycine"
+      ],
+      [
+       "UUU",
+       "Phenylalanine"
+      ],
+      [
+       "UAC",
+       "Tyrosine"
+      ],
+      [
+       "AAA",
+       "Lysine"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the conservative, semi-conservative and dispersive models of DNA replication in terms of the DNA that is made.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Name the enzyme that separates the two strands of DNA.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What does DNA polymerase do?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Bacteria with DNA that contains only heavy nitrogen, ¹⁵N, are moved to a medium with ¹⁴N. After one division, all of the DNA has a density that is halfway between heavy and light. Explain which model this rules out, and why.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Conservative: one molecule is made of two original strands, and the other of two new strands [1]",
+      "Semi-conservative: each molecule has one original strand and one new strand [1]",
+      "Dispersive: every strand is a mixture of original and new sections [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Helicase [1]",
+      "Accept DNA helicase."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "It joins new nucleotides together, along the template strand [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "The conservative model [1]",
+      "It would give one heavy band and one light band, not a single band in between [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) In the conservative model, one molecule keeps both original strands and the other has two new strands. In the semi-conservative model, each molecule has one original strand and one new strand. In the dispersive model, every strand contains a mixture of original and new sections.\n(b) DNA helicase\n(c) It joins new nucleotides to form a strand that is complementary to the template.\n(d) This rules out the conservative model. That model would give two bands, one of heavy DNA and one of light DNA, but only one band of intermediate density was found."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What are homologous chromosomes?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Describe how crossing over and independent assortment produce variation in gametes.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "How does the number of chromosomes in a human gamete compare with the number in a body cell?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "An organism has a diploid number of 8. Calculate the number of different combinations of chromosomes that can be produced in its gametes by independent assortment alone.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Compare the cells that are produced by mitosis with those that are produced by meiosis.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "A pair of chromosomes with the same genes at the same positions, one from each parent [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Crossing over: homologous chromosomes exchange sections in prophase I [1]",
+      "so new combinations of alleles are formed on a chromosome [1]",
+      "Independent assortment: the pairs line up at random, so each gamete receives a random mixture of maternal and paternal chromosomes [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "It is half, or 23 instead of 46 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "2⁴ [1]",
+      "16 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2^(8/2)",
+       "right": "16",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Mitosis: two cells that are genetically identical and diploid [1]",
+      "Meiosis: four cells that are genetically different and haploid [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) A pair of chromosomes, one from each parent, that carry the same genes at the same loci\n(b) During prophase I, homologous chromosomes pair up and exchange sections. This crossing over gives chromosomes with new combinations of alleles. In metaphase I the pairs line up at random on either side of the equator, so each gamete receives a random mixture of the chromosomes from the two parents.\n(c) It is half. There are 23 in a gamete and 46 in a body cell.\n(d) There are 4 homologous pairs, so the number of combinations = 2⁴ = 16.\n(e) Mitosis produces two diploid cells that are genetically identical. Meiosis produces four haploid cells that are genetically different."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is meant by an autosomal gene?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "What is a dihybrid cross?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "In pea plants, tall (T) is dominant to dwarf (t) and purple flowers (P) are dominant to white (p). The two genes are not linked. State the gametes that are produced by a plant with the genotype TtPp.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "A plant with the genotype TtPp is crossed with a dwarf plant with white flowers. Deduce the genotypes and phenotypes of the offspring, and the expected ratio.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(e)",
+     "text": "In another cross of this type, with two different genes, most of the offspring look like one or other of the parents and only 8% show new combinations. Explain these results.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "In mice, allele C is needed for any pigment to form. Allele B gives black pigment and allele b gives brown. Two black mice with the genotype BbCc are crossed, and the ratio of the offspring is 9 black : 3 brown : 4 white. Explain this ratio.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "A gene on a chromosome that is not a sex chromosome [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "A cross that follows the inheritance of two genes, or characteristics [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "TP, Tp, tP, tp [2]",
+      "Award one mark for two or three correct gametes."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "Second parent is ttpp, and gives only tp gametes [1]",
+      "Genotypes: TtPp, Ttpp, ttPp and ttpp [1]",
+      "Phenotypes, in the same order: tall purple, tall white, dwarf purple, dwarf white [1]",
+      "Ratio 1 : 1 : 1 : 1 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "The two genes are linked, or on the same chromosome [1]",
+      "so their alleles are usually inherited together [1]",
+      "The 8% are recombinants, which are produced by crossing over between the two genes [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 4,
+     "guidance": [
+      "This is epistasis, because one gene affects the expression of the other [1]",
+      "Black mice have at least one B and one C allele [1]",
+      "Brown mice have bb and at least one C allele [1]",
+      "All mice with cc are white, whichever B or b alleles they have, so 3 + 1 = 4 [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) A gene that is on any chromosome except X and Y\n(b) A cross that follows two different characteristics at the same time\n(c) TP, Tp, tP and tp\n(d) The dwarf plant with white flowers must be ttpp, so all of its gametes are tp. The offspring are TtPp (tall, purple), Ttpp (tall, white), ttPp (dwarf, purple) and ttpp (dwarf, white), in the ratio 1 : 1 : 1 : 1.\n(e) The two genes are on the same chromosome, so they are linked and their alleles are usually inherited together. This gives mostly offspring that are like the parents. The 8% with new combinations are recombinants. They are formed when crossing over takes place between the two genes.\n(f) This is an example of epistasis, in which one gene affects the expression of another. Mice with at least one B and one C allele are black, which gives 9 in 16. Mice that are bb with at least one C allele are brown, which gives 3 in 16. Mice with cc cannot make pigment, so they are white whichever B or b alleles they carry. The 3 with B and the 1 with bb add up to 4 in 16."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define recombinant DNA, and give an example of a product that is made by using it.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Describe the roles of restriction enzymes and DNA ligase in making recombinant DNA.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why the same restriction enzyme is used to cut both the human gene and the plasmid.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Describe how bacteria are used to produce human insulin on a large scale, after the gene has been placed in a plasmid.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(e)",
+     "text": "Give one advantage of this insulin over insulin from pigs.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "A farmer is considering a genetically modified maize plant that makes its own insecticide. Discuss this choice.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "What is chymosin used for?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "DNA that is formed by joining DNA from two different sources, or species [1]",
+      "Any one from: human insulin; factor VIII; chymosin; growth hormone [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Restriction enzymes cut DNA at specific base sequences, and leave sticky ends [1]",
+      "Ligase joins the sugar-phosphate backbones of the gene and the plasmid [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "They have complementary sticky ends [1]",
+      "so the bases can pair by hydrogen bonds [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 5,
+     "guidance": [
+      "Plasmids are mixed with bacteria, which take them up after treatment with calcium ions or a heat shock [1]",
+      "Bacteria that contain the plasmid are identified with a marker gene, such as antibiotic resistance or fluorescence [1]",
+      "They are grown in a fermenter, where they multiply rapidly [1]",
+      "at controlled temperature, pH and oxygen level, with nutrients [1]",
+      "The bacteria express the gene, and the insulin is extracted and purified [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: identical to human insulin, so there are fewer allergic reactions; unlimited supply; no risk of animal disease; acceptable to people who object to the use of animals [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "Benefit: less spraying, or a higher yield, so lower costs [1]",
+      "Risk: insects may become resistant, useful insects may be harmed, or the gene may spread to wild plants [1]",
+      "A further point, such as the high cost of seed, the views of customers, or a supported conclusion [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "To make cheese [1]",
+      "Accept to clot milk."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Recombinant DNA is made by joining DNA from two different organisms. It is used to make human insulin.\n(b) A restriction enzyme cuts the DNA at a specific base sequence and leaves sticky ends. DNA ligase joins the gene to the plasmid by forming bonds in the sugar-phosphate backbone.\n(c) Both pieces of DNA then have complementary sticky ends, so their bases can pair together before ligase joins them.\n(d) The plasmids are mixed with bacteria that have been treated with calcium ions and given a heat shock, so that some of them take up a plasmid. A marker gene on the plasmid, for example for resistance to an antibiotic, is used to select these bacteria. They are placed in a large fermenter with nutrients, and the temperature, pH and oxygen level are controlled. The bacteria multiply rapidly and express the human gene. The insulin is then extracted from the culture and purified.\n(e) It is identical to human insulin, so allergic reactions are less likely.\n(f) The farmer would spray less insecticide and lose fewer plants, so the yield should be higher. However, some insects may become resistant, and the gene might spread to wild relatives. The seed is also expensive and some customers will not buy genetically modified food, so the farmer should compare the extra income with these costs.\n(g) To clot milk when cheese is made"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What type of allele causes cystic fibrosis: dominant or recessive?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why people with cystic fibrosis have thick mucus in their lungs.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Compare somatic cell gene therapy with germ line gene therapy.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Evaluate the use of somatic gene therapy as a treatment for cystic fibrosis. Include how the gene could be delivered, the difficulties, and the ethical and economic issues.",
+     "marks": 8,
+     "answerLines": 16
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Recessive [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "The CFTR protein is faulty, so chloride ions are not transported out of the cells [1]",
+      "Less water leaves the cells by osmosis, so the mucus is thick and sticky [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Somatic: changes body cells, so the change is not passed on [1]",
+      "Germ line: changes gametes or an early embryo, so it is passed on to future generations [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 8,
+     "guidance": [
+      "Indicative content:",
+      "A normal copy of the CFTR gene is added to cells that line the airways.",
+      "The condition is recessive, so one working copy is enough and the faulty allele does not have to be removed.",
+      "Vectors: harmless viruses, such as modified adenoviruses, which enter cells easily.",
+      "Liposomes: fat droplets that fuse with the cell membrane.",
+      "Delivery is by an inhaler or nebuliser, directly to the lungs.",
+      "Viruses may cause an immune response or inflammation, and repeat doses become less effective.",
+      "Some viruses could insert the gene in the wrong place and cause cancer.",
+      "Liposomes are safer but less efficient, so few cells take up the gene.",
+      "Cells of the airway lining are replaced regularly, so the treatment must be repeated.",
+      "It treats the lungs, but not the pancreas or other organs, and it is not inherited.",
+      "Ethics: it is like other medical treatment and does not affect future generations, but there are questions of consent for children and risk in trials.",
+      "Economics: development and repeated treatment are expensive. This must be compared with the lifetime cost of care and with new drugs that act on the faulty protein.",
+      "A judgement that it is promising but not yet a replacement for current treatment."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "7–8",
+       "descriptor": "Evaluates gene therapy for cystic fibrosis in detail, with accurate accounts of delivery and of at least two difficulties, and considers both ethical and economic issues. Reaches a judgement that is well supported. The answer is well organised, and scientific terms are used accurately throughout."
+      },
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Gives accurate information about delivery and difficulties, with some consideration of ethical or economic issues and a relevant judgement. Scientific terms are mostly used accurately."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Gives some correct information about gene therapy and at least one difficulty or issue. The judgement may have little support."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points about gene therapy, with little or no evaluation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A recessive allele\n(b) The faulty allele gives a CFTR protein that does not transport chloride ions out of the cells properly. As a result, less water moves out by osmosis, and the mucus becomes thick and sticky.\n(c) Somatic gene therapy changes cells in the body of the patient, so the change is not inherited. Germ line gene therapy changes gametes or an early embryo, so every cell carries the change and it is passed on to children.\n(d) Cystic fibrosis is a good candidate for gene therapy, because it is caused by a fault in one gene, and the faulty allele is recessive. The aim is to add a working copy of the CFTR gene to the cells that line the airways. One working copy is enough for a cell to make the normal protein, so the faulty allele does not have to be removed.\n\nThe gene needs a vector to carry it into the cells. Harmless viruses enter cells easily, so they are efficient. However, the immune system may recognise the virus and cause inflammation, and repeat doses then become less effective. With some viruses there is also a small risk that the gene is inserted in the wrong place and triggers cancer. Liposomes are tiny droplets of fat that fuse with the cell membrane. They are safer, but far fewer cells take up the gene. Both can be breathed in from a nebuliser, which takes the gene directly to the lungs.\n\nEven when it works, the effect does not last. The cells that line the airways are constantly replaced, so the treatment has to be repeated. It also treats only the lungs, and does nothing for the pancreas and digestive system.\n\nThere are fewer ethical objections to somatic therapy than to germ line therapy, because the change is not passed on to children. It can be seen as similar to any other treatment. There are still concerns about the risks to people who take part in trials, especially children who cannot give full consent. The cost is high, but so is the cost of a lifetime of physiotherapy, antibiotics and hospital care.\n\nOverall, somatic gene therapy could improve the lives of patients, but the problems of delivery and of short-lived effects mean that it cannot yet replace existing treatments. Drugs that improve the action of the faulty protein already help many patients, so gene therapy would have to do better than these to justify its cost."
+  },
+  {
+   "stem": "DNA from the scene of a crime is compared with DNA from three suspects. The table shows the lengths of the fragments that were found.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State the purpose of the polymerase chain reaction (PCR), and name the type of enzyme that it uses.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Why is the DNA heated to about 95 °C at the start of each cycle?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Describe what happens in the rest of the cycle, when the mixture is cooled to about 55 °C and then heated to about 72 °C.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Calculate the number of molecules that are made from one molecule of DNA after ten cycles.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "What property of the DNA fragments makes them move towards the positive electrode?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Describe how a genetic fingerprint is made from a sample of DNA after it has been copied, and explain why the bands are at different positions.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(g)",
+     "text": "Which suspect matches the sample from the scene of the crime?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Why could this evidence be unsafe if the suspect had an identical twin?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "Suggest two other reasons why a DNA match might not prove that the suspect committed the crime.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "To make many copies of a piece of DNA [1]",
+      "Heat-stable DNA polymerase, or Taq polymerase [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "To break the hydrogen bonds and separate the strands [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "At 55 °C, primers bind to complementary sequences on each strand [1]",
+      "At 72 °C, DNA polymerase works at its best temperature [1]",
+      "and adds nucleotides to make a complementary strand [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "2¹⁰ = 1024 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2^10",
+       "right": "1024",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "They are negatively charged [1]",
+      "Accept the negative charge on the phosphate groups."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 5,
+     "guidance": [
+      "Restriction enzymes cut the DNA into fragments [1]",
+      "The fragments are placed in wells in a gel, and a voltage is applied [1]",
+      "Smaller fragments move further, or faster, through the gel [1]",
+      "The bands are made visible with a dye or a labelled probe [1]",
+      "People have different numbers of repeated sequences, so their fragments have different lengths [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Suspect 2 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "Identical twins have the same DNA [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: the suspect may have been there at another time; the sample could be contaminated; the DNA could have been carried there by another person; samples could be mixed up; too few bands were compared [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) PCR makes many copies of a small sample of DNA. It uses a DNA polymerase that is stable at high temperatures.\n(b) To separate the two strands by breaking the hydrogen bonds between them\n(c) At about 55 °C, short primers bind to the complementary sequences at the ends of the section to be copied. At about 72 °C, the polymerase works fastest and adds nucleotides to the primers, so a new complementary strand is made on each template.\n(d) 2¹⁰ = 1024\n(e) Their negative charge\n(f) Restriction enzymes are used to cut the DNA into fragments. The fragments are loaded into wells at one end of a gel, and a voltage is applied across it. The DNA moves towards the positive electrode, and smaller fragments move further in the same time. A fluorescent dye or a labelled probe makes the bands visible. Different people have different numbers of repeated base sequences between the points where the DNA is cut, so the lengths of their fragments, and the positions of the bands, are different.\n(g) Suspect 2\n(h) Identical twins have the same DNA, so both would give the same bands.\n(i) The suspect may have visited the place on another day, or the sample may have been contaminated in the laboratory.",
+   "tables": [
+    {
+     "caption": "Lengths of DNA fragments (base pairs)",
+     "columns": [
+      "Sample",
+      "Band 1",
+      "Band 2",
+      "Band 3",
+      "Band 4"
+     ],
+     "rows": [
+      [
+       "Scene of the crime",
+       "900",
+       "640",
+       "410",
+       "150"
+      ],
+      [
+       "Suspect 1",
+       "900",
+       "580",
+       "410",
+       "220"
+      ],
+      [
+       "Suspect 2",
+       "900",
+       "640",
+       "410",
+       "150"
+      ],
+      [
+       "Suspect 3",
+       "760",
+       "640",
+       "300",
+       "150"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define the term stem cell.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Compare embryonic stem cells with adult stem cells in terms of the types of cell that they can form.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Name a source of adult stem cells.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "What are induced pluripotent stem cells made from?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Explain one benefit of using induced stem cells from the patient instead of cells from a donor.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Describe how nuclear transfer is used to make a cloned embryo of an adult sheep.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Discuss one argument for and one argument against the use of embryonic stem cells in research.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "Give one established medical use of stem cells.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "An unspecialised cell [1]",
+      "that can divide many times and can become specialised, or differentiate, into other types of cell [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Embryonic: can form all, or almost all, types of body cell [1]",
+      "Adult: can form only a limited range of types [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: bone marrow; skin; brain; blood [1]",
+      "Accept umbilical cord blood."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Specialised body cells, or adult cells such as skin cells, that are reprogrammed [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "The cells are genetically identical to those of the patient [1]",
+      "so they are less likely to be rejected by the immune system [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "The nucleus is removed from an egg cell [1]",
+      "and replaced by the nucleus of a body cell from the adult sheep, then an electric shock makes it divide [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "For: they could lead to treatments for serious conditions, or the embryos are spare and would be destroyed [1]",
+      "Against: an embryo is destroyed, and some people believe that it is a human life that cannot give consent [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "Bone marrow transplants to treat leukaemia [1]",
+      "Accept skin grafts for burns."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) A stem cell is an unspecialised cell that can keep dividing and can differentiate into specialised types of cell.\n(b) Embryonic stem cells can form almost any type of cell in the body. Adult stem cells can form only a limited range, for example different types of blood cell.\n(c) Bone marrow\n(d) Ordinary body cells, such as skin cells, that have been reprogrammed\n(e) The cells carry the same antigens as the other cells of the patient, so the immune system does not reject them.\n(f) The nucleus is removed from an egg cell. The nucleus of a body cell from the adult sheep is put into the empty egg, and a small electric shock starts cell division.\n(g) The research could lead to treatments for conditions such as Parkinson's disease, and it often uses spare embryos from fertility treatment. On the other hand, some people believe that an embryo is a human life from fertilisation, so it is wrong to destroy one.\n(h) A bone marrow transplant for a patient with leukaemia"
+  }
+ ]
+}

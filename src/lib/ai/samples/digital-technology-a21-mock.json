@@ -1,0 +1,1097 @@
+{
+ "subject": "ccea-digital-technology",
+ "unit": "A2 1",
+ "kind": "mock",
+ "marks": 150,
+ "minutes": 150,
+ "plan": {
+  "title": "Information Systems: practice paper",
+  "instructions": [
+   "Answer all six questions.",
+   "The quality of your written communication is assessed in the parts worth 6 marks that ask you to discuss, evaluate or explain."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 9,
+      "topic": "Networks",
+      "commandWord": "Compare",
+      "focus": "Star, bus and mesh topologies for an office"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Networks",
+      "commandWord": "Compare",
+      "focus": "Peer-to-peer and server-based networks"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Networks",
+      "commandWord": "Describe",
+      "focus": "Roles of addresses on a network"
+     },
+     {
+      "label": "(d)",
+      "marks": 6,
+      "topic": "Networks",
+      "commandWord": "Evaluate",
+      "focus": "Wireless access for an office"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Protocols and transmission",
+      "commandWord": "State",
+      "focus": "Purpose of a protocol"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Protocols and transmission",
+      "commandWord": "Explain",
+      "focus": "Purpose of layers in a network model"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Protocols and transmission",
+      "commandWord": "Describe",
+      "focus": "Collision handling on Ethernet"
+     },
+     {
+      "label": "(d)",
+      "marks": 8,
+      "topic": "Protocols and transmission",
+      "commandWord": "Compare",
+      "focus": "Copper cable and optical fibre"
+     },
+     {
+      "label": "(e)",
+      "marks": 6,
+      "topic": "Protocols and transmission",
+      "commandWord": "Explain",
+      "focus": "Error detection with parity and checksums"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Databases",
+      "commandWord": "Explain",
+      "focus": "Problems with unnormalised data"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Databases",
+      "commandWord": "Write",
+      "focus": "Second and third normal form tables"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Databases",
+      "commandWord": "Define",
+      "focus": "Third normal form"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Databases",
+      "commandWord": "Describe",
+      "focus": "Relationships between hire tables"
+     },
+     {
+      "label": "(e)",
+      "marks": 4,
+      "topic": "Databases",
+      "commandWord": "Write",
+      "focus": "Select query with a condition and an order"
+     },
+     {
+      "label": "(f)",
+      "marks": 5,
+      "topic": "Databases",
+      "commandWord": "Write",
+      "focus": "Query that joins two tables"
+     },
+     {
+      "label": "(g)",
+      "marks": 4,
+      "topic": "Databases",
+      "commandWord": "Describe",
+      "focus": "Contents of a data dictionary"
+     },
+     {
+      "label": "(h)",
+      "marks": 3,
+      "topic": "Databases",
+      "commandWord": "Explain",
+      "focus": "Referential integrity"
+     },
+     {
+      "label": "(i)",
+      "marks": 5,
+      "topic": "Databases",
+      "commandWord": "Explain",
+      "focus": "Benefits of a relational database over files"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Artificial intelligence and expert systems",
+      "commandWord": "Describe",
+      "focus": "The Turing test"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Artificial intelligence and expert systems",
+      "commandWord": "Describe",
+      "focus": "Parts of an expert system"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Artificial intelligence and expert systems",
+      "commandWord": "Explain",
+      "focus": "Fuzzy logic in a heating system"
+     },
+     {
+      "label": "(d)",
+      "marks": 9,
+      "topic": "Artificial intelligence and expert systems",
+      "commandWord": "Discuss",
+      "focus": "Neural network for screening X-ray images"
+     },
+     {
+      "label": "(e)",
+      "marks": 6,
+      "topic": "Natural language and robotics",
+      "commandWord": "Explain",
+      "focus": "Stages of voice recognition"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Mobile technologies",
+      "commandWord": "Discuss",
+      "focus": "Location services for a delivery company"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Mobile technologies",
+      "commandWord": "Describe",
+      "focus": "Wireless transmission technologies"
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Data mining and cloud computing",
+      "commandWord": "Evaluate",
+      "focus": "Cloud storage for a small business"
+     },
+     {
+      "label": "(d)",
+      "marks": 6,
+      "topic": "Data mining and cloud computing",
+      "commandWord": "Explain",
+      "focus": "Data mining by a supermarket"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Legal and ethical considerations",
+      "commandWord": "Discuss",
+      "focus": "Monitoring employees online"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Legal and ethical considerations",
+      "commandWord": "State",
+      "focus": "Offences under computer misuse law"
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Legal and ethical considerations",
+      "commandWord": "Evaluate",
+      "focus": "Automated decisions on loan applications"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Legal and ethical considerations",
+      "commandWord": "Explain",
+      "focus": "Copyright and licences for software"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A firm of solicitors is setting up a network for 25 computers in a new office. Compare the star, bus and mesh topologies as options for this network, and recommend one.",
+     "marks": 9,
+     "answerLines": 18
+    },
+    {
+     "label": "(b)",
+     "text": "Compare a peer-to-peer network with a server-based network. Refer to security and to backup.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Describe the difference between an IP address and a MAC address, and state the purpose of a router.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "The solicitors are considering wireless access instead of cables for all 25 computers. Evaluate this proposal.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 9,
+     "guidance": [
+      "Star: each device has its own cable to a central switch [1]",
+      "A fault in one cable affects only one device [1]",
+      "but the whole network fails if the switch fails [1]",
+      "Bus: all devices share one main cable, so it is cheap and uses little cable [1]",
+      "but a break in the main cable stops the network, or collisions make it slow when it is busy [1]",
+      "Mesh: devices are joined to several others, so there are many routes for data [1]",
+      "which makes it very reliable, but the cost and amount of cable are high [1]",
+      "Recommends star [1]",
+      "with a reason that suits the firm, such as reliable, easy to add computers and reasonable cost [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Peer-to-peer: all computers have equal status and share their own files, but server-based: a central server provides services to clients [1]",
+      "Peer-to-peer is cheaper and simpler to set up [1]",
+      "Security: controlled centrally on a server by accounts and permissions, but separately on each peer [1]",
+      "Backup: files on a server can be backed up together, but each user of a peer-to-peer network must back up their own files [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "IP address: a logical address that identifies a device on a network, and it can change [1]",
+      "MAC address: a physical address that is given to the network interface when it is made, and is unique [1]",
+      "A router connects different networks [1]",
+      "and uses IP addresses to send packets along a suitable route [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Benefits: no need to install cables to each desk, so the cost and disruption of installation are lower.",
+      "Staff can use laptops in meeting rooms, and new devices can be added easily.",
+      "Visitors can be given access through a separate guest network.",
+      "Drawbacks: bandwidth is shared, so speed falls when many people are using it.",
+      "Signals are weakened by walls and distance, and other equipment causes interference.",
+      "Signals can be intercepted outside the building, so strong encryption, such as WPA3, and good passwords are needed.",
+      "Solicitors hold confidential data about clients, so security is especially important.",
+      "Cables give a faster and more consistent connection.",
+      "Judgement: cables for desktop computers, with wireless for laptops and visitors, on separate networks."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Evaluates the proposal, with benefits and drawbacks that are linked to a firm of solicitors, including security, and reaches a judgement that is supported. The answer is well organised, and technical terms are used accurately."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Gives benefits and drawbacks of wireless access, with some link to the firm. The judgement may be simple."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points about wireless networks, with little evaluation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) In a star topology, each computer has its own cable to a central switch. If one cable is damaged, only one computer is affected, and it is easy to add another. The weakness is that the whole network stops if the switch fails.\n\nIn a bus topology, every computer is connected to one main cable. This uses the least cable, so it is cheap to install. However, a break in the main cable stops the network, and with 25 computers there would be many collisions, so it would be slow at busy times.\n\nIn a mesh topology, each device is connected to several others, so data can take another route if one link fails. This is very reliable, but the amount of cable and the number of connections make it expensive and hard to manage in an office.\n\nI recommend the star. It is reliable and fast enough for 25 users, new computers can be added without disturbing the others, and the cost is reasonable. The firm could keep a spare switch in case of failure.\n(b) In a peer-to-peer network, all of the computers have equal status and share files directly, so it is cheap and simple. In a server-based network, a central server stores files and provides services. Security is controlled centrally on the server through user accounts and permissions, but on a peer-to-peer network each user sets the security of their own computer. Files on a server can be backed up together every night, but each user of a peer-to-peer network has to remember to back up their own files.\n(c) An IP address is a logical address that identifies a device on a network, and it may change when the device joins another network. A MAC address is built into the network interface by the manufacturer and is unique. A router connects networks together. It reads the destination IP address of each packet and sends it along a suitable route.\n(d) Wireless access would save the cost of running cables to 25 desks, and there would be less disruption when the office is fitted out. Staff could carry laptops to meetings and stay connected, and new computers could be added without any building work.\n\nHowever, all of the devices in one area share the same bandwidth, so the network would slow down when many staff open large documents at the same time. Walls and other equipment may weaken the signal, so some desks could have a poor connection. A cable gives each computer a fast connection that does not vary.\n\nSecurity is the most serious concern. Radio signals pass through walls, so a person outside the building could try to intercept them. Solicitors hold confidential information about their clients, and a leak would damage the firm and break the law on data protection. Strong encryption and passwords that are changed regularly would reduce this risk, but would not remove it.\n\nI would not recommend wireless for everything. The firm should use cables for the computers on desks and provide encrypted wireless access for laptops, with a separate network for visitors."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State what is meant by a protocol, and give one item that a protocol could specify.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why network communication is divided into layers, as in the OSI model, and describe the role of the transport layer, the network layer and the data link layer.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "Describe how Ethernet devices that share a cable detect and deal with collisions.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "A college must connect two buildings that are 400 m apart. Compare unshielded twisted pair copper cable with optical fibre for this link. Recommend one, and justify your choice.",
+     "marks": 8,
+     "answerLines": 16
+    },
+    {
+     "label": "(e)",
+     "text": "Explain how a parity bit and a checksum are used to detect errors in transmission, and explain the limits of each method.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "A set of rules for communication between devices [1]",
+      "Any one from: speed of transmission; error checking; format of the data; how a connection starts and ends [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Each layer has its own task, so a complex problem is broken into smaller parts.",
+      "Layers can be developed, tested or replaced separately, as long as the interface with the next layer stays the same.",
+      "It allows equipment from different manufacturers to work together.",
+      "It is easier to find faults.",
+      "Data passes down the layers at the sender, and each layer adds a header, then up the layers at the receiver.",
+      "Transport layer: splits data into segments, puts them back in order, and handles errors and flow from end to end (TCP).",
+      "Network layer: adds IP addresses and chooses a route for packets (IP, routers).",
+      "Data link layer: sends frames between two devices on the same link, with MAC addresses and error detection (Ethernet, switches)."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Explains clearly why layers are used and describes the role of all three layers accurately. The answer is well organised, and technical terms are used accurately."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Gives at least one reason for layers and describes two of the layers, with some errors or missing detail."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points about layers or protocols, with little explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "A device listens to check that the cable is free before it sends data [1]",
+      "If two devices send at the same time, their signals collide, and the devices detect this [1]",
+      "Both stop sending, and send a jam signal [1]",
+      "Each waits for a random time and then tries again [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 8,
+     "guidance": [
+      "Copper carries data as electrical signals, but fibre carries it as light [1]",
+      "Copper runs are limited to about 100 m before the signal must be boosted [1]",
+      "Fibre works over many kilometres, so 400 m needs no repeater [1]",
+      "Fibre has a much higher bandwidth [1]",
+      "Copper is affected by electrical interference, but fibre is not [1]",
+      "Fibre is harder to tap, so it is more secure [1]",
+      "Copper is cheaper and easier to install and join [1]",
+      "Recommends fibre, because the distance is too great for copper and many users will share the link [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Parity: an extra bit is added to each byte so that the number of 1s is even (even parity) or odd (odd parity).",
+      "The receiver counts the 1s. If the total is wrong, there is an error, and the data is sent again.",
+      "Example: 1011001 has four 1s, so the even parity bit is 0.",
+      "Limit: if two bits change, the parity is still correct, so the error is not found.",
+      "Parity does not show which bit is wrong.",
+      "Checksum: the sender carries out a calculation on a block of data and sends the result with the block.",
+      "The receiver repeats the calculation and compares the two results.",
+      "If they differ, the block is sent again.",
+      "Limit: different errors can sometimes cancel out and give the same checksum, although this is less likely.",
+      "The checksum itself may be changed.",
+      "A checksum finds errors in a whole block, with a small amount of extra data."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Explains accurately how both methods work, with an example or clear detail, and gives a correct limit of each one. The answer is well organised, and technical terms are used accurately."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Explains one method well, or both with some detail missing. At least one limit is given."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points about error detection, with little explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A protocol is a set of rules that devices follow when they communicate. It may specify how errors are checked.\n(b) Communication between computers is a complex task. A layered model breaks it into smaller parts, each with its own job. One layer can be changed without changing the others, as long as it still passes data to the next layer in the agreed way. For example, an office can change from cables to wireless without new versions of its web browsers. Layers also help equipment from different manufacturers to work together, and make faults easier to find.\n\nAt the sender, the data passes down through the layers, and each one adds its own header. The transport layer splits the data into segments and numbers them. At the other end it puts them back in order and asks for any that are missing to be sent again. TCP works at this layer.\n\nThe network layer adds the source and destination IP addresses and chooses a route across the networks. Routers work at this layer. The data link layer sends the data in frames from one device to the next on the same link. It uses MAC addresses and checks each frame for errors.\n(c) A device first listens to find out whether the cable is free. If it is, the device sends its data and keeps listening. If another device sends at the same time, the signals collide and both devices detect the change. They stop, send a jam signal so that all devices know about the collision, and wait for a random time before they try again.\n(d) Copper cable carries data as electrical signals, but optical fibre carries it as pulses of light. This leads to several differences. Unshielded twisted pair works only up to about 100 m before the signal has to be boosted, so a 400 m link would need several repeaters outdoors. Fibre can carry data for many kilometres without this.\n\nFibre also has a much higher bandwidth, which matters because everyone in the second building will share the link. It is not affected by electrical interference from machines or lightning, and it is very difficult to tap, so it is more secure.\n\nThe advantages of copper are that the cable and connectors are cheaper, and that it is easier to join and repair. These matter within a building, but not here. I recommend optical fibre, because the distance is too great for copper and the college will need more bandwidth in the future.\n(e) A parity bit is an extra bit that is added to each byte. With even parity, it is set so that the total number of 1s is even. For example, 1011001 contains four 1s, so the parity bit is 0. The receiver counts the 1s in each byte that arrives. If the total is odd, at least one bit has changed, and the byte is sent again. The limit is that two changes in the same byte cancel out. The number of 1s is still even, so the error is not found. Parity also does not show which bit is wrong.\n\nA checksum is used for a block of data. The sender carries out a calculation on all of the bytes in the block and sends the result with it. The receiver carries out the same calculation and compares the two results. If they are different, the receiver asks for the block to be sent again. This finds many errors that parity would miss, including two changes in one byte. It can still fail if two errors happen to cancel out in the calculation, for example if one byte increases by 1 and another decreases by 1 in a simple total."
+  },
+  {
+   "stem": "A company hires out equipment. It stores its records in one table, and part of this is shown.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain two problems that could arise because of the way that the data is stored in the table.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Write the data in third normal form as four tables. Use the form TABLE (key, field, field), and show each primary key and foreign key.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Define third normal form.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Describe the relationships between the four tables, including the type of each relationship.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Write an SQL statement to list the names and daily rates of all items in the EQUIPMENT table with a daily rate of less than £20. The most expensive item should come first.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(f)",
+     "text": "Write an SQL statement to list the HireID, HireDate and customer Name for every hire on or after 1 March 2026.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(g)",
+     "text": "Describe what is held in the data dictionary of a database, and give an example from the EQUIPMENT table.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(h)",
+     "text": "Explain what is meant by referential integrity, with an example from the hire company.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(i)",
+     "text": "Explain the benefits to the hire company of a relational database instead of separate spreadsheets for each branch.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Data is repeated, for example the name and phone number of customer C104 [1]",
+      "If the phone number changes, every row must be changed, or the data becomes inconsistent [1]",
+      "Details of an item of equipment cannot be stored until it has been hired [1]",
+      "If the only hire of an item is deleted, the details of the item are lost [1]",
+      "Accept other problems that are explained with an example from the table."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "CUSTOMER (CustomerID, Name, Phone) with CustomerID as the primary key [1]",
+      "EQUIPMENT (ItemID, Item, DailyRate) with ItemID as the primary key [1]",
+      "HIRE (HireID, CustomerID, HireDate) with HireID as the primary key and CustomerID as a foreign key [1]",
+      "HIREITEM (HireID, ItemID, Days) with HireID and ItemID as a composite primary key, and each as a foreign key [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "It is in second normal form [1]",
+      "and no non-key field depends on another non-key field, or there are no transitive dependencies [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "CUSTOMER to HIRE is one to many [1]",
+      "HIRE to HIREITEM is one to many [1]",
+      "EQUIPMENT to HIREITEM is one to many [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 4,
+     "guidance": [
+      "SELECT Item, DailyRate [1]",
+      "FROM EQUIPMENT [1]",
+      "WHERE DailyRate < 20 [1]",
+      "ORDER BY DailyRate DESC [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 5,
+     "guidance": [
+      "SELECT HIRE.HireID, HIRE.HireDate, CUSTOMER.Name [1]",
+      "FROM HIRE, with CUSTOMER included by a join or in the list of tables [1]",
+      "ON or WHERE with HIRE.CustomerID = CUSTOMER.CustomerID [2]",
+      "HireDate >= the date, with a correct date format such as quotes [1]",
+      "In the third line, give one mark for the two fields and one for the equals comparison."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 4,
+     "guidance": [
+      "It holds data about the structure of the database, or metadata [1]",
+      "such as table names, field names, data types and lengths [1]",
+      "and keys, relationships and validation rules [1]",
+      "Example: DailyRate is a currency, or decimal, field that must be greater than 0 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 3,
+     "guidance": [
+      "Every value of a foreign key must match a primary key in the related table [1]",
+      "so a hire cannot be added for a customer who does not exist [1]",
+      "and a customer who has hires cannot be deleted without dealing with those hires [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 5,
+     "guidance": [
+      "Less duplicated data, so less storage and less typing [1]",
+      "Data is consistent, because each fact is stored once [1]",
+      "Several branches can use the same up-to-date data at the same time [1]",
+      "Queries can combine data from different tables quickly, for example to find items that are available [1]",
+      "Access rights can control what each member of staff can see or change [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The name and phone number of customer C104 are stored more than once. If the customer changes their number and only one row is updated, the data will be inconsistent. There is also a problem when rows are deleted. If hire H502 is removed, the only record of the wood chipper and its daily rate is lost.\n(b) CUSTOMER (CustomerID, Name, Phone). The primary key is CustomerID.\nEQUIPMENT (ItemID, Item, DailyRate). The primary key is ItemID.\nHIRE (HireID, CustomerID, HireDate). The primary key is HireID, and CustomerID is a foreign key.\nHIREITEM (HireID, ItemID, Days). The primary key is HireID with ItemID, and both are also foreign keys.\n(c) A table is in third normal form if it is in second normal form and no non-key field depends on another non-key field.\n(d) One customer can have many hires, so CUSTOMER to HIRE is one to many. One hire can include many items, so HIRE to HIREITEM is one to many. One item can be part of many hires over time, so EQUIPMENT to HIREITEM is also one to many.\n(e) SELECT Item, DailyRate\nFROM EQUIPMENT\nWHERE DailyRate < 20\nORDER BY DailyRate DESC;\n(f) SELECT HIRE.HireID, HIRE.HireDate, CUSTOMER.Name\nFROM HIRE INNER JOIN CUSTOMER\nON HIRE.CustomerID = CUSTOMER.CustomerID\nWHERE HIRE.HireDate >= '2026-03-01';\n(g) A data dictionary holds data about the database itself. For each table it lists the fields, with the data type and length of each one, and it records keys, relationships and validation rules. For example, it would show that DailyRate in the EQUIPMENT table is a currency field with a rule that the value must be greater than 0.\n(h) Referential integrity means that every foreign key value must match a primary key value in the related table. A hire could not be added with customer C999 if there is no such customer. A customer who still has hires could not be deleted, because their hires would then refer to a record that does not exist.\n(i) Each fact is stored only once, so there is less typing and less wasted storage. When a daily rate changes, it is changed in one place and all branches see the same value, so the data stays consistent. Staff in every branch can use the same up-to-date data at the same time, for example to find out whether an item is free at another branch. Queries can combine tables quickly to answer questions that would take hours with spreadsheets. The company can also give each member of staff only the access that they need.",
+   "tables": [
+    {
+     "caption": "Part of the hire records",
+     "columns": [
+      "HireID",
+      "HireDate",
+      "CustomerID",
+      "Name",
+      "Phone",
+      "Items hired"
+     ],
+     "rows": [
+      [
+       "H501",
+       "02/03/2026",
+       "C104",
+       "R Quinn",
+       "555 0142",
+       "E12 Cement mixer, £18 a day, 3 days; E07 Ladder, £6 a day, 3 days"
+      ],
+      [
+       "H502",
+       "04/03/2026",
+       "C087",
+       "S Mullan",
+       "555 0199",
+       "E31 Wood chipper, £45 a day, 1 day"
+      ],
+      [
+       "H503",
+       "09/03/2026",
+       "C104",
+       "R Quinn",
+       "555 0142",
+       "E07 Ladder, £6 a day, 5 days"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how the Turing test is carried out, and what the result is meant to show.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Describe the purpose of the knowledge base, the inference engine, the user interface and the explanation facility in an expert system.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Explain what is meant by fuzzy logic, and how it could improve the control of a heating system.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "A hospital plans to use a neural network to look for early signs of lung disease in X-ray images. Discuss how the network would be trained and used, and the benefits and risks for patients.",
+     "marks": 9,
+     "answerLines": 18
+    },
+    {
+     "label": "(e)",
+     "text": "Explain how a voice recognition system converts speech into text, and explain two reasons why it may make mistakes.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "A person asks questions by text to a human and to a computer that they cannot see [1]",
+      "Both reply by text [1]",
+      "The person has to decide which is the computer [1]",
+      "If they cannot tell reliably, the computer is said to show intelligence [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Knowledge base: stores facts and rules from human experts [1]",
+      "Inference engine: applies the rules to the facts from the user to reach a conclusion [1]",
+      "User interface: allows the user to enter information and see the results [1]",
+      "Explanation facility: shows how or why a conclusion was reached [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Ordinary logic has only two values, true and false [1]",
+      "Fuzzy logic allows degrees of truth between 0 and 1, such as \"quite cold\" [1]",
+      "The heating can be set to a level that depends on how cold it is [1]",
+      "instead of just switching on and off, so the temperature is steadier or less energy is wasted [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 9,
+     "guidance": [
+      "A neural network has layers of connected nodes, with weights on the connections [1]",
+      "It is trained with a large set of images that experts have already labelled [1]",
+      "The weights are adjusted until its output matches the labels [1]",
+      "It is then tested with images that it has not seen before [1]",
+      "Benefit: it can check many images quickly and does not become tired, so disease may be found earlier [1]",
+      "Benefit: doctors have more time for patients or for difficult cases [1]",
+      "Risk: if the training images do not represent all groups of patients, it may be less accurate for some of them [1]",
+      "Risk: it cannot easily explain its decisions, or it is not clear who is responsible for a mistake [1]",
+      "Judgement, such as that it should support a doctor and not replace one [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "A microphone changes the sound into an analogue electrical signal.",
+      "An analogue-to-digital converter samples the signal and changes it to digital data.",
+      "Background noise is filtered out.",
+      "The data is split into very short sections, which are matched with phonemes, the basic sounds of a language.",
+      "Phonemes are combined and compared with a dictionary of words.",
+      "A language model uses grammar and context to choose the most likely words.",
+      "The text is displayed, and the user can correct it, which helps the system to learn.",
+      "Mistakes: background noise, accents or speech problems, homophones such as \"there\" and \"their\", words that are not in the dictionary, and words that run together."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Explains the main stages in the correct order, including conversion to digital data, matching with phonemes and words and the use of context, and explains two causes of mistakes. The answer is well organised, and technical terms are used accurately."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Explains some of the stages, with some detail missing, and gives at least one cause of mistakes."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points about voice recognition, with little explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A person sits in a separate room and types questions to two participants. One is a human and the other is a computer, and both reply in text. After a time, the person has to say which one is the computer. If they cannot tell them apart reliably, the computer is said to have passed the test and to show intelligent behaviour.\n(b) The knowledge base stores the facts and rules that have been collected from human experts. The inference engine applies these rules to the information that the user gives and works out a conclusion. The user interface asks questions and displays the results. The explanation facility shows the user which rules led to the conclusion.\n(c) Ordinary logic has only two values, so a room is either cold or not cold. Fuzzy logic allows degrees of truth between 0 and 1, so a room can be \"slightly cold\" with a value of 0.3. A heating system that uses fuzzy logic could run at low power when the room is slightly cold and at high power when it is very cold. This keeps the temperature steadier than a system that only switches on and off, and it wastes less energy.\n(d) A neural network is made of layers of connected nodes, and each connection has a weight. To train it, the hospital would need thousands of X-ray images that experts have already labelled as healthy or showing disease. The network makes a prediction for each image, and the weights are adjusted to reduce the errors. When its results are good enough, it is tested with images that it has not seen before.\n\nThe benefits could be large. The network can check an image in seconds and never becomes tired, so early signs that a busy doctor might miss could be found. It could sort the images so that the most urgent ones are seen first, and doctors would have more time for patients.\n\nThere are also risks. If most of the training images came from older men, for example, the network might be less accurate for young women. A false negative could delay treatment, and a false positive would cause worry and unnecessary tests. A neural network also cannot easily explain how it reached a result, so it is not clear who is responsible when it is wrong.\n\nThe network should therefore be used to support doctors. It could highlight areas of concern, but a doctor should make the final decision.\n(e) The microphone changes the sound of the voice into an analogue electrical signal. This is sampled by an analogue-to-digital converter, which turns it into digital data, and software removes as much background noise as possible.\n\nThe data is divided into very short sections. The system compares each section with stored patterns to identify phonemes, which are the basic sounds of a language. It then joins the phonemes and compares them with a dictionary to find words that match. Several words may be possible, so a language model uses the grammar and the words on either side to choose the most likely one. The text is then displayed.\n\nMistakes happen for several reasons. If the speaker has a strong accent, the sounds may not match the stored patterns, so the wrong phonemes are chosen. Some words sound the same but have different meanings, such as \"there\" and \"their\", and the system must guess from the context. Background noise can also hide part of a word."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A delivery company uses the location services on the phones of its drivers to track them throughout the day. Discuss the benefits of this to the company and the concerns that the drivers may have.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Describe the main features of 5G and of Bluetooth, and give a suitable use of each one.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "A small firm of architects stores its drawings on a server in its office. It is considering moving them to a public cloud service. Evaluate this move.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(d)",
+     "text": "Explain what is meant by data mining, and explain how a supermarket could use it with the data from its loyalty cards. Include one risk to customers.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Location is found by GPS satellites, mobile phone masts and nearby wireless networks.",
+      "Company benefits: the nearest driver can be sent to an urgent collection.",
+      "Customers can be told when a parcel will arrive.",
+      "Routes can be planned to avoid traffic, which saves fuel and time.",
+      "Evidence of deliveries, and help if a driver is in difficulty or a van is stolen.",
+      "Concerns: loss of privacy, especially during breaks or after work if the phone is not switched off.",
+      "Pressure, stress or unsafe driving if every delay is recorded.",
+      "Use of data for discipline without context.",
+      "Data could be stolen or misused.",
+      "Battery use, and errors in the location in cities or in rural areas with a poor signal.",
+      "The company should have a clear policy, collect only what is needed and delete it after a time."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Discusses several benefits to the company and several concerns of the drivers, with clear links to the situation, and gives a balanced view. The answer is well organised, and technical terms are used accurately."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Gives benefits and concerns, with some development. One side may be stronger than the other."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points, with little discussion."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "5G: a mobile phone network with high speed and low delay over a wide area [1]",
+      "Suitable use, such as streaming video or connecting vehicles on the move [1]",
+      "Bluetooth: short range, about 10 m, and low power [1]",
+      "Suitable use, such as connecting headphones or a watch to a phone [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Benefits: no need to buy, maintain or replace a server.",
+      "Storage can be increased or reduced as projects change, and the firm pays for what it uses.",
+      "Staff can open drawings from a building site or from home.",
+      "The provider makes backups in several places, so data survives a fire or theft at the office.",
+      "Drawbacks: a fast, reliable internet connection is essential, and large drawings may be slow to open.",
+      "Monthly fees continue, and prices may rise.",
+      "The firm depends on the provider, and it may be difficult to move to another one.",
+      "Security: data is held by another company, possibly in another country, so data protection must be checked.",
+      "Providers usually have stronger security than a small firm can afford.",
+      "Judgement: suitable if the connection is fast, with a local copy of current work."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Evaluates the move, with benefits and drawbacks that are linked to a small firm of architects, and reaches a judgement that is supported. The answer is well organised, and technical terms are used accurately."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Gives benefits and drawbacks of cloud storage, with some link to the firm. The judgement may be simple."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points about cloud storage, with little evaluation."
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Data mining: analysing very large sets of data to find patterns and relationships that were not known before.",
+      "It uses statistics and artificial intelligence, often on data held in a data warehouse.",
+      "Loyalty cards record who buys what, when, where and how often.",
+      "Association: items that are often bought together can be placed near each other or offered together.",
+      "Grouping of customers with similar habits, so that offers can be aimed at them.",
+      "Prediction of demand, for example more ice cream in hot weather, so there is less waste.",
+      "Finding customers who are likely to leave, and sending them vouchers.",
+      "Risks: loss of privacy, sensitive facts such as an illness or a pregnancy could be worked out, data could be sold or stolen, and customers may be persuaded to spend more."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Explains data mining accurately, gives at least two developed uses by the supermarket and explains a risk to customers. The answer is well organised, and technical terms are used accurately."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Explains data mining in simple terms, with at least one use that suits a supermarket. The risk may not be developed."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points about data or loyalty cards, with little explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The company gains a great deal from knowing where its drivers are. It can send the nearest driver to an urgent collection, and it can tell customers when to expect a parcel. Software can plan routes that avoid traffic, which saves fuel. If a van breaks down or is stolen, it can be found quickly.\n\nDrivers may see it differently. They are watched all day, and they may feel that they are not trusted. If every stop is recorded, a driver could be criticised for a delay that was caused by roadworks or by helping a customer, and some may drive too fast to avoid this. If the phone also belongs to the driver, the company could even see where they go after work. Location data shows a lot about a person, so there would be serious harm if it were stolen.\n\nThe benefits are real, but the company must use the data fairly. It should tell drivers exactly what is collected and why, switch off tracking during breaks and outside working hours, and delete the data when it is no longer needed.\n(b) 5G is a mobile phone technology that gives high speeds and a very short delay over a wide area. It is suitable for streaming video on the move. Bluetooth has a short range, usually about 10 m, and uses very little power. It is suitable for connecting wireless headphones to a phone.\n(c) The main benefit is that the firm would no longer have to buy, repair and replace a server, which is expensive for a small business. It would pay for the storage that it uses, and could increase it during a large project. Staff could open the latest drawings on a building site, and there would be no confusion about versions. The provider also keeps copies in several places, so the work would survive a fire or a burglary at the office.\n\nThere are drawbacks. If the internet connection fails, nobody can work, and architects use very large files that could be slow to open. The monthly fee never ends and may increase, and it could be difficult to move thousands of drawings to another provider later. The drawings would also be held by another company, perhaps in another country, so the firm must check that this meets its duties to clients and the law on data protection. However, a large provider probably has better security than a small office.\n\nOn balance, the move is worthwhile if the office has a fast connection. The firm should keep a local copy of current projects, so that it can carry on during a fault.\n(d) Data mining means using software to search very large sets of data for patterns that were not known before. It uses statistics and artificial intelligence, and people would not be able to find the same patterns by hand.\n\nEach time that a customer uses a loyalty card, the supermarket records what they bought, when and where. Data mining can show that customers who buy fresh pasta often buy a certain cheese, so the shop can place the two together or offer them as a deal. It can place customers in groups, such as families with babies, and send each group offers that suit it. It can also predict demand. If sales of salad rise when the forecast is warm, the shop can order more and waste less.\n\nOne risk is the loss of privacy. A change in what a person buys could reveal that they are pregnant or ill before they have told anyone. If offers are sent on the basis of this, or if the data is stolen, the customer could be upset or harmed."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "An employer wants to monitor the emails and web browsing of its office staff. Discuss the legal and ethical issues that this raises.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "State two offences that are covered by the law on computer misuse.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "A bank uses software to decide, without any human involvement, whether customers can have a loan. Evaluate this use of technology.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(d)",
+     "text": "A design company installs one copy of a graphics package on all ten of its computers, although its licence allows only one user. Explain why this is a problem, and suggest how the company could solve it.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Reasons for monitoring: to protect against malware, leaks of confidential data, bullying and time-wasting, and to meet legal duties.",
+      "Data protection law: personal data must be processed fairly, lawfully and for a clear purpose, and no more than is needed should be collected.",
+      "Staff should be told what is monitored and why, for example in an acceptable use policy.",
+      "Monitoring in secret is justified only in rare cases, such as a suspected crime.",
+      "Data must be kept secure, and staff can ask to see what is held about them.",
+      "Ethics: respect for privacy, trust, and effects on stress and morale.",
+      "Private messages could reveal health, beliefs or trade union activity.",
+      "Is it fair if managers are not monitored?",
+      "Less intrusive options: block unsuitable sites, or monitor the amount of traffic and not the content.",
+      "A balanced conclusion."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Discusses both legal and ethical issues in detail, with points for the employer and for the staff, and reaches a balanced view. The answer is well organised, and technical terms are used accurately."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Discusses some legal and ethical issues, with some development. One of the two may be weak."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points about monitoring, with little discussion."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: unauthorised access to computer material; unauthorised access with intent to commit a further offence; unauthorised acts that change or damage data or programs, such as spreading malware; making or supplying tools for these offences [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Benefits: decisions are made in seconds, at any time of day, and at low cost.",
+      "The same rules are applied to everyone, so decisions are consistent and are not affected by mood.",
+      "Large amounts of data can be considered, which may reduce the number of bad loans.",
+      "Drawbacks: the rules or training data may contain bias, for example against certain postcodes, and this is repeated for every applicant.",
+      "Errors in the data lead to wrong decisions.",
+      "Special circumstances cannot be explained to a computer.",
+      "It may be hard to explain why a loan was refused.",
+      "Data protection law gives people rights about decisions that are made only by automatic means, including to ask for a human review.",
+      "Jobs may be lost.",
+      "Judgement: use it for clear cases, with a person to review refusals, and check regularly for bias."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Evaluates the use of automated decisions, with developed benefits and drawbacks for both the bank and its customers, and reaches a judgement that is supported. The answer is well organised, and technical terms are used accurately."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Gives benefits and drawbacks, with some development. The judgement may be simple."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points about automated decisions, with little evaluation."
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "Software is protected by copyright law [1]",
+      "Installing more copies than the licence allows is illegal, and the company could be fined or sued [1]",
+      "It may not receive updates or support, so there is a security risk [1]",
+      "It could buy a licence for ten users or a site licence, or use open source software [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) An employer has some good reasons to monitor the use of its systems. A member of staff might open an email that contains malware, send confidential data to a competitor or bully a colleague online. The computers belong to the company, and it may be held responsible for what is done with them.\n\nThe law does not give the employer complete freedom, however. Emails contain personal data, so data protection law applies. The monitoring must have a clear and fair purpose, and the employer should collect no more than it needs. Staff must be told what is monitored and why, usually in an acceptable use policy that they sign. The records must be kept secure, and staff have the right to ask what is held about them.\n\nThere are also ethical questions. Reading every message shows a lack of trust, and it can increase stress and lower morale. A private email could reveal that a person is ill or is looking for another job, and a manager might treat them differently as a result.\n\nA fair solution would be to block dangerous sites, monitor only the amount and type of traffic, and read the content of messages only when there is a good reason to suspect wrongdoing.\n(b) Unauthorised access to a computer, and spreading malware that damages data\n(c) Automated decisions have clear benefits. A customer receives an answer in seconds, even at night, and the bank saves money on staff. The software applies the same rules to every application, so the result does not depend on whether a manager is tired or likes the customer. It can also consider more data than a person could, which may reduce the number of loans that are not repaid.\n\nHowever, the software is only as fair as its rules and data. If past decisions were biased against people from certain areas, the software may learn the same bias and repeat it thousands of times. An error on a credit record could lead to a refusal that the customer does not understand. A human manager could take account of special circumstances, such as a recent illness, but the software cannot. There is also a legal issue, because people have the right to ask for a human to review an important decision that was made only by a computer.\n\nThe bank can justify using the software for simple cases, but not with no human involvement at all. Refusals should be reviewed by a person if the customer asks, and the results should be checked regularly for bias.\n(d) Software is protected by copyright, and the licence says how it may be used. By installing ten copies the company has broken the law, so it could be sued or fined. It may also be refused updates, which would leave its computers open to attack. It should buy a licence for ten users, or move to an open source package that can be installed without a fee."
+  }
+ ]
+}

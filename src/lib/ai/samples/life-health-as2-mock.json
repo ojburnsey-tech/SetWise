@@ -1,0 +1,1211 @@
+{
+ "subject": "ccea-life-and-health-sciences",
+ "unit": "AS 2",
+ "kind": "mock",
+ "marks": 75,
+ "minutes": 90,
+ "plan": {
+  "title": "Human Body Systems: practice paper",
+  "instructions": [
+   "Answer all seven questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "The quality of your written communication is assessed in question 6(a)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Cardiovascular system",
+      "commandWord": "Describe",
+      "focus": "Adaptations of red blood cells"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Cardiovascular system",
+      "commandWord": "Give",
+      "focus": "Functions of platelets and plasma"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Cardiovascular system",
+      "commandWord": "Compare",
+      "focus": "Structure of arteries and veins"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Cardiovascular system",
+      "commandWord": "What",
+      "focus": "Event shown by the P wave"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Cardiovascular system",
+      "commandWord": "Describe",
+      "focus": "Events at the QRS complex and T wave"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Cardiovascular system",
+      "commandWord": "Calculate",
+      "focus": "Heart rate from an ECG interval"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Cardiovascular system",
+      "commandWord": "Which",
+      "focus": "Identifying tachycardia"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Cardiovascular system",
+      "commandWord": "Describe",
+      "focus": "Irregular intervals between beats"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Cardiovascular system",
+      "commandWord": "Explain",
+      "focus": "Delay at the atrioventricular node"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Respiratory system",
+      "commandWord": "What",
+      "focus": "Saturation at a given partial pressure"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Respiratory system",
+      "commandWord": "Describe",
+      "focus": "Effect of exercise on the dissociation curve"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Respiratory system",
+      "commandWord": "Explain",
+      "focus": "Benefit of the Bohr effect in active muscle"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Respiratory system",
+      "commandWord": "Explain",
+      "focus": "Loading of haemoglobin in the lungs"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Respiratory system",
+      "commandWord": "Name",
+      "focus": "Peak flow measurement"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Respiration",
+      "commandWord": "State",
+      "focus": "Location of the stages of respiration"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Respiration",
+      "commandWord": "Describe",
+      "focus": "Outline of the electron transport chain"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Respiration",
+      "commandWord": "Compare",
+      "focus": "Aerobic and anaerobic respiration of glucose"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Respiration",
+      "commandWord": "What",
+      "focus": "Role of ATP"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Homeostatic mechanisms",
+      "commandWord": "Name",
+      "focus": "Gland that makes insulin"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Homeostatic mechanisms",
+      "commandWord": "What",
+      "focus": "Normal blood glucose before a meal"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Homeostatic mechanisms",
+      "commandWord": "Calculate",
+      "focus": "Rise in blood glucose"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Homeostatic mechanisms",
+      "commandWord": "Explain",
+      "focus": "Return of blood glucose to normal"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Homeostatic mechanisms",
+      "commandWord": "What",
+      "focus": "Condition shown by a glucose tolerance test"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Homeostatic mechanisms",
+      "commandWord": "What",
+      "focus": "Hormone that raises blood glucose"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Homeostatic mechanisms",
+      "commandWord": "Compare",
+      "focus": "Causes of the two types of diabetes"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Homeostatic mechanisms",
+      "commandWord": "What",
+      "focus": "Term for control by reversing a change"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Homeostatic mechanisms",
+      "commandWord": "Why",
+      "focus": "Fasting before a glucose test"
+     },
+     {
+      "label": "(j)",
+      "marks": 2,
+      "topic": "Homeostatic mechanisms",
+      "commandWord": "Suggest",
+      "focus": "Glucose in the urine of a person with diabetes"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Homeostatic mechanisms",
+      "commandWord": "Describe",
+      "focus": "Response to working in a hot environment"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Homeostatic mechanisms",
+      "commandWord": "Explain",
+      "focus": "Dangers of a very high body temperature"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Homeostatic mechanisms",
+      "commandWord": "Name",
+      "focus": "Buffer system in the blood"
+     },
+     {
+      "label": "(d)",
+      "marks": 6,
+      "topic": "Nutrition and physical exercise",
+      "commandWord": "Discuss",
+      "focus": "Benefits and risks of a drink for athletes"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Nutrition and physical exercise",
+      "commandWord": "Calculate",
+      "focus": "Body mass index of a patient"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Nutrition and physical exercise",
+      "commandWord": "Which",
+      "focus": "Category of body mass index"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Nutrition and physical exercise",
+      "commandWord": "Suggest",
+      "focus": "Limits of body mass index"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Nutrition and physical exercise",
+      "commandWord": "Explain",
+      "focus": "Saturated fat and cholesterol"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Nutrition and physical exercise",
+      "commandWord": "Describe",
+      "focus": "Long-term effects of training"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe two ways in which the structure of a red blood cell helps it to carry oxygen.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Give one function of platelets and one function of plasma.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Compare the structure of an artery with that of a vein, and relate two of the differences to their functions.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: biconcave shape gives a large surface area; no nucleus leaves more room for haemoglobin; contains haemoglobin, which binds oxygen; small and flexible, to pass through capillaries [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Platelets: help the blood to clot [1]",
+      "Plasma: transports dissolved substances, such as glucose, urea, carbon dioxide or hormones, or heat [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Artery has a thicker wall, with more muscle and elastic tissue [1]",
+      "to withstand, or maintain, high pressure [1]",
+      "Vein has valves, and a wider lumen [1]",
+      "to prevent the backflow of blood, or to reduce resistance, at low pressure [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) A red blood cell has a biconcave shape, which gives it a large surface area for the diffusion of oxygen. It has no nucleus, so there is more room for haemoglobin.\n(b) Platelets help the blood to clot at a wound. Plasma carries dissolved substances, such as glucose and urea.\n(c) An artery has a thick wall that contains a lot of muscle and elastic tissue. This withstands the high pressure of blood from the heart, and the elastic recoil keeps the blood moving. A vein has a much thinner wall and a wider lumen, because the pressure is low. It also has valves, which stop the blood from flowing backwards."
+  },
+  {
+   "stem": "A cardiac physiologist records an electrocardiogram (ECG) for three patients at rest. The table gives the interval between one R wave and the next.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What happens in the heart during the P wave?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Describe what the QRS complex and the T wave represent.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the heart rate of patient 1 in beats per minute.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Which patient has a resting heart rate above 100 beats per minute?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Describe what the ECG of patient 3 shows about the heartbeat, and suggest how this could affect the supply of blood to the body.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Explain why there is a short delay between the contraction of the atria and the contraction of the ventricles.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The atria depolarise, or contract [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "QRS complex: depolarisation, or contraction, of the ventricles [1]",
+      "T wave: repolarisation, or relaxation, of the ventricles [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "60 ÷ 0.80 = 75 beats per minute [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "60/0.80",
+       "right": "75",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Patient 2 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "The heartbeat is irregular, because the interval varies [1]",
+      "The ventricles may not fill properly, so less blood is pumped with some beats [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "The impulse is delayed at the atrioventricular node [1]",
+      "so the atria can empty, and the ventricles can fill, before they contract [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Depolarisation of the atria, which makes them contract\n(b) The QRS complex represents depolarisation of the ventricles, which leads to contraction. The T wave represents repolarisation of the ventricles, as they relax.\n(c) 60 ÷ 0.80 = 75 beats per minute\n(d) Patient 2, because 60 ÷ 0.50 = 120 beats per minute\n(e) The interval between beats varies, so the rhythm of the heart is irregular. When the interval is short, the ventricles do not have time to fill, so less blood is pumped to the body.\n(f) The atrioventricular node delays the electrical impulse. This gives the atria time to empty into the ventricles before the ventricles contract.",
+   "tables": [
+    {
+     "caption": "ECG results at rest",
+     "columns": [
+      "Patient",
+      "Interval between R waves (s)",
+      "Other notes"
+     ],
+     "rows": [
+      [
+       "1",
+       "0.80",
+       "All intervals equal"
+      ],
+      [
+       "2",
+       "0.50",
+       "All intervals equal"
+      ],
+      [
+       "3",
+       "0.55 to 1.10",
+       "No clear P waves"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The graph shows oxygen dissociation curves for the haemoglobin of one person, at rest and during exercise.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is the percentage saturation of haemoglobin at rest when the partial pressure of oxygen is 4 kPa?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Describe the effect of exercise on the position of the curve, and name this effect.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain the benefit of this effect to muscles during exercise.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why haemoglobin becomes almost fully saturated in the lungs.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Name the instrument that a person with asthma can use at home to measure how fast they can breathe out.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "60% [1]",
+      "Accept 58% to 62%."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "The curve moves to the right, or the saturation is lower at the same partial pressure [1]",
+      "Bohr effect [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "More carbon dioxide is produced, which lowers the pH or the affinity of haemoglobin for oxygen [1]",
+      "so more oxygen is released to the muscle for respiration [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "The partial pressure of oxygen is high in the alveoli [1]",
+      "so haemoglobin has a high affinity and oxygen binds to it, forming oxyhaemoglobin [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Peak flow meter [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 60%\n(b) The curve moves to the right, so haemoglobin is less saturated at the same partial pressure of oxygen. This is the Bohr effect.\n(c) Active muscles produce more carbon dioxide. This lowers the affinity of haemoglobin for oxygen, so more oxygen is released to the muscle for aerobic respiration.\n(d) The partial pressure of oxygen in the alveoli is high, at about 13 kPa. At this pressure haemoglobin has a high affinity for oxygen, so oxygen binds readily to form oxyhaemoglobin.\n(e) A peak flow meter",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Oxygen dissociation curves",
+      "x": {
+       "label": "Partial pressure of oxygen (kPa)",
+       "min": 0,
+       "max": 14,
+       "step": 2
+      },
+      "y": {
+       "label": "Saturation of haemoglobin (%)",
+       "min": 0,
+       "max": 100,
+       "step": 10
+      },
+      "series": [
+       {
+        "name": "At rest",
+        "join": "curve",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 1,
+          "y": 8
+         },
+         {
+          "x": 2,
+          "y": 25
+         },
+         {
+          "x": 3,
+          "y": 44
+         },
+         {
+          "x": 4,
+          "y": 60
+         },
+         {
+          "x": 5,
+          "y": 72
+         },
+         {
+          "x": 6,
+          "y": 81
+         },
+         {
+          "x": 8,
+          "y": 91
+         },
+         {
+          "x": 10,
+          "y": 95.5
+         },
+         {
+          "x": 12,
+          "y": 97.5
+         },
+         {
+          "x": 14,
+          "y": 98.5
+         }
+        ]
+       },
+       {
+        "name": "During exercise",
+        "join": "plotted curve",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 1,
+          "y": 4
+         },
+         {
+          "x": 2,
+          "y": 13
+         },
+         {
+          "x": 3,
+          "y": 27
+         },
+         {
+          "x": 4,
+          "y": 42
+         },
+         {
+          "x": 5,
+          "y": 55
+         },
+         {
+          "x": 6,
+          "y": 66
+         },
+         {
+          "x": 8,
+          "y": 81
+         },
+         {
+          "x": 10,
+          "y": 90
+         },
+         {
+          "x": 12,
+          "y": 95
+         },
+         {
+          "x": 14,
+          "y": 97.5
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State where in the cell glycolysis takes place and where the Krebs cycle takes place.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Describe the role of the electron transport chain in aerobic respiration.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Compare aerobic respiration with anaerobic respiration in human muscle.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "What is the role of ATP in a cell?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Glycolysis: cytoplasm [1]",
+      "Krebs cycle: matrix of the mitochondrion [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "It takes place on the inner membrane, or cristae, of the mitochondrion [1]",
+      "Reduced coenzymes, such as reduced NAD, supply hydrogen, or electrons [1]",
+      "Electrons pass along a series of carriers and release energy, which is used to make ATP [1]",
+      "Oxygen is the final acceptor, and water is formed [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Any four from: aerobic needs oxygen but anaerobic does not; aerobic gives a much higher yield of ATP; aerobic produces carbon dioxide and water, but anaerobic produces lactate, or lactic acid; both begin with glycolysis; anaerobic takes place only in the cytoplasm, but aerobic also uses the mitochondria; glucose is completely broken down only in aerobic respiration; anaerobic cannot be kept up for long [4]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "It provides energy for processes in the cell [1]",
+      "Accept that it is the immediate source of energy."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Glycolysis takes place in the cytoplasm and the Krebs cycle takes place in the matrix of the mitochondria.\n(b) The electron transport chain is on the inner membrane of the mitochondrion. Reduced coenzymes from the earlier stages bring hydrogen to it. Electrons from the hydrogen pass along a series of carriers and release energy, which is used to make ATP from ADP and phosphate. At the end of the chain, oxygen accepts the electrons and hydrogen ions, and water is formed.\n(c) Both begin with glycolysis in the cytoplasm. Aerobic respiration needs oxygen and continues in the mitochondria, but anaerobic respiration does not. In aerobic respiration the glucose is completely broken down to carbon dioxide and water, with a high yield of ATP. In anaerobic respiration, lactate is formed and the yield of ATP is much lower.\n(d) It is the immediate source of energy for processes such as muscle contraction."
+  },
+  {
+   "stem": "Two people each drink a solution that contains 75 g of glucose. Their blood glucose concentration is measured every 30 minutes.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the organ that produces insulin.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "What was the blood glucose concentration of person A at the start of the test?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the greatest rise in the blood glucose concentration of person B during the test.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Explain how the blood glucose concentration of person A returned to its starting value.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "What condition do the results suggest that person B has?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "What hormone raises the blood glucose concentration when it is too low?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Compare the cause of type 1 diabetes with the cause of type 2 diabetes.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "What term describes a control system in which a change is reversed to bring a level back to normal?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "Why must both people have nothing to eat for several hours before the test?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(j)",
+     "text": "A urine sample from person B contains glucose. Suggest why, and state what would be found in a urine sample from person A.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Pancreas [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "4.8 mmol/l [1]",
+      "The unit is needed."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "16.0 − 8.5 = 7.5 mmol/l [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "16.0-8.5",
+       "right": "7.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "The pancreas released insulin in response to the rise [1]",
+      "Insulin made the liver and muscle cells take up more glucose [1]",
+      "Glucose was converted to glycogen for storage, or used in respiration [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Diabetes [1]",
+      "Accept type 1 or type 2 diabetes."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Glucagon [1]",
+      "Accept adrenaline."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "Type 1: the pancreas makes little or no insulin [1]",
+      "Type 2: body cells do not respond properly to insulin, or not enough is made [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "Negative feedback [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "So that glucose from other food does not affect the results [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 2,
+     "guidance": [
+      "The concentration in the blood is too high for the kidneys to reabsorb all of the glucose [1]",
+      "There would be no glucose in the urine of person A [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The pancreas\n(b) 4.8 mmol/l\n(c) 16.0 − 8.5 = 7.5 mmol/l\n(d) The rise in blood glucose was detected by the pancreas, which released insulin into the blood. Insulin made liver and muscle cells take up more glucose. Some of this glucose was converted to glycogen and stored, and some was used in respiration.\n(e) Diabetes\n(f) Glucagon\n(g) In type 1 diabetes the pancreas cannot make insulin, because its insulin-producing cells have been destroyed. In type 2 diabetes the body cells do not respond well to insulin.\n(h) Negative feedback\n(i) Glucose from a recent meal would raise the starting value and make the results unreliable.\n(j) The blood of person B contains so much glucose that the kidney tubules cannot reabsorb all of it, so some is lost in the urine. The urine of person A would contain no glucose.",
+   "tables": [
+    {
+     "caption": "Blood glucose concentration (mmol/l)",
+     "columns": [
+      "Time (minutes)",
+      "0",
+      "30",
+      "60",
+      "90",
+      "120"
+     ],
+     "rows": [
+      [
+       "Person A",
+       "4.8",
+       "7.6",
+       "6.9",
+       "5.6",
+       "4.8"
+      ],
+      [
+       "Person B",
+       "8.5",
+       "13.1",
+       "16.0",
+       "15.2",
+       "14.0"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A worker at a glass furnace spends an hour in very hot surroundings. Describe how the body detects the rise in temperature and responds to it, and how its water balance is maintained.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why a body temperature above about 42 °C is dangerous.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Name a substance in the blood that acts as a buffer.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "A company claims that its drink, which contains glucose, sodium ions and water, improves the performance of anyone who takes exercise. Discuss this claim, using your knowledge of nutrition and physical exercise.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Receptors in the skin, and in the hypothalamus, detect the rise in temperature.",
+      "The hypothalamus is the control centre and sends nerve impulses to effectors.",
+      "Vasodilation: arterioles near the skin surface widen, so more blood flows near the surface.",
+      "More heat is lost by radiation.",
+      "Sweat glands produce more sweat, and evaporation removes heat from the skin.",
+      "The hair erector muscles relax, and less heat is produced because the metabolic rate falls.",
+      "Sweating removes water and ions, so the blood becomes more concentrated.",
+      "Osmoreceptors in the hypothalamus detect this.",
+      "The pituitary gland releases more ADH.",
+      "The kidney reabsorbs more water, so a small volume of concentrated urine is made.",
+      "The person feels thirsty and drinks.",
+      "These responses are examples of negative feedback."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Gives a detailed account of detection by the hypothalamus, at least two cooling responses with their effects, and the role of ADH in water balance. The answer is well organised, and scientific terms are used accurately."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes the main cooling responses with some explanation, and gives some information about detection or water balance. Most scientific terms are used correctly."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points, such as sweating or drinking, with little explanation."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Enzymes are denatured, or lose the shape of the active site [1]",
+      "so metabolic reactions, such as respiration, slow down or stop [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: hydrogencarbonate ions; haemoglobin; plasma proteins; phosphate ions [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Glucose is absorbed quickly and is respired to release energy.",
+      "It helps to maintain blood glucose and to save glycogen in long events, over about an hour.",
+      "Water replaces the water that is lost in sweat. Dehydration reduces performance.",
+      "Sodium ions replace those that are lost in sweat, and help the uptake of glucose and water in the intestine.",
+      "These benefits apply to long or intense exercise, or to hot conditions.",
+      "In short or gentle exercise, glycogen stores are enough and water is a suitable drink.",
+      "Extra glucose adds to energy intake. If it is not used, it is stored as fat, which raises body mass and BMI.",
+      "Sugary drinks damage teeth, and too much salt may raise blood pressure.",
+      "The claim says anyone, so it is too broad. Evidence from controlled trials is needed.",
+      "A balanced diet is the main source of energy for most people."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Discusses both sides of the claim, with accurate science on glucose, water and ions, and considers how the type of exercise affects the benefit. Reaches a conclusion that is supported. The answer is well organised, and scientific terms are used accurately."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Gives some accurate science on two of the ingredients, with some consideration of when the drink would not help. The conclusion may be simple."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points about the ingredients, with little discussion of the claim."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The rise in temperature is detected by receptors in the skin and by receptors in the hypothalamus, which monitor the temperature of the blood. The hypothalamus acts as the control centre and sends nerve impulses to effectors in the skin.\n\nThe arterioles that supply the skin capillaries dilate, so more blood flows close to the surface and more heat is lost by radiation. The sweat glands produce more sweat. As the water in the sweat evaporates, it takes heat from the skin. When the body temperature returns to normal, these responses are reduced. This is negative feedback.\n\nSweating removes water and ions, so the blood becomes more concentrated. Osmoreceptors in the hypothalamus detect the change, and the pituitary gland releases more antidiuretic hormone (ADH). This makes the collecting ducts of the kidneys more permeable, so more water is reabsorbed into the blood. The worker produces a small volume of concentrated urine, and also feels thirsty and drinks more.\n(b) At this temperature enzymes begin to denature. The shape of the active site changes, so reactions such as respiration slow down or stop.\n(c) Hydrogencarbonate ions\n(d) There is some science behind the claim. Glucose is absorbed quickly and is used in respiration to release energy for muscle contraction. In a long event, such as a marathon, the glycogen stored in the muscles and liver runs low, and the glucose in the drink helps to maintain blood glucose. The water replaces what is lost in sweat, and even mild dehydration reduces performance. The sodium ions replace those that are lost in sweat and help the intestine to absorb both glucose and water.\n\nHowever, these benefits depend on how hard and how long the person exercises. In a gentle session of thirty minutes, the glycogen stores are more than enough, and water is all that is needed. The extra glucose would add to the energy intake of the person. If it is not used, it is stored as fat, so a person who is trying to lose mass could gain it instead. Regular sugary drinks also damage the teeth.\n\nThe claim is therefore too broad, because it says that the drink helps anyone. It is reasonable for endurance athletes, but the company would need results from controlled trials with a range of people to support it."
+  },
+  {
+   "stem": "Patient P has a mass of 84 kg and a height of 1.75 m.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the body mass index of patient P. Give your answer to one decimal place.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Which category in the table does patient P belong to?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Suggest two reasons why a dietitian should not rely only on body mass index.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Explain how a diet that is high in saturated fat can increase the risk of heart disease.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Describe three long-term effects of regular aerobic exercise on the heart and lungs.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "84 ÷ 1.75² [1]",
+      "27.4 [1]",
+      "Accept kg/m² as the unit."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "84/1.75^2",
+       "right": "27.4",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Overweight [1]",
+      "Allow the category that matches the answer to part (a)."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: it does not distinguish between muscle and fat; it does not show where the fat is; it does not allow for age or sex; it may not suit all ethnic groups; it is not suitable in pregnancy [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "It raises the level of cholesterol, or LDL cholesterol, in the blood [1]",
+      "Cholesterol is deposited in the walls of the coronary arteries, which narrows them and reduces blood flow to the heart muscle [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: the heart muscle becomes larger or stronger; stroke volume increases; resting heart rate falls; cardiac output during exercise increases; vital capacity increases; breathing muscles become stronger; more capillaries form round the alveoli; blood pressure at rest falls [3]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) BMI = mass ÷ height² = 84 ÷ 1.75² = 27.4 kg/m²\n(b) Overweight\n(c) Body mass index does not distinguish between muscle and fat, so an athlete could appear to be overweight. It also does not show where the fat is stored.\n(d) Saturated fat raises the level of LDL cholesterol in the blood. The cholesterol builds up in the walls of the coronary arteries and narrows them, so less blood and oxygen reach the heart muscle.\n(e) The heart muscle becomes stronger, so the stroke volume increases. This means that the resting heart rate falls. The breathing muscles also become stronger, so the vital capacity increases.",
+   "tables": [
+    {
+     "caption": "Categories of body mass index",
+     "columns": [
+      "Category",
+      "Body mass index (kg/m²)"
+     ],
+     "rows": [
+      [
+       "Underweight",
+       "Below 18.5"
+      ],
+      [
+       "Healthy",
+       "18.5 to 24.9"
+      ],
+      [
+       "Overweight",
+       "25.0 to 29.9"
+      ],
+      [
+       "Obese",
+       "30.0 and above"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

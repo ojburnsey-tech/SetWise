@@ -201,6 +201,16 @@ import singleAward3fMock from "./single-award-3f-mock.json";
 import singleAward3hMock from "./single-award-3h-mock.json";
 import singleAward4bfMock from "./single-award-4bf-mock.json";
 import singleAward4bhMock from "./single-award-4bh-mock.json";
+import lifeHealthAs2Mock from "./life-health-as2-mock.json";
+import lifeHealthAs5Mock from "./life-health-as5-mock.json";
+import lifeHealthA22Mock from "./life-health-a22-mock.json";
+import lifeHealthA23Mock from "./life-health-a23-mock.json";
+import lifeHealthA24Mock from "./life-health-a24-mock.json";
+import lifeHealthA25Mock from "./life-health-a25-mock.json";
+import digitalTechnologyAs2Mock from "./digital-technology-as2-mock.json";
+import digitalTechnologyA21Mock from "./digital-technology-a21-mock.json";
+import digitalGcseU1Mock from "./digital-gcse-u1-mock.json";
+import digitalGcseU2Mock from "./digital-gcse-u2-mock.json";
 import biologyGcseB from "./version-b/biology-gcse.json";
 import businessA2B from "./version-b/business-a2.json";
 import businessA22B from "./version-b/business-a22.json";
@@ -440,6 +450,16 @@ export const SAMPLES = [
   singleAward3hMock,
   singleAward4bfMock,
   singleAward4bhMock,
+  lifeHealthAs2Mock,
+  lifeHealthAs5Mock,
+  lifeHealthA22Mock,
+  lifeHealthA23Mock,
+  lifeHealthA24Mock,
+  lifeHealthA25Mock,
+  digitalTechnologyAs2Mock,
+  digitalTechnologyA21Mock,
+  digitalGcseU1Mock,
+  digitalGcseU2Mock,
 ] as unknown as Sample[];
 
 export function samplesFor(subject: string, unit: string) {

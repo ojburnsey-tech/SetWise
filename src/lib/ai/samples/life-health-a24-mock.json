@@ -1,0 +1,1654 @@
+{
+ "subject": "ccea-life-and-health-sciences",
+ "unit": "A2 4",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 105,
+ "plan": {
+  "title": "Sound and Light: practice paper",
+  "instructions": [
+   "Answer all ten questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "The speed of light in a vacuum is 3.0 × 10⁸ m/s. The threshold intensity of hearing is 1.0 × 10⁻¹² W m⁻².",
+   "The quality of your written communication is assessed in question 9(a)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Waves",
+      "commandWord": "Compare",
+      "focus": "Transverse and longitudinal waves"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Waves",
+      "commandWord": "Calculate",
+      "focus": "Wavelength of a sound wave"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Waves",
+      "commandWord": "Determine",
+      "focus": "Amplitude, period, frequency and phase from a graph"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Waves",
+      "commandWord": "What",
+      "focus": "Common property of electromagnetic waves"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "The ear and hearing",
+      "commandWord": "Describe",
+      "focus": "Role of the outer ear and eardrum"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "The ear and hearing",
+      "commandWord": "Name",
+      "focus": "Bones of the middle ear"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "The ear and hearing",
+      "commandWord": "What",
+      "focus": "Role of the Eustachian tube"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "The ear and hearing",
+      "commandWord": "Explain",
+      "focus": "Amplification of pressure in the middle ear"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "The ear and hearing",
+      "commandWord": "What",
+      "focus": "Range of human hearing"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "The ear and hearing",
+      "commandWord": "Describe",
+      "focus": "Pattern of hearing loss in an audiogram"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "The ear and hearing",
+      "commandWord": "Explain",
+      "focus": "Effect of high-frequency hearing loss on speech"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "The ear and hearing",
+      "commandWord": "Suggest",
+      "focus": "Cause of high-frequency hearing loss"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "The ear and hearing",
+      "commandWord": "What",
+      "focus": "Purpose of a hearing aid"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "The ear and hearing",
+      "commandWord": "Compare",
+      "focus": "Hearing aids and cochlear implants"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Sound measurement",
+      "commandWord": "Define",
+      "focus": "Definition of sound intensity"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Sound measurement",
+      "commandWord": "Calculate",
+      "focus": "Intensity level in decibels"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Sound measurement",
+      "commandWord": "Calculate",
+      "focus": "Effect of a second machine and of distance"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Sound measurement",
+      "commandWord": "Why",
+      "focus": "Logarithmic scale for sound"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Sound measurement",
+      "commandWord": "What",
+      "focus": "Meaning of the dBA scale"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Sound measurement",
+      "commandWord": "Suggest",
+      "focus": "Protecting workers from noise"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Standing waves",
+      "commandWord": "Describe",
+      "focus": "Formation of a standing wave on a string"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Standing waves",
+      "commandWord": "Calculate",
+      "focus": "Wavelength of the fundamental on a string"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Standing waves",
+      "commandWord": "State",
+      "focus": "Nodes in the second mode"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Standing waves",
+      "commandWord": "What",
+      "focus": "Meaning of resonance"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Standing waves",
+      "commandWord": "Describe",
+      "focus": "Method for resonance in a tube"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Standing waves",
+      "commandWord": "Calculate",
+      "focus": "Speed of sound from a resonance tube"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Standing waves",
+      "commandWord": "What",
+      "focus": "Conditions at the closed end of a tube"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Standing waves",
+      "commandWord": "Suggest",
+      "focus": "End correction"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Standing waves",
+      "commandWord": "Calculate",
+      "focus": "Second resonance in a closed tube"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "The eye",
+      "commandWord": "State",
+      "focus": "Functions of the cornea and the retina"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "The eye",
+      "commandWord": "Compare",
+      "focus": "Rods and cones"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "The eye",
+      "commandWord": "Explain",
+      "focus": "Accommodation for a near object"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "The eye",
+      "commandWord": "Explain",
+      "focus": "Cause and correction of short sight"
+     },
+     {
+      "label": "(e)",
+      "marks": 5,
+      "topic": "The eye",
+      "commandWord": "Calculate",
+      "focus": "Lens power for a far point and a near point"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Light and radio in communication",
+      "commandWord": "What",
+      "focus": "Meaning of critical angle"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Light and radio in communication",
+      "commandWord": "Calculate",
+      "focus": "Critical angle from refractive index"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Light and radio in communication",
+      "commandWord": "What",
+      "focus": "Condition for total internal reflection"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Light and radio in communication",
+      "commandWord": "Why",
+      "focus": "Purpose of cladding"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Light and radio in communication",
+      "commandWord": "Give",
+      "focus": "Benefit of optical fibres over copper"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Light and radio in communication",
+      "commandWord": "What",
+      "focus": "Meaning of digital signal"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Light and radio in communication",
+      "commandWord": "Why",
+      "focus": "Noise in digital signals"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 8,
+      "topic": "Light and radio in communication",
+      "commandWord": "Compare",
+      "focus": "Amplitude and frequency modulation in radio"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Light and radio in communication",
+      "commandWord": "Calculate",
+      "focus": "Wavelength of an FM station"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Light and radio in communication",
+      "commandWord": "What",
+      "focus": "Layer that reflects radio waves"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Light and radio in communication",
+      "commandWord": "What",
+      "focus": "Meaning of bandwidth"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Light and radio in communication",
+      "commandWord": "Describe",
+      "focus": "Refraction of light into glass"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Light and radio in communication",
+      "commandWord": "What",
+      "focus": "Meaning of sampling"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Light and radio in communication",
+      "commandWord": "Suggest",
+      "focus": "Higher sampling rate"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "The eye",
+      "commandWord": "What",
+      "focus": "Another name for long sight correction"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "The eye",
+      "commandWord": "Calculate",
+      "focus": "Focal length of a reading lens"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "The graph is for use in part (c).",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Compare the direction of vibration in a transverse wave and in a longitudinal wave.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "A tuning fork vibrates at 440 Hz. The speed of sound in air is 340 m/s. Calculate the wavelength of the sound.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "The graph shows the displacement of two particles, P and Q, on a wave. Determine the amplitude, the period and the frequency of the wave, and the phase difference between P and Q in degrees.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "What property is the same for all electromagnetic waves in a vacuum?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Transverse: at right angles to the direction in which the energy travels [1]",
+      "Longitudinal: parallel to the direction in which the energy travels [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "λ = v ÷ f = 340 ÷ 440 [1]",
+      "0.773 m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "340/440",
+       "right": "0.773",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Amplitude = 3.0 mm [1]",
+      "Period = 8.0 ms [1]",
+      "Frequency = 1 ÷ 0.0080 = 125 Hz [1]",
+      "Phase difference = 2.0 ÷ 8.0 × 360 = 90° [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1/0.0080",
+       "right": "125",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "2.0/8.0*360",
+       "right": "90",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Speed [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) In a transverse wave the vibrations are at right angles to the direction in which energy travels. In a longitudinal wave they are parallel to it.\n(b) λ = v ÷ f = 340 ÷ 440 = 0.773 m\n(c) Amplitude = 3.0 mm\nPeriod = 8.0 ms\nFrequency = 1 ÷ 0.0080 = 125 Hz\nQ is 2.0 ms behind P, so the phase difference = 2.0 ÷ 8.0 × 360 = 90°\n(d) Their speed, 3.0 × 10⁸ m/s",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Displacement of two particles",
+      "x": {
+       "label": "Time (ms)",
+       "min": 0,
+       "max": 16,
+       "step": 2
+      },
+      "y": {
+       "label": "Displacement (mm)",
+       "min": -4,
+       "max": 4,
+       "step": 1
+      },
+      "series": [
+       {
+        "name": "Particle P",
+        "join": "curve",
+        "points": [
+         {
+          "x": 0.0,
+          "y": 0.0
+         },
+         {
+          "x": 0.5,
+          "y": 1.15
+         },
+         {
+          "x": 1.0,
+          "y": 2.12
+         },
+         {
+          "x": 1.5,
+          "y": 2.77
+         },
+         {
+          "x": 2.0,
+          "y": 3.0
+         },
+         {
+          "x": 2.5,
+          "y": 2.77
+         },
+         {
+          "x": 3.0,
+          "y": 2.12
+         },
+         {
+          "x": 3.5,
+          "y": 1.15
+         },
+         {
+          "x": 4.0,
+          "y": 0.0
+         },
+         {
+          "x": 4.5,
+          "y": -1.15
+         },
+         {
+          "x": 5.0,
+          "y": -2.12
+         },
+         {
+          "x": 5.5,
+          "y": -2.77
+         },
+         {
+          "x": 6.0,
+          "y": -3.0
+         },
+         {
+          "x": 6.5,
+          "y": -2.77
+         },
+         {
+          "x": 7.0,
+          "y": -2.12
+         },
+         {
+          "x": 7.5,
+          "y": -1.15
+         },
+         {
+          "x": 8.0,
+          "y": -0.0
+         },
+         {
+          "x": 8.5,
+          "y": 1.15
+         },
+         {
+          "x": 9.0,
+          "y": 2.12
+         },
+         {
+          "x": 9.5,
+          "y": 2.77
+         },
+         {
+          "x": 10.0,
+          "y": 3.0
+         },
+         {
+          "x": 10.5,
+          "y": 2.77
+         },
+         {
+          "x": 11.0,
+          "y": 2.12
+         },
+         {
+          "x": 11.5,
+          "y": 1.15
+         },
+         {
+          "x": 12.0,
+          "y": 0.0
+         },
+         {
+          "x": 12.5,
+          "y": -1.15
+         },
+         {
+          "x": 13.0,
+          "y": -2.12
+         },
+         {
+          "x": 13.5,
+          "y": -2.77
+         },
+         {
+          "x": 14.0,
+          "y": -3.0
+         },
+         {
+          "x": 14.5,
+          "y": -2.77
+         },
+         {
+          "x": 15.0,
+          "y": -2.12
+         },
+         {
+          "x": 15.5,
+          "y": -1.15
+         },
+         {
+          "x": 16.0,
+          "y": -0.0
+         }
+        ]
+       },
+       {
+        "name": "Particle Q",
+        "join": "plotted curve",
+        "points": [
+         {
+          "x": 0,
+          "y": -3.0
+         },
+         {
+          "x": 1,
+          "y": -2.12
+         },
+         {
+          "x": 2,
+          "y": 0.0
+         },
+         {
+          "x": 3,
+          "y": 2.12
+         },
+         {
+          "x": 4,
+          "y": 3.0
+         },
+         {
+          "x": 5,
+          "y": 2.12
+         },
+         {
+          "x": 6,
+          "y": 0.0
+         },
+         {
+          "x": 7,
+          "y": -2.12
+         },
+         {
+          "x": 8,
+          "y": -3.0
+         },
+         {
+          "x": 9,
+          "y": -2.12
+         },
+         {
+          "x": 10,
+          "y": -0.0
+         },
+         {
+          "x": 11,
+          "y": 2.12
+         },
+         {
+          "x": 12,
+          "y": 3.0
+         },
+         {
+          "x": 13,
+          "y": 2.12
+         },
+         {
+          "x": 14,
+          "y": 0.0
+         },
+         {
+          "x": 15,
+          "y": -2.12
+         },
+         {
+          "x": 16,
+          "y": -3.0
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how the outer ear and the eardrum respond to a sound.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Name the three small bones of the middle ear.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What does the Eustachian tube do?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Explain how the middle ear increases the pressure of a sound, and how the cochlea converts the vibrations into electrical impulses.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The pinna collects sound and directs it along the ear canal [1]",
+      "Changes in pressure make the eardrum vibrate, at the same frequency as the sound [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Hammer, anvil and stirrup [1]",
+      "Accept malleus, incus and stapes. All three are needed."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "It keeps the pressure equal on both sides of the eardrum [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "The bones act as levers, which increase the force [1]",
+      "The oval window has a much smaller area than the eardrum, so the pressure is greater [1]",
+      "Vibrations pass through the fluid of the cochlea and move the basilar membrane [1]",
+      "Hair cells bend and send electrical impulses along the auditory nerve [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The pinna collects the sound and directs it along the ear canal. The changes in air pressure make the eardrum vibrate at the frequency of the sound.\n(b) The hammer, the anvil and the stirrup\n(c) It allows the pressure on both sides of the eardrum to become equal.\n(d) The three bones act as a system of levers that increases the force. This force acts on the oval window, which has a much smaller area than the eardrum, so the pressure is increased further. The vibrations pass into the fluid of the cochlea and make the basilar membrane move. Hair cells on the membrane bend, and they produce electrical impulses that travel along the auditory nerve to the brain."
+  },
+  {
+   "stem": "An audiologist measures the hearing loss of a patient at different frequencies.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is the frequency range of hearing for a healthy young person?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Describe how the hearing loss of this patient changes with frequency. Use figures from the table.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why this patient can hear that someone is speaking but cannot make out the words clearly.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Suggest one cause of this type of hearing loss.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "What does a hearing aid do to sounds?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Compare the way in which a cochlear implant works with the way in which a hearing aid works.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "20 Hz to 20 kHz [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "The loss is small at low frequencies, about 10 dB up to 1000 Hz [1]",
+      "It increases at high frequencies, to 65 dB at 8000 Hz [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Vowels and the general sound of a voice are at low frequencies, which the patient hears well [1]",
+      "Consonants, such as s and f, contain high frequencies, which are not heard [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: old age; exposure to loud noise; some medicines; damage to hair cells [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "It amplifies them [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "A hearing aid makes the sound that enters the ear louder, so it needs working hair cells [1]",
+      "An implant changes sound into electrical signals that stimulate the auditory nerve directly, so it bypasses damaged hair cells [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) From 20 Hz to 20 000 Hz\n(b) The hearing loss is small, about 10 dB, up to 1000 Hz. Above this it increases steadily with frequency, and reaches 65 dB at 8000 Hz.\n(c) The low frequencies of a voice, such as the vowels, are heard almost normally. Consonants such as s, f and t contain high frequencies, which this patient does not hear, so words sound alike.\n(d) Many years of work in a noisy factory\n(e) It amplifies them, and can amplify some frequencies more than others.\n(f) A hearing aid amplifies the sound that enters the ear, so some hair cells must still work. A cochlear implant changes sound into electrical signals and stimulates the auditory nerve directly, so it can help when the hair cells are destroyed.",
+   "tables": [
+    {
+     "caption": "Hearing loss of a patient",
+     "columns": [
+      "Frequency (Hz)",
+      "250",
+      "500",
+      "1000",
+      "2000",
+      "4000",
+      "8000"
+     ],
+     "rows": [
+      [
+       "Hearing loss (dB)",
+       "10",
+       "10",
+       "10",
+       "30",
+       "50",
+       "65"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define the intensity of a sound.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "The intensity of the sound beside a machine is 5.0 × 10⁻⁴ W m⁻². Calculate the intensity level in decibels. Use IL = 10 log₁₀(I ÷ I₀).",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "A second identical machine is placed beside the first. Calculate the new intensity level. Then calculate the intensity level at the same place if both machines are moved so that the intensity falls to one quarter.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "Why is a logarithmic scale used for sound levels?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "What is taken into account by the dBA scale on a sound level meter?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "A worker is exposed to an average level of 88 dBA. Suggest three ways in which the employer could reduce the risk to hearing.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The power that passes through unit area at right angles to the direction of the wave [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "I ÷ I₀ = 5.0 × 10⁻⁴ ÷ 1.0 × 10⁻¹² = 5.0 × 10⁸ [1]",
+      "10 log₁₀(5.0 × 10⁸) [1]",
+      "87 dB [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "10*log(5.0*10^(-4)/(1.0*10^(-12)))",
+       "right": "87",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Intensity = 2 × 5.0 × 10⁻⁴ = 1.0 × 10⁻³ W m⁻² [1]",
+      "10 log₁₀(1.0 × 10⁹) = 90 dB [1]",
+      "Intensity = 1.0 × 10⁻³ ÷ 4 = 2.5 × 10⁻⁴ W m⁻² [1]",
+      "10 log₁₀(2.5 × 10⁸) = 84 dB [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "10*log(2*5.0*10^(-4)/(1.0*10^(-12)))",
+       "right": "90",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "10*log(2.5*10^(-4)/(1.0*10^(-12)))",
+       "right": "84",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "The ear responds to a very wide range of intensities, or its response is roughly logarithmic [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "The ear is not equally sensitive to all frequencies [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: ear defenders or plugs; quieter machines; better maintenance of machines; enclose the machine; sound-absorbing panels; shorter shifts near the machine; move workers further away; regular hearing tests [3]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The sound power that passes through each square metre, at right angles to the direction of the wave\n(b) I ÷ I₀ = (5.0 × 10⁻⁴) ÷ (1.0 × 10⁻¹²) = 5.0 × 10⁸\nIL = 10 log₁₀(5.0 × 10⁸) = 87 dB\n(c) With two machines, I = 2 × 5.0 × 10⁻⁴ = 1.0 × 10⁻³ W m⁻²\nIL = 10 log₁₀(1.0 × 10⁹) = 90 dB\nAt one quarter of this, I = 2.5 × 10⁻⁴ W m⁻²\nIL = 10 log₁₀(2.5 × 10⁸) = 84 dB\n(d) The ear can detect an enormous range of intensities, and its response is roughly logarithmic.\n(e) The different sensitivity of the ear to different frequencies\n(f) The employer could provide ear defenders, put a sound-absorbing cover round the machine and limit the time that each worker spends near it."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how a standing wave is formed on a string that is fixed at both ends, and state what is meant by a node and an antinode.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "The string is 0.65 m long and vibrates in its first mode at 330 Hz. Calculate the speed of the wave on the string.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "State the number of nodes on the string in its second mode, and the frequency of this mode.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "A wave travels along the string and is reflected at the fixed end [1]",
+      "Two waves of the same frequency, travelling in opposite directions, superpose [1]",
+      "Node: a point of zero amplitude [1]",
+      "Antinode: a point of maximum amplitude [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "λ = 2 × 0.65 = 1.30 m [1]",
+      "v = fλ = 330 × 1.30 = 429 m/s [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "330*2*0.65",
+       "right": "429",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "3 nodes [1]",
+      "660 Hz [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) When the string is plucked, waves travel along it and are reflected at the fixed ends. The reflected waves have the same frequency as the original waves and travel in the opposite direction, so the two superpose to form a standing wave. A node is a point where the string does not move. An antinode is a point where the amplitude is greatest.\n(b) λ = 2 × 0.65 = 1.30 m\nv = fλ = 330 × 1.30 = 429 m/s\n(c) There are 3 nodes, one at each end and one in the middle. The frequency is 2 × 330 = 660 Hz."
+  },
+  {
+   "stem": "A student uses a tube that stands in a tall jar of water to measure the speed of sound in air. The length of the air column can be changed when the tube is raised or lowered.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is meant by resonance in a tube of air?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Describe how the student finds the shortest length of the air column that resonates with a tuning fork.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "A fork of frequency 512 Hz gives the first resonance at a length of 0.166 m. Calculate the speed of sound in air.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "What is formed at the water surface: a node or an antinode?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "The true antinode is a little above the open end of the tube. Suggest how this affects the calculated speed of sound.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Calculate the length of the air column at the second resonance with this fork.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The air vibrates with a large amplitude, because the frequency of the source matches a natural frequency of the air [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Start with the tube almost completely in the water, so that the air column is very short [1]",
+      "Hold the vibrating fork over the open end and raise the tube slowly [1]",
+      "Measure the length of the air column when the sound is loudest [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "λ = 4 × 0.166 = 0.664 m [1]",
+      "v = 512 × 0.664 = 340 m/s [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "512*4*0.166",
+       "right": "340",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "A node [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "The calculated speed is too small [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Second resonance is at three quarters of a wavelength: ¾ × 0.664 [1]",
+      "0.498 m [1]",
+      "Allow 3 × 0.166."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3*0.166",
+       "right": "0.498",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The air vibrates with a very large amplitude, because the frequency of the source is equal to a natural frequency of the air in the tube.\n(b) Begin with the tube almost fully under the water, so that the column of air is very short. Strike the tuning fork, hold it over the open end and slowly raise the tube. When the sound is suddenly much louder, clamp the tube and measure the length from the water to the open end.\n(c) λ = 4 × 0.166 = 0.664 m\nv = fλ = 512 × 0.664 = 340 m/s\n(d) A node, because the air cannot move there\n(e) The measured length is slightly too short, so the calculated speed is too low.\n(f) Length = ¾λ = ¾ × 0.664 = 0.498 m"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State the function of the cornea and the function of the retina.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Compare the functions of rods and cones.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how the eye changes to focus on a near object after looking at a distant one.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "A patient is short-sighted. Explain what this means, what causes it and how it is corrected.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(e)",
+     "text": "The far point of the patient is 0.40 m from the eye. Calculate the power of the lens that allows the patient to see distant objects clearly. Then calculate the nearest distance at which the patient can see clearly with this lens, if the near point without the lens is 0.10 m. Use 1/f = 1/u + 1/v.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Cornea: refracts light, or does most of the focusing [1]",
+      "Retina: detects light, and changes it to electrical impulses [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Rods: work in dim light, but do not detect colour [1]",
+      "Cones: detect colour and fine detail, but need bright light [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "The ciliary muscles contract [1]",
+      "The suspensory ligaments become slack [1]",
+      "The lens becomes thicker, or more curved, so its power increases [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "Distant objects are blurred, but near objects are seen clearly [1]",
+      "The eyeball is too long, or the lens is too powerful [1]",
+      "so light from a distant object is focused in front of the retina [1]",
+      "A diverging, or concave, lens is used, so that the light is focused on the retina [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 5,
+     "guidance": [
+      "u is infinite and v = −0.40 m [1]",
+      "P = 1 ÷ (−0.40) = −2.5 D [1]",
+      "With the lens, v = −0.10 m: 1/u = −2.5 + 1 ÷ 0.10 [1]",
+      "= 7.5 [1]",
+      "u = 0.13 m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "-1/0.40",
+       "right": "-2.5",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "1/(-2.5+1/0.10)",
+       "right": "0.13",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The cornea refracts the light that enters the eye, and does most of the focusing. The retina contains cells that detect light and send electrical impulses to the brain.\n(b) Rods are very sensitive, so they work in dim light, but they do not detect colour. Cones detect colour and give sharp detail, but they need bright light.\n(c) The ciliary muscles contract, so the suspensory ligaments become slack. The elastic lens becomes thicker and more curved. This increases its power, so the diverging light from the near object is focused on the retina.\n(d) A short-sighted person sees near objects clearly, but distant objects are blurred. The eyeball is too long, or the lens system is too powerful, so parallel light from a distant object is focused in front of the retina. A diverging lens is placed in front of the eye. It spreads out the light slightly before it enters the eye, so the image is formed on the retina.\n(e) For a distant object, 1/u = 0 and v = −0.40 m.\nP = 1 ÷ (−0.40) = −2.5 D\nFor the near point, v = −0.10 m.\n1/u = 1/f − 1/v = −2.5 + 1 ÷ 0.10 = 7.5\nu = 1 ÷ 7.5 = 0.13 m"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is meant by the critical angle for light in glass?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "The core of an optical fibre is in air and has a refractive index of 1.50. Calculate its critical angle.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "What must be true about the angle of incidence for light to stay inside the fibre?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Why is the core surrounded by cladding with a lower refractive index?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Give one advantage of an optical fibre over a copper cable for carrying data.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "What is a digital signal?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Why can noise be removed more easily from a digital signal than from an analogue signal?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The angle of incidence in the glass for which the angle of refraction is 90° [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "sin C = 1 ÷ 1.50 [1]",
+      "C = 41.8° [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "asind(1/1.50)",
+       "right": "41.8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "It must be greater than the critical angle [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "To protect the surface, or to stop light from crossing to another fibre, while total internal reflection still occurs [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: carries more data; less loss of signal; no electrical interference; lighter; more secure [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "A signal that has only certain values, such as 0 and 1 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "The signal has only two values, so it can be regenerated exactly [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The angle of incidence in the glass at which the refracted ray travels along the surface\n(b) sin C = 1 ÷ n = 1 ÷ 1.50 = 0.667\nC = 41.8°\n(c) The angle of incidence at the wall must be greater than the critical angle.\n(d) It protects the core and stops light from leaking into fibres that touch it.\n(e) It can carry far more data.\n(f) A signal that has only two values, on or off\n(g) A digital signal is either 0 or 1, so small changes caused by noise can be ignored and the original signal restored."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A community group on a hilly island wants to set up a radio station. It can broadcast with amplitude modulation (AM) on the medium wave band or with frequency modulation (FM) on the VHF band. Compare the two methods and evaluate which is more suitable. Include how the carrier wave is modulated, the quality of the sound and how the waves travel.",
+     "marks": 8,
+     "answerLines": 16
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the wavelength of an FM station that broadcasts at 96 MHz.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "What layer of the atmosphere reflects some radio waves back to the Earth?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "What is meant by the bandwidth of a radio signal?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 8,
+     "guidance": [
+      "Indicative content:",
+      "A carrier wave has a high frequency, and the sound signal is used to change it.",
+      "AM: the amplitude of the carrier varies with the signal, and its frequency is constant.",
+      "FM: the frequency of the carrier varies with the signal, and its amplitude is constant.",
+      "Noise mostly changes amplitude, so it affects AM but can be removed from FM.",
+      "FM has a wider bandwidth, so it carries a wider range of sound frequencies and gives better quality, which suits music.",
+      "AM has a narrower bandwidth, so more stations fit in a band, but the quality is lower.",
+      "Medium wave: long wavelengths, about 200 m to 600 m, diffract round hills and travel as ground waves over long distances.",
+      "At night they are reflected by the ionosphere and travel even further, which can cause interference.",
+      "VHF: wavelengths of about 3 m, which diffract very little, travel in straight lines and pass through the ionosphere.",
+      "VHF needs a line of sight, so hills block the signal and relay transmitters are needed.",
+      "AM receivers and transmitters are simple. FM equipment is more complex.",
+      "The judgement depends on the hills, the size of the island and whether speech or music is more important."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "7–8",
+       "descriptor": "Compares both methods in detail, with accurate accounts of modulation, noise, bandwidth and the way in which the waves travel. Applies these to the hilly island and reaches a judgement that is well supported. The answer is well organised, and scientific terms are used accurately throughout."
+      },
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Compares both methods, with accurate information on at least two of modulation, quality and the way in which the waves travel. The judgement is relevant to the island. Scientific terms are mostly used accurately."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Gives some correct information about both methods, with a limited comparison. The judgement may have little support."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points about AM or FM, with little or no comparison."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "3.0 × 10⁸ ÷ 96 × 10⁶ [1]",
+      "3.1 m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "3.0*10^8/(96*10^6)",
+       "right": "3.1",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Ionosphere [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "The range of frequencies that it uses [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) In both methods a sound signal is carried by a radio wave of much higher frequency, called the carrier. In amplitude modulation, the amplitude of the carrier changes to match the sound signal, and its frequency stays constant. In frequency modulation, the frequency of the carrier changes to match the signal, and its amplitude stays constant.\n\nThis difference affects the quality of the sound. Electrical noise, for example from motors or lightning, changes the amplitude of a wave. An AM receiver cannot separate this from the signal, so the listener hears crackles. An FM receiver ignores changes in amplitude, so the sound is much clearer. FM also uses a wider bandwidth, so it carries a wider range of sound frequencies, and music sounds much better.\n\nThe waves also travel in different ways. Medium waves have wavelengths of a few hundred metres, so they diffract round hills and follow the ground for long distances. At night they are also reflected by the ionosphere. VHF waves have wavelengths of about 3 m, so they hardly diffract at all. They travel in straight lines, and a listener behind a hill may receive no signal.\n\nOn a hilly island, one AM transmitter could reach every home, and the quality would be good enough for news and speech. An FM station would need several relay transmitters on high ground, which would cost more. If the group mainly wants to share local news with everyone, AM is more suitable. If it plans to play a lot of music and can pay for relays, FM would be the better choice.\n(b) λ = c ÷ f = (3.0 × 10⁸) ÷ (96 × 10⁶) = 3.1 m\n(c) The ionosphere\n(d) The range of frequencies that the signal occupies"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe what happens to the speed and to the direction of a ray of light when it passes from air into glass at an angle.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "A sound is changed into a digital signal. What is meant by the sampling rate?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Suggest one benefit of a higher sampling rate.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "What type of lens is used to correct long sight?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "A pair of reading glasses has a power of +2.0 D. Calculate the focal length of each lens.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "It slows down [1]",
+      "It bends towards the normal [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "The number of times in one second that the signal is measured [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "The copy is closer to the original sound [1]",
+      "Accept that higher frequencies can be recorded."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Converging [1]",
+      "Accept convex."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "f = 1 ÷ 2.0 [1]",
+      "0.50 m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1/2.0",
+       "right": "0.50",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The light slows down and bends towards the normal.\n(b) The number of times that the signal is measured in one second\n(c) The digital copy is closer to the original sound.\n(d) A converging lens\n(e) f = 1 ÷ P = 1 ÷ 2.0 = 0.50 m"
+  }
+ ]
+}

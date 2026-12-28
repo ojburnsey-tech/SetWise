@@ -1,0 +1,1118 @@
+{
+ "subject": "ccea-life-and-health-sciences",
+ "unit": "AS 5",
+ "kind": "mock",
+ "marks": 75,
+ "minutes": 90,
+ "plan": {
+  "title": "Material Science: practice paper",
+  "instructions": [
+   "Answer all eight questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "The quality of your written communication is assessed in question 8(c)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Material properties",
+      "commandWord": "Define",
+      "focus": "Definition of tensile stress"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Material properties",
+      "commandWord": "Define",
+      "focus": "Definition of tensile strain"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Material properties",
+      "commandWord": "Why",
+      "focus": "Strain has no unit"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Material properties",
+      "commandWord": "Calculate",
+      "focus": "Stress in a wire"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Material properties",
+      "commandWord": "What",
+      "focus": "Meaning of the Young modulus"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Material properties",
+      "commandWord": "What",
+      "focus": "Meaning of creep"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Material properties",
+      "commandWord": "Which",
+      "focus": "Stiffest material on a stress-strain graph"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Material properties",
+      "commandWord": "Calculate",
+      "focus": "Young modulus from a stress-strain graph"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Material properties",
+      "commandWord": "Describe",
+      "focus": "Behaviour of a ductile material beyond its elastic limit"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Categories and microscopic structure",
+      "commandWord": "Compare",
+      "focus": "Crystalline and amorphous structures"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Categories and microscopic structure",
+      "commandWord": "Explain",
+      "focus": "Effect of heat on two types of polymer"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Categories and microscopic structure",
+      "commandWord": "Name",
+      "focus": "Example of a thermosetting polymer"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Categories and microscopic structure",
+      "commandWord": "What",
+      "focus": "Meaning of composite"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Categories and microscopic structure",
+      "commandWord": "Give",
+      "focus": "Typical property of a ceramic"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Categories and microscopic structure",
+      "commandWord": "Explain",
+      "focus": "Metallic bonding and conduction"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Categories and microscopic structure",
+      "commandWord": "What",
+      "focus": "Meaning of grain in a metal"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Alloys and metal working",
+      "commandWord": "Explain",
+      "focus": "Alloys are harder than pure metals"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Alloys and metal working",
+      "commandWord": "Compare",
+      "focus": "Annealing and quenching steel"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Alloys and metal working",
+      "commandWord": "What",
+      "focus": "Purpose of tempering"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Alloys and metal working",
+      "commandWord": "Explain",
+      "focus": "Work hardening of a metal"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Biomaterials and smart materials",
+      "commandWord": "Discuss",
+      "focus": "Choosing a material for a hip joint"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Biomaterials and smart materials",
+      "commandWord": "Explain",
+      "focus": "Bioactive coating on an implant"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Biomaterials and smart materials",
+      "commandWord": "What",
+      "focus": "Meaning of bioinert"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Nanomaterials and semiconductors",
+      "commandWord": "Describe",
+      "focus": "Structure and properties of carbon nanotubes"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Nanomaterials and semiconductors",
+      "commandWord": "Explain",
+      "focus": "Doping silicon to make an n-type semiconductor"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Nanomaterials and semiconductors",
+      "commandWord": "What",
+      "focus": "Charge carriers in p-type silicon"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Nanomaterials and semiconductors",
+      "commandWord": "Describe",
+      "focus": "Action of a semiconductor diode"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Nanomaterials and semiconductors",
+      "commandWord": "Suggest",
+      "focus": "Health concern about nanoparticles"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Biomaterials and smart materials",
+      "commandWord": "What",
+      "focus": "Meaning of shape memory alloy"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Biomaterials and smart materials",
+      "commandWord": "Give",
+      "focus": "Medical use of a shape memory alloy"
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Industrial considerations",
+      "commandWord": "Evaluate",
+      "focus": "Choosing a material for reusable food boxes"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Industrial considerations",
+      "commandWord": "Suggest",
+      "focus": "Safety in the processing of metals"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Industrial considerations",
+      "commandWord": "What",
+      "focus": "Meaning of sustainable use of materials"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Industrial considerations",
+      "commandWord": "Calculate",
+      "focus": "Cost of each use of a steel box"
+     },
+     {
+      "label": "(g)",
+      "marks": 3,
+      "topic": "Industrial considerations",
+      "commandWord": "Calculate",
+      "focus": "Mass of a steel panel"
+     },
+     {
+      "label": "(h)",
+      "marks": 4,
+      "topic": "Material properties",
+      "commandWord": "Describe",
+      "focus": "Testing the hardness of a material"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define tensile stress.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Define tensile strain.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Why does strain have no unit?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "A wire with a cross-sectional area of 2.0 × 10⁻⁷ m² supports a load of 30 N. Calculate the stress in the wire.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "What does the Young modulus of a material measure?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "What is meant by creep?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Force divided by cross-sectional area [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Extension divided by original length [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "It is a ratio of two lengths, so the units cancel [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "30 ÷ (2.0 × 10⁻⁷) [1]",
+      "1.5 × 10⁸ Pa [1]",
+      "Accept N/m² as the unit."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "30/(2.0*10^(-7))",
+       "right": "1.5*10^8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Its stiffness [1]",
+      "Accept stress divided by strain."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "The slow, permanent deformation of a material under a constant load over a long time [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Tensile stress is the force applied for each unit of cross-sectional area.\n(b) Tensile strain is the extension divided by the original length.\n(c) It is one length divided by another, so the units cancel out.\n(d) Stress = force ÷ area = 30 ÷ (2.0 × 10⁻⁷) = 1.5 × 10⁸ Pa\n(e) The stiffness of the material, which is stress divided by strain\n(f) The gradual stretching of a material when a constant load acts on it for a long time"
+  },
+  {
+   "stem": "The graph shows stress against strain for two materials.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Which material is stiffer?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the Young modulus of material A. Give the unit.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Describe how material A behaves as the strain increases from 0 to 0.0040. Refer to elastic and plastic behaviour.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Material A [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Uses the straight part, such as a stress of 200 MPa at a strain of 0.0010 [1]",
+      "200 × 10⁶ ÷ 0.0010 [1]",
+      "2.0 × 10¹¹ Pa [1]",
+      "Accept 200 GPa."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "200*10^6/0.0010",
+       "right": "2.0*10^11",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Stress is proportional to strain up to a strain of about 0.0015 [1]",
+      "In this region the behaviour is elastic, so the material returns to its original length if the load is removed [1]",
+      "Beyond this it deforms plastically, so the change is permanent, and the strain increases a lot for a small increase in stress [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Material A, because its graph is steeper\n(b) At a strain of 0.0010 the stress is 200 MPa.\nYoung modulus = (200 × 10⁶) ÷ 0.0010 = 2.0 × 10¹¹ Pa\n(c) Up to a strain of about 0.0015, stress is proportional to strain. The material is elastic here, so it returns to its original length when the load is removed. Beyond this point the graph curves and becomes almost flat. The material deforms plastically, so the strain increases a lot for a small rise in stress and the material does not return to its original length.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Stress and strain for two materials",
+      "x": {
+       "label": "Strain",
+       "min": 0,
+       "max": 0.004,
+       "step": 0.0005
+      },
+      "y": {
+       "label": "Stress (MPa)",
+       "min": 0,
+       "max": 400,
+       "step": 50
+      },
+      "series": [
+       {
+        "name": "Material A",
+        "join": "curve",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 0.0005,
+          "y": 100
+         },
+         {
+          "x": 0.001,
+          "y": 200
+         },
+         {
+          "x": 0.0015,
+          "y": 300
+         },
+         {
+          "x": 0.0018,
+          "y": 325
+         },
+         {
+          "x": 0.002,
+          "y": 332
+         },
+         {
+          "x": 0.0025,
+          "y": 340
+         },
+         {
+          "x": 0.003,
+          "y": 346
+         },
+         {
+          "x": 0.0035,
+          "y": 350
+         },
+         {
+          "x": 0.004,
+          "y": 353
+         }
+        ]
+       },
+       {
+        "name": "Material B",
+        "join": "plotted line",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 0.001,
+          "y": 70
+         },
+         {
+          "x": 0.002,
+          "y": 140
+         },
+         {
+          "x": 0.003,
+          "y": 210
+         },
+         {
+          "x": 0.004,
+          "y": 280
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Compare the arrangement of particles in a crystalline solid and in an amorphous solid.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why a thermoplastic can be melted and reshaped, but a thermoset cannot.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Name one thermosetting polymer.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "What is a composite material?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Give one typical property of a ceramic.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Crystalline: particles are in a regular, repeating pattern [1]",
+      "Amorphous: particles are arranged at random, with no long-range order [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Thermoplastic: chains are held by weak intermolecular forces [1]",
+      "which are overcome on heating, so the chains can slide past each other [1]",
+      "Thermoset: chains are joined by strong covalent cross-links, which do not allow the chains to move, so it chars instead of melting [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: epoxy resin; melamine; Bakelite, or phenol formaldehyde; urea formaldehyde; polyester resin [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "A material made from two or more different materials that are combined to give improved properties [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: hard; brittle; high melting point; electrical insulator; thermal insulator; strong in compression; resistant to chemicals [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) In a crystalline solid the particles are in a regular, repeating pattern. In an amorphous solid, such as glass, they have no long-range order.\n(b) The polymer chains in a thermoplastic are held together by weak intermolecular forces. Heating overcomes these forces, so the chains slide past each other and the plastic can be reshaped. In a thermoset, strong covalent cross-links join the chains. They hold the chains in place, so the plastic does not melt, and it chars if it becomes too hot.\n(c) Epoxy resin\n(d) A material that is made by combining two or more different materials, so that its properties are better than those of each one alone\n(e) It is hard but brittle."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain, in terms of its structure, why copper conducts electricity well.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "What is a grain in a metal?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Copper has a lattice of positive ions [1]",
+      "with delocalised, or free, electrons [1]",
+      "which move through the metal and carry charge when a voltage is applied [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "A region in which the particles have the same regular arrangement, or a single crystal [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Copper has a regular lattice of positive ions surrounded by delocalised electrons. When a voltage is applied, these electrons are free to move through the lattice and carry charge.\n(b) A small crystal within the metal, in which all of the ions are lined up in the same direction"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why an alloy is usually harder than the pure metal from which it is made.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Compare annealing and quenching. Refer to the rate of cooling and to the effect of each process on steel.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "What is the purpose of tempering steel after it has been quenched?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "A technician bends a piece of copper wire backwards and forwards many times. It becomes harder to bend and then breaks. Explain why.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "The added atoms are a different size [1]",
+      "so they distort the regular layers [1]",
+      "and the layers, or dislocations, cannot slide or move as easily [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Both involve heating the metal [1]",
+      "Annealing: slow cooling, which makes the steel softer and more ductile [1]",
+      "Quenching: very fast cooling in water or oil, which makes it harder but more brittle [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "To make it less brittle, or tougher [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Bending moves dislocations and creates more of them [1]",
+      "The dislocations become tangled, or block each other, so the metal is harder [1]",
+      "It loses its ductility and becomes brittle, so it cracks [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) An alloy contains atoms of different sizes. These distort the regular layers in the metal, so the layers cannot slide over each other as easily, and dislocations are blocked.\n(b) In both processes the steel is heated until it is red hot. In annealing it is cooled very slowly, which makes it softer and more ductile. In quenching it is cooled very quickly in water or oil, which makes it harder but more brittle.\n(c) To reduce its brittleness while it keeps most of its hardness\n(d) Each bend moves the dislocations in the copper and creates more of them. The dislocations become tangled and block each other, so the layers cannot slide and the wire becomes harder. This is work hardening. The wire is now also less ductile, so it cracks and breaks."
+  },
+  {
+   "stem": "The table gives data for two materials that are used in implants. The Young modulus of bone is about 20 GPa.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A designer must choose a material for the stem of a replacement hip joint from the two in the table. Discuss which is more suitable.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "The stem is coated with hydroxyapatite, which is a bioactive material. Explain what this means and how the coating helps the patient.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "What is meant by a bioinert material?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Titanium alloy has a Young modulus closer to that of bone [1]",
+      "so more of the load is shared with the bone, and the bone is less likely to weaken [1]",
+      "It has a lower density, so the implant is lighter [1]",
+      "Both are resistant to corrosion, but some patients react to the nickel in stainless steel [1]",
+      "Titanium alloy costs more, but it is the better choice because it lasts longer in the body [1]",
+      "Accept other points that are supported by the table."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "A bioactive material interacts, or forms a bond, with living tissue [1]",
+      "Hydroxyapatite is similar to the mineral in bone, so bone grows on to it [1]",
+      "This holds the implant firmly in place, so it is less likely to become loose [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "It does not react with, or have an effect on, the tissues of the body [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The titanium alloy is more suitable. Its Young modulus, 110 GPa, is closer to that of bone, about 20 GPa, than that of stainless steel, 190 GPa. This means that more of the load is carried by the bone round the implant, so the bone stays strong. Its density is much lower, so the implant is lighter. Both materials resist corrosion, but stainless steel contains nickel, which causes a reaction in some patients. The titanium alloy costs more. This is justified, because the implant should last for many years and a second operation would cost far more.\n(b) A bioactive material forms a bond with living tissue. Hydroxyapatite is similar to the mineral in natural bone, so new bone grows on to the coating. This fixes the implant firmly, and it is less likely to become loose.\n(c) A material that causes no reaction in the tissues round it",
+   "tables": [
+    {
+     "caption": "Two materials for implants",
+     "columns": [
+      "Property",
+      "Titanium alloy",
+      "Stainless steel"
+     ],
+     "rows": [
+      [
+       "Young modulus (GPa)",
+       "110",
+       "190"
+      ],
+      [
+       "Density (kg/m³)",
+       "4400",
+       "8000"
+      ],
+      [
+       "Resistance to corrosion",
+       "Excellent",
+       "Good"
+      ],
+      [
+       "Contains nickel",
+       "No",
+       "Yes"
+      ],
+      [
+       "Relative cost",
+       "High",
+       "Low"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the structure of a carbon nanotube, and give two properties that make it useful.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how silicon is doped to make an n-type semiconductor, and why this increases its conductivity.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "What are the main charge carriers in a p-type semiconductor?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Describe what a diode does, and give one use for it.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Suggest one health concern about nanoparticles.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "A sheet of carbon atoms, in hexagons, rolled into a tube [1]",
+      "Any two from: very strong in tension; low density; very good electrical conductor; very good thermal conductor; large surface area [2]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "A small number of atoms from Group 5, such as phosphorus or arsenic, is added [1]",
+      "Each has five outer electrons, and only four are used in bonds with silicon [1]",
+      "The extra electron is free to move and carry charge [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Holes [1]",
+      "Accept positive holes."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "It allows current in one direction only [1]",
+      "To change alternating current to direct current, or to protect a circuit, or to give out light in an LED [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "They are small enough to pass into cells or the lungs, and their long-term effects are not known [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) A carbon nanotube is a single layer of carbon atoms, arranged in hexagons, that is rolled into a tube with a diameter of a few nanometres. It is very strong for its mass, and it conducts electricity well.\n(b) A very small number of phosphorus atoms is added to the silicon. Phosphorus has five electrons in its outer shell, but only four are needed for bonds with the silicon atoms round it. The fifth electron is free to move, so there are more charge carriers and the conductivity increases.\n(c) Positive holes\n(d) A diode allows current to pass in only one direction. It is used to change alternating current into direct current.\n(e) They may be breathed in and pass into cells, and the long-term effects are not yet known."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is a shape memory alloy?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Give one medical use of a shape memory alloy.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "A company that delivers meals wants to replace its single-use polystyrene boxes. It could use reusable stainless steel boxes or single-use boxes made of a biodegradable polymer. Evaluate the two options.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(d)",
+     "text": "Suggest two safety precautions for workers who pour molten steel.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "What is meant by using a material in a sustainable way?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "A steel box costs £9.00 and is used 150 times. Each wash costs 12p. Calculate the total cost of each use, in pence.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "The lid of a steel box measures 20 cm by 15 cm and is 0.50 mm thick. The density of the steel is 8000 kg/m³. Calculate the mass of the lid in grams.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(h)",
+     "text": "Describe how a technician could compare the hardness of two metals by an indentation test, and state how the results are used.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "An alloy that returns to its original shape when it is heated [1]",
+      "Accept when it reaches a certain temperature."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: stents; dental braces; bone staples; surgical tools [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Stainless steel: strong, hard-wearing, does not corrode, easy to clean, can be used hundreds of times.",
+      "It has a high first cost and a high density, so delivery uses more fuel.",
+      "It conducts heat, so food cools quickly unless there is an insulating layer.",
+      "It takes a lot of energy to extract and make, but it can be recycled many times.",
+      "Boxes must be collected and washed, which costs money and uses hot water.",
+      "Biodegradable polymer: light, cheap for each box, and a good insulator.",
+      "It is made from renewable plants, such as maize, but this uses land.",
+      "It breaks down fully only in the right conditions, such as an industrial composter.",
+      "It may soften with hot food, and a new box is needed each time.",
+      "Hygiene and safety: both must be safe with food.",
+      "A judgement that depends on the number of times that a steel box is returned."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Evaluates both options, with accurate properties linked to the use, and considers cost, sustainability and processing. Reaches a judgement that is supported. The answer is well organised, and technical terms are used accurately."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Gives advantages and disadvantages of both options, with some link to the use. Some of the factors may be missing, and the judgement may be simple."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points about one or both materials, with little evaluation."
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: heatproof clothing or gloves; face shield or goggles; keep the area dry; barriers to keep others away; training; ventilation; automatic or remote pouring [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Meeting present needs without preventing people in the future from meeting theirs [1]",
+      "Accept that the material will not run out."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "900 ÷ 150 = 6p [1]",
+      "6 + 12 = 18p [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "900/150+12",
+       "right": "18",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 3,
+     "guidance": [
+      "Volume = 0.20 × 0.15 × 0.00050 = 1.5 × 10⁻⁵ m³ [1]",
+      "Mass = 8000 × 1.5 × 10⁻⁵ = 0.12 kg [1]",
+      "120 g [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.20*0.15*0.00050*8000*1000",
+       "right": "120",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(h)",
+     "marks": 4,
+     "guidance": [
+      "Press a hard ball or point into the surface of each metal [1]",
+      "Use the same force, for the same time [1]",
+      "Measure the diameter, or area, of the dent with a microscope [1]",
+      "The smaller the dent, the harder the metal [1]",
+      "Accept repeating at several places for one mark if another is missed."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) An alloy that can be bent, and returns to its original shape when it is heated\n(b) A stent that opens inside an artery at body temperature\n(c) Stainless steel is strong and does not corrode, so one box can be used hundreds of times. It is easy to clean, and it can be recycled at the end of its life. However, it takes a great deal of energy to make, and each box is expensive. It is also dense, so deliveries use more fuel, and it conducts heat, so an insulated layer would be needed to keep meals hot. The company would have to collect and wash the boxes, which adds to the cost and uses hot water.\n\nThe biodegradable polymer is light and cheap for each box, and it is a good insulator. It is made from plants, such as maize, so it does not use up crude oil. On the other hand, a new box is needed for every meal, so the cost never stops. These polymers often break down properly only in an industrial composter, so boxes that go to landfill may last for years. Some also soften when they hold very hot food.\n\nThe better choice depends on how many boxes are returned. If the company delivers to regular customers nearby, the steel box is likely to be better, because its cost and energy are spread over many uses. If few customers would return the boxes, the biodegradable polymer is more practical, as long as there is a composting service.\n(d) Workers should wear heatproof clothing and a face shield.\n(e) Using it in a way that leaves enough for people in the future\n(f) Cost of the box for each use = 900p ÷ 150 = 6p\nTotal = 6p + 12p = 18p\n(g) Volume = 0.20 × 0.15 × 0.00050 = 1.5 × 10⁻⁵ m³\nMass = density × volume = 8000 × 1.5 × 10⁻⁵ = 0.12 kg = 120 g\n(h) Clamp each metal flat and press a hard steel ball into its surface with a fixed force for a fixed time. Remove the ball and measure the diameter of the dent with a travelling microscope. Repeat at several places and find the mean. The metal with the smaller dent is harder."
+  }
+ ]
+}
