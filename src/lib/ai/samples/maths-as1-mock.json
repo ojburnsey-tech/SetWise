@@ -1,0 +1,982 @@
+{
+ "subject": "ccea-mathematics",
+ "unit": "AS 1",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 105,
+ "plan": {
+  "title": "Pure mathematics: practice paper",
+  "instructions": [
+   "Answer all nine questions.",
+   "You should have a graphic or scientific calculator.",
+   "Show enough working to support your answers. Answers without working may not gain full marks.",
+   "Give answers that are not exact to three significant figures, or to one decimal place for angles in degrees."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Algebra and functions",
+      "commandWord": "Solve",
+      "focus": "Three linear equations in three unknowns"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Algebra and functions",
+      "commandWord": "Show",
+      "focus": "Rationalising a surd denominator"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Proof",
+      "commandWord": "Prove",
+      "focus": "Sum of the squares of consecutive odd numbers"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Coordinate geometry",
+      "commandWord": "Find",
+      "focus": "Equation of a circle from its diameter"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Coordinate geometry",
+      "commandWord": "Verify",
+      "focus": "Point on the circle and angle in a semicircle"
+     },
+     {
+      "label": "(c)",
+      "marks": 7,
+      "topic": "Coordinate geometry",
+      "commandWord": "Find",
+      "focus": "Area of the triangle formed by a tangent and the axes"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Trigonometry",
+      "commandWord": "Show",
+      "focus": "Trigonometric equation written as a quadratic"
+     },
+     {
+      "label": "(b)",
+      "marks": 7,
+      "topic": "Trigonometry",
+      "commandWord": "Hence",
+      "focus": "Solutions of an equation in a double angle"
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Trigonometry",
+      "commandWord": "Find",
+      "focus": "Third side from the area and an obtuse angle"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Exponentials and logarithms",
+      "commandWord": "Find",
+      "focus": "Constants in an exponential model"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Exponentials and logarithms",
+      "commandWord": "Interpret",
+      "focus": "Meaning of the constant A"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Exponentials and logarithms",
+      "commandWord": "Find",
+      "focus": "Time for the model to reach a given value"
+     },
+     {
+      "label": "(d)",
+      "marks": 5,
+      "topic": "Exponentials and logarithms",
+      "commandWord": "Find",
+      "focus": "Time at which two exponential models are equal"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 9,
+      "topic": "Binomial expansion",
+      "commandWord": "Find",
+      "focus": "Unknown constants from two coefficients"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Differentiation",
+      "commandWord": "Differentiate",
+      "focus": "Powers that are fractional and negative"
+     },
+     {
+      "label": "(b)",
+      "marks": 8,
+      "topic": "Differentiation",
+      "commandWord": "Find",
+      "focus": "Normal to a curve and its stationary point"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 12,
+      "topic": "Integration",
+      "commandWord": "Find",
+      "focus": "Total area between a cubic curve and a line"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 9,
+      "topic": "Vectors",
+      "commandWord": "Find",
+      "focus": "Position vectors, a ratio and parallel lines"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "Three equations are given.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Solve the simultaneous equations.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Chooses one unknown to eliminate, and combines two equations correctly [1]",
+      "Obtains one correct equation in two unknowns, such as 5x + 3y = 7 [1]",
+      "Obtains a second correct equation in the same two unknowns, such as 7x + y = 13 [1]",
+      "Solves the pair to find the first unknown, x = 2 [1]",
+      "y = −1 [1]",
+      "z = 4 [1]",
+      "Accept any complete method, including substitution. Values without working earn at most two marks."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*2+(-1)+4",
+       "right": "7",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "2-3*(-1)+2*4",
+       "right": "13",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "3*2+2*(-1)-4",
+       "right": "0",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Label the equations (1), (2) and (3) in order.\n(1) + (3): 5x + 3y = 7\n(2) + 2 × (3): 7x + y = 13, so y = 13 − 7x\nSubstitute: 5x + 3(13 − 7x) = 7, so 39 − 16x = 7 and x = 2.\nThen y = 13 − 14 = −1, and from (1), z = 7 − 4 + 1 = 4.\nCheck in (2): 2 + 3 + 8 = 13.",
+   "figures": {
+    "equations": [
+     "2x + y + z = 7",
+     "x − 3y + 2z = 13",
+     "3x + 2y − z = 0"
+    ]
+   }
+  },
+  {
+   "stem": "An expression is given for part (a).",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Show that this expression can be written as a + √5, where a is an integer, and state the value of a.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Prove that the sum of the squares of any two consecutive odd numbers is always 2 more than a multiple of 8.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Multiplies the numerator and denominator by √5 + 1 [1]",
+      "Denominator: 5 − 1 = 4 [1]",
+      "Numerator: 3√5 + 3 + 5 + √5 = 8 + 4√5 [1]",
+      "Divides by 4 to obtain 2 + √5, so a = 2 [1]",
+      "A decimal value from a calculator earns no marks."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(3+sqrt(5))/(sqrt(5)-1)",
+       "right": "2+sqrt(5)",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Writes the two numbers in a general form, such as 2n − 1 and 2n + 1, where n is an integer [1]",
+      "Expands and adds: 4n² − 4n + 1 + 4n² + 4n + 1 = 8n² + 2 [1]",
+      "Concludes that 8n² is a multiple of 8, so the sum is 2 more than a multiple of 8 [1]",
+      "Testing particular numbers earns no marks. With 2n + 1 and 2n + 3, the sum is 8(n² + 2n + 1) + 2."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(2*n-1)^2+(2*n+1)^2",
+       "right": "8*n^2+2",
+       "variable": "n"
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Multiply the top and bottom by √5 + 1.\nNumerator: (3 + √5)(√5 + 1) = 3√5 + 3 + 5 + √5 = 8 + 4√5\nDenominator: (√5 − 1)(√5 + 1) = 5 − 1 = 4\n(8 + 4√5) ÷ 4 = 2 + √5, so a = 2.\n(b) Let the numbers be 2n − 1 and 2n + 1, where n is an integer.\n(2n − 1)² + (2n + 1)² = 4n² − 4n + 1 + 4n² + 4n + 1 = 8n² + 2\nn² is an integer, so 8n² is a multiple of 8. The sum is therefore always 2 more than a multiple of 8.",
+   "figures": {
+    "equations": [
+     "(3 + √5)/(√5 − 1)"
+    ]
+   }
+  },
+  {
+   "stem": "The points A (−2, 3) and B (6, 9) are the ends of a diameter of a circle.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the equation of the circle.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Verify that C (5, 2) lies on the circle, and state the size of angle ACB.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "The tangent to the circle at C meets the x-axis at P and the y-axis at Q. Find the exact area of triangle OPQ, where O is the origin.",
+     "marks": 7,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Centre is the midpoint of AB, (2, 6) [1]",
+      "Radius² = (6 − 2)² + (9 − 6)² = 25 [1]",
+      "(x − 2)² + (y − 6)² = 25 [1]",
+      "Accept x² + y² − 4x − 12y + 15 = 0."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(6-2)^2+(9-6)^2",
+       "right": "25",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "(5 − 2)² + (2 − 6)² = 9 + 16 = 25, so C is on the circle [1]",
+      "Angle ACB = 90°, because AB is a diameter [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(5-2)^2+(2-6)^2",
+       "right": "25",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 7,
+     "guidance": [
+      "Gradient of the radius to C = (2 − 6)/(5 − 2) = −4/3 [1]",
+      "Gradient of the tangent = 3/4 [1]",
+      "Equation of the tangent: y − 2 = (3/4)(x − 5), or 4y = 3x − 7 [1]",
+      "P is (7/3, 0) [1]",
+      "Q is (0, −7/4) [1]",
+      "Area = 1/2 × 7/3 × 7/4, using positive lengths [1]",
+      "49/24 square units [1]",
+      "Follow through from an incorrect gradient for the method marks. A decimal answer loses the final mark."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1/2*7/3*7/4",
+       "right": "49/24",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The centre is the midpoint of AB, ((−2 + 6)/2, (3 + 9)/2) = (2, 6).\nRadius² = (6 − 2)² + (9 − 6)² = 16 + 9 = 25\nThe equation is (x − 2)² + (y − 6)² = 25.\n(b) (5 − 2)² + (2 − 6)² = 9 + 16 = 25, so C lies on the circle.\nAB is a diameter, so angle ACB = 90°.\n(c) Gradient of the radius = (2 − 6)/(5 − 2) = −4/3, so the gradient of the tangent is 3/4.\nTangent: y − 2 = (3/4)(x − 5), which gives 4y = 3x − 7.\nAt P, y = 0, so x = 7/3. At Q, x = 0, so y = −7/4.\nArea = 1/2 × 7/3 × 7/4 = 49/24 square units"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Show that the equation 4 sin θ tan θ = 15 can be written as 4 cos² θ + 15 cos θ − 4 = 0.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Hence solve the equation 4 sin 2x tan 2x = 15 for 0° ≤ x ≤ 360°.",
+     "marks": 7,
+     "answerLines": 14
+    },
+    {
+     "label": "(c)",
+     "text": "In triangle ABC, AB = 5 cm and AC = 8 cm. The area of the triangle is 10√3 cm², and angle BAC is obtuse. Find the exact length of BC.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Uses tan θ = sin θ/cos θ [1]",
+      "Multiplies by cos θ to obtain 4 sin² θ = 15 cos θ [1]",
+      "Uses sin² θ = 1 − cos² θ [1]",
+      "Rearranges 4 − 4 cos² θ = 15 cos θ to the given form, with no errors [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 7,
+     "guidance": [
+      "Factorises: (4 cos 2x − 1)(cos 2x + 4) = 0 [1]",
+      "cos 2x = 1/4 [1]",
+      "Rejects cos 2x = −4, with a reason [1]",
+      "2x = 75.5° [1]",
+      "Uses the range 0° ≤ 2x ≤ 720° to find 2x = 284.5°, 435.5° and 644.5° [1]",
+      "Any two correct values of x [1]",
+      "x = 37.8°, 142.2°, 217.8° and 322.2°, with no others in the range [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "acosd(1/4)/2",
+       "right": "37.8",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "180-acosd(1/4)/2",
+       "right": "142.2",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "4*c^2+15*c-4",
+       "right": "(4*c-1)*(c+4)",
+       "variable": "c"
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Uses 1/2 × 5 × 8 × sin A = 10√3 [1]",
+      "sin A = √3/2 [1]",
+      "A = 120°, because the angle is obtuse [1]",
+      "Uses the cosine rule: BC² = 5² + 8² − 2 × 5 × 8 × cos 120° [1]",
+      "BC² = 129 [1]",
+      "BC = √129 cm [1]",
+      "Using 60° gives 7 cm, and earns at most four marks."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "25+64-80*cosd(120)",
+       "right": "129",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "1/2*5*8*sind(120)",
+       "right": "10*sqrt(3)",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 4 sin θ × (sin θ/cos θ) = 15\n4 sin² θ = 15 cos θ\n4(1 − cos² θ) = 15 cos θ\n4 − 4 cos² θ = 15 cos θ\n4 cos² θ + 15 cos θ − 4 = 0\n(b) Let θ = 2x. Then 4 cos² 2x + 15 cos 2x − 4 = 0, so (4 cos 2x − 1)(cos 2x + 4) = 0.\ncos 2x = 1/4 or cos 2x = −4. The second is impossible, because a cosine cannot be less than −1.\nThe range for 2x is 0° to 720°.\n2x = 75.52°, 284.48°, 435.52° or 644.48°\nx = 37.8°, 142.2°, 217.8° or 322.2°\n(c) 1/2 × 5 × 8 × sin A = 10√3, so sin A = √3/2.\nA is obtuse, so A = 180° − 60° = 120°.\nBC² = 5² + 8² − 2 × 5 × 8 × cos 120° = 25 + 64 + 40 = 129\nBC = √129 cm"
+  },
+  {
+   "stem": "An invasive plant is spreading along a river bank. The number of plants, N, is modelled by N = Aeᵏᵗ, where t is the time in years after a survey began. There were 400 plants when t = 3 and 1,000 plants when t = 7.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the value of k to three significant figures and the value of A to the nearest whole number.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "Interpret the value of A, and explain why the model gives only an estimate of it.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Find the number of complete years after which the model first gives more than 3,000 plants.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "The number of plants of a rare native species in the same area is modelled by M = 900 × 0.88ᵗ. Find the value of t when the two species have the same number of plants.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Forms two equations: Ae³ᵏ = 400 and Ae⁷ᵏ = 1000 [1]",
+      "Divides to obtain e⁴ᵏ = 2.5 [1]",
+      "k = (ln 2.5)/4 = 0.229 [1]",
+      "Substitutes to find A = 400/e³ᵏ [1]",
+      "A = 201 [1]",
+      "Using the rounded value k = 0.229 also gives A = 201."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "ln(2.5)/4",
+       "right": "0.229",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "400/exp(3*ln(2.5)/4)",
+       "right": "201",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "A is the number of plants when the survey began, at t = 0 [1]",
+      "The value comes from extending the model back beyond the data, or growth may not have been exactly exponential, or the counts may not be exact [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Forms Aeᵏᵗ = 3000, or a corresponding inequality [1]",
+      "eᵏᵗ = 14.9, or e to the power k(t − 3) = 7.5 [1]",
+      "Takes logarithms: t = 11.8 [1]",
+      "12 complete years [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "3+4*ln(7.5)/ln(2.5)",
+       "right": "11.8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 5,
+     "guidance": [
+      "Equates the models: 201.2e⁰·²²⁹ᵗ = 900 × 0.88ᵗ [1]",
+      "Takes logarithms of both sides [1]",
+      "Uses the laws of logarithms correctly: ln 201.2 + 0.229t = ln 900 + t ln 0.88 [1]",
+      "Collects terms in t: t(0.229 − ln 0.88) = ln 900 − ln 201.2 [1]",
+      "t = 4.20 [1]",
+      "Accept answers from 4.19 to 4.21."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(ln(900)-ln(201.2))/(0.22907-ln(0.88))",
+       "right": "4.20",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Ae³ᵏ = 400 and Ae⁷ᵏ = 1000. Dividing gives e⁴ᵏ = 2.5.\n4k = ln 2.5, so k = 0.22907... = 0.229.\nA = 400/e³ᵏ = 400/1.988... = 201.2, which is 201 to the nearest whole number.\n(b) A is the number of plants at the start, when t = 0. The first count was made three years later, so the model has been extended to a time for which there are no data.\n(c) 201.2eᵏᵗ = 3000, so eᵏᵗ = 14.91.\nt = (ln 14.91)/0.22907 = 11.8\nThe model first gives more than 3,000 plants at the end of a complete year after 12 years.\n(d) 201.2e⁰·²²⁹ᵗ = 900 × 0.88ᵗ\nln 201.2 + 0.22907t = ln 900 + t ln 0.88\nt(0.22907 + 0.12783) = 6.8024 − 5.3042 = 1.4982\nt = 1.4982/0.35690 = 4.20"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "In the expansion of (1 + bx)(2 + ax)⁵, where a is a positive integer, the coefficient of x is 112 and the coefficient of x² is −240. Find the values of a and b.",
+     "marks": 9,
+     "answerLines": 18
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 9,
+     "guidance": [
+      "Uses the binomial expansion of (2 + ax)⁵ with correct coefficients 1, 5 and 10 [1]",
+      "32 + 80ax + 80a²x² + ... [1]",
+      "Coefficient of x: 80a + 32b [1]",
+      "Coefficient of x²: 80a² + 80ab [1]",
+      "Forms both equations: 80a + 32b = 112 and 80a² + 80ab = −240 [1]",
+      "Eliminates one unknown, for example b = 3.5 − 2.5a [1]",
+      "Obtains 3a² − 7a − 6 = 0 [1]",
+      "Solves the quadratic and selects a = 3, rejecting a = −2/3 [1]",
+      "b = −4 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "80*3+32*(-4)",
+       "right": "112",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "80*9+80*3*(-4)",
+       "right": "-240",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "3*a^2-7*a-6",
+       "right": "(3*a+2)*(a-3)",
+       "variable": "a"
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) (2 + ax)⁵ = 2⁵ + 5 × 2⁴ × ax + 10 × 2³ × (ax)² + ... = 32 + 80ax + 80a²x² + ...\nMultiply by (1 + bx).\nCoefficient of x: 80a + 32b = 112, so b = 3.5 − 2.5a.\nCoefficient of x²: 80a² + 80ab = −240, so a² + ab = −3.\nSubstitute: a² + a(3.5 − 2.5a) = −3, which gives 1.5a² − 3.5a − 3 = 0, or 3a² − 7a − 6 = 0.\n(3a + 2)(a − 3) = 0. As a is a positive integer, a = 3.\nThen b = 3.5 − 7.5 = −4."
+  },
+  {
+   "stem": "A curve has the equation y = 8√x + 16/x, where x > 0.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Differentiate y with respect to x.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "The normal to the curve at the point where x = 4 meets the axes at A and B. Find the length of AB in exact form, and show that the curve has a stationary point where x³ = 16.",
+     "marks": 8,
+     "answerLines": 16
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Writes 8√x as 8x to the power 1/2 [1]",
+      "Writes 16/x as 16x to the power −1 [1]",
+      "Differentiates the first term to obtain 4/√x [1]",
+      "Differentiates the second term to obtain −16/x² [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "derivative",
+       "left": "8*sqrt(x)+16/x",
+       "right": "4/sqrt(x)-16/x^2",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 8,
+     "guidance": [
+      "y = 20 when x = 4 [1]",
+      "dy/dx = 1 when x = 4 [1]",
+      "Gradient of the normal = −1 [1]",
+      "Equation of the normal: y − 20 = −(x − 4), or x + y = 24 [1]",
+      "A and B are (24, 0) and (0, 24) [1]",
+      "AB = 24√2 [1]",
+      "Sets dy/dx = 0: 4/√x = 16/x² [1]",
+      "Multiplies by x² and squares to obtain x³ = 16 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "4/sqrt(4)-16/4^2",
+       "right": "1",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "sqrt(24^2+24^2)",
+       "right": "24*sqrt(2)",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) y = 8x^(1/2) + 16x^(−1)\ndy/dx = 4x^(−1/2) − 16x^(−2) = 4/√x − 16/x²\n(b) When x = 4, y = 16 + 4 = 20 and dy/dx = 2 − 1 = 1.\nThe gradient of the normal is −1, so its equation is y − 20 = −(x − 4), or x + y = 24.\nIt meets the axes at (24, 0) and (0, 24), so AB = √(24² + 24²) = 24√2.\nAt a stationary point, 4/√x = 16/x². Multiplying by x² and dividing by 4 gives x² ÷ √x = 4, so x to the power 3/2 is 4. Squaring gives x³ = 16."
+  },
+  {
+   "stem": "A curve has the equation y = x³ − 6x² + 9x, and a line has the equation y = 4x.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The graph shows the curve and the line. Find the exact total area of the two regions that are enclosed between them.",
+     "marks": 12,
+     "answerLines": 24
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 12,
+     "guidance": [
+      "Equates the curve and the line: x³ − 6x² + 9x = 4x [1]",
+      "Factorises: x(x² − 6x + 5) = 0 [1]",
+      "Points of intersection at x = 0, 1 and 5 [1]",
+      "Recognises that the curve is above the line from 0 to 1 and below it from 1 to 5, so two integrals are needed [1]",
+      "Forms the difference x³ − 6x² + 5x [1]",
+      "Integrates to obtain x⁴/4 − 2x³ + 5x²/2 [2]",
+      "Substitutes 0 and 1 to obtain 3/4 [1]",
+      "Substitutes 1 and 5 correctly [1]",
+      "Obtains −32 [1]",
+      "Uses the positive value, 32, for the second area [1]",
+      "Total area = 131/4 square units [1]",
+      "One integral from 0 to 5 gives −125/4 and earns at most seven marks."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1/4-2+5/2",
+       "right": "3/4",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "625/4-250+125/2-3/4",
+       "right": "-32",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "32+3/4",
+       "right": "131/4",
+       "variable": null
+      },
+      {
+       "kind": "derivative",
+       "left": "x^4/4-2*x^3+5*x^2/2",
+       "right": "x^3-6*x^2+5*x",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) x³ − 6x² + 9x = 4x gives x³ − 6x² + 5x = 0, so x(x − 1)(x − 5) = 0 and x = 0, 1 or 5.\nThe integral of x³ − 6x² + 5x is F(x) = x⁴/4 − 2x³ + 5x²/2.\nFrom 0 to 1, the curve is above the line: F(1) − F(0) = 1/4 − 2 + 5/2 = 3/4.\nFrom 1 to 5, the line is above the curve: F(5) − F(1) = 625/4 − 250 + 125/2 − 3/4 = −125/4 − 3/4 = −32. The area is 32.\nTotal area = 32 + 3/4 = 131/4 square units",
+   "figures": {
+    "graphs": [
+     {
+      "title": "The curve and the line",
+      "x": {
+       "label": "x",
+       "min": 0,
+       "max": 6,
+       "step": 1
+      },
+      "y": {
+       "label": "y",
+       "min": -5,
+       "max": 25,
+       "step": 5
+      },
+      "series": [
+       {
+        "name": "Curve",
+        "join": "curve",
+        "points": [
+         {
+          "x": 0.0,
+          "y": 0.0
+         },
+         {
+          "x": 0.196,
+          "y": 1.542
+         },
+         {
+          "x": 0.392,
+          "y": 2.668
+         },
+         {
+          "x": 0.588,
+          "y": 3.422
+         },
+         {
+          "x": 0.785,
+          "y": 3.851
+         },
+         {
+          "x": 0.981,
+          "y": 3.999
+         },
+         {
+          "x": 1.177,
+          "y": 3.912
+         },
+         {
+          "x": 1.373,
+          "y": 3.634
+         },
+         {
+          "x": 1.569,
+          "y": 3.212
+         },
+         {
+          "x": 1.765,
+          "y": 2.691
+         },
+         {
+          "x": 1.962,
+          "y": 2.115
+         },
+         {
+          "x": 2.158,
+          "y": 1.531
+         },
+         {
+          "x": 2.354,
+          "y": 0.983
+         },
+         {
+          "x": 2.55,
+          "y": 0.516
+         },
+         {
+          "x": 2.746,
+          "y": 0.177
+         },
+         {
+          "x": 2.942,
+          "y": 0.01
+         },
+         {
+          "x": 3.138,
+          "y": 0.06
+         },
+         {
+          "x": 3.335,
+          "y": 0.373
+         },
+         {
+          "x": 3.531,
+          "y": 0.995
+         },
+         {
+          "x": 3.727,
+          "y": 1.969
+         },
+         {
+          "x": 3.923,
+          "y": 3.343
+         },
+         {
+          "x": 4.119,
+          "y": 5.16
+         },
+         {
+          "x": 4.315,
+          "y": 7.467
+         },
+         {
+          "x": 4.512,
+          "y": 10.308
+         },
+         {
+          "x": 4.708,
+          "y": 13.729
+         },
+         {
+          "x": 4.904,
+          "y": 17.775
+         },
+         {
+          "x": 5.1,
+          "y": 22.491
+         }
+        ]
+       },
+       {
+        "name": "Line",
+        "join": "line",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 5.5,
+          "y": 22
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The position vectors of A and B from the origin O are 2i + 5j and 8i − 3j. The point C lies on AB, and AC is one quarter of AB. The point D lies on OC extended, so that BD is parallel to OA. Find the position vector of D and the exact length of BD.",
+     "marks": 9,
+     "answerLines": 18
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 9,
+     "guidance": [
+      "Vector AB = 6i − 8j [1]",
+      "Position vector of C = 2i + 5j + (1/4)(6i − 8j) [1]",
+      "C = 3.5i + 3j [1]",
+      "Writes the position vector of D as k(3.5i + 3j) [1]",
+      "Vector BD = (3.5k − 8)i + (3k + 3)j [1]",
+      "Uses BD parallel to OA: (3.5k − 8)/2 = (3k + 3)/5 [1]",
+      "k = 4 [1]",
+      "D = 14i + 12j [1]",
+      "BD = 6i + 15j, so its length is 3√29 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "5*(3.5*4-8)",
+       "right": "2*(3*4+3)",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "sqrt(6^2+15^2)",
+       "right": "3*sqrt(29)",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Vector AB = (8 − 2)i + (−3 − 5)j = 6i − 8j\nPosition vector of C = 2i + 5j + (1/4)(6i − 8j) = 3.5i + 3j\nD is on OC extended, so its position vector is k(3.5i + 3j).\nVector BD = (3.5k − 8)i + (3k + 3)j\nThis is parallel to 2i + 5j, so 5(3.5k − 8) = 2(3k + 3). Then 17.5k − 40 = 6k + 6, so 11.5k = 46 and k = 4.\nThe position vector of D is 14i + 12j.\nVector BD = 6i + 15j = 3(2i + 5j), so its length is 3√(4 + 25) = 3√29."
+  }
+ ]
+}

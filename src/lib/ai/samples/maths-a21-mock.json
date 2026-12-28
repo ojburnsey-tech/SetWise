@@ -1,0 +1,1460 @@
+{
+ "subject": "ccea-mathematics",
+ "unit": "A2 1",
+ "kind": "mock",
+ "marks": 150,
+ "minutes": 150,
+ "plan": {
+  "title": "Pure mathematics: practice paper",
+  "instructions": [
+   "Answer all eleven questions.",
+   "You should have a graphic or scientific calculator.",
+   "Show enough working to support your answers. Answers without working may not gain full marks.",
+   "Angles are in radians unless a question says otherwise. Give answers that are not exact to three significant figures."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Algebra and functions",
+      "commandWord": "Find",
+      "focus": "Inverse of a rational function"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Algebra and functions",
+      "commandWord": "State",
+      "focus": "Domain and range of the inverse"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Algebra and functions",
+      "commandWord": "Find",
+      "focus": "Value of a composite function"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Algebra and functions",
+      "commandWord": "Solve",
+      "focus": "Inequality with a modulus"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Algebra and functions",
+      "commandWord": "Express",
+      "focus": "Partial fractions with two linear factors"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Algebra and functions",
+      "commandWord": "Simplify",
+      "focus": "Division of algebraic fractions"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Sequences and series",
+      "commandWord": "Find",
+      "focus": "Terms and sum of a sequence from a recurrence"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Sequences and series",
+      "commandWord": "Find",
+      "focus": "First term and difference of an arithmetic series"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Sequences and series",
+      "commandWord": "Find",
+      "focus": "Ratio and a term of a convergent geometric series"
+     },
+     {
+      "label": "(d)",
+      "marks": 6,
+      "topic": "Sequences and series",
+      "commandWord": "Expand",
+      "focus": "Binomial series and an estimate of a surd"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Trigonometry",
+      "commandWord": "Show",
+      "focus": "Radius of a sector from its perimeter"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Trigonometry",
+      "commandWord": "Find",
+      "focus": "Area of a segment"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Trigonometry",
+      "commandWord": "Find",
+      "focus": "Perimeter of a segment"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Trigonometry",
+      "commandWord": "Express",
+      "focus": "Harmonic form of a sine and cosine sum"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Trigonometry",
+      "commandWord": "State",
+      "focus": "Greatest value of a harmonic expression"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Trigonometry",
+      "commandWord": "Write",
+      "focus": "Greatest value of a reciprocal expression"
+     },
+     {
+      "label": "(d)",
+      "marks": 5,
+      "topic": "Trigonometry",
+      "commandWord": "Solve",
+      "focus": "Equation solved using harmonic form"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 7,
+      "topic": "Differentiation",
+      "commandWord": "Find",
+      "focus": "Tangent to a curve that is defined implicitly"
+     },
+     {
+      "label": "(b)",
+      "marks": 10,
+      "topic": "Differentiation",
+      "commandWord": "Find",
+      "focus": "Stationary points of a product with an exponential"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Parametric equations",
+      "commandWord": "Find",
+      "focus": "Cartesian equation of a parametric curve"
+     },
+     {
+      "label": "(b)",
+      "marks": 7,
+      "topic": "Parametric equations",
+      "commandWord": "Find",
+      "focus": "Tangent to a parametric curve"
+     },
+     {
+      "label": "(c)",
+      "marks": 7,
+      "topic": "Integration",
+      "commandWord": "Find",
+      "focus": "Area under a parametric curve"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 7,
+      "topic": "Numerical methods",
+      "commandWord": "Show",
+      "focus": "Root by change of sign and Newton-Raphson"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Numerical methods",
+      "commandWord": "Use",
+      "focus": "Trapezium rule and the direction of its error"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 10,
+      "topic": "Integration",
+      "commandWord": "Solve",
+      "focus": "Separable differential equation for depth"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Integration",
+      "commandWord": "Find",
+      "focus": "Time and rate of change from the solution"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Integration",
+      "commandWord": "Find",
+      "focus": "Integration by parts with exact limits"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Integration",
+      "commandWord": "Find",
+      "focus": "Integration using partial fractions"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Integration",
+      "commandWord": "Find",
+      "focus": "Integration by substitution"
+     },
+     {
+      "label": "(d)",
+      "marks": 6,
+      "topic": "Integration",
+      "commandWord": "Find",
+      "focus": "Volume of revolution about the x-axis"
+     }
+    ]
+   },
+   {
+    "number": 11,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 7,
+      "topic": "Proof by contradiction",
+      "commandWord": "Prove",
+      "focus": "Irrationality of the square root of 3"
+     },
+     {
+      "label": "(b)",
+      "marks": 7,
+      "topic": "Trigonometry",
+      "commandWord": "Prove",
+      "focus": "Double angle identity and a related equation"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "The function f is defined by f(x) = (2x + 1)/(x − 3), where x is real and x ≠ 3.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find an expression for the inverse function f⁻¹(x).",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "State the domain and the range of f⁻¹.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Find the exact value of ff(4).",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Writes y = (2x + 1)/(x − 3) and multiplies by x − 3 [1]",
+      "Collects the terms in x: x(y − 2) = 3y + 1 [1]",
+      "f⁻¹(x) = (3x + 1)/(x − 2) [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(2*((3*x+1)/(x-2))+1)/((3*x+1)/(x-2)-3)",
+       "right": "x",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Domain: all real x except 2 [1]",
+      "Range: all real values except 3 [1]",
+      "Follow through from part (a) for the domain."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "f(4) = 9 [1]",
+      "f(9) = 19/6 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(2*9+1)/(9-3)",
+       "right": "19/6",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) y(x − 3) = 2x + 1, so xy − 2x = 3y + 1 and x(y − 2) = 3y + 1.\nf⁻¹(x) = (3x + 1)/(x − 2)\n(b) The domain is all real values of x except x = 2. The range of f⁻¹ is the domain of f, which is all real values except 3.\n(c) f(4) = 9/1 = 9, and f(9) = 19/6."
+  },
+  {
+   "stem": "The expression is for part (c).",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Solve the inequality |2x − 5| < x + 1.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Express (5x + 1)/((x − 1)(x + 2)) in partial fractions.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Simplify the expression that is printed above part (a).",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Solves 2x − 5 = x + 1 to obtain x = 6 [1]",
+      "Solves −(2x − 5) = x + 1 [1]",
+      "x = 4/3 [1]",
+      "4/3 < x < 6 [1]",
+      "If both sides are squared, the quadratic is 3x² − 22x + 24 = 0."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(2*x-5)^2-(x+1)^2",
+       "right": "(3*x-4)*(x-6)",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Writes the form A/(x − 1) + B/(x + 2) [1]",
+      "5x + 1 = A(x + 2) + B(x − 1) [1]",
+      "A = 2 [1]",
+      "B = 3 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(5*x+1)/((x-1)*(x+2))",
+       "right": "2/(x-1)+3/(x+2)",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Factorises 2x² − 5x − 3 as (2x + 1)(x − 3) [1]",
+      "Factorises x² − 9 and 4x² − 1 [1]",
+      "Multiplies by the reciprocal of the second fraction, with x² + 3x = x(x + 3) [1]",
+      "x/(2x − 1) [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(2*x^2-5*x-3)/(x^2-9)/((4*x^2-1)/(x^2+3*x))",
+       "right": "x/(2*x-1)",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 2x − 5 = x + 1 gives x = 6.\n5 − 2x = x + 1 gives 3x = 4, so x = 4/3.\nThe V-shaped graph is below the line between these values, so 4/3 < x < 6.\n(b) 5x + 1 = A(x + 2) + B(x − 1)\nx = 1: 6 = 3A, so A = 2.\nx = −2: −9 = −3B, so B = 3.\nThe expression is 2/(x − 1) + 3/(x + 2).\n(c) (2x + 1)(x − 3)/((x − 3)(x + 3)) × x(x + 3)/((2x − 1)(2x + 1))\nThe factors x − 3, x + 3 and 2x + 1 cancel, which leaves x/(2x − 1).",
+   "figures": {
+    "equations": [
+     "(2x² − 5x − 3)/(x² − 9) ÷ (4x² − 1)/(x² + 3x)"
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A sequence is defined by u₁ = 3 and uₙ₊₁ = 2uₙ − 5. Find the sum of its first four terms.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "The third term of an arithmetic series is 14, and the sum of its first 12 terms is 378. Find the first term and the common difference.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(c)",
+     "text": "The first term of a geometric series is 15, and its sum to infinity is 24. Find the common ratio and the exact value of the fourth term.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "Expand √(1 − 4x) as far as the term in x³, and state the values of x for which the expansion is valid. By using x = 0.01, find an estimate of √6 to five decimal places.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "u₂ = 1 and u₃ = −3 [1]",
+      "u₄ = −11 [1]",
+      "Sum = −10 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3+1-3-11",
+       "right": "-10",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "a + 2d = 14 [1]",
+      "Uses the sum formula: 6(2a + 11d) = 378 [1]",
+      "2a + 11d = 63 [1]",
+      "Solves to obtain d = 5 [1]",
+      "a = 4 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "6*(2*4+11*5)",
+       "right": "378",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "15/(1 − r) = 24 [1]",
+      "r = 3/8 [1]",
+      "Fourth term = 15 × (3/8)³ [1]",
+      "405/512 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "15/(1-3/8)",
+       "right": "24",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "15*(3/8)^3",
+       "right": "405/512",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 6,
+     "guidance": [
+      "Uses the binomial series with power 1/2 [1]",
+      "1 − 2x − 2x² [1]",
+      "−4x³ [1]",
+      "Valid for |x| < 1/4 [1]",
+      "Substitutes x = 0.01: √0.96 ≈ 0.979796 [1]",
+      "Uses √0.96 = (2/5)√6 to obtain √6 ≈ 2.44949 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1-0.02-0.0002-0.000004",
+       "right": "0.979796",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "2.5*0.979796",
+       "right": "2.44949",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) u₂ = 6 − 5 = 1, u₃ = 2 − 5 = −3 and u₄ = −6 − 5 = −11.\nThe sum is 3 + 1 − 3 − 11 = −10.\n(b) a + 2d = 14, so 2a = 28 − 4d.\n6(2a + 11d) = 378, so 2a + 11d = 63.\n28 − 4d + 11d = 63, so 7d = 35 and d = 5. Then a = 14 − 10 = 4.\n(c) 15/(1 − r) = 24, so 1 − r = 5/8 and r = 3/8.\nFourth term = 15 × (3/8)³ = 15 × 27/512 = 405/512\n(d) (1 − 4x)^(1/2) = 1 + (1/2)(−4x) + (1/2)(−1/2)/2 × 16x² + (1/2)(−1/2)(−3/2)/6 × (−64x³) + ...\n= 1 − 2x − 2x² − 4x³ + ...\nThis is valid for |x| < 1/4.\nWith x = 0.01, √0.96 ≈ 1 − 0.02 − 0.0002 − 0.000004 = 0.979796.\n√0.96 = √(96/100) = (4√6)/10 = (2/5)√6, so √6 ≈ 2.5 × 0.979796 = 2.44949."
+  },
+  {
+   "stem": "The diagram shows a sector AOB of a circle with centre O. Angle AOB is 1.2 radians, and the perimeter of the sector is 25.6 cm. The segment between the chord AB and the arc AB is shaded.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Show that the radius of the sector is 8 cm.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Find the area of the shaded segment.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Find the perimeter of the shaded segment.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "2r + 1.2r = 25.6 [1]",
+      "3.2r = 25.6, so r = 8 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "25.6/3.2",
+       "right": "8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Area of sector = 1/2 × 8² × 1.2 = 38.4 [1]",
+      "Area of triangle = 1/2 × 8² × sin 1.2 = 29.8 [1]",
+      "8.57 cm² [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "32*(1.2-sin(1.2))",
+       "right": "8.57",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Chord AB = 2 × 8 × sin 0.6, or uses the cosine rule [1]",
+      "AB = 9.03 [1]",
+      "Perimeter = 9.6 + 9.03 = 18.6 cm [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "16*sin(0.6)+9.6",
+       "right": "18.6",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The arc length is 1.2r, so the perimeter is 2r + 1.2r = 3.2r.\n3.2r = 25.6, so r = 8.\n(b) Area of sector = 1/2 × 64 × 1.2 = 38.4 cm²\nArea of triangle AOB = 1/2 × 64 × sin 1.2 = 29.825 cm²\nArea of segment = 38.4 − 29.825 = 8.57 cm²\n(c) AB = 2 × 8 sin 0.6 = 9.034 cm\nArc AB = 8 × 1.2 = 9.6 cm\nPerimeter = 9.034 + 9.6 = 18.6 cm",
+   "figures": {
+    "drawings": [
+     {
+      "title": "Sector AOB",
+      "accurate": false,
+      "points": [
+       {
+        "name": "O",
+        "x": 0,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "A",
+        "x": -4.517139787160283,
+        "y": 6.602684919277427,
+        "labelled": true
+       },
+       {
+        "name": "B",
+        "x": 4.517139787160283,
+        "y": 6.602684919277427,
+        "labelled": true
+       },
+       {
+        "name": "S0",
+        "x": -4.517139787160283,
+        "y": 6.602684919277427,
+        "labelled": false
+       },
+       {
+        "name": "S1",
+        "x": -3.835404308833624,
+        "y": 7.020660495122982,
+        "labelled": false
+       },
+       {
+        "name": "S2",
+        "x": -3.115346738469204,
+        "y": 7.368487952023081,
+        "labelled": false
+       },
+       {
+        "name": "S3",
+        "x": -2.3641616532907164,
+        "y": 7.642691913004848,
+        "labelled": false
+       },
+       {
+        "name": "S4",
+        "x": -1.5893546463604897,
+        "y": 7.840532622729933,
+        "labelled": false
+       },
+       {
+        "name": "S5",
+        "x": -0.798667333174625,
+        "y": 7.960033322224207,
+        "labelled": false
+       },
+       {
+        "name": "S6",
+        "x": 0.0,
+        "y": 8.0,
+        "labelled": false
+       },
+       {
+        "name": "S7",
+        "x": 0.7986673331746259,
+        "y": 7.960033322224206,
+        "labelled": false
+       },
+       {
+        "name": "S8",
+        "x": 1.5893546463604893,
+        "y": 7.840532622729933,
+        "labelled": false
+       },
+       {
+        "name": "S9",
+        "x": 2.364161653290716,
+        "y": 7.642691913004849,
+        "labelled": false
+       },
+       {
+        "name": "S10",
+        "x": 3.115346738469204,
+        "y": 7.368487952023081,
+        "labelled": false
+       },
+       {
+        "name": "S11",
+        "x": 3.835404308833623,
+        "y": 7.020660495122982,
+        "labelled": false
+       },
+       {
+        "name": "S12",
+        "x": 4.517139787160283,
+        "y": 6.602684919277427,
+        "labelled": false
+       }
+      ],
+      "lines": [
+       {
+        "from": "O",
+        "to": "A",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "O",
+        "to": "B",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "A",
+        "to": "B",
+        "label": "",
+        "style": "solid"
+       }
+      ],
+      "circles": [],
+      "arcs": [
+       {
+        "centre": "O",
+        "from": "B",
+        "to": "A"
+       }
+      ],
+      "angles": [
+       {
+        "at": "O",
+        "from": "B",
+        "to": "A",
+        "label": "1.2 rad"
+       }
+      ],
+      "shaded": [
+       [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12"
+       ]
+      ],
+      "notes": []
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Express 5 sin θ + 12 cos θ in the form R sin(θ + α), where R > 0 and 0 < α < π/2.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "State the greatest value of 5 sin θ + 12 cos θ.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Write down the greatest value of 30/(20 + 5 sin θ + 12 cos θ).",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Solve the equation 5 sin θ + 12 cos θ = 6 for 0 ≤ θ ≤ 2π.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "R = √(5² + 12²) = 13 [1]",
+      "tan α = 12/5 [1]",
+      "α = 1.176, so the expression is 13 sin(θ + 1.176) [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "sqrt(5^2+12^2)",
+       "right": "13",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "atan(12/5)",
+       "right": "1.176",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "13 [1]",
+      "Follow through from part (a)."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "30/(20 − 13) = 30/7 [1]",
+      "Accept 4.29."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "30/(20-13)",
+       "right": "30/7",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 5,
+     "guidance": [
+      "sin(θ + 1.176) = 6/13 [1]",
+      "Principal value 0.480 [1]",
+      "θ + 1.176 = π − 0.480 or 2π + 0.480 [1]",
+      "θ = 1.49 [1]",
+      "θ = 5.59 [1]",
+      "Deduct a mark for each extra solution in the range. Answers in degrees earn at most three marks."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "pi-asin(6/13)-atan(12/5)",
+       "right": "1.49",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "2*pi+asin(6/13)-atan(12/5)",
+       "right": "5.59",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) R cos α = 5 and R sin α = 12, so R = √(25 + 144) = 13 and tan α = 12/5.\nα = 1.176, so the expression is 13 sin(θ + 1.176).\n(b) 13\n(c) The least value of the denominator is 20 − 13 = 7, so the greatest value is 30/7.\n(d) sin(θ + 1.1760) = 6/13, and the principal value is 0.4797.\nThe range for θ + 1.1760 is from 1.1760 to 7.4592, so θ + 1.1760 = π − 0.4797 = 2.6619 or 2π + 0.4797 = 6.7629.\nθ = 1.49 or 5.59"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the equation of the tangent to the curve x² + xy + 2y² = 8 at the point (2, 1). Give your answer in the form ax + by = c, where a, b and c are integers.",
+     "marks": 7,
+     "answerLines": 14
+    },
+    {
+     "label": "(b)",
+     "text": "A curve has the equation y = x²e⁻²ˣ. Find the exact coordinates of its stationary points, and determine the nature of each one.",
+     "marks": 10,
+     "answerLines": 20
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 7,
+     "guidance": [
+      "Differentiates x² to obtain 2x, and the constant to obtain 0 [1]",
+      "Uses the product rule on xy: y + x dy/dx [1]",
+      "Differentiates 2y² to obtain 4y dy/dx [1]",
+      "dy/dx = −(2x + y)/(x + 4y) [1]",
+      "Gradient at (2, 1) = −5/6 [1]",
+      "y − 1 = −(5/6)(x − 2) [1]",
+      "5x + 6y = 16 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "-(2*2+1)/(2+4*1)",
+       "right": "-5/6",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "5*2+6*1",
+       "right": "16",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 10,
+     "guidance": [
+      "Uses the product rule [1]",
+      "dy/dx = 2xe⁻²ˣ − 2x²e⁻²ˣ [2]",
+      "Sets dy/dx = 0 and factorises: 2x(1 − x)e⁻²ˣ = 0 [1]",
+      "x = 0 and x = 1, noting that e⁻²ˣ is never zero [1]",
+      "(0, 0) [1]",
+      "(1, e⁻²) [1]",
+      "Second derivative = (2 − 8x + 4x²)e⁻²ˣ, or a sign test on either side of each point [1]",
+      "At x = 0, the second derivative is 2, so (0, 0) is a minimum [1]",
+      "At x = 1, the second derivative is −2e⁻², so (1, e⁻²) is a maximum [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "derivative",
+       "left": "x^2*exp(-2*x)",
+       "right": "2*x*(1-x)*exp(-2*x)",
+       "variable": null
+      },
+      {
+       "kind": "derivative",
+       "left": "2*x*(1-x)*exp(-2*x)",
+       "right": "(2-8*x+4*x^2)*exp(-2*x)",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 2x + y + x dy/dx + 4y dy/dx = 0\ndy/dx = −(2x + y)/(x + 4y)\nAt (2, 1), dy/dx = −5/6.\ny − 1 = −(5/6)(x − 2), so 6y − 6 = −5x + 10 and 5x + 6y = 16.\n(b) dy/dx = 2xe⁻²ˣ + x² × (−2e⁻²ˣ) = 2x(1 − x)e⁻²ˣ\ne⁻²ˣ is never zero, so dy/dx = 0 when x = 0 or x = 1.\nThe stationary points are (0, 0) and (1, e⁻²).\ndy/dx = (2x − 2x²)e⁻²ˣ, so the second derivative is (2 − 4x)e⁻²ˣ − 2(2x − 2x²)e⁻²ˣ = (2 − 8x + 4x²)e⁻²ˣ.\nAt x = 0, it is 2, which is positive, so (0, 0) is a minimum.\nAt x = 1, it is −2e⁻², which is negative, so (1, e⁻²) is a maximum."
+  },
+  {
+   "stem": "A curve is defined by the parametric equations x = t + 1/t and y = t − 1/t, where t > 0.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the Cartesian equation of the curve.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "Find the equation of the tangent to the curve at the point where t = 2. Give your answer in the form 3y = ax + b.",
+     "marks": 7,
+     "answerLines": 14
+    },
+    {
+     "label": "(c)",
+     "text": "The region R is bounded by the curve, the x-axis and the line x = 5/2. Find the exact area of R.",
+     "marks": 7,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Squares both: x² = t² + 2 + 1/t² [1]",
+      "y² = t² − 2 + 1/t² [1]",
+      "Subtracts to remove t² and 1/t² [1]",
+      "x² − y² = 4 [1]",
+      "States that x ≥ 2, because t > 0 [1]",
+      "Accept (x + y)(x − y) = 2t × 2/t = 4."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(t+1/t)^2-(t-1/t)^2",
+       "right": "4",
+       "variable": "t"
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 7,
+     "guidance": [
+      "dx/dt = 1 − 1/t² [1]",
+      "dy/dt = 1 + 1/t² [1]",
+      "dy/dx = (1 + 1/t²)/(1 − 1/t²) [1]",
+      "At t = 2, dy/dx = 5/3 [1]",
+      "The point is (5/2, 3/2) [1]",
+      "y − 3/2 = (5/3)(x − 5/2) [1]",
+      "3y = 5x − 8 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(1+1/4)/(1-1/4)",
+       "right": "5/3",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "5*5/2-8",
+       "right": "3*3/2",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 7,
+     "guidance": [
+      "Limits: x = 2 when t = 1, and x = 5/2 when t = 2 [1]",
+      "Area = integral of y × dx/dt with respect to t [1]",
+      "(t − 1/t)(1 − 1/t²) = t − 2/t + 1/t³ [1]",
+      "Integrates t and 1/t³ to obtain t²/2 − 1/(2t²) [1]",
+      "Integrates −2/t to obtain −2 ln t [1]",
+      "Substitutes the limits 1 and 2 [1]",
+      "15/8 − 2 ln 2 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(t-1/t)*(1-1/t^2)",
+       "right": "t-2/t+1/t^3",
+       "variable": "t"
+      },
+      {
+       "kind": "derivative",
+       "left": "t^2/2-1/(2*t^2)",
+       "right": "t+1/t^3",
+       "variable": "t"
+      },
+      {
+       "kind": "equal",
+       "left": "2-1/8",
+       "right": "15/8",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) x + y = 2t and x − y = 2/t.\nMultiplying, (x + y)(x − y) = 4, so x² − y² = 4. As t > 0, only the part with x ≥ 2 is included.\n(b) dx/dt = 1 − 1/t² and dy/dt = 1 + 1/t².\nAt t = 2, dy/dx = (5/4)/(3/4) = 5/3.\nThe point is (5/2, 3/2).\ny − 3/2 = (5/3)(x − 5/2), so 3y = 5x − 25/2 + 9/2 = 5x − 8.\n(c) The curve meets the x-axis when t = 1, at x = 2. The line x = 5/2 corresponds to t = 2.\nArea = ∫ (t − 1/t)(1 − 1/t²) dt = ∫ (t − 2/t + 1/t³) dt from 1 to 2\n= [t²/2 − 2 ln t − 1/(2t²)] from 1 to 2\n= (2 − 2 ln 2 − 1/8) − (1/2 − 0 − 1/2) = 15/8 − 2 ln 2"
+  },
+  {
+   "stem": "The integral is for part (b).",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Show that the equation eˣ − 3x − 2 = 0 has a root between 2 and 2.2. Then use the Newton–Raphson method twice, starting with x = 2.1, to find an approximation to the root. Give your answer to four decimal places.",
+     "marks": 7,
+     "answerLines": 14
+    },
+    {
+     "label": "(b)",
+     "text": "Use the trapezium rule with four strips to estimate the value of the integral. State, with a reason, whether your estimate is too large or too small.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 7,
+     "guidance": [
+      "f(2) = −0.611 and f(2.2) = 0.425 [1]",
+      "Change of sign, and f is continuous, so there is a root between 2 and 2.2 [1]",
+      "f′(x) = eˣ − 3 [1]",
+      "Uses x − f(x)/f′(x) with x = 2.1 [1]",
+      "First approximation 2.1259 [1]",
+      "Uses the formula again [1]",
+      "2.1254 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "exp(2)-3*2-2",
+       "right": "-0.611",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "2.1-(exp(2.1)-3*2.1-2)/(exp(2.1)-3)",
+       "right": "2.1259",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Values of x are 0, 0.5, 1, 1.5 and 2 [1]",
+      "Ordinates 1, 1.0607, 1.4142, 2.0917 and 3 [1]",
+      "(0.5/2)[1 + 3 + 2(1.0607 + 1.4142 + 2.0917)] [1]",
+      "3.28 [1]",
+      "Too large, because the curve bends upwards (it is convex), so the tops of the trapezia are above it [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "0.25*(4+2*(sqrt(1.125)+sqrt(2)+sqrt(4.375)))",
+       "right": "3.28",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Let f(x) = eˣ − 3x − 2.\nf(2) = 7.389 − 8 = −0.611 and f(2.2) = 9.025 − 8.6 = 0.425. The sign changes and f is continuous, so there is a root between 2 and 2.2.\nf′(x) = eˣ − 3\nx₁ = 2.1 − (−0.13383)/5.16617 = 2.12591\nx₂ = 2.12591 − 0.00276/5.38048 = 2.12539\nThe root is 2.1254 to four decimal places.\n(b) The width of each strip is 0.5. The ordinates are 1, 1.0607, 1.4142, 2.0917 and 3.\nEstimate = (0.5/2)[1 + 3 + 2(1.0607 + 1.4142 + 2.0917)] = 0.25 × 13.133 = 3.28\nThe curve is convex between 0 and 2, so each chord lies above it. The estimate is too large.",
+   "figures": {
+    "equations": [
+     "∫₀² √(1 + x³) dx"
+    ]
+   }
+  },
+  {
+   "stem": "Water leaks from a tank. The depth of water is h metres after t minutes. At first, the depth is 9 m. After 10 minutes, it is 4 m.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The model is dh/dt = −k√h, where k is a positive constant. Solve this differential equation to show that h = (3 − 0.1t)².",
+     "marks": 10,
+     "answerLines": 20
+    },
+    {
+     "label": "(b)",
+     "text": "Find the time taken for the depth to fall to 1 m, and the rate at which the depth is changing at that time.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 10,
+     "guidance": [
+      "Separates the variables: h^(−1/2) dh = −k dt [2]",
+      "Integrates the left side to obtain 2h^(1/2) [1]",
+      "Integrates the right side to obtain −kt [1]",
+      "Includes a constant of integration [1]",
+      "Uses h = 9 when t = 0 to obtain c = 6 [1]",
+      "Uses h = 4 when t = 10: 4 = −10k + 6 [1]",
+      "k = 0.2 [1]",
+      "2√h = 6 − 0.2t [1]",
+      "√h = 3 − 0.1t, so h = (3 − 0.1t)² [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "derivative",
+       "left": "(3-0.1*t)^2",
+       "right": "-0.2*(3-0.1*t)",
+       "variable": "t"
+      },
+      {
+       "kind": "equal",
+       "left": "(3-0.1*10)^2",
+       "right": "4",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "(3 − 0.1t)² = 1, so 3 − 0.1t = 1 [1]",
+      "t = 20 minutes [1]",
+      "Substitutes h = 1 in dh/dt = −0.2√h [1]",
+      "The depth is falling at 0.2 m per minute [1]",
+      "Reject t = 40, because the tank is empty after 30 minutes."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(3-0.1*20)^2",
+       "right": "1",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Separating the variables, ∫ h^(−1/2) dh = ∫ −k dt.\n2h^(1/2) = −kt + c\nWhen t = 0, h = 9, so c = 6.\nWhen t = 10, h = 4, so 4 = −10k + 6 and k = 0.2.\n2√h = 6 − 0.2t, so √h = 3 − 0.1t and h = (3 − 0.1t)².\n(b) 3 − 0.1t = 1, so t = 20 minutes.\nWhen h = 1, dh/dt = −0.2 × 1 = −0.2, so the depth is falling at 0.2 m per minute."
+  },
+  {
+   "stem": "The three integrals are for parts (a), (b) and (c).",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the exact value of integral I.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "Use your answer to Question 2(b) to find the exact value of integral J, in the form ln k.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Use a suitable substitution to find the value of integral K.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "The region bounded by the curve y = eˣ + 1, the axes and the line x = 1 is rotated through 2π radians about the x-axis. Find the exact volume that is formed.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Uses integration by parts with u = x and dv/dx = cos 2x [1]",
+      "(1/2)x sin 2x − ∫ (1/2) sin 2x dx [1]",
+      "(1/2)x sin 2x + (1/4) cos 2x [1]",
+      "Substitutes the limits 0 and π/4 [1]",
+      "π/8 − 1/4 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "derivative",
+       "left": "x*sin(2*x)/2+cos(2*x)/4",
+       "right": "x*cos(2*x)",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Integrates 2/(x − 1) + 3/(x + 2) [1]",
+      "2 ln(x − 1) + 3 ln(x + 2) [1]",
+      "Substitutes: (2 ln 3 + 3 ln 6) − (0 + 3 ln 4) [1]",
+      "ln(243/8) [1]",
+      "Follow through from Question 2(b) for the first two marks."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*ln(3)+3*ln(6)-3*ln(4)",
+       "right": "ln(243/8)",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Uses u = 2x² + 1, so du = 4x dx [1]",
+      "Limits become 1 and 9 [1]",
+      "(1/4) ∫ u^(−1/2) du = (1/2)u^(1/2) [1]",
+      "(1/2)(3 − 1) = 1 [1]",
+      "Accept the substitution u² = 2x² + 1."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "derivative",
+       "left": "sqrt(2*x^2+1)/2",
+       "right": "x/sqrt(2*x^2+1)",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 6,
+     "guidance": [
+      "Volume = π ∫ (eˣ + 1)² dx, with limits 0 and 1 [1]",
+      "Expands: e²ˣ + 2eˣ + 1 [1]",
+      "Integrates e²ˣ to obtain (1/2)e²ˣ [1]",
+      "Integrates the other terms to obtain 2eˣ + x [1]",
+      "Substitutes the limits: (e²/2 + 2e + 1) − (1/2 + 2) [1]",
+      "π(e²/2 + 2e − 3/2) cubic units [1]",
+      "Deduct the final mark for a decimal answer."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "derivative",
+       "left": "exp(2*x)/2+2*exp(x)+x",
+       "right": "(exp(x)+1)^2",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "1-1/2-2",
+       "right": "-3/2",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) ∫ x cos 2x dx = (1/2)x sin 2x − ∫ (1/2) sin 2x dx = (1/2)x sin 2x + (1/4) cos 2x\nAt π/4: (1/2)(π/4)(1) + 0 = π/8. At 0: 0 + 1/4.\nThe value is π/8 − 1/4.\n(b) J = [2 ln(x − 1) + 3 ln(x + 2)] from 2 to 4\n= 2 ln 3 + 3 ln 6 − 2 ln 1 − 3 ln 4\n= ln 9 + ln(216/64) = ln(9 × 27/8) = ln(243/8)\n(c) Let u = 2x² + 1. Then du/dx = 4x, and the limits are u = 1 and u = 9.\nK = (1/4) ∫ u^(−1/2) du = [(1/2)√u] from 1 to 9 = (3 − 1)/2 = 1\n(d) Volume = π ∫ (eˣ + 1)² dx = π ∫ (e²ˣ + 2eˣ + 1) dx from 0 to 1\n= π[(1/2)e²ˣ + 2eˣ + x] from 0 to 1\n= π[(e²/2 + 2e + 1) − (1/2 + 2)]\n= π(e²/2 + 2e − 3/2) cubic units",
+   "figures": {
+    "equations": [
+     "I = ∫₀^(π/4) x cos 2x dx",
+     "J = ∫₂⁴ (5x + 1)/((x − 1)(x + 2)) dx",
+     "K = ∫₀² x/√(2x² + 1) dx"
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Prove by contradiction that √3 is irrational.",
+     "marks": 7,
+     "answerLines": 14
+    },
+    {
+     "label": "(b)",
+     "text": "Prove that sin 2θ/(1 + cos 2θ) ≡ tan θ. Hence solve the equation sin 2θ/(1 + cos 2θ) = 3 cot θ for 0 < θ < π, where θ ≠ π/2.",
+     "marks": 7,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 7,
+     "guidance": [
+      "Assumes that √3 is rational and writes √3 = a/b, where a and b are integers [1]",
+      "States that a and b have no common factor [1]",
+      "Squares: a² = 3b², so a² is a multiple of 3 [1]",
+      "Deduces that a is a multiple of 3, with a reason, because 3 is prime [1]",
+      "Writes a = 3c, so 9c² = 3b² and b² = 3c² [1]",
+      "Deduces that b is also a multiple of 3 [1]",
+      "States the contradiction and concludes that √3 is irrational [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 7,
+     "guidance": [
+      "Uses sin 2θ = 2 sin θ cos θ [1]",
+      "Uses cos 2θ = 2 cos² θ − 1, so the denominator is 2 cos² θ [1]",
+      "Cancels to obtain sin θ/cos θ = tan θ, with no errors [1]",
+      "tan θ = 3 cot θ, so tan² θ = 3 [1]",
+      "tan θ = √3 or −√3 [1]",
+      "θ = π/3 [1]",
+      "θ = 2π/3 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "sin(2*x)/(1+cos(2*x))",
+       "right": "tan(x)",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "tan(pi/3)^2",
+       "right": "3",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Assume that √3 is rational. Then √3 = a/b, where a and b are integers with no common factor.\nSquaring gives 3 = a²/b², so a² = 3b². Therefore a² is a multiple of 3. As 3 is prime, a must also be a multiple of 3.\nLet a = 3c, where c is an integer. Then 9c² = 3b², so b² = 3c². Therefore b² is a multiple of 3, and so b is a multiple of 3.\nBoth a and b are multiples of 3. This contradicts the statement that they have no common factor, so the assumption is false. Therefore √3 is irrational.\n(b) sin 2θ/(1 + cos 2θ) = 2 sin θ cos θ/(1 + 2 cos² θ − 1) = 2 sin θ cos θ/(2 cos² θ) = sin θ/cos θ = tan θ\nThe equation becomes tan θ = 3 cot θ = 3/tan θ, so tan² θ = 3 and tan θ = ±√3.\nFor 0 < θ < π, θ = π/3 or θ = 2π/3."
+  }
+ ]
+}

@@ -1,0 +1,1123 @@
+{
+ "subject": "ccea-mathematics",
+ "unit": "AS 2",
+ "kind": "mock",
+ "marks": 70,
+ "minutes": 75,
+ "plan": {
+  "title": "Applied mathematics: practice paper",
+  "instructions": [
+   "Answer all nine questions. Questions 1 to 4 are on mechanics and Questions 5 to 9 are on statistics.",
+   "You should have a graphic or scientific calculator.",
+   "Take g = 9.8 m s⁻².",
+   "Show enough working to support your answers. Give answers that are not exact to three significant figures."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Kinematics",
+      "commandWord": "Sketch",
+      "focus": "Velocity-time graph for three stages of motion"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Kinematics",
+      "commandWord": "Find",
+      "focus": "Time at constant velocity from the total distance"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Kinematics",
+      "commandWord": "Explain",
+      "focus": "Limit of a model with constant acceleration"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Kinematics",
+      "commandWord": "Find",
+      "focus": "Velocity with constant acceleration in vector form"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Kinematics",
+      "commandWord": "Find",
+      "focus": "Distance from the origin"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Forces and Newton's laws",
+      "commandWord": "Draw",
+      "focus": "Forces on a crate that is pulled by a rope"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Forces and Newton's laws",
+      "commandWord": "Find",
+      "focus": "Tension at constant speed with friction"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Forces and Newton's laws",
+      "commandWord": "State",
+      "focus": "Assumptions about a string and a pulley"
+     },
+     {
+      "label": "(b)",
+      "marks": 9,
+      "topic": "Forces and Newton's laws",
+      "commandWord": "Find",
+      "focus": "Total distance moved by a connected particle"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Statistical sampling",
+      "commandWord": "Calculate",
+      "focus": "Sizes of the strata in a sample"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Statistical sampling",
+      "commandWord": "State",
+      "focus": "Advantage of a stratified sample"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Statistical sampling",
+      "commandWord": "Explain",
+      "focus": "Bias in a self-selected sample"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Data presentation and interpretation",
+      "commandWord": "Find",
+      "focus": "Median and interquartile range of a small data set"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Data presentation and interpretation",
+      "commandWord": "Show",
+      "focus": "Outlier test using quartiles"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Data presentation and interpretation",
+      "commandWord": "Explain",
+      "focus": "Whether an outlier should be removed"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Data presentation and interpretation",
+      "commandWord": "Interpret",
+      "focus": "Gradient of a regression line in context"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Data presentation and interpretation",
+      "commandWord": "Use",
+      "focus": "Estimate from a regression line"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Data presentation and interpretation",
+      "commandWord": "Explain",
+      "focus": "Danger of extrapolation"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Data presentation and interpretation",
+      "commandWord": "Describe",
+      "focus": "Correlation coefficient in context"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Probability",
+      "commandWord": "Show",
+      "focus": "Independence of two events"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Probability",
+      "commandWord": "Find",
+      "focus": "Probability that neither event occurs"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Probability",
+      "commandWord": "State",
+      "focus": "Meaning of mutually exclusive"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Probability",
+      "commandWord": "Find",
+      "focus": "Probability that exactly one event occurs"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Binomial distribution",
+      "commandWord": "Find",
+      "focus": "Probability of an exact number of successes"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Binomial distribution",
+      "commandWord": "State",
+      "focus": "Conditions for a binomial model"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Binomial distribution",
+      "commandWord": "Find",
+      "focus": "Probability of at least two successes"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "A tram starts from rest at one stop and accelerates uniformly for 12 s, until its velocity is 15 m s⁻¹. It travels at this velocity for T seconds. It then slows down uniformly at 0.75 m s⁻² and comes to rest at the next stop. The stops are 1.2 km apart on a straight track.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Sketch a velocity–time graph for the journey. Label the axes and any values that you know.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Find the length of time for which the tram travels at a constant velocity.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(c)",
+     "text": "Explain one way in which the model of the motion may not be realistic.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Straight line from the origin to a velocity of 15 at t = 12 [1]",
+      "Horizontal line at 15, followed by a straight line down to the time axis [1]",
+      "Axes labelled with units, with 12 and 15 shown [1]",
+      "The last line should be less steep than the first."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Distance while accelerating = 1/2 × 12 × 15 = 90 m [1]",
+      "Time to stop = 15 ÷ 0.75 = 20 s [1]",
+      "Distance while slowing down = 1/2 × 20 × 15 = 150 m [1]",
+      "15T = 1200 − 90 − 150 [1]",
+      "T = 64 s [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(1200-90-150)/15",
+       "right": "64",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "15/0.75",
+       "right": "20",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Identifies an assumption, such as that the acceleration changes at once from one constant value to another [1]",
+      "Explains why this is not realistic, for example because the change would be sudden and uncomfortable for passengers, and in practice is gradual [1]",
+      "Accept a comment on hills, stops, traffic or the length of the tram, with a reason."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The graph is a trapezium. A straight line rises from (0, 0) to (12, 15). A horizontal line continues at 15 m s⁻¹ for T seconds. A straight line then falls to the time axis, and is less steep than the first line. The horizontal axis is time in seconds and the vertical axis is velocity in m s⁻¹.\n(b) First stage: 1/2 × 12 × 15 = 90 m\nLast stage: time = 15 ÷ 0.75 = 20 s, and distance = 1/2 × 20 × 15 = 150 m\nThe middle stage covers 1200 − 90 − 150 = 960 m, so 15T = 960 and T = 64 s.\n(c) The model assumes that the acceleration changes instantly, for example from 1.25 m s⁻² to zero. In practice, the driver would reduce it gradually, so the corners of the graph would be rounded."
+  },
+  {
+   "stem": "A particle moves with a constant acceleration of (−i + 2j) m s⁻². When t = 0, its velocity is (5i − 3j) m s⁻¹ and its position vector from the origin O is (2i + j) m. The time t is in seconds.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the velocity of the particle when t = 4.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Find the distance of the particle from O when t = 4.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Uses v = u + at: v = (5i − 3j) + 4(−i + 2j) [1]",
+      "v = i + 5j m s⁻¹ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "5-4",
+       "right": "1",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "-3+4*2",
+       "right": "5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Uses s = ut + (1/2)at²: s = 4(5i − 3j) + 8(−i + 2j) [1]",
+      "s = 12i + 4j [1]",
+      "Adds the first position: r = 14i + 5j [1]",
+      "Distance = √(14² + 5²) = 14.9 m [1]",
+      "Leaving out the first position gives 12.6 m and earns at most two marks."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "sqrt(14^2+5^2)",
+       "right": "14.9",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) v = (5i − 3j) + 4(−i + 2j) = i + 5j m s⁻¹\n(b) s = 4(5i − 3j) + (1/2) × 16 × (−i + 2j) = 20i − 12j − 8i + 16j = 12i + 4j\nPosition vector = (2i + j) + (12i + 4j) = 14i + 5j\nDistance = √(196 + 25) = √221 = 14.9 m"
+  },
+  {
+   "stem": "A crate of mass 20 kg is pulled in a straight line across rough horizontal ground by a rope, which is inclined at 25° above the horizontal. The crate moves at a constant speed. The coefficient of friction between the crate and the ground is 0.35.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Draw and label all the forces that act on the crate.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Find the tension in the rope.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Weight 20g downwards and normal reaction upwards [1]",
+      "Tension at 25° above the horizontal, and friction in the opposite horizontal direction to the motion [1]",
+      "Deduct a mark for any extra force."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Resolves horizontally with no acceleration: T cos 25° = F [1]",
+      "Resolves vertically: R + T sin 25° = 20g [1]",
+      "Uses F = 0.35R [1]",
+      "Substitutes R = 196 − T sin 25° [1]",
+      "Collects terms: T(cos 25° + 0.35 sin 25°) = 68.6 [1]",
+      "T = 65.1 N [1]",
+      "Using R = 20g gives 75.7 N and earns at most three marks."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "68.6/(cosd(25)+0.35*sind(25))",
+       "right": "65.1",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Four forces act on the crate: its weight, 20g N, vertically downwards; the normal reaction, R, vertically upwards; the tension, T, at 25° above the horizontal in the direction of motion; and friction, F, horizontally in the opposite direction.\n(b) Horizontally: T cos 25° = F, because the speed is constant.\nVertically: R = 196 − T sin 25°\nF = 0.35R, so T cos 25° = 0.35(196 − T sin 25°) = 68.6 − 0.35T sin 25°.\nT(cos 25° + 0.35 sin 25°) = 68.6\nT = 68.6/1.0542 = 65.1 N"
+  },
+  {
+   "stem": "Particle A, of mass 3 kg, is on a rough horizontal table. It is connected by a string to particle B, of mass 2 kg. The string passes over a pulley at the edge of the table, and B hangs freely. The diagram shows the particles at rest. The coefficient of friction between A and the table is 0.25.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State two assumptions that are made about the string and the pulley, so that the particles have the same acceleration and the tension is the same throughout.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "The system is released from rest. After B has fallen 1.2 m, it hits the ground and does not rebound. Find the total distance that A moves before it comes to rest, assuming that it does not reach the pulley.",
+     "marks": 9,
+     "answerLines": 18
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The string is inextensible, so that the accelerations are equal [1]",
+      "The string is light and the pulley is smooth, so that the tension is the same on both sides [1]",
+      "One mark is for each correct assumption that is linked to its effect."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 9,
+     "guidance": [
+      "Equation of motion for B: 2g − T = 2a [1]",
+      "Friction on A = 0.25 × 3g = 7.35 N [1]",
+      "Equation of motion for A: T − 7.35 = 3a [1]",
+      "Adds the equations: 19.6 − 7.35 = 5a [1]",
+      "a = 2.45 m s⁻² [1]",
+      "Uses v² = 2 × 2.45 × 1.2 = 5.88 [1]",
+      "When the string is slack, the deceleration of A is 7.35 ÷ 3 = 2.45 m s⁻² [1]",
+      "Further distance = 5.88 ÷ (2 × 2.45) = 1.2 m [1]",
+      "Total distance = 2.4 m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(2*9.8-0.25*3*9.8)/5",
+       "right": "2.45",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "2*2.45*1.2/(2*2.45)+1.2",
+       "right": "2.4",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The string is inextensible, so both particles have the same acceleration. The pulley is smooth and the string is light, so the tension is the same throughout.\n(b) For B: 2g − T = 2a. For A: friction = 0.25 × 3 × 9.8 = 7.35 N, so T − 7.35 = 3a.\nAdding: 19.6 − 7.35 = 5a, so a = 2.45 m s⁻².\nWhen B hits the ground, v² = 0 + 2 × 2.45 × 1.2 = 5.88.\nThe string then becomes slack, and only friction acts on A horizontally. Its deceleration is 7.35 ÷ 3 = 2.45 m s⁻².\n0 = 5.88 − 2 × 2.45 × s, so s = 1.2 m.\nTotal distance = 1.2 + 1.2 = 2.4 m",
+   "figures": {
+    "drawings": [
+     {
+      "title": "Particles A and B",
+      "accurate": false,
+      "points": [
+       {
+        "name": "T1",
+        "x": 0,
+        "y": 5,
+        "labelled": false
+       },
+       {
+        "name": "T2",
+        "x": 7,
+        "y": 5,
+        "labelled": false
+       },
+       {
+        "name": "G1",
+        "x": 7,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "P1",
+        "x": 1.5,
+        "y": 5,
+        "labelled": false
+       },
+       {
+        "name": "P2",
+        "x": 2.7,
+        "y": 5,
+        "labelled": false
+       },
+       {
+        "name": "P3",
+        "x": 2.7,
+        "y": 5.9,
+        "labelled": false
+       },
+       {
+        "name": "P4",
+        "x": 1.5,
+        "y": 5.9,
+        "labelled": false
+       },
+       {
+        "name": "S1",
+        "x": 2.7,
+        "y": 5.45,
+        "labelled": false
+       },
+       {
+        "name": "S2",
+        "x": 7,
+        "y": 5.45,
+        "labelled": false
+       },
+       {
+        "name": "C",
+        "x": 7,
+        "y": 4.97,
+        "labelled": false
+       },
+       {
+        "name": "E",
+        "x": 7.48,
+        "y": 4.97,
+        "labelled": false
+       },
+       {
+        "name": "H",
+        "x": 7.48,
+        "y": 3.2,
+        "labelled": false
+       },
+       {
+        "name": "Q1",
+        "x": 7.05,
+        "y": 3.2,
+        "labelled": false
+       },
+       {
+        "name": "Q2",
+        "x": 7.91,
+        "y": 3.2,
+        "labelled": false
+       },
+       {
+        "name": "Q3",
+        "x": 7.91,
+        "y": 2.4,
+        "labelled": false
+       },
+       {
+        "name": "Q4",
+        "x": 7.05,
+        "y": 2.4,
+        "labelled": false
+       },
+       {
+        "name": "F1",
+        "x": 7,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "F2",
+        "x": 10.5,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "M1",
+        "x": 9,
+        "y": 2.4,
+        "labelled": false
+       },
+       {
+        "name": "M2",
+        "x": 9,
+        "y": 0,
+        "labelled": false
+       }
+      ],
+      "lines": [
+       {
+        "from": "T1",
+        "to": "T2",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "T2",
+        "to": "G1",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "P1",
+        "to": "P4",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "P4",
+        "to": "P3",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "P3",
+        "to": "P2",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "S1",
+        "to": "S2",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "E",
+        "to": "H",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "Q1",
+        "to": "Q2",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "Q2",
+        "to": "Q3",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "Q3",
+        "to": "Q4",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "Q4",
+        "to": "Q1",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "F1",
+        "to": "F2",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "M1",
+        "to": "M2",
+        "label": "1.2 m",
+        "style": "dashed"
+       }
+      ],
+      "circles": [
+       {
+        "centre": "C",
+        "radius": 0.48
+       }
+      ],
+      "arcs": [],
+      "angles": [],
+      "shaded": [],
+      "notes": [
+       {
+        "x": 2.1,
+        "y": 5.45,
+        "text": "A"
+       },
+       {
+        "x": 7.48,
+        "y": 2.8,
+        "text": "B"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "A council wants to know what residents think about a new recycling service. The area has 1,850 households: 740 in the town, 610 in villages and 500 in the countryside.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate how many households from each area should be in a stratified sample of 185.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "State one advantage of a stratified sample over a simple random sample in this survey.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "A councillor suggests using the first 185 households that reply to an online form. Explain why this sample may be biased.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Sampling fraction = 185 ÷ 1850 = 0.1 [1]",
+      "Any one correct number [1]",
+      "Town 74, villages 61, countryside 50 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "740*185/1850",
+       "right": "74",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "610*185/1850",
+       "right": "61",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Each area is represented in proportion to its size [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Those who reply may have strong views, or households without internet access are left out, so the sample does not represent all households [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 185 ÷ 1850 = 0.1\nTown: 0.1 × 740 = 74\nVillages: 0.1 × 610 = 61\nCountryside: 0.1 × 500 = 50\n(b) Each type of area is represented in proportion to the number of households in it.\n(c) People who feel strongly about recycling are more likely to reply, so their views would be over-represented."
+  },
+  {
+   "stem": "The times, in minutes, for 11 deliveries from a restaurant are listed in order: 18, 21, 22, 24, 25, 27, 28, 31, 33, 35, 58.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the median and the interquartile range of the times.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "An outlier is a value that is more than 1.5 times the interquartile range below the lower quartile or above the upper quartile. Show that there is exactly one outlier.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why the manager should not remove the outlier without finding out more about it.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Median = 27 minutes [1]",
+      "Quartiles 22 and 33 [1]",
+      "Interquartile range = 11 minutes [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "33-22",
+       "right": "11",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Upper limit = 33 + 1.5 × 11 = 49.5 [1]",
+      "Lower limit = 22 − 1.5 × 11 = 5.5 [1]",
+      "58 is greater than 49.5, and no other value is outside the limits, so there is exactly one outlier [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "33+1.5*11",
+       "right": "49.5",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "22-1.5*11",
+       "right": "5.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "It may be a genuine delivery, for example one that was delayed by traffic, so removing it would hide a real problem [1]",
+      "Accept that it should be removed only if it is an error."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The 11 values are in order. The median is the 6th, 27 minutes. The lower quartile is the 3rd, 22, and the upper quartile is the 9th, 33. The interquartile range is 33 − 22 = 11 minutes.\n(b) 1.5 × 11 = 16.5\nUpper limit: 33 + 16.5 = 49.5. Lower limit: 22 − 16.5 = 5.5.\nOnly 58 is outside these limits, so it is the one outlier.\n(c) It may be a real delivery that was held up, and in that case it is important information about the service."
+  },
+  {
+   "stem": "A dealer records the age, x years, and the value, y thousand pounds, of 14 cars of the same model. The ages range from 1 to 9 years. The equation of the regression line of y on x is y = 14.2 − 1.35x.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Interpret the value −1.35 in the equation of the regression line.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Use the regression line to estimate the value of a car that is 6 years old.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why the regression line should not be used for a car that is 15 years old.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "The product moment correlation coefficient for these data is −0.94. Describe what this shows about the ages and the values of the cars.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The value falls by £1,350 [1]",
+      "for each extra year of age, on average [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "y = 14.2 − 1.35 × 6 [1]",
+      "6.1, so the value is £6,100 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "14.2-1.35*6",
+       "right": "6.1",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "15 is outside the range of the data, or the line gives a negative value, −£6,050 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Strong negative correlation [1]",
+      "Older cars tend to have lower values, and the points lie close to a straight line [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) On average, the value of a car falls by £1,350 for each year of its age.\n(b) y = 14.2 − 1.35 × 6 = 6.1, so the estimated value is £6,100.\n(c) The ages in the data are from 1 to 9 years, so this would be extrapolation. The line would give a negative value, which is impossible.\n(d) There is a strong negative correlation. Older cars tend to be worth less, and the points lie close to a straight line."
+  },
+  {
+   "stem": "On any school day, A is the event that Rhea's morning bus is late, and B is the event that her afternoon bus is late. P(A) = 0.45, P(B) = 0.4 and P(A or B) = 0.67.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Show that A and B are independent.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Find the probability that neither bus is late.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "State, with a reason, whether A and B are mutually exclusive.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Find the probability that exactly one of the two buses is late.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Uses P(A or B) = P(A) + P(B) − P(A and B) [1]",
+      "P(A and B) = 0.45 + 0.4 − 0.67 = 0.18 [1]",
+      "P(A) × P(B) = 0.45 × 0.4 = 0.18 [1]",
+      "The two values are equal, so A and B are independent [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.45+0.4-0.67",
+       "right": "0.18",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "0.45*0.4",
+       "right": "0.18",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "1 − 0.67 = 0.33 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1-0.67",
+       "right": "0.33",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "No, because P(A and B) is 0.18 and not 0 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "0.67 − 0.18, or 0.45 × 0.6 + 0.55 × 0.4 [1]",
+      "0.49 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.45*0.6+0.55*0.4",
+       "right": "0.49",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) P(A and B) = 0.45 + 0.4 − 0.67 = 0.18\nP(A) × P(B) = 0.45 × 0.4 = 0.18\nThese are equal, so A and B are independent.\n(b) 1 − 0.67 = 0.33\n(c) They are not mutually exclusive, because both buses can be late on the same day, with probability 0.18.\n(d) 0.67 − 0.18 = 0.49"
+  },
+  {
+   "stem": "At a pottery, 15% of the mugs that are made have a small flaw. A box contains 20 mugs, chosen at random.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the probability that exactly 3 of the mugs have a flaw.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "State two assumptions that are needed for this model to be suitable.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Find the probability that at least 2 of the mugs have a flaw.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Uses X ~ B(20, 0.15) [1]",
+      "20C3 × 0.15³ × 0.85¹⁷ [1]",
+      "0.243 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "ncr(20,3)*0.15^3*0.85^17",
+       "right": "0.243",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "The probability of a flaw is the same, 0.15, for every mug [1]",
+      "Whether one mug has a flaw is independent of the others [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Uses 1 − P(X = 0) − P(X = 1) [1]",
+      "P(X = 0) = 0.85²⁰ = 0.0388 and P(X = 1) = 20 × 0.15 × 0.85¹⁹ = 0.1368 [1]",
+      "0.824 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "1-0.85^20-20*0.15*0.85^19",
+       "right": "0.824",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Let X be the number of mugs with a flaw. X ~ B(20, 0.15).\nP(X = 3) = 20C3 × 0.15³ × 0.85¹⁷ = 1140 × 0.003375 × 0.06311 = 0.243\n(b) The probability that a mug has a flaw is 0.15 for every mug. Flaws occur independently, so a flaw in one mug does not affect the others.\n(c) P(X = 0) = 0.85²⁰ = 0.0388\nP(X = 1) = 20 × 0.15 × 0.85¹⁹ = 0.1368\nP(X ≥ 2) = 1 − 0.0388 − 0.1368 = 0.824"
+  }
+ ]
+}

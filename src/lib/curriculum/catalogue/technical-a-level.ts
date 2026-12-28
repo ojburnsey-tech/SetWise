@@ -274,7 +274,7 @@ export const FURTHER_MATHEMATICS = subject({
       "Hyperbolic functions": "Definitions, identities, inverses and calculus.",
       "Differential equations": "Integrating factor; second order with constant coefficients; modelling.",
     }),
-    unit("A2 2", "Applied Mathematics", "A2", [135, 150], "7,3,3|3,4,3,3,5|5,5,5|5,10,2|2,9,4|4,5,8|8,7|5,10|4,7,14", {
+    unit("A2 2", "Applied Mathematics", "A2", [135, 150], "7,3,3|5,5,5|5,10,2|2,9,4|8,7|3,4,3,3,5|4,5,8|5,10|4,7,14", {
       "Mechanics 1: simple harmonic and damped motion": "Pendulum, springs and damping equations.",
       "Mechanics 1: centre of mass and frameworks": "Laminae, suspension and pin-jointed rods.",
       "Mechanics 2: kinematics and restitution": "Three-dimensional vectors, variable force and elastic collision.",
