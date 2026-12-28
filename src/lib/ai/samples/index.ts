@@ -219,6 +219,11 @@ import envTechA21Mock from "./env-tech-a21-mock.json";
 import technologyGcseU2aMock from "./technology-gcse-u2a-mock.json";
 import technologyGcseU2bMock from "./technology-gcse-u2b-mock.json";
 import technologyGcseU2cMock from "./technology-gcse-u2c-mock.json";
+import agricultureU2Mock from "./agriculture-u2-mock.json";
+import childDevelopmentU2Mock from "./child-development-u2-mock.json";
+import constructionU2Mock from "./construction-u2-mock.json";
+import hospitalityU2Mock from "./hospitality-u2-mock.json";
+import leisureU2Mock from "./leisure-u2-mock.json";
 import biologyGcseB from "./version-b/biology-gcse.json";
 import businessA2B from "./version-b/business-a2.json";
 import businessA22B from "./version-b/business-a22.json";
@@ -476,6 +481,11 @@ export const SAMPLES = [
   technologyGcseU2aMock,
   technologyGcseU2bMock,
   technologyGcseU2cMock,
+  agricultureU2Mock,
+  childDevelopmentU2Mock,
+  constructionU2Mock,
+  hospitalityU2Mock,
+  leisureU2Mock,
 ] as unknown as Sample[];
 
 export function samplesFor(subject: string, unit: string) {

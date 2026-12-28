@@ -1,0 +1,841 @@
+{
+ "subject": "ccea-gcse-leisure-travel-and-tourism",
+ "unit": "Unit 2",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 90,
+ "plan": {
+  "title": "Promoting and Sustaining Leisure, Travel and Tourism: practice paper",
+  "instructions": [
+   "Answer all four questions.",
+   "Read each source before you answer the question that refers to it.",
+   "The quality of your written communication is assessed in the questions worth 8 and 9 marks."
+  ],
+  "caseStudies": [
+   {
+    "title": "Source 1: Tannymore Forest Adventure",
+    "body": [
+     "Tannymore Forest Adventure opened in 2019 in a forest near a market town. It has a high ropes course, a zip line, a mountain bike trail and a café with 60 seats. It is owned by two sisters, Aoibhe and Clare Devlin.",
+     "The ropes course is suitable for anyone aged eight or over. The bike trail has an easy route and a difficult one. The café is open to people who only want to walk in the forest, and dogs are welcome.",
+     "The busiest months are July and August, and the centre closes in January. Most visitors book online. On a wet day, up to a fifth of them do not come. The nearest railway station is 14 miles away, and there is no bus. The car park has space for 90 cars.",
+     "Last year a rival centre with an indoor climbing wall opened 20 miles away. The Devlins would like more school groups during the week and more visitors in the spring and autumn."
+    ],
+    "tables": [
+     {
+      "caption": "Prices at Tannymore Forest Adventure",
+      "columns": [
+       "Activity",
+       "Adult",
+       "Child (under 16)"
+      ],
+      "rows": [
+       [
+        "High ropes and zip line",
+        "£28",
+        "£20"
+       ],
+       [
+        "Bike hire for 2 hours",
+        "£18",
+        "£12"
+       ],
+       [
+        "Family ticket for high ropes (2 adults, 2 children)",
+        "£84",
+        "–"
+       ],
+       [
+        "Entry to the forest",
+        "Free",
+        "Free"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Source 2: The island of Santa Rua",
+    "body": [
+     "Santa Rua is a small island in a warm sea. Twenty-five years ago, most of its 9,000 people worked in fishing and farming. An airport opened in 2008, and the number of visitors has increased quickly, as the table shows. There are now 22 large hotels along the southern coast, and 15 of them are owned by companies from other countries.",
+     "More than half of the workers on the island now have jobs in tourism. Many of these jobs last only from May to October. Young people no longer leave to find work, and there is a new hospital and a better road. However, the price of a small house has more than doubled in ten years, and some families have moved away from the coast.",
+     "Every summer the island has to bring in drinking water by ship. Turtles used to lay their eggs on three beaches, but now they are seen on only one. The fishing harbour has become a marina for yachts. Local musicians and craftspeople sell their work at a weekly market, which is popular with visitors.",
+     "The island council has said that it wants tourism to be more sustainable, but it has not yet made a plan."
+    ],
+    "tables": [
+     {
+      "caption": "Visitors to Santa Rua",
+      "columns": [
+       "Year",
+       "Number of visitors"
+      ],
+      "rows": [
+       [
+        "2005",
+        "18,000"
+       ],
+       [
+        "2010",
+        "65,000"
+       ],
+       [
+        "2015",
+        "140,000"
+       ],
+       [
+        "2020",
+        "52,000"
+       ],
+       [
+        "2025",
+        "210,000"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Source 3: Notes from a school trip",
+    "body": [
+     "Ballyvale High School is planning a five-day trip to a city in another country. There will be 32 pupils aged 14 to 16 and four teachers. They will travel by air and stay in a hostel close to the centre. The group will visit a science museum, take a boat trip and spend one afternoon in small groups in the old town.",
+     "One pupil has severe asthma, and another is allergic to nuts. Two pupils have passports from a country outside the United Kingdom and Ireland, and they may need a visa. The teacher who is leading the trip has not visited the city before."
+    ],
+    "tables": []
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Marketing mix",
+      "commandWord": "Identify",
+      "focus": "Products at an outdoor centre"
+     },
+     {
+      "label": "(b)",
+      "marks": 8,
+      "topic": "Marketing mix",
+      "commandWord": "Discuss",
+      "focus": "Price as part of the marketing mix"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Marketing mix",
+      "commandWord": "Explain",
+      "focus": "Place as part of the marketing mix"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Target marketing and segments",
+      "commandWord": "Explain",
+      "focus": "Attracting school groups"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Internet, objectives and promotion",
+      "commandWord": "Describe",
+      "focus": "Promotion to schools"
+     },
+     {
+      "label": "(f)",
+      "marks": 6,
+      "topic": "Internet, objectives and promotion",
+      "commandWord": "Explain",
+      "focus": "SWOT analysis for an outdoor centre"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Effects of tourism development",
+      "commandWord": "Describe",
+      "focus": "Change in the number of visitors"
+     },
+     {
+      "label": "(b)",
+      "marks": 8,
+      "topic": "Effects of tourism development",
+      "commandWord": "Discuss",
+      "focus": "Social and economic effects of tourism"
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Effects of tourism development",
+      "commandWord": "Explain",
+      "focus": "Effects of tourism on the environment"
+     },
+     {
+      "label": "(d)",
+      "marks": 6,
+      "topic": "Sustainable tourism",
+      "commandWord": "Suggest",
+      "focus": "A plan for sustainable tourism"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Market research",
+      "commandWord": "Describe",
+      "focus": "Primary and secondary market research"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Market research",
+      "commandWord": "Compare",
+      "focus": "Online surveys and face-to-face interviews"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Internet, objectives and promotion",
+      "commandWord": "Explain",
+      "focus": "Benefits of a website to customers"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Internet, objectives and promotion",
+      "commandWord": "Explain",
+      "focus": "Risks of booking online"
+     },
+     {
+      "label": "(e)",
+      "marks": 9,
+      "topic": "Internet, objectives and promotion",
+      "commandWord": "Evaluate",
+      "focus": "Social media compared with printed promotion"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": 2,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Safety and security",
+      "commandWord": "Identify",
+      "focus": "Documents needed before travel"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Safety and security",
+      "commandWord": "Explain",
+      "focus": "Health risks on a school trip"
+     },
+     {
+      "label": "(c)",
+      "marks": 9,
+      "topic": "Safety and security",
+      "commandWord": "Discuss",
+      "focus": "Safety in the old town"
+     },
+     {
+      "label": "(d)",
+      "marks": 6,
+      "topic": "Sustainable tourism",
+      "commandWord": "Explain",
+      "focus": "Behaving as a responsible traveller"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Identify two products or services, other than the high ropes course, that Tannymore Forest Adventure provides.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Discuss whether the prices at Tannymore Forest Adventure are suitable for attracting families, using Source 1.",
+     "marks": 8,
+     "answerLines": 16
+    },
+    {
+     "label": "(c)",
+     "text": "Explain two problems with the location of Tannymore Forest Adventure, and suggest one solution to each.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why school groups would be a useful market segment for Tannymore Forest Adventure.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Describe three ways in which the Devlins could promote the centre to schools.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Explain one strength, one weakness, one opportunity and one threat for Tannymore Forest Adventure, and how the owners could use this information.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: zip line; mountain bike trail; bike hire; café; walks in the forest [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 8,
+     "guidance": [
+      "Indicative content:",
+      "Two adults and two children would pay £96 for high ropes with separate tickets, so the family ticket for £84 saves £12.",
+      "Lower prices for children make a visit more affordable.",
+      "Entry to the forest is free, so a family can come for a walk and spend money in the café.",
+      "£84 is still a lot for one activity. Bike hire for the same family would cost another £60.",
+      "There is no family ticket for bikes, and a family with one parent or three children does not benefit.",
+      "A family without a car would also have to pay for a taxi, because there is no bus.",
+      "The rival centre with an indoor wall may have lower prices, and it does not depend on the weather.",
+      "Prices could change with the season, with cheaper tickets in spring and autumn.",
+      "A supported judgement."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–8",
+       "descriptor": "Discusses the prices in detail, with accurate use of figures from the source and points on both sides. Reaches a supported judgement. Well organised, with accurate use of terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Explains some points about the prices, with some use of the source. The judgement may be simple."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Gives one or two simple statements about price, or copies figures from the source."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Problem: the nearest railway station is 14 miles away and there is no bus, so people without a car cannot get there easily [1]",
+      "Solution: run a minibus from the station, or arrange group transport or a taxi offer [1]",
+      "Problem: the car park has only 90 spaces, so visitors may be turned away in July and August [1]",
+      "Solution: ask visitors to book a space, make a larger car park or offer a discount for shared cars [1]",
+      "Accept the problem of an outdoor site in wet weather, with a suitable solution."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "They visit during the week and in term time, when the centre is quiet [1]",
+      "They arrive in large numbers with one booking, so income is known in advance [1]",
+      "Pupils may come back with their families, or schools may return each year [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: email a leaflet to teachers with prices for groups; offer a free visit for teachers; show how activities link to physical education or geography; visit schools to give a talk; offer free places for staff; add a page for schools to the website with safety information [3]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Strength: several activities in one place, free entry to the forest, or a café that is open to walkers.",
+      "Weakness: depends on the weather, as up to a fifth of visitors do not come on a wet day; closed in January; no public transport.",
+      "Opportunity: school groups in the week, visitors in the spring and autumn, or dog walkers.",
+      "Threat: the rival centre with an indoor climbing wall, 20 miles away; rising costs.",
+      "Strengths and weaknesses are inside the business, and opportunities and threats come from outside.",
+      "Use: build on strengths in advertising, reduce weaknesses with covered activities or a booking fee that is not refunded, plan offers for quiet months, and make the centre different from its rival."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Explains all four parts of the analysis accurately with evidence from the source, and explains how the owners could use them."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Explains two or three parts with some use of the source, with a simple point about how they are used."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Names some strengths or weaknesses with little explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Bike hire and a café\n(b) Some of the prices are helpful to families. Two adults and two children would pay £96 for the high ropes with separate tickets, but the family ticket is £84. This saves £12. Children also pay less than adults for every activity. Entry to the forest is free, so a family that cannot afford the ropes can still enjoy a walk and have lunch in the café. This could bring people back for a bigger visit on another day.\n\nOn the other hand, £84 is a lot of money for one activity. If the same family also hired bikes, they would pay another £60, so the day would cost £144 before they had eaten. There is no family ticket for bike hire. The family ticket for the ropes suits only two adults and two children, so a single parent with two children gets no saving. Families may compare these prices with the rival centre, where an indoor wall can be used on a wet day.\n\nI think that the prices are suitable for families with a good income, but they could attract more people. A family ticket for both activities, or a lower price in the spring and autumn, would give better value. It would also help the Devlins to fill the centre in its quiet months.\n(c) There is no bus, and the nearest railway station is 14 miles away, so it is difficult to visit without a car. The Devlins could run a minibus from the station at weekends. The car park has only 90 spaces, which may not be enough in August. They could ask visitors to book a space when they buy a ticket.\n(d) Schools visit on weekdays in the spring and autumn, when the centre is quiet. One booking could bring 40 or 50 pupils, so the income is large and is known in advance. Pupils who enjoy the day may also return with their families.\n(e) They could send every local school an email with a price for groups. Teachers could be invited to try the course for nothing. The website could have a page for schools, with risk assessments and links to subjects such as geography.\n(f) A strength of the centre is that it has several activities in one place, so different members of a family can enjoy the same day. A weakness is that everything except the café is outdoors. On a wet day, up to a fifth of the visitors who have booked do not come. An opportunity is the market for school groups, which would fill quiet weekdays. The main threat is the rival centre 20 miles away, because its indoor climbing wall can be used in any weather.\n\nThe owners could use this information to plan. They could advertise the variety of activities, since the rival has a climbing wall but no forest or bike trail. To reduce the weakness, they could sell waterproof jackets, or build a covered area. They could plan offers for schools in the spring and autumn. If they know about the threat early, they can improve the centre before they lose customers."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the changes in the number of visitors to Santa Rua from 2005 to 2025. Use figures from the table.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "Discuss the social and economic effects of tourism on the people of Santa Rua.",
+     "marks": 8,
+     "answerLines": 16
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how tourism has affected the environment of Santa Rua and how it may continue to do so.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(d)",
+     "text": "Suggest how the island council could make tourism on Santa Rua more sustainable, and explain how each idea would help.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "The number increased overall from 18,000 in 2005 to 210,000 in 2025 [1]",
+      "An increase of 192,000, or to almost 12 times the first figure [1]",
+      "It rose quickly after the airport opened, to 65,000 in 2010 and 140,000 in 2015 [1]",
+      "It fell to 52,000 in 2020 [1]",
+      "It then rose by 158,000 to its highest level in 2025 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "210000-18000",
+       "right": "192000",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "210000-52000",
+       "right": "158000",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 8,
+     "guidance": [
+      "Indicative content:",
+      "Economic benefits: more than half of the workers have jobs in tourism, visitors spend money in shops and at the market, and taxes help to pay for services.",
+      "Social benefits: young people can stay on the island, there is a new hospital and a better road, and music and crafts are kept alive.",
+      "Economic problems: many jobs last only from May to October and may be poorly paid. Fifteen of the 22 large hotels belong to foreign companies, so much of the profit leaves the island.",
+      "The island depends on one industry, and visitor numbers fell sharply in 2020.",
+      "Social problems: house prices have more than doubled, so families have moved away from the coast. Fishing has declined, and the harbour is now a marina.",
+      "Crowds, noise and different behaviour may annoy local people.",
+      "Judgement, for example that benefits are real but are not shared equally."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–8",
+       "descriptor": "Discusses both social and economic effects in detail, positive and negative, with evidence from the source and a supported judgement. Well organised, with accurate use of terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Explains some social or economic effects, with some evidence from the source. The answer may be mostly on one side."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Gives one or two simple effects, or copies from the source."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Turtles now lay eggs on only one of three beaches, because of hotels, lights, noise and people.",
+      "Hotels, pools and showers use a lot of water, so it must be brought by ship, which burns fuel.",
+      "More flights and traffic release carbon dioxide and pollute the air.",
+      "Building along the southern coast has replaced natural habitats and spoiled the view.",
+      "Yachts may leak oil, and their anchors damage the sea bed.",
+      "More visitors produce more litter and sewage.",
+      "If numbers continue to rise, the last turtle beach could be lost and visitors may stop coming."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Explains several effects on the environment clearly, with evidence from the source, and considers what may happen in the future."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Explains some effects, with some use of the source."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two simple effects on the environment."
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Limit the number of new hotels or visitors, so that water and beaches are not overused.",
+      "Protect the turtle beach by closing it at night and in the nesting season, with guides who explain the reason.",
+      "Require hotels to save water, reuse waste water on gardens and use solar panels.",
+      "Charge a small tourist tax to pay for conservation and for water.",
+      "Encourage visits outside the summer, so that jobs last all year and there is less pressure in August.",
+      "Support small hotels and tours that are owned by local people, so that money stays on the island.",
+      "Ask hotels to buy food from local farmers and fishermen.",
+      "Give visitors a guide to responsible behaviour."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Suggests several suitable measures and explains clearly how each one would help the environment or the people of the island."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Suggests some suitable measures with some explanation."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two simple ideas with little explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The number of visitors increased from 18,000 in 2005 to 210,000 in 2025, which is a rise of 192,000. The airport opened in 2008, and by 2015 there were 140,000 visitors. In 2020 the number fell sharply to 52,000. After this it increased again by 158,000 and reached its highest level in 2025.\n(b) Tourism has brought clear economic benefits. More than half of the workers now have jobs in tourism, whereas most people used to depend on fishing and farming. Visitors spend money at the market, in cafés and on transport. This has helped to pay for a new hospital and a better road, which local people use all year. There is a social benefit too, because young people no longer have to leave their families to find work. The weekly market gives musicians and craftspeople a reason to keep their traditions alive.\n\nHowever, the benefits are not secure. Many of the jobs last only from May to October, so some families have little income in the winter. Fifteen of the 22 large hotels are owned by companies from other countries, and much of their profit leaves the island. The island also depends too much on one industry. In 2020 the number of visitors fell to 52,000, and many workers must have lost their income.\n\nThere are social costs as well. The price of a small house has more than doubled in ten years. People who were born near the coast can no longer afford to live there, so communities are being broken up. The fishing harbour has become a marina, and an old way of life has almost disappeared.\n\nOverall, I think that tourism has made the island richer, but the benefits have not been shared equally. Local people would gain more if they owned more of the hotels and had work all year.\n(c) Tourism has harmed wildlife on the island. Turtles used to lay their eggs on three beaches, but now they are seen on only one. Lights and noise from the hotels probably disturb them, and people may step on the nests. The 22 large hotels have also replaced natural land along the southern coast.\n\nVisitors use a great deal of water for showers, laundry and swimming pools. The island does not have enough, so water is brought by ship every summer. The ships burn fuel and pollute the air, and so do the aeroplanes that bring the visitors. In the marina, yachts can leak oil, and their anchors can damage plants on the sea bed.\n\nIf the number of visitors continues to rise, more waste and sewage will be produced, and the last turtle beach could disappear. Visitors might then choose another island, because the natural beauty that attracted them would be gone.\n(d) The council should protect the last turtle beach first. It could be closed at night during the nesting season, and hotels nearby could turn off their outside lights. Local guides could take small groups to watch from a distance, which would provide jobs and teach visitors why the turtles matter.\n\nIt could also make rules about water. Every hotel could be asked to collect rainwater, use waste water on its gardens and fit showers that use less. Less water would then have to be brought by ship. A small tourist tax for each night could pay for these changes.\n\nTo help local people, the council could support small guest houses that are owned by islanders and could promote walking or music holidays in the spring and autumn. More of the money would stay on the island, and jobs would last for more months of the year. If no more large hotels were allowed on the southern coast, the remaining natural land would be saved."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the difference between primary and secondary market research, and give one example of each that a travel agent could use.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Compare an online survey with face-to-face interviews as ways for a leisure centre to find out what its customers want.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "Explain three benefits to customers of booking a holiday on the internet.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Explain three risks to customers of booking a holiday on the internet.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "A tour company offers guided walks in Belfast for visitors of all ages. Evaluate the use of social media and of printed leaflets to promote the walks.",
+     "marks": 9,
+     "answerLines": 18
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Primary research is new information that the business collects itself [1]",
+      "Example: a questionnaire for customers, an interview, a focus group or observation [1]",
+      "Secondary research uses information that already exists [1]",
+      "Example: government statistics, reports, websites of competitors or its own sales records [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "An online survey is cheap and can reach hundreds of customers quickly. Interviews take staff a long time.",
+      "Answers to an online survey are counted by the computer, and results are easy to show in tables.",
+      "In an interview, the interviewer can explain a question and ask for more detail.",
+      "People may ignore an online survey, or answer without thinking. Fewer people refuse in person.",
+      "People without internet access may be left out, such as some older customers.",
+      "In an interview, people may give polite answers and not honest ones.",
+      "Interviews at the centre reach only people who already use it.",
+      "Suggestion: use the survey for numbers, with a few interviews for detail."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Makes several clear comparisons that cover cost, reach and quality of information, applied to the leisure centre."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Makes some comparisons, or describes both methods with little direct comparison."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two simple facts about either method."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "They can book at any time, without going to a shop [1]",
+      "They can compare prices and dates from several companies quickly [1]",
+      "They can read reviews, or look at photographs and maps, before they decide [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "A false website may take their money or card details [1]",
+      "There is no trained person to give advice, so they may choose an unsuitable holiday or make a mistake with dates [1]",
+      "If flights and rooms are booked separately, they may have less protection if a company fails [1]",
+      "Accept hidden charges or false reviews."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 9,
+     "guidance": [
+      "Indicative content:",
+      "Social media is cheap and can reach people around the world before they travel.",
+      "Photographs, short videos and comments from walkers show what the tour is like.",
+      "Advertisements can be aimed at people of a certain age or interest, or who are in the city.",
+      "Customers can click on a link and book at once, and the company can count the results.",
+      "It needs new content and quick replies, and a bad comment is seen by many people.",
+      "Some visitors, including some older people, do not use it.",
+      "Leaflets can be placed in hotels, the tourist office and on cruise ships, where visitors are choosing what to do.",
+      "They can hold a map and be kept in a pocket without an internet connection.",
+      "They cost money to design and print, become out of date and create waste.",
+      "It is difficult to know how many people come because of a leaflet, unless a code is printed on it.",
+      "Judgement, for example social media before the visit and leaflets in the city."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Evaluates both methods in detail, with strengths and weaknesses applied to the walks and to visitors of all ages. Reaches a supported judgement. Well organised, with accurate use of terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Explains some strengths and weaknesses of both methods, with some application. The judgement may be simple."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Gives one or two simple points about either method."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Primary research is new information that a business collects for its own purpose. A travel agent could ask customers to complete a questionnaire about their next holiday. Secondary research uses information that has already been collected by someone else. The agent could read published figures on the most popular countries.\n(b) An online survey is much cheaper than face-to-face interviews. The leisure centre could send one link to all of its members and receive hundreds of answers in a few days. The results are added up by the computer. Interviews take much longer, because a member of staff has to speak to each person and write down the answers.\n\nInterviews give better detail. If a customer says that the changing rooms are poor, the interviewer can ask why. In a survey, the customer may only tick a box. People can also ask for help if they do not understand a question in an interview.\n\nBoth methods can give a result that is not typical. Some older customers may not use the internet, so an online survey could miss them. Interviews at the reception desk would reach only people who already come to the centre, and they may be too polite to complain. The survey is better for finding out how many people want something, and a few interviews would then help to explain the results.\n(c) They can book at any time of the day or night from home. They can compare the prices of several companies in a few minutes. They can also read reviews by people who have stayed in the hotel.\n(d) A website may be false and may steal their card details. Nobody checks the booking, so they could choose the wrong dates and lose money. If they book the flight and the hotel separately, they may not get their money back when one of the companies fails.\n(e) Visitors make decisions at two different times. Some plan their trip weeks before they leave home, and others decide at breakfast in their hotel. Each method suits one of these times.\n\nSocial media can reach people anywhere in the world. The company could post a short video of a guide telling a story in front of a famous building, and people who are planning a visit could book from the same page. It costs very little, and paid advertisements can be aimed at people who are interested in history or who are already in Belfast. The company can also see how many people clicked on the link. Good comments from walkers are very persuasive, because people trust other customers more than an advertisement.\n\nHowever, social media takes work. The company needs new photographs every week, and somebody must answer questions quickly. One angry comment could be read by hundreds of people. The walks are for all ages, and some older visitors do not use social media.\n\nA printed leaflet works well when a visitor is already in the city. It can be placed in hotels, at the tourist office and at the port. It may include a map and the starting point, and it can be used without an internet connection. A hotel receptionist can also hand it to a guest who asks for ideas. The weaknesses are the cost of design and printing, and the waste when prices or times change. It is hard to know whether a leaflet has worked, although the company could print a code for a small discount.\n\nI think that social media should be the main method, because it is cheap, reaches the largest number of people and leads directly to a booking. A small number of leaflets in the busiest hotels and the tourist office would be worth the cost, because they reach older visitors and people who have not planned their day."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Identify three documents that the teacher should check before the group travels.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how the teachers should prepare for the health needs of the pupils on this trip.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "The teachers plan to let the pupils explore the old town in small groups for one afternoon. Discuss whether this is a good idea and how the risks could be reduced.",
+     "marks": 9,
+     "answerLines": 18
+    },
+    {
+     "label": "(d)",
+     "text": "Explain how the pupils could behave as responsible travellers during their visit.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: passports, including the dates when they expire; visas for the two pupils who may need them; travel insurance; health insurance cards; consent forms from parents; tickets or boarding passes; medical information [3]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Collect medical information and emergency contacts for every pupil from parents.",
+      "The pupil with asthma should carry an inhaler in hand luggage, with a spare held by a teacher.",
+      "Tell the airline, hostel and restaurants about the nut allergy, and learn how to explain it in the local language.",
+      "Carry any medicine that a doctor has prescribed for the allergy, and make sure that staff know how to use it.",
+      "Check whether vaccinations are recommended for the country.",
+      "Bring a first aid kit and a teacher with first aid training.",
+      "Find the address of the nearest hospital and the emergency number.",
+      "Buy insurance that covers existing medical conditions."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Explains several suitable preparations clearly, linked to the pupils and the trip in the source."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Explains some suitable preparations, with some links to the source."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two simple points about health."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 9,
+     "guidance": [
+      "Indicative content:",
+      "Benefits: pupils aged 14 to 16 gain independence and confidence, practise a language, and enjoy the city at their own speed.",
+      "Risks: getting lost, traffic from an unfamiliar direction, theft of phones or passports, contact with strangers, or a medical emergency for the pupils with asthma and an allergy.",
+      "There are only four teachers for 32 pupils, and the leader does not know the city.",
+      "Reducing risk: a teacher visits or studies the area first; groups of at least four; clear limits on a map.",
+      "Set times and a meeting place, with a teacher who stays there. Share phone numbers and carry the address of the hostel.",
+      "Leave passports and valuables locked in the hostel. Carry little money.",
+      "The pupils with medical needs should be with friends who know what to do.",
+      "Ask parents for permission. Have a different plan, such as a guided tour, for younger pupils or if the area seems unsafe.",
+      "Judgement."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Discusses benefits and risks in detail, applied to the pupils and the trip, with practical ways to reduce the risks. Reaches a supported judgement. Well organised, with accurate use of terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Explains some benefits or risks and some ways to reduce them, with some use of the source. The judgement may be simple."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Gives one or two simple points about safety."
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Learn a few words of the language and follow local customs, for example by dressing suitably in religious buildings.",
+      "Ask before taking photographs of people.",
+      "Keep noise low in the hostel and in streets where people live.",
+      "Put litter in bins, and carry a bottle that can be filled again.",
+      "Walk or use public transport.",
+      "Buy food and gifts from small local shops, so that money goes to people who live there.",
+      "Do not touch or damage old buildings or museum displays, and do not feed or disturb animals on the boat trip.",
+      "Save water and electricity in the hostel."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Explains several examples of responsible behaviour that cover people, the environment and the local economy, linked to the trip."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Explains some examples of responsible behaviour, with some links to the trip."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two simple examples."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Passports, visas for the two pupils who may need them, and the travel insurance policy\n(b) The teachers should ask parents to complete a medical form with emergency telephone numbers. The pupil with asthma must carry an inhaler in hand luggage and not in a suitcase, and a teacher should keep a spare one. The pupil should also be able to rest during the visit to the old town if there is a lot of walking.\n\nFor the pupil with the nut allergy, the teacher should tell the airline and the hostel before the trip. A card that explains the allergy in the local language would help in cafés. All four teachers should know the signs of an allergic reaction and how to use the pupil's medicine.\n\nThe leader should check whether any vaccinations are recommended. At least one teacher should have first aid training and carry a first aid kit. As the leader has not visited the city, they should find out where the nearest hospital is and which number to call in an emergency. The travel insurance must cover asthma and allergies.\n(c) There are good reasons to give the pupils some freedom. They are aged 14 to 16, so many of them already go into their own town with friends. Exploring in small groups would build their confidence, and they could practise ordering food in another language. They would probably enjoy it more than a long walk behind a teacher, and they might remember it for longer.\n\nThere are also real risks. The pupils do not know the city, and neither does the teacher who is leading the trip. A group could get lost, or could step into the road because the traffic comes from a different direction. Tourists in busy streets are often targets for thieves. If the pupil with asthma or the pupil with a nut allergy became ill, a teacher might not be close by.\n\nMost of these risks can be reduced. The leader should walk around the old town with another teacher on the first day. Pupils should stay in groups of at least four and should have a map that shows the streets that they may use. One teacher should wait in a café in the main square for the whole afternoon, and every group should report there after an hour. Pupils should carry the address of the hostel and a teacher's telephone number, but their passports should stay locked in the hostel. The two pupils with medical needs should be in a group with friends who know what to do, and with a teacher nearby.\n\nThe school should tell parents about the plan and ask for their permission. If the first visit shows that the area is not safe, the teachers should change to a guided walk.\n\nI think that it is a good idea if these rules are followed. The afternoon is during the day, the time is short and the pupils are old enough. Without a meeting point and a visit in advance, I would not allow it.\n(d) The pupils should show respect for the people who live in the city. They could learn a few words of the language before they leave, such as \"please\" and \"thank you\". They should keep their voices low in the hostel and in narrow streets where people have their homes. If they visit a church or another religious building, they should dress suitably, and they should ask before they take photographs of people.\n\nThey can also protect the environment. Each pupil could bring a water bottle that can be filled again, which reduces plastic waste. Walking in the old town causes no pollution. On the boat trip, they should not throw anything into the water or feed the birds.\n\nFinally, they can help the local economy. If they buy lunch and gifts from small shops and market stalls, and not from international chains, the money goes to local families."
+  }
+ ]
+}

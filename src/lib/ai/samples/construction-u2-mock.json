@@ -1,0 +1,1224 @@
+{
+ "subject": "ccea-gcse-construction",
+ "unit": "Unit 2",
+ "kind": "mock",
+ "marks": 120,
+ "minutes": 90,
+ "plan": {
+  "title": "Sustainable Construction: practice paper",
+  "instructions": [
+   "Answer all nine questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Read the description of house type A before you begin.",
+   "The quality of your written communication is assessed in questions 5(c), 7 and 9."
+  ],
+  "caseStudies": [
+   {
+    "title": "House type A at Drumcairn Meadow",
+    "body": [
+     "A builder plans to construct 14 new houses at Drumcairn Meadow, on the edge of a village. The land was used for grazing. A stream runs along the northern side, and the soil beside it is soft and wet. The rest of the site is firm clay.",
+     "House type A is a detached house with two storeys and a rectangular plan. It has a pitched roof with a gable at each end, on the two shorter walls. The outside walls are cavity walls with a brick outer leaf and an insulated cavity. The ground floor is a solid concrete floor. The first floor has timber joists. The roof has timber trusses and is covered with concrete tiles.",
+     "The roof slopes to the north and to the south. The house will be heated by an air source heat pump. The table gives the main sizes."
+    ],
+    "tables": [
+     {
+      "caption": "Main sizes of house type A",
+      "columns": [
+       "Part",
+       "Size"
+      ],
+      "rows": [
+       [
+        "Length of the plan",
+        "9.0 m"
+       ],
+       [
+        "Width of the plan",
+        "7.0 m"
+       ],
+       [
+        "Height of the walls to the eaves",
+        "5.0 m"
+       ],
+       [
+        "Height of each gable above the eaves",
+        "2.5 m"
+       ],
+       [
+        "Windows",
+        "6, each 1.2 m × 1.2 m"
+       ],
+       [
+        "Outside doors",
+        "2, each 0.9 m × 2.1 m"
+       ],
+       [
+        "Bricks in 1 m² of wall",
+        "60"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Technical skills and drawings",
+      "commandWord": "Calculate",
+      "focus": "Length on a scale drawing"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Technical skills and drawings",
+      "commandWord": "Calculate",
+      "focus": "Area of a rectangular plan"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Technical skills and drawings",
+      "commandWord": "Calculate",
+      "focus": "Perimeter of a rectangular plan"
+     },
+     {
+      "label": "(d)",
+      "marks": 7,
+      "topic": "Technical skills and drawings",
+      "commandWord": "Calculate",
+      "focus": "Number of bricks for the outer leaf"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Technical skills and drawings",
+      "commandWord": "Calculate",
+      "focus": "Cost of bricks sold in packs"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Foundations and walls",
+      "commandWord": "What",
+      "focus": "Purpose of foundations"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Foundations and walls",
+      "commandWord": "Explain",
+      "focus": "Suitability of strip foundations"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Foundations and walls",
+      "commandWord": "Explain",
+      "focus": "Pile foundations beside a stream"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Foundations and walls",
+      "commandWord": "Describe",
+      "focus": "Making a strip foundation"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Foundations and walls",
+      "commandWord": "Name",
+      "focus": "Sheet under a solid ground floor"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Floors, roofs, doors, windows and stairs",
+      "commandWord": "State",
+      "focus": "Purpose of hardcore"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Foundations and walls",
+      "commandWord": "Complete",
+      "focus": "Parts of a cavity wall"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Foundations and walls",
+      "commandWord": "Explain",
+      "focus": "Insulated cavity in a wall"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Foundations and walls",
+      "commandWord": "Name",
+      "focus": "Material for the inner leaf"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Foundations and walls",
+      "commandWord": "State",
+      "focus": "Height of the damp proof course"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Foundations and walls",
+      "commandWord": "Name",
+      "focus": "Opening for ventilation"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Foundations and walls",
+      "commandWord": "What",
+      "focus": "Cold bridge"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Foundations and walls",
+      "commandWord": "Why",
+      "focus": "Bonding of bricks"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Technical skills and drawings",
+      "commandWord": "Which",
+      "focus": "Tool for checking a wall"
+     },
+     {
+      "label": "(i)",
+      "marks": 12,
+      "topic": "Foundations and walls",
+      "commandWord": "Describe",
+      "focus": "Building a cavity wall"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Floors, roofs, doors, windows and stairs",
+      "commandWord": "Give",
+      "focus": "Advantages of roof trusses"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Floors, roofs, doors, windows and stairs",
+      "commandWord": "Explain",
+      "focus": "Double glazing"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Floors, roofs, doors, windows and stairs",
+      "commandWord": "Compare",
+      "focus": "Solid and suspended floors"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Floors, roofs, doors, windows and stairs",
+      "commandWord": "State",
+      "focus": "Safety features of a staircase"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 8,
+      "topic": "Renewable energy",
+      "commandWord": "Complete",
+      "focus": "Advantages and disadvantages of renewable energy"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Renewable energy",
+      "commandWord": "Explain",
+      "focus": "Position of solar panels on a roof"
+     },
+     {
+      "label": "(c)",
+      "marks": 10,
+      "topic": "Renewable energy",
+      "commandWord": "Evaluate",
+      "focus": "Heat pump or biomass boiler for a new house"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Reducing environmental impact",
+      "commandWord": "Give",
+      "focus": "Harmful effects of quarrying"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Reducing environmental impact",
+      "commandWord": "Describe",
+      "focus": "Restoring a quarry"
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Reducing environmental impact",
+      "commandWord": "Explain",
+      "focus": "Reducing waste on a building site"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 10,
+      "topic": "Sustainable construction",
+      "commandWord": "Discuss",
+      "focus": "Effects of new houses on the edge of a village"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Retrofit",
+      "commandWord": "What",
+      "focus": "Meaning of retrofit"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Retrofit",
+      "commandWord": "Explain",
+      "focus": "Loft insulation"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Retrofit",
+      "commandWord": "Give",
+      "focus": "Improving windows in an old house"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Retrofit",
+      "commandWord": "Compare",
+      "focus": "Internal and external wall insulation"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 10,
+      "topic": "Retrofit",
+      "commandWord": "Evaluate",
+      "focus": "Retrofit or replace an old school building"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The plan of the house is drawn to a scale of 1 : 50. Calculate the length of the 9.0 m wall on the drawing, in millimetres.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the area that the plan of the house covers.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the perimeter of the house.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Calculate the number of bricks that should be ordered for the outer leaf of the walls and the two triangular gables. Do not include the windows and doors. Add 10% for waste. Give your answer to the nearest hundred.",
+     "marks": 7,
+     "answerLines": 14
+    },
+    {
+     "label": "(e)",
+     "text": "Bricks are sold only in packs of 500, and each pack costs £340. Calculate the cost of the bricks.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "9000 ÷ 50 = 180 mm [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "9000/50",
+       "right": "180",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "9.0 × 7.0 = 63 m² [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "9.0*7.0",
+       "right": "63",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "2 × (9.0 + 7.0) = 32 m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*(9.0+7.0)",
+       "right": "32",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 7,
+     "guidance": [
+      "Walls to the eaves = 32 × 5.0 = 160 m² [1]",
+      "Two gables = 2 × ½ × 7.0 × 2.5 = 17.5 m² [1]",
+      "Windows = 6 × 1.2 × 1.2 = 8.64 m² [1]",
+      "Doors = 2 × 0.9 × 2.1 = 3.78 m² [1]",
+      "Area of brickwork = 160 + 17.5 − 8.64 − 3.78 = 165.08 m² [1]",
+      "Bricks = 165.08 × 60 = 9904.8 [1]",
+      "With 10% for waste = 9904.8 × 1.1 = 10 895, so order 10 900 [1]",
+      "Allow follow-through from earlier errors."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "32*5.0",
+       "right": "160",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "2*0.5*7.0*2.5",
+       "right": "17.5",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "6*1.2*1.2",
+       "right": "8.64",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "2*0.9*2.1",
+       "right": "3.78",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "160+17.5-8.64-3.78",
+       "right": "165.08",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "165.08*60",
+       "right": "9904.8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "10 900 ÷ 500 = 21.8, so 22 packs are needed [1]",
+      "22 × 340 = £7480 [1]",
+      "Allow follow-through from part (d)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "10900/500",
+       "right": "21.8",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "22*340",
+       "right": "7480",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 9000 ÷ 50 = 180 mm\n(b) 9.0 × 7.0 = 63 m²\n(c) 2 × (9.0 + 7.0) = 32 m\n(d) Walls to the eaves = 32 × 5.0 = 160 m²\nTwo gables = 2 × ½ × 7.0 × 2.5 = 17.5 m²\nWindows = 6 × 1.2 × 1.2 = 8.64 m²\nDoors = 2 × 0.9 × 2.1 = 3.78 m²\nArea of brickwork = 160 + 17.5 − 8.64 − 3.78 = 165.08 m²\nBricks = 165.08 × 60 = 9904.8\nWith waste = 9904.8 × 1.1 = 10 895\nOrder 10 900 bricks\n(e) 10 900 ÷ 500 = 21.8, so 22 packs are needed\n22 × £340 = £7480"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What are the two main purposes of the foundations of a house?",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why strip foundations are suitable for the houses on the firm clay.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why the houses beside the stream may need pile foundations, and how these work.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "Describe three stages in making a strip foundation, after the position of the walls has been marked out.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Name the plastic sheet that is laid under a solid concrete floor to keep out moisture.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "State the purpose of the layer of hardcore under a solid concrete floor.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "To carry the weight of the building and spread it safely into the ground [1]",
+      "To prevent the building from sinking, moving or cracking [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Firm clay can support the load of a two-storey house [1]",
+      "so a strip of concrete under each wall is enough, and it is simple and cheap [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "The soil there is soft and wet, so it cannot support the weight of a house [1]",
+      "Strip foundations could sink unevenly and crack the walls [1]",
+      "Piles are long columns of concrete or steel that are driven or cast deep in the ground [1]",
+      "They carry the load down to firm soil or rock, or are held by friction with the soil [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Dig a trench to the correct depth and width, and support the sides if necessary [1]",
+      "Level the bottom, and have it checked by an inspector [1]",
+      "Pour the concrete, compact it and level it, and leave it to harden [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Damp proof membrane, or DPM [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "To provide a firm, level base [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) They spread the weight of the house over the ground, and they prevent the house from sinking or moving.\n(b) Firm clay is strong enough to support a two-storey house. A strip of concrete under the walls is therefore enough, and it costs less than other types.\n(c) The soil beside the stream is soft and wet, so it could not support a house on strip foundations. Part of the house might sink, and the walls would crack. Piles are long columns of concrete or steel that go deep into the ground. They pass through the soft soil and carry the weight of the house down to firm soil or rock below.\n(d) A trench is dug to the correct depth and width. The bottom is levelled and checked by the building inspector. Concrete is then poured in, compacted and made level, and it is left to harden before the walls are started.\n(e) Damp proof membrane\n(f) It provides a firm, level base for the floor."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Complete the table of the parts of a cavity wall.",
+     "marks": 4,
+     "answerLines": 0
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how an insulated cavity helps to keep a house warm and dry.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Name a material, other than brick, that is often used for the inner leaf.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "State the least height of the damp proof course above the ground outside.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Name the small openings that are left in the outer leaf so that water can drain from the cavity.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "What is meant by a cold bridge?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Why are the vertical joints in one course of bricks not placed directly above those in the course below?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Which tool is used to check that a wall is exactly vertical?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "Describe how two bricklayers would build a cavity wall from the top of the foundation to the first few courses above the damp proof course. Include the materials, the order of the work and the checks for quality and safety.",
+     "marks": 12,
+     "answerLines": 24
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Outer leaf: protects from the weather, or gives an attractive appearance [1]",
+      "Inner leaf: supports the floors and roof [1]",
+      "Wall ties: join the two leaves together [1]",
+      "Lintel [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Insulation traps small pockets of air, which are poor conductors of heat [1]",
+      "so less heat is lost through the wall [1]",
+      "The gap prevents rain from passing from the outer leaf to the inner leaf [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Concrete blocks, lightweight blocks, or timber frame panels [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "150 mm [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Weep holes [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "A part of the building where heat passes easily from the inside to the outside [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "It makes the wall stronger, because the load is spread [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "Spirit level, or plumb line [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 12,
+     "guidance": [
+      "Give one mark for each relevant point, up to twelve. [12]",
+      "Wear a hard hat, boots and gloves, because wet mortar burns the skin.",
+      "Check that the foundation is level and clean.",
+      "Set out the lines of both leaves with profiles and string.",
+      "Mix mortar from sand, cement and water in the correct proportions.",
+      "Build the corners first and check them for level and vertical.",
+      "Stretch a line between the corners to keep each course straight.",
+      "Lay the bricks and blocks on a bed of mortar, with full joints of about 10 mm.",
+      "Use a stretcher bond, so that vertical joints do not line up.",
+      "Keep the cavity at an even width.",
+      "Fill the cavity below ground with weak concrete, sloping to the outside.",
+      "Place wall ties at the correct spacing, sloping down to the outer leaf.",
+      "Fit insulation tightly against the inner leaf.",
+      "Keep mortar droppings out of the cavity.",
+      "Lay the damp proof course at least 150 mm above the ground, with overlapped joints.",
+      "Leave weep holes above the damp proof course.",
+      "Point the joints, and cover new work against rain or frost."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Outer leaf: keeps out the weather\nInner leaf: supports the floors and the roof\nWall ties: hold the two leaves together\nLast row: lintel\n(b) The insulation contains small pockets of trapped air. Air is a poor conductor, so less heat passes through the wall. The cavity also prevents rain that soaks the outer brickwork from reaching the inner leaf.\n(c) Lightweight concrete blocks\n(d) 150 mm\n(e) Weep holes\n(f) A place where heat can pass easily through the structure, such as mortar that has fallen on a wall tie\n(g) It spreads the load and makes the wall stronger.\n(h) Spirit level\n(i) The bricklayers wear hard hats, boots and gloves, because wet mortar can burn the skin. They check that the foundation is clean and level, and they mark the position of both leaves with string lines from the profiles. Mortar is mixed from sand, cement and water in the correct proportions.\n\nThey build up the corners first and check them with a spirit level. A line is then stretched between the corners so that each course is straight. The bricks are laid on a bed of mortar with joints of about 10 mm. They use a stretcher bond, so the vertical joints are not directly above each other. The inner leaf is built with concrete blocks at the same time, and the cavity is kept at an even width.\n\nBelow the ground, the cavity is filled with weak concrete. Wall ties are placed across the cavity at regular spaces and slope slightly towards the outside, so that water cannot run in. Insulation boards are fixed tightly against the inner leaf, and mortar that falls into the cavity is removed.\n\nThe damp proof course is laid on both leaves, at least 150 mm above the ground, and its joints are overlapped. Weep holes are left in the outer leaf. At the end of the day the joints are pointed, and the wall is covered to protect it from rain and frost.",
+   "tables": [
+    {
+     "caption": "Parts of a cavity wall",
+     "columns": [
+      "Part",
+      "Function"
+     ],
+     "rows": [
+      [
+       "Outer leaf",
+       ""
+      ],
+      [
+       "Inner leaf",
+       ""
+      ],
+      [
+       "Wall ties",
+       ""
+      ],
+      [
+       "",
+       "Supports the wall above a door or window"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Give two advantages of using factory-made roof trusses for the houses.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how double glazing reduces the loss of heat through a window.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Compare a solid concrete ground floor with a suspended timber floor.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "State two features that make a staircase safe to use.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: they are quick to put up; they are accurate because they are made in a factory; they use less timber; less skilled work is needed on the site; the house is protected from rain sooner [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "There is a sealed gap between two panes, filled with air or another gas [1]",
+      "The gas is a poor conductor of heat [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: a concrete floor rests on the ground, but timber joists are supported at the walls with a space below; timber needs ventilation under it to prevent rot, but concrete does not; concrete is slower to dry; pipes are easier to reach under timber [2]",
+      "Give one mark for each comparison."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: a handrail; every step the same height; treads that are deep enough and do not slip; balusters close together; good lighting; enough headroom [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) They are quick to put up, so the house is soon protected from rain. They are also made accurately in a factory.\n(b) Double glazing has a sealed gap of gas between two panes of glass. The gas is a poor conductor, so less heat passes through the window.\n(c) A solid floor rests on the ground, but the joists of a suspended floor are supported by the walls with a space below. The timber floor needs air bricks to prevent rot, whereas the concrete floor does not.\n(d) It has a handrail, and all of the steps are the same height."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Complete the table by writing one advantage and one disadvantage of each type of renewable energy for a new house. Do not use the same point twice.",
+     "marks": 8,
+     "answerLines": 0
+    },
+    {
+     "label": "(b)",
+     "text": "The builder will fit solar panels to house type A. Explain which side of the roof should be used, and give two other factors that affect how much electricity they produce.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Some buyers have asked for a biomass boiler instead of an air source heat pump. Evaluate which system is more suitable for house type A.",
+     "marks": 10,
+     "answerLines": 20
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 8,
+     "guidance": [
+      "Solar panels: advantage, such as low running cost or little maintenance [1]",
+      "disadvantage, such as no output at night and less in winter [1]",
+      "Small wind turbine: advantage, such as works at night and in winter [1]",
+      "disadvantage, such as noise, appearance or the need for a windy site [1]",
+      "Air source heat pump: advantage, such as gives about three units of heat for each unit of electricity [1]",
+      "disadvantage, such as less efficient in very cold weather or needs large radiators [1]",
+      "Biomass boiler: advantage, such as wood is renewable and trees absorb carbon dioxide as they grow [1]",
+      "disadvantage, such as needs space for fuel, and produces ash and smoke [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "The side that slopes to the south [1]",
+      "because it receives the most sunlight during the day in the northern hemisphere [1]",
+      "Other factors, any two from: the angle of the roof; shade from trees, chimneys or other houses; the area of the panels; cloud or the season; dirt on the panels [2]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 10,
+     "guidance": [
+      "Indicative content:",
+      "A heat pump takes heat from the outside air and uses electricity to raise it to a higher temperature.",
+      "It gives more heat energy than the electrical energy it uses, so running costs can be low in a well insulated house.",
+      "It suits underfloor heating, because the water is at a low temperature.",
+      "There is no fuel to store, no smoke and little maintenance.",
+      "It costs a lot to install, may be noisy outside and is less efficient in very cold weather.",
+      "Solar panels on the roof can supply some of the electricity.",
+      "A biomass boiler burns wood pellets, chips or logs, which are renewable if trees are replanted.",
+      "It heats water to a high temperature, so it also suits older houses with ordinary radiators.",
+      "It needs a large dry store and deliveries, and the plot of a new house may be small.",
+      "Ash must be removed, the flue needs cleaning, and smoke affects the air in a village.",
+      "A judgement for a new, insulated house."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "8–10",
+       "descriptor": "Evaluates both systems in detail, with accurate knowledge applied to the new, insulated house, and reaches a judgement with clear reasons. Well organised, with accurate spelling and use of terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–7",
+       "descriptor": "Explains some advantages and disadvantages of both systems, with some links to the house. The judgement may be simple."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Gives one or two simple points about either system."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Solar panels: little maintenance; no electricity at night\nSmall wind turbine: works in winter and at night; may be noisy for neighbours\nAir source heat pump: gives more heat energy than the electrical energy it uses; less efficient in very cold weather\nBiomass boiler: the fuel can be grown again; needs a large dry store for the fuel\n(b) The panels should be on the side of the roof that slopes to the south, because this side receives the most direct sunlight during the day. The amount of electricity also depends on the angle of the roof and on whether trees or other houses cast a shadow on the panels.\n(c) A heat pump takes heat from the outside air and moves it into the house. It needs electricity, but it provides about three units of heat for every unit of electricity that it uses. House type A has insulated cavities, double glazing and a new floor, so it will lose heat slowly. This suits a heat pump, which works best when it warms a house gently for many hours. The solar panels on the southern side of the roof could supply some of the electricity during the day. The owner does not have to store fuel or remove ash. The main disadvantages are the high cost of the system and a drop in efficiency on very cold days. The unit outside also makes a low noise, so it should not be placed under a neighbour's window.\n\nA biomass boiler burns wood pellets. Wood is a renewable fuel, because new trees absorb carbon dioxide as they grow. The boiler makes water very hot, so it works well with ordinary radiators in an old house. However, the pellets need a dry store, and lorries must be able to deliver them. There may not be enough space on the plot of a new house. The owner must also empty the ash and have the flue cleaned. If several of the 14 houses had wood boilers, the smoke could affect the air in the village.\n\nI think that the heat pump is more suitable for house type A. The house is well insulated and has solar panels, so it can make the best use of a heat pump, and there is no smoke or fuel store. A biomass boiler would be a better choice for an old farmhouse with plenty of space for storage.",
+   "tables": [
+    {
+     "caption": "Renewable energy for a new house",
+     "columns": [
+      "Type of energy",
+      "Advantage",
+      "Disadvantage"
+     ],
+     "rows": [
+      [
+       "Solar panels",
+       "",
+       ""
+      ],
+      [
+       "Small wind turbine",
+       "",
+       ""
+      ],
+      [
+       "Air source heat pump",
+       "",
+       ""
+      ],
+      [
+       "Biomass boiler",
+       "",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Give two ways in which a quarry can harm the environment around it.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Describe two ways in which an old quarry can be used after work has finished.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how the builder at Drumcairn Meadow could reduce the amount of waste that is sent to landfill. Give six points.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: habitats are destroyed; noise and vibration from blasting; dust; more lorries on the roads; the landscape is spoiled; water is polluted [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: filled with water as a lake for wildlife or sport; covered with soil and planted with trees; used for climbing or as a nature reserve; filled with waste and covered [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Any six from: order the correct quantities by using accurate cutting lists; store cement and timber in dry places so that they are not spoiled; use parts made in a factory, such as roof trusses, because there is less offcut waste; separate wood, metal and plastic into different skips for recycling; reuse soil from the foundations for gardens; crush broken bricks and concrete for hardcore; return pallets and packaging to suppliers; train workers to handle materials with care; use short lengths of timber for small parts [6]",
+      "Give one mark for each point that is explained."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Habitats for plants and animals are destroyed, and dust and noise affect people who live nearby.\n(b) It can be allowed to fill with water and become a lake for birds and for water sports. The sides can also be covered with soil and planted with trees.\n(c) The builder should work out accurate quantities, so that too much material is not ordered. Cement and timber should be stored in a dry place, so that they are not spoiled. Roof trusses that are made in a factory produce less waste than timber that is cut on the site. Different skips can be provided for wood, metal and plastic, so that each can be recycled. Broken bricks can be crushed and used as hardcore. Soil that is dug from the foundations can be kept for the gardens."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The builder needs planning permission for the 14 houses. Discuss the effects that the houses could have on the environment and the village, and how the builder could reduce any harm.",
+     "marks": 10,
+     "answerLines": 20
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 10,
+     "guidance": [
+      "Indicative content:",
+      "Grassland and hedges are lost, so insects, birds and small animals lose their habitat.",
+      "Rain cannot soak into roofs and roads, so more water runs into the stream and may cause flooding.",
+      "Mud, cement or oil could pollute the stream during the work.",
+      "There will be noise, dust and lorries for many months.",
+      "More cars will use the roads of the village.",
+      "The view and character of the village may change.",
+      "Benefits: homes for local people, customers for the shop, children for the school and jobs for local trades.",
+      "Reducing harm: keep hedges and trees, and plant new ones; leave a strip of land beside the stream; use permeable paving and a pond; put up a silt fence.",
+      "Limit working hours, clean the wheels of lorries and damp down dust.",
+      "Use local materials and a design that suits the village. Provide footpaths and bicycle stores.",
+      "Planning officers can ask for these changes, and residents can give their views."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "8–10",
+       "descriptor": "Discusses effects on both the environment and the village in detail, with positive and negative points, and explains suitable ways to reduce harm. Well organised, with accurate spelling and use of terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–7",
+       "descriptor": "Explains some effects and some ways to reduce harm, with links to the site."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Gives one or two simple effects of building houses."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The new houses could affect both the wildlife on the site and the people in the village.\n\nThe field has been used for grazing, so it probably has hedges that provide food and shelter for birds and insects. If the builder removes them, these animals will lose their habitat. The stream is also at risk. During the work, rain could wash mud and cement into the water and harm the fish. When the houses are finished, rain will run quickly off the roofs and roads, and it will not soak into the soil as it did before. This could cause flooding further down the stream.\n\nPeople in the village will notice noise, dust and lorries for many months. Later, there may be 20 or more extra cars on narrow roads. Some people may also feel that a large group of new houses spoils the character of the village.\n\nThere are benefits as well. Fourteen families will have new homes that are warm and cheap to heat. They may use the local shop and send their children to the village school, which could help both to stay open. Local bricklayers, joiners and electricians may be employed.\n\nThe builder could reduce much of the harm. The hedges should be kept, and new native trees could be planted. A strip of land beside the stream should not be built on, which would also avoid the soft soil. A fence could trap mud during the work. Permeable paving and a small pond would hold rainwater and release it slowly. Work could be limited to the daytime, and the wheels of lorries could be washed. The houses could be faced with materials that match the older buildings.\n\nOverall, I think that the houses could be good for the village if these measures are part of the planning permission. The planning officers should listen to residents and check that the promises are kept."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is meant by the retrofit of a building?",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why loft insulation is often the first improvement that is made to an old house.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Give two ways to reduce the loss of heat through old single-glazed windows without replacing the frames.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "A house has solid brick walls. Compare fixing insulation to the inside of the walls with fixing it to the outside.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Adding new parts or technology to an existing building [1]",
+      "to improve it, for example so that it uses less energy [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "A lot of heat is lost through the roof, because warm air rises [1]",
+      "Insulation is cheap and easy to fit, so its cost is recovered quickly [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: fit secondary glazing; fit draught strips; hang thick curtains or fit shutters; replace the glass with thin sealed units [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "Any four from: internal makes the rooms smaller, but external does not; internal is usually cheaper; external changes the appearance of the house and may need permission, but internal does not; internal disturbs the people in the house, as sockets and skirting boards must be moved; external covers the whole wall and avoids cold bridges at floors; external needs scaffolding and dry weather [4]",
+      "Give one mark for each comparison."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Adding new materials or equipment to an existing building to improve it, for example to make it warmer and cheaper to heat.\n(b) Warm air rises, so an old house loses a lot of heat through its roof. Loft insulation is cheap and simple to lay, and it soon pays for itself in lower heating bills.\n(c) Fit secondary glazing on the inside, and fit draught strips around the opening parts.\n(d) Insulation on the inside makes the rooms smaller, but insulation on the outside does not. Work on the inside is usually cheaper, because no scaffolding is needed. However, it disturbs the family, because radiators and sockets must be moved. External insulation hides the brickwork, so it changes the appearance of the house and may need permission, whereas internal insulation cannot be seen from the street."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A stone school that was built in 1905 is cold and expensive to heat. The owners can improve the building or knock it down and build a new one. Evaluate the two options.",
+     "marks": 10,
+     "answerLines": 20
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 10,
+     "guidance": [
+      "Indicative content:",
+      "Improving the building keeps its character and history, and it may be protected by law.",
+      "Stone, slate and timber are already there, so fewer new materials have to be made and transported. Less waste is produced.",
+      "The work may be cheaper, and could be carried out in stages during school holidays.",
+      "Insulation, new windows, LED lights and a new heating system would reduce bills.",
+      "Old walls may be damp or weak, and hidden problems can increase the cost.",
+      "It may never be as warm as a new building. Steps and narrow doors may make access difficult.",
+      "A new building can meet modern standards for energy, with solar panels, good access and classrooms of the right size.",
+      "It uses a lot of concrete and steel, which release carbon dioxide when they are made.",
+      "Pupils need other classrooms during the work, and demolition causes noise, dust and waste.",
+      "Some materials could be reused, such as stone for walls.",
+      "A judgement that depends on the condition of the building, cost and its value to local people."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "8–10",
+       "descriptor": "Evaluates both options in detail, covering energy, cost, materials and people, and reaches a judgement with clear reasons. Well organised, with accurate spelling and use of terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–7",
+       "descriptor": "Explains some advantages and disadvantages of both options. The judgement may be simple."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Gives one or two simple points about old or new buildings."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The two options must be judged on energy, cost, the environment and what the building means to people.\n\nIf the old school is improved, the stone walls, slates and timber stay in use. This saves all of the energy that would be needed to make and transport new materials, and little waste goes to landfill. The building is also part of the history of the area, and former pupils may want to keep it. Insulation in the roof and on the inside of the walls, new windows and LED lighting would make it warmer and reduce the bills. The work could be done one classroom at a time, or in the summer holidays. However, old buildings often hide problems. If the builders found rotten timber or damp walls, the cost could rise quickly. High ceilings would still make the rooms difficult to heat, and steps or narrow doors might be a problem for a pupil who uses a wheelchair.\n\nA new school could be designed for the way that people learn now. It could have thick insulation, solar panels, wide doors and a level entrance. It would cost much less to heat for many years. On the other hand, making concrete, steel and bricks releases a lot of carbon dioxide before the school even opens. The pupils would need temporary classrooms, and people nearby would have months of noise and dust. The total cost would probably be much higher.\n\nI think that the owners should ask a surveyor to inspect the old building first. If the walls and roof are sound, retrofit is the better choice, because it saves materials, costs less and keeps a building that people value. A small modern extension could provide the level entrance and extra space. A completely new school should be chosen only if the old one is unsafe or could not be made suitable for all pupils."
+  }
+ ]
+}

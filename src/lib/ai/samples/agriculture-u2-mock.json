@@ -1,0 +1,877 @@
+{
+ "subject": "ccea-gcse-agriculture",
+ "unit": "Unit 2",
+ "kind": "mock",
+ "marks": 75,
+ "minutes": 75,
+ "plan": {
+  "title": "Animals on the Land: practice paper",
+  "instructions": [
+   "Answer all nine questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "The quality of your written communication is assessed in questions 7 and 9."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Livestock farming",
+      "commandWord": "State",
+      "focus": "The five freedoms"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Livestock farming",
+      "commandWord": "Describe",
+      "focus": "Signs of health in a calf"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Breeding and reproduction",
+      "commandWord": "What",
+      "focus": "Meaning of gestation"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Breeding and reproduction",
+      "commandWord": "Name",
+      "focus": "Site of fertilisation in a cow"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Breeding and reproduction",
+      "commandWord": "State",
+      "focus": "Incubation period of a hen's egg"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Breeding and reproduction",
+      "commandWord": "Explain",
+      "focus": "Turning eggs in an incubator"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Breeding and reproduction",
+      "commandWord": "Give",
+      "focus": "Signs of oestrus in a dairy cow"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Breeding and reproduction",
+      "commandWord": "Explain",
+      "focus": "Benefits of artificial insemination"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Breeding and reproduction",
+      "commandWord": "Explain",
+      "focus": "Importance of colostrum"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Breeding and reproduction",
+      "commandWord": "Calculate",
+      "focus": "Number of lambs reared"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Health and welfare",
+      "commandWord": "Explain",
+      "focus": "Biosecurity when cattle are bought"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Health and welfare",
+      "commandWord": "State",
+      "focus": "Signs of mastitis"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Health and welfare",
+      "commandWord": "Describe",
+      "focus": "Prevention of mastitis in a milking parlour"
+     },
+     {
+      "label": "(d)",
+      "marks": 5,
+      "topic": "Health and welfare",
+      "commandWord": "Explain",
+      "focus": "Tuberculosis in cattle"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Nutrition",
+      "commandWord": "Complete",
+      "focus": "Nutrients in the diet of cattle"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Nutrition",
+      "commandWord": "Calculate",
+      "focus": "Dry matter in silage"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Farm economics",
+      "commandWord": "What",
+      "focus": "Meaning of gross margin"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Farm economics",
+      "commandWord": "Calculate",
+      "focus": "Total variable costs of finishing cattle"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Farm economics",
+      "commandWord": "Calculate",
+      "focus": "Gross margin of a beef enterprise"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Farm economics",
+      "commandWord": "Suggest",
+      "focus": "Ways to improve the gross margin"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Farm economics",
+      "commandWord": "Explain",
+      "focus": "Diversification on a farm"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 9,
+      "topic": "Food production and processing",
+      "commandWord": "Discuss",
+      "focus": "Intensive and extensive egg production"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Farm health and safety",
+      "commandWord": "Give",
+      "focus": "Working safely with a bull"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Farm health and safety",
+      "commandWord": "Explain",
+      "focus": "Danger of slurry gas"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Pollution and farm waste",
+      "commandWord": "Explain",
+      "focus": "Effect of slurry on a river"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 9,
+      "topic": "Pollution and farm waste",
+      "commandWord": "Evaluate",
+      "focus": "Reducing pollution from silage and slurry"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "One of the five freedoms of animal welfare is freedom from hunger and thirst. State the other four freedoms.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Describe two signs that show that a calf is healthy.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Freedom from discomfort [1]",
+      "Freedom from pain, injury or disease [1]",
+      "Freedom to express normal behaviour [1]",
+      "Freedom from fear and distress [1]",
+      "Accept the answers in any order."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: bright, clear eyes; ears that are upright; a shiny coat; a cool, damp nose; a good appetite; firm dung; it is alert and stands up when a person comes near [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Freedom from discomfort\nFreedom from pain, injury and disease\nFreedom to express normal behaviour\nFreedom from fear and distress\n(b) A healthy calf has bright eyes and a shiny coat. It gets up and comes forward to be fed."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is meant by gestation?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name the part of the reproductive system of a cow where an egg is fertilised.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "State how many days a hen's egg takes to hatch in an incubator.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why the eggs in an incubator are turned several times each day.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Give two signs that a dairy cow is in oestrus.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The time between conception and birth, or the length of pregnancy [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Oviduct, or fallopian tube [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "21 days [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "To prevent the embryo from sticking to the shell or membrane [1]",
+      "so that it develops normally and more chicks hatch [1]",
+      "Accept so that the eggs are heated evenly."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: stands to be mounted by other cows; mounts other cows; is restless or noisy; clear mucus at the vulva; milk yield or appetite falls [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The time from conception to birth\n(b) Oviduct\n(c) 21 days\n(d) Turning the eggs prevents the embryo from sticking to the inside of the shell. The chicks then develop normally, and more of them hatch.\n(e) She stands still when other cows mount her, and she is restless."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain three benefits of artificial insemination to a farmer who has 60 dairy cows.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why a new-born lamb must receive colostrum in the first few hours of its life.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "A flock has 150 ewes. The scanning result is 180 lambs for every 100 ewes, and 10% of the lambs die before they are sold. Calculate the number of lambs that are sold.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Semen can be chosen from a bull with excellent daughters, so the quality of the herd improves [1]",
+      "The farmer does not have to buy, feed and house a bull [1]",
+      "There is no danger from a bull, or there is less risk of spreading venereal disease [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Colostrum contains antibodies that protect the lamb from disease [1]",
+      "The lamb can absorb them only for a short time after birth, or it also needs the energy to keep warm [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "150 × 1.8 = 270 lambs [1]",
+      "270 × 0.90 [1]",
+      "= 243 lambs [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "150*180/100",
+       "right": "270",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "270*0.90",
+       "right": "243",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The farmer can choose semen from a bull whose daughters give a lot of milk, so the herd improves. There is no need to buy and feed a bull. The farm is also safer, because dairy bulls can be dangerous.\n(b) Colostrum contains antibodies that protect the lamb from disease. The lamb can absorb them through its gut only during the first hours of its life.\n(c) Number of lambs expected = 150 × 1.8 = 270\nNumber sold = 270 × 0.90 = 243"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain how a farmer can reduce the risk of bringing disease on to the farm when cattle are bought.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "State two signs that a cow has mastitis.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Describe three things that are done at milking to prevent mastitis from spreading.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Explain how bovine tuberculosis can spread to a herd, and how testing and other measures help to control it.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Buy from a herd with a known health record, or have the animals tested [1]",
+      "Keep them apart from the herd in isolation for several weeks and watch for signs of disease [1]",
+      "Clean and disinfect the lorry, boots and equipment [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: swollen, hot or hard udder; clots or blood in the milk; the udder is painful to touch; high temperature; milk yield falls [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: clean and dry the teats before milking; wear clean gloves; check the first milk for clots; milk infected cows last; dip the teats in disinfectant after milking; clean the clusters and test the machine [3]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 5,
+     "guidance": [
+      "It is caused by bacteria that are breathed in from an infected animal, or taken in with contaminated feed or water [1]",
+      "It can come from cattle that are bought, neighbouring cattle or wildlife such as badgers [1]",
+      "Cattle are tested regularly with a skin test [1]",
+      "Animals that react are removed and slaughtered, and movement from the herd is stopped [1]",
+      "Double fences, raised water troughs or closed feed stores reduce contact with other herds and with wildlife [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The farmer should buy from a herd with good health records and ask for test results. New animals should be kept apart from the herd for several weeks and checked every day. The trailer and boots should be washed and disinfected.\n(b) The udder is hot and swollen, and there are clots in the milk.\n(c) The teats are cleaned and dried before the clusters are put on. The milker wears clean gloves and milks infected cows last. After milking, each teat is dipped in disinfectant.\n(d) Bovine tuberculosis is caused by bacteria. Cattle breathe them in when they are close to an infected animal, or take them in with feed that has been contaminated. The disease can come from animals that have been bought, from cattle in the next field or from badgers. Cattle are given a skin test at regular intervals. Any that react are slaughtered, and the farmer may not move animals off the farm until the herd is clear. The risk can also be reduced with double fences that keep neighbouring herds apart, and with feed stores that badgers cannot enter."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Complete the table by writing the main function of each nutrient.",
+     "marks": 3,
+     "answerLines": 0
+    },
+    {
+     "label": "(b)",
+     "text": "A cow eats 40 kg of silage each day. The silage is 25% dry matter. Calculate the mass of dry matter that the cow eats.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Protein: growth and repair, or production of milk [1]",
+      "Carbohydrate: supplies energy [1]",
+      "Calcium: strong bones and teeth, or production of milk [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "40 × 0.25 [1]",
+      "= 10 kg [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "40*0.25",
+       "right": "10",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Protein: growth and repair\nCarbohydrate: supplies energy\nCalcium: strong bones and teeth\n(b) 40 × 0.25 = 10 kg",
+   "tables": [
+    {
+     "caption": "Nutrients for cattle",
+     "columns": [
+      "Nutrient",
+      "Main function"
+     ],
+     "rows": [
+      [
+       "Protein",
+       ""
+      ],
+      [
+       "Carbohydrate",
+       ""
+      ],
+      [
+       "Calcium",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The table shows figures for one animal on a farm that buys young cattle and sells them for beef.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is meant by the gross margin of a farm enterprise?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the total variable costs for one animal.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the gross margin for 30 animals.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Suggest two ways in which the farmer could improve the gross margin.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Explain why some farmers diversify, for example by offering holiday cottages.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Its output, or income, minus its variable costs [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "680 + 210 + 45 + 25 [1]",
+      "= £960 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "680+210+45+25",
+       "right": "960",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "1150 − 960 = £190 for each animal [1]",
+      "190 × 30 = £5700 [1]",
+      "Allow follow-through from part (b)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1150-960",
+       "right": "190",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "190*30",
+       "right": "5700",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: feed more grass or better silage so that less concentrate is bought; buy cattle at a lower price; sell at a better weight or grade, or through a farm shop; prevent disease to reduce the cost of the vet [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "It provides another source of income [1]",
+      "so the farm depends less on the prices of cattle or milk, which can fall suddenly [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The income from the enterprise minus its variable costs\n(b) 680 + 210 + 45 + 25 = £960\n(c) 1150 − 960 = £190\n190 × 30 = £5700\n(d) The farmer could make better silage, so that less meal has to be bought. The animals could also be sold when they reach the weight and grade that earn the best price.\n(e) Holiday cottages provide income all year. The family then depends less on the price of cattle, which can fall suddenly.",
+   "tables": [
+    {
+     "caption": "Income and costs for one animal",
+     "columns": [
+      "Item",
+      "Amount (£)"
+     ],
+     "rows": [
+      [
+       "Sale price",
+       "1150"
+      ],
+      [
+       "Purchase price",
+       "680"
+      ],
+      [
+       "Concentrate feed",
+       "210"
+      ],
+      [
+       "Silage and grazing",
+       "45"
+      ],
+      [
+       "Vet and medicine",
+       "25"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A farmer in County Tyrone plans to produce eggs. Discuss whether the farmer should keep hens in an indoor colony system or in a free range system.",
+     "marks": 9,
+     "answerLines": 18
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 9,
+     "guidance": [
+      "Indicative content:",
+      "Colony hens live in large cages with perches, nests and an area for scratching. Free range hens can go outside during the day.",
+      "The indoor system uses less land and labour for each egg, so costs are lower.",
+      "Temperature, light and feed are controlled, so the number of eggs is high and steady.",
+      "Hens are protected from foxes and from wild birds that carry avian influenza.",
+      "Free range hens can behave more naturally, which supports the five freedoms.",
+      "Many shoppers will pay more for free range eggs.",
+      "Free range needs more land, fencing and work, and some eggs are laid on the floor or lost.",
+      "Hens may be infected with parasites, and may have to be kept indoors when there is an outbreak of avian influenza.",
+      "Droppings around the house can pollute streams.",
+      "A judgement based on land, money, buyers and the values of the farmer."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Discusses both systems in detail, including welfare, costs and the market, and reaches a judgement with clear reasons. Well organised, with accurate spelling and use of terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Explains some advantages and disadvantages of both systems. The judgement may be simple."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Gives one or two simple points about keeping hens."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The farmer must think about cost, welfare and what shoppers want.\n\nIn a colony system, hens live indoors in large cages that have perches, nests and somewhere to scratch. Many birds can be kept in one building, so little land is needed. The light, temperature and feed are controlled, so the hens lay a steady number of eggs all year. One person can look after a large number of birds, and the eggs are clean because they roll on to a belt. The hens are also safe from foxes and from wild birds that might carry avian influenza. However, the birds have little space, and they cannot go outside. Some shops and customers do not want to buy these eggs.\n\nIn a free range system, the hens can go out to a field during the day. They can scratch in the soil, take dust baths and stretch their wings, so they are able to express more of their normal behaviour. Many shoppers think that this is important and will pay more for the eggs. On the other hand, the farmer needs enough land around the house, with good fences. The hens use more energy, so they eat more feed for each egg. They can pick up worms, and in an outbreak of avian influenza they may have to be kept indoors.\n\nI think that free range is the better choice if the farmer already owns suitable land. Eggs that sell for a higher price can cover the extra feed and work, and a system with better welfare is more likely to be accepted by shops in the future. If the farm is very small, the colony system would be more practical."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Give two safety rules for a farmer who has to move a bull.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why slurry should be mixed only on a windy day with the animals out of the house.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Heavy rain washes slurry from a field into a river. Explain how this can cause the death of fish.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: have two people present; use a strong pen with an escape route; use a bull pole or halter on the nose ring; never turn your back on it; keep children away [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Mixing releases gases such as hydrogen sulfide [1]",
+      "which are poisonous and can kill a person or an animal in a very short time [1]",
+      "Wind carries the gas away, and everybody stays out of the building [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Nutrients such as nitrates and phosphates make algae grow quickly on the surface [1]",
+      "The algae block the light, so plants below them die [1]",
+      "Bacteria break down the dead plants and algae, or the slurry itself [1]",
+      "The bacteria use up the oxygen in the water, so the fish suffocate [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Two people should be present, and there should be an escape route. The farmer should never turn their back on the bull.\n(b) Mixing slurry releases hydrogen sulfide. This gas is very poisonous and can kill people and cattle within a few breaths. On a windy day the gas is blown away, and if the house is empty no animals can breathe it.\n(c) The slurry contains nitrates and phosphates, which make algae grow quickly on the surface of the water. The algae block out the light, so the plants below them die. Bacteria feed on the dead plants and on the slurry. They use up the oxygen in the water, and the fish suffocate."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A dairy farm beside a lough has an old slurry tank that is too small, and silage effluent has twice leaked into a stream. Evaluate the ways in which the farmer could prevent pollution in the future.",
+     "marks": 9,
+     "answerLines": 18
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 9,
+     "guidance": [
+      "Indicative content:",
+      "A larger slurry store means that slurry does not have to be spread in wet weather or in winter. It is expensive.",
+      "A cover on the tank keeps out rain and reduces the loss of ammonia.",
+      "Slurry can be spread when grass is growing, away from the stream, with a trailing shoe or band spreader, so less is lost and less fertiliser is bought.",
+      "Grass can be wilted for a day before it is made into silage, so it produces less effluent. This is cheap but depends on the weather.",
+      "Baled silage, or a sealed floor with channels and a tank, prevents leaks.",
+      "Clean rainwater from roofs can be kept separate from dirty yards.",
+      "A reed bed can treat lightly polluted water, but it is not suitable for strong effluent and needs space and time to develop.",
+      "Anaerobic digestion can produce energy from slurry, but it costs too much for one small farm unless several farms share it.",
+      "Fences and strips of trees beside the stream reduce run-off.",
+      "A judgement on the most important actions, considering cost and effect."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Evaluates several methods in detail, linked to slurry, silage and the farm, and judges which are most important with clear reasons. Well organised, with accurate spelling and use of terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Explains some suitable methods with advantages or disadvantages. The judgement may be simple."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Names or describes one or two methods, with little evaluation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Silage effluent and slurry are both very damaging to water, so the farmer needs to act on both problems.\n\nThe most important change is a larger slurry store. At the moment, the tank fills quickly, and the farmer may be forced to spread slurry when the ground is wet. It then runs straight into the stream. With more storage, slurry can be kept until the spring, when the grass is growing and can use the nutrients. This would also save money on fertiliser. The disadvantage is the high cost of a new tank, and a loan may be needed. A cheaper first step would be to keep clean rainwater from the roofs out of the slurry tank. This leaves more room for slurry at very little cost.\n\nFor the silage, the farmer could let the grass wilt for a day before it is collected. Drier grass produces much less effluent. This costs almost nothing, but it depends on good weather, which is not certain in Northern Ireland. The floor of the silo must also be repaired, with channels that carry any effluent to a sealed tank. As there have been two leaks already, this repair cannot wait.\n\nA reed bed would look attractive and would help wildlife. However, it is suitable only for lightly polluted water from the yard, because silage effluent is much too strong for the plants. An anaerobic digester could turn the slurry into gas for electricity, but it is too expensive for one farm.\n\nI think that the farmer should repair the silo and separate the clean water at once, because these stop the worst pollution for the least money. The larger tank should be planned next. A fence and a strip of trees along the stream would give extra protection, but they would not be enough without the other changes."
+  }
+ ]
+}
