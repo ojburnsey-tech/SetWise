@@ -1,0 +1,1279 @@
+{
+ "subject": "ccea-life-and-health-sciences",
+ "unit": "A2 3",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 105,
+ "plan": {
+  "title": "Medical Physics: practice paper",
+  "instructions": [
+   "Answer all nine questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "The quality of your written communication is assessed in question 3."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Physiological measurements",
+      "commandWord": "Give",
+      "focus": "Advantages of an electronic thermometer"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Physiological measurements",
+      "commandWord": "Describe",
+      "focus": "Measuring blood pressure with a cuff"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Physiological measurements",
+      "commandWord": "Explain",
+      "focus": "Role of ECG electrodes and gel"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Physiological measurements",
+      "commandWord": "What",
+      "focus": "Organ studied by an EEG"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Physiological measurements",
+      "commandWord": "Calculate",
+      "focus": "Heart rate from chart paper"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Physiological measurements",
+      "commandWord": "What",
+      "focus": "Typical healthy blood pressure"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Physiological measurements",
+      "commandWord": "Give",
+      "focus": "Medical use of an EEG"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Physiological measurements",
+      "commandWord": "Suggest",
+      "focus": "Source of error in an ECG"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Physiological measurements",
+      "commandWord": "Name",
+      "focus": "Component of an electronic thermometer"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "X-rays and CT scans",
+      "commandWord": "Describe",
+      "focus": "Heating the cathode of an X-ray tube"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "X-rays and CT scans",
+      "commandWord": "Why",
+      "focus": "Vacuum inside an X-ray tube"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "X-rays and CT scans",
+      "commandWord": "Calculate",
+      "focus": "Heat produced in an X-ray tube"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "X-rays and CT scans",
+      "commandWord": "How",
+      "focus": "Preventing the anode from melting"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "X-rays and CT scans",
+      "commandWord": "Name",
+      "focus": "Contrast medium for the gut"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "X-rays and CT scans",
+      "commandWord": "Why",
+      "focus": "High atomic number of a contrast medium"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 8,
+      "topic": "X-rays and CT scans",
+      "commandWord": "Compare",
+      "focus": "CT scan and plain X-ray for a head injury"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Ultrasound, MRI and endoscopy",
+      "commandWord": "What",
+      "focus": "Meaning of ultrasound"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Ultrasound, MRI and endoscopy",
+      "commandWord": "Name",
+      "focus": "Effect used in an ultrasound probe"
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Ultrasound, MRI and endoscopy",
+      "commandWord": "Describe",
+      "focus": "Producing an ultrasound image of a kidney"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Ultrasound, MRI and endoscopy",
+      "commandWord": "What",
+      "focus": "Main magnetic field in MRI"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Ultrasound, MRI and endoscopy",
+      "commandWord": "Explain",
+      "focus": "Principles and safety of MRI"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Ultrasound, MRI and endoscopy",
+      "commandWord": "What",
+      "focus": "Optical principle of an endoscope"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Ultrasound, MRI and endoscopy",
+      "commandWord": "Compare",
+      "focus": "Coherent and incoherent fibre bundles"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Ultrasound, MRI and endoscopy",
+      "commandWord": "State",
+      "focus": "Definition of acoustic impedance"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Ultrasound, MRI and endoscopy",
+      "commandWord": "Calculate",
+      "focus": "Acoustic impedance of muscle"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Ultrasound, MRI and endoscopy",
+      "commandWord": "Calculate",
+      "focus": "Depth of a boundary from an echo"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Ultrasound, MRI and endoscopy",
+      "commandWord": "Suggest",
+      "focus": "Benefits of keyhole methods"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Medical uses of radiation",
+      "commandWord": "Define",
+      "focus": "Activity and its unit"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Medical uses of radiation",
+      "commandWord": "Calculate",
+      "focus": "Activity after time from the decay equation"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Medical uses of radiation",
+      "commandWord": "Define",
+      "focus": "Biological and effective half-life"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Medical uses of radiation",
+      "commandWord": "Calculate",
+      "focus": "Effective half-life of a tracer"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Medical uses of radiation",
+      "commandWord": "Explain",
+      "focus": "Gamma emitter used as a tracer"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Medical uses of radiation",
+      "commandWord": "Name",
+      "focus": "Common medical tracer"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Medical uses of radiation",
+      "commandWord": "Name",
+      "focus": "Detector for a tracer image"
+     },
+     {
+      "label": "(h)",
+      "marks": 3,
+      "topic": "Medical uses of radiation",
+      "commandWord": "Suggest",
+      "focus": "Choosing a suitable half-life"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Medical uses of radiation",
+      "commandWord": "What",
+      "focus": "Meaning of radiotherapy"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Medical uses of radiation",
+      "commandWord": "Describe",
+      "focus": "Treating a tumour with external beams"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Medical uses of radiation",
+      "commandWord": "What",
+      "focus": "Internal radiotherapy"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Medical uses of radiation",
+      "commandWord": "Give",
+      "focus": "Protecting staff from radiation"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Ultrasound, MRI and endoscopy",
+      "commandWord": "What",
+      "focus": "Meaning of reflection coefficient"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Ultrasound, MRI and endoscopy",
+      "commandWord": "Which",
+      "focus": "Boundary with the strongest reflection"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Ultrasound, MRI and endoscopy",
+      "commandWord": "Explain",
+      "focus": "Ultrasound images of the lungs"
+     },
+     {
+      "label": "(d)",
+      "marks": 7,
+      "topic": "Ultrasound, MRI and endoscopy",
+      "commandWord": "Calculate",
+      "focus": "Reflection coefficients at two boundaries"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Give two advantages of an electronic thermometer over a mercury thermometer in a hospital.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Describe how a nurse uses a cuff and a stethoscope to measure blood pressure.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how the electrical activity of the heart is detected in an ECG. Refer to electrodes, gel and amplification.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "What organ is studied by an EEG?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "The paper that records an ECG moves at 25 mm/s. The distance between one R wave and the next is 20 mm. Calculate the heart rate in beats per minute.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "What are typical values of systolic and diastolic pressure for a healthy young adult?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Give one condition that can be investigated with an EEG.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Suggest one reason why a patient must lie still during an ECG.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "Name an electronic component with a resistance that changes with temperature.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: no toxic mercury; no glass to break; faster reading; easy to read; can be connected to a monitor or an alarm; can take readings all the time [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Wrap the cuff round the upper arm and inflate it until the artery is closed, or no sound is heard [1]",
+      "Place the stethoscope over the artery and release the air slowly [1]",
+      "The pressure at which tapping sounds are first heard is the systolic pressure [1]",
+      "The pressure at which the sounds stop is the diastolic pressure [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Electrodes on the skin detect small changes in potential difference that spread from the heart muscle [1]",
+      "Gel improves electrical contact, or reduces resistance, between the skin and the electrode [1]",
+      "The signal is only about 1 mV, so it is amplified before it is displayed [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "The brain [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "20 ÷ 25 = 0.80 s [1]",
+      "60 ÷ 0.80 = 75 beats per minute [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "60/(20/25)",
+       "right": "75",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "120 mmHg and 80 mmHg [1]",
+      "Accept values within 10 mmHg."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: epilepsy; sleep disorders; brain tumour; brain death [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "Other muscles also produce electrical signals, which would affect the trace [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "Thermistor [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) It contains no toxic mercury, and it gives a reading much faster.\n(b) The nurse wraps the cuff round the upper arm, at the level of the heart, and inflates it until no blood flows through the artery. The stethoscope is placed over the artery at the elbow, and the air is released slowly. The pressure at which tapping sounds begin is the systolic pressure. The pressure at which the sounds disappear is the diastolic pressure.\n(c) The heart muscle produces small changes in potential difference, which spread through the body to the skin. Electrodes on the chest and limbs detect them, and gel reduces the resistance between the electrode and the skin. The signal is only about 1 mV, so it is amplified before it is displayed.\n(d) The brain\n(e) Time for one beat = 20 ÷ 25 = 0.80 s\nHeart rate = 60 ÷ 0.80 = 75 beats per minute\n(f) 120 mmHg and 80 mmHg\n(g) Epilepsy\n(h) Signals from other muscles would interfere with the signal from the heart.\n(i) A thermistor"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how electrons are released and accelerated in an X-ray tube.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Why is there a vacuum inside the tube?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "An X-ray tube works at 80 kV with a current of 50 mA, and 1% of the electrical power becomes X-rays. Calculate the power that is converted to heat.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "How is the anode prevented from melting?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Name a contrast medium that a patient swallows before an X-ray of the gut.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Why does this substance absorb X-rays more strongly than the gut does?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The filament, or cathode, is heated, so electrons are released by thermionic emission [1]",
+      "A high voltage between cathode and anode accelerates them [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "So that electrons do not collide with gas particles [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "P = IV = 0.050 × 80 000 = 4000 W [1]",
+      "99% is converted to heat: 0.99 × 4000 [1]",
+      "3960 W [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.050*80000*0.99",
+       "right": "3960",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: it rotates; it is made of tungsten, which has a high melting point; it is cooled by oil or water [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Barium sulfate [1]",
+      "Accept barium meal."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "It has a high atomic number, or is dense [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The filament is heated by a current, and electrons are released from it by thermionic emission. A high voltage between the cathode and the anode accelerates them.\n(b) So that the electrons reach the anode without colliding with particles of air\n(c) P = IV = 0.050 × 80 000 = 4000 W\nHeat = 0.99 × 4000 = 3960 W\n(d) It rotates, so that the heat is spread over a larger area.\n(e) Barium sulfate\n(f) It contains barium, which has a high atomic number, so it absorbs X-rays strongly."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A patient arrives in hospital with a serious head injury. The doctor can request a plain X-ray or a CT scan. Compare how the two images are produced, and evaluate which is more suitable for this patient.",
+     "marks": 8,
+     "answerLines": 16
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 8,
+     "guidance": [
+      "Indicative content:",
+      "Both use X-rays that are produced in an X-ray tube.",
+      "X-rays are attenuated by different amounts in bone and in soft tissue.",
+      "Plain X-ray: one beam passes through the patient to a flat detector or film.",
+      "It gives a two-dimensional image in which structures overlap.",
+      "It shows bone well, such as a fracture of the skull, but there is little contrast between soft tissues.",
+      "CT: the X-ray tube and detectors rotate round the patient, and measurements are taken from many angles.",
+      "A computer combines them to produce images of slices, which can be built into a three-dimensional image.",
+      "CT shows small differences in attenuation, so bleeding and swelling in the brain can be seen.",
+      "Dose: CT gives a much higher dose of ionising radiation, and so a higher risk of cancer.",
+      "A CT scanner is expensive, and the patient must lie still, but a scan takes only a few minutes.",
+      "Judgement: the immediate danger is bleeding in the brain, so CT is more suitable and the benefit is greater than the risk of the dose."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "7–8",
+       "descriptor": "Compares in detail how both images are produced, including attenuation, rotation and the use of a computer. Evaluates both methods for this patient, including contrast and dose, and reaches a judgement that is well supported. The answer is well organised, and scientific terms are used accurately throughout."
+      },
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Compares how both images are produced, with most of the main points, and gives advantages and disadvantages of each one. The judgement is relevant to the patient. Scientific terms are mostly used accurately."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Gives some correct information about both methods, with a limited comparison. The judgement may have little support."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points about X-rays or CT scans, with little or no comparison."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Both methods use X-rays from an X-ray tube, and both depend on the fact that bone attenuates X-rays more than soft tissue does. The difference lies in how the image is formed.\n\nIn a plain X-ray, a single beam passes through the head to a flat detector. The result is a two-dimensional shadow image, in which all of the structures along the path of the beam overlap. In a CT scan, the tube and a ring of detectors rotate round the patient, and measurements are taken from many angles. A computer uses these to calculate the attenuation at each point. It produces images of thin slices, which can be combined into a three-dimensional image.\n\nA plain X-ray is quick, cheap and widely available, and it would show a fracture of the skull. However, the soft tissues of the brain all attenuate X-rays by a similar amount, so there is almost no contrast between them, and bleeding would not be seen. A CT scan can detect very small differences in attenuation, so it shows bleeding, swelling and the position of any bone fragments.\n\nThe main disadvantage of CT is the dose. It is many times larger than the dose from a plain X-ray, so it carries a slightly higher risk of cancer in later life. The scanner is also expensive, and the patient must keep still.\n\nFor this patient, bleeding inside the skull could be fatal within hours. The benefit of finding it is far greater than the small extra risk from the radiation, so a CT scan is the more suitable choice."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is the lowest frequency of ultrasound?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name the effect by which the crystal in an ultrasound probe changes a voltage into vibrations.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Describe how an ultrasound B-scan of a kidney is produced. Include the probe, the gel, the reflection of the pulses and the formation of the image.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "20 kHz [1]",
+      "Accept 20 000 Hz."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Piezoelectric effect [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Gel is placed on the skin to remove air between the probe and the skin.",
+      "Without it, almost all of the ultrasound would be reflected, because the acoustic impedance of air is very different from that of skin.",
+      "The probe contains piezoelectric crystals. An alternating voltage makes them vibrate and give out pulses of ultrasound.",
+      "The pulses are partly reflected at each boundary between tissues with different acoustic impedance.",
+      "The greater the difference in acoustic impedance, the stronger the reflection.",
+      "Between pulses, the crystals detect the echoes and change them into voltages.",
+      "The time delay gives the depth of the boundary, and the size of the echo gives the brightness.",
+      "Many beams, or an array of crystals, are used to scan across the kidney.",
+      "A computer builds up a two-dimensional image of dots of different brightness, in real time."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes the production of the image in detail, including the gel, the piezoelectric crystals, partial reflection at boundaries, and how depth and brightness are found. The answer is well organised, and scientific terms are used accurately."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes most of the process, with some explanation of reflection or the gel. Some of the detail of how the image is formed may be missing."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points, such as that sound is reflected, with little detail."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 20 kHz\n(b) The piezoelectric effect\n(c) Gel is spread on the skin over the kidney. It removes the air between the probe and the skin. Air has a very different acoustic impedance from skin, so without the gel almost all of the ultrasound would be reflected.\n\nThe probe contains an array of piezoelectric crystals. An alternating voltage makes the crystals vibrate, and they give out short pulses of ultrasound. When a pulse reaches a boundary between two tissues, such as the outer edge of the kidney, part of it is reflected. The greater the difference in acoustic impedance between the tissues, the stronger the echo.\n\nBetween pulses, the same crystals act as detectors. The echoes make them vibrate, and this produces small voltages. The time between the pulse and the echo is used to calculate the depth of the boundary, and the size of the voltage gives its brightness.\n\nThe array sends out beams along many lines, so a computer can build up a two-dimensional image of bright and dark dots that shows the shape of the kidney in real time."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is the purpose of the very strong magnet in an MRI scanner?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how an MRI scanner produces a signal from the body, and explain why some patients cannot have an MRI scan.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "To line up the hydrogen nuclei, or protons, in the body [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "The body contains many hydrogen nuclei, or protons, mostly in water and fat.",
+      "The strong field from the superconducting magnet aligns them.",
+      "Radio frequency coils send a pulse at the resonant (Larmor) frequency.",
+      "The nuclei absorb energy and change their alignment.",
+      "When the pulse stops, they return to their original state (relaxation) and give out radio waves.",
+      "Receiver coils detect the radio waves.",
+      "The rate of relaxation differs between tissues, which gives contrast.",
+      "Gradient coils vary the field with position, so the source of each signal can be found and a computer can form an image.",
+      "Patients with pacemakers or some metal implants cannot be scanned, because the field can move or heat the metal, or stop the pacemaker.",
+      "Some patients cannot lie still or have claustrophobia.",
+      "There is no ionising radiation."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Explains in detail how the signal is produced, including alignment, the radio frequency pulse, relaxation and detection, and gives clear reasons why some patients cannot be scanned. The answer is well organised, and scientific terms are used accurately."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Explains the main stages, with some detail missing, and gives at least one reason why a patient cannot be scanned."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points, such as the use of a magnet or the danger to pacemakers, with little explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) To align the hydrogen nuclei in the body with the field\n(b) The body contains a very large number of hydrogen nuclei, mainly in water and fat. The superconducting magnet produces a very strong, steady field that aligns these nuclei. Radio frequency coils then send a short pulse of radio waves at the resonant frequency. The nuclei absorb energy from the pulse and change their alignment.\n\nWhen the pulse ends, the nuclei return to their original state and give out radio waves, which are detected by receiver coils. The time that this takes depends on the type of tissue, so different tissues can be distinguished. Gradient coils make the field slightly different at each position in the body, so the computer can work out where each signal came from and build up an image.\n\nPatients with a pacemaker often cannot be scanned, because the magnetic field and radio waves can affect the way that it works. Some metal implants or fragments could be moved or heated by the field, which would injure the patient. The scanner is also narrow and noisy, so patients with severe claustrophobia may not be able to lie still for long enough."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "By what process does light travel along an optical fibre?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Compare the coherent bundle and the incoherent bundle in an endoscope. Refer to the arrangement of the fibres and to the function of each bundle.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "State the equation for acoustic impedance.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Muscle has a density of 1070 kg/m³, and the speed of ultrasound in it is 1580 m/s. Calculate the acoustic impedance of muscle.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "An echo returns from a boundary in the muscle 40 μs after the pulse is sent. Calculate the depth of the boundary in centimetres.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Suggest two advantages for the patient of an examination with an endoscope instead of open surgery.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Total internal reflection [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Coherent: fibres are in the same positions at both ends [1]",
+      "Carries the image from inside the body to the eyepiece or camera [1]",
+      "Incoherent: fibres are arranged at random [1]",
+      "Carries light into the body to illuminate the area [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Z = ρc, or density × speed of sound in the medium [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "1070 × 1580 [1]",
+      "1.69 × 10⁶ kg m⁻² s⁻¹ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "1070*1580/10^6",
+       "right": "1.69",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "1580 × 40 × 10⁻⁶ ÷ 2 = 0.0316 m [1]",
+      "3.16 cm [1]",
+      "Award one mark if the answer is not divided by 2."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1580*40*10^(-6)/2*100",
+       "right": "3.16",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: smaller wound, or none; less pain; lower risk of infection; faster recovery; less scarring; may not need a general anaesthetic [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Total internal reflection\n(b) In a coherent bundle, each fibre is in the same position at both ends, so the bundle can carry an image from inside the body to the camera. In an incoherent bundle, the fibres are arranged at random. This is cheaper to make, and the bundle is used to carry light into the body to illuminate the area.\n(c) Z = ρc, where ρ is the density and c is the speed of sound in the material\n(d) Z = ρc = 1070 × 1580 = 1.69 × 10⁶ kg m⁻² s⁻¹\n(e) Depth = 1580 × 40 × 10⁻⁶ ÷ 2 = 0.0316 m = 3.16 cm\n(f) There is a lower risk of infection, and the patient recovers faster."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define the activity of a radioactive source, and give its unit.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "A sample of iodine-131 has an activity of 400 MBq and a half-life of 8.0 days. Calculate its activity after 20 days. Use A = A₀ exp(−λt).",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Define biological half-life and effective half-life.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "A tracer has a physical half-life of 6.0 hours and a biological half-life of 24 hours. Calculate its effective half-life.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(e)",
+     "text": "Explain why a tracer for imaging should give out gamma radiation and not alpha radiation.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Name a radioactive isotope that is commonly used as a tracer in hospitals.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Name the device that forms an image from the radiation that a tracer gives out.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Suggest why a half-life of 6 hours is suitable for a tracer, but a half-life of 6 seconds or 6 years is not.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The number of nuclei that decay in one second [1]",
+      "Becquerel, or Bq [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "λ = ln 2 ÷ 8.0 [1]",
+      "0.0866 per day [1]",
+      "A = 400 × exp(−0.0866 × 20) [1]",
+      "70.7 MBq [1]",
+      "Accept 71 MBq."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "400*exp(-ln(2)/8.0*20)",
+       "right": "70.7",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "ln(2)/8.0",
+       "right": "0.0866",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Biological: the time for the body to remove half of the substance [1]",
+      "Effective: the time for the activity in the body to halve by decay and removal together [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "1/Tₑ = 1/Tₚ + 1/Tᵦ [1]",
+      "= 1/6.0 + 1/24 [1]",
+      "= 0.208 per hour [1]",
+      "Tₑ = 4.8 hours [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1/(1/6.0+1/24)",
+       "right": "4.8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Gamma passes out of the body, so it can be detected [1]",
+      "Alpha is absorbed in the body and is strongly ionising, so it would damage cells [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Technetium-99m [1]",
+      "Accept iodine-123 or iodine-131."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Gamma camera [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 3,
+     "guidance": [
+      "6 hours: long enough to prepare, inject and scan [1]",
+      "but short enough for the dose to the patient to be small [1]",
+      "6 seconds is too short, because it would decay before the scan, and 6 years would leave the patient radioactive for too long [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The activity is the number of nuclei that decay in one second. It is measured in becquerels (Bq).\n(b) λ = ln 2 ÷ 8.0 = 0.0866 per day\nA = 400 × exp(−0.0866 × 20) = 70.7 MBq\n(c) The biological half-life is the time that the body takes to remove half of a substance. The effective half-life is the time for the activity in the body to fall by half through both radioactive decay and removal.\n(d) 1/Tₑ = 1/6.0 + 1/24 = 0.208 per hour\nTₑ = 1 ÷ 0.208 = 4.8 hours\n(e) Gamma radiation passes through the body and can be detected outside it by a gamma camera. Alpha radiation would be absorbed within the tissues, so it could not be detected, and it would cause severe damage to cells.\n(f) Technetium-99m\n(g) A gamma camera\n(h) A half-life of 6 hours gives enough time to prepare the tracer, inject it and carry out the scan, but the activity falls quickly afterwards, so the dose is small. With a half-life of 6 seconds the tracer would have decayed before the scan. With a half-life of 6 years the patient would be exposed to radiation for far too long."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is the aim of radiotherapy?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Describe how external gamma or X-ray beams are used to treat a tumour deep in the body, and how damage to healthy tissue is reduced.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(c)",
+     "text": "What is the name for treatment in which a small radioactive source is placed inside or next to a tumour?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Give two ways in which hospital staff can reduce their exposure to radiation.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "To kill cancer cells with ionising radiation [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "The tumour is located accurately with a CT or MRI scan [1]",
+      "The beam is aimed at the tumour from several directions, or the source rotates round the patient [1]",
+      "The beams meet at the tumour, so it receives a high dose [1]",
+      "Healthy tissue round it receives a much lower dose [1]",
+      "The treatment is given in several small doses, so that healthy cells can recover, or shielding is used to shape the beam [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Brachytherapy [1]",
+      "Accept internal radiotherapy."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: stand behind a lead or concrete screen; leave the room during treatment; keep as far away as possible; limit the time spent near sources; use tongs; wear a lead apron [2]",
+      "Give one mark for each.",
+      "Do not accept wearing a film badge, because it only records the dose."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) To destroy cancer cells with ionising radiation\n(b) First a CT or MRI scan is used to find the exact position and shape of the tumour. The source rotates round the patient, or beams are aimed from several directions, so that they all meet at the tumour. The tumour receives a high total dose, but each region of healthy tissue is exposed for only a short time. Lead shields are used to shape the beam to the outline of the tumour. The treatment is divided into many small doses over several weeks, so that healthy cells have time to recover.\n(c) Brachytherapy\n(d) They can leave the room during the treatment, and use long tongs to handle sources."
+  },
+  {
+   "stem": "The table gives the acoustic impedance of three types of tissue.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What does the intensity reflection coefficient tell us?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Which boundary would reflect more ultrasound: fat and muscle, or muscle and bone? Give a reason.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why ultrasound cannot be used to form a clear image of tissue that is behind the lungs.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Use the table to calculate the intensity reflection coefficient at the boundary between fat and muscle, and at the boundary between muscle and bone. Then calculate how many times greater the second value is than the first. Use R = (Z₂ − Z₁)² ÷ (Z₂ + Z₁)².",
+     "marks": 7,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The fraction of the ultrasound intensity that is reflected at a boundary [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Muscle and bone [1]",
+      "The difference in acoustic impedance is greater [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "The lungs contain air, which has a very low acoustic impedance [1]",
+      "so almost all of the ultrasound is reflected at the boundary, and very little passes through [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 7,
+     "guidance": [
+      "Fat and muscle: (1.70 − 1.38)² ÷ (1.70 + 1.38)² [1]",
+      "= 0.1024 ÷ 9.486 [1]",
+      "= 0.0108 [1]",
+      "Muscle and bone: (6.40 − 1.70)² ÷ (6.40 + 1.70)² [1]",
+      "= 22.09 ÷ 65.61 [1]",
+      "= 0.337 [1]",
+      "The second is about 31 times greater [1]",
+      "Accept 30 to 32 times."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(1.70-1.38)^2/(1.70+1.38)^2",
+       "right": "0.0108",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "(6.40-1.70)^2/(6.40+1.70)^2",
+       "right": "0.337",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "0.337/0.0108",
+       "right": "31",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The fraction of the intensity that is reflected at a boundary between two materials\n(b) The boundary between muscle and bone, because the difference between their acoustic impedances is much greater\n(c) The lungs contain air. The acoustic impedance of air is far lower than that of tissue, so almost all of the ultrasound is reflected and very little reaches the tissue behind.\n(d) Fat and muscle:\nR = (1.70 − 1.38)² ÷ (1.70 + 1.38)² = 0.1024 ÷ 9.486 = 0.0108\nMuscle and bone:\nR = (6.40 − 1.70)² ÷ (6.40 + 1.70)² = 22.09 ÷ 65.61 = 0.337\n0.337 ÷ 0.0108 = 31, so the reflection at the bone is about 31 times greater.",
+   "tables": [
+    {
+     "caption": "Acoustic impedance of tissue",
+     "columns": [
+      "Tissue",
+      "Acoustic impedance (10⁶ kg m⁻² s⁻¹)"
+     ],
+     "rows": [
+      [
+       "Fat",
+       "1.38"
+      ],
+      [
+       "Muscle",
+       "1.70"
+      ],
+      [
+       "Bone",
+       "6.40"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

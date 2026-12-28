@@ -1,0 +1,1383 @@
+{
+ "subject": "ccea-gcse-digital-technology",
+ "unit": "Unit 1",
+ "kind": "mock",
+ "marks": 90,
+ "minutes": 60,
+ "plan": {
+  "title": "Digital Technology: practice paper",
+  "instructions": [
+   "Answer all ten questions.",
+   "The quality of your written communication is assessed in question 8."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Digital data",
+      "commandWord": "What",
+      "focus": "Smallest unit of data"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Digital data",
+      "commandWord": "How",
+      "focus": "Bits in one byte"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Digital data",
+      "commandWord": "Which",
+      "focus": "Largest file size"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Digital data",
+      "commandWord": "What",
+      "focus": "Data type for a price"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Digital data",
+      "commandWord": "What",
+      "focus": "Smallest element of a bitmap image"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Digital data",
+      "commandWord": "Name",
+      "focus": "Portable file format"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Software",
+      "commandWord": "Name",
+      "focus": "Software that manages the computer"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Software",
+      "commandWord": "What",
+      "focus": "Purpose of a backup utility"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Software",
+      "commandWord": "Describe",
+      "focus": "Real-time processing in a car park"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Software",
+      "commandWord": "Explain",
+      "focus": "Keeping antivirus software up to date"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Database applications",
+      "commandWord": "Which",
+      "focus": "Choosing a primary key"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Database applications",
+      "commandWord": "Why",
+      "focus": "Reason for choosing a primary key"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Database applications",
+      "commandWord": "What",
+      "focus": "Type of validation for a date"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Database applications",
+      "commandWord": "Describe",
+      "focus": "Query with two conditions"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Spreadsheet applications",
+      "commandWord": "Write",
+      "focus": "Formula to multiply two cells"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Spreadsheet applications",
+      "commandWord": "Write",
+      "focus": "Function to add a range of cells"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Spreadsheet applications",
+      "commandWord": "What",
+      "focus": "Suitable chart for comparing costs"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Spreadsheet applications",
+      "commandWord": "Explain",
+      "focus": "Absolute cell reference for a discount"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Spreadsheet applications",
+      "commandWord": "Explain",
+      "focus": "Asking what-if questions with a model"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Computer hardware",
+      "commandWord": "What",
+      "focus": "Meaning of CPU"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Computer hardware",
+      "commandWord": "Name",
+      "focus": "First stage of the processor cycle"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Computer hardware",
+      "commandWord": "What",
+      "focus": "Unit of clock speed"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Computer hardware",
+      "commandWord": "Name",
+      "focus": "Volatile memory"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Computer hardware",
+      "commandWord": "Name",
+      "focus": "Input device for a shop"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Computer hardware",
+      "commandWord": "Give",
+      "focus": "Reasons for solid state storage"
+     },
+     {
+      "label": "(g)",
+      "marks": 3,
+      "topic": "Computer hardware",
+      "commandWord": "Explain",
+      "focus": "Improving the performance of a slow computer"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Network technologies",
+      "commandWord": "What",
+      "focus": "Network that covers a small area"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Network technologies",
+      "commandWord": "What",
+      "focus": "Network that covers a large area"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Network technologies",
+      "commandWord": "Name",
+      "focus": "Topology with a central switch"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Network technologies",
+      "commandWord": "Name",
+      "focus": "Topology with one main cable"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Network technologies",
+      "commandWord": "What",
+      "focus": "Device that joins a home to the internet"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Network technologies",
+      "commandWord": "Name",
+      "focus": "Short-range wireless connection"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Network technologies",
+      "commandWord": "What",
+      "focus": "Fastest type of cable"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Network technologies",
+      "commandWord": "Give",
+      "focus": "Advantages of a school network"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Cloud technology",
+      "commandWord": "Describe",
+      "focus": "Meaning and use of cloud storage"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Cloud technology",
+      "commandWord": "Explain",
+      "focus": "Risks of cloud storage"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Cloud technology",
+      "commandWord": "Give",
+      "focus": "Benefits of software in the cloud"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Cloud technology",
+      "commandWord": "What",
+      "focus": "Paying for cloud services"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Cloud technology",
+      "commandWord": "Suggest",
+      "focus": "Protecting a cloud account"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Cyberspace and security",
+      "commandWord": "Discuss",
+      "focus": "Protecting a small online shop from cyber attacks"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Ethical, legal and environmental impact",
+      "commandWord": "Describe",
+      "focus": "Law on data protection"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Ethical, legal and environmental impact",
+      "commandWord": "State",
+      "focus": "Laws on hacking and copying"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Ethical, legal and environmental impact",
+      "commandWord": "Explain",
+      "focus": "Health and safety for computer users"
+     },
+     {
+      "label": "(d)",
+      "marks": 10,
+      "topic": "Ethical, legal and environmental impact",
+      "commandWord": "Analyse",
+      "focus": "Impact of digital technology on a town"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Digital applications",
+      "commandWord": "Explain",
+      "focus": "Benefits and drawbacks of online banking"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Digital applications",
+      "commandWord": "Explain",
+      "focus": "Simulation for training pilots"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Digital applications",
+      "commandWord": "Give",
+      "focus": "Feature of a mobile app"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Digital applications",
+      "commandWord": "What",
+      "focus": "Meaning of online gaming"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Digital applications",
+      "commandWord": "Name",
+      "focus": "Device for virtual reality"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Digital applications",
+      "commandWord": "Suggest",
+      "focus": "Problem with too much gaming"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Digital applications",
+      "commandWord": "Give",
+      "focus": "Benefit of online training"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is the smallest unit of data that a computer can store?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "How many bits are there in one byte?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Which of these is the largest: 900 KB, 3 MB or 1 GB?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "What data type should be used for the price of a cinema ticket?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "What is the name for one of the tiny dots that make up a bitmap image?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Name a file format that allows a document to be opened on almost any device with the same layout.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Bit [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "8 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "1 GB [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Real [1]",
+      "Accept currency or decimal."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Pixel [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "PDF [1]",
+      "Accept RTF or TXT only if a reason is given."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) A bit\n(b) Eight\n(c) 1 GB\n(d) Currency, because the price includes pence\n(e) A pixel\n(f) PDF"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the type of system software that manages the hardware and runs other programs.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "What does a backup utility do?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Describe how real-time processing is used to show the number of free spaces in a car park.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Explain how antivirus software protects a computer, and why it must be updated often.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Operating system [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "It makes a copy of files, so that they can be restored if they are lost [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Sensors send data each time that a car enters or leaves [1]",
+      "The data is processed at once, so the number on the sign changes immediately [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "It scans files and compares them with known viruses [1]",
+      "Infected files are removed or placed in quarantine [1]",
+      "New viruses appear all the time, so the list must be updated to recognise them [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The operating system\n(b) It copies files to another place, so that they can be restored if the originals are lost.\n(c) A sensor at the barrier detects each car that enters or leaves. The computer processes this straight away and changes the number on the sign.\n(d) The software scans files and compares them with a list of known viruses. If it finds a match, it deletes the file or places it in quarantine. New viruses are created every day, so the list must be updated or the software will not recognise them."
+  },
+  {
+   "stem": "A dog training club stores its records in a database. The table shows part of the DOG table.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Which field in the table is the most suitable primary key?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Why is this field suitable?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What type of validation check would make sure that a date of birth is not in the future?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Describe a query that finds the names of all Collies born after 1 January 2023. Give the table, the field to display and the criteria.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "DogID [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Its value is different for every record [1]",
+      "Accept unique."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Range check [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Uses the DOG table and displays the Name field [1]",
+      "Breed = \"Collie\" [1]",
+      "AND DateOfBirth > 01/01/2023 [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) DogID\n(b) Every dog has a different DogID, but two dogs could have the same name.\n(c) A range check\n(d) The query uses the DOG table and displays the Name field. The criteria are Breed = \"Collie\" AND DateOfBirth > 01/01/2023. It would find Meg.",
+   "tables": [
+    {
+     "caption": "DOG",
+     "columns": [
+      "DogID",
+      "Name",
+      "Breed",
+      "DateOfBirth",
+      "OwnerID"
+     ],
+     "rows": [
+      [
+       "D014",
+       "Bess",
+       "Labrador",
+       "12/05/2022",
+       "P07"
+      ],
+      [
+       "D015",
+       "Meg",
+       "Collie",
+       "30/08/2023",
+       "P11"
+      ],
+      [
+       "D016",
+       "Bess",
+       "Collie",
+       "04/02/2021",
+       "P07"
+      ],
+      [
+       "D017",
+       "Rua",
+       "Terrier",
+       "19/11/2023",
+       "P15"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "A decorator uses a spreadsheet to plan the cost of a project. Columns are A to D and the first row of the sheet holds the headings.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write the formula for cell D2, which works out the cost of the paint.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Write a formula that uses a function to give the total in cell D5.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What type of chart would be suitable to compare the total cost of the three items?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "A discount rate is stored in cell F1. The formula =D2*$F$1 is copied down the column. Explain why the dollar signs are needed.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Explain how the spreadsheet can be used to answer \"what if\" questions about the cost of the project.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "=B2*C2 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "=SUM(D2:D4) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Bar chart [1]",
+      "Accept column chart or pie chart."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "They make the reference to F1 absolute [1]",
+      "so it does not change when the formula is copied, and every row uses the same discount rate [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "A value, such as the price or quantity of paint, can be changed [1]",
+      "and the totals are recalculated automatically, so different options can be compared [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) =B2*C2\n(b) =SUM(D2:D4)\n(c) A bar chart\n(d) The dollar signs make F1 an absolute reference. It does not change when the formula is copied, so each row uses the same discount rate.\n(e) The decorator can change one value, such as the number of tins of paint. The spreadsheet works out the new total at once, so different plans can be compared before any money is spent.",
+   "tables": [
+    {
+     "caption": "Spreadsheet for a project",
+     "columns": [
+      "Row",
+      "A: Item",
+      "B: Price (£)",
+      "C: Quantity",
+      "D: Cost (£)"
+     ],
+     "rows": [
+      [
+       "2",
+       "Paint",
+       "24",
+       "5",
+       "?"
+      ],
+      [
+       "3",
+       "Brushes",
+       "6",
+       "3",
+       "18"
+      ],
+      [
+       "4",
+       "Dust sheets",
+       "4",
+       "2",
+       "8"
+      ],
+      [
+       "5",
+       "Total",
+       "",
+       "",
+       "?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What do the letters CPU stand for?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "The CPU carries out a cycle of three stages. The second stage is decode and the third is execute. Name the first stage.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What unit is used to measure the clock speed of a processor?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Name the type of memory that loses its contents when the computer is switched off.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Name an input device that reads the pattern of lines on a packet in a supermarket.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Give two reasons why a solid state drive is suitable for a tablet computer.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "A computer runs slowly when many programs are open at the same time. Explain how more RAM would help.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Central processing unit [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Fetch [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Gigahertz [1]",
+      "Accept GHz or hertz."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "RAM [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Barcode reader [1]",
+      "Accept scanner."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: no moving parts, so it is not easily damaged; small and light; fast access; uses little power; silent [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 3,
+     "guidance": [
+      "More programs and data can be held in RAM at the same time [1]",
+      "The computer uses virtual memory, or the hard drive, less often [1]",
+      "RAM is much faster than a drive, so the programs run faster [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Central processing unit\n(b) Fetch\n(c) Gigahertz\n(d) RAM\n(e) A barcode reader\n(f) It is small and light, and it has no moving parts that could break if the tablet is dropped.\n(g) With more RAM, more programs and data can be held in memory at the same time. The computer then does not need to swap data to and from the hard drive as often. RAM is much faster than a drive, so the programs respond more quickly."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What type of network covers one building or site?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "What type of network connects sites in different countries?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Name the topology in which every computer has its own cable to a central switch.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Name the topology in which all computers are attached to one main cable.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "What device connects a home network to the internet?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Name the wireless technology that is normally used to connect a phone to a pair of headphones.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "What type of cable carries data as pulses of light?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Give two advantages to a school of connecting its computers in a network.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "LAN [1]",
+      "Accept local area network."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "WAN [1]",
+      "Accept wide area network or the internet."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Star [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Bus [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Router [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Bluetooth [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Fibre optic [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: share files; share printers or an internet connection; pupils can log in at any computer; central backup; software can be installed on all computers at once; central control of security [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) A local area network (LAN)\n(b) A wide area network (WAN)\n(c) Star\n(d) Bus\n(e) A router\n(f) Bluetooth\n(g) Fibre optic cable\n(h) Pupils can open their files on any computer, and all of the computers can share one printer."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe what is meant by cloud storage, and give one example of how a student could use it.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Explain three risks of storing personal photographs in the cloud.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Give two benefits of using software that runs in the cloud instead of installing it on a computer.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "What is the usual way to pay for a large amount of cloud storage?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Suggest one way, other than a strong password, to protect a cloud account.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Files are stored on servers owned by another company [1]",
+      "and are accessed through the internet [1]",
+      "Suitable use, such as opening homework on a phone and on a school computer, or sharing a project with a friend [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: no access without an internet connection; an account could be hacked; the company may close or raise its prices; the company may have a fault and lose data; the user does not know where the data is held [3]",
+      "Give one mark for each risk that is explained."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: no need to install or update it; works on many types of device; several people can edit a file at the same time; files are saved automatically; less storage is needed on the computer [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "A regular subscription, such as a monthly fee [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: two-step verification; do not share the login; log out on shared computers; use encryption [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Cloud storage means that files are saved on the servers of another company and are accessed through the internet. A student could start an essay at home and open the same file on a computer in school.\n(b) A hacker who guesses the password could see or copy the photographs. They cannot be opened when there is no internet connection. The company could also close down or increase its prices, and the user would have to move everything.\n(c) It is always up to date, and several people can work on the same document at once.\n(d) A monthly subscription\n(e) Turn on two-step verification, so that a code is sent to a phone."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A family runs a small online shop and stores the names, addresses and orders of its customers. Discuss the threats to this data and the ways in which the family could protect it.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Hacking: a person gains access to the system without permission.",
+      "Malware: viruses, spyware that records passwords, and ransomware that locks files until money is paid.",
+      "Phishing: an email that looks real persuades someone to give away a password.",
+      "Human error: weak passwords, a lost laptop, or a file sent to the wrong person.",
+      "Protection: strong and different passwords, and two-step verification.",
+      "A firewall blocks unauthorised access to the network.",
+      "Antivirus software that is kept up to date, and software updates that fix weaknesses.",
+      "Encryption, so that stolen data cannot be read. HTTPS protects data that is sent.",
+      "Regular backups that are stored away from the shop, so data can be restored after ransomware.",
+      "Training, so that the family recognises phishing emails.",
+      "The law requires the family to keep personal data secure, and customers would lose trust after a leak."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Discusses several threats and explains suitable ways to protect the data, with clear links to the shop. The answer is well organised, with good use of technical terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes at least two threats and two methods of protection, with some links between them. Some technical terms are used."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points, such as the use of a password or a virus, with little detail."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The customer data is valuable to criminals, so the shop faces several threats. A hacker could guess a weak password and copy the names and addresses. Someone in the family might click on a link in a phishing email and type their password into a fake website. Malware is also a danger. Ransomware could lock all of the files until money is paid, and the shop would not be able to send out any orders.\n\nThe family can do several things to protect the data. Every account should have a strong, different password with two-step verification, so that a stolen password is not enough. A firewall blocks people who try to enter the network without permission, and antivirus software removes malware if it is kept up to date. The data should be encrypted, so that it cannot be read even if it is stolen. The family should also make a backup every day and keep a copy away from the shop. If ransomware strikes, the files can be restored.\n\nTechnology is not enough by itself, because many attacks depend on human mistakes. The family should learn how to spot a phishing email and should never share passwords. This matters because the law says that personal data must be kept secure, and customers would stop using the shop after a leak."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A gym stores personal data about its members. Describe three things that data protection law requires the gym to do.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "State what is made illegal by the law on computer misuse and by the law on copyright.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain three ways in which an office worker who uses a computer all day can avoid health problems.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Digital technology has changed the way that people in a town work, shop and travel. Analyse the effects on employment, on the environment and on people who do not have access to the internet.",
+     "marks": 10,
+     "answerLines": 20
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: collect data only for a clear purpose; collect no more than is needed; keep it accurate and up to date; keep it secure; delete it when it is no longer needed; allow members to see their data; not pass it on without a good reason or permission [3]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Computer misuse: accessing or changing computer data without permission, or spreading malware [1]",
+      "Copyright: copying or sharing the work of another person, such as music or software, without permission [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: take regular breaks to rest the eyes; use an adjustable chair to support the back; place the screen at eye level to avoid neck pain; use a wrist rest to reduce repetitive strain injury; reduce glare with blinds or good lighting [3]",
+      "Each way must be linked to a health problem."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 10,
+     "guidance": [
+      "Give one mark for each relevant point, up to ten. [10]",
+      "Employment: online shopping has closed some shops and bank branches, so jobs are lost",
+      "Employment: new jobs are created in delivery, web design or support",
+      "Employment: people can work from home, which gives more choice of jobs and less travel",
+      "Employment: workers need training in new skills",
+      "Environment: less paper is used and there are fewer journeys to work",
+      "Environment: more delivery vans and packaging",
+      "Environment: data centres and devices use a lot of electricity",
+      "Environment: old devices become electronic waste, which contains harmful metals",
+      "Access: people without the internet cannot use online banking or book services",
+      "Access: they may pay more, because the best prices are online",
+      "Access: older people, people on low incomes and people in rural areas are affected most",
+      "Access: the town could help with free computers in the library or with lessons",
+      "A judgement about the overall effect that is supported"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The gym must keep the data secure and make sure that it is accurate. It must also delete the data when it is no longer needed.\n(b) The law on computer misuse makes it illegal to access or change data on a computer without permission. Copyright law makes it illegal to copy music, films or software without the permission of the owner.\n(c) The worker should take regular breaks to avoid eye strain. An adjustable chair that supports the back helps to prevent back pain. A wrist rest reduces the risk of repetitive strain injury from typing.\n(d) Digital technology has changed the jobs that people do. Many now shop and bank online, so some shops and bank branches in the town have closed and staff have lost their jobs. At the same time, new jobs have been created for delivery drivers and web designers. Some office staff can work from home, which means that they can apply for jobs with companies in other places. Workers may need training to move from one type of job to another.\n\nThe effects on the environment are mixed. People who work from home do not drive to an office, and bills and tickets are no longer printed on paper. However, online shopping brings more delivery vans and packaging. Phones and computers use electricity, as do the large data centres behind every website. When devices are thrown away, they become electronic waste that contains harmful metals.\n\nPeople who do not have the internet can be left behind. If the last bank closes, an older person who does not use a computer may have to travel to another town to pay in a cheque. The lowest prices for energy and insurance are often online, so people on low incomes may end up paying more.\n\nOverall, most people in the town have gained from faster and more flexible services, but the benefits are not shared equally. The library could help by providing free computers and lessons."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain two advantages and two disadvantages of online banking for a customer.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why airlines use a flight simulator to train pilots.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Give one feature of a phone that a running app could use to record the route of a runner.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "What is meant by a multi-player online game?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Name a device that a player wears to see a virtual reality game.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Suggest one harmful effect of playing computer games for many hours each day.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Give one benefit of online training for a worker.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Any two advantages from: available at any time; no need to travel; quick to check a balance or make a payment; alerts about spending [2]",
+      "Any two disadvantages from: risk of fraud; needs an internet connection; cash cannot be paid in; less personal help; difficult for people who are not used to computers [2]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Dangerous situations, such as an engine fire, can be practised safely [1]",
+      "It costs less than using a real aircraft, as no fuel is used, or a situation can be repeated many times [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "GPS [1]",
+      "Accept location services."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "A game in which people in different places play together through the internet [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Headset [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: eye strain; poor sleep; lack of exercise; less time with friends or for school work; addiction; cost of extra items [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: can be done at any time or place; can be repeated; works at their own pace; no travel [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) A customer can check their balance or pay a bill at any time of day, and does not have to travel to a branch. However, there is a risk that a criminal could steal their login details, and they cannot pay in cash online.\n(b) Pilots can practise emergencies, such as an engine fire, without any danger. It is also cheaper than flying a real aircraft, because no fuel is used.\n(c) GPS\n(d) A game that people in different places play together through the internet\n(e) A virtual reality headset\n(f) It leaves less time for sleep and exercise.\n(g) The worker can study at their own pace."
+  }
+ ]
+}

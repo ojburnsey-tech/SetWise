@@ -1,0 +1,1603 @@
+{
+ "subject": "ccea-life-and-health-sciences",
+ "unit": "A2 2",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 105,
+ "plan": {
+  "title": "Organic Chemistry: practice paper",
+  "instructions": [
+   "Answer all six questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Use these relative atomic masses: H = 1, C = 12, O = 16, Br = 80.",
+   "The quality of your written communication is assessed in question 5(j)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Nomenclature, structure and isomerism",
+      "commandWord": "Define",
+      "focus": "Definition of structural isomers"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Nomenclature, structure and isomerism",
+      "commandWord": "What",
+      "focus": "General formula of the alkanes"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Nomenclature, structure and isomerism",
+      "commandWord": "Give",
+      "focus": "Naming the isomers of pentane"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Nomenclature, structure and isomerism",
+      "commandWord": "Which",
+      "focus": "Boiling points and branching"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Nomenclature, structure and isomerism",
+      "commandWord": "What",
+      "focus": "Functional group in a carboxylic acid"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Nomenclature, structure and isomerism",
+      "commandWord": "What",
+      "focus": "Meaning of homologous series"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Nomenclature, structure and isomerism",
+      "commandWord": "Give",
+      "focus": "Naming halogenoalkanes and alcohols"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Nomenclature, structure and isomerism",
+      "commandWord": "Explain",
+      "focus": "Cause of geometrical isomerism"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Nomenclature, structure and isomerism",
+      "commandWord": "What",
+      "focus": "Labels for geometrical isomers"
+     },
+     {
+      "label": "(j)",
+      "marks": 2,
+      "topic": "Nomenclature, structure and isomerism",
+      "commandWord": "Calculate",
+      "focus": "Empirical formula from percentage composition"
+     },
+     {
+      "label": "(k)",
+      "marks": 1,
+      "topic": "Nomenclature, structure and isomerism",
+      "commandWord": "Determine",
+      "focus": "Molecular formula from relative molecular mass"
+     },
+     {
+      "label": "(l)",
+      "marks": 2,
+      "topic": "Nomenclature, structure and isomerism",
+      "commandWord": "Suggest",
+      "focus": "Structures that match a molecular formula"
+     },
+     {
+      "label": "(m)",
+      "marks": 1,
+      "topic": "Nomenclature, structure and isomerism",
+      "commandWord": "What",
+      "focus": "Meaning of displayed formula"
+     },
+     {
+      "label": "(n)",
+      "marks": 1,
+      "topic": "Nomenclature, structure and isomerism",
+      "commandWord": "What",
+      "focus": "Meaning of saturated"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Alkanes",
+      "commandWord": "What",
+      "focus": "Property used in fractional distillation"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Alkanes",
+      "commandWord": "Write",
+      "focus": "Equation for the combustion of octane"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Alkanes",
+      "commandWord": "Name",
+      "focus": "Metal in a catalytic converter"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Alkanes",
+      "commandWord": "Write",
+      "focus": "Reaction in a catalytic converter"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Alkanes",
+      "commandWord": "Suggest",
+      "focus": "Limit of alternative fuels"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Alkenes",
+      "commandWord": "Describe",
+      "focus": "Bonding in the carbon to carbon double bond"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Alkenes",
+      "commandWord": "Describe",
+      "focus": "Mechanism for the reaction of ethene with bromine"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Alkenes",
+      "commandWord": "What",
+      "focus": "Colour change with bromine water"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Alkenes",
+      "commandWord": "Name",
+      "focus": "Product of ethene and hydrogen bromide"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Alkenes",
+      "commandWord": "What",
+      "focus": "Catalyst for hydrogenation"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Alkenes",
+      "commandWord": "Name",
+      "focus": "Product of hydrogenating ethene"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Alkenes",
+      "commandWord": "Give",
+      "focus": "Use of hydrogenation in the food industry"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Alkenes",
+      "commandWord": "Write",
+      "focus": "Equation for ethene and steam"
+     },
+     {
+      "label": "(i)",
+      "marks": 2,
+      "topic": "Alkenes",
+      "commandWord": "State",
+      "focus": "Conditions for the hydration of ethene"
+     },
+     {
+      "label": "(j)",
+      "marks": 1,
+      "topic": "Alkenes",
+      "commandWord": "What",
+      "focus": "Major product with an unsymmetrical alkene"
+     },
+     {
+      "label": "(k)",
+      "marks": 1,
+      "topic": "Alkenes",
+      "commandWord": "Why",
+      "focus": "Stability of carbocations"
+     },
+     {
+      "label": "(l)",
+      "marks": 1,
+      "topic": "Alkenes",
+      "commandWord": "What",
+      "focus": "Type of polymerisation of ethene"
+     },
+     {
+      "label": "(m)",
+      "marks": 1,
+      "topic": "Alkenes",
+      "commandWord": "Name",
+      "focus": "Monomer of a common polymer"
+     },
+     {
+      "label": "(n)",
+      "marks": 1,
+      "topic": "Alkenes",
+      "commandWord": "Why",
+      "focus": "Reactivity of alkenes and alkanes"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Alcohols",
+      "commandWord": "Describe",
+      "focus": "Classes of alcohol"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Alcohols",
+      "commandWord": "Write",
+      "focus": "Equation for fermentation"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Alcohols",
+      "commandWord": "Give",
+      "focus": "Conditions for fermentation"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Alcohols",
+      "commandWord": "Compare",
+      "focus": "Making ethanol by hydration and by fermentation"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Alcohols",
+      "commandWord": "State",
+      "focus": "Observation when an alcohol is oxidised"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Alcohols",
+      "commandWord": "Explain",
+      "focus": "Preparing an aldehyde or an acid from ethanol"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Alcohols",
+      "commandWord": "Why",
+      "focus": "Tertiary alcohols and oxidation"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Alcohols",
+      "commandWord": "What",
+      "focus": "Product of dehydrating ethanol"
+     },
+     {
+      "label": "(i)",
+      "marks": 2,
+      "topic": "Alcohols",
+      "commandWord": "Write",
+      "focus": "Equation for making an ester"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Polymers",
+      "commandWord": "What",
+      "focus": "Meaning of condensation polymerisation"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Polymers",
+      "commandWord": "What",
+      "focus": "Link in a polyamide"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Polymers",
+      "commandWord": "How",
+      "focus": "Condensation monomers have two groups"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Polymers",
+      "commandWord": "Give",
+      "focus": "Use of nylon"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Polymers",
+      "commandWord": "Explain",
+      "focus": "Strength of nylon fibres"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Polymers",
+      "commandWord": "Why",
+      "focus": "Addition polymers are not biodegradable"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Polymers",
+      "commandWord": "Why",
+      "focus": "Hydrolysis of polyesters and polyamides"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Polymers",
+      "commandWord": "Name",
+      "focus": "Polymer made from a renewable source"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Polymers",
+      "commandWord": "What",
+      "focus": "Toxic gas from burning PVC"
+     },
+     {
+      "label": "(j)",
+      "marks": 6,
+      "topic": "Polymers",
+      "commandWord": "Discuss",
+      "focus": "Options for hospital plastic waste"
+     },
+     {
+      "label": "(k)",
+      "marks": 1,
+      "topic": "Polymers",
+      "commandWord": "What",
+      "focus": "Sorting plastics before recycling"
+     },
+     {
+      "label": "(l)",
+      "marks": 3,
+      "topic": "Polymers",
+      "commandWord": "Describe",
+      "focus": "Making nylon in the laboratory"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Spectroscopic techniques",
+      "commandWord": "What",
+      "focus": "Relative molecular mass from a mass spectrum"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Spectroscopic techniques",
+      "commandWord": "What",
+      "focus": "Relative molecular mass of compound X"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Spectroscopic techniques",
+      "commandWord": "Which",
+      "focus": "Bond shown by an infrared absorption"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Spectroscopic techniques",
+      "commandWord": "Deduce",
+      "focus": "Identity of compound X"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Spectroscopic techniques",
+      "commandWord": "Explain",
+      "focus": "Three peaks in the proton NMR spectrum"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Making and purifying organic compounds",
+      "commandWord": "What",
+      "focus": "Compound that reacts to make aspirin"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Making and purifying organic compounds",
+      "commandWord": "Name",
+      "focus": "Technique for purifying a solid"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Making and purifying organic compounds",
+      "commandWord": "Why",
+      "focus": "Minimum volume of hot solvent"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Making and purifying organic compounds",
+      "commandWord": "Why",
+      "focus": "Washing crystals with cold solvent"
+     },
+     {
+      "label": "(j)",
+      "marks": 1,
+      "topic": "Making and purifying organic compounds",
+      "commandWord": "How",
+      "focus": "Melting point as a test of purity"
+     },
+     {
+      "label": "(k)",
+      "marks": 3,
+      "topic": "Making and purifying organic compounds",
+      "commandWord": "Calculate",
+      "focus": "Percentage yield of aspirin"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define the term structural isomers.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "What is the general formula of the alkanes?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "There are three structural isomers with the formula C₅H₁₂. Give their IUPAC names.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Which of the three isomers has the highest boiling point?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "What is the functional group in a carboxylic acid?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "What name is given to a family of compounds with the same functional group and general formula?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Give the IUPAC names of CH₃CHBrCH₃ and CH₃CH₂CH₂OH.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "Explain why but-2-ene has geometrical isomers.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(i)",
+     "text": "What is the name of the isomer of but-2-ene in which the two methyl groups are on opposite sides?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(j)",
+     "text": "A compound contains 40.0% carbon, 6.7% hydrogen and 53.3% oxygen by mass. Calculate its empirical formula.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(k)",
+     "text": "The relative molecular mass of the compound is 60. Determine its molecular formula.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(l)",
+     "text": "Suggest the names of two compounds that have this molecular formula.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(m)",
+     "text": "What does a displayed formula show?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(n)",
+     "text": "What does it mean to say that a hydrocarbon is saturated?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Compounds with the same molecular formula [1]",
+      "but a different structural formula, or arrangement of atoms [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "CₙH₂ₙ₊₂ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Pentane [1]",
+      "2-methylbutane, or methylbutane [1]",
+      "2,2-dimethylpropane, or dimethylpropane [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Pentane [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "−COOH [1]",
+      "Accept carboxyl."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Homologous series [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "2-bromopropane [1]",
+      "Propan-1-ol [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "There is no rotation about the C=C bond [1]",
+      "Each carbon of the double bond has two different groups attached to it, H and CH₃ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "E-but-2-ene, or trans-but-2-ene [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 2,
+     "guidance": [
+      "C: 40.0 ÷ 12 = 3.33, H: 6.7 ÷ 1 = 6.7, O: 53.3 ÷ 16 = 3.33 [1]",
+      "CH₂O [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "40.0/12",
+       "right": "3.33",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "53.3/16",
+       "right": "3.33",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(k)",
+     "marks": 1,
+     "guidance": [
+      "C₂H₄O₂ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "60/(12+2+16)",
+       "right": "2",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(l)",
+     "marks": 2,
+     "guidance": [
+      "Ethanoic acid [1]",
+      "Methyl methanoate [1]",
+      "Accept hydroxyethanal."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(m)",
+     "marks": 1,
+     "guidance": [
+      "All of the atoms and all of the bonds in a molecule [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(n)",
+     "marks": 1,
+     "guidance": [
+      "It has only single bonds between carbon atoms [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Structural isomers are compounds that have the same molecular formula but different structural formulae.\n(b) CₙH₂ₙ₊₂\n(c) Pentane, 2-methylbutane and 2,2-dimethylpropane\n(d) Pentane, because its unbranched molecules have the most surface contact\n(e) −COOH\n(f) A homologous series\n(g) CH₃CHBrCH₃ is 2-bromopropane and CH₃CH₂CH₂OH is propan-1-ol.\n(h) The C=C bond cannot rotate. Each carbon atom in the double bond is joined to two different groups, a hydrogen atom and a methyl group, so the two methyl groups can be on the same side or on opposite sides.\n(i) E-but-2-ene\n(j) C: 40.0 ÷ 12 = 3.33\nH: 6.7 ÷ 1 = 6.7\nO: 53.3 ÷ 16 = 3.33\nThe ratio is 1 : 2 : 1, so the empirical formula is CH₂O.\n(k) The mass of CH₂O is 30, and 60 ÷ 30 = 2, so the molecular formula is C₂H₄O₂.\n(l) Ethanoic acid and methyl methanoate\n(m) Every atom and every bond in the molecule\n(n) All of its carbon to carbon bonds are single bonds."
+  },
+  {
+   "stem": "Petrol is obtained from crude oil and contains alkanes such as octane.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What property of the hydrocarbons allows them to be separated by fractional distillation?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Write a balanced equation for the complete combustion of octane, C₈H₁₈.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Name a metal that is used as the catalyst in a catalytic converter.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Write an equation for the reaction of carbon monoxide with nitrogen monoxide in a catalytic converter.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Hydrogen can be used as a fuel instead of petrol. Suggest one disadvantage of hydrogen.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "They have different boiling points [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "C₈H₁₈ + 12½O₂ → 8CO₂ + 9H₂O [1]",
+      "Accept multiples."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: platinum; palladium; rhodium [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "2CO + 2NO → 2CO₂ + N₂ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: difficult to store; explosive; there are few filling stations; making it can use fossil fuels [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Their different boiling points\n(b) C₈H₁₈ + 12½O₂ → 8CO₂ + 9H₂O\n(c) Platinum\n(d) 2CO + 2NO → 2CO₂ + N₂\n(e) It is a gas, so it has to be stored under very high pressure."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the bonding between the two carbon atoms in ethene. Refer to the overlap of orbitals.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Describe the mechanism for the reaction of ethene with bromine. Name the mechanism, state how each electron pair moves and name the product.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(c)",
+     "text": "What colour change is seen when ethene is bubbled through bromine water?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Name the product of the reaction between ethene and hydrogen bromide.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "What catalyst is used when ethene reacts with hydrogen?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Name the product of the reaction between ethene and hydrogen.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Give one use of hydrogenation in the food industry.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Write an equation for the reaction of ethene with steam.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "State the catalyst and one other condition for this reaction in industry.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(j)",
+     "text": "What is the main product when propene reacts with hydrogen bromide?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(k)",
+     "text": "Why is this product formed in a greater amount than its isomer?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(l)",
+     "text": "What type of polymerisation does ethene undergo?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(m)",
+     "text": "Name the monomer that is used to make poly(chloroethene), or PVC.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(n)",
+     "text": "Why are alkenes more reactive than alkanes?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "A sigma bond and a pi bond [1]",
+      "Sigma: orbitals overlap end to end, between the two nuclei [1]",
+      "Pi: p orbitals overlap sideways, above and below the plane of the molecule [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Electrophilic addition [1]",
+      "The electrons in the double bond repel those in the bromine molecule, so a dipole is induced [1]",
+      "A pair of electrons moves from the C=C bond to the Brδ+ atom, and the Br–Br bond breaks to give Br⁻ [1]",
+      "A positive carbocation forms, and a lone pair on the bromide ion attacks it [1]",
+      "1,2-dibromoethane is formed [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Orange to colourless [1]",
+      "Accept brown or yellow to colourless."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Bromoethane [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Nickel [1]",
+      "Accept platinum or palladium."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Ethane [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "To harden vegetable oils to make margarine or spreads [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "C₂H₄ + H₂O → C₂H₅OH [1]",
+      "Accept a reversible arrow."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 2,
+     "guidance": [
+      "Phosphoric acid [1]",
+      "300 °C, or 60 to 70 atmospheres [1]",
+      "Accept 250 °C to 350 °C."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 1,
+     "guidance": [
+      "2-bromopropane [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(k)",
+     "marks": 1,
+     "guidance": [
+      "It is formed from a secondary carbocation, which is more stable than a primary one [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(l)",
+     "marks": 1,
+     "guidance": [
+      "Addition [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(m)",
+     "marks": 1,
+     "guidance": [
+      "Chloroethene [1]",
+      "Accept vinyl chloride."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(n)",
+     "marks": 1,
+     "guidance": [
+      "They have a pi bond, or an area of high electron density, which is attacked by electrophiles [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The double bond consists of one sigma bond and one pi bond. The sigma bond forms when orbitals overlap end to end, along the line between the two nuclei. The pi bond forms when p orbitals overlap sideways, which gives regions of electron density above and below the plane of the molecule.\n(b) The mechanism is electrophilic addition. As a bromine molecule approaches the double bond, the electrons in the bond repel the electrons in the bromine and induce a dipole. A pair of electrons moves from the C=C bond to the Brδ+ atom. At the same time the pair in the Br–Br bond moves to the other atom, which leaves as Br⁻. This gives a carbocation. The bromide ion then uses a lone pair of electrons to form a bond with the positive carbon atom, and the product is 1,2-dibromoethane.\n(c) Orange to colourless\n(d) Bromoethane\n(e) Nickel\n(f) Ethane\n(g) To turn vegetable oils into solid fats for spreads\n(h) C₂H₄ + H₂O → C₂H₅OH\n(i) A phosphoric acid catalyst and a temperature of about 300 °C\n(j) 2-bromopropane\n(k) It forms through a secondary carbocation, which is more stable than a primary carbocation.\n(l) Addition polymerisation\n(m) Chloroethene\n(n) The pi bond in an alkene is an area of high electron density that attracts electrophiles."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the difference between a primary, a secondary and a tertiary alcohol.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Write the equation for the fermentation of glucose, C₆H₁₂O₆.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Give two conditions that are needed for fermentation.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Compare the manufacture of ethanol by fermentation and by the hydration of ethene. Refer to raw materials and to rate.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Propan-2-ol is warmed with acidified potassium dichromate solution. State the colour change and name the organic product.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Ethanol can be oxidised to ethanal or to ethanoic acid. Explain how the conditions are chosen to obtain each product.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "Why is a tertiary alcohol not oxidised by acidified potassium dichromate?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "What alkene is formed when ethanol is dehydrated?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "Write an equation for the reaction of ethanol with ethanoic acid, and name the ester.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Primary: the carbon with the OH group is joined to one other carbon atom, or none [1]",
+      "Secondary: it is joined to two other carbon atoms [1]",
+      "Tertiary: it is joined to three other carbon atoms [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: yeast; a temperature of 25 °C to 40 °C; no air or oxygen; water [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Fermentation uses renewable sugar, but hydration uses ethene from crude oil [1]",
+      "Hydration is faster, or continuous, but fermentation is slow, or a batch process [1]",
+      "Accept a correct comparison of purity in place of one point."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Orange to green [1]",
+      "Propanone [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "Ethanal: distil the product as soon as it forms, so that it is not oxidised further [1]",
+      "Ethanoic acid: heat under reflux [1]",
+      "with an excess of the oxidising agent [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "The carbon that carries the OH group has no hydrogen atom attached to it [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "Ethene [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 2,
+     "guidance": [
+      "CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O [1]",
+      "Ethyl ethanoate [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) In a primary alcohol the carbon atom that carries the OH group is joined to one other carbon atom. In a secondary alcohol it is joined to two, and in a tertiary alcohol it is joined to three.\n(b) C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂\n(c) Yeast must be present, and the temperature should be about 35 °C.\n(d) Fermentation uses sugar from plants, which is renewable, but hydration uses ethene from crude oil. Hydration is a fast, continuous process, but fermentation is a slow batch process.\n(e) The solution changes from orange to green, and propanone is formed.\n(f) To obtain ethanal, the mixture is heated gently and the ethanal is distilled off as soon as it forms, so that it cannot be oxidised further. To obtain ethanoic acid, the ethanol is heated under reflux with an excess of the oxidising agent, so that oxidation is complete.\n(g) There is no hydrogen atom on the carbon that carries the OH group.\n(h) Ethene\n(i) CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O\nThe ester is ethyl ethanoate."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What small molecule is lost when nylon forms from a diamine and a dicarboxylic acid?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "What type of link joins the monomers in nylon?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "How many functional groups must each monomer have to form a condensation polymer?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Give one use of nylon.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Explain why fibres of nylon are strong.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Why are addition polymers, such as polythene, not biodegradable?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Why can polyamides be broken down slowly by acids?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Name a biodegradable polymer that is made from plant material.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "What toxic gas is given off when PVC is burned?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(j)",
+     "text": "A hospital uses many plastic items, such as syringes, packaging and food trays, that are made of addition polymers. Discuss how the hospital could deal with its plastic waste. Consider landfill, burning, recycling and biodegradable plastics.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(k)",
+     "text": "What must be done to mixed plastics before they can be melted and reused?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(l)",
+     "text": "Describe how a sample of nylon can be made in the laboratory from solutions of 1,6-diaminohexane and hexanedioyl dichloride.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Water [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Amide [1]",
+      "Accept peptide or −CONH−."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Two [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: rope; clothing or tights; carpets; machine parts; surgical stitches; parachutes [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "There are hydrogen bonds between the chains [1]",
+      "between the C=O group and the N–H group, so the chains are held firmly together [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Their C–C chains are non-polar and unreactive, so they are not broken down by microorganisms or hydrolysis [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "The amide links can be hydrolysed [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "Poly(lactic acid), or PLA [1]",
+      "Accept starch-based polymers."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "Hydrogen chloride [1]",
+      "Accept dioxins."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Landfill: cheap and simple, but the plastics are not biodegradable, last for hundreds of years and use up land.",
+      "Contaminated items cannot safely go to landfill without treatment.",
+      "Burning: destroys microorganisms, reduces the volume and can supply heat or electricity.",
+      "It releases carbon dioxide, and toxic gases such as hydrogen chloride from PVC, so scrubbers are needed.",
+      "Recycling: saves crude oil and energy, and suits clean packaging and trays.",
+      "Plastics must be collected, sorted by type and cleaned, which costs money, and the quality falls each time.",
+      "Biodegradable plastics: broken down by microorganisms, and may be made from plants.",
+      "They cost more, may break down only in industrial composters, and must stay sterile and strong in use.",
+      "A sensible plan uses different methods for contaminated and clean waste.",
+      "Reducing the number of single-use items is also useful."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Discusses at least three of the methods, with accurate chemistry and with both benefits and drawbacks, and applies them to the needs of a hospital. Reaches a conclusion that is supported. The answer is well organised, and scientific terms are used accurately."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Discusses two or more methods, with some accurate chemistry. The link to the hospital, or the drawbacks, may be weak."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points about the disposal of plastics, with little discussion."
+      }
+     ]
+    },
+    {
+     "label": "(k)",
+     "marks": 1,
+     "guidance": [
+      "They must be sorted into types [1]",
+      "Accept washed."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(l)",
+     "marks": 3,
+     "guidance": [
+      "Dissolve the diamine in water and the dichloride in an organic solvent, such as cyclohexane [1]",
+      "Pour one carefully on to the other so that two layers form [1]",
+      "Pull out the film of nylon at the boundary with tweezers and wind it on to a rod [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Water\n(b) An amide link\n(c) Two, one at each end\n(d) Rope\n(e) Hydrogen bonds form between the C=O group on one chain and the N–H group on the next. These are strong for intermolecular forces, so the chains are held firmly together.\n(f) The chain of carbon to carbon bonds is non-polar and inert, so microorganisms cannot break it down.\n(g) The amide links are polar and are hydrolysed by the acid.\n(h) Poly(lactic acid)\n(i) Hydrogen chloride\n(j) No single method suits all of the waste, because some items are contaminated and others are clean.\n\nUsed syringes carry blood and microorganisms, so burning them at a high temperature is the safest method. It destroys the microorganisms, greatly reduces the volume of waste, and can supply heat for the hospital. The drawback is that burning releases carbon dioxide, and PVC also gives off hydrogen chloride, so the gases must be passed through a scrubber.\n\nClean packaging and food trays could be recycled. This saves crude oil and uses less energy than making new plastic. However, the waste must be sorted by type and washed, which takes staff time, and the quality of the plastic falls each time that it is recycled.\n\nLandfill is cheap, but addition polymers are not biodegradable. They have unreactive carbon chains, so they stay in the ground for hundreds of years. Biodegradable plastics, such as poly(lactic acid), could replace the food trays. They cost more, and many break down only in an industrial composter, so the hospital would need a suitable service.\n\nThe best plan is to burn contaminated items, recycle clean plastic and use landfill as little as possible.\n(k) They must be sorted into different types.\n(l) Dissolve the 1,6-diaminohexane in water and the hexanedioyl dichloride in cyclohexane. Pour the second solution gently on top of the first, so that two layers form. A film of nylon forms where the layers meet. Lift it out with tweezers and wind it round a glass rod as a continuous thread."
+  },
+  {
+   "stem": "The table gives data for compound X. The later parts of the question are about aspirin.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What does the peak at the highest m/z value usually show?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "What is the relative molecular mass of compound X?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Which bond in compound X causes the broad infrared absorption at 3200 to 3550 cm⁻¹?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Compound X contains only carbon, hydrogen and oxygen. Deduce its identity, and give a reason.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "The proton NMR spectrum of compound X has three peaks with areas in the ratio 3 : 2 : 1. Explain how this supports your answer.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Aspirin is made from ethanoic anhydride and one other compound. What is this compound?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Name the technique that is used to purify solid aspirin.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Why is the smallest possible volume of hot solvent used in this technique?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "Why are the crystals washed with cold solvent and not with hot solvent?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(j)",
+     "text": "How does the melting point show that the aspirin is pure?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(k)",
+     "text": "A student uses 2.76 g of salicylic acid, C₇H₆O₃, and obtains 2.70 g of aspirin, C₉H₈O₄. One mole of salicylic acid gives one mole of aspirin. Calculate the percentage yield.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The relative molecular mass, or the molecular ion [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "46 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "O–H [1]",
+      "Accept O–H in an alcohol."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Ethanol, C₂H₅OH [1]",
+      "Its relative molecular mass is 46, and it contains an O–H group [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*12+6+16",
+       "right": "46",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "There are three different hydrogen environments [1]",
+      "The areas give the number of hydrogen atoms in each environment [1]",
+      "3 for CH₃, 2 for CH₂ and 1 for OH [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Salicylic acid [1]",
+      "Accept 2-hydroxybenzoic acid."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Recrystallisation [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "So that as much aspirin as possible crystallises on cooling [1]",
+      "Accept so that less is lost in the solution."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "Hot solvent would dissolve the crystals [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 1,
+     "guidance": [
+      "It is sharp, and matches the value in a data book [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(k)",
+     "marks": 3,
+     "guidance": [
+      "Moles of salicylic acid = 2.76 ÷ 138 = 0.0200 [1]",
+      "Theoretical mass of aspirin = 0.0200 × 180 = 3.60 g [1]",
+      "2.70 ÷ 3.60 × 100 = 75% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2.70/(2.76/(7*12+6+48)*(9*12+8+64))*100",
+       "right": "75",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The relative molecular mass of the compound\n(b) 46\n(c) The O–H bond of an alcohol\n(d) Compound X is ethanol, C₂H₅OH. This has a relative molecular mass of 46 and contains the O–H group that is shown by the infrared spectrum.\n(e) The three peaks show that there are hydrogen atoms in three different environments. The areas give the relative numbers of hydrogen atoms. Ethanol has 3 in the CH₃ group, 2 in the CH₂ group and 1 in the OH group, which matches the ratio 3 : 2 : 1.\n(f) Salicylic acid\n(g) Recrystallisation\n(h) So that the solution is saturated and most of the aspirin crystallises when it cools\n(i) The crystals would dissolve in hot solvent.\n(j) The sample melts over a very narrow range, at the value given in a data book.\n(k) Moles of salicylic acid = 2.76 ÷ 138 = 0.0200\nTheoretical mass of aspirin = 0.0200 × 180 = 3.60 g\nPercentage yield = 2.70 ÷ 3.60 × 100 = 75%",
+   "tables": [
+    {
+     "caption": "Evidence for compound X",
+     "columns": [
+      "Technique",
+      "Result"
+     ],
+     "rows": [
+      [
+       "Mass spectrometry",
+       "Peak with the highest m/z value at 46"
+      ],
+      [
+       "Infrared spectroscopy",
+       "Broad absorption at 3200 to 3550 cm⁻¹"
+      ],
+      [
+       "Proton NMR",
+       "Three peaks with areas 3 : 2 : 1"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

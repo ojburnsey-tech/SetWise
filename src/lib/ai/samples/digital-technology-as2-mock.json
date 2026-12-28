@@ -1,0 +1,850 @@
+{
+ "subject": "ccea-digital-technology",
+ "unit": "AS 2",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 90,
+ "plan": {
+  "title": "Fundamentals of Digital Technology: practice paper",
+  "instructions": [
+   "Answer all six questions.",
+   "Show your working in calculations.",
+   "The quality of your written communication is assessed in the parts worth 6 marks."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Data representation",
+      "commandWord": "Convert",
+      "focus": "Decimal to eight-bit binary"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Data representation",
+      "commandWord": "Convert",
+      "focus": "Binary to hexadecimal"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Data representation",
+      "commandWord": "Convert",
+      "focus": "Negative number in two's complement"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Data representation",
+      "commandWord": "Explain",
+      "focus": "ASCII and Unicode"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Data representation",
+      "commandWord": "Calculate",
+      "focus": "File size of a bitmap image"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Data representation",
+      "commandWord": "Compare",
+      "focus": "Bitmap and vector graphics for a logo"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Data and information",
+      "commandWord": "Describe",
+      "focus": "Data, information and knowledge at a leisure centre"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Data and information",
+      "commandWord": "Explain",
+      "focus": "Qualities of good information"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Data and information",
+      "commandWord": "Explain",
+      "focus": "Benefits and drawbacks of coding data"
+     },
+     {
+      "label": "(d)",
+      "marks": 5,
+      "topic": "Data and information",
+      "commandWord": "Calculate",
+      "focus": "Check digit with modulus 11"
+     },
+     {
+      "label": "(e)",
+      "marks": 6,
+      "topic": "Data and information",
+      "commandWord": "Discuss",
+      "focus": "Validation and verification of member details"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Hardware architecture",
+      "commandWord": "Describe",
+      "focus": "Registers in the processor"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Hardware architecture",
+      "commandWord": "Describe",
+      "focus": "Stages of the fetch-execute cycle"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Hardware architecture",
+      "commandWord": "Explain",
+      "focus": "Factors that affect processor speed"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Hardware architecture",
+      "commandWord": "Compare",
+      "focus": "RAM and ROM"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Hardware architecture",
+      "commandWord": "Explain",
+      "focus": "Solid state and magnetic storage"
+     },
+     {
+      "label": "(f)",
+      "marks": 6,
+      "topic": "User interface",
+      "commandWord": "Evaluate",
+      "focus": "Interfaces for a museum information point"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Data compression and system software",
+      "commandWord": "Define",
+      "focus": "Lossy and lossless compression"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Data compression and system software",
+      "commandWord": "Explain",
+      "focus": "Choosing a type of compression"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Data compression and system software",
+      "commandWord": "State",
+      "focus": "Functions of an operating system"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Data compression and system software",
+      "commandWord": "Describe",
+      "focus": "Types of operating system"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Data compression and system software",
+      "commandWord": "Describe",
+      "focus": "Purpose of a disk defragmenter"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Application software",
+      "commandWord": "Compare",
+      "focus": "Off-the-shelf and custom software"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Processing systems",
+      "commandWord": "Compare",
+      "focus": "Batch and real-time processing"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Web technology and multimedia",
+      "commandWord": "Describe",
+      "focus": "Difference between the internet and the web"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Web technology and multimedia",
+      "commandWord": "Explain",
+      "focus": "Client-side and server-side scripts"
+     },
+     {
+      "label": "(c)",
+      "marks": 8,
+      "topic": "Web technology and multimedia",
+      "commandWord": "Explain",
+      "focus": "Protecting online payments"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Convert the decimal number 173 to an eight-bit binary number.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Convert the binary number 11100110 to hexadecimal.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Convert the decimal number −44 to eight-bit two's complement.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why a website that is used in many countries stores its text in Unicode and not in ASCII.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "A bitmap image is 1200 pixels wide and 800 pixels high. It uses 256 colours. Calculate the size of the image data in kilobytes, where 1 kilobyte is 1000 bytes.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Compare bitmap and vector graphics as ways to store a logo that will be printed on business cards and on the side of a van.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "128 + 32 + 8 + 4 + 1 [1]",
+      "10101101 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "128+32+8+4+1",
+       "right": "173",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "1110 is E [1]",
+      "0110 is 6, so E6 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "44 is 00101100 [1]",
+      "Invert the bits and add 1: 11010100 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "-128+64+16+4",
+       "right": "-44",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "ASCII uses 7 or 8 bits, so it can represent only 128 or 256 characters [1]",
+      "Unicode has far more codes, so it can represent the characters of many languages [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "256 colours need 8 bits, or 1 byte, for each pixel [1]",
+      "1200 × 800 × 1 = 960 000 bytes [1]",
+      "960 kilobytes [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1200*800*8/8/1000",
+       "right": "960",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "Bitmap stores the colour of each pixel, but vector stores the shapes as objects with properties or equations [1]",
+      "A bitmap becomes pixelated when it is enlarged, but a vector graphic can be scaled with no loss of quality [1]",
+      "Vector is more suitable, and its file is usually smaller for simple shapes [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 173 = 128 + 32 + 8 + 4 + 1, so the binary number is 10101101.\n(b) 1110 is E and 0110 is 6, so the hexadecimal number is E6.\n(c) 44 = 00101100\nInverted: 11010011\nAdd 1: 11010100\n(d) ASCII has at most 256 codes, which is enough for English but not for other alphabets. Unicode has many more codes, so one system can represent the characters of almost every language.\n(e) 256 = 2⁸, so each pixel needs 8 bits, which is 1 byte.\n1200 × 800 × 1 = 960 000 bytes = 960 kilobytes\n(f) A bitmap stores the colour of every pixel, so it becomes blurred or pixelated when it is enlarged to fit a van. A vector graphic stores the shapes as objects, which are drawn again at the size that is needed, so it stays sharp. The vector format is the better choice, and the file for a simple logo is also smaller."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A leisure centre records each visit by a member. Describe the difference between data, information and knowledge, with an example of each one from the leisure centre.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "The manager receives a monthly report about bookings. Explain three qualities that the information must have if it is to be useful.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "The centre stores the type of membership as a code, such as A for adult and J for junior. Explain two advantages and two disadvantages of coding data in this way.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "The first five digits of a membership number are 4 7 1 9 2. A check digit is calculated with modulus 11. The digits are multiplied by the weights 6, 5, 4, 3 and 2, in that order, and the products are added. The total is divided by 11, and the remainder is subtracted from 11 to give the check digit. Calculate the check digit.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(e)",
+     "text": "New members type their own details into an online form. Discuss how validation and verification could be used to reduce errors in the data, and why some errors would still not be found.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Data: raw facts and figures with no context or meaning [1]",
+      "Information: data that has been processed or given context, so that it has meaning [1]",
+      "Knowledge: information that is understood and applied, with rules or experience, to make a decision [1]",
+      "Suitable examples from the leisure centre for at least two of these [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: accurate, so that decisions are not based on errors; up to date, so that it reflects current use; complete, so that nothing important is missing; relevant, so that the manager is not given unnecessary detail; from a reliable source; clearly presented, so that it can be understood; at a reasonable cost [3]",
+      "Give one mark for each quality that is explained."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Any two advantages from: less storage space; faster entry; fewer typing errors; easier to validate; greater security, because the meaning is hidden [2]",
+      "Any two disadvantages from: meaning is not clear to users; detail may be lost; codes may run out; staff must learn the codes [2]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 5,
+     "guidance": [
+      "4 × 6 + 7 × 5 + 1 × 4 + 9 × 3 + 2 × 2 [1]",
+      "= 24 + 35 + 4 + 27 + 4 = 94 [1]",
+      "94 ÷ 11 = 8 remainder 6 [1]",
+      "11 − 6 [1]",
+      "Check digit = 5 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "4*6+7*5+1*4+9*3+2*2",
+       "right": "94",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "94-8*11",
+       "right": "6",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Validation is an automatic check that data is reasonable and follows rules.",
+      "Presence check on fields such as surname and date of birth.",
+      "Range check on date of birth, for example that the age is between 16 and 110.",
+      "Format check on postcode, and on an email address that must contain @.",
+      "Length check on a phone number.",
+      "List or lookup check for the type of membership.",
+      "Check digit on a membership number.",
+      "Verification checks that data matches its source.",
+      "Double entry of an email address or password, and comparison of the two.",
+      "Visual check, in which the details are shown on the screen for the user to confirm.",
+      "An email with a link that the user must open.",
+      "Limits: data may be valid but wrong, for example a date of birth in the correct range but with the wrong year.",
+      "A user may confirm a mistake without noticing it, or copy and paste the same error twice.",
+      "Users may enter false information on purpose."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Discusses both validation and verification, with several examples that suit the form, and explains clearly why some errors remain. The answer is well organised, and technical terms are used accurately."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes some validation and verification checks, with examples. The difference between the two, or the limits, may be weak."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points, such as naming a check, with little discussion."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Data is raw facts with no meaning, such as the values 1807 and 0412. Information is data that has been given context, for example a report that shows that 85 members used the pool between 6 pm and 7 pm on Monday. Knowledge comes from using information with experience, for example the manager knows that the pool is always busiest on Monday evenings and puts an extra lifeguard on duty.\n(b) It must be accurate, because errors would lead to poor decisions. It must be up to date, so that it shows how the centre is used now. It must also be relevant, so that the manager does not waste time on details that are not needed.\n(c) A code takes up less storage than the full word, and it is faster for staff to type. It is also easy to validate. However, new staff may not know what each code means, and some detail is lost, for example if students and pensioners are both stored as C for concession.\n(d) 24 + 35 + 4 + 27 + 4 = 94\n94 ÷ 11 = 8 remainder 6\nCheck digit = 11 − 6 = 5\n(e) Validation is carried out by the computer to make sure that data is reasonable. On this form, a presence check would make sure that fields such as surname are not left empty. A range check on the date of birth could reject anyone under 16. A format check could make sure that a postcode has the right pattern of letters and digits, and a drop-down list for the type of membership would prevent a value that does not exist.\n\nVerification is used to check that data matches the original source. The form could ask for the email address twice and compare the two entries. It could then display all of the details and ask the member to confirm that they are right. An email that contains a link would prove that the address is real and belongs to the member.\n\nThese methods work well together, but they do not find every error. Validation shows only that data is possible, not that it is true. A member who was born in 1996 but types 1969 would pass every check. Verification depends on the user. Many people click on \"confirm\" without reading the details, and a member who copies and pastes a wrong email address into both boxes will repeat the mistake. A person may also give false details on purpose. The centre should therefore also check some details in person, for example when the member collects a card."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the purpose of the program counter, the memory address register, the memory data register and the accumulator.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Describe the stages of the fetch-execute cycle. Refer to the registers and buses that are used.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how clock speed, the number of cores and cache memory affect the performance of a processor.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Compare random access memory (RAM) with read only memory (ROM).",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(e)",
+     "text": "A photographer who travels a lot is choosing between a laptop with a solid state drive and one with a magnetic hard disk of the same price. Explain why the solid state drive may be the better choice, and give one drawback.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "A museum is designing an information point that will be used by visitors of all ages, many of whom do not speak English. Evaluate the use of a graphical touch screen interface and of a voice interface for this purpose.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Program counter: holds the address of the next instruction [1]",
+      "Memory address register: holds the address that is to be read from or written to [1]",
+      "Memory data register: holds the data or instruction that has just been read, or is about to be written [1]",
+      "Accumulator: holds the results of calculations in the arithmetic and logic unit [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "The address in the program counter is copied to the memory address register.",
+      "The address is sent along the address bus to main memory.",
+      "A read signal is sent along the control bus.",
+      "The instruction at that address is sent along the data bus to the memory data register.",
+      "The program counter is increased by one, so that it points to the next instruction.",
+      "The instruction is copied to the current instruction register.",
+      "The control unit decodes the instruction into an operation code and an operand.",
+      "The instruction is executed, for example the arithmetic and logic unit carries out a calculation.",
+      "Any result is held in the accumulator or written back to memory.",
+      "If the instruction is a jump, the program counter is changed.",
+      "The cycle then begins again."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes the fetch, decode and execute stages in the correct order, with accurate use of at least three registers and of the buses. The answer is well organised, and technical terms are used accurately."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes most of the stages in a sensible order, with some registers or buses used correctly. There may be gaps or errors."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points, such as that instructions are fetched from memory, with little detail."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "A higher clock speed means that more cycles, or instructions, are carried out each second [1]",
+      "More cores allow several instructions to be processed at the same time, if the software supports it [1]",
+      "More cache means that frequently used data and instructions are fetched faster than from main memory [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "RAM is volatile, but ROM is not [1]",
+      "RAM can be read from and written to, but ROM can normally only be read [1]",
+      "RAM holds programs and data that are in use, but ROM holds the start-up instructions [1]",
+      "RAM is usually much larger [1]",
+      "Accept that both are types of primary, or main, memory."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "It has no moving parts, so it is less likely to be damaged when it is moved [1]",
+      "It has faster access, or uses less power, so the battery lasts longer [1]",
+      "Drawback: it has a lower capacity for the same price [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Graphical touch screen: icons and pictures can be understood without much language.",
+      "No training or keyboard is needed, and most visitors know how to use one from their phones.",
+      "Menus limit choices, so there are few input errors.",
+      "Large buttons and high contrast help young children and people with poor eyesight.",
+      "Less suitable for blind visitors and for some people who have difficulty with fine movement.",
+      "Screens become dirty or damaged, and only one person can use one at a time.",
+      "Voice interface: hands are free, and it helps people who cannot see or who cannot read well.",
+      "Natural to use, with no menus to search.",
+      "Background noise in a museum causes errors, and speaking aloud disturbs others.",
+      "Accents and different languages are hard to recognise, although several languages could be supported.",
+      "Users do not know what they can ask.",
+      "Judgement: a touch screen as the main interface, with a choice of language, and speech output through headphones."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Evaluates both interfaces, with advantages and disadvantages that are linked to the visitors and the museum, and reaches a judgement that is supported. The answer is well organised, and technical terms are used accurately."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Gives advantages and disadvantages of both interfaces, with some links to the museum. The judgement may be simple."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points about one or both interfaces, with little evaluation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The program counter holds the address of the next instruction. The memory address register holds the address in memory that is being read from or written to. The memory data register holds the instruction or data that has been fetched, or that is to be written. The accumulator holds the results of calculations carried out by the arithmetic and logic unit.\n(b) The cycle begins when the address in the program counter is copied to the memory address register. This address is sent along the address bus to main memory, and the control unit sends a read signal along the control bus. The instruction that is stored at the address returns along the data bus and is placed in the memory data register. The program counter is then increased by one, so that it holds the address of the next instruction.\n\nIn the decode stage, the instruction is copied into the current instruction register. The control unit splits it into an operation code, which says what is to be done, and an operand, which gives the data or an address.\n\nIn the execute stage, the instruction is carried out. This may involve fetching more data from memory, or a calculation in the arithmetic and logic unit, with the result held in the accumulator. If the instruction is a jump, a new address is placed in the program counter. The cycle then repeats for the next instruction.\n(c) A higher clock speed means that more instructions are carried out each second. More cores allow the processor to work on several instructions at the same time, as long as the software is written to use them. Cache is very fast memory that is close to the processor, so a larger cache means that it waits less often for data from main memory.\n(d) RAM is volatile, so its contents are lost when the power is switched off, but ROM keeps its contents. Data can be written to RAM as well as read from it, but ROM can normally only be read. RAM holds the programs and data that are in use, and ROM holds the instructions that start the computer. RAM is also much larger.\n(e) A solid state drive has no moving parts, so it is less likely to be damaged when the laptop is carried about. It also reads and writes data faster, which helps with large photographs. The drawback is that it gives less storage for the same price.\n(f) A graphical touch screen suits this situation well. Visitors can choose from icons and pictures, so they need very little written language, and flags could be used to change the language of the text. Most people already know how to use a touch screen from their phones, so no training is needed. The user can choose only what is on the screen, which prevents most input errors. On the other hand, it is difficult for blind visitors to use, and it must be placed low enough for children and wheelchair users.\n\nA voice interface is natural to use, and it would help visitors who cannot see the screen or who cannot read well. However, a museum is often noisy when it is busy, and this makes speech recognition less accurate. The system would have to deal with many languages and accents, and a visitor would not know what questions it can answer. Speaking aloud might also disturb others.\n\nOverall, the touch screen is the better main interface, because it works for most visitors whatever language they speak. The museum could improve it by adding speech output through headphones, which would give some of the benefits of voice without the problems of speech recognition."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define lossy compression and lossless compression.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "A company stores photographs for its website and text files that contain its accounts. Explain which type of compression is suitable for each one.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "State two functions of an operating system.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Describe the main features of a multi-tasking operating system and of a real-time operating system.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(e)",
+     "text": "Describe what a disk defragmentation utility does and how this helps the user.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Lossy: some data is permanently removed [1]",
+      "Lossless: the original file can be rebuilt exactly [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Photographs: lossy [1]",
+      "because the loss of detail is hardly noticed, and the smaller files load faster [1]",
+      "Accounts: lossless [1]",
+      "because any missing or changed character would make the data wrong [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: manages memory; manages processor time; manages files; controls input and output devices; provides a user interface; manages security and user accounts; handles errors and interrupts [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "Multi-tasking: several programs are held in memory and appear to run at the same time [1]",
+      "The processor switches rapidly between them [1]",
+      "Real-time: responds to input within a guaranteed, very short time [1]",
+      "Used where a delay would matter, such as in aircraft control or patient monitoring [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "It moves the parts of each file so that they are stored next to each other on the disk [1]",
+      "Files are read faster, because the read head moves less [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Lossy compression permanently removes some data to make a file smaller. Lossless compression makes a file smaller in a way that allows the original to be rebuilt exactly.\n(b) Lossy compression is suitable for the photographs. A visitor will hardly notice the loss of detail, and the much smaller files make the pages load faster. Lossless compression must be used for the accounts, because every character matters and the original file must be restored exactly.\n(c) It manages memory, and it controls input and output devices.\n(d) In a multi-tasking operating system, several programs are loaded in memory. The processor gives each one a very short slice of time in turn, so they appear to run at the same time. A real-time operating system must respond to each input within a guaranteed, very short time. It is used where a delay would be dangerous, for example in the control system of an aircraft.\n(e) It rearranges the disk so that the parts of each file are stored next to each other. The read head then moves less, so files open faster."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A small chain of dental surgeries needs software to manage its appointments. Compare off-the-shelf software with custom software for this purpose.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Compare batch processing with real-time processing. Give a suitable example of each one.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Off-the-shelf is cheaper, because the cost is shared by many customers [1]",
+      "It is available at once and has been well tested [1]",
+      "Custom software meets the exact needs of the surgeries, with no unnecessary features [1]",
+      "but it takes longer to develop, or depends on one developer for support [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Batch: data is collected over a period and processed together, with no user involved [1]",
+      "for example payroll, or printing electricity bills [1]",
+      "Real-time: each input is processed at once, so the output can affect the system immediately [1]",
+      "for example booking seats, or controlling the temperature of a greenhouse [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Off-the-shelf software is cheaper, because its cost is shared by many customers. It is available at once and has already been tested by many users. Custom software would match the way that the surgeries work, with no features that they do not need. However, it would take months to develop, and the surgeries would depend on one developer for support.\n(b) In batch processing, data is collected over a period of time and is then processed together, often at night, without any action by a user. Payroll is an example. In real-time processing, each input is processed as soon as it is received, so the output can affect what happens next. An example is a system that keeps a greenhouse at a constant temperature."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the difference between the internet, the World Wide Web and an intranet.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Explain the difference between client-side and server-side scripts, with an example of a suitable use of each one on a website that sells tickets.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Customers pay for tickets online by card. Explain how the payment details are protected from the time when they are typed until the order is complete. Refer to encryption, keys, digital certificates and one other security measure.",
+     "marks": 8,
+     "answerLines": 16
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Internet: a global network of connected networks, or the hardware [1]",
+      "World Wide Web: pages and resources that are linked and are accessed through the internet with a browser [1]",
+      "Intranet: a private network that uses web technology within an organisation [1]",
+      "Access to an intranet is limited to people who are authorised [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Client-side: runs in the browser on the device of the user [1]",
+      "for example, to check that a form is complete before it is sent [1]",
+      "Server-side: runs on the web server, and the result is sent to the browser [1]",
+      "for example, to look up the seats that are available in a database [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 8,
+     "guidance": [
+      "The site uses HTTPS, or a secure protocol such as TLS [1]",
+      "The digital certificate of the site is sent to the browser [1]",
+      "It is issued by a trusted authority and proves the identity of the site [1]",
+      "The certificate contains the public key of the site [1]",
+      "The public key is used to agree, or to encrypt, a session key [1]",
+      "only the private key of the site can decrypt this, so nobody else can obtain it [1]",
+      "The card details are encrypted with the session key, so they cannot be understood if they are intercepted [1]",
+      "One other measure, such as a password or code from the bank sent to a phone, the security number on the card, or a firewall that protects the server [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The internet is a global network that connects many smaller networks. The World Wide Web is a collection of linked pages and other resources, which are accessed through the internet with a browser. An intranet uses the same technology as the web, but it is private to one organisation, and only authorised people can log in to it.\n(b) A client-side script runs in the browser of the user. On the ticket site it could check that every box on a form has been filled in before the form is sent, so there is no delay. A server-side script runs on the web server and sends the result to the browser. It could search the database for the seats that are still available and reserve them.\n(c) When the customer opens the payment page, the browser connects to the site with HTTPS. The site sends its digital certificate, which has been issued by a trusted authority. The browser checks the certificate, which proves that the site is genuine and not a copy.\n\nThe certificate contains the public key of the site. The browser uses this to send a session key in encrypted form. Only the private key, which is held by the site, can decrypt it, so nobody else can obtain the session key. The card number and other details are then encrypted with the session key before they are sent. If they are intercepted, they cannot be understood.\n\nAs an extra check, the bank may send a code to the phone of the customer. The payment is accepted only when this code is entered, so a stolen card number is not enough to buy tickets."
+  }
+ ]
+}

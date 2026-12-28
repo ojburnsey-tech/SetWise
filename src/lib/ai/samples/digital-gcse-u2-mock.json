@@ -1,0 +1,1982 @@
+{
+ "subject": "ccea-gcse-digital-technology",
+ "unit": "Unit 2",
+ "kind": "mock",
+ "marks": 120,
+ "minutes": 90,
+ "plan": {
+  "title": "Digital Authoring Concepts: practice paper",
+  "instructions": [
+   "Answer all twelve questions.",
+   "The quality of your written communication is assessed in question 3(f)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Designing solutions",
+      "commandWord": "Describe",
+      "focus": "Purpose of user requirements"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Designing solutions",
+      "commandWord": "Give",
+      "focus": "Methods of finding out what users need"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Designing solutions",
+      "commandWord": "What",
+      "focus": "Meaning of target audience"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Designing solutions",
+      "commandWord": "Describe",
+      "focus": "Contents of a storyboard"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Designing solutions",
+      "commandWord": "What",
+      "focus": "Purpose of a navigation structure"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Designing solutions",
+      "commandWord": "What",
+      "focus": "Pages linked in a line"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Designing solutions",
+      "commandWord": "What",
+      "focus": "Pages linked from a home page"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Designing solutions",
+      "commandWord": "What",
+      "focus": "Purpose of a wireframe"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Designing solutions",
+      "commandWord": "What",
+      "focus": "Use of a prototype"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Designing solutions",
+      "commandWord": "Name",
+      "focus": "Document that records data types"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Digital development considerations",
+      "commandWord": "Give",
+      "focus": "Features that improve accessibility"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Digital development considerations",
+      "commandWord": "What",
+      "focus": "Meaning of cross-platform"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Digital development considerations",
+      "commandWord": "Explain",
+      "focus": "Problem with one layout for all screens"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Digital development considerations",
+      "commandWord": "What",
+      "focus": "Interface with icons and pointers"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Digital development considerations",
+      "commandWord": "Give",
+      "focus": "Benefits of a graphical interface"
+     },
+     {
+      "label": "(f)",
+      "marks": 6,
+      "topic": "Digital development considerations",
+      "commandWord": "Evaluate",
+      "focus": "Voice interface for a cooking app"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Multimedia authoring",
+      "commandWord": "Identify",
+      "focus": "HTML tags for a heading and a link"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Multimedia authoring",
+      "commandWord": "What",
+      "focus": "Purpose of the title and paragraph tags"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Multimedia authoring",
+      "commandWord": "Write",
+      "focus": "Adding a list of three items in HTML"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Multimedia authoring",
+      "commandWord": "What",
+      "focus": "Alternative text for an image"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Multimedia authoring",
+      "commandWord": "What",
+      "focus": "Page opened by a link"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Multimedia authoring",
+      "commandWord": "What",
+      "focus": "Meaning of asset"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Multimedia authoring",
+      "commandWord": "Why",
+      "focus": "Optimising images"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Multimedia authoring",
+      "commandWord": "Name",
+      "focus": "Image format for photographs"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Multimedia authoring",
+      "commandWord": "Name",
+      "focus": "Image format with transparency"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Multimedia authoring",
+      "commandWord": "What",
+      "focus": "Purpose of a script"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Multimedia authoring",
+      "commandWord": "What",
+      "focus": "Purpose of CSS"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Multimedia authoring",
+      "commandWord": "Name",
+      "focus": "Software for editing sound"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Multimedia authoring",
+      "commandWord": "What",
+      "focus": "Copyright of assets"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Database development",
+      "commandWord": "What",
+      "focus": "Relationship between member and loan"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Database development",
+      "commandWord": "What",
+      "focus": "Foreign key in the loan table"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Database development",
+      "commandWord": "What",
+      "focus": "Purpose of a foreign key"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Database development",
+      "commandWord": "Name",
+      "focus": "Primary key of the bike table"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Database development",
+      "commandWord": "What",
+      "focus": "Data type of a yes or no field"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Database development",
+      "commandWord": "What",
+      "focus": "Benefit of separate tables"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Database development",
+      "commandWord": "What",
+      "focus": "Purpose of referential integrity"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Database development",
+      "commandWord": "Describe",
+      "focus": "Purpose of a report"
+     },
+     {
+      "label": "(i)",
+      "marks": 2,
+      "topic": "Database development",
+      "commandWord": "Describe",
+      "focus": "Using a macro in the database"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Database development",
+      "commandWord": "What",
+      "focus": "Fields displayed by a query"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Database development",
+      "commandWord": "What",
+      "focus": "Table used by a query"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Database development",
+      "commandWord": "What",
+      "focus": "Condition in a query"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Database development",
+      "commandWord": "What",
+      "focus": "Order of the results"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Database development",
+      "commandWord": "What",
+      "focus": "Displaying every field"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Database development",
+      "commandWord": "Write",
+      "focus": "SQL to find members by surname"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Database development",
+      "commandWord": "What",
+      "focus": "Meaning of SQL"
+     },
+     {
+      "label": "(h)",
+      "marks": 3,
+      "topic": "Database development",
+      "commandWord": "Write",
+      "focus": "SQL with two conditions"
+     },
+     {
+      "label": "(i)",
+      "marks": 3,
+      "topic": "Database development",
+      "commandWord": "Describe",
+      "focus": "Steps in a mail merge"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Testing",
+      "commandWord": "What",
+      "focus": "Meaning of valid data"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Testing",
+      "commandWord": "What",
+      "focus": "Meaning of invalid data"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Testing",
+      "commandWord": "What",
+      "focus": "Meaning of extreme data"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Testing",
+      "commandWord": "Give",
+      "focus": "Valid age for a booking form"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Testing",
+      "commandWord": "Give",
+      "focus": "Invalid age for a booking form"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Testing",
+      "commandWord": "Give",
+      "focus": "Extreme ages for a booking form"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Testing",
+      "commandWord": "What",
+      "focus": "Expected result of an invalid test"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Testing",
+      "commandWord": "What",
+      "focus": "Actual result column"
+     },
+     {
+      "label": "(i)",
+      "marks": 2,
+      "topic": "Testing",
+      "commandWord": "Explain",
+      "focus": "Comparing expected and actual results"
+     },
+     {
+      "label": "(j)",
+      "marks": 2,
+      "topic": "Testing",
+      "commandWord": "Give",
+      "focus": "Reasons for testing with users"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Testing",
+      "commandWord": "Describe",
+      "focus": "System testing"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Testing",
+      "commandWord": "What",
+      "focus": "Testing by the client"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Testing",
+      "commandWord": "What",
+      "focus": "Purpose of a test plan"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Testing",
+      "commandWord": "Compare",
+      "focus": "Alpha and beta testing"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Testing",
+      "commandWord": "Suggest",
+      "focus": "Tests for the links on a website"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Evaluation",
+      "commandWord": "Explain",
+      "focus": "Evaluating against user requirements"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Evaluation",
+      "commandWord": "Describe",
+      "focus": "Meaning of a robust solution"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Evaluation",
+      "commandWord": "Suggest",
+      "focus": "Improving the efficiency of a website"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Evaluation",
+      "commandWord": "Give",
+      "focus": "Sources of evidence for an evaluation"
+     }
+    ]
+   },
+   {
+    "number": 11,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Multimedia authoring",
+      "commandWord": "Name",
+      "focus": "Program for making a multimedia product"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Multimedia authoring",
+      "commandWord": "What",
+      "focus": "Meaning of timeline"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Multimedia authoring",
+      "commandWord": "What",
+      "focus": "Effect between two video clips"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Multimedia authoring",
+      "commandWord": "Explain",
+      "focus": "Choosing sound for a museum guide"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Multimedia authoring",
+      "commandWord": "Describe",
+      "focus": "Making a museum guide interactive"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Digital development considerations",
+      "commandWord": "Explain",
+      "focus": "Making the guide suitable for all visitors"
+     }
+    ]
+   },
+   {
+    "number": 12,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Designing solutions",
+      "commandWord": "What",
+      "focus": "Meaning of field length"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Designing solutions",
+      "commandWord": "State",
+      "focus": "Choosing data types for a booking table"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Designing solutions",
+      "commandWord": "What",
+      "focus": "Presence check on a required field"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Designing solutions",
+      "commandWord": "Describe",
+      "focus": "Input mask for a booking code"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Designing solutions",
+      "commandWord": "Suggest",
+      "focus": "Drop-down list for a field"
+     },
+     {
+      "label": "(f)",
+      "marks": 4,
+      "topic": "Designing solutions",
+      "commandWord": "Explain",
+      "focus": "Good design of a data entry form"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe what is meant by user requirements, and state how they are used when a project is finished.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Give two methods that a developer could use to find out what users need.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "What is meant by the target audience of a website?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "A list of what the user needs the system to do [1]",
+      "The finished system is compared with them to see whether it is successful [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: interview; questionnaire; observation; looking at existing documents or systems [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "The group of people for whom it is designed [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) User requirements are a list of the things that the user needs the system to do. When the project is finished, the system is checked against the list.\n(b) An interview and a questionnaire\n(c) The people that the website is designed for"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe what a storyboard shows about each screen of a multimedia product.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "What is planned in a navigation structure?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What type of navigation has pages that are visited one after the other in a fixed order?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "What type of navigation has a home page with links to pages on the next level down?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "What is a wireframe?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "What is the benefit of showing a prototype to the user early in a project?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Name the document that lists the fields in a database with their data types and validation.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: the layout; the text and images; colours and fonts; links and buttons; sound, video or animation; timing [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "How the pages or screens are linked [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Linear [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Hierarchical [1]",
+      "Accept tree."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "A simple outline of the layout of a page, without colours or final content [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "The user can give feedback, so changes are made before the final version is built [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Data dictionary [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) It shows the layout of the screen, with the position of the text, images and buttons, and notes about colours and sound.\n(b) How the pages are linked together\n(c) Linear navigation\n(d) Hierarchical navigation\n(e) A simple outline that shows where each item will be placed on a page\n(f) The user can ask for changes before the final version is built.\n(g) A data dictionary"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Give two features that make a website easier to use for a person with poor eyesight.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "What is meant by an app that is cross-platform?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "A website was designed for a large screen. Explain a problem that a user may have when they open it on a phone.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "What do the letters GUI stand for?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Give two reasons why beginners find this type of interface easy to use.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "A company is designing an app that gives instructions to people while they cook. Evaluate the use of a voice interface instead of a touch screen for this app.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: text that can be enlarged; high contrast between text and background; alternative text for images; support for a screen reader; clear fonts; voice control [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "It works on different operating systems or devices [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "The text or buttons may be too small, or part of the page may not fit [1]",
+      "so the user has to zoom or scroll sideways, or may press the wrong link [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Graphical user interface [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: icons are easy to recognise; no commands to remember; menus show what is available; a mouse or touch can be used; help is provided [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Benefits: hands may be wet or covered in flour, so the user does not have to touch the phone.",
+      "The user can keep looking at the food while they listen.",
+      "Helps people with poor eyesight or who find reading difficult.",
+      "Quick to ask for the next step or to set a timer.",
+      "Drawbacks: kitchens are noisy, with fans and pans, so commands may be misheard.",
+      "Accents may not be recognised.",
+      "Instructions are harder to follow without a picture, and it is not easy to look back at a list of ingredients.",
+      "Other people in the room may trigger commands.",
+      "A touch screen is accurate and can show photographs and video, but it becomes dirty.",
+      "Judgement: offer both, with voice for moving between steps and the screen for lists and pictures."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Evaluates the voice interface, with benefits and drawbacks that are linked to cooking, compares it with a touch screen and reaches a judgement that is supported. The answer is well organised, with good use of technical terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Gives benefits and drawbacks, with some links to cooking. The judgement may be simple."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points about voice or touch, with little evaluation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Text that can be made larger, and alternative text that a screen reader can read aloud\n(b) It works on more than one operating system, such as Android and iOS.\n(c) The text and links will be very small, so the user has to zoom in to read the page and may press the wrong link.\n(d) Graphical user interface\n(e) There are no commands to remember, and the icons are easy to recognise.\n(f) A voice interface has clear benefits in a kitchen. The hands of the user are often wet or covered in flour, and with voice control they do not have to touch the phone. They can listen to the next step while they watch the food, and can set a timer just by asking. It would also help people who have poor eyesight.\n\nThere are problems, however. A kitchen can be noisy when a fan is on or pans are boiling, so the app may not hear a command correctly. It may also have difficulty with some accents. Some instructions, such as how to fold pastry, are much easier to follow in a picture or a video, and it is hard to remember a long list of ingredients that has been read aloud.\n\nA touch screen shows lists and pictures clearly and does not mishear, but it means stopping to wash your hands. The best solution is to use both. The screen should show the ingredients and pictures, and voice commands should be used to move from one step to the next."
+  },
+  {
+   "stem": "The listing shows the HTML for a simple web page.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Identify the tag in the listing that is used for the main heading, and the tag that is used for the link.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "What are the purposes of the <title> tag and the <p> tag?",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Write the HTML to add a bulleted list of three items: Eggs, Honey and Jam.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "What is the purpose of the alt text in the img tag? Give two situations in which it is used.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "What page opens when the user clicks on \"See our prices\"?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "<h1> [1]",
+      "<a> [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "<title>: gives the title that is shown on the browser tab [1]",
+      "<p>: marks a paragraph of text [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "<ul> and </ul> round the list [1]",
+      "<li> and </li> round each item [1]",
+      "All three items present and in the list [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "It is read aloud by a screen reader for users who cannot see the image [1]",
+      "It is displayed if the image does not load [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "prices.html [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The main heading uses <h1> and the link uses <a>.\n(b) The <title> tag gives the title that appears on the tab of the browser. The <p> tag marks a paragraph.\n(c) <ul>\n<li>Eggs</li>\n<li>Honey</li>\n<li>Jam</li>\n</ul>\n(d) A screen reader reads it aloud for a person who cannot see the image. It is also displayed when the image cannot be loaded.\n(e) prices.html",
+   "listings": [
+    {
+     "title": "Home page of a farm shop",
+     "language": "HTML",
+     "code": "<html>\n<head>\n<title>Lough View Farm Shop</title>\n</head>\n<body>\n<h1>Welcome to Lough View</h1>\n<p>Open every day from 9 am.</p>\n<img src=\"shop.jpg\" alt=\"Front of the farm shop\">\n<a href=\"prices.html\">See our prices</a>\n</body>\n</html>"
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is meant by an asset in a multimedia product?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Why should large images be made smaller before they are used on a web page?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Name a file format that is suitable for a photograph on a web page.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Name a file format for an image with a transparent background.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "What can a script add to a web page that HTML alone cannot?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "What is CSS used for?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Name one change that sound-editing software can make to a recording.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "What must a developer obtain before using a photograph that was taken by another person?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "An item such as an image, a sound, a video or text that is used in it [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "So that the page loads faster [1]",
+      "Accept so that less data is used."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "JPEG [1]",
+      "Accept JPG, PNG or WebP."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "PNG [1]",
+      "Accept GIF or SVG."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Interaction, or changes in response to the user [1]",
+      "Accept calculations or checking a form."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "To control the style of web pages, such as colours, fonts and layout [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: cut or trim; change the volume; fade in or out; remove noise; add effects; join clips [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "Permission, or a licence [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) An item, such as an image or a sound, that is used in the product\n(b) So that the page loads faster\n(c) JPEG\n(d) PNG\n(e) It can make the page respond to the user, for example by checking a form.\n(f) To control the colours, fonts and layout of a web page\n(g) It can trim the start and end of the recording.\n(h) The permission of the person who owns the copyright"
+  },
+  {
+   "stem": "A cycling club lends bikes to its members. The database has three tables.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What type of relationship is there between MEMBER and LOAN?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "What is the foreign key in the LOAN table that links it to MEMBER?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What is the purpose of a foreign key?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Name the primary key of the BIKE table.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "What data type is suitable for the field Returned, which holds only yes or no?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "What is the benefit of storing member details in their own table and not in the LOAN table?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "What does referential integrity prevent?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Describe the purpose of a report in a database, and give an example that the club could use.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(i)",
+     "text": "Describe what a macro is, and how the club could use one.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "One to many [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "MemberID [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "To link one table to another [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "BikeID [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Boolean [1]",
+      "Accept yes/no or logical."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "The details are not repeated for each loan [1]",
+      "Accept less redundancy, or fewer errors when details change."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "A record that refers to another record that does not exist [1]",
+      "Accept a loan for a member who does not exist."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "It presents data from tables or queries in a clear layout for printing or viewing [1]",
+      "Suitable example, such as a list of bikes that have not been returned [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 2,
+     "guidance": [
+      "A set of actions that is recorded and can be run together [1]",
+      "Suitable use, such as a button that opens the loan form or prints a report [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) One to many\n(b) MemberID\n(c) It links one table to the primary key of another.\n(d) BikeID\n(e) Boolean\n(f) The details of each member are stored only once, even if they borrow many bikes.\n(g) It prevents a loan from being added for a member who does not exist.\n(h) A report presents data in a clear layout that can be printed. The club could use one to list all of the bikes that have not been returned.\n(i) A macro is a set of actions that runs automatically when it is started. The club could use one on a button that opens the loan form.",
+   "tables": [
+    {
+     "caption": "Tables in the cycling club database",
+     "columns": [
+      "Table",
+      "Fields"
+     ],
+     "rows": [
+      [
+       "MEMBER",
+       "MemberID, FirstName, Surname, Email, JoinDate"
+      ],
+      [
+       "BIKE",
+       "BikeID, Type, FrameSize, Colour"
+      ],
+      [
+       "LOAN",
+       "LoanID, MemberID, BikeID, LoanDate, Returned"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "This query is used in the database of the cycling club from question 6.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What fields are displayed by the query in the listing?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "What table does the query use?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What condition must a record meet to be selected?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "What does ORDER BY FrameSize do to the results?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "What symbol is used after SELECT to display every field?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Write an SQL statement to display every field for members with the surname Doran.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "What do the letters SQL stand for?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Write an SQL statement to display the BikeID of every mountain bike with a frame size of more than 50.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(i)",
+     "text": "Describe how the club can use a mail merge to send a personal letter to every member.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Type and FrameSize [1]",
+      "Both are needed."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "BIKE [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "The colour must be red [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "It sorts them by frame size [1]",
+      "Accept ascending order of frame size."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "* [1]",
+      "Accept asterisk."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "SELECT * FROM MEMBER [1]",
+      "WHERE Surname = 'Doran' [1]",
+      "Accept double quotes."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Structured Query Language [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 3,
+     "guidance": [
+      "SELECT BikeID [1]",
+      "FROM BIKE [1]",
+      "WHERE Type = 'Mountain' AND FrameSize > 50 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 3,
+     "guidance": [
+      "Write a standard letter in a word processor [1]",
+      "Link it to the MEMBER table and insert merge fields, such as FirstName [1]",
+      "Run the merge to make one letter for each member [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Type and FrameSize\n(b) BIKE\n(c) Its Colour must be Red.\n(d) It lists them in order of frame size, with the smallest first.\n(e) *\n(f) SELECT * FROM MEMBER WHERE Surname = 'Doran';\n(g) Structured Query Language\n(h) SELECT BikeID\nFROM BIKE\nWHERE Type = 'Mountain' AND FrameSize > 50;\n(i) First write a standard letter. Then link the letter to the MEMBER table and insert merge fields, such as FirstName and Surname, where the details should appear. Finally, run the merge, and a separate letter is made for each member.",
+   "listings": [
+    {
+     "title": "Query on the BIKE table",
+     "language": "SQL",
+     "code": "SELECT Type, FrameSize\nFROM BIKE\nWHERE Colour = 'Red'\nORDER BY FrameSize;"
+    }
+   ]
+  },
+  {
+   "stem": "A youth club uses an online form to book places at a summer camp. The camp is for young people aged 12 to 18. Age is entered as a whole number.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is meant by valid test data?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "What is meant by invalid test data?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What is meant by extreme test data?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Give one example of valid data, other than extreme data, for the age field.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Give one example of invalid data for the age field.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Give the two items of extreme data for the age field.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "What is the expected result when a user enters an age of 11?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "What is recorded in the \"actual result\" column of a test plan?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "Explain what a developer should do if the actual result is different from the expected result.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(j)",
+     "text": "Give two reasons why a booking form should be tested by real users as well as by the developer.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Data that the system should accept [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Data that the system should reject [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Data at the limits of the allowed range [1]",
+      "Accept boundary."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Any whole number from 13 to 17 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Any number below 12 or above 18, or text [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "12 and 18 [1]",
+      "Both are needed."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "An error message, and the booking is rejected [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "What happened when the test was carried out [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 2,
+     "guidance": [
+      "Find and correct the error [1]",
+      "then repeat the test, or test again to check that nothing else has changed [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: users may do things that the developer did not expect; they can say whether it is easy to use; they check that it meets their needs; the developer may miss their own mistakes [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Data that should be accepted\n(b) Data that should be rejected\n(c) Data at the very edge of the range that is allowed\n(d) 15\n(e) 25\n(f) 12 and 18\n(g) The form shows an error message and does not accept the booking.\n(h) What really happened when the test was run\n(i) The developer should find the cause and correct it, and then run the test again to check that the problem has been solved.\n(j) Users may enter things that the developer did not think of, and they can say whether the form is easy to use."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe what is tested during system testing.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "What type of testing is carried out by the client before they agree to take the finished system?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What is the purpose of a test plan?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Compare alpha testing with beta testing.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Suggest two tests that should be carried out on the pages of a new website.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The whole system is tested when all of its parts have been joined [1]",
+      "to check that it works correctly and meets the requirements [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Acceptance testing [1]",
+      "Accept user acceptance testing."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "To list all of the tests, so that nothing is missed [1]",
+      "Accept to organise the testing."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Alpha: carried out by the developers, or within the company [1]",
+      "Beta: carried out by a group of real users before the final release [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: every link opens the correct page; images load; videos and sounds play; forms work; it displays correctly in different browsers; it displays correctly on phones [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) All of the parts are put together, and the complete system is tested to check that it does what the requirements say.\n(b) Acceptance testing\n(c) It lists every test, so that no part of the system is missed.\n(d) Alpha testing is carried out by people inside the company that is developing the software. Beta testing is carried out later by a group of real users outside the company.\n(e) Check that every link opens the correct page, and that the site displays correctly on a phone."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why the user requirements are needed when a finished product is evaluated.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Describe what is meant by a robust solution, with an example.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Suggest two ways to make a slow website more efficient.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Give two sources of evidence that a developer could use in an evaluation.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "They state what the product should do [1]",
+      "so each one can be checked to see whether it has been met [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "It carries on working, or does not crash, when something unexpected happens [1]",
+      "Suitable example, such as when a user types letters into a number field [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: compress images; use fewer or shorter videos; remove code that is not needed; use a faster server; show data in smaller parts [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: results of testing; feedback from users; comparison with the requirements; data on speed or errors [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The requirements state exactly what the product should do. Each one can be checked, so the evaluation is based on evidence and not on opinion.\n(b) A robust solution does not crash when something unexpected happens. For example, it shows a message if a user types letters instead of a number.\n(c) Compress the images, and remove code that is not needed.\n(d) The results of the test plan and feedback from users"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name one type of software that can be used to combine text, sound, images and video.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "What is a timeline used for in animation or video software?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What is the name for an effect that is used to move from one video clip to the next?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "A museum is making a guide for visitors to use on their phones. Explain one benefit and one drawback of adding a spoken commentary.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Describe three features that would make the guide interactive.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Explain three ways in which the developer could make the guide suitable for as many visitors as possible.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Multimedia authoring software [1]",
+      "Accept presentation software or web authoring software."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "To place events or clips in order and control when they appear [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Transition [1]",
+      "Accept fade, wipe or dissolve."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Benefit: it helps visitors who cannot read the text easily, or visitors can look at the exhibits while they listen [1]",
+      "Drawback: it increases the file size, disturbs others without headphones, or is not useful to people with hearing loss [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: buttons or links to choose an exhibit; a map that can be zoomed or touched; a quiz with feedback; a search box; hotspots on an image; videos that can be paused; choice of language [3]",
+      "Give one mark for each feature that is described."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: several languages for visitors from other countries; subtitles for people with hearing loss; large text and good contrast for people with poor eyesight; works on different types of phone; simple words for children; works without an internet connection [3]",
+      "Each way must be linked to a group of users or a need."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Multimedia authoring software\n(b) To control when each clip or event appears\n(c) A transition\n(d) Visitors can look at an exhibit while they listen. However, it would disturb other people if visitors do not use headphones.\n(e) Visitors could touch an area on a map to open the page about that room. A short quiz could tell them whether each answer is correct. A menu could let them choose the language.\n(f) The guide should be available in several languages, for visitors from other countries. Videos should have subtitles, for people with hearing loss. It should also work on both Android and Apple phones, so that nobody is left out because of their device."
+  },
+  {
+   "stem": "The table shows part of the data dictionary for a hotel booking system.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What does the field length of 8 mean for BookingID in the data dictionary?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "State a suitable data type for A and for B.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "What validation check would make sure that CustomerName is not left empty?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Every BookingID has two letters followed by six digits. Describe how a format check deals with the entry KL2047.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Suggest a field in the table for which a drop-down list would be useful.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Explain four features of a good data entry form for the hotel staff who take bookings.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "It can hold up to 8 characters [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "A: date [1]",
+      "B: integer, or number [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Presence check [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "It is rejected [1]",
+      "because it has only four digits, and six are needed [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "RoomType [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 4,
+     "guidance": [
+      "Any four from: clear labels, so that staff know what to enter; drop-down lists, to reduce typing errors; helpful error messages, so that mistakes can be corrected; fields in a logical order, to save time; required fields marked; consistent layout and readable font; buttons to save or clear the form [4]",
+      "Give one mark for each feature that is explained."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) It can hold no more than eight characters.\n(b) A should be a date and B should be an integer.\n(c) A presence check\n(d) The check rejects it, because there are only four digits after the letters and there should be six.\n(e) RoomType\n(f) Each box should have a clear label, so that staff know what to type. The fields should be in the same order as the questions that staff ask a customer, which saves time. A drop-down list for the type of room prevents spelling mistakes. If an entry is wrong, a message should explain how to correct it.",
+   "tables": [
+    {
+     "caption": "Data dictionary for the BOOKING table",
+     "columns": [
+      "Field",
+      "Data type",
+      "Length",
+      "Example"
+     ],
+     "rows": [
+      [
+       "BookingID",
+       "Text",
+       "8",
+       "KL204713"
+      ],
+      [
+       "CustomerName",
+       "Text",
+       "40",
+       "A Devlin"
+      ],
+      [
+       "ArrivalDate",
+       "A",
+       "–",
+       "14/07/2026"
+      ],
+      [
+       "Nights",
+       "B",
+       "–",
+       "3"
+      ],
+      [
+       "RoomType",
+       "Text",
+       "10",
+       "Double"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
