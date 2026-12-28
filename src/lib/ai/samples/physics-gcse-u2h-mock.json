@@ -1,0 +1,1193 @@
+{
+ "subject": "ccea-gcse-physics",
+ "unit": "Unit 2 Higher",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 90,
+ "plan": {
+  "title": "Waves, Light, Electricity, Magnetism and Space: practice paper, Higher Tier",
+  "instructions": [
+   "Answer all five questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Take the speed of electromagnetic waves in air to be 3 × 10⁸ m/s.",
+   "The quality of your written communication is assessed in question 1(g)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Waves",
+      "commandWord": "Define",
+      "focus": "Wavelength and frequency"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Waves",
+      "commandWord": "Calculate",
+      "focus": "Speed of sound from an echo"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Waves",
+      "commandWord": "Calculate",
+      "focus": "Wavelength of a radio wave"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Waves",
+      "commandWord": "Calculate",
+      "focus": "Distance of an aircraft by radar"
+     },
+     {
+      "label": "(e)",
+      "marks": 4,
+      "topic": "Waves",
+      "commandWord": "Compare",
+      "focus": "Light waves and sound waves"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Waves",
+      "commandWord": "Which",
+      "focus": "Highest frequency in the spectrum"
+     },
+     {
+      "label": "(g)",
+      "marks": 6,
+      "topic": "Waves",
+      "commandWord": "Describe",
+      "focus": "Uses and dangers of electromagnetic waves"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Light",
+      "commandWord": "What",
+      "focus": "Meaning of critical angle"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Light",
+      "commandWord": "What",
+      "focus": "Beyond the critical angle"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Light",
+      "commandWord": "Explain",
+      "focus": "Light in an optical fibre"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Light",
+      "commandWord": "What",
+      "focus": "Changes when light enters glass"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Light",
+      "commandWord": "Explain",
+      "focus": "Dispersion by a prism"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Light",
+      "commandWord": "Give",
+      "focus": "Image formed by a camera lens"
+     },
+     {
+      "label": "(g)",
+      "marks": 4,
+      "topic": "Light",
+      "commandWord": "Explain",
+      "focus": "Long sight and its correction"
+     },
+     {
+      "label": "(h)",
+      "marks": 3,
+      "topic": "Light",
+      "commandWord": "Describe",
+      "focus": "Measuring focal length"
+     },
+     {
+      "label": "(i)",
+      "marks": 3,
+      "topic": "Light",
+      "commandWord": "Describe",
+      "focus": "Image in a magnifying glass"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Electricity",
+      "commandWord": "What",
+      "focus": "Meaning of electric current"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Electricity",
+      "commandWord": "Calculate",
+      "focus": "Mixed series and parallel network"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Electricity",
+      "commandWord": "Calculate",
+      "focus": "Voltage across the series resistor"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Electricity",
+      "commandWord": "What",
+      "focus": "Voltage across a parallel pair"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Electricity",
+      "commandWord": "Calculate",
+      "focus": "Current in one branch"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Electricity",
+      "commandWord": "Calculate",
+      "focus": "Power in a resistor"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Electricity",
+      "commandWord": "What",
+      "focus": "Double insulation"
+     },
+     {
+      "label": "(h)",
+      "marks": 3,
+      "topic": "Electricity",
+      "commandWord": "Explain",
+      "focus": "Earth wire and fuse"
+     },
+     {
+      "label": "(i)",
+      "marks": 3,
+      "topic": "Electricity",
+      "commandWord": "Explain",
+      "focus": "Filament lamp"
+     },
+     {
+      "label": "(j)",
+      "marks": 2,
+      "topic": "Electricity",
+      "commandWord": "Calculate",
+      "focus": "Cost of a shower"
+     },
+     {
+      "label": "(k)",
+      "marks": 3,
+      "topic": "Electricity",
+      "commandWord": "Calculate",
+      "focus": "Resistance and length of a wire"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Magnetism and electromagnetism",
+      "commandWord": "Describe",
+      "focus": "Induced voltage with a moving magnet"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Magnetism and electromagnetism",
+      "commandWord": "Give",
+      "focus": "Increasing an induced voltage"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Magnetism and electromagnetism",
+      "commandWord": "Calculate",
+      "focus": "Turns ratio and current in a transformer"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Magnetism and electromagnetism",
+      "commandWord": "What",
+      "focus": "Purpose of the core"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Magnetism and electromagnetism",
+      "commandWord": "Explain",
+      "focus": "Transformer and direct current"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Magnetism and electromagnetism",
+      "commandWord": "Calculate",
+      "focus": "Power lost in transmission cables"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Space physics",
+      "commandWord": "What",
+      "focus": "Meaning of an exoplanet"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Space physics",
+      "commandWord": "What",
+      "focus": "Meaning of a light-year"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Space physics",
+      "commandWord": "Name",
+      "focus": "Source of energy in stars"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Space physics",
+      "commandWord": "Describe",
+      "focus": "End of a massive star"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Space physics",
+      "commandWord": "What",
+      "focus": "Stable main sequence star"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Space physics",
+      "commandWord": "Calculate",
+      "focus": "Light-years to kilometres"
+     },
+     {
+      "label": "(g)",
+      "marks": 4,
+      "topic": "Space physics",
+      "commandWord": "Explain",
+      "focus": "Red shift and the Big Bang"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Space physics",
+      "commandWord": "Explain",
+      "focus": "Cosmic background radiation"
+     },
+     {
+      "label": "(i)",
+      "marks": 2,
+      "topic": "Space physics",
+      "commandWord": "Give",
+      "focus": "Problems with travel to other stars"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define the wavelength and the frequency of a wave.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "A student stands 85 m from a high wall and claps. The echo is heard 0.50 s later. Calculate the speed of sound.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "A radio station broadcasts at a frequency of 1.2 × 10⁸ Hz. Calculate the wavelength of the radio waves.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "A radar pulse is sent to an aircraft and returns after 2.4 × 10⁻⁴ s. Calculate the distance of the aircraft in kilometres.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(e)",
+     "text": "Compare light waves with sound waves. Give one similarity and three differences.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(f)",
+     "text": "Which type of electromagnetic wave has the highest frequency?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Describe the uses and the dangers of microwaves, ultraviolet and X-rays. Explain why X-rays are more dangerous than microwaves.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Wavelength: the distance from one crest to the next, or between two points next to each other that are in step [1]",
+      "Frequency: the number of waves that pass a point in one second [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Distance = 2 × 85 = 170 m [1]",
+      "170 ÷ 0.50 [1]",
+      "340 m/s [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*85/0.5",
+       "right": "340",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Wavelength = speed ÷ frequency [1]",
+      "3 × 10⁸ ÷ (1.2 × 10⁸) [1]",
+      "2.5 m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3*10^8/(1.2*10^8)",
+       "right": "2.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "3 × 10⁸ × 2.4 × 10⁻⁴ [1]",
+      "72 000 m [1]",
+      "72 000 ÷ 2 = 36 000 m [1]",
+      "36 km [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3*10^8*2.4*10^(-4)/2/1000",
+       "right": "36",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 4,
+     "guidance": [
+      "Similarity, such as: both transfer energy; both can be reflected or refracted [1]",
+      "Any three differences from: light is transverse but sound is longitudinal; light can travel through a vacuum but sound cannot; light is much faster in air; light is electromagnetic but sound is a vibration of particles; light has a much shorter wavelength [3]",
+      "Give one mark for each difference."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Gamma rays [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Microwaves: used for cooking, mobile phones and satellite communication. They can heat body tissue.",
+      "Ultraviolet: used for sunbeds, security marking and killing bacteria. It can cause sunburn, skin cancer and eye damage.",
+      "X-rays: used for images of bones and for luggage checks. They can damage cells and cause mutations or cancer.",
+      "X-rays have a much higher frequency and a shorter wavelength than microwaves.",
+      "Waves with a higher frequency carry more energy.",
+      "X-rays are ionising, so they can damage DNA. Microwaves are not ionising.",
+      "Precautions, such as limited exposure, lead screens or sun cream."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes a use and a danger of all three types of wave, and explains that X-rays are ionising or carry more energy because of their higher frequency. The answer is well organised, with good use of scientific terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes uses and dangers of at least two types of wave, with some attempt to explain why X-rays are more dangerous. Some detail is missing."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two correct uses or dangers, with little detail."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Wavelength is the distance between one crest and the next. Frequency is the number of waves that pass a point each second.\n(b) Distance = 2 × 85 = 170 m\nSpeed = distance ÷ time = 170 ÷ 0.50 = 340 m/s\n(c) Wavelength = speed ÷ frequency = 3 × 10⁸ ÷ (1.2 × 10⁸) = 2.5 m\n(d) Total distance = 3 × 10⁸ × 2.4 × 10⁻⁴ = 72 000 m\nDistance of the aircraft = 72 000 ÷ 2 = 36 000 m = 36 km\n(e) Both transfer energy and both can be reflected. Light is a transverse wave, but sound is a longitudinal wave. Light can travel through a vacuum, but sound needs a material. In air, light travels much faster than sound.\n(f) Gamma rays\n(g) Microwaves are used to cook food, and to carry signals for mobile phones and satellites. They are absorbed by water, so they could heat the tissues of the body. A microwave oven has a metal case to keep them inside.\n\nUltraviolet is used in security marking, because it makes some inks glow. It is also used to kill bacteria. Too much of it causes sunburn, and it can damage the eyes and cause skin cancer.\n\nX-rays pass through soft tissue but are absorbed by bone, so they are used to find broken bones. They are also used to check luggage at airports. They can damage cells and cause cancer, so staff in hospitals stand behind a lead screen.\n\nX-rays are more dangerous than microwaves because they have a much higher frequency and carry more energy. They are ionising, so they can damage the DNA in cells. Microwaves are not ionising."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is meant by the critical angle for light in glass?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "What happens to a ray in glass if it meets the surface at an angle greater than the critical angle?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how light travels along an optical fibre, and give one use of optical fibres.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "What happens to the speed and to the wavelength of light when it passes from air into glass?",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Explain why a prism splits white light into a spectrum.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "A converging lens in a camera forms an image of a distant tree. Give two properties of the image.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Explain why a person with long sight cannot see near objects clearly. State the type of lens that corrects this, and explain how it works.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(h)",
+     "text": "Describe how to measure the focal length of a converging lens with a distant object.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(i)",
+     "text": "A converging lens is used as a magnifying glass. State where the object must be placed, and describe the image.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The angle of incidence in the glass for which the angle of refraction in air is 90° [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Total internal reflection [1]",
+      "Accept that all of it is reflected."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Light meets the side of the fibre at more than the critical angle [1]",
+      "It is totally internally reflected again and again along the fibre [1]",
+      "A use, such as broadband or telephone signals, or an endoscope [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "The speed decreases [1]",
+      "The wavelength decreases [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "White light is a mixture of colours, which travel at different speeds in glass [1]",
+      "so each colour is refracted by a different amount [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: real; inverted; smaller than the object [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 4,
+     "guidance": [
+      "The lens of the eye is too weak, or the eyeball is too short [1]",
+      "Light from a near object would come to a focus behind the retina [1]",
+      "A converging, or convex, lens is used [1]",
+      "It bends the rays inwards before they enter the eye, so that they focus on the retina [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 3,
+     "guidance": [
+      "Point the lens at a distant object, such as a tree seen through a window [1]",
+      "Move a screen until the image on it is sharp [1]",
+      "Measure the distance from the lens to the screen with a ruler [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 3,
+     "guidance": [
+      "The object is closer to the lens than the focal length [1]",
+      "The image is virtual and upright [1]",
+      "It is larger than the object [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The angle of incidence in the glass that gives an angle of refraction of 90° in the air\n(b) It is totally internally reflected.\n(c) The light meets the side of the fibre at an angle that is greater than the critical angle, so it is totally internally reflected. This happens again and again until the light reaches the other end. Optical fibres carry broadband signals.\n(d) Both the speed and the wavelength decrease.\n(e) White light contains many colours. They travel at slightly different speeds in glass, so each one is refracted by a different amount. Violet bends the most.\n(f) It is real and inverted.\n(g) The lens of the eye is too weak or the eyeball is too short. Light from a near object has not come to a focus when it reaches the retina, so the image is blurred. A converging lens is used. It bends the rays inwards before they enter the eye, so that they come to a focus on the retina.\n(h) Hold the lens so that light from a distant tree passes through it. Move a white screen behind the lens until there is a sharp image of the tree. Use a ruler to measure the distance from the lens to the screen. This is the focal length.\n(i) The object must be closer to the lens than the focal length. The image is virtual, upright and larger than the object."
+  },
+  {
+   "stem": "The circuit diagram shows three resistors that are connected to a 12 V supply.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is an electric current?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the total resistance of the circuit and the current from the supply.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the voltage across the 4 Ω resistor.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "What is the voltage across the 12 Ω resistor?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Calculate the current in the 6 Ω resistor.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Calculate the power that is transferred in the 4 Ω resistor.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "What is meant by double insulation in an appliance such as a hairdryer?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "The live wire in a toaster comes loose and touches the metal case. Explain how the earth wire and the fuse protect the user.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(i)",
+     "text": "Explain, in terms of particles, why the resistance of a filament lamp increases as the current in it increases.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(j)",
+     "text": "A 9 kW shower is used for 10 minutes. One unit (1 kWh) of electricity costs 28p. Calculate the cost.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(k)",
+     "text": "A wire of length 1.2 m has a resistance of 6.0 Ω. Calculate the length of the same wire that has a resistance of 2.5 Ω. State how the resistance would change if the wire were thicker.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "A flow of charge [1]",
+      "Accept a flow of electrons."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "1 ÷ R = 1 ÷ 6 + 1 ÷ 12 [1]",
+      "R = 4 Ω for the parallel pair [1]",
+      "4 + 4 = 8 Ω [1]",
+      "12 ÷ 8 [1]",
+      "1.5 A [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "4+1/(1/6+1/12)",
+       "right": "8",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "12/8",
+       "right": "1.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "6 V [1]",
+      "Follow through the current from part (b)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1.5*4",
+       "right": "6",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "6 V [1]",
+      "Follow through the value from part (c)."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "1 A [1]",
+      "Follow through the value from part (d)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "6/6",
+       "right": "1",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "Power = current² × resistance, or voltage × current [1]",
+      "1.5² × 4 [1]",
+      "9 W [1]",
+      "Follow through the current from part (b)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1.5^2*4",
+       "right": "9",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "All of the metal parts that carry current are inside a plastic case, so no part that can be touched can become live [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 3,
+     "guidance": [
+      "The earth wire gives a path of low resistance to the ground [1]",
+      "A large current flows through the live wire and the earth wire [1]",
+      "The fuse melts and disconnects the live supply, so the case is no longer live [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 3,
+     "guidance": [
+      "The filament gets hotter [1]",
+      "Its atoms, or ions, vibrate more [1]",
+      "Electrons collide with them more often, so it is harder for the electrons to pass [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 2,
+     "guidance": [
+      "9 × 10 ÷ 60 = 1.5 kWh [1]",
+      "1.5 × 28 = 42p [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "9*10/60*28",
+       "right": "42",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(k)",
+     "marks": 3,
+     "guidance": [
+      "2.5 ÷ 6.0 × 1.2 [1]",
+      "0.50 m [1]",
+      "A thicker wire has a smaller resistance [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2.5/6*1.2",
+       "right": "0.5",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A flow of electric charge\n(b) Parallel pair: 1 ÷ R = 1 ÷ 6 + 1 ÷ 12 = 3 ÷ 12, so R = 4 Ω\nTotal resistance = 4 + 4 = 8 Ω\nCurrent = 12 ÷ 8 = 1.5 A\n(c) 1.5 × 4 = 6 V\n(d) 12 − 6 = 6 V\n(e) 6 ÷ 6 = 1 A\n(f) Power = current² × resistance = 1.5² × 4 = 9 W\n(g) The case is made of plastic, so it cannot become live.\n(h) The earth wire connects the case to the ground with a very low resistance. A large current flows from the live wire through the case to earth. This melts the fuse, which cuts off the live supply. The case is then safe to touch.\n(i) A larger current makes the filament hotter. The atoms in the metal vibrate more, so the moving electrons collide with them more often. It is then harder for the electrons to pass through, so the resistance is greater.\n(j) Energy = 9 × 10 ÷ 60 = 1.5 kWh\nCost = 1.5 × 28p = 42p\n(k) Resistance is proportional to length.\nLength = 2.5 ÷ 6.0 × 1.2 = 0.50 m\nA thicker wire of the same length would have a smaller resistance.",
+   "figures": {
+    "circuits": [
+     {
+      "title": "Three resistors",
+      "supply": "d.c. supply",
+      "supplyLabel": "12 V",
+      "components": [
+       {
+        "kind": "resistor",
+        "label": "4 Ω",
+        "branch": 0,
+        "voltmeter": ""
+       },
+       {
+        "kind": "resistor",
+        "label": "6 Ω",
+        "branch": 1,
+        "voltmeter": ""
+       },
+       {
+        "kind": "resistor",
+        "label": "12 Ω",
+        "branch": 2,
+        "voltmeter": ""
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "A student connects a coil of wire to a sensitive voltmeter and moves a bar magnet near it.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe what the voltmeter shows when the magnet is pushed into the coil, and when it is pulled out.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Give two ways to increase the size of the induced voltage.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "A transformer changes 230 V to 11.5 V. Its primary coil has 1000 turns, and the current in its secondary coil is 4.0 A. Calculate the number of turns on the secondary coil, and the current in the primary coil. Assume that the transformer is 100% efficient.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "What is the purpose of the iron core in a transformer?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Explain why a transformer does not work with a steady direct current.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "A power of 100 kW is sent at 20 kV through cables with a total resistance of 8 Ω. Calculate the power that is lost as heat in the cables.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "There is a reading as the magnet goes in [1]",
+      "The reading is in the opposite direction as it comes out [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: move the magnet faster; use a stronger magnet; use more turns on the coil [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "11.5 ÷ 230 × 1000 [1]",
+      "50 turns [1]",
+      "230 × current = 11.5 × 4.0 [1]",
+      "0.20 A [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "11.5/230*1000",
+       "right": "50",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "11.5*4/230",
+       "right": "0.2",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "To carry the magnetic field from the primary coil to the secondary coil [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "A steady current gives a magnetic field that does not change [1]",
+      "so no voltage is induced in the secondary coil [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "Current = 100 000 ÷ 20 000 = 5 A [1]",
+      "5² × 8 [1]",
+      "200 W [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(100000/20000)^2*8",
+       "right": "200",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The voltmeter gives a reading while the magnet moves in. The reading is in the opposite direction while the magnet moves out.\n(b) Move the magnet faster and use a coil with more turns.\n(c) Secondary turns = 11.5 ÷ 230 × 1000 = 50\nInput power = output power, so 230 × current = 11.5 × 4.0 = 46\nPrimary current = 46 ÷ 230 = 0.20 A\n(d) It links the magnetic field of the primary coil to the secondary coil.\n(e) A steady direct current makes a constant magnetic field. A voltage is induced only when the field changes, so there is no output.\n(f) Current = power ÷ voltage = 100 000 ÷ 20 000 = 5 A\nPower lost = current² × resistance = 5² × 8 = 200 W"
+  },
+  {
+   "stem": "This question is about stars and the universe.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is an exoplanet?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "What is a light-year?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Name the process that releases energy in the core of a star.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Describe what happens to a star that is much more massive than the Sun after its main sequence stage.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(e)",
+     "text": "What two effects are balanced in a stable main sequence star?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "A star is 4.2 light-years from Earth. One light-year is 9.5 × 10¹² km. Calculate the distance of the star in kilometres.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Explain how the red shift of light from distant galaxies supports the Big Bang theory.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(h)",
+     "text": "Explain why cosmic microwave background radiation is evidence for the Big Bang.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(i)",
+     "text": "Give two reasons why it is not possible at present to send people to a planet that orbits another star.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "A planet that orbits a star other than the Sun [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "The distance that light travels in one year [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Nuclear fusion [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "It expands to become a red supergiant [1]",
+      "It explodes as a supernova [1]",
+      "The core that is left becomes a neutron star [1]",
+      "A core with a large enough mass becomes a black hole [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "The inward pull of gravity and the outward pressure [1]",
+      "Both are needed."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "4.2 × 9.5 × 10¹² [1]",
+      "4.0 × 10¹³ km [1]",
+      "Accept 3.99 × 10¹³ km."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "4.2*9.5*10^12/10^13",
+       "right": "4.0",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 4,
+     "guidance": [
+      "Light from distant galaxies has a longer wavelength than expected, or is moved towards the red end of the spectrum [1]",
+      "This shows that the galaxies are moving away from us [1]",
+      "The farther away a galaxy is, the greater its red shift, so the faster it moves away [1]",
+      "The universe is expanding, so it must have started from a very small point [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "It comes from every direction in space [1]",
+      "It is the radiation left over from the Big Bang, which has been stretched to a longer wavelength as the universe expanded [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: the journey would take thousands of years; not enough food, water or oxygen could be carried; not enough fuel could be carried; the crew would be exposed to dangerous radiation [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) A planet that orbits a star outside the Solar System\n(b) The distance that light travels in one year\n(c) Nuclear fusion\n(d) The star expands and becomes a red supergiant. When fusion in the core ends, the core collapses and the star explodes as a supernova. The core that is left becomes a very dense neutron star. If the core has a large enough mass, it collapses to form a black hole.\n(e) The inward pull of gravity and the outward pressure from the hot gas\n(f) 4.2 × 9.5 × 10¹² = 3.99 × 10¹³ km, which is 4.0 × 10¹³ km to two significant figures\n(g) The light from distant galaxies has a longer wavelength than the light from the same elements on Earth. It is shifted towards the red end of the spectrum. This shows that the galaxies are moving away from us. The galaxies that are farthest away have the greatest red shift, so they are moving the fastest. The universe is therefore expanding, and in the past everything must have been together in a very small space.\n(h) It reaches Earth from every direction. It is radiation that was given out soon after the Big Bang and has been stretched to microwaves as the universe expanded.\n(i) The journey would take many thousands of years, and the spacecraft could not carry enough food, water and fuel."
+  }
+ ]
+}

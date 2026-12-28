@@ -1,0 +1,993 @@
+{
+ "subject": "ccea-gcse-physics",
+ "unit": "Unit 3 Booklet B Higher",
+ "kind": "mock",
+ "marks": 70,
+ "minutes": 75,
+ "plan": {
+  "title": "Practical Skills in Physics: practice paper, Higher Tier",
+  "instructions": [
+   "Answer all four questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "The quality of your written communication is assessed in question 2(a)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Planning investigations",
+      "commandWord": "Write",
+      "focus": "Hypothesis for an electromagnet"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Physics practical work",
+      "commandWord": "Describe",
+      "focus": "Method for testing an electromagnet"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Planning investigations",
+      "commandWord": "Give",
+      "focus": "Controlled variables for an electromagnet"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Results and calculations",
+      "commandWord": "Identify",
+      "focus": "Anomalous count of clips"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Results and calculations",
+      "commandWord": "Calculate",
+      "focus": "Mean number of clips"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Suggest",
+      "focus": "Limit of counting clips"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "Give",
+      "focus": "Safety with a heated coil"
+     },
+     {
+      "label": "(h)",
+      "marks": 3,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Describe",
+      "focus": "Conclusion about current and strength"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Suggest",
+      "focus": "Magnetic limit of an iron core"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Physics practical work",
+      "commandWord": "Describe",
+      "focus": "Verifying the principle of moments"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Results and calculations",
+      "commandWord": "Calculate",
+      "focus": "Comparing two moments"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "Why",
+      "focus": "Pivot at the centre of gravity"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Physics practical work",
+      "commandWord": "Describe",
+      "focus": "Circuit for a wire"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "What",
+      "focus": "Dependent variable for a wire"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "How",
+      "focus": "Changing the voltage"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "Why",
+      "focus": "Small currents in a wire"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Results and calculations",
+      "commandWord": "Calculate",
+      "focus": "Resistance at one voltage"
+     },
+     {
+      "label": "(f)",
+      "marks": 5,
+      "topic": "Results and calculations",
+      "commandWord": "Describe",
+      "focus": "Plotting current against voltage"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "What",
+      "focus": "Law shown by a wire"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Results and calculations",
+      "commandWord": "Predict",
+      "focus": "Current at a voltage not tested"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Results and calculations",
+      "commandWord": "What",
+      "focus": "Gradient of a current-voltage graph"
+     },
+     {
+      "label": "(j)",
+      "marks": 3,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Predict",
+      "focus": "Graph for a hot wire"
+     },
+     {
+      "label": "(k)",
+      "marks": 2,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Calculate",
+      "focus": "Percentage difference from an accepted value"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Results and calculations",
+      "commandWord": "Calculate",
+      "focus": "Average speed over a distance"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Results and calculations",
+      "commandWord": "Calculate",
+      "focus": "Values of time squared"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "Why",
+      "focus": "Releasing a trolley without a push"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Describe",
+      "focus": "Change in average speed with distance"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "What",
+      "focus": "Straight line of distance against time squared"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Results and calculations",
+      "commandWord": "Calculate",
+      "focus": "Gradient of distance against time squared"
+     },
+     {
+      "label": "(g)",
+      "marks": 3,
+      "topic": "Results and calculations",
+      "commandWord": "Calculate",
+      "focus": "Acceleration and final speed"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Suggest",
+      "focus": "Reducing error in short times"
+     },
+     {
+      "label": "(i)",
+      "marks": 8,
+      "topic": "Planning investigations",
+      "commandWord": "Plan",
+      "focus": "Mass and speed of a trolley"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "A student winds a coil round an iron nail to make an electromagnet. The student investigates how the current in the coil affects the number of paper clips that the electromagnet picks up.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write a hypothesis for this investigation, and explain the reason for it.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Describe how the student should obtain the results for one value of the current.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Give two variables that must be controlled.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Identify the anomalous result.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Calculate the mean number of clips at 2.0 A. Leave out the anomalous result.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Suggest why counting paper clips does not give a precise measure of the strength of the electromagnet.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Give one safety precaution for the higher currents.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Describe the relationship between the current and the mean number of clips. Use figures from the table.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(i)",
+     "text": "Suggest a reason for the result at 3.0 A.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "The greater the current, the more paper clips the electromagnet picks up [1]",
+      "The current in the coil produces a magnetic field [1]",
+      "A greater current gives a stronger field, and so a greater force [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Set the current with a variable resistor or power supply, and read it on an ammeter [1]",
+      "Lower the electromagnet into a pile of paper clips and lift it, then count the clips [1]",
+      "Switch off to release the clips, and repeat to find a mean [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: the number of turns on the coil; the core; the size or type of paper clip; the length of the coil [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "23 clips at 2.0 A, in trial 2 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "16 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(15+17)/2",
+       "right": "16",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Only whole numbers of clips can be counted [1]",
+      "Accept that the clips tangle or are different in size."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: switch off between readings so that the coil does not overheat; do not touch the hot coil [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 3,
+     "guidance": [
+      "The number of clips increases as the current increases [1]",
+      "Up to 2.5 A they are directly proportional, or there are 4 more clips for each extra 0.5 A [1]",
+      "From 2.5 A to 3.0 A, the number goes up by only 2 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "The iron core is almost fully magnetised [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The greater the current, the more paper clips will be picked up. The current in the coil produces a magnetic field round it. A greater current makes the field stronger, so it exerts a greater force on the clips.\n(b) Adjust the variable resistor until the ammeter shows the current that is needed. Lower the end of the electromagnet into a tray of paper clips, lift it slowly, and count the clips that it holds. Switch off so that the clips fall, and repeat twice more. Then calculate the mean.\n(c) The number of turns on the coil and the core that is used\n(d) The value of 23 in trial 2 at 2.0 A\n(e) (15 + 17) ÷ 2 = 16\n(f) Only a whole number of clips can be picked up, so small changes in strength do not show.\n(g) Switch off between readings, so that the coil does not get too hot.\n(h) The number of clips increases as the current increases. Up to 2.5 A the two are directly proportional, because each extra 0.5 A adds 4 clips. From 2.5 A to 3.0 A the increase is smaller, from 20 to 22 clips.\n(i) The iron core is nearly as strongly magnetised as it can be.",
+   "tables": [
+    {
+     "caption": "Number of paper clips picked up",
+     "columns": [
+      "Current (A)",
+      "Trial 1",
+      "Trial 2",
+      "Trial 3",
+      "Mean"
+     ],
+     "rows": [
+      [
+       "0.5",
+       "4",
+       "5",
+       "3",
+       "4"
+      ],
+      [
+       "1.0",
+       "8",
+       "9",
+       "7",
+       "8"
+      ],
+      [
+       "1.5",
+       "12",
+       "11",
+       "13",
+       "12"
+      ],
+      [
+       "2.0",
+       "15",
+       "23",
+       "17",
+       "?"
+      ],
+      [
+       "2.5",
+       "19",
+       "20",
+       "21",
+       "20"
+      ],
+      [
+       "3.0",
+       "21",
+       "22",
+       "23",
+       "22"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe an experiment to verify the principle of moments with a metre ruler. Include the apparatus, the measurements, the calculations and the result that you expect.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "In one test, a weight of 2.0 N is 18 cm to the left of the pivot and a weight of 1.5 N is 24 cm to the right. The ruler balances. Calculate both moments, and say whether they support the principle of moments.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Why is the ruler pivoted at its centre of gravity?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Apparatus: metre ruler, pivot or thread and clamp stand, and weights on loops of thread.",
+      "Balance the ruler at its centre of gravity, near the 50 cm mark, with no weights on it.",
+      "Hang a known weight on one side and a different weight on the other.",
+      "Move one weight until the ruler is balanced and horizontal.",
+      "Measure the distance of each weight from the pivot.",
+      "Moment = force × perpendicular distance from the pivot.",
+      "Calculate the clockwise and the anticlockwise moments.",
+      "Repeat with other weights and distances, and record the results in a table.",
+      "The clockwise moment should equal the anticlockwise moment each time, within experimental error."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes a complete method in which the ruler is first balanced, forces and distances from the pivot are measured, both moments are calculated and compared, and the experiment is repeated. The answer is well organised, with good use of scientific terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes a method that would mostly work, with the main measurements and the calculation of a moment. Some detail is missing, such as balancing the ruler first or repeating."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points, such as hanging weights on a ruler. The principle could not be verified from the method as it stands."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "2.0 × 18 = 36 N cm [1]",
+      "1.5 × 24 = 36 N cm [1]",
+      "They are equal, so the principle is supported [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*18",
+       "right": "36",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "1.5*24",
+       "right": "36",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "So that the weight of the ruler has no moment about the pivot [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Hang a metre ruler by a thread from a clamp stand, and move the thread until the ruler is horizontal. This should be near the 50 cm mark. The weight of the ruler then has no turning effect.\n\nHang a 2 N weight on the left of the pivot with a loop of thread. Hang a 1 N weight on the right, and move it until the ruler is horizontal again. Use the scale on the ruler to measure the distance of each weight from the pivot.\n\nCalculate the moment of each weight by multiplying the force in newtons by its distance from the pivot. Repeat the experiment with at least four other pairs of weights and distances. Record the forces, the distances and the moments in a table.\n\nIn each case, the clockwise moment should be equal to the anticlockwise moment, within the limits of experimental error. This verifies the principle of moments.\n(b) Anticlockwise moment = 2.0 × 18 = 36 N cm\nClockwise moment = 1.5 × 24 = 36 N cm\nThe moments are equal, so the result supports the principle of moments.\n(c) The weight of the ruler then has no turning effect."
+  },
+  {
+   "stem": "A student investigates how the current in a metal wire depends on the voltage across it.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the circuit that the student should set up. Name the meters and state how each one is connected.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "What is the dependent variable?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "How can the student change the voltage across the wire?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Why is it important to keep the current small?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Calculate the resistance of the wire when the voltage is 3.0 V.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Describe in detail how the student should draw a graph of these results, and what the line should look like.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(g)",
+     "text": "What law do the results support?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Predict the current when the voltage is 3.5 V.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "The gradient of the graph of current against voltage is 0.20 A/V. What is the connection between this gradient and the resistance?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(j)",
+     "text": "The student leaves the current on for a long time at high voltages, so that the wire becomes hot. Predict how the graph would change, and explain why.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(k)",
+     "text": "The makers of the wire state that its resistance is 5.2 Ω. Calculate the percentage difference between this and the value in part (e).",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Power supply, wire and variable resistor in series [1]",
+      "Ammeter in series with the wire [1]",
+      "Voltmeter in parallel with the wire [1]",
+      "Accept a clear labelled diagram."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "The current [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Adjust the variable resistor, or the power supply [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "So that the temperature of the wire stays constant [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "3.0 ÷ 0.60 [1]",
+      "5.0 Ω [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3/0.6",
+       "right": "5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 5,
+     "guidance": [
+      "Voltage on the horizontal axis and current on the vertical axis [1]",
+      "Both axes labelled with units, V and A [1]",
+      "Even scales that use more than half of the paper [1]",
+      "Points plotted accurately with small crosses [1]",
+      "A straight line of best fit through the origin [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Ohm's law [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "0.70 A [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "Resistance = 1 ÷ gradient [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 3,
+     "guidance": [
+      "The line would curve, or become less steep, at high voltages [1]",
+      "The resistance increases as the temperature rises [1]",
+      "because the atoms vibrate more, so electrons collide with them more often [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(k)",
+     "marks": 2,
+     "guidance": [
+      "(5.2 − 5.0) ÷ 5.2 × 100 [1]",
+      "3.8% [1]",
+      "Follow through the value from part (e). Accept 4%."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(5.2-5)/5.2*100",
+       "right": "3.8",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Connect the power supply, the variable resistor and the wire in series. Connect an ammeter in series with the wire, and a voltmeter in parallel with the wire.\n(b) The current\n(c) By adjusting the variable resistor\n(d) A large current would heat the wire and change its resistance.\n(e) Resistance = voltage ÷ current = 3.0 ÷ 0.60 = 5.0 Ω\n(f) Put the voltage on the horizontal axis and the current on the vertical axis, and label them with the units V and A. Choose even scales that use more than half of the paper in both directions. Plot each point accurately with a small cross. Draw a line of best fit with a ruler. It should be a straight line that passes through the origin.\n(g) Ohm's law\n(h) 0.70 A\n(i) The resistance is 1 divided by the gradient.\n(j) The line would become less steep at high voltages. When the wire is hot, its atoms vibrate more, so the electrons collide with them more often. The resistance increases, so the current is smaller than expected.\n(k) (5.2 − 5.0) ÷ 5.2 × 100 = 3.8%",
+   "tables": [
+    {
+     "caption": "Results for the wire",
+     "columns": [
+      "Voltage (V)",
+      "1.0",
+      "2.0",
+      "3.0",
+      "4.0",
+      "5.0"
+     ],
+     "rows": [
+      [
+       "Current (A)",
+       "0.20",
+       "0.40",
+       "0.60",
+       "0.80",
+       "1.00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "A student releases a trolley from rest at the top of a ramp and measures the time that it takes to travel different distances.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the average speed of the trolley over the first 0.80 m.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the two missing values in the table.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Why must the trolley be released without a push?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "The average speed over 0.20 m is 0.20 m/s. Compare this with your answer to part (a), and describe what it shows about the motion.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "A graph of distance against time² is a straight line through the origin. What does this show?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Calculate the gradient of this graph, in m/s².",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "The acceleration of the trolley is twice the gradient. Calculate the acceleration, and use it to find the speed of the trolley after 2.5 s.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(h)",
+     "text": "The time for the shortest distance has the greatest percentage error when a stopwatch is used. Suggest why, and give one improvement.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(i)",
+     "text": "Plan an investigation to find out whether the mass of a trolley affects its average speed down a ramp. Include the variables, the apparatus, the method, and how you would use the results.",
+     "marks": 8,
+     "answerLines": 16
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "0.80 ÷ 2.0 [1]",
+      "0.40 m/s [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.8/2",
+       "right": "0.4",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "1.5² = 2.25 [1]",
+      "2.5² = 6.25 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1.5^2",
+       "right": "2.25",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "2.5^2",
+       "right": "6.25",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "So that it always starts from rest [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "The average speed is greater over the longer distance [1]",
+      "so the trolley is accelerating, or speeding up [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Distance is directly proportional to time² [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "0.80 ÷ 4.00, or another pair of values [1]",
+      "0.20 m/s² [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.8/4",
+       "right": "0.2",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 3,
+     "guidance": [
+      "Acceleration = 2 × 0.20 = 0.40 m/s² [1]",
+      "0.40 × 2.5 [1]",
+      "1.0 m/s [1]",
+      "Follow through the value from part (f)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*0.2*2.5",
+       "right": "1",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "The reaction time is a larger fraction of a short time [1]",
+      "Use light gates, or repeat and find a mean [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 8,
+     "guidance": [
+      "Independent variable: the mass of the trolley [1]",
+      "Dependent variable: the time, or the average speed [1]",
+      "Controlled variables, at least two from: height of the ramp, distance, surface, release from rest [1]",
+      "Measure the mass with a balance, and the distance with a metre ruler [1]",
+      "Release the trolley from a marked line and time it with a stopwatch or light gates [1]",
+      "Add masses to the trolley to give at least five different values [1]",
+      "Repeat each test and find the mean time [1]",
+      "Average speed = distance ÷ time, then compare the speeds or plot a graph of average speed against mass [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Average speed = distance ÷ time = 0.80 ÷ 2.0 = 0.40 m/s\n(b) 1.5² = 2.25\n2.5² = 6.25\n(c) So that its starting speed is zero every time\n(d) The average speed is 0.20 m/s over 0.20 m but 0.40 m/s over 0.80 m. The trolley is speeding up as it moves down the ramp.\n(e) The distance is directly proportional to the square of the time.\n(f) Gradient = 0.80 ÷ 4.00 = 0.20 m/s²\n(g) Acceleration = 2 × 0.20 = 0.40 m/s²\nSpeed = acceleration × time = 0.40 × 2.5 = 1.0 m/s\n(h) The reaction time of the student is about the same in every test, so it is a larger fraction of a short time. Light gates that are connected to a timer would remove this error.\n(i) The independent variable is the mass of the trolley, and the dependent variable is the time that it takes to travel down the ramp. The height of the ramp, the distance and the surface must be the same in every test.\nMeasure the mass of the empty trolley with a balance. Set up the ramp, and use a metre ruler to mark a start line and a finish line 1.0 m apart. Hold the trolley at the start line, release it without a push, and measure the time to the finish line with light gates.\nRepeat the test twice and find the mean time. Then fix a 200 g mass to the trolley and do the test again. Carry on until five different masses have been tested.\nCalculate the average speed for each mass by dividing the distance by the mean time. Plot a graph of average speed against mass. If the line is horizontal, the mass does not affect the average speed.",
+   "tables": [
+    {
+     "caption": "Distance and time for the trolley",
+     "columns": [
+      "Distance (m)",
+      "0.20",
+      "0.45",
+      "0.80",
+      "1.25"
+     ],
+     "rows": [
+      [
+       "Time (s)",
+       "1.0",
+       "1.5",
+       "2.0",
+       "2.5"
+      ],
+      [
+       "Time² (s²)",
+       "1.00",
+       "?",
+       "4.00",
+       "?"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
