@@ -1,3 +1,4 @@
+import { isSubheading } from "@/lib/papers/subheading";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { strFromU8, unzipSync } from "fflate";
 import { SAMPLES } from "@/lib/ai/samples";
@@ -106,6 +107,11 @@ describe("the front of the paper", () => {
 
   it("says where the marks are printed", () => {
     expect(marksBeside(["The marks for each part are shown in brackets.", "Write units in brackets."])).toEqual(["The marks for each part are shown on the right.", "Write units in brackets."]);
+  });
+
+  it("tells the title of an extract from an ordinary sentence", () => {
+    expect(isSubheading("Extract 2: What the monitors show, from a report")).toBe(true);
+    expect(["Extract 2: The price rose in May.", "Extract 2 shows a rise", "The firm sells shirts"].some(isSubheading)).toBe(false);
   });
 
   it("adds commas only to whole large numbers", () => {

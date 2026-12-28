@@ -8,6 +8,7 @@ import { answerRoom, spaceHeight, takeSpace, type AnswerRoom } from "@/lib/paper
 import { footLine, codeLines, listingTitle, partTotal, printTables, type Exhibits, type Listing } from "@/lib/papers/types";
 import { MINIMAL, type TemplateStyle } from "@/lib/templates";
 import type { PdfOptions } from "./pdf";
+import { isSubheading } from "@/lib/papers/subheading";
 
 export type Setting = { tight: number; apart: boolean; trim: number };
 
@@ -49,6 +50,7 @@ export function makeStyles(o: PdfOptions, tight = 0) {
       dot: { width: 12 * s },
       sourceTitle: { ...head, fontSize: (house ? 16 : 13) * s, lineHeight: 1.25, marginBottom: 6, color: accent },
       para: { marginBottom: 7 * ease },
+      subheading: { ...strong, marginTop: 4 * ease, marginBottom: 4 * ease },
       caption: { ...strong, fontSize: 10 * s, lineHeight: 1.3, marginBottom: 5 },
       table: { borderTopWidth: 0.9, borderLeftWidth: 0.9, borderColor: INK, marginBottom: 10 },
       row: { flexDirection: "row" },
@@ -291,9 +293,9 @@ export function PaperPages({ o, s, apart: wanted }: { o: PdfOptions; s: S; apart
               <Fragment key={i}>
                 <View wrap={bulk(body[0] ?? "") > 900}>
                   <Text style={s.sourceTitle}>{cs.title}</Text>
-                  {body.slice(0, 1).map((p) => <Text key={p} style={s.para}>{p}</Text>)}
+                  {body.slice(0, 1).map((p) => <Text key={p} style={isSubheading(p) ? s.subheading : s.para}>{p}</Text>)}
                 </View>
-                {body.slice(1).map((p, j) => <Text key={j} style={s.para}>{p}</Text>)}
+                {body.slice(1).map((p, j) => isSubheading(p) ? <Text key={j} style={s.subheading} minPresenceAhead={60 * s.scale}>{p}</Text> : <Text key={j} style={s.para}>{p}</Text>)}
                 <Gap size={2} />
                 <Tables of={cs} s={s} columns={columns} />
                 {apart && i === c.caseStudies.length - 1 ? null : <Gap size={14 * s.ease} />}

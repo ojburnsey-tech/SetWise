@@ -2,6 +2,7 @@ import { AlignmentType, type IBorderOptions } from "docx";
 import type { MarkPoint, Question } from "@/lib/papers/types";
 import { markWord, paragraphs, printQuestion, schemeEntry, splitCredit, type DesignContext, type PrintPart, type PrintQuestion } from "./kit";
 import { NONE, cell, dataTables, gap, grid, lines, listings, newPage, options, picture, para, row, rule, text, type Block, type RunLook, type WordTable } from "./word-kit";
+import { isSubheading } from "@/lib/papers/subheading";
 
 export const RIGHT = { align: AlignmentType.RIGHT };
 
@@ -98,7 +99,7 @@ export function questionBlocks(c: DesignContext, look: PartLook): Block[] {
 export function sourceBlocks(c: DesignContext, look: Pick<PartLook, "body" | "table">, title: RunLook, width: number, frame?: Parameters<typeof cell>[1]): Block[] {
   const inner = width - (frame?.pad?.left ?? 0) - (frame?.pad?.right ?? 0);
   return c.content.caseStudies.flatMap((cs) => {
-    const blocks = [text(cs.title, title, { after: 5, line: 1.05, keep: true }), ...cs.body.flatMap(paragraphs).map((p) => text(p, look.body, { after: 6, line: 1.25 })), ...dataTables(cs, inner, look.table, c.large)];
+    const blocks = [text(cs.title, title, { after: 5, line: 1.05, keep: true }), ...cs.body.flatMap(paragraphs).map((p) => isSubheading(p) ? text(p, { ...look.body, bold: true }, { after: 4, line: 1.25, keep: true }) : text(p, look.body, { after: 6, line: 1.25 })), ...dataTables(cs, inner, look.table, c.large)];
     return [...(frame ? [grid([row([cell([...blocks, gap(1)], frame)])], [width])] : blocks), gap(18)];
   });
 }

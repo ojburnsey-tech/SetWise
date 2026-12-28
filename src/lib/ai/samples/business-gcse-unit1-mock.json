@@ -1,0 +1,912 @@
+{
+ "subject": "ccea-gcse-business-studies",
+ "unit": "Unit 1",
+ "kind": "mock",
+ "marks": 90,
+ "minutes": 90,
+ "plan": {
+  "title": "Starting a business: practice paper",
+  "instructions": [
+   "Answer all three questions.",
+   "Read each source before you answer the questions on it.",
+   "Quality of written communication is assessed in the longer parts."
+  ],
+  "caseStudies": [
+   {
+    "title": "Source A: Sperrin Spokes",
+    "body": [
+     "Shauna Devlin worked in a bank in Cookstown for eleven years before she opened Sperrin Spokes, a bicycle repair shop, in March 2023. She put in £9,000 of her savings and borrowed £6,000 from her sister. She is a sole trader.",
+     "The shop is a rented unit behind the main street. It has no parking, but the rent is only £420 a month. In the first year Shauna worked six days a week and her aim was simply to stay open. She now has two part-time mechanics and more repairs than she can handle.",
+     "Shauna would like to open a second shop beside the Lough Neagh cycle trail. Rory, one of her mechanics, has £10,000 to invest and has asked to become a partner. Shauna is not sure. She enjoys making decisions quickly, and she remembers a disagreement with Rory last summer about opening on Sundays."
+    ],
+    "tables": []
+   },
+   {
+    "title": "Source B: Tully Farm Dairy Ltd",
+    "body": [
+     "Tully Farm Dairy Ltd makes ice cream near Newtownards. The Hanna family owns all of its shares. The company sells tubs to 34 local shops and from its own van at Ards market.",
+     "Sales of its vanilla tubs have not grown for two years. Last month the company launched a honeycomb flavour. A supermarket brand sells a similar tub for £3.80, and the company has set its price at £5.20. It says that the milk comes from its own herd and travels less than a mile.",
+     "Before the launch, Beth Hanna asked 200 customers at the market about the new flavour. Some of the results are in the table. Beth now has £3,000 to spend on promotion. She could pay for an advertisement on local radio, or she could give free samples in shops and run a social media campaign."
+    ],
+    "tables": [
+     {
+      "caption": "Survey of 200 customers at Ards market",
+      "columns": [
+       "Age group",
+       "People asked",
+       "Would buy at £5.20",
+       "Would buy at £4.20"
+      ],
+      "rows": [
+       [
+        "Under 25",
+        "40",
+        "8",
+        "22"
+       ],
+       [
+        "25 to 44",
+        "70",
+        "42",
+        "53"
+       ],
+       [
+        "45 and over",
+        "90",
+        "63",
+        "70"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Source C: Lagan Lanterns",
+    "body": [
+     "Lagan Lanterns is a partnership in Lisburn that makes metal garden lanterns. Each lantern used to be made to order by one craftsperson. As orders grew, the partners moved to batch production. They now make 60 lanterns of one design before they change the cutting machine for the next.",
+     "The partners hold a large inventory of steel sheet because deliveries were late last winter. Some of it has started to rust. A supplier in Belfast has offered to deliver steel every second day if the firm moves to just in time.",
+     "In May an employee cut a hand on a machine whose guard had been removed to save time. The firm has bought gloves and has put the guard back. Around a third of its lanterns are now sold through its website to customers in France and Germany."
+    ],
+    "tables": []
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Entrepreneurs",
+      "commandWord": "Define",
+      "focus": "Meaning of an entrepreneur"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Entrepreneurs",
+      "commandWord": "Explain",
+      "focus": "Two characteristics shown by Shauna"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Business ownership",
+      "commandWord": "State",
+      "focus": "Meaning of unlimited liability for a sole trader"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Business location",
+      "commandWord": "Explain",
+      "focus": "One advantage and one disadvantage of the location"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Aims and objectives",
+      "commandWord": "Explain",
+      "focus": "Change in aims from survival to growth"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Business resources",
+      "commandWord": "Identify",
+      "focus": "Two resources used by the business"
+     },
+     {
+      "label": "(g)",
+      "marks": 3,
+      "topic": "Business ownership",
+      "commandWord": "Compare",
+      "focus": "A sole trader and a private limited company"
+     },
+     {
+      "label": "(h)",
+      "marks": 4,
+      "topic": "Entrepreneurs",
+      "commandWord": "Explain",
+      "focus": "Reasons why government encourages enterprise"
+     },
+     {
+      "label": "(i)",
+      "marks": 7,
+      "topic": "Business ownership",
+      "commandWord": "Evaluate",
+      "focus": "Whether to accept Rory as a partner"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Business ownership",
+      "commandWord": "Explain",
+      "focus": "Why shares in the company cannot be sold to the public"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Market research",
+      "commandWord": "Name",
+      "focus": "Type of research carried out by Beth"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Market research",
+      "commandWord": "Calculate",
+      "focus": "Percentage of the youngest group who would buy at £5.20"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Market research",
+      "commandWord": "Explain",
+      "focus": "Two weaknesses of the survey"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Product",
+      "commandWord": "Identify",
+      "focus": "Stage of the product life cycle for vanilla"
+     },
+     {
+      "label": "(f)",
+      "marks": 6,
+      "topic": "Price",
+      "commandWord": "Analyse",
+      "focus": "Price of £5.20 for the honeycomb tub"
+     },
+     {
+      "label": "(g)",
+      "marks": 6,
+      "topic": "Place",
+      "commandWord": "Discuss",
+      "focus": "Channels of distribution for the ice cream"
+     },
+     {
+      "label": "(h)",
+      "marks": 8,
+      "topic": "Promotion",
+      "commandWord": "Recommend",
+      "focus": "Best use of the promotion budget"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": 2,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Types of production",
+      "commandWord": "Define",
+      "focus": "Meaning of batch production"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Types of production",
+      "commandWord": "Give",
+      "focus": "Two drawbacks of batch production"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Types of production",
+      "commandWord": "Explain",
+      "focus": "Why job production became unsuitable"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Types of production",
+      "commandWord": "Explain",
+      "focus": "Sector in which the firm operates"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Inventory control and technology",
+      "commandWord": "What",
+      "focus": "Meaning of just in time"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Inventory control and technology",
+      "commandWord": "What",
+      "focus": "Meaning of first in first out"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Health and safety",
+      "commandWord": "State",
+      "focus": "One employer duty shown by the accident"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Health and safety",
+      "commandWord": "State",
+      "focus": "One employee duty"
+     },
+     {
+      "label": "(i)",
+      "marks": 3,
+      "topic": "Health and safety",
+      "commandWord": "Explain",
+      "focus": "Effects of the accident on the firm"
+     },
+     {
+      "label": "(j)",
+      "marks": 5,
+      "topic": "International business",
+      "commandWord": "Analyse",
+      "focus": "Problems of selling to customers in France and Germany"
+     },
+     {
+      "label": "(k)",
+      "marks": 1,
+      "topic": "E-business and m-business",
+      "commandWord": "State",
+      "focus": "One advantage to customers of the website"
+     },
+     {
+      "label": "(l)",
+      "marks": 1,
+      "topic": "E-business and m-business",
+      "commandWord": "State",
+      "focus": "One risk to the firm of selling online"
+     },
+     {
+      "label": "(m)",
+      "marks": 8,
+      "topic": "Inventory control and technology",
+      "commandWord": "Evaluate",
+      "focus": "Whether to change to just in time"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define the term entrepreneur.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain two characteristics of an entrepreneur that Shauna has shown.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "State one risk to Shauna of having unlimited liability.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Explain one advantage and one disadvantage of the location of Sperrin Spokes.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(e)",
+     "text": "Explain why Shauna's aims have changed since the business opened.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Identify one example of labour and one example of capital used by Sperrin Spokes.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Compare a sole trader with a private limited company.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(h)",
+     "text": "Explain two reasons why the government encourages people like Shauna to start a business.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(i)",
+     "text": "Evaluate whether Shauna should accept Rory as a partner.",
+     "marks": 7,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "A person who sets up a business [1]",
+      "and takes a financial risk in the hope of making a profit [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Risk taking [1]",
+      "She left a bank job or used £9,000 of her savings [1]",
+      "Hard working or determined [1]",
+      "She worked six days a week in the first year [1]",
+      "Accept other characteristics that are supported by the source."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "She could lose personal possessions, such as her house, to pay the debts of the business [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "Advantage: the rent is low, at £420 a month [1]",
+      "so fixed costs are lower and less income is needed to survive [1]",
+      "Disadvantage: there is no parking, or it is behind the main street [1]",
+      "so customers may find it hard to bring a bicycle by car, or may not notice the shop [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "At first her aim was survival, because a new business has few customers [1]",
+      "The shop now has more repairs than it can handle [1]",
+      "so she can aim for growth by opening a second shop [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Labour: Shauna or the two part-time mechanics [1]",
+      "Capital: tools, equipment or the money invested [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 3,
+     "guidance": [
+      "A sole trader has unlimited liability, but shareholders have limited liability [1]",
+      "A sole trader is owned by one person, but a private limited company is owned by its shareholders [1]",
+      "A sole trader keeps all of the profit, but a company shares it as dividends [1]",
+      "Accept other correct comparisons, such as control or privacy."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 4,
+     "guidance": [
+      "New businesses create jobs [1]",
+      "so fewer people are unemployed and need benefits [1]",
+      "Businesses and their workers pay tax [1]",
+      "which helps to pay for public services [1]",
+      "Accept more choice or competition for consumers, with development."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 7,
+     "guidance": [
+      "For: £10,000 towards a second shop; no interest; Rory is a skilled mechanic who already knows the business; the work and responsibility are shared; he could run one of the shops.",
+      "Against: she loses full control; decisions take longer; profit is shared; they have already disagreed about Sunday opening; partners normally have unlimited liability for the debts of the business.",
+      "Other choices: a bank loan or saving profit for longer. A deed of partnership would settle shares and duties.",
+      "Judgement: a clear decision based on the source.",
+      "An answer that gives only one side cannot go beyond 5 marks."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "6–7",
+       "descriptor": "Several relevant points are developed and applied to the business throughout. The answer reaches a supported judgement. Business terms are used correctly."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–5",
+       "descriptor": "Relevant points are explained with some use of the source, though the answer may lack balance or detail."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two basic points with little explanation or use of the source."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) An entrepreneur is a person who sets up a business and risks money in the hope of making a profit.\n(b) Shauna is willing to take risks, because she gave up a job in a bank and put £9,000 of her savings into the shop. She is also hard working, as she worked six days a week in the first year.\n(c) She may have to sell her own possessions to pay the debts of the shop.\n(d) The rent is only £420 a month, so the shop has low fixed costs and needs fewer repairs to cover them. However, there is no parking, so it is awkward for a customer to bring a broken bicycle by car, and some may go elsewhere.\n(e) A new business has few customers, so Shauna's first aim was to survive. The shop now has more repairs than it can handle, which gives her the confidence and income to aim for growth.\n(f) Labour: the two part-time mechanics. Capital: repair tools.\n(g) A sole trader has unlimited liability, while the shareholders of a private limited company can lose only what they invested. A sole trader is owned by one person who keeps all of the profit. A company is owned by shareholders, who share its profit as dividends.\n(h) New businesses create jobs. Shauna now employs two mechanics, so fewer people need benefits. She and her workers also pay tax, which helps to pay for services such as schools and hospitals.\n(i) Rory would bring £10,000, which could pay for tools and rent at the second shop without the interest on a bank loan. He is also a skilled mechanic who knows the customers. As Shauna cannot be in two places at once, a partner could run one of the shops, and he would work hard because he would share the profit.\nOn the other hand, Shauna would lose full control. She likes to make decisions quickly, and she would now have to agree them with Rory. They have already disagreed about Sunday opening, and arguments between partners can damage a business. She would also have to share the profit from a shop that she built herself.\nI think that Shauna should accept, but only with a written deed of partnership. The trail shop needs both money and a trusted person to run it, and Rory offers both. The deed should set out how profit is shared and who decides on matters such as opening hours, because this is where they are most likely to disagree."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why a member of the public cannot buy shares in Tully Farm Dairy Ltd on the stock exchange.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Name the type of market research that Beth carried out.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the percentage of customers under 25 who would buy the honeycomb tub at £5.20.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Explain two weaknesses of Beth's survey.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(e)",
+     "text": "Identify the stage of the product life cycle that the vanilla tubs have reached, and give a reason from the source.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Analyse the decision to charge £5.20 for the honeycomb tub. Use the results of the survey in your answer.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(g)",
+     "text": "Discuss the advantages and disadvantages to the company of selling its ice cream through local shops and not only from its own van.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(h)",
+     "text": "Recommend how Beth should spend the £3,000 on promotion. Justify your answer.",
+     "marks": 8,
+     "answerLines": 16
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "It is a private limited company [1]",
+      "so shares can be sold only privately, with the agreement of the shareholders [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Primary or field research [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "8 ÷ 40 × 100 = 20% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "8/40*100",
+       "right": "20",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "Only people at one market were asked [1]",
+      "so the results may not represent customers who buy from shops [1]",
+      "People may say that they would buy a product but not do so [1]",
+      "so sales may be lower than the survey suggests [1]",
+      "Accept: only 40 people under 25 were asked, with a consequence."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Maturity or saturation [1]",
+      "Sales have not grown for two years [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 6,
+     "guidance": [
+      "The price is £1.40 above the supermarket brand.",
+      "At £5.20, 8 + 42 + 63 = 113 of 200 people would buy. At £4.20, 22 + 53 + 70 = 145 would buy, which is 32 more.",
+      "Income from those surveyed: 113 × £5.20 = £587.60, and 145 × £4.20 = £609.00. The cost of making the extra tubs is not known.",
+      "Older customers are less affected by price: 63 of 90 would still pay £5.20.",
+      "Quality image: local milk may justify a higher price. A low price might suggest poor quality.",
+      "Risk: young customers are likely to choose the cheaper brand."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Several relevant points are developed and applied to the business throughout. The effects on the business are clear. Business terms are used correctly."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Relevant points are explained with some use of the source, though the answer may lack balance or detail."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two basic points with little explanation or use of the source."
+      }
+     ],
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "8+42+63",
+       "right": "113",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "22+53+70",
+       "right": "145",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "145*4.2-113*5.2",
+       "right": "21.4",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 6,
+     "guidance": [
+      "Advantages: 34 shops reach many more customers; open every day; shops have freezers; customers can buy with their weekly shopping; the company does not pay the shops' staff.",
+      "Disadvantages: shops take a share of the price; the company has less contact with customers and less control over display; tubs must be delivered frozen; rival brands are beside them.",
+      "The van gives direct feedback and full price, but works only on market days and depends on the weather.",
+      "An answer on only advantages or only disadvantages cannot go beyond 4 marks."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Several relevant points are developed and applied to the business throughout. The effects on the business are clear. Business terms are used correctly."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Relevant points are explained with some use of the source, though the answer may lack balance or detail."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two basic points with little explanation or use of the source."
+      }
+     ]
+    },
+    {
+     "label": "(h)",
+     "marks": 8,
+     "guidance": [
+      "Radio: reaches a wide local audience, including older people who are most willing to pay; hard to show the product; one advertisement may be forgotten; many listeners may not live near a stockist; may use all of the budget.",
+      "Samples: people can taste the difference, which supports the higher price; encourages an immediate purchase; pleases the shops; costs staff time and product.",
+      "Social media: low cost; pictures and short films of the farm; can be shared; feedback; suits younger people, who are less willing to pay £5.20.",
+      "Recommendation: a clear choice or mix with reasons from the source, and possibly a way to measure results.",
+      "An answer that considers only one method cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–8",
+       "descriptor": "Several relevant points are developed and applied to the business throughout. The answer reaches a supported judgement. Business terms are used correctly."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Relevant points are explained with some use of the source, though the answer may lack balance or detail."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "One or two basic points with little explanation or use of the source."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) It is a private limited company, so its shares can be sold only to people whom the Hanna family agree to.\n(b) Primary research\n(c) 8 ÷ 40 × 100 = 20%\n(d) Everyone was asked at Ards market, so the results may not show what customers in the 34 shops think. People may also say that they would buy the tub to be polite, so actual sales could be lower than the results suggest.\n(e) The vanilla tubs are at the maturity stage, because sales have not grown for two years.\n(f) The tub costs £1.40 more than the supermarket brand, so the company has to persuade people that it is worth more. Milk from its own herd gives it a quality image, and a low price could weaken this.\nThe survey shows that 113 of the 200 people would buy at £5.20 and 145 would buy at £4.20. The lower price would bring in 32 more buyers. Income would be 145 × £4.20 = £609, compared with 113 × £5.20 = £587.60. This is only £21.40 more, and the company would have to make 32 extra tubs, so profit may well be higher at £5.20.\nThe price does not suit every group. Only 8 of the 40 people under 25 would pay it, but 63 of the 90 people aged 45 and over would. The price therefore works best if the tub is aimed at older customers.\n(g) The 34 shops are open every day, so the company can reach many more customers than it could from one van at a market. People can buy a tub with their weekly shopping, and sales do not stop when it rains. The shops also pay for their own freezers and staff.\nThe shops will want to make a profit, so the company receives less for each tub than it would from the van. It has less control as well. A shop may place the tubs behind a cheaper brand or run out without telling anyone. Beth also learns less about her customers, whereas people at the van can tell her what they think.\nThe shops are important for the amount sold, but the van is still useful for testing new flavours and building the brand.\n(h) A radio advertisement would be heard by a wide local audience, including the older customers who are most willing to pay £5.20. However, listeners cannot see or taste the ice cream. The advertisement might be forgotten by the time that they reach a shop, and it could use most of the £3,000.\nFree samples deal with the main problem, which is the price. A shopper who sees a £3.80 tub beside a £5.20 tub needs a reason to pay more, and tasting it gives them one. They can also buy it straight away. Samples cost staff time and ice cream, and Beth cannot visit all 34 shops at once, so she should begin with the busiest.\nSocial media costs little. Short films of the herd would support the claim that the milk travels less than a mile, and local people may share them. It would reach more young people, but only 8 of the 40 surveyed would pay the full price.\nI recommend that Beth spends most of the money on samples and uses the rest for social media posts that say where the tastings will be. This would reach people at the moment when they decide what to buy. She should compare sales in the shops before and after each tasting to see whether the money was well spent."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define the term batch production.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Give two disadvantages to Lagan Lanterns of batch production.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why job production became unsuitable as orders grew.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why Lagan Lanterns is in the secondary sector.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "What is meant by just in time?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "What is meant by first in, first out?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "State one duty of an employer that the firm failed to carry out in May.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "State one health and safety duty of an employee.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "Explain how the accident could affect Lagan Lanterns.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(j)",
+     "text": "Analyse the problems that Lagan Lanterns may face when it sells to customers in France and Germany.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(k)",
+     "text": "State one advantage to customers of buying through the website.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(l)",
+     "text": "State one risk to the firm of selling through its website.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(m)",
+     "text": "Evaluate whether Lagan Lanterns should change to just in time for its steel.",
+     "marks": 8,
+     "answerLines": 16
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "A set number of identical products is made together [1]",
+      "before the equipment is changed to make a different one [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: time is lost when the cutting machine is changed; finished lanterns have to be stored; work is repetitive; a fault may affect a whole batch [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "One person made each lantern, which was slow [1]",
+      "so orders could not be met on time, or the cost of each lantern was high [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "The secondary sector turns raw materials into finished goods [1]",
+      "The firm uses steel sheet to make lanterns [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Materials arrive only when they are needed for production [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "The oldest inventory is used first [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "To provide safe machinery, or to keep guards in place [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "To work safely, use equipment as trained, wear protective equipment or report dangers [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 3,
+     "guidance": [
+      "The injured worker may be absent, so output falls [1]",
+      "The firm may have to pay compensation or a fine [1]",
+      "Its reputation may suffer, or other workers may lose motivation [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 5,
+     "guidance": [
+      "Problem, such as higher transport cost or damage on the journey [1]",
+      "Development, such as heavy metal lanterns being costly to send [1]",
+      "Problem, such as language, or changes in the exchange rate [1]",
+      "Development, such as the website needing translation, or the firm receiving less in pounds [1]",
+      "Overall effect on prices, sales or profit [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(k)",
+     "marks": 1,
+     "guidance": [
+      "They can order at any time, compare designs or have goods delivered [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(l)",
+     "marks": 1,
+     "guidance": [
+      "Cyber crime, website failure, bad reviews or more returns [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(m)",
+     "marks": 8,
+     "guidance": [
+      "For: less steel is stored, so less rusts; frees space and money; a supplier in Belfast is close to Lisburn and offers delivery every second day.",
+      "Against: a late delivery would stop production, and deliveries were late last winter; discounts for bulk buying may be lost; more deliveries and paperwork; rising orders, including orders from abroad, may be hard to meet.",
+      "Possible compromise: just in time with a small minimum level, or a trial through the winter.",
+      "Judgement: a supported decision.",
+      "An answer that gives only one side cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–8",
+       "descriptor": "Several relevant points are developed and applied to the business throughout. The answer reaches a supported judgement. Business terms are used correctly."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Relevant points are explained with some use of the source, though the answer may lack balance or detail."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "One or two basic points with little explanation or use of the source."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A group of identical products is made together before production changes to another product.\n(b) Time is lost each time that the machine is changed, and up to 60 finished lanterns have to be stored.\n(c) One person made each lantern from start to finish. This was too slow to meet a growing number of orders.\n(d) Businesses in the secondary sector make goods from raw materials, and this firm makes lanterns from steel sheet.\n(e) Materials are delivered just before they are needed, so little inventory is held.\n(f) The oldest inventory is used before newer inventory.\n(g) It failed to keep the machine safe with its guard in place.\n(h) To report any danger to the employer\n(i) The employee may be off work, so fewer lanterns are made. The firm may have to pay compensation or a fine, because the guard had been removed. Other workers may also feel that their safety is not taken seriously.\n(j) Metal lanterns are heavy, so it costs more to send them to France or Germany than to a customer in Lisburn. They may also be damaged on a long journey. The website may have to be translated, or customers may not understand the details and the returns policy. Customers pay in euro, so the firm receives less if the euro falls in value against the pound. These problems raise costs or reduce income, so the firm may make less profit on each lantern unless it charges more.\n(k) They can order at any time of the day.\n(l) The website could be hacked.\n(m) Just in time would reduce waste. Some of the steel has already started to rust, and this is money that the firm has lost. With deliveries every second day, the partners would hold far less steel, so they would need less space and could use the money for something else. The supplier is in Belfast, which is close to Lisburn, so frequent deliveries are realistic.\nThe danger is that the whole system depends on the supplier. Deliveries were late last winter. If that happened with no steel in the store, the workers would have nothing to cut and a batch of 60 lanterns would be delayed. Customers who had ordered through the website might leave poor reviews. The firm may also lose discounts for buying in bulk.\nThe firm does not yet know whether this supplier is reliable, so a sudden change would be risky. I think it should accept the offer but keep a minimum level of steel that is enough for about one batch. This would solve most of the rust problem and still protect the firm from a late lorry. If the supplier performs well through the winter, the partners could reduce the minimum level further."
+  }
+ ]
+}

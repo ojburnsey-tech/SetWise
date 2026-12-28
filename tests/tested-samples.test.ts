@@ -41,7 +41,7 @@ describe.each(SAMPLES.map((s) => [`${s.subject} ${s.unit}`, s] as const))("%s", 
         expect(issues).toEqual([]);
         expect(paper.totalMarks).toBe(marks);
         expect(paper.questions.every((q) => Boolean(q.modelAnswer) === includeModelAnswers)).toBe(true);
-        if (marks !== sample.marks) expect(paper.instructions.join(" ")).not.toMatch(/\d+ (?:marks|minutes)|Question \d/);
+        if (!SAMPLES.some((s) => s.subject === sample.subject && s.unit === sample.unit && s.marks === marks)) expect(paper.instructions.join(" ")).not.toMatch(/\d+ (?:marks|minutes)|Question \d/);
       }
     }
   });

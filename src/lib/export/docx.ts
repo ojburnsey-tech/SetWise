@@ -41,6 +41,7 @@ import { layOut, type Branding } from "./pdf";
 import { noted } from "./footnote";
 import { trimmed } from "./settle";
 import { makeStyles } from "./standard";
+import { isSubheading } from "@/lib/papers/subheading";
 
 const PT = 20;
 const RULE = { style: BorderStyle.SINGLE, size: 6, color: "111111" };
@@ -281,7 +282,10 @@ export async function renderDocx(o: Opts) {
   ];
   for (const cs of c.caseStudies) {
     paperChildren.push(para([new TextRun({ text: cs.title, bold, size: Math.round((house ? 32 : 26) * k), color: accent, font: headFont })], { keepNext: true, spacing: { before: 200, after: 100 } }));
-    for (const p of cs.body.flatMap(paragraphs)) paperChildren.push(new Paragraph({ widowControl: true, spacing: { after: Math.round(130 * ease), ...leading }, children: lines(p) }));
+    for (const p of cs.body.flatMap(paragraphs)) {
+      const heading = isSubheading(p);
+      paperChildren.push(new Paragraph({ widowControl: true, keepNext: heading, spacing: { ...(heading ? { before: Math.round(80 * ease) } : {}), after: Math.round((heading ? 80 : 130) * ease), ...leading }, children: heading ? [new TextRun({ text: p, bold: true })] : lines(p) }));
+    }
     paperChildren.push(...tableBlocks(cs, 0, false));
   }
   const questions = c.questions.map(printQuestion);

@@ -1,0 +1,691 @@
+{
+ "subject": "ccea-economics",
+ "unit": "AS 1",
+ "kind": "mock",
+ "marks": 80,
+ "minutes": 90,
+ "plan": {
+  "title": "Markets and market failure: practice paper",
+  "instructions": [
+   "Answer all questions.",
+   "Read Source A before you answer question five.",
+   "You may use a calculator. Show your working.",
+   "Quality of written communication is assessed in question four part (b), question five parts (b) to (d), and question six."
+  ],
+  "caseStudies": [
+   {
+    "title": "Source A: Smoke over Carrickmoyle",
+    "body": [
+     "Carrickmoyle is an invented town of 31,000 people. All the figures and organisations in this source are invented.",
+     "Extract 1: The return of the stove, from a local newspaper",
+     "Ten years ago Hugh Laverty sold firewood from a trailer at the side of the road. Today he has three drying kilns, eleven employees and a waiting list. \"People used to buy a stove because it looked nice,\" he says. \"Then the oil bill doubled and they wanted one because it was cheap.\"",
+     "Most homes in Carrickmoyle are heated by oil, and only a third are connected to mains gas. When the price of heating oil jumped in the winter of 2022-23, households with a stove burned more logs, and hundreds of others had one fitted. Hugh could not keep up. Timber has to be bought from forests a year ahead, and it spends weeks in a kiln before it is dry enough to burn. \"I could have sold twice as much,\" he says. \"All I could do was put the price up.\"",
+     "Oil has become cheaper since then, but sales of logs have not gone back to where they were. Hugh thinks that people who have paid £2,400 for a stove are going to use it.",
+     "Extract 2: What the monitors show, from a report to the town council",
+     "Wood smoke contains very fine particles that can pass from the lungs into the blood. The council measures them at three sites. The hilltop estate, where most homes have gas, has hardly changed. The harbour and the old mill district lie in the valley, where smoke collects on still evenings.",
+     "The report estimates that smoke from stoves costs the town £1.9 million a year in health care and lost working days. Little of this falls on the households that own the stoves. In a survey, 71% of owners said that they had not known that their stove affected the air outside, and 44% admitted to burning damp or painted wood. The authors warn that the estimate of cost is uncertain, because traffic and factories also produce fine particles.",
+     "Extract 3: Three proposals, from the minutes of a council meeting",
+     "Councillors discussed what to do. The first proposal was a ban on stoves in the valley, backed by fines of up to £300. An environmental health officer pointed out that the council had four officers to cover the whole district and that smoke at night was hard to trace to one chimney.",
+     "The second was a charge of £15 on every crate of logs sold in the town. The money would pay for insulation in low-income homes. A councillor for the mill district objected. \"Half my constituents have a stove because they cannot afford the oil,\" she said. \"You would be taxing them for being poor. The rest will drive ten miles and fill the boot.\"",
+     "The third was a grant of £3,000 towards a heat pump, which gives off no smoke. A heat pump costs around £9,500 to install. The council has £600,000 to spend, so it could help 200 homes. There are about 4,300 stoves in the town. A health charity asked that any scheme should begin with free advice on dry wood and chimney sweeping, which it said would cut smoke \"for the price of a leaflet\"."
+    ],
+    "tables": [
+     {
+      "caption": "Table 1: Heating in Carrickmoyle, by winter",
+      "columns": [
+       "Winter",
+       "Price of heating oil (pence per litre)",
+       "Price of logs (£ per crate)",
+       "Crates of logs sold",
+       "Stoves fitted"
+      ],
+      "rows": [
+       [
+        "2021-22",
+        "60",
+        "80",
+        "12,000",
+        "410"
+       ],
+       [
+        "2022-23",
+        "96",
+        "104",
+        "16,800",
+        "655"
+       ],
+       [
+        "2023-24",
+        "84",
+        "100",
+        "16,200",
+        "520"
+       ],
+       [
+        "2024-25",
+        "72",
+        "92",
+        "15,000",
+        "340"
+       ]
+      ]
+     },
+     {
+      "caption": "Table 2: Fine particles in the air, January average (micrograms per cubic metre)",
+      "columns": [
+       "Site",
+       "2022",
+       "2025"
+      ],
+      "rows": [
+       [
+        "Harbour",
+        "11",
+        "17"
+       ],
+       [
+        "Old mill district",
+        "13",
+        "21"
+       ],
+       [
+        "Hilltop estate",
+        "8",
+        "9"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Scarcity, choice and opportunity cost",
+      "commandWord": "Calculate",
+      "focus": "Opportunity cost read from a production possibility schedule"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Market failure",
+      "commandWord": "Explain",
+      "focus": "Why a lighthouse is a public good and a gym is not"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Elasticity",
+      "commandWord": "Calculate",
+      "focus": "Income elasticity of demand from data"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Elasticity",
+      "commandWord": "Explain",
+      "focus": "Use of income elasticity by the bus company"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Labour markets",
+      "commandWord": "Calculate",
+      "focus": "Effect of a minimum wage on employment and total pay"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Labour markets",
+      "commandWord": "Explain",
+      "focus": "Effect of rising demand for care on wages"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Demand and supply",
+      "commandWord": "Using",
+      "focus": "Trends in oil price and log sales in Table 1"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Markets and equilibrium",
+      "commandWord": "Explain",
+      "focus": "Effect of dearer oil on the market for logs"
+     },
+     {
+      "label": "(c)",
+      "marks": 9,
+      "topic": "Market failure",
+      "commandWord": "Analyse",
+      "focus": "Wood smoke as a negative externality"
+     },
+     {
+      "label": "(d)",
+      "marks": 15,
+      "topic": "Government intervention",
+      "commandWord": "Evaluate",
+      "focus": "Which council proposal would best reduce wood smoke"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 20,
+      "topic": "Government intervention",
+      "commandWord": "Evaluate",
+      "focus": "Maximum rents compared with other ways to make housing affordable"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "The table shows the most that an invented workshop can make in a week with its present workers and machines.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the opportunity cost of each extra cabinet when output of cabinets rises from 20 to 40 a week, and when it rises from 60 to 80 a week. State what the results suggest about the resources used by the workshop.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "20 to 40 cabinets: 180 − 150 = 30 tables, or 1.5 tables per cabinet [1]",
+      "60 to 80 cabinets: 100 − 30 = 70 tables [1]",
+      "70 ÷ 20 = 3.5 tables per cabinet [1]",
+      "Opportunity cost rises, so resources are not equally suited to making both goods [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(180-150)/20",
+       "right": "1.5",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(100-30)/20",
+       "right": "3.5",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) From 20 to 40 cabinets, the workshop gives up 180 − 150 = 30 tables, which is 30 ÷ 20 = 1.5 tables per cabinet. From 60 to 80 cabinets, it gives up 100 − 30 = 70 tables, or 70 ÷ 20 = 3.5 per cabinet. The opportunity cost is rising. This suggests that the workers and machines are not equally good at making both products, and that those best suited to tables are the last to be moved.",
+   "tables": [
+    {
+     "caption": "Production possibilities per week",
+     "columns": [
+      "Cabinets",
+      "Tables"
+     ],
+     "rows": [
+      [
+       "0",
+       "200"
+      ],
+      [
+       "20",
+       "180"
+      ],
+      [
+       "40",
+       "150"
+      ],
+      [
+       "60",
+       "100"
+      ],
+      [
+       "80",
+       "30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why a lighthouse is usually described as a public good, but a leisure centre is not.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "A lighthouse is non-rival: one ship using the light does not leave less for others [1]",
+      "It is non-excludable: ships that do not pay cannot be stopped from seeing it [1]",
+      "A leisure centre can exclude people who do not pay [1]",
+      "It is rival when busy, as one person using a court or lane leaves less for others [1]",
+      "Accept a reference to the free rider problem in place of one point."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) A lighthouse is non-rival, because one ship using the light does not leave less of it for the next. It is also non-excludable, because a ship whose owner has not paid can still see it. Shipowners therefore have a reason to be free riders. A leisure centre can turn away people who have not paid at the door. It is also rival at busy times, because a badminton court that is in use cannot be used by anyone else."
+  },
+  {
+   "stem": "In an invented city, average income rises by 5%. The number of bus journeys falls by 4%. Fares do not change.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the income elasticity of demand for bus travel and state what type of good it is.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Explain one way in which the bus company could use this information when it plans for the next five years.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "−4 ÷ 5 [1]",
+      "= −0.8 [1]",
+      "Bus travel is an inferior good [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "-4/5",
+       "right": "-0.8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Incomes are expected to rise, so demand is likely to fall [1]",
+      "The company could reduce capacity or change the service to attract people with higher incomes [1]",
+      "Possible limit or detail, such as the figure being an estimate for the past, or 10% higher income meaning about 8% fewer journeys [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Income elasticity of demand = −4% ÷ 5% = −0.8. Demand falls as income rises, so bus travel is an inferior good.\n(b) If incomes grow by 10% over the five years, the figure suggests that journeys will fall by about 8%. The company may decide not to order new buses. It could also add faster services with wi-fi to appeal to commuters who can afford a car. It should be careful, as the figure is based on past behaviour."
+  },
+  {
+   "stem": "The table shows the labour market for kitchen staff in an invented city.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A minimum wage of £12 an hour is introduced. Calculate the change in the number of workers employed, the excess supply of labour and the change in the total amount paid in wages per hour.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "Explain, using a labour market diagram, why an ageing population is likely to raise the wages of care workers.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Employment falls from 700 to 600, a fall of 100 [1]",
+      "Excess supply = 850 − 600 [1]",
+      "= 250 workers [1]",
+      "Total pay before = 700 × £11 = £7,700, and after = 600 × £12 = £7,200 [1]",
+      "Fall of £500 an hour [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "850-600",
+       "right": "250",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "700*11-600*12",
+       "right": "500",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Diagram: wage rate on the vertical axis and quantity of labour on the horizontal axis; demand curve shifts right; higher equilibrium wage and employment.",
+      "Demand for labour is derived from demand for care, which rises as the number of older people grows.",
+      "At the old wage there is excess demand, so employers raise pay to attract and keep workers.",
+      "Size of the rise depends on elasticity of supply, which may be high in the long run because training is short.",
+      "A good answer may add that government sets many care budgets, which can hold wages down.",
+      "An answer with no diagram cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Clear and accurate explanation with a full chain of reasoning. Any diagram is correct, labelled and used. Economic terms are precise."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Sound understanding with some gaps in the reasoning or in the diagram."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Limited understanding. The answer is mostly descriptive and has little economic reasoning."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The equilibrium wage is £11, where 700 workers are employed. At £12, employers want only 600 workers, so employment falls by 100. Excess supply is 850 − 600 = 250 workers. Total pay falls from 700 × £11 = £7,700 to 600 × £12 = £7,200 an hour, a fall of £500.\n(b) The diagram has the wage rate on the vertical axis and the quantity of care workers on the horizontal axis. The demand curve for labour shifts to the right, from D1 to D2. The equilibrium wage rises from W1 to W2 and employment rises from Q1 to Q2.\nThe demand for labour is a derived demand. Employers do not want care workers for their own sake, but because people want care. As the number of older people grows, more care is needed and employers want more workers at every wage. At W1 there is now excess demand for workers. Homes with empty posts have to offer more pay, and this attracts people from jobs such as retail until the market reaches W2.\nWages will rise most if the supply of care workers is inelastic, which is likely where the work is demanding and few people live nearby.",
+   "tables": [
+    {
+     "caption": "Labour market for kitchen staff",
+     "columns": [
+      "Wage (£ per hour)",
+      "Workers demanded",
+      "Workers supplied"
+     ],
+     "rows": [
+      [
+       "10",
+       "800",
+       "550"
+      ],
+      [
+       "11",
+       "700",
+       "700"
+      ],
+      [
+       "12",
+       "600",
+       "850"
+      ],
+      [
+       "13",
+       "500",
+       "1,000"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Using Table 1, describe the changes in the price of heating oil and in the number of crates of logs sold between 2021-22 and 2024-25.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "Explain, using a demand and supply diagram, why the price of logs rose sharply in the winter of 2022-23.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "Analyse, using a diagram, why the free market for logs in Carrickmoyle is likely to lead to a misallocation of resources.",
+     "marks": 9,
+     "answerLines": 18
+    },
+    {
+     "label": "(d)",
+     "text": "Evaluate the three proposals made to the council for reducing smoke from stoves in the town.",
+     "marks": 15,
+     "answerLines": 30
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Oil price rises to a peak of 96p in 2022-23 [1]",
+      "This is a rise of 36p, or 60% [1]",
+      "Oil price then falls in each year, to 72p, which is still above its first value [1]",
+      "Sales of logs also peak in 2022-23, with a rise of 4,800 crates, or 40% [1]",
+      "Sales then fall more slowly, to 15,000, which is 25% above the first value [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(96-60)/60*100",
+       "right": "60",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(16800-12000)/12000*100",
+       "right": "40",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(15000-12000)/12000*100",
+       "right": "25",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(72-60)/60*100",
+       "right": "20",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Diagram: price and quantity of logs on the axes; demand shifts right; supply is steep; price rises from £80 to £104 and quantity from 12,000 to 16,800 crates.",
+      "Logs and heating oil are substitutes, so a rise in the oil price raises demand for logs.",
+      "More stoves were fitted, and logs are in joint demand with stoves.",
+      "Supply is inelastic in the short run: timber is bought a year ahead and dried for weeks.",
+      "Excess demand at £80 pushes the price up.",
+      "An answer with no diagram cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Clear and accurate explanation with a full chain of reasoning. Any diagram is correct, labelled and used. Economic terms are precise."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Sound understanding with some gaps in the reasoning or in the diagram."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Limited understanding. The answer is mostly descriptive and has little economic reasoning."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 9,
+     "guidance": [
+      "Diagram: marginal social benefit below marginal private benefit, or marginal social cost above marginal private cost; market quantity above the social optimum; welfare loss triangle labelled and pointing to the optimum.",
+      "Third parties bear health costs: £1.9 million a year in health care and lost working days.",
+      "Households consider only their own costs and benefits, so too many logs are burned.",
+      "Particles in the old mill district rose from 13 to 21, compared with 8 to 9 on the hilltop.",
+      "Information failure: 71% did not know about the effect on outside air, and 44% burn damp or painted wood.",
+      "Limits: traffic and factories also produce particles, so the size of the external cost is uncertain.",
+      "An answer with no diagram cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Thorough analysis that links theory to the source. Diagrams are accurate, fully labelled and explained in the text."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Reasonable analysis with some use of the source. Diagrams may have minor errors or little explanation."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic points with weak links to theory. Diagrams are missing or largely incorrect."
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 15,
+     "guidance": [
+      "Ban: could remove the external cost completely in the valley; certain in principle. Four officers cover the whole district and smoke at night is hard to trace, so few would be caught. Ignores the benefit of stoves; hardship for homes that cannot afford oil.",
+      "Charge of £15 a crate: about 16% of the price of £92; internalises some of the external cost; raises money for insulation, up to £225,000 if sales stayed at 15,000 crates. Demand may be inelastic as owners have already paid £2,400; regressive; buyers may go elsewhere; a flat charge does not separate dry wood from damp, and may push people to burn painted scrap.",
+      "Grant: removes smoke at the source; not regressive in principle. It would reach 200 of about 4,300 stoves, less than 5%; households must find £6,500, so it favours the better off; opportunity cost of £600,000.",
+      "Information: cheap; deals with the 71% and 44%; may not change behaviour by itself.",
+      "Judgement: a reasoned choice or combination, considering size of effect, fairness and government failure.",
+      "An answer that considers only one proposal cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "11–15",
+       "descriptor": "Developed analysis of more than one side, supported by the source. The evaluation weighs the evidence and leads to a justified conclusion."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "Some analysis on more than one side with limited evaluation, or a well-developed answer on one side only."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "A few relevant points with little analysis and no real evaluation."
+      }
+     ],
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "15*15000",
+       "right": "225000",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "9500-3000",
+       "right": "6500",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "3000*200",
+       "right": "600000",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The price of heating oil rose by 60% in one year, from 60p to a peak of 96p a litre in 2022-23. It then fell in each of the next two years, to 72p, but was still 20% higher than at the start. Sales of logs moved in the same direction. They rose by 40%, from 12,000 to 16,800 crates, and then fell to 15,000. They ended 25% above their first value, so they fell back by less than the oil price did.\n(b) The diagram shows the market for logs. Demand shifts to the right, from D1 to D2, along a steep supply curve. The price rises from £80 to £104 a crate and the quantity from 12,000 to 16,800 crates.\nLogs and heating oil are substitutes for a household that has both. When oil rose from 60p to 96p a litre, these households burned more logs. In the same winter 655 stoves were fitted. Stoves and logs are in joint demand, so this raised demand for logs even more.\nSupply could not respond quickly. Hugh Laverty buys timber a year ahead and dries it in a kiln for weeks, so supply is price inelastic in the short run. At the old price of £80 there was excess demand, which he met by raising the price. If supply had been elastic, there would have been a bigger rise in sales and a smaller rise in price.\n(c) Burning logs creates a negative externality in consumption. The household that owns the stove enjoys the heat, but its neighbours breathe the smoke. The council's report puts the cost at £1.9 million a year in health care and lost working days, and little of this is paid by the owners.\nThe diagram has price on the vertical axis and the quantity of logs on the horizontal axis. Marginal social benefit lies below marginal private benefit, and the gap between them is the external cost to neighbours. Households buy logs up to the point where their private benefit equals the price, at Q1. The best quantity for society is Q2, where marginal social benefit equals marginal social cost. As Q1 is greater than Q2, too many logs are burned. The triangle between the two curves from Q2 to Q1 shows the welfare loss, because the cost to society of each of these crates is greater than its benefit.\nThe harm is not spread evenly. In the old mill district, where smoke collects, particles rose from 13 to 21 micrograms, while the figure for the hilltop estate rose only from 8 to 9.\nInformation failure makes the problem worse. In the survey, 71% of owners did not know that their stove affected the air outside, and 44% burned damp or painted wood. Even people who care about their neighbours will therefore burn more than they should. The exact size of the welfare loss is hard to know, because traffic and factories also add to the particles.\n(d) A ban in the valley looks the most certain way to remove the external cost, and it aims at the area where the smoke collects. A law works only if people expect to be caught, however. The council has four officers for the whole district, and smoke at night is hard to trace to one chimney. A ban also takes no account of the benefit of a stove to a family that cannot afford oil. There is a real risk of government failure, with high costs of enforcement and little change in the air.\nA charge of £15 would raise the price of a crate by about 16%, from £92 to £107. In theory this moves the private cost closer to the social cost, and people can still choose to burn wood if they value it enough. If sales stayed at 15,000 crates, it would raise £225,000 for insulation, which would reduce the need for heating. The effect on smoke may be small, because owners who have paid £2,400 for a stove are likely to have inelastic demand. It is also regressive, as many people in the mill district have a stove because they are poor, and some buyers would drive out of town. The most serious problem is that the charge falls on dry logs. A family that burns painted scrap pays nothing and causes more harm.\nThe grant removes smoke altogether from the homes that take part. The figures show its weakness. The £600,000 would pay for 200 homes, which is fewer than 5% of the 4,300 stoves. Each household would still have to find £6,500, so the money would go to people who are already comfortable. The same sum might do more if it were spent on insulation.\nNone of the three deals with the cause that seems easiest to put right. If 44% of owners burn damp or painted wood and 71% did not know about the effect, advice and a rule on the sale of damp wood would cost little and could reduce smoke quickly.\nOverall, I think that the charge is the best of the three, provided that it is combined with free advice and that the money goes to low-income homes in the valley. It changes incentives for every stove owner, not just for 200 of them, and it does not depend on catching people at night. It should be set lower for certified dry wood. This judgement depends on how elastic demand is, so the council should check sales and particle readings after one winter before it raises the charge or considers a ban."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Evaluate the view that a maximum price on rents is the best way to make housing affordable.",
+     "marks": 20,
+     "answerLines": 40
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 20,
+     "guidance": [
+      "Theory: a maximum rent set below equilibrium; diagram with rent and quantity, excess demand shown.",
+      "For: lower rents for existing tenants; transfers surplus from landlords to tenants; limits the market power of landlords; quick; no direct cost to government; supply is inelastic in the short run, so the shortage may be small at first.",
+      "Against: excess demand; waiting lists, favouritism and illegal payments; landlords sell or cut repairs; supply is more elastic in the long run, so the shortage grows; tenants stay put, which reduces movement of labour; benefits are not targeted at the poor.",
+      "Alternatives: subsidies to builders; social housing; housing benefit; reform of planning rules. Each has a cost: taxes, time, higher rents if supply is inelastic, or loss of green space.",
+      "Judgement: depends on elasticity of supply, how far below equilibrium the limit is set, time period, and rules that go with it.",
+      "Accept relevant examples, labelled as such. An answer that considers only maximum prices cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "15–20",
+       "descriptor": "Thorough knowledge of theory, applied with relevant examples and accurate diagrams. The evaluation is sustained and reaches a justified judgement on the claim."
+      },
+      {
+       "level": "Level 2",
+       "marks": "8–14",
+       "descriptor": "Good knowledge with some analysis. The evaluation is present but may be brief, one-sided or not tied to the claim."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–7",
+       "descriptor": "Limited knowledge. The points are general, with little analysis or evaluation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A maximum price is a legal limit on what a seller may charge. It has an effect only if it is set below the equilibrium. In a diagram of the rental market, with rent on the vertical axis and the number of homes on the horizontal axis, a limit at Rmax lies below the equilibrium rent Re. The quantity demanded rises to Qd and the quantity supplied falls to Qs, so there is excess demand of Qd − Qs.\nThere is a real case for such a limit. Housing is a necessity, and a tenant with children at a local school cannot easily leave when the rent goes up. This gives landlords some market power. A limit protects these tenants at once, whereas a new housing estate takes years to plan and build. In the short run, the supply of homes is very inelastic because the buildings already exist. The shortage may therefore be small, and the main effect is to move surplus from landlords to tenants. It also costs the government little.\nThe problems grow over time. In the long run, landlords can sell to people who want to live in the property, let it to tourists or simply invest in something else. Supply becomes more elastic and the shortage gets wider. A landlord with twenty applicants for one flat has no need to repair the boiler, so quality may fall. Homes still have to be rationed in some way. If price does not do it, then waiting lists, personal contacts or illegal payments will. Those who already have a tenancy gain, but a young person arriving in the city for a job may find nothing at all. This also harms the labour market, because tenants with a cheap rent are unwilling to move.\nA maximum rent is poorly targeted too. It helps a well-paid tenant as much as a poor one. Housing benefit can be directed at people with low incomes and does not discourage landlords. Its weakness is that it raises demand. If supply is inelastic, a large part of the benefit ends up as higher rent.\nThe alternative is to deal with the cause, which is usually a lack of homes. Subsidies to builders, more social housing or simpler planning rules shift supply to the right, so rents fall and the number of homes rises. In terms of the diagram, this is the opposite of what a maximum price does to quantity. The drawbacks are the cost to taxpayers, the opportunity cost of spending less on health or education, the loss of land and above all the time needed.\nThe view is therefore hard to accept as it stands. A maximum price treats high rents as the problem, when they are more often a sign that there are too few homes. It may be justified for a short time, for example when a sudden rise in population pushes up rents faster than anyone can build. The limit should then be close to the market rent, with rules on repairs and an exemption for new homes, so that builders are not discouraged. The best way to make housing affordable for good is to increase supply, with benefits for those on low incomes while the homes are built. How quickly supply can respond is the key question. The more elastic it is, the weaker the case for a maximum price becomes."
+  }
+ ]
+}
