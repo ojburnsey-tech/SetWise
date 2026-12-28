@@ -247,7 +247,7 @@ export const FURTHER_MATHEMATICS = subject({
   style: "maths",
   objectives: MATHS_OBJECTIVES,
   commands: MATHS_COMMANDS,
-  rules: ["Take g = 9.8 m s⁻² in mechanics. Supply any statistical table values needed. Write matrices row by row in square brackets."],
+  rules: ["Take g = 9.8 m s⁻² in mechanics. Supply any statistical table values needed. Set each matrix and column vector out as an equation, and refer to it by its letter in the question."],
   units: [
     unit("AS 1", "Pure Mathematics", "AS", [90, 100], "3,2|4,4,7|3,3|3,6,5|7,7|6,5,7|9,4,1|10,4", {
       "Roots of polynomials": "Relationships between roots and coefficients; related equations.",

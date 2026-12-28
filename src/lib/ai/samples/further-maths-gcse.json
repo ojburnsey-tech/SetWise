@@ -1,0 +1,1355 @@
+{
+ "subject": "ccea-gcse-further-mathematics",
+ "unit": "Unit 1",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 120,
+ "plan": {
+  "title": "Pure mathematics: practice paper",
+  "instructions": [
+   "Answer all questions.",
+   "Show clearly the full development of your answers.",
+   "You may use a calculator.",
+   "Give answers to 3 significant figures where they are not exact, unless the question says otherwise."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Matrices",
+      "commandWord": "Work",
+      "focus": "Linear combination of two matrices"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Matrices",
+      "commandWord": "Work",
+      "focus": "Product of two matrices"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Trigonometry",
+      "commandWord": "Write",
+      "focus": "Maximum point of a sine curve"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Trigonometry",
+      "commandWord": "Solve",
+      "focus": "Solving a simple sine equation"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Trigonometry",
+      "commandWord": "Solve",
+      "focus": "Solving a sine equation in 2x"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Algebraic fractions and manipulation",
+      "commandWord": "Express",
+      "focus": "Completing the square"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Algebraic fractions and manipulation",
+      "commandWord": "Hence",
+      "focus": "Minimum value from the completed square"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Algebraic fractions and manipulation",
+      "commandWord": "Simplify",
+      "focus": "Division of two algebraic fractions"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Simultaneous equations and inequalities",
+      "commandWord": "Factorise",
+      "focus": "Factorising a quadratic"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Simultaneous equations and inequalities",
+      "commandWord": "Solve",
+      "focus": "Solving a quadratic inequality"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Integration",
+      "commandWord": "Find",
+      "focus": "Area under a curve between two values"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 7,
+      "topic": "Simultaneous equations and inequalities",
+      "commandWord": "Solve",
+      "focus": "Three equations in three unknowns"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Trigonometry",
+      "commandWord": "Show",
+      "focus": "Angle between two legs of a journey"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Trigonometry",
+      "commandWord": "Calculate",
+      "focus": "Area of a triangle from two sides and an angle"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Trigonometry",
+      "commandWord": "Calculate",
+      "focus": "Third side by the cosine rule"
+     },
+     {
+      "label": "(d)",
+      "marks": 5,
+      "topic": "Trigonometry",
+      "commandWord": "Find",
+      "focus": "Bearing by the sine rule"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Logarithms",
+      "commandWord": "Solve",
+      "focus": "Logarithmic equation that leads to a quadratic"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Logarithms",
+      "commandWord": "Solve",
+      "focus": "Indicial equation by taking logarithms"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Logarithms",
+      "commandWord": "Complete",
+      "focus": "Completing a table of logarithms"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Logarithms",
+      "commandWord": "Plot",
+      "focus": "Plotting log y against log x"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Logarithms",
+      "commandWord": "Explain",
+      "focus": "Why a straight line supports the model"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Logarithms",
+      "commandWord": "Use",
+      "focus": "Finding constants from the gradient and intercept"
+     }
+    ]
+   },
+   {
+    "number": 11,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Matrices",
+      "commandWord": "Find",
+      "focus": "Determinant of a 2 × 2 matrix"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Matrices",
+      "commandWord": "Write",
+      "focus": "Inverse of a 2 × 2 matrix"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Matrices",
+      "commandWord": "Use",
+      "focus": "Simultaneous equations by a matrix method"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Matrices",
+      "commandWord": "Find",
+      "focus": "Value for which a matrix has no inverse"
+     }
+    ]
+   },
+   {
+    "number": 12,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Differentiation",
+      "commandWord": "Find",
+      "focus": "Derivative of a cubic"
+     },
+     {
+      "label": "(b)",
+      "marks": 8,
+      "topic": "Differentiation",
+      "commandWord": "Find",
+      "focus": "Coordinates and nature of turning points"
+     }
+    ]
+   },
+   {
+    "number": 13,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Differentiation",
+      "commandWord": "Find",
+      "focus": "Derivative with a negative power"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Differentiation",
+      "commandWord": "Find",
+      "focus": "Equation of a normal to a curve"
+     }
+    ]
+   },
+   {
+    "number": 14,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 7,
+      "topic": "Differentiation",
+      "commandWord": "Find",
+      "focus": "Optimisation of the surface area of an open tank"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Differentiation",
+      "commandWord": "Find",
+      "focus": "Confirming a minimum and stating its value"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "The matrices A and B are given.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Work out 2A − B.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Work out AB.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "2A = [6, −2; 4, 8] [1]",
+      "2A − B = [5, −7; 6, 8] [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*(-1)-5",
+       "right": "-7",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "At least two correct entries, such as 3 × 1 + (−1) × (−2) = 5 [1]",
+      "AB = [5, 15; −6, 10] [1]",
+      "Do not credit BA, which is [13, 19; −6, 2]."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*1+4*(-2)",
+       "right": "-6",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 2A has rows 6, −2 and 4, 8. Subtracting B gives 6 − 1 = 5, −2 − 5 = −7, 4 − (−2) = 6 and 8 − 0 = 8. The answer has rows 5, −7 and 6, 8.\n(b) Top row: 3 × 1 + (−1) × (−2) = 5 and 3 × 5 + (−1) × 0 = 15. Bottom row: 2 × 1 + 4 × (−2) = −6 and 2 × 5 + 4 × 0 = 10. The answer has rows 5, 15 and −6, 10.",
+   "figures": {
+    "equations": [
+     "A = [3, −1; 2, 4]",
+     "B = [1, 5; −2, 0]"
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write down the coordinates of the maximum point of the curve y = 3 sin x for 0° ≤ x ≤ 360°.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Solve the equation 3 sin x = 1.5 for 0° ≤ x ≤ 360°.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Solve the equation 3 sin 2x = 1.5 for 0° ≤ x ≤ 180°.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "(90°, 3) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "sin x = 0.5, so x = 30° [1]",
+      "x = 180° − 30° = 150° [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "180-30",
+       "right": "150",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Uses 2x = 30° or 2x = 150°, from 0° ≤ 2x ≤ 360° [1]",
+      "x = 15° [1]",
+      "x = 75° [1]",
+      "Deduct a mark for extra solutions inside the range."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "150/2",
+       "right": "75",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) (90°, 3)\n(b) sin x = 0.5, so x = 30° or x = 180° − 30° = 150°.\n(c) The range for 2x is 0° to 360°. From part (b), 2x = 30° or 2x = 150°, so x = 15° or x = 75°."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Express x² − 8x + 21 in the form (x − a)² + b.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Hence write down the minimum value of x² − 8x + 21, and the value of x at which it occurs.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "(x − 4)² [1]",
+      "(x − 4)² + 5 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "x^2-8*x+21",
+       "right": "(x-4)^2+5",
+       "variable": "x"
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Minimum value 5 [1]",
+      "x = 4 [1]",
+      "Follow through from part (a)."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) (x − 4)² = x² − 8x + 16, and 21 − 16 = 5, so the expression is (x − 4)² + 5.\n(b) A square is never negative, so the minimum value is 5. It occurs when x = 4."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Simplify the expression shown as fully as possible.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Factorises 2x² − x − 15 as (2x + 5)(x − 3) [1]",
+      "Factorises x² − 9 as (x + 3)(x − 3) [1]",
+      "Factorises 4x + 10 as 2(2x + 5) and x² + 3x as x(x + 3) [1]",
+      "Multiplies by the reciprocal of the second fraction [1]",
+      "x/2 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(2*x^2-x-15)/(x^2-9)/((4*x+10)/(x^2+3*x))",
+       "right": "x/2",
+       "variable": "x"
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Factorise each part: 2x² − x − 15 = (2x + 5)(x − 3), x² − 9 = (x + 3)(x − 3), 4x + 10 = 2(2x + 5) and x² + 3x = x(x + 3).\nThe first fraction becomes (2x + 5)/(x + 3). Multiply by the reciprocal of the second, x(x + 3)/(2(2x + 5)). The factors 2x + 5 and x + 3 cancel, which leaves x/2.",
+   "figures": {
+    "equations": [
+     "(2x² − x − 15)/(x² − 9) ÷ (4x + 10)/(x² + 3x)"
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Factorise 2x² − 5x − 12.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Hence solve the inequality 2x² − 5x − 12 ≤ 0. Show how you decided on your answer.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Brackets that give two of the three terms [1]",
+      "(2x + 3)(x − 4) [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*x^2-5*x-12",
+       "right": "(2*x+3)*(x-4)",
+       "variable": "x"
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Critical value −1.5 [1]",
+      "Critical value 4 [1]",
+      "Sketch of the curve, or a test value such as x = 0 [1]",
+      "−1.5 ≤ x ≤ 4 [1]",
+      "Do not credit two separate inequalities joined by \"or\"."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*(-1.5)*(-1.5)-5*(-1.5)-12",
+       "right": "0",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "2*4*4-5*4-12",
+       "right": "0",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 2x² − 5x − 12 = (2x + 3)(x − 4)\n(b) The critical values are x = −1.5 and x = 4. When x = 0 the expression is −12, which is less than 0, so the values between the critical values satisfy the inequality. The solution is −1.5 ≤ x ≤ 4."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The equation of a curve is shown. Find the area between the curve, the x-axis and the lines x = 1 and x = 2.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Integrates 6x² to 2x³ [1]",
+      "Integrates −4/x² to +4/x [1]",
+      "Substitutes both limits and subtracts: (16 + 2) − (2 + 4) [1]",
+      "12 square units [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "derivative",
+       "left": "2*x^3+4/x",
+       "right": "6*x^2-4/x^2",
+       "variable": "x"
+      },
+      {
+       "kind": "equal",
+       "left": "(16+2)-(2+4)",
+       "right": "12",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The integral of 6x² − 4x^(−2) is 2x³ + 4x^(−1).\nAt x = 2 it is 16 + 2 = 18, and at x = 1 it is 2 + 4 = 6.\nThe area is 18 − 6 = 12 square units.",
+   "figures": {
+    "equations": [
+     "y = 6x² − 4/x²"
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Solve these simultaneous equations. You must show each stage of your working.\n2x + y + z = 7\nx − 3y + 2z = 10\n3x + 2y − z = 5",
+     "marks": 7,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 7,
+     "guidance": [
+      "Eliminates one unknown from a pair of equations, such as 5x + 3y = 12 from the first and third [1]",
+      "Correct first equation in two unknowns [1]",
+      "Eliminates the same unknown from another pair, such as 7x + y = 20 [1]",
+      "Correct second equation in two unknowns [1]",
+      "x = 3 [1]",
+      "y = −1 [1]",
+      "z = 2 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*3+(-1)+2",
+       "right": "7",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "3-3*(-1)+2*2",
+       "right": "10",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "3*3+2*(-1)-2",
+       "right": "5",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Add the first and third equations: 5x + 3y = 12.\nDouble the third equation and add the second: 6x + 4y − 2z = 10, so 7x + y = 20.\nFrom this, y = 20 − 7x. Substitute: 5x + 3(20 − 7x) = 12, so 60 − 16x = 12 and x = 3.\nThen y = 20 − 21 = −1.\nFrom the first equation, z = 7 − 6 + 1 = 2.\nCheck in the second: 3 + 3 + 4 = 10."
+  },
+  {
+   "stem": "A boat leaves harbour H and sails 12 km on a bearing of 040° to a buoy A. It then sails 9 km on a bearing of 110° to a buoy B.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Show that angle HAB is 110°.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the area of triangle HAB.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the distance HB.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "The boat returns directly from B to H. Find the bearing on which it must sail, to the nearest degree.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The bearing of H from A is 220°, and 220° − 110° = 110° [1]",
+      "Accept an argument with parallel north lines."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "½ × 12 × 9 × sin 110° [1]",
+      "50.7 km² [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.5*12*9",
+       "right": "54",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "HB² = 12² + 9² − 2 × 12 × 9 × cos 110° [1]",
+      "HB² = 298.87… [1]",
+      "HB = 17.3 km [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "12*12+9*9",
+       "right": "225",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 5,
+     "guidance": [
+      "Sine rule with correct pairs: sin H ÷ 9 = sin 110° ÷ 17.288 [1]",
+      "sin H = 0.489… [1]",
+      "Angle AHB = 29.3° [1]",
+      "Bearing of B from H = 40° + 29.3° = 69.3° [1]",
+      "Bearing of H from B = 69.3° + 180° = 249° [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "40+29.3+180",
+       "right": "249.3",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The bearing of H from A is 40° + 180° = 220°. The bearing of B from A is 110°, so angle HAB = 220° − 110° = 110°.\n(b) Area = ½ × 12 × 9 × sin 110° = 50.7 km².\n(c) HB² = 12² + 9² − 2 × 12 × 9 × cos 110° = 298.87…, so HB = 17.3 km.\n(d) sin H ÷ 9 = sin 110° ÷ 17.288, so sin H = 0.489… and angle AHB = 29.3°.\nThe bearing of B from H is 40° + 29.3° = 69.3°.\nThe boat must sail on a bearing of 69.3° + 180° = 249.3°, which is 249° to the nearest degree.",
+   "figures": {
+    "drawings": [
+     {
+      "title": "Route of the boat",
+      "accurate": false,
+      "points": [
+       {
+        "name": "H",
+        "x": 0,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "A",
+        "x": 7.71,
+        "y": 9.19,
+        "labelled": true
+       },
+       {
+        "name": "B",
+        "x": 16.17,
+        "y": 6.11,
+        "labelled": true
+       }
+      ],
+      "lines": [
+       {
+        "from": "H",
+        "to": "A",
+        "label": "12 km",
+        "style": "solid"
+       },
+       {
+        "from": "A",
+        "to": "B",
+        "label": "9 km",
+        "style": "solid"
+       },
+       {
+        "from": "H",
+        "to": "B",
+        "label": "",
+        "style": "dashed"
+       }
+      ],
+      "circles": [],
+      "arcs": [],
+      "angles": [],
+      "shaded": [],
+      "notes": []
+     }
+    ]
+   }
+  },
+  {
+   "stem": "The equation shown below is used in part (b).",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Solve the equation log₁₀ x + log₁₀ (x + 3) = 1.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Solve the equation shown. Give your answer to 3 decimal places.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Uses the addition law: log₁₀ (x(x + 3)) [1]",
+      "x(x + 3) = 10 [1]",
+      "x² + 3x − 10 = 0 [1]",
+      "(x + 5)(x − 2) = 0 [1]",
+      "x = 2 [1]",
+      "Rejects x = −5, because the logarithm of a negative number is not defined [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*(2+3)",
+       "right": "10",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Takes logarithms of both sides [1]",
+      "(2x − 1) log 3 = log 20 [1]",
+      "2x − 1 = 2.7268… [1]",
+      "x = 1.863 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(ln(20)/ln(3)+1)/2",
+       "right": "1.863",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) log₁₀ (x(x + 3)) = 1, so x(x + 3) = 10.\nx² + 3x − 10 = 0, which factorises to (x + 5)(x − 2) = 0.\nx = −5 is rejected, because log₁₀ (−5) is not defined. The solution is x = 2.\n(b) (2x − 1) log 3 = log 20, so 2x − 1 = 1.30103 ÷ 0.47712 = 2.7268….\n2x = 3.7268…, so x = 1.863.",
+   "figures": {
+    "equations": [
+     "3^(2x − 1) = 20"
+    ]
+   }
+  },
+  {
+   "stem": "A scientist believes that two quantities are connected by the model y = axⁿ, where a and n are constants. The results of an experiment are shown.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Complete the table by finding the values of P and Q, correct to 3 decimal places.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Plot log₁₀ y against log₁₀ x on the grid and draw the line of best fit.",
+     "marks": 2,
+     "answerLines": 0
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why your graph supports the model y = axⁿ.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Use your graph to estimate the values of n and a.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "P = 0.602 [1]",
+      "Q = 1.644 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "ln(4)/ln(10)",
+       "right": "0.602",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "All four points plotted correctly, within half a small square [1]",
+      "Straight line of best fit drawn with a ruler [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "log₁₀ y = n log₁₀ x + log₁₀ a, which has the form of a straight line [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Gradient from two points on the line, such as (1.832 − 0.929) ÷ (0.903 − 0.301) [1]",
+      "n = 1.5, accept 1.45 to 1.55 [1]",
+      "Intercept 0.48, so a = 10^0.48 = 3.0, accept 2.8 to 3.2 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(1.832-0.929)/(0.903-0.301)",
+       "right": "1.5",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) P = log₁₀ 4 = 0.602 and Q = log₁₀ 44.1 = 1.644.\n(b) The points (0.301, 0.929), (0.602, 1.380), (0.778, 1.644) and (0.903, 1.832) are plotted and joined by one straight line.\n(c) Taking logarithms gives log₁₀ y = n log₁₀ x + log₁₀ a. This is the equation of a straight line, and the points lie on one.\n(d) n is the gradient: (1.832 − 0.929) ÷ (0.903 − 0.301) = 0.903 ÷ 0.602 = 1.5.\nThe intercept is about 0.48, so a = 10^0.48 = 3.0.",
+   "tables": [
+    {
+     "caption": "Results",
+     "columns": [
+      "x",
+      "2",
+      "4",
+      "6",
+      "8"
+     ],
+     "rows": [
+      [
+       "y",
+       "8.5",
+       "24.0",
+       "44.1",
+       "67.9"
+      ],
+      [
+       "log₁₀ x",
+       "0.301",
+       "P",
+       "0.778",
+       "0.903"
+      ],
+      [
+       "log₁₀ y",
+       "0.929",
+       "1.380",
+       "Q",
+       "1.832"
+      ]
+     ]
+    }
+   ],
+   "figures": {
+    "graphs": [
+     {
+      "title": "Grid for part (b)",
+      "x": {
+       "label": "log₁₀ x",
+       "min": 0,
+       "max": 1,
+       "step": 0.1
+      },
+      "y": {
+       "label": "log₁₀ y",
+       "min": 0,
+       "max": 2,
+       "step": 0.2
+      },
+      "series": []
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the determinant of M.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Write down the inverse of M.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Use your answer to part (b) to solve the simultaneous equations 4x + 3y = −1 and 2x + 5y = −11. No marks will be given for any other method.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "The matrix N has no inverse. Find the value of k.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "4 × 5 − 3 × 2 = 14 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "4*5-3*2",
+       "right": "14",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Swaps 4 and 5 and changes the signs of 3 and 2 [1]",
+      "(1/14)[5, −3; −2, 4] [1]",
+      "Follow through from the determinant."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Writes the equations as M multiplied by the column x, y [1]",
+      "Multiplies the column −1, −11 on the left by the inverse of M [1]",
+      "x = (−5 + 33) ÷ 14 = 2 [1]",
+      "y = (2 − 44) ÷ 14 = −3 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(5*(-1)+(-3)*(-11))/14",
+       "right": "2",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "((-2)*(-1)+4*(-11))/14",
+       "right": "-3",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "3k − 12 = 0, so k = 4 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3*4-6*2",
+       "right": "0",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 4 × 5 − 3 × 2 = 14\n(b) The inverse is one fourteenth of the matrix with rows 5, −3 and −2, 4.\n(c) M multiplied by the column x, y is equal to the column −1, −11. Multiply both sides on the left by the inverse of M.\nx = (5 × (−1) + (−3) × (−11)) ÷ 14 = 28 ÷ 14 = 2.\ny = ((−2) × (−1) + 4 × (−11)) ÷ 14 = −42 ÷ 14 = −3.\n(d) The determinant must be 0, so 3k − 12 = 0 and k = 4.",
+   "figures": {
+    "equations": [
+     "M = [4, 3; 2, 5]",
+     "N = [k, 6; 2, 3]"
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A curve has the equation y = x³ − 6x² + 9x + 2. Find dy/dx.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Find the coordinates of the turning points of the curve, and determine whether each is a maximum or a minimum.",
+     "marks": 8,
+     "answerLines": 16
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Two terms correct [1]",
+      "3x² − 12x + 9 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "derivative",
+       "left": "x^3-6*x^2+9*x+2",
+       "right": "3*x^2-12*x+9",
+       "variable": "x"
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 8,
+     "guidance": [
+      "Sets dy/dx = 0 [1]",
+      "(x − 1)(x − 3) = 0 [1]",
+      "x = 1 and x = 3 [1]",
+      "(1, 6) [1]",
+      "(3, 2) [1]",
+      "Second derivative 6x − 12, or tests the gradient on each side [1]",
+      "At x = 1 the second derivative is −6, so (1, 6) is a maximum [1]",
+      "At x = 3 the second derivative is 6, so (3, 2) is a minimum [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1-6+9+2",
+       "right": "6",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "27-54+27+2",
+       "right": "2",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) dy/dx = 3x² − 12x + 9\n(b) At a turning point 3x² − 12x + 9 = 0, so x² − 4x + 3 = 0 and (x − 1)(x − 3) = 0. This gives x = 1 or x = 3.\nWhen x = 1, y = 1 − 6 + 9 + 2 = 6. When x = 3, y = 27 − 54 + 27 + 2 = 2.\nThe second derivative is 6x − 12. At x = 1 it is −6, which is negative, so (1, 6) is a maximum. At x = 3 it is 6, which is positive, so (3, 2) is a minimum."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A curve has the equation y = x² + 8/x. Find dy/dx.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Find the equation of the normal to the curve at the point where x = 1. Give your answer in the form ax + by + c = 0, where a, b and c are integers.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "2x [1]",
+      "−8/x² [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "derivative",
+       "left": "x^2+8/x",
+       "right": "2*x-8/x^2",
+       "variable": "x"
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "When x = 1, y = 9 [1]",
+      "Gradient of the tangent = 2 − 8 = −6 [1]",
+      "Gradient of the normal = 1/6 [1]",
+      "y − 9 = (1/6)(x − 1) [1]",
+      "x − 6y + 53 = 0 [1]",
+      "The equation of the tangent, 6x + y − 15 = 0, earns at most 3 marks."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1-6*9+53",
+       "right": "0",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) y = x² + 8x^(−1), so dy/dx = 2x − 8/x².\n(b) When x = 1, y = 1 + 8 = 9 and dy/dx = 2 − 8 = −6. The gradient of the normal is 1/6.\ny − 9 = (1/6)(x − 1), so 6y − 54 = x − 1 and x − 6y + 53 = 0."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "An open tank has a square base of side x cm and vertical sides. Its volume is 4000 cm³. Find the value of x that gives the smallest surface area. You must use calculus.",
+     "marks": 7,
+     "answerLines": 14
+    },
+    {
+     "label": "(b)",
+     "text": "Find the surface area for this value of x, and use the second derivative to confirm that it is a minimum.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 7,
+     "guidance": [
+      "Height = 4000/x² [1]",
+      "Surface area S = x² + 4x × height [1]",
+      "S = x² + 16000/x [1]",
+      "Differentiates x² to 2x [1]",
+      "Differentiates 16000/x to −16000/x² [1]",
+      "Sets dS/dx = 0, so 2x³ = 16000 [1]",
+      "x = 20 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "derivative",
+       "left": "x^2+16000/x",
+       "right": "2*x-16000/x^2",
+       "variable": "x"
+      },
+      {
+       "kind": "equal",
+       "left": "2*20-16000/(20*20)",
+       "right": "0",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Second derivative = 2 + 32000/x³ [1]",
+      "At x = 20 it is 6, which is positive, so the area is a minimum [1]",
+      "S = 400 + 800 = 1200 cm² [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2+32000/8000",
+       "right": "6",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "20*20+16000/20",
+       "right": "1200",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The height is 4000/x². The base has area x² and each of the four sides has area x × 4000/x² = 4000/x.\nS = x² + 16000/x, so dS/dx = 2x − 16000/x².\nAt the smallest area 2x − 16000/x² = 0, so 2x³ = 16000, x³ = 8000 and x = 20.\n(b) The second derivative is 2 + 32000/x³. At x = 20 this is 2 + 4 = 6, which is positive, so the area is a minimum. S = 20² + 16000 ÷ 20 = 400 + 800 = 1200 cm²."
+  }
+ ]
+}

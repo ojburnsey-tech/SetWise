@@ -2,7 +2,7 @@ import { figureArt, figureTitle, figuresOf, type Figure } from "@/lib/figures";
 import { codeLines, listingTitle, printTables, type Exhibits, type DataTable, type Listing, type PaperContent } from "@/lib/papers/types";
 import { command, guide } from "./highlighter/ink";
 import type { DesignId } from "./index";
-import { clip, columnWeights, narrowEnough, numeric, paragraphs, plainLabel, printQuestion, quoted, schemeEntry, splitCredit, type PrintPart } from "./kit";
+import { clip, columnWeights, narrowEnough, numberColumns, paragraphs, plainLabel, printQuestion, quoted, schemeEntry, splitCredit, type PrintPart } from "./kit";
 
 const SPECIAL: Record<string, string> = { "\\": "\\textbackslash{}", "{": "\\{", "}": "\\}", $: "\\$", "&": "\\&", "#": "\\#", _: "\\_", "%": "\\%", "^": "\\textasciicircum{}", "~": "\\textasciitilde{}" };
 
@@ -20,7 +20,8 @@ function table(data: DataTable, id: DesignId) {
   const most = ROWS[id] ?? 22;
   const weights = columnWeights(data);
   const smallest = Math.min(...weights);
-  const spec = data.columns.map((_, i) => `X[${(weights[i] / smallest).toFixed(1)},${i > 0 && data.rows.every((row) => numeric(row[i] ?? "")) ? "r" : "l"}]`).join("");
+  const right = numberColumns(data);
+  const spec = data.columns.map((_, i) => `X[${(weights[i] / smallest).toFixed(1)},${right[i] ? "r" : "l"}]`).join("");
   const row = (cells: string[]) => `  ${data.columns.map((_, i) => cell(cells[i] ?? "")).join(" & ")} \\\\`;
   const groups = Array.from({ length: Math.max(1, Math.ceil(data.rows.length / most)) }, (_, i) => data.rows.slice(i * most, (i + 1) * most));
   return groups.map((rows, i) => [

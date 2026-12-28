@@ -58,6 +58,7 @@ describe("answer room", () => {
   it("gives working space to maths sums only", () => {
     expect(answerRoom("GCSE Mathematics", "Calculate the area.")).toBe("working");
     expect(answerRoom("GCSE Mathematics", "Show that x = 4.")).toBe("proof");
+    expect(answerRoom("GCSE Mathematics", "Sketch the curve y = x².")).toBe("proof");
     expect(answerRoom("GCSE Mathematics", "Explain why the mean is misleading.")).toBe("lines");
     expect(answerRoom("Business Studies", "Calculate the profit.")).toBe("lines");
   });

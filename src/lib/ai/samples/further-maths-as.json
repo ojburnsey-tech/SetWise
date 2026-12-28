@@ -1,0 +1,890 @@
+{
+ "subject": "ccea-further-mathematics",
+ "unit": "AS 1",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 90,
+ "plan": {
+  "title": "Further pure mathematics: practice paper",
+  "instructions": [
+   "Answer all questions.",
+   "Show clearly the full development of your answers.",
+   "You may use a calculator, but answers without working may not gain full credit."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Matrices",
+      "commandWord": "Find",
+      "focus": "Values for which a matrix is singular"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Matrices",
+      "commandWord": "Find",
+      "focus": "Area of an image from the determinant"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Roots of polynomials",
+      "commandWord": "Find",
+      "focus": "Sum of the squares of the roots"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Roots of polynomials",
+      "commandWord": "Show",
+      "focus": "Sum of the cubes of the roots"
+     },
+     {
+      "label": "(c)",
+      "marks": 7,
+      "topic": "Roots of polynomials",
+      "commandWord": "Find",
+      "focus": "Quadratic equation with related roots"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Complex numbers",
+      "commandWord": "Express",
+      "focus": "Division of complex numbers"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Complex numbers",
+      "commandWord": "Write",
+      "focus": "Modulus-argument form in the third quadrant"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Matrices",
+      "commandWord": "Find",
+      "focus": "Point from its image under a transformation"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Matrices",
+      "commandWord": "Find",
+      "focus": "Invariant lines through the origin"
+     },
+     {
+      "label": "(c)",
+      "marks": 5,
+      "topic": "Matrices",
+      "commandWord": "Find",
+      "focus": "Matrix of a composite transformation"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 7,
+      "topic": "Matrices",
+      "commandWord": "Find",
+      "focus": "Inverse of a 3 × 3 matrix"
+     },
+     {
+      "label": "(b)",
+      "marks": 7,
+      "topic": "Matrices",
+      "commandWord": "Hence",
+      "focus": "Solving three equations and interpreting the result"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Complex numbers",
+      "commandWord": "Find",
+      "focus": "Roots of a cubic from one complex root"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Complex numbers",
+      "commandWord": "Sketch",
+      "focus": "Locus of points on a circle in the Argand diagram"
+     },
+     {
+      "label": "(c)",
+      "marks": 7,
+      "topic": "Complex numbers",
+      "commandWord": "Find",
+      "focus": "Greatest and least modulus on a circle"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 9,
+      "topic": "Vectors",
+      "commandWord": "Show",
+      "focus": "Intersection of two lines and the angle between them"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Vectors",
+      "commandWord": "Find",
+      "focus": "Vector product of two directions"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Vectors",
+      "commandWord": "Write",
+      "focus": "Cartesian equation of the plane containing two lines"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 10,
+      "topic": "Vectors",
+      "commandWord": "Find",
+      "focus": "Reflection of a point in a plane"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Vectors",
+      "commandWord": "Find",
+      "focus": "Acute angle between two planes"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the values of k for which the matrix M is singular.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "When k = 5, a triangle of area 6 square units is transformed by M. Find the area of its image.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "det M = k(k − 1) − 12 [1]",
+      "k² − k − 12 = 0 [1]",
+      "k = 4 or k = −3 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "4*(4-1)-12",
+       "right": "0",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(-3)*(-3-1)-12",
+       "right": "0",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "det M = 5 × 4 − 12 = 8 [1]",
+      "8 × 6 = 48 square units [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(5*4-12)*6",
+       "right": "48",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) M is singular when its determinant is 0. k(k − 1) − 12 = 0, so k² − k − 12 = 0 and (k − 4)(k + 3) = 0. The values are k = 4 and k = −3.\n(b) When k = 5, det M = 20 − 12 = 8. The area is multiplied by 8, so the image has area 48 square units.",
+   "figures": {
+    "equations": [
+     "M = [k, 3; 4, k − 1]"
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The equation 2x² − 6x + 5 = 0 has roots α and β. Without solving the equation, find the value of α² + β².",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Show that α³ + β³ = 9/2.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Find a quadratic equation with integer coefficients whose roots are α/β² and β/α².",
+     "marks": 7,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "α + β = 3 [1]",
+      "αβ = 5/2 [1]",
+      "α² + β² = (α + β)² − 2αβ [1]",
+      "= 9 − 5 = 4 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3*3-2*5/2",
+       "right": "4",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Expands (α + β)³ = α³ + 3α²β + 3αβ² + β³ [1]",
+      "α³ + β³ = (α + β)³ − 3αβ(α + β) [1]",
+      "= 27 − 3 × (5/2) × 3 [1]",
+      "= 27 − 45/2 = 9/2 [1]",
+      "As the answer is given, each step must be shown."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "27-3*(5/2)*3",
+       "right": "9/2",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 7,
+     "guidance": [
+      "Sum = (α³ + β³)/(αβ)² [1]",
+      "= (9/2) ÷ (25/4) [1]",
+      "= 18/25 [1]",
+      "Product = αβ/(αβ)² = 1/(αβ) [1]",
+      "= 2/5 [1]",
+      "x² − (18/25)x + 2/5 = 0 [1]",
+      "25x² − 18x + 10 = 0 [1]",
+      "Accept any integer multiple. The \"= 0\" is needed for the final mark."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(9/2)/(25/4)",
+       "right": "18/25",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "25*2/5",
+       "right": "10",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) α + β = 6/2 = 3 and αβ = 5/2. α² + β² = (α + β)² − 2αβ = 9 − 5 = 4.\n(b) (α + β)³ = α³ + β³ + 3αβ(α + β), so α³ + β³ = 3³ − 3 × (5/2) × 3 = 27 − 45/2 = 9/2.\n(c) Sum of the new roots = (α³ + β³)/(αβ)² = (9/2) ÷ (25/4) = 18/25.\nProduct of the new roots = αβ/(αβ)² = 1/(αβ) = 2/5.\nThe equation is x² − (18/25)x + 2/5 = 0. Multiplying by 25 gives 25x² − 18x + 10 = 0."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Given that z = 3 − 4i and w = 1 + 2i, express z/w in the form a + bi, where a and b are real.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Write z/w in modulus-argument form. Give the argument in radians, correct to 2 decimal places, in the range −π < θ ≤ π.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Multiplies the numerator and the denominator by 1 − 2i [1]",
+      "Numerator −5 − 10i, or denominator 5 [1]",
+      "−1 − 2i [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(3-8)/5",
+       "right": "-1",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(-6-4)/5",
+       "right": "-2",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Modulus √5 [1]",
+      "Recognises the third quadrant, with related angle tan⁻¹ 2 = 1.107 [1]",
+      "√5(cos(−2.03) + i sin(−2.03)) [1]",
+      "An argument of 1.11 loses the last two marks."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(-1)*(-1)+(-2)*(-2)",
+       "right": "5",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) z/w = (3 − 4i)(1 − 2i)/((1 + 2i)(1 − 2i)) = (3 − 6i − 4i + 8i²)/5 = (−5 − 10i)/5 = −1 − 2i\n(b) The modulus is √(1 + 4) = √5. The point (−1, −2) is in the third quadrant and the related angle is tan⁻¹ 2 = 1.107, so the argument is −(π − 1.107) = −2.03.\nz/w = √5(cos(−2.03) + i sin(−2.03))"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The transformation represented by T maps the point P to the point (10, 8). Find the coordinates of P.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Find the equations of the straight lines through the origin that are mapped onto themselves by T.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "R represents an anticlockwise rotation of 90° about the origin. Find the matrix that represents R followed by T, and hence find the area of the image of a square of side 2 under this combined transformation.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "4x − y = 10 and 2x + y = 8, or uses the inverse of T [1]",
+      "x = 3 [1]",
+      "y = 2, so P is (3, 2) [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "4*3-2",
+       "right": "10",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "2*3+2",
+       "right": "8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Uses the point (x, mx) on the line y = mx [1]",
+      "Image is ((4 − m)x, (2 + m)x) [1]",
+      "2 + m = m(4 − m) [1]",
+      "m² − 3m + 2 = 0 [1]",
+      "m = 1 or m = 2 [1]",
+      "y = x and y = 2x [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2+1",
+       "right": "1*(4-1)",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "2+2",
+       "right": "2*(4-2)",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 5,
+     "guidance": [
+      "R = [0, −1; 1, 0] [1]",
+      "Uses the order TR [1]",
+      "TR = [−1, −4; 1, −2] [1]",
+      "Determinant = 2 + 4 = 6 [1]",
+      "Area = 6 × 4 = 24 square units [1]",
+      "RT earns no mark for order, but follow through for the determinant and the area."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "((-1)*(-2)-(-4)*1)*4",
+       "right": "24",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 4x − y = 10 and 2x + y = 8. Adding gives 6x = 18, so x = 3 and y = 2. P is (3, 2).\n(b) A point on y = mx has coordinates (x, mx). Its image is (4x − mx, 2x + mx).\nThe image lies on the same line, so 2 + m = m(4 − m). This gives m² − 3m + 2 = 0, so (m − 1)(m − 2) = 0.\nThe lines are y = x and y = 2x.\n(c) R has rows 0, −1 and 1, 0. R is applied first, so the matrix is TR.\nThe top row is 4 × 0 + (−1) × 1 = −1 and 4 × (−1) + (−1) × 0 = −4. The bottom row is 2 × 0 + 1 × 1 = 1 and 2 × (−1) + 1 × 0 = −2.\nThe determinant is (−1)(−2) − (−4)(1) = 6. The square has area 4, so its image has area 24 square units.",
+   "figures": {
+    "equations": [
+     "T = [4, −1; 2, 1]"
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the inverse of A.",
+     "marks": 7,
+     "answerLines": 14
+    },
+    {
+     "label": "(b)",
+     "text": "Hence solve the equations x + 2y + z = 3, y + 3z = −5 and 2x + y − z = 9, and explain what your answer shows about the three planes that they represent.",
+     "marks": 7,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 7,
+     "guidance": [
+      "Expands the determinant along a row or column [1]",
+      "det A = 6 [1]",
+      "Finds the minors, with at least five correct [1]",
+      "All nine minors correct: −4, −6, −2; −3, −3, −3; 5, 3, 1 [1]",
+      "Applies the pattern of signs [1]",
+      "Transposes [1]",
+      "(1/6)[−4, 3, 5; 6, −3, −3; −2, 3, 1] [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1*(-1-3)-2*(0-6)+1*(0-2)",
+       "right": "6",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 7,
+     "guidance": [
+      "Writes the equations as A multiplied by the column x, y, z [1]",
+      "Multiplies the column 3, −5, 9 on the left by the inverse of A [1]",
+      "x = (−12 − 15 + 45) ÷ 6 = 3 [1]",
+      "y = (18 + 15 − 27) ÷ 6 = 1 [1]",
+      "z = (−6 − 15 + 9) ÷ 6 = −2 [1]",
+      "The planes meet at one point [1]",
+      "The point is (3, 1, −2), and it is unique because det A is not 0 [1]",
+      "\"Hence\" means that elimination earns only the last two marks."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(-12-15+45)/6",
+       "right": "3",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(18+15-27)/6",
+       "right": "1",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(-6-15+9)/6",
+       "right": "-2",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) det A = 1(−1 − 3) − 2(0 − 6) + 1(0 − 2) = −4 + 12 − 2 = 6.\nThe minors, row by row, are −4, −6, −2; then −3, −3, −3; then 5, 3, 1.\nThe cofactors are −4, 6, −2; then 3, −3, 3; then 5, −3, 1.\nTransposing gives the rows −4, 3, 5; then 6, −3, −3; then −2, 3, 1. The inverse is one sixth of this matrix.\n(b) The equations can be written as A multiplied by the column x, y, z, which is equal to the column 3, −5, 9. Multiply on the left by the inverse of A.\nx = (−4 × 3 + 3 × (−5) + 5 × 9) ÷ 6 = 18 ÷ 6 = 3\ny = (6 × 3 − 3 × (−5) − 3 × 9) ÷ 6 = 6 ÷ 6 = 1\nz = (−2 × 3 + 3 × (−5) + 1 × 9) ÷ 6 = −12 ÷ 6 = −2\nAs det A is not 0, there is only one solution, so the three planes meet at the single point (3, 1, −2).",
+   "figures": {
+    "equations": [
+     "A = [1, 2, 1; 0, 1, 3; 2, 1, −1]"
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The equation z³ − 5z² + 17z − 13 = 0 has the root 2 + 3i. Find the other two roots.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Sketch, on an Argand diagram, the locus of the points that satisfy |z − 2 − 3i| = 2. Show clearly how the locus meets or misses each axis.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(c)",
+     "text": "Find the greatest and least values of |z| for points on this locus. Find also, in the form a + bi with a and b correct to 2 decimal places, the value of z for which |z| is greatest.",
+     "marks": 7,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "States that 2 − 3i is a root, because the coefficients are real [1]",
+      "Sum of the pair 4 and product 13 [1]",
+      "Quadratic factor z² − 4z + 13 [1]",
+      "Divides or compares coefficients [1]",
+      "Linear factor z − 1 [1]",
+      "z = 1 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(z^2-4*z+13)*(z-1)",
+       "right": "z^3-5*z^2+17*z-13",
+       "variable": "z"
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Axes labelled Re and Im [1]",
+      "Circle [1]",
+      "Centre at 2 + 3i [1]",
+      "Radius 2 [1]",
+      "Touches the imaginary axis at 3i and does not meet the real axis [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 7,
+     "guidance": [
+      "Distance from the origin to the centre = √(2² + 3²) = √13 [1]",
+      "Recognises that the extreme points lie on the line through the origin and the centre [1]",
+      "Greatest value √13 + 2 = 5.61 [1]",
+      "Least value √13 − 2 = 1.61 [1]",
+      "Scales the centre: z = (2 + 3i)(√13 + 2)/√13 [1]",
+      "Real part 3.11 [1]",
+      "Imaginary part 4.66 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "2*(sqrt(13)+2)/sqrt(13)",
+       "right": "3.11",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "3*(sqrt(13)+2)/sqrt(13)",
+       "right": "4.66",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The coefficients are real, so 2 − 3i is also a root. The sum of this pair is 4 and the product is 4 + 9 = 13, so z² − 4z + 13 is a factor.\nz³ − 5z² + 17z − 13 = (z² − 4z + 13)(z − 1). The other roots are 2 − 3i and 1.\n(b) The locus is a circle with centre (2, 3) and radius 2. The centre is 2 units from the imaginary axis, so the circle touches that axis at 3i. It is 3 units from the real axis, so the circle does not meet it. Its lowest point is 2 + i.\n(c) The centre is √(2² + 3²) = √13 from the origin. The points nearest to and furthest from the origin lie on the line through the origin and the centre.\nThe greatest value of |z| is √13 + 2 = 5.61, and the least is √13 − 2 = 1.61.\nFor the greatest value, z = (2 + 3i)(√13 + 2)/√13 = (2 + 3i) × 1.5547 = 3.11 + 4.66i."
+  },
+  {
+   "stem": "The lines l₁ and l₂ have the vector equations shown, where s and t are parameters.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Show that the lines l₁ and l₂ intersect. Find the coordinates of their point of intersection, and the acute angle between them.",
+     "marks": 9,
+     "answerLines": 18
+    },
+    {
+     "label": "(b)",
+     "text": "Find a vector that is perpendicular to both lines.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Write down the Cartesian equation of the plane that contains both lines.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 9,
+     "guidance": [
+      "Equates components: 1 + 2s = 4 + t, 2 − s = −2 + 2t, 3 + 2s = 9 − 2t [1]",
+      "Solves two of the equations [1]",
+      "s = 2 [1]",
+      "t = 1 [1]",
+      "Checks that both values satisfy the third equation, so the lines meet [1]",
+      "Point (5, 0, 7) [1]",
+      "Scalar product of the directions = 2 − 2 − 4 = −4 [1]",
+      "cos θ = −4/9, as each direction has modulus 3 [1]",
+      "Acute angle 63.6° [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3+2*2",
+       "right": "9-2*1",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "2*1+(-1)*2+2*(-2)",
+       "right": "-4",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Attempts the vector product of the two directions [1]",
+      "x-component −2 [1]",
+      "y-component 6 [1]",
+      "z-component 5 [1]",
+      "Accept any non-zero multiple."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*(-2)+(-1)*6+2*5",
+       "right": "0",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "1*(-2)+2*6-2*5",
+       "right": "0",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "−2x + 6y + 5z = 25 [1]",
+      "Follow through from part (b)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "-2*5+6*0+5*7",
+       "right": "25",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "-2*1+6*2+5*3",
+       "right": "25",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Equate the components: 1 + 2s = 4 + t, 2 − s = −2 + 2t and 3 + 2s = 9 − 2t.\nFrom the first, t = 2s − 3. In the second, 2 − s = −2 + 4s − 6, so 5s = 10. Hence s = 2 and t = 1.\nIn the third equation, 3 + 4 = 7 and 9 − 2 = 7, so all three are satisfied and the lines intersect at (5, 0, 7).\nThe scalar product of the directions is 2 × 1 + (−1) × 2 + 2 × (−2) = −4, and each direction has modulus 3. cos θ = −4/9 gives θ = 116.4°, so the acute angle is 63.6°.\n(b) The vector product of the directions has components (−1)(−2) − 2 × 2 = −2, 2 × 1 − 2 × (−2) = 6 and 2 × 2 − (−1) × 1 = 5. The vector is −2i + 6j + 5k.\n(c) −2x + 6y + 5z = −2 × 5 + 6 × 0 + 5 × 7 = 25",
+   "figures": {
+    "equations": [
+     "l₁: r = [1; 2; 3] + s[2; −1; 2]",
+     "l₂: r = [4; −2; 9] + t[1; 2; −2]"
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The plane Π has the equation 2x − y + 2z = 4, and the point Q has coordinates (7, −1, 8). Find the coordinates of the foot of the perpendicular from Q to Π, the distance from Q to Π, and the coordinates of the reflection of Q in Π.",
+     "marks": 10,
+     "answerLines": 20
+    },
+    {
+     "label": "(b)",
+     "text": "Find the acute angle between Π and the plane x + y + z = 3.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 10,
+     "guidance": [
+      "Normal to the plane is 2i − j + 2k [1]",
+      "Line through Q: x = 7 + 2λ, y = −1 − λ, z = 8 + 2λ [1]",
+      "Substitutes into the equation of the plane [1]",
+      "2(7 + 2λ) − (−1 − λ) + 2(8 + 2λ) = 4 [1]",
+      "31 + 9λ = 4 [1]",
+      "λ = −3 [1]",
+      "Foot (1, 2, 2) [1]",
+      "Distance = 3 × 3 = 9 [1]",
+      "Uses λ = −6, or the foot as a midpoint [1]",
+      "Reflection (−5, 5, −4) [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*1-2+2*2",
+       "right": "4",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "31+9*(-3)",
+       "right": "4",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "2*1-7",
+       "right": "-5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Uses the normals 2i − j + 2k and i + j + k [1]",
+      "Scalar product = 3 [1]",
+      "cos θ = 3/(3√3) [1]",
+      "θ = 54.7° [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*1-1*1+2*1",
+       "right": "3",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The normal to Π is 2i − j + 2k, so the line through Q perpendicular to Π is x = 7 + 2λ, y = −1 − λ, z = 8 + 2λ.\nSubstitute into the plane: 2(7 + 2λ) − (−1 − λ) + 2(8 + 2λ) = 4, so 31 + 9λ = 4 and λ = −3.\nThe foot of the perpendicular is (1, 2, 2).\nThe normal has modulus 3, so the distance is 3 × 3 = 9.\nFor the reflection λ = −6, which gives (−5, 5, −4).\n(b) The normals are 2i − j + 2k and i + j + k. Their scalar product is 2 − 1 + 2 = 3, and their moduli are 3 and √3. cos θ = 3/(3√3) = 1/√3, so θ = 54.7°."
+  }
+ ]
+}

@@ -37,6 +37,7 @@ const SUMS = /\b(calculate|work out|find|solve|evaluate|simplify|factorise|expan
 
 export function answerRoom(subject: string, ask: string): AnswerRoom {
   if (!/math|statistic/i.test(subject)) return "lines";
+  if (/^\s*(draw|sketch)\b/i.test(ask)) return "proof";
   if (/\b(show that|prove|verify)\b(?![\s\S]*\b(?:then|hence)\b)/i.test(ask)) return "proof";
   return SUMS.test(ask) && !/^\s*(draw|sketch|plot|complete|explain|describe|compare|comment)\b/i.test(ask) ? "working" : "lines";
 }

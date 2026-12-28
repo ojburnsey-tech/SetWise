@@ -237,6 +237,16 @@ export function Crest({ src, size }: { src?: string; size: number }) {
 
 export const numeric = (cell: string) => /^[£€$+\-−(]?\s?[\d][\d,.\s]*\s?[%)a-zA-Z°/²³⁻¹Ω]{0,8}$/.test(cell.trim()) || cell.trim() === "";
 
+const UNKNOWN = /^[A-Za-z?]$/;
+
+export function numberColumns(table: Pick<DataTable, "columns" | "rows">) {
+  return table.columns.map((_, i) => {
+    const cells = table.rows.map((row) => (row[i] ?? "").trim());
+    const unknown = cells.filter((cell) => UNKNOWN.test(cell)).length;
+    return i > 0 && cells.every((cell) => numeric(cell) || UNKNOWN.test(cell)) && unknown <= cells.length / 2;
+  });
+}
+
 export function columnWeights(table: DataTable) {
   return table.columns.map((head, i) => {
     const cells = table.rows.map((row) => row[i] ?? "");
@@ -270,7 +280,7 @@ export function Tables({ of, look, columns = 5, room = 74, shrink = 1 }: { of: E
   const limit = columns >= 5 && narrowEnough(of, room) ? 12 : columns;
   const tables = printTables(of, limit).map((table, index) => {
     const weights = columnWeights(table);
-    const right = table.columns.map((_, i) => i > 0 && table.rows.every((row) => numeric(row[i] ?? "")));
+    const right = numberColumns(table);
     const cell = (i: number): Style => ({
       flexGrow: weights[i],
       flexShrink: 1,

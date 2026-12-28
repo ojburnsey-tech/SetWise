@@ -25,7 +25,7 @@ import { drawFigures, figureBlocks } from "@/lib/figures/word";
 import { typesetPaper } from "@/lib/figures/typeset";
 import { cell as slot, grid, newPage, row } from "@/lib/designs/word-kit";
 import { spaceBlocks } from "@/lib/designs/word-space";
-import { clip, columnWeights, leadHeight, narrowEnough, numeric, openingHeight, paragraphs, printQuestion, splitCredit, type PrintPart, type PrintQuestion } from "@/lib/designs/kit";
+import { clip, columnWeights, leadHeight, narrowEnough, numberColumns, openingHeight, paragraphs, printQuestion, splitCredit, type PrintPart, type PrintQuestion } from "@/lib/designs/kit";
 import { answerRoom, takeSpace } from "@/lib/papers/space";
 import { plainWords, styledRuns } from "@/lib/papers/wording";
 import type { Exhibits, Listing, PaperContent } from "@/lib/papers/types";
@@ -152,7 +152,7 @@ export async function renderDocx(o: Opts) {
         const weights = columnWeights(table);
         const sum = weights.reduce((a, b) => a + b, 0);
         const widths = weights.map((weight) => Math.floor((room * weight) / sum));
-        const figures = table.columns.map((_, i) => i > 0 && table.rows.every((r) => numeric(r[i] ?? "")));
+        const figures = numberColumns(table);
         const make = (value: string, i: number, look: Look, keep: boolean) => cell([
           new Paragraph({ keepNext: keep, alignment: !figures[i] ? AlignmentType.LEFT : blank ? AlignmentType.CENTER : AlignmentType.RIGHT, children: lines(withCommas(value), { size: smaller, ...look }) }),
         ], widths[i], blank ? BOXED : look.bold ? { ...PLAIN, top: { ...RULE, size: 9 }, bottom: { ...RULE, size: 9 } } : { ...PLAIN, bottom: { ...RULE, size: 4, color: "8A8F98" } }, 70);

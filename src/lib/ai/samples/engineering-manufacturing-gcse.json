@@ -1,0 +1,1633 @@
+{
+ "subject": "ccea-gcse-engineering-and-manufacturing",
+ "unit": "Unit 3",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 120,
+ "plan": {
+  "title": "Materials, processes and systems: practice paper",
+  "instructions": [
+   "Answer all questions.",
+   "Read the product profile before you begin.",
+   "Show your working in calculations."
+  ],
+  "caseStudies": [
+   {
+    "title": "Product profile: Trillick Trolleys",
+    "body": [
+     "Trillick Trolleys makes hand trolleys for warehouses and garden centres. The factory employs 46 people and produces 1,200 trolleys a week. Its best-selling model, the TT3, carries up to 150 kg.",
+     "The frame of the TT3 is made from mild steel tube. The tube arrives in 6 m lengths and is cut by a CNC saw. A bending machine forms the handle, and two robots weld the parts together. Each frame is then degreased, powder coated in green and heated in an oven to harden the coating.",
+     "The wheels have polypropylene hubs, which are injection moulded at another factory in the same town, and solid rubber tyres. They are delivered every morning, a few hours before they are needed. The load plate is pressed from 3 mm aluminium alloy sheet by a pneumatic press. Workers on an assembly line fit the plate, axle, wheels and rubber grips by hand. Every fiftieth trolley is tested with a load of 225 kg.",
+     "Offcuts of steel and aluminium are placed in separate skips and sold to a recycling company. The firm now plans to buy a third robot to fit the wheels. The production manager says that it will save time. Several of the assembly workers have asked what will happen to their jobs."
+    ],
+    "tables": []
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Types of materials",
+      "commandWord": "State",
+      "focus": "Material of the frame"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Changing and finishing materials",
+      "commandWord": "Name",
+      "focus": "Finish on the frame"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Material properties",
+      "commandWord": "Explain",
+      "focus": "Properties that make mild steel suitable for the frame"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Changing and finishing materials",
+      "commandWord": "Give",
+      "focus": "Reason for degreasing"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Production methods and costs",
+      "commandWord": "What",
+      "focus": "Name of the delivery system for wheels"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Types of materials",
+      "commandWord": "Name",
+      "focus": "A thermoplastic from a list of uses"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Types of materials",
+      "commandWord": "Name",
+      "focus": "A thermosetting plastic for an electrical plug"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Types of materials",
+      "commandWord": "Name",
+      "focus": "A non-ferrous metal for electrical cable"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Types of materials",
+      "commandWord": "Name",
+      "focus": "A manufactured board made from veneers"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Types of materials",
+      "commandWord": "Name",
+      "focus": "A composite for a racing bicycle frame"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Types of materials",
+      "commandWord": "What",
+      "focus": "Meaning of a smart material"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Types of materials",
+      "commandWord": "Name",
+      "focus": "Elements in brass"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Types of materials",
+      "commandWord": "Name",
+      "focus": "Hardwood for furniture"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Material properties",
+      "commandWord": "Describe",
+      "focus": "Behaviour of the wire at the start of the test"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Material properties",
+      "commandWord": "Calculate",
+      "focus": "Stress and strain at a given load"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Material properties",
+      "commandWord": "Calculate",
+      "focus": "Young's modulus and suitability"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Changing and finishing materials",
+      "commandWord": "Explain",
+      "focus": "Reasons for alloying metals"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Changing and finishing materials",
+      "commandWord": "Describe",
+      "focus": "Effects of work hardening"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Changing and finishing materials",
+      "commandWord": "Compare",
+      "focus": "Galvanising and painting"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 10,
+      "topic": "Choosing materials and waste",
+      "commandWord": "Discuss",
+      "focus": "Environmental effects of materials and waste in manufacture"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Production methods and costs",
+      "commandWord": "Explain",
+      "focus": "Batch and mass production"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Production methods and costs",
+      "commandWord": "Give",
+      "focus": "A direct cost of a trolley"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Production methods and costs",
+      "commandWord": "Give",
+      "focus": "An indirect cost of the factory"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Production methods and costs",
+      "commandWord": "Calculate",
+      "focus": "Number of trolleys tested in a week"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Production methods and costs",
+      "commandWord": "What",
+      "focus": "Risk of just in time delivery"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Production methods and costs",
+      "commandWord": "Calculate",
+      "focus": "Test load as a percentage of the maximum load"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Technology and robotics",
+      "commandWord": "Describe",
+      "focus": "Meaning of CAD and CAM"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Technology and robotics",
+      "commandWord": "Explain",
+      "focus": "Advantages of CNC machines"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Technology and robotics",
+      "commandWord": "What",
+      "focus": "Meaning of CIM"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Technology and robotics",
+      "commandWord": "Name",
+      "focus": "Robot task other than welding"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Technology and robotics",
+      "commandWord": "Give",
+      "focus": "Disadvantage of industrial robots"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Technology and robotics",
+      "commandWord": "What",
+      "focus": "Use of computer aided engineering"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Electronic and mechanical systems",
+      "commandWord": "Describe",
+      "focus": "What happens when it gets dark"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Electronic and mechanical systems",
+      "commandWord": "What",
+      "focus": "Function of an LED"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Electronic and mechanical systems",
+      "commandWord": "Name",
+      "focus": "Component that limits current"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Electronic and mechanical systems",
+      "commandWord": "Calculate",
+      "focus": "Current from Ohm's law"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Electronic and mechanical systems",
+      "commandWord": "Suggest",
+      "focus": "Mechatronics in a street light"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Electronic and mechanical systems",
+      "commandWord": "Calculate",
+      "focus": "Effort needed on a lever by moments"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Electronic and mechanical systems",
+      "commandWord": "State",
+      "focus": "Class of lever"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Electronic and mechanical systems",
+      "commandWord": "Calculate",
+      "focus": "Mechanical advantage"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Electronic and mechanical systems",
+      "commandWord": "What",
+      "focus": "Function of an idler gear"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Electronic and mechanical systems",
+      "commandWord": "Calculate",
+      "focus": "Output speed of a gear train"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Electronic and mechanical systems",
+      "commandWord": "Name",
+      "focus": "Mechanism that changes rotary to reciprocating motion"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Pneumatic systems",
+      "commandWord": "Name",
+      "focus": "Source of compressed air"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Pneumatic systems",
+      "commandWord": "What",
+      "focus": "Function of a reservoir as an air store"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Pneumatic systems",
+      "commandWord": "Compare",
+      "focus": "Single-acting and double-acting cylinders"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Pneumatic systems",
+      "commandWord": "Calculate",
+      "focus": "Force produced by the cylinder"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Pneumatic systems",
+      "commandWord": "Explain",
+      "focus": "Safety of a two-button control"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Pneumatic systems",
+      "commandWord": "Name",
+      "focus": "Valve that is operated by a button"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Pneumatic systems",
+      "commandWord": "What",
+      "focus": "Function of a flow control valve"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Pneumatic systems",
+      "commandWord": "Give",
+      "focus": "Advantage of pneumatics over electricity in wet areas"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Pneumatic systems",
+      "commandWord": "Give",
+      "focus": "Disadvantage of compressed air"
+     },
+     {
+      "label": "(j)",
+      "marks": 1,
+      "topic": "New and emerging technologies",
+      "commandWord": "Name",
+      "focus": "New technology used to make prototypes"
+     },
+     {
+      "label": "(k)",
+      "marks": 3,
+      "topic": "New and emerging technologies",
+      "commandWord": "Explain",
+      "focus": "Effects of a third robot on workers"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State the material that is used for the frame of the TT3.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name the finish that is applied to the frame.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Explain two properties of mild steel that make it suitable for the frame.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "Give one reason why the frame is degreased before it is coated.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "What name is given to the system in which the wheels arrive a few hours before they are needed?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Mild steel [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Powder coating [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Strong or stiff [1]",
+      "so it can carry 150 kg without bending out of shape [1]",
+      "Tough, malleable or easy to weld [1]",
+      "so it can withstand knocks, be bent to form the handle, or be joined by robots [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "So that the powder sticks to the surface [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Just in time [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Mild steel\n(b) Powder coating\n(c) Mild steel is strong, so the frame can carry 150 kg without breaking. It is also ductile, so the tube can be bent to form the handle without cracking.\n(d) Grease would stop the coating from sticking.\n(e) Just in time"
+  },
+  {
+   "stem": "Give a short answer to each part.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name a thermoplastic that is suitable for a drinks bottle.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name a thermosetting plastic that is suitable for an electrical plug.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Name a non-ferrous metal that is suitable for electrical cable.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Name the manufactured board that is made from layers of veneer with the grain at right angles.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Name a composite that is suitable for the frame of a racing bicycle.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "What is a smart material?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Name the two metals that are mixed to make brass.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Name a hardwood that is suitable for a dining table.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "PET [1]",
+      "Accept polyethylene."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Urea formaldehyde [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Copper [1]",
+      "Accept aluminium."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Plywood [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Carbon fibre reinforced plastic [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "One whose properties change in response to a change in its surroundings, such as heat or light [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Copper and zinc [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "Oak, ash, beech or walnut [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) PET\n(b) Urea formaldehyde\n(c) Copper\n(d) Plywood\n(e) Carbon fibre reinforced plastic\n(f) A material that changes in response to its surroundings\n(g) Copper and zinc\n(h) Oak"
+  },
+  {
+   "stem": "The graph shows the results of a tensile test on a metal wire.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the relationship between load and extension up to a load of 200 N.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "The wire has a cross-sectional area of 2 mm² and an original length of 2000 mm. Calculate the stress and the strain in the wire at a load of 200 N.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate Young's modulus for the wire. State whether the wire is stiffer than aluminium, which has a Young's modulus of 70,000 N/mm², and give a reason.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Extension increases in equal steps for equal steps of load [1]",
+      "so extension is directly proportional to load, or the graph is a straight line through the origin [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Stress = force ÷ area = 200 ÷ 2 [1]",
+      "= 100 N/mm² [1]",
+      "Strain = extension ÷ original length = 1.6 ÷ 2000 [1]",
+      "= 0.0008 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "200/2",
+       "right": "100",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "1.6/2000",
+       "right": "0.0008",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Young's modulus = stress ÷ strain [1]",
+      "= 100 ÷ 0.0008 = 125,000 N/mm² [1]",
+      "The wire is stiffer than aluminium [1]",
+      "because its value is higher, so it stretches less under the same stress [1]",
+      "Allow values carried forward."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "100/0.0008",
+       "right": "125000",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The extension is directly proportional to the load. Every extra 50 N adds 0.4 mm.\n(b) Stress = 200 ÷ 2 = 100 N/mm². The extension at 200 N is 1.6 mm, so strain = 1.6 ÷ 2000 = 0.0008.\n(c) Young's modulus = stress ÷ strain = 100 ÷ 0.0008 = 125,000 N/mm². The wire is stiffer than aluminium. Its value is higher than 70,000 N/mm², so it stretches less under the same stress.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Tensile test on a wire",
+      "x": {
+       "label": "Extension (mm)",
+       "min": 0,
+       "max": 4,
+       "step": 0.4
+      },
+      "y": {
+       "label": "Load (N)",
+       "min": 0,
+       "max": 300,
+       "step": 50
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "plotted curve",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 0.4,
+          "y": 50
+         },
+         {
+          "x": 0.8,
+          "y": 100
+         },
+         {
+          "x": 1.2,
+          "y": 150
+         },
+         {
+          "x": 1.6,
+          "y": 200
+         },
+         {
+          "x": 2.2,
+          "y": 240
+         },
+         {
+          "x": 3.0,
+          "y": 260
+         },
+         {
+          "x": 4.0,
+          "y": 265
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why aluminium is often alloyed before it is used in aircraft.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Describe what happens to a copper pipe when it is bent backwards and forwards several times, and how it can be made easy to bend again.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Compare galvanising with painting as ways to protect a steel farm gate.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Pure aluminium is soft and weak [1]",
+      "Atoms of other metals, such as copper, are a different size and disturb the regular layers [1]",
+      "so the layers cannot slide over one another as easily [1]",
+      "which makes the alloy harder and stronger while it stays light [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "The copper becomes harder [1]",
+      "and more brittle, so it may crack [1]",
+      "This is called work hardening [1]",
+      "It can be annealed, by heating it and letting it cool, to make it soft again [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Galvanising coats the steel in zinc, but paint forms a layer of plastic or resin [1]",
+      "Zinc still protects the steel when it is scratched, but steel rusts where paint is chipped [1]",
+      "A galvanised gate lasts for many years with no maintenance, but a painted gate has to be repainted [1]",
+      "Painting is cheaper at first, can be done on site and comes in many colours [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Pure aluminium is light but too soft and weak for an aircraft. When a metal such as copper is added, its atoms are a different size and they disturb the regular layers. The layers cannot slide as easily, so the alloy is stronger but still light.\n(b) The copper becomes harder and more brittle each time that it is bent, and in the end it cracks. This is work hardening. The pipe can be made soft again by annealing, in which it is heated until it glows dull red and then cooled.\n(c) Galvanising covers the steel with zinc, which goes on protecting the metal when it is scratched. Paint only forms a barrier, so rust starts wherever it is chipped. A galvanised gate needs almost no maintenance, whereas a painted one must be repainted. Paint costs less at first and can be any colour, but galvanising is a better choice for a gate that animals knock against."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Discuss how a company that makes metal and plastic products can reduce its effect on the environment. Refer to its choice of materials, its use of energy and its waste.",
+     "marks": 10,
+     "answerLines": 20
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 10,
+     "guidance": [
+      "Materials: recycled steel or aluminium; less material through better design; plastics that can be recycled; local suppliers; fewer types of material.",
+      "Energy: efficient motors and lighting; machines turned off; heat recovered from ovens; renewable electricity.",
+      "Waste: offcuts sorted and sold; nesting of shapes to reduce scrap; regrinding of plastic; less packaging; safe disposal of oils and chemicals.",
+      "Product life: easy repair and dismantling; return schemes.",
+      "Discussion: savings on material and energy can reduce cost, but new equipment is expensive; recycled plastic may be weaker; customers may prefer a responsible company.",
+      "An answer on only one of the three areas cannot go beyond 5 marks."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "9–10",
+       "descriptor": "A well developed discussion of materials, energy and waste, with accurate technical detail and a supported conclusion."
+      },
+      {
+       "level": "Level 3",
+       "marks": "6–8",
+       "descriptor": "Good explanation of most areas, with some technical detail and some weighing up."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–5",
+       "descriptor": "Relevant points on at least one area, with limited explanation."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "A few simple points about the environment."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The choice of material is a good place to start. Making aluminium from recycled scrap uses far less energy than producing it from ore, and recycled steel saves ore as well. Designers can also use less metal, for example by using a thinner tube with a larger diameter that is just as stiff. Using fewer types of plastic makes the product easier to recycle at the end of its life. Recycled plastic is sometimes weaker, though, so it may not suit a part that carries a load.\nMuch of the energy in a factory is used by motors, ovens and compressed air. Turning off machines between shifts and repairing air leaks costs little. Heat from an oven can be used to warm the building. Solar panels on the roof would cut emissions further, but they take several years to pay for themselves, which may be difficult for a small firm.\nWaste should first be avoided. Software can arrange the shapes on a sheet so that less scrap is left. The offcuts that remain should be sorted by type, because mixed metal is worth less. Scrap from injection moulding can be ground up and used again. Oils and cleaning chemicals must never go down a drain and should be collected by a licensed company.\nSeveral of these steps save money as well, so the company has a reason to continue with them. I would begin with cutting waste and saving energy, because they need little investment, and use the savings to pay for larger changes such as solar panels."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why the firm uses an assembly line for the TT3 and would use batch production for a trolley in a special size.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Give one direct cost of making a trolley.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Give one indirect cost of running the factory.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Calculate the number of trolleys that are tested each week.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "What is one risk of having the wheels delivered every morning?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Calculate the test load as a percentage of the maximum load that the TT3 carries.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "1,200 trolleys are made each week and the design stays the same [1]",
+      "On an assembly line each worker repeats one task, so output is fast and the cost of each trolley is low [1]",
+      "A special size would be needed only in small numbers [1]",
+      "Batch production allows the machines to be reset for a different design after a set number [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Steel tube, wheels, aluminium, or wages of assembly workers [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Rent, insurance, heating, lighting or office salaries [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "1200 ÷ 50 = 24 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1200/50",
+       "right": "24",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Production stops if the delivery is late or faulty [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "225 ÷ 150 × 100 [1]",
+      "= 150% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "225/150*100",
+       "right": "150",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The firm makes 1,200 trolleys a week, and there is steady demand for the same design. An assembly line is quick, because each worker repeats one task, and this keeps the cost of each trolley low. Few customers would want a special size. The firm could make a batch of perhaps 50 and then reset the machines, without setting up a separate line.\n(b) Steel tube\n(c) Insurance\n(d) 1200 ÷ 50 = 24\n(e) The assembly line would stop if the delivery was late.\n(f) 225 ÷ 150 × 100 = 150%"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe what is meant by CAD and by CAM.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain three advantages of using a CNC machine and not a manual machine for a large order.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "What do the letters CIM stand for?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Name one task, other than welding, that a robot can carry out in a factory.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Give one disadvantage of using robots.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "What can computer aided engineering be used for before a part is made?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "CAD: software is used to draw, model or test a design [1]",
+      "CAM: machines are controlled by a computer to make the product [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Parts are identical, because the same program is repeated [1]",
+      "It can work for long periods without a break [1]",
+      "It cuts faster or more accurately, so there is less waste [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Computer integrated manufacture [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Painting, lifting, packing or assembly [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "High cost to buy, skilled maintenance needed or loss of jobs [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "To simulate or test how it behaves, such as under a load [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) CAD is the use of software to draw and model a design. CAM is the use of computer-controlled machines to make it.\n(b) Every part is identical, because the machine repeats the same program. It can work all night without a rest. It is also more accurate, so fewer parts are scrapped.\n(c) Computer integrated manufacture\n(d) Painting\n(e) They are expensive to buy.\n(f) To test on screen how the part will behave under a load"
+  },
+  {
+   "stem": "The circuit is part of a light sensor.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe what happens to the resistance of the LDR, and to the voltage across it, when it becomes dark.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "What does an LED do?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Name the component that is used to limit the current through an LED.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "At one light level the LDR has a resistance of 2 kΩ. Calculate the current in the circuit, in mA.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "A designer wants a street light to turn on in the dark. Suggest how the voltage across the LDR could be used to do this.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The resistance of the LDR increases [1]",
+      "so the voltage across it increases [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "It gives out light when current flows through it in one direction [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Resistor [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Total resistance = 1 + 2 = 3 kΩ [1]",
+      "9 ÷ 3 = 3 mA [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "9/(1+2)",
+       "right": "3",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "The voltage is connected to a transistor or a microcontroller [1]",
+      "which switches on the light, through a relay if needed, when the voltage passes a set level [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The resistance of the LDR increases, so it takes a larger share of the supply voltage.\n(b) It gives out light when a current passes through it in the right direction.\n(c) Resistor\n(d) The total resistance is 1 kΩ + 2 kΩ = 3 kΩ. The current is 9 V ÷ 3 kΩ = 3 mA.\n(e) The voltage could be connected to a microcontroller. When it rises above a set level, the microcontroller switches on a relay, which turns on the light.",
+   "figures": {
+    "circuits": [
+     {
+      "title": "Light sensor circuit",
+      "supply": "battery",
+      "supplyLabel": "9 V",
+      "components": [
+       {
+        "kind": "resistor",
+        "label": "1 kΩ",
+        "branch": 0,
+        "voltmeter": ""
+       },
+       {
+        "kind": "LDR",
+        "label": "LDR",
+        "branch": 0,
+        "voltmeter": "V"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The drawing shows a lever that is used to lift a crate. Calculate the effort E that just balances the crate. Show each step.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "State the class of this lever.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the mechanical advantage of the lever.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "What is the effect of placing an idler gear between two other gears?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "A driver gear with 20 teeth turns at 120 rpm. Calculate the speed of a driven gear with 60 teeth.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Name one mechanism that changes rotary motion to reciprocating motion.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Moment of the load = 600 × 0.5 [1]",
+      "= 300 N m [1]",
+      "E × 1.5 = 300 [1]",
+      "E = 200 N [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "600*0.5/1.5",
+       "right": "200",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "First class [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "600 ÷ 200 = 3 [1]",
+      "Allow a value carried forward."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "600/200",
+       "right": "3",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "The driver and driven gears turn in the same direction [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "120 × 20 ÷ 60 = 40 rpm [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "120*20/60",
+       "right": "40",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Crank and slider, or cam and follower [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The moment of the load is 600 × 0.5 = 300 N m. For balance, E × 1.5 = 300, so E = 300 ÷ 1.5 = 200 N.\n(b) First class\n(c) 600 ÷ 200 = 3\n(d) The driver and the driven gear turn in the same direction.\n(e) 120 × 20 ÷ 60 = 40 rpm\n(f) Cam and follower",
+   "figures": {
+    "drawings": [
+     {
+      "title": "Lever and crate",
+      "accurate": false,
+      "points": [
+       {
+        "name": "L",
+        "x": 0,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "F",
+        "x": 5,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "R",
+        "x": 20,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "F1",
+        "x": 4,
+        "y": -1.8,
+        "labelled": false
+       },
+       {
+        "name": "F2",
+        "x": 6,
+        "y": -1.8,
+        "labelled": false
+       },
+       {
+        "name": "L2",
+        "x": 0,
+        "y": -4,
+        "labelled": false
+       },
+       {
+        "name": "R2",
+        "x": 20,
+        "y": -4,
+        "labelled": false
+       }
+      ],
+      "lines": [
+       {
+        "from": "L",
+        "to": "F",
+        "label": "0.5 m",
+        "style": "solid"
+       },
+       {
+        "from": "F",
+        "to": "R",
+        "label": "1.5 m",
+        "style": "solid"
+       },
+       {
+        "from": "F",
+        "to": "F1",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "F1",
+        "to": "F2",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "F2",
+        "to": "F",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "L",
+        "to": "L2",
+        "label": "600 N",
+        "style": "arrow"
+       },
+       {
+        "from": "R",
+        "to": "R2",
+        "label": "E",
+        "style": "arrow"
+       }
+      ],
+      "circles": [],
+      "arcs": [],
+      "angles": [],
+      "shaded": [],
+      "notes": []
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the machine that supplies compressed air to the press.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "What does the air receiver or reservoir do in a pneumatic system?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Compare a single-acting cylinder with a double-acting cylinder.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "The piston of the press has an area of 5000 mm² and the air pressure is 0.6 N/mm². Calculate the force on the piston.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Explain why the press works only when the operator presses two buttons at the same time.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Name the type of valve that is often operated by a push button to control a single-acting cylinder.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "What does a flow control valve do?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Give one advantage of a pneumatic tool in a place where water is present.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "Give one disadvantage of using compressed air.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(j)",
+     "text": "Name a technology that builds a prototype in layers from a computer model.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(k)",
+     "text": "Explain three ways in which the third robot could affect the workers at Trillick Trolleys.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Compressor [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "It stores compressed air, or keeps the supply steady [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "A single-acting cylinder is pushed out by air and returned by a spring [1]",
+      "A double-acting cylinder is moved by air in both directions [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Force = pressure × area = 0.6 × 5000 [1]",
+      "= 3000 N [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.6*5000",
+       "right": "3000",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Both hands are needed on the buttons [1]",
+      "so neither hand can be trapped in the press [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "3/2 valve [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "It slows the flow of air, and so the speed of the piston [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "No risk of electric shock [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "Noisy, leaks waste energy, or expensive to compress [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 1,
+     "guidance": [
+      "3D printing or additive manufacture [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(k)",
+     "marks": 3,
+     "guidance": [
+      "Some assembly workers may lose their jobs or be moved to other work [1]",
+      "Workers may be trained to program or maintain the robot [1]",
+      "Workers may do less repetitive work, with fewer strain injuries [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Compressor\n(b) It stores compressed air.\n(c) Air pushes the piston of a single-acting cylinder in one direction and a spring returns it. In a double-acting cylinder air moves the piston both ways.\n(d) Force = pressure × area = 0.6 × 5000 = 3000 N\n(e) The operator needs one hand on each button, so neither hand can be under the press when it closes.\n(f) 3/2 valve\n(g) It controls the speed of the piston.\n(h) There is no risk of an electric shock.\n(i) Leaks waste energy.\n(j) 3D printing\n(k) The robot will fit the wheels, so fewer people may be needed on the assembly line. Some workers could be trained to program or maintain it. Those who remain would do less repetitive work, so they may have fewer strain injuries."
+  }
+ ]
+}

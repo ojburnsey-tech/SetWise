@@ -2,7 +2,7 @@ import { Fragment, type ReactNode } from "react";
 import { Page, StyleSheet, Text, View } from "@react-pdf/renderer";
 import { FRAME, Frame, Heading, RailHeading, RailMark, railWidth, INK, type Type } from "./frame";
 import { FigureViews } from "@/lib/figures/print";
-import { EndMark, Gap, NeedsRoom, NewPage, Ruled, bulk, clip, columnWeights, leadHeight, narrowEnough, numeric, openingHeight, paragraphs, printQuestion, schemeEntry, splitCredit, type PrintPart, type PrintQuestion } from "@/lib/designs/kit";
+import { EndMark, Gap, NeedsRoom, NewPage, Ruled, bulk, clip, columnWeights, leadHeight, narrowEnough, numberColumns, openingHeight, paragraphs, printQuestion, schemeEntry, splitCredit, type PrintPart, type PrintQuestion } from "@/lib/designs/kit";
 import { asParagraph, marksBeside, tableShare, withCommas } from "@/lib/papers/unit";
 import { answerRoom, spaceHeight, takeSpace, type AnswerRoom } from "@/lib/papers/space";
 import { footLine, codeLines, listingTitle, partTotal, printTables, type Exhibits, type Listing } from "@/lib/papers/types";
@@ -118,7 +118,7 @@ function Tables({ of, s, columns }: { of: Exhibits; s: S; columns: number }) {
     <>
       {printTables(of, limit).map((table, index) => {
         const weights = columnWeights(table);
-        const figures = table.columns.map((_, i) => i > 0 && table.rows.every((row) => numeric(row[i] ?? "")));
+        const figures = numberColumns(table);
         const blank = table.rows.some((row) => row.some((cell) => !cell.trim()));
         const place = (i: number) => ({ flexGrow: weights[i], flexShrink: 1, flexBasis: 0, textAlign: figures[i] ? (blank ? "center" as const : "right" as const) : "left" as const });
         return (
