@@ -262,6 +262,15 @@ import historyAs2O3Mock from "./history-as2-o3-mock.json";
 import historyAs2O4Mock from "./history-as2-o4-mock.json";
 import historyAs2O5Mock from "./history-as2-o5-mock.json";
 import historyAs2O6Mock from "./history-as2-o6-mock.json";
+import historyA21O1Mock from "./history-a21-o1-mock.json";
+import historyA21O2Mock from "./history-a21-o2-mock.json";
+import historyA21O3Mock from "./history-a21-o3-mock.json";
+import historyA21O4Mock from "./history-a21-o4-mock.json";
+import historyA21O5Mock from "./history-a21-o5-mock.json";
+import historyA22O1Mock from "./history-a22-o1-mock.json";
+import historyA22O2Mock from "./history-a22-o2-mock.json";
+import historyA22O3Mock from "./history-a22-o3-mock.json";
+import historyA22O4Mock from "./history-a22-o4-mock.json";
 import biologyGcseB from "./version-b/biology-gcse.json";
 import businessA2B from "./version-b/business-a2.json";
 import businessA22B from "./version-b/business-a22.json";
@@ -562,6 +571,15 @@ export const SAMPLES = [
   historyAs2O4Mock,
   historyAs2O5Mock,
   historyAs2O6Mock,
+  historyA21O1Mock,
+  historyA21O2Mock,
+  historyA21O3Mock,
+  historyA21O4Mock,
+  historyA21O5Mock,
+  historyA22O1Mock,
+  historyA22O2Mock,
+  historyA22O3Mock,
+  historyA22O4Mock,
 ] as unknown as Sample[];
 
 export function samplesFor(subject: string, unit: string) {
