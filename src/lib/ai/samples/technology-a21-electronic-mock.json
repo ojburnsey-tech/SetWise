@@ -1,0 +1,677 @@
+{
+ "subject": "ccea-technology-and-design",
+ "unit": "A2 1",
+ "kind": "mock",
+ "marks": 80,
+ "minutes": 120,
+ "plan": {
+  "title": "Electronic and microelectronic control systems: practice paper",
+  "instructions": [
+   "Answer both questions.",
+   "Show your working in calculations and give units.",
+   "The quality of written communication is assessed in questions 1(i), 1(j) and 2(j)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Electronic inputs, op-amps and calculations",
+      "commandWord": "State",
+      "focus": "State what happens to the resistance of a strain gauge when it is stretched."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Electronic inputs, op-amps and calculations",
+      "commandWord": "Explain",
+      "focus": "Explain why the strain gauges are connected in a bridge."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Electronic inputs, op-amps and calculations",
+      "commandWord": "Calculate",
+      "focus": "The bridge gives a difference of 0.02 V. The differential amplifier has Rf = 470 kΩ and Rin = 4.7 kΩ. Calculate its output. Vout = (Rf ÷ Rin) × (V2 − V1)."
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Electronic inputs, op-amps and calculations",
+      "commandWord": "Calculate",
+      "focus": "Calculate the voltage gain of a non-inverting amplifier with Rf = 90 kΩ and R1 = 10 kΩ. Gain = 1 + Rf ÷ R1."
+     },
+     {
+      "label": "(e)",
+      "marks": 5,
+      "topic": "Electronic inputs, op-amps and calculations",
+      "commandWord": "Calculate",
+      "focus": "A Zener diode gives a 5.1 V supply from 12 V. The load takes 40 mA, and the Zener diode needs 10 mA. Calculate the series resistor. Choose from 120 Ω, 130 Ω and 150 Ω so that the Zener curre"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Electronic inputs, op-amps and calculations",
+      "commandWord": "Explain",
+      "focus": "Explain why a Schmitt trigger is better than a simple comparator for switching on the warning lamp."
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Digital and microcontroller systems",
+      "commandWord": "Give",
+      "focus": "Give two advantages of using a microcontroller in the platform and not separate logic ICs."
+     },
+     {
+      "label": "(h)",
+      "marks": 5,
+      "topic": "Digital and microcontroller systems",
+      "commandWord": "Describe",
+      "focus": "Describe, step by step, a program that reads the amplifier output, shows the weight and switches on a lamp if the weight is above 80 kg. The program runs continuously."
+     },
+     {
+      "label": "(i)",
+      "marks": 9,
+      "topic": "Digital and microcontroller systems",
+      "commandWord": "Compare",
+      "focus": "Compare a stepper motor with a servo motor for opening a gate at the side of the platform to an exact angle, and recommend one of them."
+     },
+     {
+      "label": "(j)",
+      "marks": 10,
+      "topic": "Electronic inputs, op-amps and calculations",
+      "commandWord": "Evaluate",
+      "focus": "Evaluate the use of an electronic platform with strain gauges in a veterinary practice instead of a mechanical scale with a spring and a dial."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Digital and microcontroller systems",
+      "commandWord": "Complete",
+      "focus": "Complete the last column of the truth table."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Digital and microcontroller systems",
+      "commandWord": "Give",
+      "focus": "Give the simplest Boolean expression for Q."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Digital and microcontroller systems",
+      "commandWord": "Explain",
+      "focus": "Explain the purpose of a Karnaugh map."
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Digital and microcontroller systems",
+      "commandWord": "Describe",
+      "focus": "Describe how a 4-bit binary counter can be made to count bottles from 0 to 9 and then start again at 0."
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Digital and microcontroller systems",
+      "commandWord": "Calculate",
+      "focus": "An 8-bit converter has 256 levels and a reference of 5.12 V. Calculate the voltage of one level and the number that represents an input of 1.5 V."
+     },
+     {
+      "label": "(f)",
+      "marks": 4,
+      "topic": "Digital and microcontroller systems",
+      "commandWord": "Explain",
+      "focus": "Explain how a decoder and a seven-segment display show the number of bottles, and why resistors are needed."
+     },
+     {
+      "label": "(g)",
+      "marks": 4,
+      "topic": "Digital and microcontroller systems",
+      "commandWord": "Compare",
+      "focus": "Compare an analogue-to-digital converter with a digital-to-analogue converter and give one use of each in a control system."
+     },
+     {
+      "label": "(h)",
+      "marks": 3,
+      "topic": "Digital and microcontroller systems",
+      "commandWord": "Calculate",
+      "focus": "A stepper motor turns 1.8° for each step and drives a screw with a pitch of 4 mm. Calculate the number of steps that move the table by 50 mm."
+     },
+     {
+      "label": "(i)",
+      "marks": 5,
+      "topic": "Digital and microcontroller systems",
+      "commandWord": "Explain",
+      "focus": "Explain how pulse width modulation can be used to control the speed of the conveyor motor and why it wastes little energy."
+     },
+     {
+      "label": "(j)",
+      "marks": 10,
+      "topic": "Digital and microcontroller systems",
+      "commandWord": "Discuss",
+      "focus": "Discuss how the designer can make sure that the conveyor is safe even if a component or the program fails."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "A vet needs a platform that shows the weight of dogs of up to 80 kg. Strain gauges under the platform are connected in a bridge. The output of the bridge goes to a differential amplifier and then to a microcontroller.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State what happens to the resistance of a strain gauge when it is stretched.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why the strain gauges are connected in a bridge.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "The bridge gives a difference of 0.02 V. The differential amplifier has Rf = 470 kΩ and Rin = 4.7 kΩ. Calculate its output. Vout = (Rf ÷ Rin) × (V2 − V1).",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Calculate the voltage gain of a non-inverting amplifier with Rf = 90 kΩ and R1 = 10 kΩ. Gain = 1 + Rf ÷ R1.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "A Zener diode gives a 5.1 V supply from 12 V. The load takes 40 mA, and the Zener diode needs 10 mA. Calculate the series resistor. Choose from 120 Ω, 130 Ω and 150 Ω so that the Zener current does not fall below 10 mA, and find the power in this resistor.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(f)",
+     "text": "Explain why a Schmitt trigger is better than a simple comparator for switching on the warning lamp.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Give two advantages of using a microcontroller in the platform and not separate logic ICs.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "Describe, step by step, a program that reads the amplifier output, shows the weight and switches on a lamp if the weight is above 80 kg. The program runs continuously.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(i)",
+     "text": "Compare a stepper motor with a servo motor for opening a gate at the side of the platform to an exact angle, and recommend one of them.",
+     "marks": 9,
+     "answerLines": 19
+    },
+    {
+     "label": "(j)",
+     "text": "Evaluate the use of an electronic platform with strain gauges in a veterinary practice instead of a mechanical scale with a spring and a dial.",
+     "marks": 10,
+     "answerLines": 21
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "It increases [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "The change in resistance is very small, and a bridge turns it into a voltage difference that can be amplified [1]",
+      "Balanced at no load, output zero, or effects of temperature cancel out [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "470 ÷ 4.7 = 100 [1]",
+      "100 × 0.02 = 2 V [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "470/4.7*0.02",
+       "right": "2",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "1 + 90 ÷ 10 [1]",
+      "10 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1+90/10",
+       "right": "10",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 5,
+     "guidance": [
+      "Voltage across the resistor 12 − 5.1 = 6.9 V [1]",
+      "Total current 50 mA or 0.05 A [1]",
+      "6.9 ÷ 0.05 = 138 Ω [1]",
+      "Chooses 130 Ω, the nearest lower value, because a larger resistor would give less current [1]",
+      "P = 6.9² ÷ 130 = 0.37 W [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(12-5.1)/0.05",
+       "right": "138",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "6.9^2/130",
+       "right": "0.37",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Has two different switching levels (hysteresis) [1]",
+      "So the lamp does not flicker when the signal is noisy or close to the limit [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: program can be changed without new wiring; fewer components, smaller board; built-in ADC and timers; can store values; can drive a display; cheaper for complex tasks [2]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 5,
+     "guidance": [
+      "Reads the analogue input through the ADC [1]",
+      "Converts the value to kilograms, for example by multiplying by a constant [1]",
+      "Sends the result to the display [1]",
+      "Decision: weight greater than 80; yes, lamp on; no, lamp off [1]",
+      "Short delay and loop back to the reading [1]",
+      "Accept a correct flowchart."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 9,
+     "guidance": [
+      "Stepper: moves in fixed steps, for example 1.8°, open loop, continuous rotation, holds position while powered, needs driver and several outputs, may lose steps when overloaded, needs home position, uses current at rest.",
+      "Servo: internal feedback (potentiometer), PWM signal, one output pin, limited to about 180°, corrects itself under load, fast; jitter, cost, needs regular pulses.",
+      "Gate: about 90°, dog may push, safety, simple wiring, battery.",
+      "Recommendation supported.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Accurate and detailed knowledge that is applied fully to the question or scenario. Points are developed and organised clearly, with correct specialist terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Adequate knowledge with some development. Application to the question or scenario is uneven."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic knowledge, listed or general, with little development or application."
+      }
+     ]
+    },
+    {
+     "label": "(j)",
+     "marks": 10,
+     "guidance": [
+      "Accuracy, resolution, hold or average function for moving animals, tare, unit change, records and link to computer, warning lamp, large display.",
+      "Problems: power, moisture and cleaning, temperature drift, calibration, overload of gauges, cost, repair, trust in digits.",
+      "Mechanical: no power, robust, cheap, simple to understand; spring fatigue, parallax, slow swinging pointer.",
+      "Dose of medicine depends on weight: safety.",
+      "Environmental: electronic waste, batteries. Judgement with conditions.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–10",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The resistance increases.\n(b) The change in resistance is very small. In a bridge it produces a small voltage difference, which is zero without a load and can be amplified. Changes in temperature affect all the gauges in the same way and so cancel out.\n(c) 470 ÷ 4.7 = 100. Vout = 100 × 0.02 = 2 V.\n(d) 1 + 90 ÷ 10 = 10. A gain has no unit.\n(e) The voltage across the resistor is 12 − 5.1 = 6.9 V, and the current is 40 + 10 = 50 mA. R = 6.9 ÷ 0.05 = 138 Ω. With 150 Ω the current would be too small, so I choose 130 Ω. The power is 6.9² ÷ 130 = 0.37 W, so a 0.5 W resistor is suitable.\n(f) A Schmitt trigger switches on and off at two different levels. If the weight changes slightly near the limit, for example because a dog moves, the lamp does not flicker.\n(g) The program can be changed without altering the circuit, and fewer components are needed.\n(h) 1 Read the analogue input and convert it to a number.\n2 Multiply the number by a constant to find the weight in kilograms.\n3 Show the weight on the display.\n4 If the weight is greater than 80, switch the lamp on. Otherwise switch it off.\n5 Wait for half a second and go back to step 1.\n(i) A stepper motor turns in small fixed steps, for example 1.8° for each pulse. The microcontroller counts the steps and therefore knows the angle without a sensor. It can also turn round and round, which is useful in a printer. It needs a driver circuit and usually four output pins, and it takes current even when it holds the gate still.\n\nA servo motor contains a gearbox, a position sensor and a control circuit. The microcontroller sends a pulse on only one pin, and the width of the pulse sets the angle. If something pushes the arm, the servo notices the error and moves back. Most small servos turn through only about 180°, and they need a regular signal to hold their position.\n\nFor this gate an angle of about 90° is enough, so the limited movement of the servo does not matter. The important difference is what happens when a nervous dog pushes against the gate. A stepper motor may miss some steps. The microcontroller does not notice this, and from then on every angle is wrong until the gate is moved back to a limit switch. The servo corrects itself.\n\nOn the other hand, a servo with plastic gears could be damaged by a large dog, and it may tremble slightly around its position. A model with metal gears and enough torque should therefore be chosen.\n\nI recommend the servo motor, because it has feedback, needs only one output and is simple to program. A stepper motor would be the better choice if the gate had to slide a long way on a screw.\n(j) In a veterinary practice the dose of a medicine often depends on the weight of the animal, so accuracy is a question of safety and not just of convenience.\n\nAn electronic platform has a clear advantage here. Strain gauges react to very small changes, and with a suitable amplifier and converter the weight of a small dog can be shown to the nearest 0.1 kg. The number can be read without any doubt, whereas the pointer of a dial looks different from different angles. The greatest advantage is probably the program. A dog rarely stands still, and a pointer would swing all the time. The microcontroller can take twenty readings and show the average. It can also subtract the weight of a blanket, switch on a warning lamp and send the result to the patient's record, so that no one copies it wrongly.\n\nThere are disadvantages. The system needs a power supply and stops working if it fails. The floor of a practice is washed several times a day, so the electronics and the cables have to be sealed. The output of the gauges and the amplifier can drift with temperature and age. The danger is that a wrong value on a digital display looks just as convincing as a correct one. The platform must therefore be calibrated regularly with a known mass. If a very heavy animal jumps on it, the gauges can be overloaded and damaged for good.\n\nA mechanical scale is cheaper, needs no electricity and can often be repaired with simple tools. Its principle is easy to understand. Springs become weaker with time, however, and a dial for 100 kg is of little use for a kitten of 800 g.\n\nFrom an environmental point of view the mechanical scale is better, since it contains no circuit boards or batteries and may last for decades.\n\nOn the whole the electronic platform is the better solution for a practice, because animals move and because errors in a dose can be fatal. This judgement holds only if it is waterproof, protected against overload by a mechanical stop and checked regularly. An old mechanical scale could be kept as a reserve for a power cut."
+  },
+  {
+   "stem": "In a bottling plant the conveyor motor Q may run only if the guard is closed (A = 1) and either the start button is pressed (B = 1) or the automatic mode is on (C = 1).",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Complete the last column of the truth table.",
+     "marks": 3,
+     "answerLines": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Give the simplest Boolean expression for Q.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain the purpose of a Karnaugh map.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Describe how a 4-bit binary counter can be made to count bottles from 0 to 9 and then start again at 0.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(e)",
+     "text": "An 8-bit converter has 256 levels and a reference of 5.12 V. Calculate the voltage of one level and the number that represents an input of 1.5 V.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Explain how a decoder and a seven-segment display show the number of bottles, and why resistors are needed.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(g)",
+     "text": "Compare an analogue-to-digital converter with a digital-to-analogue converter and give one use of each in a control system.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(h)",
+     "text": "A stepper motor turns 1.8° for each step and drives a screw with a pitch of 4 mm. Calculate the number of steps that move the table by 50 mm.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(i)",
+     "text": "Explain how pulse width modulation can be used to control the speed of the conveyor motor and why it wastes little energy.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(j)",
+     "text": "Discuss how the designer can make sure that the conveyor is safe even if a component or the program fails.",
+     "marks": 10,
+     "answerLines": 21
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Rows 000 to 100: all 0 [1]",
+      "101 and 110: 1 [1]",
+      "111: 1 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Q = A·B + A·C [1]",
+      "Q = A·(B + C) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Groups the 1s of a truth table so that an expression is simplified [1]",
+      "So fewer gates or ICs are needed, which reduces cost and size [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "A sensor gives a clock pulse for each bottle [1]",
+      "Counter output rises by one with each pulse [1]",
+      "Ten is 1010, so outputs QD and QB (the 8 and the 2) go to an AND gate [1]",
+      "Output of the gate is connected to reset, so the counter returns to 0 at once [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "5.12 ÷ 256 = 0.02 V [1]",
+      "1.5 ÷ 0.02 [1]",
+      "75 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "5.12/256",
+       "right": "0.02",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "1.5/0.02",
+       "right": "75",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 4,
+     "guidance": [
+      "Decoder receives the 4-bit binary number [1]",
+      "Switches on the correct combination of segments for the digit, with an example [1]",
+      "Each segment is an LED that needs only about 2 V [1]",
+      "Resistor in series with each segment limits the current so that the LED or the IC is not damaged [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 4,
+     "guidance": [
+      "ADC changes a continuous voltage into a binary number [1]",
+      "Use, for example reading a temperature sensor [1]",
+      "DAC changes a binary number into a voltage [1]",
+      "Use, for example setting the speed of a motor or producing sound [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 3,
+     "guidance": [
+      "360 ÷ 1.8 = 200 steps for one turn [1]",
+      "50 ÷ 4 = 12.5 turns [1]",
+      "200 × 12.5 = 2500 steps [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "360/1.8*50/4",
+       "right": "2500",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(i)",
+     "marks": 5,
+     "guidance": [
+      "Output is switched on and off very quickly [1]",
+      "Duty cycle, the share of time for which it is on, can be changed [1]",
+      "Motor responds to the average voltage, for example 25% of 12 V is 3 V [1]",
+      "Transistor or MOSFET is either fully on or fully off [1]",
+      "So little power is lost as heat, in contrast to a series resistor [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 10,
+     "guidance": [
+      "Fail-safe: guard switch normally closed so a broken wire stops motor; emergency stop hard-wired, cuts power directly; start needs new command after stop.",
+      "Program: watchdog timer, check of sensor values, time-outs, testing of all inputs, version control.",
+      "Hardware: fuse, thermal cut-out, relay monitoring, two channels, brake, clean supply, protection against noise.",
+      "Outputs: warning lamp, sounder. Maintenance, training, risk assessment, standards.",
+      "Limits: cost, false stops lead users to bypass, no system perfectly safe. Judgement.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–10",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) From top to bottom: 0, 0, 0, 0, 0, 1, 1, 1.\n(b) Q = A·B + A·C = A·(B + C).\n(c) A Karnaugh map is used to group the 1s of a truth table and so to find the simplest expression. The circuit then needs fewer gates and is cheaper.\n(d) A light sensor sends one clean pulse to the clock input for every bottle, and the output of the counter rises by one each time. Ten is 1010 in binary. The outputs for 8 and 2 are therefore connected to an AND gate, and the output of the gate goes to the reset input. When the counter reaches ten, it is immediately set back to 0.\n(e) One level is 5.12 ÷ 256 = 0.02 V. The number is 1.5 ÷ 0.02 = 75.\n(f) The counter sends a 4-bit number to the decoder. The decoder switches on the segments that form the digit, for example only the two on the right for the number 1. Every segment is an LED that works with about 2 V. A resistor in series with each segment limits the current, because otherwise the LED or the decoder would be damaged.\n(g) An analogue-to-digital converter changes a continuous voltage into a binary number, so that a microcontroller can read a temperature sensor. A digital-to-analogue converter does the opposite. It changes a binary number into a voltage, which can be used to control the speed of a motor.\n(h) 360 ÷ 1.8 = 200 steps for one turn. 50 ÷ 4 = 12.5 turns. 200 × 12.5 = 2500 steps.\n(i) The microcontroller switches the motor on and off many times a second through a MOSFET. The share of time for which it is on is called the duty cycle. The motor cannot follow each pulse and reacts to the average voltage. With a duty cycle of 25% and a 12 V supply this is 3 V, so the motor turns slowly. The MOSFET is always either fully on, with hardly any voltage across it, or fully off, with no current. It therefore stays cool, whereas a resistor in series would turn a lot of energy into heat.\n(j) A designer has to assume that every part can fail one day. The system should then stop in a safe condition.\n\nThe most important measure is not in the program at all. The emergency stop button should cut the power to the motor directly. If it were only an input of the microcontroller, it would be useless when the program has crashed. The machine must also not start again by itself when the button is released. An operator should have to press Start.\n\nThe switch on the guard should be closed when the guard is in place. If the guard is opened or a wire breaks, the signal disappears, and the motor stops. If it were connected the other way round, a broken wire would look like a closed guard, and nobody would notice the fault until somebody was injured. For a dangerous machine two switches can be used, and the controller checks that they agree.\n\nThe program can help as well. A watchdog timer resets the microcontroller if the program hangs. The code should also check whether values are possible. If the bottle sensor has not changed for ten seconds although the motor is running, there is probably a blockage, and the conveyor should stop and switch on a lamp. All combinations in the truth table should be tested, and not only the ones that are expected in normal use.\n\nFaults in the power circuit need simple protection. A fuse or a thermal cut-out protects the motor if it is blocked, and capacitors keep interference from the motor away from the microcontroller.\n\nThere are limits. Each additional sensor costs money and can itself fail. If a machine stops too often without a reason, workers may tape over the guard switch, and then the best design is worthless. Maintenance, training and a risk assessment are therefore part of safety.\n\nIn my opinion the designer should first use simple hardware that works without any program and then use the software to detect faults early. The two together give good protection, but nobody can promise that a machine is completely safe.",
+   "tables": [
+    {
+     "caption": "Truth table for the conveyor motor",
+     "columns": [
+      "A",
+      "B",
+      "C",
+      "Q"
+     ],
+     "rows": [
+      [
+       "0",
+       "0",
+       "0",
+       ""
+      ],
+      [
+       "0",
+       "0",
+       "1",
+       ""
+      ],
+      [
+       "0",
+       "1",
+       "0",
+       ""
+      ],
+      [
+       "0",
+       "1",
+       "1",
+       ""
+      ],
+      [
+       "1",
+       "0",
+       "0",
+       ""
+      ],
+      [
+       "1",
+       "0",
+       "1",
+       ""
+      ],
+      [
+       "1",
+       "1",
+       "0",
+       ""
+      ],
+      [
+       "1",
+       "1",
+       "1",
+       ""
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

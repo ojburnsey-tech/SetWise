@@ -318,6 +318,15 @@ import sportsScienceA22Mock from "./sports-science-a22-mock.json";
 import pbsAs3Mock from "./pbs-as3-mock.json";
 import pbsA21Mock from "./pbs-a21-mock.json";
 import pbsA22Mock from "./pbs-a22-mock.json";
+import businessCommunicationSystemsGcseU1 from "./business-communication-systems-gcse-u1.json";
+import ssdAs2 from "./ssd-as2.json";
+import artAndDesignA2 from "./art-and-design-a2.json";
+import musicA2 from "./music-a2.json";
+import movingImageArtsA2 from "./moving-image-arts-a2.json";
+import technologyAs1p2MechanicalMock from "./technology-as1p2-mechanical-mock.json";
+import technologyAs1p2ProductMock from "./technology-as1p2-product-mock.json";
+import technologyA21ElectronicMock from "./technology-a21-electronic-mock.json";
+import technologyA21ProductMock from "./technology-a21-product-mock.json";
 import biologyGcseB from "./version-b/biology-gcse.json";
 import businessA2B from "./version-b/business-a2.json";
 import businessA22B from "./version-b/business-a22.json";
@@ -674,6 +683,15 @@ export const SAMPLES = [
   pbsAs3Mock,
   pbsA21Mock,
   pbsA22Mock,
+  businessCommunicationSystemsGcseU1,
+  ssdAs2,
+  artAndDesignA2,
+  musicA2,
+  movingImageArtsA2,
+  technologyAs1p2MechanicalMock,
+  technologyAs1p2ProductMock,
+  technologyA21ElectronicMock,
+  technologyA21ProductMock,
 ] as unknown as Sample[];
 
 export function samplesFor(subject: string, unit: string) {

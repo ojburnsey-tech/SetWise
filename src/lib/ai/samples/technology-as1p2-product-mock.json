@@ -1,0 +1,461 @@
+{
+ "subject": "ccea-technology-and-design",
+ "unit": "AS 1 Paper 2",
+ "kind": "mock",
+ "marks": 40,
+ "minutes": 60,
+ "plan": {
+  "title": "Product design: practice paper",
+  "instructions": [
+   "Answer both questions.",
+   "The quality of written communication is assessed in question 1(e)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Product design process",
+      "commandWord": "Give",
+      "focus": "Give two methods of primary research that the designer could use to find out what gardeners need."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Product design process",
+      "commandWord": "Explain",
+      "focus": "Explain why “The stool must weigh less than 2 kg” is a better point in a specification than “The stool must be light”."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Product design process",
+      "commandWord": "Describe",
+      "focus": "Describe one technique that a designer can use to generate a large number of ideas."
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Product design process",
+      "commandWord": "Explain",
+      "focus": "Explain one benefit of making a full-size cardboard model of the stool."
+     },
+     {
+      "label": "(e)",
+      "marks": 6,
+      "topic": "Product design process",
+      "commandWord": "Discuss",
+      "focus": "Discuss how the designer should evaluate a prototype of the stool before it goes into production."
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Influences and intellectual property",
+      "commandWord": "Describe",
+      "focus": "Describe how a patent could protect the folding joint of the stool."
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Influences and intellectual property",
+      "commandWord": "Explain",
+      "focus": "Explain how fashion could influence the design of the stool."
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Influences and intellectual property",
+      "commandWord": "Name",
+      "focus": "Name the form of protection for the company's logo."
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Influences and intellectual property",
+      "commandWord": "State",
+      "focus": "State what is protected by a registered design."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Manufacturing and quality systems",
+      "commandWord": "Name",
+      "focus": "Name the scale of production that is most suitable for 2,000 stools in each of four colours."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Manufacturing and quality systems",
+      "commandWord": "Explain",
+      "focus": "Explain how just-in-time manufacture works and one risk of using it for the stool."
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Manufacturing and quality systems",
+      "commandWord": "State",
+      "focus": "State what is meant by quality control."
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Manufacturing and quality systems",
+      "commandWord": "Compare",
+      "focus": "Compare quality assurance with quality control."
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Manufacturing and quality systems",
+      "commandWord": "Describe",
+      "focus": "Describe how work is organised in cell manufacture."
+     },
+     {
+      "label": "(f)",
+      "marks": 4,
+      "topic": "Composite and smart materials",
+      "commandWord": "Explain",
+      "focus": "Explain two reasons why carbon fibre reinforced plastic might be used for the frame in an expensive version of the stool."
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Composite and smart materials",
+      "commandWord": "Give",
+      "focus": "Give two disadvantages of carbon fibre reinforced plastic for this product."
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Composite and smart materials",
+      "commandWord": "Describe",
+      "focus": "Describe the shape memory effect in an alloy such as Nitinol."
+     },
+     {
+      "label": "(i)",
+      "marks": 2,
+      "topic": "Composite and smart materials",
+      "commandWord": "Suggest",
+      "focus": "Suggest one use of a piezoelectric material and explain how it works in this use."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "A designer is developing a light folding stool for gardeners. It has an aluminium frame, a fabric seat and a new type of folding joint.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Give two methods of primary research that the designer could use to find out what gardeners need.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why “The stool must weigh less than 2 kg” is a better point in a specification than “The stool must be light”.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Describe one technique that a designer can use to generate a large number of ideas.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Explain one benefit of making a full-size cardboard model of the stool.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Discuss how the designer should evaluate a prototype of the stool before it goes into production.",
+     "marks": 6,
+     "answerLines": 13
+    },
+    {
+     "label": "(f)",
+     "text": "Describe how a patent could protect the folding joint of the stool.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Explain how fashion could influence the design of the stool.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "Name the form of protection for the company's logo.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "State what is protected by a registered design.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: interviews; questionnaire; observing gardeners at work; testing existing stools; measuring users; focus group [2]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "It can be measured or tested [1]",
+      "Everyone understands it in the same way, so designs can be judged objectively [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Technique, for example brainstorming, morphological analysis, SCAMPER, looking at nature [1]",
+      "How it works, for example group calls out ideas without criticism, and they are sorted later [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Checks size, proportions or how it folds, users can try the height [1]",
+      "Faults are found cheaply and early, before aluminium is cut [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 6,
+     "guidance": [
+      "Against specification: weight, load, folded size, height, cost.",
+      "Tests: static and repeated load, stability on soft ground, weather, fingers when folding.",
+      "Users: different ages, heights, gloves, stiff hands; observation and questions.",
+      "Expert or manufacturer: assembly, standards.",
+      "Record, improve, repeat; limits of small sample or one prototype. Judgement about most important.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Protects how an invention works, if it is new and inventive [1]",
+      "Owner can stop others from making or selling it, for up to 20 years, or can license it [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "Colours, patterns or materials that are popular at the time [1]",
+      "Effect, for example more sales for a season or a new version without changing the frame [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "Trademark [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "The appearance or shape of a product [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) She could watch gardeners at work and interview some of them.\n(b) A weight of 2 kg can be checked with scales. “Light” means something different to each person, so nobody could say for certain whether the design meets the point.\n(c) In brainstorming, a group collects as many ideas as possible in a short time. Nobody may criticise them, and they are sorted and judged later.\n(d) The designer can check the height and see whether the stool folds as intended. Mistakes are found early and can be corrected without wasting expensive material.\n(e) The designer should begin with the specification and check every point that can be measured, such as the weight, the folded size and the height. The stool must also be tested under load. A person sits down suddenly and moves about, so a static weight is not enough. It should be opened and folded several thousand times and used on soft soil, where narrow legs could sink in.\n\nTests in a workshop do not show everything. Real gardeners of different ages should use the prototype for a few weeks. Some of them may have stiff hands or wear gloves, and the designer should watch how they open it and whether they could trap a finger. Their comments are useful, but a group of six people is small, and they may be too polite to criticise it.\n\nAll the results should be recorded, and the changes should be tested again. In my view safety and stability come first. A stool in the wrong colour can still be sold, but one that collapses cannot.\n(f) A patent protects the way in which the new joint works. For up to 20 years nobody else may make or sell it without the permission of the owner.\n(g) The fabric of the seat could be made in colours that are popular this year. The company could then change the fabric each season and keep the same frame.\n(h) Trademark.\n(i) The appearance of a product."
+  },
+  {
+   "stem": "The company plans to make 2,000 stools in each of four colours for the spring season.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the scale of production that is most suitable for 2,000 stools in each of four colours.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how just-in-time manufacture works and one risk of using it for the stool.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "State what is meant by quality control.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Compare quality assurance with quality control.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Describe how work is organised in cell manufacture.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Explain two reasons why carbon fibre reinforced plastic might be used for the frame in an expensive version of the stool.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(g)",
+     "text": "Give two disadvantages of carbon fibre reinforced plastic for this product.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "Describe the shape memory effect in an alloy such as Nitinol.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(i)",
+     "text": "Suggest one use of a piezoelectric material and explain how it works in this use.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Batch production [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Materials and parts are delivered only when they are needed [1]",
+      "So little money and space are tied up in stock [1]",
+      "Risk, for example a late delivery of aluminium tube stops production [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Checking or testing products or parts during or after manufacture against a standard [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Assurance covers the whole system, control checks products [1]",
+      "Assurance aims to prevent faults, control finds them [1]",
+      "Example or link, for example staff training and approved suppliers compared with measuring every tenth frame; control is part of assurance [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Team makes a complete product or major part in one area with all the machines it needs [1]",
+      "Workers have several skills, share tasks and are responsible for quality [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 4,
+     "guidance": [
+      "First reason, for example very high strength-to-weight ratio [1]",
+      "Benefit, for example thinner or lighter frame that is easy to carry [1]",
+      "Second reason, for example does not corrode or can be moulded in complex shapes, attractive appearance [1]",
+      "Benefit, for example can stay outdoors or customers will pay more [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: high cost; difficult to recycle; brittle, may crack without warning; hard to repair; slow manufacture; dust is harmful [2]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "Can be bent or deformed when cool [1]",
+      "Returns to its original shape when heated above a certain temperature [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 2,
+     "guidance": [
+      "Use, for example buzzer, gas lighter, pressure sensor [1]",
+      "Pressure produces a voltage, or a voltage changes its shape [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Batch production.\n(b) Parts are delivered shortly before they are needed. The company therefore needs little storage space and has less money tied up in stock. If the aluminium tube arrives late, however, production has to stop.\n(c) Checking parts or finished products to see whether they meet the standard.\n(d) Quality assurance covers the whole process and tries to prevent faults, for example through training and approved suppliers. Quality control finds faults by checking parts, for example by measuring every tenth frame. Quality control is one part of quality assurance.\n(e) A small team makes a complete part of the product in one area and has all the machines that it needs there. The workers have several skills, can change jobs and check their own quality.\n(f) Carbon fibre reinforced plastic is very strong for its weight. The frame can be thinner and lighter than an aluminium one, and an older gardener can carry it easily.\n\nIt also does not corrode, so the stool could be left outside in the rain. The dark woven surface looks modern, and some customers will pay more for it.\n(g) It is expensive, and it is difficult to recycle.\n(h) The alloy can be bent when it is cool. When it is heated above a certain temperature, it goes back to its original shape.\n(i) A piezoelectric crystal can be used in a gas lighter. When it is hit, it produces a high voltage, and this makes a spark."
+  }
+ ]
+}
