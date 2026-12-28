@@ -383,9 +383,10 @@ export function MarkSchemePages({ o, s }: { o: PdfOptions; s: S }) {
                 </Fragment>
               );
             })}
+            {q.modelAnswer && bulk(q.modelAnswer) > 1600 ? <NeedsRoom height={110 * s.scale} /> : null}
             {q.modelAnswer ? (
-              <View style={{ ...s.model, marginLeft: inset }} wrap={bulk(q.modelAnswer) > 1600}>
-                <Text style={{ ...s.small, ...s.strong, marginBottom: 3 }} minPresenceAhead={40}>Model answer</Text>
+              <View id="model" style={{ ...s.model, marginLeft: inset }} wrap={bulk(q.modelAnswer) > 1600}>
+                <Text id="model-heading" style={{ ...s.small, ...s.strong, marginBottom: 3 }}>Model answer</Text>
                 {paragraphs(q.modelAnswer).map((p, i) => <Text key={i} style={{ ...s.small, marginBottom: 4 }}>{p}</Text>)}
               </View>
             ) : null}

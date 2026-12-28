@@ -43,7 +43,7 @@ describe("printed pages", () => {
       const { sheets } = await layOut({ ...printed(sample), what });
       for (const sheet of sheets.slice(0, -1)) expect(sheet.filled).toBeGreaterThan(0.3);
       expect(sheets.at(-1)!.filled).toBeGreaterThan(0.05);
-      expect(sheets.some((sheet) => sheet.crowded)).toBe(false);
+      expect(sheets.some((sheet) => sheet.crowded || sheet.stranded)).toBe(false);
     }
     expect(squashed).toEqual([]);
   }, 60000);

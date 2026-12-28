@@ -239,6 +239,18 @@ import spanishGcseU3fMock from "./spanish-gcse-u3f-mock.json";
 import spanishGcseU3hMock from "./spanish-gcse-u3h-mock.json";
 import spanishGcseU4fMock from "./spanish-gcse-u4f-mock.json";
 import spanishGcseU4hMock from "./spanish-gcse-u4h-mock.json";
+import frenchA22Mock from "./french-a22-mock.json";
+import frenchA23Mock from "./french-a23-mock.json";
+import frenchAs2Mock from "./french-as2-mock.json";
+import germanA22Mock from "./german-a22-mock.json";
+import germanA23Mock from "./german-a23-mock.json";
+import germanAs2Mock from "./german-as2-mock.json";
+import irishA22Mock from "./irish-a22-mock.json";
+import irishA23Mock from "./irish-a23-mock.json";
+import irishAs2Mock from "./irish-as2-mock.json";
+import spanishA22Mock from "./spanish-a22-mock.json";
+import spanishA23Mock from "./spanish-a23-mock.json";
+import spanishAs2Mock from "./spanish-as2-mock.json";
 import biologyGcseB from "./version-b/biology-gcse.json";
 import businessA2B from "./version-b/business-a2.json";
 import businessA22B from "./version-b/business-a22.json";
@@ -516,6 +528,18 @@ export const SAMPLES = [
   spanishGcseU3hMock,
   spanishGcseU4fMock,
   spanishGcseU4hMock,
+  frenchA22Mock,
+  frenchA23Mock,
+  frenchAs2Mock,
+  germanA22Mock,
+  germanA23Mock,
+  germanAs2Mock,
+  irishA22Mock,
+  irishA23Mock,
+  irishAs2Mock,
+  spanishA22Mock,
+  spanishA23Mock,
+  spanishAs2Mock,
 ] as unknown as Sample[];
 
 export function samplesFor(subject: string, unit: string) {
