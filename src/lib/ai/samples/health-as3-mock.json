@@ -1,0 +1,858 @@
+{
+ "subject": "ccea-health-and-social-care",
+ "unit": "AS 3",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 120,
+ "plan": {
+  "title": "Health and well-being: practice paper",
+  "instructions": [
+   "Answer all three questions.",
+   "Read each source before you answer the question that follows it. Refer to the person or service it describes where you are asked to.",
+   "Quality of written communication is assessed in parts worth 6 marks or more."
+  ],
+  "caseStudies": [
+   {
+    "title": "Source A: Declan Rooney",
+    "body": [
+     "Declan, 46, has driven delivery vans for twenty years. He separated from his wife last spring and now rents a bedsit on the edge of town. He works from six in the morning until late afternoon, eats lunch from garages and usually falls asleep in front of the television. He gave up five-a-side football when he moved, because the pitch is too far away.",
+     "At a check-up for his driving licence the nurse told him that his blood pressure was high and that he had put on three stone. Declan says that he feels tired and short-tempered, and that he sometimes goes a whole weekend without speaking to anyone."
+    ],
+    "tables": []
+   },
+   {
+    "title": "Source B: The Causeway Quit Project",
+    "body": [
+     "Smoking is more common in the Millbrook estate than in the rest of the town. The local health and social care trust has given a health improvement officer, Aoife, a small budget to do something about it. She has twelve weeks.",
+     "Her plan has three parts. A pharmacist will offer nicotine replacement and weekly carbon monoxide tests in the community centre. Aoife will lead group sessions on dealing with cravings. A former smoker who now has lung disease has agreed to speak in the secondary school. A cancer charity will supply leaflets without charge."
+    ],
+    "tables": []
+   },
+   {
+    "title": "Source C: Larchfield Day Centre",
+    "body": [
+     "Larchfield Day Centre is used by about sixty older people. The manager, Mrs Osei, has received two complaints this month. Mr Chen, who speaks little English, was given the same meal every day because nobody could explain the menu to him. Ruth, who is 81 and uses a wheelchair, was told that the bus trip was “not really suitable” for her and was not asked what she thought.",
+     "Mrs Osei has also overheard a care assistant making jokes about a member who is gay. She has called a staff meeting for Friday."
+    ],
+    "tables": []
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Concepts of health and well-being",
+      "commandWord": "Define",
+      "focus": "Definition of health and of a holistic view."
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Concepts of health and well-being",
+      "commandWord": "Identify",
+      "focus": "Identify one physical symptom of ill health that Declan has."
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Factors affecting health",
+      "commandWord": "Identify",
+      "focus": "Identify one feature of Declan's physical environment that may affect his health."
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Concepts of health and well-being",
+      "commandWord": "Outline",
+      "focus": "Outline one way in which Declan's emotional needs are not being met."
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Concepts of health and well-being",
+      "commandWord": "Outline",
+      "focus": "Outline one way in which Declan's social needs are not being met."
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Concepts of health and well-being",
+      "commandWord": "Explain",
+      "focus": "Explain the difference between ill health and disease."
+     },
+     {
+      "label": "(g)",
+      "marks": 3,
+      "topic": "Factors affecting health",
+      "commandWord": "Explain",
+      "focus": "Explain how Declan's work could affect his physical health."
+     },
+     {
+      "label": "(h)",
+      "marks": 3,
+      "topic": "Factors affecting health",
+      "commandWord": "Explain",
+      "focus": "Explain how the end of his marriage could affect Declan's mental well-being."
+     },
+     {
+      "label": "(i)",
+      "marks": 3,
+      "topic": "Factors affecting health",
+      "commandWord": "Explain",
+      "focus": "Explain how income can affect a person's health."
+     },
+     {
+      "label": "(j)",
+      "marks": 3,
+      "topic": "Concepts of health and well-being",
+      "commandWord": "Describe",
+      "focus": "Describe how a person's intellectual needs change between childhood and later life."
+     },
+     {
+      "label": "(k)",
+      "marks": 9,
+      "topic": "Factors affecting health",
+      "commandWord": "Analyse",
+      "focus": "Analyse how Declan's behaviour and social circumstances may work together to put his health at risk."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Health promotion",
+      "commandWord": "Define",
+      "focus": "Definition and one aim of health promotion."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Health promotion",
+      "commandWord": "Describe",
+      "focus": "Describe one way in which the project uses the medical approach."
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Health promotion",
+      "commandWord": "Explain",
+      "focus": "Explain how the group sessions show the behavioural approach."
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Organisations responsible for health",
+      "commandWord": "Name",
+      "focus": "Name one statutory organisation that is responsible for health in Northern Ireland."
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Organisations responsible for health",
+      "commandWord": "Name",
+      "focus": "Name one voluntary organisation in Source B or from your own knowledge that promotes health."
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Health promotion",
+      "commandWord": "State",
+      "focus": "State one advantage of holding the sessions in the community centre."
+     },
+     {
+      "label": "(g)",
+      "marks": 3,
+      "topic": "Health promotion",
+      "commandWord": "Explain",
+      "focus": "Explain why the talk by the former smoker may have a strong effect on pupils."
+     },
+     {
+      "label": "(h)",
+      "marks": 3,
+      "topic": "Health promotion",
+      "commandWord": "Explain",
+      "focus": "Explain what is meant by individual responsibility for health."
+     },
+     {
+      "label": "(i)",
+      "marks": 12,
+      "topic": "Health promotion",
+      "commandWord": "Evaluate",
+      "focus": "Evaluate Aoife's plan for reducing smoking on the Millbrook estate."
+     },
+     {
+      "label": "(j)",
+      "marks": 6,
+      "topic": "Organisations responsible for health",
+      "commandWord": "Discuss",
+      "focus": "Discuss the part that private and voluntary organisations play in promoting health."
+     },
+     {
+      "label": "(k)",
+      "marks": 3,
+      "topic": "Health promotion",
+      "commandWord": "Explain",
+      "focus": "Explain one disadvantage of the fear approach to health promotion."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": 2,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Discrimination and anti-discriminatory practice",
+      "commandWord": "Define",
+      "focus": "Define the terms prejudice and discrimination."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Discrimination and anti-discriminatory practice",
+      "commandWord": "Identify",
+      "focus": "Identify the type of discrimination experienced by Mr Chen and the type experienced by Ruth."
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Discrimination and anti-discriminatory practice",
+      "commandWord": "Explain",
+      "focus": "Explain how Ruth may feel about the way in which she was treated."
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Discrimination and anti-discriminatory practice",
+      "commandWord": "Explain",
+      "focus": "Explain how getting the same meal every day could affect Mr Chen's health and well-being."
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Discrimination and anti-discriminatory practice",
+      "commandWord": "Outline",
+      "focus": "Outline one practical way in which staff could help Mr Chen to choose his meals."
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Discrimination and anti-discriminatory practice",
+      "commandWord": "Outline",
+      "focus": "Outline one way in which the trip could be made suitable for Ruth."
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Discrimination and anti-discriminatory practice",
+      "commandWord": "Explain",
+      "focus": "Explain why jokes about a member's sexual orientation are not acceptable in a care setting."
+     },
+     {
+      "label": "(h)",
+      "marks": 4,
+      "topic": "Discrimination and anti-discriminatory practice",
+      "commandWord": "Describe",
+      "focus": "Describe two effects that discrimination can have on a member of a minority group outside a care setting."
+     },
+     {
+      "label": "(i)",
+      "marks": 12,
+      "topic": "Discrimination and anti-discriminatory practice",
+      "commandWord": "Discuss",
+      "focus": "Discuss how Mrs Osei could promote anti-discriminatory practice at Larchfield Day Centre."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define health and explain what is meant by a holistic view of it.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Identify one physical symptom of ill health that Declan has.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Identify one feature of Declan's physical environment that may affect his health.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Outline one way in which Declan's emotional needs are not being met.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Outline one way in which Declan's social needs are not being met.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Explain the difference between ill health and disease.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Explain how Declan's work could affect his physical health.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(h)",
+     "text": "Explain how the end of his marriage could affect Declan's mental well-being.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(i)",
+     "text": "Explain how income can affect a person's health.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(j)",
+     "text": "Describe how a person's intellectual needs change between childhood and later life.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(k)",
+     "text": "Analyse how Declan's behaviour and social circumstances may work together to put his health at risk.",
+     "marks": 9,
+     "answerLines": 19
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Health: a state of physical, mental and social well-being, not only the absence of illness [1]",
+      "Holistic: the whole person is considered, including physical, intellectual, emotional and social aspects that affect one another [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "High blood pressure, or weight gain, or tiredness [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Living on the edge of town far from facilities, or the bedsit with little space for cooking [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Recognises an emotional need, for example love, security, or someone to share feelings with [1]",
+      "Links it to Declan, for example his marriage has ended and he has nobody to talk to at weekends [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Recognises a social need, for example friendship or belonging to a group [1]",
+      "Links it to Declan, for example he has given up football and lost contact with his team [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Disease: a condition with recognised signs and symptoms that can be diagnosed by a professional [1]",
+      "Ill health: wider and partly subjective; a person feels unwell or cannot function normally, with or without a diagnosed disease [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 3,
+     "guidance": [
+      "Sits for long hours, so uses little energy [1]",
+      "Buys convenience food that is high in fat and salt [1]",
+      "Effect: weight gain, raised blood pressure or higher risk of heart disease [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 3,
+     "guidance": [
+      "Loss and stress of separation [1]",
+      "Loneliness or lower self-esteem [1]",
+      "Possible result: low mood, anxiety, poor sleep, comfort eating or drinking [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 3,
+     "guidance": [
+      "A low income limits diet, heating, housing or leisure [1]",
+      "Effect of this on physical health [1]",
+      "Worry about money affects mental health, or a higher income gives more choice [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 3,
+     "guidance": [
+      "Childhood: stimulation, play, language and learning at school [1]",
+      "Adulthood: work, new skills, problem solving [1]",
+      "Later life: keeping the mind active after retirement, for example reading, classes or puzzles [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(k)",
+     "marks": 9,
+     "guidance": [
+      "Behaviour: poor diet, little exercise, falls asleep in front of the television, does not seek help.",
+      "Social and economic: separated, lives alone, long hours, bedsit with few cooking facilities, far from friends and football.",
+      "Links: long hours leave little time to cook or exercise; loneliness reduces motivation; poor diet and inactivity raise weight and blood pressure; tiredness makes activity less likely.",
+      "Possible outcomes: heart disease, stroke, type 2 diabetes, depression; risk to work if he fails the medical.",
+      "Limits: genes and age may also matter; not all is his own choice.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Accurate and detailed knowledge that is applied fully to the question or scenario. Points are developed and organised clearly, with correct specialist terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Adequate knowledge with some development. Application to the question or scenario is uneven."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic knowledge, listed or general, with little development or application."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Health is a state of physical, mental and social well-being and not just being free from disease. A holistic view looks at the whole person, so physical, intellectual, emotional and social needs are all considered together.\n(b) High blood pressure.\n(c) He lives too far away from the football pitch.\n(d) Declan needs affection and somebody with whom he can share his feelings. Since he separated from his wife he can go a whole weekend without speaking to anyone.\n(e) People need to belong to a group of friends. Declan had this in his five-a-side team, but he stopped playing when he moved.\n(f) A disease is a condition with particular signs and symptoms that a doctor can diagnose. Ill health is wider. It includes the feeling of being unwell, and a person may have it without having any disease.\n(g) Declan sits in a van for most of the day, so he uses little energy. He buys his lunch in garages, where much of the food is high in fat, sugar and salt. Together these have probably led to his weight gain and high blood pressure, which increase the risk of heart disease.\n(h) A separation is a major life event and causes stress and grief. Declan now lives alone, so he may feel lonely and think less of himself. This could lead to low mood or anxiety, and he already says that he is tired and short-tempered.\n(i) People on a low income may not be able to afford fresh food, heating or a gym. Poor diet and cold or damp housing make illnesses such as chest infections more likely. Constant worry about bills can also cause stress and anxiety.\n(j) Children need play, conversation and school in order to develop language and to learn about the world. Adults need interesting work and the chance to learn new skills. After retirement people still need activities that keep the mind active, such as reading, classes or a hobby.\n(k) Declan's behaviour puts his health at risk in several ways. He eats food from garages, which is often high in fat and salt, and he no longer takes any exercise. These habits help to explain why he has gained three stone and has high blood pressure. If nothing changes he will be more likely to develop heart disease, have a stroke or get type 2 diabetes.\n\nHis behaviour cannot be separated from his circumstances. He starts work at six and comes home tired, so there is little time to shop and cook. A bedsit may have only a small hob or a microwave. He did not give up football because he disliked it, but because the pitch is too far away from his new home. Living alone also matters. When he was married, somebody may have shared meals with him or noticed that he was unwell. Now he has no company at weekends, and people who feel low often have less motivation to look after themselves.\n\nThese factors form a circle. Inactivity and poor food make him tired, tiredness makes him less likely to exercise or to see friends, and loneliness makes him eat for comfort. His mental health may become worse together with his physical health. There could be other causes, such as a family history of high blood pressure, but these cannot be changed. The analysis suggests that advice about diet alone would not be enough. He would also need help to find a team nearby and to meet other people."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define health promotion and give one of its aims.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Describe one way in which the project uses the medical approach.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how the group sessions show the behavioural approach.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Name one statutory organisation that is responsible for health in Northern Ireland.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Name one voluntary organisation in Source B or from your own knowledge that promotes health.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "State one advantage of holding the sessions in the community centre.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Explain why the talk by the former smoker may have a strong effect on pupils.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(h)",
+     "text": "Explain what is meant by individual responsibility for health.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(i)",
+     "text": "Evaluate Aoife's plan for reducing smoking on the Millbrook estate.",
+     "marks": 12,
+     "answerLines": 25
+    },
+    {
+     "label": "(j)",
+     "text": "Discuss the part that private and voluntary organisations play in promoting health.",
+     "marks": 6,
+     "answerLines": 13
+    },
+    {
+     "label": "(k)",
+     "text": "Explain one disadvantage of the fear approach to health promotion.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Activity that helps people to increase control over their health and to improve it [1]",
+      "Aim, for example prevent disease, raise awareness, or change behaviour [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Pharmacist offers nicotine replacement or carbon monoxide tests [1]",
+      "This is medical because a professional treats, tests or monitors people in order to prevent illness [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Aims to change what people do and not only what they know [1]",
+      "Participants learn practical ways of dealing with cravings [1]",
+      "Support and encouragement from the group keep the change going [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "A health and social care trust, or the Department of Health, or the Public Health Agency [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "A cancer charity, or any accurate example such as Cancer Focus Northern Ireland, Action Mental Health or the British Heart Foundation [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Close to home, or familiar and less formal than a hospital, or no travel cost [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 3,
+     "guidance": [
+      "Real person, so more believable or memorable than facts [1]",
+      "May cause fear or shock about lung disease [1]",
+      "Pupils may decide not to start, or share the message with family [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 3,
+     "guidance": [
+      "People make choices about diet, exercise, smoking and so on [1]",
+      "They should use information and services, for example screening [1]",
+      "Limits: choices depend on income, addiction, education or environment [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 12,
+     "guidance": [
+      "Strengths: several approaches together; medical help for addiction; group support; local venue; free leaflets; school talk may prevent young people from starting; pharmacist and testing give measurable results.",
+      "Weaknesses: only twelve weeks; small budget; people who work may not be able to attend; leaflets have limited effect and literacy may be a problem; fear may make some pupils anxious or switch off; does not deal with stress, poverty or vaping.",
+      "Working with others: trust, charity, school, pharmacist.",
+      "Improvements: evening sessions, ask residents first, follow up after six months, targets such as number who quit at four weeks.",
+      "Judgement on likely success.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    },
+    {
+     "label": "(j)",
+     "marks": 6,
+     "guidance": [
+      "Private: gyms, private clinics, pharmacies, employers' health checks, slimming clubs; quick access and choice, but cost excludes some; profit motive.",
+      "Voluntary: campaigns, leaflets, helplines, support groups, fundraising, research; trusted, specialist, reach groups; depend on donations and volunteers, uneven cover.",
+      "Work with statutory services; examples.",
+      "Brief judgement.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    },
+    {
+     "label": "(k)",
+     "marks": 3,
+     "guidance": [
+      "People may ignore or deny the message [1]",
+      "Reason, for example they feel anxious, helpless or judged [1]",
+      "Result: behaviour does not change or changes only for a short time [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Health promotion means helping people to take more control of their health and to improve it. One aim is to prevent diseases such as lung cancer.\n(b) A pharmacist gives people nicotine replacement and tests the carbon monoxide in their breath each week. This is the medical approach, because a professional uses treatment and tests to prevent disease.\n(c) The behavioural approach tries to change what people do. In the sessions smokers learn practical ways to deal with cravings, for example by keeping busy or avoiding certain places. They set targets, and the encouragement of the group helps them not to start again.\n(d) The Public Health Agency.\n(e) The British Heart Foundation.\n(f) People do not have to pay for transport.\n(g) A real person who is ill makes a deeper impression than a leaflet. Pupils can see and hear what smoking has done to his or her lungs, and this may frighten them. Some may decide never to start, and others may ask their parents to give up.\n(h) Individual responsibility means that people should look after their own health, for example by eating well and not smoking. They should also use services such as screening when they are offered. This has limits, because somebody who is addicted or has very little money does not have the same choices as others.\n(i) Aoife's plan has several strengths. She does not rely on a single approach. Nicotine is addictive, and many people who want to stop fail because of the cravings, so the replacement products from the pharmacist will help them physically. The group sessions deal with habits and feelings, and people who are trying to stop can support one another. The weekly carbon monoxide test shows them that their body is recovering, which is encouraging, and it gives Aoife figures that she can use to judge the project. Everything takes place on the estate, so nobody has to travel to a hospital. The talk in the school may prevent some young people from starting at all.\n\nThere are weaknesses as well. Twelve weeks is a short time. Many smokers need several attempts, and some will begin again when the project has finished. The source does not say at what time the sessions are held, and people who work or have small children may not be able to come. Leaflets cost nothing, but they are often thrown away, and not everybody reads well. The speaker may shock pupils, but fear does not always work. Some will think that it cannot happen to them, and a pupil whose parent smokes may be upset. The plan also does nothing about the reasons why people on the estate smoke, such as stress or lack of money.\n\nAoife could improve it by asking residents what would help them before she starts. She could offer one session in the evening, warn the school in advance so that teachers can support pupils, and contact everyone again after six months to find out who has remained a non-smoker.\n\nOverall I think that the plan is good for its small budget, because it combines treatment with support in a familiar place. It is likely to help people who have already decided to stop. It will probably not reduce smoking on the whole estate unless the trust continues it for longer than twelve weeks.\n(j) Voluntary organisations often concentrate on one condition. They run helplines, print leaflets, train volunteers and organise campaigns such as awareness months. People may trust them more than the government, and in Source B a cancer charity supplies free material. They depend on donations, however, so a service may be cut or may not exist in every area.\n\nPrivate organisations include gyms, slimming clubs and private clinics. They offer choice and short waiting times, and some employers pay them to carry out health checks. They have to make a profit, so people on a low income are often left out, although these are the people who most need help. Both sectors therefore add to the work of the statutory services but cannot replace them.\n(k) A message that is meant to frighten people may be ignored. Somebody who feels anxious or guilty may avoid thinking about it or may even smoke more in order to relax. The behaviour then does not change, or it changes only until the shock has worn off."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define the terms prejudice and discrimination.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Identify the type of discrimination experienced by Mr Chen and the type experienced by Ruth.",
+     "marks": 2,
+     "answerLines": 3
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how Ruth may feel about the way in which she was treated.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Explain how getting the same meal every day could affect Mr Chen's health and well-being.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Outline one practical way in which staff could help Mr Chen to choose his meals.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Outline one way in which the trip could be made suitable for Ruth.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Explain why jokes about a member's sexual orientation are not acceptable in a care setting.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "Describe two effects that discrimination can have on a member of a minority group outside a care setting.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(i)",
+     "text": "Discuss how Mrs Osei could promote anti-discriminatory practice at Larchfield Day Centre.",
+     "marks": 12,
+     "answerLines": 25
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Prejudice: a negative opinion or attitude formed without knowledge or evidence [1]",
+      "Discrimination: treating a person or group unfairly because of a characteristic such as age or race [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Mr Chen: racial or ethnic, or on grounds of language [1]",
+      "Ruth: disability; accept ageism with a reason [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Excluded, disappointed or angry [1]",
+      "Because the decision was made without asking her [1]",
+      "Effect: loss of self-esteem or confidence, or she may stop coming [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Physical: poor variety of nutrients, loss of appetite or weight [1]",
+      "Emotional: feels ignored, frustrated or not respected [1]",
+      "Social or cultural: isolated, cultural or religious food needs not met [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Practical method, for example picture menu, interpreter, translation app or asking his family [1]",
+      "How it helps: he can understand and make his own choice [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Practical change, for example a bus with a lift or ramp, accessible destination, or a member of staff to help [1]",
+      "Ruth is asked what she needs [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "They are harassment or show disrespect and break equality law or codes of practice [1]",
+      "Effect: member feels unsafe or humiliated, or other staff copy the behaviour [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 4,
+     "guidance": [
+      "First effect, for example fewer chances of a job or housing [1]",
+      "Development, for example lower income or poorer living conditions [1]",
+      "Second effect, for example fear, stress or depression [1]",
+      "Development, for example avoids going out or does not ask for help [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 12,
+     "guidance": [
+      "Immediate: apologise to Mr Chen and Ruth, speak privately to the care assistant, use disciplinary procedure, support the member.",
+      "Staff meeting: explain what has happened without naming, refer to policy and law; ask for ideas.",
+      "Training: equality, disability awareness, cultural awareness, communication; induction.",
+      "Policies: equal opportunities, complaints, bullying and harassment; clear and used.",
+      "Role model; supervision and appraisal; recruitment from different communities; monitoring, questionnaires, members' committee.",
+      "Environment: picture menus, accessible transport, celebrations of different cultures, posters.",
+      "Difficulties: cost, time, staff attitudes; training alone does not change attitudes.",
+      "Judgement about priorities.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Prejudice is a negative opinion about a person or group that is not based on facts. Discrimination means treating somebody unfairly, for example because of age, race or disability.\n(b) Mr Chen has experienced discrimination because of his ethnic background and language. Ruth has been discriminated against because of her disability.\n(c) Ruth probably feels hurt and excluded, because the decision was made without anybody asking her. She may begin to believe that she is a nuisance and lose confidence. In the end she might stop coming to the centre, and this would make her lonely.\n(d) If Mr Chen does not enjoy the meal he may eat very little and lose weight. The lack of variety means that he may miss some nutrients. He may also feel that nobody cares about his wishes or his culture, and this could make him withdraw from the others.\n(e) The centre could make a menu with photographs of the dishes. Mr Chen could then point to what he would like and make his own decision.\n(f) The centre could hire a bus with a wheelchair lift. Before the trip a member of staff should ask Ruth what help she would like.\n(g) Such jokes are a form of harassment and are against the law and the centre's code of practice. The member could feel humiliated and unsafe in a place where he or she should be cared for.\n(h) People may be refused jobs although they are qualified. As a result they have less money and may have to live in poor housing. Those who are insulted or attacked may also become anxious. They may stop going out or using services, and this makes them even more isolated.\n(i) Mrs Osei should begin with the people who have been affected. She ought to apologise to Mr Chen and Ruth, ask them what they would like to happen and make sure that their complaints are written down and answered. This shows that complaints are taken seriously. She must also speak to the care assistant in private as soon as possible. The jokes are harassment, so she should follow the disciplinary procedure and not simply hope that it will not happen again.\n\nAt the staff meeting she can explain what is expected without giving names. She should go through the centre's equal opportunities policy and the law and ask the staff for ideas, because people are more likely to accept changes that they have helped to plan. She can also arrange training on disability, on different cultures and on communicating with people who speak little English. New staff should receive this during their induction.\n\nSome changes should be practical. A menu with pictures and an interpreter for important conversations would help Mr Chen. All trips should be planned from the beginning for people who use wheelchairs. The centre could celebrate festivals from different cultures, so that all members feel welcome.\n\nMrs Osei also has to make sure that the changes last. She can watch how staff treat members, discuss it with them in supervision, and set up a members' committee or a short questionnaire. She herself has to be a good example, since staff will copy the way in which their manager talks about people.\n\nThere may be difficulties. Training and accessible buses cost money, and some staff may think that she is making too much of a small matter. A training day does not change attitudes overnight. For this reason I think that the most important steps are clear rules that are always applied and her own example. Training and new menus are valuable, but they will have little effect if staff see that discrimination has no consequences."
+  }
+ ]
+}

@@ -1,0 +1,737 @@
+{
+ "subject": "ccea-health-and-social-care",
+ "unit": "A2 6",
+ "kind": "mock",
+ "marks": 120,
+ "minutes": 120,
+ "plan": {
+  "title": "Understanding human behaviour: practice paper",
+  "instructions": [
+   "Answer all three questions.",
+   "Read each source before you answer the question that follows it. Refer to the person or service it describes where you are asked to.",
+   "Quality of written communication is assessed in parts worth 6 marks or more."
+  ],
+  "caseStudies": [
+   {
+    "title": "Source A: Kyle",
+    "body": [
+     "Kyle, 12, has been excluded from school twice this year for hitting other pupils. His form teacher says that he “goes from nought to a hundred” when someone laughs at him. At home his father shouts and has thrown furniture. Kyle spends most evenings playing fighting games online with older boys, who tell him that he is a legend.",
+     "His grandfather was in prison for assault. Kyle is good at drawing and never causes trouble in art. An educational psychologist has been asked to see him."
+    ],
+    "tables": []
+   },
+   {
+    "title": "Source B: Leanne",
+    "body": [
+     "Leanne, 41, works in a call centre where every call is timed. Since a new manager arrived, staff who miss their targets have to explain themselves in front of the team. Leanne lies awake planning what she will say. Twice on the way to work her heart has raced and she has felt that she could not breathe, and she has had to get off the bus.",
+     "She has started to take days off. Her mother needs help every evening, and Leanne pays the rent alone. Her GP has offered medication and has mentioned a course of cognitive behavioural therapy."
+    ],
+    "tables": []
+   },
+   {
+    "title": "Source C: Tom",
+    "body": [
+     "Tom, 22, dropped out of university after his best friend died. He is back in his old bedroom in a village with no bus after six. He sleeps until the afternoon, does not answer messages and has stopped playing the guitar. He tells his sister that he ruins everything and that nothing will get better.",
+     "He has applied for eleven jobs and has heard nothing from most of them. His father was made redundant last year. His sister has persuaded him to see a counsellor."
+    ],
+    "tables": []
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Psychological perspectives",
+      "commandWord": "Name",
+      "focus": "Name the psychologist who carried out the Bobo doll experiment."
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Psychological perspectives",
+      "commandWord": "Name",
+      "focus": "Name the perspective that is linked with Freud."
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Psychological perspectives",
+      "commandWord": "State",
+      "focus": "State what is meant by a reinforcement."
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Applying perspectives to aggression and stress",
+      "commandWord": "Explain",
+      "focus": "Explain how social learning theory would account for Kyle's behaviour."
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Applying perspectives to aggression and stress",
+      "commandWord": "Explain",
+      "focus": "Explain how a behaviourist would account for Kyle's aggression."
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Applying perspectives to aggression and stress",
+      "commandWord": "Explain",
+      "focus": "Explain how the biological perspective would account for Kyle's aggression."
+     },
+     {
+      "label": "(g)",
+      "marks": 3,
+      "topic": "Applying perspectives to aggression and stress",
+      "commandWord": "Explain",
+      "focus": "Explain how the psychoanalytic perspective would account for Kyle's aggression."
+     },
+     {
+      "label": "(h)",
+      "marks": 12,
+      "topic": "Applying perspectives to aggression and stress",
+      "commandWord": "Discuss",
+      "focus": "Discuss how practitioners could help Kyle, using ideas from at least two perspectives."
+     },
+     {
+      "label": "(i)",
+      "marks": 9,
+      "topic": "Socio-economic influences on behaviour",
+      "commandWord": "Analyse",
+      "focus": "Analyse how family, education and culture may influence the behaviour of a young person such as Kyle."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Applying perspectives to aggression and stress",
+      "commandWord": "Describe",
+      "focus": "Describe three physical signs of anxiety, using Leanne as an example where possible."
+     },
+     {
+      "label": "(b)",
+      "marks": 9,
+      "topic": "Applying perspectives to aggression and stress",
+      "commandWord": "Analyse",
+      "focus": "Analyse the causes of stress in Leanne's life."
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Therapies in health and social care",
+      "commandWord": "Describe",
+      "focus": "Describe what happens in cognitive behavioural therapy."
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Therapies in health and social care",
+      "commandWord": "Explain",
+      "focus": "Explain one advantage and one disadvantage of medication for Leanne."
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Therapies in health and social care",
+      "commandWord": "Explain",
+      "focus": "Explain how systematic desensitisation could help Leanne to travel on the bus again."
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Psychological perspectives",
+      "commandWord": "Explain",
+      "focus": "Explain what Maslow's hierarchy of needs suggests about Leanne's situation."
+     },
+     {
+      "label": "(g)",
+      "marks": 12,
+      "topic": "Therapies in health and social care",
+      "commandWord": "Evaluate",
+      "focus": "Evaluate the use of cognitive behavioural therapy in helping people with anxiety or depression."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": 2,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Applying perspectives to eating disorders and depression",
+      "commandWord": "Describe",
+      "focus": "Describe three signs that Tom may be suffering from depression."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Applying perspectives to eating disorders and depression",
+      "commandWord": "Explain",
+      "focus": "Explain how Beck's negative triad applies to Tom."
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Applying perspectives to eating disorders and depression",
+      "commandWord": "Explain",
+      "focus": "Explain how the biological perspective accounts for depression."
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Applying perspectives to eating disorders and depression",
+      "commandWord": "Explain",
+      "focus": "Explain how learned helplessness might apply to Tom's search for a job."
+     },
+     {
+      "label": "(e)",
+      "marks": 18,
+      "topic": "Applying perspectives to eating disorders and depression",
+      "commandWord": "Evaluate",
+      "focus": "Evaluate how far different psychological perspectives help us to understand and treat eating disorders."
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Therapies in health and social care",
+      "commandWord": "Describe",
+      "focus": "Describe the main features of person-centred counselling."
+     },
+     {
+      "label": "(g)",
+      "marks": 15,
+      "topic": "Socio-economic influences on behaviour",
+      "commandWord": "Discuss",
+      "focus": "Discuss how socio-economic factors may have influenced Tom's behaviour and mental health."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the psychologist who carried out the Bobo doll experiment.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name the perspective that is linked with Freud.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "State what is meant by a reinforcement.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Explain how social learning theory would account for Kyle's behaviour.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Explain how a behaviourist would account for Kyle's aggression.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Explain how the biological perspective would account for Kyle's aggression.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "Explain how the psychoanalytic perspective would account for Kyle's aggression.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(h)",
+     "text": "Discuss how practitioners could help Kyle, using ideas from at least two perspectives.",
+     "marks": 12,
+     "answerLines": 25
+    },
+    {
+     "label": "(i)",
+     "text": "Analyse how family, education and culture may influence the behaviour of a young person such as Kyle.",
+     "marks": 9,
+     "answerLines": 19
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Bandura [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Psychoanalytic (accept psychodynamic) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "A consequence that makes a behaviour more likely to be repeated [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Learns by observing models, such as his father or older players [1]",
+      "Imitates people who are important to him or seem successful [1]",
+      "Vicarious or direct reinforcement, for example being called a legend [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Learned through the consequences, operant conditioning (Skinner) [1]",
+      "Hitting is rewarded, for example others stop laughing or give him attention [1]",
+      "Exclusion may even act as a reward if he dislikes school, so behaviour is strengthened [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "Inherited tendency, for example grandfather and father [1]",
+      "Hormones or neurotransmitters, for example testosterone or low serotonin [1]",
+      "Brain structures such as the amygdala, or changes in puberty [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 3,
+     "guidance": [
+      "Unconscious drives: the id is not controlled by a weak ego or superego [1]",
+      "Early experiences, for example fear of his father [1]",
+      "Defence mechanism, displacement: anger with father turned on pupils [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 12,
+     "guidance": [
+      "Behaviourist: token economy or rewards for calm behaviour, clear consequences, functional analysis; quick, needs consistency, may not deal with cause.",
+      "Social learning: positive models, mentor, anger management group, limits on games, parenting programme.",
+      "Cognitive: recognise triggers, change thoughts (they are laughing at me), problem solving; CBT.",
+      "Humanistic or psychoanalytic: counselling, art therapy, self-esteem, unconditional positive regard.",
+      "Biological: medical check; medication rarely suitable.",
+      "Family and school: social worker, safeguarding because of violence at home.",
+      "Strengths and limits; age; combination. Judgement.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    },
+    {
+     "label": "(i)",
+     "marks": 9,
+     "guidance": [
+      "Family: attachment, parenting style, violence, unemployment, praise; positive too.",
+      "Education: labelling, exclusion, peers, teachers' expectations, success in art.",
+      "Culture: media, gaming, ideas about masculinity, neighbourhood, paramilitary influence or gangs in general terms.",
+      "Links: exclusion means more time at home and online; label becomes self-fulfilling.",
+      "Not everybody with this background becomes violent.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Accurate and detailed knowledge that is applied fully to the question or scenario. Points are developed and organised clearly, with correct specialist terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Adequate knowledge with some development. Application to the question or scenario is uneven."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic knowledge, listed or general, with little development or application."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Albert Bandura.\n(b) The psychoanalytic perspective.\n(c) Something that follows a behaviour and makes it more likely to happen again.\n(d) According to social learning theory Kyle copies people whom he watches. He sees his father shout and throw things, and this teaches him that anger is dealt with in this way. The older boys online reward him with praise, so he is even more likely to repeat it.\n(e) A behaviourist such as Skinner would look at what happens after Kyle has hit someone. The other pupils stop laughing, so he is rewarded. Being sent home may be a reward too if he does not like school. The aggression is therefore strengthened every time.\n(f) The biological perspective would point out that his father and grandfather are also violent, so he may have inherited a tendency to be aggressive. The level of chemicals such as serotonin in his brain could be low. At twelve his hormones are changing too, and this can make it harder to control strong feelings.\n(g) Freud believed that behaviour is driven by unconscious forces and by early experiences. Kyle may be afraid of his father and unable to show his anger at home, so he turns it against other pupils. This is called displacement. His ego may not yet be strong enough to control the impulses of the id.\n(h) The psychologist could begin with the behaviourist perspective. Teachers would record what happens before and after each incident. They could then ignore small provocations and reward Kyle each time he stays calm, for example with extra time in the art room, which he enjoys. This method is easy to understand and may work quickly. It depends on every teacher using it in the same way, however, and the good behaviour may stop when the rewards stop. It also does not ask why he is angry.\n\nSocial learning theory suggests that he needs other models. A mentor, perhaps an older pupil or a youth worker who is respected but not aggressive, could show him a different way to be admired. In a small group he could watch and practise what to say when someone laughs at him. This will not be enough if he goes on seeing violence at home every evening. His father might be offered a parenting programme, and a social worker should find out whether Kyle and the rest of the family are safe. This is a matter of safeguarding and not only of behaviour.\n\nFrom the cognitive perspective the important point is how he interprets situations. He may think that every laugh is directed at him. In cognitive behavioural therapy he could learn to notice the first signs of anger, to stop and to think of other explanations. He is old enough for this if it is kept practical, but he has to want it.\n\nA humanistic counsellor would accept him without judging him and would build on his strengths. Art could be a good way for him to express feelings that he cannot put into words. This takes time, and its results are hard to measure.\n\nI think that a combination would be best. Rewards and clear rules can make school safer at once, and learning to think differently can help him for the rest of his life. But as long as he is afraid at home, none of this is likely to last, so the work with his family should have priority.\n(i) The family is usually the first and strongest influence. Children learn there how to express feelings and how to solve arguments. When a father shouts and throws furniture, a boy may come to think that this is normal or even that it is how men gain respect. He may also be frightened and tense all the time, so that a small insult is enough to make him explode.\n\nSchool can make this better or worse. Kyle is probably known as a troublemaker, and teachers may expect the worst from him. A label of this kind can become true, because a pupil who is always blamed has little reason to try. Exclusion protects other pupils, but it also means that he falls behind and loses contact with children who behave well. Art shows the opposite effect. There he is successful and is treated as somebody with talent, and he causes no trouble.\n\nCulture includes the games that he plays, the ideas of the older boys and the general belief that a man must not let anyone laugh at him. In a group that admires fighting he can earn respect with violence.\n\nThese influences are connected. Because he is excluded he spends more time at home and online, and there he meets the models that encourage his aggression. This makes a further exclusion more likely. It would be wrong to say that his background decides everything, since many children from violent homes never hit anyone. Often there is one adult, perhaps a teacher or a grandparent, who has made the difference."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe three physical signs of anxiety, using Leanne as an example where possible.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Analyse the causes of stress in Leanne's life.",
+     "marks": 9,
+     "answerLines": 19
+    },
+    {
+     "label": "(c)",
+     "text": "Describe what happens in cognitive behavioural therapy.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Explain one advantage and one disadvantage of medication for Leanne.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Explain how systematic desensitisation could help Leanne to travel on the bus again.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Explain what Maslow's hierarchy of needs suggests about Leanne's situation.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "Evaluate the use of cognitive behavioural therapy in helping people with anxiety or depression.",
+     "marks": 12,
+     "answerLines": 25
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: racing heart; shortness of breath; difficulty in sleeping; sweating; shaking; stomach upset; headache [3]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 9,
+     "guidance": [
+      "Work: timed calls, lack of control, new manager, public criticism, fear of losing job.",
+      "Home: care of mother, no rest, sole income, rent.",
+      "Personal: thinks ahead, expects failure; panic leads to avoidance.",
+      "Links: days off increase fear about targets and job; money worry keeps her in the job; little time to relax or see friends.",
+      "Perspective: cognitive appraisal, demands greater than resources; biological fight or flight.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Accurate and detailed knowledge that is applied fully to the question or scenario. Points are developed and organised clearly, with correct specialist terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Adequate knowledge with some development. Application to the question or scenario is uneven."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic knowledge, listed or general, with little development or application."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Therapist and client look at the link between thoughts, feelings and behaviour [1]",
+      "Identify and challenge negative thoughts, look for evidence [1]",
+      "Practical tasks or homework, for example a diary or facing fear step by step; limited number of sessions [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Advantage: may reduce symptoms, for example help her to sleep or stop panic, fairly quickly [1]",
+      "Disadvantage: side effects or dependence, depending on the type [1]",
+      "Does not change the causes at work or at home, or explanation of how it could be combined with therapy [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Learns to relax, for example breathing exercises [1]",
+      "Makes a list of steps from least to most frightening, for example standing at the stop [1]",
+      "Moves up when calm at each step, so relaxation replaces fear [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "Needs are arranged in levels, basic needs first [1]",
+      "Her needs for rest and safety, for example a secure job and home, are threatened [1]",
+      "So needs for belonging, esteem or self-actualisation cannot be met; public criticism harms esteem [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 12,
+     "guidance": [
+      "Strengths: evidence of effectiveness, recommended; short, structured; gives skills for the future; no drug side effects; can be online or in groups; useful for relapse prevention; client is active.",
+      "Weaknesses: needs motivation, concentration and homework; waiting lists; does not deal with causes such as poverty or bereavement; not suitable for severe states or some disabilities alone; may seem to blame the person; quality of therapist; online versions have high drop-out.",
+      "Comparison with medication, counselling, psychoanalysis; combination.",
+      "Applied to Leanne or others. Judgement.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Leanne's heart raced on the bus, and she felt that she could not breathe. She also has trouble sleeping at night. Other people with anxiety sweat or shake.\n(b) The most obvious cause is her work. Every call is timed, so Leanne has very little control over how she does her job, and lack of control is known to increase stress. The new manager has added a social threat. To be criticised in front of the whole team is humiliating, and even on a day when she reaches her target she has to be afraid of the next one.\n\nAt home there is no time to recover. After work she looks after her mother, so one set of demands is followed by another. She pays the rent alone and cannot simply give up a job that makes her ill. Money therefore ties her to the situation.\n\nHer own thoughts also play a part. She lies awake and plans how she will defend herself, which means that she is living through the unpleasant scene many times before it happens. According to the cognitive view stress occurs when people believe that the demands on them are greater than their ability to cope. Her body reacts as if there were a real danger, and she has a panic attack on the bus.\n\nThese causes form a circle. Because she is afraid of another attack she stays at home. This brings relief for a day, but her figures become worse and her fear of the manager grows. Lack of sleep makes her slower and more easily upset. It would be a mistake to see only a weakness in Leanne. Her colleagues are probably under pressure too, and some of the causes can be removed only by the employer.\n(c) The therapist helps the client to see how thoughts, feelings and behaviour influence one another. Together they pick out negative thoughts, ask what evidence there is for them and look for more realistic ones. Between the sessions the client practises, for example by keeping a diary or by facing a fear in small steps.\n(d) Medication might calm her and help her to sleep, so that she can cope while she waits for therapy. Some medicines have side effects, and certain kinds can lead to dependence if they are taken for a long time. The tablets would also not change her manager or the evenings with her mother.\n(e) First Leanne would learn to relax, for example with slow breathing. She and the therapist would then make a list of situations, from standing at the bus stop to travelling all the way to work. She would practise each step until she stayed calm, so that in the end the bus would be linked with relaxation and not with fear.\n(f) Maslow said that basic needs must be met before people can develop fully. Leanne does not sleep enough, and her job and home are not secure, so her needs at the lowest levels are not met. Being criticised in front of others also damages her self-esteem, and she is far from being able to fulfil her potential.\n(g) Cognitive behavioural therapy, or CBT, is one of the most widely used talking therapies, and there is good research to show that it helps many people with anxiety and depression. For someone like Leanne it has clear advantages. It deals with the present and not with her childhood, it usually lasts for only a few months, and she would learn methods that she can use again whenever she feels anxious. It does not have the side effects of tablets, and people who have had CBT seem to be less likely to become ill again than those who have only taken medication.\n\nIt is also practical. The therapist and the client work as partners and set goals, so progress can be measured. It can be offered in groups or online, which is cheaper and helps people who live far from a clinic.\n\nThere are weaknesses, however. CBT demands effort. The client has to keep a diary, do exercises and face situations that cause fear. A person with severe depression may not have the energy or the concentration for this and may need medication first. Many people drop out of online courses. The success also depends on the skill of the therapist, and waiting lists can be long.\n\nA more basic criticism is that CBT looks for the problem inside the person. Leanne's thoughts may be too negative, but her manager really does humiliate people and she really does have to pay the rent. If she only learns to think differently about an unfair situation, the cause remains. For a person who is grieving, or who was abused as a child, somebody who listens or a longer therapy may be more suitable.\n\nIn comparison with psychoanalysis it is quicker, cheaper and better supported by evidence. In comparison with medication it works more slowly but may last longer, and the two can be combined.\n\nOverall I think that CBT deserves its important place, because it gives people skills and hope. It should not be treated as an answer to everything. It works best for people who are ready to take part actively, and it should be combined with practical help, in Leanne's case a talk with her employer and support with the care of her mother."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe three signs that Tom may be suffering from depression.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how Beck's negative triad applies to Tom.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how the biological perspective accounts for depression.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Explain how learned helplessness might apply to Tom's search for a job.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Evaluate how far different psychological perspectives help us to understand and treat eating disorders.",
+     "marks": 18,
+     "answerLines": 37
+    },
+    {
+     "label": "(f)",
+     "text": "Describe the main features of person-centred counselling.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "Discuss how socio-economic factors may have influenced Tom's behaviour and mental health.",
+     "marks": 15,
+     "answerLines": 31
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: sleeps until the afternoon; withdraws from friends; lost interest in the guitar; negative view of himself; hopelessness about the future [3]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Negative view of self: I ruin everything [1]",
+      "Negative view of the world: nobody answers his applications, or everything goes wrong [1]",
+      "Negative view of the future: nothing will get better [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Low levels of neurotransmitters such as serotonin [1]",
+      "May be inherited; runs in families or twin studies [1]",
+      "Hormonal changes or illness; leads to treatment with antidepressants [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Seligman: after repeated failure that they cannot control people stop trying [1]",
+      "Tom has applied for eleven jobs and heard little [1]",
+      "He may conclude that nothing he does makes a difference and give up even when there is a chance [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 18,
+     "guidance": [
+      "Care: general terms, no methods or figures.",
+      "Biological: genes, brain chemicals; medical care for physical danger; explains risk not why now.",
+      "Cognitive: distorted body image, perfectionism, all-or-nothing thinking; CBT; evidence for bulimia especially.",
+      "Behaviourist and social learning: praise for weight loss, models in media; why not everyone? cultural differences; reward programmes in hospital criticised.",
+      "Psychoanalytic: control, fear of growing up, early relationships; hard to test; family therapy (systems) effective for young people.",
+      "Humanistic: self-esteem, conditions of worth; counselling.",
+      "Judgement: several causes, combined treatment by a team; early help; support for families, charity Beat.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "15–18",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 3",
+       "marks": "11–14",
+       "descriptor": "Good knowledge with more than one side developed and applied, leading to a judgement that has some support."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "Developed by Carl Rogers; client leads, counsellor does not direct or give advice [1]",
+      "Core conditions: empathy, genuineness or congruence, unconditional positive regard [1]",
+      "Aims at self-acceptance and finding own solutions, confidential [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 15,
+     "guidance": [
+      "Education: dropped out, loss of status, friends, structure, debt.",
+      "Employment: eleven applications, no reply; unemployment linked to low self-esteem; father's redundancy, role model, atmosphere.",
+      "Income: less money for family, cannot go out, run a car.",
+      "Housing and place: childhood bedroom, no privacy, village without buses in the evening.",
+      "Family: supportive sister; possible tension.",
+      "Culture: men expected not to show feelings; stigma of mental illness; bereavement customs.",
+      "Interaction with bereavement and individual factors; other people cope; factors as cause or result.",
+      "Implications: practical help as well as counselling.",
+      "Judgement.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "13–15",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Good knowledge with more than one side developed and applied, leading to a judgement that has some support."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Tom sleeps until the afternoon and does not answer his friends' messages. He no longer plays the guitar, although he used to enjoy it. He also says that he ruins everything and that nothing will get better.\n(b) Beck said that depressed people think negatively about three things. Tom has a negative view of himself, because he says that he ruins everything. He probably sees the world as unfriendly, since most employers have not even replied. He also has no hope for the future, because he believes that nothing will get better.\n(c) According to the biological perspective depression is linked with a lack of certain chemicals in the brain, such as serotonin. It is more common in some families, so a tendency may be inherited. Antidepressants are meant to raise the level of these chemicals. The theory does not explain everything, because many people become depressed after a loss.\n(d) Seligman found that people who fail again and again, whatever they do, may stop trying. Tom has sent eleven applications and has hardly received an answer. He may come to believe that his efforts are useless, and he might then not apply even for a job that would suit him.\n(e) Eating disorders such as anorexia, bulimia and binge eating disorder are serious illnesses, and they affect men as well as women. Each perspective explains a part of the problem, but none of them explains all of it.\n\nThe biological perspective points to genes and to chemicals in the brain. Studies of twins suggest that some people inherit a greater risk. This is helpful, because it shows families that nobody has chosen the illness and nobody is simply to blame. It also reminds practitioners that the body may be in danger and that physical care comes first. But many people with the same genes never become ill, so there must be other causes, and there is no medicine that cures anorexia.\n\nThe cognitive perspective looks at the way in which people think about themselves. Somebody may believe that he or she is worth something only when thin, or may see a body in the mirror that is quite different from the one that others see. Such people are often perfectionists and think in extremes. Cognitive behavioural therapy helps them to question these thoughts and has good results, especially with bulimia. It is less easy to use with a person who does not think that anything is wrong. It is also not certain whether the thoughts are the cause of the illness or a result of it.\n\nBehaviourists and social learning theorists look at the environment. A person who loses some weight may be praised for it, and this acts as a reward. Pictures in magazines and on social media present thin or very muscular bodies as the ideal. This may explain why eating disorders have been reported more often in some cultures and periods than in others. Yet almost all young people see such pictures and only a few become ill. Treatment that depends only on rewards for eating may help in hospital for a time, but many patients have found it humiliating, and it does not deal with their feelings.\n\nThe psychoanalytic perspective looks deeper. Refusing food may be a way of having control when everything else seems to be out of control, or of expressing feelings that cannot be spoken about. Many patients recognise themselves in this. The theory is difficult to test, however, and older versions blamed mothers unfairly. Family therapy, which sees the family as a source of help and not as the cause, is today one of the most successful treatments for young people with anorexia.\n\nHumanistic psychologists such as Rogers stress self-esteem and acceptance. A counsellor who does not judge can help a person to talk about something that has been kept secret for years. This relationship is important in every treatment, but counselling alone is usually not enough when somebody is seriously ill.\n\nIf we compare them, the cognitive perspective is probably the most useful for treatment, and the biological one is necessary for safety. The social view is the most helpful for prevention, for example in schools. The best understanding comes from a combination. A person may be born with a certain risk, may grow up in a culture that admires thinness, and may then become ill when there is stress or a loss. Treatment should therefore be given by a team of doctors, dietitians, therapists and family, and it should begin early. The perspectives help us to a great extent, as long as we use them together and do not force every patient into one theory.\n(f) Person-centred counselling was developed by Carl Rogers. The counsellor does not tell the client what to do but listens with empathy, is honest and accepts the person without judging. In this safe relationship clients can understand their feelings, accept themselves and find their own solutions.\n(g) The death of his friend was probably the event that started Tom's difficulties, but his social and economic situation has made it much harder for him to recover.\n\nWhen he left university he lost more than a course. Students have a timetable, friends nearby and a goal. All of this disappeared at the same moment, and he may also have a loan to repay. He sees his former classmates move on, and this can make him feel that he has failed.\n\nEmployment is the second factor. Work gives people money, but it also gives them a reason to get up, contact with others and a place in society. Tom has applied for eleven jobs, and most employers have not even answered. Research has often shown a link between unemployment and depression. It works in both directions. Not having a job lowers his mood, and because his mood is low he may write poorer applications or come across badly in an interview.\n\nHis father's redundancy makes the situation at home more difficult. There is less money, and there may be tension or silence in the house. Tom may think that if somebody with his father's experience cannot find work, he himself has no chance. He may also feel guilty because he costs his parents money.\n\nThe place where he lives matters as well. There is no bus after six, so without a car he cannot meet friends in the evening, take a job with shifts or play in a band. He is twenty-two but lives in his childhood bedroom, and this may make him feel as if he were going backwards.\n\nCulture is less visible. Many young men have learned that they should not talk about grief or ask for help. In a small village people may be afraid that everybody will hear about it. This could be the reason why his sister had to persuade him to see a counsellor.\n\nThese factors do not explain everything. Other people lose a job or a friend and do not become depressed, so personality, earlier experiences and perhaps inherited risk must play a part. There are also positive influences. He has a sister who cares about him and a home in which he can stay without paying rent.\n\nIn my opinion socio-economic factors did not cause his depression by themselves, but they have kept it going. For this reason counselling should be combined with practical steps, for example help with applications, a volunteer post that gives his week some structure, or a lift to a music group. If nothing changes in his daily life, talking about his feelings will probably not be enough."
+  }
+ ]
+}

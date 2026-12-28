@@ -1,0 +1,914 @@
+{
+ "subject": "ccea-health-and-social-care",
+ "unit": "AS 7",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 120,
+ "plan": {
+  "title": "Human body systems and disorders: practice paper",
+  "instructions": [
+   "Answer all three questions.",
+   "Read each source before you answer the question that follows it. Refer to the person or service it describes where you are asked to.",
+   "Quality of written communication is assessed in parts worth 6 marks or more."
+  ],
+  "caseStudies": [
+   {
+    "title": "Source A: Orla",
+    "body": [
+     "Orla, 34, is a graphic designer with two sons at primary school. Eighteen months ago she lost the sight in one eye for a week. It came back, but later her legs became weak and she began to drop things. A scan led to a diagnosis of multiple sclerosis of the relapsing type.",
+     "Between relapses Orla feels almost well apart from being very tired. During the last one she used a wheelchair and could not hold a mouse steadily. Her sons have started to ask whether she is going to die. She has not yet told her employer."
+    ],
+    "tables": []
+   },
+   {
+    "title": "Source B: Conor",
+    "body": [
+     "Conor, 15, plays Gaelic football for his county. Over three weeks he lost weight although he was always hungry. He was thirsty all the time and got up at night to go to the toilet. His coach noticed that he was exhausted after ten minutes of training.",
+     "A blood test at the health centre showed a very high level of glucose, and he was admitted to hospital that afternoon. He has type 1 diabetes. He now checks his glucose and injects insulin, and he has been told that he can go back to football when his levels are steady."
+    ],
+    "tables": []
+   },
+   {
+    "title": "Source C: Mr Devlin",
+    "body": [
+     "Mr Devlin, 62, has had high blood pressure for years and did not always take his tablets. His kidneys have now failed. He goes to the renal unit for dialysis three times a week and is there for about four hours each time. A minibus collects him at half past six in the morning.",
+     "He may drink only a small amount of fluid each day and has to avoid many foods. He has given up his job as a roofer. He is waiting for a transplant."
+    ],
+    "tables": []
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Cells and tissues",
+      "commandWord": "Name",
+      "focus": "Name the part of an animal cell that contains the genetic material."
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Cells and tissues",
+      "commandWord": "Name",
+      "focus": "Name the part of the cell in which most energy is released during respiration."
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Cells and tissues",
+      "commandWord": "State",
+      "focus": "State the function of the cell membrane."
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Cells and tissues",
+      "commandWord": "Name",
+      "focus": "Name the type of tissue that lines the inside of the small intestine."
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Cells and tissues",
+      "commandWord": "Describe",
+      "focus": "Describe one feature of nervous tissue and how it helps the tissue to work."
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Nervous system",
+      "commandWord": "Outline",
+      "focus": "Outline the difference between the central and the peripheral nervous system."
+     },
+     {
+      "label": "(g)",
+      "marks": 3,
+      "topic": "Nervous system",
+      "commandWord": "Describe",
+      "focus": "Describe the path of a nerve impulse in a reflex arc when a person touches a hot plate."
+     },
+     {
+      "label": "(h)",
+      "marks": 3,
+      "topic": "Nervous system",
+      "commandWord": "Explain",
+      "focus": "Explain how an impulse passes across a synapse."
+     },
+     {
+      "label": "(i)",
+      "marks": 2,
+      "topic": "Nervous system",
+      "commandWord": "Explain",
+      "focus": "Explain what happens to the nerves in multiple sclerosis."
+     },
+     {
+      "label": "(j)",
+      "marks": 2,
+      "topic": "Nervous system",
+      "commandWord": "Identify",
+      "focus": "Identify two symptoms of multiple sclerosis that Orla has had."
+     },
+     {
+      "label": "(k)",
+      "marks": 6,
+      "topic": "Impact of disorders",
+      "commandWord": "Discuss",
+      "focus": "Discuss how multiple sclerosis may affect Orla's emotional and social well-being."
+     },
+     {
+      "label": "(l)",
+      "marks": 1,
+      "topic": "Nervous system",
+      "commandWord": "Name",
+      "focus": "Name the part of the brain that controls balance and coordination."
+     },
+     {
+      "label": "(m)",
+      "marks": 1,
+      "topic": "Nervous system",
+      "commandWord": "Name",
+      "focus": "Name the disorder that is caused by too little dopamine in the brain."
+     },
+     {
+      "label": "(n)",
+      "marks": 1,
+      "topic": "Nervous system",
+      "commandWord": "State",
+      "focus": "State one effect of motor neurone disease on the body."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Endocrine system",
+      "commandWord": "Name",
+      "focus": "Name the gland that produces insulin."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Endocrine system",
+      "commandWord": "Define",
+      "focus": "Definition of hormone and means of transport."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Endocrine system",
+      "commandWord": "Outline",
+      "focus": "Outline the function of adrenaline."
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Endocrine system",
+      "commandWord": "Outline",
+      "focus": "Outline the function of thyroxine."
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Endocrine system",
+      "commandWord": "Explain",
+      "focus": "Explain how insulin lowers the level of glucose in the blood after a meal."
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Endocrine system",
+      "commandWord": "Explain",
+      "focus": "Explain why Conor was always thirsty and lost weight before his diabetes was treated."
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Endocrine system",
+      "commandWord": "State",
+      "focus": "State two differences between type 1 and type 2 diabetes."
+     },
+     {
+      "label": "(h)",
+      "marks": 3,
+      "topic": "Endocrine system",
+      "commandWord": "Explain",
+      "focus": "Explain why Conor has to be careful about his glucose level when he plays football."
+     },
+     {
+      "label": "(i)",
+      "marks": 3,
+      "topic": "Endocrine system",
+      "commandWord": "Describe",
+      "focus": "Describe three long-term problems that may develop if diabetes is not well controlled."
+     },
+     {
+      "label": "(j)",
+      "marks": 12,
+      "topic": "Impact of disorders",
+      "commandWord": "Discuss",
+      "focus": "Discuss the physical, intellectual, emotional and social effects that type 1 diabetes may have on Conor, and how he could be supported."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": 2,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Urinary system and water balance",
+      "commandWord": "Describe",
+      "focus": "Describe three functions of the kidneys."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Urinary system and water balance",
+      "commandWord": "Explain",
+      "focus": "Explain how urine is formed in a nephron."
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Urinary system and water balance",
+      "commandWord": "Explain",
+      "focus": "Explain how ADH helps the body when a person has not had enough to drink."
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Digestive system",
+      "commandWord": "Describe",
+      "focus": "Describe what happens to protein as it passes through the digestive system."
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Digestive system",
+      "commandWord": "Explain",
+      "focus": "Explain how the villi of the small intestine are suited to absorbing food."
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Digestive system",
+      "commandWord": "Outline",
+      "focus": "Outline one common disorder of the digestive system."
+     },
+     {
+      "label": "(g)",
+      "marks": 9,
+      "topic": "Impact of disorders",
+      "commandWord": "Analyse",
+      "focus": "Analyse how kidney failure and dialysis affect the daily life of Mr Devlin."
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Urinary system and water balance",
+      "commandWord": "Name",
+      "focus": "Name the waste product, made in the liver, that dialysis removes from the blood."
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Urinary system and water balance",
+      "commandWord": "State",
+      "focus": "State one sign of dehydration."
+     },
+     {
+      "label": "(j)",
+      "marks": 12,
+      "topic": "Impact of disorders",
+      "commandWord": "Discuss",
+      "focus": "Discuss the ways in which health and social care practitioners could support people who live with a long-term disorder of the nervous system or of the kidneys."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the part of an animal cell that contains the genetic material.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name the part of the cell in which most energy is released during respiration.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "State the function of the cell membrane.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Name the type of tissue that lines the inside of the small intestine.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Describe one feature of nervous tissue and how it helps the tissue to work.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Outline the difference between the central and the peripheral nervous system.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Describe the path of a nerve impulse in a reflex arc when a person touches a hot plate.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(h)",
+     "text": "Explain how an impulse passes across a synapse.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(i)",
+     "text": "Explain what happens to the nerves in multiple sclerosis.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(j)",
+     "text": "Identify two symptoms of multiple sclerosis that Orla has had.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(k)",
+     "text": "Discuss how multiple sclerosis may affect Orla's emotional and social well-being.",
+     "marks": 6,
+     "answerLines": 13
+    },
+    {
+     "label": "(l)",
+     "text": "Name the part of the brain that controls balance and coordination.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(m)",
+     "text": "Name the disorder that is caused by too little dopamine in the brain.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(n)",
+     "text": "State one effect of motor neurone disease on the body.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Nucleus [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Mitochondrion (mitochondria) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Controls what enters and leaves the cell [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Epithelial tissue [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Feature: long axon, myelin sheath, or many dendrites [1]",
+      "Function: carries impulses over long distances, faster conduction, or connects with other cells [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Central: brain and spinal cord [1]",
+      "Peripheral: nerves that connect the central nervous system with the rest of the body [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 3,
+     "guidance": [
+      "Receptor in the skin detects heat and sensory neurone carries the impulse to the spinal cord [1]",
+      "Relay neurone in the spinal cord passes it on [1]",
+      "Motor neurone carries it to the muscle, which contracts and pulls the hand away [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 3,
+     "guidance": [
+      "Impulse reaches the end of the neurone and releases a chemical, a neurotransmitter [1]",
+      "Chemical diffuses across the gap [1]",
+      "It binds to receptors on the next neurone and starts a new impulse [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 2,
+     "guidance": [
+      "The immune system attacks or damages the myelin sheath [1]",
+      "Impulses are slowed, disturbed or blocked [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: loss of sight in one eye; weak legs; dropping things or poor control of the hand; tiredness [2]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(k)",
+     "marks": 6,
+     "guidance": [
+      "Emotional: fear about the future, uncertainty of relapses, loss of control, low mood, guilt about sons, worry about work; also relief at having a diagnosis.",
+      "Social: may go out less because of tiredness or wheelchair; roles in the family change; colleagues do not know; friends may help or withdraw; support group.",
+      "Applied to the source; positive points for balance.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    },
+    {
+     "label": "(l)",
+     "marks": 1,
+     "guidance": [
+      "Cerebellum [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(m)",
+     "marks": 1,
+     "guidance": [
+      "Parkinson's disease [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(n)",
+     "marks": 1,
+     "guidance": [
+      "Any one of: muscle weakness or wasting; difficulty in speaking, swallowing, moving or breathing [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The nucleus.\n(b) The mitochondria.\n(c) It controls which substances enter and leave the cell.\n(d) Epithelial tissue.\n(e) Nerve cells have a long axon. This allows them to carry impulses over a long distance, for example from the spinal cord to the foot.\n(f) The central nervous system is made up of the brain and the spinal cord. The peripheral nervous system consists of the nerves that connect these with the rest of the body.\n(g) Receptors in the skin detect the heat, and an impulse travels along a sensory neurone to the spinal cord. There a relay neurone passes it to a motor neurone. The motor neurone carries it to a muscle in the arm, which contracts and pulls the hand away.\n(h) When an impulse reaches the end of a neurone it causes a chemical called a neurotransmitter to be released. This diffuses across the tiny gap. It attaches to receptors on the next neurone and starts a new impulse there.\n(i) The immune system attacks the myelin that covers the nerve fibres in the brain and spinal cord. The impulses then travel more slowly or do not arrive at all.\n(j) She lost the sight in one eye for a week, and her legs became weak.\n(k) Orla does not know when the next relapse will come or how bad it will be, and this uncertainty can cause anxiety. Her sons are asking whether she will die, so she probably has to hide her own fears in order to comfort them. She may also feel guilty when she cannot do things with them. As she has not told her employer, she may be afraid of losing her job and has to pretend that nothing is wrong.\n\nTiredness may stop her from meeting friends, and during a relapse she needs a wheelchair, which not every café or school hall can take. Friends who do not understand the illness may think that she has lost interest in them. Not everything is negative, however. The diagnosis explains what has been happening to her, and between relapses she feels almost well. If she tells people the truth and joins a support group, she may feel less alone.\n(l) The cerebellum.\n(m) Parkinson's disease.\n(n) The muscles become weaker and waste away."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the gland that produces insulin.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Define the term hormone and state how hormones travel round the body.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Outline the function of adrenaline.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Outline the function of thyroxine.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Explain how insulin lowers the level of glucose in the blood after a meal.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Explain why Conor was always thirsty and lost weight before his diabetes was treated.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "State two differences between type 1 and type 2 diabetes.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "Explain why Conor has to be careful about his glucose level when he plays football.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(i)",
+     "text": "Describe three long-term problems that may develop if diabetes is not well controlled.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(j)",
+     "text": "Discuss the physical, intellectual, emotional and social effects that type 1 diabetes may have on Conor, and how he could be supported.",
+     "marks": 12,
+     "answerLines": 25
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Pancreas [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "A chemical messenger produced by a gland [1]",
+      "Carried in the blood to target organs [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Prepares the body for action, fight or flight [1]",
+      "Effect, for example faster heart rate, more glucose released, wider airways [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Controls the rate of metabolism [1]",
+      "Effect, for example growth, body temperature or energy level, or result of too little [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Rise in glucose is detected by the pancreas, which releases insulin [1]",
+      "Insulin makes body cells take up more glucose [1]",
+      "Liver and muscles store glucose as glycogen, so the level falls [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "Without insulin glucose stays in the blood and passes into the urine [1]",
+      "Water is lost with it, so he passes more urine and is thirsty [1]",
+      "Cells cannot use glucose, so fat and muscle are broken down for energy [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "Type 1: body makes little or no insulin because cells are destroyed; type 2: not enough insulin or cells do not respond [1]",
+      "Type 1: often starts in childhood, needs insulin; type 2: usually in adults, linked with weight, often treated with diet and tablets first [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 3,
+     "guidance": [
+      "Exercise uses up glucose in the muscles [1]",
+      "Level may fall too low, hypoglycaemia, with shaking, confusion or collapse [1]",
+      "He should check before and after, eat carbohydrate or change the dose with advice, and carry sugar [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: damage to the eyes or loss of sight; kidney disease; nerve damage; poor circulation and foot ulcers or amputation; heart disease or stroke [3]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 12,
+     "guidance": [
+      "Physical: injections, finger pricks or sensor, hypos, tiredness, diet, long-term risks; weight and strength return with treatment.",
+      "Intellectual: must learn a lot; concentration affected by high or low levels; time off school; but gains responsibility.",
+      "Emotional: shock, anger, embarrassment, fear of hypos, frustration at interruption of football; pride in managing.",
+      "Social: meals with friends, alcohol later, sleepovers, being different; team mates; parents over-protective.",
+      "Support: diabetes specialist nurse, dietitian, consultant; school care plan and trained staff; coach; parents; youth groups and charities; technology such as sensors and pumps; role models in sport.",
+      "Judgement about which effects matter most or how they change with time.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The pancreas.\n(b) A hormone is a chemical messenger that is made by a gland. It travels in the blood to the organs on which it acts.\n(c) Adrenaline prepares the body for sudden action when there is danger. It makes the heart beat faster, so that more oxygen and glucose reach the muscles.\n(d) Thyroxine controls the speed of the body's metabolism. If there is too little of it a person becomes tired, feels cold and gains weight.\n(e) After a meal the level of glucose rises, and the pancreas detects this and releases insulin. Insulin causes the cells of the body to take in more glucose. The liver and muscles change some of it into glycogen and store it, so the level in the blood falls to normal.\n(f) Conor had no insulin, so glucose stayed in his blood, and some of it was passed out in his urine. Water was lost with the glucose, and this made him thirsty. His cells could not use the glucose for energy, so his body broke down fat and muscle and he lost weight.\n(g) In type 1 the body makes no insulin, but in type 2 it does not make enough or does not respond to it. Type 1 is always treated with insulin, while type 2 may be controlled by diet and tablets.\n(h) Muscles use a lot of glucose during a match, so the level in his blood may fall too low. He could become shaky and confused or even collapse. He therefore has to check his level before he plays, eat something if it is low and have a sugary drink ready on the sideline.\n(i) High levels of glucose damage small blood vessels in the eyes, and this may lead to blindness. The kidneys may also be damaged. Poor circulation and damaged nerves mean that a small wound on the foot may not heal and can become a serious ulcer.\n(j) The physical effects are the most obvious. Conor has to check his glucose several times every day and inject insulin for the rest of his life. If he takes too much or misses a meal he may have a hypo and feel shaky and confused. On the positive side, he will gain weight again and recover his strength now that he is being treated.\n\nThe illness also makes intellectual demands. He must learn how much carbohydrate is in his food and how exercise changes his need for insulin. When his level is too high or too low he may find it hard to concentrate, and this could affect his GCSE courses, especially as he has already missed school. Many young people, however, become very good at organising themselves.\n\nEmotionally the diagnosis must have been a shock, because it came within a few hours. He may be angry that this has happened to him when others eat worse and train less. He could be embarrassed about injecting in front of his team, and he may be afraid that he will lose his place. Socially he may feel different. A teenager wants to eat chips with friends without counting anything. His parents may become so worried that they do not want him to stay overnight at a friend's house.\n\nA good deal can be done to support him. A diabetes nurse can teach him and his parents and can be telephoned when there is a problem. A dietitian can plan his meals round training. The school should write a care plan and make sure that some teachers know what to do if he has a hypo, and his coach needs to know this as well. A sensor on the arm would save him many finger pricks. It would also help him to meet other young people with diabetes and to hear about professional players who live with it.\n\nIn my opinion the emotional and social effects are the most important at his age. The physical side can be controlled with insulin, but only if he accepts the illness. If he feels ashamed he may skip injections, and then the physical risks will increase. Support should therefore concentrate on his confidence and on getting him back to football as soon as it is safe."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe three functions of the kidneys.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how urine is formed in a nephron.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how ADH helps the body when a person has not had enough to drink.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Describe what happens to protein as it passes through the digestive system.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Explain how the villi of the small intestine are suited to absorbing food.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Outline one common disorder of the digestive system.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Analyse how kidney failure and dialysis affect the daily life of Mr Devlin.",
+     "marks": 9,
+     "answerLines": 19
+    },
+    {
+     "label": "(h)",
+     "text": "Name the waste product, made in the liver, that dialysis removes from the blood.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "State one sign of dehydration.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(j)",
+     "text": "Discuss the ways in which health and social care practitioners could support people who live with a long-term disorder of the nervous system or of the kidneys.",
+     "marks": 12,
+     "answerLines": 25
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: remove urea and other waste; control the amount of water; control salts; help to control blood pressure; stimulate production of red blood cells [3]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Blood is filtered under high pressure in the glomerulus into the capsule [1]",
+      "Useful substances, for example glucose, some water and salts, are reabsorbed in the tubule [1]",
+      "Urea, excess water and salts remain and flow to the collecting duct and the bladder as urine [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Brain detects that the blood is too concentrated and the pituitary gland releases more ADH [1]",
+      "Collecting ducts let more water back into the blood [1]",
+      "Small amount of concentrated urine is produced, so water is saved [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Stomach: pepsin or protease and acid begin to break it down [1]",
+      "Small intestine: proteases from the pancreas complete digestion to amino acids [1]",
+      "Amino acids are absorbed through the villi into the blood [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Many finger-like folds give a large surface area [1]",
+      "Wall only one cell thick, so a short distance [1]",
+      "Good blood supply or lacteal carries nutrients away and keeps up the difference in concentration [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Names a disorder, for example coeliac disease, irritable bowel syndrome, Crohn's disease, gallstones, stomach ulcer [1]",
+      "Gives an accurate cause or symptom [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 9,
+     "guidance": [
+      "Physical: tired after sessions, limits on fluids and food, itching, risk of infection; blood pressure.",
+      "Time: three mornings of about four hours plus travel; early start.",
+      "Work and money: gave up roofing; lower income, loss of role.",
+      "Emotional: regret about tablets, boredom, waiting for a transplant, dependence on a machine, low mood.",
+      "Social: holidays difficult, meals and pub with friends; but contact with other patients and staff.",
+      "Links between effects; hope of transplant.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Accurate and detailed knowledge that is applied fully to the question or scenario. Points are developed and organised clearly, with correct specialist terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Adequate knowledge with some development. Application to the question or scenario is uneven."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic knowledge, listed or general, with little development or application."
+      }
+     ]
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "Urea [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "Any one of: dark urine; thirst; dry mouth; headache; dizziness; confusion [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 12,
+     "guidance": [
+      "Practitioners: GP, consultant, specialist nurse, physiotherapist, occupational therapist, speech and language therapist, dietitian, social worker, counsellor, home care worker, pharmacist; voluntary groups.",
+      "Physical: medicine, dialysis, exercises, aids, diet, infection control.",
+      "Intellectual: clear information, keep skills, help with work.",
+      "Emotional: listening, counselling, honesty; support for children and partners.",
+      "Social: benefits advice, transport, support groups, respite.",
+      "Applied to one or more disorders.",
+      "Limits: waiting times, staff shortages, patient's wishes; teamwork needed.",
+      "Judgement about which support is most effective.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The kidneys filter the blood and remove waste such as urea. They control how much water and salt stay in the body. They also help to control blood pressure.\n(b) Blood enters the glomerulus under high pressure, and small molecules are filtered into the capsule. As the liquid flows along the tubule, all the glucose and much of the water and salts are taken back into the blood. What is left, mainly water, urea and salts, passes through the collecting duct as urine.\n(c) The brain detects that the blood has become too concentrated, and the pituitary gland releases more ADH. This makes the walls of the collecting ducts let more water through, so more is taken back into the blood. The person produces only a little dark urine, and water is saved.\n(d) In the stomach acid and the enzyme pepsin begin to break protein down into shorter chains. In the small intestine enzymes from the pancreas continue this until there are only amino acids. These are absorbed through the villi into the blood.\n(e) There are millions of villi, and together they give a very large surface. Their wall is only one cell thick, so nutrients have a short way to go. Each has many small blood vessels, which carry the digested food away quickly, and a lacteal that takes in fat.\n(f) In coeliac disease the body reacts to gluten and the villi are damaged. The person may suffer from diarrhoea and lose weight.\n(g) Dialysis decides how Mr Devlin's week is organised. He is collected at half past six on three mornings and spends about four hours at the unit. With the journey this takes up more than half of each day. Many patients also feel exhausted afterwards, so those days are largely lost. This is one reason why he could not continue as a roofer, which is heavy work and would be dangerous for somebody who is tired or dizzy.\n\nThe loss of his job has further effects. He probably has less money, and he has lost the company of the people with whom he worked. A man who has done physical work all his life may feel that he is no longer useful. Because he did not always take his tablets, he may also blame himself for what has happened, and this could lead to low mood.\n\nThe rules about food and drink affect him every day and not only at the hospital. His kidneys cannot get rid of extra water, so he may drink very little, even in hot weather or in the pub with friends. Family meals and holidays become difficult, since he would have to find another unit in the place that he wants to visit.\n\nThere are some positive aspects. He sees the same staff and patients regularly, and they understand his situation. The hope of a transplant gives him something to look forward to, although waiting without knowing when the call will come is stressful. The effects are therefore closely connected. The physical disorder limits his time and energy, this has cost him his work, and the loss of work affects his feelings and his relationships.\n(h) Urea.\n(i) Dark urine.\n(j) People with a long-term disorder usually need help from several practitioners. For someone with multiple sclerosis the consultant decides on medicines that may reduce the number of relapses. A specialist nurse can be the most important contact, because she knows the patient over many years and can answer questions by telephone. A physiotherapist teaches exercises that keep the muscles strong and improve balance. An occupational therapist can adapt the bathroom or suggest a special mouse for the computer, so that the person can continue to work.\n\nA patient with kidney failure depends on the staff of the renal unit. Nurses carry out dialysis and look for signs of infection. A dietitian explains which foods to avoid and helps to find meals that the patient still enjoys. Without this advice the restrictions may seem impossible, and some people give up trying to follow them.\n\nPhysical care is only one side. A diagnosis of this kind can cause fear and depression, and patients need time to talk. A counsellor can help, but every nurse and doctor should listen and give honest answers. Families need support as well, for example when children are frightened. A social worker can advise on benefits, arrange home care or offer respite to a partner. Voluntary organisations bring people with the same condition together, and this gives them something that professionals cannot give.\n\nThere are limits. Specialist nurses may be responsible for hundreds of patients, there are waiting lists for physiotherapy and counselling, and practitioners do not always tell each other what they have done. Some patients do not want help, and their decision has to be respected.\n\nI think that the best support comes from a team that has one key worker and that asks the patient what matters most. Medicine and dialysis keep people alive, so in that sense they come first. But whether life with a long-term disorder is a good life depends just as much on information, on practical help and on being treated as a person and not as a case."
+  }
+ ]
+}

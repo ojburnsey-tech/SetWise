@@ -1,0 +1,799 @@
+{
+ "subject": "ccea-health-and-social-care",
+ "unit": "A2 7",
+ "kind": "mock",
+ "marks": 120,
+ "minutes": 120,
+ "plan": {
+  "title": "Human nutrition and health: practice paper",
+  "instructions": [
+   "Answer all three questions.",
+   "Read each source before you answer the question that follows it. Refer to the person or service it describes where you are asked to.",
+   "Quality of written communication is assessed in parts worth 6 marks or more."
+  ],
+  "caseStudies": [
+   {
+    "title": "Source A: The Boyle family",
+    "body": [
+     "Siobhan and Martin Boyle have three children. Aoife, 15, became vegan last summer and has been feeling tired. Finn, 9, plays hurling four times a week and is always hungry. The baby, Cara, is seven months old and has just started to eat solid food.",
+     "Siobhan's mother, who is 78, lives with them. She broke her wrist in a small fall and has been told that she has osteoporosis. Martin does the cooking when he comes home from work and would like to make one meal that suits everybody."
+    ],
+    "tables": []
+   },
+   {
+    "title": "Source B: Northgate Primary",
+    "body": [
+     "Northgate Primary is in an area where many families have a low income. There are eight takeaways within a short walk of the gate and one small shop, where fruit is dearer than in the supermarket on the ring road. About half of the pupils are entitled to free school meals, but some of them do not take them.",
+     "A school nurse has noticed that more children are above a healthy weight than five years ago. The principal wants to start a breakfast club and a cookery group for parents, but some parents say that the school should mind its own business."
+    ],
+    "tables": []
+   },
+   {
+    "title": "Source C: The parish supper",
+    "body": [
+     "Ninety people came to a parish supper in July. The volunteers had cooked chicken at home in the morning and carried it to the hall in the boots of their cars. It stood on tables in the warm kitchen until it was served at eight o'clock with rice from the day before.",
+     "By the next evening more than thirty guests had stomach cramps and diarrhoea. Two older men were taken to hospital. An environmental health officer came to the hall and asked for a list of the food and of the people who had prepared it."
+    ],
+    "tables": []
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Nutrients",
+      "commandWord": "Name",
+      "focus": "Name the nutrient that the body needs most for growth and repair."
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Nutrients",
+      "commandWord": "Name",
+      "focus": "Name one mineral that helps to keep bones strong."
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Nutrients",
+      "commandWord": "State",
+      "focus": "State one function of dietary fibre."
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Diet-related conditions",
+      "commandWord": "Explain",
+      "focus": "Explain why Aoife may be at risk of iron deficiency anaemia."
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Dietary needs across life",
+      "commandWord": "Explain",
+      "focus": "Explain how Aoife could get enough protein and vitamin B12 from a vegan diet."
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Dietary needs across life",
+      "commandWord": "Explain",
+      "focus": "Explain why Finn needs more energy for his size than his grandmother does."
+     },
+     {
+      "label": "(g)",
+      "marks": 3,
+      "topic": "Dietary needs across life",
+      "commandWord": "Describe",
+      "focus": "Describe three points that parents should follow when they introduce solid food to a baby."
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Nutrients",
+      "commandWord": "Name",
+      "focus": "Name the vitamin that helps the body to absorb calcium."
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Nutrients",
+      "commandWord": "Name",
+      "focus": "Name one good source of unsaturated fat."
+     },
+     {
+      "label": "(j)",
+      "marks": 1,
+      "topic": "Nutrients",
+      "commandWord": "State",
+      "focus": "State one function of water in the body."
+     },
+     {
+      "label": "(k)",
+      "marks": 1,
+      "topic": "Nutrients",
+      "commandWord": "Name",
+      "focus": "Name the vitamin that a woman is advised to take before and in early pregnancy."
+     },
+     {
+      "label": "(l)",
+      "marks": 9,
+      "topic": "Dietary needs across life",
+      "commandWord": "Discuss",
+      "focus": "Discuss how Martin could plan a main meal that meets the different needs of his family."
+     },
+     {
+      "label": "(m)",
+      "marks": 9,
+      "topic": "Diet-related conditions",
+      "commandWord": "Analyse",
+      "focus": "Analyse how diet and lifestyle through life may affect a person's risk of osteoporosis."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Diet-related conditions",
+      "commandWord": "Define",
+      "focus": "Definition of obesity and a linked condition."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Diet-related conditions",
+      "commandWord": "Outline",
+      "focus": "Outline how a diet high in saturated fat may lead to heart disease."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Dietary guidance",
+      "commandWord": "Outline",
+      "focus": "Outline two pieces of general advice about healthy eating that the school could give to families."
+     },
+     {
+      "label": "(d)",
+      "marks": 15,
+      "topic": "Influences on dietary intake",
+      "commandWord": "Discuss",
+      "focus": "Discuss the factors that may influence what families near Northgate Primary eat."
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Food safety",
+      "commandWord": "Name",
+      "focus": "Name one type of bacteria that can cause food poisoning."
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Dietary needs across life",
+      "commandWord": "State",
+      "focus": "State what is meant by basal metabolic rate."
+     },
+     {
+      "label": "(g)",
+      "marks": 9,
+      "topic": "Diet-related conditions",
+      "commandWord": "Analyse",
+      "focus": "Analyse how being above a healthy weight in childhood may affect physical, emotional and social well-being."
+     },
+     {
+      "label": "(h)",
+      "marks": 15,
+      "topic": "Dietary guidance",
+      "commandWord": "Evaluate",
+      "focus": "Evaluate the principal's plans to improve the diet of pupils at Northgate Primary."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": 2,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Food safety",
+      "commandWord": "Explain",
+      "focus": "Explain why the chicken at the parish supper was likely to cause food poisoning."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Food safety",
+      "commandWord": "Describe",
+      "focus": "Describe the role of an environmental health officer after an outbreak like this."
+     },
+     {
+      "label": "(c)",
+      "marks": 18,
+      "topic": "Food safety",
+      "commandWord": "Discuss",
+      "focus": "Discuss how food poisoning can be prevented at home, in businesses and by the authorities."
+     },
+     {
+      "label": "(d)",
+      "marks": 12,
+      "topic": "Influences on dietary intake",
+      "commandWord": "Discuss",
+      "focus": "Discuss how the media and food companies can have both a positive and a negative influence on what people eat."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the nutrient that the body needs most for growth and repair.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name one mineral that helps to keep bones strong.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "State one function of dietary fibre.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why Aoife may be at risk of iron deficiency anaemia.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Explain how Aoife could get enough protein and vitamin B12 from a vegan diet.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Explain why Finn needs more energy for his size than his grandmother does.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "Describe three points that parents should follow when they introduce solid food to a baby.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(h)",
+     "text": "Name the vitamin that helps the body to absorb calcium.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "Name one good source of unsaturated fat.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(j)",
+     "text": "State one function of water in the body.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(k)",
+     "text": "Name the vitamin that a woman is advised to take before and in early pregnancy.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(l)",
+     "text": "Discuss how Martin could plan a main meal that meets the different needs of his family.",
+     "marks": 9,
+     "answerLines": 19
+    },
+    {
+     "label": "(m)",
+     "text": "Analyse how diet and lifestyle through life may affect a person's risk of osteoporosis.",
+     "marks": 9,
+     "answerLines": 19
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Protein [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Calcium (accept phosphorus) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Any one of: prevents constipation; helps a person to feel full; helps to lower cholesterol [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Vegan diet contains no meat, a source of well-absorbed haem iron; plant iron is absorbed less well [1]",
+      "Teenage girls lose iron in menstruation or need more for growth [1]",
+      "Too little iron means less haemoglobin and less oxygen carried, so tiredness [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Protein from pulses, soya, nuts, seeds or grains [1]",
+      "Combining, for example beans on toast, supplies all essential amino acids [1]",
+      "B12 from fortified foods such as cereal or plant drinks, or a supplement [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "He is growing [1]",
+      "He is very active, hurling four times a week [1]",
+      "Older people have less muscle, a lower basal metabolic rate and move less [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: start at about six months; continue breast or formula milk; soft or mashed food, then finger foods; no added salt or sugar; no honey before one year; no whole nuts; introduce allergens one at a time; stay with the baby [3]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "Vitamin D [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "Any one of: oily fish; olive or rapeseed oil; nuts; seeds; avocado [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 1,
+     "guidance": [
+      "Any one of: controls temperature; transports nutrients; removes waste; helps digestion; lubricates joints [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(k)",
+     "marks": 1,
+     "guidance": [
+      "Folic acid (folate) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(l)",
+     "marks": 9,
+     "guidance": [
+      "One base for all, for example bean and vegetable chilli or lentil sauce with wholemeal pasta or rice; vegan; add cheese or meat separately.",
+      "Aoife: iron, protein, B12, calcium; vitamin C helps iron absorption.",
+      "Finn: larger portion, starchy foods.",
+      "Cara: portion taken out before salt and spice are added, mashed.",
+      "Grandmother: calcium, vitamin D, protein, easy to eat with one hand.",
+      "Adults: less salt and saturated fat.",
+      "Practical: time, cost, batch cooking, involve children.",
+      "Limits: extras needed; one meal does not cover all needs; judgement.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    },
+    {
+     "label": "(m)",
+     "marks": 9,
+     "guidance": [
+      "Condition: bones lose density, become fragile, break easily.",
+      "Early life: peak bone mass by about late twenties; calcium, vitamin D, protein; weight-bearing activity.",
+      "Adulthood: smoking, much alcohol, very low weight, inactivity; menopause, less oestrogen.",
+      "Later life: vitamin D from sunlight and diet, less time outside, falls, balance exercise.",
+      "Vegan diet, dairy avoided: fortified alternatives; Aoife and grandmother linked.",
+      "Not controllable: age, sex, family, some medicines.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Accurate and detailed knowledge that is applied fully to the question or scenario. Points are developed and organised clearly, with correct specialist terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Adequate knowledge with some development. Application to the question or scenario is uneven."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic knowledge, listed or general, with little development or application."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Protein.\n(b) Calcium.\n(c) It prevents constipation.\n(d) A vegan diet contains no meat, and the iron in plants is less easily absorbed. A girl of fifteen is still growing and also loses blood in her periods, so she needs more iron. Without enough of it her body makes less haemoglobin, less oxygen reaches the cells, and she feels tired.\n(e) She can get protein from beans, lentils, tofu, nuts and seeds. If she eats different plant foods during the day, for example beans on toast, she will receive all the essential amino acids. There is hardly any vitamin B12 in plants, so she needs fortified cereals or plant drinks or a supplement.\n(f) Finn is still growing, and this requires energy. He also uses a lot of energy when he plays hurling four times a week. His grandmother has lost muscle with age, so her basal metabolic rate is lower, and she is less active.\n(g) Solid food should start at about six months, while milk is still given. The food should be soft and mashed at first and must not have any added salt or sugar. Parents should never leave the baby alone while eating, and they should not give whole nuts because of the danger of choking.\n(h) Vitamin D.\n(i) Olive oil.\n(j) It helps to control body temperature.\n(k) Folic acid.\n(l) Martin does not have to cook five different meals. He could cook one vegan dish as a base and let the others add something to it. A chilli with kidney beans, lentils, tomatoes and peppers would be a good choice. The beans give Aoife protein and iron, and the vitamin C in the peppers helps her to absorb it. If he serves it with brown rice there is also plenty of fibre and energy.\n\nFinn could have a bigger portion with extra rice, and he and the adults could add grated cheese or some chicken cooked in a separate pan. The grandmother needs calcium, protein and vitamin D for her bones. Yoghurt or cheese on the side would supply calcium. As she has a broken wrist, it is helpful that the dish can be eaten with a fork or a spoon.\n\nFor Cara he has to take out a small amount before he adds salt or chilli powder and then mash it. Leaving out most of the salt would be healthier for everyone, and those who like it hotter can add spice at the table.\n\nThis plan also suits him. He cooks after work, so a dish that takes half an hour in one pan saves time. Beans are cheap, and he could make a double amount and freeze half.\n\nIt has limits. One meal cannot supply everything. Aoife still needs vitamin B12 from fortified food or a supplement, and the grandmother should ask her GP about vitamin D. On the whole, though, a shared base with additions is realistic. It meets most of their needs and allows the family to eat together, which is good for their relationships too.\n(m) In osteoporosis the bones lose some of their density, so that even a small fall, like that of the grandmother, can break them. The risk depends to a large extent on what has happened in earlier years.\n\nBones become stronger until about the end of the twenties. A child who gets enough calcium from milk, cheese, fortified drinks or green vegetables, enough vitamin D and enough protein can build up a good store. Exercise in which the bones carry weight, such as running or hurling, also makes them denser. Finn is therefore helping his bones now. Aoife has to be careful, because she no longer eats dairy products. If she does not choose fortified alternatives in the years when her bones are developing, she may reach a lower peak, and the effect may be seen only when she is old.\n\nIn adult life bone is slowly lost. Smoking, a lot of alcohol, very little movement and an extremely low body weight all make this quicker. In women the loss is fastest after the menopause, because the body produces less oestrogen. At this stage diet cannot replace all the bone that has gone, but it can slow down the process.\n\nIn later life people often go outside less, so the skin makes less vitamin D, and without this vitamin calcium is not absorbed well. Muscles become weaker, and falls are more likely. Exercise that improves strength and balance is then as important as food.\n\nDiet and lifestyle work together, since calcium has little effect without vitamin D, and both are of more use to someone who is active. There are also factors that nobody can change, such as age, sex and family history. A good lifestyle therefore lowers the risk but cannot remove it."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define obesity and state one health condition that is linked with it.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Outline how a diet high in saturated fat may lead to heart disease.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Outline two pieces of general advice about healthy eating that the school could give to families.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Discuss the factors that may influence what families near Northgate Primary eat.",
+     "marks": 15,
+     "answerLines": 31
+    },
+    {
+     "label": "(e)",
+     "text": "Name one type of bacteria that can cause food poisoning.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "State what is meant by basal metabolic rate.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Analyse how being above a healthy weight in childhood may affect physical, emotional and social well-being.",
+     "marks": 9,
+     "answerLines": 19
+    },
+    {
+     "label": "(h)",
+     "text": "Evaluate the principal's plans to improve the diet of pupils at Northgate Primary.",
+     "marks": 15,
+     "answerLines": 31
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Having so much body fat that health may be harmed, or body mass index of 30 or more in adults [1]",
+      "Condition, for example type 2 diabetes, heart disease, high blood pressure, joint pain, some cancers [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Raises cholesterol in the blood [1]",
+      "Fatty deposits narrow the coronary arteries, so less oxygen reaches the heart [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: at least five portions of fruit and vegetables a day; base meals on starchy foods, preferably wholegrain; less sugar, salt and saturated fat; fish twice a week; drink enough water [2]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 15,
+     "guidance": [
+      "Income: cheap energy-dense food, cost of fuel, free school meals.",
+      "Access: takeaways, small expensive shop, supermarket on ring road, transport.",
+      "Time and work: shifts, single parents, convenience.",
+      "Skills and knowledge: cooking, equipment, labels.",
+      "Media and marketing: advertising, offers, delivery apps, social media.",
+      "Culture, religion, family habits, taste, children's demands.",
+      "Health: allergies, mental health, stress.",
+      "Stigma of free school meals; peer pressure.",
+      "Links between factors; which are strongest; not just personal choice.",
+      "Judgement.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "13–15",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Good knowledge with more than one side developed and applied, leading to a judgement that has some support."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Any one of: salmonella; campylobacter; E. coli; listeria; Bacillus cereus; Clostridium perfringens; Staphylococcus aureus [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "The energy that the body uses at rest to keep vital functions going [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 9,
+     "guidance": [
+      "Physical: tired, breathless, joint pain, asthma, early signs of type 2 diabetes or high blood pressure; more likely to continue into adult life.",
+      "Emotional: low self-esteem, anxiety, comfort eating.",
+      "Social: teasing, left out of games, avoids PE and parties.",
+      "Intellectual: missed school, concentration.",
+      "Links and circles; sensitivity: not all affected, blame harmful; positive support from family.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Accurate and detailed knowledge that is applied fully to the question or scenario. Points are developed and organised clearly, with correct specialist terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Adequate knowledge with some development. Application to the question or scenario is uneven."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic knowledge, listed or general, with little development or application."
+      }
+     ]
+    },
+    {
+     "label": "(h)",
+     "marks": 15,
+     "guidance": [
+      "Breakfast club: all start with a meal, concentration, punctuality, supervised; cost, staff, who attends, some eat twice, stigma if only for poor.",
+      "Cookery group for parents: skills, confidence, budget meals; time, childcare, may seem patronising, few who need it come.",
+      "Free meals uptake: cashless system, menu choice, tell parents.",
+      "Parents' objections: respect, consultation; school also responsible for health; balance of family privacy.",
+      "Other ideas: fruit break, garden, water only, work with council on takeaways, with shop on prices, cooking for pupils, activity.",
+      "Evidence: attendance, uptake, not weighing children in public.",
+      "Judgement.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "13–15",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Good knowledge with more than one side developed and applied, leading to a judgement that has some support."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Obesity means having so much body fat that it may damage a person's health. It is linked with type 2 diabetes.\n(b) Saturated fat can raise the level of cholesterol in the blood. Fatty material then builds up in the arteries of the heart, and less blood and oxygen can pass through.\n(c) Families should try to eat at least five portions of fruit and vegetables a day. They should also choose drinks and snacks with less sugar.\n(d) Income is likely to be a strong influence. Families with little money have to make sure that nobody goes hungry, and food that is high in fat and sugar often gives more calories for each pound than fruit, fish or vegetables. If a child refuses a dish that contains vegetables, the money is wasted, so parents buy what they know will be eaten. The price of gas and electricity matters too, because a stew that cooks for two hours costs more than a microwave meal.\n\nAccess makes this worse. There are eight takeaways near the school and only one small shop, in which fruit is expensive. The supermarket is on the ring road, and without a car it means a bus journey with heavy bags and perhaps with small children. A family may therefore pay more for healthy food than people in a richer area do.\n\nTime and skills are also important. A parent who comes home from a late shift may simply not have the energy to cook. Some adults never learned to cook at home or at school, and others have only a small hob. The principal's cookery group could help with this, but not if it takes place when parents are at work.\n\nMarketing influences both parents and children. Takeaways send offers to people's phones, sweets are placed beside the till, and advertisements connect fast food with fun and family life. Children talk about what their friends eat and do not want to be different.\n\nCulture and habits work in the same direction or against it. Some families have traditions of cooking fresh food, and for some religion decides which meat they may eat. If the school does not offer suitable meals, this may be a reason why free meals are not taken. Shame can be another reason, because some parents do not want others to know that they are poor.\n\nFinally there are health and feelings. People who are stressed or depressed may eat for comfort or lose interest in cooking.\n\nThese factors cannot be separated. Low income, lack of transport and lack of time together leave families with fewer real choices. Education has some influence, but in my opinion income and access are the most important factors here. To tell parents that they should eat more fruit will not change much as long as chips are closer and cheaper than apples.\n(e) Salmonella.\n(f) The energy the body needs at rest to keep functions such as breathing and heartbeat going.\n(g) A child who carries a lot of extra weight may become breathless quickly, and knees and ankles can hurt. Some children develop high blood pressure or even type 2 diabetes, which used to be found mainly in adults. Many of them will still be above a healthy weight when they grow up, and then the risk of heart disease increases.\n\nThe emotional effects may be more painful for the child than the physical ones. Children notice early what others think about their bodies. Unkind remarks can lower self-esteem and cause anxiety, for example before a PE lesson. Some children eat in order to feel better, and this adds to the problem.\n\nSocially a child may be left out when teams are chosen or may stop going to swimming parties. If he or she stays away from school because of teasing, learning suffers as well.\n\nThese effects strengthen one another. Pain and breathlessness make sport less enjoyable, less activity leads to more weight, and teasing makes it harder to join in again. The circle can also be broken in several places. A cycle ride with the family or a friend who joins the same club may help more than a diet.\n\nThe effects are not the same for every child. Some are happy, active and popular whatever they weigh, and adults should be careful not to create shame by talking about weight all the time. The nurse at Northgate should therefore speak about health and strength for all pupils and not point to individual children.\n(h) The breakfast club has several advantages. Some pupils probably come to school without having eaten, and it is hard to concentrate when you are hungry. A bowl of cereal with milk and a piece of fruit would give every child a good start. It may also improve punctuality and help parents who begin work early. The principal has to decide who pays. If it is free only for children from poor families, they may be ashamed to go. If it is free for all, it is more expensive, and staff are needed every morning. Some children may eat two breakfasts, but this is a small problem compared with the benefit for those who would have none.\n\nThe cookery group deals with a longer-term cause. Parents who learn to make quick and cheap meals can use this knowledge for years, and their children may learn it from them. Parents could also get to know one another. The danger is that those who come are the ones who already like cooking. People who work, or who feel that they are being criticised, will stay away. A leader from the local area, a crèche and recipes that cost little and can be cooked on one ring would make success more likely. It would be better to call it a supper club than a course about healthy eating.\n\nSome parents say that the school should mind its own business. They have a point, because families have the right to decide what they eat, and nobody likes to be told that he or she is a bad parent. On the other hand, the school is responsible for the pupils during the day, and hunger and ill health affect learning. The principal should ask parents for their ideas before anything is decided. If they plan it together the resistance will probably become smaller.\n\nThere are gaps in the plan. Many pupils who are entitled to free meals do not take them. It would be cheaper to find out why, and perhaps to improve the menu or to use a payment system that does not show who gets a free meal, than to start something new. The plan also does nothing about the eight takeaways or the price of fruit. The school cannot change these alone, but it could talk to the council and to the shopkeeper, and it could sell bags of fruit at the gate.\n\nIn my judgement the breakfast club should come first, because it reaches children directly and its effect can be seen quickly. The cookery group is valuable, but only if parents help to design it. Neither will change the weight of a whole school within a year, and success should not be measured in this way. Better attendance, more pupils taking school meals and children who arrive ready to learn would be fairer signs that the plan is working."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why the chicken at the parish supper was likely to cause food poisoning.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Describe the role of an environmental health officer after an outbreak like this.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Discuss how food poisoning can be prevented at home, in businesses and by the authorities.",
+     "marks": 18,
+     "answerLines": 37
+    },
+    {
+     "label": "(d)",
+     "text": "Discuss how the media and food companies can have both a positive and a negative influence on what people eat.",
+     "marks": 12,
+     "answerLines": 25
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Stood for hours in a warm kitchen, in the danger zone between 5 and 63 °C [1]",
+      "Bacteria multiply quickly in moist food with protein [1]",
+      "May not have been cooked through or reheated, or was contaminated in cars or from hands [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Investigates: interviews people, takes samples, inspects the kitchen [1]",
+      "Identifies the source and stops further cases, for example removes food or closes the kitchen [1]",
+      "Gives advice or training, or takes legal action [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 18,
+     "guidance": [
+      "Home: four Cs, cleaning, cooking, chilling, cross-contamination; fridge at 5 °C or below; separate boards; wash hands; reheat once; dates; rice cooled quickly.",
+      "Business: training, HACCP, records, temperature checks, pest control, uniforms, staff off work when ill, allergen information, suppliers, traceability.",
+      "Volunteers and events: advice, menu that is safe, delivery cold or hot.",
+      "Authorities: Food Standards Agency, district councils, inspection, hygiene ratings displayed by law in Northern Ireland, prosecution, campaigns, laboratory surveillance.",
+      "Vulnerable groups: older people, babies, pregnant women, ill people.",
+      "Evaluate: people underestimate risk at home; laws need enforcement; cost for small firms; campaigns forgotten.",
+      "Judgement about shared responsibility and most effective measure.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "15–18",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 3",
+       "marks": "11–14",
+       "descriptor": "Good knowledge with more than one side developed and applied, leading to a judgement that has some support."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 12,
+     "guidance": [
+      "Positive: recipes, cookery programmes, campaigns, information on allergies, reformulation with less sugar or salt, clear labels, healthy ranges, apps.",
+      "Negative: advertising to children, offers, influencers, fad diets, false claims, unrealistic bodies, large portions, delivery apps, misleading health claims.",
+      "Regulation: restrictions on advertising, traffic-light labels, levy on sugary drinks.",
+      "Different groups: children, teenagers, people with low income or poor literacy.",
+      "Judgement.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The chicken was cooked in the morning and stood in a warm kitchen until eight o'clock, so it was in the danger zone between 5 and 63 °C for many hours. Chicken is moist and rich in protein, and bacteria can multiply in it very quickly. It was not reheated until it was steaming hot, which would have killed many of them.\n(b) The officer tries to find out what caused the illness by asking guests what they ate, inspecting the kitchen and sending samples to a laboratory. If there is still a danger, food can be taken away or a kitchen closed. Afterwards the officer gives advice on hygiene, and in serious cases a business can be taken to court.\n(c) Most food poisoning can be prevented, but everyone who handles food has a part to play.\n\nAt home the advice is often summed up as four Cs. The first is cleaning. Hands should be washed before cooking and after touching raw meat, and work surfaces must be kept clean. The second is cooking. Chicken has to be cooked until there is no pink meat and the juices run clear. The third is chilling. A fridge should be at 5 °C or below, and leftovers should be cooled quickly and put away. This is particularly important with rice, because some bacteria form spores that survive boiling. The fourth is cross-contamination. Raw meat should be kept at the bottom of the fridge and cut on a separate board. These rules are simple and cost almost nothing. The difficulty is that people do not believe that their own kitchen could be dangerous. When they are ill they usually blame a restaurant.\n\nBusinesses have legal duties. They must be registered with the council, train their staff and have a system for food safety that is based on HACCP. This means that they look for the points at which something could go wrong, set limits, for example for temperatures, check them and keep records. Workers with stomach upsets have to stay at home. A large company can afford a quality manager and its own laboratory. For a small café the paperwork is a burden, and a new member of staff may start work before being trained. Pressure of time on a busy evening can also lead to mistakes, even where the rules are known.\n\nThe parish supper lies between home and business. The volunteers meant well, but cooking for ninety is quite different from cooking for five. They could have chosen dishes that are less risky, borrowed a refrigerated van, cooked the chicken in the hall and kept it above 63 °C until it was served. The council offers advice to community groups, and one telephone call might have been enough.\n\nThe authorities have several tasks. The Food Standards Agency makes policy and informs the public, and district councils send inspectors to shops and restaurants. In Northern Ireland businesses must display their hygiene rating at the entrance. This is effective, because customers can choose, and an owner does not want a low number on the door. Officers can close dangerous premises or take the owner to court. Laboratories report cases, so that an outbreak can be recognised quickly and food can be recalled. Inspections, however, show only what a kitchen was like on one day, and councils have a limited number of officers.\n\nPrevention matters most for those who are at greatest risk. For a healthy adult an upset stomach is unpleasant, but for a baby, a pregnant woman or an older person it can be dangerous, and the two men who went to hospital are an example of this. Hospitals and care homes therefore need the strictest standards.\n\nIf we compare the three levels, laws and inspections have probably done most to make commercial food safer, because they apply to everybody and have consequences. They do not reach private kitchens or most church halls. There only knowledge and habit can help. I would therefore put the greatest effort into teaching young people at school how to store and cook food and into simple advice for voluntary groups. No authority can stand beside every cooker, so in the end safety depends on the person who is holding the knife.\n(d) The media can help people to eat better. Cookery programmes and short videos show how to prepare a meal step by step, and somebody who has never cooked lentils can learn it in three minutes. News reports tell the public about recalled products, and health campaigns can reach millions of people at the same time. Food companies have also made useful changes. Many have reduced the sugar and salt in their products, and coloured labels on the front of a packet make it easy to compare two pizzas.\n\nTheir influence can be harmful too. Companies spend far more on advertising sweets, fizzy drinks and fast food than anyone spends on advertising carrots. Children are an easy target, because they recognise a cartoon figure long before they can read a label. Special offers encourage people to buy more than they need, and with a delivery app a burger is never more than a few taps away.\n\nSocial media adds new problems. An influencer may recommend a diet or a powder without any training and without saying clearly that he or she has been paid for it. Pictures of perfect bodies, many of which have been changed on a computer, can make teenagers unhappy with themselves and lead to unhealthy eating. Words such as “natural” or “light” on a packet may suggest that a product is good for you although it is full of sugar.\n\nThe effect is not the same for everybody. People who know a lot about food can use the good information and ignore the rest. Those with little time, money or knowledge are more likely to be influenced by price and advertising.\n\nGovernments have therefore set limits, for example on advertising to children, and a levy on sugary drinks has led companies to change their recipes. This shows that rules can turn a negative influence into a positive one.\n\nOn balance I think that the negative influence is stronger at the moment, because companies earn more from foods that should be eaten only sometimes. The media are only a tool, however. With clear rules for advertising and with lessons at school about how to judge what we see online, they could do a great deal of good."
+  }
+ ]
+}

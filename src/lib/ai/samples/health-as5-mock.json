@@ -1,0 +1,746 @@
+{
+ "subject": "ccea-health-and-social-care",
+ "unit": "AS 5",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 120,
+ "plan": {
+  "title": "Adult service users: practice paper",
+  "instructions": [
+   "Answer all three questions.",
+   "Read each source before you answer the question that follows it. Refer to the person or service it describes where you are asked to.",
+   "Quality of written communication is assessed in parts worth 6 marks or more."
+  ],
+  "caseStudies": [
+   {
+    "title": "Source A: Mr Gallagher",
+    "body": [
+     "Mr Gallagher is 84 and has lived alone since his wife died. Arthritis in his hands makes it hard to fasten buttons and open tins, and he has had two falls on the stairs. His eyesight is failing. He was a primary school principal and still reads the newspaper with a magnifying glass.",
+     "After the second fall he spent a week in hospital. The ward sister wants him to go into a residential home. Mr Gallagher says, “I have run a school of four hundred children, so I think I can run my own kitchen.” His social worker, Niamh, has arranged to visit him at home."
+    ],
+    "tables": []
+   },
+   {
+    "title": "Source B: Kerry-Ann",
+    "body": [
+     "Kerry-Ann, 29, has a learning disability. She has always lived with her parents, who are now in their seventies. She goes to a day centre three times a week and has a boyfriend there. She can make sandwiches and use the bus on routes that she knows, but she finds money confusing and once gave her bank card to a stranger.",
+     "Kerry-Ann would like to move into a flat in a supported living scheme with two friends. Her mother says that she is not ready and will be taken advantage of. A review meeting has been arranged."
+    ],
+    "tables": []
+   },
+   {
+    "title": "Source C: Joan and Bill",
+    "body": [
+     "Joan, 71, looks after her husband Bill, who has dementia. He was diagnosed four years ago. She washes and dresses him, manages his tablets and gets up two or three times each night because he wanders. He sometimes does not recognise her. She has stopped going to her choir, and she has cancelled two hospital appointments of her own because there was nobody to stay with him.",
+     "Their son lives in Canada. A neighbour does the shopping. Joan told her pharmacist that she had not realised that she was “a carer”. She thought that she was just his wife."
+    ],
+    "tables": []
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Concepts for adult care",
+      "commandWord": "Define",
+      "focus": "Define independence and autonomy."
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Meeting service users' needs",
+      "commandWord": "Identify",
+      "focus": "Identify one physical need of Mr Gallagher."
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Meeting service users' needs",
+      "commandWord": "Identify",
+      "focus": "Identify one intellectual need of Mr Gallagher."
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Concepts for adult care",
+      "commandWord": "Explain",
+      "focus": "Explain what Mr Gallagher's words show about his self-image."
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Meeting service users' needs",
+      "commandWord": "Describe",
+      "focus": "Describe how an occupational therapist could help Mr Gallagher to stay in his own home."
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Concepts for adult care",
+      "commandWord": "Explain",
+      "focus": "Explain why an older person who lives alone may be vulnerable."
+     },
+     {
+      "label": "(g)",
+      "marks": 3,
+      "topic": "Concepts for adult care",
+      "commandWord": "Explain",
+      "focus": "Explain how Niamh could empower Mr Gallagher when she visits him."
+     },
+     {
+      "label": "(h)",
+      "marks": 6,
+      "topic": "Meeting service users' needs",
+      "commandWord": "Discuss",
+      "focus": "Discuss the advantages and disadvantages for Mr Gallagher of moving into a residential home."
+     },
+     {
+      "label": "(i)",
+      "marks": 9,
+      "topic": "Care planning",
+      "commandWord": "Analyse",
+      "focus": "Analyse how the stages of the care planning process could be used to support Mr Gallagher."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Concepts for adult care",
+      "commandWord": "Define",
+      "focus": "Definition of normalisation with an example."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Meeting service users' needs",
+      "commandWord": "Outline",
+      "focus": "Outline one social need and one emotional need of Kerry-Ann."
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Concepts for adult care",
+      "commandWord": "Explain",
+      "focus": "Explain how an advocate could support Kerry-Ann at the review meeting."
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Services and provision",
+      "commandWord": "Describe",
+      "focus": "Describe what a supported living scheme offers."
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Meeting service users' needs",
+      "commandWord": "Explain",
+      "focus": "Explain why Kerry-Ann may be at risk of financial abuse, and how the risk could be reduced."
+     },
+     {
+      "label": "(f)",
+      "marks": 6,
+      "topic": "Care planning",
+      "commandWord": "Analyse",
+      "focus": "Analyse why a person-centred approach would be important when Kerry-Ann's future is discussed."
+     },
+     {
+      "label": "(g)",
+      "marks": 12,
+      "topic": "Services and provision",
+      "commandWord": "Evaluate",
+      "focus": "Evaluate the options that are available to Kerry-Ann, and recommend what should happen next."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": 2,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Informal care",
+      "commandWord": "Define",
+      "focus": "Definition of informal care and who gives it."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Informal care",
+      "commandWord": "Identify",
+      "focus": "Identify two people in Source C, other than Bill, who give informal care, and what each does."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Informal care",
+      "commandWord": "Explain",
+      "focus": "Explain why Joan did not think of herself as a carer."
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Meeting service users' needs",
+      "commandWord": "Describe",
+      "focus": "Describe three ways in which dementia may affect Bill's daily life."
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Informal care",
+      "commandWord": "Explain",
+      "focus": "Explain how caring could affect Joan's own physical health."
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Informal care",
+      "commandWord": "Explain",
+      "focus": "Explain how caring could affect Joan's social and emotional well-being."
+     },
+     {
+      "label": "(g)",
+      "marks": 9,
+      "topic": "Informal care",
+      "commandWord": "Analyse",
+      "focus": "Analyse the support that could be offered to Joan as a carer."
+     },
+     {
+      "label": "(h)",
+      "marks": 14,
+      "topic": "Services and provision",
+      "commandWord": "Discuss",
+      "focus": "Discuss the strengths and weaknesses of statutory, voluntary and private services for older people."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define independence and autonomy.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Identify one physical need of Mr Gallagher.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Identify one intellectual need of Mr Gallagher.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Explain what Mr Gallagher's words show about his self-image.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Describe how an occupational therapist could help Mr Gallagher to stay in his own home.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Explain why an older person who lives alone may be vulnerable.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "Explain how Niamh could empower Mr Gallagher when she visits him.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(h)",
+     "text": "Discuss the advantages and disadvantages for Mr Gallagher of moving into a residential home.",
+     "marks": 6,
+     "answerLines": 13
+    },
+    {
+     "label": "(i)",
+     "text": "Analyse how the stages of the care planning process could be used to support Mr Gallagher.",
+     "marks": 9,
+     "answerLines": 19
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Independence: being able to do things for oneself without relying on others [1]",
+      "Autonomy: having the right and freedom to make one's own decisions [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Safety from falls, or help with dressing or preparing food, or help with failing eyesight [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Mental stimulation, for example being able to read the newspaper [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "He sees himself as capable or in charge [1]",
+      "Based on his former job as a principal [1]",
+      "May feel insulted by the plan, or loss of independence would damage self-esteem [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Assesses how he manages daily tasks at home [1]",
+      "Suggests aids, for example a tin opener, button hook or grab rails [1]",
+      "Suggests adaptations such as a stairlift or better lighting and shows him how to use them [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "Less able to protect themselves because of illness, frailty or sensory loss [1]",
+      "Nobody to notice a fall, illness or poor nutrition [1]",
+      "May be a target for abuse, theft or bogus callers, or lonely [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 3,
+     "guidance": [
+      "Listens and asks what he wants [1]",
+      "Gives clear information about all the choices and risks [1]",
+      "Supports his decision, or involves him in writing the plan [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 6,
+     "guidance": [
+      "Advantages: staff day and night, meals, no stairs, company, help with dressing, less worry.",
+      "Disadvantages: loss of independence and routines, leaves home full of memories, less privacy, cost, may become depressed; staff may do too much for him.",
+      "Applied to his personality; trial stay as a compromise.",
+      "Judgement.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    },
+    {
+     "label": "(i)",
+     "marks": 9,
+     "guidance": [
+      "Assessment: needs, strengths and wishes; falls, eyesight, arthritis, nutrition; information from hospital, GP, occupational therapist, family; risk assessment.",
+      "Planning: goals, who does what and when; for example home care each morning, meals, stairlift, pendant alarm, optician, talking newspaper or social club; he signs or agrees.",
+      "Implementation: services start; named key worker; records.",
+      "Monitoring and review: date, check falls, change if needs increase; exit or residential care later.",
+      "Person-centred: starts from what he can do and wants.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Accurate and detailed knowledge that is applied fully to the question or scenario. Points are developed and organised clearly, with correct specialist terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Adequate knowledge with some development. Application to the question or scenario is uneven."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic knowledge, listed or general, with little development or application."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Independence means being able to do things for yourself. Autonomy means having the right to make your own decisions about your life.\n(b) He needs to be kept safe from falls.\n(c) Being able to go on reading the newspaper.\n(d) Mr Gallagher still sees himself as a capable person who makes decisions. This comes from his work, when he was responsible for four hundred children. If others decide for him he may feel insulted, and his self-esteem will suffer.\n(e) An occupational therapist would watch how Mr Gallagher manages everyday tasks in his own kitchen and on the stairs. The therapist could supply aids such as an electric tin opener and a button hook. A second stair rail, better lighting or a stairlift might prevent more falls.\n(f) An older person may be frail or have poor sight, so accidents are more likely. If there is a fall, nobody may notice for hours. Dishonest callers may also choose people who live alone, because there is no one to advise them.\n(g) Niamh should ask Mr Gallagher what is important to him and listen to his answer. She should explain the different choices, with their costs and risks, in large print if this helps him. Then she should involve him in making the plan and respect his decision.\n(h) In a residential home Mr Gallagher would be safer. Staff would be there day and night, there would be no stairs to climb alone, and his meals would be prepared. He might also enjoy the company, since he has lived alone since his wife's death.\n\nOn the other hand, he clearly does not want to go. He would have to leave the house that he shared with his wife and fit in with the routines of others. A man who ran a school may find it humiliating to be told when to eat, and if staff do everything for him he will lose the skills that he still has. The home may also be expensive.\n\nAt present the disadvantages seem greater, because most of his problems could be solved with aids and some help at home. A short trial stay would be fairer than a permanent move.\n(i) The process starts with an assessment. Niamh has to find out what Mr Gallagher can do, what he finds difficult and what he wants. She already knows about his arthritis, his eyesight and his two falls, but she should also check whether he is eating properly and whether he feels lonely. The hospital, his GP and an occupational therapist can give her information. It is important to record his strengths too, since he reads every day and is used to organising things.\n\nIn the planning stage these needs become goals. One goal might be that he can use the stairs safely, and a second rail or a stairlift would help with this. Another might be that he is dressed and has a hot meal every day, so a home care worker could call in the morning. He could also have a pendant alarm, an appointment with an optician and a visit from somebody from a local club. The plan should say who is responsible for each action and by what date. If he helps to write it he is more likely to accept it.\n\nDuring implementation the services begin. A key worker should make sure that they arrive on time and that everybody keeps records. Without this even a good plan can fail, for example if three different workers come every week and he has to explain everything again.\n\nThe last stage is monitoring and review. After about six weeks Niamh should ask him whether the help is right and whether he has fallen again. If he manages well some help can be reduced. If his sight gets worse the plan will have to be changed, and residential care could be discussed again. Each stage therefore depends on the one before, and a mistake in the assessment would affect all the others. Person-centred planning would allow him to stay independent and would also reduce the risks that worry the ward sister."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define normalisation and give an example of it from Source B.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Outline one social need and one emotional need of Kerry-Ann.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how an advocate could support Kerry-Ann at the review meeting.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Describe what a supported living scheme offers.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Explain why Kerry-Ann may be at risk of financial abuse, and how the risk could be reduced.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Analyse why a person-centred approach would be important when Kerry-Ann's future is discussed.",
+     "marks": 6,
+     "answerLines": 13
+    },
+    {
+     "label": "(g)",
+     "text": "Evaluate the options that are available to Kerry-Ann, and recommend what should happen next.",
+     "marks": 12,
+     "answerLines": 25
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "People with disabilities have the same opportunities and patterns of life as others [1]",
+      "Example: living in a flat with friends, having a boyfriend, using the bus [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Social: friendship, relationship with her boyfriend, being part of the community [1]",
+      "Emotional: feeling secure, loved, respected as an adult [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Independent person who speaks on her behalf or helps her to speak [1]",
+      "Finds out her views beforehand and explains information simply [1]",
+      "Makes sure she is heard although her parents and professionals disagree [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Own tenancy, flat or room, alone or with others [1]",
+      "Support workers visit or are on site, for example help with money, cooking and safety [1]",
+      "Amount of help matches the person's needs and aims at independence [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "She finds money confusing or trusts strangers easily [1]",
+      "Method, for example training in money skills or safe use of a card [1]",
+      "Further protection, for example a support worker checks statements or limit on card [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 6,
+     "guidance": [
+      "Starts with her wishes, strengths and relationships, not with services.",
+      "Adult with rights; respects autonomy; builds confidence; plan more likely to work.",
+      "Involves parents, whose knowledge and worries matter, without letting them decide.",
+      "Accessible information: pictures, simple words, choice of who attends.",
+      "Without it: decision made for her, resentment, crisis when parents can no longer care.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Accurate and detailed knowledge that is applied fully to the question or scenario. Points are developed and organised clearly, with correct specialist terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Adequate knowledge with some development. Application to the question or scenario is uneven."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic knowledge, listed or general, with little development or application."
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 12,
+     "guidance": [
+      "Stay at home: security, parents know her, no cost for rent; but dependence, parents ageing, no plan for the future.",
+      "Supported living: independence, friends, skills, support staff; but risk of abuse, loneliness, cost, availability, staff changes.",
+      "Residential care: more supervision; but less freedom, not needed.",
+      "Gradual move: skills training, overnight stays, money management, visits by parents.",
+      "Role of day centre, social worker, learning disability nurse.",
+      "Recommendation supported by evidence in the source.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Normalisation means that people with a disability can live in the same way as other people of their age. Moving into a flat with friends is an example.\n(b) Socially, Kerry-Ann needs to spend time with her friends and her boyfriend. Emotionally, she needs to feel that she is respected as an adult.\n(c) An advocate is independent of her family and of the services. Before the meeting the advocate can find out what Kerry-Ann wants and explain the choices in simple words. During the meeting he or she can help her to speak or speak for her, so that her wishes are not lost when her mother disagrees.\n(d) In supported living people have their own flat and pay rent like any other tenant. Support workers visit or are in the building to help with things such as cooking, shopping and paying bills. The amount of help depends on the person and may be reduced as he or she learns more skills.\n(e) Kerry-Ann finds money confusing and has already given her card to a stranger, so she may be easy to deceive. She could be taught never to share her card or number. A support worker could look at her bank statement with her every week, and the bank could set a low limit on what can be taken out.\n(f) A person-centred approach begins with Kerry-Ann and not with the places that happen to be available. She is an adult and she has told people what she wants. If the meeting is organised around her, with pictures and simple words and with a friend beside her, she can take part properly. This respects her rights and gives her confidence.\n\nIt also leads to a better plan. People will look at what she can already do, such as using the bus and making food, and at the skills that she still has to learn. Her parents know her best, so their worries have to be heard, but they should not make the decision for her. If they did, she might be unhappy at home, and when they are too old to care for her she would have to move suddenly and without any preparation.\n(g) The first option is that Kerry-Ann stays with her parents. They love her and know what she needs, and she feels safe there. She would also keep her place in the day centre. The weakness of this option is that her parents are in their seventies. If one of them became ill, she might have to move in an emergency. She would not learn to look after herself, and it goes against her own wishes.\n\nThe second option is supported living. She would live with two friends, so she would not be lonely, and staff would help her with money and cooking. She could have a private life with her boyfriend like other women of her age. This would raise her self-esteem. There are real risks, however. She has been deceived by a stranger before, and in a flat there may be nobody beside her when someone comes to the door. Support staff may change often, and the service depends on funding.\n\nA residential home for people with learning disabilities would give her more supervision, but it would take away more freedom than is necessary. She can already use the bus and prepare simple food.\n\nI recommend that she should move to supported living, but step by step. In the next three months the day centre could teach her about money and about keeping safe, and she could practise in a kitchen like the one in the flat. She could then stay there for one night and later for weekends. Her mother should visit the scheme and meet the staff, because she will worry less if she knows them. A second review should decide on the final move. This plan respects Kerry-Ann's autonomy and takes the risks seriously. To leave everything as it is would seem safer today, but it would probably cause a bigger problem in a few years."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define informal care and state who usually provides it.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Identify two people in Source C, other than Bill, who give informal care, and what each does.",
+     "marks": 2,
+     "answerLines": 3
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why Joan did not think of herself as a carer.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Describe three ways in which dementia may affect Bill's daily life.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Explain how caring could affect Joan's own physical health.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Explain how caring could affect Joan's social and emotional well-being.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "Analyse the support that could be offered to Joan as a carer.",
+     "marks": 9,
+     "answerLines": 19
+    },
+    {
+     "label": "(h)",
+     "text": "Discuss the strengths and weaknesses of statutory, voluntary and private services for older people.",
+     "marks": 14,
+     "answerLines": 29
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Unpaid care for someone who is ill, disabled or frail [1]",
+      "Provided by relatives, friends or neighbours [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Joan: washes, dresses, gives tablets or cares at night [1]",
+      "Neighbour: does the shopping [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "She saw it as part of marriage or her duty [1]",
+      "Care increased gradually, or nobody had told her about the role or its rights [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Memory loss, for example does not recognise Joan or forgets tablets [1]",
+      "Confusion about time or place, for example wanders at night [1]",
+      "Loss of skills such as washing or dressing, or changes in mood or communication [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Broken sleep leads to tiredness [1]",
+      "Lifting or helping Bill may cause back injury [1]",
+      "Missed appointments mean that her own illness may not be found or treated [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "Isolation, for example she has given up her choir [1]",
+      "Grief or sadness when Bill does not know her [1]",
+      "Stress, guilt or resentment; no time for herself [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 9,
+     "guidance": [
+      "Carer's assessment by the trust; information about rights.",
+      "Respite: day centre, sitting service, short stay for Bill; allows appointments and choir.",
+      "Practical: home care, night sitting, door sensors, medication box, equipment.",
+      "Financial: Carer's Allowance and Attendance Allowance in general terms; advice.",
+      "Emotional: support group, counselling, charities such as Alzheimer's Society or Carers NI, admiral nurse or community psychiatric nurse.",
+      "Family: video calls with son; neighbour.",
+      "Links to her needs; barriers: guilt, does not see herself as carer, waiting lists, Bill upset by change.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Accurate and detailed knowledge that is applied fully to the question or scenario. Points are developed and organised clearly, with correct specialist terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Adequate knowledge with some development. Application to the question or scenario is uneven."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic knowledge, listed or general, with little development or application."
+      }
+     ]
+    },
+    {
+     "label": "(h)",
+     "marks": 14,
+     "guidance": [
+      "Statutory: free or subsidised, available to all according to need, trained staff, regulated, hospital and community links; waiting lists, short visits, strict criteria, budget cuts.",
+      "Voluntary: specialised, flexible, volunteers, low cost, campaign; depends on donations, uneven cover, limited training.",
+      "Private: choice, quick, more time and comfort, additional services; cost, profit motive, quality varies although inspected (RQIA).",
+      "Mixed economy: trusts buy places from private homes; partnership; confusion for families; informal carers fill gaps.",
+      "Examples: home care, day centres, Age NI, nursing homes.",
+      "Judgement: needs of the person decide.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "10–14",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–9",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Informal care is unpaid help for a person who is ill, disabled or frail. It is usually given by relatives, friends or neighbours.\n(b) Joan washes and dresses Bill. The neighbour does the shopping.\n(c) Joan thought that looking after Bill was simply part of being his wife. His dementia has developed over four years, so her tasks have grown slowly and she has not noticed how much she does.\n(d) Bill forgets things and sometimes does not recognise his wife. He becomes confused about the time and gets up at night to wander about. He can no longer wash or dress himself without help.\n(e) Joan gets up several times every night, so she is always short of sleep. Helping Bill to wash and dress could hurt her back. She has also cancelled two hospital appointments, and a problem of her own might become serious because it is found too late.\n(f) Joan no longer goes to her choir, so she has lost contact with friends. It must be very painful when her husband does not know who she is. She may feel exhausted and at times angry, and afterwards she may feel guilty because of this.\n(g) The first step would be a carer's assessment. Joan has a right to ask for one, and it would look at her needs and not only at Bill's. Because she did not know that she was a carer, a professional such as her GP or pharmacist may have to suggest it.\n\nRespite care would probably help her most. If Bill went to a day centre twice a week or a sitter came to the house, she could go to her hospital appointments and to her choir. A short stay in a home would let her sleep for a few nights. Practical help at home would also make a difference. A care worker could wash and dress Bill in the morning, and a sensor on the door could wake her only when he really tries to go out.\n\nShe also needs emotional support. In a group run by a charity such as the Alzheimer's Society she would meet people who understand what it means when a husband no longer recognises his wife. A counsellor could help her with her grief. A benefits adviser could check whether they receive all the money to which they are entitled, and this might pay for a taxi or a cleaner.\n\nEach kind of support answers a different need, so one alone would not be enough. There may also be barriers. Joan could feel guilty about leaving Bill, and he may become upset when a stranger comes. Services can have waiting lists. Support should therefore begin slowly, perhaps with one afternoon a week and always with the same sitter. If she receives nothing, it is likely that her own health will break down, and Bill would then need full-time care.\n(h) Statutory services are provided by the government through the health and social care trusts. Their main strength is that they are based on need and not on the ability to pay. Hospital treatment and visits from a district nurse are free, and social workers can bring different services together. Staff are trained and registered. The greatest weakness is lack of money. Older people may have to wait for a care package, and a home care visit may last only fifteen minutes, which is not enough for someone who dresses slowly. Rules about who can receive help may exclude people whose problems are not yet severe.\n\nVoluntary organisations such as Age NI or the Alzheimer's Society often know a great deal about one group of people. They run lunch clubs, befriending schemes and advice lines, and they can try out new ideas more quickly than a large trust. Volunteers may have time to sit and talk, which is what many lonely people need most. On the other hand, they depend on donations and grants. A club may have to close when the funding ends, and there may be nothing at all in a country area. Volunteers can also not replace trained nurses.\n\nPrivate services include nursing homes, home care agencies and private physiotherapists. They offer choice, and a person who can pay may receive help at once and for as long as it is wanted. Homes may be modern and comfortable. The cost is a serious disadvantage, because a nursing home can use up somebody's savings within a few years. Companies have to make a profit, and if they employ too few staff the quality of care falls. They are inspected by the Regulation and Quality Improvement Authority, but standards still vary.\n\nIn practice the three are mixed. A trust may pay for a place in a private home, while a charity provides a visitor for the same person. This can combine the strengths of all three. It can also be confusing for families, who do not know whom to ask, and when there are gaps the informal carer usually has to fill them.\n\nIn my view no single kind of service is the best for all older people. Statutory services should remain the foundation, because otherwise people without money would be left without care. Voluntary and private services are most valuable when they add something, such as company or choice, and when somebody, for example a key worker, makes sure that they all work together."
+  }
+ ]
+}
