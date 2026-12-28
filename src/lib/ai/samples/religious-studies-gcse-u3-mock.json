@@ -1,0 +1,814 @@
+{
+ "subject": "ccea-gcse-religious-studies",
+ "unit": "Unit 3",
+ "kind": "mock",
+ "marks": 90,
+ "minutes": 90,
+ "plan": {
+  "title": "The Christian Church and the life of Jesus",
+  "instructions": [
+   "Answer all five questions.",
+   "Quality of written communication is assessed in every part worth 5 or 10 marks.",
+   "Support your answers with religious teaching and examples where they are relevant."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Identity of Jesus",
+      "commandWord": "Name",
+      "focus": "Recall: Name the person who baptised Jesus"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Identity of Jesus",
+      "commandWord": "State",
+      "focus": "Recall: State how long Jesus was in the desert when he was tempted"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Encounters with others",
+      "commandWord": "Name",
+      "focus": "Recall: Name the tax collector who climbed a tree to see Jesus"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Death and resurrection of Jesus",
+      "commandWord": "Name",
+      "focus": "Recall: Name the disciple who betrayed Jesus"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Birth of the Christian Church",
+      "commandWord": "Give",
+      "focus": "Recall: Give the meaning of the word “apostle”"
+     },
+     {
+      "label": "(f)",
+      "marks": 5,
+      "topic": "Identity of Jesus",
+      "commandWord": "Describe",
+      "focus": "The transfiguration."
+     },
+     {
+      "label": "(g)",
+      "marks": 5,
+      "topic": "Identity of Jesus",
+      "commandWord": "Explain",
+      "focus": "The importance of Jesus' baptism."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Teaching of Jesus",
+      "commandWord": "Describe",
+      "focus": "The parable of the lost son."
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Teaching of Jesus",
+      "commandWord": "Explain",
+      "focus": "Jesus' teaching about forgiveness."
+     },
+     {
+      "label": "(c)",
+      "marks": 5,
+      "topic": "Teaching of Jesus",
+      "commandWord": "Explain",
+      "focus": "Jesus' teaching about wealth."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Worship and prayer",
+      "commandWord": "Describe",
+      "focus": "Different kinds of prayer."
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Worship and prayer",
+      "commandWord": "Explain",
+      "focus": "The purpose of music in worship."
+     },
+     {
+      "label": "(c)",
+      "marks": 10,
+      "topic": "Role of the church today",
+      "commandWord": "Evaluate",
+      "focus": "Whether Christians need to go to church."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Encounters with others",
+      "commandWord": "Describe",
+      "focus": "The healing of the ten men with leprosy or of one man."
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Encounters with others",
+      "commandWord": "Explain",
+      "focus": "Why Jesus came into conflict with religious leaders."
+     },
+     {
+      "label": "(c)",
+      "marks": 10,
+      "topic": "Encounters with others",
+      "commandWord": "Evaluate",
+      "focus": "Whether Jesus treated everyone equally."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Death and resurrection of Jesus",
+      "commandWord": "Describe",
+      "focus": "The Last Supper."
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Death and resurrection of Jesus",
+      "commandWord": "Explain",
+      "focus": "What the death of Jesus means for Christians."
+     },
+     {
+      "label": "(c)",
+      "marks": 10,
+      "topic": "Death and resurrection of Jesus",
+      "commandWord": "Evaluate",
+      "focus": "Whether the resurrection can be believed today."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the person who baptised Jesus.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "State how long Jesus was in the desert when he was tempted.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Name the tax collector who climbed a tree to see Jesus.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Name the disciple who betrayed Jesus.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Give the meaning of the word “apostle”.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Describe what happened at the transfiguration of Jesus.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(g)",
+     "text": "Explain what the baptism of Jesus shows about who he is.",
+     "marks": 5,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "John the Baptist [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Forty days (accept forty days and forty nights) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Zacchaeus [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Judas (Iscariot) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Someone who is sent (accept messenger) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 5,
+     "guidance": [
+      "Mark 9:2–8 and parallels.",
+      "Jesus took Peter, James and John up a high mountain.",
+      "His appearance changed; clothes dazzling white.",
+      "Elijah and Moses appeared and talked with him.",
+      "Peter offered to make three shelters; he was afraid and did not know what to say.",
+      "A cloud covered them; voice: this is my Son, listen to him.",
+      "Suddenly only Jesus was there; told to keep silent until he had risen.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 5,
+     "guidance": [
+      "Matthew 3:13–17; Mark 1:9–11; Luke 3:21–22.",
+      "Heavens opened, God is present; Spirit like a dove; voice: beloved Son.",
+      "Son of God; chosen; words recall Psalm 2 and Isaiah 42, the servant.",
+      "Trinity: Father, Son and Spirit together.",
+      "Beginning of ministry; identifies with ordinary people although sinless; John's reluctance in Matthew.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) John the Baptist.\n(b) Forty days.\n(c) Zacchaeus.\n(d) Judas Iscariot.\n(e) A person who has been sent out.\n(f) Jesus took Peter, James and John up a high mountain, where they were alone. In front of them his appearance changed, and his clothes became dazzling white. Moses and Elijah appeared and talked with him. Peter was so frightened that he did not know what to say, and he offered to make three shelters, one for each of them. Then a cloud covered them, and a voice from the cloud said that this was God's beloved Son and that they should listen to him. When they looked round, they saw only Jesus. On the way down he ordered them not to tell anyone until the Son of Man had risen from the dead.\n(g) At the baptism a voice from heaven says that Jesus is God's beloved Son. This shows that he is not just another person who has come to John but the Son of God. The Spirit comes down on him like a dove, which means that God has given him the power for his work, and his public ministry starts at this point.\n\nChristians also see the Trinity here, because Father, Son and Holy Spirit are all present. In Matthew John does not want to baptise him, since Jesus has no sins of which he needs to repent. By being baptised anyway he shows that he is humble and stands on the side of ordinary people."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the parable of the lost son (prodigal son).",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Explain what Jesus taught about forgiveness.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "Explain what Jesus taught about money and possessions.",
+     "marks": 5,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Luke 15:11–32.",
+      "Younger son asks for his share; leaves; wastes it.",
+      "Famine; feeds pigs; hungry; decides to return as a servant.",
+      "Father sees him far off, runs, embraces him; robe, ring, sandals, feast.",
+      "Elder brother angry, refuses to go in; father explains that the brother was dead and is alive.",
+      "Meaning may be mentioned but is not required.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Matthew 18:21–35: seventy-seven (or seventy times seven); unmerciful servant.",
+      "Lord's Prayer: forgive as we forgive (Matthew 6:12, 14–15).",
+      "Example: Jesus on the cross (Luke 23:34); woman caught in adultery (John 8).",
+      "Luke 15: God's joy at repentance.",
+      "Reasons: God has forgiven us; no limit; link between receiving and giving.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 5,
+     "guidance": [
+      "Rich man (Mark 10:17–27): camel and the eye of a needle; sell and give.",
+      "Matthew 6:19–24: treasure in heaven; God and money.",
+      "Rich fool (Luke 12:13–21); rich man and Lazarus (Luke 16:19–31).",
+      "Widow's offering (Mark 12:41–44).",
+      "Danger of trust in wealth; duty to share; do not worry.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A man had two sons. The younger one asked for his share of the property, went to a distant country and spent everything on wild living. When a famine came, he had to look after pigs, and he was so hungry that he wanted to eat their food. He decided to go home and to ask his father to treat him as a servant. While he was still a long way off his father saw him, ran to him and kissed him. He gave him the best robe, a ring and sandals and ordered a feast. The elder brother was angry, because he had always worked hard. The father told him that they had to celebrate, since his brother had been lost and was found.\n(b) Jesus taught that there should be no limit to forgiveness. When Peter asked whether seven times was enough, Jesus answered with a number so large that nobody would count. He then told the parable of the unmerciful servant, who had been let off a huge debt but would not forgive a man who owed him a little.\n\nThe parable gives the reason. God has forgiven us much more than we shall ever have to forgive another person. In the Lord's Prayer Christians ask God to forgive them as they forgive others, so someone who refuses to forgive is not really ready to receive God's forgiveness. Jesus also practised what he taught, because he prayed for the soldiers who crucified him.\n(c) Jesus warned that money can take the place of God. He said that nobody can serve two masters, and that it is easier for a camel to go through the eye of a needle than for a rich man to enter the kingdom. In the parable of the rich fool a man builds bigger barns for his crops, but he dies that same night and cannot take them with him.\n\nHe also taught that people should share. He told a rich man to sell what he owned and give to the poor. When a widow put two small coins into the Temple treasury, he said that she had given more than all the others, because it was everything that she had. What matters is therefore not the amount but the generosity."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe different types of prayer that Christians use in worship.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why music is important in Christian worship.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "“You can be a good Christian without going to church.”\nEvaluate this statement. Give reasons for your answer, use evidence or teaching and consider more than one point of view.",
+     "marks": 10,
+     "answerLines": 28
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Adoration or praise; confession; thanksgiving; petition (supplication) for oneself; intercession for others.",
+      "Set prayers, such as the Lord's Prayer; extempore prayer in one's own words; silent prayer; meditation.",
+      "Sung praise; responses led by a leader; use of aids such as candles or icons.",
+      "Examples should show what each type is.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Praise of God: Psalms, Ephesians 5:19.",
+      "Expresses feelings such as joy or sorrow; unites the congregation.",
+      "Teaches beliefs, easily remembered.",
+      "Styles: organ and choir, psalms without instruments, bands; attracts different people.",
+      "Special occasions such as weddings, funerals, Christmas.",
+      "Some prefer quiet; danger of performance.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 10,
+     "guidance": [
+      "For: Matthew 6:6, private prayer; helping others matters more, Matthew 25; people who are ill or work shifts; hypocrisy of some churchgoers; online services.",
+      "Against: Hebrews 10:25, do not give up meeting; Lord's Supper needs others; body of Christ (1 Corinthians 12); support and teaching; Catholic Sunday obligation; example to children.",
+      "What does “good” mean?",
+      "Credit any personal judgement that is supported by reasons."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "9–10",
+       "descriptor": "A balanced discussion of more than one view, with developed reasons and accurate evidence or teaching throughout, leading to a personal judgement that is well supported. Writing is clear and fluent."
+      },
+      {
+       "level": "Level 4",
+       "marks": "7–8",
+       "descriptor": "More than one view with good reasons and some evidence or teaching, and a judgement that follows from them."
+      },
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "A reasonable discussion. More than one view is given but one is thin, or there is little evidence or teaching."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "One view with some support, or more than one view stated without development."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "A simple opinion with little or no reason."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Prayers of adoration praise God for who he is, and many hymns are of this kind. In prayers of confession people say that they are sorry for what they have done wrong and ask to be forgiven. Prayers of thanksgiving thank God for food, health and other gifts. When Christians pray for others, for example for the sick or for countries at war, this is called intercession. Some prayers are fixed, and everybody knows the words. The Lord's Prayer, which Jesus taught to his disciples, is the best known. In other churches the minister or a member prays aloud in his or her own words. There may also be a time of silence, so that all can speak to God privately.\n(b) Christians use music to praise God, as the Jews did when they sang the psalms. It allows people to express feelings that are difficult to put into words. A joyful hymn at Easter and a quiet one at a funeral help the congregation to celebrate or to mourn.\n\nWhen everybody sings the same words, people feel that they belong together. Hymns also teach. Many Christians have learned about the birth and death of Jesus from carols and other songs, and they remember them all their lives. Different styles appeal to different people. Some feel close to God when they hear an organ and a choir, while many young people prefer a band with guitars and drums.\n(c) Many people in Northern Ireland would agree with this. Jesus told his followers to go into their room and pray to God in secret. In the parable of the sheep and the goats people are judged by whether they fed the hungry and visited the sick, and nobody asks how often they went to church. We all know people who never go but would help any neighbour, and others who sit in the front row on Sunday and gossip on Monday. Some have to work at weekends or are too ill to leave the house, and it would be unfair to say that they are bad Christians.\n\nOther Christians do not agree. The letter to the Hebrews warns believers not to give up meeting together. Paul describes the Church as a body, and a hand cannot live for long if it is cut off. In church people hear the Bible explained, share bread and wine and support each other when life is difficult. Catholics believe that it is a serious duty to go to Mass on Sundays. A person who prays only at home may slowly forget about it. There is also something selfish in saying that I do not need others, because perhaps they need me.\n\nIn my opinion going to church does not make anybody a good Christian, just as sitting in a garage does not make you a car. But I think that it is very hard to live as a Christian alone. Jesus himself chose twelve friends, and he went to the synagogue. So I would say that it is possible, especially for those who have no choice, but that somebody who can go and never wants to is missing an important part of the faith."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe one occasion on which Jesus healed someone with leprosy.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why some of the religious leaders were opposed to Jesus.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "“Jesus treated everyone as equal, and Christians should do the same.”\nEvaluate this statement. Give reasons for your answer, use evidence or teaching and consider more than one point of view.",
+     "marks": 10,
+     "answerLines": 28
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "One event: Mark 1:40–45 or Luke 17:11–19.",
+      "Mark 1: man kneels and begs; Jesus is moved, touches him, says be clean; sends him to the priest; tells him to say nothing; he spreads the news.",
+      "Luke 17: ten men call from a distance; told to go to the priests; healed on the way; one, a Samaritan, returns to give thanks.",
+      "Detail from only one account.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Forgave sins, seen as blasphemy (Mark 2:1–12).",
+      "Healed and let disciples pick corn on the Sabbath (Mark 2:23–3:6).",
+      "Ate with tax collectors and sinners (Mark 2:15–17).",
+      "Criticised hypocrisy; cleansed the Temple.",
+      "Popularity; fear of Roman reaction (John 11:48).",
+      "Fairness: not all opposed him, for example Nicodemus and Joseph of Arimathea.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 10,
+     "guidance": [
+      "For: women (Samaritan woman, Martha and Mary, women disciples); tax collectors; people with leprosy; children; Samaritans; Galatians 3:28.",
+      "Questions: twelve apostles were men; Syro-Phoenician woman (Mark 7:24–30); harsh words to Pharisees.",
+      "Application: racism, refugees, women's ordination, Travellers; hard to practise; churches have not always done so.",
+      "Equal does not mean the same.",
+      "Credit any personal judgement that is supported by reasons."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "9–10",
+       "descriptor": "A balanced discussion of more than one view, with developed reasons and accurate evidence or teaching throughout, leading to a personal judgement that is well supported. Writing is clear and fluent."
+      },
+      {
+       "level": "Level 4",
+       "marks": "7–8",
+       "descriptor": "More than one view with good reasons and some evidence or teaching, and a judgement that follows from them."
+      },
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "A reasonable discussion. More than one view is given but one is thin, or there is little evidence or teaching."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "One view with some support, or more than one view stated without development."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "A simple opinion with little or no reason."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) On his way to Jerusalem Jesus was met by ten men who had leprosy. They stood at a distance, because people with this disease were not allowed to come near others, and they called to him to have pity on them. He told them to go and show themselves to the priests, and on the way they were healed. One of them came back, praising God in a loud voice. He threw himself down at Jesus' feet and thanked him. This man was a Samaritan. Jesus asked where the other nine were, and why only this foreigner had returned to give thanks to God. Then he told the man to go, because his faith had made him well.\n(b) Jesus did things that the leaders believed only God could do. When he told a paralysed man that his sins were forgiven, they thought that this was blasphemy. He also healed people on the Sabbath, which they regarded as work, and he said that the Sabbath had been made for people.\n\nThey were also shocked by his friends. He ate with tax collectors, who worked for the Romans, and with others who did not keep the law. He called some of the Pharisees hypocrites in public, and when he drove the traders out of the Temple he challenged the authority of the priests. As the crowds followed him, they were afraid of losing their influence. Not every leader was against him, since Nicodemus, for example, came to talk with him.\n(c) There is a great deal of evidence for the first half of the statement. Jesus spoke to a Samaritan woman at a well, although Jews and Samaritans avoided each other. He touched a man with leprosy, went to the house of Zacchaeus and told his disciples to let the children come to him. Women travelled with him, and in all four gospels women are the first to hear that he has risen. Paul later wrote that in Christ there is no longer Jew or Greek, slave or free, male and female.\n\nSome people would raise questions. The twelve apostles were all men. Catholics believe that this was a deliberate choice, and it is one reason why their Church does not ordain women. When a foreign woman asked Jesus to heal her daughter, he first answered that it was not right to take the children's food and give it to dogs. In the end he did heal the girl, and some Christians think that he was testing the mother's faith. He also spoke very severely to certain Pharisees. Perhaps he treated everybody as equally valuable but did not speak to all of them in the same way.\n\nChristians have not always followed his example. Some supported slavery or apartheid, and in our own country people have been judged by the school that they went to. This shows that the second half of the statement is still needed. Churches can welcome refugees, make their buildings accessible to disabled people and speak out against racism.\n\nI agree with the statement on the whole. Even if one or two passages are difficult, the direction of Jesus' life is clear, and he was criticised for being too friendly to outsiders and not for the opposite. Someone who treats others as inferior cannot say that he or she is following him."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe what happened at the Last Supper.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why Christians believe that the death of Jesus was necessary.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "“Nobody today can really believe that Jesus rose from the dead.”\nEvaluate this statement. Give reasons for your answer, use evidence or teaching and consider more than one point of view.",
+     "marks": 10,
+     "answerLines": 28
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Mark 14:12–26; Matthew 26; Luke 22; John 13.",
+      "Passover; disciples prepare the upper room.",
+      "Jesus says that one of them will betray him.",
+      "Takes bread, thanks, breaks: this is my body; cup: blood of the covenant.",
+      "Do this in memory of me (Luke; 1 Corinthians 11).",
+      "John: washing of feet. Prediction of Peter's denial; hymn; Mount of Olives.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Sin separates people from God; sacrifice; Mark 10:45, ransom for many.",
+      "Love of God: John 3:16; Romans 5:8.",
+      "Fulfilment of scripture: Isaiah 53.",
+      "New covenant and forgiveness; curtain of the Temple torn: access to God.",
+      "Victory over evil; example of self-giving; followed by resurrection.",
+      "Christians explain it in more than one way.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 10,
+     "guidance": [
+      "For: dead people do not come back; science; differences between gospel accounts; other explanations such as theft or visions.",
+      "Against: empty tomb; women as witnesses; change in disciples; appearances to many (1 Corinthians 15:5–8); millions believe; miracles possible if God exists.",
+      "Different ways of understanding, for example spiritual meaning.",
+      "“Nobody” is easily shown to be untrue; “really believe” to be discussed.",
+      "Credit any personal judgement that is supported by reasons."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "9–10",
+       "descriptor": "A balanced discussion of more than one view, with developed reasons and accurate evidence or teaching throughout, leading to a personal judgement that is well supported. Writing is clear and fluent."
+      },
+      {
+       "level": "Level 4",
+       "marks": "7–8",
+       "descriptor": "More than one view with good reasons and some evidence or teaching, and a judgement that follows from them."
+      },
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "A reasonable discussion. More than one view is given but one is thin, or there is little evidence or teaching."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "One view with some support, or more than one view stated without development."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "A simple opinion with little or no reason."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Jesus sent two disciples to prepare the Passover meal in an upstairs room in Jerusalem. While they were eating he said that one of them would betray him. They were very sad and asked one after another whether he meant them. Then he took bread, gave thanks, broke it and gave it to them with the words “this is my body”. He also took a cup of wine and said that it was his blood of the covenant, which was poured out for many. Luke adds that they should do this in memory of him. In John's gospel he washed the disciples' feet like a servant. Afterwards they sang a hymn and went out to the Mount of Olives.\n(b) Christians believe that sin has separated people from God and that they cannot put this right by themselves. Jesus, who had not sinned, gave his life for them. He said that he had come to give his life as a ransom for many. Christians compare this with the lamb that was sacrificed at Passover. When he died, the curtain in the Temple was torn in two, and for them this is a sign that the way to God is open.\n\nThey also see it as proof of God's love, because he did not stay far away from human suffering but shared it. Many remember that Isaiah had written about a servant who would suffer for the sins of others. Without the cross there could have been no resurrection and no hope of eternal life.\n(c) Many people find the resurrection hard to accept. Everything that we know from science tells us that dead bodies do not come back to life. The four gospels also do not agree about every detail, for example about how many women went to the tomb and whether they saw one angel or two. Some say that the disciples stole the body, or that they were so sad that they imagined they had seen Jesus. People at that time knew less about medicine, so they might have believed such a story more easily than we do.\n\nChristians have answers to this. They do not say that such things happen naturally. They believe that God did it, and if God created the world he can also raise the dead. The disciples were hiding in fear after the crucifixion, but a few weeks later they were preaching in public, and some of them were killed for it. Few people would die for something that they knew to be a lie. The first witnesses were women, whose word was not taken seriously in those days, so it is unlikely that somebody invented this. Small differences between the accounts are what we should expect from different witnesses.\n\nSome Christians understand it in another way. For them the important thing is that Jesus is still alive in the hearts of his followers, and they are not certain what happened to his body.\n\nThe statement says “nobody”, and this is clearly wrong, because hundreds of millions of people believe it, and among them there are scientists and doctors. It would be more accurate to say that nobody can prove it. I think that the change in the disciples is hard to explain if nothing happened, but in the end it is a question of faith."
+  }
+ ]
+}

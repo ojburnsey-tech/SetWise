@@ -1,0 +1,809 @@
+{
+ "subject": "ccea-gcse-religious-studies",
+ "unit": "Unit 1",
+ "kind": "mock",
+ "marks": 90,
+ "minutes": 90,
+ "plan": {
+  "title": "The Christian Church: both traditions",
+  "instructions": [
+   "Answer all five questions.",
+   "Quality of written communication is assessed in every part worth 5 or 10 marks.",
+   "Support your answers with religious teaching and examples where they are relevant."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Birth of the Christian Church",
+      "commandWord": "Name",
+      "focus": "Recall: Name the festival on which the Holy Spirit came to the disciples"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Birth of the Christian Church",
+      "commandWord": "Name",
+      "focus": "Recall: Name the saint who is best known for bringing Christianity to Ireland"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Worship and prayer",
+      "commandWord": "Give",
+      "focus": "Recall: Give one type of prayer"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Church architecture and festivals",
+      "commandWord": "State",
+      "focus": "Recall: State what Christians remember on Good Friday"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Emergence of Protestantism",
+      "commandWord": "Name",
+      "focus": "Recall: Name the German monk whose protest began the Reformation in 1517"
+     },
+     {
+      "label": "(f)",
+      "marks": 5,
+      "topic": "Birth of the Christian Church",
+      "commandWord": "Describe",
+      "focus": "The events of the day of Pentecost in Acts 2."
+     },
+     {
+      "label": "(g)",
+      "marks": 5,
+      "topic": "Birth of the Christian Church",
+      "commandWord": "Explain",
+      "focus": "What Paul's picture of the church as a body teaches."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Church government and leadership",
+      "commandWord": "Describe",
+      "focus": "The work of a Catholic priest in a parish."
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Church government and leadership",
+      "commandWord": "Describe",
+      "focus": "The role of elders or ministers in one Protestant church."
+     },
+     {
+      "label": "(c)",
+      "marks": 5,
+      "topic": "Church government and leadership",
+      "commandWord": "Explain",
+      "focus": "Why many Christians value ordained leaders."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Sacraments and ordinances",
+      "commandWord": "Describe",
+      "focus": "The main parts of the infant baptism service."
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Sacraments and ordinances",
+      "commandWord": "Explain",
+      "focus": "Different beliefs about the bread and wine."
+     },
+     {
+      "label": "(c)",
+      "marks": 10,
+      "topic": "Sacraments and ordinances",
+      "commandWord": "Evaluate",
+      "focus": "Whether baptism should wait until a person can decide."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Church architecture and festivals",
+      "commandWord": "Explain",
+      "focus": "The meaning of furnishings in a church."
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Church architecture and festivals",
+      "commandWord": "Describe",
+      "focus": "How Christians mark Lent and Holy Week."
+     },
+     {
+      "label": "(c)",
+      "marks": 10,
+      "topic": "Church architecture and festivals",
+      "commandWord": "Evaluate",
+      "focus": "Whether churches should spend money on buildings."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Emergence of Protestantism",
+      "commandWord": "Explain",
+      "focus": "The causes of the Reformation."
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Role of the church today",
+      "commandWord": "Describe",
+      "focus": "Ways in which a local church serves its community."
+     },
+     {
+      "label": "(c)",
+      "marks": 10,
+      "topic": "Role of the church today",
+      "commandWord": "Evaluate",
+      "focus": "Whether falling attendance means the Church has no future."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the festival on which the Holy Spirit came to the disciples.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name the saint who is best known for bringing Christianity to Ireland.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Give one type of prayer.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "State what Christians remember on Good Friday.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Name the German monk whose protest began the Reformation in 1517.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Describe what happened in Jerusalem on the day of Pentecost.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(g)",
+     "text": "Explain what Paul was teaching when he compared the Church to a body.",
+     "marks": 5,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Pentecost (accept Feast of Weeks) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Patrick [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Any one of: adoration or praise; confession; thanksgiving; petition or supplication; intercession [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "The crucifixion or death of Jesus [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Martin Luther [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 5,
+     "guidance": [
+      "The disciples were together in one place (Acts 2:1).",
+      "A sound like a strong wind filled the house, and what looked like tongues of fire rested on each person.",
+      "They were filled with the Holy Spirit and spoke in other languages; visitors from many countries understood them.",
+      "Some people mocked and said that they were drunk.",
+      "Peter preached about the death and resurrection of Jesus and told the crowd to repent and be baptised.",
+      "About three thousand people joined them that day.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 5,
+     "guidance": [
+      "Teaching in 1 Corinthians 12:12–27.",
+      "One body with many parts: Christians are different but belong together in Christ.",
+      "Every part is needed; the eye cannot do without the hand, so nobody should feel superior or useless.",
+      "Different gifts are given for the good of all.",
+      "If one part suffers, all suffer: Christians should care for each other.",
+      "Background: the church in Corinth was divided.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Pentecost.\n(b) Saint Patrick.\n(c) Thanksgiving.\n(d) The death of Jesus on the cross.\n(e) Martin Luther.\n(f) The disciples were together in a house when they heard a sound like a strong wind. Something that looked like tongues of fire came to rest on each of them. They were filled with the Holy Spirit and began to speak in other languages, so that visitors from many countries could understand them. Some people made fun of them and said that they were drunk. Peter then stood up and told the crowd that God had raised Jesus from the dead. He asked them to repent and be baptised, and about three thousand people did so.\n(g) Paul wanted to teach the Christians in Corinth about unity, because they were quarrelling. A body has many parts but is still one, and in the same way Christians are different from one another but are joined together in Christ.\n\nHe also taught that everybody matters. An eye cannot say that it does not need the hand. A person who prays quietly at home is as necessary as a preacher, so no one should be proud or feel useless. Finally, when one part of a body is hurt the whole body feels it, and this means that Christians should support members who are suffering."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the work of a priest in a Catholic parish.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Describe how one Protestant church is led and organised at local level.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why ordination is important to many Christians.",
+     "marks": 5,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Celebrates Mass and preaches.",
+      "Administers sacraments: baptism, reconciliation, anointing of the sick, marriage.",
+      "Visits the sick, the bereaved and schools; conducts funerals.",
+      "Teaches the faith and prepares people for sacraments.",
+      "Works with the parish pastoral council and other lay people; is responsible to the bishop.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Any one tradition, for example Presbyterian, Church of Ireland, Methodist or Baptist.",
+      "Presbyterian: minister (teaching elder) called by the congregation; ruling elders; Kirk Session responsible for worship and care; congregational committee for property and money; presbytery and General Assembly above.",
+      "Church of Ireland: rector, curate, churchwardens, select vestry.",
+      "Do not reward a list that mixes traditions.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 5,
+     "guidance": [
+      "Belief that God calls people to this work.",
+      "Laying on of hands and prayer for the Holy Spirit; example of the early Church.",
+      "Catholics: a sacrament that gives a special character; priest can celebrate Mass and absolve; apostolic succession.",
+      "Protestants: recognition of gifts and authority to preach and lead sacraments, not a different status; priesthood of all believers.",
+      "Training, trust and order in the church.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A priest celebrates Mass every Sunday and usually on weekdays, and he explains the readings in a homily. He administers the sacraments, for example by baptising babies, hearing confessions and anointing people who are seriously ill. He also cares for the people of the parish. He visits the sick at home or in hospital, comforts families when somebody has died and conducts the funeral. Many priests visit the local primary school and help children to prepare for First Communion. He works under the authority of the bishop of the diocese.\n(b) In the Presbyterian Church in Ireland each congregation chooses its own minister, who preaches, leads worship and visits the members. The minister does not lead alone. Elders are elected by the congregation and ordained for life. Together with the minister they form the Kirk Session, which looks after worship, membership and the spiritual care of the people. Each elder usually has a district and visits the homes in it, often before Communion. A separate committee takes care of the buildings and the money. The congregation belongs to a presbytery, and once a year representatives meet in the General Assembly.\n(c) Many Christians believe that God calls certain people to serve the Church, and ordination is the public sign that this call has been recognised. Hands are laid on the person and prayers are said for the help of the Holy Spirit, as happened in the early Church.\n\nFor Catholics it is a sacrament. Only an ordained priest can celebrate Mass or forgive sins in the name of Christ, so without ordination these sacraments would not be possible. Protestants do not usually think that a minister has a higher status, but ordination gives the authority to preach and to lead communion, and it assures the congregation that the person has been properly trained."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe what happens when a baby is baptised in church.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why Catholics and many Protestants have different beliefs about the bread and wine at the Eucharist or Lord's Supper.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "“People should not be baptised until they are old enough to decide for themselves.”\nEvaluate this statement. Give reasons for your answer, use evidence or teaching and consider more than one point of view.",
+     "marks": 10,
+     "answerLines": 28
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Parents and godparents or sponsors bring the child; name is given.",
+      "Promises: to turn from evil and to bring the child up as a Christian; profession of faith.",
+      "Water poured or sprinkled three times with the words “in the name of the Father, and of the Son, and of the Holy Spirit”.",
+      "Catholic: anointing with oil and chrism, white garment, lighted candle.",
+      "Church of Ireland: sign of the cross; candle often given. Presbyterian: parents make the promises; congregation promises support.",
+      "Welcome by the congregation.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Shared origin: Last Supper, “do this in memory of me”.",
+      "Catholic: transubstantiation; real presence; the Mass makes present the sacrifice of Christ; takes the words “this is my body” literally; tabernacle.",
+      "Protestant: many see symbols or a memorial; Christ's sacrifice was once for all; others, for example Church of Ireland, speak of a real spiritual presence.",
+      "Respectful treatment of both.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 10,
+     "guidance": [
+      "For: Jesus was baptised as an adult; Acts links baptism with repentance and belief (Acts 2:38); personal choice and testimony; practice of Baptists and others; some baptised babies never practise.",
+      "Against: households were baptised in Acts (Acts 16:33); washing away of original sin; belonging from the beginning; Jesus welcomed children (Mark 10:14); confirmation allows a later decision.",
+      "Consider the meaning of the promises and the role of parents.",
+      "Credit any personal judgement that is supported by reasons."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "9–10",
+       "descriptor": "A balanced discussion of more than one view, with developed reasons and accurate evidence or teaching throughout, leading to a personal judgement that is well supported. Writing is clear and fluent."
+      },
+      {
+       "level": "Level 4",
+       "marks": "7–8",
+       "descriptor": "More than one view with good reasons and some evidence or teaching, and a judgement that follows from them."
+      },
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "A reasonable discussion. More than one view is given but one is thin, or there is little evidence or teaching."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "One view with some support, or more than one view stated without development."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "A simple opinion with little or no reason."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The parents bring the baby to the front of the church, in many traditions with godparents. The priest or minister asks what name they have given the child. They promise to bring the child up in the Christian faith and say what they believe about God. The priest or minister then pours or sprinkles water on the baby's head three times and says that he or she is baptised in the name of the Father, and of the Son, and of the Holy Spirit. In a Catholic church the baby is also anointed with oil, wears a white garment and is given a candle lit from the Paschal candle.\n(b) Both traditions remember the Last Supper, but they understand the words of Jesus differently. Catholics take the words “this is my body” literally. They believe that during the Mass the bread and wine become the body and blood of Christ, although they still look the same. This is called transubstantiation, and it is why the consecrated hosts are kept in a tabernacle and treated with great respect.\n\nMany Protestants believe that Jesus was using symbols, as he did when he called himself the vine. For them the bread and wine help people to remember his death, which was offered once for all and does not need to be repeated. They believe that Christ is present in the hearts of those who receive with faith.\n(c) Baptists and some other Christians would agree. In the New Testament people were baptised after they had repented and believed. Peter told the crowd at Pentecost to repent and be baptised, and a baby cannot repent. Jesus himself was baptised as an adult. A person who is baptised at sixteen will remember it for the rest of his or her life, and it is a chance to tell others about faith. Many people who were baptised as babies have never gone to church again, which suggests that the ceremony had little meaning for them.\n\nHowever, Catholics, Presbyterians, Methodists and members of the Church of Ireland baptise babies. They could say that in Acts 16 the jailer in Philippi was baptised with his whole household, which may have included children. Catholics believe that baptism washes away original sin and that parents should not delay such a gift. Jesus said that the children should be allowed to come to him. Parents make many important decisions for their children, and faith is one of them. The child can still decide later, because confirmation or becoming a full member gives him or her the opportunity to accept the promises.\n\nI think that both practices can be right because they stress different truths. Infant baptism shows that God loves us before we can do anything, and believers' baptism shows that we have to respond. On balance I disagree with the statement, since it says that people “should not” be baptised earlier. As long as nobody is forced to continue, baptising a baby takes nothing away from that person's freedom."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain how the furnishings of a church show what its members believe is most important.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Describe how Christians observe Lent and Holy Week.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "“Churches should give their money to the poor instead of spending it on buildings.”\nEvaluate this statement. Give reasons for your answer, use evidence or teaching and consider more than one point of view.",
+     "marks": 10,
+     "answerLines": 28
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Catholic: altar central, sacrifice of the Mass; tabernacle and sanctuary lamp, presence of Christ; statues, stations of the cross, confessional.",
+      "Protestant: pulpit central, importance of the Bible and preaching; communion table, not altar; plain interior avoids distraction; baptistery in Baptist church.",
+      "Font near the door: entry into the Church.",
+      "Link each item with a belief.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Lent: forty days, recalling Jesus in the desert; Ash Wednesday, ashes; fasting, giving something up, charity such as Trócaire boxes, extra prayer.",
+      "Palm Sunday: palms and procession.",
+      "Maundy (Holy) Thursday: Last Supper, washing of feet.",
+      "Good Friday: services, stations, cross, fasting; walk of witness.",
+      "Holy Saturday: vigil. Purple as the colour.",
+      "Some Protestant churches give less attention to Lent.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 10,
+     "guidance": [
+      "For: teaching of Jesus about the poor (Matthew 19:21; 25:31–46); early Christians met in houses; real needs at home and abroad; church is the people.",
+      "Against: buildings honour God; the woman who anointed Jesus (Mark 14:3–9); place for worship, festivals and community service; heritage; beauty helps prayer.",
+      "Middle: simple, shared or multi-purpose buildings; do both.",
+      "Credit any personal judgement that is supported by reasons."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "9–10",
+       "descriptor": "A balanced discussion of more than one view, with developed reasons and accurate evidence or teaching throughout, leading to a personal judgement that is well supported. Writing is clear and fluent."
+      },
+      {
+       "level": "Level 4",
+       "marks": "7–8",
+       "descriptor": "More than one view with good reasons and some evidence or teaching, and a judgement that follows from them."
+      },
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "A reasonable discussion. More than one view is given but one is thin, or there is little evidence or teaching."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "One view with some support, or more than one view stated without development."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "A simple opinion with little or no reason."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) In a Catholic church the altar is in the most important position because the Mass is the centre of worship. Near it is the tabernacle, where the consecrated bread is kept. A lamp burns beside it to show that Christ is present. Statues and the Stations of the Cross help people to pray.\n\nIn a Presbyterian church the pulpit is usually in the centre and is often raised. This shows that reading and explaining the Bible is the most important part of the service. There is a simple table for communion and not an altar, because the members believe that the sacrifice of Jesus does not have to be repeated. The church is often plain so that nothing distracts people from the word of God.\n(b) Lent begins on Ash Wednesday, when many Christians receive a cross of ashes on the forehead. It lasts for forty days and recalls the time that Jesus spent in the desert. People may give up something that they enjoy, pray more and give money to charity, for example by using a Trócaire box. In Holy Week they remember the last days of Jesus' life. On Palm Sunday palms are blessed and carried. On Holy Thursday the priest may wash the feet of twelve people, as Jesus did at the Last Supper. On Good Friday there are quiet services about the crucifixion, and in some towns Christians of different churches walk together behind a cross.\n(c) There are good Christian reasons to agree. Jesus told a rich man to sell what he had and give to the poor, and in the parable of the sheep and the goats people are judged by whether they fed the hungry. He never told his followers to build churches. The first Christians met in houses, and Paul said that the people are the body of Christ. If a parish spends a very large sum on a new roof while families near it depend on a food bank, it may seem to have forgotten what matters.\n\nOn the other hand, a building can help a church to serve. Many halls are used for youth clubs, lunches for older people and even for food banks. Without a building all of this would be harder. Some Christians also believe that God deserves the best. When a woman poured expensive perfume over Jesus and others complained that it could have been sold for the poor, he defended her and said that she had done a beautiful thing. A beautiful church can help people to feel close to God, especially at a wedding or a funeral.\n\nIn my opinion the statement makes a choice that is not always necessary. A church needs a warm and safe place to meet, but it does not need luxury. It should ask how the building helps other people as well as its own members, and perhaps two congregations could share one. I agree that when a church has to choose between decoration and a hungry family, the family should come first, but I do not agree that no money at all should be spent on buildings."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why Martin Luther was unhappy with the Church in his time.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Describe how a local church can help people in its community.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "“The Church in Ireland has no future because so few young people attend.”\nEvaluate this statement. Give reasons for your answer, use evidence or teaching and consider more than one point of view.",
+     "marks": 10,
+     "answerLines": 28
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Sale of indulgences, Tetzel, money for Saint Peter's in Rome; the 95 Theses in 1517.",
+      "Wealth and poor example of some clergy; poorly educated priests.",
+      "Justification by faith: salvation as a gift from God, Romans 1:17.",
+      "Authority: scripture above Pope and councils; Bible and services in Latin.",
+      "Result: excommunication in 1521, new churches.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Food banks, clothing, support with money; Society of Saint Vincent de Paul, Christians Against Poverty.",
+      "Youth clubs, uniformed organisations, parent and toddler groups.",
+      "Lunch clubs and visits for older or lonely people; bereavement support.",
+      "Cross-community work; help for refugees.",
+      "Premises for local groups; chaplaincy in schools and hospitals.",
+      "Accurate examples are needed for the top level.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 10,
+     "guidance": [
+      "For: census and survey evidence of decline; fewer clergy; closure of churches; scandals; other activities on Sunday; parents not passing on faith.",
+      "Against: growth of some churches and of immigrant congregations; youth events, for example Summer Madness or pilgrimages; church schools; belief without attendance; earlier times of decline and renewal; Jesus' promise in Matthew 16:18 or 28:20.",
+      "Changing forms: online, music, smaller groups.",
+      "Credit any personal judgement that is supported by reasons."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "9–10",
+       "descriptor": "A balanced discussion of more than one view, with developed reasons and accurate evidence or teaching throughout, leading to a personal judgement that is well supported. Writing is clear and fluent."
+      },
+      {
+       "level": "Level 4",
+       "marks": "7–8",
+       "descriptor": "More than one view with good reasons and some evidence or teaching, and a judgement that follows from them."
+      },
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "A reasonable discussion. More than one view is given but one is thin, or there is little evidence or teaching."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "One view with some support, or more than one view stated without development."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "A simple opinion with little or no reason."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Luther was angry about the sale of indulgences. People were told that they could shorten the time that they or their relatives would spend in purgatory by paying money. In 1517 he wrote ninety-five theses against this, because he thought that forgiveness could not be bought.\n\nHe had also come to believe, by studying Paul's letter to the Romans, that people are put right with God through faith and not by their own good works. The Church of his time seemed to him to teach something different. In addition he believed that the Bible was a higher authority than the Pope. Most people could not read it because it was in Latin, so he later translated it into German.\n(b) Many churches in Northern Ireland collect food for families who cannot afford to buy enough, and members of the Society of Saint Vincent de Paul visit people at home and help them with bills. For young people a church may run a youth club, a Boys' Brigade company or a summer scheme. Parents meet at a parent and toddler group. Older people who live alone may be invited to a weekly lunch, and members visit those who can no longer leave the house. Some churches work with a church from the other tradition and organise cross-community events, so that people who would not normally meet can become friends.\n(c) Some facts support this statement. Attendance has fallen in most of the larger churches, and the number of people who say that they have no religion is growing, especially among the young. There are fewer priests and ministers, and some churches have closed. Many teenagers play sport or work on Sundays, and some find services boring. Others have lost trust because of the abuse of children by some clergy. If parents do not go to church, it is unlikely that their children will start.\n\nHowever, the picture is not the same everywhere. Some congregations with modern music and youth groups are growing. Families who have come from Poland, India, Nigeria and other countries have brought new life to many parishes. Large events for young Christians still attract crowds in the summer. There are also people who pray and believe although they do not go to church every week. Christians would add that Jesus promised to be with his followers until the end of the age, and the Church has survived much worse times, such as the persecution by the Roman emperors.\n\nI do not agree that the Church has no future, but I think that it will be different. It will probably be smaller, and people will belong because they have chosen to and not because their neighbours expect it. That may even make it stronger. If churches listen to young people, give them real responsibility and show that faith makes a difference to how they live, there is no reason why it should disappear."
+  }
+ ]
+}

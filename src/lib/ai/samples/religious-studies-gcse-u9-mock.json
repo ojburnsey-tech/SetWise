@@ -1,0 +1,813 @@
+{
+ "subject": "ccea-gcse-religious-studies",
+ "unit": "Unit 9",
+ "kind": "mock",
+ "marks": 90,
+ "minutes": 90,
+ "plan": {
+  "title": "Judaism",
+  "instructions": [
+   "Answer all five questions.",
+   "Quality of written communication is assessed in every part worth 5 or 10 marks.",
+   "Support your answers with religious teaching and examples where they are relevant."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Formative history of Judaism",
+      "commandWord": "Name",
+      "focus": "Recall: Name the man whom Jews regard as the father of their nation"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Formative history of Judaism",
+      "commandWord": "Name",
+      "focus": "Recall: Name the mountain on which Moses received the Ten Commandments"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Sacred writings of Judaism",
+      "commandWord": "Name",
+      "focus": "Recall: Name the holiest part of the Jewish scriptures"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Worship and Shabbat",
+      "commandWord": "State",
+      "focus": "Recall: State on which evening of the week Shabbat begins"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Festivals and rites of passage in Judaism",
+      "commandWord": "Name",
+      "focus": "Recall: Name the festival at which Jews remember the escape from Egypt"
+     },
+     {
+      "label": "(f)",
+      "marks": 5,
+      "topic": "Formative history of Judaism",
+      "commandWord": "Describe",
+      "focus": "God's call and promises to Abraham."
+     },
+     {
+      "label": "(g)",
+      "marks": 5,
+      "topic": "Formative history of Judaism",
+      "commandWord": "Explain",
+      "focus": "Why Jerusalem matters to Jews."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Sacred writings of Judaism",
+      "commandWord": "Describe",
+      "focus": "How the Torah is used in the synagogue."
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Sacred writings of Judaism",
+      "commandWord": "Explain",
+      "focus": "The importance of the Talmud."
+     },
+     {
+      "label": "(c)",
+      "marks": 5,
+      "topic": "Jewish beliefs",
+      "commandWord": "Explain",
+      "focus": "Differences between Orthodox and Reform Jews."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Worship and Shabbat",
+      "commandWord": "Describe",
+      "focus": "Shabbat in a Jewish home."
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Worship and Shabbat",
+      "commandWord": "Explain",
+      "focus": "The role of the rabbi and the chazan."
+     },
+     {
+      "label": "(c)",
+      "marks": 10,
+      "topic": "Worship and Shabbat",
+      "commandWord": "Evaluate",
+      "focus": "Whether Shabbat rules are a burden."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Festivals and rites of passage in Judaism",
+      "commandWord": "Describe",
+      "focus": "What happens on Yom Kippur."
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Festivals and rites of passage in Judaism",
+      "commandWord": "Explain",
+      "focus": "The meaning of the Seder meal."
+     },
+     {
+      "label": "(c)",
+      "marks": 10,
+      "topic": "Festivals and rites of passage in Judaism",
+      "commandWord": "Evaluate",
+      "focus": "Whether becoming Bar or Bat Mitzvah at such an age makes sense."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Contemporary issues in Judaism",
+      "commandWord": "Describe",
+      "focus": "What kosher means."
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Contemporary issues in Judaism",
+      "commandWord": "Explain",
+      "focus": "Why Jews believe that the Holocaust must be remembered."
+     },
+     {
+      "label": "(c)",
+      "marks": 10,
+      "topic": "Contemporary issues in Judaism",
+      "commandWord": "Evaluate",
+      "focus": "Whether men and women should have the same role."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the man whom Jews regard as the father of their nation.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name the mountain on which Moses received the Ten Commandments.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Name the holiest part of the Jewish scriptures.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "State on which evening of the week Shabbat begins.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Name the festival at which Jews remember the escape from Egypt.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Describe the covenant that God made with Abraham.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(g)",
+     "text": "Explain why Jerusalem is important to Jews.",
+     "marks": 5,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Abraham [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Sinai (accept Horeb) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Torah (accept the five books of Moses) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Friday [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Pesach (accept Passover) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 5,
+     "guidance": [
+      "Genesis 12, 15, 17.",
+      "Leave his country and family for a land that God would show him.",
+      "Promises: great nation, many descendants like the stars, land of Canaan, blessing to all nations.",
+      "Abraham's part: trust, obedience, worship one God.",
+      "Circumcision as a sign; change of name; birth of Isaac although old.",
+      "Testing in Genesis 22 may be mentioned.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 5,
+     "guidance": [
+      "Capital of King David; Temple built by Solomon, place of God's presence, sacrifice and pilgrimage.",
+      "Destroyed 587 BCE; second Temple destroyed 70 CE; Western Wall remains, prayers and notes.",
+      "Mentioned in prayers; face Jerusalem; Pesach words about next year in Jerusalem.",
+      "Hope for the Messiah and rebuilt Temple (Orthodox).",
+      "Modern Israel; also holy to Christians and Muslims.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Abraham.\n(b) Mount Sinai.\n(c) The Torah.\n(d) Friday evening.\n(e) Pesach.\n(f) A covenant is an agreement in which both sides make promises. God told Abraham to leave his home and his father's family and to go to a land that he would show him. He promised to make him the father of a great nation with as many descendants as there are stars in the sky, and to give them the land of Canaan. All the nations of the earth would be blessed through him. Abraham was old and had no children with his wife Sarah, but he trusted God and went. As a sign of the covenant he and all the men of his household were circumcised, and Jewish boys are still circumcised today. Later Sarah gave birth to Isaac, and in this way God began to keep his promise.\n(g) King David made Jerusalem his capital, and his son Solomon built the Temple there. It was the place where the ark of the covenant was kept, where sacrifices were offered and where people came for the great festivals. Jews believed that God was present there in a special way.\n\nThe Temple was destroyed by the Babylonians, rebuilt and destroyed again by the Romans in the year 70, but Jews have never forgotten it. They still face Jerusalem when they pray, and at the end of the Seder they express the hope that they will be there next year. A part of the outer wall is left. At this Western Wall people pray day and night and put small pieces of paper with prayers between the stones. Many Orthodox Jews hope that the Temple will be rebuilt when the Messiah comes."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how the Torah scroll is treated and used in the synagogue.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why the Mishnah and the Talmud are important to Jews.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why Orthodox and Reform Jews live out their faith in different ways.",
+     "marks": 5,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Handwritten in Hebrew by a scribe (sofer) on parchment.",
+      "Kept in the Ark (Aron Hakodesh); covered with a mantle, crown, breastplate.",
+      "Congregation stands; carried in procession; people touch it with the tallit and kiss it.",
+      "Read from the bimah; yad used as a pointer, not touched by hand.",
+      "People called up (aliyah); weekly portion, whole in a year; Simchat Torah.",
+      "Damaged scrolls buried.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Oral Torah; explains the written law.",
+      "Mishnah: written down about 200 CE by Rabbi Judah ha-Nasi; Gemara: later discussion; together the Talmud.",
+      "Written because of danger of being forgotten after the Temple's fall.",
+      "Applies laws to daily life, for example work on Shabbat; minority views recorded.",
+      "Studied in yeshivot; Orthodox: from God; Reform: valuable but open to change.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 5,
+     "guidance": [
+      "Different view of Torah: word of God, unchanging / inspired but written by people, may be updated.",
+      "Orthodox: all mitzvot, kosher, Shabbat rules, Hebrew services, men and women separate, male rabbis (mostly).",
+      "Reform: ethical commandments most important; choice; services partly in English; mixed seating; women rabbis; began in Germany in the nineteenth century.",
+      "Belief in Messiah: person or messianic age.",
+      "Common ground.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The Torah scroll is written by hand in Hebrew on parchment by a trained scribe, and this may take a year or more. In the synagogue it is kept in a cupboard called the Ark, which is in the wall that faces Jerusalem. It is dressed in a velvet cover and often has silver ornaments. When the Ark is opened everybody stands. The scroll is carried through the congregation, and people touch it with the edge of their prayer shawl and kiss it. It is then laid on the bimah. The reader does not touch the words but follows them with a pointer called a yad. Different members are called up for each section. A part is read every Shabbat, and in the course of a year the whole Torah is completed.\n(b) The Torah contains many commandments, but it does not always explain how to keep them. It says, for example, that nobody should work on Shabbat, but what counts as work? The rabbis discussed such questions, and their teaching was handed on by word of mouth. After the destruction of the Temple and the scattering of the Jews there was a danger that it would be lost. About the year 200 Rabbi Judah ha-Nasi therefore collected it in the Mishnah.\n\nLater rabbis discussed the Mishnah, and their debates were added to form the Talmud. It helps Jews to apply the law to new situations. Orthodox Jews believe that this oral teaching also goes back to God's revelation at Sinai, and many study it every day. Reform Jews respect it but think that some of its rules belong to earlier times.\n(c) The main reason is that they have different beliefs about the Torah. Orthodox Jews believe that God gave it to Moses word by word, so nobody has the right to change it. They try to keep all the commandments that still apply. They do not drive on Shabbat, they eat only kosher food, and in the synagogue men and women sit separately.\n\nReform Jews believe that the Torah was inspired by God but written by human beings who lived in a particular time. They think that the commandments about justice and love are always valid, while others may be adapted. Their services are partly in the language of the country, families sit together, and women can become rabbis. Both groups worship the same God, keep the festivals and see themselves as part of one people."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how a Jewish family may celebrate Shabbat at home.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why the rabbi is important in a Jewish community.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "“The rules of Shabbat stop people from enjoying themselves.”\nEvaluate this statement. Give reasons for your answer, use evidence or teaching and consider more than one point of view.",
+     "marks": 10,
+     "answerLines": 28
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Preparation: cleaning, cooking, best clothes, work finished before sunset.",
+      "Mother lights two candles, covers eyes, blessing.",
+      "Synagogue; parents bless children; Kiddush over wine; two challah loaves covered, manna; hands washed.",
+      "Meal, songs; rest, no work, study, visits on Saturday.",
+      "Havdalah: plaited candle, spices, wine.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Means “my teacher”; expert in Torah and Jewish law; not a priest.",
+      "Teaches adults and children; sermon; answers questions about law.",
+      "Weddings, funerals, visits the sick; counsels.",
+      "Represents community, interfaith work.",
+      "Services can be led by others; chazan leads sung prayers; ten adults (minyan) needed.",
+      "Reform: men and women.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 10,
+     "guidance": [
+      "For: no phone, television, driving, sport or cooking; difficult for young people and for jobs; many detailed rules, 39 types of work.",
+      "Against: gift from God, Genesis 2:1–3, Exodus 20:8–11; joy, family, food, rest from stress; freedom from work, Deuteronomy 5:15; life-saving allowed (pikuach nefesh).",
+      "Reform choices; value for non-Jews too, screen-free time.",
+      "Credit any personal judgement that is supported by reasons."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "9–10",
+       "descriptor": "A balanced discussion of more than one view, with developed reasons and accurate evidence or teaching throughout, leading to a personal judgement that is well supported. Writing is clear and fluent."
+      },
+      {
+       "level": "Level 4",
+       "marks": "7–8",
+       "descriptor": "More than one view with good reasons and some evidence or teaching, and a judgement that follows from them."
+      },
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "A reasonable discussion. More than one view is given but one is thin, or there is little evidence or teaching."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "One view with some support, or more than one view stated without development."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "A simple opinion with little or no reason."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Before sunset on Friday the house is cleaned, the food is prepared and the table is laid with the best dishes. The mother lights at least two candles, covers her eyes with her hands and says a blessing. Some of the family may go to the synagogue. When they are together again the parents bless the children, and the father says Kiddush over a cup of wine. Two loaves of plaited bread, called challah, remind them of the double portion of manna that God gave in the desert. They enjoy a long meal and sing songs. On Saturday they go to the synagogue, rest, read and visit friends, and Orthodox Jews do not cook, drive or use their phones. When three stars can be seen Shabbat ends with Havdalah, for which a plaited candle, wine and sweet spices are used.\n(b) The word rabbi means “my teacher”, and this describes the main task. A rabbi has studied the Torah and the Talmud for many years. When people are not sure what Jewish law says, for example about food or about a medical question, they can ask for advice. The rabbi also gives a sermon on Shabbat and teaches children and adults.\n\nA rabbi cares for people as well, visits the sick, conducts weddings and funerals and speaks for the community to people of other faiths. This is not the same as being a priest, because no sacrifices are offered now and any adult who knows the prayers may lead a service. In many synagogues a chazan sings the prayers. A small community, like the one in Belfast, depends very much on its rabbi to keep Jewish life going.\n(c) For many teenagers this would be true at first. On Shabbat an Orthodox Jew may not use a phone, watch television, drive or play in a football match on Saturday afternoon. The rabbis listed thirty-nine kinds of work that are forbidden, and even switching on a light is usually included. It can also be difficult to find a job if you have to leave early every Friday in winter. Some Jews feel that there are too many rules, and Reform Jews often decide for themselves which of them to keep.\n\nMany Jews would say that people who think like this have never experienced a real Shabbat. They call it a queen or a bride and look forward to it all week. Because nobody is allowed to work, nobody has to. There is no homework, there are no emails, and the whole family sits round the table and talks. The best food of the week is served, and people sing. The Torah says that God himself rested on the seventh day, and that the Israelites, who had been slaves in Egypt, should remember that they are free. If a life is in danger the rules must be broken, so they are not meant to harm anyone.\n\nI think that it depends on what we mean by enjoyment. If it only means doing whatever I like, then the rules are in the way. But a lot of people today are stressed and look at a screen for hours without being happier. One day without all this might be exactly what they need. I partly agree, because the rules could be hard for someone who has not chosen them, but for a family who love Shabbat the rules are what makes the joy possible."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how Jews observe Yom Kippur.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how the food at the Seder meal helps Jews to remember the Exodus.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "“Nobody is old enough at twelve or thirteen to be responsible for his or her religion.”\nEvaluate this statement. Give reasons for your answer, use evidence or teaching and consider more than one point of view.",
+     "marks": 10,
+     "answerLines": 28
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Day of Atonement; ten days after Rosh Hashanah; holiest day.",
+      "Before: ask people for forgiveness, give to charity.",
+      "Fast of about twenty-five hours, no food or drink; no leather shoes; no work.",
+      "Synagogue: Kol Nidrei in the evening; prayers all day; confession together; white clothes; book of Jonah.",
+      "Closing service (Neilah); shofar blown once; fast broken together.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Matzah: left in a hurry, no time to rise; bread of poverty.",
+      "Maror: bitterness of slavery. Charoset: mortar.",
+      "Salt water: tears. Karpas: spring, new life.",
+      "Shank bone: Passover lamb. Egg: Temple offering, new life.",
+      "Wine, four cups: promises; drops spilled for plagues; Elijah's cup.",
+      "Purpose: every generation feels that it was freed; children's questions.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 10,
+     "guidance": [
+      "For: still a child; pressure from parents; party and presents; may change mind; legal adult at eighteen.",
+      "Against: old enough to know right from wrong; long preparation; support of community; responsibility grows; Christian confirmation at similar age; tradition.",
+      "Bar Mitzvah: thirteen, reads Torah, tefillin, minyan; Bat Mitzvah twelve (thirteen in Reform).",
+      "Credit any personal judgement that is supported by reasons."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "9–10",
+       "descriptor": "A balanced discussion of more than one view, with developed reasons and accurate evidence or teaching throughout, leading to a personal judgement that is well supported. Writing is clear and fluent."
+      },
+      {
+       "level": "Level 4",
+       "marks": "7–8",
+       "descriptor": "More than one view with good reasons and some evidence or teaching, and a judgement that follows from them."
+      },
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "A reasonable discussion. More than one view is given but one is thin, or there is little evidence or teaching."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "One view with some support, or more than one view stated without development."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "A simple opinion with little or no reason."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Yom Kippur, the Day of Atonement, comes at the end of the ten days that begin with Rosh Hashanah, and it is the holiest day of the Jewish year. In the days before it people try to put things right with anyone whom they have hurt, because God does not forgive these wrongs for them. The fast lasts for about twenty-five hours. Healthy adults do not eat or drink, and nobody works. In the evening there is a service that begins with a well-known chant called Kol Nidrei. Most of the next day is spent in the synagogue. Many wear white as a sign of purity, the congregation confesses its sins together, and the story of Jonah is read. At nightfall the shofar is blown once, and people go home to eat with their families.\n(b) Every kind of food on the Seder table tells a part of the story. The flat bread, called matzah, reminds people that the Israelites left Egypt so quickly that the dough had no time to rise. Bitter herbs stand for the bitter life of the slaves, and a sweet brown paste of apples and nuts, called charoset, looks like the mortar that they used for building. A green vegetable is dipped in salt water, which represents their tears.\n\nA lamb bone recalls the lamb that was killed on the night when death passed over their houses. Four cups of wine are drunk to celebrate freedom. Because the family see, taste and smell these things, and because the youngest child asks questions about them, they feel as if they themselves had been freed from slavery and not only their ancestors.\n(c) At thirteen a Jewish boy becomes Bar Mitzvah, a son of the commandment, and a girl becomes Bat Mitzvah at twelve, or at thirteen in many Reform communities. From then on they are responsible for keeping the commandments. Many people would say that this is too early. At that age you are not allowed to vote, drive or marry. You may only be doing what your parents expect, and some are perhaps thinking more about the party and the presents than about God. A few years later they may have quite different ideas.\n\nOn the other hand, teenagers are not babies. At thirteen I know the difference between right and wrong, and if I steal something I expect to be punished. The boy or girl also prepares for a long time and learns to read a part of the Torah in Hebrew in front of the whole congregation, and that takes work and courage. It does not mean that they are left alone. Parents, teachers and the rabbi go on helping them. In a similar way many Catholics are confirmed at about eleven or twelve. If a community waited until everyone was eighteen, some would never learn to take their religion seriously.\n\nI think that nobody is completely ready at this age, but this is true at thirty as well. We become responsible by being given responsibility a little at a time. For this reason I disagree with the statement. What would be wrong is to force somebody who really does not want to do it. A young person who becomes Bar or Bat Mitzvah has made a beginning, and he or she will have to decide again and again in later life what being Jewish means."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the Jewish rules about food.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why it is important to Jews that the Holocaust is remembered.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "“Men and women should have the same role in Jewish worship.”\nEvaluate this statement. Give reasons for your answer, use evidence or teaching and consider more than one point of view.",
+     "marks": 10,
+     "answerLines": 28
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Kosher: fit, permitted; Leviticus 11, Deuteronomy 14. Treifah: forbidden.",
+      "Animals with split hooves that chew the cud: cattle, sheep; not pork.",
+      "Fish with fins and scales; no shellfish; most birds of prey forbidden.",
+      "Slaughter by a shochet; blood removed.",
+      "Milk and meat not together (Exodus 23:19); separate dishes, sinks; waiting time.",
+      "Parev foods; labels; differences between groups.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Six million Jews murdered, 1941–1945, with persecution from 1933; also other victims.",
+      "Honour the dead; give back names; Yad Vashem; Yom HaShoah; Kaddish.",
+      "Warning against antisemitism and racism today; denial.",
+      "Survivors fewer; witness; education, 27 January.",
+      "Questions of faith; determination that Judaism will survive.",
+      "Sensitive language; Kindertransport farm at Millisle as a local link.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 10,
+     "guidance": [
+      "For: equality, Genesis 1:27; Reform and Liberal practice, women rabbis since the twentieth century; Bat Mitzvah; modern society; talents lost.",
+      "Against: Orthodox view, equal but different; women exempt from timed commandments; role in home, Shabbat candles; separation avoids distraction; tradition; many women content.",
+      "Change within Orthodoxy: women's study, prayer groups. Compare with Christian churches.",
+      "Credit any personal judgement that is supported by reasons."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "9–10",
+       "descriptor": "A balanced discussion of more than one view, with developed reasons and accurate evidence or teaching throughout, leading to a personal judgement that is well supported. Writing is clear and fluent."
+      },
+      {
+       "level": "Level 4",
+       "marks": "7–8",
+       "descriptor": "More than one view with good reasons and some evidence or teaching, and a judgement that follows from them."
+      },
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "A reasonable discussion. More than one view is given but one is thin, or there is little evidence or teaching."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "One view with some support, or more than one view stated without development."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "A simple opinion with little or no reason."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Food that Jews are allowed to eat is called kosher. The rules are found mainly in Leviticus and Deuteronomy. Jews may eat meat from animals that have split hooves and also chew the cud, such as cows and sheep, but not pork. Fish must have fins and scales, so prawns and other shellfish are forbidden. Animals have to be killed by a trained person called a shochet, and the blood must be removed, because it stands for life. Meat and milk may not be cooked or eaten together. A cheeseburger is therefore not allowed, and many Orthodox families have two sets of dishes and wait for some hours after eating meat before they have any milk. Eggs, fruit and vegetables can be eaten with both. Packets of food often have a special symbol to show that they are kosher.\n(b) During the Second World War the Nazis and those who helped them murdered about six million Jews, among them more than a million children. Whole families and villages disappeared, so there was often nobody left to say prayers for them. When Jews remember them on Yom HaShoah, light candles and read out names, they give them back their dignity.\n\nIt is also a warning. The Holocaust did not begin with murder but with insults, unfair laws and neighbours who looked away. As antisemitism still exists and some people even deny what happened, young people need to know the facts. There are very few survivors left who can tell their own story. In Northern Ireland we can learn about Jewish children who escaped and lived on a farm at Millisle. For many Jews remembering is also a way of showing that Hitler did not succeed and that their faith is still alive.\n(c) Reform and Liberal Jews agree with this. The Torah says that God created both men and women in his own image. In their synagogues families sit together, girls read from the Torah when they become Bat Mitzvah, and women can be rabbis. They think that the old customs come from a time when most women did not go to school. In a world in which women are judges and prime ministers it seems strange that they should have to sit upstairs or behind a screen. If a woman has a gift for teaching, the whole community loses something when she is not allowed to use it.\n\nOrthodox Jews see it in another way. They say that men and women are equal in value but have different tasks. Women do not have to keep certain commandments that must be done at a fixed time, because looking after a home and children is also holy work. The mother has a very important part on Friday evening when she lights the candles. Sitting separately is meant to help people to think about God and not about each other. Many Orthodox women are happy with this and do not feel that they are treated badly. In recent years many of them have also begun to study the Talmud, which was unusual in the past.\n\nThere is a similar argument among Christians, since some churches ordain women and others do not.\n\nI agree with the statement, because I believe that people should be able to use their gifts whether they are men or women. However, I am not Jewish, and I do not think that outsiders should tell a community how to pray. The best thing would be for Jewish women themselves to decide. If some of them prefer the traditional way, their choice deserves respect as much as the choice of a woman who wants to become a rabbi."
+  }
+ ]
+}
