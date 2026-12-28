@@ -5,6 +5,7 @@ import { hasExtras, listingTitle, tablesFor, type Exhibits } from "@/lib/papers/
 import { itemName, type Item, type ItemRef } from "@/lib/figures/items";
 import type { ReactNode } from "react";
 import type { CaseStudy, Listing, PaperContent, Question, QuestionPart } from "@/lib/papers/types";
+import { isSubheading } from "@/lib/papers/subheading";
 
 type Branding = { schoolName?: string | null; crest?: string | null; crestOnPapers?: boolean } | null;
 
@@ -140,7 +141,7 @@ export function CaseStudyView({ cs, title = cs.title, paragraph = (text) => <Wor
     <section className="mt-5">
       <h2 className="m-0 mb-2 text-[16px] font-bold">{title}</h2>
       {cs.body.map((p, j) => (
-        <p key={j} className="m-0 mb-2.5 whitespace-pre-line">
+        <p key={j} className={`m-0 whitespace-pre-line ${isSubheading(p) ? "mb-1.5 mt-3 font-bold" : "mb-2.5"}`}>
           {paragraph(p, j)}
         </p>
       ))}

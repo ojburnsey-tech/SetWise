@@ -1,0 +1,696 @@
+{
+ "subject": "ccea-economics",
+ "unit": "A2 2",
+ "kind": "mock",
+ "marks": 90,
+ "minutes": 120,
+ "plan": {
+  "title": "The global economy: practice paper",
+  "instructions": [
+   "Answer all questions.",
+   "Read Source A before you answer question five.",
+   "You may use a calculator. Show your working.",
+   "Quality of written communication is assessed in question four part (b), question five parts (b) to (d), and question six."
+  ],
+  "caseStudies": [
+   {
+    "title": "Source A: Sambarra at a crossroads",
+    "body": [
+     "Sambarra is an invented lower-middle-income country of 12.5 million people. Its currency is the riva. All the names and figures in this source are invented.",
+     "Extract 1: The night shift, from a feature in an international newspaper",
+     "At six in the evening the buses line up outside the Halden Park industrial zone. Around 38,000 people work here, two-thirds of them women, sewing shirts for shops in Europe and North America. Twenty years ago this was a mango orchard.",
+     "Amina Tesfaro is 24 and earns the equivalent of $165 a month, about twice what her brother makes on the family farm. With the money she sends home, her parents have put a tin roof on the house and kept her sister at school until the age of sixteen. She works sixty hours a week. When I ask whether she will still be here in ten years, she laughs. \"The factory might not be.\"",
+     "She has a point. The factories belong to four foreign companies. The cloth arrives by ship, and so do the buttons, the thread and the managers. Of every $10 shirt that leaves Halden Park, the government believes that less than $3 stays in Sambarra. The companies were promised ten years without tax on their profits. For the largest, that promise ends next year, and it has already opened a factory in a country where wages are lower.",
+     "The manager who shows me round is proud of the place. There is a clinic, a canteen and a line of new machines from Japan. I ask him where the nearest supplier of thread is. He thinks about it. \"Eleven days by ship,\" he says.",
+     "Extract 2: A cheaper riva, from a note by a bank to its clients",
+     "In March the central bank stopped defending the riva, which had been fixed against the dollar since 2011. It had spent $2.6 billion of its reserves in eight months and had enough left to pay for only seven weeks of imports. The currency lost 20% of its value in a fortnight.",
+     "We expect the trade balance to get worse before it gets better. Orders for clothing are signed six to nine months ahead, and most imports are fuel, medicine and cloth, which the country cannot make for itself. The central bank's own economists estimate that the price elasticity of demand for exports is 0.2 in the first six months and 0.9 after two years. For imports the figures are 0.1 and 0.4. Inflation, now 6%, will probably reach double figures. About half of the government's debt has to be repaid in dollars.",
+     "There is some good news. Tea and fish are grown or caught at home and paid for in dollars, so their producers will gain at once. Tourism, which is still small, may also benefit. Money sent home by Sambarrans who work abroad will be worth more in riva when it arrives.",
+     "Extract 3: Grow our own, from an election speech by the leader of the opposition",
+     "\"We sew other people's shirts from other people's cloth, and we call it development. Every country that is rich today protected its young industries until they were strong enough to compete. We should do the same. Put a tariff of 40% on imported cloth, shoes and furniture. Within ten years we shall have our own mills, our own designers and our own brands.",
+     "They tell us that prices will rise. Perhaps they will, for a time. Ask a mother in Halden Park whether she would prefer a cheap pair of imported shoes or a job for her son.",
+     "I have also heard that we should open our borders to our neighbours and trust in the market. We opened them to the shirt companies. They took our land, our water and ten years of tax, and they will take the last bus out as soon as somebody offers them a better deal.\"",
+     "Extract 4: The bigger market, from a report by a development organisation",
+     "Protection has been tried here before. Between 1974 and 1991 a state-owned shoe company was sheltered by a tariff of 60%. Its shoes cost twice the world price and it closed within a year of the tariff being removed.",
+     "We favour a different route. Sambarra has been invited to join the Eastern Seaboard Community, a customs union of six countries with 140 million consumers. Its neighbour Nerin joined in 2009. Nerin's exports are now spread across electronics, food and tourism, and no single product accounts for more than a fifth of them. Nerin also spent heavily on secondary schools for a decade before it joined, and its government borrowed to rebuild the main port. Membership without these steps might simply mean that Sambarra's small firms are replaced by Nerin's larger ones.",
+     "The terms of membership also need care. Goods move freely between the members, but all six charge the same tariffs on goods from outside. At present that includes a tariff of 12% on cloth, most of which Sambarra buys from countries that do not belong. New members have normally been given three years to remove their own tariffs. We believe that a poorer country should ask for longer."
+    ],
+    "tables": [
+     {
+      "caption": "Table 1: Current account of Sambarra ($ billion)",
+      "columns": [
+       "Item",
+       "2021",
+       "2024"
+      ],
+      "rows": [
+       [
+        "Exports of goods",
+        "14.2",
+        "15.1"
+       ],
+       [
+        "Imports of goods",
+        "21.5",
+        "24.9"
+       ],
+       [
+        "Services (net)",
+        "1.1",
+        "1.8"
+       ],
+       [
+        "Primary income (net)",
+        "−0.9",
+        "−2.3"
+       ],
+       [
+        "Secondary income (net)",
+        "3.6",
+        "4.1"
+       ]
+      ]
+     },
+     {
+      "caption": "Table 2: Exports of goods from Sambarra, 2024 (% of value)",
+      "columns": [
+       "Product",
+       "Share"
+      ],
+      "rows": [
+       [
+        "Clothing",
+        "68"
+       ],
+       [
+        "Tea",
+        "11"
+       ],
+       [
+        "Fish",
+        "9"
+       ],
+       [
+        "Other",
+        "12"
+       ]
+      ]
+     },
+     {
+      "caption": "Table 3: Development indicators, 2024",
+      "columns": [
+       "Indicator",
+       "Sambarra",
+       "Nerin"
+      ],
+      "rows": [
+       [
+        "GDP ($ billion)",
+        "77.5",
+        "96.0"
+       ],
+       [
+        "GNI per head (PPP, $)",
+        "6,200",
+        "6,900"
+       ],
+       [
+        "Life expectancy at birth (years)",
+        "71",
+        "76"
+       ],
+       [
+        "Average years of schooling",
+        "7.1",
+        "10.4"
+       ],
+       [
+        "Human Development Index",
+        "0.64",
+        "0.74"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Trade and globalisation",
+      "commandWord": "Calculate",
+      "focus": "Opportunity cost of one tonne of wheat"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Trade and globalisation",
+      "commandWord": "Explain",
+      "focus": "Which good Orlen should specialise in"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Monetary policy and the financial sector",
+      "commandWord": "Calculate",
+      "focus": "Price level from the quantity theory of money"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Trade and globalisation",
+      "commandWord": "Calculate",
+      "focus": "Terms of trade index"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Trade and globalisation",
+      "commandWord": "Explain",
+      "focus": "Meaning of a rise in the terms of trade"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Exchange rate systems",
+      "commandWord": "Calculate",
+      "focus": "Exchange rate implied by purchasing power parity"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Exchange rate systems",
+      "commandWord": "Explain",
+      "focus": "Why exchange rates differ from purchasing power parity"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Balance of payments",
+      "commandWord": "Using",
+      "focus": "Current account balance and its share of GDP"
+     },
+     {
+      "label": "(b)",
+      "marks": 9,
+      "topic": "Exchange rate systems",
+      "commandWord": "Analyse",
+      "focus": "Effect of the devaluation on the trade balance over time"
+     },
+     {
+      "label": "(c)",
+      "marks": 12,
+      "topic": "Economic development",
+      "commandWord": "Examine",
+      "focus": "Contribution of foreign companies to development"
+     },
+     {
+      "label": "(d)",
+      "marks": 15,
+      "topic": "Trade and globalisation",
+      "commandWord": "Evaluate",
+      "focus": "Tariffs compared with membership of a customs union"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 30,
+      "topic": "Fiscal policy",
+      "commandWord": "Evaluate",
+      "focus": "Whether governments should always balance their budgets"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "The table shows what one worker can produce in a year in two invented countries. A worker makes either wheat or cloth.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the opportunity cost of one tonne of wheat in each country.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain which good Orlen should produce if the two countries specialise and trade.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Orlen: 40 ÷ 20 = 2 rolls of cloth [1]",
+      "Pravia: 60 ÷ 60 = 1 roll of cloth [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "40/20",
+       "right": "2",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "60/60",
+       "right": "1",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Cloth, because Orlen has a comparative advantage in it [1]",
+      "One roll costs it half a tonne of wheat, compared with one tonne in Pravia, although Pravia can make more of both [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) In Orlen, one tonne of wheat costs 40 ÷ 20 = 2 rolls of cloth. In Pravia, it costs 60 ÷ 60 = 1 roll.\n(b) Orlen should make cloth. Each roll costs it only half a tonne of wheat, but it costs Pravia a full tonne. Orlen therefore has a comparative advantage in cloth, even though Pravia can produce more of both goods.",
+   "tables": [
+    {
+     "caption": "Output per worker per year",
+     "columns": [
+      "Country",
+      "Wheat (tonnes)",
+      "Cloth (rolls)"
+     ],
+     "rows": [
+      [
+       "Orlen",
+       "20",
+       "40"
+      ],
+      [
+       "Pravia",
+       "60",
+       "60"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "In an invented economy, the money supply is £300 billion, the velocity of circulation is 4 and 600 billion transactions take place each year. Use the equation MV = PT to calculate the average price level. Then calculate the new price level if the money supply rises by 10% and nothing else changes.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "P = (300 × 4) ÷ 600 [1]",
+      "= £2 [1]",
+      "New money supply = £330 billion [1]",
+      "P = (330 × 4) ÷ 600 = £2.20 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "300*4/600",
+       "right": "2",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "300*1.1*4/600",
+       "right": "2.2",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) P = (300 × 4) ÷ 600 = £2. The money supply rises to £330 billion, so P = (330 × 4) ÷ 600 = £2.20. Prices rise by 10%, the same percentage as the money supply."
+  },
+  {
+   "stem": "In an invented country, the index of export prices rose from 100 in Year 1 to 114 in Year 2. The index of import prices fell from 100 to 95.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the terms of trade index for Year 2.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain what the change in the terms of trade means for the country.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "(114 ÷ 95) × 100 [1]",
+      "= 120 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "114/95*100",
+       "right": "120",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "The terms of trade have improved, because export prices have risen relative to import prices [1]",
+      "so the country can buy more imports with the same quantity of exports [1]",
+      "Accept a warning that export volumes may fall."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 114 ÷ 95 × 100 = 120\n(b) Export prices have risen compared with import prices, so the terms of trade have improved. The country can now buy 20% more imports for the same quantity of exports, provided that it can still sell them."
+  },
+  {
+   "stem": "A set lunch costs £9 in the UK and 63 crowns in an invented country. The exchange rate is £1 = 10 crowns.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the exchange rate, in crowns to the pound, at which the lunch would cost the same in both countries. State whether the crown is overvalued or undervalued at the present rate.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why the actual exchange rate may differ from the rate that would give purchasing power parity.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "63 ÷ 9 = 7 crowns to the pound [1]",
+      "The crown is undervalued, because £1 now buys 10 crowns and not 7 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "63/9",
+       "right": "7",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Purchasing power parity depends on trade: people buy where goods are cheap until prices match.",
+      "Many goods and services are not traded, such as lunch, haircuts and rent.",
+      "Transport costs, tariffs and different indirect taxes keep prices apart.",
+      "Currencies are also bought for saving and investment, so interest rates and confidence matter.",
+      "Governments may fix or manage the rate.",
+      "Low wages in poorer countries make services cheap, so their currencies often seem undervalued.",
+      "The theory is more useful as a guide for the long run."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Clear and accurate explanation with a full chain of reasoning and precise use of theory."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Sound understanding with some gaps in the reasoning."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Limited understanding. The answer is mostly descriptive and has little economic reasoning."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 63 ÷ 9 = 7 crowns to the pound. At present £1 buys 10 crowns, so the crown is undervalued compared with purchasing power parity.\n(b) The theory says that if goods are cheaper in one country, people will buy them there. This raises demand for its currency until prices are the same everywhere. It works only for things that can be traded. Nobody in the UK can have a cheap lunch in another country delivered to their desk, so the difference in price can last for years. Services such as meals and haircuts are often much cheaper where wages are low, and this makes the currencies of poorer countries look undervalued.\nEven goods that are traded carry transport costs and tariffs, and indirect tax is not the same in each country. A gap in prices may therefore be too small to be worth using.\nMost currency is not bought to pay for goods in any case. Savers move large sums to countries with higher interest rates or a stable government, and this can push a currency far from the rate that trade alone would suggest. A central bank may also hold its currency down to help exporters. Purchasing power parity is therefore a better guide to the direction of change over many years than to the rate on any one day."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Using Tables 1 and 3, calculate the balance on the current account of Sambarra in 2024. Express it as a percentage of GDP.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Analyse, using a diagram, the likely effect of the fall in the value of the riva on the trade balance of Sambarra over the next two years.",
+     "marks": 9,
+     "answerLines": 18
+    },
+    {
+     "label": "(c)",
+     "text": "Examine the contribution of foreign direct investment in clothing factories to economic development in Sambarra.",
+     "marks": 12,
+     "answerLines": 24
+    },
+    {
+     "label": "(d)",
+     "text": "Evaluate whether Sambarra should introduce tariffs to protect its new industries or join the Eastern Seaboard Community.",
+     "marks": 15,
+     "answerLines": 30
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Balance of trade in goods = 15.1 − 24.9 = −9.8 [1]",
+      "Current account = −9.8 + 1.8 − 2.3 + 4.1 [1]",
+      "= −6.2, a deficit of $6.2 billion [1]",
+      "6.2 ÷ 77.5 × 100 = 8% of GDP [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "15.1-24.9+1.8-2.3+4.1",
+       "right": "-6.2",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "6.2/77.5*100",
+       "right": "8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 9,
+     "guidance": [
+      "Fall in value: exports cheaper in foreign currency, imports dearer in riva.",
+      "Marshall-Lerner condition: the trade balance improves if the sum of the price elasticities of demand for exports and imports is greater than 1.",
+      "First six months: 0.2 + 0.1 = 0.3, so the balance gets worse. After two years: 0.9 + 0.4 = 1.3, so it improves.",
+      "J-curve diagram: trade balance on the vertical axis and time on the horizontal axis; falls at first and then rises above its starting point.",
+      "Reasons: orders signed six to nine months ahead; imports of fuel, medicine and cloth are necessities.",
+      "Limits: clothing uses imported cloth, so export costs rise, as less than $3 of a $10 shirt is added in Sambarra; inflation may reach double figures and remove the gain; elasticities are estimates.",
+      "An answer with no diagram cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Thorough analysis that links theory to the source. Diagrams are accurate, fully labelled and explained in the text."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Reasonable analysis with some use of the source. Diagrams may have minor errors or little explanation."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic points with weak links to theory. Diagrams are missing or largely incorrect."
+      }
+     ],
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.2+0.1",
+       "right": "0.3",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "0.9+0.4",
+       "right": "1.3",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 12,
+     "guidance": [
+      "Development is wider than growth in income: health, education and choice. HDI 0.64.",
+      "Benefits: 38,000 jobs in one zone; $165 a month, about twice farm income; work for women; money sent home pays for schooling and housing, a local multiplier; exports, 68% of goods; finance for a savings gap; experience of industry.",
+      "Costs: imported cloth, buttons and managers, so few links with local firms; less than $3 in every $10 stays; no tax on profits for ten years; profits leave, and net primary income went from −0.9 to −2.3; sixty-hour weeks; dependence on one product; companies can move, and one has already opened elsewhere.",
+      "Comparison with Nerin: spread of exports and 10.4 years of schooling.",
+      "Overall: raises incomes now, but effect on long-term development depends on skills, links with local suppliers and taxation."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Thorough and balanced examination that uses theory and evidence from several parts of the source."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Reasonable examination with some use of the source, but it may be uneven or leave links unexplained."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "A few relevant points with little theory or use of the source."
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 15,
+     "guidance": [
+      "Tariffs, for: infant industry argument; time to gain economies of scale and skills; less dependence on clothing; tax revenue; reduces imports and the deficit of 8% of GDP.",
+      "Tariffs, against: a 40% tariff on cloth raises the costs of clothing exporters, 68% of exports; higher prices for the poor, with inflation already rising; loss of welfare; retaliation; protected firms may stay inefficient, as the shoe company did between 1974 and 1991; hard to remove.",
+      "Community, for: 140 million consumers compared with 12.5 million; economies of scale; more foreign investment; trade creation; spread of exports, as in Nerin.",
+      "Community, against: competition from larger firms; trade diversion, because a customs union has a common external tariff; loss of control over trade policy; needs schools and a port first; dollar debt limits spending.",
+      "Alternatives: join with a period of adjustment; temporary, limited protection; education and infrastructure in either case.",
+      "Judgement: a justified choice. An answer that considers only one policy cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "11–15",
+       "descriptor": "Developed analysis of more than one side, supported by the source. The evaluation weighs the evidence and leads to a justified conclusion."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "Some analysis on more than one side with limited evaluation, or a well-developed answer on one side only."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "A few relevant points with little analysis and no real evaluation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The balance of trade in goods is 15.1 − 24.9 = −9.8. The current account is −9.8 + 1.8 − 2.3 + 4.1 = −6.2, which is a deficit of $6.2 billion. This is 6.2 ÷ 77.5 × 100 = 8% of GDP.\n(b) A fall of 20% in the riva makes exports from Sambarra cheaper for foreign buyers and makes imports dearer at home. Whether this improves the trade balance depends on how much quantities change. The Marshall-Lerner condition says that the balance improves only if the price elasticities of demand for exports and imports add up to more than 1.\nIn the first six months, the sum is 0.2 + 0.1 = 0.3. The condition is not met, and the balance gets worse. Orders for clothing are signed six to nine months ahead, so foreign shops cannot buy more straight away. Fuel, medicine and cloth cannot be made in Sambarra, so firms and households have to go on buying them at a higher price in riva.\nAfter two years, the sum is 0.9 + 0.4 = 1.3. The condition is now met. Foreign buyers have had time to move orders to Sambarra, and people at home have found ways to use fewer imports. The balance should improve.\nThe diagram is a J-curve, with the trade balance on the vertical axis and time on the horizontal axis. The curve starts in deficit, at −$9.8 billion for goods, falls further below the axis for the first few months and then climbs above its starting level.\nThe upward part of the curve may be weaker than the figures suggest. Less than $3 of a $10 shirt is added in Sambarra. Most of the cost is imported cloth and thread, which are now dearer, so the price of a shirt in dollars will fall by much less than 20%. If inflation reaches double figures and wages follow, the advantage of the cheaper currency will soon be lost.\n(c) Development means more than a rise in output. It includes better health, more education and a wider choice of how to live. Foreign factories have helped with some of these. At Halden Park, 38,000 people have jobs on land that was once an orchard. Amina Tesfaro earns $165 a month, about twice what her brother makes on the farm. The effect reaches her village too, because her pay has kept her sister at school until sixteen. Two-thirds of the workers are women, for whom paid work may bring more independence. For a country with low savings, foreign companies also provided the capital, and clothing now makes up 68% of its exports of goods.\nThe benefit to the rest of the economy has been small. Cloth, thread, buttons and even managers come from abroad, so there are few links with local suppliers. Less than $3 of a $10 shirt stays in the country. The multiplier effect is therefore weak, because much of the spending leaks out as imports. The owners also send profits home. Net primary income went from −$0.9 billion to −$2.3 billion between 2021 and 2024, and it is likely that this explains part of the change. In addition, the companies were given ten years without tax on profits, so the government has had little from them to spend on schools and hospitals.\nThe quality of the jobs is mixed. A sixty-hour week leaves no time for study, and sewing does not lead to many other skills. The jobs may not last either. The largest company will lose its tax break next year and has already opened a factory where wages are lower. A country that depends on one product made by four firms is exposed to a decision taken in an office abroad.\nNerin suggests what is missing. Its income per head is only about 11% higher than that of Sambarra, but its people have 10.4 years of schooling and not 7.1, they live five years longer, and its HDI is 0.74. It used investment and trade as part of a wider plan.\nForeign investment has clearly raised the incomes of families like Amina's, and the farm does not offer them anything better. It has done less for development in the long run. That would need a larger share of the value to stay at home, through local cloth mills, training for supervisors and a fair rate of tax. Without these, the factories could leave as quickly as they came.\n(d) The opposition leader makes the infant industry argument. A new cloth mill in Sambarra would have high average costs because it would be small and its workers would be learning. A tariff would give it time to grow, gain economies of scale and compete. The country does need new industries, as clothing is 68% of its exports and its factories may move. A tariff would also raise revenue and reduce imports, which would help with a current account deficit of 8% of GDP.\nThe choice of goods is odd, however. A tariff of 40% on cloth would raise the main cost of the clothing factories. The largest company is already looking elsewhere, and this could settle the matter. The mother in Halden Park might find that her son has no job and she has lost hers. Prices of shoes and furniture would rise when inflation is already heading for double figures, and poor families would be hit hardest. Other countries could respond with tariffs on shirts and tea.\nThe history of the shoe company shows a deeper problem. It had seventeen years behind a tariff of 60%, and at the end its shoes still cost twice the world price. Firms that are protected have little reason to become efficient, and they have every reason to ask for more time. It is hard for a government to know which infants will grow up.\nThe Eastern Seaboard Community offers a market of 140 million people, more than eleven times the population of Sambarra. Firms could reach a size that the home market will never allow, and foreign companies might come to serve the whole region and not just to find low wages. Nerin's exports are now spread over several industries.\nMembership carries risks as well. Firms in Nerin are larger and their workers have three more years of schooling, so small firms in Sambarra could close. As a customs union has a common external tariff, Sambarra would have to charge 12% on the cloth that it buys from outside, and it might switch to a dearer supplier among the members. This trade diversion would harm the clothing industry. It is also not certain that membership caused Nerin's success, since it spent a decade on schools and rebuilt its port first. Sambarra has half of its debt in dollars, which became more expensive to repay when the riva fell, so it cannot borrow easily to do the same.\nI think that Sambarra should join, but not next year. Its home market is too small to support efficient mills behind a tariff, and its own past gives little reason to expect a different result. It should ask for five to eight years, and not three, in which to remove its tariffs on goods from members, and for a lower external tariff on cloth. During that time it should put its limited money into secondary schools and transport, and end the tax breaks as they run out. This would give new firms some of the time that the opposition leader wants, with a date fixed from the start. If the other members refused such terms, the argument would be much more finely balanced."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Evaluate the view that a government should never spend more than it receives in taxation.",
+     "marks": 30,
+     "answerLines": 60
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 30,
+     "guidance": [
+      "Definitions: budget deficit, a flow; national debt, a stock; cyclical and structural deficits.",
+      "Case for the view: interest payments and their opportunity cost; burden on future taxpayers; crowding out of private investment as interest rates rise; loss of confidence and higher borrowing costs; inflation if financed by creating money; discipline over waste.",
+      "Case against: automatic stabilisers in a recession; cutting spending in a recession reduces aggregate demand and may increase the deficit; multiplier; Keynesian view of the liquidity trap; crowding in; borrowing for investment that raises potential output and is paid for by those who use it; hysteresis in unemployment.",
+      "Diagrams: AD/AS with a shift under spare capacity and near full capacity; loanable funds for crowding out.",
+      "Factors: state of the economy; use of the borrowing; size of debt and rate of interest compared with growth; own currency or monetary union; share of debt held abroad.",
+      "Other rules: balance over the cycle; borrow only to invest; limits on debt as a share of GDP.",
+      "Judgement on \"never\". An answer that considers only one side cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "24–30",
+       "descriptor": "Comprehensive and precise knowledge of theory, applied to well-chosen examples. The analysis is sustained, diagrams are accurate, and the evaluation leads to a fully supported judgement on the claim."
+      },
+      {
+       "level": "Level 3",
+       "marks": "16–23",
+       "descriptor": "Good knowledge and application with clear analysis. There is evaluation on both sides, but the judgement may not be fully supported."
+      },
+      {
+       "level": "Level 2",
+       "marks": "8–15",
+       "descriptor": "Some relevant knowledge with limited analysis. The evaluation is brief or one-sided."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–7",
+       "descriptor": "Limited knowledge. The points are general and largely descriptive."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A government runs a budget deficit when it spends more in a year than it receives. It borrows the difference, and each deficit adds to the national debt. The view in the question would rule out all deficits. To judge it, two kinds must be separated. A cyclical deficit appears in a recession and goes away when the economy recovers. A structural deficit remains even when the economy is at full employment.\nThere are good reasons to be cautious about borrowing. Interest has to be paid, and money that goes to lenders cannot be spent on schools. If the debt grows faster than national income, the share of tax that goes on interest rises every year. Some economists also argue that government borrowing crowds out private investment. In the market for loanable funds, extra demand from the government shifts the demand curve to the right and raises the rate of interest, so some firms cancel their plans. If lenders lose confidence, the rate can jump suddenly, and the government may then be forced to cut spending at the worst time. Where a government pays for its deficit by having the central bank create money, inflation is a danger, as MV = PT suggests. A strict rule would prevent these things and would stop politicians from promising benefits today and leaving the bill to others.\nThe strongest argument against the rule comes from a recession. When private spending falls, incomes fall, and so does the revenue from income tax and VAT. Spending on benefits rises. A deficit appears without any decision being taken. These automatic stabilisers support aggregate demand and make the recession milder. A government that was not allowed to have a deficit would have to raise taxes or cut spending while firms were closing. On a diagram, AD has already shifted to the left. The cuts would shift it further, and the multiplier would make the final fall in output greater than the cut itself. As tax revenue would then fall again, the deficit might hardly change. The rule could defeat its own purpose.\nCrowding out is also unlikely in these conditions. Savings are plentiful and firms do not want to borrow, so extra government borrowing has little effect on interest rates. If interest rates are already close to zero, monetary policy may have lost most of its power, and fiscal policy is the main tool left. Higher demand may even encourage firms to invest, which is known as crowding in. The position is quite different near full employment. AD then shifts along the steep part of the aggregate supply curve, the main result is inflation, and resources are taken from the private sector. The same deficit can therefore be helpful in one year and harmful in another.\nThe use of the money matters as well. A household that never borrowed could not buy a home until late in life, and a firm that never borrowed would grow slowly. A government that borrows to build a railway or a flood barrier creates an asset that will be used for decades. It is reasonable that future taxpayers, who will benefit, should pay a share. If the project raises potential output by enough, it helps to pay for itself. This argument does not cover borrowing for ordinary costs such as wages and pensions year after year. It can also be abused, since almost any spending can be called an investment.\nCountries are not all in the same position. One that borrows in its own currency from its own citizens has much more freedom than one that owes dollars to foreign lenders, because a fall in its exchange rate would increase the burden of the debt. Members of a monetary union cannot devalue or set their own interest rate. This gives them a greater need for fiscal policy, but it also means that lenders worry more. What matters in each case is whether the debt is sustainable. If the economy grows faster than the rate of interest on the debt, a government can run a small deficit every year while debt falls as a share of GDP.\nThe word \"never\" makes the view impossible to support. It treats a government like a household, but one household that cuts its spending does not reduce its own income, and a government that does so may. The concern behind it is still valid. A structural deficit in good times leaves a country with less room to act when a crisis arrives, and it is the habit of borrowing in every year that causes trouble. A better rule would be to balance the budget for day-to-day spending over the course of the economic cycle, to allow borrowing for investment that an independent body has checked, and to watch the level of debt compared with GDP. Such a rule is more difficult to enforce than a simple ban, because nobody knows exactly where the economy is in its cycle. That is a price worth paying to avoid making every recession deeper."
+  }
+ ]
+}

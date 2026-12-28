@@ -1,0 +1,671 @@
+{
+ "subject": "ccea-economics",
+ "unit": "A2 1",
+ "kind": "mock",
+ "marks": 90,
+ "minutes": 120,
+ "plan": {
+  "title": "Business economics: practice paper",
+  "instructions": [
+   "Answer all questions.",
+   "Read Source A before you answer question five.",
+   "You may use a calculator. Show your working.",
+   "Quality of written communication is assessed in question four part (b), question five parts (b) to (d), and question six."
+  ],
+  "caseStudies": [
+   {
+    "title": "Source A: Long-distance coaches in Ostrava Bay",
+    "body": [
+     "Ostrava Bay is an invented country. All the firms, people and figures in this source are invented.",
+     "Extract 1: Three hours by road, from a travel magazine",
+     "There is no railway between the capital, Port Ellery, and the university city of Kingsmoor. If you do not own a car, you go by coach, and the coach is probably green. Swiftline runs green coaches on 46 routes. It began in 1988 with two vehicles and has since bought eleven other companies.",
+     "On the Tuesday morning when I travelled, the woman beside me had paid £9. She had booked a month before. I had paid £31 at the door for the same seat, the same tea and the same view of the reservoir. A student across the aisle had shown a card and paid £12. Swiftline's tickets carry the passenger's name and cannot be passed on. I asked the company how it sets its fares. \"Our prices respond to demand,\" said a spokesperson, \"and early booking lets us fill seats that would otherwise be empty.\"",
+     "Not everyone minds. \"My daughter studies in Kingsmoor and comes home for the price of a pizza,\" said a man near the back. The woman beside me was less generous when I told her what I had paid. \"They know who can wait and who can't,\" she said. \"My mother went into hospital last winter, and I paid full fare four times in a fortnight.\"",
+     "Extract 2: Peregrine's short flight, from the business pages of a newspaper",
+     "Marta Osei had driven for Swiftline for nine years when she decided that she could do better. In February she leased five coaches, called her company Peregrine and began to run between Port Ellery and Kingsmoor at £14 a ticket.",
+     "She had expected a fight. She had not expected sixteen Swiftline coaches a day on a road that had needed only eight. Many of them left five minutes before hers. By June, Swiftline was charging £8. Peregrine cut its fare to £12 and lost money on every journey. It could not use the city's main coach station either, because Swiftline holds the lease on all twenty bays until 2041. Its passengers waited outside a supermarket.",
+     "Peregrine stopped in August. \"I could give the coaches back,\" says Marta. \"That was the easy part. What I couldn't get back was £85,000 of advertising and a booking system that nobody else wanted.\" In September, Swiftline went back to eight coaches a day and raised its fare to £27.",
+     "Baywing, the third largest operator, watched all of this with interest. It had planned to start a service on the same road in the autumn. A director told this newspaper that the plan was \"resting\". She would not say whether it was dead.",
+     "Extract 3: In defence of size, from a speech by Swiftline's chief executive",
+     "\"It is easy to dislike a large company. Let me tell you what size has done for our passengers. We buy forty coaches at a time and pay 18% less for each than a small operator. We have one maintenance depot instead of six. Last year we spent £21 million on electric coaches, which no other operator here has done, and we run eleven rural routes that lose money every day of the year.",
+     "We are told that we drove Peregrine off the road. We lowered our prices when a competitor arrived. I thought that this was what competition was for. Our real competitors are not other coaches, in any case. Seven out of ten journeys between these two cities are made by car. If we charged too much, our passengers would drive or share a lift.",
+     "I would also ask people to look at the whole network. The profit that we make on the road to Kingsmoor pays for the last bus home to villages that no other company has ever offered to serve. If the regulator takes away the first, it should explain to those villages what will happen to the second.\"",
+     "Extract 4: What should be done, from the competition regulator's interim report",
+     "We estimate that Swiftline's average variable cost on the Kingsmoor route is £10 a passenger and that its average total cost is £15. A fare of £8 did not cover the first of these. We have seen an internal email that refers to \"two bad quarters and then peace\". The company says that the email was a joke.",
+     "We are considering three remedies. The first is a cap on fares on routes with only one operator. The second would require Swiftline to give up eight of its twenty bays at Port Ellery to any operator that wants them, at a fee set by us. The third is a fine of up to 10% of annual turnover.",
+     "Two members of the panel had doubts about a cap. One pointed out that we would have to rely on Swiftline for information about its costs. The other thought that a low cap would make the route even less attractive to a new firm. Consumer groups replied that passengers had been waiting for a new firm since 1988.",
+     "We also considered whether to do nothing. High fares can attract rivals, and a market left alone will sometimes correct itself. We note, however, that three operators have tried this route in the past ten years. None of them lasted for more than eight months. We would welcome evidence from the public on the cost and quality of coach travel before we publish our final decision in the spring."
+    ],
+    "tables": [
+     {
+      "caption": "Table 1: Share of long-distance coach journeys (%)",
+      "columns": [
+       "Operator",
+       "2019",
+       "2024"
+      ],
+      "rows": [
+       [
+        "Swiftline",
+        "48",
+        "61"
+       ],
+       [
+        "Northern Coaches",
+        "24",
+        "22"
+       ],
+       [
+        "Baywing",
+        "16",
+        "11"
+       ],
+       [
+        "Others",
+        "12",
+        "6"
+       ]
+      ]
+     },
+     {
+      "caption": "Table 2: Port Ellery to Kingsmoor, 2024",
+      "columns": [
+       "Month",
+       "Swiftline fare (£)",
+       "Swiftline coaches a day",
+       "Peregrine fare (£)"
+      ],
+      "rows": [
+       [
+        "January",
+        "24",
+        "8",
+        "None"
+       ],
+       [
+        "March",
+        "10",
+        "14",
+        "14"
+       ],
+       [
+        "June",
+        "8",
+        "16",
+        "12"
+       ],
+       [
+        "September",
+        "27",
+        "8",
+        "None"
+       ]
+      ]
+     },
+     {
+      "caption": "Table 3: Swiftline fares on one Tuesday coach",
+      "columns": [
+       "Type of ticket",
+       "Fare (£)",
+       "Tickets sold"
+      ],
+      "rows": [
+       [
+        "Booked four weeks ahead",
+        "9",
+        "14"
+       ],
+       [
+        "Student card",
+        "12",
+        "10"
+       ],
+       [
+        "Booked one week ahead",
+        "16",
+        "12"
+       ],
+       [
+        "Bought on the day",
+        "31",
+        "8"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Costs, revenue and profit",
+      "commandWord": "Calculate",
+      "focus": "Marginal cost and profit-maximising output"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Efficiency",
+      "commandWord": "Explain",
+      "focus": "Productive and allocative efficiency"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Business objectives and growth",
+      "commandWord": "Explain",
+      "focus": "Why managers may not maximise profit"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Oligopoly",
+      "commandWord": "Identify",
+      "focus": "Dominant strategy from a payoff matrix"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Oligopoly",
+      "commandWord": "Explain",
+      "focus": "Why an agreement to keep prices high may break down"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Measuring markets",
+      "commandWord": "Using",
+      "focus": "Change in the two-firm concentration ratio"
+     },
+     {
+      "label": "(b)",
+      "marks": 9,
+      "topic": "Monopoly",
+      "commandWord": "Analyse",
+      "focus": "Price discrimination on one coach"
+     },
+     {
+      "label": "(c)",
+      "marks": 12,
+      "topic": "Contestable markets",
+      "commandWord": "Examine",
+      "focus": "How contestable the coach market is"
+     },
+     {
+      "label": "(d)",
+      "marks": 15,
+      "topic": "Competition policy",
+      "commandWord": "Evaluate",
+      "focus": "Which remedy the regulator should choose"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 30,
+      "topic": "Monopoly",
+      "commandWord": "Evaluate",
+      "focus": "Whether natural monopolies should be owned by the state"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "An invented boatbuilder can sell every boat that it makes for £30,000. The table shows its costs.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the marginal cost of the 3rd, 4th and 5th boats, and state the number of boats that the firm should build each month to maximise its profit. Give a reason.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "3rd boat: 63 − 44 = 19, so £19,000 [1]",
+      "4th boat: 87 − 63 = 24, so £24,000 [1]",
+      "5th boat: 121 − 87 = 34, so £34,000 [1]",
+      "Build 4 boats, because the marginal cost of the 5th is greater than the marginal revenue of £30,000 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "63-44",
+       "right": "19",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "87-63",
+       "right": "24",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "121-87",
+       "right": "34",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The 3rd boat adds £63,000 − £44,000 = £19,000. The 4th adds £87,000 − £63,000 = £24,000. The 5th adds £121,000 − £87,000 = £34,000. The price is constant, so marginal revenue is £30,000. The firm should build 4 boats, because the 5th would add more to cost than to revenue.",
+   "tables": [
+    {
+     "caption": "Monthly costs of the boatbuilder",
+     "columns": [
+      "Boats built",
+      "Total cost (£000)"
+     ],
+     "rows": [
+      [
+       "1",
+       "28"
+      ],
+      [
+       "2",
+       "44"
+      ],
+      [
+       "3",
+       "63"
+      ],
+      [
+       "4",
+       "87"
+      ],
+      [
+       "5",
+       "121"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain the difference between productive efficiency and allocative efficiency.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Productive efficiency is about cost: output at the lowest point of average cost [1]",
+      "so MC = AC, and no resources are wasted in production [1]",
+      "Allocative efficiency is about what is produced: goods match the preferences of consumers [1]",
+      "so P = MC, and nobody can gain from a different output without a loss to society [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) A firm is productively efficient when it produces at the lowest point on its average cost curve, where marginal cost equals average cost. This concerns how goods are made. Allocative efficiency concerns which goods are made and in what quantity. It is reached where price equals marginal cost, because the value that consumers place on the last unit is then the same as the cost of the resources used to make it. A firm could make a product very cheaply and still make too few of them."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why the managers of a large company may choose to maximise revenue and not profit.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Ownership is separate from control: shareholders own the company but managers run it [1]",
+      "Managers have their own aims, such as higher pay or status, which may depend on sales [1]",
+      "Shareholders lack information or are too many to check every decision, a principal and agent problem [1]",
+      "More sales may bring market share or economies of scale, and later profit [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) In a large company, ownership is separate from control. Shareholders want profit, but the managers who take the decisions may have bonuses or status that depend on the size of sales. Shareholders cannot easily tell whether profit could have been higher, because managers know more about the business. This is a principal and agent problem. Managers may also believe that more sales now will bring economies of scale and higher profit later."
+  },
+  {
+   "stem": "Two invented firms, Alder and Birch, each choose a high price or a low price. The table shows the profit that each would earn.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Identify the dominant strategy for each firm. Give a reason for your answer.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why an agreement between the two firms to charge a high price may not last.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "A low price is the dominant strategy for both firms [1]",
+      "Each earns more with a low price whatever the other does: 9 is more than 7, and 4 is more than 2 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Both would earn £7 million with high prices, compared with £4 million each if both charge a low price, so there is a reason to collude.",
+      "Each can raise its profit to £9 million by cheating while the other keeps its price high.",
+      "Neither can trust the other, and the cheated firm earns only £2 million.",
+      "Agreements of this kind are normally illegal, so they cannot be enforced in court, and fines or whistle-blowers are a risk.",
+      "Other causes: new entrants, falling demand, different costs.",
+      "An agreement is more likely to last where the game is repeated, prices are easy to see and cheating can be punished."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Clear and accurate explanation with a full chain of reasoning and precise use of theory."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Sound understanding with some gaps in the reasoning."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Limited understanding. The answer is mostly descriptive and has little economic reasoning."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Each firm should choose a low price. If its rival charges a high price it earns £9 million and not £7 million. If its rival charges a low price it earns £4 million and not £2 million.\n(b) Both firms gain from the agreement, because each earns £7 million instead of the £4 million that it would earn if both charged a low price. The problem is that each has a reason to cheat. If one firm secretly cuts its price while the other keeps to the agreement, its profit rises to £9 million and that of its rival falls to £2 million. Each firm knows this about the other, so each may cut its price first to protect itself. They then end up with £4 million each, which is the prisoner's dilemma.\nThe firms cannot sign a contract to prevent this, since price fixing is normally against the law. High profits may also attract a new firm that is not part of the agreement.\nIt could last for longer if the firms meet in the market year after year. A firm that expects its rival to punish it with a price war may decide that a single year of higher profit is not worth it.",
+   "tables": [
+    {
+     "caption": "Annual profit (£ million): Alder, Birch",
+     "columns": [
+      "",
+      "Birch: high price",
+      "Birch: low price"
+     ],
+     "rows": [
+      [
+       "Alder: high price",
+       "7, 7",
+       "2, 9"
+      ],
+      [
+       "Alder: low price",
+       "9, 2",
+       "4, 4"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Using Table 1, calculate the two-firm concentration ratio in 2019 and in 2024. State what the change shows about the market.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Analyse, using a diagram, why Swiftline charges different fares to passengers on the same coach.",
+     "marks": 9,
+     "answerLines": 18
+    },
+    {
+     "label": "(c)",
+     "text": "Examine how far the market for coach travel between Port Ellery and Kingsmoor is contestable.",
+     "marks": 12,
+     "answerLines": 24
+    },
+    {
+     "label": "(d)",
+     "text": "Evaluate the remedies that the regulator is considering.",
+     "marks": 15,
+     "answerLines": 30
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "2019: 48 + 24 = 72% [1]",
+      "2024: 61 + 22 = 83% [1]",
+      "The market has become more concentrated, by 11 percentage points [1]",
+      "All of the increase is due to Swiftline, as the share of the second firm fell, so it is closer to a dominant firm than to a balanced oligopoly [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "48+24",
+       "right": "72",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "61+22",
+       "right": "83",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 9,
+     "guidance": [
+      "Price discrimination: different prices for the same product for reasons not linked to cost.",
+      "Conditions: market power on the route; groups with different price elasticity of demand; no resale, as tickets carry a name.",
+      "Diagram: two markets, inelastic and elastic, with MC = MR in each and a higher price in the inelastic market. Accept first degree discrimination with explanation.",
+      "Passengers who buy on the day have few choices and inelastic demand, so they pay £31. Those who book early or are students have more elastic demand and pay £9 or £12.",
+      "Revenue from Table 3: 14 × 9 + 10 × 12 + 12 × 16 + 8 × 31 = £686 from 44 passengers, or about £15.6 each, which just covers average total cost of £15.",
+      "Marginal cost of an extra passenger on a coach that is already running is very low, so £9 is worth accepting.",
+      "An answer with no diagram cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Thorough analysis that links theory to the source. Diagrams are accurate, fully labelled and explained in the text."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Reasonable analysis with some use of the source. Diagrams may have minor errors or little explanation."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic points with weak links to theory. Diagrams are missing or largely incorrect."
+      }
+     ],
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "14*9+10*12+12*16+8*31",
+       "right": "686",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "686/44",
+       "right": "15.6",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 12,
+     "guidance": [
+      "Meaning: a contestable market has low barriers to entry and exit, low sunk costs and a real threat of hit-and-run entry. The number of firms is less important.",
+      "Evidence for: Peregrine entered quickly; coaches can be leased and handed back; no licence problem is mentioned; Swiftline's fare fell from £24 to £8 when it entered; profits at £27 attract entry; cars are substitutes.",
+      "Evidence against: none of three operators in ten years lasted more than eight months; Baywing has put off its plan; sunk costs of £85,000 for advertising and a booking system; bays held until 2041; economies of scale, 18% less for each coach; predatory pricing below average variable cost of £10; more coaches timed to leave just before; reputation for fighting deters others.",
+      "Fare went up to £27 after exit, above £24, which suggests that Swiftline does not fear entry. In a contestable market, price would stay close to average cost of £15.",
+      "Overall: some features are present, but the behaviour of the incumbent and control of the station make it much less contestable than it seems."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Thorough and balanced examination that uses theory and evidence from several parts of the source."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Reasonable examination with some use of the source, but it may be uneven or leave links unexplained."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "A few relevant points with little theory or use of the source."
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 15,
+     "guidance": [
+      "Cap on fares: helps passengers at once; could move price from £27 towards the average total cost of £15; prevents exploitation where no rival exists. Needs cost information from Swiftline, so there is a risk of regulatory capture; too low a cap deters entry and investment in electric coaches; may lead to fewer coaches; less reason to cut costs.",
+      "Bays: deals with a barrier to entry; makes the market more contestable; needs little information about costs. Does not stop predatory pricing; entrants still face sunk costs and scale; may raise Swiftline's costs.",
+      "Fine: punishes and deters predation; 10% of turnover is large. Does not lower fares or create a rival; intent is hard to prove; cost may be passed on or lead to cuts in the eleven rural routes.",
+      "Arguments for doing little: cars limit market power; economies of scale; dynamic efficiency; low fares when a rival enters are what competition brings.",
+      "Judgement: a reasoned choice or combination, with short run and long run considered.",
+      "An answer that considers only one remedy cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "11–15",
+       "descriptor": "Developed analysis of more than one side, supported by the source. The evaluation weighs the evidence and leads to a justified conclusion."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "Some analysis on more than one side with limited evaluation, or a well-developed answer on one side only."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "A few relevant points with little analysis and no real evaluation."
+      }
+     ],
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "27-15",
+       "right": "12",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) In 2019 the ratio was 48% + 24% = 72%. In 2024 it was 61% + 22% = 83%. The market is more concentrated, by 11 percentage points. The ratio hides the fact that Northern Coaches lost share. All of the increase came from Swiftline, which now has nearly three times the share of its nearest rival.\n(b) Swiftline is using price discrimination. It sells the same seat at different prices, and the difference is not caused by a difference in cost.\nThree conditions make this possible. First, Swiftline has market power, as there is no railway and no other coach on the route. Secondly, passengers have different elasticities of demand. Someone who buys on the day probably has an urgent reason to travel and little time to look for a lift, so demand is inelastic. A person who books four weeks ahead can change the date or go by car, so demand is more elastic. Students have low incomes and are sensitive to price. Thirdly, the tickets carry a name and cannot be passed on, so nobody can buy at £9 and sell at £20.\nThe diagram has two parts, with the same marginal cost line running across both. In the market for tickets on the day, demand is steep. Output is set where MC = MR, which gives a high price of £31. In the early market, demand is flatter, and the same rule gives a low price of £9. Total profit is greater than it would be with a single fare.\nTable 3 shows the effect. The coach carried 44 passengers and took £686, an average of about £15.60 each. This is just above the average total cost of £15. The 14 people who paid £9 did not cover that average, but the cost of carrying one more person on a coach that is already leaving is close to zero, so each of them added to profit. A single fare of £31 would have left most seats empty.\n(c) A market is contestable if firms can enter and leave at little cost. What matters is the threat of entry and not the number of firms. A monopolist in a perfectly contestable market would have to charge a price equal to average cost, because any higher price would attract a rival that could take the profit and leave.\nSome facts suggest that this market is contestable. Marta Osei had no large company behind her, but she was able to start a service with five leased coaches. When she stopped, she handed the coaches back, so the most expensive asset was not a sunk cost. Nothing in the source suggests that a licence was hard to obtain. Her entry also had a strong effect on price, since Swiftline's fare fell from £24 to £10 by March and to £8 by June.\nOther evidence points the other way. Peregrine lost £85,000 on advertising and a booking system that nobody else wanted. This was a sunk cost, and it makes hit-and-run entry risky. Swiftline holds the lease on all twenty bays at the coach station until 2041, so a new firm has to pick up its passengers outside a supermarket. Economies of scale are a further barrier, as Swiftline pays 18% less for each coach than a small operator.\nThe most important barrier is the way that Swiftline reacts. It doubled the number of coaches from 8 to 16 and charged £8, which is below its average variable cost of £10. This makes no sense in the short run unless the aim was to remove a rival, and the email about \"two bad quarters and then peace\" fits that reading. Any firm that is thinking of entry now knows what to expect, and Baywing has already put its plan aside.\nThe best test is the fare after Peregrine had gone. If Swiftline still feared entry, it would have kept the fare near its average total cost of £15. It raised it to £27, which is £3 more than before. Its chief executive would reply that the car is the real competitor. That may limit the fare, but it is little help to a student without a car.\nThe market is therefore contestable only on the surface. It is easy to buy the right to use a coach, but it is hard to survive. The route could become far more contestable if the bays were shared and below-cost pricing were prevented.\n(d) The regulator has to decide whether to control the result of market power, remove its cause or punish its abuse. The three remedies do these in turn.\nA cap on fares gives the quickest benefit. The September fare of £27 is £12 above the average total cost of £15, so there is room to reduce it without causing a loss. The people who pay most have the fewest choices, so there is a case on grounds of fairness. The panel's doubts are serious, though. Swiftline knows its costs and the regulator does not. The company has every reason to overstate them, and if costs can be used to justify a higher cap it has less reason to keep them down. A cap close to £15 would also remove the profit that might attract the next Marta Osei. It could make the monopoly permanent.\nGiving up eight bays deals with a cause of the problem. No amount of low pricing would have been needed if Peregrine's passengers had been unable to find it, and a firm that has to use a supermarket car park is at a clear disadvantage. The remedy lets the market do the work, and it does not require the regulator to guess the right fare. It is not enough by itself. A new firm with a good bay could still be driven out by a fare of £8 and sixteen coaches a day.\nThis is where the fine matters. A fare below the average variable cost of £10 is strong evidence of predatory pricing. If Swiftline pays nothing for what it did, it will do the same again, and new firms will expect it to. A fine of up to 10% of turnover would change that calculation. It does nothing directly for passengers, however, and Swiftline might respond by closing some of the eleven rural routes that lose money.\nThere is an argument for leaving the company alone. It has economies of scale, it has spent £21 million on electric coaches, and seven in ten journeys are made by car. Supernormal profit can pay for dynamic efficiency. The rise in the fare to £27 as soon as the rival had gone suggests that the car does not limit Swiftline as much as it claims.\nI would choose the bays and the fine together. The first makes entry possible and the second makes it safe. A cap should be kept as a threat for two or three years, to be used on routes where no rival has appeared. Some rural routes may be natural monopolies that will never attract a second operator, and there a cap may be the only protection. The success of this approach depends on how quickly new firms arrive, so the regulator should publish fares on every route each month."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Evaluate the view that industries which are natural monopolies should always be owned by the state.",
+     "marks": 30,
+     "answerLines": 60
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 30,
+     "guidance": [
+      "Natural monopoly: very high fixed costs, so long-run average cost falls over the whole range of market demand; one firm can supply at a lower cost than two. Examples: water pipes, electricity grid, railway track.",
+      "Diagram: LRAC falling throughout, MC below it; profit-maximising price and output; P = MC gives a loss; P = AC gives normal profit.",
+      "Case for state ownership: no exploitation; can produce at P = MC with a subsidy; external benefits and universal service; long-term investment at lower borrowing cost; no wasteful duplication; no dividends.",
+      "Case against: X-inefficiency with no threat of takeover or failure; political interference; investment competes with other public spending; principal and agent problems; losses fall on taxpayers.",
+      "Alternatives: private ownership with a regulator, using price caps or a limit on profit; franchises, which give competition for the market; separating the network from the services that use it; not-for-profit companies.",
+      "Problems of regulation: asymmetric information; capture; under-investment or high debt.",
+      "Factors: quality of government and of the regulator; pace of technical change; importance of external benefits; how much of the industry is a true natural monopoly.",
+      "Judgement on \"always\". Accept relevant real or invented examples. An answer that considers only state ownership cannot reach the top level."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "24–30",
+       "descriptor": "Comprehensive and precise knowledge of theory, applied to well-chosen examples. The analysis is sustained, diagrams are accurate, and the evaluation leads to a fully supported judgement on the claim."
+      },
+      {
+       "level": "Level 3",
+       "marks": "16–23",
+       "descriptor": "Good knowledge and application with clear analysis. There is evaluation on both sides, but the judgement may not be fully supported."
+      },
+      {
+       "level": "Level 2",
+       "marks": "8–15",
+       "descriptor": "Some relevant knowledge with limited analysis. The evaluation is brief or one-sided."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–7",
+       "descriptor": "Limited knowledge. The points are general and largely descriptive."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A natural monopoly exists when one firm can supply a whole market more cheaply than two or more could. This happens where fixed costs are very high in relation to the size of demand. A water company must lay pipes under every street before it sells a single litre, and a second set of pipes would double the cost without giving anyone more water. In a diagram, long-run average cost falls over the whole range of market demand, and marginal cost lies below it.\nCompetition cannot be expected to protect consumers in such an industry. A private firm with no regulation would produce at Q1, where marginal cost equals marginal revenue, and charge P1. The price is well above marginal cost, so there is allocative inefficiency, and the supernormal profit is not competed away because no other firm can match the costs of the incumbent. As water and electricity are necessities with very inelastic demand, the loss to consumers could be large.\nState ownership offers a direct solution. The allocatively efficient output is where price equals marginal cost. In a natural monopoly this price is below average cost, so a private firm would make a loss and leave. A state firm can produce at this point and have its loss covered by taxation. It can also take account of external benefits, such as better health from clean water or less traffic because of a railway, and it can serve remote homes at the same price as those in cities. Governments can usually borrow at a lower rate than companies, which matters where assets last for a hundred years. No dividends have to be paid.\nThese arguments assume that the state runs the industry well. A state monopoly faces no rival, no shareholders and no risk of takeover. Costs may drift upwards, so that the firm operates above its average cost curve. This is X-inefficiency, and consumers may pay for it through their taxes without knowing. Decisions can also become political. A minister may hold prices down before an election or keep open a site that should close. Investment in pipes, which few voters see, has to compete with hospitals for the same money, and it is easily put off for another year. A subsidy that allows P = MC also has an opportunity cost, and the taxes that pay for it distort choices in other markets.\nThe main alternative is private ownership with a regulator. If the regulator sets a price equal to average cost, output is higher than the monopolist would choose and the firm makes normal profit. A cap that rises by less than inflation gives the firm a reason to cut its costs, because it keeps the savings until the next review. In this way it can bring some of the pressure that competition would have provided. Experience shows that this is not simple either. The firm knows its true costs and the regulator does not. If the cap is generous, profits are high. If it is severe, the firm may cut maintenance, and the harm appears years later. Private owners may also take on large debts to pay dividends, in the belief that the state would never let the water supply fail. That is a form of moral hazard.\nThere are other choices between the two. The state can own the network and let firms compete to use it, as when several train companies run on the same track or several suppliers sell electricity over one grid. The natural monopoly is the wire and not the power station. The state can also sell the right to run a service for a fixed number of years, so that firms compete for the market even though they cannot compete within it. Technology can change the answer as well. The telephone network was once regarded as a natural monopoly, but mobile phones gave consumers a choice that did not need a wire. An industry that the state had taken over for good might have been slower to change.\nThe case for state ownership is therefore strongest under certain conditions. The external benefits should be large, technology should be stable, private firms should have little reason to invest, and the government should be able to run a complex business and leave it alone. It is weaker where only part of the industry is a natural monopoly, or where new technology is likely to bring rivals.\nThe word \"always\" cannot be defended. Ownership is less important than the incentives that managers face and the information available to those who check on them. A badly funded state company and a badly regulated private one fail in much the same way, through lack of investment and high costs. I would accept state ownership, or at least a company that pays no dividends, for networks such as water, where there is no prospect of competition and failure would be a danger to health. I would not extend it to every service that uses a network. A country with a weak civil service but strong courts might sensibly choose regulation for the same industry in which another country chooses ownership by the state."
+  }
+ ]
+}

@@ -1,0 +1,1116 @@
+{
+ "subject": "ccea-gcse-business-studies",
+ "unit": "Unit 2",
+ "kind": "mock",
+ "marks": 90,
+ "minutes": 90,
+ "plan": {
+  "title": "Developing a business: practice paper",
+  "instructions": [
+   "Answer all three questions.",
+   "Read each source before you answer the questions on it.",
+   "Show your working in calculations.",
+   "Quality of written communication is assessed in the longer parts."
+  ],
+  "caseStudies": [
+   {
+    "title": "Source A: Copper Kettle Cafés Ltd",
+    "body": [
+     "Copper Kettle Cafés Ltd has five cafés in Belfast and Bangor and employs 58 people. In the last year 21 of them left. Most of these were waiting staff, who are paid by the hour. Several said that they did the same job every day and never knew their hours until the Friday before.",
+     "The company needs a manager for a new café in Holywood. Two waiting staff have shown interest, but neither has managed a team. The human resources manager, Declan Orr, plans to advertise the job on the company's website and on a recruitment site. He will then ask three applicants to an interview and give each of them a task: to plan the staff rota for a busy Saturday.",
+     "New employees spend their first morning with Declan. After that they learn by working beside an experienced member of staff."
+    ],
+    "tables": []
+   },
+   {
+    "title": "Source B: Inver Kayaks",
+    "body": [
+     "Inver Kayaks is a sole trader business in Larne that sells and hires out kayaks. Its owner, Michael Agnew, opened it in 2019. Most of his income comes between May and September.",
+     "Michael has prepared a cash flow forecast for the first three months of next year. It shows a problem in February, when he has to pay for new kayaks before the season begins. Customers from two outdoor centres still owe him £2,600 from last autumn.",
+     "Michael also wants to buy a van and trailer for £18,000 so that he can offer trips on Lough Neagh. He could take out a bank loan over five years, or he could lease the vehicle for £390 a month."
+    ],
+    "tables": [
+     {
+      "caption": "Inver Kayaks: cash flow forecast",
+      "columns": [
+       "",
+       "January (£)",
+       "February (£)",
+       "March (£)"
+      ],
+      "rows": [
+       [
+        "Opening balance",
+        "3,200",
+        "2,100",
+        "C"
+       ],
+       [
+        "Sales and hire",
+        "1,900",
+        "2,300",
+        "5,400"
+       ],
+       [
+        "Total receipts",
+        "1,900",
+        "2,300",
+        "5,400"
+       ],
+       [
+        "Rent",
+        "800",
+        "800",
+        "800"
+       ],
+       [
+        "Wages",
+        "1,200",
+        "1,200",
+        "1,600"
+       ],
+       [
+        "New kayaks",
+        "0",
+        "6,500",
+        "0"
+       ],
+       [
+        "Other costs",
+        "A",
+        "500",
+        "700"
+       ],
+       [
+        "Total payments",
+        "3,000",
+        "B",
+        "3,100"
+       ],
+       [
+        "Closing balance",
+        "2,100",
+        "(4,600)",
+        "(2,300)"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Source C: Foyle Frames Ltd",
+    "body": [
+     "Foyle Frames Ltd makes picture frames in Derry. It sells one standard frame to gift shops for £16. The wood, glass and labour for each frame cost £7, and the fixed costs of the workshop are £54,000 a year. Last year the company made and sold 8,000 frames.",
+     "The directors have two sets of figures in front of them. The first is the income statement for the last two years. The second is a quotation for a new cutting machine. It would reduce the variable cost of each frame to £6 but add £9,000 a year to fixed costs. The directors expect to sell the same number of frames next year.",
+     "Another framing company, Bann Framing, has offered to merge with Foyle Frames Ltd. It has a shop in Coleraine and sells directly to customers."
+    ],
+    "tables": [
+     {
+      "caption": "Foyle Frames Ltd: income statement",
+      "columns": [
+       "",
+       "Last year (£)",
+       "Year before (£)"
+      ],
+      "rows": [
+       [
+        "Revenue",
+        "128,000",
+        "120,000"
+       ],
+       [
+        "Cost of sales",
+        "56,000",
+        "48,000"
+       ],
+       [
+        "Gross profit",
+        "72,000",
+        "72,000"
+       ],
+       [
+        "Expenses",
+        "54,000",
+        "51,000"
+       ],
+       [
+        "Net profit",
+        "P",
+        "21,000"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Recruitment",
+      "commandWord": "Define",
+      "focus": "Meaning of a job description"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Recruitment",
+      "commandWord": "Give",
+      "focus": "Two items in a person specification for the manager"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Business success and failure",
+      "commandWord": "Calculate",
+      "focus": "Employee turnover rate"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Recruitment",
+      "commandWord": "Explain",
+      "focus": "One benefit of external recruitment for this post"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Recruitment",
+      "commandWord": "Explain",
+      "focus": "One benefit of internal recruitment for this post"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Selection",
+      "commandWord": "Explain",
+      "focus": "Use of a task in the selection process"
+     },
+     {
+      "label": "(g)",
+      "marks": 4,
+      "topic": "Selection",
+      "commandWord": "Explain",
+      "focus": "Fairness and confidentiality in selection"
+     },
+     {
+      "label": "(h)",
+      "marks": 4,
+      "topic": "Training",
+      "commandWord": "Explain",
+      "focus": "Benefits and limits of on-the-job training"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Training",
+      "commandWord": "Name",
+      "focus": "Type of training on the first morning"
+     },
+     {
+      "label": "(j)",
+      "marks": 4,
+      "topic": "Appraisal",
+      "commandWord": "Suggest",
+      "focus": "Two ways in which appraisal could help the company"
+     },
+     {
+      "label": "(k)",
+      "marks": 5,
+      "topic": "Motivation",
+      "commandWord": "Analyse",
+      "focus": "Ways to motivate the waiting staff"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Cash flow forecasts",
+      "commandWord": "Calculate",
+      "focus": "Missing payment in January"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Cash flow forecasts",
+      "commandWord": "Calculate",
+      "focus": "Total payments in February"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Cash flow forecasts",
+      "commandWord": "What",
+      "focus": "Opening balance in March"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Cash flow forecasts",
+      "commandWord": "What",
+      "focus": "Meaning of figures in brackets"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Cash flow forecasts",
+      "commandWord": "Give",
+      "focus": "Two purposes of a cash flow forecast"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Cash flow forecasts",
+      "commandWord": "Identify",
+      "focus": "Main cause of the shortage of cash"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Sources of finance",
+      "commandWord": "State",
+      "focus": "Meaning of trade credit"
+     },
+     {
+      "label": "(h)",
+      "marks": 4,
+      "topic": "Cash flow forecasts",
+      "commandWord": "Explain",
+      "focus": "Two ways to deal with the shortage of cash"
+     },
+     {
+      "label": "(i)",
+      "marks": 6,
+      "topic": "Business success and failure",
+      "commandWord": "Discuss",
+      "focus": "Possible signs of success and failure at the business"
+     },
+     {
+      "label": "(j)",
+      "marks": 4,
+      "topic": "Sources of finance",
+      "commandWord": "Compare",
+      "focus": "A bank loan and leasing for the van and trailer"
+     },
+     {
+      "label": "(k)",
+      "marks": 8,
+      "topic": "Business growth",
+      "commandWord": "Evaluate",
+      "focus": "Whether to begin trips on Lough Neagh"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": 2,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Break-even",
+      "commandWord": "Calculate",
+      "focus": "Break-even output from costs and price"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Break-even",
+      "commandWord": "Calculate",
+      "focus": "Margin of safety"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Break-even",
+      "commandWord": "Calculate",
+      "focus": "Break-even output with the new machine"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Break-even",
+      "commandWord": "Explain",
+      "focus": "Effect of the machine on the margin of safety"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Financial statements",
+      "commandWord": "Calculate",
+      "focus": "Net profit from gross profit and expenses"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Financial statements",
+      "commandWord": "State",
+      "focus": "Meaning of cost of sales"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Ratios",
+      "commandWord": "Calculate",
+      "focus": "Gross profit percentage last year"
+     },
+     {
+      "label": "(h)",
+      "marks": 3,
+      "topic": "Ratios",
+      "commandWord": "Explain",
+      "focus": "Change in the gross profit percentage"
+     },
+     {
+      "label": "(i)",
+      "marks": 3,
+      "topic": "Ratios",
+      "commandWord": "Compare",
+      "focus": "Net profit in the two years"
+     },
+     {
+      "label": "(j)",
+      "marks": 2,
+      "topic": "Financial statements",
+      "commandWord": "Suggest",
+      "focus": "Two ways to increase net profit"
+     },
+     {
+      "label": "(k)",
+      "marks": 3,
+      "topic": "Business growth",
+      "commandWord": "Explain",
+      "focus": "Difference between a merger and a takeover"
+     },
+     {
+      "label": "(l)",
+      "marks": 4,
+      "topic": "Business growth",
+      "commandWord": "Explain",
+      "focus": "One benefit and one drawback of the merger"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define the term job description.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Give two items that should appear in the person specification for the new manager.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the percentage of employees who left in the last year. Give your answer to one decimal place.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Explain one advantage to the company of recruiting the manager externally.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Explain one advantage to the company of recruiting the manager internally.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Explain why Declan has asked the applicants to plan a staff rota.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Explain two ways in which Declan can make sure that the selection process is fair and professional.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(h)",
+     "text": "Explain one benefit and one drawback to the company of training new employees beside an experienced member of staff.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(i)",
+     "text": "Name the type of training that new employees receive on their first morning.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(j)",
+     "text": "Suggest two ways in which regular appraisal could help Copper Kettle Cafés Ltd to keep its staff.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(k)",
+     "text": "Analyse how the company could improve the motivation of its waiting staff without raising hourly pay.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "A document that sets out the title and duties of a job [1]",
+      "and details such as responsibilities, hours or place of work [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: experience of leading a team; communication skills; food hygiene qualification; ability to plan rotas; numeracy; friendly manner [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "21 ÷ 58 × 100 [1]",
+      "= 36.2% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "21/58*100",
+       "right": "36.2",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "There are more applicants, or people with management experience [1]",
+      "and neither of the internal staff has managed a team [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "The person already knows the company and its customers, or it costs less [1]",
+      "so less induction is needed, or other staff are motivated by the chance of promotion [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "It shows whether the applicant can do part of the real job [1]",
+      "which an interview or application form may not show [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 4,
+     "guidance": [
+      "Ask each applicant the same questions, or score them against the person specification [1]",
+      "so that they are judged on ability and not on age, sex, religion or disability [1]",
+      "Keep application details private [1]",
+      "so that personal information is protected as the law requires [1]",
+      "Accept a panel of interviewers or honest feedback, with development."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 4,
+     "guidance": [
+      "Benefit: it is cheap, or the new employee is working while learning [1]",
+      "with the real equipment, menu and customers [1]",
+      "Drawback: bad habits may be passed on, or the experienced worker is slowed down [1]",
+      "so service may suffer in a busy café [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "Induction [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 4,
+     "guidance": [
+      "Staff can raise problems, such as late rotas [1]",
+      "so that these can be solved before a person decides to leave [1]",
+      "Appraisal can identify staff for training or promotion [1]",
+      "so they see a future with the company [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(k)",
+     "marks": 5,
+     "guidance": [
+      "Method, such as job rotation [1]",
+      "Application: staff could move between the kitchen, till and tables, because they complain of doing the same job [1]",
+      "Method, such as flexible working or publishing rotas earlier [1]",
+      "Application: they now learn their hours only on the Friday before [1]",
+      "Result: greater job satisfaction, lower turnover and lower recruitment costs [1]",
+      "Accept team working, bonus or fringe benefits, such as free meals."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) A job description is a document that gives the title, duties and responsibilities of a job.\n(b) Experience of leading a team, and a food hygiene certificate\n(c) 21 ÷ 58 × 100 = 36.2%\n(d) Applicants from outside may already have managed a café, whereas neither of the waiting staff has led a team.\n(e) A member of the waiting staff already knows how the cafés run. Promotion would also show others that it is worth staying with the company.\n(f) Planning a rota is part of the manager's job. The task shows whether applicants can do it, not just whether they can talk about it.\n(g) Declan should ask all three applicants the same questions and score the answers against the person specification. This helps him to judge them on ability and to avoid discrimination. He should also keep their forms and interview notes private, because they contain personal information.\n(h) New employees learn with the real menu and customers and do useful work at the same time, so the training costs little. The drawback is that the experienced worker is slowed down, so customers may have to wait longer when the café is busy.\n(i) Induction training\n(j) In an appraisal interview, staff could say that they are unhappy about late rotas, and Declan could act before they decide to leave. Appraisal would also show who is ready for training or promotion, so good workers could see a future in the company.\n(k) Several staff said that they did the same job every day. Job rotation would let them move between the till, the kitchen and the tables, so the work would be more varied and they would gain skills. Staff also dislike not knowing their hours until Friday. If rotas were issued two weeks ahead and staff could swap shifts, they could plan childcare and time with their families. These changes would increase job satisfaction. Fewer staff should then leave, which would save the company the cost of recruiting and training 21 people in a year."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the value of A.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the value of B.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What is the value of C?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "What do the brackets around the closing balance in February show?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Give two reasons why Michael prepares a cash flow forecast.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Identify the main cause of the shortage of cash in February.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "State what is meant by trade credit.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Explain two ways in which Michael could deal with the shortage of cash in February.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(i)",
+     "text": "Discuss whether the information in the source suggests that Inver Kayaks is a successful business.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(j)",
+     "text": "Compare a bank loan with leasing as ways to obtain the van and trailer.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(k)",
+     "text": "Evaluate Michael's plan to expand by offering kayak trips on Lough Neagh.",
+     "marks": 8,
+     "answerLines": 16
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "£3,000 − £800 − £1,200 − £0 = £1,000 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3000-800-1200",
+       "right": "1000",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "£800 + £1,200 + £6,500 + £500 = £9,000 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "800+1200+6500+500",
+       "right": "9000",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "(£4,600), the closing balance for February [1]",
+      "The answer must be shown as negative."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2100+2300-9000",
+       "right": "-4600",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "The balance is negative, or more cash went out than was available [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: to see when cash may run short; to arrange finance in time; to support a loan application; to plan spending; to compare with actual figures [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "The payment of £6,500 for new kayaks [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Goods are received now and paid for later, such as after 30 days [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 4,
+     "guidance": [
+      "Collect the £2,600 that the outdoor centres owe [1]",
+      "which would reduce the shortage from £4,600 to £2,000 [1]",
+      "Ask the supplier for trade credit or pay for the kayaks in stages [1]",
+      "so that payment is made when income rises in the season [1]",
+      "Accept an overdraft or delaying part of the order, with development."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "4600-2600",
+       "right": "2000",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(i)",
+     "marks": 6,
+     "guidance": [
+      "Signs of success: it has traded since 2019; income rises from £1,900 in January to £5,400 in March; the owner has plans to grow; outdoor centres buy from him.",
+      "Signs of difficulty: negative balance in February and March; £2,600 is still owed; income depends on the summer.",
+      "Limits: the forecast covers only three quiet months; it shows cash and not profit; there are no customer reviews or annual figures.",
+      "An answer on only success or only difficulty cannot go beyond 4 marks."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Several relevant points are developed and applied to the business throughout. The effects on the business are clear. Business terms are used correctly."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Relevant points are explained with some use of the source, though the answer may lack balance or detail."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two basic points with little explanation or use of the source."
+      }
+     ]
+    },
+    {
+     "label": "(j)",
+     "marks": 4,
+     "guidance": [
+      "With a loan Michael owns the vehicle, but with a lease the leasing company does [1]",
+      "A loan is repaid with interest for a fixed period, while lease payments continue for as long as the vehicle is used [1]",
+      "The leasing company may pay for repairs, but Michael pays for them if he buys [1]",
+      "Leasing costs £390 × 60 = £23,400 over five years, compared with £18,000 plus interest [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "390*60",
+       "right": "23400",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(k)",
+     "marks": 8,
+     "guidance": [
+      "For: a new source of income; reaches customers beyond Larne; uses kayaks that he already owns; the van could deliver sales and hire kayaks.",
+      "Against: £18,000 or £390 a month is a large commitment when the forecast is negative; income is still seasonal; more staff, insurance and safety training; he cannot be in Larne and on the lough at once; demand is not known.",
+      "Alternatives: borrow or hire a van for a trial summer; wait until the cash position improves.",
+      "Judgement: a supported decision, taking account of cash flow.",
+      "An answer that gives only one side cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–8",
+       "descriptor": "Several relevant points are developed and applied to the business throughout. The answer reaches a supported judgement. Business terms are used correctly."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Relevant points are explained with some use of the source, though the answer may lack balance or detail."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "One or two basic points with little explanation or use of the source."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) £3,000 − £800 − £1,200 = £1,000\n(b) £800 + £1,200 + £6,500 + £500 = £9,000\n(c) −£4,600, because it is the same as the closing balance for February\n(d) The business has run out of cash and has a negative balance.\n(e) To find out when he may run short of cash, and to show the bank if he applies for a loan\n(f) The £6,500 paid for new kayaks\n(g) The business receives goods now and pays the supplier at a later date.\n(h) Michael could ask the two outdoor centres to pay the £2,600 that they owe. This would reduce the shortage in February from £4,600 to £2,000. He could also ask the supplier for trade credit, so that he pays for the kayaks in May when customers start to arrive.\n(i) There are signs of success. The business has survived since 2019, and forecast income rises from £1,900 in January to £5,400 in March, even before the main season. Michael is confident enough to plan trips on Lough Neagh.\nThere are also warning signs. The forecast shows a negative balance of £4,600 in February and £2,300 in March. A business can fail if it cannot pay its bills, even when it is making a profit. Two customers have owed £2,600 since the autumn, which suggests that Michael is not strict enough about collecting debts.\nThe forecast covers only the three quietest months, so it does not show the whole picture. The income statement for the year and the balance at the end of September would be more useful. From this source, the business appears to have good demand but poor control of cash.\n(j) If Michael takes out a loan, he owns the van and can sell it later. If he leases it, it still belongs to the leasing company. Leasing would cost £390 × 60 = £23,400 over five years, and he would own nothing at the end. A loan would cost £18,000 plus interest. However, the leasing company may pay for repairs, and he could change to a newer van when the lease ends.\n(k) Trips on Lough Neagh would give Michael a new source of income and bring him customers who would never travel to Larne. He already owns kayaks and knows how to use them, so the idea builds on his skills. The van and trailer could also be used to deliver kayaks that he has sold.\nThe timing is poor, though. His forecast shows that he will be £4,600 short in February and still £2,300 short in March. Lease payments of £390 a month would make this worse, and a bank might refuse a loan when it sees the figures. There would be other costs, such as insurance, trained guides and safety equipment. The trips would also take place in summer, when the shop is busiest, so he would have to pay somebody to run one or the other. They would do nothing to help with the quiet winter months.\nMichael has not carried out any market research, so he does not know how many people would book. I think that he should not buy or lease a van yet. He should collect his debts, hire a van for several weekends in July and see how well the trips sell. If they do well, he will have evidence to show a bank and a better idea of the cost. The plan has promise, but starting it now could put the whole business at risk."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the number of frames that Foyle Frames Ltd had to sell to break even last year. Use the formula: break-even output = fixed costs ÷ (selling price − variable cost per unit).",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the margin of safety last year.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the break-even output if the company buys the new cutting machine.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "Explain what the new break-even output means for the company if it still sells 8,000 frames.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Calculate the value of P.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "State what is meant by cost of sales.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Calculate the gross profit percentage for last year. Use the formula: gross profit ÷ revenue × 100.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "The gross profit percentage in the year before was 60%. Explain what may have caused the change.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(i)",
+     "text": "Compare the net profit of the company in the two years, and give one reason for the difference.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(j)",
+     "text": "Suggest two ways in which the company could increase its net profit.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(k)",
+     "text": "Explain the difference between a merger and a takeover, and state one economy of scale that a larger company may gain.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(l)",
+     "text": "Explain one benefit and one drawback to Foyle Frames Ltd of a merger with Bann Framing.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Contribution = £16 − £7 [1]",
+      "= £9 [1]",
+      "£54,000 ÷ £9 [1]",
+      "= 6,000 frames [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "54000/(16-7)",
+       "right": "6000",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "8,000 − 6,000 = 2,000 frames [1]",
+      "Allow a value carried forward."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "8000-6000",
+       "right": "2000",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "New fixed costs = £54,000 + £9,000 = £63,000 [1]",
+      "New contribution = £16 − £6 = £10 [1]",
+      "£63,000 ÷ £10 [1]",
+      "= 6,300 frames [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(54000+9000)/(16-6)",
+       "right": "6300",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "The margin of safety falls from 2,000 to 1,700 frames [1]",
+      "so the company is at greater risk of a loss if sales fall [1]",
+      "Accept: profit falls by £1,000, from £18,000 to £17,000."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "8000-6300",
+       "right": "1700",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "£72,000 − £54,000 = £18,000 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "72000-54000",
+       "right": "18000",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "The direct cost of making or buying the goods that were sold [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "72,000 ÷ 128,000 × 100 [1]",
+      "= 56.25% [1]",
+      "Accept 56.3%."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "72000/128000*100",
+       "right": "56.25",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(h)",
+     "marks": 3,
+     "guidance": [
+      "The percentage fell by 3.75 percentage points [1]",
+      "because cost of sales rose by £8,000 while revenue also rose by only £8,000 [1]",
+      "A reason, such as dearer wood or glass that was not passed on in the price [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "60-56.25",
+       "right": "3.75",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "72000/120000*100",
+       "right": "60",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(i)",
+     "marks": 3,
+     "guidance": [
+      "Net profit fell from £21,000 to £18,000 [1]",
+      "which is a fall of £3,000 [1]",
+      "Gross profit was the same, but expenses rose by £3,000 [1]",
+      "Allow a value carried forward for P."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "21000-18000",
+       "right": "54000-51000",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(j)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: raise the price; find cheaper wood or glass; reduce waste; cut expenses such as energy or rent; sell more through new shops or online [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(k)",
+     "marks": 3,
+     "guidance": [
+      "In a merger two businesses agree to join and form one [1]",
+      "In a takeover one business buys control of another, which may not want this [1]",
+      "Economy of scale, such as a discount for buying wood in bulk [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(l)",
+     "marks": 4,
+     "guidance": [
+      "Benefit: it would gain a shop in Coleraine and sell directly to customers [1]",
+      "so it could keep the share of the price that gift shops now take [1]",
+      "Drawback: the directors would share control, or the two companies may work in different ways [1]",
+      "which may cause disagreement, slower decisions or the loss of jobs that are duplicated [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) £16 − £7 = £9. £54,000 ÷ £9 = 6,000 frames.\n(b) 8,000 − 6,000 = 2,000 frames\n(c) Fixed costs would be £54,000 + £9,000 = £63,000. The contribution would be £16 − £6 = £10. £63,000 ÷ £10 = 6,300 frames.\n(d) The margin of safety would fall from 2,000 to 1,700 frames, so the company could make a loss after a smaller fall in sales.\n(e) £72,000 − £54,000 = £18,000\n(f) The cost of making or buying the goods that were sold\n(g) 72,000 ÷ 128,000 × 100 = 56.25%\n(h) The gross profit percentage fell from 60% to 56.25%. Revenue rose by £8,000, but the cost of sales rose by the same amount, so gross profit did not change. The price of wood or glass may have risen without the company raising its own price.\n(i) Net profit was £21,000 in the year before and £18,000 last year, a fall of £3,000. Gross profit did not change, but expenses rose from £51,000 to £54,000.\n(j) It could look for a cheaper supplier of glass, and it could sell frames online.\n(k) In a merger, two businesses agree to join together. In a takeover, one business buys control of another, sometimes against its wishes. A larger company may get a discount by buying wood in bulk.\n(l) The company would gain a shop in Coleraine. It could sell frames directly to customers at the full price, and not only to gift shops, so it would earn more on each frame. The drawback is that its directors would have to share control with the owners of Bann Framing. They may disagree on matters such as prices, which would slow decisions down."
+  }
+ ]
+}

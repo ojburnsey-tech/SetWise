@@ -87,6 +87,12 @@ import furtherMathsGcse from "./further-maths-gcse.json";
 import furtherMathsAs from "./further-maths-as.json";
 import statisticsGcse from "./statistics-gcse.json";
 import gaeilgeGcse from "./gaeilge-gcse.json";
+import businessGcseUnit1Mock from "./business-gcse-unit1-mock.json";
+import businessGcseUnit2Mock from "./business-gcse-unit2-mock.json";
+import economicsAs1Mock from "./economics-as1-mock.json";
+import economicsAs2Mock from "./economics-as2-mock.json";
+import economicsA21Mock from "./economics-a21-mock.json";
+import economicsA22Mock from "./economics-a22-mock.json";
 import biologyGcseB from "./version-b/biology-gcse.json";
 import businessA2B from "./version-b/business-a2.json";
 import businessA22B from "./version-b/business-a22.json";
@@ -212,6 +218,12 @@ export const SAMPLES = [
   furtherMathsAs,
   statisticsGcse,
   gaeilgeGcse,
+  businessGcseUnit1Mock,
+  businessGcseUnit2Mock,
+  economicsAs1Mock,
+  economicsAs2Mock,
+  economicsA21Mock,
+  economicsA22Mock,
 ] as unknown as Sample[];
 
 export function samplesFor(subject: string, unit: string) {

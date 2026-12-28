@@ -1,0 +1,725 @@
+{
+ "subject": "ccea-economics",
+ "unit": "AS 2",
+ "kind": "mock",
+ "marks": 80,
+ "minutes": 90,
+ "plan": {
+  "title": "Managing the national economy: practice paper",
+  "instructions": [
+   "Answer all questions.",
+   "Read Source A before you answer question five.",
+   "You may use a calculator. Show your working.",
+   "Quality of written communication is assessed in question four part (c), question five parts (b) to (d), and question six."
+  ],
+  "caseStudies": [
+   {
+    "title": "Source A: Prices, jobs and interest rates in Estmark",
+    "body": [
+     "Estmark is an invented country with its own currency, the mark. All the figures and organisations in this source are invented.",
+     "Extract 1: The year everything went up, from a business magazine",
+     "Estmark buys nearly all of its gas from abroad. When a pipeline was damaged in early 2022, the price of imported gas tripled within four months. Bakeries, glassmakers and greenhouses were hit first. Ilse Brandt runs a bakery with 40 staff in the capital. \"Gas was 6% of our costs and then it was 19%,\" she says. \"We raised the price of a loaf twice in one summer, and people still bought it, because everyone else had done the same.\"",
+     "Wages did not keep up at first. By 2023, though, unions were asking for rises to match the cost of living, and with few people out of work, many of them succeeded. Employers then raised prices again to pay for it. The pipeline was repaired in the spring of 2023, but inflation in that year was still more than three times the central bank's target of 2%.",
+     "Extract 2: Why we acted, from a speech by the governor of the central bank",
+     "\"I have been told that interest rates cannot mend a pipeline. That is true. Our concern was never the first rise in prices. It was the second and the third. If households and firms expect prices to rise by 7% every year, they will behave in ways that make it happen.",
+     "We raised our interest rate from 1% to 5.5% over eighteen months. I know what this has meant for people with a mortgage. A family that owes 180,000 marks at a variable rate is paying several hundred marks more each month. Around 60% of mortgages in Estmark are fixed for five years, however, so many families have not yet felt the change. It takes up to two years for our decisions to have their full effect.\"",
+     "Extract 3: The bill arrives, from a newspaper column by an economist",
+     "The central bank has got what it wanted. Inflation is close to its target. Look at the other columns of the table, however, and ask who has paid for it. Output fell in 2024. The construction industry has lost one job in nine. Unemployment has risen by 2.7 percentage points since 2022, and it is highest among people under 25.",
+     "I would have preferred the government to do more. Estmark's real difficulty is that it cannot produce enough. One adult in five has no qualification beyond school. It takes seven years to get permission for a wind farm. Two of our three ports are full. If we had spent the last ten years on training, energy and transport, the loss of one pipeline would not have done such damage. The finance ministry says that it cannot afford a programme of this kind while its debt is so high. It has offered a cut in income tax, which it claims will encourage people to work. I doubt that it will train a single electrician."
+    ],
+    "tables": [
+     {
+      "caption": "Table 1: The economy of Estmark",
+      "columns": [
+       "Year",
+       "Inflation (%)",
+       "Unemployment (%)",
+       "Growth of real GDP (%)",
+       "Interest rate, end of year (%)"
+      ],
+      "rows": [
+       [
+        "2021",
+        "1.8",
+        "4.4",
+        "2.6",
+        "1.0"
+       ],
+       [
+        "2022",
+        "8.9",
+        "3.7",
+        "2.1",
+        "3.0"
+       ],
+       [
+        "2023",
+        "6.7",
+        "4.6",
+        "0.3",
+        "5.5"
+       ],
+       [
+        "2024",
+        "2.4",
+        "6.4",
+        "−0.8",
+        "5.0"
+       ]
+      ]
+     },
+     {
+      "caption": "Table 2: Components of real spending in Estmark (billion marks, 2021 prices)",
+      "columns": [
+       "Component",
+       "2022",
+       "2024"
+      ],
+      "rows": [
+       [
+        "Consumption",
+        "312",
+        "306"
+       ],
+       [
+        "Investment",
+        "96",
+        "80"
+       ],
+       [
+        "Government spending",
+        "104",
+        "107"
+       ],
+       [
+        "Exports",
+        "141",
+        "139"
+       ],
+       [
+        "Imports",
+        "148",
+        "138"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Inflation",
+      "commandWord": "Calculate",
+      "focus": "Weighted price index and rate of inflation"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Unemployment",
+      "commandWord": "Explain",
+      "focus": "Why the two measures of unemployment differ"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Aggregate demand and supply",
+      "commandWord": "Calculate",
+      "focus": "Multiplier from the marginal propensity to withdraw"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Aggregate demand and supply",
+      "commandWord": "Calculate",
+      "focus": "Final change in national income"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Circular flow and national income",
+      "commandWord": "Calculate",
+      "focus": "GDP per head in two countries"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Macroeconomic objectives",
+      "commandWord": "Explain",
+      "focus": "Comparison of income inequality using the Gini coefficient"
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Circular flow and national income",
+      "commandWord": "Explain",
+      "focus": "Limits of GDP per head as a measure of living standards"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Macroeconomic objectives",
+      "commandWord": "Using",
+      "focus": "Changes in inflation and unemployment in Table 1"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Inflation",
+      "commandWord": "Explain",
+      "focus": "Cost-push inflation caused by dearer gas"
+     },
+     {
+      "label": "(c)",
+      "marks": 9,
+      "topic": "Fiscal and monetary policy",
+      "commandWord": "Analyse",
+      "focus": "Effect of higher interest rates on aggregate demand"
+     },
+     {
+      "label": "(d)",
+      "marks": 15,
+      "topic": "Supply-side policies",
+      "commandWord": "Evaluate",
+      "focus": "Supply-side policy compared with higher interest rates against inflation"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 20,
+      "topic": "Economic growth",
+      "commandWord": "Evaluate",
+      "focus": "Whether faster growth always improves living standards"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "The table shows price data for an invented country. Year 1 is the base year, and the index for each group was 100.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the weighted price index for Year 2 and the rate of inflation between Year 1 and Year 2.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Food 105 × 0.3 = 31.5 and housing 110 × 0.5 = 55 [1]",
+      "Leisure 98 × 0.2 = 19.6 [1]",
+      "Index = 106.1 [1]",
+      "Inflation = 6.1% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "105*0.3+110*0.5+98*0.2",
+       "right": "106.1",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Index = (105 × 0.3) + (110 × 0.5) + (98 × 0.2) = 31.5 + 55 + 19.6 = 106.1. The index was 100 in Year 1, so inflation was 6.1%.",
+   "tables": [
+    {
+     "caption": "Price data",
+     "columns": [
+      "Group",
+      "Weight",
+      "Price index in Year 2"
+     ],
+     "rows": [
+      [
+       "Food",
+       "0.3",
+       "105"
+      ],
+      [
+       "Housing",
+       "0.5",
+       "110"
+      ],
+      [
+       "Leisure",
+       "0.2",
+       "98"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why the claimant count and the labour force survey can give different figures for unemployment in the same month.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "The claimant count records people who receive unemployment-related benefits [1]",
+      "The survey asks a sample of people whether they are without a job, have looked for work and can start soon [1]",
+      "Some unemployed people do not claim, for example because a partner earns or they have savings [1]",
+      "The survey is based on a sample, so it may contain sampling error, or it includes people who are not entitled to benefits [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The claimant count adds up the people who receive benefits because they are out of work. The labour force survey asks a sample of households whether people have no job, have looked for one recently and could start soon. A person whose partner has a good income may be looking for work but have no right to benefits. They are counted by the survey but not by the claimant count. The survey is also only an estimate, because it does not ask everybody."
+  },
+  {
+   "stem": "In an invented economy, the marginal propensity to save is 0.1, the marginal propensity to tax is 0.2 and the marginal propensity to import is 0.1.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the value of the multiplier.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "The government spends an extra £600 million on roads. Calculate the final increase in national income, assuming that there is enough spare capacity.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "1 ÷ (0.1 + 0.2 + 0.1) = 1 ÷ 0.4 [1]",
+      "= 2.5 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1/(0.1+0.2+0.1)",
+       "right": "2.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "£600 million × 2.5 [1]",
+      "= £1,500 million [1]",
+      "Allow a value carried forward."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "600*2.5",
+       "right": "1500",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Multiplier = 1 ÷ (0.1 + 0.2 + 0.1) = 1 ÷ 0.4 = 2.5\n(b) £600 million × 2.5 = £1,500 million"
+  },
+  {
+   "stem": "The table gives data for two invented countries.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate GDP per head in each country.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Explain what the Gini coefficients show about the two countries.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why a typical person in Brennia may not have a higher standard of living than a typical person in Avaria.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Avaria: £480 billion ÷ 16 million [1]",
+      "= £30,000 [1]",
+      "Brennia: £210 billion ÷ 6 million [1]",
+      "= £35,000 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "480000/16",
+       "right": "30000",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "210000/6",
+       "right": "35000",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "The Gini coefficient measures inequality of income from 0, perfect equality, to 1, perfect inequality [1]",
+      "Brennia has the higher figure, so income is shared less equally there [1]",
+      "Its Lorenz curve would lie further from the line of equality [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "GDP per head is an average, and income in Brennia is less equal, so a typical person may earn far less than £35,000.",
+      "Hours: people in Brennia work 1,900 hours a year, compared with 1,500 in Avaria, so they have less leisure. Output per hour is £20 in Avaria and about £18.4 in Brennia.",
+      "Prices may differ, so figures should be adjusted for purchasing power.",
+      "GDP leaves out unpaid work, the hidden economy, pollution and the quality of public services.",
+      "The type of output matters, such as military spending and consumer goods."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Clear and accurate explanation with a full chain of reasoning. Any diagram is correct, labelled and used. Economic terms are precise."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Sound understanding with some gaps in the reasoning or in the diagram."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Limited understanding. The answer is mostly descriptive and has little economic reasoning."
+      }
+     ],
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "30000/1500",
+       "right": "20",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "35000/1900",
+       "right": "18.4",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Avaria: £480 billion ÷ 16 million = £30,000. Brennia: £210 billion ÷ 6 million = £35,000.\n(b) The Gini coefficient runs from 0, where everyone has the same income, to 1, where one person has it all. Brennia has a figure of 0.41 and Avaria has 0.27, so income is shared less equally in Brennia. Its Lorenz curve would lie further from the line of perfect equality.\n(c) GDP per head in Brennia is £35,000, which is £5,000 more than in Avaria, but this is only an average. The Gini coefficient is 0.41 in Brennia, so a large share of its income goes to a small number of people. The typical person there may well earn less than the typical person in Avaria, where income is shared more evenly.\nThe way in which the income is earned also matters. People in Brennia work 1,900 hours a year, which is 400 more than in Avaria. They have less time for family and rest, and GDP takes no account of this. In fact, output per hour is higher in Avaria.\nThe figures may not have been adjusted for the cost of living. If rent and food are dearer in Brennia, £35,000 may buy less than £30,000 does in Avaria. GDP also leaves out pollution, unpaid care and the quality of schools and hospitals.",
+   "tables": [
+    {
+     "caption": "Income data for two countries",
+     "columns": [
+      "",
+      "Avaria",
+      "Brennia"
+     ],
+     "rows": [
+      [
+       "GDP (£ billion)",
+       "480",
+       "210"
+      ],
+      [
+       "Population (million)",
+       "16",
+       "6"
+      ],
+      [
+       "Gini coefficient",
+       "0.27",
+       "0.41"
+      ],
+      [
+       "Average hours worked per year",
+       "1,500",
+       "1,900"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Using Table 1, describe the relationship between inflation and unemployment in Estmark between 2021 and 2024.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "Explain, using an aggregate demand and aggregate supply diagram, how the rise in the price of gas caused inflation in Estmark in 2022.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "Analyse how the rise in interest rates is likely to have affected aggregate demand in Estmark. Use Table 2 in your answer.",
+     "marks": 9,
+     "answerLines": 18
+    },
+    {
+     "label": "(d)",
+     "text": "Evaluate the view that supply-side policies would have been a better way to deal with inflation in Estmark than higher interest rates.",
+     "marks": 15,
+     "answerLines": 30
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Inflation rises sharply from 1.8% to a peak of 8.9% in 2022 [1]",
+      "Unemployment falls from 4.4% to 3.7% in the same year [1]",
+      "Inflation then falls in each year, to 2.4% in 2024 [1]",
+      "Unemployment rises in each year, to 6.4% in 2024 [1]",
+      "Overall the two move in opposite directions, with use of data on size, such as a rise of 2.7 percentage points in unemployment from 2022 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "8.9-2.4",
+       "right": "6.5",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "6.4-3.7",
+       "right": "2.7",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Diagram: price level and real output on the axes; short-run aggregate supply shifts left; price level rises and real output falls, other things being equal.",
+      "Gas is a cost for many firms: in one bakery it rose from 6% to 19% of costs.",
+      "Firms pass higher costs on to customers to protect profit.",
+      "Estmark imports nearly all of its gas, so firms could not switch quickly.",
+      "Good answers may note that GDP still grew by 2.1% in 2022, so aggregate demand must also have been rising.",
+      "An answer with no diagram cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Clear and accurate explanation with a full chain of reasoning. Any diagram is correct, labelled and used. Economic terms are precise."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Sound understanding with some gaps in the reasoning or in the diagram."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Limited understanding. The answer is mostly descriptive and has little economic reasoning."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 9,
+     "guidance": [
+      "Consumption: dearer borrowing, higher mortgage payments and a greater reward for saving. Fell from 312 to 306.",
+      "Investment: cost of borrowing rises and expected sales fall. Fell from 96 to 80, about 17%, the largest fall.",
+      "Exports and imports: higher rates may attract money from abroad and raise the value of the mark, so exports are less competitive. Exports fell from 141 to 139, and imports fell from 148 to 138 as spending fell.",
+      "Aggregate demand was 505 in 2022 and 494 in 2024, a fall of 11 billion marks, or about 2.2%.",
+      "Diagram: AD shifts left; price level and real output fall. Multiplier effect.",
+      "Limits: 60% of mortgages are fixed, and there is a delay of up to two years. Government spending rose by 3. Other causes, such as lower confidence, are possible."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Thorough analysis that links theory to the source. Diagrams are accurate, fully labelled and explained in the text."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Reasonable analysis with some use of the source. Diagrams may have minor errors or little explanation."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic points with weak links to theory. Diagrams are missing or largely incorrect."
+      }
+     ],
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "312+96+104+141-148",
+       "right": "505",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "306+80+107+139-138",
+       "right": "494",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "11/505*100",
+       "right": "2.2",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "16/96*100",
+       "right": "16.7",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 15,
+     "guidance": [
+      "For supply-side policies: the cause was a shock to supply; training, energy and ports would raise long-run aggregate supply; lower prices with higher output and employment; no conflict between objectives; less dependence on imported gas.",
+      "Against: slow, as a wind farm takes seven years to get permission; costly, with high public debt; extra spending adds to aggregate demand in the short run; results are uncertain. Income tax cut raises AD at once and may not raise the supply of labour.",
+      "For interest rates: quick to decide; dealt with wage-price spiral and expectations; inflation fell from 8.9% to 2.4%.",
+      "Against: does not deal with the cause; output fell 0.8% in 2024; unemployment rose to 6.4%; investment fell, which harms future supply; burden falls on borrowers and the young. Some of the fall in inflation came from the repair of the pipeline.",
+      "Judgement: policies work over different periods, so they may be complementary; depends on whether expectations were the main danger.",
+      "An answer that considers only one policy cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "11–15",
+       "descriptor": "Developed analysis of more than one side, supported by the source. The evaluation weighs the evidence and leads to a justified conclusion."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "Some analysis on more than one side with limited evaluation, or a well-developed answer on one side only."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "A few relevant points with little analysis and no real evaluation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The two variables moved in opposite directions in every year. Inflation rose from 1.8% in 2021 to a peak of 8.9% in 2022, while unemployment fell from 4.4% to 3.7%. After that, inflation fell to 6.7% and then to 2.4%, and unemployment rose to 4.6% and then to 6.4%. From 2022 to 2024 inflation fell by 6.5 percentage points and unemployment rose by 2.7. This suggests a trade-off, although four years is a short period.\n(b) The diagram has the price level on the vertical axis and real output on the horizontal axis. Short-run aggregate supply shifts to the left, from SRAS1 to SRAS2, and the price level rises from P1 to P2. This is cost-push inflation.\nGas is used by a wide range of firms, from bakeries to glassmakers. When its price tripled, their costs rose. In Ilse Brandt's bakery, gas went from 6% to 19% of costs. Firms were willing to supply the same amount only at a higher price, so she raised the price of a loaf twice in one summer. As nearly all of the gas is imported, there was no cheap supply at home to turn to. When many firms raised their prices at the same time, the general price level went up, and inflation reached 8.9%.\nOther things being equal, the shift would also reduce real output. GDP still grew by 2.1% in 2022, so aggregate demand must have been rising as well.\n(c) Aggregate demand is consumption, investment, government spending and net exports. Using Table 2, it was 312 + 96 + 104 + 141 − 148 = 505 billion marks in 2022. In 2024 it was 306 + 80 + 107 + 139 − 138 = 494 billion, so it fell by 11 billion, or about 2.2%. A diagram would show AD shifting to the left, with lower real output and less pressure on prices.\nThe interest rate rose from 1% to 5.5%. Investment fell most, from 96 to 80 billion marks, a fall of about 17%. Firms borrow to pay for machines and buildings, so a higher rate makes fewer projects worth doing. They also expect to sell less when customers have less to spend. This fits with the loss of jobs in construction.\nConsumption fell by 6 billion marks. Families with a variable mortgage pay several hundred marks more each month and have less left for other things. Loans for cars become dearer, and saving earns more. The fall was only about 2%. One reason is that 60% of mortgages are fixed for five years, so many families have not yet been affected.\nHigher rates can also attract savings from abroad, which raises the value of the mark and makes exports dearer. Exports did fall slightly, from 141 to 139 billion. Imports fell by more, because households and firms were spending less in total, so net exports rose from −7 to 1 billion. This offset part of the fall in demand.\nThe first falls in spending would lead to others through the multiplier, as builders who had lost their jobs spent less in local shops. Not all of the change can be put down to interest rates, however. High prices had also reduced the real income of households.\n(d) Inflation in Estmark began with a shock to supply, so there is an obvious appeal in a policy that acts on supply. Training for the one adult in five with no qualification beyond school, new wind farms and larger ports would shift long-run aggregate supply to the right. On a diagram, the price level falls and real output rises. This would avoid the conflict in Table 1, where lower inflation came with unemployment of 6.4%. Producing more energy at home would also deal with the weakness that caused the trouble, which was dependence on one pipeline.\nThe difficulty is time. It takes seven years just to get permission for a wind farm, and an electrician is not trained in a few months. None of this could have helped Ilse Brandt in the summer of 2022. In the short run, a large programme would even have made inflation worse, because the spending adds to aggregate demand before any extra output appears. The finance ministry also says that its debt is too high. The one measure that it offers, a cut in income tax, would raise consumption at once, while its effect on the supply of labour is doubtful.\nInterest rates could be changed immediately. The governor accepts that they cannot mend a pipeline. Her argument is that the first rise in prices was turning into a spiral, with unions asking for higher wages and firms raising prices to pay for them. Inflation of 6.7% in 2023, after the pipeline had been repaired, supports her view. By 2024 it was 2.4%.\nThe cost was high. GDP fell by 0.8% in 2024, construction lost one job in nine, and the young suffered most. Investment fell from 96 to 80 billion marks. This matters for the question, because lower investment today means less capacity in the future. The policy may have made the underlying problem worse. It is also not certain that higher rates deserve all the credit, since cheaper gas would have reduced inflation to some extent in any case.\nOn balance, I do not think that supply-side policies would have been better at dealing with inflation in 2022 and 2023, because they could not have worked in time. The economist is right in a different sense. If they had been introduced ten years earlier, the shock would have done less damage and interest rates might not have had to go so high. The two are better seen as policies for different periods. The strongest criticism of Estmark is that it used only the first. The central bank could have stopped at a lower rate, given that its decisions take up to two years to work, while the government began with cheap reforms such as faster planning decisions."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Evaluate the view that a government should always aim for the fastest possible rate of economic growth.",
+     "marks": 20,
+     "answerLines": 40
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 20,
+     "guidance": [
+      "Meaning: actual growth, a rise in real GDP; potential growth, a rise in productive capacity. Diagram: AD/AS or a production possibility frontier.",
+      "Benefits: higher incomes and employment; more tax revenue for services; less absolute poverty; higher profit and investment, the accelerator.",
+      "Costs: demand-led growth beyond capacity causes inflation; imports rise and the current account worsens; pollution and use of non-renewable resources; inequality; stress and longer hours; structural unemployment.",
+      "Growth that is too fast may end in recession when policy is tightened.",
+      "Quality of growth: led by investment and productivity, or by consumer borrowing; how gains are shared; stage of development.",
+      "Other objectives: stable prices, equity, environment. Policies can reduce conflicts, such as green investment and taxes on pollution.",
+      "Judgement on the words \"always\" and \"fastest\".",
+      "An answer on only benefits or only costs cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "15–20",
+       "descriptor": "Thorough knowledge of theory, applied with relevant examples and accurate diagrams. The evaluation is sustained and reaches a justified judgement on the claim."
+      },
+      {
+       "level": "Level 2",
+       "marks": "8–14",
+       "descriptor": "Good knowledge with some analysis. The evaluation is present but may be brief, one-sided or not tied to the claim."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–7",
+       "descriptor": "Limited knowledge. The points are general, with little analysis or evaluation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Economic growth is an increase in the real output of an economy. Actual growth means that more is being produced, often because aggregate demand has risen. Potential growth means that the economy is able to produce more, which is shown by a shift to the right in long-run aggregate supply. The difference matters here, because the fastest rate that can be reached this year may not be one that can last.\nGrowth has large benefits. When firms sell more, they need more workers, so unemployment falls and incomes rise. Tax revenue goes up without any increase in tax rates, and spending on benefits goes down. The government can then pay for better schools and hospitals. In a poor country, growth of 6% a year doubles income in about twelve years, and few other policies have reduced absolute poverty so much. Rising sales also encourage firms to invest, which adds to potential growth.\nProblems arise when a government pushes for the fastest rate possible. Suppose that it cuts taxes and interest rates when the economy is already close to full capacity. On a diagram, AD shifts to the right along the steep part of the aggregate supply curve. Most of the effect is on the price level and only a little is on output. Inflation reduces the value of savings and makes exports less competitive, while higher incomes draw in more imports, so the current account gets worse. In the end interest rates have to rise, and a boom is followed by a recession. Average growth over ten years may be lower than if the government had aimed for a steady rate.\nThere are also costs that GDP does not show. Fast growth based on coal or cleared forest damages the air and climate, and future generations will pay for it. The gains may go mainly to those with skills or property, so that relative poverty rises even as average income grows. If people work much longer hours to produce more, they are not clearly better off.\nThese costs are not inevitable. Growth that comes from training, new technology and clean energy raises capacity, holds down inflation and can reduce pollution. A progressive tax system can share the gains. In addition, very slow growth has costs of its own. It leads to unemployment and arguments over a national income that is not getting any bigger. A country with a high rate of unemployment has spare capacity and can grow quickly for several years without much inflation.\nI therefore agree that growth should be a central aim, but not that it should always be the fastest possible. The word \"always\" ignores the state of the economy. A poor country, or one that is coming out of a deep recession, has good reasons to aim high. A rich economy at full employment would gain more from growth that is slower, cleaner and widely shared. A better aim would be to raise the rate that can be sustained, by using supply-side policies, and to keep actual growth close to it."
+  }
+ ]
+}
