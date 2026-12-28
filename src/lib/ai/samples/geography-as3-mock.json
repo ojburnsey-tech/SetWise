@@ -1,0 +1,656 @@
+{
+ "subject": "ccea-geography",
+ "unit": "AS 3",
+ "kind": "mock",
+ "marks": 60,
+ "minutes": 60,
+ "plan": {
+  "title": "Fieldwork skills and techniques: practice paper",
+  "instructions": [
+   "Answer both questions.",
+   "Question one is about your own fieldwork.",
+   "You may use a calculator. Show your working."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Planning fieldwork",
+      "commandWord": "State",
+      "focus": "Aim of the enquiry and its location"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Planning fieldwork",
+      "commandWord": "Explain",
+      "focus": "One hypothesis and its link to theory"
+     },
+     {
+      "label": "(c)",
+      "marks": 5,
+      "topic": "Planning fieldwork",
+      "commandWord": "Explain",
+      "focus": "Risk assessment for the fieldwork"
+     },
+     {
+      "label": "(d)",
+      "marks": 7,
+      "topic": "Sampling and data collection",
+      "commandWord": "Justify",
+      "focus": "Choice of sampling method"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Presenting geographical data",
+      "commandWord": "Describe",
+      "focus": "One technique used to present data"
+     },
+     {
+      "label": "(f)",
+      "marks": 6,
+      "topic": "Interpretation and evaluation",
+      "commandWord": "Analyse",
+      "focus": "Geographical explanation of the results"
+     },
+     {
+      "label": "(g)",
+      "marks": 4,
+      "topic": "Interpretation and evaluation",
+      "commandWord": "Evaluate",
+      "focus": "Main limit of the fieldwork and an improvement"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Sampling and data collection",
+      "commandWord": "Describe",
+      "focus": "How a student could measure pebbles fairly"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Sampling and data collection",
+      "commandWord": "State",
+      "focus": "Equipment to measure the long axis of a pebble"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Sampling and data collection",
+      "commandWord": "What",
+      "focus": "Sampling method used along the beach"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Statistical techniques",
+      "commandWord": "Calculate",
+      "focus": "Range of pebble size"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Statistical techniques",
+      "commandWord": "Complete",
+      "focus": "Missing ranks and squared differences"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Statistical techniques",
+      "commandWord": "Calculate",
+      "focus": "Spearman rank correlation coefficient"
+     },
+     {
+      "label": "(g)",
+      "marks": 3,
+      "topic": "Statistical techniques",
+      "commandWord": "Explain",
+      "focus": "Strength, direction and significance of the result"
+     },
+     {
+      "label": "(h)",
+      "marks": 4,
+      "topic": "Interpretation and evaluation",
+      "commandWord": "Suggest",
+      "focus": "Geographical reasons for the pattern in pebble size"
+     },
+     {
+      "label": "(i)",
+      "marks": 2,
+      "topic": "Presenting geographical data",
+      "commandWord": "State",
+      "focus": "Two features of a suitable graph for the data"
+     },
+     {
+      "label": "(j)",
+      "marks": 6,
+      "topic": "Statistical techniques",
+      "commandWord": "Discuss",
+      "focus": "Advantages and limits of Spearman rank correlation"
+     },
+     {
+      "label": "(k)",
+      "marks": 4,
+      "topic": "Interpretation and evaluation",
+      "commandWord": "Suggest",
+      "focus": "Two improvements to the beach enquiry"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State the aim of your fieldwork and the place where it was carried out.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "State one hypothesis that you tested and explain the geographical idea behind it.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how you identified and reduced the risks in your fieldwork.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(d)",
+     "text": "Justify the sampling method that you used to collect your data.",
+     "marks": 7,
+     "answerLines": 14
+    },
+    {
+     "label": "(e)",
+     "text": "Describe how you presented one set of your data.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Analyse the main results of your fieldwork and give geographical reasons for them.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(g)",
+     "text": "Evaluate the reliability of your results.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "A clear aim that can be investigated [1]",
+      "A named and specific location [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "A testable hypothesis with a direction [1]",
+      "Identifies a relevant theory or process [1]",
+      "Explains why the theory leads to the hypothesis [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 5,
+     "guidance": [
+      "Pilot visit, maps, weather forecast and advice used to identify risks.",
+      "Specific risks for the place, such as traffic, water, strangers or cold.",
+      "Likelihood and severity.",
+      "A matching action for each risk.",
+      "Reasons why the action reduces the risk.",
+      "General points that could apply to any trip stay in Level 1."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Detailed and accurate knowledge. Processes are explained in a clear sequence and data are used where they are supplied. Terms are precise."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Sound knowledge with some explanation, but links are incomplete or data are used in a limited way."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "Basic points that describe and do not explain. Few geographical terms."
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 7,
+     "guidance": [
+      "Names the method: random, systematic, stratified or pragmatic, and point, line or area.",
+      "Describes how it was carried out, with numbers.",
+      "Reasons linked to the aim: cover, bias, time, access.",
+      "Compares it with a method that was rejected.",
+      "Accepts a limit of the method.",
+      "An answer that describes without giving reasons cannot go beyond Level 1."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "6–7",
+       "descriptor": "Detailed and accurate knowledge. Processes are explained in a clear sequence and data are used where they are supplied. Terms are precise."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–5",
+       "descriptor": "Sound knowledge with some explanation, but links are incomplete or data are used in a limited way."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic points that describe and do not explain. Few geographical terms."
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Names a suitable technique [1]",
+      "Describes how it was constructed, such as axes, scale or classes [1]",
+      "Gives a further detail, such as line of best fit, key, base map or use of software [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 6,
+     "guidance": [
+      "States the pattern, with figures from the fieldwork.",
+      "Refers to an anomaly, or to the strength of the relationship.",
+      "Explains with theory, processes or local factors.",
+      "Links to the hypothesis.",
+      "Results must be the pupil's own.",
+      "An answer with no reasons cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Detailed and accurate knowledge. Processes are explained in a clear sequence and data are used where they are supplied. Terms are precise."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Sound knowledge with some explanation, but links are incomplete or data are used in a limited way."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic points that describe and do not explain. Few geographical terms."
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 4,
+     "guidance": [
+      "Identifies a strength, such as sample size or repeated readings [1]",
+      "Identifies a limit, such as one day, few sites or personal opinion [1]",
+      "Explains the effect of the limit on the results [1]",
+      "Gives an improvement or a judgement on reliability overall [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The aim was to investigate whether environmental quality improves with distance from the centre of Lisburn. We worked along a line from Market Square to the south-west edge of the city.\n(b) Hypothesis: environmental quality increases with distance from the city centre. In the Burgess model, older housing and industry lie close to the centre and newer suburbs are further out. The suburbs have more gardens and less traffic, so quality should be higher there.\n(c) Our teacher visited the route before the trip, and we used a street map to find busy junctions. We then listed each risk and gave it a score for how likely it was and how serious it would be. Traffic had the highest score, because several sites were on main roads. We worked in groups of four, stood well back from the kerb and crossed only at lights. We also wore bright vests so that drivers could see us.\nAnother risk was being separated from the group in an area that we did not know. Each group had a map, a meeting time and the teacher's number. Rain was forecast, so we carried waterproof clothing and recording sheets in plastic covers, which kept us warm and the data readable.\n(d) We used systematic sampling along a line. Starting in Market Square, we stopped every 250 m until we had 12 sites. At each one, we scored the environment for litter, noise, building condition and green space.\nThis method suited our aim because we wanted to find out how quality changed with distance. Equal intervals gave us sites across the whole range, from the centre to the edge of the city. With random sampling, several points might have been close together, and there could have been large gaps where we knew nothing. That would have made it harder to see a trend.\nThe method also reduced bias. The distance decided where we stopped, so we could not choose streets that we expected to be attractive or run down. It was quick to carry out on foot in one day with a map and a phone.\nWe considered stratified sampling, with a set number of sites in each land use zone. This would have been useful if we had wanted to compare zones, but we would have needed to decide where each zone began.\nOur method had a weakness. A regular interval can miss features between the points, and two of our sites were in the same large car park. A second line in a different direction would have shown whether the pattern was true for the whole city.\n(e) I drew a scatter graph with distance from Market Square on the horizontal axis and the environmental quality score on the vertical axis. I plotted all 12 sites and added a line of best fit. I circled one site that was far from the line.\n(f) Environmental quality rose with distance from the centre. The score was 9 out of 20 in Market Square and 17 at the last site, which was 2.75 km away. Most of the points lay close to the line of best fit, so I accepted the hypothesis.\nSites near the centre scored badly for noise and litter, because buses, deliveries and large numbers of shoppers are concentrated there. Further out, the streets were mainly residential. Many homes were built after 1960, when land was cheaper and people could afford cars, so they have gardens and wider roads. This matches the idea that density falls towards the edge of a city.\nThe site at 1.5 km did not fit. It scored only 8, which was the lowest of all. It was beside a busy roundabout and a small industrial estate. This shows that main roads can create areas of low quality at any distance from the centre, which a simple model does not take into account.\n(g) The results had some reliability because all 12 sites were scored by the same group with the same sheet. However, scores for building condition depended on personal opinion. We also visited on a Tuesday morning, when the centre was quieter than on a Saturday, so our scores there may have been too high. Repeating the survey at different times with a decibel meter for noise would make the results more reliable."
+  },
+  {
+   "stem": "Students investigated whether pebbles become smaller with distance from a headland. They measured the long axis of 30 pebbles at each of ten sites, which were 50 m apart. The table shows their results. The letters P, Q and R show values that are missing.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how the students could have chosen 30 pebbles at each site without bias.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "State a piece of equipment that could be used to measure the long axis of a pebble.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What type of sampling was used to choose the ten sites?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Calculate the range of the mean pebble size.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Complete the table by calculating the values of P, Q and R.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "The sum of d² is 322. Calculate Spearman's rank correlation coefficient. Use the formula rs = 1 − (6 × sum of d²) ÷ (n³ − n). Give your answer to two decimal places.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "The critical value for ten pairs is 0.648 at the 95% level. Explain what the result shows.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(h)",
+     "text": "Suggest reasons for the relationship between distance from the headland and pebble size.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(i)",
+     "text": "State a suitable type of graph for these data, and give one reason.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(j)",
+     "text": "Discuss the advantages and limitations of using Spearman's rank correlation in this enquiry.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(k)",
+     "text": "Suggest two ways in which the enquiry could be improved. Give a reason for each.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Place a quadrat, or lay out a tape, at each site [1]",
+      "Use random numbers or fixed points on a grid to decide which pebble to pick up [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Callipers, or a ruler or pebbleometer [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Systematic, because the sites were every 50 m [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "64 − 26 = 38 mm [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "64-26",
+       "right": "38",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "P = 9 [1]",
+      "Q = 7 − 5 = 2 [1]",
+      "R = 1 − 10 = −9, so R = 81 [1]",
+      "Accept the sign of a difference either way round, as it is squared."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "7-5",
+       "right": "2",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(1-10)*(1-10)",
+       "right": "81",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "6 × 322 = 1932 and 10³ − 10 = 990 [1]",
+      "1 − 1932 ÷ 990 [1]",
+      "= −0.95 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "1-(6*322)/(1000-10)",
+       "right": "-0.95",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 3,
+     "guidance": [
+      "There is a strong negative correlation: size falls as distance from the headland increases [1]",
+      "0.95 is greater than 0.648, ignoring the sign, so the result is significant [1]",
+      "There is less than a 5% probability that it is due to chance, so the null hypothesis can be rejected [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 4,
+     "guidance": [
+      "Longshore drift carries material away from the headland [1]",
+      "Smaller pebbles are moved further because less energy is needed [1]",
+      "Attrition makes pebbles smaller as they knock against each other [1]",
+      "Rocks that fall from the headland supply new, large material at that end [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 2,
+     "guidance": [
+      "Scatter graph [1]",
+      "It shows whether two sets of continuous data are related, or lets a line of best fit be drawn [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 6,
+     "guidance": [
+      "Advantages: gives a number for strength and direction; more objective than looking at a scatter graph; can be tested for significance; not affected much by extreme values, as ranks are used; suitable for ten pairs.",
+      "Limits: ranks lose the size of differences; does not show cause; tied ranks reduce accuracy; needs at least about seven to ten pairs; an error in ranking changes the result; shows only a trend in one direction.",
+      "Applied to the beach data.",
+      "An answer on only one side cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Detailed and accurate knowledge. Processes are explained in a clear sequence and data are used where they are supplied. Terms are precise."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Sound knowledge with some explanation, but links are incomplete or data are used in a limited way."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic points that describe and do not explain. Few geographical terms."
+      }
+     ]
+    },
+    {
+     "label": "(k)",
+     "marks": 4,
+     "guidance": [
+      "Improvement, such as more sites or a second line down the beach [1]",
+      "Reason, such as a larger sample is more representative, or size may also change from the sea to the back of the beach [1]",
+      "Second improvement, such as repeating the work in another season [1]",
+      "Reason, such as winter storms move larger material and may change the pattern [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) They could place a quadrat with a grid of wires on the beach and use random numbers to choose the points. The pebble under each point would be measured.\n(b) Callipers\n(c) Systematic sampling\n(d) 64 − 26 = 38 mm\n(e) P = 9, because 30 mm is the ninth largest size. Q = 7 − 5 = 2. R = (1 − 10)² = 81.\n(f) rs = 1 − (6 × 322) ÷ (1000 − 10) = 1 − 1932 ÷ 990 = −0.95\n(g) There is a strong negative correlation, so pebbles become smaller as distance from the headland increases. Ignoring the sign, 0.95 is greater than the critical value of 0.648. The result is significant at the 95% level, which means that there is less than a 5% probability that it happened by chance. The null hypothesis can be rejected.\n(h) Rocks that fall from the cliffs supply large pebbles near the headland. Longshore drift then carries material along the beach. Waves need less energy to move small pebbles, so these travel further. Pebbles also hit each other as they move, so attrition makes them smaller and rounder with distance.\n(i) A scatter graph, because it shows whether the two variables are related and makes anomalies easy to see\n(j) The test gives a precise figure for the strength of the relationship. A scatter graph might suggest that pebbles get smaller, but the value of −0.95 shows how strong the trend is and that it is negative. It can also be compared with a critical value, so the students know that the result is unlikely to be due to chance. There are ten pairs of data with no tied ranks, which suits the test.\nThere are limitations. The data are changed into ranks, so some detail is lost. The difference between 64 mm and 61 mm counts the same as the difference between 41 mm and 33 mm, because in both cases the ranks are next to each other. The result also does not prove that distance causes the change in size. Another factor, such as a stream that brings new pebbles to the beach, could be involved. The students still need to use their knowledge of longshore drift and attrition to explain the pattern.\n(k) They could measure pebbles at three points between the sea and the back of the beach at each site, because size often changes up the beach as well as along it. They could also repeat the survey in winter. Storm waves have more energy and may move larger pebbles, so one visit in summer may not show the usual pattern.",
+   "tables": [
+    {
+     "caption": "Pebble size along a beach",
+     "columns": [
+      "Distance from headland (m)",
+      "Rank of distance",
+      "Mean pebble size (mm)",
+      "Rank of size",
+      "d",
+      "d²"
+     ],
+     "rows": [
+      [
+       "50",
+       "10",
+       "64",
+       "1",
+       "9",
+       "81"
+      ],
+      [
+       "100",
+       "9",
+       "58",
+       "3",
+       "6",
+       "36"
+      ],
+      [
+       "150",
+       "8",
+       "61",
+       "2",
+       "6",
+       "36"
+      ],
+      [
+       "200",
+       "7",
+       "49",
+       "5",
+       "Q",
+       "4"
+      ],
+      [
+       "250",
+       "6",
+       "52",
+       "4",
+       "2",
+       "4"
+      ],
+      [
+       "300",
+       "5",
+       "41",
+       "7",
+       "−2",
+       "4"
+      ],
+      [
+       "350",
+       "4",
+       "44",
+       "6",
+       "−2",
+       "4"
+      ],
+      [
+       "400",
+       "3",
+       "30",
+       "P",
+       "−6",
+       "36"
+      ],
+      [
+       "450",
+       "2",
+       "33",
+       "8",
+       "−6",
+       "36"
+      ],
+      [
+       "500",
+       "1",
+       "26",
+       "10",
+       "−9",
+       "R"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

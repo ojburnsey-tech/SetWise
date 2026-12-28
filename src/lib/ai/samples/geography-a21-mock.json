@@ -1,0 +1,401 @@
+{
+ "subject": "ccea-geography",
+ "unit": "A2 1",
+ "kind": "mock",
+ "marks": 70,
+ "minutes": 90,
+ "plan": {
+  "title": "Physical processes and human interaction: practice paper",
+  "instructions": [
+   "Answer both questions.",
+   "Question one is about plate tectonics and question two is about coasts.",
+   "The data in the tables are illustrative.",
+   "Quality of written communication is assessed in question one (c) and question two (c)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 8,
+      "topic": "Plate margins and landforms",
+      "commandWord": "Explain",
+      "focus": "Formation of landforms where oceanic crust is subducted"
+     },
+     {
+      "label": "(b)",
+      "marks": 9,
+      "topic": "Seismic activity and management",
+      "commandWord": "Using",
+      "focus": "Reasons for contrasting effects of two earthquakes"
+     },
+     {
+      "label": "(c)",
+      "marks": 18,
+      "topic": "Seismic activity and management",
+      "commandWord": "Evaluate",
+      "focus": "Success of earthquake management in two countries"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 8,
+      "topic": "Regional coastlines and sea level",
+      "commandWord": "Explain",
+      "focus": "Landforms produced by changes in sea level"
+     },
+     {
+      "label": "(b)",
+      "marks": 9,
+      "topic": "Coastal management",
+      "commandWord": "Using",
+      "focus": "Effect of groynes on beaches within a sediment cell"
+     },
+     {
+      "label": "(c)",
+      "marks": 18,
+      "topic": "Coastal management",
+      "commandWord": "Evaluate",
+      "focus": "Sustainability of coastal defence on a studied coast"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "The table gives information about two invented earthquakes.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain how landforms are created where an oceanic plate meets a continental plate at a destructive margin.",
+     "marks": 8,
+     "answerLines": 16
+    },
+    {
+     "label": "(b)",
+     "text": "Using the table, explain why the two earthquakes had such different effects.",
+     "marks": 9,
+     "answerLines": 18
+    },
+    {
+     "label": "(c)",
+     "text": "\"Good management can prevent an earthquake from becoming a disaster.\" Evaluate this view with reference to earthquakes in two contrasting countries.",
+     "marks": 18,
+     "answerLines": 36
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 8,
+     "guidance": [
+      "Denser oceanic plate is subducted beneath the continental plate, helped by slab pull.",
+      "Ocean trench: long, narrow and deep, where the plate bends down.",
+      "Fold mountains: sediments and continental crust are compressed, folded and faulted.",
+      "Volcanoes: water released from the slab lowers the melting point of the mantle; magma rises; andesitic and viscous; steep stratovolcanoes.",
+      "Batholiths where magma cools below the surface.",
+      "Named example, such as the Nazca and South American plates, the Peru–Chile Trench and the Andes.",
+      "An answer on only one landform cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "6–8",
+       "descriptor": "Detailed and accurate answer. Processes or data are explained in a clear sequence with precise terms, and the whole question is addressed."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–5",
+       "descriptor": "Sound knowledge with some explanation, but parts are undeveloped or the use of data is limited."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic points that describe and do not explain. Few geographical terms."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 9,
+     "guidance": [
+      "Magnitude: B released far more energy (7.6 and 6.4; over 60 times), yet killed 41 people compared with 9,300.",
+      "Physical factors: depth of 9 km and not 48 km; epicentre 12 km from a city and not 95 km; soft lake sediment and not solid rock, so shaking was amplified and liquefaction was possible.",
+      "Human factors: only 8% of buildings met a code, compared with 91%; population density of 5,800 and 210; time of 02:40, when people were asleep indoors.",
+      "Response: 1.1 and 14.2 hospital beds for each 1,000 people.",
+      "Links between factors: weak buildings on soft ground.",
+      "Conclusion: magnitude alone does not explain the effects.",
+      "An answer that uses only physical or only human factors cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Detailed and accurate answer. Processes or data are explained in a clear sequence with precise terms, and the whole question is addressed."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Sound knowledge with some explanation, but parts are undeveloped or the use of data is limited."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic points that describe and do not explain. Few geographical terms."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 18,
+     "guidance": [
+      "Two located earthquakes with dates, magnitudes and effects.",
+      "Management before the event: building codes, enforcement, education, drills, land use planning, tsunami warning.",
+      "Management after the event: rescue, medical care, shelter, water, rebuilding.",
+      "Success and failure of each, with evidence.",
+      "Other factors: depth, distance, ground, time of day, magnitude, wealth, government, corruption.",
+      "Meaning of disaster: deaths, cost, time to recover.",
+      "Judgement: management reduces the effects but does not remove them; it depends on wealth and institutions built up over time.",
+      "An answer on only one country cannot go beyond Level 2. An answer with no located detail cannot go beyond Level 1."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "13–18",
+       "descriptor": "Wide-ranging answer with accurate, located case study detail. Success and failure are weighed against clear criteria and the judgement follows from the evidence."
+      },
+      {
+       "level": "Level 2",
+       "marks": "7–12",
+       "descriptor": "Relevant case study detail with some evaluation, but the answer is uneven or the judgement is only partly supported."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–6",
+       "descriptor": "General description that could apply to many places, with little detail and little or no evaluation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Oceanic crust is thinner but denser than continental crust. Where the two meet, the oceanic plate sinks into the mantle in a process called subduction. This is happening along the west coast of South America, where the Nazca Plate moves beneath the South American Plate.\nAs the oceanic plate bends down, it forms a long, narrow ocean trench. The Peru–Chile Trench is about 8,000 m deep at its deepest point. Sediment from the sea floor is scraped off, and the edge of the continent is squeezed. Layers of rock are folded, faulted and pushed upwards to create fold mountains, such as the Andes.\nThe sinking plate carries water in its minerals and sediments. At a depth of about 100 km, heat and pressure drive this water out into the mantle above. It lowers the melting point of the rock, so part of the mantle melts. The magma is less dense than the rock around it and rises through the crust. As it does so, it becomes richer in silica and more viscous. Gas is trapped and eruptions are often explosive. Layers of ash and lava build steep stratovolcanoes, such as Cotopaxi in Ecuador. Some magma never reaches the surface. It cools slowly underground to form large masses of granite called batholiths.\n(b) Magnitude does not explain the difference. Earthquake B was much stronger, at 7.6 compared with 6.4. Each whole number on the scale represents about 32 times more energy, so B released more than 60 times as much as A. Despite this, A killed 9,300 people and B killed only 41.\nPart of the reason is physical. The focus of A was only 9 km deep and its epicentre was 12 km from a city. Seismic waves had little distance over which to lose energy. In B, the focus was 48 km deep and the nearest city was 95 km away. The ground was also different. A struck a city built on soft lake sediment, which amplifies shaking and may behave like a liquid when it is wet. The city near B stands on solid rock.\nHuman factors were at least as important. Only 8% of buildings near A met an earthquake code, whereas the figure for B was 91%. Weak buildings on soft ground are very likely to collapse. At 02:40, most people would have been asleep inside them. There were 5,800 people in each square kilometre, compared with 210 near B, so far more were exposed.\nThe number of deaths may also have continued to rise after the shaking stopped. With 1.1 hospital beds for each 1,000 people, compared with 14.2, many of the injured in A could not have been treated quickly. The effects were therefore the result of a moderate hazard that met a very vulnerable population.\n(c) Two earthquakes that happened within seven weeks of each other in 2010 are a good test of this view. On 12 January, an earthquake of magnitude 7.0 struck Haiti. On 27 February, one of magnitude 8.8 struck central Chile. The earthquake in Chile released about 500 times more energy, but it killed just over 500 people. Estimates for Haiti range from about 100,000 to more than 300,000.\nChile had prepared for decades. In 1960, it suffered the strongest earthquake ever measured, at magnitude 9.5. Building codes were improved after that event and again after a large earthquake in 1985. They require tall buildings to have strong concrete walls and columns that can bend without breaking. The codes are also enforced, and a developer can be held responsible for a building that fails within ten years. As a result, very few modern buildings collapsed in 2010. Schools practise drills, and many people on the coast knew that they should move to high ground without waiting for instructions.\nHaiti had no national building code that was enforced. Many homes in Port-au-Prince were made of heavy concrete blocks with poor cement and little steel, often on steep slopes. Around 100,000 homes were destroyed and nearly twice as many were badly damaged. The government was also a victim. The presidential palace, most ministries and the headquarters of the United Nations mission collapsed, so there was almost nobody to organise a response. The port was damaged, and the one runway at the airport could not deal with all the flights that brought aid.\nRecovery followed the same pattern. In Chile, power and water were restored to most areas within days or weeks, and most new homes were finished within four years. In Haiti, about 1.5 million people were left without a home. Tens of thousands were still living in camps five years later. Cholera, which was brought in by peacekeepers and spread through a polluted river, killed almost 10,000 more people. Billions of dollars were promised by other countries, but much of the money was spent through foreign organisations, and little of it strengthened Haiti's own government. This shows that management after an earthquake is not only a matter of money.\nThe comparison supports the view, but there are reasons for caution. Physical factors were not the same. The epicentre in Haiti was about 25 km from a crowded capital and the focus was only 13 km deep. In Chile, the focus was about 35 km deep and lay off the coast, and the largest cities were further away. Even with excellent management, a shallow earthquake under Santiago might have killed many more people.\nChile's management also failed in one important way. After the earthquake, the navy cancelled its tsunami warning too early, and officials told people that there was no danger. Waves then reached coastal towns such as Constitución, and more than 150 people drowned. The damage cost around 30 billion dollars. Many people in Chile would certainly call this a disaster. What the country did next is also evidence of good management. It improved its warning system, and when an earthquake of magnitude 8.2 struck the north in 2014, more than 900,000 people were moved from the coast. Six people died.\nIt can also be argued that management is a result of deeper causes. Chile could enforce its codes because it had a stable government, trained engineers and a higher income. Haiti had suffered from debt, foreign interference and political violence for generations. Telling a poor family to build a stronger house is of little use if they cannot afford steel.\nOverall, I agree with the view to a large extent. Management cannot stop the ground from shaking, and it did not prevent serious loss in Chile, so \"prevent\" is too strong a word. It can turn an event that might have killed tens of thousands into one that kills hundreds. The most successful measures are those that are taken years before the earthquake, above all building codes that are enforced. These depend on wealth and honest government as much as on knowledge, which explains why the same science has saved so many more lives in Chile than in Haiti.",
+   "tables": [
+    {
+     "caption": "Two earthquakes",
+     "columns": [
+      "",
+      "Earthquake A",
+      "Earthquake B"
+     ],
+     "rows": [
+      [
+       "Magnitude",
+       "6.4",
+       "7.6"
+      ],
+      [
+       "Depth of focus (km)",
+       "9",
+       "48"
+      ],
+      [
+       "Distance to nearest city (km)",
+       "12",
+       "95"
+      ],
+      [
+       "Ground beneath the city",
+       "Soft lake sediment",
+       "Solid rock"
+      ],
+      [
+       "Local time",
+       "02:40",
+       "15:10"
+      ],
+      [
+       "Population density (per km²)",
+       "5,800",
+       "210"
+      ],
+      [
+       "Buildings that met an earthquake code (%)",
+       "8",
+       "91"
+      ],
+      [
+       "Hospital beds (per 1,000 people)",
+       "1.1",
+       "14.2"
+      ],
+      [
+       "Deaths",
+       "9,300",
+       "41"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "Sandrey and Millhaven are two invented settlements on the same coast. Sand is carried by longshore drift from Sandrey towards Millhaven, which is 3 km to the south. Six groynes were built at Sandrey in 1996.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain how changes in sea level create distinctive coastal landforms.",
+     "marks": 8,
+     "answerLines": 16
+    },
+    {
+     "label": "(b)",
+     "text": "Using the table, analyse the effects of the groynes on the coast at Sandrey and Millhaven.",
+     "marks": 9,
+     "answerLines": 18
+    },
+    {
+     "label": "(c)",
+     "text": "With reference to a coastline that you have studied, evaluate the view that hard engineering is not a sustainable way to manage the coast.",
+     "marks": 18,
+     "answerLines": 36
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 8,
+     "guidance": [
+      "Eustatic change: water stored as ice, then released; thermal expansion. Isostatic change: land pressed down by ice, then rising.",
+      "Submergent landforms: rias, drowned river valleys, such as Kingsbridge in Devon; fjords, drowned glacial troughs, deep with a shallow threshold; Dalmatian coasts.",
+      "Emergent landforms: raised beaches, relict cliffs with caves, stacks and notches above the present sea level.",
+      "Located examples.",
+      "An answer on only submergent or only emergent landforms cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "6–8",
+       "descriptor": "Detailed and accurate answer. Processes or data are explained in a clear sequence with precise terms, and the whole question is addressed."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–5",
+       "descriptor": "Sound knowledge with some explanation, but parts are undeveloped or the use of data is limited."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic points that describe and do not explain. Few geographical terms."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 9,
+     "guidance": [
+      "Sandrey: beach grew from 22 m to 47 m, a gain of 25 m; cliff retreat fell from 1.1 to 0.2 m a year.",
+      "Millhaven: beach shrank from 31 m to 9 m, a loss of 22 m; cliff retreat rose from 0.4 to 2.3 m a year, almost six times.",
+      "Process: longshore drift from Sandrey towards Millhaven; groynes trap sediment; less reaches the next beach; terminal groyne syndrome.",
+      "A wide beach absorbs wave energy; a narrow beach lets waves reach the cliff.",
+      "Sediment cell as a system: gain in one place is loss in another.",
+      "Time: most of the change at Millhaven took place after 2005.",
+      "Limits: other causes, such as storms or less sediment from cliffs that are now protected.",
+      "An answer that only describes the data cannot go beyond Level 1. An answer on one place only cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Detailed and accurate answer. Processes or data are explained in a clear sequence with precise terms, and the whole question is addressed."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Sound knowledge with some explanation, but parts are undeveloped or the use of data is limited."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic points that describe and do not explain. Few geographical terms."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 18,
+     "guidance": [
+      "A named coastline with accurate detail on physical processes, methods, dates and places.",
+      "Hard engineering: sea walls, groynes, revetments, rock armour. Success: protects homes, roads, tourism and industry. Problems: cost, maintenance, effects down the coast, appearance.",
+      "Alternatives: beach nourishment, managed realignment, no active intervention, relocation, and shoreline management plans.",
+      "Sustainability: economic, social and environmental; long term; sediment cell; sea level rise.",
+      "Different groups: residents, farmers, council, taxpayers, conservation bodies.",
+      "Judgement: where hard engineering may still be justified.",
+      "An answer with no case study cannot go beyond Level 1. An answer that only describes methods cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "13–18",
+       "descriptor": "Wide-ranging answer with accurate, located case study detail. Success and failure are weighed against clear criteria and the judgement follows from the evidence."
+      },
+      {
+       "level": "Level 2",
+       "marks": "7–12",
+       "descriptor": "Relevant case study detail with some evaluation, but the answer is uneven or the judgement is only partly supported."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–6",
+       "descriptor": "General description that could apply to many places, with little detail and little or no evaluation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Sea level can change in two ways. During an ice age, a large amount of water is stored on land as ice, so sea level falls across the world. When the ice melts, it rises again. These are eustatic changes. The weight of ice also presses the land down, and the land rises slowly when the ice has gone. This is isostatic change, and it affects only some regions.\nA relative rise in sea level drowns the coast. About 18,000 years ago, the sea was more than 100 m lower than it is now, and rivers cut deep valleys down to it. When the ice melted, the lower parts of these valleys were flooded to form rias, such as the Kingsbridge Estuary in Devon. A ria has gentle sides, a winding shape and many branches, because it follows the old river system. A fjord forms where the sea floods a glacial trough. Sognefjord in Norway has very steep sides and is more than 1,300 m deep, but it is shallower near its mouth, where the glacier lost its power to erode.\nWhere the land has risen faster than the sea, old coastal features are left above the reach of the waves. On the west coast of Scotland and in parts of Antrim, there are raised beaches of rounded pebbles several metres above the present beach. Behind them are relict cliffs, some with caves and arches that were cut by waves. These cliffs are no longer undercut, so they become less steep and are covered by plants.\n(b) The groynes protected Sandrey. Between 1995 and 2015, its beach grew from 22 m to 47 m wide, and the rate of cliff retreat fell from 1.1 m to 0.2 m a year. At Millhaven, the opposite happened. Its beach shrank from 31 m to 9 m, and cliff retreat rose from 0.4 m to 2.3 m a year, which is almost six times as fast.\nThe two changes are linked by longshore drift. Waves approach the coast at an angle and carry sand from Sandrey towards Millhaven, which is 3 km away. Groynes stop much of this movement, so sand builds up on the side that faces the drift. The beach at Millhaven still loses sand to the next part of the coast, but it no longer receives enough to replace it. This is often called terminal groyne syndrome.\nThe width of the beach then controls the cliffs. A wide beach makes waves break early, and friction takes away much of their energy. At Millhaven, waves can now cross the narrow beach at high tide and attack the foot of the cliff. Slower erosion at Sandrey may have made matters worse, because its cliffs now supply less new sediment to the cell.\nThe figures suggest that the scheme moved the problem and did not solve it. We should be careful about blaming only the groynes, as the table does not tell us about storms or changes in sea level. However, the changes in the two places are so close in size and time that the groynes are very likely to be the main cause.\n(c) The Holderness coast in East Yorkshire is one of the fastest eroding coasts in Europe. It stretches for about 60 km from Flamborough Head to Spurn Head. The cliffs are made of boulder clay, which was left by ice sheets and is easily eroded, and they retreat by nearly 2 m a year on average. Large waves cross the North Sea from the north-east, and longshore drift carries sand to the south. Beaches are narrow, so they give the cliffs little protection. More than twenty villages have been lost since Roman times.\nHard engineering has been used only at certain places. Hornsea and Withernsea, the two main towns, have sea walls and groynes. At the village of Mappleton, two rock groynes and a rock revetment were built in 1991 at a cost of about £2 million. The gas terminal at Easington, which handles a significant share of the gas used in Britain, was protected by rock armour in 1999.\nIn a narrow sense, these defences have worked. A wide beach formed between the groynes at Mappleton, the cliffs became more stable and the main coast road, the B1242, was saved. Moving the road would have cost more than the scheme. Hornsea has several thousand residents and an economy that depends partly on visitors to its beach. It would be hard to argue that the town should have been left to fall into the sea.\nThe wider effects are the main argument against these schemes. The groynes at Mappleton trap sand that would have moved south. Erosion increased along the unprotected coast beyond them, and at Great Cowden, farm buildings and land were lost. The farmer there blamed the scheme. Some researchers have pointed out that rates along this coast vary greatly from year to year, as deep hollows in the beach move slowly south and expose the cliffs behind them. It is therefore difficult to prove how much of the loss was caused by the groynes. Even so, the principle is clear. If more of the coast were protected, less sediment would reach Spurn Head and the mudflats of the Humber, which depend on it and are important for birds. Some of the protection that they give to land around the estuary would also be lost.\nThere is a financial problem as well. A sea wall must be repaired and in time replaced, and higher sea levels will increase the cost. Because the coast on either side of Hornsea and Withernsea continues to retreat, the towns are beginning to stand out like headlands. Waves will concentrate on them, so each new defence will have to be stronger than the last. This is difficult to describe as sustainable.\nThe alternative also has a cost. The shoreline management plan continues to protect the towns and the gas terminal but allows most of the coast between them to erode. This is cheap, and it lets the sediment system work naturally. For the owners of homes at Skipsea, however, it means losing what may be their only valuable possession. There is no right to full compensation in England. The council has offered help with moving and demolition, but this does not pay for a new house. A policy that puts the whole burden on a few people is not socially sustainable, even if it is good for the environment.\nSofter methods may offer a middle way. Sand can be added to beaches, although on Holderness the waves would probably carry it away within a few years. Relocation of roads and caravan parks is already taking place and seems more realistic.\nOverall, I agree that hard engineering is not sustainable for the coast as a whole. It disturbs the movement of sediment, it moves erosion to other places and its cost will rise. I do not agree that it should never be used. Where a large number of people or a vital industry is at risk, it can be justified for several decades. This time should be used to plan for the day when the defences are no longer worth repairing. The present mixture of protection for a few places and retreat elsewhere is reasonable, but it will be sustainable only when the people who lose their homes are treated fairly.",
+   "tables": [
+    {
+     "caption": "Changes on the coast",
+     "columns": [
+      "",
+      "1995",
+      "2005",
+      "2015"
+     ],
+     "rows": [
+      [
+       "Mean beach width at Sandrey (m)",
+       "22",
+       "38",
+       "47"
+      ],
+      [
+       "Mean beach width at Millhaven (m)",
+       "31",
+       "20",
+       "9"
+      ],
+      [
+       "Cliff retreat at Sandrey (m per year)",
+       "1.1",
+       "0.3",
+       "0.2"
+      ],
+      [
+       "Cliff retreat at Millhaven (m per year)",
+       "0.4",
+       "0.9",
+       "2.3"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

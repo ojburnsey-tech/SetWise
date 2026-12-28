@@ -1,0 +1,630 @@
+{
+ "subject": "ccea-geography",
+ "unit": "AS 1",
+ "kind": "mock",
+ "marks": 75,
+ "minutes": 75,
+ "plan": {
+  "title": "Physical geography: practice paper",
+  "instructions": [
+   "Answer all five questions.",
+   "Use the tables where you are told to. The data in them are illustrative.",
+   "You may use a calculator.",
+   "Quality of written communication is assessed in questions four and five."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 8,
+      "topic": "Fluvial processes and landforms",
+      "commandWord": "Using",
+      "focus": "Comparison of two storm hydrographs from data"
+     },
+     {
+      "label": "(b)",
+      "marks": 7,
+      "topic": "Fluvial processes and landforms",
+      "commandWord": "Explain",
+      "focus": "Velocity and particle size in erosion, transport and deposition"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Global biomes",
+      "commandWord": "Describe",
+      "focus": "Climate of a tundra station from data"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Global biomes",
+      "commandWord": "Explain",
+      "focus": "Two adaptations of tundra vegetation"
+     },
+     {
+      "label": "(c)",
+      "marks": 7,
+      "topic": "Small-scale ecosystems",
+      "commandWord": "Explain",
+      "focus": "Succession and the formation of a plagioclimax"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Atmospheric processes",
+      "commandWord": "Explain",
+      "focus": "Origin of subtropical high pressure in the general circulation"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Weather in the British Isles",
+      "commandWord": "State",
+      "focus": "Weather system identified from data"
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Weather in the British Isles",
+      "commandWord": "Explain",
+      "focus": "Reasons for the weather at a cold front"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 15,
+      "topic": "Human interaction in fluvial environments",
+      "commandWord": "Discuss",
+      "focus": "Roles of physical and human causes of a flood"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 15,
+      "topic": "Global weather issues",
+      "commandWord": "Evaluate",
+      "focus": "Effectiveness of protective measures against tropical storms"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "The table shows how two rivers in invented drainage basins responded to the same storm. The heaviest rain fell at 06:00. Both basins cover 42 km².",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Using the table, compare the response of the two rivers to the storm and explain the differences.",
+     "marks": 8,
+     "answerLines": 16
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how the velocity of a river and the size of particles affect erosion, transport and deposition.",
+     "marks": 7,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 8,
+     "guidance": [
+      "River Orra: base flow 4 cumecs, peak 46 cumecs at 09:00, lag time 3 hours after peak rain at 06:00; steep rising limb; back to 7 by 21:00.",
+      "River Tullin: base flow 6, peak 21 at 15:00, lag time 9 hours; gentle limbs; still 17 at 21:00.",
+      "Same size of basin and the same storm, so size and rainfall do not explain the difference.",
+      "Orra: 38% urban, impermeable clay, 6% woodland; surface run-off and drains; little infiltration.",
+      "Tullin: permeable limestone, 44% woodland; interception, infiltration and slow throughflow and groundwater flow.",
+      "An answer that only compares or only explains cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "6–8",
+       "descriptor": "Detailed and accurate knowledge. Processes are explained in a clear sequence and data are used where they are supplied. Terms are precise."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–5",
+       "descriptor": "Sound knowledge with some explanation, but links are incomplete or data are used in a limited way."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic points that describe and do not explain. Few geographical terms."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 7,
+     "guidance": [
+      "Critical erosion velocity: speed needed to pick up a particle; critical deposition velocity: speed at which it is dropped.",
+      "Sand is picked up at the lowest velocity.",
+      "Clay needs a higher velocity than sand, because particles stick together and lie flat; once moving, it stays in suspension at very low velocities.",
+      "Pebbles and boulders need high velocity because of their weight, and are dropped as soon as velocity falls a little.",
+      "Gap between erosion and deposition velocities is wide for clay and narrow for large particles.",
+      "Link to places: deposition on the inside of a meander, at a mouth or on a floodplain."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "6–7",
+       "descriptor": "Detailed and accurate knowledge. Processes are explained in a clear sequence and data are used where they are supplied. Terms are precise."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–5",
+       "descriptor": "Sound knowledge with some explanation, but links are incomplete or data are used in a limited way."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic points that describe and do not explain. Few geographical terms."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The Orra responded much faster than the Tullin. Peak rainfall was at 06:00. The Orra reached a peak of 46 cumecs at 09:00, a lag time of three hours, whereas the Tullin peaked at 15:00, nine hours after the rain. The peak of the Orra was more than twice as high as the 21 cumecs of the Tullin, although its base flow was lower, at 4 and not 6 cumecs. By 21:00 the Orra had fallen to 7 cumecs, but the Tullin was still at 17. Its falling limb is much more gentle.\nThe basins are the same size and had the same storm, so the reasons must lie in their rock and land use. The Orra basin is on clay, which is almost impermeable. Little water can infiltrate, so most of it runs over the surface. As 38% of the basin is built up, rain also falls on roofs and roads and is carried to the river by drains. Water reaches the channel within a few hours.\nThe Tullin flows over limestone, which is permeable. Water soaks into the ground and moves slowly to the river as throughflow and groundwater flow. This explains both the long lag time and the higher base flow. Woodland covers 44% of the basin. Leaves intercept the rain, and some of it is evaporated before it reaches the soil.\n(b) A river can move a particle only when it reaches a certain speed, called the critical erosion velocity. For sand, this speed is quite low. For pebbles and boulders, it is much higher because they are heavy. Clay does not follow this pattern. Its particles are tiny, but they stick together and form a smooth bed, so a faster flow is needed to pick them up than is needed for sand.\nOnce a particle is moving, it can be carried at a lower speed than was needed to lift it. The difference is greatest for clay, which remains in suspension even when the water is hardly moving. It settles only in very still water, for example in a lake or on a floodplain after a flood.\nLarge particles behave differently. They are rolled along the bed by traction and are dropped as soon as velocity falls slightly. For this reason, boulders are left in the upper course while fine material is carried to the sea. The same process sorts material at a smaller scale. On the inside of a meander, where the flow is slower, sand and gravel are deposited to form a point bar, while clay is carried further downstream.",
+   "tables": [
+    {
+     "caption": "Discharge of the two rivers (cumecs)",
+     "columns": [
+      "Time",
+      "River Orra",
+      "River Tullin"
+     ],
+     "rows": [
+      [
+       "03:00",
+       "4",
+       "6"
+      ],
+      [
+       "06:00",
+       "19",
+       "7"
+      ],
+      [
+       "09:00",
+       "46",
+       "11"
+      ],
+      [
+       "12:00",
+       "28",
+       "18"
+      ],
+      [
+       "15:00",
+       "15",
+       "21"
+      ],
+      [
+       "18:00",
+       "10",
+       "20"
+      ],
+      [
+       "21:00",
+       "7",
+       "17"
+      ]
+     ]
+    },
+    {
+     "caption": "The two drainage basins",
+     "columns": [
+      "",
+      "River Orra",
+      "River Tullin"
+     ],
+     "rows": [
+      [
+       "Main rock type",
+       "Clay",
+       "Limestone"
+      ],
+      [
+       "Built-up area (%)",
+       "38",
+       "3"
+      ],
+      [
+       "Woodland (%)",
+       "6",
+       "44"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The table gives climate data for an invented station in the tundra.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the climate shown in the table.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Explain two ways in which plants are adapted to the climate of the tundra.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how human activity can prevent a plant succession from reaching its climax. Refer to a small-scale ecosystem that you have studied.",
+     "marks": 7,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Very cold winters, with a mean of −29 °C in January [1]",
+      "Short, cool summer, with a mean of 7 °C in July and only three months above freezing [1]",
+      "Large annual range of 36 °C [1]",
+      "Low precipitation, with most of it in summer [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "7-(-29)",
+       "right": "36",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "They grow low to the ground or in cushions [1]",
+      "so they are sheltered from strong winds, or are protected by snow in winter [1]",
+      "They complete their life cycle quickly or are perennial [1]",
+      "because the growing season is only a few weeks long [1]",
+      "Accept shallow roots above the permafrost, dark leaves, or hairy stems, with development."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 7,
+     "guidance": [
+      "Succession: pioneer species, seral stages, changes in soil and microclimate, climatic climax.",
+      "Plagioclimax: a stable community that is kept in place by people.",
+      "Causes: grazing, burning, mowing, drainage, trampling.",
+      "Process: seedlings of shrubs and trees are removed, so later stages cannot develop.",
+      "If the activity stops, succession continues.",
+      "Located example with species, such as a heather moor, a sand dune or a grassland.",
+      "An answer with no located example cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "6–7",
+       "descriptor": "Detailed and accurate knowledge. Processes are explained in a clear sequence and data are used where they are supplied. Terms are precise."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–5",
+       "descriptor": "Sound knowledge with some explanation, but links are incomplete or data are used in a limited way."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic points that describe and do not explain. Few geographical terms."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The winters are very cold, with a mean of −29 °C in January, and the summers are short and cool. July reaches only 7 °C, and only June, July and August are above freezing. The annual range is 36 °C. Precipitation is low in every month, and more falls in summer than in winter.\n(b) Many plants, such as mosses and saxifrages, grow in low cushions. This shelters them from cold, drying winds and lets snow cover and protect them in winter. Most are perennials that flower and set seed quickly, because there are only about three months in which it is warm enough to grow.\n(c) In a succession, one plant community replaces another as conditions improve. At Murlough in County Down, marram grass helps to hold bare sand in the young dunes. As it dies, it adds organic matter to the soil. The soil can then hold more water, so other grasses and small plants move in, followed by heather and shrubs. If nothing interfered, the older dunes would be expected to become woodland, which is the climatic climax.\nPeople have stopped this from happening. For centuries, much of the site was grazed, and at one time rabbits were kept there for their meat and fur. Grazing animals eat the young shoots of shrubs and trees. Heather and grasses can survive because they grow again from the base. The result is a heath that has remained stable for a very long time, although it is not the natural end of the succession. This is a plagioclimax.\nThe heath depends on management. When the number of rabbits fell, sea buckthorn, bracken and birch began to spread. The managers now use ponies and cattle and cut some of the scrub to keep the heath open, because it supports rare butterflies such as the marsh fritillary. If they stopped, succession would continue.",
+   "tables": [
+    {
+     "caption": "Climate of the station",
+     "columns": [
+      "Month",
+      "Mean temperature (°C)",
+      "Precipitation (mm)"
+     ],
+     "rows": [
+      [
+       "January",
+       "−29",
+       "8"
+      ],
+      [
+       "March",
+       "−24",
+       "7"
+      ],
+      [
+       "May",
+       "−6",
+       "11"
+      ],
+      [
+       "June",
+       "3",
+       "18"
+      ],
+      [
+       "July",
+       "7",
+       "29"
+      ],
+      [
+       "August",
+       "6",
+       "31"
+      ],
+      [
+       "September",
+       "−1",
+       "21"
+      ],
+      [
+       "November",
+       "−21",
+       "11"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The table shows the weather at two stations in the British Isles at noon on different days in January.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why there is a belt of high pressure at about 30° north and south of the Equator.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "State which station in the table is under an anticyclone, and give two pieces of evidence.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Station A is at the cold front of a depression. Explain the weather conditions at Station A.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Strong heating at the Equator; warm, moist air rises; low pressure at the inter-tropical convergence zone.",
+      "Air cools and spreads towards the poles below the tropopause.",
+      "It cools by radiation and becomes denser, and is turned by the Coriolis effect, so it gathers at about 30°.",
+      "It sinks, which creates high pressure at the surface.",
+      "Sinking air warms, so it is dry, with clear skies: hot deserts.",
+      "Surface air returns to the Equator as trade winds, which completes the Hadley cell."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Detailed and accurate knowledge. Processes are explained in a clear sequence and data are used where they are supplied. Terms are precise."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Sound knowledge with some explanation, but links are incomplete or data are used in a limited way."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic points that describe and do not explain. Few geographical terms."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Station B [1]",
+      "Pressure is high, at 1036 mb [1]",
+      "Wind is light, at 3 knots, or there is no cloud and no rain [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Cold, dense air undercuts warm air, which is forced to rise quickly along a steep front.",
+      "Rapid cooling and condensation; cumulonimbus clouds; 8 oktas; heavy rain, 9 mm in an hour.",
+      "Low pressure, 978 mb, because air is rising.",
+      "Strong wind, 31 knots, because of the steep pressure gradient.",
+      "Temperature falls as colder air arrives.",
+      "Data must be used for the top level."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Detailed and accurate knowledge. Processes are explained in a clear sequence and data are used where they are supplied. Terms are precise."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Sound knowledge with some explanation, but links are incomplete or data are used in a limited way."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic points that describe and do not explain. Few geographical terms."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The sun is high in the sky at the Equator, so the surface is heated strongly. Warm, moist air rises there and leaves low pressure below. As it rises, it cools, and its moisture falls as heavy rain. When it reaches the top of the troposphere, it cannot rise further, so it spreads towards the poles.\nThis air loses heat and becomes denser. The Coriolis effect also turns it, so that much of it is flowing towards the east by the time that it reaches about 30°. It piles up and sinks. The sinking air increases pressure at the surface and forms the subtropical high pressure belt.\nAir warms as it sinks, so clouds do not form. This is why many of the world's hot deserts are near this latitude. At the surface, some of the air flows back to the Equator as the trade winds, and this completes the Hadley cell.\n(b) Station B is under an anticyclone. Its pressure is high, at 1036 mb, and the wind is very light, at 3 knots.\n(c) At a cold front, cold air is moving in behind warm air. The cold air is denser, so it pushes under the warm air and forces it to rise quickly. The slope of a cold front is steep. The rising air cools fast, and water vapour condenses to form tall cumulonimbus clouds. This explains why the sky is completely covered, with 8 oktas of cloud, and why there was 9 mm of rain in an hour.\nPressure is low, at 978 mb, because air is rising in the depression. The change in pressure over a short distance is large, so air moves quickly from high to low pressure, and the wind reaches 31 knots. The temperature of 6 °C is likely to fall further as the cold air replaces the warm air.",
+   "tables": [
+    {
+     "caption": "Weather at two stations",
+     "columns": [
+      "",
+      "Station A",
+      "Station B"
+     ],
+     "rows": [
+      [
+       "Pressure (mb)",
+       "978",
+       "1036"
+      ],
+      [
+       "Temperature (°C)",
+       "6",
+       "−1"
+      ],
+      [
+       "Wind speed (knots)",
+       "31",
+       "3"
+      ],
+      [
+       "Cloud cover (oktas)",
+       "8",
+       "0"
+      ],
+      [
+       "Rain in the last hour (mm)",
+       "9",
+       "0"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "With reference to a flood event that you have studied, discuss the view that its effects were made worse by human activity.",
+     "marks": 15,
+     "answerLines": 30
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 15,
+     "guidance": [
+      "A named river, place and date.",
+      "Physical causes: weather, saturated ground, relief, rock, size of basin.",
+      "Human causes: urban growth, loss of woodland, building on floodplains, embankments or bridges that hold back water, poor maintenance.",
+      "Effects: deaths, homes, transport, farms, economy, environment.",
+      "Link between human activity and the scale of the effects is the focus.",
+      "Judgement: relative importance of physical and human factors, and difference between cause and effect.",
+      "Facts must be right for the event chosen.",
+      "An answer with no case study cannot go beyond Level 1. An answer that only describes cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "11–15",
+       "descriptor": "Thorough answer with accurate, located case study detail. Each part of the question is developed and any judgement is supported by evidence."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "A named place with some accurate detail. The answer is uneven, or its discussion is not fully supported."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "General points that could apply to many places. Little or no case study detail."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) In February 2014, large areas of the Somerset Levels in the south-west of England were under water. Some places had been flooded since the end of December. About 65 square kilometres of land were covered, around 600 homes were flooded, and the village of Muchelney was cut off for weeks.\nThe main cause was physical. A series of depressions crossed southern England that winter, and January 2014 was one of the wettest months ever recorded in the region. The ground was already saturated, so more rain ran straight into the rivers Parrett and Tone. The Levels are very flat and much of the land is only a few metres above sea level. High tides in the Bristol Channel stopped the rivers from draining into the sea. In these conditions, a flood was almost certain.\nHuman activity affected how bad it became. Many residents blamed the Environment Agency because the lower Parrett and Tone had not been dredged properly for years. Silt had built up and reduced the capacity of the channels. Farming upstream may also have played a part. Where maize is grown on slopes, the soil is left bare in winter. It is easily washed into rivers, and compacted fields let less water soak in. In a deeper sense, the whole landscape is the work of people. The Levels were marshes until they were drained, and homes, roads and farms now stand on land that would flood naturally.\nThe effects show this link. Farmers had to move cattle at short notice, and pasture that was under water for weeks died and had to be sown again. The main railway line at Bridgwater was closed, and the A361 was blocked for a long time. These losses were high because people had put valuable things on a floodplain. The same water on an empty marsh would have done little harm, and it might have benefited wading birds.\nIt is possible to exaggerate the role of dredging. Several experts pointed out that the volume of water was many times greater than even a cleared channel could have carried. Dredging would probably have helped the water to leave sooner, so it might have shortened the flood but not prevented it. The dredging that was carried out later in 2014 was combined with other measures, such as slowing the flow in the upper basin.\nOverall, the cause of the flood was mainly physical, because no river system in the area could have carried so much rain. I agree that its effects were made worse by human activity, mostly through decisions about where to live and farm, and to a lesser extent through poor maintenance. The view is therefore more convincing about the damage than about the flood itself."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Evaluate the effectiveness of measures that are taken to protect people and property from tropical storms. Use located examples.",
+     "marks": 15,
+     "answerLines": 30
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 15,
+     "guidance": [
+      "Measures: satellites, aircraft and computer forecasts; warnings; evacuation; shelters; sea walls, levees and barriers; building codes; mangroves; education and drills.",
+      "Success: Bangladesh, fall in deaths since 1970 through warnings, volunteers and shelters; Cuba; New Orleans after new defences, Hurricane Ida in 2021.",
+      "Failure or limits: Katrina in 2005, levees and people without cars; Haiyan in 2013, storm surge not understood, shelters flooded; cost; rapid strengthening; property cannot be moved.",
+      "Contrast between lives and property, and between richer and poorer countries.",
+      "Judgement about which measures work best and why.",
+      "At least two located examples are needed for the top level.",
+      "An answer that only describes measures cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "11–15",
+       "descriptor": "Thorough answer with accurate, located case study detail. Each part of the question is developed and any judgement is supported by evidence."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "A named place with some accurate detail. The answer is uneven, or its discussion is not fully supported."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "General points that could apply to many places. Little or no case study detail."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Tropical storms cannot be prevented, so protection means reducing their effects. Measures can be judged by whether they save lives, whether they protect property and whether people can afford them.\nForecasting and warning have probably saved more lives than anything else. Satellites can follow a storm for days, and computer models predict its path with growing accuracy. The value of this can be seen in Bangladesh. In 1970, a cyclone killed at least 300,000 people there. The country then developed a warning system with tens of thousands of volunteers, who use radios, flags and loudspeakers to reach villages. It also built several thousand concrete shelters, many of which are used as schools. When Cyclone Sidr, a very powerful storm, struck in 2007, more than 3,000 people died. This was still a disaster, but the number was a small fraction of the total in 1970. Cyclone Amphan in 2020 caused far fewer deaths there after more than two million people had been moved to safety.\nA warning works only if people understand it and are able to act. Before Typhoon Haiyan reached the Philippines in November 2013, forecasts were accurate and many people were evacuated. Officials warned of a \"storm surge\", but many residents of Tacloban did not know what this meant. The surge was more than five metres high in places, and some people drowned in the buildings that were being used as shelters. More than 6,000 people died. The science was good, but education and the choice of shelters were not.\nWealth does not guarantee success. When Hurricane Katrina struck New Orleans in August 2005, the levees failed in many places and about 80% of the city was flooded. Many people had no car or could not afford to leave. More than 1,000 people died, and older and poorer residents were affected most. Hard engineering had given a false sense of security, because people had been encouraged to live below sea level.\nThe city later received new flood walls, gates and pumps at a cost of over 14 billion dollars. When Hurricane Ida arrived in 2021, the main defences held. This shows that engineering can protect property as well as lives if it is well designed and maintained. Very few countries could pay for it. Even in the United States, areas outside the walls were badly damaged, and the electricity supply failed across the city.\nNatural protection is cheaper. Mangroves in the Sundarbans reduce the height and energy of waves before they reach farmland. They cannot stop a large surge alone, but they are a sustainable addition to shelters and embankments.\nOverall, measures are now quite effective in saving lives, provided that warnings reach people whom they can persuade and that there is somewhere safe to go. Bangladesh shows that this can be done with little money. They are much less effective in protecting homes and crops, which cannot be moved. Property is protected well only where governments can afford large defences, and even these can fail. The best results come from a combination of forecasting, education and strong shelters, with engineering for the largest cities."
+  }
+ ]
+}

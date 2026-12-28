@@ -1,0 +1,414 @@
+{
+ "subject": "ccea-geography",
+ "unit": "A2 2",
+ "kind": "mock",
+ "marks": 70,
+ "minutes": 90,
+ "plan": {
+  "title": "Processes and issues in human geography: practice paper",
+  "instructions": [
+   "Answer both questions.",
+   "Question one is about planning for sustainable settlements and question two is about tourism.",
+   "The data in the tables are illustrative.",
+   "Quality of written communication is assessed in question one (c) and question two (c)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 8,
+      "topic": "Urban planning and design",
+      "commandWord": "Explain",
+      "focus": "How urban design can make a settlement more sustainable"
+     },
+     {
+      "label": "(b)",
+      "marks": 9,
+      "topic": "Traffic and transport",
+      "commandWord": "Using",
+      "focus": "Reasons for contrasting patterns of travel in two cities"
+     },
+     {
+      "label": "(c)",
+      "marks": 18,
+      "topic": "Traffic and transport",
+      "commandWord": "Evaluate",
+      "focus": "Success of traffic management strategies in cities"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 8,
+      "topic": "Changing nature of tourism",
+      "commandWord": "Explain",
+      "focus": "Stages in the life of a resort"
+     },
+     {
+      "label": "(b)",
+      "marks": 9,
+      "topic": "Ecotourism",
+      "commandWord": "Using",
+      "focus": "Whether data support a claim to be ecotourism"
+     },
+     {
+      "label": "(c)",
+      "marks": 18,
+      "topic": "Managing mass tourism",
+      "commandWord": "Evaluate",
+      "focus": "Success in managing the effects of mass tourism in a studied place"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "The table gives information about two invented cities. Each has a population of about 900,000.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain how the design of a new urban area can make it more sustainable.",
+     "marks": 8,
+     "answerLines": 16
+    },
+    {
+     "label": "(b)",
+     "text": "Using the table, compare how people travel in the two cities and explain the differences.",
+     "marks": 9,
+     "answerLines": 18
+    },
+    {
+     "label": "(c)",
+     "text": "With reference to one or more cities that you have studied, evaluate the success of strategies to manage traffic.",
+     "marks": 18,
+     "answerLines": 36
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 8,
+     "guidance": [
+      "Sustainability: environmental, social and economic.",
+      "Density and mixed land use: homes, shops, schools and work close together; fewer car journeys.",
+      "Public transport planned before homes are occupied; cycle routes.",
+      "Energy: insulation, passive solar design, district heating, solar panels.",
+      "Water and waste: permeable surfaces, green roofs, recycling.",
+      "Green space, health and biodiversity.",
+      "Social mix: affordable homes, community buildings, involvement of residents.",
+      "Brownfield land.",
+      "Named example with accurate detail is needed for the top level."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "6–8",
+       "descriptor": "Detailed and accurate answer. Processes or data are explained in a clear sequence with precise terms, and the whole question is addressed."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–5",
+       "descriptor": "Sound knowledge with some explanation, but parts are undeveloped or the use of data is limited."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic points that describe and do not explain. Few geographical terms."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 9,
+     "guidance": [
+      "Westmere: 71% by car, 14% by public transport, 15% walk or cycle. Hollingen: 28%, 37% and 35%.",
+      "Density: 1,900 and 6,400 people per km²; low density makes public transport costly and distances long.",
+      "Length of tram and metro line: 9 km and 118 km.",
+      "Parking: £4 and £31 a day.",
+      "Cycle lanes: 42 km and 410 km.",
+      "Links: density supports public transport; price and quality work together.",
+      "Carbon from transport for each person: 2.6 and 0.9 tonnes.",
+      "Caution: income, relief, climate and history are not shown.",
+      "An answer that only compares or only explains cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Detailed and accurate answer. Processes or data are explained in a clear sequence with precise terms, and the whole question is addressed."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Sound knowledge with some explanation, but parts are undeveloped or the use of data is limited."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic points that describe and do not explain. Few geographical terms."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 18,
+     "guidance": [
+      "One or more named cities with dates, methods and data.",
+      "Strategies: congestion charge, low emission zones, public transport, bus rapid transit, cycling, park and ride, new roads, parking controls, planning.",
+      "Criteria: congestion, air quality, cost, fairness, access, business, public support.",
+      "Short-term and long-term results.",
+      "Reasons for success or failure; whether methods are combined.",
+      "Judgement across the criteria.",
+      "An answer with no named city cannot go beyond Level 1. An answer that only describes strategies cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "13–18",
+       "descriptor": "Wide-ranging answer with accurate, located case study detail. Success and failure are weighed against clear criteria and the judgement follows from the evidence."
+      },
+      {
+       "level": "Level 2",
+       "marks": "7–12",
+       "descriptor": "Relevant case study detail with some evaluation, but the answer is uneven or the judgement is only partly supported."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–6",
+       "descriptor": "General description that could apply to many places, with little detail and little or no evaluation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A sustainable urban area meets the needs of its residents without damaging the environment or leaving problems for people in the future. Design can help from the beginning. Vauban, a district of Freiburg in Germany, was built from the 1990s on the site of an old army barracks, so no farmland was lost.\nLand use is mixed. Shops, schools and workplaces are within walking distance of homes, which are mostly in blocks of four or five floors. This density gives enough passengers to support a tram service, and the tram line was extended to the district in 2006. Many streets have no parking spaces. People who own a car must buy a space in a garage at the edge of the district, so the real cost of a car is clear, and many families choose not to have one.\nBuildings were designed to use little energy. They have thick insulation, and many face south to gain heat from the sun. A local plant that burns wood chips supplies heat and electricity. Rainwater soaks into the ground through open channels and green spaces, which reduces the risk of flooding.\nDesign can also affect social life. Quiet streets give children a safe place to play. Groups of residents planned some of the housing themselves, so they were more likely to look after it. An area is less sustainable if only wealthy people can afford to live there, so a share of homes with lower rents is important.\n(b) Most people in Westmere travel by car. Cars account for 71% of journeys, compared with only 28% in Hollingen. In Hollingen, journeys are shared more evenly, with 37% by public transport and 35% on foot or by bicycle. In Westmere, these figures are 14% and 15%.\nDensity helps to explain this. Westmere has 1,900 people in each square kilometre, which suggests a city of spread-out suburbs. Homes are far from shops and work, so many journeys are too long to walk. There are also too few passengers near each stop to pay for a frequent bus or tram. Hollingen has 6,400 people in each square kilometre, more than three times as many. Journeys are shorter, and a tram can fill quickly.\nInvestment has strengthened the difference. Hollingen has 118 km of tram and metro line, compared with 9 km in Westmere, and almost ten times the length of cycle lane. People can leave a car at home only if there is a good alternative.\nPrice matters as well. A day's parking in the centre costs £31 in Hollingen but only £4 in Westmere, so driving is cheap as well as convenient there. The result can be seen in carbon emissions from transport, which are 2.6 tonnes a person in Westmere and 0.9 tonnes in Hollingen.\nThe table does not show everything. A hilly city would have fewer cyclists, and incomes may also be different. It does suggest that density, supply and price work together, so changing only one of them would have a limited effect.\n(c) Traffic management can be judged by several standards. It should reduce congestion, but it should also improve air quality, be fair to people with low incomes and continue to work over time. London and Freiburg have used very different approaches, and comparing them shows which standards are hardest to meet.\nIn February 2003, London introduced a charge of £5 a day for driving into the central area on weekdays. Cameras read the number plates of vehicles. The first results were impressive. The number of vehicles entering the zone fell by about 18%, and delays fell by about 30%. By law, the income had to be spent on transport, and much of it paid for more frequent buses. Bus use rose, which gave former drivers a realistic alternative.\nThe success did not last in the same form. By 2008, delays were almost as long as they had been before the charge, although there were still fewer vehicles. Part of the reason was that road space had been given to buses, cyclists and pedestrians, and that water and gas companies were digging up many streets. Later, the number of private hire vehicles increased, and at first they did not have to pay. The charge has since been raised several times. Without it, congestion would probably have been worse, but this is hard to prove, and drivers who pay to sit in a queue are not easily persuaded.\nAir quality became a more important aim. The Ultra Low Emission Zone, which began in 2019 in the centre, charges older and more polluting vehicles. It was extended in 2021 and then to all London boroughs in August 2023. Levels of nitrogen dioxide at roadsides have fallen considerably, and most vehicles now meet the standard. In this respect, the strategy has been very successful. It was also very unpopular in some outer boroughs. People there have fewer trains and buses, and those who could not afford a newer car felt that they were being punished. Payments were offered to help people replace old vehicles, but some thought that these were too small or came too late. The policy was good for public health, but its costs were not shared equally.\nFreiburg, a city of about 230,000 people in south-west Germany, began much earlier and moved more slowly. In the 1970s, it decided to keep and extend its trams when many other cities were removing them. The old centre was closed to most cars, a network of more than 400 km of cycle routes was developed, and a cheap travel card for the whole region was introduced. New districts such as Vauban were built along tram lines. The share of journeys made by car fell from 38% in 1982 to 21% in 2016, while the share made by bicycle more than doubled.\nThis is a more lasting success than London's, and it caused less anger, because good alternatives were in place before driving was made difficult. It is not easy to copy. Freiburg is small and compact, and it has a large number of students. It has taken forty years and steady political support. A city with severe congestion today may not be able to wait so long. Many people also still drive into Freiburg from villages around it, so the problem has not disappeared.\nThe comparison suggests that a charge can change behaviour quickly but that its effect becomes weaker if nothing else is done. Investment in public transport and planning works slowly, but it changes where people live and how they expect to travel. Building more roads, which neither city has relied on in recent years, usually attracts more traffic.\nOverall, the strategies have been successful in part. London has achieved cleaner air and has raised money for buses, but it has not solved congestion, and its policies have been felt as unfair by some residents. Freiburg has been more successful on almost every standard, because its measures were combined and introduced over a long period. The most effective approach would be to provide good public transport first and then to charge drivers for the space and pollution that their journeys cause.",
+   "tables": [
+    {
+     "caption": "Travel in two cities",
+     "columns": [
+      "",
+      "Westmere",
+      "Hollingen"
+     ],
+     "rows": [
+      [
+       "Journeys by car (%)",
+       "71",
+       "28"
+      ],
+      [
+       "Journeys by public transport (%)",
+       "14",
+       "37"
+      ],
+      [
+       "Journeys on foot or by bicycle (%)",
+       "15",
+       "35"
+      ],
+      [
+       "Population density (per km²)",
+       "1,900",
+       "6,400"
+      ],
+      [
+       "Tram and metro line (km)",
+       "9",
+       "118"
+      ],
+      [
+       "Cycle lanes (km)",
+       "42",
+       "410"
+      ],
+      [
+       "Parking in the centre for one day (£)",
+       "4",
+       "31"
+      ],
+      [
+       "Carbon dioxide from transport (tonnes per person per year)",
+       "2.6",
+       "0.9"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "Laguna Verde is an invented coastal area in a less developed country. A tourism project began there in 2003. Its website describes it as ecotourism.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain how and why a tourist resort may change over time.",
+     "marks": 8,
+     "answerLines": 16
+    },
+    {
+     "label": "(b)",
+     "text": "Using the table, assess whether the Laguna Verde project can be described as successful ecotourism.",
+     "marks": 9,
+     "answerLines": 18
+    },
+    {
+     "label": "(c)",
+     "text": "With reference to a place that you have studied, evaluate how successfully the effects of mass tourism have been managed.",
+     "marks": 18,
+     "answerLines": 36
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 8,
+     "guidance": [
+      "Butler model: exploration, involvement, development, consolidation, stagnation, then decline or rejuvenation.",
+      "Causes: transport, paid holidays, income, package tours, media, fashion, competition, carrying capacity.",
+      "Changes in type of visitor, ownership, environment and local attitudes.",
+      "Located example, such as Blackpool, Benidorm or a resort in Northern Ireland.",
+      "Limits of the model.",
+      "An answer with no example cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "6–8",
+       "descriptor": "Detailed and accurate answer. Processes or data are explained in a clear sequence with precise terms, and the whole question is addressed."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–5",
+       "descriptor": "Sound knowledge with some explanation, but parts are undeveloped or the use of data is limited."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic points that describe and do not explain. Few geographical terms."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 9,
+     "guidance": [
+      "Ecotourism: small scale, protects the environment, benefits local people and educates visitors.",
+      "Evidence for: forest cleared fell from 340 to 60 hectares a year; turtle nests rose from 410 to 890; school attendance 61% to 88%.",
+      "Evidence against: visitors rose from 1,200 to 19,500, over 16 times; share of income kept locally fell from 74% to 38%; litter collected rose from 2 to 31 tonnes; foreign-owned lodges from 0 to 7.",
+      "Local jobs rose from 35 to 420, but pay and type of work are not shown.",
+      "Links: growth in scale explains the loss of local control.",
+      "Judgement: partly successful; it began as ecotourism and is moving towards mass tourism.",
+      "An answer on only one side cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Detailed and accurate answer. Processes or data are explained in a clear sequence with precise terms, and the whole question is addressed."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Sound knowledge with some explanation, but parts are undeveloped or the use of data is limited."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic points that describe and do not explain. Few geographical terms."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 18,
+     "guidance": [
+      "A named place with accurate detail on growth, effects and management.",
+      "Effects: economic, social and environmental, positive and negative.",
+      "Strategies: planning laws, demolition, limits on beds, taxes, protected areas, improvement of quality, seasonal spread, rules on behaviour.",
+      "Success and failure against clear criteria: environment, income, residents, visitors.",
+      "Reasons: conflict between groups, changes of government, dependence on tourism, outside pressures such as cheap flights and online letting.",
+      "Judgement, with short term and long term.",
+      "An answer with no case study cannot go beyond Level 1. An answer that only describes effects or strategies cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "13–18",
+       "descriptor": "Wide-ranging answer with accurate, located case study detail. Success and failure are weighed against clear criteria and the judgement follows from the evidence."
+      },
+      {
+       "level": "Level 2",
+       "marks": "7–12",
+       "descriptor": "Relevant case study detail with some evaluation, but the answer is uneven or the judgement is only partly supported."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–6",
+       "descriptor": "General description that could apply to many places, with little detail and little or no evaluation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Butler suggested that a resort passes through a number of stages. At first, a few visitors discover a place that has almost no facilities. Local people then begin to offer rooms and food. If this is successful, larger companies invest and visitor numbers rise quickly. In time, growth slows, the resort loses its appeal, and it either declines or finds a new way to attract people.\nBenidorm in Spain has followed much of this path. In the early 1950s, it was a small town that depended partly on fishing. A plan of 1956 allowed tall hotels to be built close to the beaches. Alicante airport opened in 1967, and jet aircraft and package holidays made it possible for families from northern Europe to travel there cheaply. Hotels replaced farmland, and tourism became the main source of work.\nBy the end of the 1980s, the resort had problems. Some hotels were old, beaches were crowded, and newer destinations such as Turkey offered better value. The town responded by improving its seafront and hotels and by opening theme parks near by. It also attracted older visitors in winter. This kept many hotels open all year, so the resort avoided the decline that the model predicts.\nThe model is useful, but not every place passes through every stage. A resort such as Cancún in Mexico was planned by the government and built quickly, so it had almost no period of exploration.\n(b) Ecotourism should protect the environment, benefit local people and remain small enough not to damage the place that visitors come to see. Laguna Verde meets some of these standards. The area of forest that is cleared each year fell from 340 to 60 hectares, probably because people now earn money from keeping the forest and not from cutting it down. The number of turtle nests more than doubled, from 410 to 890. There are 420 local jobs, compared with 35, and school attendance rose from 61% to 88%, so families seem to be better off.\nOther data are less encouraging. Visitor numbers rose from 1,200 to 19,500, which is more than 16 times as many. The amount of litter collected rose from 2 to 31 tonnes. If growth continues at this rate, visitors may begin to disturb the turtles and wear away the paths.\nThe share of income that stays in the area fell from 74% to 38%. This is linked to ownership. There were no foreign-owned lodges in 2005, but there were seven in 2020. Their profits leave the country, so local people receive a smaller share of a larger total. The table does not tell us how well the 420 jobs are paid, or whether they last for the whole year.\nI would say that the project has been successful as conservation but only partly successful as ecotourism. It began on a small scale and under local control. It is now becoming more like mass tourism in a natural setting. A limit on visitor numbers and a rule on local ownership would be needed to protect what it has achieved.\n(c) Mallorca, the largest of the Balearic Islands, was one of the first places in Europe to be changed by mass tourism. Growth began in the 1950s and became very rapid when package holidays used cheap charter flights in the 1960s and 1970s. Tourism brought work to an island that many people had been forced to leave. It also brought long rows of hotels on the coast, pressure on water, pollution, noise and an economy that depended on a short summer season.\nCalvià, a municipality in the south-west that includes Magaluf and Palma Nova, shows how these effects were first managed. By the end of the 1980s, the number of visitors was falling, because the resorts were seen as cheap, crowded and ugly. In the 1990s, the council drew up a plan based on Local Agenda 21. A number of old hotels were bought and demolished, and some of the land became open space. Building on a large area of land was prevented. Trees were planted, a long path for walkers and cyclists was built, and sewage treatment and recycling were improved.\nThis was a real success in some respects. The appearance of the coast improved, visitor numbers recovered, and the plan was praised in other countries as an example of sustainable management. It also involved local people in decisions. However, the hotels that were removed held only a small share of the total number of beds. The plan improved quality but did not change the basic character of the resorts. Magaluf continued to be known for heavy drinking by young visitors. In 2020, the regional government introduced a law for certain streets there and near Palma. It banned happy hours, organised pub crawls and party boats, and fines can be high. Problems have continued, so it has been only partly successful.\nThe island as a whole has tried to make tourists pay for the damage that they cause. A tax on overnight stays was introduced in 2002, but hotel owners opposed it strongly, and a new government abolished it in the following year. A similar tax returned in 2016. The money has been used for water, conservation and cultural projects. It is a useful source of income and is fair in principle, but a few euros a night have not reduced the number of visitors. This shows how far management depends on politics. A policy that changes with each election cannot have a lasting effect.\nThe environment has been protected in some places. The Tramuntana mountains in the north-west have been a World Heritage Site since 2011, and building is strictly controlled there. Even so, narrow mountain roads are full of hire cars and cyclists in summer. Water remains a serious problem. Demand is highest in July and August, when rainfall is lowest, and the island depends partly on plants that remove salt from sea water. These use a great deal of energy.\nThe greatest failure is probably social. Online letting has allowed ordinary flats to be rented to tourists, often at a higher price than local people can pay. The government has limited the number of tourist beds and has banned the letting of flats in Palma, but illegal letting continues. Many workers in hotels and hospitals cannot find a home that they can afford. The Balearic Islands received nearly 18 million visitors in 2023, about fifteen times their population. In 2024, thousands of residents marched in Palma to demand limits. Most of them did not want tourism to end, since a large share of the island's income depends on it. They wanted it to serve the people who live there.\nThe view of success therefore depends on the date and on the group. For visitors and hotel owners in the 1990s, management in Calvià rescued a resort that was in decline. For the environment, there have been useful gains in particular places. For residents today, the total number of visitors is the problem, and no policy has yet reduced it.\nOverall, I think that the effects of mass tourism in Mallorca have been managed with moderate success at a local scale but with little success for the island as a whole. Most measures have tried to improve tourism, not to limit it, and better resorts have attracted even more people. Management will be more successful only if governments agree on a maximum number of beds and visitors and keep to it for longer than one term of office.",
+   "tables": [
+    {
+     "caption": "Changes at Laguna Verde",
+     "columns": [
+      "",
+      "2005",
+      "2020"
+     ],
+     "rows": [
+      [
+       "Visitors per year",
+       "1,200",
+       "19,500"
+      ],
+      [
+       "Local people employed",
+       "35",
+       "420"
+      ],
+      [
+       "Income from tourism that stays in the area (%)",
+       "74",
+       "38"
+      ],
+      [
+       "Foreign-owned lodges",
+       "0",
+       "7"
+      ],
+      [
+       "Forest cleared per year (hectares)",
+       "340",
+       "60"
+      ],
+      [
+       "Turtle nests counted",
+       "410",
+       "890"
+      ],
+      [
+       "Litter collected per year (tonnes)",
+       "2",
+       "31"
+      ],
+      [
+       "Children who attend school (%)",
+       "61",
+       "88"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
