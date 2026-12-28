@@ -128,6 +128,15 @@ import furtherMathsGcseUnit4Mock from "./further-maths-gcse-unit4-mock.json";
 import mathsGcseM1Mock from "./maths-gcse-m1-mock.json";
 import mathsGcseM5p1fMock from "./maths-gcse-m5p1f-mock.json";
 import mathsGcseM5p2fMock from "./maths-gcse-m5p2f-mock.json";
+import mathsGcseM2Mock from "./maths-gcse-m2-mock.json";
+import mathsGcseM3Mock from "./maths-gcse-m3-mock.json";
+import mathsGcseM4Mock from "./maths-gcse-m4-mock.json";
+import mathsGcseM6p1fMock from "./maths-gcse-m6p1f-mock.json";
+import mathsGcseM6p2fMock from "./maths-gcse-m6p2f-mock.json";
+import mathsGcseM7p1hMock from "./maths-gcse-m7p1h-mock.json";
+import mathsGcseM7p2hMock from "./maths-gcse-m7p2h-mock.json";
+import mathsGcseM8p1hMock from "./maths-gcse-m8p1h-mock.json";
+import mathsGcseM8p2hMock from "./maths-gcse-m8p2h-mock.json";
 import biologyGcseB from "./version-b/biology-gcse.json";
 import businessA2B from "./version-b/business-a2.json";
 import businessA22B from "./version-b/business-a22.json";
@@ -294,6 +303,15 @@ export const SAMPLES = [
   mathsGcseM1Mock,
   mathsGcseM5p1fMock,
   mathsGcseM5p2fMock,
+  mathsGcseM2Mock,
+  mathsGcseM3Mock,
+  mathsGcseM4Mock,
+  mathsGcseM6p1fMock,
+  mathsGcseM6p2fMock,
+  mathsGcseM7p1hMock,
+  mathsGcseM7p2hMock,
+  mathsGcseM8p1hMock,
+  mathsGcseM8p2hMock,
 ] as unknown as Sample[];
 
 export function samplesFor(subject: string, unit: string) {

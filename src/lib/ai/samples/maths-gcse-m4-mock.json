@@ -1,0 +1,1584 @@
+{
+ "subject": "ccea-gcse-mathematics",
+ "unit": "M4 Higher",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 120,
+ "plan": {
+  "title": "Mathematics, Unit M4: practice paper",
+  "instructions": [
+   "Answer all fifteen questions.",
+   "You may use a calculator.",
+   "Show your working. Marks may be given for a correct method even if the answer is wrong."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Percentages, trigonometry and data",
+      "commandWord": "Find",
+      "focus": "Overall percentage profit"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Bounds and harder quadratics",
+      "commandWord": "Factorise",
+      "focus": "Factorising a harder quadratic"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Bounds and harder quadratics",
+      "commandWord": "Solve",
+      "focus": "Solving a harder quadratic by factorising"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Circle theorems",
+      "commandWord": "Find",
+      "focus": "Cyclic quadrilateral"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Straight line graphs",
+      "commandWord": "Find",
+      "focus": "Equation of a line through two points"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Perpendicular lines",
+      "commandWord": "Find",
+      "focus": "Perpendicular bisector"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Algebraic fractions",
+      "commandWord": "Express",
+      "focus": "Adding fractions with algebraic denominators"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Algebraic fractions",
+      "commandWord": "Simplify",
+      "focus": "Simplifying a fraction with two quadratics"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Histograms and stratified sampling",
+      "commandWord": "Find",
+      "focus": "Frequency density"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Histograms and stratified sampling",
+      "commandWord": "Which",
+      "focus": "Lowest bar in a histogram"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Histograms and stratified sampling",
+      "commandWord": "Estimate",
+      "focus": "Median from unequal classes"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Bounds and harder quadratics",
+      "commandWord": "Solve",
+      "focus": "Quadratic formula"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Bounds and harder quadratics",
+      "commandWord": "Explain",
+      "focus": "Quadratic with no solutions"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Bounds and harder quadratics",
+      "commandWord": "How",
+      "focus": "Number of solutions"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Bounds and harder quadratics",
+      "commandWord": "Find",
+      "focus": "Quadratic from a right-angled triangle"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Histograms and stratified sampling",
+      "commandWord": "Work",
+      "focus": "Total number of members"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Histograms and stratified sampling",
+      "commandWord": "Work",
+      "focus": "Stratified sample"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Sampling",
+      "commandWord": "Explain",
+      "focus": "Comparison of sampling methods"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Bounds and harder quadratics",
+      "commandWord": "Find",
+      "focus": "Upper bound of a density"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Bounds and harder quadratics",
+      "commandWord": "Is",
+      "focus": "Decision that depends on bounds"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Complex solids",
+      "commandWord": "Find",
+      "focus": "Volume of a combined solid"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Complex solids",
+      "commandWord": "Find",
+      "focus": "Surface area of a combined solid"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Complex solids",
+      "commandWord": "Find",
+      "focus": "Equal volumes"
+     }
+    ]
+   },
+   {
+    "number": 11,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Trigonometry",
+      "commandWord": "Find",
+      "focus": "Angle in the second of two triangles"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Trigonometry",
+      "commandWord": "Find",
+      "focus": "Area of a right-angled triangle"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Trigonometry",
+      "commandWord": "Find",
+      "focus": "Perimeter of a quadrilateral"
+     }
+    ]
+   },
+   {
+    "number": 12,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Circle theorems",
+      "commandWord": "Write",
+      "focus": "Angle in a semicircle"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Circle theorems",
+      "commandWord": "Find",
+      "focus": "Third angle of a triangle"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Circle theorems",
+      "commandWord": "Find",
+      "focus": "Tangent and a right-angled triangle"
+     }
+    ]
+   },
+   {
+    "number": 13,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Algebraic fractions",
+      "commandWord": "Solve",
+      "focus": "Equation with an algebraic denominator"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Algebraic fractions",
+      "commandWord": "Find",
+      "focus": "Equation from a speed problem"
+     }
+    ]
+   },
+   {
+    "number": 14,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Quartiles, cumulative frequency and box plots",
+      "commandWord": "Compare",
+      "focus": "Comparison of two box plots"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Quartiles, cumulative frequency and box plots",
+      "commandWord": "Estimate",
+      "focus": "Numbers from quartiles"
+     }
+    ]
+   },
+   {
+    "number": 15,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Percentages, trigonometry and data",
+      "commandWord": "Find",
+      "focus": "Cost of a ramp"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A shop buys 40 jackets for £35 each. It sells 3/4 of them at a profit of 60%. It sells the rest at a loss of 10%. Find the overall percentage profit.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Total cost = £1,400 [1]",
+      "30 jackets at £56 [1]",
+      "10 jackets at £31.50 [1]",
+      "1,680 + 315 = £1,995 [1]",
+      "595 ÷ 1,400 × 100 [1]",
+      "42.5% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(30*56+10*31.5-1400)/1400*100",
+       "right": "42.5",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Total cost = 40 × £35 = £1,400\n30 jackets are sold at £35 × 1.6 = £56, which gives £1,680.\n10 jackets are sold at £35 × 0.9 = £31.50, which gives £315.\nProfit = £1,995 − £1,400 = £595\n595 ÷ 1,400 × 100 = 42.5%"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Factorise 2x² + 7x + 3.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Solve 2x² + 7x − 15 = 0.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "(2x + 1)(x + 3) [2]",
+      "Give one mark for (2x + 3)(x + 1)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*x^2+7*x+3",
+       "right": "(2*x+1)*(x+3)",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "(2x − 3)(x + 5) = 0 [2]",
+      "x = 1.5 or x = −5 [1]",
+      "Give one mark for factors with one wrong sign."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*x^2+7*x-15",
+       "right": "(2*x-3)*(x+5)",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) (2x + 1)(x + 3)\n(b) (2x − 3)(x + 5) = 0, so x = 1.5 or x = −5."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A, B, C and D are four points in order around a circle. In the quadrilateral ABCD, angle DAB = 82° and angle ABC = 97°. Find the sizes of angles BCD and CDA. Give a reason.",
+     "marks": 3,
+     "answerLines": 5
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Angle BCD = 98° [1]",
+      "Angle CDA = 83° [1]",
+      "Opposite angles of a cyclic quadrilateral add up to 180° [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "180-82",
+       "right": "98",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "180-97",
+       "right": "83",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Opposite angles of a cyclic quadrilateral add up to 180°.\nAngle BCD = 180° − 82° = 98°\nAngle CDA = 180° − 97° = 83°"
+  },
+  {
+   "stem": "A is the point (1, 5), and B is the point (7, 2).",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the equation of the line AB.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Find the equation of the perpendicular bisector of AB.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Gradient = (2 − 5)/(7 − 1) = −1/2 [1]",
+      "5 = −1/2 + c [1]",
+      "y = −(1/2)x + 5.5 [1]",
+      "Accept x + 2y = 11."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "-7/2+5.5",
+       "right": "2",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "-1/2+5.5",
+       "right": "5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Midpoint (4, 3.5) [1]",
+      "Gradient 2 [1]",
+      "y = 2x − 4.5 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*4-4.5",
+       "right": "3.5",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "-1/2*2",
+       "right": "-1",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Gradient = (2 − 5)/(7 − 1) = −1/2\n5 = −1/2 × 1 + c, so c = 5.5.\ny = −(1/2)x + 5.5\n(b) The midpoint of AB is (4, 3.5). The gradient of the perpendicular line is 2.\n3.5 = 2 × 4 + c, so c = −4.5 and y = 2x − 4.5."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Express 3/(x + 1) + 2/(x − 2) as a single fraction in its simplest form.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Simplify fully (x² − x − 12)/(x² − 16).",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Common denominator (x + 1)(x − 2) [1]",
+      "3(x − 2) + 2(x + 1) [1]",
+      "(5x − 4)/((x + 1)(x − 2)) [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3/(x+1)+2/(x-2)",
+       "right": "(5*x-4)/((x+1)*(x-2))",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "(x − 4)(x + 3) [1]",
+      "(x − 4)(x + 4) [1]",
+      "(x + 3)/(x + 4) [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "x^2-x-12",
+       "right": "(x-4)*(x+3)",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "x^2-16",
+       "right": "(x-4)*(x+4)",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) (3(x − 2) + 2(x + 1))/((x + 1)(x − 2)) = (5x − 4)/((x + 1)(x − 2))\n(b) ((x − 4)(x + 3))/((x − 4)(x + 4)) = (x + 3)/(x + 4)"
+  },
+  {
+   "stem": "The table shows the times that a mechanic took for 75 repairs.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the frequency density for the class 10 < t ≤ 15.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Which class would have the lowest bar in a histogram?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Estimate the median time.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "4 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "20/5",
+       "right": "4",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "25 < t ≤ 45 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "10/20",
+       "right": "0.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Half of 75 = 37.5 [1]",
+      "35 repairs are in the first two classes, so the median is in 15 < t ≤ 25 [1]",
+      "15 + 2.5/30 × 10 [1]",
+      "15.8 minutes [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "15+2.5/30*10",
+       "right": "15.8",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 20 ÷ 5 = 4\n(b) 25 < t ≤ 45, because its frequency density is only 0.5.\n(c) There are 75 repairs, so the median is at 37.5.\nThe first two classes contain 35, so the median is 2.5 into the third class of 30.\n15 + 2.5/30 × 10 = 15.8 minutes",
+   "tables": [
+    {
+     "caption": "Repair times",
+     "columns": [
+      "Time, t (minutes)",
+      "Number of repairs"
+     ],
+     "rows": [
+      [
+       "0 < t ≤ 10",
+       "15"
+      ],
+      [
+       "10 < t ≤ 15",
+       "20"
+      ],
+      [
+       "15 < t ≤ 25",
+       "30"
+      ],
+      [
+       "25 < t ≤ 45",
+       "10"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Solve 2x² − 6x + 1 = 0. Give your answers to two decimal places.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why the equation x² + 2x + 5 = 0 has no solutions.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "How many solutions does a quadratic equation have if the number under the square root in the formula is 0?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "The two shorter sides of a right-angled triangle are x cm and (x + 2) cm long. The longest side is 9 cm. Find the value of x, to two decimal places.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "(6 ± √(36 − 8))/4 [1]",
+      "x = 2.82 [1]",
+      "x = 0.18 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(6+sqrt(28))/4",
+       "right": "2.82",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "(6-sqrt(28))/4",
+       "right": "0.18",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "2² − 4 × 1 × 5 = −16 [1]",
+      "A negative number has no real square root [1]",
+      "Accept: (x + 1)² = −4 is impossible."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2^2-4*1*5",
+       "right": "-16",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "One [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "x² + (x + 2)² = 81 [1]",
+      "2x² + 4x − 77 = 0 [1]",
+      "x = 5.28, and rejects the negative answer [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(-4+sqrt(632))/4",
+       "right": "5.28",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) x = (6 ± √28)/4\nx = 2.82 or x = 0.18\n(b) In the formula, the number under the square root is 2² − 4 × 1 × 5 = −16. A negative number has no real square root, so there are no solutions.\n(c) One\n(d) x² + (x + 2)² = 81\n2x² + 4x − 77 = 0\nx = (−4 + √632)/4 = 5.28\nThe other answer is negative, so it is not a length."
+  },
+  {
+   "stem": "A sports club asks its members about new facilities. The table shows its members.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Work out the total number of members.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "The club takes a stratified sample of 50 members by age. Work out the number of members to be chosen from each group.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why a stratified sample may be better than a simple random sample in this survey.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "300 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "84+156+60",
+       "right": "300",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "50/300, or 1/6 [1]",
+      "Any two correct [1]",
+      "14, 26 and 10 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "84/6",
+       "right": "14",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "156/6",
+       "right": "26",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "60/6",
+       "right": "10",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "A simple random sample might include too few, or no, members of one group [1]",
+      "People of different ages may have different opinions, so each group should have its fair share [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 84 + 156 + 60 = 300\n(b) 50/300 = 1/6 of each group is chosen.\n84 ÷ 6 = 14, 156 ÷ 6 = 26 and 60 ÷ 6 = 10\n(c) People of different ages may want different things from the club. A simple random sample could by chance include very few members over 60. A stratified sample makes sure that each age group has its fair share.",
+   "tables": [
+    {
+     "caption": "Members of the club",
+     "columns": [
+      "Age group",
+      "Number of members"
+     ],
+     "rows": [
+      [
+       "Under 18",
+       "84"
+      ],
+      [
+       "18 to 60",
+       "156"
+      ],
+      [
+       "Over 60",
+       "60"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A metal block has a mass of 56 g, to the nearest gram, and a volume of 7.1 cm³, to one decimal place. Find the upper bound of its density.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "A car has 50 litres of fuel, to the nearest litre. It uses 6.2 litres for every 100 km, to one decimal place. Is Rory certain to be able to drive 800 km without stopping for fuel? Show how you decide.",
+     "marks": 4,
+     "answerLines": 7
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "56.5 [1]",
+      "7.05 [1]",
+      "56.5 ÷ 7.05 = 8.01 g/cm³ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "56.5/7.05",
+       "right": "8.01",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Lower bound of the fuel = 49.5 litres [1]",
+      "Upper bound of the rate = 6.25 litres [1]",
+      "49.5 ÷ 6.25 × 100 = 792 km [1]",
+      "No, because 792 < 800 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "49.5/6.25*100",
+       "right": "792",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 56.5 ÷ 7.05 = 8.01 g/cm³\n(b) The shortest possible distance uses the least fuel and the highest rate.\n49.5 ÷ 6.25 × 100 = 792 km\nThis is less than 800 km, so Rory cannot be certain."
+  },
+  {
+   "stem": "A solid is made from a cylinder with a hemisphere on top. Both have a radius of 4 cm, and the cylinder is 10 cm high.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the volume of the solid. The volume of a sphere is 4/3 × π × radius³.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Find the total surface area of the solid. The surface area of a sphere is 4 × π × radius².",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "The solid is melted and made into a cube. Find the length of each side of the cube.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Cylinder: π × 4² × 10 = 502.7 [1]",
+      "Hemisphere: 1/2 × 4/3 × π × 4³ [1]",
+      "134.0 [1]",
+      "637 cm³ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "pi*160+2/3*pi*64",
+       "right": "637",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Hemisphere: 2 × π × 4² = 100.5 [1]",
+      "Curved part of the cylinder: 2 × π × 4 × 10 = 251.3 [1]",
+      "Adds the base, 50.3, to obtain 402 cm² [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "128*pi",
+       "right": "402",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Side³ = 636.7 [1]",
+      "Takes the cube root [1]",
+      "8.60 cm [1]",
+      "Follow through the volume from part (a). Accept 8.6 cm."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(pi*160+2/3*pi*64)^(1/3)",
+       "right": "8.60",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Cylinder: π × 4² × 10 = 502.65 cm³\nHemisphere: 1/2 × 4/3 × π × 4³ = 134.04 cm³\nTotal = 637 cm³\n(b) Hemisphere: 2 × π × 4² = 100.53 cm²\nCurved part of the cylinder: 2 × π × 4 × 10 = 251.33 cm²\nBase: π × 4² = 50.27 cm²\nTotal = 402 cm²\n(c) Side = the cube root of 636.7 = 8.60 cm"
+  },
+  {
+   "stem": "The diagram shows a quadrilateral ABCD. Angle ABC and angle ACD are right angles.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the size of angle CAD.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Find the area of triangle ABC.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Find the perimeter of ABCD.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "cos 35° = 12/AC [1]",
+      "AC = 14.6 cm [1]",
+      "tan x = 7/14.65 [1]",
+      "25.5° [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "atand(7/(12/cosd(35)))",
+       "right": "25.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "BC = 12 × tan 35° = 8.40 cm [1]",
+      "50.4 cm² [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "0.5*12*12*tand(35)",
+       "right": "50.4",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "AD = √(14.65² + 7²) [1]",
+      "16.2 cm [1]",
+      "12 + 8.40 + 7 + 16.24 = 43.6 cm [1]",
+      "Follow through lengths from earlier parts."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "12+12*tand(35)+7+sqrt((12/cosd(35))^2+49)",
+       "right": "43.6",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) AC = 12 ÷ cos 35° = 14.65 cm\ntan x = 7/14.65, so angle CAD = 25.5°.\n(b) BC = 12 × tan 35° = 8.40 cm\nArea = 1/2 × 12 × 8.40 = 50.4 cm²\n(c) AD = √(14.65² + 7²) = 16.24 cm\nPerimeter = 12 + 8.40 + 7 + 16.24 = 43.6 cm",
+   "figures": {
+    "drawings": [
+     {
+      "title": "Quadrilateral ABCD",
+      "accurate": false,
+      "points": [
+       {
+        "name": "A",
+        "x": 0,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "B",
+        "x": 12,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "C",
+        "x": 12,
+        "y": 8.402490458516517,
+        "labelled": true
+       },
+       {
+        "name": "D",
+        "x": 7.984964945542678,
+        "y": 14.13655476853946,
+        "labelled": true
+       }
+      ],
+      "lines": [
+       {
+        "from": "A",
+        "to": "B",
+        "label": "12 cm",
+        "style": "solid"
+       },
+       {
+        "from": "B",
+        "to": "C",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "C",
+        "to": "D",
+        "label": "7 cm",
+        "style": "solid"
+       },
+       {
+        "from": "D",
+        "to": "A",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "A",
+        "to": "C",
+        "label": "",
+        "style": "solid"
+       }
+      ],
+      "circles": [],
+      "arcs": [],
+      "angles": [
+       {
+        "at": "A",
+        "from": "B",
+        "to": "C",
+        "label": "35°"
+       },
+       {
+        "at": "B",
+        "from": "C",
+        "to": "A",
+        "label": "90°"
+       },
+       {
+        "at": "C",
+        "from": "D",
+        "to": "A",
+        "label": "90°"
+       }
+      ],
+      "shaded": [],
+      "notes": []
+     }
+    ]
+   }
+  },
+  {
+   "stem": "In the diagram, AB is a diameter of a circle, and C is a point on the circle. The tangent at B meets the line AC, extended, at T. Angle ABC = 37°.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write down the size of angle ACB.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Find the size of angle BAC.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "The diameter AB is 10 cm long. Find the length of BT. Give a reason for each angle that you use.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "90° [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "53° [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "180-90-37",
+       "right": "53",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Angle ABT = 90° [1]",
+      "A tangent meets a radius, or diameter, at a right angle [1]",
+      "tan 53° = BT/10 [1]",
+      "13.3 cm [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "10*tand(53)",
+       "right": "13.3",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 90°, because the angle in a semicircle is a right angle.\n(b) 180° − 90° − 37° = 53°\n(c) Angle ABT = 90°, because a tangent is at right angles to the diameter at the point of contact.\ntan 53° = BT/10\nBT = 10 × tan 53° = 13.3 cm",
+   "figures": {
+    "drawings": [
+     {
+      "title": "Circle with diameter AB",
+      "accurate": false,
+      "points": [
+       {
+        "name": "A",
+        "x": -5,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "B",
+        "x": 5,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "O",
+        "x": 0,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "C",
+        "x": -1.378186779084995,
+        "y": 4.806308479691595,
+        "labelled": true
+       },
+       {
+        "name": "T",
+        "x": 5,
+        "y": 13.270448216204098,
+        "labelled": true
+       }
+      ],
+      "lines": [
+       {
+        "from": "A",
+        "to": "B",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "B",
+        "to": "C",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "A",
+        "to": "T",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "B",
+        "to": "T",
+        "label": "",
+        "style": "solid"
+       }
+      ],
+      "circles": [
+       {
+        "centre": "O",
+        "radius": 5
+       }
+      ],
+      "arcs": [],
+      "angles": [
+       {
+        "at": "B",
+        "from": "C",
+        "to": "A",
+        "label": "37°"
+       }
+      ],
+      "shaded": [],
+      "notes": []
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Solve 10/(x + 3) = x.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Orla cycles 60 km at an average speed of x km/h. Conor cycles the same distance at (x + 5) km/h, and takes 1 hour less. Form an equation and solve it to find Orla's average speed.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "10 = x(x + 3) [1]",
+      "x² + 3x − 10 = 0 [1]",
+      "(x + 5)(x − 2) = 0 [1]",
+      "x = 2 or x = −5 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "10/(2+3)",
+       "right": "2",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "10/(-5+3)",
+       "right": "-5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "60/x − 60/(x + 5) = 1 [1]",
+      "60(x + 5) − 60x = x(x + 5) [1]",
+      "x² + 5x − 300 = 0 [1]",
+      "(x + 20)(x − 15) = 0 [1]",
+      "15 km/h, and rejects −20 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "60/15-60/20",
+       "right": "1",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "x^2+5*x-300",
+       "right": "(x+20)*(x-15)",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 10 = x² + 3x, so x² + 3x − 10 = 0.\n(x + 5)(x − 2) = 0, so x = 2 or x = −5.\n(b) 60/x − 60/(x + 5) = 1\n60(x + 5) − 60x = x(x + 5)\nx² + 5x − 300 = 0\n(x + 20)(x − 15) = 0\nA speed cannot be negative, so Orla's average speed is 15 km/h."
+  },
+  {
+   "stem": "The table summarises the marks in a test at two schools.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Compare the marks in the two schools.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "120 pupils in Ashfield and 160 pupils in Birchwood took the test. Estimate how many pupils in Ashfield scored more than 53, and how many pupils in Birchwood scored between 35 and 50.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "The median is higher in Birchwood, 44 compared with 41 [1]",
+      "So its pupils did better on average [1]",
+      "Interquartile ranges: Ashfield 25 and Birchwood 15 [1]",
+      "Marks vary less in Birchwood [1]",
+      "Accept a correct comparison of the ranges, 73 and 58, in place of the interquartile ranges."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "53-28",
+       "right": "25",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "50-35",
+       "right": "15",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "53 is the upper quartile, so 1/4 of 120 [1]",
+      "30 pupils [1]",
+      "35 and 50 are the quartiles, so 1/2 of 160 [1]",
+      "80 pupils [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "120/4",
+       "right": "30",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "160/2",
+       "right": "80",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The median is 44 in Birchwood and 41 in Ashfield, so pupils in Birchwood did slightly better on average. The interquartile range is 53 − 28 = 25 in Ashfield and 50 − 35 = 15 in Birchwood, so the marks in Birchwood were more alike.\n(b) In Ashfield, 53 is the upper quartile. A quarter of the 120 pupils, which is 30, scored more.\nIn Birchwood, 35 and 50 are the lower and upper quartiles. Half of the 160 pupils, which is 80, scored between them.",
+   "tables": [
+    {
+     "caption": "Test marks",
+     "columns": [
+      "School",
+      "Lowest",
+      "Lower quartile",
+      "Median",
+      "Upper quartile",
+      "Highest"
+     ],
+     "rows": [
+      [
+       "Ashfield",
+       "12",
+       "28",
+       "41",
+       "53",
+       "85"
+      ],
+      [
+       "Birchwood",
+       "20",
+       "35",
+       "44",
+       "50",
+       "78"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A ramp must rise 0.45 m and make an angle of no more than 5° with the ground. Ramps cost £85 for each metre of sloping length, plus VAT at 20%. Find the lowest possible cost of the ramp.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "sin 5° = 0.45/length [1]",
+      "5.16 m [1]",
+      "5.163 × 85 × 1.2 [1]",
+      "£526.64 [1]",
+      "Accept answers from £526 to £527."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "0.45/sind(5)",
+       "right": "5.16",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Shortest length = 0.45 ÷ sin 5° = 5.163 m\n5.163 × £85 = £438.87\n£438.87 × 1.2 = £526.64"
+  }
+ ]
+}

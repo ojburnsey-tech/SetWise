@@ -1,0 +1,1062 @@
+{
+ "subject": "ccea-gcse-mathematics",
+ "unit": "M6 Paper 1 Foundation",
+ "kind": "mock",
+ "marks": 50,
+ "minutes": 60,
+ "plan": {
+  "title": "Mathematics, Unit M6 Paper 1: practice paper",
+  "instructions": [
+   "Answer all sixteen questions.",
+   "You must not use a calculator.",
+   "Show your working. Marks may be given for a correct method even if the answer is wrong."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Whole numbers and decimals",
+      "commandWord": "Work",
+      "focus": "Addition of decimals"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Whole numbers and decimals",
+      "commandWord": "Work",
+      "focus": "Multiplication of decimals"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Fractions, decimals and percentages",
+      "commandWord": "Write",
+      "focus": "Decimal as a percentage"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Fractions, decimals and percentages",
+      "commandWord": "Find",
+      "focus": "Fraction of an amount"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Whole numbers and decimals",
+      "commandWord": "Work",
+      "focus": "Long division"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Index form and accuracy",
+      "commandWord": "Estimate",
+      "focus": "Estimation by rounding"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Index form and accuracy",
+      "commandWord": "Work",
+      "focus": "Cube of a number"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Index form and accuracy",
+      "commandWord": "Simplify",
+      "focus": "Multiplying powers"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Percentages and finance",
+      "commandWord": "Work",
+      "focus": "Income tax"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Linear algebra",
+      "commandWord": "Solve",
+      "focus": "Equation with the unknown on both sides"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Linear algebra",
+      "commandWord": "Factorise",
+      "focus": "Common factor"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Pythagoras and polygons",
+      "commandWord": "Find",
+      "focus": "Interior angle of a regular polygon"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Graphs and sequences",
+      "commandWord": "Write",
+      "focus": "Next term"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Graphs and sequences",
+      "commandWord": "Find",
+      "focus": "nth term of a linear sequence"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Graphs and sequences",
+      "commandWord": "Work",
+      "focus": "Term from its position"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Index form and accuracy",
+      "commandWord": "Write",
+      "focus": "Product of prime factors"
+     }
+    ]
+   },
+   {
+    "number": 11,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Pythagoras and polygons",
+      "commandWord": "Find",
+      "focus": "Pythagoras' theorem"
+     }
+    ]
+   },
+   {
+    "number": 12,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Linear algebra",
+      "commandWord": "Expand",
+      "focus": "Expanding a bracket"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Linear algebra",
+      "commandWord": "Write",
+      "focus": "Whole numbers in an inequality"
+     }
+    ]
+   },
+   {
+    "number": 13,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Compound measures and solids",
+      "commandWord": "Work",
+      "focus": "Mass from density"
+     }
+    ]
+   },
+   {
+    "number": 14,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Percentages and finance",
+      "commandWord": "Increase",
+      "focus": "Percentage increase"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Index form and accuracy",
+      "commandWord": "Round",
+      "focus": "Significant figures"
+     }
+    ]
+   },
+   {
+    "number": 15,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Statistics from grouped data",
+      "commandWord": "Find",
+      "focus": "Estimated mean from grouped data"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Statistics from grouped data",
+      "commandWord": "Write",
+      "focus": "Modal class"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Statistics from grouped data",
+      "commandWord": "Write",
+      "focus": "Class that contains the median"
+     }
+    ]
+   },
+   {
+    "number": 16,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Venn diagrams and probability",
+      "commandWord": "Find",
+      "focus": "Numbers in a Venn diagram"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Venn diagrams and probability",
+      "commandWord": "Find",
+      "focus": "Probability of neither"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Venn diagrams and probability",
+      "commandWord": "Write",
+      "focus": "Probability of both"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Work out 5.6 + 3.75.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Work out 0.6 × 0.3.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "9.35 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "5.6+3.75",
+       "right": "9.35",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "0.18 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.6*0.3",
+       "right": "0.18",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 9.35\n(b) 0.18"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write 0.35 as a percentage.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Find 2/5 of 40.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "35% [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "16 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2/5*40",
+       "right": "16",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 35%\n(b) 40 ÷ 5 × 2 = 16"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Work out 432 ÷ 18.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Correct method, such as repeated subtraction or long division [1]",
+      "18 × 20 = 360, leaving 72 [1]",
+      "24 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "432/18",
+       "right": "24",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 18 × 20 = 360, which leaves 72.\n18 × 4 = 72\n432 ÷ 18 = 24"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Estimate the value of 6.12 × 29.4. Show the numbers that you use.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "6 × 30 [1]",
+      "180 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "6*30",
+       "right": "180",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 6 × 30 = 180"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Work out 5³.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Simplify x³ × x⁴.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "125 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "5^3",
+       "right": "125",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "x⁷ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "x^3*x^4",
+       "right": "x^7",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 5 × 5 × 5 = 125\n(b) x⁷"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Erin earns £18,500 a year. She pays no tax on the first £12,500, and 20% tax on the rest. Work out how much tax she pays each month.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "18,500 − 12,500 = 6,000 [1]",
+      "20% of 6,000 [1]",
+      "£1,200 a year [1]",
+      "£100 a month [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(18500-12500)*0.2/12",
+       "right": "100",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) £18,500 − £12,500 = £6,000 is taxed.\n20% of £6,000 = £1,200 a year\n£1,200 ÷ 12 = £100 a month"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Solve 4x − 3 = 2x + 9.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Factorise 5a + 10.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "2x = 12 [1]",
+      "x = 6 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "4*6-3",
+       "right": "2*6+9",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "5(a + 2) [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "5*a+10",
+       "right": "5*(a+2)",
+       "variable": "a"
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 2x = 12, so x = 6.\n(b) 5(a + 2)"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the size of each interior angle of a regular pentagon.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Exterior angle = 360 ÷ 5, or splits the pentagon into 3 triangles [1]",
+      "72°, or a total of 540° [1]",
+      "108° [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "180-360/5",
+       "right": "108",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Each exterior angle is 360° ÷ 5 = 72°.\nEach interior angle is 180° − 72° = 108°."
+  },
+  {
+   "stem": "Here are the first four terms of a sequence: 3, 7, 11, 15.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write down the next term.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Find an expression for the nth term.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Work out the 20th term.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "19 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "15+4",
+       "right": "19",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "4n − 1 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "4*4-1",
+       "right": "15",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "79 [1]",
+      "Follow through the expression from part (b)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "4*20-1",
+       "right": "79",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 19\n(b) 4n − 1\n(c) 4 × 20 − 1 = 79"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write 72 as a product of its prime factors, in index form.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "2 × 2 × 2 × 3 × 3 [1]",
+      "2³ × 3² [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2^3*3^2",
+       "right": "72",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 72 = 2 × 2 × 2 × 3 × 3 = 2³ × 3²"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A rectangle is 12 cm long and 5 cm wide. Find the length of its diagonal.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "12² + 5² [1]",
+      "169 [1]",
+      "13 cm [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "sqrt(12^2+5^2)",
+       "right": "13",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 12² + 5² = 144 + 25 = 169\n√169 = 13 cm"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Expand 3(2x − 5).",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Write down the smallest whole number that satisfies x > 3.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "6x [1]",
+      "− 15 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3*(2*x-5)",
+       "right": "6*x-15",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "4 [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 6x − 15\n(b) 4"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A block of metal has a volume of 50 cm³ and a density of 8 g/cm³. Work out its mass in kilograms.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "50 × 8 [1]",
+      "400 g [1]",
+      "0.4 kg [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "50*8/1000",
+       "right": "0.4",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Mass = density × volume = 8 × 50 = 400 g = 0.4 kg"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Increase £60 by 15%.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Round 4,863 and 0.0407 to two significant figures.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "15% of 60 = 9 [1]",
+      "£69 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "60*1.15",
+       "right": "69",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "4,900 [1]",
+      "0.041 [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 10% of £60 is £6 and 5% is £3, so 15% is £9.\n£60 + £9 = £69\n(b) 4,900 and 0.041"
+  },
+  {
+   "stem": "The table shows the times, t minutes, that 20 people waited at a clinic.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find an estimate of the mean time.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Write down the modal class.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Write down the class that contains the median.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Uses the midpoints 5, 15 and 25 [1]",
+      "4 × 5 + 10 × 15 + 6 × 25 [1]",
+      "320 ÷ 20 [1]",
+      "16 minutes [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(4*5+10*15+6*25)/20",
+       "right": "16",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "10 < t ≤ 20 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "10 < t ≤ 20 [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 4 × 5 + 10 × 15 + 6 × 25 = 20 + 150 + 150 = 320\n320 ÷ 20 = 16 minutes\n(b) 10 < t ≤ 20\n(c) 10 < t ≤ 20",
+   "tables": [
+    {
+     "caption": "Waiting times",
+     "columns": [
+      "Time, t (minutes)",
+      "Number of people"
+     ],
+     "rows": [
+      [
+       "0 < t ≤ 10",
+       "4"
+      ],
+      [
+       "10 < t ≤ 20",
+       "10"
+      ],
+      [
+       "20 < t ≤ 30",
+       "6"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "There are 30 pupils in a class. 18 study French, 14 study Spanish, and 6 of these study both.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the number of pupils who study only French, and the number who study only Spanish.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "A pupil is chosen at random. Find the probability that this pupil studies neither language.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Write down the probability that this pupil studies both languages.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Only French: 12 [1]",
+      "Only Spanish: 8 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "18-6",
+       "right": "12",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "14-6",
+       "right": "8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "30 − 12 − 6 − 8 = 4 [1]",
+      "4/30 [1]",
+      "Accept 2/15."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(30-12-6-8)/30",
+       "right": "4/30",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "6/30 [1]",
+      "Accept 1/5."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Only French: 18 − 6 = 12\nOnly Spanish: 14 − 6 = 8\n(b) 30 − 12 − 6 − 8 = 4 pupils study neither.\nThe probability is 4/30 = 2/15.\n(c) 6/30 = 1/5"
+  }
+ ]
+}

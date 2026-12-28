@@ -1,0 +1,946 @@
+{
+ "subject": "ccea-gcse-mathematics",
+ "unit": "M7 Paper 1 Higher",
+ "kind": "mock",
+ "marks": 50,
+ "minutes": 75,
+ "plan": {
+  "title": "Mathematics, Unit M7 Paper 1: practice paper",
+  "instructions": [
+   "Answer all thirteen questions.",
+   "You must not use a calculator.",
+   "Show your working. Marks may be given for a correct method even if the answer is wrong."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Simultaneous equations and inequalities",
+      "commandWord": "Solve",
+      "focus": "Linear simultaneous equations"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Surds, indices and standard form",
+      "commandWord": "Simplify",
+      "focus": "Simplifying a surd"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Surds, indices and standard form",
+      "commandWord": "Write",
+      "focus": "Square of a surd"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Surds, indices and standard form",
+      "commandWord": "Work",
+      "focus": "Division of mixed numbers"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Surds, indices and standard form",
+      "commandWord": "Write",
+      "focus": "Negative power"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Surds, indices and standard form",
+      "commandWord": "Write",
+      "focus": "Zero power"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Surds, indices and standard form",
+      "commandWord": "Simplify",
+      "focus": "Dividing powers"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Straight line graphs",
+      "commandWord": "Find",
+      "focus": "Gradient from two points"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Straight line graphs",
+      "commandWord": "Find",
+      "focus": "Equation of a line through two points"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Straight line graphs",
+      "commandWord": "Find",
+      "focus": "Equation of a parallel line"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Quadratic expressions and equations",
+      "commandWord": "Factorise",
+      "focus": "Difference of two squares"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Quadratic expressions and equations",
+      "commandWord": "Solve",
+      "focus": "Quadratic equation by factorising"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Surds, indices and standard form",
+      "commandWord": "Work",
+      "focus": "Multiplying in standard form"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Surds, indices and standard form",
+      "commandWord": "Work",
+      "focus": "Dividing in standard form"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Formulae, sequences and proportion",
+      "commandWord": "Find",
+      "focus": "Direct proportion to a square"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Quartiles, cumulative frequency and box plots",
+      "commandWord": "Find",
+      "focus": "Interquartile range"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Quartiles, cumulative frequency and box plots",
+      "commandWord": "What",
+      "focus": "Proportion above a quartile"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Simultaneous equations and inequalities",
+      "commandWord": "Solve",
+      "focus": "Inequality with a negative coefficient"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Simultaneous equations and inequalities",
+      "commandWord": "List",
+      "focus": "Whole-number solutions of an inequality"
+     }
+    ]
+   },
+   {
+    "number": 11,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Counting outcomes",
+      "commandWord": "Work",
+      "focus": "Product rule for counting"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Counting outcomes",
+      "commandWord": "How",
+      "focus": "Number of possible codes"
+     }
+    ]
+   },
+   {
+    "number": 12,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Circle geometry and mensuration",
+      "commandWord": "Find",
+      "focus": "Arc length in terms of pi"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Circle geometry and mensuration",
+      "commandWord": "Find",
+      "focus": "Volume of a cone from its slant height"
+     }
+    ]
+   },
+   {
+    "number": 13,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Quadratic expressions and equations",
+      "commandWord": "Find",
+      "focus": "Forming and solving a quadratic equation"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Solve the simultaneous equations 3x + 2y = 16 and 5x − 2y = 8.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Adds the equations [1]",
+      "8x = 24, so x = 3 [1]",
+      "Substitutes for x: 9 + 2y = 16 [1]",
+      "y = 3.5 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3*3+2*3.5",
+       "right": "16",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "5*3-2*3.5",
+       "right": "8",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Adding, 8x = 24, so x = 3.\n9 + 2y = 16, so 2y = 7 and y = 3.5."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Simplify √75.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Write down the value of (√7)².",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "√25 × √3 [1]",
+      "5√3 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "sqrt(75)",
+       "right": "5*sqrt(3)",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "7 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "sqrt(7)^2",
+       "right": "7",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) √75 = √25 × √3 = 5√3\n(b) 7"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Work out 7/3 ÷ 7/4. Give your answer as a mixed number.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "7/3 × 4/7 [1]",
+      "4/3 [1]",
+      "1 1/3 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(7/3)/(7/4)",
+       "right": "4/3",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 7/3 ÷ 7/4 = 7/3 × 4/7 = 4/3 = 1 1/3"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write 3⁻² as a fraction.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Write down the value of 5⁰.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Simplify x⁸ ÷ x².",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "1/9 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3^(-2)",
+       "right": "1/9",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "1 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "x⁶ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "x^8/x^2",
+       "right": "x^6",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 1/9\n(b) 1\n(c) x⁶"
+  },
+  {
+   "stem": "A is the point (1, 2), and B is the point (5, 14).",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the gradient of the line AB.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Find the equation of the line AB.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Find the equation of the line that is parallel to AB and passes through (2, 7).",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "(14 − 2)/(5 − 1) [1]",
+      "3 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(14-2)/(5-1)",
+       "right": "3",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "y = 3x + c [1]",
+      "2 = 3 × 1 + c [1]",
+      "y = 3x − 1 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3*1-1",
+       "right": "2",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "3*5-1",
+       "right": "14",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Gradient 3 [1]",
+      "y = 3x + 1 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3*2+1",
+       "right": "7",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Gradient = (14 − 2)/(5 − 1) = 12/4 = 3\n(b) y = 3x + c\nAt A, 2 = 3 + c, so c = −1.\ny = 3x − 1\n(c) The gradient is 3. 7 = 3 × 2 + c, so c = 1 and y = 3x + 1."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Factorise x² − 49.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Solve x² − 2x − 15 = 0.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "(x + 7)(x − 7) [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "x^2-49",
+       "right": "(x+7)*(x-7)",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "(x − 5)(x + 3) = 0 [2]",
+      "x = 5 or x = −3 [1]",
+      "Give one mark for factors with one wrong sign."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "x^2-2*x-15",
+       "right": "(x-5)*(x+3)",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) (x + 7)(x − 7)\n(b) (x − 5)(x + 3) = 0, so x = 5 or x = −3."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Work out (3 × 10⁵) × (4 × 10⁻²). Give your answer in standard form.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Work out (6 × 10⁷) ÷ (1.5 × 10³). Give your answer in standard form.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "12 × 10³ [1]",
+      "1.2 × 10⁴ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3*10^5*4*10^(-2)",
+       "right": "1.2*10^4",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "6 ÷ 1.5 = 4, or 10⁴ [1]",
+      "4 × 10⁴ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "6*10^7/(1.5*10^3)",
+       "right": "4*10^4",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 3 × 4 = 12, and 10⁵ × 10⁻² = 10³.\n12 × 10³ = 1.2 × 10⁴\n(b) 6 ÷ 1.5 = 4, and 10⁷ ÷ 10³ = 10⁴.\n4 × 10⁴"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "y is directly proportional to x². When x = 2, y = 20. Find the value of y when x = 3, and the positive value of x when y = 180.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "y = kx² and k = 5 [1]",
+      "y = 45 [1]",
+      "180 = 5x², so x² = 36 [1]",
+      "x = 6 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "20/2^2*3^2",
+       "right": "45",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "sqrt(180/5)",
+       "right": "6",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) y = kx². When x = 2, 20 = 4k, so k = 5.\nWhen x = 3, y = 5 × 9 = 45.\nWhen y = 180, x² = 36, so x = 6."
+  },
+  {
+   "stem": "The table summarises the times, in minutes, of a large number of bus journeys.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the interquartile range.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "What fraction of the journeys took longer than 33 minutes?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "13 minutes [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "33-20",
+       "right": "13",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "1/4 [1]",
+      "Accept 25%."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 33 − 20 = 13 minutes\n(b) 1/4, because 33 minutes is the upper quartile.",
+   "tables": [
+    {
+     "caption": "Bus journey times",
+     "columns": [
+      "Shortest",
+      "Lower quartile",
+      "Median",
+      "Upper quartile",
+      "Longest"
+     ],
+     "rows": [
+      [
+       "12",
+       "20",
+       "27",
+       "33",
+       "45"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Solve 7 − 2x < 1.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "List all the integers that satisfy −4 < 2x ≤ 6.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "6 < 2x, or −2x < −6 [1]",
+      "x > 3 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "7-2*3",
+       "right": "1",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "−2 < x ≤ 3 [1]",
+      "−1, 0, 1, 2, 3 [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 6 < 2x, so x > 3.\n(b) −2 < x ≤ 3, so the integers are −1, 0, 1, 2 and 3."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A menu has 4 starters, 5 main courses and 3 desserts. Work out the number of different three-course meals.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "A code has four digits, and each can be any digit from 0 to 9. How many codes are possible?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "60 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "4*5*3",
+       "right": "60",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "10,000 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "10^4",
+       "right": "10000",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 4 × 5 × 3 = 60\n(b) 10 × 10 × 10 × 10 = 10,000"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A sector has a radius of 6 cm and an angle of 120°. Find the length of its arc. Leave π in your answer.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "A cone has a base radius of 3 cm and a slant height of 5 cm. Find its volume. Leave π in your answer. The volume of a cone is one third of the base area multiplied by the vertical height.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "120/360 × 2 × π × 6 [1]",
+      "4π cm [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "120/360*2*pi*6",
+       "right": "4*pi",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Height = √(5² − 3²) = 4 cm [1]",
+      "1/3 × π × 3² × 4 [1]",
+      "12π cm³ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1/3*pi*9*sqrt(25-9)",
+       "right": "12*pi",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 120/360 × 2 × π × 6 = 4π cm\n(b) Vertical height = √(25 − 9) = 4 cm\nVolume = 1/3 × π × 9 × 4 = 12π cm³"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A rectangle is (x + 4) cm long and (x − 1) cm wide. Its area is 36 cm². Find its perimeter.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "(x + 4)(x − 1) = 36 [1]",
+      "x² + 3x − 40 = 0 [1]",
+      "(x + 8)(x − 5) = 0 [1]",
+      "x = 5, and rejects −8 because lengths are positive [1]",
+      "26 cm [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "x^2+3*x-40",
+       "right": "(x+8)*(x-5)",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "2*(9+4)",
+       "right": "26",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) (x + 4)(x − 1) = 36\nx² + 3x − 4 = 36, so x² + 3x − 40 = 0.\n(x + 8)(x − 5) = 0, so x = −8 or x = 5.\nThe width must be positive, so x = 5.\nThe rectangle is 9 cm by 4 cm, and its perimeter is 2 × (9 + 4) = 26 cm."
+  }
+ ]
+}
