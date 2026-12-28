@@ -1,0 +1,987 @@
+{
+ "subject": "ccea-biology",
+ "unit": "A2 3",
+ "kind": "mock",
+ "marks": 60,
+ "minutes": 75,
+ "plan": {
+  "title": "Practical Skills: practice paper",
+  "instructions": [
+   "Answer all eight questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Refer to the experiment that is described in each question."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Microbiology techniques",
+      "commandWord": "Describe",
+      "focus": "Aseptic transfer of bacteria"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Microbiology techniques",
+      "commandWord": "Compare",
+      "focus": "Area of inhibition zones"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Microbiology techniques",
+      "commandWord": "Calculate",
+      "focus": "Cell density from a haemocytometer"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Microbiology techniques",
+      "commandWord": "Explain",
+      "focus": "Rule for cells on a boundary"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Microbiology techniques",
+      "commandWord": "Explain",
+      "focus": "Mixing the culture"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Microbiology techniques",
+      "commandWord": "Explain",
+      "focus": "Reason for dilution"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Microbiology techniques",
+      "commandWord": "Describe",
+      "focus": "Serial dilution"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Microbiology techniques",
+      "commandWord": "Name",
+      "focus": "Vital stain"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Microbiology techniques",
+      "commandWord": "Calculate",
+      "focus": "Number of divisions in exponential growth"
+     },
+     {
+      "label": "(h)",
+      "marks": 3,
+      "topic": "Microbiology techniques",
+      "commandWord": "Explain",
+      "focus": "Shape of a growth curve"
+     },
+     {
+      "label": "(i)",
+      "marks": 2,
+      "topic": "Microbiology techniques",
+      "commandWord": "Explain",
+      "focus": "Use of a logarithmic scale"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Respiration and photosynthesis investigations",
+      "commandWord": "Explain",
+      "focus": "Role of potassium hydroxide"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Respiration and photosynthesis investigations",
+      "commandWord": "Explain",
+      "focus": "Control tube in a respirometer"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Respiration and photosynthesis investigations",
+      "commandWord": "Explain",
+      "focus": "Equilibration of a respirometer"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Respiration and photosynthesis investigations",
+      "commandWord": "Calculate",
+      "focus": "Volume of oxygen used"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Respiration and photosynthesis investigations",
+      "commandWord": "Calculate",
+      "focus": "Rate of respiration per gram"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Respiration and photosynthesis investigations",
+      "commandWord": "Suggest",
+      "focus": "Effect of temperature on respiration rate"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Respiration and photosynthesis investigations",
+      "commandWord": "Suggest",
+      "focus": "Improving reliability"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Respiration and photosynthesis investigations",
+      "commandWord": "Describe",
+      "focus": "Investigation with a redox dye"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "DNA techniques",
+      "commandWord": "Explain",
+      "focus": "Movement of DNA in electrophoresis"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "DNA techniques",
+      "commandWord": "Deduce",
+      "focus": "Interpreting a DNA profile"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "DNA techniques",
+      "commandWord": "Explain",
+      "focus": "Separation of fragments by size"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Statistics and evaluation",
+      "commandWord": "Calculate",
+      "focus": "Null hypothesis and t-test"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Statistics and evaluation",
+      "commandWord": "Deduce",
+      "focus": "Conclusion from a t-test"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Statistics and evaluation",
+      "commandWord": "Suggest",
+      "focus": "Improving a leaf survey"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Dissection and tissue structure",
+      "commandWord": "Describe",
+      "focus": "Safe dissection of a mammalian heart"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Dissection and tissue structure",
+      "commandWord": "Name",
+      "focus": "Striations in skeletal muscle"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Dissection and tissue structure",
+      "commandWord": "Calculate",
+      "focus": "Magnification of a drawing"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Dissection and tissue structure",
+      "commandWord": "State",
+      "focus": "Rules for a biological drawing"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Dissection and tissue structure",
+      "commandWord": "Give",
+      "focus": "Difference between two sections"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "A student spreads bacteria on agar and places two paper discs on it. Each disc contains a different antibiotic, A or B.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe two steps that the student should take to avoid contamination when transferring the bacteria to the agar.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "The clear zone around disc A has a diameter of 24 mm and the zone around disc B has a diameter of 12 mm. Compare the areas of the two zones.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: flame the loop or use a sterile spreader; flame the neck of the bottle; work close to a Bunsen burner flame; lift the lid of the dish only slightly and for a short time [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Area depends on the square of the diameter [1]",
+      "The area for A is four times the area for B [1]",
+      "Accept areas of 452 mm² and 113 mm² for both marks."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "pi*12^2",
+       "right": "452",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "pi*6^2",
+       "right": "113",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "12^2/6^2",
+       "right": "4",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The student should pass the neck of the culture bottle through a Bunsen burner flame, and lift the lid of the Petri dish only slightly while spreading the bacteria.\n(b) Area of A = π × 12² = 452 mm²\nArea of B = π × 6² = 113 mm²\nThe area of zone A is four times the area of zone B."
+  },
+  {
+   "stem": "A student grows yeast in a glucose medium at 30 °C and takes samples over 24 hours. The number of cells in each sample is counted with a haemocytometer.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "At 8 hours, the culture was diluted by a factor of 100. The mean count was 12 cells in a volume of 0.004 mm³. Calculate the number of cells per cm³ in the original culture.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why the student counts the cells that touch the top and left sides of a square but not those that touch the bottom and right sides.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why the culture is mixed before a sample is taken.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why the later samples were diluted before they were counted.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Describe how a dilution of 1 in 100 could be made in two steps.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Name a stain that can be used to tell dead yeast cells from living ones.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Calculate how many times the population doubled between 2 and 8 hours, and the mean time for one doubling.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "Explain the changes in the size of the population between 8 and 24 hours.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(i)",
+     "text": "Explain why the student should plot these numbers on a logarithmic scale.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "12 ÷ 0.004 = 3,000 cells per mm³ [1]",
+      "3,000 × 1,000 = 3,000,000 cells per cm³ [1]",
+      "× 100 = 300,000,000, or 3 × 10⁸ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "12/0.004*1000*100",
+       "right": "300000000",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "So that no cell is counted twice in neighbouring squares [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Cells settle, so mixing spreads them evenly and the sample is representative [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "There would be too many cells to count accurately [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Adds 1 cm³ of culture to 9 cm³ of water or medium and mixes [1]",
+      "Adds 1 cm³ of this to another 9 cm³ and mixes [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Methylene blue [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "300 ÷ 4.7 = 64, which is 2⁶, so 6 doublings [1]",
+      "6 hours ÷ 6 = 1 hour [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "300/4.7",
+       "right": "63.8",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "2^6",
+       "right": "64",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(h)",
+     "marks": 3,
+     "guidance": [
+      "Growth slows and stops by about 12 to 16 hours, as cells are produced and die at the same rate [1]",
+      "Glucose, or another nutrient, becomes limiting [1]",
+      "Ethanol builds up to toxic levels, so more cells die than are produced and numbers fall by 24 hours [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 2,
+     "guidance": [
+      "The numbers cover a very wide range, from 1.2 to 460 million [1]",
+      "The small values can be read clearly, or exponential growth appears as a straight line [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 12 ÷ 0.004 = 3,000 cells per mm³\n3,000 × 1,000 = 3,000,000 cells per cm³ in the diluted sample\n3,000,000 × 100 = 300,000,000 = 3 × 10⁸ cells per cm³\n(b) It means that a cell on a line is counted in only one square and not in two.\n(c) Yeast cells sink to the bottom. Mixing spreads them evenly, so the sample represents the whole culture.\n(d) The cells would be too crowded to count accurately.\n(e) Add 1 cm³ of the culture to 9 cm³ of sterile medium and mix. Then add 1 cm³ of this mixture to another 9 cm³ of medium and mix again.\n(f) Methylene blue\n(g) 300 ÷ 4.7 = 63.8, which is close to 64 = 2⁶, so the population doubled 6 times.\n6 hours ÷ 6 = 1 hour for each doubling\n(h) After 8 hours, growth slows because the glucose in the medium is being used up. By 16 hours, the population is almost constant, as cells die as quickly as new ones form. Ethanol also builds up and becomes toxic. By 24 hours, more cells die than are produced, so the population is smaller.\n(i) The numbers range from 1.2 to 460 million, so the early values could not be read on an ordinary scale. On a logarithmic scale, all the values can be shown clearly, and exponential growth gives a straight line.",
+   "tables": [
+    {
+     "caption": "Growth of yeast",
+     "columns": [
+      "Time (hours)",
+      "Cells per cm³ (millions)"
+     ],
+     "rows": [
+      [
+       "0",
+       "1.2"
+      ],
+      [
+       "2",
+       "4.7"
+      ],
+      [
+       "8",
+       "300"
+      ],
+      [
+       "12",
+       "440"
+      ],
+      [
+       "16",
+       "460"
+      ],
+      [
+       "24",
+       "390"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "A student uses a respirometer to measure the rate of respiration of maggots at 25 °C. Potassium hydroxide solution is placed in both tubes.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why the coloured liquid moves towards the tube that contains the maggots.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "The second tube of the respirometer contains glass beads in place of maggots. Explain two reasons for using this tube.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why the taps are left open for 10 minutes before readings begin.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "The liquid moves 36 mm in 10 minutes along a tube with a radius of 0.40 mm. Calculate the volume of oxygen used.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "The mass of the maggots is 5.0 g. Calculate the rate of oxygen uptake in mm³ per gram per minute.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Suggest how the result would differ if the experiment were carried out at a temperature 10 °C lower. Explain your answer.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Suggest one way to make the result more reliable.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The maggots take in oxygen for respiration [1]",
+      "The carbon dioxide that they produce is absorbed by the potassium hydroxide, so the volume and pressure of the gas fall [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "It shows that the change is due to the living maggots [1]",
+      "It balances changes in temperature or atmospheric pressure, which affect both tubes equally [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "So that the contents reach the temperature of the water bath, and the pressure stays equal to that of the atmosphere [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "π × 0.40² × 36 [1]",
+      "18.1 mm³ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "pi*0.4^2*36",
+       "right": "18.1",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "18.1 ÷ (5.0 × 10) [1]",
+      "0.36 [1]",
+      "Follow through the volume from part (d)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "18.1/(5*10)",
+       "right": "0.36",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "The liquid would move a shorter distance in the same time [1]",
+      "Enzymes and substrates have less kinetic energy, so there are fewer successful collisions and respiration is slower [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Repeat the readings and calculate a mean [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The maggots use oxygen in respiration. They give out carbon dioxide, but this is absorbed by the potassium hydroxide. The volume of gas in the tube falls, so the pressure falls and the liquid moves towards it.\n(b) The beads do not respire, so the tube shows that the movement is caused by the maggots. Changes in temperature or air pressure affect both tubes equally, so they do not move the liquid.\n(c) The apparatus and the maggots need time to reach the temperature of the water bath. Otherwise, expansion of the gas would move the liquid.\n(d) π × 0.40² × 36 = 18.1 mm³\n(e) 18.1 ÷ (5.0 × 10) = 0.36 mm³ per gram per minute\n(f) The liquid would move more slowly. The enzymes that control respiration and their substrates would have less kinetic energy, so there would be fewer successful collisions each second.\n(g) Take several readings with the same maggots and calculate a mean."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "DCPIP is a blue dye that becomes colourless when it is reduced. It can accept electrons from the light-dependent stage of photosynthesis in extracted chloroplasts. Describe how you would use DCPIP to investigate the effect of light intensity on the rate of this stage.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Extract chloroplasts by grinding leaves in cold, isotonic buffer, then filter, and centrifuge if needed. Keep the extract on ice.",
+      "Mix a fixed volume of chloroplast extract with a fixed volume of DCPIP.",
+      "Change the light intensity with the distance of a lamp, using at least five distances.",
+      "Measure the time for the blue colour to disappear, or the absorbance in a colorimeter at intervals.",
+      "Control the temperature, for example with a heat filter or water bath, and the volumes and concentrations.",
+      "Controls: a tube in the dark, and a tube with boiled chloroplasts or without chloroplasts.",
+      "Repeat at each light intensity and calculate a mean. Rate = 1 ÷ time. Plot rate against light intensity."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes a workable method in a logical order, with a range of light intensities, a way to measure the rate, controlled variables, a suitable control and repeats."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes a method that would give some useful results, but one or two important details are missing, such as controls or repeats."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives a few relevant steps, but the method could not be followed to give useful results."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Grind fresh spinach leaves in ice-cold buffer that has the same water potential as the chloroplasts, and filter the mixture through muslin. Keep the extract on ice, so that enzymes do not damage the chloroplasts.\n\nPut 5 cm³ of buffer and 0.5 cm³ of chloroplast extract in a tube. Place the tube 10 cm from a bright lamp, with a beaker of water between them to absorb heat. Add 1 cm³ of DCPIP solution, start a timer, and record the time for the blue colour to disappear and leave the green colour of the extract. A tube with no DCPIP can be used to judge this end point. Repeat with the lamp at 20, 30, 40 and 50 cm, and use the same volumes and concentrations each time. Measure the light intensity at each distance with a light meter.\n\nSet up one tube wrapped in foil, to show that light is needed, and one with boiled extract, to show that working chloroplasts are needed. Repeat three times at each distance and calculate a mean. The rate can be found as 1 ÷ time and plotted against light intensity."
+  },
+  {
+   "stem": "Samples of DNA from four people are cut with the same enzymes and separated by gel electrophoresis. The table shows how far the bands moved from the wells.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why the DNA fragments move towards the positive electrode.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Deduce which man could be the father of the child. Explain your answer.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Explain which of the bands in the table contains the shortest fragments of DNA.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "DNA has a negative charge, due to its phosphate groups [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Bands at 21 and 48 mm in the child match the mother [1]",
+      "The bands at 33 and 60 mm must come from the father [1]",
+      "Man 2 has both of these bands, but man 1 has only one of them, so man 2 could be the father [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "The band at 60 mm [1]",
+      "Shorter fragments move more easily through the pores in the gel, so they travel further in the same time [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The phosphate groups give DNA a negative charge, so it is attracted to the positive electrode.\n(b) Each band in the child must come from one of the parents. The bands at 21 mm and 48 mm are also found in the mother. The bands at 33 mm and 60 mm must therefore come from the father. Man 2 has both of these bands, but man 1 does not have the one at 60 mm. Man 2 could be the father, and man 1 could not.\n(c) The band at 60 mm contains the shortest fragments. Short fragments pass more easily through the pores of the gel, so they travel furthest.",
+   "tables": [
+    {
+     "caption": "Positions of the DNA bands",
+     "columns": [
+      "Person",
+      "Distance moved by each band (mm)"
+     ],
+     "rows": [
+      [
+       "Mother",
+       "14, 21, 48, 55"
+      ],
+      [
+       "Child",
+       "21, 33, 48, 60"
+      ],
+      [
+       "Man 1",
+       "14, 33, 40, 55"
+      ],
+      [
+       "Man 2",
+       "27, 33, 52, 60"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "A student measures the length of 10 ivy leaves that grow in the sun and 10 that grow in the shade. In the formula, m is the mean, s is the standard deviation and n is the number of leaves in a sample.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State a null hypothesis for this investigation. Calculate the value of t.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "There are 18 degrees of freedom, and the critical value of t at p = 0.05 is 2.10. Deduce what the student should conclude.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Suggest two improvements to the way in which the leaves are collected.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "There is no significant difference between the mean lengths of leaves in sun and in shade [1]",
+      "s²/n = 3.6 for sun and 6.4 for shade [1]",
+      "√(3.6 + 6.4) = 3.16 [1]",
+      "t = 9 ÷ 3.16 = 2.85 [1]",
+      "Ignore a minus sign."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "sqrt(6^2/10+8^2/10)",
+       "right": "3.16",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "(71-62)/sqrt(6^2/10+8^2/10)",
+       "right": "2.85",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "The calculated value is greater than 2.10, so the null hypothesis is rejected at p < 0.05 [1]",
+      "Leaves in the shade are significantly longer [1]",
+      "Follow through the value from part (a)."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: collect more leaves; choose leaves at random; collect from several trees; choose leaves of the same age or position on the branch [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Null hypothesis: there is no significant difference between the mean lengths of leaves that grow in the sun and in the shade.\n6² ÷ 10 = 3.6 and 8² ÷ 10 = 6.4\n√(3.6 + 6.4) = 3.16\nt = (71 − 62) ÷ 3.16 = 2.85\n(b) The value of 2.85 is greater than 2.10, so the null hypothesis is rejected. The probability that the difference is due to chance is less than 0.05. Leaves in the shade are significantly longer than leaves in the sun.\n(c) The student should collect many more leaves from each area, and use random numbers to choose the branches so that there is no bias.",
+   "tables": [
+    {
+     "caption": "Lengths of ivy leaves",
+     "columns": [
+      "Position",
+      "Mean length (mm)",
+      "Standard deviation (mm)",
+      "Number of leaves"
+     ],
+     "rows": [
+      [
+       "Sun",
+       "62",
+       "6",
+       "10"
+      ],
+      [
+       "Shade",
+       "71",
+       "8",
+       "10"
+      ]
+     ]
+    }
+   ],
+   "figures": {
+    "equations": [
+     "t = (m₁ − m₂)/√(s₁²/n₁ + s₂²/n₂)"
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how a student should dissect a sheep's heart safely, so that the valves on the left side can be seen.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Wears gloves and an apron, and cuts away from the hand on a firm board [1]",
+      "Identifies the left side by its thicker wall, or by the position of the aorta [1]",
+      "Cuts through the wall from the atrium, or from the aorta, down to the apex of the left ventricle with scissors or a scalpel [1]",
+      "Opens the wall to show the bicuspid valve and its tendons, and disinfects instruments and surfaces afterwards [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The student should wear gloves and an apron and place the heart on a dissecting board. The left ventricle can be found because its wall is much firmer and thicker than that of the right. With sharp scissors, the student should cut from the left atrium down through the wall of the ventricle to the apex, keeping fingers away from the blades. When the wall is opened, the bicuspid valve and its tendons can be seen. Afterwards, the instruments and the bench should be disinfected and hands should be washed."
+  },
+  {
+   "stem": "A student looks at a longitudinal section of a muscle with a light microscope. The long fibres have dark and light stripes, and each fibre contains many nuclei near its edge.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the type of muscle in the section.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "The student draws a muscle fibre that is 50 µm wide. The drawing of the fibre is 40 mm wide. Calculate the magnification.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "State one rule that the student should follow to make a good biological drawing.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Give one feature that would be seen in a transverse section of a myelinated nerve but not in a section of muscle.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Skeletal muscle [1]",
+      "Accept striated or voluntary muscle."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "×800 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "40*1000/50",
+       "right": "800",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: use a sharp pencil; draw clear, continuous lines; do not shade; keep proportions correct; label with ruled lines that do not cross [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Myelin sheaths around axons [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Skeletal muscle\n(b) 40 mm = 40,000 µm\n40,000 ÷ 50 = 800, so the magnification is ×800.\n(c) Use a sharp pencil and draw single, continuous lines with no shading.\n(d) Myelin sheaths, which appear as rings around the axons"
+  }
+ ]
+}

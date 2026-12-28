@@ -1,0 +1,904 @@
+{
+ "subject": "ccea-biology",
+ "unit": "AS 3",
+ "kind": "mock",
+ "marks": 50,
+ "minutes": 60,
+ "plan": {
+  "title": "Practical Skills: practice paper",
+  "instructions": [
+   "Answer all seven questions.",
+   "You may use a calculator. Show your working in calculations."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Biochemical tests and enzymes",
+      "commandWord": "Which",
+      "focus": "Interpretation of the biuret test"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Biochemical tests and enzymes",
+      "commandWord": "Which",
+      "focus": "Interpretation of the iodine test"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Biochemical tests and enzymes",
+      "commandWord": "Deduce",
+      "focus": "Relative amounts of reducing sugar"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Biochemical tests and enzymes",
+      "commandWord": "Explain",
+      "focus": "Control of volume in a semi-quantitative test"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Microscopy and tissue drawing",
+      "commandWord": "Name",
+      "focus": "Stain for chromosomes"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Microscopy and tissue drawing",
+      "commandWord": "Explain",
+      "focus": "Choice of a root tip"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Microscopy and tissue drawing",
+      "commandWord": "Explain",
+      "focus": "Squashing the tissue"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Microscopy and tissue drawing",
+      "commandWord": "Calculate",
+      "focus": "Mitotic index"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Biochemical tests and enzymes",
+      "commandWord": "Explain",
+      "focus": "Use of a blank in a colorimeter"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Biochemical tests and enzymes",
+      "commandWord": "Describe",
+      "focus": "Investigation of pH and enzyme rate"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Fieldwork and sampling",
+      "commandWord": "Describe",
+      "focus": "Belt transect across a field margin"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Biochemical tests and enzymes",
+      "commandWord": "Calculate",
+      "focus": "Rf values"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Biochemical tests and enzymes",
+      "commandWord": "Identify",
+      "focus": "Amino acids from Rf values"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Biochemical tests and enzymes",
+      "commandWord": "Explain",
+      "focus": "Setting up a chromatogram"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Water relations",
+      "commandWord": "Describe",
+      "focus": "Measuring percentage plasmolysis"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Water relations",
+      "commandWord": "Determine",
+      "focus": "Solute potential at incipient plasmolysis"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Water relations",
+      "commandWord": "State",
+      "focus": "Pressure potential at incipient plasmolysis"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Data handling and evaluation",
+      "commandWord": "Calculate",
+      "focus": "Percentage change in mass"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Data handling and evaluation",
+      "commandWord": "Explain",
+      "focus": "Use of percentage change"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Data handling and evaluation",
+      "commandWord": "Describe",
+      "focus": "Choice and use of a graph"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Water relations",
+      "commandWord": "Determine",
+      "focus": "Concentration with no change in mass"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Data handling and evaluation",
+      "commandWord": "Explain",
+      "focus": "Drying the tissue"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Water relations",
+      "commandWord": "Explain",
+      "focus": "Loss of mass in a concentrated solution"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Data handling and evaluation",
+      "commandWord": "Suggest",
+      "focus": "Improving reliability"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "A student carries out three tests on solutions P, Q and R.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Which solution contains protein?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Which solution contains starch?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Deduce what the results of the Benedict's test show about solutions Q and R.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why the same volume of each solution must be used in the Benedict's test.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "R [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "P [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Both contain a reducing sugar [1]",
+      "Q contains more than R, because brick red shows a higher concentration than green [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "So that the colours can be compared fairly, as a larger volume would contain more sugar [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Solution R\n(b) Solution P\n(c) Both solutions contain reducing sugar. Q has a higher concentration, because it turned brick red, but R turned only green.\n(d) A larger volume would contain more sugar and give a stronger colour change, so the solutions could not be compared fairly.",
+   "tables": [
+    {
+     "caption": "Colours after testing",
+     "columns": [
+      "Solution",
+      "Iodine solution",
+      "Benedict's test",
+      "Biuret test"
+     ],
+     "rows": [
+      [
+       "P",
+       "Blue-black",
+       "Blue",
+       "Blue"
+      ],
+      [
+       "Q",
+       "Yellow-brown",
+       "Brick red",
+       "Blue"
+      ],
+      [
+       "R",
+       "Yellow-brown",
+       "Green",
+       "Lilac"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "A student prepares a squash of the tip of an onion root and counts the cells at each stage.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name a suitable stain for making the chromosomes visible.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why the student uses the tip of the root.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why the student presses down on the coverslip.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Calculate the mitotic index as a percentage.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Acetic orcein [1]",
+      "Accept toluidine blue or Feulgen stain."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "It contains the meristem, where cells are dividing by mitosis [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "To spread the cells into a single layer, so that light can pass through [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "24 ÷ 200 [1]",
+      "12% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(14+4+2+4)/(176+14+4+2+4)*100",
+       "right": "12",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Acetic orcein\n(b) The tip contains a meristem, where many cells are dividing by mitosis.\n(c) It spreads the cells into a layer that is one cell thick, so that light passes through and separate cells can be seen.\n(d) Cells in mitosis = 14 + 4 + 2 + 4 = 24\n24 ÷ 200 × 100 = 12%",
+   "tables": [
+    {
+     "caption": "Cells at each stage",
+     "columns": [
+      "Stage",
+      "Interphase",
+      "Prophase",
+      "Metaphase",
+      "Anaphase",
+      "Telophase"
+     ],
+     "rows": [
+      [
+       "Number of cells",
+       "176",
+       "14",
+       "4",
+       "2",
+       "4"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "Milk protein makes a solution cloudy. The solution becomes clear when trypsin digests the protein. A student uses a colorimeter to follow this change.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why the colorimeter is first set to zero with a tube that contains only buffer and trypsin.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Describe how the student could use the colorimeter to investigate the effect of pH on the rate of this reaction.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "So that any light absorbed by the tube, buffer or enzyme is not included in the readings [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Uses at least five buffers of different pH [1]",
+      "Mixes the same volumes and concentrations of enzyme and milk, at the same temperature [1]",
+      "Measures absorbance at regular intervals, or the time to reach a set absorbance [1]",
+      "Calculates a rate for each pH, such as the initial gradient of a graph or 1 ÷ time [1]",
+      "Repeats at each pH and calculates a mean [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Any light that is absorbed by the tube, the buffer or the enzyme is then not counted, so changes in the readings are due only to the milk protein.\n(b) Prepare buffers at five or more values of pH, such as 5, 6, 7, 8 and 9. For each pH, add the same volume of trypsin solution to the buffer, and keep the tube in a water bath at 35 °C. Add the same volume of milk of the same concentration, place the tube in the colorimeter and record the absorbance every 15 seconds. Plot absorbance against time and use the gradient at the start as the rate. Repeat three times at each pH and calculate a mean rate."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A student wants to find out how the percentage cover of plant species changes with distance from a tall hedge into a field. Describe how the student should collect the data.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Lays a tape measure from the hedge into the field, at a right angle to the hedge [1]",
+      "Places a quadrat at regular, stated intervals along the tape [1]",
+      "Identifies each species with a key and estimates its percentage cover, for example with a grid quadrat [1]",
+      "Repeats with several transects at random positions along the hedge [1]",
+      "Measures an abiotic factor, such as light intensity or soil moisture, at each quadrat [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Lay a tape measure at a right angle to the hedge, from its base to 20 m into the field. Place a 0.5 m quadrat, divided into 100 squares, beside the tape every 2 m. In each quadrat, use a key to identify the species and estimate the percentage cover of each one. Measure the light intensity at the same points. Repeat with at least three more transects, at positions along the hedge chosen with random numbers, and calculate a mean for each distance."
+  },
+  {
+   "stem": "A mixture of two amino acids is separated by paper chromatography. The solvent front moves 120 mm. Spot 1 moves 48 mm and spot 2 moves 84 mm.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the Rf value of each spot.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Identify the amino acid in each spot.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why the start line is drawn in pencil, and why the solvent must be below this line at the beginning.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "48 ÷ 120 = 0.40 [1]",
+      "84 ÷ 120 = 0.70 [1]",
+      "Do not accept units."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "48/120",
+       "right": "0.40",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "84/120",
+       "right": "0.70",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Spot 1 is alanine [1]",
+      "Spot 2 is leucine [1]",
+      "Follow through the values from part (a)."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Pencil does not dissolve in the solvent, but ink would run [1]",
+      "If the solvent covered the line, the amino acids would dissolve into the solvent in the beaker [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Spot 1: 48 ÷ 120 = 0.40\nSpot 2: 84 ÷ 120 = 0.70\n(b) Spot 1 is alanine and spot 2 is leucine.\n(c) Pencil does not dissolve, so it does not affect the result as ink would. The solvent must start below the line, or the amino acids would dissolve in the solvent at the bottom and would not move up the paper.",
+   "tables": [
+    {
+     "caption": "Rf values in this solvent",
+     "columns": [
+      "Amino acid",
+      "Glycine",
+      "Alanine",
+      "Valine",
+      "Leucine"
+     ],
+     "rows": [
+      [
+       "Rf value",
+       "0.27",
+       "0.40",
+       "0.60",
+       "0.70"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "A student places strips of onion epidermis in five sucrose solutions. The graph shows the percentage of cells that are plasmolysed. The table gives the solute potentials of the solutions.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how the student obtains the percentage of plasmolysed cells for one sucrose solution.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Use the graph and the table to determine the mean solute potential of the cells. Explain how you reached your answer.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "State the pressure potential of a cell that is just at the point of plasmolysis.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Leaves the epidermis in the solution for a fixed time, such as 15 minutes, and mounts it in the same solution [1]",
+      "Counts the plasmolysed cells and the total number of cells in several fields of view [1]",
+      "Divides the number plasmolysed by the total and multiplies by 100 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Uses 50% plasmolysis [1]",
+      "Reads a sucrose concentration of 0.44 mol dm⁻³ [1]",
+      "Uses values between −1,120 and −1,450 kPa in the table [1]",
+      "About −1,250 kPa [1]",
+      "Accept 0.43 to 0.45 mol dm⁻³ and −1,215 to −1,285 kPa. The minus sign is needed for the last mark."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "-1120-0.4*330",
+       "right": "-1252",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "0 kPa [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Place a strip of epidermis in the solution for 15 minutes and mount it on a slide in the same solution. Under the microscope, count all the cells in several fields of view, and count those in which the cytoplasm has pulled away from the wall. Divide the number of plasmolysed cells by the total number and multiply by 100.\n(b) When 50% of the cells are plasmolysed, the average cell is just at the point of plasmolysis. The graph gives a sucrose concentration of 0.44 mol dm⁻³. In the table, this is four tenths of the way from −1,120 to −1,450 kPa.\n−1,120 − 0.4 × 330 = −1,252, so the solute potential is about −1,250 kPa.\n(c) 0 kPa",
+   "tables": [
+    {
+     "caption": "Solute potentials of sucrose solutions",
+     "columns": [
+      "Concentration (mol dm⁻³)",
+      "0.2",
+      "0.3",
+      "0.4",
+      "0.5",
+      "0.6"
+     ],
+     "rows": [
+      [
+       "Solute potential (kPa)",
+       "−540",
+       "−860",
+       "−1,120",
+       "−1,450",
+       "−1,800"
+      ]
+     ]
+    }
+   ],
+   "figures": {
+    "graphs": [
+     {
+      "title": "Plasmolysis in onion cells",
+      "x": {
+       "label": "Sucrose concentration (mol dm⁻³)",
+       "min": 0.2,
+       "max": 0.6,
+       "step": 0.1
+      },
+      "y": {
+       "label": "Cells plasmolysed (%)",
+       "min": 0,
+       "max": 100,
+       "step": 10
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "plotted line",
+        "points": [
+         {
+          "x": 0.2,
+          "y": 4
+         },
+         {
+          "x": 0.3,
+          "y": 18
+         },
+         {
+          "x": 0.4,
+          "y": 40
+         },
+         {
+          "x": 0.5,
+          "y": 66
+         },
+         {
+          "x": 0.6,
+          "y": 92
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "A student places one cylinder of potato in each of six sucrose solutions for one hour.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the percentage change in mass for the cylinders in the four solutions from 0.2 to 0.5 mol dm⁻³.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why percentage change is used and not the change in grams.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Describe the graph that the student should draw, and how it can be used to find the water potential of the potato tissue.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Determine the sucrose concentration at which the mass would not change.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Explain why the cylinders are blotted dry before they are weighed.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Explain the change in the mass of the cylinder in the 0.5 mol dm⁻³ solution.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "Suggest one change that would make the results more reliable.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "0.2 mol dm⁻³: +2.0% [1]",
+      "0.3 mol dm⁻³: −5.0% [1]",
+      "0.4 mol dm⁻³: −12.0% [1]",
+      "0.5 mol dm⁻³: −17.5% [1]",
+      "If all the signs are missing or wrong, take off one mark."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(2.55-2.50)/2.50*100",
+       "right": "2.0",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(2.47-2.60)/2.60*100",
+       "right": "-5.0",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(2.20-2.50)/2.50*100",
+       "right": "-12.0",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(1.98-2.40)/2.40*100",
+       "right": "-17.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "The cylinders did not all have the same mass at the start [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Plots percentage change in mass on the y-axis against sucrose concentration on the x-axis, as a line graph or with a line of best fit [1]",
+      "Finds the concentration at which the line crosses zero change [1]",
+      "Uses a table of solute potentials for this concentration, as there is no net movement of water at this point [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "The value is between 0.2 and 0.3 mol dm⁻³, closer to 0.2 [1]",
+      "0.23 mol dm⁻³ [1]",
+      "Accept 0.22 to 0.24. Follow through the values from part (a)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "0.2+2/7*0.1",
+       "right": "0.23",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Water or solution on the surface would add to the mass [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "The solution has a lower, or more negative, water potential than the cells [1]",
+      "Water leaves the cells by osmosis [1]",
+      "It moves through the partially permeable cell surface membranes, so the mass falls [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Use several cylinders in each solution and calculate a mean [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 0.2: (2.55 − 2.50) ÷ 2.50 × 100 = +2.0%\n0.3: (2.47 − 2.60) ÷ 2.60 × 100 = −5.0%\n0.4: (2.20 − 2.50) ÷ 2.50 × 100 = −12.0%\n0.5: (1.98 − 2.40) ÷ 2.40 × 100 = −17.5%\n(b) The cylinders had different masses at the start, so changes in grams could not be compared fairly.\n(c) Plot sucrose concentration on the x-axis and percentage change in mass on the y-axis, which must include positive and negative values. Draw a line of best fit and read the concentration at which it crosses zero. At this point there is no net movement of water, so the water potential of the tissue is equal to the solute potential of the solution, which can be found in a table.\n(d) The change goes from +2.0% at 0.2 to −5.0% at 0.3, so it is zero two sevenths of the way between them.\n0.2 + 2/7 × 0.1 = 0.23 mol dm⁻³\n(e) Solution on the surface would add to the mass, although it has not entered the cells.\n(f) The water potential of the solution is lower than that of the potato cells. Water moves out of the cells by osmosis, through their partially permeable membranes. The cells lose water, so the mass of the cylinder falls.\n(g) Use at least three cylinders in each solution and calculate a mean percentage change.",
+   "tables": [
+    {
+     "caption": "Masses of the potato cylinders",
+     "columns": [
+      "Sucrose concentration (mol dm⁻³)",
+      "Mass at start (g)",
+      "Mass at end (g)"
+     ],
+     "rows": [
+      [
+       "0.0",
+       "2.50",
+       "2.95"
+      ],
+      [
+       "0.1",
+       "2.40",
+       "2.64"
+      ],
+      [
+       "0.2",
+       "2.50",
+       "2.55"
+      ],
+      [
+       "0.3",
+       "2.60",
+       "2.47"
+      ],
+      [
+       "0.4",
+       "2.50",
+       "2.20"
+      ],
+      [
+       "0.5",
+       "2.40",
+       "1.98"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
