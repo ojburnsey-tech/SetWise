@@ -271,6 +271,18 @@ import historyA22O1Mock from "./history-a22-o1-mock.json";
 import historyA22O2Mock from "./history-a22-o2-mock.json";
 import historyA22O3Mock from "./history-a22-o3-mock.json";
 import historyA22O4Mock from "./history-a22-o4-mock.json";
+import historyGcseGer20Mock from "./history-gcse-ger20-mock.json";
+import historyGcseGer65Mock from "./history-gcse-ger65-mock.json";
+import historyGcseUsa20Mock from "./history-gcse-usa20-mock.json";
+import historyGcseUsa65Mock from "./history-gcse-usa65-mock.json";
+import historyGcseU2Mock from "./history-gcse-u2-mock.json";
+import religiousStudiesAs2Mock from "./religious-studies-as2-mock.json";
+import religiousStudiesAs3Mock from "./religious-studies-as3-mock.json";
+import religiousStudiesAs4Mock from "./religious-studies-as4-mock.json";
+import religiousStudiesAs5Mock from "./religious-studies-as5-mock.json";
+import religiousStudiesAs6Mock from "./religious-studies-as6-mock.json";
+import religiousStudiesAs7Mock from "./religious-studies-as7-mock.json";
+import religiousStudiesAs8Mock from "./religious-studies-as8-mock.json";
 import biologyGcseB from "./version-b/biology-gcse.json";
 import businessA2B from "./version-b/business-a2.json";
 import businessA22B from "./version-b/business-a22.json";
@@ -580,6 +592,18 @@ export const SAMPLES = [
   historyA22O2Mock,
   historyA22O3Mock,
   historyA22O4Mock,
+  historyGcseGer20Mock,
+  historyGcseGer65Mock,
+  historyGcseUsa20Mock,
+  historyGcseUsa65Mock,
+  historyGcseU2Mock,
+  religiousStudiesAs2Mock,
+  religiousStudiesAs3Mock,
+  religiousStudiesAs4Mock,
+  religiousStudiesAs5Mock,
+  religiousStudiesAs6Mock,
+  religiousStudiesAs7Mock,
+  religiousStudiesAs8Mock,
 ] as unknown as Sample[];
 
 export function samplesFor(subject: string, unit: string) {

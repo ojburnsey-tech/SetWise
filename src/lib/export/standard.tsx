@@ -292,13 +292,15 @@ export function PaperPages({ o, s, apart: wanted }: { o: PdfOptions; s: S; apart
           <Gap size={18 * s.ease} />
           {c.caseStudies.map((cs, i) => {
             const body = cs.body.flatMap(passages);
+            const credited = body.length > 1 && body[0].length < 200 && !body.slice(0, 2).some(isSubheading) && bulk(body[1]) < 900;
+            const opening = credited ? 2 : 1;
             return (
               <Fragment key={i}>
                 <View wrap={bulk(body[0] ?? "") > 900}>
                   <Text style={s.sourceTitle}>{cs.title}</Text>
-                  {body.slice(0, 1).map((p) => <Text key={p} style={isSubheading(p) ? s.subheading : s.para}>{p}</Text>)}
+                  {body.slice(0, opening).map((p) => <Text key={p} style={isSubheading(p) ? s.subheading : s.para}>{p}</Text>)}
                 </View>
-                {body.slice(1).map((p, j) => isSubheading(p) ? <Text key={j} style={s.subheading} minPresenceAhead={60 * s.scale}>{p}</Text> : <Text key={j} style={s.para}>{p}</Text>)}
+                {body.slice(opening).map((p, j) => isSubheading(p) ? <Text key={j} style={s.subheading} minPresenceAhead={60 * s.scale}>{p}</Text> : <Text key={j} style={s.para}>{p}</Text>)}
                 <Gap size={2} />
                 <Tables of={cs} s={s} columns={columns} />
                 {apart && i === c.caseStudies.length - 1 ? null : <Gap size={14 * s.ease} />}
