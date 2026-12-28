@@ -1,0 +1,823 @@
+{
+ "subject": "ccea-gcse-religious-studies",
+ "unit": "Unit 5",
+ "kind": "mock",
+ "marks": 90,
+ "minutes": 90,
+ "plan": {
+  "title": "The revelation of God and the Christian Church: Mark's Gospel",
+  "instructions": [
+   "Answer all five questions.",
+   "Quality of written communication is assessed in every part worth 5 or 10 marks.",
+   "Support your answers with religious teaching and examples where they are relevant."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Identity of Jesus in Mark",
+      "commandWord": "State",
+      "focus": "Recall: State what John the Baptist ate in the desert"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Identity of Jesus in Mark",
+      "commandWord": "Name",
+      "focus": "Recall: Name the blind beggar whom Jesus healed outside Jericho"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Christian discipleship in Mark",
+      "commandWord": "Give",
+      "focus": "Recall: Give the job that Simon and Andrew did before Jesus called them"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Jesus the miracle worker in Mark",
+      "commandWord": "Name",
+      "focus": "Recall: Name the leader of the synagogue whose daughter Jesus raised"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Death and resurrection in Mark",
+      "commandWord": "Name",
+      "focus": "Recall: Name the man who asked Pilate for the body of Jesus"
+     },
+     {
+      "label": "(f)",
+      "marks": 5,
+      "topic": "Identity of Jesus in Mark",
+      "commandWord": "Describe",
+      "focus": "The calming of the storm."
+     },
+     {
+      "label": "(g)",
+      "marks": 5,
+      "topic": "Identity of Jesus in Mark",
+      "commandWord": "Explain",
+      "focus": "The meaning of the entry into Jerusalem."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Jesus the miracle worker in Mark",
+      "commandWord": "Describe",
+      "focus": "The healing of the paralysed man."
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Jesus the miracle worker in Mark",
+      "commandWord": "Explain",
+      "focus": "The importance of faith in the miracles."
+     },
+     {
+      "label": "(c)",
+      "marks": 5,
+      "topic": "Identity of Jesus in Mark",
+      "commandWord": "Describe",
+      "focus": "The feeding of the five thousand."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Christian discipleship in Mark",
+      "commandWord": "Describe",
+      "focus": "How Jesus sent out the Twelve."
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Christian discipleship in Mark",
+      "commandWord": "Explain",
+      "focus": "The cost of being a disciple."
+     },
+     {
+      "label": "(c)",
+      "marks": 10,
+      "topic": "Christian discipleship in Mark",
+      "commandWord": "Evaluate",
+      "focus": "Whether it is harder to be a disciple today."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "The teaching of Jesus in Mark",
+      "commandWord": "Describe",
+      "focus": "Jesus and the greatest commandment."
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "The teaching of Jesus in Mark",
+      "commandWord": "Explain",
+      "focus": "Jesus' teaching about the Sabbath."
+     },
+     {
+      "label": "(c)",
+      "marks": 10,
+      "topic": "The teaching of Jesus in Mark",
+      "commandWord": "Evaluate",
+      "focus": "Whether Sunday should be kept special."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Death and resurrection in Mark",
+      "commandWord": "Describe",
+      "focus": "The crucifixion in Mark."
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Death and resurrection in Mark",
+      "commandWord": "Explain",
+      "focus": "The ending of Mark's Gospel."
+     },
+     {
+      "label": "(c)",
+      "marks": 10,
+      "topic": "Death and resurrection in Mark",
+      "commandWord": "Evaluate",
+      "focus": "Whether the crucifixion was a failure."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State what John the Baptist ate in the desert.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name the blind beggar whom Jesus healed outside Jericho.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Give the job that Simon and Andrew did before Jesus called them.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Name the leader of the synagogue whose daughter Jesus raised.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Name the man who asked Pilate for the body of Jesus.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Describe how Jesus calmed the storm in Mark's Gospel.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(g)",
+     "text": "Explain why the entry of Jesus into Jerusalem is important in Mark's Gospel.",
+     "marks": 5,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Locusts and (wild) honey (accept either) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Bartimaeus [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Fishermen (accept fishing) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Jairus [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Joseph of Arimathea [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 5,
+     "guidance": [
+      "Mark 4:35–41.",
+      "Evening; crossing the lake; other boats.",
+      "Strong wind, waves fill the boat.",
+      "Jesus asleep at the back with his head on a pillow.",
+      "Teacher, do you not care that we are about to die?",
+      "Be quiet, be still; great calm.",
+      "Why are you afraid? Have you still no faith? Who is this man? Wind and waves obey him.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 5,
+     "guidance": [
+      "Mark 11:1–11.",
+      "Young donkey: Zechariah 9:9, a humble king; peace and not war.",
+      "Cloaks and branches; Hosanna; coming kingdom of our father David: hopes for the Messiah.",
+      "Jesus accepts praise publicly; secret now open.",
+      "People expected a leader against Rome; contrast with crucifixion a few days later.",
+      "Begins Holy Week; Palm Sunday today.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Locusts and wild honey.\n(b) Bartimaeus.\n(c) They were fishermen.\n(d) Jairus.\n(e) Joseph of Arimathea.\n(f) In the evening Jesus and his disciples set out in a boat to cross the lake. Suddenly a strong wind blew up, and the waves came over the side, so that the boat was nearly full of water. Jesus was asleep at the back with his head on a pillow. The disciples woke him and asked whether he did not care that they were going to die. He stood up and commanded the wind to be quiet and the waves to be still. The wind dropped, and there was a great calm. Then he asked them why they were frightened and whether they still had no faith. They were terrified and asked one another who this man could be, since even the wind and the waves obeyed him.\n(g) The entry shows publicly that Jesus is the Messiah. Earlier in Mark he had told people to keep this secret, but now he lets the crowd shout and praise him. They speak about the coming kingdom of their father David, because they expected a king from David's family.\n\nIt also shows what kind of king he is. A conqueror would have ridden a horse, but Jesus chose a young donkey, as the prophet Zechariah had written. He came in peace and not to fight the Romans. Many in the crowd may not have understood this, and that helps to explain why their mood changed so quickly. The event begins the last week of his life, and Christians remember it every year on Palm Sunday."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how Jesus healed the paralysed man in Capernaum.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why faith is important in the healing miracles in Mark's Gospel.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "Describe how Jesus fed the five thousand.",
+     "marks": 5,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Mark 2:1–12.",
+      "House full; four men carry him; opening in the roof; let down on his mat.",
+      "Jesus sees their faith: your sins are forgiven.",
+      "Teachers of the law think: blasphemy, only God can forgive.",
+      "Which is easier? Son of Man has authority on earth to forgive.",
+      "Pick up your mat and go home; he does; people amazed, praise God.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Woman with bleeding: your faith has made you well (5:25–34).",
+      "Jairus: do not be afraid, only believe (5:36).",
+      "Friends of the paralysed man (2:5).",
+      "Syro-Phoenician woman's trust (7:24–30).",
+      "Father of the boy with an evil spirit: I believe, help my unbelief (9:24).",
+      "Nazareth: few miracles because of lack of faith (6:5–6).",
+      "Faith as trust in Jesus, not a magic power; not always mentioned.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 5,
+     "guidance": [
+      "Mark 6:30–44.",
+      "Disciples tired; go by boat to a lonely place; crowd runs ahead.",
+      "Jesus has pity: like sheep without a shepherd; teaches them.",
+      "Late; disciples want to send them away; you give them something to eat; two hundred silver coins.",
+      "Five loaves and two fish; sit in groups on the green grass.",
+      "Looks up to heaven, thanks, breaks, gives; all eat and are satisfied.",
+      "Twelve baskets left over; five thousand men.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Jesus was teaching in a house in Capernaum, and so many people had come that there was no room left, not even outside the door. Four men arrived carrying a paralysed man. Because of the crowd they could not get near, so they made a hole in the roof and let the man down on his mat. When Jesus saw how much faith they had, he told the man that his sins were forgiven. Some teachers of the law thought that this was blasphemy, because only God can forgive sins. Jesus knew what they were thinking. To prove that he had this authority, he told the man to pick up his mat and go home. He got up and walked out while everyone watched and praised God.\n(b) In Mark faith means trusting that Jesus can help. The woman who had been bleeding for twelve years believed that she would be healed if she touched his cloak, and he told her that her faith had made her well. When Jairus heard that his daughter was dead, Jesus told him not to be afraid but to believe. In Nazareth, where people did not trust him, he healed only a few.\n\nThis does not mean that faith has to be perfect. The father of a sick boy said that he believed but asked for help because his faith was too small, and his son was healed all the same. For Christians these stories are an encouragement to ask God for help, even when they have doubts.\n(c) The disciples were tired, so Jesus took them by boat to a lonely place. The people saw where they were going and ran ahead of them. When Jesus saw the crowd he felt sorry for them, because they were like sheep without a shepherd, and he began to teach them. When it was late the disciples asked him to send them away to buy food. He told them to give them something to eat themselves, but they had only five loaves and two fish. He made the people sit down in groups on the green grass. Then he looked up to heaven, gave thanks, broke the loaves and gave them to the disciples to hand out. Everybody had enough to eat, and twelve baskets of pieces were left over. Five thousand men had been fed."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how Jesus chose the twelve disciples and sent them out.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Explain what Mark's Gospel teaches about the cost of being a disciple.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "“It is harder to be a follower of Jesus today than it was for the first disciples.”\nEvaluate this statement. Give reasons for your answer, use evidence or teaching and consider more than one point of view.",
+     "marks": 10,
+     "answerLines": 28
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Mark 3:13–19 and 6:7–13.",
+      "Went up a hill, called those he wanted; to be with him, to preach, to drive out demons; some names.",
+      "Sent two by two; authority over evil spirits.",
+      "Take only a stick, no bread, bag or money; sandals, no extra shirt.",
+      "Stay in one house; if not welcomed, shake the dust from your feet.",
+      "They preached repentance, drove out demons, anointed and healed the sick.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Mark 8:34–38: deny self, take up the cross, lose life to save it.",
+      "Leaving family and work: 1:16–20; 10:28–31.",
+      "Rich man could not give up wealth (10:17–22).",
+      "Service: James and John, first must be servant (10:35–45).",
+      "Persecution; Mark's first readers in danger, perhaps in Rome.",
+      "Reward: hundredfold and eternal life. Modern examples.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 10,
+     "guidance": [
+      "For: secular society, ridicule, social media, wealth, busy life; first disciples saw Jesus and his miracles; scandals.",
+      "Against: first disciples left everything; persecution and death; Peter's denial from fear; today churches, Bibles and laws protect believers in this country.",
+      "But persecution in some countries now, for example North Korea or parts of Nigeria.",
+      "Different kinds of difficulty.",
+      "Credit any personal judgement that is supported by reasons."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "9–10",
+       "descriptor": "A balanced discussion of more than one view, with developed reasons and accurate evidence or teaching throughout, leading to a personal judgement that is well supported. Writing is clear and fluent."
+      },
+      {
+       "level": "Level 4",
+       "marks": "7–8",
+       "descriptor": "More than one view with good reasons and some evidence or teaching, and a judgement that follows from them."
+      },
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "A reasonable discussion. More than one view is given but one is thin, or there is little evidence or teaching."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "One view with some support, or more than one view stated without development."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "A simple opinion with little or no reason."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Jesus went up a hill and called the men whom he wanted. He chose twelve to be with him, to preach and to have power to drive out demons. Among them were Simon, whom he named Peter, James and John, and also Judas Iscariot. Later he sent them out two by two. They were to take nothing with them except a stick, which meant no bread, no bag and no money, and they were not to carry a second shirt. They should stay in the same house until they left a town. If people would not listen, they were to shake the dust off their feet as a warning. They went out, told people to turn away from their sins, and healed many who were sick.\n(b) Jesus said that anyone who wanted to follow him must forget self and take up the cross. In Roman times a person who carried a cross was going to die, so his hearers knew how serious this was. The first disciples left their boats and their families at once. The rich man went away sad, because he could not give up his possessions.\n\nDisciples also have to give up the desire to be important. When James and John asked for the best places, Jesus told them that whoever wants to be first must be the servant of all. Mark's first readers were probably being persecuted, so these words were meant to give them courage. He also promises that those who lose their lives for Jesus will save them.\n(c) Some Christians in Northern Ireland might agree. The first disciples could see Jesus, hear him speak and watch his miracles. When they did not understand a parable they could ask him. We have to believe without seeing. At school a teenager who goes to church may be laughed at, and on social media people can be very cruel. Sport and part-time jobs on Sundays make it difficult to go to church at all. There are also more things to buy, and Jesus said that wealth makes it hard to enter the kingdom.\n\nOn the other hand, the first disciples paid a much higher price. Simon and Andrew left their nets, and James and John left their father in the boat. After the arrest of Jesus Peter was so frightened that he said three times that he did not know him. Later many Christians were put to death by the Romans, and according to tradition Peter was one of them. In this country nobody is sent to prison for being a Christian. We have Bibles, churches, youth groups and laws that protect freedom of religion.\n\nIt also depends on where a person lives today. In North Korea Christians have to meet in secret, and in some other countries they are attacked or driven from their homes. For them it may be as hard as it was in the first century.\n\nOn the whole I disagree with the statement. To be laughed at is unpleasant, but it cannot be compared with losing your life. I would say that it is easier to be a Christian here today but also easier to stop being one, because hardly anything is asked of us. Perhaps this is a different sort of difficulty."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the conversation between Jesus and the teacher of the law about the greatest commandment.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Explain what Jesus taught about the Sabbath in Mark's Gospel.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "“Christians should not work, shop or play sport on Sundays.”\nEvaluate this statement. Give reasons for your answer, use evidence or teaching and consider more than one point of view.",
+     "marks": 10,
+     "answerLines": 28
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Mark 12:28–34.",
+      "Teacher hears the discussion and sees that Jesus has answered well.",
+      "Which commandment is the most important?",
+      "Hear, O Israel, the Lord is one; love God with heart, soul, mind and strength (Deuteronomy 6).",
+      "Second: love your neighbour as yourself (Leviticus 19).",
+      "Teacher agrees: more important than offerings and sacrifices.",
+      "Jesus: you are not far from the kingdom of God; nobody dared to ask more.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Mark 2:23–28: disciples pick corn; David and the holy bread; Sabbath made for people; Son of Man is Lord of the Sabbath.",
+      "Mark 3:1–6: man with the paralysed hand; is it lawful to do good or evil, to save life or destroy it? anger at stubborn hearts.",
+      "Human need above rules; does not abolish the Sabbath.",
+      "Claim to authority; leads to plot.",
+      "Christian Sunday today.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 10,
+     "guidance": [
+      "For: fourth commandment; day of resurrection; rest, family and worship; example of Eric Liddell; pressure on workers.",
+      "Against: Mark 2:27, made for people; good and necessary work, nurses; relaxation is rest; early Christians worked; others are not Christian; Seventh-day Adventists keep Saturday.",
+      "Different attitudes among churches in Northern Ireland.",
+      "Credit any personal judgement that is supported by reasons."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "9–10",
+       "descriptor": "A balanced discussion of more than one view, with developed reasons and accurate evidence or teaching throughout, leading to a personal judgement that is well supported. Writing is clear and fluent."
+      },
+      {
+       "level": "Level 4",
+       "marks": "7–8",
+       "descriptor": "More than one view with good reasons and some evidence or teaching, and a judgement that follows from them."
+      },
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "A reasonable discussion. More than one view is given but one is thin, or there is little evidence or teaching."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "One view with some support, or more than one view stated without development."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "A simple opinion with little or no reason."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A teacher of the law had been listening to a discussion and noticed that Jesus had given good answers. He asked him which commandment was the most important of all. Jesus replied with words from the Jewish scriptures. Israel must listen, because the Lord is the only Lord, and people must love him with all their heart, soul, mind and strength. The second commandment is to love your neighbour as yourself, and no other is greater than these two. The teacher agreed and added that it was more important to obey these than to offer animals and other sacrifices to God. Jesus saw that he had answered wisely and told him that he was not far from the kingdom of God. After that nobody dared to ask any more questions.\n(b) The Pharisees complained when the disciples picked some ears of corn on the Sabbath, because they regarded this as work. Jesus reminded them that David had once eaten the holy bread when he was hungry. He taught that the Sabbath was made for the good of human beings and that people were not made for the Sabbath. God gave the day as a gift and not as a burden.\n\nIn the synagogue he healed a man with a paralysed hand and asked whether the law allowed people to do good on the Sabbath or to do evil. He therefore did not want to get rid of the Sabbath, but he believed that helping someone in need was always right. He also said that the Son of Man was Lord of the Sabbath, and this claim made his enemies plan to kill him.\n(c) Some Christians in Northern Ireland agree with this strongly. One of the Ten Commandments says that the Sabbath should be kept holy, and Christians have moved this day to Sunday because Jesus rose on the first day of the week. The athlete Eric Liddell refused to run on a Sunday at the Olympic Games in 1924, although he might have won a medal in that race. If shops are open all day, people who work in them lose time with their families, and many children miss church because of football matches. A day of rest is good for everyone.\n\nOthers think that the statement is too strict. Jesus himself was criticised for what he did on the Sabbath. He let his disciples pick corn, he healed a man, and he said that the Sabbath was made for people. Nurses, farmers and firefighters have to work on Sundays, and it would be cruel if they did not. For somebody who sits at a desk all week, a game of football may be the best kind of rest. Christians can also go to church in the morning and do something with the family in the afternoon. People who are not Christians should not be forced to keep a Christian day.\n\nI agree with the idea behind the statement but not with the rule. Jesus did not replace one long list of rules with another. A Christian should make time for God, for rest and for other people on Sunday, and should think about those who have to work so that others can shop. If something helps with this it is allowed, and if it gets in the way it would be better to leave it for another day."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the crucifixion of Jesus as it is told in Mark's Gospel.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why the women were afraid when they found the empty tomb.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "“The crucifixion shows that Jesus had failed.”\nEvaluate this statement. Give reasons for your answer, use evidence or teaching and consider more than one point of view.",
+     "marks": 10,
+     "answerLines": 28
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Mark 15:21–39.",
+      "Simon of Cyrene carries the cross; Golgotha; wine with myrrh refused.",
+      "Clothes divided; nine in the morning; notice: king of the Jews; two bandits.",
+      "Mocked by passers-by, priests.",
+      "Darkness from noon until three; “My God, my God, why have you abandoned me?”; sponge with sour wine.",
+      "Loud cry and death; Temple curtain torn; centurion: truly this man was the Son of God. Women watching.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Mark 16:1–8.",
+      "Expected a body; worried about the stone; it was already rolled back.",
+      "Young man in white; message that he has been raised; go to Galilee.",
+      "Fear and amazement in the presence of God, as elsewhere in Mark.",
+      "Had been told but had not understood; who would believe them? danger from authorities.",
+      "Earliest copies end here; effect on reader; later verses 9–20.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 10,
+     "guidance": [
+      "For: arrested, deserted, mocked; people expected a victorious Messiah; cry of abandonment; disciples' despair.",
+      "Against: he had predicted it three times (8:31; 9:31; 10:33–34); ransom for many (10:45); centurion's words; curtain; resurrection; growth of Christianity.",
+      "Non-Christian views: a good man defeated by injustice; Muslims believe that he was not crucified.",
+      "Meaning of failure and success.",
+      "Credit any personal judgement that is supported by reasons."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "9–10",
+       "descriptor": "A balanced discussion of more than one view, with developed reasons and accurate evidence or teaching throughout, leading to a personal judgement that is well supported. Writing is clear and fluent."
+      },
+      {
+       "level": "Level 4",
+       "marks": "7–8",
+       "descriptor": "More than one view with good reasons and some evidence or teaching, and a judgement that follows from them."
+      },
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "A reasonable discussion. More than one view is given but one is thin, or there is little evidence or teaching."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "One view with some support, or more than one view stated without development."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "A simple opinion with little or no reason."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The soldiers forced a man called Simon of Cyrene to carry the cross. At Golgotha they offered Jesus wine mixed with a drug, but he would not drink it. They nailed him to the cross at nine in the morning and threw dice for his clothes. A notice said that he was the king of the Jews, and two bandits were crucified beside him. People who passed by insulted him and told him to save himself. At noon it became dark for three hours. Then Jesus cried out and asked God why he had abandoned him. With a loud cry he died. The curtain in the Temple was torn from top to bottom, and the Roman officer said that this man had truly been the Son of God.\n(b) The women had come to put spices on a dead body, and they were worrying about who would move the stone. Instead they found it rolled back and a young man in white sitting inside. He told them that Jesus had been raised. Nothing like this had ever happened, so it is natural that they were shocked.\n\nIn Mark people are often afraid when they meet the power of God, for example after the storm on the lake. The women may also have been worried that nobody would believe them or that they would be accused of stealing the body. The oldest copies of the gospel end at this point, with the women running away and saying nothing. Some Christians think that Mark did this on purpose, so that readers would ask themselves what they would do with the news.\n(c) On the day itself it must have looked like a failure. The crowds that had shouted “Hosanna” had gone, and all the disciples had run away. People laughed at Jesus and said that he had saved others but could not save himself. Most Jews were hoping for a Messiah who would drive out the Romans, and here was a man who was being killed by them. Even Jesus cried out that God had abandoned him. Somebody who does not believe in God might say that he was a good man who was destroyed by powerful enemies.\n\nChristians see it quite differently. In Mark Jesus tells his disciples three times that he must suffer, be killed and rise again. If he knew this and still went to Jerusalem, his death was not an accident. He said that he had come to give his life as a ransom for many. When he died, the curtain of the Temple was torn, and Christians believe that this means that sin no longer separates people from God. The first person in the gospel who calls him the Son of God after his death is the Roman officer in charge of the execution. Three days later the tomb was empty.\n\nIt is also possible to look at the results. Hardly anyone would remember Pilate today if he had not met Jesus, while more than two billion people call themselves Christians.\n\nI disagree with the statement. If success means power, money and a long life, then Jesus did fail. But he had told his followers that the greatest person is the one who serves, and he remained faithful to this until the end. For Christians the crucifixion is the point at which his work was completed, although nobody could see it until after the resurrection."
+  }
+ ]
+}

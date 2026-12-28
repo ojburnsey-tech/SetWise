@@ -1,0 +1,810 @@
+{
+ "subject": "ccea-gcse-religious-studies",
+ "unit": "Unit 6",
+ "kind": "mock",
+ "marks": 90,
+ "minutes": 90,
+ "plan": {
+  "title": "An introduction to Christian ethics",
+  "instructions": [
+   "Answer all five questions.",
+   "Quality of written communication is assessed in every part worth 5 or 10 marks.",
+   "Support your answers with religious teaching and examples where they are relevant."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Personal and family issues",
+      "commandWord": "What",
+      "focus": "Recall: What is meant by cohabitation"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Matters of life and death",
+      "commandWord": "Name",
+      "focus": "Recall: Name the type of care that looks after people who are close to death"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Developments in bioethics",
+      "commandWord": "What",
+      "focus": "Recall: What do the letters IVF stand for"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Contemporary issues in Christianity",
+      "commandWord": "Give",
+      "focus": "Recall: Give one example of racism"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Modern warfare",
+      "commandWord": "What",
+      "focus": "Recall: What is a pacifist"
+     },
+     {
+      "label": "(f)",
+      "marks": 5,
+      "topic": "Personal and family issues",
+      "commandWord": "Describe",
+      "focus": "Christian teaching on the purposes of marriage."
+     },
+     {
+      "label": "(g)",
+      "marks": 5,
+      "topic": "Contemporary issues in Christianity",
+      "commandWord": "Explain",
+      "focus": "Christian teaching against prejudice."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Modern warfare",
+      "commandWord": "Describe",
+      "focus": "Causes and costs of modern war."
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Modern warfare",
+      "commandWord": "Explain",
+      "focus": "Why some Christians are pacifists."
+     },
+     {
+      "label": "(c)",
+      "marks": 5,
+      "topic": "Modern warfare",
+      "commandWord": "Explain",
+      "focus": "Christian arguments about nuclear weapons."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Developments in bioethics",
+      "commandWord": "Describe",
+      "focus": "What happens in IVF."
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Developments in bioethics",
+      "commandWord": "Explain",
+      "focus": "Different Christian views of embryo research."
+     },
+     {
+      "label": "(c)",
+      "marks": 10,
+      "topic": "Developments in bioethics",
+      "commandWord": "Evaluate",
+      "focus": "Whether everyone has a right to have a child."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Contemporary issues in Christianity",
+      "commandWord": "Describe",
+      "focus": "Christian care for the environment."
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Contemporary issues in Christianity",
+      "commandWord": "Explain",
+      "focus": "Why Christians help people in poverty."
+     },
+     {
+      "label": "(c)",
+      "marks": 10,
+      "topic": "Contemporary issues in Christianity",
+      "commandWord": "Evaluate",
+      "focus": "Whether churches have done enough against sectarianism."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Matters of life and death",
+      "commandWord": "Describe",
+      "focus": "Arguments used about assisted dying."
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Matters of life and death",
+      "commandWord": "Explain",
+      "focus": "Christian views on abortion."
+     },
+     {
+      "label": "(c)",
+      "marks": 10,
+      "topic": "Matters of life and death",
+      "commandWord": "Evaluate",
+      "focus": "Whether people should have a right to choose when to die."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is meant by cohabitation?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name the type of care that looks after people who are close to death.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What do the letters IVF stand for?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Give one example of racism.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "What is a pacifist?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Describe what Christians believe about the purpose of marriage.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(g)",
+     "text": "Explain why Christians believe that prejudice is wrong.",
+     "marks": 5,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Living together as a couple without being married [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Hospice care (accept palliative care) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "In vitro fertilisation [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Any one accurate example, for example: insulting someone because of skin colour; refusing a job or a house to someone because of race; attacking the home of a migrant family [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Someone who believes that war or violence is always wrong (accept someone who refuses to fight) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 5,
+     "guidance": [
+      "Genesis 2:24, one flesh; Mark 10:6–9.",
+      "Lifelong, faithful love and companionship; vows.",
+      "Having and bringing up children.",
+      "Proper place for a sexual relationship; support in sickness and trouble.",
+      "Sacrament for Catholics; covenant or holy state for Protestants; reflects Christ's love for the Church (Ephesians 5).",
+      "Churches differ about same-sex marriage.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 5,
+     "guidance": [
+      "All made in the image of God (Genesis 1:27).",
+      "Good Samaritan (Luke 10:25–37); love your neighbour.",
+      "Galatians 3:28, all one in Christ; Acts 10:34, no favourites; James 2:1–9.",
+      "Jesus' treatment of Samaritans, women, people with leprosy.",
+      "Effects: fear, exclusion, violence; sectarianism in Northern Ireland.",
+      "Example: Martin Luther King.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A couple living together without being married.\n(b) Hospice care.\n(c) In vitro fertilisation.\n(d) Refusing to rent a flat to a family because of the colour of their skin.\n(e) A person who believes that war is always wrong.\n(f) Christians believe that marriage was given by God. Genesis says that a man leaves his father and mother and is united with his wife, and that they become one. It is meant to be a loving and faithful partnership that lasts for life, and for this reason couples promise to stay together in sickness and in health. Marriage is also seen as the right place for a sexual relationship and as a secure home in which children can be brought up. For Catholics it is one of the seven sacraments. The couple give it to each other in front of God, and it brings his grace. Protestants do not call it a sacrament, but they too believe that God blesses the couple.\n(g) Christians believe that God created all human beings in his own image, so everybody has the same value. To despise a person because of race, religion or disability is therefore an insult to God as well.\n\nJesus also taught against prejudice. In the parable of the good Samaritan the person who helps belongs to a group that his hearers hated, and Jesus told them to do the same as he did. He touched people with leprosy and spoke to those whom others avoided. Paul wrote that there is no difference between Jews and Greeks, slaves and free people, because all are one in Christ. In Northern Ireland people have seen how prejudice between Catholics and Protestants led to fear and violence, and this is a further reason for churches to work against it."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the effects of modern war on ordinary people.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why some Christians refuse to take part in war.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why many Christians are opposed to nuclear weapons.",
+     "marks": 5,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Death and injury of civilians, bombing of cities; landmines after the war.",
+      "Refugees; families separated.",
+      "Hunger, lack of water, disease; destroyed hospitals and schools.",
+      "Trauma, child soldiers, sexual violence.",
+      "Economic cost, environment.",
+      "Accurate example, such as Syria, Ukraine, Yemen or Sudan.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Jesus: love enemies (Matthew 5:38–48); put away the sword (Matthew 26:52); blessed are the peacemakers.",
+      "Commandment not to kill; life is sacred.",
+      "Early Christians mostly refused to fight.",
+      "Quakers' peace testimony; Mennonites.",
+      "War kills the innocent and leads to more hatred; non-violence works, King.",
+      "Serve in other ways, ambulance work.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 5,
+     "guidance": [
+      "Cannot distinguish soldiers from civilians: breaks Just War rules; proportionality.",
+      "Hiroshima and Nagasaki 1945; radiation, future generations.",
+      "Damage to God's creation; stewardship.",
+      "Cost could be used for the poor.",
+      "Statements by churches; Pope Francis 2017.",
+      "Other view, deterrence, may be noted briefly.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) In modern wars many of the victims are not soldiers. Cities are bombed, and people lose their lives in their own homes. Schools and hospitals are destroyed, so children cannot learn and those who are injured or ill are not treated. Because farms, roads and water pipes are damaged, there is often hunger and disease. Millions of people have to leave their homes. After the wars in Syria and Ukraine began, refugees had to start again in countries where they did not know the language, and many families were separated. Even when the fighting ends the effects continue. Landmines may still explode, and people who have seen terrible things may suffer from fear and nightmares for years.\n(b) Some Christians believe that Jesus taught his followers never to use violence. In the Sermon on the Mount he told them to love their enemies and to turn the other cheek. When one of his friends drew a sword to defend him, he said that all who take the sword will die by it. For them it is not possible to love somebody and kill him at the same time.\n\nThey also believe that every life belongs to God, and one of the commandments forbids murder. In modern war it is impossible to avoid killing innocent people. Quakers have refused to fight for more than three hundred years, but many of them have worked in ambulances in order to help the wounded. They think that hatred can only be ended by peaceful means, as Martin Luther King showed.\n(c) Many Christians believe that nuclear weapons can never be used in a just way. The rules of the Just War say that civilians must not be attacked, but a nuclear bomb destroys everything in a large area. In Hiroshima in 1945 tens of thousands of people were killed at once, and others died years later from the effects of radiation.\n\nThese weapons would also ruin the earth, which Christians are supposed to look after for God. In addition they cost huge sums of money that could be spent on hospitals or on helping poorer countries. Pope Francis said in 2017 that it was wrong even to possess them. Some Christians disagree and think that they prevent war, but others answer that peace should not be based on fear."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how IVF can help a couple to have a baby.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why Christians disagree about using human embryos for research.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "“If science can give a couple a baby, Christians should be happy to use it.”\nEvaluate this statement. Give reasons for your answer, use evidence or teaching and consider more than one point of view.",
+     "marks": 10,
+     "answerLines": 28
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Medicines to produce several eggs; eggs collected.",
+      "Fertilised with sperm in a laboratory dish; embryos develop for a few days.",
+      "One or two placed in the womb; pregnancy test.",
+      "Spare embryos frozen, donated, used for research or destroyed.",
+      "Donor eggs or sperm possible; not always successful; costs; regulated by the HFEA.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Against: life begins at conception; Psalm 139:13–16, Jeremiah 1:5; sanctity of life; embryo cannot consent; Catholic teaching.",
+      "For: may lead to cures; healing was part of Jesus' work; early embryo not yet a person; only up to fourteen days under UK law; spare embryos would be destroyed.",
+      "Alternatives: adult stem cells.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 10,
+     "guidance": [
+      "For: children a blessing (Genesis 1:28; Hannah in 1 Samuel 1); compassion for infertile couples; science as a gift; many Protestants accept IVF within marriage.",
+      "Against: Catholic teaching, separates sex and conception; spare embryos; donors and surrogacy; designer babies; child as a gift, not a right; cost.",
+      "Alternatives: adoption and fostering.",
+      "Credit any personal judgement that is supported by reasons."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "9–10",
+       "descriptor": "A balanced discussion of more than one view, with developed reasons and accurate evidence or teaching throughout, leading to a personal judgement that is well supported. Writing is clear and fluent."
+      },
+      {
+       "level": "Level 4",
+       "marks": "7–8",
+       "descriptor": "More than one view with good reasons and some evidence or teaching, and a judgement that follows from them."
+      },
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "A reasonable discussion. More than one view is given but one is thin, or there is little evidence or teaching."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "One view with some support, or more than one view stated without development."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "A simple opinion with little or no reason."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) IVF is used by couples who are not able to have a baby naturally. The woman takes medicine so that several eggs ripen at the same time, and a doctor collects them. In a laboratory they are mixed with sperm from the man, so that fertilisation takes place outside the body. If one of the partners cannot produce eggs or sperm, they may be given by a donor. The embryos grow for a few days and are watched carefully. Then one of them, or sometimes two, is placed in the womb. Embryos that are not needed may be frozen. The treatment does not always succeed, and some couples have to try several times. In the United Kingdom clinics need a licence from the Human Fertilisation and Embryology Authority.\n(b) Catholics and many other Christians believe that human life starts at conception. Psalm 139 says that God knew us when we were being formed in the womb. If an embryo is a human being, it is wrong to use it for an experiment and then to destroy it, even for a good purpose. They prefer research with adult stem cells, which harms nobody.\n\nOther Christians think that an embryo of a few days is not yet a person, because it has no brain and feels nothing. In the United Kingdom research has been allowed only during the first fourteen days. They hope that it will help to cure serious diseases, and since Jesus healed the sick they believe that this is a good use of the knowledge that God has given us. Embryos left over from IVF would be destroyed in any case.\n(c) Many Christians would support this. The Bible describes children as a blessing, and it tells of the deep sadness of women such as Hannah who could not have any. A couple who long for a baby may suffer a great deal. If doctors can use the skills that God has given them to help, this seems to be an act of love. Many Protestant churches accept IVF, especially when the egg and the sperm come from the husband and wife. Millions of children have been born in this way, and nobody would say that they are loved less than others.\n\nThe Catholic Church does not agree. It teaches that a child should be the result of the love of its parents in the act of marriage and not be made in a laboratory. It is also worried because spare embryos are often frozen or thrown away, and for Catholics these are human lives. Other Christians accept IVF but become doubtful when a donor or a surrogate mother is involved, because the child may later ask who his or her real parents are. There is also a danger that people will want to choose a baby's sex or appearance.\n\nIn my opinion the statement is too simple, because not everything that science can do is right. We have to ask what happens to the embryos and whether anybody is being used. If a married couple use their own egg and sperm and no embryos are destroyed, I think that Christians can be happy for them. Nobody has a right to a child, however. A child is a gift. Couples who cannot or do not want to use IVF should be supported too, and some of them will find great happiness in fostering or adopting."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe ways in which Christians can care for the environment.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why Christians believe that they should help people who live in poverty.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "“The churches in Northern Ireland have not done enough to end sectarianism.”\nEvaluate this statement. Give reasons for your answer, use evidence or teaching and consider more than one point of view.",
+     "marks": 10,
+     "answerLines": 28
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Belief: stewardship, Genesis 1:26–28; 2:15; Psalm 24:1.",
+      "Personal: recycling, less waste, walking, less meat, energy.",
+      "Church: Eco-Congregation, solar panels, Fairtrade, gardens for wildlife; prayer, harvest.",
+      "Campaigning: Laudato Si' (2015), Christian Aid, Tearfund, Trócaire on climate justice.",
+      "Practical detail required.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Matthew 25:31–46, sheep and goats; Luke 16:19–31; Luke 4:18.",
+      "Amos and justice; James 2:14–17.",
+      "All equal before God; resources of the earth for all.",
+      "Example of early Church (Acts 2:45; 4:34).",
+      "Justice as well as charity; examples of Trócaire, Christian Aid, Saint Vincent de Paul.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 10,
+     "guidance": [
+      "For: separate schools and few joint services; some clergy increased division; churches slow to act; mixed marriages; Orange Order links; peace walls remain.",
+      "Against: Corrymeela (1965), Clonard and Fitzroy, church leaders and ceasefires, Fr Alec Reid and Rev Harold Good; joint statements; youth work; 4 Corners Festival; Gordon Wilson.",
+      "Others are also responsible: politicians, families, media.",
+      "Credit any personal judgement that is supported by reasons."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "9–10",
+       "descriptor": "A balanced discussion of more than one view, with developed reasons and accurate evidence or teaching throughout, leading to a personal judgement that is well supported. Writing is clear and fluent."
+      },
+      {
+       "level": "Level 4",
+       "marks": "7–8",
+       "descriptor": "More than one view with good reasons and some evidence or teaching, and a judgement that follows from them."
+      },
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "A reasonable discussion. More than one view is given but one is thin, or there is little evidence or teaching."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "One view with some support, or more than one view stated without development."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "A simple opinion with little or no reason."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Christians believe that the earth belongs to God and that people are its stewards, so they should look after it. At home they can recycle, avoid wasting food and water, and walk or use the bus when a car is not necessary. Churches can do a lot together. Some belong to the Eco-Congregation Ireland movement. They put in better insulation or solar panels, use Fairtrade products and leave part of the churchyard for wild flowers and insects. Harvest services remind people to thank God for nature. Christians also try to influence governments. In 2015 Pope Francis wrote a letter called Laudato Si' in which he asked everyone to care for our common home, and Christian Aid campaigns for action on climate change because poor countries suffer most from it.\n(b) In the parable of the sheep and the goats Jesus says that whatever people did for one of the least important of his brothers and sisters, they did for him. For Christians this means that when they feed someone who is hungry they are serving Jesus himself. In the story of the rich man and Lazarus the rich man is punished because he took no notice of the beggar at his gate.\n\nThey also believe that God created the world for everybody and not only for the rich. The letter of James says that faith without actions is dead. For this reason many Christians think that giving money is not enough. Organisations such as Christian Aid and Trócaire also ask why people are poor and campaign for fair wages and trade.\n(c) There is a lot of evidence for this statement. During the Troubles most Catholics and Protestants never went inside each other's churches. Some clergy made people more afraid of the other side, and many said nothing. Couples in mixed marriages often had a difficult time. Even today most children go to separate schools, and there are still walls between some districts in Belfast. If all Christians had loved their neighbours as Jesus told them, this could not have continued for so long.\n\nHowever, some Christians have worked very hard for peace. The Corrymeela Community has brought people together since 1965. Catholics from Clonard Monastery and Presbyterians from Fitzroy met regularly when this was dangerous. Father Alec Reid and the Reverend Harold Good helped the peace process, and in 2005 they were witnesses when the IRA gave up its weapons. Many clergy visited the families of victims from both sides and begged people not to take revenge. After his daughter had been killed, Gordon Wilson said that he bore no ill will, and his words had a great effect.\n\nIt is also unfair to blame only the churches. Politicians, paramilitary groups, newspapers and families all had an influence, and many of those who used violence never went to church.\n\nI agree with the statement, but I would add that the churches did more than most people realise. A few brave people did a great deal, and too many others left the work to them. The churches could do more now, for example by sharing buildings, by holding joint services more often and by supporting projects in which young people really get to know one another."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the difference between active euthanasia, passive euthanasia and assisted suicide.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why Christians have different views about abortion.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "“People who are very ill should be allowed to choose when they die.”\nEvaluate this statement. Give reasons for your answer, use evidence or teaching and consider more than one point of view.",
+     "marks": 10,
+     "answerLines": 28
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Euthanasia: ending a life to relieve suffering; “good death”.",
+      "Active: a doctor or other person does something, for example gives a lethal injection.",
+      "Passive: treatment is stopped or not started; many do not call this euthanasia when treatment is useless.",
+      "Assisted suicide or dying: person is given the means but takes the final step.",
+      "Voluntary and non-voluntary.",
+      "Law in Northern Ireland: active euthanasia and assisted suicide are illegal. Handle sensitively.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Against: sanctity of life; Psalm 139; Jeremiah 1:5; Exodus 20:13; Catholic teaching that life begins at conception; adoption as an alternative; double effect.",
+      "Some allow in certain cases: risk to mother's life, rape, severe conditions; compassion; lesser evil; different views on when life begins.",
+      "Few would call it simply a matter of choice, but some stress the woman's conscience.",
+      "Care for women. Law changed in Northern Ireland in 2019–2020.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 10,
+     "guidance": [
+      "For: freedom; compassion; end suffering and loss of dignity; we end the pain of animals; some Christians support it; safeguards; law in other places.",
+      "Against: life belongs to God (Job 1:21; 1 Corinthians 6:19); commandment; hospice care; pressure on the old and disabled; mistakes in diagnosis; doctors' role.",
+      "Sensitive language. Judgement supported by reasons.",
+      "Credit any personal judgement that is supported by reasons."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "9–10",
+       "descriptor": "A balanced discussion of more than one view, with developed reasons and accurate evidence or teaching throughout, leading to a personal judgement that is well supported. Writing is clear and fluent."
+      },
+      {
+       "level": "Level 4",
+       "marks": "7–8",
+       "descriptor": "More than one view with good reasons and some evidence or teaching, and a judgement that follows from them."
+      },
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "A reasonable discussion. More than one view is given but one is thin, or there is little evidence or teaching."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "One view with some support, or more than one view stated without development."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "A simple opinion with little or no reason."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Euthanasia means ending the life of a person who is suffering, usually because of an illness that cannot be cured. In active euthanasia somebody does something that causes the death, for example a doctor gives a deadly injection. Passive euthanasia means that treatment which keeps the person alive is stopped or not started, for example when a machine is switched off. Many doctors and churches do not regard this as euthanasia if the treatment is no longer helping. In assisted suicide the patient is given what is needed but carries out the last step himself or herself. It is called voluntary if the person has asked for it. In Northern Ireland active euthanasia and assisted suicide are against the law.\n(b) Many Christians believe that abortion is wrong because life is a gift from God. In the book of Jeremiah God says that he knew the prophet before he was born. The Catholic Church teaches that a human being exists from the moment of conception and has a right to life. It suggests that adoption is a better way if the mother cannot look after the child.\n\nOther Christians, including members of several Protestant churches, are also sad about abortion but think that it may be allowed in very difficult situations, for example if the mother's life is in danger or if she has been raped. They want to show the compassion that Jesus showed to people in trouble. They do not all agree about when a new life becomes a person. Nearly all Christians say that women who are in this situation should be helped and not condemned.\n(c) Some people who are dying have severe pain or can no longer do anything for themselves. They may feel that they have lost their dignity, and it is very hard for their families to watch. Supporters of this statement say that it is their life and that they should be able to decide. We do not let an animal suffer, so it seems strange to refuse the same mercy to a human being. In some countries, for example the Netherlands, it is allowed under strict rules. There are also Christians who think that a loving God would not want anybody to suffer without need.\n\nMost churches disagree. Christians believe that life is a gift from God and that only he should decide when it ends. The Bible says that our bodies are temples of the Holy Spirit. They are also afraid of what might happen to other people. An old person might feel like a burden and ask to die because of this, although he or she really wants to live. Doctors can make mistakes about how long somebody has left. Hospices show that there is another way. The nurses there control pain and give patients and families time to say goodbye, and many people say that these last weeks were precious.\n\nI find this question very difficult, because I have never been in such pain. I can understand why a person would ask for it, and nobody should judge them. On balance I disagree with the statement, since I think that the danger for weak and lonely people is too great. But anyone who holds this view must also make sure that good hospice care is available to everybody. It is not enough to say no and then to leave people alone."
+  }
+ ]
+}

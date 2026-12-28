@@ -1,0 +1,812 @@
+{
+ "subject": "ccea-gcse-religious-studies",
+ "unit": "Unit 8",
+ "kind": "mock",
+ "marks": 90,
+ "minutes": 90,
+ "plan": {
+  "title": "Islam",
+  "instructions": [
+   "Answer all five questions.",
+   "Quality of written communication is assessed in every part worth 5 or 10 marks.",
+   "Support your answers with religious teaching and examples where they are relevant."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Formative history of Islam",
+      "commandWord": "Name",
+      "focus": "Recall: Name the city in which Muhammad was born"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Formative history of Islam",
+      "commandWord": "Name",
+      "focus": "Recall: Name the first caliph after the death of Muhammad"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Sacred writings of Islam",
+      "commandWord": "Name",
+      "focus": "Recall: Name the angel who brought the message of the Qur'an to Muhammad"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "The Five Pillars and worship",
+      "commandWord": "State",
+      "focus": "Recall: State how many times a day Muslims are expected to pray"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Contemporary issues in Islam",
+      "commandWord": "Give",
+      "focus": "Recall: Give the Arabic word for food that Muslims are allowed to eat"
+     },
+     {
+      "label": "(f)",
+      "marks": 5,
+      "topic": "Formative history of Islam",
+      "commandWord": "Describe",
+      "focus": "The first revelation to Muhammad."
+     },
+     {
+      "label": "(g)",
+      "marks": 5,
+      "topic": "Formative history of Islam",
+      "commandWord": "Explain",
+      "focus": "The importance of the Hijrah."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Sacred writings of Islam",
+      "commandWord": "Describe",
+      "focus": "How Muslims treat the Qur'an."
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Sacred writings of Islam",
+      "commandWord": "Explain",
+      "focus": "Why the Sunnah and Hadith are needed."
+     },
+     {
+      "label": "(c)",
+      "marks": 5,
+      "topic": "Muslim beliefs",
+      "commandWord": "Explain",
+      "focus": "The importance of prophets."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "The Five Pillars and worship",
+      "commandWord": "Describe",
+      "focus": "What Muslims do during Hajj."
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "The Five Pillars and worship",
+      "commandWord": "Explain",
+      "focus": "The importance of zakat."
+     },
+     {
+      "label": "(c)",
+      "marks": 10,
+      "topic": "The Five Pillars and worship",
+      "commandWord": "Evaluate",
+      "focus": "Whether the Five Pillars are difficult to keep in this country."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Festivals and rites of passage in Islam",
+      "commandWord": "Describe",
+      "focus": "How Eid ul-Fitr is celebrated."
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Festivals and rites of passage in Islam",
+      "commandWord": "Explain",
+      "focus": "The meaning of Muslim funeral customs."
+     },
+     {
+      "label": "(c)",
+      "marks": 10,
+      "topic": "Festivals and rites of passage in Islam",
+      "commandWord": "Evaluate",
+      "focus": "Whether fasting in Ramadan has a value."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Contemporary issues in Islam",
+      "commandWord": "Explain",
+      "focus": "Why Muslims follow rules about food and dress."
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Muslim beliefs",
+      "commandWord": "Describe",
+      "focus": "Differences between Sunni, Shi'a and Sufi Muslims."
+     },
+     {
+      "label": "(c)",
+      "marks": 10,
+      "topic": "Contemporary issues in Islam",
+      "commandWord": "Evaluate",
+      "focus": "Whether Muslims should adapt to the society in which they live."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the city in which Muhammad was born.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name the first caliph after the death of Muhammad.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Name the angel who brought the message of the Qur'an to Muhammad.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "State how many times a day Muslims are expected to pray.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Give the Arabic word for food that Muslims are allowed to eat.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Describe how Muhammad received his first revelation.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(g)",
+     "text": "Explain why the Hijrah is important to Muslims.",
+     "marks": 5,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Makkah (accept Mecca) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Abu Bakr [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Jibril (accept Gabriel) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Five [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Halal [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 5,
+     "guidance": [
+      "Used to go to the cave of Hira near Makkah to pray and think; about forty; year 610; month of Ramadan.",
+      "Angel Jibril appeared; told him to recite or read; he answered that he could not; squeezed three times.",
+      "Words now at the start of surah 96, about God who created and taught.",
+      "Ran home afraid; Khadijah covered and comforted him; Waraqah said that he was a prophet.",
+      "Night of Power.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 5,
+     "guidance": [
+      "Migration from Makkah to Yathrib, later Medina, in 622.",
+      "Escaped persecution; guided by God.",
+      "First Muslim community (ummah); Muhammad as leader, judge and peacemaker; first mosque; Constitution of Medina.",
+      "Muslim calendar begins here (AH).",
+      "Example of trust, sacrifice and welcome by the Ansar.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Makkah.\n(b) Abu Bakr.\n(c) Jibril.\n(d) Five times.\n(e) Halal.\n(f) Muhammad was unhappy about the way in which people in Makkah lived, and he often went to a cave on Mount Hira to pray and to think. One night in the month of Ramadan, when he was about forty years old, the angel Jibril appeared to him and ordered him to recite. Muhammad said that he could not. The angel held him tightly and repeated the command, and after the third time Muhammad found that he could speak the words, which said that God had created human beings and taught them. He ran home shaking with fear. His wife Khadijah wrapped him in a cloak and comforted him. Her cousin Waraqah told him that he had been called to be a prophet. Muslims remember this as the Night of Power.\n(g) In 622 Muhammad and his followers left Makkah, where they had been insulted and attacked, and moved to Yathrib, which was later called Medina. In Makkah they had been a small group in danger. In Medina they could practise their faith openly, and Muhammad became the leader of a whole community. He made peace between the tribes, and the first mosque was built.\n\nThe event was so important that Muslims count their years from it. It is also an example for them today. The Muslims who went left their homes and property because their faith mattered more, and the people of Medina shared what they had with them. Refugees and those who help them can find encouragement in this story."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how Muslims show respect for the Qur'an.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why the Sunnah and the Hadith are important to Muslims.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "Explain what Muslims believe about prophets.",
+     "marks": 5,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Wash before touching; clean hands; wrapped, kept on a high shelf; placed on a stand, not on the floor.",
+      "Recited in Arabic; learned by heart, hafiz; children study at the mosque.",
+      "Silence and attention; no talking or eating.",
+      "Used in every prayer; read through in Ramadan.",
+      "Old copies buried or disposed of respectfully; decorated with calligraphy.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Sunnah: example and way of life of Muhammad; Hadith: reports of his words and deeds.",
+      "Qur'an tells Muslims to obey the messenger and calls him a good example (33:21).",
+      "Explain details, for example how to pray, zakat rates.",
+      "Second source of Shari'a.",
+      "Collections of al-Bukhari and Muslim; chain of transmission checked; Shi'a collections differ.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 5,
+     "guidance": [
+      "Risalah; messengers sent by God to all peoples; human beings, not divine; obeyed God.",
+      "Adam first, Ibrahim, Musa, Isa; Muhammad the last, Seal of the Prophets (33:40).",
+      "Books given: Tawrat, Zabur, Injil, Qur'an.",
+      "Same message of one God; earlier messages lost or changed.",
+      "Respect: peace be upon him; not worshipped; no pictures.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Muslims believe that the Qur'an is the word of God, so they treat it with great care. They wash before they touch it, and they do not put it on the floor. When they read it they often place it on a special wooden stand, and afterwards they wrap it in a cloth and keep it on the highest shelf in the room. While it is being recited people should listen and not eat or talk. It is read in Arabic, because this is the language in which it was revealed, and many children go to classes at the mosque to learn this. Someone who knows the whole book by heart is called a hafiz. During Ramadan many Muslims try to read all of it.\n(b) The Sunnah is the way in which Muhammad lived, and the Hadith are the reports of what he said and did. The Qur'an calls him a good example, so Muslims want to know how he behaved as a husband, a leader and a friend.\n\nThey are also needed in order to understand the Qur'an. It tells Muslims to pray, but it does not explain every movement or how often each one should be repeated. They know this from the example of the Prophet. When a new question has to be answered, scholars look first in the Qur'an and then in the Hadith. Not every report is equally reliable. Scholars such as al-Bukhari checked who had passed each one on, and they accepted only those that they could trust.\n(c) Muslims believe that God has never left people without guidance. He has sent prophets to every nation to tell them to worship him alone and to live good lives. Adam was the first, and Ibrahim, Musa and Isa, whom Christians call Abraham, Moses and Jesus, are among the greatest.\n\nThe prophets were human beings, so Muslims respect them but do not pray to them. They do not believe that Isa was the Son of God. The message of some prophets was forgotten or changed, and God therefore sent Muhammad with the Qur'an. He is called the Seal of the Prophets, because nobody will come after him. When Muslims say his name they add the words “peace be upon him”, and they do not make pictures of him in case someone should worship them."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe what Muslims do on the pilgrimage to Makkah.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why giving zakat is important to Muslims.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "“It is too difficult to keep the Five Pillars in Northern Ireland.”\nEvaluate this statement. Give reasons for your answer, use evidence or teaching and consider more than one point of view.",
+     "marks": 10,
+     "answerLines": 28
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Ihram: white clothes, state of purity.",
+      "Tawaf: walk seven times round the Ka'bah.",
+      "Sa'y between Safa and Marwah, Hajar; Zamzam water.",
+      "Mina; standing at Arafat, prayer for forgiveness.",
+      "Muzdalifah, pebbles; stoning the pillars at Mina.",
+      "Sacrifice, Eid ul-Adha; hair cut; tawaf again; perhaps Medina.",
+      "Once in a lifetime if able.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Third pillar, a duty and not a choice; 2.5 per cent of savings above a certain amount each year.",
+      "Wealth belongs to God; purifies wealth and heart from greed.",
+      "Helps the poor; brotherhood in the ummah; reduces inequality.",
+      "Linked with prayer in the Qur'an; who may receive (9:60).",
+      "Extra giving: sadaqah.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 10,
+     "guidance": [
+      "For: prayer times at school or work; long summer days in Ramadan; few mosques, mainly in Belfast; cost of Hajj; lack of understanding.",
+      "Against: many do; prayer possible in any clean place; missed prayers can be made up; exceptions for illness or travel; employers' duties; Shahadah and zakat possible anywhere.",
+      "Difficulty may strengthen faith; Belfast Islamic Centre; support of community.",
+      "Credit any personal judgement that is supported by reasons."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "9–10",
+       "descriptor": "A balanced discussion of more than one view, with developed reasons and accurate evidence or teaching throughout, leading to a personal judgement that is well supported. Writing is clear and fluent."
+      },
+      {
+       "level": "Level 4",
+       "marks": "7–8",
+       "descriptor": "More than one view with good reasons and some evidence or teaching, and a judgement that follows from them."
+      },
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "A reasonable discussion. More than one view is given but one is thin, or there is little evidence or teaching."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "One view with some support, or more than one view stated without development."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "A simple opinion with little or no reason."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Before they reach Makkah the pilgrims enter a state called ihram, and the men put on two pieces of white cloth. In the great mosque they walk seven times around the Ka'bah. Then they walk quickly seven times between two hills to remember Hajar, who searched there for water for her son. The most important day is spent on the plain of Arafat. The pilgrims stand there from noon until sunset and ask God to forgive them. Afterwards they collect small stones, which they throw at pillars at Mina as a sign that they reject the devil. An animal is sacrificed, and Muslims all over the world celebrate Eid ul-Adha at the same time. The pilgrimage ends when they walk around the Ka'bah once more.\n(b) Zakat is one of the Five Pillars, so it is a duty. Muslims who have more than a certain amount give two and a half per cent of their savings every year. They believe that everything belongs to God and that people are only looking after it. By giving a part away they show that they remember this. The word is connected with being pure, and zakat is thought to cleanse the giver from greed.\n\nIt is also important for society. The money goes to those in need, for example to the poor or to people in debt. Rich and poor are reminded that they belong to one family. Muslims may give more whenever they like, and this is called sadaqah, but zakat makes sure that nobody forgets.\n(c) There are certainly difficulties. Muslims are a small minority in Northern Ireland, and most people do not know much about their religion. The times of prayer do not fit in with school or with many jobs, and a pupil may feel embarrassed to ask for a room. In June the sun sets very late, so when Ramadan falls in the summer the fast lasts for about eighteen hours or longer, while everybody around is eating. There are only a few mosques, most of them in Belfast, and a family in the country may have a long journey on a Friday. Hajj costs thousands of pounds.\n\nHowever, thousands of Muslims here do keep the pillars. The Shahadah can be said anywhere. Prayer needs only a clean place and the direction of Makkah, and a phone can now show both this and the time. Islam also makes allowances. People who are ill, pregnant or travelling do not have to fast at that time, and Hajj is a duty only for those who can afford it and are healthy. Many schools and employers try to help. In Belfast there is an Islamic Centre where people can get advice and break their fast together.\n\nSome Muslims even say that it means more to them here than in a Muslim country, because they do it from conviction and not because everyone else does.\n\nI do not agree that it is too difficult, but I do think that it is harder than it ought to be. If schools and employers offered a quiet room and a little understanding, a great deal would become easier. Non-Muslims can help by asking questions politely and by not eating in front of a friend who is fasting."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how Muslims celebrate Eid ul-Fitr.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how Muslim funeral customs reflect their beliefs about death.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "“Fasting for a whole month does more harm than good.”\nEvaluate this statement. Give reasons for your answer, use evidence or teaching and consider more than one point of view.",
+     "marks": 10,
+     "answerLines": 28
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "End of Ramadan; new moon.",
+      "Zakat al-Fitr given before prayer so that the poor can celebrate.",
+      "Wash, best or new clothes; special prayer and sermon at the mosque or in the open.",
+      "Greeting: Eid Mubarak; embrace; visits to relatives and graves.",
+      "Special food; gifts, money and sweets for children; cards.",
+      "Thanks to God; forgiveness; may ask for time off school or work.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Shahadah as last words; belief in God first and last.",
+      "Body washed, wrapped in plain white cloth: purity and equality; like ihram.",
+      "Quick burial, not cremation: respect for the body, resurrection.",
+      "Grave facing Makkah; janazah prayer; simple grave.",
+      "Mourning limited; death as God's will; prayers for forgiveness; words that we belong to God and return to him (2:156).",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 10,
+     "guidance": [
+      "For the statement: health risks, tiredness, exams, work, sport; quarrels; overeating at night.",
+      "Against: pillar, Qur'an 2:183–185; obedience, self-control; sympathy for the hungry; community; exceptions for the ill, pregnant, children; spiritual growth, reading the Qur'an.",
+      "Doctors' advice; famous athletes; Christian Lent.",
+      "Respectful evaluation.",
+      "Credit any personal judgement that is supported by reasons."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "9–10",
+       "descriptor": "A balanced discussion of more than one view, with developed reasons and accurate evidence or teaching throughout, leading to a personal judgement that is well supported. Writing is clear and fluent."
+      },
+      {
+       "level": "Level 4",
+       "marks": "7–8",
+       "descriptor": "More than one view with good reasons and some evidence or teaching, and a judgement that follows from them."
+      },
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "A reasonable discussion. More than one view is given but one is thin, or there is little evidence or teaching."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "One view with some support, or more than one view stated without development."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "A simple opinion with little or no reason."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Eid ul-Fitr begins when the new moon is seen at the end of Ramadan. In the morning Muslims wash, put on their best clothes and often eat something sweet, because the fast is over. Before the prayer they give a small sum of money for the poor, so that they can celebrate too. Large numbers of people meet in the mosque or in a park for a special prayer and a sermon. Afterwards they hug each other and say “Eid Mubarak”, which means a blessed festival. Families visit relatives and friends and share a big meal. Children receive sweets, presents or money. It is a time to thank God for his help during the fast and to make up any quarrels. In this country children may be given a day off school.\n(b) Muslims believe that death is not the end but the way to another life. If possible a dying person says the Shahadah, so that the last words are about God, as the first words heard by a baby also were.\n\nThe body is washed and wrapped in plain white sheets. Rich and poor are buried in the same way, and this shows that everybody is equal before God. Muslims are buried and not cremated, because they believe that God will raise the body on the Day of Judgement. The burial takes place as soon as possible, and the face is turned towards Makkah. People are sad, but they are encouraged not to mourn too loudly or too long. They say that we belong to God and that we return to him, which expresses trust in his plan.\n(c) People who are not Muslims often worry about this. To go without food and even water from dawn until sunset may cause headaches and tiredness. When Ramadan falls in May or June, some pupils have to sit their GCSE examinations while they are fasting. Drivers and people who work with machines need to concentrate. Some eat so much in the evening that it does them no good at all.\n\nFor Muslims the fast has a deep meaning. It is one of the Five Pillars, and it was in this month that the Qur'an was first revealed. By saying no to food they learn self-control, and they feel for a few hours what many poor people feel every day. As a result a lot of money is given to charity. Families and friends meet each evening to break the fast, and many go to the mosque and read the Qur'an more than usual. They also try not to lie or to lose their temper. Islam does not want anybody to be harmed. Children, sick people, travellers and women who are pregnant do not have to fast, and those who can do so make up the days later. Several well-known footballers play in important matches during Ramadan with the help of their doctors.\n\nIn my opinion the statement is wrong for most people. The fast is hard, but something that is hard is not always harmful. For a person who is ill it could be dangerous, but in that case Islam itself says that he or she should not do it. I think that schools should ask pupils how they are and should give them somewhere quiet to rest at lunch time. Perhaps those of us who eat whenever we like could learn something from it."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why many Muslims follow rules about dress.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Describe some differences between Sunni and Shi'a Muslims.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "“Muslims who live in Northern Ireland should live like everyone else.”\nEvaluate this statement. Give reasons for your answer, use evidence or teaching and consider more than one point of view.",
+     "marks": 10,
+     "answerLines": 28
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Modesty (hijab, haya) for men and women; Qur'an 24:30–31; 33:59.",
+      "Judged for character and not appearance; respect.",
+      "Identity as a Muslim; obedience to God.",
+      "Forms: hijab, niqab, burqa, chador; culture and interpretation; men cover from navel to knee, no silk or gold.",
+      "Some women choose not to; pressure or prejudice.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Leadership after 632: Abu Bakr chosen; Ali and the Prophet's family.",
+      "Sunni majority, about 85 to 90 per cent; Shi'a in Iran, Iraq.",
+      "Imams: for Shi'a chosen by God, twelve, hidden Imam; Sunni imam leads prayers.",
+      "Practice: Ashura, Karbala; prayer three times combining five; clay tablet; pilgrimages to tombs.",
+      "Shared beliefs should be recognised. Sufism as a movement within both.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 10,
+     "guidance": [
+      "For: easier friendships, integration, common language and laws; avoids prejudice; school rules.",
+      "Against: freedom of religion; no single way that everyone lives; diversity enriches; obeying God comes first; Christians also have customs.",
+      "Law of the land must be obeyed; Islam teaches this; possible to be both Muslim and Northern Irish.",
+      "Racism and Islamophobia; examples of contribution, for example health service.",
+      "Credit any personal judgement that is supported by reasons."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "9–10",
+       "descriptor": "A balanced discussion of more than one view, with developed reasons and accurate evidence or teaching throughout, leading to a personal judgement that is well supported. Writing is clear and fluent."
+      },
+      {
+       "level": "Level 4",
+       "marks": "7–8",
+       "descriptor": "More than one view with good reasons and some evidence or teaching, and a judgement that follows from them."
+      },
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "A reasonable discussion. More than one view is given but one is thin, or there is little evidence or teaching."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "One view with some support, or more than one view stated without development."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "A simple opinion with little or no reason."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The Qur'an tells both men and women to be modest, to lower their eyes and to cover themselves. For many Muslims the way they dress is therefore a way of obeying God. Loose clothes that cover the body are meant to prevent people from looking at one another only as objects. A woman who wears a headscarf may feel that others will listen to what she says and not judge her by her hair.\n\nIt is also a sign of identity, because everybody can see that she is a Muslim. There are different opinions about what is required. Some women cover their faces, many wear a headscarf, and others believe that modest clothes are enough. Customs in different countries have an influence too. Men should also dress modestly, and many do not wear gold or silk.\n(b) The two groups separated because they could not agree about who should lead the Muslims when Muhammad had died. Sunnis accepted Abu Bakr, who was chosen by the companions of the Prophet. Shi'a Muslims believe that it should have been Ali, his cousin and son-in-law. Today most Muslims are Sunni, while the Shi'a are the majority in Iran and Iraq. For Shi'a Muslims the Imams were special leaders from the family of the Prophet who had been chosen by God. Among Sunnis an imam is simply the man who leads the prayers. Every year at Ashura the Shi'a mourn the death of Husayn, who was killed at Karbala. Many of them say the five prayers at three times of the day. Both groups have the same Qur'an, keep the same pillars and go on Hajj together.\n(c) People who agree might say that it is easier to get on together if we do not live separate lives. If somebody moves to a new country, it helps to learn the language, to make friends with the neighbours and to join in with local customs. Children who feel different at school may be bullied. Everybody has to keep the same laws, and nobody should have special rights. Some Muslims themselves dress like other people and go to Christmas dinners at work.\n\nBut who is “everyone else”? In Northern Ireland people do not all live in the same way. Some go to Mass and some to a gospel hall, some play Gaelic football and some march on the Twelfth of July. Freedom of religion means that people may follow their faith as long as they do not hurt others. A Muslim who prays, eats halal food and does not drink alcohol harms nobody. Muslims also believe that God's commands come first, just as many Christians do. They make a big contribution here, for example as doctors and nurses in our hospitals, and new food, music and ideas make life more interesting. Islam teaches them to respect the law of the country in which they live.\n\nI disagree with the statement. Muslims should obey the law and be good neighbours, but this is true of all of us. It would be wrong to ask them to give up their faith in order to be accepted. In this country we ought to know how much damage is done when people are afraid of those who are different. It is possible to be a good Muslim and to belong to Northern Ireland, and many people already show this every day."
+  }
+ ]
+}

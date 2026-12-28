@@ -1,0 +1,809 @@
+{
+ "subject": "ccea-gcse-religious-studies",
+ "unit": "Unit 7",
+ "kind": "mock",
+ "marks": 90,
+ "minutes": 90,
+ "plan": {
+  "title": "An introduction to philosophy of religion",
+  "instructions": [
+   "Answer all five questions.",
+   "Quality of written communication is assessed in every part worth 5 or 10 marks.",
+   "Support your answers with religious teaching and examples where they are relevant."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "The existence of God",
+      "commandWord": "What",
+      "focus": "Recall: What is an atheist"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "The nature of God",
+      "commandWord": "What",
+      "focus": "Recall: What word means that God knows everything"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "The nature of God",
+      "commandWord": "What",
+      "focus": "Recall: What is meant by polytheism"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Evil and suffering",
+      "commandWord": "Give",
+      "focus": "Recall: Give one example of natural evil"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Life after death",
+      "commandWord": "Name",
+      "focus": "Recall: Name one religion in which many people believe in reincarnation"
+     },
+     {
+      "label": "(f)",
+      "marks": 5,
+      "topic": "The existence of God",
+      "commandWord": "Describe",
+      "focus": "The design argument."
+     },
+     {
+      "label": "(g)",
+      "marks": 5,
+      "topic": "The existence of God",
+      "commandWord": "Explain",
+      "focus": "Problems with the design argument."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "The nature of God",
+      "commandWord": "Describe",
+      "focus": "What Christians mean by God as creator, almighty and loving."
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "The nature of God",
+      "commandWord": "Explain",
+      "focus": "Transcendence and immanence."
+     },
+     {
+      "label": "(c)",
+      "marks": 5,
+      "topic": "The nature of God",
+      "commandWord": "Explain",
+      "focus": "Reasons for belief in one God."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Experiencing God",
+      "commandWord": "Describe",
+      "focus": "Ways in which people say they experience God."
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Experiencing God",
+      "commandWord": "Explain",
+      "focus": "Why religious experiences are questioned."
+     },
+     {
+      "label": "(c)",
+      "marks": 10,
+      "topic": "Experiencing God",
+      "commandWord": "Evaluate",
+      "focus": "Whether miracles happen."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Evil and suffering",
+      "commandWord": "Describe",
+      "focus": "Moral and natural evil."
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Evil and suffering",
+      "commandWord": "Explain",
+      "focus": "Religious explanations of suffering."
+     },
+     {
+      "label": "(c)",
+      "marks": 10,
+      "topic": "Evil and suffering",
+      "commandWord": "Evaluate",
+      "focus": "Whether suffering proves that there is no God."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Life after death",
+      "commandWord": "Describe",
+      "focus": "Beliefs about life after death in one religion."
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Life after death",
+      "commandWord": "Explain",
+      "focus": "How beliefs about death affect the way people live."
+     },
+     {
+      "label": "(c)",
+      "marks": 10,
+      "topic": "Life after death",
+      "commandWord": "Evaluate",
+      "focus": "Whether death is the end."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is an atheist?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "What word means that God knows everything?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What is meant by polytheism?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Give one example of natural evil.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Name one religion in which many people believe in reincarnation.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Describe the design argument for the existence of God.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(g)",
+     "text": "Explain why some people do not accept the design argument.",
+     "marks": 5,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Someone who believes that there is no God (accept does not believe in God) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Omniscient [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Belief in more than one god [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Any one of: earthquake; flood; drought; tsunami; disease; volcanic eruption [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Hinduism or Sikhism (accept Buddhism, rebirth) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 5,
+     "guidance": [
+      "World shows order and purpose; examples: eye, seasons, laws of nature.",
+      "Paley: finding a watch on a heath; parts made for a purpose, so a watchmaker; universe more complex, so God.",
+      "Newton and the thumb; Aquinas' arrow; fine-tuning today.",
+      "Conclusion: designer is God.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 5,
+     "guidance": [
+      "Evolution by natural selection explains apparent design without a designer (Darwin).",
+      "Bad design, suffering, disease, extinct species.",
+      "Hume: world not like a machine; might be many gods or a poor designer.",
+      "Chance: many planets; we notice order because we are here.",
+      "Even if there is a designer it need not be the God of the Bible.",
+      "Reply: evolution may be God's method.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A person who does not believe that there is a God.\n(b) Omniscient.\n(c) Belief in many gods.\n(d) An earthquake.\n(e) Hinduism.\n(f) The design argument begins with the order that we can see in the world. The best-known version was written by William Paley. He asked people to imagine that they were walking across a heath and found a watch. They would notice that all its parts worked together for a purpose, and they would never think that it had come into being by chance. There must have been a watchmaker. Paley said that the world is much more complicated than a watch. The human eye, for example, is perfectly made for seeing. So the world must have a designer too, and this designer is God. Some people today add that if the force of gravity were only slightly different, no life could exist.\n(g) Charles Darwin showed that living things can look as if they had been designed although nobody planned them. Animals that are well suited to their surroundings survive and have young, and over millions of years this leads to complicated organs such as the eye. Many people think that this makes a designer unnecessary.\n\nOthers point to things that seem to be badly designed. If a good God had planned everything, why are there cancer cells, earthquakes and parasites? The philosopher David Hume also said that the world is not very much like a machine, and that even if there is a designer there might be several of them. Believers may answer that God used evolution to create life, but that is a matter of faith and not something that the argument proves."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe three qualities that believers say God has.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Explain the difference between believing that God is transcendent and believing that God is immanent.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why belief in one God is so important in either Christianity, Islam or Judaism.",
+     "marks": 5,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Any three with development: omnipotent; omniscient; omnibenevolent; omnipresent; eternal; holy; just; merciful; creator.",
+      "Examples from texts, for example creation in Genesis 1; Psalm 139; 1 John 4:8; Qur'an 1.",
+      "Transcendent and immanent.",
+      "Two religions may be used.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Transcendent: beyond and outside the universe, not limited by time and space; awe; Isaiah 55:8–9; Allah in Islam above all creation.",
+      "Immanent: present and active in the world; near; Holy Spirit; incarnation; Qur'an 50:16, closer than the jugular vein.",
+      "Most believers hold both: avoid God too distant or too small.",
+      "Effects on prayer.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 5,
+     "guidance": [
+      "One religion.",
+      "Islam: Tawhid, first part of the Shahadah; shirk the worst sin; unity of life; no images.",
+      "Judaism: Shema (Deuteronomy 6:4); first commandment; mezuzah; history of idolatry.",
+      "Christianity: one God in three persons; Nicene Creed; first commandment; not three gods.",
+      "Effect on worship and behaviour.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Believers say that God is omnipotent, which means that he can do everything. The Bible begins with the story of how he created the world by speaking. They also say that he is omniscient. He knows all that happens, even our secret thoughts, and Psalm 139 says that he knows what we are going to say before we speak. A third quality is that he is omnibenevolent, or completely loving. The First Letter of John says that God is love, and Christians see this most clearly in Jesus. Muslims often call God the Most Merciful. God is also believed to be eternal, so that he has no beginning and no end, unlike everything else in the universe.\n(b) If God is transcendent, he is above and outside the world that he has made. He is not limited by time or space, and human beings can never completely understand him. This gives believers a feeling of awe, and it is why some kneel or bow down when they pray.\n\nIf God is immanent, he is present in the world and involved in people's lives. Christians believe that he came to earth in Jesus and is still with them through the Holy Spirit. They can therefore speak to him like a father. Most believers think that both ideas are true. If God were only transcendent, he might seem too far away to care, and if he were only immanent, he might seem no greater than we are. The Qur'an, too, teaches that God is far above everything and at the same time closer to a person than the vein in the neck.\n(c) In Islam belief in one God is called Tawhid, and it is the foundation of everything else. The Shahadah, the statement of faith, says that there is no god but Allah and that Muhammad is his messenger. A person becomes a Muslim by saying this and meaning it.\n\nBecause God is one, nobody and nothing may be placed beside him. To treat someone or something as equal to God is called shirk, and it is the most serious sin. That is why there are no pictures or statues in a mosque. The belief also influences the way in which Muslims live. They should not make money or fame the most important thing in their lives. It gives them a sense of equality, since all people have the same creator and stand in the same rows when they pray."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe different ways in which people believe that they have experienced God.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why some people do not believe that religious experiences come from God.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "“Miracles do not happen.”\nEvaluate this statement. Give reasons for your answer, use evidence or teaching and consider more than one point of view.",
+     "marks": 10,
+     "answerLines": 28
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Prayer and answered prayer; worship, music, sacraments; nature.",
+      "Reading sacred texts; conscience.",
+      "Visions: Paul on the Damascus road (Acts 9); Bernadette at Lourdes 1858; Muhammad in the cave.",
+      "Miracles and healing; conversion; speaking in tongues; mystics.",
+      "Ordinary and extraordinary; general and special revelation.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Cannot be tested or proved; private.",
+      "Other causes: drugs, illness, tiredness, strong emotions, wishful thinking.",
+      "Upbringing influences what is seen: Catholics see Mary, Hindus see Krishna.",
+      "Lies or desire for attention or money.",
+      "Unanswered prayers; miracles as coincidence or unknown natural causes (Hume).",
+      "Reply: results in changed lives.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 10,
+     "guidance": [
+      "For: laws of nature; Hume, more likely that witnesses are mistaken; coincidence; science may explain later; unfair, why some and not others?",
+      "Against: God can act in his creation; gospel miracles and resurrection; Lourdes, about seventy recognised cures after strict examination; personal testimony.",
+      "Definition matters: breaking a law of nature or a wonderful event with meaning.",
+      "Middle view.",
+      "Credit any personal judgement that is supported by reasons."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "9–10",
+       "descriptor": "A balanced discussion of more than one view, with developed reasons and accurate evidence or teaching throughout, leading to a personal judgement that is well supported. Writing is clear and fluent."
+      },
+      {
+       "level": "Level 4",
+       "marks": "7–8",
+       "descriptor": "More than one view with good reasons and some evidence or teaching, and a judgement that follows from them."
+      },
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "A reasonable discussion. More than one view is given but one is thin, or there is little evidence or teaching."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "One view with some support, or more than one view stated without development."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "A simple opinion with little or no reason."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Many believers say that they feel close to God when they pray, especially if they become calm or find an answer to a problem. Others experience him in worship, for example when they sing or receive Holy Communion. A person who watches the sun set over the sea may feel that there must be a creator. Some experiences are more unusual. On the road to Damascus Paul saw a bright light and heard the voice of Jesus, and this changed his whole life. In 1858 Bernadette Soubirous said that she had seen Mary at Lourdes, and millions of people now travel there. Some believe that they have been healed by a miracle. Others say that God speaks to them when they read the Bible or the Qur'an.\n(b) A religious experience usually happens to one person alone, so others cannot check it. We only have that person's word. Some may be mistaken, and a few may even have made up the story in order to become famous.\n\nDoctors can also give other explanations. People may see or hear things that are not there if they are ill, very tired or have taken drugs. After a death the wish to feel the presence of the person can be very strong. In addition, people seem to see what they have been brought up to expect. A Catholic may have a vision of Mary and a Hindu one of Krishna. Believers reply that God would naturally use images that a person knows, and that experiences which make someone kinder for the rest of his or her life should be taken seriously.\n(c) Many people would agree with this statement. We know from science that nature follows laws, and nobody can walk on water. The philosopher David Hume said that it is always more likely that a witness has made a mistake or told a lie than that a law of nature has been broken. In the past people called an illness that suddenly disappeared a miracle, but today doctors can often explain it. There is a moral problem too. If God healed one child at Lourdes, why did he not heal the thousands of others whose parents were praying just as hard?\n\nReligious believers often disagree. If God made the laws of nature, he is not their prisoner. The gospels are full of miracles, and Christianity is based on the greatest of them, the resurrection. The Catholic Church does not accept every story. Of the thousands of cures that have been reported at Lourdes, only about seventy have been officially recognised after doctors had examined them carefully. There are also people who say that they themselves have been healed, and it would be rude simply to call them liars.\n\nA great deal depends on what we mean by a miracle. If it means something that breaks the laws of nature, I am not convinced, because there may be an explanation that we do not know yet. If it means a wonderful event in which people see the hand of God, then I think that miracles do happen. The birth of a baby or the end of a long quarrel can be a miracle in this sense. So I would not say that the statement is completely wrong, but it is too certain. Nobody can prove that something could never have happened."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the difference between moral evil and natural evil, using examples.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how religious believers try to explain why God allows suffering.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "“The amount of suffering in the world proves that there is no God.”\nEvaluate this statement. Give reasons for your answer, use evidence or teaching and consider more than one point of view.",
+     "marks": 10,
+     "answerLines": 28
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Moral: caused by human choices; murder, war, theft, bullying; Holocaust.",
+      "Natural: suffering caused by nature; earthquakes, floods, disease.",
+      "Overlap: famine caused by war or climate change; buildings of poor quality in earthquakes; disease spread by neglect.",
+      "Religious links: free will; sin; devil.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Free will; Adam and Eve, the Fall; the devil.",
+      "Test of faith: Job; in Islam life is a test.",
+      "Soul-making: develops courage and compassion (Irenaeus, Hick).",
+      "Mystery: God's ways are higher; will be made right after death.",
+      "God shares suffering in Jesus. Karma in Hinduism.",
+      "Practical response: help those who suffer.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 10,
+     "guidance": [
+      "For: inconsistent triad, all-powerful and all-loving; natural disasters; children; amount too great; prayers not answered.",
+      "Against: free will; soul-making; Job; God suffers with us; people find faith in suffering; good in the world also needs explaining; “prove” too strong.",
+      "Other possibility: God limited or not loving; atheist and believer both help.",
+      "Credit any personal judgement that is supported by reasons."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "9–10",
+       "descriptor": "A balanced discussion of more than one view, with developed reasons and accurate evidence or teaching throughout, leading to a personal judgement that is well supported. Writing is clear and fluent."
+      },
+      {
+       "level": "Level 4",
+       "marks": "7–8",
+       "descriptor": "More than one view with good reasons and some evidence or teaching, and a judgement that follows from them."
+      },
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "A reasonable discussion. More than one view is given but one is thin, or there is little evidence or teaching."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "One view with some support, or more than one view stated without development."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "A simple opinion with little or no reason."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Moral evil is suffering that is caused by what people do or fail to do. Murder, bullying and war are examples, and so is the Holocaust, in which six million Jews were killed. Somebody chose to act in this way and can be blamed for it. Natural evil is suffering that comes from nature and not from a human decision. Examples are earthquakes, floods and diseases such as cancer. No person can be blamed for a volcano. It is not always easy to separate the two. An earthquake is natural, but more people may die because a builder has used cheap materials. A famine may start with a lack of rain and become much worse because of a war or because rich countries do not help.\n(b) Many believers say that God gave human beings free will. He wanted them to love him by their own choice and did not want robots. Some people use this freedom to hurt others, and God would have to take it away in order to stop them. The story of Adam and Eve teaches that suffering came into the world because people disobeyed God.\n\nOthers think that suffering has a purpose. It may test our faith, as happened to Job, or it may help us to become more patient and to care about others. Muslims also believe that life is a test and that God will reward those who are patient. Christians add that God is not far away from suffering, because Jesus himself was crucified. Many admit that they do not fully understand it, but they trust that God will put everything right in the end.\n(c) This is probably the strongest argument against God. If he is all-powerful, he could stop suffering, and if he loves everybody he would want to. But children die of cancer, and in 2004 a tsunami killed more than two hundred thousand people within a few hours. Free will does not explain this, because nobody chose it. If a human father could save his child and did nothing, we should not call him loving. Some people who prayed in the concentration camps lost their faith because no help came.\n\nReligious people have thought about this for thousands of years, and the book of Job in the Bible is all about it. They say that if there is to be real freedom, bad choices must be possible. In a world without any danger nobody could be brave or generous. Christians also believe that God is not watching from a distance, since Jesus was tortured and killed. Some people do not lose their faith when they suffer but find it, and they say that God gave them the strength to go on. Believers can also ask a question in return. If there is no God, where does all the goodness, love and beauty in the world come from?\n\nI think that the word “proves” is wrong. Suffering could also mean that God is not as powerful as people think, or that there is a reason that we cannot see. But it is certainly a very good reason for doubt, and religious people should not give quick answers to somebody who has just lost a child. For me the most important thing is what people do about suffering. A believer and an atheist who both work in a hospital are giving a better answer than any argument."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe what the followers of one religion believe about life after death.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how belief in life after death can influence the way a person lives.",
+     "marks": 5,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "“When you are dead, you are dead. There is nothing more.”\nEvaluate this statement. Give reasons for your answer, use evidence or teaching and consider more than one point of view.",
+     "marks": 10,
+     "answerLines": 28
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "One religion.",
+      "Christianity: resurrection; judgement; heaven and hell; purgatory (Catholic); 1 Corinthians 15; John 14:2.",
+      "Islam: barzakh; Day of Judgement; book of deeds; Paradise and Hell.",
+      "Hinduism: atman, samsara, karma, moksha.",
+      "Judaism: variety of views; Olam Ha-Ba.",
+      "Range within the religion.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three accurate points are developed with relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two accurate points with little development, or one that is well developed. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple point, or several that are vague."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Judgement: responsibility, good deeds, avoid sin; Matthew 25.",
+      "Comfort in grief; less fear of death; martyrs.",
+      "Karma: treatment of others and animals.",
+      "Purpose; patience in suffering; hope of justice.",
+      "Worship, prayers for the dead; funeral customs.",
+      "Possible negative: neglect of this world; contrast with humanists.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4–5",
+       "descriptor": "Two or three reasons or ideas are explained fully, supported by relevant detail or teaching, in a clear order and with correct religious terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Two reasons with little development, or one that is well explained. Writing is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "One simple reason, or description without explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 10,
+     "guidance": [
+      "For: no scientific proof; brain and mind; wishful thinking; Humanist view; near-death experiences explained by the brain.",
+      "Against: resurrection of Jesus; teaching of religions; near-death experiences; claims of past lives; sense of justice; soul; love.",
+      "Agnostic position; memory and influence live on.",
+      "Credit any personal judgement that is supported by reasons."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "9–10",
+       "descriptor": "A balanced discussion of more than one view, with developed reasons and accurate evidence or teaching throughout, leading to a personal judgement that is well supported. Writing is clear and fluent."
+      },
+      {
+       "level": "Level 4",
+       "marks": "7–8",
+       "descriptor": "More than one view with good reasons and some evidence or teaching, and a judgement that follows from them."
+      },
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "A reasonable discussion. More than one view is given but one is thin, or there is little evidence or teaching."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "One view with some support, or more than one view stated without development."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "A simple opinion with little or no reason."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Hindus believe that every living being has an eternal soul, which is called the atman. When the body dies the soul is born again in another body. This cycle of birth, death and rebirth is called samsara. What the next life is like depends on karma, which means that good actions have good results and bad actions have bad ones, in this life or in a later one. A person might be born again as a human being or as an animal. The aim is not to continue for ever but to be set free from the cycle. This is called moksha, and the soul is then united with God or with Brahman. People can move towards it by devotion, by knowledge, by meditation and by doing their duty without being selfish.\n(b) People who believe that God will judge them may think more carefully about what they do. In the parable of the sheep and the goats those who helped the hungry are welcomed into the kingdom, so a Christian may feel that it is important to give time and money to others. A Hindu who believes in karma may avoid hurting animals.\n\nThe belief also gives comfort. When someone whom they love has died, believers hope to meet that person again, and they may be less afraid of their own death. It can help people to be patient if life is unfair, because they trust that God will bring justice in the end. Critics say that some people care too little about this world because they are waiting for the next. Many religious people would answer that what we do here is exactly what matters.\n(c) Many people believe this, and not only atheists. When the brain stops working, thinking and feeling seem to stop as well, so it is hard to imagine what could be left. Nobody has ever come back with evidence that everybody accepts. Patients who nearly died sometimes describe a tunnel and a bright light, but scientists think that this may be caused by a lack of oxygen. Humanists say that people invented heaven because they are afraid of death. They believe that we should make the best of the one life that we have.\n\nMost of the world's religions teach that there is more. Christians believe that Jesus rose from the dead and that he promised his followers a place in his Father's house. Muslims believe that everybody will be raised on the Day of Judgement. Hindus and Sikhs believe that the soul passes on to another life, and some children have told stories about earlier lives that are difficult to explain. There is also the question of justice. If death is the end, then a cruel dictator who dies peacefully in bed has never been punished, and his victims have never been comforted. Many people feel that this cannot be the last word.\n\nIt is not possible to prove either side, because nobody who is alive has been there. I would say that the statement might be true, but the person who makes it sounds more certain than anyone can be. I hope that there is something more, and at my grandfather's funeral this hope helped my family. A hope is not a proof, though. Whether or not there is a life after death, people live on in the memory of others and in the good that they have done, so in that sense there is always something more."
+  }
+ ]
+}
