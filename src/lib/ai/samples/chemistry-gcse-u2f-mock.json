@@ -1,0 +1,1306 @@
+{
+ "subject": "ccea-gcse-chemistry",
+ "unit": "Unit 2 Foundation",
+ "kind": "mock",
+ "marks": 80,
+ "minutes": 75,
+ "plan": {
+  "title": "Further Chemical Reactions, Rates and Organic Chemistry: practice paper, Foundation Tier",
+  "instructions": [
+   "Answer all six questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Use these relative atomic masses: H = 1, O = 16, Na = 23.",
+   "The quality of your written communication is assessed in question 4(h)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Metals and the reactivity series",
+      "commandWord": "Write",
+      "focus": "Order of reactivity from observations"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Metals and the reactivity series",
+      "commandWord": "Describe",
+      "focus": "Displacement of copper by iron"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Redox, rusting and iron",
+      "commandWord": "Name",
+      "focus": "Conditions for rusting"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Redox, rusting and iron",
+      "commandWord": "Give",
+      "focus": "Preventing rust"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Redox, rusting and iron",
+      "commandWord": "Name",
+      "focus": "Raw materials for the blast furnace"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Redox, rusting and iron",
+      "commandWord": "Name",
+      "focus": "Reducing agent in the blast furnace"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Redox, rusting and iron",
+      "commandWord": "Which",
+      "focus": "Identifying reduction"
+     },
+     {
+      "label": "(h)",
+      "marks": 5,
+      "topic": "Electrochemistry",
+      "commandWord": "Describe",
+      "focus": "Extraction of aluminium"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Electrochemistry",
+      "commandWord": "What",
+      "focus": "Meaning of electrolysis"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Electrochemistry",
+      "commandWord": "Name",
+      "focus": "Material for electrodes"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Electrochemistry",
+      "commandWord": "Name",
+      "focus": "Products from molten lead(II) bromide"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Electrochemistry",
+      "commandWord": "What",
+      "focus": "Observation at the anode"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Electrochemistry",
+      "commandWord": "Why",
+      "focus": "Need for a molten compound"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Electrochemistry",
+      "commandWord": "Give",
+      "focus": "Safety in electrolysis"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Organic chemistry",
+      "commandWord": "Name",
+      "focus": "Separating crude oil"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Organic chemistry",
+      "commandWord": "Explain",
+      "focus": "How fractions are separated"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Organic chemistry",
+      "commandWord": "Write",
+      "focus": "Formula of methane"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Organic chemistry",
+      "commandWord": "Name",
+      "focus": "Products of complete combustion"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Organic chemistry",
+      "commandWord": "Name",
+      "focus": "Toxic gas from incomplete combustion"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Organic chemistry",
+      "commandWord": "Describe",
+      "focus": "Test for an alkene"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Organic chemistry",
+      "commandWord": "Name",
+      "focus": "Polymer made from ethene"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Organic chemistry",
+      "commandWord": "Give",
+      "focus": "Problems with waste plastic"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Organic chemistry",
+      "commandWord": "Name",
+      "focus": "Gas made in fermentation"
+     },
+     {
+      "label": "(j)",
+      "marks": 2,
+      "topic": "Organic chemistry",
+      "commandWord": "Give",
+      "focus": "Conditions for fermentation"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Rates of reaction",
+      "commandWord": "What",
+      "focus": "Total volume of gas"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Rates of reaction",
+      "commandWord": "What",
+      "focus": "Time for the reaction to end"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Rates of reaction",
+      "commandWord": "Explain",
+      "focus": "Reaction slows down"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Rates of reaction",
+      "commandWord": "What",
+      "focus": "Effect of a higher temperature"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Rates of reaction",
+      "commandWord": "Explain",
+      "focus": "Temperature and collisions"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Rates of reaction",
+      "commandWord": "What",
+      "focus": "Meaning of a catalyst"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Gas chemistry",
+      "commandWord": "Name",
+      "focus": "Gas from magnesium and acid"
+     },
+     {
+      "label": "(h)",
+      "marks": 6,
+      "topic": "Rates of reaction",
+      "commandWord": "Describe",
+      "focus": "Investigating concentration and rate"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Gas chemistry",
+      "commandWord": "What",
+      "focus": "Nitrogen in the air"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Gas chemistry",
+      "commandWord": "What",
+      "focus": "Test for oxygen"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Gas chemistry",
+      "commandWord": "Name",
+      "focus": "Laboratory preparation of oxygen"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Gas chemistry",
+      "commandWord": "Give",
+      "focus": "Use of carbon dioxide"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Gas chemistry",
+      "commandWord": "What",
+      "focus": "Flame of burning sulfur"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Gas chemistry",
+      "commandWord": "Describe",
+      "focus": "Burning magnesium"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Equilibrium",
+      "commandWord": "Name",
+      "focus": "Raw materials for ammonia"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Equilibrium",
+      "commandWord": "What",
+      "focus": "Symbol for a reversible reaction"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Gas chemistry",
+      "commandWord": "Give",
+      "focus": "Use of ammonia"
+     },
+     {
+      "label": "(j)",
+      "marks": 1,
+      "topic": "Gas chemistry",
+      "commandWord": "What",
+      "focus": "Copper heated in air"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Energy changes",
+      "commandWord": "What",
+      "focus": "Identifying an exothermic reaction"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Energy changes",
+      "commandWord": "Calculate",
+      "focus": "Temperature change in a reaction"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Energy changes",
+      "commandWord": "Complete",
+      "focus": "Energy and chemical bonds"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Further quantitative chemistry",
+      "commandWord": "Calculate",
+      "focus": "Concentration in grams per cubic decimetre"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Further quantitative chemistry",
+      "commandWord": "Calculate",
+      "focus": "Concentration in moles per cubic decimetre"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Further quantitative chemistry",
+      "commandWord": "Name",
+      "focus": "Apparatus for an exact volume"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "A student adds four metals to dilute hydrochloric acid and records the observations.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write the four metals in order of reactivity, with the most reactive first. Then give the metal that could be copper.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "An iron nail is left in blue copper(II) sulfate solution. Describe two changes that are seen, and explain why a reaction takes place.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Name the two substances that must be present for iron to rust.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Give two ways to stop an iron gate from rusting.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Name the three solid raw materials that are put into a blast furnace to make iron.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Name the gas that reduces iron(III) oxide to iron in the furnace.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "copper(II) oxide + hydrogen → copper + water\nWhich substance is reduced in this reaction? Give a reason.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "Describe how aluminium is extracted from aluminium oxide by electrolysis.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "X, W, Z, Y in this order [2]",
+      "Award one mark if one metal is out of place.",
+      "Y could be copper [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "The nail is coated with a red-brown, or pink, solid [1]",
+      "The blue solution becomes paler [1]",
+      "Iron is more reactive than copper, so it displaces it [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Water [1]",
+      "Oxygen [1]",
+      "Accept air for oxygen."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: paint; grease or oil; coat with plastic; coat with zinc (galvanise); attach a more reactive metal [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Iron ore, or haematite [1]",
+      "Coke [1]",
+      "Limestone [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Carbon monoxide [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "Copper(II) oxide [1]",
+      "It loses oxygen [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 5,
+     "guidance": [
+      "Aluminium oxide is dissolved in molten cryolite [1]",
+      "which lowers the melting point, or saves energy [1]",
+      "The electrodes are made of carbon [1]",
+      "Aluminium forms at the cathode, or negative electrode [1]",
+      "Oxygen forms at the anode, or positive electrode, and burns it away [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) X, W, Z, Y. Metal Y could be copper, because it does not react with the acid.\n(b) A red-brown coating forms on the nail, and the blue colour of the solution fades. Iron is more reactive than copper, so it takes its place in the compound.\n(c) Water and oxygen\n(d) Paint it, or coat it with zinc.\n(e) Haematite, coke and limestone\n(f) Carbon monoxide\n(g) Copper(II) oxide is reduced, because it loses oxygen.\n(h) Aluminium oxide is dissolved in molten cryolite, so that a lower temperature can be used. An electric current is passed through the liquid with carbon electrodes. Aluminium ions move to the cathode, where molten aluminium collects. Oxygen forms at the anode. It reacts with the carbon, so the anodes must be replaced from time to time.",
+   "tables": [
+    {
+     "caption": "Metals and dilute acid",
+     "columns": [
+      "Metal",
+      "Observation"
+     ],
+     "rows": [
+      [
+       "W",
+       "Bubbles quickly"
+      ],
+      [
+       "X",
+       "Bubbles very quickly and becomes hot"
+      ],
+      [
+       "Y",
+       "No bubbles"
+      ],
+      [
+       "Z",
+       "Bubbles slowly"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "A student passes an electric current through molten lead(II) bromide.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is meant by electrolysis?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name the material that is used for the electrodes.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Name the substance that forms at the cathode (negative electrode) and the substance that forms at the anode (positive electrode).",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "What is seen at the anode?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Why must the lead(II) bromide be molten?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Give one safety precaution for this experiment.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The decomposition of a liquid electrolyte by an electric current [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Graphite, or carbon [1]",
+      "Accept platinum."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Cathode: lead [1]",
+      "Anode: bromine [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "A red-brown gas [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "So that the ions can move [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Use a fume cupboard, because bromine and lead compounds are toxic [1]",
+      "Accept eye protection."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Using an electric current to split up a compound that is molten or in solution\n(b) Graphite\n(c) Lead forms at the cathode, and bromine forms at the anode.\n(d) A red-brown vapour is given off.\n(e) In the solid, the ions are in fixed positions and cannot move.\n(f) Carry it out in a fume cupboard."
+  },
+  {
+   "stem": "Crude oil is a mixture of hydrocarbons. It is a source of fuels and of raw materials for other products.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the process that is used to separate crude oil into fractions.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how the fractions are separated in this process.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Write the molecular formula of methane.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Name the two products when methane burns in plenty of oxygen.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Name the toxic gas that can form if there is not enough oxygen.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Describe a test that shows that a gas is an alkene. Give the result.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Name the polymer that is made from ethene.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Give two problems that are caused when polymers are thrown away.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(i)",
+     "text": "Name the gas that is made when sugar ferments to ethanol.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(j)",
+     "text": "Give two conditions that are needed for fermentation.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Fractional distillation [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "The oil is heated until it evaporates [1]",
+      "The fractions have different boiling points, so they condense at different heights, or temperatures [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "CH₄ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Carbon dioxide [1]",
+      "Water [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Carbon monoxide [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Shake it with bromine water [1]",
+      "The colour changes from orange to colourless [1]",
+      "Do not accept clear."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Polythene, or poly(ethene) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: they do not biodegrade; they fill landfill sites; they harm animals; they give toxic gases if they are burned; they cause litter [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "Carbon dioxide [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: yeast; a temperature from about 25 °C to 40 °C; no oxygen; water [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Fractional distillation\n(b) The crude oil is heated and evaporates. The vapours rise up a tall column that is cooler at the top. Each fraction condenses at the height where the temperature is just below its boiling point.\n(c) CH₄\n(d) Carbon dioxide and water\n(e) Carbon monoxide\n(f) Shake the gas with bromine water. The orange colour disappears, and the solution becomes colourless.\n(g) Polythene\n(h) They do not rot, so they fill up landfill sites. If they are burned, they can give off toxic gases.\n(i) Carbon dioxide\n(j) Yeast must be present, and the mixture should be kept warm, at about 35 °C."
+  },
+  {
+   "stem": "A student adds magnesium ribbon to dilute hydrochloric acid and collects the gas. The graph shows the results.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is the total volume of gas that is given off?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "At what time does the reaction stop?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "The graph is steepest at the start. Explain what this shows about the reaction.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "What happens to the rate if the acid is warmer?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Explain your answer to part (d), using ideas about particles.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "What is a catalyst?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Name the gas that is given off when magnesium reacts with hydrochloric acid.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Describe how to investigate the effect of the concentration of hydrochloric acid on the rate of its reaction with marble chips. Include the apparatus, the measurements and how to make it a fair test.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "60 cm³ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "60 seconds [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "The reaction is fastest at the start [1]",
+      "The acid is most concentrated then, or there are most particles to react [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "It increases [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "The particles have more energy, or move faster [1]",
+      "There are more successful collisions each second [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "A substance that speeds up a reaction without being used up [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Hydrogen [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Apparatus: conical flask, gas syringe (or an upturned measuring cylinder of water), balance, measuring cylinder and stopwatch.",
+      "Weigh a fixed mass of marble chips, and put them in the flask.",
+      "Add a fixed volume of acid, close the flask quickly and start the stopwatch.",
+      "Record the volume of carbon dioxide at regular times, or the time to collect a fixed volume.",
+      "Repeat with acid of different concentrations, at least three.",
+      "Fair test: the same mass and size of chips, the same volume of acid and the same temperature.",
+      "Repeat each test and find a mean.",
+      "A higher concentration gives a faster reaction. Accept loss of mass on a balance as the method."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes a workable method with suitable apparatus and measurements of gas or mass against time, a range of concentrations, and at least two controlled variables. The answer is well organised, with good use of scientific terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes a method that would mostly work, with some measurements and one controlled variable. Some detail is missing."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points about the apparatus or the measurements. The method would not work as it stands."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 60 cm³\n(b) 60 seconds\n(c) The reaction is fastest at the start. There are then more particles of acid and of magnesium, so more collisions take place each second.\n(d) The reaction is faster.\n(e) The particles have more energy and move faster, so they collide more often. More of the collisions have enough energy to cause a reaction.\n(f) A substance that makes a reaction faster and is not used up\n(g) Hydrogen\n(h) Weigh 2 g of marble chips on a balance and put them in a conical flask. Measure 50 cm³ of hydrochloric acid with a measuring cylinder. Pour the acid into the flask, quickly connect a gas syringe, and start a stopwatch. Record the volume of carbon dioxide in the syringe every 10 seconds for two minutes.\n\nRepeat the experiment with acid of four other concentrations.\n\nTo make it a fair test, change only the concentration of the acid. Use the same mass of marble chips, chips of the same size, the same volume of acid and the same temperature each time.\n\nCarry out each test three times and find the mean volumes. The experiment in which the gas is collected fastest has the highest rate. This should be the one with the most concentrated acid.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Gas from magnesium and acid",
+      "x": {
+       "label": "Time (s)",
+       "min": 0,
+       "max": 80,
+       "step": 10
+      },
+      "y": {
+       "label": "Volume of gas (cm³)",
+       "min": 0,
+       "max": 70,
+       "step": 10
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "plotted curve",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 10,
+          "y": 24
+         },
+         {
+          "x": 20,
+          "y": 40
+         },
+         {
+          "x": 30,
+          "y": 50
+         },
+         {
+          "x": 40,
+          "y": 56
+         },
+         {
+          "x": 50,
+          "y": 59
+         },
+         {
+          "x": 60,
+          "y": 60
+         },
+         {
+          "x": 70,
+          "y": 60
+         },
+         {
+          "x": 80,
+          "y": 60
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "This question is about gases.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What percentage of clean, dry air is nitrogen?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "What happens to a glowing splint in oxygen?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Name the solution and the catalyst that are used to prepare oxygen in a school laboratory.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Give one use of carbon dioxide.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "What colour is the flame when sulfur burns in oxygen?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Describe what is seen when magnesium burns in oxygen.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Ammonia is made from nitrogen and one other gas. Name the other gas.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "What does the symbol ⇌ mean in the equation for this reaction?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "Give one use of ammonia.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(j)",
+     "text": "What colour does copper become when it is heated in air?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "78% [1]",
+      "Accept 80%."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "It relights [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Hydrogen peroxide [1]",
+      "Manganese(IV) oxide [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: fire extinguishers; fizzy drinks; dry ice for cooling; stage smoke [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Blue [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "A bright white light, or flame [1]",
+      "A white solid forms [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Hydrogen [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "The reaction is reversible [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: to make fertilisers; to make nitric acid; in cleaning products [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 1,
+     "guidance": [
+      "Black [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 78%\n(b) It relights.\n(c) Hydrogen peroxide solution and manganese(IV) oxide\n(d) It is used in fire extinguishers.\n(e) Blue\n(f) It burns with a very bright white light, and leaves a white powder.\n(g) Hydrogen\n(h) The reaction can go in both directions.\n(i) To make fertilisers\n(j) Black"
+  },
+  {
+   "stem": "A student mixes different chemicals and records the temperature before and after each reaction.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What type of reaction is reaction 1, exothermic or endothermic? Give a reason.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the fall in temperature in reaction 2.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Complete the sentences by giving the missing words.\nEnergy is ............ when bonds are broken. Energy is ............ when bonds are made.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "A student dissolves 4 g of sodium hydroxide in water to make 250 cm³ of solution. Calculate the concentration in g/dm³.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Calculate the relative formula mass of sodium hydroxide, NaOH. Use it to find the concentration of the solution in mol/dm³.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Name the piece of apparatus that is used in a titration to measure exactly 25.0 cm³ of an alkali.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Exothermic [1]",
+      "The temperature rises, or heat is given out [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "7 °C [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "20-13",
+       "right": "7",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "taken in [1]",
+      "given out [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "250 cm³ = 0.25 dm³ [1]",
+      "4 ÷ 0.25 = 16 g/dm³ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "4/0.25",
+       "right": "16",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "23 + 16 + 1 = 40 [1]",
+      "16 ÷ 40 = 0.4 mol/dm³ [1]",
+      "Follow through the value from part (d)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "16/(23+16+1)",
+       "right": "0.4",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Pipette [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) It is exothermic, because the temperature rises.\n(b) 20 − 13 = 7 °C\n(c) Energy is taken in when bonds are broken. Energy is given out when bonds are made.\n(d) 250 cm³ = 0.25 dm³\n4 ÷ 0.25 = 16 g/dm³\n(e) Relative formula mass = 23 + 16 + 1 = 40\nConcentration = 16 ÷ 40 = 0.4 mol/dm³\n(f) Pipette",
+   "tables": [
+    {
+     "caption": "Temperature changes",
+     "columns": [
+      "Reaction",
+      "Temperature at the start (°C)",
+      "Temperature at the end (°C)"
+     ],
+     "rows": [
+      [
+       "1",
+       "20",
+       "35"
+      ],
+      [
+       "2",
+       "20",
+       "13"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

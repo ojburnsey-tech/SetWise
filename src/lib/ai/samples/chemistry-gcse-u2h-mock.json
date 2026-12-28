@@ -1,0 +1,1607 @@
+{
+ "subject": "ccea-gcse-chemistry",
+ "unit": "Unit 2 Higher",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 90,
+ "plan": {
+  "title": "Further Chemical Reactions, Rates and Organic Chemistry: practice paper, Higher Tier",
+  "instructions": [
+   "Answer all six questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Use these relative atomic masses: H = 1, C = 12, N = 14, O = 16, S = 32, Ca = 40. One mole of any gas has a volume of 24 dm³ at room temperature and pressure.",
+   "The quality of your written communication is assessed in question 3(g)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Metals and the reactivity series",
+      "commandWord": "What",
+      "focus": "Magnesium and steam"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Metals and the reactivity series",
+      "commandWord": "Write",
+      "focus": "Equation for magnesium and steam"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Metals and the reactivity series",
+      "commandWord": "Write",
+      "focus": "Ionic equation for displacement"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Redox, rusting and iron",
+      "commandWord": "Explain",
+      "focus": "Redox in terms of electrons"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Metals and the reactivity series",
+      "commandWord": "Why",
+      "focus": "Gold found as an element"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Metals and the reactivity series",
+      "commandWord": "Describe",
+      "focus": "Phytomining"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Redox, rusting and iron",
+      "commandWord": "What",
+      "focus": "Chemical name for rust"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Metals and the reactivity series",
+      "commandWord": "Explain",
+      "focus": "Choosing a method of extraction"
+     },
+     {
+      "label": "(i)",
+      "marks": 3,
+      "topic": "Redox, rusting and iron",
+      "commandWord": "Explain",
+      "focus": "Sacrificial protection"
+     },
+     {
+      "label": "(j)",
+      "marks": 1,
+      "topic": "Redox, rusting and iron",
+      "commandWord": "Name",
+      "focus": "Another metal for protection"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Electrochemistry",
+      "commandWord": "What",
+      "focus": "Meaning of an electrolyte"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Electrochemistry",
+      "commandWord": "Write",
+      "focus": "Half equation at the cathode"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Electrochemistry",
+      "commandWord": "Write",
+      "focus": "Half equation at the anode"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Electrochemistry",
+      "commandWord": "Explain",
+      "focus": "Cryolite and carbon anodes"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Electrochemistry",
+      "commandWord": "Name",
+      "focus": "Gas at the anode for dilute sulfuric acid"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Electrochemistry",
+      "commandWord": "Write",
+      "focus": "Half equation for hydrogen"
+     },
+     {
+      "label": "(g)",
+      "marks": 3,
+      "topic": "Electrochemistry",
+      "commandWord": "Give",
+      "focus": "Reasons to recycle aluminium"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Rates of reaction",
+      "commandWord": "Calculate",
+      "focus": "Mean rate from a graph"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Rates of reaction",
+      "commandWord": "What",
+      "focus": "End of the reaction in experiment 1"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Rates of reaction",
+      "commandWord": "Explain",
+      "focus": "Same final volume of gas"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Rates of reaction",
+      "commandWord": "What",
+      "focus": "Difference in concentration"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Rates of reaction",
+      "commandWord": "Suggest",
+      "focus": "Another change with the same effect"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Rates of reaction",
+      "commandWord": "Describe",
+      "focus": "Measuring rate from loss of mass"
+     },
+     {
+      "label": "(g)",
+      "marks": 6,
+      "topic": "Rates of reaction",
+      "commandWord": "Explain",
+      "focus": "Collision theory and catalysts"
+     },
+     {
+      "label": "(h)",
+      "marks": 3,
+      "topic": "Rates of reaction",
+      "commandWord": "Describe",
+      "focus": "Showing that a substance is a catalyst"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Equilibrium",
+      "commandWord": "Explain",
+      "focus": "Le Chatelier's principle for ammonia"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Equilibrium",
+      "commandWord": "Write",
+      "focus": "Equation for the Haber process"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Equilibrium",
+      "commandWord": "Name",
+      "focus": "Catalyst for the Haber process"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Equilibrium",
+      "commandWord": "Explain",
+      "focus": "Compromise temperature"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Equilibrium",
+      "commandWord": "What",
+      "focus": "Meaning of dynamic equilibrium"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Further quantitative chemistry",
+      "commandWord": "Calculate",
+      "focus": "Volume of ammonia"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Equilibrium",
+      "commandWord": "What",
+      "focus": "Unreacted gases"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Gas chemistry",
+      "commandWord": "Name",
+      "focus": "White smoke test for ammonia"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Gas chemistry",
+      "commandWord": "What",
+      "focus": "Collecting ammonia"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Organic chemistry",
+      "commandWord": "What",
+      "focus": "General formula of alkanes"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Organic chemistry",
+      "commandWord": "What",
+      "focus": "Meaning of unsaturated"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Organic chemistry",
+      "commandWord": "Write",
+      "focus": "Equation for cracking"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Organic chemistry",
+      "commandWord": "Explain",
+      "focus": "Reasons for cracking"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Organic chemistry",
+      "commandWord": "Write",
+      "focus": "Combustion of propane"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Organic chemistry",
+      "commandWord": "Describe",
+      "focus": "Addition polymerisation"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Organic chemistry",
+      "commandWord": "Name",
+      "focus": "Functional group of ethanol"
+     },
+     {
+      "label": "(h)",
+      "marks": 3,
+      "topic": "Organic chemistry",
+      "commandWord": "Describe",
+      "focus": "Oxidation of ethanol"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Organic chemistry",
+      "commandWord": "Why",
+      "focus": "Ethanoic acid is a weak acid"
+     },
+     {
+      "label": "(j)",
+      "marks": 2,
+      "topic": "Organic chemistry",
+      "commandWord": "Compare",
+      "focus": "Two ways to make ethanol"
+     },
+     {
+      "label": "(k)",
+      "marks": 2,
+      "topic": "Organic chemistry",
+      "commandWord": "Explain",
+      "focus": "Sulfur in fuels"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Further quantitative chemistry",
+      "commandWord": "Calculate",
+      "focus": "Titration of sulfuric acid"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Further quantitative chemistry",
+      "commandWord": "Name",
+      "focus": "Indicator for a titration"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Further quantitative chemistry",
+      "commandWord": "Calculate",
+      "focus": "Atom economy"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Further quantitative chemistry",
+      "commandWord": "Calculate",
+      "focus": "Volume of carbon dioxide"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Further quantitative chemistry",
+      "commandWord": "Calculate",
+      "focus": "Using Avogadro's Law"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Energy changes",
+      "commandWord": "Calculate",
+      "focus": "Energy to break bonds"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Energy changes",
+      "commandWord": "Calculate",
+      "focus": "Overall energy change"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Energy changes",
+      "commandWord": "Explain",
+      "focus": "Exothermic reaction and bonds"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Energy changes",
+      "commandWord": "What",
+      "focus": "Meaning of activation energy"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is seen when magnesium reacts with steam?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Write the balanced symbol equation for this reaction.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Zinc is added to copper(II) sulfate solution. Write the ionic equation for the reaction.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Explain, in terms of electrons, why the reaction in part (c) is a redox reaction.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Why is gold found in the ground as an element and not as a compound?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Describe how phytomining is used to obtain copper from soil that contains only a little of it.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "What is the chemical name for rust?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Explain why iron is extracted with carbon but aluminium is extracted by electrolysis.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(i)",
+     "text": "Blocks of magnesium are attached to the steel legs of an oil rig. Explain how this prevents rusting, and why the blocks must be replaced.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(j)",
+     "text": "Name another metal, used to coat iron, that protects it in the same way.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "A bright white light, or a white solid forms [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Mg + H₂O → MgO + H₂ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Zn + Cu²⁺ → Zn²⁺ + Cu [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Zinc atoms lose electrons, so they are oxidised [1]",
+      "Copper ions gain electrons, so they are reduced [1]",
+      "Oxidation and reduction take place at the same time [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "It is very unreactive [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Plants that absorb copper compounds are grown in the soil [1]",
+      "The plants are burned, and copper is obtained from the ash [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Hydrated iron(III) oxide [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "Carbon is more reactive than iron, so it can reduce iron oxide [1]",
+      "Aluminium is more reactive than carbon, so carbon cannot remove the oxygen [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 3,
+     "guidance": [
+      "Magnesium is more reactive than iron [1]",
+      "It is oxidised, or loses electrons, in place of the iron [1]",
+      "The magnesium is used up [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 1,
+     "guidance": [
+      "Zinc [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The magnesium burns with a bright white light and leaves a white solid.\n(b) Mg + H₂O → MgO + H₂\n(c) Zn + Cu²⁺ → Zn²⁺ + Cu\n(d) Each zinc atom loses two electrons, so zinc is oxidised. Each copper ion gains two electrons, so it is reduced. Both changes take place in the same reaction, so it is a redox reaction.\n(e) Gold is so unreactive that it does not combine with other elements.\n(f) Plants are grown that absorb copper compounds through their roots. They are harvested and burned, and the copper is extracted from the ash.\n(g) Hydrated iron(III) oxide\n(h) Carbon is above iron in the reactivity series, so it can take the oxygen from iron oxide. Aluminium is above carbon, so carbon cannot reduce aluminium oxide and electrolysis is needed.\n(i) Magnesium is more reactive than iron, so it loses electrons more easily. It corrodes in place of the steel, which does not rust while magnesium is present. The blocks are slowly used up, so they must be replaced.\n(j) Zinc"
+  },
+  {
+   "stem": "Aluminium is extracted by the electrolysis of aluminium oxide that is dissolved in molten cryolite.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is an electrolyte?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Write the half equation for the reaction at the cathode.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Write the half equation for the reaction at the anode.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why cryolite is used, and why the carbon anodes must be replaced regularly.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Dilute sulfuric acid can also be electrolysed with inert electrodes. Name the gas that forms at the anode.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Write the half equation for the reaction at the cathode when dilute sulfuric acid is electrolysed.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Give three reasons why aluminium should be recycled.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "A liquid or solution that conducts electricity and is decomposed by it [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Al³⁺ + 3e⁻ → Al [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "2O²⁻ → O₂ + 4e⁻ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Cryolite lowers the operating temperature, or dissolves the aluminium oxide [1]",
+      "so less energy is needed [1]",
+      "The oxygen reacts with the hot carbon to form carbon dioxide, so the anodes wear away [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Oxygen [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "H⁺ and e⁻ on the left, and H₂ on the right [1]",
+      "Balanced: 2H⁺ + 2e⁻ → H₂ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: it uses much less energy, or electricity; it saves bauxite, or ore; less mining, so less damage to the landscape; less waste in landfill; less carbon dioxide is produced; it is cheaper [3]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) A molten compound or a solution that conducts electricity and is decomposed\n(b) Al³⁺ + 3e⁻ → Al\n(c) 2O²⁻ → O₂ + 4e⁻\n(d) Aluminium oxide has a very high melting point. It dissolves in molten cryolite, so the process works at a lower temperature and uses less energy. The oxygen made at the anodes reacts with the hot carbon to form carbon dioxide, so the anodes slowly wear away.\n(e) Oxygen\n(f) 2H⁺ + 2e⁻ → H₂\n(g) Recycling uses only about 5% of the energy that is needed to extract new aluminium. It saves the ore, and it reduces the amount of waste that goes to landfill."
+  },
+  {
+   "stem": "In two experiments, the same mass of magnesium ribbon is added to excess hydrochloric acid. The graph shows the volume of hydrogen that is collected.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Use the curve for experiment 1 to calculate the mean rate of reaction in the first 20 seconds. Give the unit.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "At what time does the reaction in experiment 1 end?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why the total volume of gas is the same in both experiments.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "The two experiments were the same except for the concentration of the acid. What does the graph show about the acid in experiment 2?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Suggest two other changes to experiment 1 that would make the reaction slower.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Describe how the rate of a reaction that gives off a gas can be followed by measuring mass.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "Use collision theory to explain how the rate of a reaction is affected by a higher temperature, a higher concentration and a catalyst.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(h)",
+     "text": "Manganese(IV) oxide is thought to be a catalyst for the breakdown of hydrogen peroxide. Describe how to show that it is not used up in the reaction.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "40 ÷ 20 = 2.0 [1]",
+      "cm³/s [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "40/20",
+       "right": "2",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "60 seconds [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "The same mass, or number of moles, of magnesium is used [1]",
+      "The acid is in excess, so all of the magnesium reacts [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "It is less concentrated [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: use a lower temperature; use one thick piece of magnesium with the same mass, so that the surface area is smaller [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "Place the flask on a balance and add the reactants [1]",
+      "Put cotton wool in the neck, so that gas escapes but no liquid is lost [1]",
+      "Record the mass at regular times with a stopwatch [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Particles must collide with enough energy to react. The least energy that is needed is the activation energy.",
+      "Higher temperature: particles have more energy and move faster, so they collide more often.",
+      "A greater proportion of the collisions have at least the activation energy, so there are more successful collisions each second.",
+      "Higher concentration: there are more particles in the same volume, so collisions are more frequent.",
+      "The energy of the collisions does not change with concentration.",
+      "Catalyst: it provides another pathway with a lower activation energy.",
+      "A greater proportion of collisions are then successful.",
+      "The catalyst is not used up."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Explains all three factors correctly, with clear use of activation energy and the frequency of successful collisions. The answer is well organised, with good use of scientific terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Explains at least two factors, with some use of collision theory. Some detail is missing, such as activation energy."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two correct points, such as that particles move faster when they are hot, with little explanation."
+      }
+     ]
+    },
+    {
+     "label": "(h)",
+     "marks": 3,
+     "guidance": [
+      "Weigh the manganese(IV) oxide before the reaction [1]",
+      "Filter it from the mixture at the end, and wash and dry it [1]",
+      "Weigh it again. The mass has not changed [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 40 ÷ 20 = 2.0 cm³/s\n(b) 60 seconds\n(c) The same mass of magnesium is used in both experiments. The acid is in excess, so all of the magnesium reacts and gives the same amount of hydrogen.\n(d) It has a lower concentration.\n(e) Use cooler acid, or use the same mass of magnesium as one thick piece, which has a smaller surface area.\n(f) Stand a conical flask that contains the acid on a balance. Add the solid, and put cotton wool in the neck to stop acid from splashing out while the gas escapes. Start a stopwatch and record the mass every 10 seconds. The faster the mass falls, the higher the rate.\n(g) Particles can react only if they collide with enough energy. The least energy that they need is called the activation energy. The rate depends on the number of successful collisions in each second.\n\nAt a higher temperature, the particles have more energy and move faster, so they collide more often. More importantly, a greater proportion of them have at least the activation energy, so far more of the collisions are successful.\n\nAt a higher concentration, there are more particles in the same volume. They collide more often, so there are more successful collisions each second. The energy of each collision is not changed.\n\nA catalyst provides a different pathway for the reaction with a lower activation energy. The particles do not have more energy, but a greater proportion of the collisions now have enough energy to cause a reaction. The catalyst is not used up, so a small amount can be used again and again.\n(h) Weigh some manganese(IV) oxide and add it to hydrogen peroxide solution. When no more bubbles form, filter off the solid, wash it with water and dry it. Weigh it again. If it is a catalyst, its mass is the same as at the start.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Hydrogen from magnesium and acid",
+      "x": {
+       "label": "Time (s)",
+       "min": 0,
+       "max": 120,
+       "step": 20
+      },
+      "y": {
+       "label": "Volume of hydrogen (cm³)",
+       "min": 0,
+       "max": 70,
+       "step": 10
+      },
+      "series": [
+       {
+        "name": "Experiment 1",
+        "join": "curve",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 10,
+          "y": 24
+         },
+         {
+          "x": 20,
+          "y": 40
+         },
+         {
+          "x": 30,
+          "y": 50
+         },
+         {
+          "x": 40,
+          "y": 56
+         },
+         {
+          "x": 50,
+          "y": 59
+         },
+         {
+          "x": 60,
+          "y": 60
+         },
+         {
+          "x": 80,
+          "y": 60
+         },
+         {
+          "x": 100,
+          "y": 60
+         },
+         {
+          "x": 120,
+          "y": 60
+         }
+        ]
+       },
+       {
+        "name": "Experiment 2",
+        "join": "plotted curve",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 20,
+          "y": 22
+         },
+         {
+          "x": 40,
+          "y": 38
+         },
+         {
+          "x": 60,
+          "y": 49
+         },
+         {
+          "x": 80,
+          "y": 56
+         },
+         {
+          "x": 100,
+          "y": 59
+         },
+         {
+          "x": 120,
+          "y": 60
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "Ammonia is made from nitrogen and hydrogen in the Haber process. The graph shows how the percentage yield depends on pressure at two temperatures.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain, using the positions of equilibrium, how the graph shows that the forward reaction is exothermic and that a high pressure increases the yield.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Write the balanced symbol equation for the formation of ammonia from its elements. Include the correct type of arrow.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Name the catalyst that is used in the Haber process.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "The industrial process uses about 450 °C, although the yield would be higher at a lower temperature. Explain why.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "What is equal when a reaction is at dynamic equilibrium?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Calculate the greatest volume of ammonia, at room temperature and pressure, that could be made from 2.8 g of nitrogen.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "What happens to the nitrogen and hydrogen that do not react?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Name the gas that forms a white smoke with ammonia.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "Ammonia is very soluble in water and less dense than air. What method is used to collect it?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "The yield is lower at 500 °C than at 350 °C [1]",
+      "A higher temperature moves the equilibrium in the endothermic direction, so the forward reaction is exothermic [1]",
+      "The yield increases as the pressure increases [1]",
+      "There are fewer moles of gas on the right (2 compared with 4), so high pressure moves the equilibrium to the right [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "N₂ + 3H₂ ⇌ 2NH₃ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Iron [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "At a low temperature, the reaction is too slow [1]",
+      "450 °C is a compromise between a good rate and a reasonable yield [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "The rates of the forward and reverse reactions [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "2.8 ÷ 28 = 0.10 mol of N₂ [1]",
+      "0.20 mol of NH₃ [1]",
+      "0.20 × 24 = 4.8 dm³ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2.8/28*2*24",
+       "right": "4.8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "They are recycled, or passed over the catalyst again [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "Hydrogen chloride [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "Upward delivery [1]",
+      "Accept downward displacement of air."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) At any pressure, the yield is lower at 500 °C than at 350 °C. A higher temperature moves the equilibrium in the endothermic direction. This must be the reverse reaction, so the forward reaction is exothermic. At both temperatures, the yield rises as the pressure increases. There are four moles of gas on the left and two on the right, so a high pressure moves the equilibrium to the side with fewer moles, which is ammonia.\n(b) N₂ + 3H₂ ⇌ 2NH₃\n(c) Iron\n(d) At a lower temperature, the yield would be higher but ammonia would be made too slowly. A temperature of about 450 °C is a compromise between rate and yield.\n(e) The rate of the forward reaction and the rate of the reverse reaction\n(f) Moles of N₂ = 2.8 ÷ 28 = 0.10\nMoles of NH₃ = 2 × 0.10 = 0.20\nVolume = 0.20 × 24 = 4.8 dm³\n(g) They are recycled.\n(h) Hydrogen chloride\n(i) Upward delivery into an upturned gas jar",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Yield of ammonia",
+      "x": {
+       "label": "Pressure (atmospheres)",
+       "min": 0,
+       "max": 400,
+       "step": 50
+      },
+      "y": {
+       "label": "Yield of ammonia (%)",
+       "min": 0,
+       "max": 80,
+       "step": 10
+      },
+      "series": [
+       {
+        "name": "350 °C",
+        "join": "curve",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 50,
+          "y": 24
+         },
+         {
+          "x": 100,
+          "y": 37
+         },
+         {
+          "x": 150,
+          "y": 46
+         },
+         {
+          "x": 200,
+          "y": 53
+         },
+         {
+          "x": 250,
+          "y": 58
+         },
+         {
+          "x": 300,
+          "y": 62
+         },
+         {
+          "x": 350,
+          "y": 65.5
+         },
+         {
+          "x": 400,
+          "y": 68
+         }
+        ]
+       },
+       {
+        "name": "500 °C",
+        "join": "plotted curve",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 50,
+          "y": 6
+         },
+         {
+          "x": 100,
+          "y": 11
+         },
+         {
+          "x": 200,
+          "y": 19
+         },
+         {
+          "x": 300,
+          "y": 26
+         },
+         {
+          "x": 400,
+          "y": 32
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is the general formula of the alkanes?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "What is meant by an unsaturated hydrocarbon?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Decane, C₁₀H₂₂, is cracked to give octane, C₈H₁₈, and one other product. Write the balanced symbol equation.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why oil companies crack some of the fractions from crude oil.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Write the balanced symbol equation for the complete combustion of propane, C₃H₈.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Describe, in terms of bonds, how propene molecules form poly(propene).",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "What is the functional group of the alcohols? Name it or give its formula.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Wine that is left open to the air becomes sour. Describe the reaction that takes place. Name the organic product, and suggest a test for it that uses a carbonate.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(i)",
+     "text": "Why is ethanoic acid described as a weak acid?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(j)",
+     "text": "Compare the production of ethanol by fermentation with its production from ethene. Give one advantage of each method.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(k)",
+     "text": "Explain how burning a fuel that contains sulfur can damage limestone buildings.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "CₙH₂ₙ₊₂ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "It contains at least one C=C double bond [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "C₁₀H₂₂ → C₈H₁₈ + C₂H₄ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "22-18",
+       "right": "4",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "There is more of the long-chain fractions than is needed [1]",
+      "Short-chain alkanes are in greater demand as fuels [1]",
+      "Alkenes are also made, which are used to make polymers [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "C₃H₈ + O₂ → CO₂ + H₂O [1]",
+      "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "5*2",
+       "right": "3*2+4",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "The double bonds open, or break to become single bonds [1]",
+      "Many molecules join to make a long chain, and nothing else is made [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Hydroxyl, or –OH [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 3,
+     "guidance": [
+      "Ethanol is oxidised by oxygen in the air [1]",
+      "Ethanoic acid [1]",
+      "It fizzes with a carbonate such as sodium carbonate [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "It is only partly ionised in water [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 2,
+     "guidance": [
+      "Fermentation uses renewable raw materials, or low temperatures [1]",
+      "The reaction of ethene with steam is faster, continuous, or gives purer ethanol [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(k)",
+     "marks": 2,
+     "guidance": [
+      "Sulfur dioxide is formed, which dissolves in rain to make acid rain [1]",
+      "The acid reacts with calcium carbonate in the limestone [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) CₙH₂ₙ₊₂\n(b) A hydrocarbon that has at least one carbon-carbon double bond\n(c) C₁₀H₂₂ → C₈H₁₈ + C₂H₄\n(d) Crude oil contains more of the long-chain fractions than people need, but there is a high demand for petrol. Cracking breaks long molecules into shorter ones that are more useful as fuels. It also makes alkenes, which are used to make polymers and ethanol.\n(e) C₃H₈ + 5O₂ → 3CO₂ + 4H₂O\n(f) One of the two bonds in each C=C double bond breaks. The molecules then join to each other to form a very long chain, and there is no other product.\n(g) The hydroxyl group, –OH\n(h) Ethanol in the wine is oxidised by oxygen in the air, with the help of microorganisms. Ethanoic acid is formed. If sodium carbonate is added, the mixture fizzes because carbon dioxide is given off.\n(i) Only a small fraction of its molecules ionise in water.\n(j) Fermentation uses sugar from plants, which is a renewable resource. The reaction of ethene with steam is much faster and gives purer ethanol, but ethene comes from crude oil.\n(k) The sulfur burns to form sulfur dioxide. This dissolves in water in the air and falls as acid rain. The acid reacts with the calcium carbonate in the limestone and wears it away."
+  },
+  {
+   "stem": "This question is about calculations. The table gives some bond energies.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "In a titration, 25.0 cm³ of 0.100 mol/dm³ sodium hydroxide reacts with 20.0 cm³ of sulfuric acid.\nH₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O\nCalculate the concentration of the acid in mol/dm³ and in g/dm³.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Name a suitable indicator for this titration.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "CaCO₃ → CaO + CO₂\nCalculate the atom economy for making calcium oxide by this reaction.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Calculate the volume of carbon dioxide, at room temperature and pressure, that is produced when 2.5 g of calcium carbonate decomposes.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "2CO + O₂ → 2CO₂\nCalculate the volume of oxygen that reacts with 40 cm³ of carbon monoxide, and the volume of carbon dioxide that forms. All volumes are at the same temperature and pressure.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "H₂ + Cl₂ → 2HCl\nUse the table to calculate the energy that is needed to break the bonds in one mole of hydrogen and one mole of chlorine.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Calculate the overall energy change for the reaction in part (f).",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "Explain, in terms of bonds, why this reaction is exothermic.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(i)",
+     "text": "What is meant by activation energy?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "NaOH: 0.100 × 0.0250 = 0.00250 mol [1]",
+      "H₂SO₄: 0.00125 mol [1]",
+      "0.00125 ÷ 0.0200 = 0.0625 mol/dm³ [1]",
+      "0.0625 × 98 = 6.13 g/dm³ [1]",
+      "Accept 6.1 or 6.125."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.1*0.025/2/0.02",
+       "right": "0.0625",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "0.1*0.025/2/0.02*98",
+       "right": "6.13",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Methyl orange or phenolphthalein [1]",
+      "Do not accept universal indicator."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "56 ÷ 100 × 100 [1]",
+      "56% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "56/(56+44)*100",
+       "right": "56",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "2.5 ÷ 100 = 0.025 mol [1]",
+      "0.025 × 24 = 0.60 dm³ [1]",
+      "Accept 600 cm³."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2.5/100*24",
+       "right": "0.6",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "20 cm³ of oxygen [1]",
+      "40 cm³ of carbon dioxide [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "40/2",
+       "right": "20",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "436 + 242 [1]",
+      "678 kJ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "436+242",
+       "right": "678",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "Energy given out = 2 × 431 = 862 kJ [1]",
+      "678 − 862 = −184 kJ [1]",
+      "Follow through the value from part (f)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "436+242-2*431",
+       "right": "-184",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "More energy is given out when the new bonds are made [1]",
+      "than is taken in to break the old bonds [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "The minimum energy that particles need in order to react [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Moles of NaOH = 0.100 × 0.0250 = 0.00250\nMoles of H₂SO₄ = 0.00250 ÷ 2 = 0.00125\nConcentration = 0.00125 ÷ 0.0200 = 0.0625 mol/dm³\n0.0625 × 98 = 6.13 g/dm³\n(b) Phenolphthalein\n(c) Relative formula mass of CaO = 56 and that of CaCO₃ = 100.\nAtom economy = 56 ÷ 100 × 100 = 56%\n(d) Moles of CaCO₃ = 2.5 ÷ 100 = 0.025, so 0.025 mol of CO₂ is made.\nVolume = 0.025 × 24 = 0.60 dm³\n(e) The ratio is 2 : 1 : 2, so 40 cm³ of CO reacts with 20 cm³ of oxygen and makes 40 cm³ of carbon dioxide.\n(f) 436 + 242 = 678 kJ\n(g) Energy given out when bonds are made = 2 × 431 = 862 kJ\nOverall energy change = 678 − 862 = −184 kJ\n(h) The energy given out when the H–Cl bonds are made is greater than the energy taken in to break the H–H and Cl–Cl bonds.\n(i) The least energy that colliding particles must have to react",
+   "tables": [
+    {
+     "caption": "Bond energies",
+     "columns": [
+      "Bond",
+      "H–H",
+      "Cl–Cl",
+      "H–Cl"
+     ],
+     "rows": [
+      [
+       "Energy (kJ/mol)",
+       "436",
+       "242",
+       "431"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

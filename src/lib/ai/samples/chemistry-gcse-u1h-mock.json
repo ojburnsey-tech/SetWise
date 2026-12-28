@@ -1,0 +1,1180 @@
+{
+ "subject": "ccea-gcse-chemistry",
+ "unit": "Unit 1 Higher",
+ "kind": "mock",
+ "marks": 80,
+ "minutes": 75,
+ "plan": {
+  "title": "Structures, Trends and Analysis: practice paper, Higher Tier",
+  "instructions": [
+   "Answer all five questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Use these relative atomic masses: H = 1, C = 12, O = 16, Na = 23, Mg = 24, S = 32, Fe = 56, Cu = 64.",
+   "The quality of your written communication is assessed in question 1(i)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Atomic structure",
+      "commandWord": "What",
+      "focus": "Meaning of isotopes"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Atomic structure",
+      "commandWord": "Calculate",
+      "focus": "Relative atomic mass from abundances"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Atomic structure",
+      "commandWord": "Write",
+      "focus": "Electronic configuration of an ion"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Bonding",
+      "commandWord": "Describe",
+      "focus": "Formation of magnesium oxide"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Symbols, formulae and equations",
+      "commandWord": "Write",
+      "focus": "Formula of aluminium oxide"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Bonding",
+      "commandWord": "What",
+      "focus": "Lone pairs in a water molecule"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Structures",
+      "commandWord": "Explain",
+      "focus": "Conductivity of an ionic compound"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Structures",
+      "commandWord": "Name",
+      "focus": "Single layer of graphite"
+     },
+     {
+      "label": "(i)",
+      "marks": 6,
+      "topic": "Structures",
+      "commandWord": "Compare",
+      "focus": "Structure and properties of diamond and graphite"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "The Periodic Table",
+      "commandWord": "Explain",
+      "focus": "Gaps and order in Mendeleev's table"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "The Periodic Table",
+      "commandWord": "Explain",
+      "focus": "Reactivity in Group 1"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Symbols, formulae and equations",
+      "commandWord": "Write",
+      "focus": "Ionic equation for halogen displacement"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "The Periodic Table",
+      "commandWord": "What",
+      "focus": "Observation in halogen displacement"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "The Periodic Table",
+      "commandWord": "Explain",
+      "focus": "Reactivity in Group 7"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "The Periodic Table",
+      "commandWord": "Why",
+      "focus": "Noble gases are unreactive"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Chemical analysis",
+      "commandWord": "What",
+      "focus": "Test for chlorine"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "The Periodic Table",
+      "commandWord": "Give",
+      "focus": "Transition metals and Group 1 metals"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Quantitative chemistry",
+      "commandWord": "Calculate",
+      "focus": "Reacting mass of magnesium oxide"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Quantitative chemistry",
+      "commandWord": "Why",
+      "focus": "Lifting the crucible lid"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Quantitative chemistry",
+      "commandWord": "Calculate",
+      "focus": "Percentage yield"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Quantitative chemistry",
+      "commandWord": "Suggest",
+      "focus": "Reason for a low yield"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Quantitative chemistry",
+      "commandWord": "Calculate",
+      "focus": "Empirical formula of an iron oxide"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Quantitative chemistry",
+      "commandWord": "What",
+      "focus": "Meaning of a limiting reactant"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Quantitative chemistry",
+      "commandWord": "Calculate",
+      "focus": "Formula mass of a hydrated salt"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Quantitative chemistry",
+      "commandWord": "Calculate",
+      "focus": "Percentage of water in crystals"
+     },
+     {
+      "label": "(i)",
+      "marks": 3,
+      "topic": "Quantitative chemistry",
+      "commandWord": "Calculate",
+      "focus": "Water of crystallisation from data"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Acids, bases and salts",
+      "commandWord": "What",
+      "focus": "Meaning of a strong acid"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Acids, bases and salts",
+      "commandWord": "Write",
+      "focus": "Ionic equation for neutralisation"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Acids, bases and salts",
+      "commandWord": "What",
+      "focus": "pH after dilution"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Acids, bases and salts",
+      "commandWord": "Name",
+      "focus": "Salt from ammonia"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Chemical analysis",
+      "commandWord": "What",
+      "focus": "Test for ammonia gas"
+     },
+     {
+      "label": "(f)",
+      "marks": 4,
+      "topic": "Chemical analysis",
+      "commandWord": "Describe",
+      "focus": "Tests for iron(III) and chloride ions"
+     },
+     {
+      "label": "(g)",
+      "marks": 3,
+      "topic": "Symbols, formulae and equations",
+      "commandWord": "Write",
+      "focus": "Ionic equation for a precipitate"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Chemical analysis",
+      "commandWord": "Describe",
+      "focus": "Carrying out a flame test"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Chemical analysis",
+      "commandWord": "What",
+      "focus": "Flame colour of potassium"
+     },
+     {
+      "label": "(j)",
+      "marks": 2,
+      "topic": "Acids, bases and salts",
+      "commandWord": "Explain",
+      "focus": "Dilute strong acid and concentrated weak acid"
+     },
+     {
+      "label": "(k)",
+      "marks": 1,
+      "topic": "Chemical analysis",
+      "commandWord": "What",
+      "focus": "Test for water"
+     },
+     {
+      "label": "(l)",
+      "marks": 1,
+      "topic": "Chemical analysis",
+      "commandWord": "What",
+      "focus": "Meaning of potable water"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Solubility",
+      "commandWord": "What",
+      "focus": "Meaning of solubility"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Solubility",
+      "commandWord": "What",
+      "focus": "Reading the solubility curve"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Solubility",
+      "commandWord": "Calculate",
+      "focus": "Crystals from a hot solution"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Solubility",
+      "commandWord": "What",
+      "focus": "Solubility of gases"
+     },
+     {
+      "label": "(e)",
+      "marks": 5,
+      "topic": "Solubility",
+      "commandWord": "Describe",
+      "focus": "Measuring solubility"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What are isotopes?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "A sample of copper contains 69% copper-63 and 31% copper-65. Calculate the relative atomic mass of copper to one decimal place.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Write the electronic configuration of a calcium ion, Ca²⁺. The atomic number of calcium is 20.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Describe, in terms of electrons, how magnesium oxide forms from magnesium atoms and oxygen atoms. Give the formula of each ion.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Write the formula of aluminium oxide.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "What is the number of lone pairs of electrons on the oxygen atom in a water molecule?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Explain why magnesium chloride conducts electricity when it is molten but not when it is solid.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "Name the material that is made of a single layer of graphite, one atom thick.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "Compare the structures of diamond and graphite, and use them to explain why diamond is used in drills and graphite is used in electrical contacts and as a lubricant.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Atoms of the same element with the same number of protons but different numbers of neutrons [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "(63 × 69 + 65 × 31) ÷ 100 [1]",
+      "63.6 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(63*69+65*31)/100",
+       "right": "63.6",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "2,8,8 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Each magnesium atom loses two electrons, and each oxygen atom gains two [1]",
+      "Mg²⁺ [1]",
+      "O²⁻ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Al₂O₃ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Two [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "In the solid, the ions are held in fixed positions [1]",
+      "In the liquid, the ions are free to move and carry charge [1]",
+      "Do not accept electrons as the charge carriers."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "Graphene [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Both are forms of carbon with giant covalent structures and strong covalent bonds, so both have very high melting points.",
+      "Diamond: each carbon atom has bonds to four others.",
+      "The atoms form a rigid, three-dimensional tetrahedral structure, so diamond is very hard and can cut rock.",
+      "Diamond has no free electrons, so it does not conduct electricity.",
+      "Graphite: each carbon atom has bonds to three others, in layers of hexagons.",
+      "There are weak forces between the layers, so they slide over each other. Graphite is soft and slippery, which makes it a good lubricant.",
+      "Each carbon atom has one delocalised electron that can move along the layers, so graphite conducts electricity."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Compares both structures in detail and links them clearly to hardness, slipperiness and conductivity. The answer is well organised, with good use of scientific terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes both structures and links at least one of them to a use. Some of the detail is missing. The answer is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two correct points about either structure or its properties, with little explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Atoms of the same element that have different numbers of neutrons\n(b) (63 × 69 + 65 × 31) ÷ 100 = 63.6\n(c) 2,8,8\n(d) Each magnesium atom gives its two outer electrons to one oxygen atom. The ions Mg²⁺ and O²⁻ form, and each has a full outer shell.\n(e) Al₂O₃\n(f) Two\n(g) In the solid, the ions are held in a lattice and cannot move. When it is molten, the ions are free to move and carry the charge.\n(h) Graphene\n(i) Diamond and graphite are both made only of carbon atoms. Both have giant covalent structures with strong covalent bonds, so both have very high melting points.\n\nIn diamond, each carbon atom has covalent bonds to four others. This gives a rigid three-dimensional structure in which every bond is strong. Diamond is therefore extremely hard, and it can be used in drills to cut through rock.\n\nIn graphite, each carbon atom has bonds to only three others. The atoms are arranged in layers of hexagons. The forces between the layers are weak, so the layers can slide over each other. This makes graphite soft and slippery, so it is a good lubricant.\n\nThe fourth outer electron of each carbon atom in graphite is delocalised. These electrons can move along the layers and carry charge, so graphite conducts electricity and is used for contacts. All of the outer electrons in diamond are held in bonds, so it does not conduct."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Mendeleev arranged the elements mainly by relative atomic mass. Explain why he left gaps and changed the order of some elements, and how his ideas were later supported.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Explain, in terms of electrons, why potassium is more reactive than sodium.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Chlorine is bubbled through potassium bromide solution. Write the ionic equation for the reaction.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "What is seen in this reaction?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Explain, in terms of electrons, why the reactivity of the halogens decreases down the group.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Why are the elements in Group 0 unreactive?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "What happens to damp universal indicator paper in chlorine gas?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Give two differences between the properties of a transition metal and those of a Group 1 metal.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "He left gaps for elements that had not been discovered [1]",
+      "He changed the order so that elements with similar properties were in the same group [1]",
+      "Elements such as germanium were found later, and their properties agreed with his predictions [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "The outer electron of potassium is further from the nucleus, or there are more shells [1]",
+      "It is attracted less strongly by the nucleus, or there is more shielding [1]",
+      "It is lost more easily [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "The colourless solution turns orange [1]",
+      "Accept yellow or brown."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "The atoms have more shells, so the outer shell is further from the nucleus [1]",
+      "The nucleus attracts an extra electron less strongly [1]",
+      "It is more difficult to gain an electron [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "They have full outer shells of electrons [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "It turns red and is then bleached [1]",
+      "Accept: it is bleached."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: transition metals have higher melting points; they are denser; they are harder or stronger; they are less reactive; their compounds are coloured; they form ions with different charges [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) He left gaps because he thought that some elements had not yet been discovered. He changed the order of some pairs, such as iodine and tellurium, so that each was in a group with similar elements. When gallium and germanium were discovered, their properties were very close to those that he had predicted.\n(b) A potassium atom has one more shell than a sodium atom. Its outer electron is further from the nucleus and is shielded by more inner electrons, so it is attracted less strongly. It is therefore lost more easily.\n(c) Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂\n(d) The solution turns from colourless to orange.\n(e) A halogen atom reacts by gaining one electron. Down the group, the atoms have more shells, so the outer shell is further from the nucleus and is more shielded. An extra electron is attracted less strongly, so it is more difficult to gain.\n(f) Their atoms have full outer shells, so they do not need to lose, gain or share electrons.\n(g) It turns red and then white.\n(h) A transition metal has a higher melting point, and its compounds are often coloured."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "2Mg + O₂ → 2MgO\nCalculate the greatest mass of magnesium oxide that can be made from 3.6 g of magnesium.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "The magnesium is heated in a crucible with a lid. Why is the lid lifted a little from time to time?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "A student makes 5.1 g of magnesium oxide. Calculate the percentage yield.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Suggest one reason why the yield is less than 100%.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "An oxide of iron contains 5.6 g of iron and 2.4 g of oxygen. Calculate its empirical formula.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "What is meant by the limiting reactant?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Calculate the relative formula mass of hydrated copper(II) sulfate, CuSO₄·5H₂O.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Calculate the percentage by mass of water in hydrated copper(II) sulfate.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(i)",
+     "text": "When 2.86 g of hydrated sodium carbonate, Na₂CO₃·xH₂O, is heated to constant mass, 1.06 g of Na₂CO₃ is left. Calculate x.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "3.6 ÷ 24 = 0.15 mol of Mg [1]",
+      "0.15 mol of MgO [1]",
+      "0.15 × 40 = 6.0 g [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3.6/24*40",
+       "right": "6",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "To let in oxygen [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "5.1 ÷ 6.0 × 100 [1]",
+      "85% [1]",
+      "Follow through the mass from part (a)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "5.1/6*100",
+       "right": "85",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Some magnesium oxide escapes as smoke, or some magnesium does not react [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Fe: 5.6 ÷ 56 = 0.10 and O: 2.4 ÷ 16 = 0.15 [1]",
+      "Ratio 1 : 1.5, or 2 : 3 [1]",
+      "Fe₂O₃ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(2.4/16)/(5.6/56)",
+       "right": "1.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "The reactant that is used up first [1]",
+      "Accept: the one that is not in excess."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "250 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "64+32+4*16+5*18",
+       "right": "250",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "90 ÷ 250 × 100 [1]",
+      "36% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "5*18/250*100",
+       "right": "36",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(i)",
+     "marks": 3,
+     "guidance": [
+      "Na₂CO₃: 1.06 ÷ 106 = 0.010 mol [1]",
+      "Water: 1.80 ÷ 18 = 0.10 mol [1]",
+      "x = 10 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "((2.86-1.06)/18)/(1.06/106)",
+       "right": "10",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Moles of Mg = 3.6 ÷ 24 = 0.15\nThe ratio is 2:2, so 0.15 mol of MgO is made.\nMass = 0.15 × 40 = 6.0 g\n(b) To let in more oxygen for the reaction\n(c) 5.1 ÷ 6.0 × 100 = 85%\n(d) Some of the magnesium oxide escaped as white smoke when the lid was lifted.\n(e) Moles of Fe = 5.6 ÷ 56 = 0.10\nMoles of O = 2.4 ÷ 16 = 0.15\nThe ratio is 1 : 1.5 = 2 : 3, so the formula is Fe₂O₃.\n(f) The reactant that is completely used up, so the reaction stops\n(g) 64 + 32 + (4 × 16) + 5 × 18 = 250\n(h) 5 × 18 = 90, and 90 ÷ 250 × 100 = 36%\n(i) Moles of Na₂CO₃ = 1.06 ÷ 106 = 0.010\nMass of water = 2.86 − 1.06 = 1.80 g, which is 1.80 ÷ 18 = 0.10 mol\nx = 0.10 ÷ 0.010 = 10"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is meant by a strong acid?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Write the ionic equation for neutralisation.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "A strong acid has a pH of 1. It is diluted so that its concentration of hydrogen ions is ten times smaller. What is the new pH?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Name the salt that forms when ammonia reacts with nitric acid.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "What happens to damp red litmus paper in ammonia gas?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Describe two tests to show that a solution contains iron(III) chloride. Give the result of each test.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(g)",
+     "text": "Write the ionic equation, with state symbols, for the reaction of iron(III) ions with hydroxide ions.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(h)",
+     "text": "Describe how to carry out a flame test on a solid.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(i)",
+     "text": "What is the flame colour of a potassium compound?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(j)",
+     "text": "Explain the difference between a dilute solution of a strong acid and a concentrated solution of a weak acid.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(k)",
+     "text": "What colour change is seen when water is added to anhydrous copper(II) sulfate?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(l)",
+     "text": "What is meant by potable water?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "An acid that is completely ionised in water [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "H⁺ + OH⁻ → H₂O [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "2 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Ammonium nitrate [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "It turns blue [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 4,
+     "guidance": [
+      "Add sodium hydroxide solution [1]",
+      "A brown, or red-brown, precipitate forms, so iron(III) ions are present [1]",
+      "Add dilute nitric acid and then silver nitrate solution to a new sample [1]",
+      "A white precipitate forms, so chloride ions are present [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 3,
+     "guidance": [
+      "Fe³⁺ and OH⁻ → Fe(OH)₃ [1]",
+      "Balanced: Fe³⁺ + 3OH⁻ → Fe(OH)₃ [1]",
+      "State symbols: (aq), (aq) and (s) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "Dip a clean nichrome wire in concentrated hydrochloric acid and then in the solid [1]",
+      "Hold it in the blue Bunsen flame and look at the colour [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "Lilac [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 2,
+     "guidance": [
+      "Dilute strong: a small amount of acid in a given volume, but all of it is ionised [1]",
+      "Concentrated weak: a large amount of acid in a given volume, but only a little of it is ionised [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(k)",
+     "marks": 1,
+     "guidance": [
+      "White to blue [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(l)",
+     "marks": 1,
+     "guidance": [
+      "Water that is safe to drink [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) An acid whose molecules are all split into ions in water\n(b) H⁺ + OH⁻ → H₂O\n(c) 2\n(d) Ammonium nitrate\n(e) It turns blue.\n(f) Add sodium hydroxide solution to a sample. A red-brown precipitate shows that iron(III) ions are present. To a second sample, add dilute nitric acid and then silver nitrate solution. A white precipitate shows that chloride ions are present.\n(g) Fe³⁺(aq) + 3OH⁻(aq) → Fe(OH)₃(s)\n(h) Clean a nichrome wire in concentrated hydrochloric acid, and dip it in the solid. Hold the wire in a blue Bunsen flame and record the colour of the flame.\n(i) Lilac\n(j) A dilute solution of a strong acid contains little acid in each cubic decimetre, but all of it is ionised. A concentrated solution of a weak acid contains a lot of acid, but only a small part of it is ionised.\n(k) White to blue\n(l) Water that is safe to drink"
+  },
+  {
+   "stem": "The graph shows how the solubility of potassium nitrate changes with temperature.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is meant by the solubility of a solid?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "What is the solubility of potassium nitrate at 50 °C?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "A saturated solution of potassium nitrate in 25 g of water is cooled from 70 °C to 30 °C. Calculate the mass of crystals that form.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "What happens to the solubility of a gas when the temperature of the water rises?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Describe how to measure the solubility of potassium nitrate at 40 °C.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The greatest mass that dissolves in 100 g of water at a given temperature [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "85 g per 100 g of water [1]",
+      "Accept 84 to 86."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "138 g and 46 g [1]",
+      "138 − 46 = 92 g from 100 g of water [1]",
+      "92 ÷ 4 = 23 g [1]",
+      "Accept from 22 to 24 g."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(138-46)/4",
+       "right": "23",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "It decreases [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 5,
+     "guidance": [
+      "Add potassium nitrate to water at 40 °C, in a water bath, and stir until some solid is left [1]",
+      "Let the solid settle, and pour or pipette some of the clear solution into a weighed evaporating basin [1]",
+      "Weigh the basin with the solution [1]",
+      "Evaporate all of the water, and heat until the mass is constant [1]",
+      "Mass of solid ÷ mass of water × 100 [1]",
+      "Accept a method in which a known mass is dissolved and the temperature at which crystals first form is recorded, for several solutions."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The mass of solid that saturates 100 g of water at a given temperature\n(b) 85 g per 100 g of water\n(c) At 70 °C the solubility is 138 g, and at 30 °C it is 46 g.\n100 g of water would give 138 − 46 = 92 g, so 25 g gives 92 ÷ 4 = 23 g.\n(d) It decreases.\n(e) Put some water in a boiling tube in a water bath at 40 °C. Add potassium nitrate and stir until no more dissolves and some solid is left. The solution is then saturated. Let the solid settle. Weigh an empty evaporating basin, pour some of the clear solution into it, and weigh it again. Evaporate the water gently, and heat the solid until its mass no longer changes. Subtract to find the mass of the solid and the mass of the water. The solubility is the mass of solid divided by the mass of water, multiplied by 100.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Solubility of potassium nitrate",
+      "x": {
+       "label": "Temperature (°C)",
+       "min": 0,
+       "max": 80,
+       "step": 10
+      },
+      "y": {
+       "label": "Solubility (g per 100 g of water)",
+       "min": 0,
+       "max": 140,
+       "step": 20
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "plotted curve",
+        "points": [
+         {
+          "x": 0,
+          "y": 13
+         },
+         {
+          "x": 10,
+          "y": 21
+         },
+         {
+          "x": 20,
+          "y": 32
+         },
+         {
+          "x": 30,
+          "y": 46
+         },
+         {
+          "x": 40,
+          "y": 64
+         },
+         {
+          "x": 50,
+          "y": 85
+         },
+         {
+          "x": 60,
+          "y": 110
+         },
+         {
+          "x": 70,
+          "y": 138
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1119 @@
+{
+ "subject": "ccea-gcse-chemistry",
+ "unit": "Unit 1 Foundation",
+ "kind": "mock",
+ "marks": 60,
+ "minutes": 60,
+ "plan": {
+  "title": "Structures, Trends and Analysis: practice paper, Foundation Tier",
+  "instructions": [
+   "Answer all five questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Use these relative atomic masses: H = 1, C = 12, O = 16, Na = 23, Cl = 35.5, Ca = 40.",
+   "The quality of your written communication is assessed in question 2(b)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Atomic structure",
+      "commandWord": "Name",
+      "focus": "Negative particle"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Atomic structure",
+      "commandWord": "Complete",
+      "focus": "Mass and charge of particles"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Atomic structure",
+      "commandWord": "What",
+      "focus": "Meaning of atomic number"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Atomic structure",
+      "commandWord": "Give",
+      "focus": "Particles in a sodium atom"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Bonding",
+      "commandWord": "Describe",
+      "focus": "Forming sodium chloride"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Bonding",
+      "commandWord": "Name",
+      "focus": "Type of bonding in sodium chloride"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Atomic structure",
+      "commandWord": "What",
+      "focus": "Meaning of isotopes"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "The Periodic Table",
+      "commandWord": "Name",
+      "focus": "Scientist who arranged the elements"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Acids, bases and salts",
+      "commandWord": "Describe",
+      "focus": "Preparing copper(II) sulfate crystals"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "The Periodic Table",
+      "commandWord": "What",
+      "focus": "Name of Group 7"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "The Periodic Table",
+      "commandWord": "What",
+      "focus": "Colour of chlorine"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "The Periodic Table",
+      "commandWord": "What",
+      "focus": "Outer electrons in Group 1"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "The Periodic Table",
+      "commandWord": "Which",
+      "focus": "Least reactive Group 1 metal"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "The Periodic Table",
+      "commandWord": "Name",
+      "focus": "Gas from a Group 1 metal and water"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "The Periodic Table",
+      "commandWord": "Why",
+      "focus": "Storage of sodium"
+     },
+     {
+      "label": "(i)",
+      "marks": 2,
+      "topic": "The Periodic Table",
+      "commandWord": "Give",
+      "focus": "Observations when sodium reacts with water"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Chemical analysis",
+      "commandWord": "What",
+      "focus": "Meaning of a pure substance"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Chemical analysis",
+      "commandWord": "Calculate",
+      "focus": "Identifying dyes from Rf values"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Acids, bases and salts",
+      "commandWord": "Which",
+      "focus": "Strongest acid from pH"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Acids, bases and salts",
+      "commandWord": "Which",
+      "focus": "Neutral solution"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Acids, bases and salts",
+      "commandWord": "What",
+      "focus": "Universal indicator in a strong alkali"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Acids, bases and salts",
+      "commandWord": "Name",
+      "focus": "Ion in acids"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Acids, bases and salts",
+      "commandWord": "Name",
+      "focus": "Gas from an acid and a carbonate"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Chemical analysis",
+      "commandWord": "What",
+      "focus": "Limewater test"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Symbols, formulae and equations",
+      "commandWord": "Complete",
+      "focus": "Word equation for magnesium and acid"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Chemical analysis",
+      "commandWord": "What",
+      "focus": "Test for hydrogen"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Acids, bases and salts",
+      "commandWord": "What",
+      "focus": "Meaning of neutralisation"
+     },
+     {
+      "label": "(j)",
+      "marks": 3,
+      "topic": "Quantitative chemistry",
+      "commandWord": "Calculate",
+      "focus": "Moles of calcium carbonate"
+     },
+     {
+      "label": "(k)",
+      "marks": 1,
+      "topic": "Chemical analysis",
+      "commandWord": "What",
+      "focus": "Flame colour of calcium"
+     },
+     {
+      "label": "(l)",
+      "marks": 1,
+      "topic": "Chemical analysis",
+      "commandWord": "Name",
+      "focus": "Reagent for sulfate ions"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Solubility",
+      "commandWord": "What",
+      "focus": "Reading a solubility"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Solubility",
+      "commandWord": "What",
+      "focus": "Meaning of a saturated solution"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Solubility",
+      "commandWord": "What",
+      "focus": "Temperature of equal solubility"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Solubility",
+      "commandWord": "Calculate",
+      "focus": "Mass of crystals formed on cooling"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Solubility",
+      "commandWord": "Compare",
+      "focus": "Effect of temperature on two solids"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Solubility",
+      "commandWord": "Explain",
+      "focus": "Oxygen in warm water"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "The table gives information about the particles in an atom. The diagram shows the electrons in a chlorine atom.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the particle in an atom that has a negative charge.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Complete the table by giving the values of A, B and C.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "What is meant by the atomic number of an element?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "An atom of sodium has an atomic number of 11 and a mass number of 23. Give the numbers of protons, neutrons and electrons in the atom, and its electronic configuration.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(e)",
+     "text": "Describe what happens to the electrons when a sodium atom reacts with a chlorine atom, and state the charge on each ion.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Name the type of bonding in sodium chloride.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Some chlorine atoms have 18 neutrons and others have 20 neutrons. What name is given to these different atoms of chlorine?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Electron [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "A: +1 [1]",
+      "B: 1 [1]",
+      "C: 0 [1]",
+      "Accept \"neutral\" for C."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "The number of protons in an atom [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "11 protons [1]",
+      "12 neutrons [1]",
+      "11 electrons [1]",
+      "2,8,1 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "23-11",
+       "right": "12",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "One electron moves from the sodium atom to the chlorine atom [1]",
+      "The sodium ion has a charge of 1+ [1]",
+      "The chloride ion has a charge of 1− [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Ionic [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Isotopes [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Electron\n(b) A is +1, B is 1 and C is 0.\n(c) The number of protons in the nucleus of an atom\n(d) It has 11 protons, 23 − 11 = 12 neutrons and 11 electrons. Its electronic configuration is 2,8,1.\n(e) The sodium atom gives its one outer electron to the chlorine atom, and both then have full outer shells. The sodium ion has a charge of 1+ and the chloride ion has a charge of 1−.\n(f) Ionic bonding\n(g) Isotopes",
+   "tables": [
+    {
+     "caption": "Particles in an atom",
+     "columns": [
+      "Particle",
+      "Relative mass",
+      "Relative charge"
+     ],
+     "rows": [
+      [
+       "Proton",
+       "1",
+       "A = ?"
+      ],
+      [
+       "Neutron",
+       "B = ?",
+       "C = ?"
+      ],
+      [
+       "Electron",
+       "Very small",
+       "−1"
+      ]
+     ]
+    }
+   ],
+   "figures": {
+    "extras": [
+     {
+      "type": "atom",
+      "title": "Electrons in a chlorine atom",
+      "outer": false,
+      "shared": 0,
+      "atoms": [
+       {
+        "symbol": "Cl",
+        "shells": "2,8,7",
+        "charge": ""
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the Russian scientist who left gaps in his Periodic Table for elements that had not been discovered.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Copper(II) oxide is a black solid that does not dissolve in water. Describe how to use it and dilute sulfuric acid to prepare pure, dry crystals of copper(II) sulfate.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "What name is given to the elements in Group 7?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "What is the colour of chlorine gas?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "What is the number of electrons in the outer shell of every Group 1 atom?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Which of these metals is the least reactive: lithium, potassium or sodium?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Name the gas that is produced when sodium reacts with water.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Why is sodium stored under oil?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "Give two things that are seen when a small piece of sodium is added to water.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Mendeleev [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Warm the dilute sulfuric acid in a beaker.",
+      "Add copper(II) oxide a little at a time, and stir.",
+      "Continue until some black solid is left. The oxide is then in excess, and all of the acid has reacted.",
+      "Filter the mixture to remove the extra copper(II) oxide. The blue solution passes through.",
+      "Heat the solution in an evaporating basin until about half of the water has gone, or crystals begin to form.",
+      "Leave it to cool, so that crystals form.",
+      "Filter off the crystals, and dry them between filter papers or in a low temperature oven.",
+      "Safety: wear eye protection."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes the main stages in the correct order: reaction with excess solid, filtering, evaporating, cooling and drying. The answer is well organised, with good use of scientific terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes some of the stages in a sensible order, but one or two are missing. The answer is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two correct steps, with little detail. The order may be wrong."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Halogens [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Green, or yellow-green [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "One [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Lithium [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Hydrogen [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "To stop it from reacting with air or water [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: it floats; it moves about; it melts into a ball; it fizzes; it gets smaller or disappears [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Mendeleev\n(b) Put on eye protection. Pour some dilute sulfuric acid into a beaker and warm it gently. Add copper(II) oxide a little at a time and stir with a glass rod. The black solid reacts and a blue solution forms. Keep adding the solid until some of it is left at the bottom. This shows that all of the acid has reacted.\n\nFilter the mixture. The extra copper(II) oxide stays in the filter paper, and blue copper(II) sulfate solution passes through.\n\nPour the solution into an evaporating basin and heat it until about half of the water has gone. Then leave it to cool slowly, so that blue crystals form. Filter off the crystals and dry them between two pieces of filter paper.\n(c) The halogens\n(d) Yellow-green\n(e) One\n(f) Lithium\n(g) Hydrogen\n(h) It would react with oxygen or water vapour in the air.\n(i) The sodium melts into a ball and moves about on the surface of the water."
+  },
+  {
+   "stem": "A student uses paper chromatography to find which dyes are in a green ink. The solvent moves 8.0 cm. Spot 1 moves 2.4 cm and spot 2 moves 6.0 cm.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is meant by a pure substance?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "The ink separates into two spots. Calculate the Rf value of each spot. Then use the table to name the two dyes in the ink.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "One element or compound, with nothing else mixed with it [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Rf = distance moved by spot ÷ distance moved by solvent [1]",
+      "Spot 1: 2.4 ÷ 8.0 = 0.30 [1]",
+      "Spot 2: 6.0 ÷ 8.0 = 0.75 [1]",
+      "Spot 1 is yellow dye E102 [1]",
+      "Spot 2 is blue dye E133 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2.4/8",
+       "right": "0.3",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "6/8",
+       "right": "0.75",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A single element or compound that is not mixed with anything else\n(b) Rf = distance moved by spot ÷ distance moved by solvent\nSpot 1: 2.4 ÷ 8.0 = 0.30, which is E102.\nSpot 2: 6.0 ÷ 8.0 = 0.75, which is E133.",
+   "tables": [
+    {
+     "caption": "Rf values of some food dyes",
+     "columns": [
+      "Dye",
+      "Rf value"
+     ],
+     "rows": [
+      [
+       "E102 (yellow)",
+       "0.30"
+      ],
+      [
+       "E124 (red)",
+       "0.48"
+      ],
+      [
+       "E131 (blue)",
+       "0.62"
+      ],
+      [
+       "E133 (blue)",
+       "0.75"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The table shows the pH values of five solutions.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Which solution is a strong acid?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Which solution is neutral?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What colour does universal indicator turn in solution T?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Name the ion that is present in all acid solutions.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Name the gas that is produced when an acid reacts with calcium carbonate.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "What happens to limewater when this gas is bubbled through it?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Complete this word equation by naming the two products.\nmagnesium + hydrochloric acid → ............ + ............",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "What happens when a lit splint is held in a test tube of hydrogen?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "What type of reaction takes place when an acid reacts with an alkali?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(j)",
+     "text": "Calculate the relative formula mass of calcium carbonate, CaCO₃. Then calculate the number of moles in 25 g of it.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(k)",
+     "text": "What colour is the flame when a calcium compound is used in a flame test?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(l)",
+     "text": "Name the solution that is added to test for sulfate ions.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "P [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "R [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Purple, or dark blue [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Hydrogen ion, or H⁺ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Carbon dioxide [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "It turns milky, or cloudy [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "Magnesium chloride [1]",
+      "Hydrogen [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "It burns with a pop [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "Neutralisation [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 3,
+     "guidance": [
+      "40 + 12 + 3 × 16 = 100 [1]",
+      "25 ÷ 100 [1]",
+      "0.25 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "40+12+3*16",
+       "right": "100",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "25/100",
+       "right": "0.25",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(k)",
+     "marks": 1,
+     "guidance": [
+      "Brick red [1]",
+      "Accept orange-red."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(l)",
+     "marks": 1,
+     "guidance": [
+      "Barium chloride [1]",
+      "Accept barium nitrate."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) P\n(b) R\n(c) Purple\n(d) The hydrogen ion\n(e) Carbon dioxide\n(f) It turns milky.\n(g) magnesium + hydrochloric acid → magnesium chloride + hydrogen\n(h) There is a squeaky pop.\n(i) Neutralisation\n(j) Relative formula mass = 40 + 12 + (3 × 16) = 100\nMoles = 25 ÷ 100 = 0.25\n(k) Brick red\n(l) Barium chloride solution",
+   "tables": [
+    {
+     "caption": "pH values of five solutions",
+     "columns": [
+      "Solution",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T"
+     ],
+     "rows": [
+      [
+       "pH",
+       "1",
+       "5",
+       "7",
+       "9",
+       "14"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The graph shows the solubility of two solids in water.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is the solubility of potassium nitrate at 40 °C?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "What is meant by a saturated solution?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "At what temperature do the two solids have the same solubility?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "A saturated solution of potassium nitrate in 50 g of water is cooled from 60 °C to 20 °C. Calculate the mass of crystals that form.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Compare how temperature affects the solubility of the two solids.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Fish may die if a river becomes too warm. Explain why, using ideas about the solubility of gases.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "64 g per 100 g of water [1]",
+      "Accept 63 to 65."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "One that contains the greatest mass of solute that can dissolve at that temperature [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "24 °C [1]",
+      "Accept 22 to 26 °C."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "110 g and 32 g dissolve in 100 g of water [1]",
+      "110 − 32 = 78 g [1]",
+      "78 ÷ 2 = 39 g [1]",
+      "Accept from 38 to 40 g."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(110-32)/2",
+       "right": "39",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "The solubility of potassium nitrate increases greatly as the temperature rises [1]",
+      "That of sodium chloride hardly changes [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Gases are less soluble in warm water [1]",
+      "There is less oxygen for the fish [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 64 g per 100 g of water\n(b) A solution in which no more solute will dissolve at that temperature\n(c) About 24 °C\n(d) At 60 °C, 110 g dissolves in 100 g of water, and at 20 °C, 32 g dissolves.\n100 g of water would give 110 − 32 = 78 g of crystals, so 50 g gives 78 ÷ 2 = 39 g.\n(e) The solubility of potassium nitrate increases a lot, from 13 g at 0 °C to 138 g at 70 °C. The solubility of sodium chloride increases only slightly.\n(f) Gases become less soluble as the temperature rises. The warm water contains less dissolved oxygen, so the fish may not have enough.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Solubility in water",
+      "x": {
+       "label": "Temperature (°C)",
+       "min": 0,
+       "max": 80,
+       "step": 10
+      },
+      "y": {
+       "label": "Solubility (g per 100 g of water)",
+       "min": 0,
+       "max": 140,
+       "step": 20
+      },
+      "series": [
+       {
+        "name": "Potassium nitrate",
+        "join": "plotted curve",
+        "points": [
+         {
+          "x": 0,
+          "y": 13
+         },
+         {
+          "x": 10,
+          "y": 21
+         },
+         {
+          "x": 20,
+          "y": 32
+         },
+         {
+          "x": 30,
+          "y": 46
+         },
+         {
+          "x": 40,
+          "y": 64
+         },
+         {
+          "x": 50,
+          "y": 85
+         },
+         {
+          "x": 60,
+          "y": 110
+         },
+         {
+          "x": 70,
+          "y": 138
+         }
+        ]
+       },
+       {
+        "name": "Sodium chloride",
+        "join": "plotted line",
+        "points": [
+         {
+          "x": 0,
+          "y": 35.7
+         },
+         {
+          "x": 20,
+          "y": 36
+         },
+         {
+          "x": 40,
+          "y": 36.6
+         },
+         {
+          "x": 60,
+          "y": 37.3
+         },
+         {
+          "x": 70,
+          "y": 37.8
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

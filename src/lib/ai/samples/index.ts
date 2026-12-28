@@ -164,6 +164,12 @@ import biologyGcseU2fMock from "./biology-gcse-u2f-mock.json";
 import biologyGcseU2hMock from "./biology-gcse-u2h-mock.json";
 import biologyGcseU3fMock from "./biology-gcse-u3f-mock.json";
 import biologyGcseU3hMock from "./biology-gcse-u3h-mock.json";
+import chemistryGcseU1fMock from "./chemistry-gcse-u1f-mock.json";
+import chemistryGcseU1hMock from "./chemistry-gcse-u1h-mock.json";
+import chemistryGcseU2fMock from "./chemistry-gcse-u2f-mock.json";
+import chemistryGcseU2hMock from "./chemistry-gcse-u2h-mock.json";
+import chemistryGcseU3fMock from "./chemistry-gcse-u3f-mock.json";
+import chemistryGcseU3hMock from "./chemistry-gcse-u3h-mock.json";
 import biologyGcseB from "./version-b/biology-gcse.json";
 import businessA2B from "./version-b/business-a2.json";
 import businessA22B from "./version-b/business-a22.json";
@@ -366,6 +372,12 @@ export const SAMPLES = [
   biologyGcseU2hMock,
   biologyGcseU3fMock,
   biologyGcseU3hMock,
+  chemistryGcseU1fMock,
+  chemistryGcseU1hMock,
+  chemistryGcseU2fMock,
+  chemistryGcseU2hMock,
+  chemistryGcseU3fMock,
+  chemistryGcseU3hMock,
 ] as unknown as Sample[];
 
 export function samplesFor(subject: string, unit: string) {
