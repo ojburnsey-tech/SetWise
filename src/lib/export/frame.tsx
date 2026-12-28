@@ -1,4 +1,5 @@
-import { Image as PdfImage, Text, View } from "@react-pdf/renderer";
+import { Image as PdfImage, View } from "@react-pdf/renderer";
+import { Text } from "@/lib/export/text";
 import type { Style } from "@react-pdf/stylesheet";
 import { A4, fit } from "@/lib/designs/kit";
 import { unitCode } from "@/lib/papers/unit";

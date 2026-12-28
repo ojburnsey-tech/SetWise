@@ -1,5 +1,6 @@
 import "server-only";
-import { Document, Page, Text, View, renderToBuffer } from "@react-pdf/renderer";
+import { Document, Page, View, renderToBuffer } from "@react-pdf/renderer";
+import { Text } from "@/lib/export/text";
 import type { PublicSample, SampleSide } from "@/lib/public-samples";
 import { registerFonts } from "./pdf";
 

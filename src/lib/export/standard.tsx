@@ -1,5 +1,6 @@
 import { Fragment, type ReactNode } from "react";
-import { Page, StyleSheet, Text, View } from "@react-pdf/renderer";
+import { Page, StyleSheet, View } from "@react-pdf/renderer";
+import { Text } from "@/lib/export/text";
 import { FRAME, Frame, Heading, RailHeading, RailMark, railWidth, INK, type Type } from "./frame";
 import { FigureViews } from "@/lib/figures/print";
 import { EndMark, Gap, NeedsRoom, NewPage, Ruled, bulk, clip, columnWeights, leadHeight, narrowEnough, numberColumns, openingHeight, paragraphs, passages, printQuestion, schemeEntry, splitCredit, type PrintPart, type PrintQuestion } from "@/lib/designs/kit";

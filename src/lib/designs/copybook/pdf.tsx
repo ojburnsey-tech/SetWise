@@ -1,5 +1,6 @@
 import { Fragment } from "react";
-import { Circle, Page, Path, Svg, Text, View } from "@react-pdf/renderer";
+import { Circle, Page, Path, Svg, View } from "@react-pdf/renderer";
+import { Text } from "@/lib/export/text";
 import { bulk, A4, Crest, EndMark, Flow, Gap, Hold, Listings, Ruled, Tables, face, fit, NewPage, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, passages, plainLabel, printQuestion, splitCredit, type Design, type DesignContext, type PrintPart, heldLines } from "../kit";
 import { breakLines } from "../measure";
 

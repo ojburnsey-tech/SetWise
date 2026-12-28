@@ -1,0 +1,1600 @@
+{
+ "subject": "ccea-chemistry",
+ "unit": "AS 2",
+ "kind": "mock",
+ "marks": 90,
+ "minutes": 90,
+ "plan": {
+  "title": "Further Physical and Inorganic Chemistry and an Introduction to Organic Chemistry: practice paper",
+  "instructions": [
+   "Answer all six questions.",
+   "Question 1 is multiple choice. Choose one answer for each part.",
+   "You may use a calculator. Show your working in calculations.",
+   "The quality of your written communication is assessed in the question worth 6 marks."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Formulae and amounts of substance",
+      "commandWord": "What",
+      "focus": "Empirical formula from percentages"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Formulae and amounts of substance",
+      "commandWord": "What",
+      "focus": "Atom economy"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Nomenclature and isomerism",
+      "commandWord": "What",
+      "focus": "Naming a branched alkane"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Nomenclature and isomerism",
+      "commandWord": "Which",
+      "focus": "Geometrical isomers"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Alkanes",
+      "commandWord": "Which",
+      "focus": "Catalytic converters"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Halogenoalkanes",
+      "commandWord": "Which",
+      "focus": "Classification of halogenoalkanes"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Alcohols",
+      "commandWord": "Which",
+      "focus": "Oxidation of alcohols"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Infrared spectroscopy",
+      "commandWord": "Which",
+      "focus": "Identifying a functional group from an absorption"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Equilibrium",
+      "commandWord": "What",
+      "focus": "Units of an equilibrium constant"
+     },
+     {
+      "label": "(j)",
+      "marks": 1,
+      "topic": "Group II elements",
+      "commandWord": "Which",
+      "focus": "Solubility of Group II hydroxides"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Alkenes",
+      "commandWord": "Describe",
+      "focus": "Sigma and pi bonds"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Alkenes",
+      "commandWord": "Describe",
+      "focus": "Mechanism of electrophilic addition"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Alkenes",
+      "commandWord": "Explain",
+      "focus": "Carbocation stability and the major product"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Alkenes",
+      "commandWord": "State",
+      "focus": "Test for an alkene"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Alkenes",
+      "commandWord": "Name",
+      "focus": "Catalyst for hydrogenation"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Alkenes",
+      "commandWord": "Write",
+      "focus": "Equation for polymerisation"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Nomenclature and isomerism",
+      "commandWord": "Explain",
+      "focus": "Absence of geometrical isomers"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Nomenclature and isomerism",
+      "commandWord": "Explain",
+      "focus": "Cause of geometrical isomerism"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Energetics",
+      "commandWord": "Define",
+      "focus": "Standard enthalpy of combustion"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Energetics",
+      "commandWord": "Calculate",
+      "focus": "Heat energy from a temperature change"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Energetics",
+      "commandWord": "Calculate",
+      "focus": "Moles of fuel burned"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Energetics",
+      "commandWord": "Calculate",
+      "focus": "Experimental enthalpy of combustion"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Energetics",
+      "commandWord": "Suggest",
+      "focus": "Error in simple calorimetry"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Alcohols",
+      "commandWord": "Write",
+      "focus": "Combustion of an alcohol"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Energetics",
+      "commandWord": "State",
+      "focus": "Hess's law"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Energetics",
+      "commandWord": "Calculate",
+      "focus": "Enthalpy change by an indirect route"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Energetics",
+      "commandWord": "Explain",
+      "focus": "Need for an indirect method"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Nomenclature and isomerism",
+      "commandWord": "Name",
+      "focus": "Naming and classifying halogenoalkanes"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Halogenoalkanes",
+      "commandWord": "Explain",
+      "focus": "Boiling points of halogenoalkanes"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Halogenoalkanes",
+      "commandWord": "What",
+      "focus": "Role of the hydroxide ion"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Halogenoalkanes",
+      "commandWord": "Write",
+      "focus": "Hydrolysis with alkali"
+     },
+     {
+      "label": "(e)",
+      "marks": 4,
+      "topic": "Halogenoalkanes",
+      "commandWord": "Describe",
+      "focus": "Comparing rates of hydrolysis"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Halogenoalkanes",
+      "commandWord": "Explain",
+      "focus": "Bond enthalpy and rate of hydrolysis"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Halogenoalkanes",
+      "commandWord": "Give",
+      "focus": "Elimination of hydrogen bromide"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Kinetics",
+      "commandWord": "Explain",
+      "focus": "Temperature and the Maxwell-Boltzmann distribution"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Kinetics",
+      "commandWord": "Explain",
+      "focus": "Action of a catalyst"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Kinetics",
+      "commandWord": "Explain",
+      "focus": "Effect of concentration on rate"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Equilibrium",
+      "commandWord": "Explain",
+      "focus": "Effect of temperature on yield"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Equilibrium",
+      "commandWord": "Write",
+      "focus": "Expression and units for Kc"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Equilibrium",
+      "commandWord": "Explain",
+      "focus": "Compromise pressure in the Contact process"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Equilibrium",
+      "commandWord": "Name",
+      "focus": "Catalyst in the Contact process"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Group II elements",
+      "commandWord": "Write",
+      "focus": "Reaction of calcium with water"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Group II elements",
+      "commandWord": "Explain",
+      "focus": "Trend in first ionisation energy"
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Group II elements",
+      "commandWord": "Describe",
+      "focus": "Trends in reactivity and solubility"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Group II elements",
+      "commandWord": "Explain",
+      "focus": "Barium sulfate in medicine"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Group II elements",
+      "commandWord": "Give",
+      "focus": "Use of magnesium oxide"
+     },
+     {
+      "label": "(f)",
+      "marks": 4,
+      "topic": "Formulae and amounts of substance",
+      "commandWord": "Calculate",
+      "focus": "Purity from a gas volume"
+     },
+     {
+      "label": "(g)",
+      "marks": 3,
+      "topic": "Group II elements",
+      "commandWord": "Explain",
+      "focus": "Thermal stability of the carbonates"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Group II elements",
+      "commandWord": "Explain",
+      "focus": "Calcium hydroxide in agriculture"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is the empirical formula of a compound that contains 40.0% carbon, 6.7% hydrogen and 53.3% oxygen by mass?\nA CHO\nB CH₂O\nC C₂H₄O\nD C₃H₆O",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "What is the atom economy for making ethene (28 g mol⁻¹) from ethanol (46 g mol⁻¹) by the loss of water?\nA 28.0%\nB 39.1%\nC 60.9%\nD 100%",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What is the IUPAC name of CH₃CH(CH₃)CH₂CH₃?\nA 2-methylbutane\nB 3-methylbutane\nC 2-ethylpropane\nD pentane",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Which one of these alkenes has geometrical isomers?\nA Propene\nB But-1-ene\nC 2-methylpropene\nD But-2-ene",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Which two pollutants react with each other in a catalytic converter?\nA Carbon dioxide and water\nB Carbon monoxide and nitrogen monoxide\nC Nitrogen and oxygen\nD Sulfur dioxide and oxygen",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Which one of these compounds is a tertiary halogenoalkane?\nA 1-bromobutane\nB 2-bromobutane\nC 1-bromo-2-methylpropane\nD 2-bromo-2-methylpropane",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Which alcohol does not react with warm, acidified potassium dichromate solution?\nA Butan-1-ol\nB Butan-2-ol\nC 2-methylpropan-2-ol\nD 2-methylpropan-1-ol",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Which compound has a strong infrared absorption at about 1,715 cm⁻¹? A C=O bond absorbs between 1,680 and 1,750 cm⁻¹.\nA Propan-1-ol\nB Propan-2-ol\nC Propanone\nD Propene",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "What are the units of Kc for the equilibrium N₂O₄(g) ⇌ 2NO₂(g)?\nA mol dm⁻³\nB mol⁻¹ dm³\nC mol² dm⁻⁶\nD no units",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(j)",
+     "text": "Which hydroxide is the most soluble in water?\nA Mg(OH)₂\nB Ca(OH)₂\nC Sr(OH)₂\nD Ba(OH)₂",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "B, CH₂O [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "C, 60.9% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "28/46*100",
+       "right": "60.9",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "A, 2-methylbutane [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "D, But-2-ene [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "B, Carbon monoxide and nitrogen monoxide [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "D, 2-bromo-2-methylpropane [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "C, 2-methylpropan-2-ol [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "C, Propanone [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "A, mol dm⁻³ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 1,
+     "guidance": [
+      "D, Ba(OH)₂ [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) B. The ratio of moles is 3.33 : 6.7 : 3.33, which is 1 : 2 : 1.\n(b) C. 28 ÷ 46 × 100 = 60.9%\n(c) A. The longest chain has four carbon atoms, with a methyl group on the second.\n(d) D. Each carbon atom of its double bond is attached to two different groups.\n(e) B. 2CO + 2NO → 2CO₂ + N₂\n(f) D. The carbon atom with the bromine is attached to three other carbon atoms.\n(g) C. It is a tertiary alcohol, so it is not oxidised.\n(h) C. Propanone is the only one of these compounds with a C=O bond.\n(i) A. (mol dm⁻³)² ÷ (mol dm⁻³) = mol dm⁻³\n(j) D. The solubility of the hydroxides increases down the group."
+  },
+  {
+   "stem": "But-1-ene, CH₃CH₂CH=CH₂, and but-2-ene, CH₃CH=CHCH₃, are structural isomers.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how a σ bond and a π bond are formed between the carbon atoms of a double bond.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Describe the mechanism of the reaction between but-1-ene and hydrogen bromide that forms the major product.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why 2-bromobutane is the major product and 1-bromobutane is the minor product.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "State what is seen when but-1-ene is shaken with bromine water. Name the organic product that forms with pure bromine.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Name a catalyst for the reaction of but-1-ene with hydrogen.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Write an equation for the polymerisation of propene, CH₃CH=CH₂. Show the repeating unit of the polymer as a condensed formula.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Explain why but-1-ene does not have geometrical isomers.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Explain why but-2-ene exists as E and Z isomers.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "σ: end-on, or head-on, overlap of orbitals between the two nuclei [1]",
+      "π: sideways overlap of p orbitals, above and below the line between the nuclei [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Electrons in the π bond attack the slightly positive hydrogen of H–Br, and the H–Br bond breaks to give Br⁻ [1]",
+      "A secondary carbocation, CH₃CH⁺CH₂CH₃, is formed [1]",
+      "A lone pair on Br⁻ attacks the carbocation to form 2-bromobutane [1]",
+      "Accept a correct diagram with curly arrows."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "2-bromobutane forms from a secondary carbocation, and 1-bromobutane from a primary one [1]",
+      "The secondary carbocation is more stable, because two alkyl groups release electrons towards the positive charge [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Orange, or brown, to colourless [1]",
+      "1,2-dibromobutane [1]",
+      "Do not accept \"clear\" for colourless."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Nickel [1]",
+      "Accept platinum or palladium."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "n CH₃CH=CH₂ on the left [1]",
+      "[–CH(CH₃)–CH₂–]ₙ on the right [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "One carbon atom of the double bond is attached to two hydrogen atoms, which are the same [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "There is no free rotation about the C=C bond, because of the π bond [1]",
+      "Each carbon atom of the double bond has two different groups, CH₃ and H, which can be on the same side or on opposite sides [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) A σ bond forms when two orbitals overlap end-on, along the line between the two nuclei. A π bond forms when two p orbitals overlap sideways, above and below this line.\n(b) The H–Br bond is polar, with a slightly positive hydrogen. The pair of electrons in the π bond attacks this hydrogen atom, and the H–Br bond breaks to give a bromide ion. A secondary carbocation, CH₃CH⁺CH₂CH₃, is left. A lone pair on the bromide ion then attacks the positive carbon and forms 2-bromobutane.\n(c) 2-bromobutane forms through a secondary carbocation, but 1-bromobutane forms through a primary one. Alkyl groups push electrons towards the positive carbon and make it more stable. The secondary carbocation has two of these groups, so it forms more easily.\n(d) The orange solution becomes colourless. With pure bromine, the product is 1,2-dibromobutane.\n(e) Finely divided nickel\n(f) n CH₃CH=CH₂ → [–CH(CH₃)–CH₂–]ₙ\n(g) One of the carbon atoms of the double bond has two identical groups, both hydrogen atoms.\n(h) The π bond prevents rotation about the C=C bond. Each of these carbon atoms has a hydrogen atom and a methyl group attached. The methyl groups can be on the same side, in the Z isomer, or on opposite sides, in the E isomer."
+  },
+  {
+   "stem": "In an experiment, 0.60 g of propan-1-ol is burned in a spirit burner. The heat raises the temperature of 100 g of water by 30.0 °C.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define standard enthalpy of combustion.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the heat energy, in kJ, that is absorbed by the water. The specific heat capacity of water is 4.18 J g⁻¹ °C⁻¹.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the number of moles of propan-1-ol that is burned. Its molar mass is 60 g mol⁻¹.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Calculate the enthalpy of combustion of propan-1-ol from this experiment. Express it as a percentage of the data book value, which is −2,021 kJ mol⁻¹.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Suggest the main reason why this percentage is well below 100%.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Write an equation for the complete combustion of propan-1-ol, C₃H₇OH.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "State Hess's law.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "The enthalpy of combustion of carbon is −394 kJ mol⁻¹ and that of carbon monoxide is −283 kJ mol⁻¹. Calculate the enthalpy change for C(s) + ½O₂(g) → CO(g).",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(i)",
+     "text": "Explain why the enthalpy change in part (h) cannot be measured directly.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The enthalpy change when one mole of a substance is completely burned in oxygen [1]",
+      "under standard conditions, 298 K and 100 kPa, with all substances in their standard states [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "100 × 4.18 × 30.0 [1]",
+      "12.5 kJ [1]",
+      "Accept 12.54 kJ."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "100*4.18*30",
+       "right": "12540",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "100*4.18*30/1000",
+       "right": "12.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "0.60 ÷ 60 = 0.010 mol [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.60/60",
+       "right": "0.010",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "12.54 ÷ 0.010 = 1,254 [1]",
+      "Negative sign, −1,254 kJ mol⁻¹ [1]",
+      "62.0% [1]",
+      "Follow through the values from parts (b) and (c). Accept −1,250 kJ mol⁻¹ and 61.9%."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "12.54/0.010",
+       "right": "1254",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "1254/2021*100",
+       "right": "62.0",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Heat is lost to the surroundings, or to the container [1]",
+      "Accept incomplete combustion."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "C₃H₇OH + 4½O₂ → 3CO₂ + 4H₂O [1]",
+      "Accept multiples."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "The enthalpy change of a reaction depends only on the initial and final states and not on the route taken [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "−394 − (−283) [1]",
+      "−111 kJ mol⁻¹ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "-394+283",
+       "right": "-111",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "Some carbon dioxide also forms, so carbon monoxide is not the only product [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) It is the enthalpy change when one mole of a substance is completely burned in oxygen under standard conditions, with all substances in their standard states.\n(b) q = mcΔT = 100 × 4.18 × 30.0 = 12,540 J = 12.5 kJ\n(c) 0.60 ÷ 60 = 0.010 mol\n(d) 12.54 ÷ 0.010 = 1,254, so the enthalpy of combustion is −1,254 kJ mol⁻¹.\n1,254 ÷ 2,021 × 100 = 62.0%\n(e) Much of the heat is lost to the air and to the container and does not warm the water.\n(f) 2C₃H₇OH + 9O₂ → 6CO₂ + 8H₂O\n(g) The total enthalpy change for a reaction does not depend on the route, as long as the initial and final conditions are the same.\n(h) By Hess's law, −394 = ΔH + (−283)\nΔH = −394 + 283 = −111 kJ mol⁻¹\n(i) When carbon burns in a limited supply of oxygen, some carbon dioxide always forms as well as carbon monoxide."
+  },
+  {
+   "stem": "This question is about halogenoalkanes.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the compounds CH₃CH₂CH₂CH₂Br and (CH₃)₃CBr, and state whether each one is primary, secondary or tertiary.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why the boiling point of 1-iodobutane is higher than that of 1-chlorobutane.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "What is the role of the hydroxide ion when a halogenoalkane is changed into an alcohol?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Write an equation for the reaction of 1-bromobutane with aqueous sodium hydroxide.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Describe an experiment to compare the rates of hydrolysis of 1-chlorobutane, 1-bromobutane and 1-iodobutane.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(f)",
+     "text": "Use the table to explain the order of the rates in this experiment.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "1-bromobutane can also react by elimination. Give the reagent with its solvent, and name the organic product.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "1-bromobutane, primary [1]",
+      "2-bromo-2-methylpropane, tertiary [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "1-iodobutane has more electrons [1]",
+      "Its van der Waals' forces are stronger, so more energy is needed to separate the molecules [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Nucleophile [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "CH₃CH₂CH₂CH₂Br + NaOH → CH₃CH₂CH₂CH₂OH + NaBr [1]",
+      "Accept C₄H₉Br and C₄H₉OH."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 4,
+     "guidance": [
+      "Adds ethanol as a common solvent to each halogenoalkane in separate test tubes [1]",
+      "Warms the tubes and the aqueous silver nitrate to the same temperature in a water bath [1]",
+      "Adds equal volumes of silver nitrate solution to equal amounts of the halogenoalkanes and starts a timer [1]",
+      "Compares the times taken for a precipitate to appear [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "The order from fastest to slowest is iodo, bromo, chloro [1]",
+      "The C–I bond has the lowest bond enthalpy, so it is the weakest [1]",
+      "The carbon-halogen bond breaks in the reaction, so the weaker it is, the lower the activation energy and the faster the reaction [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "Sodium, or potassium, hydroxide dissolved in ethanol [1]",
+      "But-1-ene [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) CH₃CH₂CH₂CH₂Br is 1-bromobutane, which is primary. (CH₃)₃CBr is 2-bromo-2-methylpropane, which is tertiary.\n(b) A molecule of 1-iodobutane has more electrons than one of 1-chlorobutane. The van der Waals' forces between its molecules are stronger, so more energy is needed to separate them.\n(c) It is a nucleophile.\n(d) CH₃CH₂CH₂CH₂Br + NaOH → CH₃CH₂CH₂CH₂OH + NaBr\n(e) Put 1 cm³ of ethanol and three drops of a halogenoalkane in each of three test tubes. Stand the tubes in a water bath at 60 °C, with a tube of aqueous silver nitrate, until they are all at the same temperature. Add 1 cm³ of silver nitrate solution to each tube at the same time and start a timer. Record how long it takes for a precipitate to appear in each tube. The shorter the time, the faster the hydrolysis.\n(f) 1-iodobutane reacts fastest, then 1-bromobutane, and 1-chlorobutane is the slowest. The carbon-halogen bond is broken in the reaction. The C–I bond has the lowest bond enthalpy, 228 kJ mol⁻¹, so it breaks most easily and the activation energy is lowest. The C–Cl bond is the strongest of the three.\n(g) The reagent is potassium hydroxide in ethanol, heated under reflux. The product is but-1-ene.",
+   "tables": [
+    {
+     "caption": "Mean bond enthalpies",
+     "columns": [
+      "Bond",
+      "C–Cl",
+      "C–Br",
+      "C–I"
+     ],
+     "rows": [
+      [
+       "Bond enthalpy (kJ mol⁻¹)",
+       "346",
+       "290",
+       "228"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The graph shows the distribution of molecular energies in a gas at two temperatures. T₂ is higher than T₁.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The activation energy of a reaction in this gas is 50 kJ mol⁻¹. Use the graph to explain why the reaction is faster at the higher temperature.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how a catalyst increases the rate of a reaction, in terms of the distribution of energies.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why the rate of a reaction increases when the pressure of a gas mixture is increased.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "In the Contact process, 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) and ΔH = −197 kJ mol⁻¹. Explain the effect of a higher temperature on the yield of sulfur trioxide.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Write an expression for Kc for the reaction in part (d), and work out its units.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "A high pressure would increase the yield, but the process is run at only about 2 atmospheres. Explain why.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Name the catalyst that is used in the Contact process.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Only molecules with at least 50 kJ mol⁻¹ can react when they collide [1]",
+      "The area under the curve beyond 50 kJ mol⁻¹ is much greater at T₂ [1]",
+      "More molecules have enough energy, so there are more successful collisions each second [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "It provides another route with a lower activation energy [1]",
+      "The curve does not change, but more molecules have at least the lower activation energy [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "There are more molecules in a given volume [1]",
+      "Collisions are more frequent [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "The yield falls [1]",
+      "The forward reaction is exothermic, so the equilibrium moves in the endothermic direction, to the left, to oppose the rise in temperature [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "[SO₃]² on the top [1]",
+      "[SO₂]²[O₂] on the bottom [1]",
+      "mol⁻¹ dm³ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "The yield is already very high at this pressure [1]",
+      "High pressures need strong equipment and more energy, so the extra cost is not worthwhile [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Vanadium(V) oxide [1]",
+      "Accept V₂O₅ or vanadium pentoxide."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Molecules react only if they collide with at least the activation energy of 50 kJ mol⁻¹. The area under a curve to the right of this value shows the number of molecules that have enough energy. This area is much greater for T₂. There are therefore more successful collisions each second, and the reaction is faster.\n(b) A catalyst provides a different route with a lower activation energy. The distribution of energies stays the same, but a greater number of molecules now have at least the activation energy.\n(c) At a higher pressure, there are more molecules in the same volume. They collide more often, so there are more successful collisions each second.\n(d) The forward reaction is exothermic. When the temperature rises, the equilibrium moves in the endothermic direction, which is to the left, so the yield of sulfur trioxide falls.\n(e) Kc = [SO₃]² ÷ ([SO₂]²[O₂])\nUnits = (mol dm⁻³)² ÷ (mol dm⁻³)³ = mol⁻¹ dm³\n(f) The yield is already about 98% at a pressure close to that of the atmosphere. Equipment for high pressures is expensive to build and to run, so the small increase in yield would not pay for it.\n(g) Vanadium(V) oxide",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Distribution of molecular energies",
+      "x": {
+       "label": "Energy (kJ mol⁻¹)",
+       "min": 0,
+       "max": 100,
+       "step": 10
+      },
+      "y": {
+       "label": "Number of molecules (arbitrary units)",
+       "min": 0,
+       "max": 160,
+       "step": 20
+      },
+      "series": [
+       {
+        "name": "T₁",
+        "join": "curve",
+        "points": [
+         {
+          "x": 0,
+          "y": 0.0
+         },
+         {
+          "x": 0.5,
+          "y": 71.79
+         },
+         {
+          "x": 1,
+          "y": 97.38
+         },
+         {
+          "x": 2,
+          "y": 126.71
+         },
+         {
+          "x": 3,
+          "y": 142.78
+         },
+         {
+          "x": 4,
+          "y": 151.69
+         },
+         {
+          "x": 5,
+          "y": 156.03
+         },
+         {
+          "x": 6,
+          "y": 157.26
+         },
+         {
+          "x": 7,
+          "y": 156.28
+         },
+         {
+          "x": 8,
+          "y": 153.71
+         },
+         {
+          "x": 9,
+          "y": 150.0
+         },
+         {
+          "x": 10,
+          "y": 145.47
+         },
+         {
+          "x": 12,
+          "y": 134.89
+         },
+         {
+          "x": 14,
+          "y": 123.33
+         },
+         {
+          "x": 16,
+          "y": 111.6
+         },
+         {
+          "x": 18,
+          "y": 100.2
+         },
+         {
+          "x": 20,
+          "y": 89.41
+         },
+         {
+          "x": 23,
+          "y": 74.67
+         },
+         {
+          "x": 26,
+          "y": 61.83
+         },
+         {
+          "x": 30,
+          "y": 47.59
+         },
+         {
+          "x": 34,
+          "y": 36.3
+         },
+         {
+          "x": 38,
+          "y": 27.5
+         },
+         {
+          "x": 42,
+          "y": 20.71
+         },
+         {
+          "x": 46,
+          "y": 15.53
+         },
+         {
+          "x": 50,
+          "y": 11.6
+         },
+         {
+          "x": 55,
+          "y": 8.02
+         },
+         {
+          "x": 60,
+          "y": 5.52
+         },
+         {
+          "x": 65,
+          "y": 3.79
+         },
+         {
+          "x": 70,
+          "y": 2.59
+         },
+         {
+          "x": 75,
+          "y": 1.77
+         },
+         {
+          "x": 80,
+          "y": 1.2
+         },
+         {
+          "x": 85,
+          "y": 0.82
+         },
+         {
+          "x": 90,
+          "y": 0.56
+         },
+         {
+          "x": 95,
+          "y": 0.38
+         },
+         {
+          "x": 100,
+          "y": 0.25
+         }
+        ]
+       },
+       {
+        "name": "T₂",
+        "join": "curve",
+        "points": [
+         {
+          "x": 0,
+          "y": 0.0
+         },
+         {
+          "x": 0.5,
+          "y": 33.93
+         },
+         {
+          "x": 1,
+          "y": 46.79
+         },
+         {
+          "x": 2,
+          "y": 62.95
+         },
+         {
+          "x": 3,
+          "y": 73.34
+         },
+         {
+          "x": 4,
+          "y": 80.55
+         },
+         {
+          "x": 5,
+          "y": 85.67
+         },
+         {
+          "x": 6,
+          "y": 89.27
+         },
+         {
+          "x": 7,
+          "y": 91.72
+         },
+         {
+          "x": 8,
+          "y": 93.27
+         },
+         {
+          "x": 9,
+          "y": 94.1
+         },
+         {
+          "x": 10,
+          "y": 94.35
+         },
+         {
+          "x": 12,
+          "y": 93.52
+         },
+         {
+          "x": 14,
+          "y": 91.4
+         },
+         {
+          "x": 16,
+          "y": 88.42
+         },
+         {
+          "x": 18,
+          "y": 84.86
+         },
+         {
+          "x": 20,
+          "y": 80.93
+         },
+         {
+          "x": 23,
+          "y": 74.7
+         },
+         {
+          "x": 26,
+          "y": 68.36
+         },
+         {
+          "x": 30,
+          "y": 60.12
+         },
+         {
+          "x": 34,
+          "y": 52.4
+         },
+         {
+          "x": 38,
+          "y": 45.36
+         },
+         {
+          "x": 42,
+          "y": 39.04
+         },
+         {
+          "x": 46,
+          "y": 33.45
+         },
+         {
+          "x": 50,
+          "y": 28.55
+         },
+         {
+          "x": 55,
+          "y": 23.32
+         },
+         {
+          "x": 60,
+          "y": 18.97
+         },
+         {
+          "x": 65,
+          "y": 15.38
+         },
+         {
+          "x": 70,
+          "y": 12.43
+         },
+         {
+          "x": 75,
+          "y": 10.02
+         },
+         {
+          "x": 80,
+          "y": 8.06
+         },
+         {
+          "x": 85,
+          "y": 6.47
+         },
+         {
+          "x": 90,
+          "y": 5.18
+         },
+         {
+          "x": 95,
+          "y": 4.15
+         },
+         {
+          "x": 100,
+          "y": 3.31
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "The elements of Group II form similar compounds, but their properties change down the group.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write an equation for the reaction of calcium with water.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why the first ionisation energy decreases from magnesium to barium.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Describe the trends down Group II, from magnesium to barium, in the reaction of the metals with water, the solubility of the hydroxides and the solubility of the sulfates. Include observations and equations where you can.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(d)",
+     "text": "Barium ions are toxic. Explain why a patient can safely swallow barium sulfate before an X-ray.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Magnesium oxide has a very high melting point. Give one use that depends on this property.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "A 3.00 g sample of limestone is heated until no more gas is given off. It produces 600 cm³ of carbon dioxide. Calculate the percentage of calcium carbonate in the limestone. One mole of gas occupies 24,000 cm³ and the molar mass of CaCO₃ is 100 g mol⁻¹.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(g)",
+     "text": "Explain why magnesium carbonate decomposes at a much lower temperature than barium carbonate.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(h)",
+     "text": "Explain why a farmer spreads calcium hydroxide on a field, and why the amount must be controlled.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Ca + 2H₂O → Ca(OH)₂ + H₂ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "The outer electrons are further from the nucleus, and there is more shielding by inner shells [1]",
+      "These effects outweigh the greater nuclear charge, so the electron is held less strongly [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Reactivity with water increases down the group.",
+      "Magnesium reacts very slowly with cold water. It burns with a bright white light in steam: Mg + H₂O → MgO + H₂.",
+      "Calcium reacts steadily, with bubbles and a white solid, so the solution becomes cloudy. Barium reacts vigorously to give a colourless solution.",
+      "General equation: M + 2H₂O → M(OH)₂ + H₂.",
+      "The solubility of the hydroxides increases down the group: magnesium hydroxide is almost insoluble, and barium hydroxide is soluble. Solutions become more alkaline.",
+      "The solubility of the sulfates decreases down the group: magnesium sulfate is soluble, and barium sulfate is insoluble.",
+      "Barium sulfate forms as a white precipitate: Ba²⁺ + SO₄²⁻ → BaSO₄."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes all three trends correctly, with observations and at least one correct equation. The answer is well organised and uses specialist terms correctly."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes at least two of the trends correctly, with some observations or an equation. The answer is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one correct trend or a few correct facts, with little detail. The answer lacks structure."
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Barium sulfate is insoluble [1]",
+      "Barium ions do not enter the blood [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Lining furnaces, or as a refractory material [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 4,
+     "guidance": [
+      "Moles of CO₂ = 600 ÷ 24,000 = 0.025 [1]",
+      "Moles of CaCO₃ = 0.025, from the 1 : 1 ratio [1]",
+      "Mass = 2.50 g [1]",
+      "83.3% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "600/24000*100",
+       "right": "2.50",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "2.50/3*100",
+       "right": "83.3",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 3,
+     "guidance": [
+      "Mg²⁺ is smaller than Ba²⁺, with the same charge, so its charge density is higher [1]",
+      "It distorts, or polarises, the carbonate ion more [1]",
+      "This weakens the C–O bonds, so less energy is needed for decomposition [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "It neutralises acid in the soil [1]",
+      "Too much would make the soil too alkaline for the crop [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Ca + 2H₂O → Ca(OH)₂ + H₂\n(b) Each element down the group has one more shell. The outer electrons are further from the nucleus and are shielded by more inner electrons. These effects are greater than the effect of the extra protons, so less energy is needed to remove an electron.\n(c) The metals become more reactive with water down the group. Magnesium hardly reacts with cold water, and only a few bubbles form over several days. It does burn in steam, with a bright white light, to form the oxide: Mg + H₂O → MgO + H₂. Calcium reacts steadily with cold water. Bubbles of hydrogen are seen, and the mixture turns cloudy because some of the calcium hydroxide does not dissolve. Strontium and barium react more quickly, and barium gives a rapid stream of bubbles and a colourless solution: Ba + 2H₂O → Ba(OH)₂ + H₂.\n\nThe hydroxides become more soluble down the group. Magnesium hydroxide is almost insoluble, calcium hydroxide is slightly soluble and forms limewater, and barium hydroxide dissolves to give a strongly alkaline solution.\n\nThe sulfates show the opposite trend. Magnesium sulfate is very soluble, calcium sulfate is only slightly soluble, and barium sulfate is insoluble. If sulfate ions are added to a solution of barium ions, a white precipitate forms at once: Ba²⁺ + SO₄²⁻ → BaSO₄.\n(d) Barium sulfate is insoluble, so it passes through the body without releasing barium ions into the blood.\n(e) It is used to line furnaces.\n(f) CaCO₃ → CaO + CO₂\nMoles of CO₂ = 600 ÷ 24,000 = 0.025, so there was 0.025 mol of CaCO₃.\nMass of CaCO₃ = 0.025 × 100 = 2.50 g\n2.50 ÷ 3.00 × 100 = 83.3%\n(g) The Mg²⁺ ion is much smaller than the Ba²⁺ ion but has the same charge, so it has a higher charge density. It attracts the electrons of the carbonate ion more strongly and distorts it. This weakens a C–O bond in the ion, so magnesium carbonate decomposes at a lower temperature.\n(h) Calcium hydroxide is a base, so it neutralises soil that is too acidic. If too much is used, the soil becomes alkaline and crops do not grow well."
+  }
+ ]
+}

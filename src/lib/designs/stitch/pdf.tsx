@@ -1,4 +1,5 @@
-import { Text, View } from "@react-pdf/renderer";
+import { View } from "@react-pdf/renderer";
+import { Text } from "@/lib/export/text";
 import { Crest, Gap, fit, type DesignContext } from "../kit";
 import { Lines, pageDesign, subjectLine } from "../page-design";
 import { Fields, Picture, spokenMarks, type Head, type PageLook } from "../page-parts";

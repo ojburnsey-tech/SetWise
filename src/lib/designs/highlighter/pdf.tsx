@@ -1,4 +1,5 @@
-import { Page, Text, View } from "@react-pdf/renderer";
+import { Page, View } from "@react-pdf/renderer";
+import { Text } from "@/lib/export/text";
 import { Crest, Flow, Gap, Hold, QuestionFlow, Ruled, face, fit, plainLabel, shortPart, type Design, type DesignContext, type PrintPart, heldLines } from "../kit";
 import { Choices, Extras, Fields, PageFoot, SchemeParts, SourceTexts, spokenMarks, type Head, type PageLook } from "../page-parts";
 import { PENS, command, guide, type Pen } from "./ink";

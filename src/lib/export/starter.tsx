@@ -1,5 +1,6 @@
 import "server-only";
-import { Document, Page, Text, View, renderToBuffer } from "@react-pdf/renderer";
+import { Document, Page, View, renderToBuffer } from "@react-pdf/renderer";
+import { Text } from "@/lib/export/text";
 import { BorderStyle, Document as Word, Packer, PageOrientation, Paragraph, TextRun } from "docx";
 import type { Starter } from "@/lib/starters";
 import { NOT_OFFICIAL } from "@/lib/papers/types";
