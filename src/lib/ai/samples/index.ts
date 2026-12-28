@@ -194,6 +194,13 @@ import doubleAward7cfMock from "./double-award-7cf-mock.json";
 import doubleAward7chMock from "./double-award-7ch-mock.json";
 import doubleAward7pfMock from "./double-award-7pf-mock.json";
 import doubleAward7phMock from "./double-award-7ph-mock.json";
+import singleAward1fMock from "./single-award-1f-mock.json";
+import singleAward2fMock from "./single-award-2f-mock.json";
+import singleAward2hMock from "./single-award-2h-mock.json";
+import singleAward3fMock from "./single-award-3f-mock.json";
+import singleAward3hMock from "./single-award-3h-mock.json";
+import singleAward4bfMock from "./single-award-4bf-mock.json";
+import singleAward4bhMock from "./single-award-4bh-mock.json";
 import biologyGcseB from "./version-b/biology-gcse.json";
 import businessA2B from "./version-b/business-a2.json";
 import businessA22B from "./version-b/business-a22.json";
@@ -426,6 +433,13 @@ export const SAMPLES = [
   doubleAward7chMock,
   doubleAward7pfMock,
   doubleAward7phMock,
+  singleAward1fMock,
+  singleAward2fMock,
+  singleAward2hMock,
+  singleAward3fMock,
+  singleAward3hMock,
+  singleAward4bfMock,
+  singleAward4bhMock,
 ] as unknown as Sample[];
 
 export function samplesFor(subject: string, unit: string) {
