@@ -77,6 +77,12 @@ import digitalTechnologyAs from "./digital-technology-as.json";
 import nutritionFoodScienceAs from "./nutrition-food-science-as.json";
 import sportsScienceAs from "./sports-science-as.json";
 import lifeHealthSciencesAs from "./life-health-sciences-as.json";
+import environmentalTechnologyAs from "./environmental-technology-as.json";
+import foodNutritionGcse from "./food-nutrition-gcse.json";
+import motorVehicleGcse from "./motor-vehicle-gcse.json";
+import constructionGcse from "./construction-gcse.json";
+import engineeringManufacturingGcse from "./engineering-manufacturing-gcse.json";
+import technologyAndDesignGcse from "./technology-and-design-gcse.json";
 import biologyGcseB from "./version-b/biology-gcse.json";
 import businessA2B from "./version-b/business-a2.json";
 import businessA22B from "./version-b/business-a22.json";
@@ -192,6 +198,12 @@ export const SAMPLES = [
   nutritionFoodScienceAs,
   sportsScienceAs,
   lifeHealthSciencesAs,
+  environmentalTechnologyAs,
+  foodNutritionGcse,
+  motorVehicleGcse,
+  constructionGcse,
+  engineeringManufacturingGcse,
+  technologyAndDesignGcse,
 ] as unknown as Sample[];
 
 export function samplesFor(subject: string, unit: string) {

@@ -1,0 +1,1044 @@
+{
+ "subject": "ccea-environmental-technology",
+ "unit": "AS 1",
+ "kind": "mock",
+ "marks": 75,
+ "minutes": 90,
+ "plan": {
+  "title": "The Earth's capacity to support human activity: practice paper",
+  "instructions": [
+   "Answer all questions.",
+   "Show your working in calculations.",
+   "Quality of written communication is assessed in question seven."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Reliance on fossil fuels",
+      "commandWord": "Describe",
+      "focus": "Trend in use of three energy sources from a chart"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Reliance on fossil fuels",
+      "commandWord": "Calculate",
+      "focus": "Total electricity generated"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Reliance on fossil fuels",
+      "commandWord": "Calculate",
+      "focus": "Percentage from wind"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Reliance on fossil fuels",
+      "commandWord": "Explain",
+      "focus": "Meaning of fuel security for an island"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Reliance on fossil fuels",
+      "commandWord": "Outline",
+      "focus": "Two kinds of evidence for climate change"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Reliance on fossil fuels",
+      "commandWord": "Explain",
+      "focus": "How carbon trading limits emissions"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Energy from wind",
+      "commandWord": "Explain",
+      "focus": "How wind is caused by the Sun"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Energy from wind",
+      "commandWord": "Describe",
+      "focus": "Function of the gearbox and the generator"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Energy from wind",
+      "commandWord": "State",
+      "focus": "Function of the yaw system"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Energy from wind",
+      "commandWord": "Calculate",
+      "focus": "Swept area of the rotor"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Energy from wind",
+      "commandWord": "Calculate",
+      "focus": "Power in the wind passing through the rotor"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Energy from wind",
+      "commandWord": "What",
+      "focus": "Meaning of the Betz limit"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Energy from wind",
+      "commandWord": "Calculate",
+      "focus": "Maximum power that could be captured"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Energy from wind",
+      "commandWord": "What",
+      "focus": "Effect of doubling the wind speed"
+     },
+     {
+      "label": "(i)",
+      "marks": 2,
+      "topic": "Energy from wind",
+      "commandWord": "Explain",
+      "focus": "Why a turbine stops in very high winds"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Heat pump technology",
+      "commandWord": "Describe",
+      "focus": "How a ground source heat pump collects heat"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Heat pump technology",
+      "commandWord": "Calculate",
+      "focus": "Electrical energy used from the coefficient of performance"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Heat pump technology",
+      "commandWord": "Compare",
+      "focus": "Horizontal and vertical ground loops"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Heat pump technology",
+      "commandWord": "Explain",
+      "focus": "Why insulation and underfloor heating suit heat pumps"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Energy from the Sun",
+      "commandWord": "Name",
+      "focus": "Material used in photovoltaic cells"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Energy from the Sun",
+      "commandWord": "What",
+      "focus": "Difference between photovoltaic and thermal output"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Energy from the Sun",
+      "commandWord": "Calculate",
+      "focus": "Output of a solar panel array"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Energy from the Sun",
+      "commandWord": "State",
+      "focus": "Best direction for panels in Northern Ireland"
+     },
+     {
+      "label": "(e)",
+      "marks": 4,
+      "topic": "Energy from the Sun",
+      "commandWord": "Explain",
+      "focus": "Passive solar design features of a house"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Energy from biomass",
+      "commandWord": "Describe",
+      "focus": "Production of biogas by anaerobic digestion"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Energy from biomass",
+      "commandWord": "State",
+      "focus": "Use of digestate"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Energy from biomass",
+      "commandWord": "Explain",
+      "focus": "Why biomass may be low carbon"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Energy from biomass",
+      "commandWord": "Give",
+      "focus": "Two disadvantages of growing energy crops"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Energy storage",
+      "commandWord": "What",
+      "focus": "Meaning of intermittent supply"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Energy storage",
+      "commandWord": "Describe",
+      "focus": "How pumped storage works"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Energy storage",
+      "commandWord": "Give",
+      "focus": "One limitation on siting pumped storage"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Energy storage",
+      "commandWord": "Explain",
+      "focus": "How hydrogen can store surplus wind energy"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Energy storage",
+      "commandWord": "Calculate",
+      "focus": "Efficiency of storage"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Plastics for the future",
+      "commandWord": "Compare",
+      "focus": "Degradable and compostable plastics"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Plastics for the future",
+      "commandWord": "Name",
+      "focus": "Source of a bioderived plastic"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Plastics for the future",
+      "commandWord": "Explain",
+      "focus": "Why compostable plastic may cause problems"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 15,
+      "topic": "Energy policy and conservation",
+      "commandWord": "Discuss",
+      "focus": "Nuclear power as part of a low-carbon electricity supply"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "The chart shows how the electricity used on an island was generated in two years.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe two changes in the way the island produced its electricity between the two years.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the total amount of electricity generated in year 12.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the percentage of the electricity in year 12 that came from wind.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why an island that imports all of its coal and gas may have poor fuel security.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Outline two pieces of evidence that the climate is changing.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Explain how a carbon trading scheme can reduce emissions.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: coal fell from 60 GWh to 15 GWh; wind rose from 10 GWh to 70 GWh; gas rose from 50 GWh to 55 GWh [2]",
+      "Give one mark for each. A change without a direction gains no mark."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "15 + 55 + 70 = 140 GWh [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "15+55+70",
+       "right": "140",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "70 ÷ 140 × 100 = 50% [1]",
+      "Allow a value carried forward."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "70/140*100",
+       "right": "50",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Supply depends on other countries or on shipping, which may be interrupted [1]",
+      "Prices are set elsewhere and may rise suddenly [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: rise in average global temperature; retreat of glaciers or loss of sea ice; rise in sea level; carbon dioxide and temperature records from ice cores; earlier flowering or migration [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Each company is given or buys a limited number of permits to emit carbon dioxide [1]",
+      "A company that emits less can sell its spare permits, so there is a financial reason to reduce emissions [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The amount generated from coal fell from 60 GWh to 15 GWh, and the amount generated from wind rose from 10 GWh to 70 GWh.\n(b) 15 + 55 + 70 = 140 GWh\n(c) 70 ÷ 140 × 100 = 50%\n(d) The island depends on other countries and on ships for its fuel, so a dispute or a storm could stop the supply. It also has no control over a sudden rise in price.\n(e) Records show that the average temperature of the Earth has risen, and many glaciers have become shorter over the past century.\n(f) The total number of permits to emit carbon dioxide is limited. A company that cuts its emissions can sell the permits that it does not need, while one that exceeds its limit must buy more, so cutting emissions saves money.",
+   "figures": {
+    "charts": [
+     {
+      "title": "Electricity generated on the island",
+      "xLabel": "Energy source",
+      "y": {
+       "label": "Electricity (GWh)",
+       "min": 0,
+       "max": 80,
+       "step": 10
+      },
+      "groups": [
+       "Coal",
+       "Gas",
+       "Wind"
+      ],
+      "series": [
+       {
+        "name": "Year 1",
+        "values": [
+         60,
+         50,
+         10
+        ]
+       },
+       {
+        "name": "Year 12",
+        "values": [
+         15,
+         55,
+         70
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain how the Sun causes wind.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Describe the function of the gearbox and of the generator in a wind turbine.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "State the function of the yaw system.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "A turbine has blades 20 m long. Calculate the swept area of the rotor. Use π = 3.14.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "The power in the wind is given by P = ½ρAv³. The density of air is 1.2 kg/m³ and the wind speed is 10 m/s. Calculate the power in the wind that passes through the rotor.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "What does the Betz limit state?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Calculate the maximum power that this turbine could capture. Take the Betz limit as 0.59.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "What happens to the power in the wind if the wind speed doubles?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "Explain why a turbine is shut down when the wind reaches its survival or cut-out speed.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The Sun heats parts of the Earth's surface unequally [1]",
+      "Warm air rises and cooler air moves in to replace it, which causes wind [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Gearbox: increases the slow speed of the rotor shaft to the high speed needed by the generator [1]",
+      "Generator: converts kinetic energy to electrical energy [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "It turns the nacelle so that the rotor faces the wind [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "A = πr² = 3.14 × 20 × 20 = 1256 m² [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3.14*20*20",
+       "right": "1256",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "0.5 × 1.2 × 1256 × 10³ = 753600 W [1]",
+      "Accept 754 kW. Allow a value carried forward."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.5*1.2*1256*10*10*10",
+       "right": "753600",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "No turbine can convert more than 59% of the kinetic energy in the wind to mechanical energy [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "0.59 × 753600 = 444624 W [1]",
+      "Accept 445 kW. Allow a value carried forward."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.59*753600",
+       "right": "444624",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "It becomes eight times as great [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 2,
+     "guidance": [
+      "The forces on the blades and tower become too great [1]",
+      "so the brakes are applied, or the blades are turned out of the wind, to prevent damage [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The Sun heats some parts of the Earth's surface more than others. Warm air rises, and cooler air moves in to take its place.\n(b) The gearbox increases the slow rotation of the blades to the higher speed that the generator needs. The generator converts kinetic energy into electrical energy.\n(c) It turns the turbine to face the wind.\n(d) A = πr² = 3.14 × 20 × 20 = 1256 m²\n(e) P = 0.5 × 1.2 × 1256 × 10³ = 753600 W, or about 754 kW\n(f) A turbine can capture no more than about 59% of the kinetic energy in the wind.\n(g) 0.59 × 753600 = 444624 W, or about 445 kW\n(h) It is multiplied by eight, because power depends on the cube of the speed.\n(i) Very strong wind puts large forces on the blades and tower. The blades are turned out of the wind and the rotor is stopped so that the turbine is not damaged."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how a ground source heat pump collects heat from the ground.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "A heat pump delivers 14 kW of heat to a house. Its coefficient of performance is 3.5. Calculate the electrical power that it uses.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Compare horizontal and vertical ground loops.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why a heat pump works well in a house that has good insulation and underfloor heating.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "A mixture of water and antifreeze is pumped through pipes buried in the ground [1]",
+      "It absorbs heat, because the ground is warmer than the liquid, and carries it to the heat pump [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "14 ÷ 3.5 [1]",
+      "= 4 kW [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "14/3.5",
+       "right": "4",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "A horizontal loop lies in shallow trenches and needs a large area of land, but a vertical loop goes down a borehole and needs little land [1]",
+      "A vertical loop costs more to install, but the ground temperature is steadier at depth [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "A heat pump is most efficient when it heats water to a low temperature [1]",
+      "Underfloor heating has a large area and works at a low temperature, or insulation reduces the heat that has to be supplied [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Water mixed with antifreeze flows through buried pipes. The liquid is colder than the ground, so it absorbs heat and carries it to the heat pump.\n(b) Electrical power = heat output ÷ coefficient of performance = 14 ÷ 3.5 = 4 kW\n(c) A horizontal loop is laid in shallow trenches, so it needs a large garden. A vertical loop is placed in a deep borehole. It needs little land and the temperature is steadier, but drilling costs more.\n(d) A heat pump is most efficient when the water it heats is only warm. Underfloor heating covers a large area, so warm water is enough, and good insulation keeps the heat in the house."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the material that is used in most photovoltaic cells.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "What is the useful output of a solar thermal collector?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "A roof has 12 panels, each with an area of 1.6 m². The panels are 20% efficient and receive 800 W of sunlight on each square metre. Calculate the power output of the array.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "State the direction in which a roof in Northern Ireland should face to give the greatest output over a year.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Explain how the design of a new house can make use of passive solar energy.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Silicon [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Heat, or hot water [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Area = 12 × 1.6 = 19.2 m² [1]",
+      "19.2 × 800 × 0.20 = 3072 W [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "12*1.6*800*0.2",
+       "right": "3072",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "South [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 4,
+     "guidance": [
+      "Large windows on the south side let in sunlight in winter [1]",
+      "Small windows on the north side reduce heat loss [1]",
+      "Stone or concrete floors and walls absorb heat in the day and release it at night [1]",
+      "An overhang or shutters give shade from the high summer sun and prevent overheating [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Silicon\n(b) Hot water\n(c) The area is 12 × 1.6 = 19.2 m². The output is 19.2 × 800 × 0.20 = 3072 W, or about 3.1 kW.\n(d) South\n(e) Large windows should face south, so that low winter sun can warm the rooms, while small windows on the north side reduce heat loss. A stone floor absorbs heat during the day and releases it in the evening. An overhanging roof blocks the high summer sun, which prevents overheating."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how a farm can produce biogas from slurry and grass.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "State one use for the material that is left in the tank.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why burning willow is often described as carbon neutral.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Give two disadvantages of growing crops for energy.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Slurry and grass are placed in a sealed tank without oxygen [1]",
+      "Bacteria break down the material at a warm temperature [1]",
+      "Biogas, which is mostly methane, is collected and burned to generate heat or electricity [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Spread on fields as a fertiliser [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Willow takes in carbon dioxide by photosynthesis as it grows [1]",
+      "Burning it releases about the same amount, although fuel used in harvest and transport adds more [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: land is no longer used for food; loss of habitat; fertiliser or water may be needed; bulky to transport and store; crops take years to be ready [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The slurry and grass are pumped into a sealed, heated tank that contains no oxygen. Bacteria break the material down and release biogas, which is mostly methane. The gas is collected and burned to generate electricity.\n(b) It is spread on fields as a fertiliser.\n(c) Willow absorbs carbon dioxide as it grows, and a similar amount is released when it is burned. In practice, machinery and transport add some emissions.\n(d) The land can no longer be used to grow food, and the harvested crop is bulky to transport and store."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is meant by an intermittent source of energy?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Describe how a pumped storage power station stores and releases energy.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Give one reason why pumped storage can be built in only a few places.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Explain how surplus electricity from a wind farm can be stored as hydrogen.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "A battery store takes in 50 MWh and later supplies 43 MWh. Calculate its efficiency.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Compare a degradable plastic with a compostable plastic.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Name one crop that can be used to make a bioderived plastic.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Explain why compostable packaging may not solve the problem of plastic waste.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "One that is not available all the time or whose output varies [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Spare electricity is used to pump water to an upper reservoir [1]",
+      "When demand is high the water flows down through turbines and generates electricity [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "It needs two reservoirs at different heights, or a hilly area with plenty of water [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "The electricity is used to split water into hydrogen and oxygen by electrolysis [1]",
+      "The hydrogen is stored and later used in a fuel cell or burned to release energy [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "43 ÷ 50 × 100 [1]",
+      "= 86% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "43/50*100",
+       "right": "86",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "A degradable plastic breaks into smaller pieces, which may remain in the environment [1]",
+      "A compostable plastic is broken down by microorganisms into carbon dioxide, water and biomass under suitable conditions [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Maize, sugar cane or potato [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "Many types break down only in an industrial composter, and not in a garden, landfill or the sea [1]",
+      "It can spoil a batch of recycled plastic if it is mixed in, or people may drop more litter [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) A source whose output varies and which is not always available\n(b) When there is spare electricity, water is pumped up to a high reservoir. When demand rises, the water is released and turns turbines on its way down.\n(c) It needs two large reservoirs at different heights.\n(d) The surplus electricity splits water into hydrogen and oxygen by electrolysis. The hydrogen is stored and can be used later in a fuel cell to generate electricity.\n(e) 43 ÷ 50 × 100 = 86%\n(f) A degradable plastic breaks up into smaller pieces that may stay in the soil or sea. A compostable plastic is broken down by microorganisms into carbon dioxide, water and biomass, as long as the conditions are right.\n(g) Maize\n(h) Many compostable plastics need the high temperature of an industrial composter, so they last for a long time in landfill or the sea. If they are mixed with ordinary plastic they can also spoil recycling."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "\"A country that is serious about climate change must build nuclear power stations.\" Discuss this view.",
+     "marks": 15,
+     "answerLines": 30
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 15,
+     "guidance": [
+      "For: very low carbon emissions in use; reliable output in all weathers; a small area of land for a large output; small amounts of fuel; reduces the need for imported gas.",
+      "Against: very high building cost and long construction time; radioactive waste must be stored safely for thousands of years; risk of a serious accident, though rare; cost of closing a station; uranium is imported and is not renewable.",
+      "Alternatives: wind, solar, storage, links to other countries and energy conservation. These are quicker to build but may be intermittent or have limits of site.",
+      "Context: size of the country and grid, geology, existing industry and public opinion.",
+      "Judgement: the word \"must\" should be tested. Nuclear power may be useful for some countries but is not the only route.",
+      "An answer that gives only one side cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "11–15",
+       "descriptor": "A detailed and balanced discussion. Accurate technical and environmental points are developed and weighed, leading to a supported judgement. Writing is well organised, with precise terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "A sound discussion with relevant points on more than one side, some of them developed. The conclusion may be brief. Writing is clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "A few basic points, with little development or on one side only."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A nuclear power station releases almost no carbon dioxide while it is generating. There are emissions from mining uranium and making concrete, but over its lifetime the total for each unit of electricity is similar to that of wind and far below that of gas. For a country that wants to stop burning fossil fuels, this is a strong argument in favour.\nIts other advantage is reliability. Wind and solar output changes with the weather, and a cold, still evening in January may bring high demand and almost no wind. A nuclear station runs day and night for months at a time. It also produces a great deal of electricity from a small site, and because it needs little fuel, a country could store enough for years. This makes it less exposed to a sudden rise in the price of gas.\nThe problems are serious, however. A station costs many billions of pounds and can take more than ten years to build, and several recent projects have been late and over budget. Emissions need to fall quickly, so money tied up in one station might achieve more if it were spent on wind farms, which can be completed in a few years, or on insulating homes, which reduces demand permanently.\nWaste is the second difficulty. Some of it stays dangerous for thousands of years, so it has to be stored safely for longer than any government has lasted. The volume is small and it can be managed, but finding a site that local people accept has proved very hard. Accidents are rare, but the results can be severe and can make a large area unsafe for decades. This affects public trust, whatever the figures show about safety.\nThose who oppose nuclear power argue that renewables with storage can do the same job. Batteries can cover a few hours and pumped storage rather more, while cables to neighbouring countries allow electricity to be shared. At present it is still difficult to store enough for a windless week in winter, so a country without nuclear power may need to keep some gas stations in reserve.\nThe size of the country matters as well. A single large reactor could supply so much of a small grid that a sudden fault would cause blackouts. For Northern Ireland, with good wind resources and a small grid, a large station would be hard to justify. A large industrial country with little wind or space may reach the opposite conclusion.\nThe statement is therefore too strong. Nuclear power can play a useful part, particularly in countries that already have the skills and sites, and closing safe stations early would make the task harder. But a country can be serious about climate change without it, provided that it invests in renewables, storage, links to its neighbours and lower demand. What no country can do is reject every option because each has a drawback."
+  }
+ ]
+}
