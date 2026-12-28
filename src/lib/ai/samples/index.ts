@@ -158,6 +158,12 @@ import physicsAs3Mock from "./physics-as3-mock.json";
 import physicsA21Mock from "./physics-a21-mock.json";
 import physicsA22Mock from "./physics-a22-mock.json";
 import physicsA23Mock from "./physics-a23-mock.json";
+import biologyGcseU1fMock from "./biology-gcse-u1f-mock.json";
+import biologyGcseU1hMock from "./biology-gcse-u1h-mock.json";
+import biologyGcseU2fMock from "./biology-gcse-u2f-mock.json";
+import biologyGcseU2hMock from "./biology-gcse-u2h-mock.json";
+import biologyGcseU3fMock from "./biology-gcse-u3f-mock.json";
+import biologyGcseU3hMock from "./biology-gcse-u3h-mock.json";
 import biologyGcseB from "./version-b/biology-gcse.json";
 import businessA2B from "./version-b/business-a2.json";
 import businessA22B from "./version-b/business-a22.json";
@@ -354,6 +360,12 @@ export const SAMPLES = [
   physicsA21Mock,
   physicsA22Mock,
   physicsA23Mock,
+  biologyGcseU1fMock,
+  biologyGcseU1hMock,
+  biologyGcseU2fMock,
+  biologyGcseU2hMock,
+  biologyGcseU3fMock,
+  biologyGcseU3hMock,
 ] as unknown as Sample[];
 
 export function samplesFor(subject: string, unit: string) {
