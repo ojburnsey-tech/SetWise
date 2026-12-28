@@ -1,0 +1,628 @@
+{
+ "subject": "ccea-nutrition-and-food-science",
+ "unit": "AS 1",
+ "kind": "mock",
+ "marks": 80,
+ "minutes": 90,
+ "plan": {
+  "title": "Principles of nutrition: practice paper",
+  "instructions": [
+   "Answer all eight questions.",
+   "Section A is Questions 1 to 5. Section B is Questions 6 to 8.",
+   "Quality of written communication is assessed in Section B."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Protein",
+      "commandWord": "State",
+      "focus": "State what is meant by an indispensable amino acid."
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Protein",
+      "commandWord": "Identify",
+      "focus": "Identify one plant food that has a high biological value."
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Protein",
+      "commandWord": "Explain",
+      "focus": "Explain how a person who eats no animal foods can obtain protein of good quality."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Carbohydrate",
+      "commandWord": "Define",
+      "focus": "Define the term glycaemic index."
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Carbohydrate",
+      "commandWord": "Explain",
+      "focus": "Explain two factors that lower the glycaemic index of a food."
+     },
+     {
+      "label": "(c)",
+      "marks": 5,
+      "topic": "Carbohydrate",
+      "commandWord": "Describe",
+      "focus": "Describe the functions of dietary fibre in the body."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Water and hydration",
+      "commandWord": "Discuss",
+      "focus": "Discuss the importance of water in the body and the consequences of drinking too little or too much."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Minerals",
+      "commandWord": "Outline",
+      "focus": "Outline what is meant by the bioavailability of a mineral."
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Minerals",
+      "commandWord": "Explain",
+      "focus": "Explain two factors that affect the absorption of iron."
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Minerals",
+      "commandWord": "Discuss",
+      "focus": "Discuss why many people in the United Kingdom are advised to eat less salt but should not remove sodium from the diet completely."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Nutrient requirements",
+      "commandWord": "Define",
+      "focus": "Define the term reference nutrient intake."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Vitamins",
+      "commandWord": "State",
+      "focus": "State one function of vitamin A and one effect of a deficiency."
+     },
+     {
+      "label": "(c)",
+      "marks": 5,
+      "topic": "Vitamins",
+      "commandWord": "Explain",
+      "focus": "Explain why an excess of fat-soluble vitamins is more likely to be harmful than an excess of water-soluble vitamins. Use examples."
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 12,
+      "topic": "Fat",
+      "commandWord": "Evaluate",
+      "focus": "Evaluate the advice that adults should replace some of the saturated fat in their diet with unsaturated fat."
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 12,
+      "topic": "Nutrition through life",
+      "commandWord": "Discuss",
+      "focus": "Discuss the nutritional needs of a woman before and during pregnancy and how they can be met."
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 10,
+      "topic": "Nutrition through life",
+      "commandWord": "Assess",
+      "focus": "Assess the main nutritional challenges facing people over the age of 75."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State what is meant by an indispensable amino acid.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Identify one plant food that has a high biological value.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how a person who eats no animal foods can obtain protein of good quality.",
+     "marks": 6,
+     "answerLines": 13
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "An amino acid that the body cannot make, or cannot make in sufficient amounts, so it must come from food [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Soya or a soya product such as tofu; quinoa [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Plant proteins usually low in one or more indispensable amino acids: limiting amino acid.",
+      "Cereals low in lysine, pulses low in methionine; complementation, for example beans on toast, lentils and rice, hummus and pitta.",
+      "Not necessary in every single meal if diet varied through the day.",
+      "Soya, quinoa complete; mycoprotein not vegan in all products.",
+      "Quantity: lower digestibility, larger portions, nuts, seeds; energy intake sufficient so that protein is not used for energy.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Accurate and detailed knowledge that is applied fully to the question or scenario. Points are developed and organised clearly, with correct specialist terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Adequate knowledge with some development. Application to the question or scenario is uneven."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic knowledge, listed or general, with little development or application."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) An amino acid that the body cannot make for itself and has to obtain from food.\n(b) Soya.\n(c) Most plant proteins have a lower biological value than animal proteins, because they contain too little of at least one indispensable amino acid. This is called the limiting amino acid. In cereals it is usually lysine, and in pulses it is methionine.\n\nThe solution is complementation. If two plant foods are eaten together, one can supply what the other lacks. Beans on toast, lentil curry with rice, and hummus with pitta bread are good examples. The foods do not have to be on the same plate at every meal, as long as the diet is varied over the day. Soya and quinoa are exceptions, because they provide all the indispensable amino acids in useful amounts.\n\nQuantity matters as well. Plant protein is often less easily digested because of the fibre around it, so generous portions of pulses, nuts, seeds and tofu are needed. The person must also eat enough energy. If energy intake is too low, the body uses protein as a fuel and has less for growth and repair."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define the term glycaemic index.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain two factors that lower the glycaemic index of a food.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Describe the functions of dietary fibre in the body.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "A ranking of carbohydrate foods, from 0 to 100 [1]",
+      "According to how quickly they raise blood glucose compared with glucose or white bread [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "First factor, for example soluble fibre [1]",
+      "Explanation, for example forms a gel and slows digestion and absorption [1]",
+      "Second factor, for example fat or protein, less processing, less ripe, whole grain, cooled starch [1]",
+      "Explanation, for example slows emptying of the stomach or starch is harder for enzymes to reach [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 5,
+     "guidance": [
+      "Insoluble fibre adds bulk and holds water, softer stools [1]",
+      "Speeds passage through the bowel, prevents constipation and diverticular disease [1]",
+      "Soluble fibre can lower blood cholesterol by binding bile acids [1]",
+      "Slows absorption of glucose or gives a feeling of fullness [1]",
+      "Fermented by gut bacteria to short-chain fatty acids, or linked with lower risk of bowel cancer [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The glycaemic index ranks foods that contain carbohydrate according to how quickly they raise the level of glucose in the blood, compared with pure glucose, which has the value 100.\n(b) Soluble fibre, for example in oats, forms a gel in the gut. This slows down digestion, so glucose enters the blood more gradually.\n\nThe degree of processing also matters. In a whole grain the starch is protected by the outer layers, and enzymes need more time to reach it than they do in fine white flour.\n(c) Insoluble fibre, which is found in wholemeal bread, holds water and makes the stools softer and larger. They pass through the bowel more quickly, and this helps to prevent constipation. Soluble fibre, for example in oats and beans, can bind bile acids and so lower blood cholesterol. It also slows the absorption of glucose and makes people feel full for longer. Bacteria in the large intestine ferment some of the fibre and produce fatty acids that nourish the cells of the bowel wall."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Discuss the importance of water in the body and the consequences of drinking too little or too much.",
+     "marks": 6,
+     "answerLines": 13
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Functions: solvent, transport, temperature by sweating, digestion, removal of urea, lubrication.",
+      "Too little: headache, tiredness, poor concentration, dark urine, constipation, kidney stones or infections, confusion, dangerous in babies and older people.",
+      "Too much in a short time: hyponatraemia, sodium diluted, cells swell, nausea, confusion, seizures; rare, endurance events.",
+      "Judgement: dehydration more common; needs vary with heat, activity, age, food supplies some.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Water makes up more than half of the body. Nutrients and oxygen are transported in the blood, which consists mainly of water, and urea leaves the body dissolved in urine. Water is also needed for digestion and for the fluid in the joints, and we lose heat when sweat evaporates.\n\nIf people drink too little, they may first notice a headache, tiredness and dark urine. Constipation and infections of the urinary tract are more likely when this continues. Older people are at particular risk, because they feel thirst less strongly, and dehydration can make them confused so that they fall. Babies can become seriously ill within a short time if they lose water through diarrhoea.\n\nDrinking far too much in a short time is also dangerous. The sodium in the blood is diluted, water moves into the cells, and swelling of the brain can lead to confusion or a seizure. This has happened to some endurance athletes.\n\nWater intoxication is rare, however, while mild dehydration is common. Most healthy adults are safe if they drink regularly and take more in hot weather or during exercise."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Outline what is meant by the bioavailability of a mineral.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain two factors that affect the absorption of iron.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Discuss why many people in the United Kingdom are advised to eat less salt but should not remove sodium from the diet completely.",
+     "marks": 6,
+     "answerLines": 13
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The proportion of the mineral in food that is absorbed [1]",
+      "And can be used by the body [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "First factor, for example haem iron in meat is absorbed better than non-haem iron [1]",
+      "Reason or detail, for example already in a form that can pass into the cells of the intestine [1]",
+      "Second factor, for example vitamin C increases absorption, or tannins, phytates or calcium reduce it [1]",
+      "Reason, for example vitamin C changes iron to the ferrous form; tannins bind iron [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Sodium needed: fluid balance, nerve impulses, muscle contraction; cramp, weakness if low.",
+      "Excess: raises blood pressure, stroke, coronary heart disease, kidney damage; sensitive groups; calcium loss in urine.",
+      "Intake: recommended maximum 6 g salt a day for adults, average above this; hidden in bread, ready meals, sauces, processed meat.",
+      "Reduction: labels, reformulation, herbs, gradual; potassium in fruit and vegetables helps.",
+      "Total removal impossible and harmful; sweating.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) It is the proportion of a mineral in food that the body can actually absorb and use.\n(b) The type of iron is important. Haem iron from meat and fish passes easily into the cells of the intestine, but non-haem iron from plants and eggs is less soluble and is absorbed less well.\n\nOther foods in the meal also have an influence. Vitamin C changes non-haem iron into the ferrous form, which is easier to absorb, so orange juice with a breakfast cereal is helpful. The tannins in tea bind iron and have the opposite effect.\n(c) Sodium is an essential mineral. Together with potassium it controls the amount of water in and around the cells, and it is needed for nerve impulses and for the contraction of muscles. A person who loses a lot of sodium, for example through heavy sweating or illness, may suffer from cramp and weakness. For this reason it would be wrong to remove it completely.\n\nThe amount needed is small, however, and most adults eat more than the recommended maximum of 6 g of salt a day. A high intake over many years can raise blood pressure. This makes a stroke and coronary heart disease more likely and can damage the kidneys.\n\nMuch of the salt is not added at the table. It is already present in bread, sauces, bacon and ready meals, so people often do not know how much they eat. Reading labels, cooking with herbs and spices, and changing recipes in factories are therefore effective. Taste adapts within a few weeks if salt is reduced slowly. Fruit and vegetables supply potassium, which helps to balance sodium. The aim is thus a moderate intake and not a diet without any salt."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define the term reference nutrient intake.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "State one function of vitamin A and one effect of a deficiency.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why an excess of fat-soluble vitamins is more likely to be harmful than an excess of water-soluble vitamins. Use examples.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The amount of a nutrient that is enough for almost all people in a group [1]",
+      "About 97.5%, two standard deviations above the estimated average requirement [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Function: for example vision in dim light, healthy skin and mucous membranes, immune system, growth [1]",
+      "Deficiency: for example night blindness, dry eyes, more infections [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 5,
+     "guidance": [
+      "Fat-soluble vitamins A, D, E and K are stored in the liver and fatty tissue [1]",
+      "They can build up to toxic levels, particularly from supplements [1]",
+      "Example, for example too much vitamin A damages the liver or may harm an unborn baby; too much vitamin D raises blood calcium [1]",
+      "Most water-soluble vitamins are not stored in large amounts and extra is lost in urine [1]",
+      "Example or exception, for example excess vitamin C may only cause diarrhoea; long-term high doses of B6 can damage nerves [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The reference nutrient intake is the amount of a nutrient that is enough for about 97.5% of the people in a group.\n(b) Vitamin A is needed to see in dim light. A deficiency can cause night blindness.\n(c) Vitamins A, D, E and K dissolve in fat and are stored in the liver and in fatty tissue. If somebody takes high-dose supplements for a long time, they can build up until they become toxic. Too much vitamin A, for instance, may harm an unborn baby, so pregnant women are told to avoid liver. Too much vitamin D raises the level of calcium in the blood.\n\nWater-soluble vitamins are not stored in large amounts, and what is not needed is mostly lost in the urine. A very high dose of vitamin C may cause no more than an upset stomach. There are exceptions, since large amounts of vitamin B6 over a long period can damage the nerves."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Evaluate the advice that adults should replace some of the saturated fat in their diet with unsaturated fat.",
+     "marks": 12,
+     "answerLines": 25
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 12,
+     "guidance": [
+      "Types: saturated (butter, fatty meat, palm and coconut oil), monounsaturated (olive, rapeseed), polyunsaturated n-6, n-3 (oily fish, walnuts, linseed); trans fats.",
+      "Evidence: saturated fat raises LDL cholesterol; replacing with unsaturated lowers LDL and risk of coronary heart disease; mixed studies, depends on replacement: refined carbohydrate no benefit; food as a whole, for example dairy.",
+      "Essential fatty acids; fat-soluble vitamins; energy same 9 kcal per gram, so weight.",
+      "Practical: oil for butter, lean meat, fish twice a week, nuts, labels; barriers of taste, cost, habit; sustainable fish; children under two need energy.",
+      "Reference value: saturated fat no more than about 11% of food energy, or 10% of total energy.",
+      "Judgement.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "10–12",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Good knowledge with more than one side developed and applied, leading to a judgement that has some support."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) All fats supply the same amount of energy, 9 kcal per gram, but their effect on health is not the same. Saturated fat is found mainly in butter, fatty meat, pastry, and palm and coconut oil. Unsaturated fat comes from olive and rapeseed oil, nuts, seeds and oily fish.\n\nThe main argument for the advice is the effect on cholesterol. A diet that is high in saturated fat raises the level of LDL cholesterol in the blood. LDL can enter the walls of the arteries and form plaques, which make them narrower and may lead to a heart attack. When saturated fat is replaced by unsaturated fat, LDL falls, and studies that followed large groups of people have found less coronary heart disease. Coronary heart disease is still one of the most common causes of death, so even a small reduction is important for the population as a whole.\n\nThe change has further benefits. Polyunsaturated oils provide the essential fatty acids, which the body cannot make and needs for cell membranes. The long-chain n-3 fatty acids in oily fish seem to protect the heart, and they are important for the development of the brain before birth.\n\nThere are points that make the picture less simple. The benefit depends on what replaces the saturated fat. If people eat low-fat biscuits with a lot of sugar in place of cheese, their risk is probably not reduced. Some researchers also argue that we should look at whole foods. Yoghurt and cheese contain saturated fat, but they do not seem to be as harmful as fatty processed meat. Unsaturated fat is not a free choice either, since a large amount of olive oil or nuts can lead to weight gain. The advice is not meant for children under two, who need a diet that is rich in energy.\n\nIn practice the change is fairly easy. People can cook with rapeseed oil and not with butter, cut the fat off meat, and eat fish twice a week. Cost, taste and habit can be obstacles, as salmon is expensive and many people have grown up with butter. Tinned sardines and rapeseed oil are cheaper alternatives.\n\nOn balance the advice is sound, because it is supported by a large amount of evidence and also helps to supply essential fatty acids. The word “replace” is the important part of it. It works best when it is part of a diet with plenty of vegetables, whole grains and pulses, and when total energy does not increase."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Discuss the nutritional needs of a woman before and during pregnancy and how they can be met.",
+     "marks": 12,
+     "answerLines": 25
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 12,
+     "guidance": [
+      "Before: folic acid 400 micrograms daily until 12th week, neural tube defects; healthy weight, fertility; iron stores; alcohol, smoking; higher dose for some on medical advice.",
+      "During: energy only about 200 kcal extra a day in last three months; protein 6 g extra; vitamin D 10 micrograms; calcium absorption increases; iron: absorption rises, no periods, but anaemia possible; vitamin C, B vitamins; n-3; fibre and fluid for constipation; iodine.",
+      "Avoid: liver and vitamin A supplements, soft mould-ripened cheese, unpasteurised milk, raw meat, high mercury fish, limit tuna and caffeine to 200 mg, alcohol.",
+      "Problems: nausea, heartburn, anaemia, gestational diabetes; groups: teenagers, vegans, low income (Healthy Start).",
+      "Meal examples. Judgement on priorities.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "10–12",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Good knowledge with more than one side developed and applied, leading to a judgement that has some support."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Good nutrition should begin before a woman becomes pregnant. The most important measure is folic acid. She is advised to take a supplement of 400 micrograms a day while she is trying to conceive and until the twelfth week. The neural tube closes in the first weeks, often before she knows that she is pregnant, and folic acid lowers the risk of spina bifida. She should also eat foods that are rich in folate, such as broccoli and fortified cereals. A healthy weight improves fertility and reduces the risk of high blood pressure and gestational diabetes, and good stores of iron are useful because many young women have low stores.\n\nDuring pregnancy “eating for two” is a mistake. Energy needs hardly change in the first six months, and only about 200 extra kilocalories a day are needed in the last three. This is no more than two slices of wholemeal toast with a little spread. A little more protein is needed for the growth of the baby, the placenta and the mother's own tissues, but most women already eat enough.\n\nThe needs for some micronutrients are more important. Vitamin D helps the body to absorb calcium for the baby's bones, and a supplement of 10 micrograms a day is recommended, particularly in winter. The body absorbs calcium more efficiently in pregnancy, so three portions of dairy or fortified alternatives are normally sufficient. Iron is required for the increased volume of blood. Lean red meat, pulses and green vegetables supply it, and a glass of orange juice helps with absorption. Fibre and fluid can prevent constipation, which is common at this time.\n\nSafety matters as much as nutrients. Unpasteurised milk and soft cheese with a white rind may contain listeria, which can cause a miscarriage. Liver has too much vitamin A. Caffeine should be limited, and the safest advice is to drink no alcohol.\n\nNot all women find it easy to follow this advice. Someone who is sick every morning may manage only small dry snacks. A vegan needs a source of vitamin B12, iodine and iron, and a pregnant teenager is still growing herself. Families with a low income may qualify for help with the cost of milk, fruit and vegetables.\n\nIn conclusion, pregnancy requires better food and not much more food. Folic acid and vitamin D have the highest priority, because diet alone often does not provide enough of them at the right time. Beyond that, a varied diet that is prepared safely can meet the needs of most women."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Assess the main nutritional challenges facing people over the age of 75.",
+     "marks": 10,
+     "answerLines": 21
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 10,
+     "guidance": [
+      "Energy: less muscle, lower basal metabolic rate, less activity; but needs for micronutrients the same: nutrient density.",
+      "Protein: sarcopenia. Calcium and vitamin D: less skin synthesis, osteoporosis. B12: absorption falls. Iron, fibre, fluid: constipation, thirst.",
+      "Reasons for poor intake: teeth, swallowing, taste, medicines, loneliness, bereavement, disability, dementia, income, shops.",
+      "Undernutrition often missed; some obese.",
+      "Solutions: small frequent meals, fortified food, lunch clubs, meals at home, supplements 10 micrograms vitamin D; dentist.",
+      "Not a uniform group. Judgement on greatest challenge.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "9–10",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 3",
+       "marks": "6–8",
+       "descriptor": "Good knowledge with more than one side developed and applied, leading to a judgement that has some support."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–5",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) People over 75 usually need less energy than before, because they have less muscle and move less. Their need for most vitamins and minerals does not fall, however. They therefore have to get the same nutrients from a smaller amount of food, and there is little room for foods that contain only sugar and fat.\n\nSeveral nutrients are critical. Without enough protein and exercise, muscle is lost more quickly, and the person becomes weak and may fall. The skin makes less vitamin D with age, and many older people are seldom outdoors. This reduces the absorption of calcium and contributes to osteoporosis, so a supplement of vitamin D is sensible. Vitamin B12 is often absorbed less well because the stomach produces less acid. Many older people also drink too little, as they feel less thirst or are afraid of having to get up at night.\n\nThe greater challenge may be not what they need but how they obtain it. Poor teeth make meat and apples difficult to eat. Medicines can change the sense of taste. After the death of a partner somebody may no longer see any point in cooking, and arthritis makes it hard to peel potatoes or carry shopping. A low pension and high heating costs also reduce choice. Undernutrition is easily missed, since many people think that weight loss is a normal part of old age.\n\nThere are useful solutions. Small meals can be enriched with milk powder or cheese, and tinned fish, eggs and frozen vegetables are cheap and easy to prepare. Lunch clubs provide food and company at the same time.\n\nThis age group varies a lot, and an active person of 76 may eat better than someone of 30. On the whole I consider loneliness and loss of independence to be the greatest challenges, because advice about protein or vitamin D is of no use to a person who does not feel like eating."
+  }
+ ]
+}

@@ -1,0 +1,307 @@
+{
+ "subject": "ccea-nutrition-and-food-science",
+ "unit": "A2 1",
+ "kind": "mock",
+ "marks": 85,
+ "minutes": 150,
+ "plan": {
+  "title": "Food security, sustainability and safety: practice paper",
+  "instructions": [
+   "Answer all three questions.",
+   "Quality of written communication is assessed in all answers.",
+   "Food security and food safety are separate options in the exam. This paper has questions on both, so that you can practise the one you have studied."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 10,
+      "topic": "Food waste",
+      "commandWord": "Explain",
+      "focus": "Explain why food is wasted at different stages of the food chain."
+     },
+     {
+      "label": "(b)",
+      "marks": 15,
+      "topic": "Consumer behaviour",
+      "commandWord": "Discuss",
+      "focus": "Discuss the barriers that prevent consumers from choosing sustainable food and how they could be overcome."
+     },
+     {
+      "label": "(c)",
+      "marks": 20,
+      "topic": "Food security",
+      "commandWord": "Evaluate",
+      "focus": "Evaluate the view that climate change is the greatest threat to global food security."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 20,
+      "topic": "Safety through the food chain",
+      "commandWord": "Discuss",
+      "focus": "Discuss the roles of farmers, manufacturers, retailers, regulators and consumers in keeping food safe from farm to fork."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 20,
+      "topic": "Additives and allergens",
+      "commandWord": "Assess",
+      "focus": "Assess the benefits and risks of using additives in food."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why food is wasted at different stages of the food chain.",
+     "marks": 10,
+     "answerLines": 21
+    },
+    {
+     "label": "(b)",
+     "text": "Discuss the barriers that prevent consumers from choosing sustainable food and how they could be overcome.",
+     "marks": 15,
+     "answerLines": 31
+    },
+    {
+     "label": "(c)",
+     "text": "Evaluate the view that climate change is the greatest threat to global food security.",
+     "marks": 20,
+     "answerLines": 42
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 10,
+     "guidance": [
+      "Farm: weather, pests, overproduction, price too low to harvest, shape standards, labour shortage.",
+      "Storage, transport: lack of refrigeration, damage; larger share in low-income countries.",
+      "Manufacture: trimming, faults, changes of line, cancelled orders, labelling errors.",
+      "Retail: overstocking, dates, promotions, displays.",
+      "Hospitality: portions, buffets, uncertain demand.",
+      "Home: largest share in UK; poor planning, confusion of use-by and best-before, too much cooked, storage, offers.",
+      "Links between stages: supermarket specifications cause waste on farms.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "9–10",
+       "descriptor": "Accurate and detailed knowledge that is applied fully to the question or scenario. Points are developed and organised clearly, with correct specialist terms."
+      },
+      {
+       "level": "Level 3",
+       "marks": "6–8",
+       "descriptor": "Good knowledge that is applied to the question or scenario. Points are explained well, although some could go further. Specialist terms are mostly correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–5",
+       "descriptor": "Adequate knowledge with some development. Application to the question or scenario is uneven."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic knowledge, listed or general, with little development or application."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 15,
+     "guidance": [
+      "Barriers: price, income; knowledge, confusing labels; availability; time, convenience; habit, taste, family; scepticism, greenwashing; feeling that one person makes no difference; conflicting aims: local or fair trade, organic yield, plastic wrapping reduces waste; attitude-behaviour gap.",
+      "Strategies: prices, taxes or subsidies, promotions; clear single label; choice editing by retailers; menus with plant-based default; education, cookery; public procurement in schools and hospitals; apps for surplus food; community gardens; social norms.",
+      "Evaluate: information alone weak; taxes hit the poor; labels depend on trust; nudges effective but acceptance; business interests.",
+      "Groups differ. Judgement.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "12–15",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 3",
+       "marks": "8–11",
+       "descriptor": "Good knowledge with more than one side developed and applied, leading to a judgement that has some support."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–7",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 20,
+     "guidance": [
+      "Definition: availability, access, utilisation, stability.",
+      "Climate: drought, floods, heat, shifting pests, sea level, fisheries, lower yields and nutrient content; most effect in low-income countries; some regions gain.",
+      "Other threats: population growth and diets with more meat; conflict (blocked ports, displaced farmers); poverty and prices; land: urban growth, biofuels, soil erosion; water; loss of pollinators and genetic diversity; dependence on few exporters, trade and energy prices; waste about a third; pandemic; disease of animals and plants.",
+      "Interaction: climate as multiplier; conflict over water.",
+      "Enough food produced at present, so distribution and income central.",
+      "UK and Northern Ireland perspective: imports, feed, labour.",
+      "Responses: drought-resistant crops, irrigation, less waste, diet, aid, storage, trade agreements.",
+      "Judgement with time scale.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "16–20",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 3",
+       "marks": "11–15",
+       "descriptor": "Good knowledge with more than one side developed and applied, leading to a judgement that has some support."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Food is lost at every stage between the field and the plate, but the reasons differ.\n\nOn farms the weather can damage a crop, or pests can destroy it. Waste also has economic causes. If the price is very low or no workers can be found, it may cost more to harvest lettuces than they are worth, and they are ploughed back into the soil. Farmers often plant more than they expect to sell so that they can be sure of fulfilling a contract. Supermarkets have standards for size and shape, and a crooked carrot may be rejected although nothing is wrong with it.\n\nStorage and transport are a particular problem in poorer and hotter countries. Without refrigeration and good roads, milk, fish and fruit spoil before they reach the market. In countries such as the United Kingdom the cold chain is reliable, and losses at this stage are smaller.\n\nIn factories some waste cannot be avoided, for example peel and bones. Other waste comes from faults in production, wrong labels or orders that are cancelled at short notice. Fresh sandwiches cannot be kept for another customer.\n\nShops want their shelves to look full until the evening, because customers expect a choice. Some of the bread and fresh food then reaches its date without being sold. Restaurants cannot know how many guests will come, and large portions are often left on the plate.\n\nIn the United Kingdom the largest amount is wasted at home. People buy without a list, are tempted by offers and cook too much rice or pasta. Many confuse the best-before date, which is about quality, with the use-by date, which is about safety, and throw away food that could still be eaten.\n\nThe stages are linked. The rules of a shop cause waste on a farm, and special offers move waste from the shop to the customer's kitchen. This explains why the problem cannot be solved at one point only.\n(b) Many consumers say that they care about the environment, but their shopping baskets often look different. This gap between attitude and behaviour has several reasons.\n\nPrice is the most obvious one. Organic chicken may cost more than twice as much as standard chicken. For a family that has to count every pound, this is simply not a real choice. Lack of time works in a similar way. Someone who gets home at seven will choose a ready meal and will not start to soak beans.\n\nKnowledge is another barrier. Shoppers see logos for organic, fair trade, farm assured and sustainably caught food, and few people know exactly what each one guarantees. Some no longer believe any claim, because companies have described ordinary products as “green”. The facts themselves can be confusing. Tomatoes grown in a heated greenhouse nearby may cause more emissions than tomatoes that come by lorry from Spain. A cucumber in plastic looks wasteful, but the film keeps it fresh for longer.\n\nHabit and culture are perhaps the strongest influences of all. People buy what they know, and what their children will eat. In many homes a dinner without meat is not seen as a proper dinner. Finally, many feel that their own choice makes no difference when millions of others carry on as before.\n\nDifferent barriers need different measures. Education can improve knowledge. Cookery lessons that show how to make cheap, tasty meals from pulses and seasonal vegetables deal with skills and cost at the same time. But information alone rarely changes behaviour, because it does not make the food cheaper or quicker to prepare.\n\nOne clear label for the whole environmental effect, with colours like those used for fat and salt, would make comparison easier. It would have to be controlled by an independent body, otherwise people would not trust it.\n\nShops have great influence. They can put seasonal vegetables on offer, place plant-based products beside the meat and stop selling endangered fish altogether. This last method, called choice editing, is very effective, because the customer does not have to think about it. Canteens can make a vegetarian dish the first item on the menu. Such small changes work without forbidding anything, though some customers feel manipulated.\n\nGovernments can use money and rules. A tax on foods with high emissions would affect behaviour, but it would hit poor households hardest unless the income was used to make fruit and vegetables cheaper. Buying local and sustainable food for schools and hospitals creates a secure market for farmers and introduces children to new dishes.\n\nThe barriers are not the same for everyone. For wealthier people habit and doubt are more important, and for poorer people it is price. I believe that measures which change prices and the choice on offer will achieve more than campaigns that appeal to people's conscience. Education is still necessary, however, because without it people will not understand or accept such measures.\n(c) Food security exists when all people at all times can get enough safe and nutritious food. It therefore depends not only on how much is grown but also on whether people can reach and afford it and whether the supply is stable.\n\nClimate change threatens all of these. Drought and heat reduce harvests of wheat and maize, and floods wash away soil and roads. Pests spread to areas that used to be too cold for them. Rising seas bring salt into the fertile land of river deltas, where millions of people grow rice, and warmer oceans change the places where fish can be caught. The effects are worst in regions such as the Sahel, where many families live from their own fields and have no savings if a harvest fails. Extreme weather in several exporting countries in the same year could push up prices everywhere. Some northern areas may have a longer growing season, but this will hardly make up for the losses further south.\n\nThere are other serious threats, however. The first is conflict. In many of the countries with the most severe hunger there is war. Farmers have to leave their land, markets are destroyed and aid is blocked. The war in Ukraine showed that fighting in one region can affect the price of bread on other continents, because many countries depended on grain from the Black Sea. In such cases hunger can appear within weeks, whereas the climate changes over decades.\n\nThe second is poverty. The world already produces enough energy to feed everyone, yet hundreds of millions of people are undernourished. They go hungry because they cannot pay for food and not because it does not exist. Even in rich countries families use food banks. If climate change were stopped tomorrow, these people would still be hungry.\n\nThirdly, demand is rising. The world's population is still growing, and as incomes increase many people eat more meat. Since animals need several kilograms of feed for each kilogram of meat, more land and water are used. At the same time cities spread over good soil, some land is used for biofuels, and intensive farming exhausts the ground. About a third of all food is lost or wasted. This is a problem which people have created themselves and could reduce without any new technology.\n\nFinally, the system depends on a few crops, a few exporting countries and long supply chains. A disease or a closed port can cause great damage. Northern Ireland, for instance, imports much of its fruit and vegetables and also feed for its animals, although it produces far more beef and milk than it needs.\n\nThese threats cannot be neatly separated. Climate change makes many of the others worse. When wells dry up, groups may fight over water, and when harvests fail, poor farmers become even poorer. Conflict and poverty in turn make it impossible to pay for irrigation or for crops that can resist drought. One could therefore call climate change a multiplier of threats.\n\nWhether it is the greatest threat depends on the time that we consider. For people who are hungry today, war and poverty are more important, and better distribution, fair incomes and peace would help them most. Over the next fifty years climate change is likely to become the greatest threat, because it affects the basis of all production and cannot be reversed quickly. The view is therefore justified for the future but not completely for the present. It would also be dangerous if governments used the climate as an excuse for ignoring poverty and waste, which they could tackle now."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Discuss the roles of farmers, manufacturers, retailers, regulators and consumers in keeping food safe from farm to fork.",
+     "marks": 20,
+     "answerLines": 42
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 20,
+     "guidance": [
+      "Farmers: animal health, vaccination, medicines withdrawal periods, clean water, pesticides limits, records, quality assurance.",
+      "Manufacturers: HACCP seven principles, prerequisite hygiene, metal detection, temperature, testing, allergens, traceability one step back and forward, recall.",
+      "Retailers and caterers: cold chain, date marks, separation, training, ratings.",
+      "Regulators: FSA, district councils, DAERA, laboratories, law, inspection, alerts.",
+      "Consumers: storage, cooking, four Cs, dates; reporting.",
+      "Hazards: microbiological, chemical, physical, allergens.",
+      "Interdependence; weakest link; examples; fraud (horse meat 2013).",
+      "Evaluate: imports, long chains, resources of councils, small firms; consumer ignorance.",
+      "Judgement on responsibility.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "16–20",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 3",
+       "marks": "11–15",
+       "descriptor": "Good knowledge with more than one side developed and applied, leading to a judgement that has some support."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Food can be contaminated at any point between the farm and the kitchen. Safety therefore depends on many people, and a mistake by one of them can undo the work of all the others.\n\nIt begins on the farm. Farmers have to keep their animals healthy and clean, because dirty hides can carry E. coli into the abattoir. The vaccination of hens has greatly reduced salmonella in British eggs. After an animal has been given antibiotics, the farmer has to wait for a fixed period before its milk or meat may be sold. Growers must use pesticides only in the permitted amounts and must not water salad crops with dirty water. This last point matters particularly, since lettuce is not cooked and no later step kills the bacteria. Assurance schemes check farms, and many shops buy only from members.\n\nManufacturers deal with large quantities, so one fault can affect thousands of people. By law they need a system based on the principles of HACCP. They identify hazards, decide which steps are critical, set limits, monitor them, correct faults, check that the system works and keep records. In a factory that makes cooked chicken, the core temperature of the meat is a critical point. Metal detectors deal with physical hazards, and separate production lines protect people with allergies. Traceability is just as important. A company must know from whom it bought each ingredient and to whom it sold each product, so that a dangerous batch can be recalled within hours. HACCP is a strong system because it prevents faults and does not only discover them at the end. It is only as good as the people who use it, however. If a worker fills in the temperature sheet without measuring, the paper looks perfect and the food may still be dangerous.\n\nRetailers and caterers have to keep the cold chain unbroken, separate raw and cooked food and remove products after the use-by date. In restaurants the danger is often greater than in a factory. Dishes change every day, staff change frequently, and everything has to happen quickly. Information about allergens is a matter of life and death for some customers, and labels on food that is packed on the premises must now list all ingredients.\n\nRegulators set and enforce the rules. In Northern Ireland the Food Standards Agency is responsible for policy and publishes alerts, the agriculture department supervises farms, and environmental health officers from the councils inspect businesses. The hygiene rating, which must be displayed at the door, informs customers and puts pressure on owners. But councils cannot be everywhere, and an inspection shows the state of a kitchen on a single day. Regulators also depend on cooperation with other countries, because a ready meal can contain ingredients from ten of them. In 2013 horse meat was found in products that were sold as beef. It showed that long supply chains offer opportunities for fraud, even when every company has its papers in order.\n\nConsumers are the last link. They decide whether chicken is stored below the salad, whether it is cooked through and whether leftovers stand in the kitchen overnight. No inspector controls this. Raw chicken often carries campylobacter, and proper cooking kills it. Many people overestimate their knowledge, and some still wash raw chicken in the sink, which spreads the bacteria. Clear instructions on packets and lessons at school can help, but a consumer cannot see a pesticide or a hidden allergen and has to rely on the others for this.\n\nThe roles are thus different in kind. Consumers can control some microbiological risks but hardly any chemical ones. Farmers and manufacturers have the greatest direct influence, because they can prevent hazards at the source, and by law the main responsibility rests with the business that produces or sells the food. Regulators do not make food safe themselves, but without them careful companies would be at a disadvantage against careless ones.\n\nIn my view manufacturers and caterers carry the greatest responsibility, since a single error there reaches many people. Still, the chain needs every link. The best results have been achieved where all of them acted together, as in the case of salmonella in eggs, where vaccination, checks, stamps on the shell and advice on cooking all played a part."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Assess the benefits and risks of using additives in food.",
+     "marks": 20,
+     "answerLines": 42
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 20,
+     "guidance": [
+      "Types: preservatives, antioxidants, colours, emulsifiers, stabilisers, sweeteners, flavour enhancers; E numbers, natural and artificial.",
+      "Benefits: safety (nitrites, botulism), shelf life, less waste, cheaper food, choice, texture, reduced sugar and fat, appearance, vitamin C as antioxidant.",
+      "Risks: intolerance (sulphites, asthma), certain colours and children's activity, warning label; processed meat, nitrites and bowel cancer; aspartame and phenylketonuria; sweeteners laxative; mislead, make poor food attractive; cocktail effect; ultra-processed diet.",
+      "Regulation: safety assessment, acceptable daily intake with factor 100, permitted lists and levels, review, labelling; Food Standards Agency.",
+      "Consumer concern: natural fallacy, clean label; allergens more dangerous to more people.",
+      "Alternatives: chilling, freezing, canning, packaging.",
+      "Judgement by type.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "16–20",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 3",
+       "marks": "11–15",
+       "descriptor": "Good knowledge with more than one side developed and applied, leading to a judgement that has some support."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Additives are substances that are added to food for a purpose, for example to preserve it or to change its colour or texture. Many people see E numbers as something dangerous. An E number, however, means that an additive has been assessed and approved. Vitamin C is E300, and the colour of beetroot is E162. A fair assessment has to look at the different groups separately.\n\nThe strongest argument in favour of additives is safety. Nitrites in ham prevent the growth of the bacterium that causes botulism, a rare but often fatal form of food poisoning. Preservatives slow down moulds in bread and sauces. Antioxidants stop oils from going rancid. Food can therefore be kept for longer, and less of it is thrown away. This also saves money, which is important for families with a low income.\n\nOther additives make products possible that many people want. Emulsifiers keep oil and water together in mayonnaise and low-fat spreads. Sweeteners allow drinks with almost no energy, and this can help people who want to reduce sugar and protect their teeth. Thickeners are used to make drinks safer for patients who have difficulty in swallowing.\n\nThe benefit of colours and flavour enhancers is weaker. They make food more attractive, but the consumer gains nothing for his or her health. They can even mislead, if a yoghurt looks and tastes of strawberries but hardly contains any. Sweets and snacks with bright colours are aimed mainly at children.\n\nThere are real risks for certain groups. Sulphites in wine and dried fruit can cause an asthma attack in sensitive people. People with phenylketonuria must avoid aspartame, and products that contain it carry a warning. A British study in 2007 suggested that a mixture of certain colours and a preservative could increase hyperactivity in some children. The effect was small and did not occur in all children, but products with these colours now have to carry a warning, and many companies have replaced them.\n\nNitrites are a more difficult case. They protect against a dangerous infection, but in the body they can form compounds that are linked with bowel cancer. Processed meat has been classified as a cause of this cancer. For a person who eats bacon once a month the risk is small, and it increases with the amount. Here the same substance is both a benefit and a risk.\n\nThe system of control reduces these dangers. Before an additive is permitted, scientists examine animal studies and other evidence. They look for the highest dose that has no harmful effect and normally divide it by one hundred to obtain the acceptable daily intake. Only permitted additives may be used, and often only in certain foods and up to a fixed amount. They must be listed on the label, and approvals are reviewed when there are new results. Critics point out that additives are tested mostly one at a time, although we eat many of them together, and that children can exceed the limits more easily because they weigh less. These are reasonable objections, and more research is needed.\n\nA further point is indirect. Foods that contain many additives are often high in fat, sugar and salt and low in fibre. A person who lives mainly on such products has an unhealthy diet, but the additives may not be the main reason for this. If we worry only about E numbers, we may overlook the sugar. In the same way “no artificial additives” on a packet does not make a cake healthy. For the public as a whole, allergens such as peanuts and milk cause more serious reactions than additives do.\n\nThere are alternatives. Freezing, canning and packing under a protective gas can often replace preservatives, and companies have shown that they can do without artificial colours. This proves that not every additive is necessary.\n\nMy conclusion is that additives which make food safer or prevent waste bring more benefit than risk, as long as they are controlled and people eat a varied diet. For nitrites the amount should be as low as possible, and the public should be told honestly about the risk. Colours are much harder to justify, because even a small risk is not balanced by a real advantage for the consumer. We should therefore judge additives by their purpose and by the evidence and not simply by whether they are natural or artificial."
+  }
+ ]
+}

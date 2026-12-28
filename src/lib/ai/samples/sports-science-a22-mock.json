@@ -1,0 +1,733 @@
+{
+ "subject": "ccea-sports-science",
+ "unit": "A2 2",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 120,
+ "plan": {
+  "title": "The application of science to sports performance: practice paper",
+  "instructions": [
+   "Answer all five questions.",
+   "Show your working in calculations.",
+   "Quality of written communication is assessed in Questions 3(d), 4(e), 5(c) and 5(d)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Respiratory system",
+      "commandWord": "Define",
+      "focus": "Define tidal volume and residual volume."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Respiratory system",
+      "commandWord": "Describe",
+      "focus": "Describe two features of the alveoli that help gas exchange."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Respiratory system",
+      "commandWord": "Explain",
+      "focus": "Explain why oxygen passes from the alveoli into the blood."
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Respiratory system",
+      "commandWord": "Name",
+      "focus": "Name two muscles that are used to breathe in during hard exercise."
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Respiratory system",
+      "commandWord": "What",
+      "focus": "What is the minute ventilation of a rower who takes 40 breaths a minute with a tidal volume of 3.0 litres? Show your working."
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Respiratory system",
+      "commandWord": "Identify",
+      "focus": "Identify two ways in which the respiratory system adapts to endurance training."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Cardiovascular system",
+      "commandWord": "Describe",
+      "focus": "Describe the path of blood from the vena cava to the aorta."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Cardiovascular system",
+      "commandWord": "Explain",
+      "focus": "Explain how blood flow is redistributed when a person starts to run."
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Cardiovascular system",
+      "commandWord": "Analyse",
+      "focus": "Maximum cardiac output of a trained and an untrained person."
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Cardiovascular system",
+      "commandWord": "Define",
+      "focus": "Define systolic and diastolic blood pressure."
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Cardiovascular system",
+      "commandWord": "Outline",
+      "focus": "Outline what happens to systolic and diastolic pressure during steady running."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Muscular and skeletal systems",
+      "commandWord": "Compare",
+      "focus": "Compare slow twitch fibres with fast glycolytic fibres."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Muscular and skeletal systems",
+      "commandWord": "Name",
+      "focus": "Name the two protein filaments that slide past each other when a muscle fibre contracts."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Muscular and skeletal systems",
+      "commandWord": "Identify",
+      "focus": "Identify the type of contraction in the quadriceps when a person walks downhill and when a person holds a still squat."
+     },
+     {
+      "label": "(d)",
+      "marks": 8,
+      "topic": "Muscular and skeletal systems",
+      "commandWord": "Analyse",
+      "focus": "Analyse the movement of the leg when a player kicks a ball. Refer to joints, bones, types of movement and the muscles that work."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Energy systems",
+      "commandWord": "Explain",
+      "focus": "Explain how the ATP-PC system provides energy at the start of a 100 m sprint and why it cannot be used for the whole race."
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Energy systems",
+      "commandWord": "Describe",
+      "focus": "Describe how glucose is broken down in the aerobic system."
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Energy systems",
+      "commandWord": "Explain",
+      "focus": "Explain why breathing remains heavy for some time after a hard 400 m race."
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Energy systems",
+      "commandWord": "State",
+      "focus": "State which energy system is the main one in a marathon and which one is the main one in a single high jump."
+     },
+     {
+      "label": "(e)",
+      "marks": 10,
+      "topic": "Energy systems",
+      "commandWord": "Discuss",
+      "focus": "Discuss how the three energy systems work together in a team game of your choice and what this means for training."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Skill acquisition and psychology",
+      "commandWord": "Describe",
+      "focus": "Describe how a learner changes from the cognitive to the autonomous stage of learning."
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Skill acquisition and psychology",
+      "commandWord": "Explain",
+      "focus": "Explain the difference between intrinsic and extrinsic motivation and how extrinsic rewards may affect a young athlete."
+     },
+     {
+      "label": "(c)",
+      "marks": 12,
+      "topic": "Skill acquisition and psychology",
+      "commandWord": "Discuss",
+      "focus": "Discuss how anxiety can affect performance in sport and assess methods of controlling it."
+     },
+     {
+      "label": "(d)",
+      "marks": 16,
+      "topic": "Performance enhancement",
+      "commandWord": "Evaluate",
+      "focus": "Evaluate the view that technology and altitude training give athletes from rich countries an unfair advantage and should be limited."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define tidal volume and residual volume.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Describe two features of the alveoli that help gas exchange.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why oxygen passes from the alveoli into the blood.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Name two muscles that are used to breathe in during hard exercise.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "What is the minute ventilation of a rower who takes 40 breaths a minute with a tidal volume of 3.0 litres? Show your working.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Identify two ways in which the respiratory system adapts to endurance training.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Tidal volume: volume of air breathed in or out in one breath [1]",
+      "Residual volume: air that remains in the lungs after a maximum breath out [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: very large surface area; walls one cell thick; moist lining; surrounded by many capillaries; short diffusion distance [2]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Concentration or partial pressure of oxygen is higher in the alveoli than in the blood [1]",
+      "So oxygen diffuses down the gradient [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: diaphragm; external intercostals; sternocleidomastoid; scalenes; pectoralis minor [2]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "40 × 3.0 [1]",
+      "120 litres per minute [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: stronger respiratory muscles; larger tidal volume in hard exercise; higher maximum minute ventilation; more capillaries around alveoli, better diffusion; lower breathing rate at the same work rate [2]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Tidal volume is the amount of air breathed in or out in one breath. Residual volume is the air that stays in the lungs after breathing out as far as possible.\n(b) The walls of the alveoli are only one cell thick, so gases have a short distance to travel. There are millions of them, and this gives a very large surface area.\n(c) The partial pressure of oxygen is higher in the alveoli than in the blood that arrives from the body. Oxygen therefore diffuses from the alveoli into the capillaries.\n(d) The diaphragm and the external intercostal muscles.\n(e) 40 × 3.0 = 120 litres per minute.\n(f) The breathing muscles become stronger, and maximum minute ventilation increases."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the path of blood from the vena cava to the aorta.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how blood flow is redistributed when a person starts to run.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Analyse the data to show how the maximum cardiac output of the two athletes differs and what causes the difference. Show your working.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Define systolic and diastolic blood pressure.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Outline what happens to systolic and diastolic pressure during steady running.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Vena cava to right atrium and right ventricle [1]",
+      "Pulmonary artery to the lungs, where it takes up oxygen, and back in the pulmonary vein [1]",
+      "Left atrium, left ventricle, aorta [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "More blood goes to working muscles and skin [1]",
+      "Arterioles there widen (vasodilation), pre-capillary sphincters relax [1]",
+      "Arterioles to the gut or kidneys narrow (vasoconstriction), less blood there [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Trained: 190 × 0.16 = 30.4 litres per minute [1]",
+      "Untrained: 190 × 0.11 = 20.9 litres per minute [1]",
+      "Same maximum heart rate, so larger stroke volume of the trained athlete, stronger or larger left ventricle, is the cause [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Systolic: pressure in the arteries when the ventricles contract [1]",
+      "Diastolic: pressure when the ventricles relax [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Systolic pressure rises [1]",
+      "Diastolic pressure stays about the same or falls slightly [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Blood from the vena cava enters the right atrium and then the right ventricle. The pulmonary artery carries it to the lungs, where it takes up oxygen, and it returns in the pulmonary vein. It then passes through the left atrium and the left ventricle into the aorta.\n(b) When a person starts to run, the arterioles in the leg muscles widen, so more blood and oxygen reach them. At the same time the arterioles that supply the gut and the kidneys become narrower. Blood is therefore moved to the place where it is needed most.\n(c) For the trained athlete, 190 × 0.16 = 30.4 litres per minute. For the untrained person, 190 × 0.11 = 20.9 litres per minute. The maximum heart rate is the same, so the difference comes from stroke volume. Training has made the left ventricle larger and stronger, and it pumps more blood with each beat.\n(d) Systolic pressure is the pressure in the arteries when the ventricles contract. Diastolic pressure is the pressure when they relax.\n(e) Systolic pressure rises, while diastolic pressure stays more or less the same.",
+   "tables": [
+    {
+     "caption": "Values for two people of the same age at maximum effort",
+     "columns": [
+      "Measurement",
+      "Trained athlete",
+      "Untrained person"
+     ],
+     "rows": [
+      [
+       "Heart rate (beats per minute)",
+       "190",
+       "190"
+      ],
+      [
+       "Stroke volume (litres per beat)",
+       "0.16",
+       "0.11"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Compare slow twitch fibres with fast glycolytic fibres.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Name the two protein filaments that slide past each other when a muscle fibre contracts.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Identify the type of contraction in the quadriceps when a person walks downhill and when a person holds a still squat.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Analyse the movement of the leg when a player kicks a ball. Refer to joints, bones, types of movement and the muscles that work.",
+     "marks": 8,
+     "answerLines": 17
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Any three comparisons from: slow twitch contract more slowly; produce less force; resist fatigue longer; contain more mitochondria, myoglobin and capillaries; fast glycolytic store more glycogen and phosphocreatine and work without oxygen [3]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Actin [1]",
+      "Myosin [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Downhill: eccentric [1]",
+      "Still squat: isometric [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 8,
+     "guidance": [
+      "Preparation: hip extension (gluteus maximus, hamstrings), knee flexion (hamstrings agonist, quadriceps antagonist).",
+      "Kick: hip flexion (iliopsoas, rectus femoris), knee extension (quadriceps concentric, hamstrings antagonist), ankle plantar flexion (gastrocnemius, soleus) held firm.",
+      "Joints: hip ball and socket, femur and pelvis; knee hinge, femur, tibia, patella; ankle hinge, tibia, fibula, talus.",
+      "Follow-through: hamstrings and gluteus work eccentrically to slow the leg.",
+      "Standing leg: stability, core as fixator. Sequence hip then knee produces speed.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–8",
+       "descriptor": "Accurate and detailed knowledge that is applied fully to the question or scenario. Points are developed and organised clearly, with correct specialist terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Adequate knowledge with some development. Application to the question or scenario is uneven."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic knowledge, listed or general, with little development or application."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Slow twitch fibres contract more slowly and with less force than fast glycolytic fibres, but they can work for much longer. They also have more mitochondria and more capillaries, whereas fast glycolytic fibres rely mainly on energy produced without oxygen.\n(b) Actin and myosin.\n(c) When a person walks downhill the contraction is eccentric. In a still squat it is isometric.\n(d) In the preparation the player swings the leg back. At the hip, a ball and socket joint between the pelvis and the femur, there is extension. The gluteus maximus is the agonist, and the hamstrings help. At the same time the knee, a hinge joint between the femur and the tibia, is flexed. Here the hamstrings contract, while the quadriceps are the antagonist and are stretched.\n\nIn the kick itself the hip is flexed by the iliopsoas and the rectus femoris. As the thigh moves forward and slows down, the knee is extended with great speed. Now the roles at the knee have changed: the quadriceps contract concentrically, and the hamstrings are the antagonist. The ankle is held in plantar flexion by the gastrocnemius and the soleus, so that the foot is firm when it hits the ball.\n\nThe order of these movements is important. The large muscles at the hip start the movement, and the speed is then passed on to the lower leg and the foot.\n\nAfter contact the leg continues upwards. The hamstrings and the gluteus maximus now work eccentrically in order to slow it down. This explains why hamstring injuries are common in players who kick a lot. During the whole action the muscles of the standing leg and the trunk contract to keep the body stable."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain how the ATP-PC system provides energy at the start of a 100 m sprint and why it cannot be used for the whole race.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Describe how glucose is broken down in the aerobic system.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why breathing remains heavy for some time after a hard 400 m race.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "State which energy system is the main one in a marathon and which one is the main one in a single high jump.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Discuss how the three energy systems work together in a team game of your choice and what this means for training.",
+     "marks": 10,
+     "answerLines": 21
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Stored ATP is broken down to ADP and releases energy, lasts two to three seconds [1]",
+      "Phosphocreatine is broken down and its energy rebuilds ATP [1]",
+      "No oxygen needed and very fast, so it suits explosive work [1]",
+      "Phosphocreatine stores are used up after about eight to ten seconds, so the lactic acid system takes over [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Glycolysis: glucose to pyruvate in the cytoplasm, 2 ATP [1]",
+      "Pyruvate changes to acetyl CoA and enters the Krebs cycle in the mitochondria, carbon dioxide released [1]",
+      "Hydrogen is carried to the electron transport chain [1]",
+      "Combines with oxygen to form water, most ATP made here, total up to about 38 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Oxygen debt or excess post-exercise oxygen consumption [1]",
+      "Fast part: ATP and phosphocreatine stores and oxygen in myoglobin are restored within minutes [1]",
+      "Slow part: lactate is removed, oxidised or changed to glucose or glycogen [1]",
+      "Heart rate, breathing and temperature are still raised and need oxygen; cool-down helps [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Marathon: aerobic system [1]",
+      "High jump: ATP-PC system [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 10,
+     "guidance": [
+      "Game named, for example Gaelic football or hockey.",
+      "Intensity and duration decide balance; systems never switched off, overlap or continuum.",
+      "ATP-PC: sprint, jump, shot. Lactic: repeated runs, pressing without rest, burning legs. Aerobic: jogging, whole match, recovery of PC and removal of lactate.",
+      "Position differences: midfielder, goalkeeper.",
+      "Training: intervals 5 to 10 s with full rest; 30 to 90 s hard with incomplete rest; longer runs or small-sided games; specificity; periodisation; GPS data.",
+      "Judgement: aerobic base with high-intensity ability decisive.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "8–10",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–7",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The first energy comes from ATP that is stored in the muscles, but this lasts for only two or three seconds. Phosphocreatine is then broken down, and its energy is used to rebuild ATP. This happens very quickly and without oxygen, so it is ideal for an explosive start. The stores of phosphocreatine are almost empty after eight to ten seconds, and towards the end of the race the lactic acid system has to supply more of the energy.\n(b) In glycolysis glucose is broken down into pyruvate in the cytoplasm, which gives a small amount of ATP. With oxygen present, pyruvate is converted to acetyl CoA and enters the Krebs cycle in the mitochondria, where carbon dioxide is released. The hydrogen that is removed passes to the electron transport chain. There it finally combines with oxygen to form water, and most of the ATP is produced.\n(c) During the race the muscles produced a large part of the energy without oxygen, and the body has to make up for this afterwards. In the first minutes the extra oxygen is used to restore phosphocreatine and the oxygen in myoglobin. More slowly, lactate is removed and turned into carbon dioxide and water or into glucose. The heart and the breathing muscles are also still working hard, and body temperature is high, and this uses oxygen as well.\n(d) The aerobic system is the main one in a marathon, and the ATP-PC system is the main one in a high jump.\n(e) In Gaelic football all three systems are used in every match. They do not work one after the other like gears. All of them supply some energy all the time, but their shares change with the intensity and length of each effort.\n\nWhen a player jumps for a high ball or sprints five metres to win possession, the ATP-PC system provides most of the energy. It is very fast but is exhausted within about ten seconds. If the player then runs the length of the pitch to support an attack and has to run straight back again, the lactic acid system becomes more important. Lactate and hydrogen ions build up, the legs feel heavy, and passes become less accurate.\n\nA match lasts for an hour or more, and most of this time is spent walking, jogging and running steadily. This energy comes from the aerobic system. It has a second task that is often forgotten. In the quieter periods it rebuilds phosphocreatine and removes lactate, so a player with good aerobic fitness is ready sooner for the next sprint. The decisive moments of a match are nearly always anaerobic, but the ability to repeat them depends on the aerobic system.\n\nThe balance differs from position to position. A midfielder covers a greater distance than any other player, while a goalkeeper depends almost completely on short, explosive actions.\n\nTraining should reflect this. For the ATP-PC system, players can do sprints of five to eight seconds with about a minute of rest, so that the stores are filled again. Efforts of 30 to 60 seconds with short breaks train the body to tolerate lactate. These sessions are very hard and should not take place on the day before a match. Aerobic fitness can be developed in pre-season with longer intervals. During the season small-sided games are more useful, because they combine running with decisions and skills. Distance and speed can be measured with GPS vests, and the coach can compare the training with the demands of a match.\n\nOverall I think that a good aerobic base comes first, since it supports everything else. But a team that only runs long distances will be too slow. The best programme therefore combines all three systems and is adapted to the position of each player."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how a learner changes from the cognitive to the autonomous stage of learning.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Explain the difference between intrinsic and extrinsic motivation and how extrinsic rewards may affect a young athlete.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Discuss how anxiety can affect performance in sport and assess methods of controlling it.",
+     "marks": 12,
+     "answerLines": 25
+    },
+    {
+     "label": "(d)",
+     "text": "Evaluate the view that technology and altitude training give athletes from rich countries an unfair advantage and should be limited.",
+     "marks": 16,
+     "answerLines": 33
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Cognitive: many errors, needs demonstrations and simple instructions, thinks about each movement [1]",
+      "Associative: errors become fewer, movement smoother, practice and feedback, begins to feel own mistakes [1]",
+      "Autonomous: movement is almost automatic, consistent [1]",
+      "Attention is free for tactics, can correct own errors [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Intrinsic: from within, for example enjoyment or pride [1]",
+      "Extrinsic: from outside, for example medals, money, praise [1]",
+      "Positive effect, for example attracts beginners or gives a goal [1]",
+      "Negative effect, for example enjoyment falls and the athlete stops when rewards stop [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 12,
+     "guidance": [
+      "State and trait anxiety; cognitive (worry) and somatic (heart rate, tense muscles).",
+      "Theories: drive, inverted U, catastrophe, zone of optimal functioning.",
+      "Effects: narrowed attention, poor decisions, muscle tension, choking; some anxiety helpful; interpretation; skill level, type of skill.",
+      "Methods: breathing, progressive muscle relaxation, imagery, self-talk, routines, goal setting, music, exposure to pressure in training, coach's behaviour.",
+      "Assessment: somatic versus cognitive match; must be practised; not in the middle of fast play; individuals; evidence; severe anxiety needs professional.",
+      "Judgement.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 16,
+     "guidance": [
+      "Technology: video analysis, GPS, wearables, shoes with carbon plates, swimsuits banned 2010, aerodynamic bikes, wind tunnels, recovery tools, prosthetics.",
+      "Altitude: lower partial pressure of oxygen, EPO, more red cells and haemoglobin; live high, train low; altitude tents; benefits last a few weeks; individual response, illness, lower training intensity; natural for athletes from Kenya or Ethiopia.",
+      "Fairness: cost, access; medal tables; but talent, tradition, facilities, coaching, population also unequal; East African success in distance running.",
+      "Difference from doping: not dangerous if used well, legal, similar effect of altitude to EPO; spirit of sport.",
+      "Limits: equipment rules can be checked, must be on sale to all; tents and camps hardly controllable; progress, safety benefits.",
+      "Alternatives: funding, scholarships, sharing, standard equipment as in some sailing classes or cycling's hour record.",
+      "Judgement.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "12–16",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–11",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) In the cognitive stage the learner makes many mistakes and has to think about each part of the movement. Demonstrations are helpful here. In the associative stage practice makes the movement smoother, and the learner begins to feel what went wrong. In the autonomous stage the skill is almost automatic and very consistent. The performer can now think about tactics and can correct his or her own mistakes.\n(b) Intrinsic motivation comes from inside, for example from the pleasure of swimming well. Extrinsic motivation comes from outside in the form of medals, money or praise. A badge can encourage a child to join a club and to practise. If rewards become the only reason for training, however, the enjoyment may disappear, and the child may give up when there is nothing more to win.\n(c) Psychologists distinguish between trait anxiety, which is a part of somebody's personality, and state anxiety, which occurs in a particular situation, for example before a final. State anxiety has two sides. The cognitive side consists of worry and negative thoughts. The somatic side is physical and includes a fast heartbeat, sweating and tense muscles.\n\nBoth can harm performance. A golfer with tense muscles loses the smooth movement that is needed for a putt. A worried goalkeeper thinks about the last mistake and reacts too late to the next shot. Attention becomes narrow, so that a midfielder no longer sees a team-mate who is free on the other side. Experts sometimes begin to control every detail of a movement that is normally automatic, and this can make them fail in a skill they have mastered for years.\n\nAnxiety is not always bad, however. According to the inverted U theory performance improves with arousal up to a certain point and then becomes worse. Catastrophe theory adds that when a performer is also very worried, the fall can be sudden and complete. The best level differs between people and tasks. A rugby forward may need more arousal than an archer, and one athlete understands a fast heartbeat as a sign of fear while another understands it as a sign of being ready.\n\nThere are many methods of control, and they should fit the type of anxiety. For somatic anxiety slow breathing and progressive muscle relaxation are suitable. Breathing is quick, can be used on the pitch and costs nothing. Muscle relaxation is more thorough, but it takes ten minutes or more, and an athlete who is too relaxed may start slowly. It is therefore better on the evening before.\n\nFor cognitive anxiety, imagery and positive self-talk are more useful. A penalty taker who has imagined the successful shot many times feels more confident. Self-talk replaces “I mustn't miss” with a simple instruction such as “low and left”. Both work only if they have been practised for weeks. Someone who tries them for the first time in a final may only be distracted.\n\nA fixed routine before a serve or a kick helps with both kinds, because it directs attention to something that the performer can control. Coaches can also create pressure in training, for example by letting the whole team watch a penalty. This prepares players for reality, but with a very nervous child it could make things worse.\n\nIn my view routines together with breathing are the most practical choice for most performers, because they are simple and can be used in the middle of competition. Imagery adds to them in the long term. No method works for everyone, so athletes should try out several during training. If anxiety is so strong that it spoils daily life, help from a trained professional is needed and not a tip from a coach.\n(d) Sport is supposed to show who is the best athlete and not who has the most money. Modern technology and special training camps seem to put this idea in danger, but a closer look shows that the different cases need different answers.\n\nTechnology can clearly influence results. Shoes with a carbon plate and very light foam reduce the energy that a runner needs, and since they appeared, road records have fallen quickly. In 2008 and 2009 swimmers in full-body suits of polyurethane broke so many world records that the suits were banned from 2010. Cyclists test their position in a wind tunnel, and teams employ analysts who evaluate every movement on video. All this is expensive. A federation in a poor country may not even have a proper track. In sports such as track cycling, rowing or bobsleigh it is hardly surprising that wealthy nations win most of the medals.\n\nAltitude training works in a different way. At about 2,000 to 2,500 metres the partial pressure of oxygen is lower, and the body responds by producing more of the hormone erythropoietin. The number of red blood cells rises, and more oxygen can be carried. As athletes cannot train so hard at this height, many follow the principle “live high, train low”. After they return to sea level the effect lasts for a few weeks. Those who have no mountains can sleep in a tent with less oxygen, but camps and tents cost money.\n\nIt is too simple, however, to say that only rich countries gain. Many of the best distance runners in the world come from the highlands of Kenya and Ethiopia. They have lived at altitude since childhood, and athletes from Europe now travel there to train. The effect also varies. Some athletes hardly respond, others become ill or lose fitness because they train less intensively. A camp is no guarantee of a medal.\n\nOne must also ask what is meant by unfair. Athletes are never completely equal. Some are taller, some have better coaches, and some had parents who could drive them to the pool at five in the morning. If we wanted to remove every advantage that has to do with money, we would have to forbid good food and physiotherapy too. Moreover, technology has benefits. Heart rate monitors and better helmets make sport safer, and running blades have allowed people with an amputation to compete.\n\nA comparison with doping is useful. An altitude camp and an injection of EPO both raise the number of red blood cells. The difference is that the first is a natural response which has limits, while the injection can make the blood dangerously thick and is done in secret. Altitude training is therefore not a kind of cheating.\n\nLimits make sense where equipment does part of the athlete's work and where a rule can be checked. World Athletics, for instance, limits the thickness of the sole of a shoe and requires that shoes are available to buy. This is reasonable, because officials can measure a shoe. A ban on altitude tents would be almost impossible to control, since nobody can inspect every bedroom, and a rule that cannot be enforced punishes only the honest.\n\nIt would be better to reduce inequality directly. International federations could pay for scholarships, tracks and coaches in poorer countries, and in some events all competitors could use the same equipment, as already happens in certain sailing classes.\n\nI agree with the view only in part. Expensive technology does give wealthy nations an advantage in some sports, and equipment should be limited when it changes the nature of the competition. Altitude training should not be restricted, because it is safe when well supervised, cannot be controlled and does not benefit rich countries alone. Money for athletes with fewer opportunities would make sport fairer than a long list of bans."
+  }
+ ]
+}
