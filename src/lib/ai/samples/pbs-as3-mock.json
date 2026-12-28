@@ -1,0 +1,890 @@
+{
+ "subject": "ccea-professional-business-services",
+ "unit": "AS 3",
+ "kind": "mock",
+ "marks": 80,
+ "minutes": 90,
+ "plan": {
+  "title": "Financial decision making: practice paper",
+  "instructions": [
+   "Answer all three questions.",
+   "Read Source A before Questions 1 and 2 and Source B before Question 3.",
+   "Show your working in calculations."
+  ],
+  "caseStudies": [
+   {
+    "title": "Source A: Ferla Cycles",
+    "body": [
+     "Ferla Cycles sells and repairs bicycles in Strabane. Bronagh Devine opened the shop nine years ago with her redundancy money. She employs two mechanics and a part-time sales assistant. Summers are busy. In January, as she puts it, “you could hear a spoke drop”.",
+     "Three schools and the council buy bicycles from her on credit and usually pay after sixty days. Her main supplier wants its money after thirty. Bronagh has always checked the bank balance on her phone and hoped for the best. Last spring sales were lower than she had expected because it rained for most of May and a chain store in the retail park cut its prices. One mechanic was off sick, and the other worked overtime.",
+     "In November she asked Keel and Hart, a consultancy in Derry, for help. Samir Keel spent two days in the shop. He drew up the forecast in Table 1, compared last spring's budget with what had really happened, and told her that the business was sound but that she might not be able to pay the wages in February.",
+     "Bronagh has two offers. The bank would give her an overdraft of up to £5,000. It would cost a fee of £100 a year and 1% a month on the amount used, and the bank could ask for the money back at any time. Her brother Declan would put in £8,000 in return for a fifth of the business. He has told her that he has “loads of ideas” for the shop."
+    ],
+    "tables": [
+     {
+      "caption": "Table 1: Cash flow forecast for Ferla Cycles, January to March (£)",
+      "columns": [
+       "Item",
+       "January",
+       "February",
+       "March"
+      ],
+      "rows": [
+       [
+        "Opening balance",
+        "6,000",
+        "1,500",
+        "−2,500"
+       ],
+       [
+        "Cash sales",
+        "9,000",
+        "10,000",
+        "18,000"
+       ],
+       [
+        "Receipts from credit customers",
+        "3,500",
+        "2,000",
+        "4,000"
+       ],
+       [
+        "Total inflow",
+        "12,500",
+        "12,000",
+        "22,000"
+       ],
+       [
+        "Payments to suppliers",
+        "8,000",
+        "7,000",
+        "9,000"
+       ],
+       [
+        "Wages",
+        "6,000",
+        "6,000",
+        "6,500"
+       ],
+       [
+        "Rent and other costs",
+        "3,000",
+        "3,000",
+        "3,000"
+       ],
+       [
+        "Total outflow",
+        "17,000",
+        "16,000",
+        "18,500"
+       ],
+       [
+        "Net cash flow",
+        "−4,500",
+        "−4,000",
+        "3,500"
+       ],
+       [
+        "Closing balance",
+        "1,500",
+        "−2,500",
+        "1,000"
+       ]
+      ]
+     },
+     {
+      "caption": "Table 2: Budget and actual results of Ferla Cycles, last April to June (£)",
+      "columns": [
+       "Item",
+       "Budget",
+       "Actual"
+      ],
+      "rows": [
+       [
+        "Sales revenue",
+        "64,000",
+        "58,000"
+       ],
+       [
+        "Purchases",
+        "30,000",
+        "29,000"
+       ],
+       [
+        "Wages",
+        "18,000",
+        "19,200"
+       ],
+       [
+        "Rent and other costs",
+        "9,000",
+        "9,300"
+       ],
+       [
+        "Profit",
+        "7,000",
+        "500"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Source B: Tullyard Tents",
+    "body": [
+     "Tullyard Tents makes tents and awnings in a factory outside Dungannon. It is a private limited company owned by four members of the Quinn family. Keel and Hart have worked for the company since 2019, and Ruth Hart now visits it every three months.",
+     "In 2025 the company won a contract to supply a large chain of camping shops. To win it, the managing director, Fergal Quinn, agreed to lower prices. The price of cotton canvas then went up by about a tenth. A new cutting machine was bought with a long-term loan. The chain takes ninety days to pay and wants the company to keep a large number of tents in stock so that shops can be supplied within a week.",
+     "“We've never sold so much,” Fergal told Ruth in January. “So why is there no money in the bank?” He would like to borrow another £100,000 in order to build a second store. His sister Maeve, who does the accounts, believes that the company should first find out whether the contract is worth having."
+    ],
+    "tables": [
+     {
+      "caption": "Table 3: Extracts from the income statements of Tullyard Tents (£000)",
+      "columns": [
+       "Item",
+       "2024",
+       "2025"
+      ],
+      "rows": [
+       [
+        "Revenue",
+        "800",
+        "900"
+       ],
+       [
+        "Cost of sales",
+        "480",
+        "585"
+       ],
+       [
+        "Gross profit",
+        "320",
+        "315"
+       ],
+       [
+        "Expenses",
+        "240",
+        "252"
+       ],
+       [
+        "Operating profit",
+        "80",
+        "63"
+       ]
+      ]
+     },
+     {
+      "caption": "Table 4: Extracts from the statements of financial position of Tullyard Tents at 31 December (£000)",
+      "columns": [
+       "Item",
+       "2024",
+       "2025"
+      ],
+      "rows": [
+       [
+        "Inventories",
+        "60",
+        "110"
+       ],
+       [
+        "Trade receivables",
+        "70",
+        "85"
+       ],
+       [
+        "Cash",
+        "30",
+        "5"
+       ],
+       [
+        "Total current assets",
+        "160",
+        "200"
+       ],
+       [
+        "Current liabilities",
+        "80",
+        "125"
+       ],
+       [
+        "Non-current liabilities",
+        "100",
+        "150"
+       ],
+       [
+        "Total equity",
+        "300",
+        "350"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Cash flow",
+      "commandWord": "Define",
+      "focus": "Define the term cash flow forecast."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Cash flow",
+      "commandWord": "Explain",
+      "focus": "Explain what the closing balance for February in Table 1 shows."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Cash flow",
+      "commandWord": "Calculate",
+      "focus": "Calculate the closing balance for April if the total inflow is £24,000 and the total outflow is £19,500."
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Sources of finance",
+      "commandWord": "Outline",
+      "focus": "Outline one internal source of finance that Bronagh could use."
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Cash flow",
+      "commandWord": "Explain",
+      "focus": "Explain why a business such as Ferla Cycles can make a profit and still run out of cash."
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Cash flow",
+      "commandWord": "Calculate",
+      "focus": "Calculate the new closing balances for February and March if the supplier lets Bronagh pay half of the February amount in March."
+     },
+     {
+      "label": "(g)",
+      "marks": 12,
+      "topic": "Sources of finance",
+      "commandWord": "Evaluate",
+      "focus": "Evaluate the two offers of finance that Bronagh has received and recommend what she should do."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Investment appraisal",
+      "commandWord": "Calculate",
+      "focus": "Calculate the payback period of the workshop. Give your answer in years and months."
+     },
+     {
+      "label": "(b)",
+      "marks": 12,
+      "topic": "Investment appraisal",
+      "commandWord": "Assess",
+      "focus": "Assess whether Bronagh should invest in the workshop. Use the net present value and other relevant evidence."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Budgeting",
+      "commandWord": "Define",
+      "focus": "Define the term adverse variance."
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Budgeting",
+      "commandWord": "Calculate",
+      "focus": "Calculate the variance for wages in Table 2 and state whether it is favourable or adverse."
+     },
+     {
+      "label": "(e)",
+      "marks": 9,
+      "topic": "Budgeting",
+      "commandWord": "Analyse",
+      "focus": "Analyse the results in Table 2 and the possible reasons for the difference between the budgeted and the actual profit."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": 1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Ratio analysis",
+      "commandWord": "Calculate",
+      "focus": "Calculate the gross profit margin for 2025. Gross profit margin = gross profit ÷ revenue × 100."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Ratio analysis",
+      "commandWord": "Calculate",
+      "focus": "Calculate the operating profit margin for 2025. Operating profit margin = operating profit ÷ revenue × 100."
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Financial statements",
+      "commandWord": "Explain",
+      "focus": "Explain one reason why the gross profit of Tullyard Tents fell in 2025 although its revenue rose."
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Ratio analysis",
+      "commandWord": "Calculate",
+      "focus": "Calculate the current ratio at 31 December 2025. Current ratio = current assets ÷ current liabilities."
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Ratio analysis",
+      "commandWord": "Calculate",
+      "focus": "Calculate the acid test ratio at 31 December 2025. Acid test ratio = (current assets − inventories) ÷ current liabilities."
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Ratio analysis",
+      "commandWord": "Calculate",
+      "focus": "Calculate the gearing ratio for 2025 and state what has happened to it since 2024, when it was 25%. Gearing = non-current liabilities ÷ (total equity + non-current liabilities) × 100."
+     },
+     {
+      "label": "(g)",
+      "marks": 12,
+      "topic": "Financial decision making",
+      "commandWord": "Evaluate",
+      "focus": "Evaluate Fergal's plan to borrow another £100,000 for a second store. Use the financial information about Tullyard Tents."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define the term cash flow forecast.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain what the closing balance for February in Table 1 shows.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the closing balance for April if the total inflow is £24,000 and the total outflow is £19,500.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Outline one internal source of finance that Bronagh could use.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Explain why a business such as Ferla Cycles can make a profit and still run out of cash.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Calculate the new closing balances for February and March if the supplier lets Bronagh pay half of the February amount in March.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "Evaluate the two offers of finance that Bronagh has received and recommend what she should do.",
+     "marks": 12,
+     "answerLines": 25
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "A prediction or estimate of the money coming into and going out of a business [1]",
+      "Over a future period, for example month by month [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Ferla is expected to be £2,500 short, a negative balance [1]",
+      "So it will not be able to pay all its bills without finance, for example wages [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "24,000 − 19,500 = 4,500 [1]",
+      "1,000 + 4,500 = £5,500 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1000+24000-19500",
+       "right": "5500",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Source, for example her own savings, retained profit, selling old stock or an asset [1]",
+      "Development, for example no interest or outside control, or a sale of old bicycles brings cash quickly in the quiet season [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Profit is counted when a sale is made, cash when it is received [1]",
+      "Schools and council pay after sixty days, but supplier wants money after thirty [1]",
+      "Wages and rent have to be paid meanwhile, or buying stock or assets uses cash without reducing profit at once [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "Half of 7,000 = 3,500 [1]",
+      "February: −2,500 + 3,500 = £1,000 [1]",
+      "March: 1,000 + 3,500 − 3,500 = £1,000, unchanged because the payment is only delayed [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "-2500+7000/2",
+       "right": "1000",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "1000+3500-7000/2",
+       "right": "1000",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 12,
+     "guidance": [
+      "Need: £2,500 for about a month; positive by March; seasonal, may come back.",
+      "Overdraft: flexible, up to £5,000 covers it; cost £100 + 1% × £2,500 = £25; keeps ownership; repayable on demand; repeated use; forecast may be wrong, but £2,500 margin.",
+      "Declan: £8,000, no interest or repayment, safety, new ideas; a fifth of business and profit for ever; interference, family conflict; far more than needed; value of business £40,000 implied; could fund growth.",
+      "Other options: longer supplier credit, earlier payment by schools, stock sale, winter servicing offers.",
+      "Recommendation supported; consultant's role to advise.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A cash flow forecast is an estimate of the money that will come into and go out of a business in each month of a future period.\n(b) It shows that Ferla is expected to have £2,500 less than it needs. Unless Bronagh finds some finance, she will not be able to pay all the bills or wages in February.\n(c) 24,000 − 19,500 = 4,500. The opening balance is 1,000, so the closing balance is 1,000 + 4,500 = £5,500.\n(d) She could sell last year's bicycles at a reduced price. This would bring in cash quickly in the quiet season, and she would not have to pay interest.\n(e) Profit is recorded when a bicycle is sold, but the cash may arrive much later. The schools and the council pay after sixty days, while the supplier has to be paid after thirty. In the meantime Bronagh must pay wages and rent, so the account can be empty although the sale was profitable.\n(f) Half of £7,000 is £3,500. The February balance becomes −2,500 + 3,500 = £1,000. In March the extra £3,500 has to be paid, so the net cash flow is 3,500 − 3,500 = 0, and the closing balance remains £1,000.\n(g) Table 1 shows that Bronagh is short of £2,500 at the end of February and that the balance is positive again at the end of March. She therefore has a short-term problem that comes from the season and from customers who pay late. The finance should fit this problem.\n\nThe overdraft fits well. She could use only as much as she needs. If she borrows £2,500 for one month, the interest is 1% of £2,500, or £25, and with the fee of £100 the cost is about £125. This is a small amount for a shop with sales of £58,000 in three months. The limit of £5,000 also leaves some room if January is even quieter than expected. She keeps the whole business. The main risk is that the bank can ask for the money back at any time, and it might do so just when trade is bad. An overdraft can also become a habit, and then the reason for the shortage is never dealt with.\n\nDeclan's £8,000 looks attractive at first. There is no interest, and it does not have to be repaid. It would cover the shortage more than three times and leave money for advertising. But the real price is high. He would own a fifth of the business, and he could expect a fifth of the profits every year, long after February has been forgotten. If the offer is fair, the whole shop is worth only £40,000, and Bronagh should ask whether this is right after nine years. His “loads of ideas” could be useful, for example in dealing with the chain store, but they could also lead to arguments. A quarrel with a bank manager is unpleasant, and a quarrel with a brother is worse.\n\nThere are also ways of reducing the need for finance. If the supplier waited for half of its money until March, the February balance would be £1,000 without any borrowing. Schools could be offered a small discount for paying within thirty days, and a cheap winter service would bring in cash in the quiet months.\n\nI recommend that Bronagh accepts the overdraft as a safety net and, at the same time, speaks to the supplier and the schools. This solves a problem of a few weeks at low cost, and she remains in control. Declan's offer would make more sense if she wanted to expand, and in that case the shares should first be valued and the agreement written down. As all this depends on a forecast, she and Samir should compare it with the actual figures every week."
+  },
+  {
+   "stem": "Bronagh is also thinking about a workshop for electric bicycles. It would cost £40,000 and would be used for four years. Samir has made the estimates in the table.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the payback period of the workshop. Give your answer in years and months.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Assess whether Bronagh should invest in the workshop. Use the net present value and other relevant evidence.",
+     "marks": 12,
+     "answerLines": 25
+    },
+    {
+     "label": "(c)",
+     "text": "Define the term adverse variance.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Calculate the variance for wages in Table 2 and state whether it is favourable or adverse.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Analyse the results in Table 2 and the possible reasons for the difference between the budgeted and the actual profit.",
+     "marks": 9,
+     "answerLines": 19
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "After two years: 12,000 + 16,000 = 28,000, so 12,000 still to recover [1]",
+      "12,000 ÷ 18,000 × 12 = 8 months [1]",
+      "2 years 8 months [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(40000-12000-16000)/18000*12",
+       "right": "8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 12,
+     "guidance": [
+      "NPV: 10,920 + 13,280 + 13,500 + 13,600 = 51,300; less 40,000 = £11,300 positive.",
+      "Payback 2 years 8 months of 4-year life.",
+      "Meaning: worth more than 10% return; repairs less dependent on weather, chain store does not repair e-bikes perhaps; uses mechanics in winter.",
+      "Risks: forecasts of inflow uncertain; last spring sales 6,000 below budget; finance of £40,000 when cash short; overdraft and Declan's money not enough; sick mechanic, skills; discount rate; later years biggest and least certain; opportunity cost.",
+      "Sensitivity: inflows fall by about 22% before NPV is zero (11,300 ÷ 51,300).",
+      "Judgement: attractive but only with long-term loan and after cash position improved; market research, smaller start, leasing.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "A difference between budgeted and actual figures [1]",
+      "That makes profit lower than planned, for example costs higher or revenue lower [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "19,200 − 18,000 = £1,200 [1]",
+      "Adverse [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "19200-18000",
+       "right": "1200",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 9,
+     "guidance": [
+      "Profit 6,500 below budget, 500 against 7,000.",
+      "Sales 6,000 adverse, 9.4%: rain in May, chain store's prices.",
+      "Purchases 1,000 favourable but only 3.3%: fell less than sales, so margin lower; discounts or stock left; stock ties up cash.",
+      "Wages 1,200 adverse: sick mechanic, overtime.",
+      "Other costs 300 adverse.",
+      "Total: −6,000 + 1,000 − 1,200 − 300 = −6,500.",
+      "Weight: revenue most important. Controllable or not. Budget itself may have been unrealistic.",
+      "Use: act on it, monthly review.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Accurate and detailed knowledge that is applied fully to the question or scenario. Points are developed and organised clearly, with correct specialist terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Adequate knowledge with some development. Application to the question or scenario is uneven."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic knowledge, listed or general, with little development or application."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) After two years £28,000 has been recovered, and £12,000 is left. 12,000 ÷ 18,000 × 12 = 8 months. The payback period is 2 years and 8 months.\n(b) The present values of the inflows are 12,000 × 0.91 = £10,920, 16,000 × 0.83 = £13,280, 18,000 × 0.75 = £13,500 and 20,000 × 0.68 = £13,600. Together they are £51,300. After the cost of £40,000 has been taken off, the net present value is £11,300. As this is positive, the workshop should earn more than the 10% that is used as the discount rate. The money is also recovered after two years and eight months, well within the four years.\n\nOther evidence supports the idea. Repairs depend less on fashion and price than sales of new bicycles do, and a chain store in a retail park may not offer them. Owners of electric bicycles need a specialist, and winter servicing would give the mechanics work in the months when the shop is quiet. This could help with the cash problem in January and February.\n\nThere are strong reasons for caution, however. The result is only as good as the forecast. Bronagh expected sales of £64,000 last spring and achieved £58,000, so she tends to be too optimistic, or at least can be surprised by the weather. The largest inflows are expected in years 3 and 4, which are the most difficult to predict. Still, there is some margin. The inflows could all be about a fifth lower than expected before the net present value fell to zero.\n\nThe greater problem is finance. The shop will be £2,500 short in February, and it made a profit of only £500 in three months last spring. It cannot pay £40,000 from its own money. An overdraft would be quite unsuitable for something that lasts for years, and Declan's £8,000 would cover only a fifth of the cost. A bank loan would be needed, and the repayments would begin before the workshop earns its full income. In addition, one mechanic has been ill, and a workshop without a mechanic earns nothing.\n\nIn my assessment the investment is attractive in the long term, but Bronagh should not go ahead at once. She should first get through the winter, agree better terms with her customers and test the demand, for example by offering repairs of electric bicycles on two days a week. If this is successful, she could take out a loan over four years or lease the equipment. The figures show that the idea is good, but they do not show that the business can afford it today.\n(c) An adverse variance is a difference between the budget and the actual figure that makes profit lower than planned.\n(d) 19,200 − 18,000 = £1,200. It is adverse, because wages were higher than planned.\n(e) Ferla planned a profit of £7,000 and made £500, so the total variance is £6,500 and adverse. Almost all of it can be traced to sales, which were £6,000 or about 9% below the budget. Two reasons are given in the source. It rained for most of May, when people normally buy bicycles, and a chain store cut its prices. The first is bad luck, but the second may continue, and it is therefore the more serious one.\n\nPurchases were £1,000 lower than planned. This is favourable, but it should not be seen as a success. They fell by only about 3%, while sales fell by 9%. Bronagh may have had to reduce prices, or she may have bought stock that was not sold. In that case cash is standing in the shop in the form of bicycles.\n\nWages were £1,200 over the budget. One mechanic was ill and the other was paid for overtime, so the business paid more for the same amount of work, or even less. The other costs were £300 higher, which is a small difference.\n\nIf the variances are added together, −6,000 + 1,000 − 1,200 − 300 gives −6,500. This shows how sensitive the shop is. Most of its costs stay the same when sales go down, so a fall of 9% in sales removed nearly all of the profit.\n\nThe budget itself may also have been part of the problem. A figure of £64,000 perhaps assumed a dry spring and no competition. If Bronagh had compared the figures every month, she would have noticed the difference in May and could have reacted, for example by ordering fewer bicycles for June.",
+   "tables": [
+    {
+     "caption": "Estimated net cash inflows from the workshop and discount factors at 10%",
+     "columns": [
+      "Year",
+      "Net cash inflow (£)",
+      "Discount factor"
+     ],
+     "rows": [
+      [
+       "1",
+       "12,000",
+       "0.91"
+      ],
+      [
+       "2",
+       "16,000",
+       "0.83"
+      ],
+      [
+       "3",
+       "18,000",
+       "0.75"
+      ],
+      [
+       "4",
+       "20,000",
+       "0.68"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the gross profit margin for 2025. Gross profit margin = gross profit ÷ revenue × 100.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the operating profit margin for 2025. Operating profit margin = operating profit ÷ revenue × 100.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain one reason why the gross profit of Tullyard Tents fell in 2025 although its revenue rose.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Calculate the current ratio at 31 December 2025. Current ratio = current assets ÷ current liabilities.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Calculate the acid test ratio at 31 December 2025. Acid test ratio = (current assets − inventories) ÷ current liabilities.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Calculate the gearing ratio for 2025 and state what has happened to it since 2024, when it was 25%. Gearing = non-current liabilities ÷ (total equity + non-current liabilities) × 100.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "Evaluate Fergal's plan to borrow another £100,000 for a second store. Use the financial information about Tullyard Tents.",
+     "marks": 12,
+     "answerLines": 25
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "315 ÷ 900 × 100 [1]",
+      "35% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "315/900*100",
+       "right": "35",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "63 ÷ 900 × 100 [1]",
+      "7% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "63/900*100",
+       "right": "7",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Reason, for example lower prices agreed with the chain or dearer canvas [1]",
+      "Effect: cost of sales rose faster than revenue, 105 against 100 [1]",
+      "So less is left from each pound of sales, 35p and not 40p, and gross profit fell from 320 to 315 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "200 ÷ 125 [1]",
+      "1.6 (or 1.6 : 1) [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "200/125",
+       "right": "1.6",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "(200 − 110) ÷ 125 = 90 ÷ 125 [1]",
+      "0.72 (or 0.72 : 1) [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(200-110)/125",
+       "right": "0.72",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "150 ÷ (350 + 150) × 100 [1]",
+      "30% [1]",
+      "It has risen by 5 percentage points, because of the loan for the machine [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "150/(350+150)*100",
+       "right": "30",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 12,
+     "guidance": [
+      "Performance: revenue up 12.5%; gross margin 40% to 35%; operating margin 10% to 7%; operating profit down 17 or 21%.",
+      "Liquidity: current ratio 2.0 to 1.6; acid test 1.25 to 0.72; cash 30 to 5; inventories up 83%; ninety days.",
+      "Gearing 25% to 30%; with loan 250 ÷ 600 = 41.7%; interest from falling profit.",
+      "For: contract requires stock, future sales, asset, gearing still moderate, supply within a week.",
+      "Against: store holds more stock and more cash tied up; dependent on one customer; interest; cause not solved.",
+      "Alternatives: renegotiate price or payment time, rent space, factoring, produce to order, calculate profit of contract.",
+      "Limits: two years only, no industry comparison, date of balance, extracts.",
+      "Recommendation.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 315 ÷ 900 × 100 = 35%.\n(b) 63 ÷ 900 × 100 = 7%.\n(c) Fergal agreed to lower prices in order to win the contract, so the company earned less from each tent. Revenue rose by £100,000, but the cost of sales rose by £105,000. Of every pound of sales only 35p was left, compared with 40p in 2024, and gross profit fell from £320,000 to £315,000.\n(d) 200 ÷ 125 = 1.6, so the ratio is 1.6 : 1.\n(e) (200 − 110) ÷ 125 = 90 ÷ 125 = 0.72, so the ratio is 0.72 : 1.\n(f) 150 ÷ (350 + 150) × 100 = 30%. Gearing has risen from 25% to 30%, because the company took out a long-term loan for the cutting machine.\n(g) Fergal's plan is understandable. Revenue rose from £800,000 to £900,000 in one year, and the chain expects delivery within a week. Without space for finished tents the company might lose its largest customer. A store is also an asset that lasts for many years.\n\nThe accounts, however, tell a different story from the sales. The gross margin fell from 40% to 35% and the operating margin from 10% to 7%. Operating profit went down by £17,000 although much more was sold. The company is working harder for less money. The reasons are the lower prices for the chain and the higher price of canvas.\n\nLiquidity gives even more cause for concern. The current ratio has fallen from 2.0 to 1.6, which may still be acceptable. But £110,000 of the current assets are tents and materials, and the acid test ratio has fallen from 1.25 to 0.72. Cash is down from £30,000 to £5,000, while £125,000 of short-term debts have to be paid. This answers Fergal's question. The money is standing in the factory as stock or is owed by customers who take ninety days to pay. A second store would allow the company to keep even more stock and would tie up even more cash.\n\nThe loan would also change the structure of the business. Non-current liabilities would rise to £250,000, and gearing would be 250 ÷ 600, or about 42%. A bank may accept this, but interest and repayments would have to be paid from a profit that is getting smaller. If the chain ended the contract, the family would be left with a large store, a large loan and fewer orders.\n\nThere are cheaper alternatives. The company could rent storage for a year. It could ask the chain to pay after forty-five days or to accept a small increase in price because of the cost of canvas. If the contract makes no profit under these terms, it may be better to give it up.\n\nThe information has limits. We have figures for only two years and no comparison with other manufacturers. The balance at the end of December may be unusual, because tents are sold mostly in spring and stock may be high for that reason. The cutting machine could also lower costs in 2026.\n\nOn the evidence that is available I would advise against the loan for now. Maeve is right that the first step is to find out what the contract really earns. If it can be made profitable and the chain pays earlier, a store could be sensible in a year or two. To borrow £100,000 today would treat the symptom, a lack of space, and make the real problem, a lack of cash and margin, worse."
+  }
+ ]
+}

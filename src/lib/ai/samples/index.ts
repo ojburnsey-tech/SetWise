@@ -307,6 +307,17 @@ import healthAs7Mock from "./health-as7-mock.json";
 import healthA23Mock from "./health-a23-mock.json";
 import healthA26Mock from "./health-a26-mock.json";
 import healthA27Mock from "./health-a27-mock.json";
+import llwU1Mock from "./llw-u1-mock.json";
+import llwU2Mock from "./llw-u2-mock.json";
+import llwU3Mock from "./llw-u3-mock.json";
+import peGcseC1Mock from "./pe-gcse-c1-mock.json";
+import peGcseC2Mock from "./pe-gcse-c2-mock.json";
+import nutritionAs1Mock from "./nutrition-as1-mock.json";
+import nutritionA21Mock from "./nutrition-a21-mock.json";
+import sportsScienceA22Mock from "./sports-science-a22-mock.json";
+import pbsAs3Mock from "./pbs-as3-mock.json";
+import pbsA21Mock from "./pbs-a21-mock.json";
+import pbsA22Mock from "./pbs-a22-mock.json";
 import biologyGcseB from "./version-b/biology-gcse.json";
 import businessA2B from "./version-b/business-a2.json";
 import businessA22B from "./version-b/business-a22.json";
@@ -652,6 +663,17 @@ export const SAMPLES = [
   healthA23Mock,
   healthA26Mock,
   healthA27Mock,
+  llwU1Mock,
+  llwU2Mock,
+  llwU3Mock,
+  peGcseC1Mock,
+  peGcseC2Mock,
+  nutritionAs1Mock,
+  nutritionA21Mock,
+  sportsScienceA22Mock,
+  pbsAs3Mock,
+  pbsA21Mock,
+  pbsA22Mock,
 ] as unknown as Sample[];
 
 export function samplesFor(subject: string, unit: string) {

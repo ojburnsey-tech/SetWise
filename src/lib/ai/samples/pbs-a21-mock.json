@@ -1,0 +1,381 @@
+{
+ "subject": "ccea-professional-business-services",
+ "unit": "A2 1",
+ "kind": "mock",
+ "marks": 90,
+ "minutes": 120,
+ "plan": {
+  "title": "Technology in business: practice paper",
+  "instructions": [
+   "Answer all six questions.",
+   "Read the case study before you begin. Refer to it in your answers.",
+   "Quality of written communication is assessed in Questions 3, 4(b), 5 and 6."
+  ],
+  "caseStudies": [
+   {
+    "title": "Case study: Brackwater and the Lagan Homecare laptop",
+    "body": [
+     "Brackwater is a consultancy in Lisburn with fourteen staff. It helps small organisations to choose and use technology. In September it was called in by Lagan Homecare, a company that sends care workers to 410 older and disabled people in their own homes. Lagan has 160 care workers and an office staff of eleven.",
+     "The managing director, Theresa Magill, wanted a new rota system. The rota was a spreadsheet that only one person, Gareth, fully understood. Changes were telephoned or sent to a messaging group that the care workers had set up on their own phones. “Mrs Kerr in Finaghy, door code 4471, needs her insulin early” was a typical message. When Gareth was on holiday in July, nineteen visits were missed.",
+     "Priya Nair and Owen Tate of Brackwater were still interviewing staff when the real trouble started. On a Tuesday morning a member of the accounts team opened an email that seemed to come from a supplier. By lunchtime every file on the office network was locked, and a message demanded £30,000. The backup was on a drive that was plugged into the same server. It was locked too. For six days the office worked from paper lists and memory. No client was harmed, but forty care workers were paid late, and a son who could not find out whether his father had been visited told the local newspaper.",
+     "Lagan did not pay. A specialist recovered most of the files from an old laptop in Gareth's garage, where he had kept a copy “just in case”. He had never told anybody. The Information Commissioner's Office had to be informed, because the files contained health details.",
+     "Brackwater has now been asked for a full plan. Owen favours a cloud-based system that would hold the rota, clients' records, staff files and pay in one place. Care workers would check in at each house with an app that records their location. The software can also use past data to predict which clients are likely to need more care and can draw up the rota by itself. It would cost £3 a month for each client and £18,000 to set up.",
+     "Not everyone is pleased. Several care workers have old phones or poor reception, and one asked whether the app would follow her to the shops. Theresa likes the predictions. Priya is less sure. “Who explains it to Mrs Kerr,” she asked, “if the computer decides that she needs fifteen minutes and not thirty?”"
+    ],
+    "tables": []
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Role of technology and IT systems",
+      "commandWord": "Explain",
+      "focus": "Explain two weaknesses of the spreadsheet that Lagan Homecare used for its rota."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 8,
+      "topic": "Communication technology",
+      "commandWord": "Analyse",
+      "focus": "Analyse the problems that may arise from the care workers' use of a messaging group on their own phones."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 16,
+      "topic": "Cyber security",
+      "commandWord": "Evaluate",
+      "focus": "Evaluate how well Lagan Homecare protected its information before and during the attack and recommend improvements."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Disaster recovery",
+      "commandWord": "Describe",
+      "focus": "Describe three things that a disaster recovery plan for Lagan Homecare should contain."
+     },
+     {
+      "label": "(b)",
+      "marks": 16,
+      "topic": "Technology for managing people and operations",
+      "commandWord": "Assess",
+      "focus": "Assess the likely benefits and drawbacks for Lagan Homecare of the app with which care workers check in at each house."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 20,
+      "topic": "Technology for financial management",
+      "commandWord": "Evaluate",
+      "focus": "Evaluate the proposal to replace the separate systems for the rota, client records, staff files and pay with one cloud-based system."
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 20,
+      "topic": "Data and ethical issues",
+      "commandWord": "Discuss",
+      "focus": "Discuss the ethical issues raised by software that predicts clients' needs and draws up the rota by itself."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain two weaknesses of the spreadsheet that Lagan Homecare used for its rota.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "First weakness, for example only Gareth understood it [1]",
+      "Effect, for example nineteen visits missed when he was on holiday [1]",
+      "Second weakness, for example not updated for care workers in real time, changes sent by phone or messages [1]",
+      "Effect, for example errors, no record of whether a visit took place, no alert [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Only Gareth fully understood the spreadsheet, so the company depended on one person. When he was on holiday in July, nineteen visits were missed.\n\nCare workers could not see the rota themselves. Changes had to be telephoned or sent as messages, so information could be overlooked, and the office could not check whether a visit had really taken place."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Analyse the problems that may arise from the care workers' use of a messaging group on their own phones.",
+     "marks": 8,
+     "answerLines": 17
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 8,
+     "guidance": [
+      "Confidential health details and door codes are shared [1]",
+      "People who do not need the information, or who have left, can see it; breach of data protection law [1]",
+      "Phones may be lost or not locked, and the company has no control over them [1]",
+      "Consequence for clients, for example burglary or loss of trust [1]",
+      "Important messages can be missed among many others, no confirmation that they were read [1]",
+      "Consequence, for example insulin given late [1]",
+      "Staff receive messages in their free time or must use own phone and data, so stress or unfairness [1]",
+      "Balance or link: quick, free and familiar, which shows the need for a proper secure system [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The most serious problem is confidentiality. A message such as the one about Mrs Kerr contains her name, her door code and information about her health. Everyone in the group can read it, including care workers who never visit her and perhaps people who have left the company. This is likely to break data protection law. The phones belong to the staff, so the company cannot make sure that they are locked or delete messages if a phone is stolen. A thief would know how to enter the home of a vulnerable person.\n\nThe group is also unreliable. An important message can disappear among dozens of others, and nobody knows whether the right person has read it. If the instruction about insulin is missed, the client's health is in danger.\n\nThere are effects on the staff as well. They receive messages on their days off and use their own phone and data for work, which some may see as unfair. The care workers created the group because it is quick, free and easy. This shows that they need fast communication, and simply forbidding it without offering a secure alternative would not solve the problem."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Evaluate how well Lagan Homecare protected its information before and during the attack and recommend improvements.",
+     "marks": 16,
+     "answerLines": 33
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 16,
+     "guidance": [
+      "CIA: confidentiality (health data, door codes in group), integrity, availability (six days).",
+      "Failures: phishing email, no training, one flat network, no filter perhaps, backup connected, no plan, copy in garage unencrypted and unknown, no two-factor.",
+      "Positives: did not pay, called specialist, informed the ICO, worked from paper, no harm.",
+      "Law: UK GDPR and Data Protection Act 2018, special category data, 72 hours; Computer Misuse Act 1990 covers attackers.",
+      "Improvements: training and test emails, two-factor authentication, updates, access by role, encryption, email filter, separate offline or cloud backup tested, device policy, Cyber Essentials, incident plan.",
+      "Priority, cost, human factor. Judgement.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "13–16",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Good knowledge with more than one side developed and applied, leading to a judgement that has some support."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Information security is usually judged by three aims: confidentiality, integrity and availability. Before the attack Lagan was weak in all three.\n\nConfidentiality was poor even without any criminals. Health details and door codes were sent to a group on private phones. Gareth kept a copy of company files on an old laptop in his garage. It turned out to be useful, but nobody knew about it, and it was probably not encrypted. If it had been stolen, the details of hundreds of vulnerable people would have been lost without anyone noticing.\n\nAvailability failed completely. One member of the accounts team opened a false email, and within a few hours every file was locked. This suggests that the network was not divided into separate parts and that staff had access to more than they needed. The worst mistake was the backup. A copy that is always connected to the same server protects against a broken disk but not against ransomware. The office then worked for six days from paper and memory. That no client was harmed was due to the staff and to luck.\n\nIt would be unfair to blame the person who opened the email. Such messages are designed to look real, and there is no sign that staff had been trained.\n\nThe company did some things well during the attack. It did not pay the £30,000. Payment would have supported criminals, and there would have been no guarantee of getting the files back. It called in a specialist and informed the Information Commissioner's Office. As health data has special protection under UK GDPR, this was a legal duty and normally has to be done within 72 hours. The company was less good at telling the public, since a worried son had to go to a newspaper.\n\nI would recommend improvements in this order. First, there should be backups that are separate from the network, for example one in the cloud and one offline, and someone must test every month whether files can be restored. Secondly, all accounts should need two-factor authentication, so that a stolen password is not enough. Thirdly, each person should have access only to the data needed for his or her job. A care worker needs tomorrow's clients and not all 410. Fourthly, staff should be trained regularly with examples of false emails and should be able to report a mistake without fear. Laptops must be encrypted, and private copies must be forbidden. Finally, the company should aim for a recognised standard such as Cyber Essentials.\n\nMost of these steps are cheap in comparison with six days without a system. Overall, protection before the attack was poor, and the response was honest but improvised. Technology alone will not be enough, because the attack began with a person and an email, so training matters as much as software."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe three things that a disaster recovery plan for Lagan Homecare should contain.",
+     "marks": 6,
+     "answerLines": 13
+    },
+    {
+     "label": "(b)",
+     "text": "Assess the likely benefits and drawbacks for Lagan Homecare of the app with which care workers check in at each house.",
+     "marks": 16,
+     "answerLines": 33
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Any three, 1 mark for the point and 1 for detail: backup method, for example daily, off site and tested; roles and contacts, who decides and who calls the specialist; list of critical services in order, for example rota and medication first; how to work without computers, for example printed list each evening; communication with families, staff, ICO; target time for recovery; practice and review [6]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 16,
+     "guidance": [
+      "Benefits: proof of visit, alerts for missed visits, families informed, accurate pay and invoices, secure access to client's notes, safety of lone workers, less phoning, data for planning, no need for the messaging group.",
+      "Drawbacks: privacy, tracking after work; trust; old phones, reception; cost of devices; time at door; focus on minutes not care; technical failure; training; staff may leave in a sector with shortage; data protection.",
+      "Conditions: location only at check-in; company phones; offline mode; consultation, trade union; policy; trial.",
+      "Judgement for clients, staff, management.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "13–16",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Good knowledge with more than one side developed and applied, leading to a judgement that has some support."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The plan should say how data is backed up. There should be a daily copy that is kept away from the office network, and somebody should test it regularly.\n\nIt should name the people who are responsible. Everyone must know who leads the response, who calls the specialist and who informs the Information Commissioner's Office, and there should be a deputy for each role.\n\nIt should set priorities. For Lagan the rota and the information about medication come first, because clients depend on them, and pay comes next. A printed list of the next day's visits could be made every evening so that work can go on without computers.\n(b) The app would deal directly with the most serious weakness of the present system. Nineteen visits were missed in July, and nobody noticed at the time. If care workers check in at each house, the office can see within minutes that somebody has not arrived and can send another person. For a client who needs insulin, this could prevent serious harm. Families would benefit as well. The son who went to the newspaper could simply have been told that his father had been visited at nine.\n\nThere are also advantages for the management. The recorded times can be used for pay and for invoices, so forty people would not have to wait for their wages because of a lost list. Instructions about a client could be shown safely in the app and only to the care worker who needs them, and the messaging group would no longer be necessary. The app can protect staff too. They often work alone in the evening, and if somebody does not check out of a house, the office can call.\n\nThe drawbacks concern people more than technology. One care worker has asked whether the app would follow her to the shops. This is a reasonable question. If staff feel that they are watched all day, trust will suffer, and in a sector where it is hard to find workers some may leave. Recording a person's location is also processing personal data. The company needs a good reason for it, must explain it and must not collect more than is necessary.\n\nThere are practical problems. Several care workers have old phones or poor reception. If the app does not work in a valley without a signal, honest workers may appear to be absent. The company would have to provide phones or at least pay towards them, and with 160 care workers this is a considerable cost that is not included in the £18,000.\n\nThere is a more hidden danger as well. What is measured easily becomes the most important thing. If managers look only at arrival and departure times, a care worker may leave a lonely client in the middle of a conversation in order to be punctual at the next house.\n\nMost of these drawbacks can be reduced. The app should record the location only at the moment of checking in and out, and this should be written into a policy. It should save data without a signal and send it later. The staff should be consulted before a decision is taken, and a trial with twenty volunteers for a month would show where the problems are.\n\nOn balance I think that the benefits are greater, since the safety of the clients must come first and the present system has already failed. But this is true only if the company introduces the app together with its workers. If it is forced on them, it could cost Lagan the people on whom the whole service depends."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Evaluate the proposal to replace the separate systems for the rota, client records, staff files and pay with one cloud-based system.",
+     "marks": 20,
+     "answerLines": 42
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 20,
+     "guidance": [
+      "Cost: 410 × £3 × 12 = £14,760 a year + £18,000 = £32,760 first year; compare ransom 30,000, six days; phones, training, hidden costs.",
+      "Benefits: one entry, fewer errors, link of visits to pay and invoices; access anywhere; supplier handles security, updates, backups; scalable; less dependence on Gareth; reports, management information.",
+      "Drawbacks: dependence on supplier and internet; one point of failure; migration of poor data; price rises, lock-in; data location, controller responsibility stays with Lagan; training, resistance; access rights.",
+      "Alternatives: improve present, separate specialist packages, own server, phased introduction.",
+      "Questions for supplier: security certificate, uptime, export of data, support.",
+      "Consultant's independence.",
+      "Judgement with phases.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "16–20",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 3",
+       "marks": "11–15",
+       "descriptor": "Good knowledge with more than one side developed and applied, leading to a judgement that has some support."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) At present the same information is kept in several places. A change to a visit is made in Gareth's spreadsheet, passed on by phone and later typed again for the payroll. Each step takes time and can cause mistakes. A single system would mean that a visit is entered once and is then used for the rota, for the care worker's pay and for the invoice. This should reduce errors, and the office staff would have more time for clients and families.\n\nThe cloud has particular advantages for a small company. The supplier looks after the servers, installs updates and makes backups in other places. Lagan has shown that it cannot do this well by itself. If an office computer is locked again, the staff could take another one and carry on. The system can grow if the number of clients increases, and it can be used from home or by a manager who is on call at the weekend. Theresa would also receive reports, for example about late visits or overtime, without having to ask Gareth.\n\nThe costs are clear at first sight. 410 clients at £3 a month come to £14,760 a year. With the £18,000 for setting it up, the first year would cost £32,760. This is a large sum for a company that provides home care, where profit margins are usually low. Training, new phones and the time needed to transfer the data are not included. On the other hand, six days without a system, late pay, a specialist and a bad report in the newspaper were expensive too, and another attack could be worse.\n\nThere are also risks. If everything is in one place, everything stops when that place cannot be reached. A failure of the supplier or simply of the internet connection would affect the rota, the records and the pay at the same time. A hacker who gets hold of a manager's password would find all of it. Two-factor authentication and strict access rights are therefore essential. A member of the accounts team does not need to see health records, and a care worker does not need to see anybody's pay.\n\nLagan would also become dependent. Once four systems have been moved, it is difficult to change to another supplier, and the price could be raised after the first contract. Before signing, Brackwater should find out where the data is stored, how quickly faults are repaired and whether Lagan can export its data in a usable form. The company must understand that it remains responsible for the data under the law, even if somebody else stores it.\n\nThe way in which the system is introduced will be decisive. The spreadsheet has probably grown over years and contains mistakes and notes that only Gareth understands. If poor data is moved, the new system will be poor as well. Staff who have worked with paper and phones for a long time need training, and Gareth should be involved, because his knowledge is needed and because he may otherwise feel that he is being blamed.\n\nThere are alternatives. Lagan could keep the payroll as it is and buy only a rota system, which would cost less and solve the most urgent problem. It could also improve what it has with better backups, but then the company would still depend on one person.\n\nI would support the proposal, but not all at once. The rota and the client records should be moved first, since safety depends on them, with the old lists kept beside them for a month. Staff files and pay could follow after half a year if everything runs smoothly. In this way the company gains the main benefits early, learns from mistakes on a smaller scale and can still stop if the supplier disappoints. As Owen clearly prefers this product, Brackwater should also compare it with at least two others so that its advice is seen to be independent."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Discuss the ethical issues raised by software that predicts clients' needs and draws up the rota by itself.",
+     "marks": 20,
+     "answerLines": 42
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 20,
+     "guidance": [
+      "Benefits: early detection of decline, fair distribution of travel, less time, consistency.",
+      "Issues: consent and transparency; explanation (Mrs Kerr); accuracy, bias in past data (missed visits, short visits recorded), unusual people; dignity, relationship; accountability; cost-cutting motive; privacy, sharing with supplier; security; digital divide of staff and clients; staff autonomy, hours, family responsibilities; jobs.",
+      "Law: UK GDPR, right to human review of significant automated decisions, equality law.",
+      "Safeguards: human decides, audit, explain, appeal, limited purpose, trial, involve clients.",
+      "Consultant's ethical duty to client and public.",
+      "Judgement.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "16–20",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 3",
+       "marks": "11–15",
+       "descriptor": "Good knowledge with more than one side developed and applied, leading to a judgement that has some support."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) It is easy to see why Theresa likes the predictions. If the software notices that a client has needed more and more time in recent weeks, the company could react before he or she falls. A computer can also plan 160 care workers and 410 clients much faster than Gareth can and could distribute long journeys more fairly. If such a tool prevents suffering, it might even be wrong not to use it. There are serious ethical questions, however.\n\nThe first is who makes the decision. Priya's question goes to the heart of the matter. If Mrs Kerr receives fifteen minutes and not thirty, this affects her health and her dignity. She has a right to know why. Many predictive systems cannot give a reason that a layperson understands, and “the computer says so” is not an acceptable answer. The law takes a similar view. People have the right not to be left alone with an important decision that was made entirely by a machine, and they can ask for a human being to review it.\n\nThe second question is whether the predictions are correct and fair. The software learns from past data, and at Lagan this data is poor. Visits were missed or not recorded, and part of the records were lost in the attack. If care workers often had to rush, the system may conclude that short visits are enough. There may also be hidden bias. A client who never complains, or who does not speak English well, may have received less help in the past and would then be given less in the future. The machine would repeat an old injustice, and it would look objective.\n\nThirdly, there is privacy. To make predictions the system needs a great deal of sensitive information about illness, habits and homes. Clients gave these details in order to be cared for. They have probably never been asked whether the supplier may use them to improve its product. After the attack they have good reason to worry about where their data goes. Some clients have dementia, so it must also be clear who can speak for them.\n\nThe staff are affected as well. A rota that is made only for efficiency may fill every minute and forget that a care worker has to collect a child at three. It may also send a different person every day, although trust between a client and a familiar face is a large part of good care. Workers with old phones or little confidence in technology could be at a disadvantage.\n\nFinally, we have to ask about responsibility. If the software fails to notice that a man is getting worse and he dies, who is to blame: the supplier, Theresa, or the person who accepted the rota? A company cannot hand over its duty of care to a program. There is also the question of motive. The same tool can be used to give more time to those who need it or to save money by cutting visits. The technology is the same in both cases, but the ethical value is quite different.\n\nThese points do not mean that Lagan should do without the software. They mean that it needs clear limits. The predictions should be treated as a warning light and not as a decision. A manager who knows the client should confirm every change, and any reduction should be discussed with the client or the family. Clients should be told in simple language what data is used, and they should be able to object. Results should be checked every few months to see whether certain groups are at a disadvantage. The rota should respect agreed working hours and keep the same care workers with the same clients where possible.\n\nBrackwater has an ethical duty of its own. It should not present the product as cleverer than it is simply because the client likes it, and it should put Priya's doubts into the report.\n\nIn my opinion it is ethical to use the software for the rota soon, provided that a person can correct it. The predictions should wait until the company has reliable data and has shown in a trial that they are right. As long as people make the final decision and can explain it to Mrs Kerr, the technology can support good care. If it replaces their judgement, it cannot."
+  }
+ ]
+}

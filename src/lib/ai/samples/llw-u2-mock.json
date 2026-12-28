@@ -1,0 +1,615 @@
+{
+ "subject": "ccea-gcse-learning-for-life-and-work",
+ "unit": "Unit 2",
+ "kind": "mock",
+ "marks": 60,
+ "minutes": 60,
+ "plan": {
+  "title": "Personal development: practice paper",
+  "instructions": [
+   "Answer all six questions.",
+   "Quality of written communication is assessed in Questions 5 and 6."
+  ],
+  "caseStudies": [
+   {
+    "title": "Source A: Ethan's bank card",
+    "body": [
+     "Ethan, 17, earns £95 a week in a supermarket. He pays £12 a month for his phone and gives his mother £20 a week. On Friday he received a text message that looked as if it came from his bank. It said that his account would be closed unless he typed in his password.",
+     "He also wants a pair of trainers for £140. The website offers to let him “pay later” in three parts."
+    ],
+    "tables": []
+   },
+   {
+    "title": "Source B: New baby",
+    "body": [
+     "Chloe, 19, and Jamie, 20, have a daughter who is five weeks old. They live with Jamie's parents. Chloe has not slept for more than three hours at a time since the birth. Her friends have stopped inviting her out.",
+     "Jamie works long shifts in a warehouse and says he feels like a visitor when he comes home. Chloe cried when the health visitor asked how she was."
+    ],
+    "tables": []
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Financial decisions",
+      "commandWord": "What",
+      "focus": "What is a budget?"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Financial decisions",
+      "commandWord": "Name",
+      "focus": "Name the type of fraud in which false messages are used to obtain a person's bank details."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Financial decisions",
+      "commandWord": "Identify",
+      "focus": "Identify two things that Ethan should do about the text message."
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Financial decisions",
+      "commandWord": "Give",
+      "focus": "Give two advantages of saving some money every week."
+     },
+     {
+      "label": "(e)",
+      "marks": 4,
+      "topic": "Financial decisions",
+      "commandWord": "Explain",
+      "focus": "Explain two risks of using a “pay later” offer to buy the trainers."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": 1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Responsible parenting",
+      "commandWord": "State",
+      "focus": "State one physical need of a new baby."
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Responsible parenting",
+      "commandWord": "State",
+      "focus": "State one emotional need of a new baby."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Responsible parenting",
+      "commandWord": "Identify",
+      "focus": "Identify two signs in Source B that Chloe is finding the first weeks difficult."
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Responsible parenting",
+      "commandWord": "Suggest",
+      "focus": "Suggest two ways in which Jamie could take a bigger part in caring for his daughter."
+     },
+     {
+      "label": "(e)",
+      "marks": 4,
+      "topic": "Responsible parenting",
+      "commandWord": "Explain",
+      "focus": "Explain two ways in which support from other people could help Chloe and Jamie."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Personal health and well-being",
+      "commandWord": "State",
+      "focus": "State how much physical activity a day, on average, is recommended for young people aged 5 to 18."
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Personal health and well-being",
+      "commandWord": "Name",
+      "focus": "Name the addictive drug in cigarettes and most vapes."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Personal health and well-being",
+      "commandWord": "Give",
+      "focus": "Give two short-term effects of drinking too much alcohol."
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Personal health and well-being",
+      "commandWord": "Describe",
+      "focus": "Describe two healthy ways of dealing with stress before an examination."
+     },
+     {
+      "label": "(e)",
+      "marks": 4,
+      "topic": "Personal health and well-being",
+      "commandWord": "Explain",
+      "focus": "Explain two reasons why some young people start to vape or smoke although they know the risks."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Personal safety",
+      "commandWord": "Explain",
+      "focus": "Explain two ways in which young people can protect themselves when they use social media."
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Relationships and sexuality",
+      "commandWord": "Compare",
+      "focus": "Compare a healthy relationship with an unhealthy relationship."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Emotions and change",
+      "commandWord": "Analyse",
+      "focus": "Analyse how the separation of parents may affect a teenager."
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Personal health and well-being",
+      "commandWord": "Discuss",
+      "focus": "Discuss whether schools do enough to support the mental health of young people."
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 10,
+      "topic": "Personal safety",
+      "commandWord": "Evaluate",
+      "focus": "Evaluate the view that young people today face more risks to their safety and well-being than their parents did at the same age."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is a budget?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name the type of fraud in which false messages are used to obtain a person's bank details.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Identify two things that Ethan should do about the text message.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Give two advantages of saving some money every week.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Explain two risks of using a “pay later” offer to buy the trainers.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "A plan of the money that a person expects to receive and spend [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Phishing (accept smishing) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: do not reply or click on a link; do not give the password; contact the bank using its real number; report and delete the message [2]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: ready for unexpected bills; can buy something without borrowing; earns interest; less worry; good habit [2]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 4,
+     "guidance": [
+      "First risk, for example may forget or be unable to make a payment [1]",
+      "Result, for example late fees or a poor credit record [1]",
+      "Second risk, for example easy to buy more than he can afford [1]",
+      "Result, for example several payments at once lead to debt or stress [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) A plan that shows how much money you have coming in and what you will spend it on.\n(b) Phishing.\n(c) He should not type in his password. He should ring his bank on the number that is printed on his card.\n(d) He would have money for an emergency, and he could buy the trainers without getting into debt.\n(e) Ethan could miss a payment if his hours at work are cut. He might then have to pay a fee, and it could be harder for him to borrow money later.\n\nThe offer also makes the trainers seem cheaper than they are. He could buy several things in this way and find that all the payments are due in the same week, so that he gets into debt."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State one physical need of a new baby.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "State one emotional need of a new baby.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Identify two signs in Source B that Chloe is finding the first weeks difficult.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Suggest two ways in which Jamie could take a bigger part in caring for his daughter.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Explain two ways in which support from other people could help Chloe and Jamie.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Any one of: milk; warmth; sleep; to be kept clean; protection from danger [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Any one of: love; comfort; attention; feeling secure; bonding [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: lack of sleep; cried when asked how she was; has lost contact with friends [2]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: bath or change her after work; do one of the night feeds; take her for a walk; look after her on days off; go to appointments [2]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 4,
+     "guidance": [
+      "First way, for example grandparents look after the baby for a few hours [1]",
+      "Effect, for example Chloe can sleep or the couple have time together [1]",
+      "Second way, for example health visitor or GP gives advice, parent and baby group [1]",
+      "Effect, for example possible postnatal depression is noticed early or she feels less alone [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Milk.\n(b) To feel loved and secure.\n(c) She has hardly slept, and she cried when the health visitor spoke to her.\n(d) He could give her a bath when he comes home. On his days off he could take her out so that Chloe can rest.\n(e) Jamie's parents could look after the baby for an afternoon. Chloe could then sleep or go out with Jamie, and both of them would be less tired and argue less.\n\nThe health visitor can find out whether Chloe has postnatal depression and arrange help. She could also tell her about a parent and baby group, where Chloe would meet others in the same situation."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State how much physical activity a day, on average, is recommended for young people aged 5 to 18.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name the addictive drug in cigarettes and most vapes.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Give two short-term effects of drinking too much alcohol.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Describe two healthy ways of dealing with stress before an examination.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Explain two reasons why some young people start to vape or smoke although they know the risks.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "60 minutes (accept one hour) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Nicotine [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: slurred speech; poor balance; vomiting; loss of judgement; accidents; alcohol poisoning; hangover [2]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Any two described: revision timetable with breaks; exercise; talking to somebody; enough sleep; breathing exercises; time away from the phone [2]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 4,
+     "guidance": [
+      "First reason, for example peer pressure [1]",
+      "Development, for example want to belong or are afraid of being laughed at [1]",
+      "Second reason, for example flavours, packaging, family members who smoke or belief that it helps stress [1]",
+      "Development [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 60 minutes.\n(b) Nicotine.\n(c) A person may lose balance and fall. He or she may also be sick.\n(d) A pupil could make a timetable with short breaks. Going for a run in the evening also helps to clear the head and to sleep better.\n(e) Many start because their friends do it. They want to be part of the group and find it hard to say no when everyone is looking at them.\n\nVapes also come in bright colours and sweet flavours. They look harmless, so young people do not think about addiction, and the health problems seem a long way off."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain two ways in which young people can protect themselves when they use social media.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Compare a healthy relationship with an unhealthy relationship.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "First way, for example private settings or not sharing address, school or photographs [1]",
+      "Reason [1]",
+      "Second way, for example not meeting online contacts, blocking and reporting, telling an adult [1]",
+      "Reason [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Healthy: for example trust, respect, honesty, equal say [1]",
+      "Unhealthy: for example control, jealousy, threats, pressure [1]",
+      "Direct comparison of one feature, for example disagreement or friends [1]",
+      "Second direct comparison or effect on the people involved [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) They should set their accounts to private and should not post their address or school. Strangers then cannot see where they live or where they go every day.\n\nIf somebody sends threats or asks for photographs, they should block and report that person and tell an adult whom they trust. It can then be stopped early, and they do not have to deal with it alone.\n(b) In a healthy relationship both people trust and respect each other, whereas in an unhealthy one a partner may be jealous and check the other person's phone. Healthy partners can see their own friends, but a controlling partner may try to stop this. When there is an argument, two people in a healthy relationship listen and look for a solution. In an unhealthy relationship one of them may use threats, and the other is afraid to say what he or she thinks."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Analyse how the separation of parents may affect a teenager.",
+     "marks": 6,
+     "answerLines": 13
+    },
+    {
+     "label": "(b)",
+     "text": "Discuss whether schools do enough to support the mental health of young people.",
+     "marks": 6,
+     "answerLines": 13
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Emotional: sadness, anger, guilt, worry; relief if there was conflict.",
+      "Social and practical: moving, new school, two homes, less money, new partners.",
+      "School: concentration, behaviour.",
+      "Links; length; positive outcomes, support: parents, friends, school counsellor, helplines.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Accurate and detailed knowledge that is applied fully to the question or scenario. Points are developed and organised clearly, with correct specialist terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Adequate knowledge with some development. Application to the question or scenario is uneven."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic knowledge, listed or general, with little development or application."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Doing: counselling service, pastoral teachers, LLW lessons, anti-bullying policy, peer mentors, sport.",
+      "Not enough: waiting time, few hours, stigma, exam pressure, teachers not trained, large classes.",
+      "Others: parents, GP, youth services, helplines such as Childline or Lifeline.",
+      "Judgement.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A teenager may feel sad, angry or guilty when his or her parents separate. Some believe that it was their fault, although this is almost never true. These feelings can affect school, because it is difficult to concentrate on homework when you are worrying about what is happening at home. A teacher may see only bad behaviour and not know the reason.\n\nThere are also practical changes. The family may have less money and may have to move. This can mean a new school and the loss of friends just at the time when they are needed most. Living in two homes can be tiring, and meeting a parent's new partner may be hard.\n\nThe effect is not always negative. If there were arguments every night, a teenager may feel relieved and sleep better. A lot depends on the parents. If they stay polite to each other and do not ask the child to take sides, most teenagers adjust after some time. Talking to a friend or a school counsellor can help.\n(b) Schools already do several useful things. Post-primary pupils can usually speak to a counsellor who is independent of the teachers, and there are form tutors and lessons about stress and feelings. Anti-bullying rules and school sport also help. For some pupils a teacher is the first adult to notice that something is wrong.\n\nBut there are problems. A counsellor may be in school for only one or two days a week, so pupils have to wait. Some do not go because they are afraid that others will find out. Schools also cause some of the stress themselves through tests and homework, and many teachers have had little training in mental health.\n\nIn my opinion schools do a lot but not enough. More hours for counsellors and a quiet way to make an appointment, for example by app, would help. Schools cannot do everything, however. Parents, doctors and services such as Childline are needed as well."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Evaluate the view that young people today face more risks to their safety and well-being than their parents did at the same age.",
+     "marks": 10,
+     "answerLines": 21
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 10,
+     "guidance": [
+      "More: social media, cyberbullying, pressure about looks, online grooming, scams, sharing of images, vapes, new drugs, always available, exam and housing worries.",
+      "Less or same: less smoking and drinking among teenagers than in the past, safer cars and roads, better laws, child protection, less violence than in the Troubles, openness about mental health and sexuality; earlier bullying and abuse hidden.",
+      "Different risks rather than more; depends on person, family, area; internet also gives help.",
+      "Ways of managing risk. Judgement.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "8–10",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–7",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Many people believe that life is more dangerous for young people today, and the internet is the main reason. When our parents were bullied at school, they could at least go home and be left alone. Today messages arrive in the bedroom at midnight, and an embarrassing photograph can be seen by hundreds of people in a few minutes. Strangers can pretend to be teenagers in order to win somebody's trust. Young people also compare themselves with perfect pictures and may feel unhappy about their own bodies. There are online scams, and vapes are easy to get. Our parents did not have to deal with most of this.\n\nOn the other hand, many of the old risks were serious. In the past more teenagers smoked, and people often did not wear seat belts. In Northern Ireland many of our parents or grandparents grew up during the Troubles, when bombs and soldiers were part of everyday life. Problems such as abuse and depression existed too, but people did not talk about them. A gay teenager, for example, could often not tell anyone. Today there are better laws, child protection teachers and helplines, and it is easier to ask for help.\n\nThe internet also has a good side. A young person who feels alone can find information and support there that did not exist thirty years ago.\n\nThe risks are not the same for everybody either. Someone with a caring family and good friends is better protected than someone who has nobody to talk to, and this was true in the past as well.\n\nI partly agree with the statement. I do not think that there are more risks altogether, but they have changed, and they are harder for parents to see because they happen on a phone. For this reason it is important that young people learn how to protect themselves online and that adults listen without immediately taking the phone away."
+  }
+ ]
+}
