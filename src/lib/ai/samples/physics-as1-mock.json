@@ -1,0 +1,1387 @@
+{
+ "subject": "ccea-physics",
+ "unit": "AS 1",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 105,
+ "plan": {
+  "title": "Forces, Energy and Electricity: practice paper",
+  "instructions": [
+   "Answer all ten questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Take g = 9.81 m s⁻² and the charge on an electron as 1.60 × 10⁻¹⁹ C.",
+   "Give answers to a sensible number of significant figures, with units."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Physical quantities and vectors",
+      "commandWord": "State",
+      "focus": "Meaning of a scalar quantity"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Physical quantities and vectors",
+      "commandWord": "Calculate",
+      "focus": "Power of a laser pulse using prefixes"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Physical quantities and vectors",
+      "commandWord": "Show",
+      "focus": "Base units and homogeneity"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Physical quantities and vectors",
+      "commandWord": "Identify",
+      "focus": "Vector quantities in a list"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 7,
+      "topic": "Physical quantities and vectors",
+      "commandWord": "Calculate",
+      "focus": "Tensions in two cables"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Physical quantities and vectors",
+      "commandWord": "Explain",
+      "focus": "Effect of a smaller angle on tension"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Moments",
+      "commandWord": "Describe",
+      "focus": "Finding a centre of gravity"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Moments",
+      "commandWord": "State",
+      "focus": "Principle of moments"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Moments",
+      "commandWord": "State",
+      "focus": "Position of the weight of a uniform plank"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Moments",
+      "commandWord": "Calculate",
+      "focus": "Forces at two supports"
+     },
+     {
+      "label": "(e)",
+      "marks": 4,
+      "topic": "Moments",
+      "commandWord": "Calculate",
+      "focus": "Point at which a plank tips"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Linear motion and dynamics",
+      "commandWord": "State",
+      "focus": "Conditions for the equations of motion"
+     },
+     {
+      "label": "(b)",
+      "marks": 7,
+      "topic": "Linear motion and dynamics",
+      "commandWord": "Calculate",
+      "focus": "Range of a golf ball onto a raised green"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Newton's laws",
+      "commandWord": "State",
+      "focus": "Newton's second law"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Newton's laws",
+      "commandWord": "Calculate",
+      "focus": "Acceleration of a car and trailer"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Newton's laws",
+      "commandWord": "Calculate",
+      "focus": "Tension in a tow bar"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Momentum and impulse",
+      "commandWord": "State",
+      "focus": "Condition for conservation of momentum"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Momentum and impulse",
+      "commandWord": "Calculate",
+      "focus": "Speed after an inelastic collision"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Momentum and impulse",
+      "commandWord": "What",
+      "focus": "Meaning of an inelastic collision"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Momentum and impulse",
+      "commandWord": "Calculate",
+      "focus": "Average force from impulse"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Work, energy and power",
+      "commandWord": "Calculate",
+      "focus": "Average resistive force on a skier"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Newton's laws",
+      "commandWord": "Explain",
+      "focus": "Reaching a constant speed on a slope"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Work, energy and power",
+      "commandWord": "Calculate",
+      "focus": "Efficiency of a ski lift"
+     },
+     {
+      "label": "(d)",
+      "marks": 5,
+      "topic": "Work, energy and power",
+      "commandWord": "Describe",
+      "focus": "Experiment on conservation of energy"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Current, charge and potential difference",
+      "commandWord": "Define",
+      "focus": "Potential difference"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Current, charge and potential difference",
+      "commandWord": "Calculate",
+      "focus": "Number of electrons in a current"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Resistance and resistivity",
+      "commandWord": "State",
+      "focus": "Ohm's law"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Resistance and resistivity",
+      "commandWord": "Calculate",
+      "focus": "Series and parallel resistance"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Resistance and resistivity",
+      "commandWord": "Calculate",
+      "focus": "Current in one branch"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Resistance and resistivity",
+      "commandWord": "What",
+      "focus": "Superconductivity"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Resistance and resistivity",
+      "commandWord": "Define",
+      "focus": "Resistivity"
+     },
+     {
+      "label": "(b)",
+      "marks": 7,
+      "topic": "Resistance and resistivity",
+      "commandWord": "Describe",
+      "focus": "Experiment to measure resistivity"
+     },
+     {
+      "label": "(c)",
+      "marks": 5,
+      "topic": "Internal resistance and potential dividers",
+      "commandWord": "Determine",
+      "focus": "E.m.f. and internal resistance from a graph"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State what is meant by a scalar quantity.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "A laser pulse transfers 3.2 mJ of energy in 8.0 ns. Calculate the power of the pulse in MW.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "The drag force F on a sphere of radius r that moves at speed v through air of density ρ is F = kρr²v². Show that k has no unit.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Identify the two vector quantities in this list: energy, impulse, mass, power, temperature, weight.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "A quantity that has size, or magnitude, but no direction [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "3.2 × 10⁻³ ÷ 8.0 × 10⁻⁹ = 4.0 × 10⁵ W [1]",
+      "0.40 MW [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "3.2*10^(-3)/(8*10^(-9))/10^6",
+       "right": "0.40",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Base unit of force: kg m s⁻² [1]",
+      "Base units of ρr²v²: kg m⁻³ × m² × m² s⁻² = kg m s⁻² [1]",
+      "The two are the same, so k = F ÷ (ρr²v²) has no unit [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Impulse [1]",
+      "Weight [1]",
+      "Take off one mark for each extra quantity that is given."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) A quantity with magnitude only, and no direction\n(b) P = 3.2 × 10⁻³ ÷ (8.0 × 10⁻⁹) = 4.0 × 10⁵ W = 0.40 MW\n(c) F = ma, so its base unit is kg m s⁻².\nThe base units of ρr²v² are (kg m⁻³)(m²)(m s⁻¹)² = kg m s⁻².\nk is one divided by the other, so the units cancel and k has none.\n(d) Impulse and weight"
+  },
+  {
+   "stem": "A sign of weight 48 N hangs at rest from two light cables. The left cable is at 30° to the horizontal and the right cable is at 50°, as the diagram shows.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State the condition for the sign to be in equilibrium. Then calculate the tension T₁ in the left cable and the tension T₂ in the right cable.",
+     "marks": 7,
+     "answerLines": 14
+    },
+    {
+     "label": "(b)",
+     "text": "The cables are shortened so that both make smaller angles with the horizontal. Explain what happens to the tensions.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 7,
+     "guidance": [
+      "The resultant force on the sign is zero [1]",
+      "Horizontal: T₁ cos 30° = T₂ cos 50° [1]",
+      "Vertical: T₁ sin 30° + T₂ sin 50° = 48 [1]",
+      "Writes one tension in terms of the other, such as T₂ = 1.35T₁ [1]",
+      "Substitutes to give one equation, such as 1.53T₁ = 48 [1]",
+      "T₁ = 31.3 N [1]",
+      "T₂ = 42.2 N [1]",
+      "Accept a triangle of forces drawn to scale, with T₁ from 30 to 33 N and T₂ from 41 to 44 N."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "48*cosd(50)/sind(80)",
+       "right": "31.3",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "48*cosd(30)/sind(80)",
+       "right": "42.2",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "The vertical components must still add up to 48 N [1]",
+      "The sine of each angle is smaller, so a smaller fraction of each tension acts vertically [1]",
+      "Both tensions are therefore greater [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The resultant force on the sign must be zero in every direction.\nHorizontal: T₁ cos 30° = T₂ cos 50°, so T₂ = 1.347T₁\nVertical: T₁ sin 30° + T₂ sin 50° = 48\n0.500T₁ + 1.032T₁ = 48\nT₁ = 48 ÷ 1.532 = 31.3 N\nT₂ = 1.347 × 31.3 = 42.2 N\n(b) The weight is still 48 N, so the vertical components of the tensions must still add up to 48 N. At a smaller angle, a smaller fraction of the tension acts vertically. Both tensions must therefore increase.",
+   "figures": {
+    "drawings": [
+     {
+      "title": "Forces on the sign",
+      "accurate": false,
+      "points": [
+       {
+        "name": "O",
+        "x": 0,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "L",
+        "x": -6.5,
+        "y": 3.75,
+        "labelled": false
+       },
+       {
+        "name": "R",
+        "x": 4.2,
+        "y": 5.0,
+        "labelled": false
+       },
+       {
+        "name": "W",
+        "x": 0,
+        "y": -4.5,
+        "labelled": false
+       },
+       {
+        "name": "H",
+        "x": -5,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "K",
+        "x": 5,
+        "y": 0,
+        "labelled": false
+       }
+      ],
+      "lines": [
+       {
+        "from": "O",
+        "to": "L",
+        "label": "T₁",
+        "style": "arrow"
+       },
+       {
+        "from": "O",
+        "to": "R",
+        "label": "T₂",
+        "style": "arrow"
+       },
+       {
+        "from": "O",
+        "to": "W",
+        "label": "48 N",
+        "style": "arrow"
+       },
+       {
+        "from": "H",
+        "to": "O",
+        "label": "",
+        "style": "dashed"
+       },
+       {
+        "from": "O",
+        "to": "K",
+        "label": "",
+        "style": "dashed"
+       }
+      ],
+      "circles": [],
+      "arcs": [],
+      "angles": [
+       {
+        "at": "O",
+        "from": "H",
+        "to": "L",
+        "label": "30°"
+       },
+       {
+        "at": "O",
+        "from": "K",
+        "to": "R",
+        "label": "50°"
+       }
+      ],
+      "shaded": [],
+      "notes": []
+     }
+    ]
+   }
+  },
+  {
+   "stem": "A uniform plank is 4.0 m long and weighs 180 N. It rests on supports at A, which is its left end, and at B, which is 3.0 m from A. A decorator of weight 720 N stands on the plank, as shown in the diagram.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how to find the centre of gravity of an irregular piece of card.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "State the principle of moments.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "State where the weight of a uniform plank acts.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "The decorator stands 1.0 m from A. Calculate the upward force on the plank at A and at B.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(e)",
+     "text": "The decorator now walks past B towards the end of the plank. Calculate the greatest distance past B that they can stand before the plank tips.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Hang the card so that it swings freely from a pin through a hole near its edge [1]",
+      "Hang a plumb line from the pin, and draw the vertical line on the card when it is at rest [1]",
+      "Repeat from another hole. The centre of gravity is where the lines cross [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "For a body in equilibrium, the sum of the clockwise moments about any point equals the sum of the anticlockwise moments about the same point [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "At its midpoint, or centre [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "Takes moments about A or B [1]",
+      "About A: 180 × 2.0 + 720 × 1.0 = 3.0 × force at B [1]",
+      "Force at B = 360 N [1]",
+      "Force at A = 180 + 720 − 360 = 540 N [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(180*2+720*1)/3",
+       "right": "360",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "180+720-360",
+       "right": "540",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 4,
+     "guidance": [
+      "The force at A is zero when the plank is about to tip [1]",
+      "Moments about B, with the weight of the plank 1.0 m from B [1]",
+      "180 × 1.0 = 720 × d [1]",
+      "d = 0.25 m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "180*1/720",
+       "right": "0.25",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Make a hole near the edge of the card and hang it from a pin so that it can swing freely. Hang a plumb line from the same pin, wait until it is still, and mark its line on the card. Repeat with a hole in a different place. The centre of gravity is where the two lines cross.\n(b) When a body is in equilibrium, the total clockwise moment about any point is equal to the total anticlockwise moment about that point.\n(c) At the midpoint of the plank\n(d) Moments about A: 180 × 2.0 + 720 × 1.0 = 3.0 × force at B\nForce at B = 1,080 ÷ 3.0 = 360 N\nThe upward and downward forces are equal, so the force at A = 900 − 360 = 540 N.\n(e) When the plank is about to tip, it just leaves the support at A, so the force there is zero.\nMoments about B: 180 × (3.0 − 2.0) = 720 × d\nd = 180 ÷ 720 = 0.25 m",
+   "figures": {
+    "drawings": [
+     {
+      "title": "The plank and its supports",
+      "accurate": false,
+      "points": [
+       {
+        "name": "A",
+        "x": 0,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "B",
+        "x": 6,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "E",
+        "x": 8,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "A1",
+        "x": -0.4,
+        "y": -1,
+        "labelled": false
+       },
+       {
+        "name": "A2",
+        "x": 0.4,
+        "y": -1,
+        "labelled": false
+       },
+       {
+        "name": "B1",
+        "x": 5.6,
+        "y": -1,
+        "labelled": false
+       },
+       {
+        "name": "B2",
+        "x": 6.4,
+        "y": -1,
+        "labelled": false
+       },
+       {
+        "name": "D",
+        "x": 2,
+        "y": 2,
+        "labelled": false
+       },
+       {
+        "name": "D1",
+        "x": 2,
+        "y": 0,
+        "labelled": false
+       }
+      ],
+      "lines": [
+       {
+        "from": "A",
+        "to": "E",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "A",
+        "to": "A1",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "A1",
+        "to": "A2",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "A2",
+        "to": "A",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "B",
+        "to": "B1",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "B1",
+        "to": "B2",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "B2",
+        "to": "B",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "D",
+        "to": "D1",
+        "label": "720 N",
+        "style": "arrow"
+       }
+      ],
+      "circles": [],
+      "arcs": [],
+      "angles": [],
+      "shaded": [],
+      "notes": []
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State two conditions that must apply if the equations of uniform acceleration are used.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "A golf ball is hit from level ground at 24.0 m s⁻¹, at 35° above the horizontal. It lands on a green that is 5.0 m higher than its starting point. Ignore air resistance. Calculate the time for which it is in the air and the horizontal distance that it travels.",
+     "marks": 7,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The acceleration is constant [1]",
+      "The motion is in a straight line [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 7,
+     "guidance": [
+      "Vertical component = 24.0 sin 35° = 13.8 m s⁻¹ [1]",
+      "Horizontal component = 24.0 cos 35° = 19.7 m s⁻¹ [1]",
+      "Uses s = ut + ½at² with s = +5.0 m and a = −9.81 m s⁻² [1]",
+      "4.905t² − 13.77t + 5.0 = 0, or vertical velocity on landing = −9.56 m s⁻¹ [1]",
+      "Chooses the later time, because the ball is falling when it lands [1]",
+      "t = 2.38 s [1]",
+      "Distance = 19.66 × 2.378 = 46.7 m [1]",
+      "Accept 46.6 to 46.9 m."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "24*sind(35)",
+       "right": "13.77",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "(24*sind(35)+sqrt((24*sind(35))^2-2*9.81*5))/9.81",
+       "right": "2.38",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "24*cosd(35)*(24*sind(35)+sqrt((24*sind(35))^2-2*9.81*5))/9.81",
+       "right": "46.7",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The acceleration is constant, and the motion is in a straight line.\n(b) Take upwards as positive.\nVertical component = 24.0 sin 35° = 13.77 m s⁻¹\nHorizontal component = 24.0 cos 35° = 19.66 m s⁻¹\ns = ut + ½at² gives 5.0 = 13.77t − 4.905t².\nThe solutions are t = 0.43 s, on the way up, and t = 2.38 s, on the way down. The ball lands on its way down, so t = 2.38 s.\nHorizontal distance = 19.66 × 2.378 = 46.7 m"
+  },
+  {
+   "stem": "A car of mass 1,200 kg pulls a trailer of mass 400 kg along a level road. The resistive force on the car is 500 N and that on the trailer is 300 N.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State Newton's second law of motion.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "The driving force on the car is 3,600 N. Calculate the acceleration of the car and trailer.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the tension in the tow bar. The driver then reduces the driving force. Explain why the tension becomes less, although the resistive forces have hardly changed.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The resultant force is equal, or proportional, to the rate of change of momentum [1]",
+      "The change of momentum is in the direction of the force [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Resultant force = 3,600 − 500 − 300 = 2,800 N [1]",
+      "Divides by the total mass, 1,600 kg [1]",
+      "1.75 m s⁻² [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(3600-500-300)/(1200+400)",
+       "right": "1.75",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "T − 300 = 400 × 1.75 [1]",
+      "T = 1,000 N [1]",
+      "The acceleration of the car and trailer is smaller [1]",
+      "The resultant force on the trailer, T − 300, is therefore smaller, so T is less [1]",
+      "Follow through the acceleration from part (b)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "400*1.75+300",
+       "right": "1000",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The rate of change of momentum of a body is proportional to the resultant force on it, and takes place in the direction of that force.\n(b) Resultant force = 3,600 − 500 − 300 = 2,800 N\na = 2,800 ÷ (1,200 + 400) = 1.75 m s⁻²\n(c) For the trailer, T − 300 = 400 × 1.75, so T = 700 + 300 = 1,000 N.\nWith a smaller driving force, the car and trailer have a smaller acceleration. The trailer then needs a smaller resultant force. The resistive force on it is still about 300 N, so the tension must be less."
+  },
+  {
+   "stem": "Trolley A has a mass of 0.50 kg and moves at 1.20 m s⁻¹ along a level track. It collides with trolley B, which has a mass of 0.30 kg and is at rest. The trolleys stick together.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State the condition under which the total momentum of a system is conserved.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the speed of the trolleys after they collide.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "What is meant by an inelastic collision?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "The trolleys are in contact for 0.040 s before they move at the same speed. Calculate the average force on trolley B during this time.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "No external (resultant) force acts on the system [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Momentum before = 0.50 × 1.20 = 0.60 kg m s⁻¹ [1]",
+      "0.60 = (0.50 + 0.30)v [1]",
+      "0.75 m s⁻¹ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.5*1.2/0.8",
+       "right": "0.75",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "A collision in which kinetic energy is not conserved [1]",
+      "Do not accept: energy is not conserved."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Change of momentum of B = 0.30 × 0.75 = 0.225 kg m s⁻¹ [1]",
+      "Force = 0.225 ÷ 0.040 [1]",
+      "5.6 N [1]",
+      "Follow through the speed from part (b)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "0.3*0.75/0.04",
+       "right": "5.6",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) No resultant external force acts on the system.\n(b) 0.50 × 1.20 = (0.50 + 0.30)v\nv = 0.60 ÷ 0.80 = 0.75 m s⁻¹\n(c) One in which the total kinetic energy falls, although momentum and total energy are conserved\n(d) Impulse on B = change of momentum = 0.30 × 0.75 = 0.225 N s\nF = 0.225 ÷ 0.040 = 5.6 N"
+  },
+  {
+   "stem": "A skier of mass 70 kg starts from rest and moves down a slope that is 90 m long. The vertical drop is 25 m, and the skier reaches a speed of 18 m s⁻¹ at the bottom.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the average resistive force on the skier.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "On a longer slope of the same steepness, the skier reaches a constant speed. Explain why.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "A lift carries 15 skiers each minute through a vertical height of 140 m. The average mass of a skier with equipment is 75 kg. The input power of the motor is 45 kW. Calculate the efficiency of the lift.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "Describe an experiment to test whether the potential energy that is lost by a falling object is equal to the kinetic energy that it gains.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Potential energy lost = 70 × 9.81 × 25 = 17,200 J [1]",
+      "Kinetic energy gained = ½ × 70 × 18² = 11,300 J [1]",
+      "Work done against the resistive force = 17,170 − 11,340 = 5,830 J [1]",
+      "Force = 5,830 ÷ 90 [1]",
+      "65 N [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(70*9.81*25-0.5*70*18^2)/90",
+       "right": "65",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "The resistive force, or air resistance, increases as the speed increases [1]",
+      "It becomes equal to the component of the weight down the slope [1]",
+      "The resultant force is zero, so there is no acceleration [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Energy given to the skiers each minute = 15 × 75 × 9.81 × 140 = 1.55 × 10⁶ J [1]",
+      "Output power = 1.55 × 10⁶ ÷ 60 = 25.8 kW [1]",
+      "Efficiency = output power ÷ input power [1]",
+      "57%, or 0.57 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "15*75*9.81*140/60/1000",
+       "right": "25.8",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "100*15*75*9.81*140/60/45000",
+       "right": "57",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 5,
+     "guidance": [
+      "Drop an object, such as a steel ball with a card attached, so that it passes through a light gate [1]",
+      "Measure its mass with a balance, and the height from its release point to the gate with a metre rule [1]",
+      "Speed = width of the card ÷ time for which the beam is blocked [1]",
+      "Calculate mgh and ½mv², and compare them [1]",
+      "Repeat for a range of heights, and take a mean at each one [1]",
+      "Accept other sound methods, such as a trolley pulled by a falling mass, or a ball and two gates."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Potential energy lost = 70 × 9.81 × 25 = 17,168 J\nKinetic energy gained = ½ × 70 × 18² = 11,340 J\nWork done against resistive forces = 17,168 − 11,340 = 5,828 J\nAverage force = 5,828 ÷ 90 = 65 N\n(b) As the skier moves faster, the air resistance on them increases. In time, the total resistive force is equal to the component of their weight down the slope. The resultant force is then zero, so their speed no longer changes.\n(c) Energy each minute = 15 × 75 × 9.81 × 140 = 1.55 × 10⁶ J\nOutput power = 1.55 × 10⁶ ÷ 60 = 25,800 W\nEfficiency = 25.8 ÷ 45 = 0.57, or 57%\n(d) Attach a card of known width to a small, dense object, and measure the total mass with a balance. Clamp a light gate, connected to a timer, below the release point. Measure the height h from the bottom of the card to the gate with a metre rule. Release the object so that the card blocks the beam. The speed is the width of the card divided by the time for which the beam is blocked. Calculate mgh and ½mv². Repeat three times at each of several heights, and use mean values. The two energies should agree within the uncertainty of the experiment. If air resistance is important, the kinetic energy will be a little smaller."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define the potential difference between two points in a circuit.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "The current in a lamp is 1.6 A. Calculate the number of electrons that pass through the lamp in 5.0 minutes.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Energy that is transferred from electrical to other forms [1]",
+      "per unit charge that passes between the points [1]",
+      "Accept V = W ÷ Q only if the symbols are explained."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Q = 1.6 × 300 = 480 C [1]",
+      "Divides by 1.60 × 10⁻¹⁹ [1]",
+      "3.0 × 10²¹ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "1.6*300/(1.6*10^(-19))/10^21",
+       "right": "3.0",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The electrical energy that is changed to other forms for each coulomb of charge that passes between the points\n(b) Q = It = 1.6 × 5.0 × 60 = 480 C\nNumber of electrons = 480 ÷ (1.60 × 10⁻¹⁹) = 3.0 × 10²¹"
+  },
+  {
+   "stem": "Three resistors are connected to an 18 V supply of negligible internal resistance.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State Ohm's law.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the total resistance of the circuit.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the current in the 6.0 Ω resistor.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "What happens to the resistance of a superconductor when it is cooled below its critical temperature?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The current in a metallic conductor is directly proportional to the potential difference across it [1]",
+      "provided that the temperature is constant [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "12 Ω and 6.0 Ω in parallel: 12 × 6.0 ÷ 18 = 4.0 Ω [1]",
+      "9.0 Ω [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "5+1/(1/12+1/6)",
+       "right": "9",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Current from the supply = 18 ÷ 9.0 = 2.0 A [1]",
+      "Potential difference across the pair = 2.0 × 4.0 = 8.0 V [1]",
+      "1.3 A [1]",
+      "Follow through the resistance from part (b)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "18/9*4/6",
+       "right": "1.3",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "It falls to zero [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The current in a metallic conductor is directly proportional to the potential difference across its ends, provided that its temperature is constant.\n(b) Parallel pair: 1/R = 1/12 + 1/6.0, so R = 4.0 Ω\nTotal = 5.0 + 4.0 = 9.0 Ω\n(c) Current from the supply = 18 ÷ 9.0 = 2.0 A\nPotential difference across the parallel pair = 2.0 × 4.0 = 8.0 V\nCurrent in the 6.0 Ω resistor = 8.0 ÷ 6.0 = 1.3 A\n(d) Its resistance suddenly becomes zero.",
+   "figures": {
+    "circuits": [
+     {
+      "title": "The resistor circuit",
+      "supply": "d.c. supply",
+      "supplyLabel": "18 V",
+      "components": [
+       {
+        "kind": "resistor",
+        "label": "5.0 Ω",
+        "branch": 0,
+        "voltmeter": ""
+       },
+       {
+        "kind": "resistor",
+        "label": "12 Ω",
+        "branch": 1,
+        "voltmeter": ""
+       },
+       {
+        "kind": "resistor",
+        "label": "6.0 Ω",
+        "branch": 2,
+        "voltmeter": ""
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "A student investigates a wire and a cell. The graph shows how the potential difference across the terminals of the cell depends on the current.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define the resistivity of a material.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Describe an experiment to measure the resistivity of a metal in the form of a wire. Include how the results are used.",
+     "marks": 7,
+     "answerLines": 14
+    },
+    {
+     "label": "(c)",
+     "text": "Use the graph to determine the e.m.f. and the internal resistance of the cell. Then find the current when the cell is connected to a 2.5 Ω resistor.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "ρ = RA ÷ l, where R is the resistance, A is the cross-sectional area and l is the length [1]",
+      "All the symbols must be explained."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 7,
+     "guidance": [
+      "Connects the wire in a circuit with an ammeter in series and a voltmeter across it, or uses an ohmmeter [1]",
+      "Measures the length between the contacts with a metre rule [1]",
+      "Measures the diameter with a micrometer in several places and directions, and takes a mean [1]",
+      "Calculates R = V ÷ I [1]",
+      "Repeats for a range of at least five lengths [1]",
+      "Uses a small current, or switches off between readings, so that the wire does not heat up [1]",
+      "Plots R against l. The resistivity is the gradient × πd² ÷ 4 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 5,
+     "guidance": [
+      "e.m.f. = intercept on the vertical axis = 1.50 V [1]",
+      "Internal resistance = −gradient [1]",
+      "r = 0.50 Ω [1]",
+      "I = E ÷ (R + r) = 1.50 ÷ 3.0 [1]",
+      "0.50 A [1]",
+      "Accept E from 1.48 to 1.52 V and r from 0.48 to 0.52 Ω, with a consistent current."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(1.4-0.8)/(1.4-0.2)",
+       "right": "0.5",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "1.5/3",
+       "right": "0.5",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The resistance multiplied by the cross-sectional area and divided by the length of a sample of the material\n(b) Tape a length of the wire along a metre rule. Connect it in series with a cell, a switch, an ammeter and a variable resistor, using a crocodile clip at each end. Connect a voltmeter across the length of wire that is used. Measure the diameter with a micrometer at several points, in two directions at right angles, and find the mean value d. The cross-sectional area is πd² ÷ 4.\nMeasure V and I for a length of 0.20 m and calculate R = V ÷ I. Repeat for lengths up to 1.00 m in steps of 0.20 m. Keep the current small, and open the switch between readings, so that the temperature of the wire stays constant.\nPlot a graph of R against l. It is a straight line through the origin, and its gradient is ρ ÷ A. The resistivity is therefore the gradient multiplied by the area.\n(c) V = E − Ir, so the intercept is the e.m.f., 1.50 V.\nGradient = (0.80 − 1.40) ÷ (1.40 − 0.20) = −0.50, so r = 0.50 Ω.\nI = 1.50 ÷ (2.5 + 0.50) = 0.50 A",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Terminal potential difference of a cell",
+      "x": {
+       "label": "Current (A)",
+       "min": 0,
+       "max": 1.6,
+       "step": 0.2
+      },
+      "y": {
+       "label": "Potential difference (V)",
+       "min": 0,
+       "max": 1.6,
+       "step": 0.2
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "plotted line",
+        "points": [
+         {
+          "x": 0.2,
+          "y": 1.4
+         },
+         {
+          "x": 0.4,
+          "y": 1.3
+         },
+         {
+          "x": 0.6,
+          "y": 1.2
+         },
+         {
+          "x": 0.8,
+          "y": 1.1
+         },
+         {
+          "x": 1.0,
+          "y": 1.0
+         },
+         {
+          "x": 1.2,
+          "y": 0.9
+         },
+         {
+          "x": 1.4,
+          "y": 0.8
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

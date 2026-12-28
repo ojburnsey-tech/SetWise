@@ -1,0 +1,840 @@
+{
+ "subject": "ccea-physics",
+ "unit": "A2 3B",
+ "kind": "mock",
+ "marks": 50,
+ "minutes": 60,
+ "plan": {
+  "title": "Practical Techniques and Data Analysis: practice paper",
+  "instructions": [
+   "Answer all five questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Give uncertainties to one or two significant figures.",
+   "The quality of your written communication is assessed in questions 2(e) and 5(d)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Linearising relationships",
+      "commandWord": "State",
+      "focus": "Straight line graph for a pendulum"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Linearising relationships",
+      "commandWord": "Explain",
+      "focus": "Logarithmic graph for a power law"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Fields and capacitor investigations",
+      "commandWord": "Determine",
+      "focus": "Time constant from a logarithmic graph"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Linearising relationships",
+      "commandWord": "Determine",
+      "focus": "Starting value from an intercept"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Fields and capacitor investigations",
+      "commandWord": "Explain",
+      "focus": "Resistance of a voltmeter"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Uncertainty analysis",
+      "commandWord": "Calculate",
+      "focus": "Uncertainty in a gradient"
+     },
+     {
+      "label": "(e)",
+      "marks": 6,
+      "topic": "Fields and capacitor investigations",
+      "commandWord": "Describe",
+      "focus": "Induced e.m.f. and the speed of a magnet"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Oscillation, thermal and nuclear investigations",
+      "commandWord": "Determine",
+      "focus": "Spring constant from a graph"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Linearising relationships",
+      "commandWord": "Suggest",
+      "focus": "Intercept caused by the mass of the spring"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Uncertainty analysis",
+      "commandWord": "Why",
+      "focus": "Timing many oscillations"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Oscillation, thermal and nuclear investigations",
+      "commandWord": "Calculate",
+      "focus": "Specific heat capacity from electrical heating"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Uncertainty analysis",
+      "commandWord": "Calculate",
+      "focus": "Combining uncertainties"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Uncertainty analysis",
+      "commandWord": "Which",
+      "focus": "Largest source of uncertainty"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Uncertainty analysis",
+      "commandWord": "Deduce",
+      "focus": "Agreement with an accepted value"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Oscillation, thermal and nuclear investigations",
+      "commandWord": "What",
+      "focus": "Background radiation"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Oscillation, thermal and nuclear investigations",
+      "commandWord": "Calculate",
+      "focus": "Correcting for background"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Oscillation, thermal and nuclear investigations",
+      "commandWord": "Calculate",
+      "focus": "Half-life from two count rates"
+     },
+     {
+      "label": "(d)",
+      "marks": 6,
+      "topic": "Uncertainty analysis",
+      "commandWord": "Evaluate",
+      "focus": "Quality of a half-life measurement"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The period T of a pendulum of length l is T = 2π√(l ÷ g). State what should be plotted on each axis to give a straight line, and what the gradient represents.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "The power P of a lamp and its potential difference V may be related by P = kVⁿ, where k and n are constants. Explain how a graph can be used to test this and to find k and n.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "T² on the vertical axis and l on the horizontal axis [1]",
+      "Gradient = 4π² ÷ g [1]",
+      "Accept T against √l, with a gradient of 2π ÷ √g."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Takes logarithms: log P = log k + n log V [1]",
+      "Plots log P against log V. A straight line shows that the relationship is correct [1]",
+      "n is the gradient [1]",
+      "The intercept is log k, so k = 10 to the power of the intercept, or e to that power for ln [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) T² on the vertical axis against l on the horizontal axis. The gradient is 4π² ÷ g.\n(b) Taking logarithms gives log P = n log V + log k, which has the form y = mx + c. Plot log P against log V. If the points lie on a straight line, the relationship is correct. The gradient is n. The intercept on the vertical axis is log k, so k is 10 to the power of the intercept."
+  },
+  {
+   "stem": "A student discharges a capacitor through a resistor and measures the potential difference V across it at different times. The graph shows the natural logarithm of V, in volts.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Use the graph to determine the time constant of the circuit. Then find the resistance, given that the capacitance is 1,000 μF.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "Use the graph to determine the potential difference when the discharge began.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why the voltmeter should have a very high resistance.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "The steepest line that fits the points has a gradient of −0.0175 s⁻¹. Calculate the percentage uncertainty in the time constant.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Describe an experiment, using a coil and a data logger, to test whether the greatest e.m.f. induced by a falling magnet is proportional to its speed. Include how the results are used.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Uses two points on the line that are far apart [1]",
+      "Gradient = −0.0167 s⁻¹ [1]",
+      "Gradient = −1 ÷ CR [1]",
+      "Time constant = 60 s [1]",
+      "Resistance = 60 ÷ 1.0 × 10⁻³ = 6.0 × 10⁴ Ω [1]",
+      "Accept a time constant from 58 to 62 s, with a consistent resistance."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(0.3-2.3)/120",
+       "right": "-0.0167",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "120/(2.3-0.3)",
+       "right": "60",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "60/(1000*10^(-6))/10^4",
+       "right": "6",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "exp(2.30) = 10 V [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "exp(2.3)",
+       "right": "10",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "It is in parallel with the resistor, so the capacitor also discharges through it [1]",
+      "A low resistance would make the time constant smaller than CR [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "(0.0175 − 0.0167) ÷ 0.0167 [1]",
+      "5% [1]",
+      "Follow through the gradient from part (a)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "100*(0.0175-0.0167)/0.0167",
+       "right": "5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "A coil with many turns is clamped with its axis vertical, and its ends are connected to a voltage sensor and data logger.",
+      "A bar magnet is released from rest from different heights, directly above the coil, with the same pole down each time. A plastic tube can guide it.",
+      "The height h from the release point to the coil is measured with a metre rule.",
+      "The speed at the coil is found from v = √(2gh), or with a light gate.",
+      "The logger takes many readings each second, and the greatest e.m.f. is read from its graph.",
+      "Each height is repeated, and a mean is found. At least five heights are used over a wide range.",
+      "The same coil and magnet are used throughout, and a soft surface catches the magnet.",
+      "A graph of greatest e.m.f. against v is a straight line through the origin if the two are proportional."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes a workable arrangement and a complete method, with a range of speeds and control of other variables. Explains how the speed is found and how a graph tests the relationship. The account is well organised."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes most of the method, with some control of variables. The way that the speed or the graph is used is not fully explained."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Makes one or two relevant points about the apparatus or the readings, with little detail."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) ln V = ln V₀ − t ÷ CR, so the gradient is −1 ÷ CR.\nGradient = (0.30 − 2.30) ÷ (120 − 0) = −0.0167 s⁻¹\nCR = 1 ÷ 0.0167 = 60 s\nR = 60 ÷ (1,000 × 10⁻⁶) = 6.0 × 10⁴ Ω\n(b) ln V₀ = 2.30, so V₀ = exp(2.30) = 10 V\n(c) The voltmeter is in parallel with the resistor. If its resistance were low, a large current would pass through it, the capacitor would discharge more quickly, and the measured time constant would be too small.\n(d) Uncertainty in the gradient = 0.0175 − 0.0167 = 0.0008 s⁻¹\n0.0008 ÷ 0.0167 = 5%\nThe time constant is 1 ÷ the size of the gradient, so its percentage uncertainty is the same.\n(e) Clamp a coil of several hundred turns so that its axis is vertical. Connect it to a voltage sensor and a data logger that takes at least 1,000 readings each second. A guide tube made of plastic, placed through the coil, keeps the magnet on the axis. The tube must not be metal, because induced currents would slow the magnet down.\n\nHold a short bar magnet with its north pole down at a measured height h above the centre of the coil. Release it from rest, and read the greatest e.m.f. from the trace on the data logger. Repeat this three times and find the mean. Then use at least five other heights, from about 0.10 m to 1.00 m. Use the same coil and magnet, and the same pole downwards, every time. Put foam below the coil, because a magnet can be damaged or lose its magnetism if it hits the floor.\n\nAir resistance is small, so the speed of the magnet at the coil is v = √(2gh). Plot the greatest e.m.f. against v. If the two are proportional, the points lie on a straight line through the origin.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Discharge of a capacitor",
+      "x": {
+       "label": "Time (s)",
+       "min": 0,
+       "max": 140,
+       "step": 20
+      },
+      "y": {
+       "label": "ln V",
+       "min": 0,
+       "max": 2.5,
+       "step": 0.5
+      },
+      "series": [
+       {
+        "name": "Best line",
+        "join": "line",
+        "points": [
+         {
+          "x": 0,
+          "y": 2.3
+         },
+         {
+          "x": 126,
+          "y": 0.2
+         }
+        ]
+       },
+       {
+        "name": "Results",
+        "join": "points",
+        "points": [
+         {
+          "x": 0,
+          "y": 2.3
+         },
+         {
+          "x": 20,
+          "y": 1.98
+         },
+         {
+          "x": 40,
+          "y": 1.62
+         },
+         {
+          "x": 60,
+          "y": 1.31
+         },
+         {
+          "x": 80,
+          "y": 0.97
+         },
+         {
+          "x": 100,
+          "y": 0.62
+         },
+         {
+          "x": 120,
+          "y": 0.31
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "A student hangs different masses m on a spring and times 20 oscillations for each one. The period is T = 2π√(m ÷ k). The graph shows the results.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Use the graph to determine the spring constant k.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "The line does not pass through the origin. Suggest why, and state what the intercept on the horizontal axis represents.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Why did the student time 20 oscillations and not one?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "T² = 4π²m ÷ k, so gradient = 4π² ÷ k [1]",
+      "Reads two points on the line that are far apart [1]",
+      "Gradient = 1.58 s² kg⁻¹ [1]",
+      "k = 4π² ÷ gradient [1]",
+      "25 N m⁻¹ [1]",
+      "Accept from 24 to 26 N m⁻¹."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(0.822-0.032)/0.5",
+       "right": "1.58",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "4*pi^2/1.58",
+       "right": "25",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "The spring itself has mass, and part of it also oscillates [1]",
+      "The size of the intercept is the extra mass that must be added to m [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "The uncertainty in the reaction time is a smaller percentage of a longer time [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) T² = 4π²m ÷ k, so the gradient is 4π² ÷ k.\nGradient = (0.822 − 0.032) ÷ (0.500 − 0) = 1.58 s² kg⁻¹\nk = 4π² ÷ 1.58 = 25 N m⁻¹\n(b) The spring has mass and also oscillates, so the total oscillating mass is greater than m. The intercept, without its negative sign, is the extra mass due to the spring.\n(c) The uncertainty from the reaction time is shared between 20 oscillations, so the percentage uncertainty is smaller.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Period squared and mass for a spring",
+      "x": {
+       "label": "m (kg)",
+       "min": 0,
+       "max": 0.6,
+       "step": 0.1
+      },
+      "y": {
+       "label": "T² (s²)",
+       "min": 0,
+       "max": 1,
+       "step": 0.2
+      },
+      "series": [
+       {
+        "name": "Best line",
+        "join": "line",
+        "points": [
+         {
+          "x": 0,
+          "y": 0.032
+         },
+         {
+          "x": 0.55,
+          "y": 0.901
+         }
+        ]
+       },
+       {
+        "name": "Results",
+        "join": "points",
+        "points": [
+         {
+          "x": 0.1,
+          "y": 0.194
+         },
+         {
+          "x": 0.2,
+          "y": 0.343
+         },
+         {
+          "x": 0.3,
+          "y": 0.508
+         },
+         {
+          "x": 0.4,
+          "y": 0.66
+         },
+         {
+          "x": 0.5,
+          "y": 0.824
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "A student heats a copper block with an electric heater. The table shows the measurements.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the specific heat capacity of copper from these results.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the absolute uncertainty in this value.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Which measurement should the student improve first?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "The accepted value is 385 J kg⁻¹ K⁻¹. Deduce whether the result agrees with it.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Energy = VIt = 11.8 × 3.95 × 240 = 11,200 J [1]",
+      "Divides by 0.850 × 33.0 [1]",
+      "399 J kg⁻¹ K⁻¹ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "11.8*3.95*240/(0.85*33)",
+       "right": "399",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "At least three correct percentages: 0.8% (V), 1.3% (I), 0.4% (t), 0.1% (m), 1.2% (temperature rise) [1]",
+      "Adds all five to give 3.9% [1]",
+      "3.9% of 399 = 15 or 16 J kg⁻¹ K⁻¹ [1]",
+      "Accept a total from 3.8 to 3.9%."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "100*(0.1/11.8+0.05/3.95+1/240+0.001/0.85+0.4/33)",
+       "right": "3.9",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "0.0387*399",
+       "right": "15",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "The current, because it has the largest percentage uncertainty [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "The result could be from 384 to 414 J kg⁻¹ K⁻¹ [1]",
+      "The accepted value is within this range, so the result agrees with it [1]",
+      "Follow through the values from parts (a) and (b)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "399-15",
+       "right": "384",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) VIt = mc × temperature rise\nc = 11.8 × 3.95 × 240 ÷ (0.850 × 33.0) = 399 J kg⁻¹ K⁻¹\n(b) V: 0.1 ÷ 11.8 = 0.85%\nI: 0.05 ÷ 3.95 = 1.27%\nt: 1 ÷ 240 = 0.42%\nm: 0.001 ÷ 0.850 = 0.12%\nTemperature rise: 0.4 ÷ 33.0 = 1.21%\nTotal = 3.9%\nAbsolute uncertainty = 0.0387 × 399 = 15 J kg⁻¹ K⁻¹\n(c) The current, because its percentage uncertainty is the largest\n(d) The range is 399 ± 15, which is from 384 to 414 J kg⁻¹ K⁻¹. The accepted value of 385 is just inside this range, so the result agrees with it.",
+   "tables": [
+    {
+     "caption": "Heating a copper block",
+     "columns": [
+      "Quantity",
+      "Value",
+      "Uncertainty"
+     ],
+     "rows": [
+      [
+       "Potential difference (V)",
+       "11.8",
+       "± 0.1"
+      ],
+      [
+       "Current (A)",
+       "3.95",
+       "± 0.05"
+      ],
+      [
+       "Time (s)",
+       "240",
+       "± 1"
+      ],
+      [
+       "Mass (kg)",
+       "0.850",
+       "± 0.001"
+      ],
+      [
+       "Temperature rise (°C)",
+       "33.0",
+       "± 0.4"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "A student measures the count rate from a source of protactinium-234 at different times. The background count rate is 0.5 s⁻¹.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is the main reason for measuring the background count rate?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the corrected count rate at 150 s.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Use the corrected count rates at 0 s and at 150 s to calculate the half-life.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "The student uses only the first and last readings to find the half-life. Evaluate this method, and suggest how a more reliable value could be found from the same source.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "It is included in every reading, so it must be subtracted to find the count rate from the source [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "13.6 s⁻¹ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "14.1-0.5",
+       "right": "13.6",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "ln(60.0 ÷ 13.6) = 150λ [1]",
+      "λ = 9.9 × 10⁻³ s⁻¹ [1]",
+      "Half-life = 0.693 ÷ λ = 70 s [1]",
+      "Follow through the value from part (b)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "ln(60/13.6)/150*1000",
+       "right": "9.9",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "150*ln(2)/ln(60/13.6)",
+       "right": "70",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Strength: the two readings are about two half-lives apart, so the count rate has changed by a large factor.",
+      "Weakness: the result depends completely on two readings, and the other readings are not used.",
+      "Decay is random, so each count rate has an uncertainty. This is a larger percentage at a low count rate, such as the last reading.",
+      "An anomalous reading would not be noticed.",
+      "Better: plot ln(corrected count rate) against time for all the readings and draw the best straight line. The half-life is 0.693 ÷ the size of the gradient.",
+      "The scatter of the points, and the steepest and least steep lines, give the uncertainty.",
+      "Take readings more often, over three or four half-lives, and repeat with a fresh sample.",
+      "Measure the background for a long time, such as 10 minutes, to reduce its uncertainty."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Weighs up a strength and more than one weakness of the method, with reference to the random nature of decay. Describes in detail how a graph gives a more reliable value, and reaches a judgement. The answer is well organised."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Gives some weaknesses of the method and a relevant improvement, with some explanation. The answer is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Makes one or two relevant points about the method or an improvement, with little explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The detector also counts background radiation, so this must be subtracted from every reading.\n(b) 14.1 − 0.5 = 13.6 s⁻¹\n(c) The corrected count rate at 0 s is 60.5 − 0.5 = 60.0 s⁻¹.\nλ = ln(60.0 ÷ 13.6) ÷ 150 = 9.9 × 10⁻³ s⁻¹\nHalf-life = 0.693 ÷ λ = 70 s\n(d) The method has one strength. The two readings are about two half-lives apart, so the count rate falls by a large factor and the calculation is not very sensitive to a small error in time.\n\nHowever, the result depends completely on two readings. Radioactive decay is random, so every count rate has an uncertainty, and this is a larger percentage when the rate is low. The last reading is therefore the least certain, yet it has as much effect on the result as the first. The student would not know if either reading were anomalous, and the method gives no evidence that the decay is exponential.\n\nIt would be better to use all the readings. A graph of the natural logarithm of the corrected count rate against time should be a straight line, and the half-life is 0.693 divided by the size of its gradient. Random errors in single readings then have less effect, an anomalous point can be seen, and the steepest and least steep lines give an uncertainty for the half-life. The student could also take readings every 10 s for about 280 s, which is four half-lives, repeat the experiment, and measure the background over 10 minutes.\n\nOn balance, the value of 70 s is reasonable as an estimate, but it is not reliable until it is confirmed by a graph.",
+   "tables": [
+    {
+     "caption": "Count rate from the source",
+     "columns": [
+      "Time (s)",
+      "0",
+      "30",
+      "60",
+      "90",
+      "120",
+      "150"
+     ],
+     "rows": [
+      [
+       "Count rate (s⁻¹)",
+       "60.5",
+       "45.1",
+       "33.6",
+       "25.0",
+       "18.9",
+       "14.1"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
