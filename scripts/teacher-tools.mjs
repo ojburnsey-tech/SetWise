@@ -526,6 +526,16 @@ try {
   step("complete");
 } catch (error) {
   console.error("Failure at", stage, error.name, error.actual, error.expected, error.stack?.split("\n").find(line => line.includes("teacher-tools.mjs:"))?.match(/mjs:\d+/)?.[0]);
+  if (page) {
+    const seen = await page.evaluate(() => ({
+      path: location.pathname,
+      headings: [...document.querySelectorAll("h1, h2")].map((node) => node.textContent),
+      alerts: [...document.querySelectorAll('[role="alert"]')].map((node) => node.textContent),
+      buttons: [...document.querySelectorAll('button[type="submit"]')].map((node) => node.textContent + (node.disabled ? " (off)" : "")),
+      invalid: [...document.querySelectorAll("input:invalid, select:invalid")].map((node) => node.name),
+    })).catch(() => null);
+    console.error("Page at failure", JSON.stringify(seen));
+  }
   if (page && SETWISE_EVIDENCE_DIR && !["sign-in","review setup"].includes(stage)) await page.screenshot({ path: SETWISE_EVIDENCE_DIR + "/failure.png" }).catch(() => {});
   process.exitCode = 1;
 } finally {

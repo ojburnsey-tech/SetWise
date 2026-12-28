@@ -1,0 +1,1121 @@
+{
+ "subject": "ccea-gcse-geography",
+ "unit": "Unit 1",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 90,
+ "plan": {
+  "title": "Understanding our natural world: practice paper",
+  "instructions": [
+   "Answer all four questions.",
+   "Use the tables where you are told to.",
+   "You may use a calculator and a ruler.",
+   "Quality of written communication is assessed in the longer parts."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "River environments",
+      "commandWord": "State",
+      "focus": "Meaning of two drainage basin terms"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "River environments",
+      "commandWord": "Using",
+      "focus": "Changes in a river downstream from data"
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "River environments",
+      "commandWord": "Explain",
+      "focus": "Formation of a waterfall"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "River management",
+      "commandWord": "Identify",
+      "focus": "Hard and soft methods of flood management"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "River management",
+      "commandWord": "Explain",
+      "focus": "How building on a floodplain increases flood risk"
+     },
+     {
+      "label": "(f)",
+      "marks": 7,
+      "topic": "River management",
+      "commandWord": "Explain",
+      "focus": "Causes and effects of a river flood in a studied place"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Coastal environments",
+      "commandWord": "Name",
+      "focus": "Wave with a strong swash"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Coastal environments",
+      "commandWord": "Describe",
+      "focus": "Features of a destructive wave"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Coastal environments",
+      "commandWord": "Name",
+      "focus": "Process that moves sand along a beach"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Coastal environments",
+      "commandWord": "Explain",
+      "focus": "How material is moved along the beach"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Coastal environments",
+      "commandWord": "Explain",
+      "focus": "Formation of a stack from an arch"
+     },
+     {
+      "label": "(f)",
+      "marks": 5,
+      "topic": "Coastal management",
+      "commandWord": "Using",
+      "focus": "Choice between two methods of coastal defence"
+     },
+     {
+      "label": "(g)",
+      "marks": 3,
+      "topic": "Coastal management",
+      "commandWord": "Explain",
+      "focus": "Effect of groynes on places further along the coast"
+     },
+     {
+      "label": "(h)",
+      "marks": 7,
+      "topic": "Coastal management",
+      "commandWord": "Evaluate",
+      "focus": "Evaluation of a coastal management scheme"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Weather systems",
+      "commandWord": "Using",
+      "focus": "Weather changes as a depression passes"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Measuring weather and climate",
+      "commandWord": "Name",
+      "focus": "Instruments for pressure and wind speed"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Measuring weather and climate",
+      "commandWord": "Explain",
+      "focus": "Why a Stevenson screen is painted white"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Weather systems",
+      "commandWord": "Describe",
+      "focus": "Weather brought by a winter anticyclone"
+     },
+     {
+      "label": "(e)",
+      "marks": 6,
+      "topic": "Measuring weather and climate",
+      "commandWord": "Explain",
+      "focus": "Two factors that affect climate"
+     },
+     {
+      "label": "(f)",
+      "marks": 6,
+      "topic": "Weather systems",
+      "commandWord": "Explain",
+      "focus": "Effects of an extreme weather event in a studied place"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Plate tectonics and rocks",
+      "commandWord": "Name",
+      "focus": "Layer beneath the crust"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Plate tectonics and rocks",
+      "commandWord": "Explain",
+      "focus": "How convection currents move plates"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Plate tectonics and rocks",
+      "commandWord": "Identify",
+      "focus": "Rock type from a description"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Plate tectonics and rocks",
+      "commandWord": "Give",
+      "focus": "Example of an igneous rock"
+     },
+     {
+      "label": "(e)",
+      "marks": 4,
+      "topic": "Plate tectonics and rocks",
+      "commandWord": "Explain",
+      "focus": "Formation of metamorphic rock"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Earthquakes and volcanoes",
+      "commandWord": "Using",
+      "focus": "Comparison of two earthquakes from data"
+     },
+     {
+      "label": "(g)",
+      "marks": 4,
+      "topic": "Earthquakes and volcanoes",
+      "commandWord": "Suggest",
+      "focus": "Reasons for the difference in deaths"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Earthquakes and volcanoes",
+      "commandWord": "State",
+      "focus": "Two possible global effects of a supervolcano"
+     },
+     {
+      "label": "(i)",
+      "marks": 7,
+      "topic": "Earthquakes and volcanoes",
+      "commandWord": "Explain",
+      "focus": "Causes and responses for a studied earthquake"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "The table shows measurements taken at four sites on an invented river, the Glenwater. Site 1 is nearest to the source.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State the meaning of the terms source and confluence.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Using the table, describe how the Glenwater changes downstream and explain one of the changes.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how a waterfall is formed. You may use a labelled diagram.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(d)",
+     "text": "Identify which two of these methods of flood management are hard engineering: dam, planting trees, flood wall, flood warnings.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Explain how building houses and roads near a river can increase the risk of flooding.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "With reference to a river that you have studied, explain the causes of a flood and describe its effects on people and the environment.",
+     "marks": 7,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Source: the place where a river begins [1]",
+      "Confluence: the place where two rivers or streams meet [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Width increases from 1.8 m to 14.2 m.",
+      "Depth increases from 0.2 m to 1.6 m.",
+      "Load becomes smaller, from 24 cm to 3 cm, and more rounded.",
+      "Reason for greater width and depth: tributaries add water, so there is more energy for lateral and vertical erosion.",
+      "Reason for smaller load: attrition, as stones hit each other, and abrasion.",
+      "An answer that does not use figures or gives no reason cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5",
+       "descriptor": "Detailed and accurate explanation. Links between causes and effects are clear, geographical terms are used well and any place detail is specific."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Some explanation with geographical terms, but links are not complete or place detail is general."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Simple statements with little explanation and few geographical terms."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Hard rock lies over soft rock.",
+      "Soft rock is eroded faster by hydraulic action and abrasion.",
+      "A step develops and the hard rock is undercut to leave an overhang.",
+      "A plunge pool forms as water and rocks swirl at the base.",
+      "The overhang collapses because it is not supported.",
+      "The process is repeated, so the waterfall retreats upstream and leaves a gorge.",
+      "Credit points that are shown on a labelled diagram."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Detailed and accurate explanation. Links between causes and effects are clear, geographical terms are used well and any place detail is specific."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Some explanation with geographical terms, but links are not complete or place detail is general."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Simple statements with little explanation and few geographical terms."
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Dam [1]",
+      "Flood wall [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Concrete and tarmac are impermeable [1]",
+      "so water cannot soak into the soil, and surface run-off increases [1]",
+      "Drains carry the water quickly to the river, so its level rises faster [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 7,
+     "guidance": [
+      "A named river or place.",
+      "Physical causes: heavy or long rainfall, saturated ground, steep slopes, impermeable rock.",
+      "Human causes: building, removal of trees, narrow bridges.",
+      "Effects on people: deaths or rescues, homes, businesses, transport, cost, stress.",
+      "Effects on the environment: erosion, trees lost, pollution, habitats.",
+      "Facts must be right for the place chosen.",
+      "An answer that covers only causes or only effects cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "6–7",
+       "descriptor": "A case study with specific facts about a named place. Both sides are developed and the answer reaches a judgement where one is asked for."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–5",
+       "descriptor": "A place is named with some correct detail. The explanation is limited or one side is weak."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "General points that could apply to any place."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The source is where a river begins. A confluence is where two rivers meet.\n(b) The river becomes wider and deeper downstream. Its width increases from 1.8 m at Site 1 to 14.2 m at Site 4, and its depth increases from 0.2 m to 1.6 m. The load becomes smaller, falling from 24 cm to 3 cm. It also becomes more rounded.\nThe load gets smaller because of attrition. Stones are carried along by the river and knock against each other. Their sharp edges break off, so they become smaller and smoother as they travel downstream.\n(c) A waterfall forms where a river flows from a layer of hard rock, such as basalt, on to softer rock. The soft rock is worn away faster by hydraulic action and abrasion, so a step forms in the river bed.\nThe falling water has a lot of energy. It hits the bottom and swirls rocks around, which erodes a deep plunge pool. The soft rock behind the water is also worn away, and the hard rock is left hanging over the edge. In time the overhang is too heavy to support itself, and it collapses into the pool. The broken rocks help to make the pool deeper.\nThis happens again and again. The waterfall slowly moves back upstream and leaves a steep-sided gorge in front of it.\n(d) Dam and flood wall\n(e) Roads and roofs are impermeable, so rain cannot soak into the ground. More water runs over the surface and into drains. It reaches the river quickly, so the level rises fast and the river is more likely to burst its banks.\n(f) Boscastle is a village in Cornwall where the River Valency reaches the sea. It flooded on 16 August 2004.\nVery heavy rain fell on the hills behind the village in just a few hours. The ground was already wet, so much of the rain ran off the surface. The valley sides are steep and the drainage basin is small, so the water reached the river very quickly. Trees and cars were carried down and became stuck under a low bridge. This formed a dam, and the water flowed through the village.\nAround 100 people had to be rescued by helicopter, but nobody died. Cars were washed into the harbour, and homes, shops and the visitor centre were damaged. Many people there depend on tourism, so they lost income at the busiest time of the year. The river banks were eroded and trees were pulled out, which destroyed habitats. Oil from the cars polluted the harbour.",
+   "tables": [
+    {
+     "caption": "Measurements on the Glenwater",
+     "columns": [
+      "Site",
+      "Width (m)",
+      "Depth (m)",
+      "Average length of load (cm)",
+      "Shape of load"
+     ],
+     "rows": [
+      [
+       "1",
+       "1.8",
+       "0.2",
+       "24",
+       "Angular"
+      ],
+      [
+       "2",
+       "4.5",
+       "0.5",
+       "15",
+       "Angular"
+      ],
+      [
+       "3",
+       "8.9",
+       "1.1",
+       "8",
+       "Rounded"
+      ],
+      [
+       "4",
+       "14.2",
+       "1.6",
+       "3",
+       "Rounded"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The table compares two ways to protect a coast. The figures are illustrative. The coast at an invented village is 600 m long.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the type of wave that has a strong swash and a weak backwash.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Describe two features of a destructive wave.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Name the process that moves sand and pebbles along a beach.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Explain how this process works.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Explain how an arch can become a stack.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Using the table, explain which method of coastal defence would be better for a village with 40 homes and a sandy beach that attracts tourists.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(g)",
+     "text": "Explain why building groynes in one place can cause problems further along the coast.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(h)",
+     "text": "With reference to a place that you have studied, evaluate how successful a coastal management scheme has been.",
+     "marks": 7,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Constructive wave [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: tall; steep; close together or high frequency; strong backwash; weak swash [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Longshore drift [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Wind blows waves towards the beach at an angle, so the swash carries material up the beach at an angle [1]",
+      "The backwash returns it straight down the beach under gravity [1]",
+      "This is repeated, so material moves along the coast in a zigzag [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "The base of the arch is eroded by hydraulic action and abrasion, so it becomes wider [1]",
+      "The roof is weakened by weathering and is no longer supported [1]",
+      "It collapses and leaves a pillar of rock, the stack, apart from the headland [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 5,
+     "guidance": [
+      "A clear choice: sea wall or beach nourishment. Either is acceptable.",
+      "Beach nourishment: £1.8 million for 600 m; looks natural and keeps tourists; absorbs wave energy. Needs new sand every 4 years, so cost rises over time.",
+      "Sea wall: £3.6 million for 600 m; lasts 60 years; strong protection. Can spoil the view and reflect waves, which removes sand.",
+      "Best answers calculate a cost and compare both methods."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5",
+       "descriptor": "Detailed and accurate explanation. Links between causes and effects are clear, geographical terms are used well and any place detail is specific."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Some explanation with geographical terms, but links are not complete or place detail is general."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Simple statements with little explanation and few geographical terms."
+      }
+     ],
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "600*3000",
+       "right": "1800000",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "600*6000",
+       "right": "3600000",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 3,
+     "guidance": [
+      "Groynes trap sand that is moved by longshore drift [1]",
+      "so less sand reaches beaches further along [1]",
+      "Their beaches become narrow, and cliffs are eroded faster [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 7,
+     "guidance": [
+      "A named place with a reason for protection.",
+      "Methods, with specific detail such as type, date or cost.",
+      "Success: homes, roads, beach or jobs protected.",
+      "Problems: cost, appearance, erosion further along the coast, need for repairs.",
+      "A judgement about how successful it has been, and for whom.",
+      "An answer that gives only successes or only problems cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "6–7",
+       "descriptor": "A case study with specific facts about a named place. Both sides are developed and the answer reaches a judgement where one is asked for."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–5",
+       "descriptor": "A place is named with some correct detail. The explanation is limited or one side is weak."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "General points that could apply to any place."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A constructive wave\n(b) Destructive waves are tall and steep. Their backwash is stronger than their swash.\n(c) Longshore drift\n(d) The wind makes waves reach the beach at an angle, so the swash pushes material up the beach at an angle. The backwash pulls it straight back down the slope. This happens over and over again, so the material moves along the beach in a zigzag.\n(e) The sea erodes the base of the arch by hydraulic action and abrasion, so the gap gets wider. The roof is also weakened by weathering. In the end it is too heavy and falls into the sea. A pillar of rock, called a stack, is left standing on its own.\n(f) I would choose beach nourishment. It would cost 600 × £3,000 = £1.8 million, but a sea wall would cost 600 × £6,000 = £3.6 million, which is twice as much. The village needs tourists, and a wide sandy beach is what they come for. The sand also absorbs the energy of the waves before they reach the homes.\nA sea wall would last for 60 years. The new sand has to be replaced every 4 years, so nourishment will cost more in the long run. However, a wall can reflect the waves and cause them to wash the beach away. Without its beach, the village would lose much of its income.\n(g) Groynes trap sand as it moves along the coast by longshore drift. Less sand reaches the next beach, so it becomes narrow. Waves can then reach the cliffs behind it and erode them faster.\n(h) Mappleton is a small village on the Holderness coast in the east of England. The cliffs there are made of soft boulder clay, and this is one of the fastest eroding coasts in Europe. The main coast road was in danger. In 1991, two rock groynes were built with blocks of granite, and rocks were placed at the foot of the cliff. The scheme cost about £2 million.\nThe groynes trapped sand and a wide beach formed in front of the village. It absorbs the energy of the waves, so the cliff at Mappleton has been eroded far more slowly. The houses and the road were saved.\nThe scheme caused problems to the south. Less sand reached the beaches there, and the cliffs near Great Cowden were eroded faster. Farmland was lost and farm buildings had to be abandoned.\nThe scheme has been successful for Mappleton. For the whole coast it has been much less successful, because it moved the problem to people who had no protection.",
+   "tables": [
+    {
+     "caption": "Two methods of coastal defence",
+     "columns": [
+      "Method",
+      "Cost per metre (£)",
+      "How long it lasts"
+     ],
+     "rows": [
+      [
+       "Sea wall",
+       "6,000",
+       "60 years"
+      ],
+      [
+       "Beach nourishment",
+       "3,000",
+       "4 years"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The table shows weather readings at an invented town as a depression passed over it.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Using the table, describe how the weather changed as the depression passed over the town.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "Name the instrument used to measure air pressure and the instrument used to measure wind speed.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why a Stevenson screen is painted white and stands above the ground.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Describe the weather that an anticyclone brings to Northern Ireland in winter.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(e)",
+     "text": "Explain how latitude and distance from the sea affect the climate of a place.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(f)",
+     "text": "With reference to an extreme weather event that you have studied, explain its effects on people and property.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Pressure falls from 1004 to 984 mb by 14:00 and then rises to 996.",
+      "Temperature rises from 6 to 11 °C as the warm sector arrives and then falls to 5 °C after the cold front.",
+      "Rain: steady before the warm front, drizzle in the warm sector, heavy at the cold front, then showers.",
+      "Wind speed increases to 34 knots and then falls.",
+      "The best answers use times and figures and link them to the fronts."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5",
+       "descriptor": "Detailed and accurate explanation. Links between causes and effects are clear, geographical terms are used well and any place detail is specific."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Some explanation with geographical terms, but links are not complete or place detail is general."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Simple statements with little explanation and few geographical terms."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Barometer [1]",
+      "Anemometer [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "White reflects sunlight, so the thermometer inside is not heated directly [1]",
+      "Standing above the ground stops heat from the ground from affecting the reading [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "High pressure and sinking air.",
+      "Dry, with little or no rain.",
+      "Clear skies, bright days and very cold nights.",
+      "Frost and fog, especially in the morning.",
+      "Light winds.",
+      "Short days mean that it stays cold."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4",
+       "descriptor": "Detailed and accurate explanation. Links between causes and effects are clear, geographical terms are used well and any place detail is specific."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Some explanation with geographical terms, but links are not complete or place detail is general."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "Simple statements with little explanation and few geographical terms."
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 6,
+     "guidance": [
+      "Latitude: near the Equator the sun is high in the sky, so its rays are concentrated on a small area and pass through less atmosphere. Near the poles they are spread over a larger area, so it is colder.",
+      "Distance from the sea: the sea heats up and cools down more slowly than land. Coastal places have mild winters and cool summers, while inland places have a larger range.",
+      "Damp winds from the sea may bring more rain to the coast.",
+      "Examples help.",
+      "An answer on only one factor cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Detailed and accurate explanation. Links between causes and effects are clear, geographical terms are used well and any place detail is specific."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Some explanation with geographical terms, but links are not complete or place detail is general."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Simple statements with little explanation and few geographical terms."
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 6,
+     "guidance": [
+      "A named event with place and date.",
+      "Effects on people: deaths, injuries, homes, health, stress, schools.",
+      "Effects on property and the economy: buildings, bridges, roads, power, farms, insurance.",
+      "Specific figures or places.",
+      "Links that explain why the effects were serious."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "A case study with specific facts about a named place. Both sides are developed and the answer reaches a judgement where one is asked for."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "A place is named with some correct detail. The explanation is limited or one side is weak."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "General points that could apply to any place."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Pressure fell from 1004 mb at 06:00 to 984 mb at 14:00 and then rose to 996 mb by 22:00. It was 6 °C at the start, with steady rain, as the warm front came closer. By 14:00 the town was in the warm sector. The temperature had risen to 11 °C and there was only drizzle.\nThe cold front passed at about 18:00. It brought heavy rain and the strongest wind, 34 knots. After that the air was colder, at 5 °C, the wind dropped and there were a few showers.\n(b) A barometer measures air pressure. An anemometer measures wind speed.\n(c) White paint reflects sunlight, so the screen measures the temperature of the air and not the heat of the sun. It stands above the ground because the ground can be much warmer or colder than the air.\n(d) An anticyclone is an area of high pressure where air is sinking. In winter it brings dry weather with clear skies and light winds. The days are bright but cold. At night there are no clouds to keep the heat in, so the temperature falls below freezing. Frost and fog often form, and they can last into the morning.\n(e) Places near the Equator are hotter than places near the poles. At the Equator the sun is high in the sky, so its rays are concentrated on a small area and pass through less of the atmosphere. Further north, the sun is lower. The same amount of heat is spread over a larger area, so it is colder.\nThe sea takes longer than the land to warm up and to cool down. In summer it cools places near the coast, and in winter it keeps them mild. Belfast is near the sea, so it rarely has very hot summers or very cold winters. A city far inland, such as Moscow, has a much greater range. Winds that blow from the sea also carry moisture, so many coastal areas are wetter.\n(f) Storm Desmond reached the north-west of England in December 2015. More than 340 mm of rain fell in 24 hours at Honister Pass in Cumbria, which was a UK record. The ground was already full of water, so rivers rose quickly.\nThousands of homes in places such as Carlisle and Kendal were flooded. Many families had to leave and could not go home for months, because walls and floors had to dry out and be repaired. This caused stress as well as cost. Tens of thousands of homes around Lancaster lost their electricity when a substation was flooded, so shops and schools closed.\nBridges were damaged, including Pooley Bridge, which was washed away. People had to make long journeys to reach work or the doctor. Farmers lost sheep and walls. The total damage came to hundreds of millions of pounds.",
+   "tables": [
+    {
+     "caption": "Weather readings on one day in November",
+     "columns": [
+      "Time",
+      "Pressure (mb)",
+      "Temperature (°C)",
+      "Wind speed (knots)",
+      "Rain"
+     ],
+     "rows": [
+      [
+       "06:00",
+       "1004",
+       "6",
+       "14",
+       "Steady rain"
+      ],
+      [
+       "10:00",
+       "993",
+       "8",
+       "20",
+       "Steady rain"
+      ],
+      [
+       "14:00",
+       "984",
+       "11",
+       "22",
+       "Drizzle"
+      ],
+      [
+       "18:00",
+       "988",
+       "7",
+       "34",
+       "Heavy rain"
+      ],
+      [
+       "22:00",
+       "996",
+       "5",
+       "18",
+       "Showers"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The table gives information about two earthquakes in invented countries.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the layer of the Earth that lies directly below the crust.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how convection currents cause plates to move.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "A rock contains fossils and has clear layers. Identify the type of rock.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Give one example of an igneous rock.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Explain how metamorphic rocks are formed. Use one example in your answer.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(f)",
+     "text": "Using the table, compare the effects of the two earthquakes.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "Suggest why the two earthquakes had such different effects. Use the table to help you.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(h)",
+     "text": "State two effects that the eruption of a supervolcano could have on the whole world.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(i)",
+     "text": "With reference to an earthquake that you have studied, explain its cause and assess how well people responded to it.",
+     "marks": 7,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Mantle [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Heat from the core makes material in the mantle rise [1]",
+      "It spreads out below the crust, drags the plates with it, then cools and sinks [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Sedimentary [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Basalt or granite [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 4,
+     "guidance": [
+      "Existing rock is changed.",
+      "Heat from magma, or pressure from movement of the crust or the weight of rock above.",
+      "The rock does not melt completely, but its crystals or layers change.",
+      "It usually becomes harder.",
+      "Example: limestone becomes marble; shale or mudstone becomes slate."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4",
+       "descriptor": "Detailed and accurate explanation. Links between causes and effects are clear, geographical terms are used well and any place detail is specific."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Some explanation with geographical terms, but links are not complete or place detail is general."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "Simple statements with little explanation and few geographical terms."
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "Earthquake A was weaker, at magnitude 6.4 compared with 7.1 [1]",
+      "but it killed far more people: 5,200 compared with 46 [1]",
+      "It also left more people homeless: 310,000 compared with 9,000 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 4,
+     "guidance": [
+      "Income: B is richer, so buildings are stronger and rules are enforced.",
+      "Preparation: drills and warnings in B.",
+      "Time of day: A struck at 03:20, when people were asleep indoors; B struck at 11:05.",
+      "Depth: A was shallow, at 9 km compared with 38 km, so shaking was stronger.",
+      "Rescue services and hospitals.",
+      "A top level answer links at least two reasons to the figures."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4",
+       "descriptor": "Detailed and accurate explanation. Links between causes and effects are clear, geographical terms are used well and any place detail is specific."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Some explanation with geographical terms, but links are not complete or place detail is general."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "Simple statements with little explanation and few geographical terms."
+      }
+     ]
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: ash and gas block sunlight; lower temperatures; crops fail and food is short; air travel stops [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 7,
+     "guidance": [
+      "A named earthquake with date.",
+      "Cause: type of margin and names of plates; build up and sudden release of pressure.",
+      "Short-term response: rescue, shelter, medical help, aid.",
+      "Long-term response: rebuilding, new defences, warning systems.",
+      "Assessment: strengths and weaknesses of the response.",
+      "Facts must be right for the event chosen.",
+      "An answer on only the cause or only the response cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "6–7",
+       "descriptor": "A case study with specific facts about a named place. Both sides are developed and the answer reaches a judgement where one is asked for."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–5",
+       "descriptor": "A place is named with some correct detail. The explanation is limited or one side is weak."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "General points that could apply to any place."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The mantle\n(b) The core heats the mantle, so hot material rises. It spreads out under the crust and drags the plates along before it cools and sinks again.\n(c) Sedimentary rock\n(d) Basalt\n(e) Metamorphic rocks are formed when an existing rock is changed by great heat or pressure. This can happen when magma pushes into the crust and bakes the rock around it, or when plates collide and squeeze the rock. The rock does not melt, but its crystals change and it becomes harder. For example, limestone turns into marble.\n(f) Earthquake A was weaker than Earthquake B, at 6.4 and not 7.1. However, 5,200 people died in A and only 46 in B. A also left 310,000 people homeless, compared with 9,000.\n(g) Earthquake A was only 9 km deep, so the shaking at the surface was strong. It also struck at 03:20, when most people were asleep in their homes and could not get out. The country is much poorer, with an income of $1,900 a person, so many houses may have been badly built. Country B can afford buildings that sway but do not fall. Its earthquake was also deeper and happened during the day.\n(h) Ash and gas could block sunlight and lower the temperature around the world. Crops could fail, so there would be a shortage of food.\n(i) A magnitude 9 earthquake struck off the north-east coast of Japan on 11 March 2011. The Pacific Plate is being pushed under the plate on which northern Japan lies. This is a destructive margin. The plates had become stuck and pressure had built up for hundreds of years. When it was released, the sea bed moved upwards and caused a tsunami.\nWarnings were sent out within minutes, and many people reached high ground because they had practised drills at school. Around 100,000 soldiers were sent to search for survivors and deliver food. Most tall buildings stayed standing because of strict building rules. In these ways the response was very good.\nThere were also weaknesses. Some sea walls were too low, and the first warnings gave too small a height for the wave. Around 18,000 people died or were never found, most of them because of the tsunami. The Fukushima nuclear power station was damaged, and people nearby had to leave their homes, many of them for years.\nOverall, Japan responded quickly and well to the earthquake, but it had not prepared for a tsunami of this size.",
+   "tables": [
+    {
+     "caption": "Two earthquakes",
+     "columns": [
+      "",
+      "Earthquake A",
+      "Earthquake B"
+     ],
+     "rows": [
+      [
+       "Magnitude",
+       "6.4",
+       "7.1"
+      ],
+      [
+       "Depth (km)",
+       "9",
+       "38"
+      ],
+      [
+       "Local time",
+       "03:20",
+       "11:05"
+      ],
+      [
+       "Average income per person ($)",
+       "1,900",
+       "41,000"
+      ],
+      [
+       "Deaths",
+       "5,200",
+       "46"
+      ],
+      [
+       "People made homeless",
+       "310,000",
+       "9,000"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
