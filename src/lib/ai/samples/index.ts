@@ -283,6 +283,14 @@ import religiousStudiesAs5Mock from "./religious-studies-as5-mock.json";
 import religiousStudiesAs6Mock from "./religious-studies-as6-mock.json";
 import religiousStudiesAs7Mock from "./religious-studies-as7-mock.json";
 import religiousStudiesAs8Mock from "./religious-studies-as8-mock.json";
+import religiousStudiesA21Mock from "./religious-studies-a21-mock.json";
+import religiousStudiesA22Mock from "./religious-studies-a22-mock.json";
+import religiousStudiesA23Mock from "./religious-studies-a23-mock.json";
+import religiousStudiesA24Mock from "./religious-studies-a24-mock.json";
+import religiousStudiesA25Mock from "./religious-studies-a25-mock.json";
+import religiousStudiesA26Mock from "./religious-studies-a26-mock.json";
+import religiousStudiesA27Mock from "./religious-studies-a27-mock.json";
+import religiousStudiesA28Mock from "./religious-studies-a28-mock.json";
 import biologyGcseB from "./version-b/biology-gcse.json";
 import businessA2B from "./version-b/business-a2.json";
 import businessA22B from "./version-b/business-a22.json";
@@ -604,6 +612,14 @@ export const SAMPLES = [
   religiousStudiesAs6Mock,
   religiousStudiesAs7Mock,
   religiousStudiesAs8Mock,
+  religiousStudiesA21Mock,
+  religiousStudiesA22Mock,
+  religiousStudiesA23Mock,
+  religiousStudiesA24Mock,
+  religiousStudiesA25Mock,
+  religiousStudiesA26Mock,
+  religiousStudiesA27Mock,
+  religiousStudiesA28Mock,
 ] as unknown as Sample[];
 
 export function samplesFor(subject: string, unit: string) {
