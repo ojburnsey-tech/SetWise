@@ -1,0 +1,1299 @@
+{
+ "subject": "ccea-gcse-mathematics",
+ "unit": "M8 Paper 2 Higher",
+ "kind": "mock",
+ "marks": 50,
+ "minutes": 75,
+ "plan": {
+  "title": "Mathematics, Unit M8 Paper 2: practice paper",
+  "instructions": [
+   "Answer all sixteen questions.",
+   "You may use a calculator.",
+   "Show your working. Marks may be given for a correct method even if the answer is wrong."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Growth, decay and rates of change",
+      "commandWord": "Find",
+      "focus": "Repeated percentage decrease"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Growth, decay and rates of change",
+      "commandWord": "Find",
+      "focus": "Time for a value to fall below a limit"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Sine and cosine rules",
+      "commandWord": "Find",
+      "focus": "Area of a triangle from two sides and an angle"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Sine and cosine rules",
+      "commandWord": "Explain",
+      "focus": "Two angles that give the same area"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Bounds and harder quadratics",
+      "commandWord": "Find",
+      "focus": "Upper bound of a speed"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Bounds and harder quadratics",
+      "commandWord": "Write",
+      "focus": "Lower bound of a distance"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Growth, decay and rates of change",
+      "commandWord": "Write",
+      "focus": "Intercept of an exponential graph"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Growth, decay and rates of change",
+      "commandWord": "Write",
+      "focus": "Reading an exponential graph"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Growth, decay and rates of change",
+      "commandWord": "Use",
+      "focus": "Solving an equation with a graph"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Growth, decay and rates of change",
+      "commandWord": "Describe",
+      "focus": "Behaviour of an exponential graph"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Bounds and harder quadratics",
+      "commandWord": "Solve",
+      "focus": "Quadratic formula"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Similar shapes",
+      "commandWord": "Find",
+      "focus": "Area of a similar shape"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Sine and cosine rules",
+      "commandWord": "Find",
+      "focus": "Cosine rule"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Sine and cosine rules",
+      "commandWord": "Find",
+      "focus": "Sine rule"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Histograms and stratified sampling",
+      "commandWord": "Work",
+      "focus": "Stratified sample"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Algebraic fractions",
+      "commandWord": "Simplify",
+      "focus": "Simplifying an algebraic fraction"
+     }
+    ]
+   },
+   {
+    "number": 11,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Complex solids",
+      "commandWord": "Find",
+      "focus": "Volume of a frustum"
+     }
+    ]
+   },
+   {
+    "number": 12,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Histograms and stratified sampling",
+      "commandWord": "Estimate",
+      "focus": "Percentage from frequency densities"
+     }
+    ]
+   },
+   {
+    "number": 13,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Tree diagrams",
+      "commandWord": "Find",
+      "focus": "Probability from two routes"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Tree diagrams",
+      "commandWord": "Work",
+      "focus": "Expected number of days"
+     }
+    ]
+   },
+   {
+    "number": 14,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Circle equations",
+      "commandWord": "Is",
+      "focus": "Point inside or outside a circle"
+     }
+    ]
+   },
+   {
+    "number": 15,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Sine and cosine rules",
+      "commandWord": "Find",
+      "focus": "Angle between a diagonal and the base of a cuboid"
+     }
+    ]
+   },
+   {
+    "number": 16,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Growth, decay and rates of change",
+      "commandWord": "Use",
+      "focus": "Gradient of a tangent as acceleration"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Growth, decay and rates of change",
+      "commandWord": "Find",
+      "focus": "Average rate of change from a curve"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "A car costs £16,000. Its value falls by 18% each year.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the value of the car after 3 years.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Find the number of complete years after which the value is first less than £4,000.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "16,000 × 0.82³ [1]",
+      "£8,822 [1]",
+      "Accept £8,821.89."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "16000*0.82^3",
+       "right": "8822",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Tests a value of n in 16,000 × 0.82ⁿ, such as 16,000 × 0.82⁷ = 3,989 [1]",
+      "7 years [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "16000*0.82^7",
+       "right": "3989",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) £16,000 × 0.82³ = £8,822 to the nearest pound\n(b) After 6 years, the value is £16,000 × 0.82⁶ = £4,864.\nAfter 7 years, it is £16,000 × 0.82⁷ = £3,989, so the answer is 7 years."
+  },
+  {
+   "stem": "A field is a triangle. Two of its sides are 70 m and 90 m long, and the angle between them is 52°.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the area of the field.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why a triangle with an angle of 128° between these two sides would have the same area.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "1/2 × 70 × 90 × sin 52° [1]",
+      "2,480 m² [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "0.5*70*90*sind(52)",
+       "right": "2480",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "sin 128° = sin 52° [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Area = 1/2 × 70 × 90 × sin 52° = 2,480 m²\n(b) sin 128° = sin 52°, because 128° = 180° − 52°. The rest of the calculation is the same."
+  },
+  {
+   "stem": "A runner covers 240 m, to the nearest 10 m, in 31.5 seconds, to the nearest 0.5 seconds.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the upper bound of the runner's average speed.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Write down the lower bound of the distance.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "245 ÷ 31.25 [1]",
+      "7.84 m/s [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "245/31.25",
+       "right": "7.84",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "235 m [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 245 ÷ 31.25 = 7.84 m/s\n(b) 235 m"
+  },
+  {
+   "stem": "The graph shows the curve y = 2ˣ.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write down the coordinates of the point where the curve crosses the y-axis.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Write down the value of y when x = 3.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Use the graph to estimate the solution of 2ˣ = 6.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Describe what happens to y as x takes larger and larger negative values.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "(0, 1) [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2^0",
+       "right": "1",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "8 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2^3",
+       "right": "8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "2.6 [1]",
+      "Accept answers from 2.5 to 2.7."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "y gets closer and closer to 0 but is never 0 [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) (0, 1)\n(b) 8\n(c) x = 2.6\n(d) y gets closer and closer to 0, but it never reaches 0.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "y = 2ˣ",
+      "x": {
+       "label": "x",
+       "min": -3,
+       "max": 4,
+       "step": 1
+      },
+      "y": {
+       "label": "y",
+       "min": 0,
+       "max": 16,
+       "step": 2
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "curve",
+        "points": [
+         {
+          "x": -3.0,
+          "y": 0.125
+         },
+         {
+          "x": -2.75,
+          "y": 0.1487
+         },
+         {
+          "x": -2.5,
+          "y": 0.1768
+         },
+         {
+          "x": -2.25,
+          "y": 0.2102
+         },
+         {
+          "x": -2.0,
+          "y": 0.25
+         },
+         {
+          "x": -1.75,
+          "y": 0.2973
+         },
+         {
+          "x": -1.5,
+          "y": 0.3536
+         },
+         {
+          "x": -1.25,
+          "y": 0.4204
+         },
+         {
+          "x": -1.0,
+          "y": 0.5
+         },
+         {
+          "x": -0.75,
+          "y": 0.5946
+         },
+         {
+          "x": -0.5,
+          "y": 0.7071
+         },
+         {
+          "x": -0.25,
+          "y": 0.8409
+         },
+         {
+          "x": 0.0,
+          "y": 1.0
+         },
+         {
+          "x": 0.25,
+          "y": 1.1892
+         },
+         {
+          "x": 0.5,
+          "y": 1.4142
+         },
+         {
+          "x": 0.75,
+          "y": 1.6818
+         },
+         {
+          "x": 1.0,
+          "y": 2.0
+         },
+         {
+          "x": 1.25,
+          "y": 2.3784
+         },
+         {
+          "x": 1.5,
+          "y": 2.8284
+         },
+         {
+          "x": 1.75,
+          "y": 3.3636
+         },
+         {
+          "x": 2.0,
+          "y": 4.0
+         },
+         {
+          "x": 2.25,
+          "y": 4.7568
+         },
+         {
+          "x": 2.5,
+          "y": 5.6569
+         },
+         {
+          "x": 2.75,
+          "y": 6.7272
+         },
+         {
+          "x": 3.0,
+          "y": 8.0
+         },
+         {
+          "x": 3.25,
+          "y": 9.5137
+         },
+         {
+          "x": 3.5,
+          "y": 11.3137
+         },
+         {
+          "x": 3.75,
+          "y": 13.4543
+         },
+         {
+          "x": 4.0,
+          "y": 16.0
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Solve 3x² − 5x − 4 = 0. Give your answers to two decimal places.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "(5 ± √(25 + 48))/6 [1]",
+      "x = 2.26 [1]",
+      "x = −0.59 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(5+sqrt(73))/6",
+       "right": "2.26",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "(5-sqrt(73))/6",
+       "right": "-0.59",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) x = (5 ± √73)/6\nx = 2.26 or x = −0.59"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Two similar statues are 12 cm and 18 cm tall. 200 cm² of gold leaf is needed to cover the smaller one. Find the area of gold leaf that is needed for the larger one.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "(18/12)² = 2.25 [1]",
+      "450 cm² [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "200*(18/12)^2",
+       "right": "450",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 200 × (18/12)² = 200 × 2.25 = 450 cm²"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "In triangle PQR, PQ = 8 cm, PR = 11 cm and angle QPR = 64°. Find the length of QR.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "8² + 11² − 2 × 8 × 11 × cos 64° [1]",
+      "107.8 [1]",
+      "10.4 cm [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "sqrt(64+121-176*cosd(64))",
+       "right": "10.4",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) QR² = 8² + 11² − 2 × 8 × 11 × cos 64° = 107.85\nQR = 10.4 cm"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "In triangle ABC, angle A = 48°, angle B = 71° and BC = 9.5 cm. Find the length of AC.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "AC/sin 71° = 9.5/sin 48° [1]",
+      "9.5 × sin 71° ÷ sin 48° [1]",
+      "12.1 cm [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "9.5*sind(71)/sind(48)",
+       "right": "12.1",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) AC = 9.5 × sin 71° ÷ sin 48° = 12.1 cm"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A college has 720 students, and 135 of them study art. A stratified sample of 80 students is taken. Work out the number of art students in the sample.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "135/720 × 80 [1]",
+      "15 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "135/720*80",
+       "right": "15",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 135/720 × 80 = 15"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Simplify (x² + 5x)/(x² − 25).",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "x(x + 5) or (x + 5)(x − 5) [1]",
+      "x/(x − 5) [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "x^2-25",
+       "right": "(x+5)*(x-5)",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) (x(x + 5))/((x + 5)(x − 5)) = x/(x − 5)"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A cone has a base radius of 6 cm and a vertical height of 12 cm. A smaller cone, with a base radius of 2 cm and a height of 4 cm, is cut off the top. Find the volume of the solid that is left. The volume of a cone is one third of the base area multiplied by the vertical height.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "1/3 × π × 6² × 12 = 452.4 [1]",
+      "1/3 × π × 2² × 4 = 16.8 [1]",
+      "Subtracts the volumes [1]",
+      "436 cm³ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "pi/3*(36*12-4*4)",
+       "right": "436",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Large cone: 1/3 × π × 6² × 12 = 452.39 cm³\nSmall cone: 1/3 × π × 2² × 4 = 16.76 cm³\nVolume left = 452.39 − 16.76 = 436 cm³"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The table gives the frequency densities from a histogram of the masses of some parcels. Estimate the percentage of the parcels that have a mass of more than 4 kg.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Frequencies 12, 24, 38 and 6 [1]",
+      "Total = 80 [1]",
+      "Half of 38, plus 6 = 25 [1]",
+      "31.3% [1]",
+      "Accept 31% or 31.25%."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*6+1*24+2*19+3*2",
+       "right": "80",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "25/80*100",
+       "right": "31.3",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Frequencies: 2 × 6 = 12, 1 × 24 = 24, 2 × 19 = 38 and 3 × 2 = 6. The total is 80.\nMore than 4 kg: half of 38, plus 6 = 25\n25/80 × 100 = 31.3%",
+   "tables": [
+    {
+     "caption": "Masses of parcels",
+     "columns": [
+      "Mass, m (kg)",
+      "Frequency density"
+     ],
+     "rows": [
+      [
+       "0 < m ≤ 2",
+       "6"
+      ],
+      [
+       "2 < m ≤ 3",
+       "24"
+      ],
+      [
+       "3 < m ≤ 5",
+       "19"
+      ],
+      [
+       "5 < m ≤ 8",
+       "2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The probability that it rains on a school day is 0.3. If it rains, the probability that Caleb is late is 0.4. If it does not rain, the probability is 0.1.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the probability that Caleb is late on a particular day.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Work out the number of days in the next 200 school days on which you would expect him to be late.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "0.3 × 0.4 or 0.7 × 0.1 [1]",
+      "0.19 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.3*0.4+0.7*0.1",
+       "right": "0.19",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "38 [1]",
+      "Follow through the probability from part (a)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.19*200",
+       "right": "38",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 0.3 × 0.4 + 0.7 × 0.1 = 0.12 + 0.07 = 0.19\n(b) 0.19 × 200 = 38"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A circle has the equation x² + y² = 40. Is the point (5, 4) inside the circle, on it or outside it? Show how you decide.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "5² + 4² = 41 [1]",
+      "Outside, because 41 > 40 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "5^2+4^2",
+       "right": "41",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 5² + 4² = 25 + 16 = 41\n41 > 40, so the point is outside the circle."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A cuboid has a base that is 8 cm by 6 cm, and it is 5 cm high. Find the angle between its longest diagonal and the base.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Diagonal of the base = √(8² + 6²) = 10 cm [1]",
+      "tan x = 5/10 [1]",
+      "26.6° [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "sqrt(8^2+6^2)",
+       "right": "10",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "atand(5/10)",
+       "right": "26.6",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Diagonal of the base = √(8² + 6²) = 10 cm\ntan x = 5/10, so x = 26.6°."
+  },
+  {
+   "stem": "The graph shows the speed of a cyclist who rides down a hill. The tangent to the curve at 4 seconds has been drawn.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Use the tangent to find the acceleration of the cyclist after 4 seconds.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Find the average acceleration between 4 seconds and 8 seconds. Explain why it is greater than your answer to part (a).",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Chooses two points on the tangent, such as (2, 0) and (8, 12) [1]",
+      "2 m/s² [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(12-0)/(8-2)",
+       "right": "2",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "(16 − 4)/(8 − 4) [1]",
+      "3 m/s² [1]",
+      "The curve gets steeper after 4 seconds, so the acceleration increases [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(16-4)/(8-4)",
+       "right": "3",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Acceleration = gradient of the tangent = (12 − 0)/(8 − 2) = 2 m/s²\n(b) Average acceleration = (16 − 4)/(8 − 4) = 3 m/s²\nThe curve gets steeper after 4 seconds, so the acceleration increases with time.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Speed of the cyclist",
+      "x": {
+       "label": "Time (s)",
+       "min": 0,
+       "max": 8,
+       "step": 1
+      },
+      "y": {
+       "label": "Speed (m/s)",
+       "min": 0,
+       "max": 16,
+       "step": 2
+      },
+      "series": [
+       {
+        "name": "Speed",
+        "join": "curve",
+        "points": [
+         {
+          "x": 0.0,
+          "y": 0.0
+         },
+         {
+          "x": 0.25,
+          "y": 0.015625
+         },
+         {
+          "x": 0.5,
+          "y": 0.0625
+         },
+         {
+          "x": 0.75,
+          "y": 0.140625
+         },
+         {
+          "x": 1.0,
+          "y": 0.25
+         },
+         {
+          "x": 1.25,
+          "y": 0.390625
+         },
+         {
+          "x": 1.5,
+          "y": 0.5625
+         },
+         {
+          "x": 1.75,
+          "y": 0.765625
+         },
+         {
+          "x": 2.0,
+          "y": 1.0
+         },
+         {
+          "x": 2.25,
+          "y": 1.265625
+         },
+         {
+          "x": 2.5,
+          "y": 1.5625
+         },
+         {
+          "x": 2.75,
+          "y": 1.890625
+         },
+         {
+          "x": 3.0,
+          "y": 2.25
+         },
+         {
+          "x": 3.25,
+          "y": 2.640625
+         },
+         {
+          "x": 3.5,
+          "y": 3.0625
+         },
+         {
+          "x": 3.75,
+          "y": 3.515625
+         },
+         {
+          "x": 4.0,
+          "y": 4.0
+         },
+         {
+          "x": 4.25,
+          "y": 4.515625
+         },
+         {
+          "x": 4.5,
+          "y": 5.0625
+         },
+         {
+          "x": 4.75,
+          "y": 5.640625
+         },
+         {
+          "x": 5.0,
+          "y": 6.25
+         },
+         {
+          "x": 5.25,
+          "y": 6.890625
+         },
+         {
+          "x": 5.5,
+          "y": 7.5625
+         },
+         {
+          "x": 5.75,
+          "y": 8.265625
+         },
+         {
+          "x": 6.0,
+          "y": 9.0
+         },
+         {
+          "x": 6.25,
+          "y": 9.765625
+         },
+         {
+          "x": 6.5,
+          "y": 10.5625
+         },
+         {
+          "x": 6.75,
+          "y": 11.390625
+         },
+         {
+          "x": 7.0,
+          "y": 12.25
+         },
+         {
+          "x": 7.25,
+          "y": 13.140625
+         },
+         {
+          "x": 7.5,
+          "y": 14.0625
+         },
+         {
+          "x": 7.75,
+          "y": 15.015625
+         },
+         {
+          "x": 8.0,
+          "y": 16.0
+         }
+        ]
+       },
+       {
+        "name": "Tangent",
+        "join": "line",
+        "points": [
+         {
+          "x": 2,
+          "y": 0
+         },
+         {
+          "x": 8,
+          "y": 12
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

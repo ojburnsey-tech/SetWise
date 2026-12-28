@@ -1,0 +1,1065 @@
+{
+ "subject": "ccea-gcse-mathematics",
+ "unit": "M8 Paper 1 Higher",
+ "kind": "mock",
+ "marks": 50,
+ "minutes": 75,
+ "plan": {
+  "title": "Mathematics, Unit M8 Paper 1: practice paper",
+  "instructions": [
+   "Answer all thirteen questions.",
+   "You must not use a calculator.",
+   "Show your working. Marks may be given for a correct method even if the answer is wrong."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Algebraic fractions",
+      "commandWord": "Simplify",
+      "focus": "Algebraic fraction with two quadratics"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Rational numbers, surds and indices",
+      "commandWord": "Simplify",
+      "focus": "Rationalising a denominator"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Rational numbers, surds and indices",
+      "commandWord": "Work",
+      "focus": "Product of surds"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Rational numbers, surds and indices",
+      "commandWord": "Write",
+      "focus": "Recurring decimal as a fraction"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Rational numbers, surds and indices",
+      "commandWord": "Write",
+      "focus": "Power of a half"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Rational numbers, surds and indices",
+      "commandWord": "Work",
+      "focus": "Fractional power"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Rational numbers, surds and indices",
+      "commandWord": "Write",
+      "focus": "Negative power"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Circle equations",
+      "commandWord": "Show",
+      "focus": "Point on a circle"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Circle equations",
+      "commandWord": "Find",
+      "focus": "Equation of a tangent to a circle"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Circle equations",
+      "commandWord": "Find",
+      "focus": "Where a tangent crosses an axis"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Circle theorems",
+      "commandWord": "Find",
+      "focus": "Angle at the circumference"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Circle theorems",
+      "commandWord": "Find",
+      "focus": "Angle between a tangent and a chord"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Histograms and stratified sampling",
+      "commandWord": "Find",
+      "focus": "Frequency density"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Histograms and stratified sampling",
+      "commandWord": "Estimate",
+      "focus": "Estimate from part of a class"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Non-linear simultaneous equations",
+      "commandWord": "Solve",
+      "focus": "One linear and one quadratic equation"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Similar shapes",
+      "commandWord": "Write",
+      "focus": "Ratio of areas"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Similar shapes",
+      "commandWord": "Find",
+      "focus": "Volume of a similar solid"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Perpendicular lines",
+      "commandWord": "Find",
+      "focus": "Equation of a perpendicular line"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Perpendicular lines",
+      "commandWord": "Find",
+      "focus": "Point where two lines meet"
+     }
+    ]
+   },
+   {
+    "number": 11,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Histograms and stratified sampling",
+      "commandWord": "Work",
+      "focus": "Size of one group in a stratified sample"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Sampling",
+      "commandWord": "Give",
+      "focus": "Advantage of a stratified sample"
+     }
+    ]
+   },
+   {
+    "number": 12,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Tree diagrams",
+      "commandWord": "Find",
+      "focus": "Two events that are not independent"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Tree diagrams",
+      "commandWord": "Find",
+      "focus": "One of each kind in either order"
+     }
+    ]
+   },
+   {
+    "number": 13,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Algebraic fractions",
+      "commandWord": "Solve",
+      "focus": "Equation with algebraic denominators"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Simplify fully (x² − 9)/(2x² + 5x − 3).",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "(x + 3)(x − 3) [1]",
+      "(2x − 1)(x + 3) [2]",
+      "(x − 3)/(2x − 1) [1]",
+      "Give one of the two marks for factors with one wrong sign."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*x^2+5*x-3",
+       "right": "(2*x-1)*(x+3)",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "x^2-9",
+       "right": "(x+3)*(x-3)",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) (x² − 9)/(2x² + 5x − 3) = ((x + 3)(x − 3))/((2x − 1)(x + 3)) = (x − 3)/(2x − 1)"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Rationalise the denominator and simplify 12/√6.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Work out √8 × √2.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "12√6/6 [1]",
+      "2√6 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "12/sqrt(6)",
+       "right": "2*sqrt(6)",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "4 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "sqrt(8)*sqrt(2)",
+       "right": "4",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 12/√6 = 12√6/6 = 2√6\n(b) √8 × √2 = √16 = 4"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write the recurring decimal 0.272727... as a fraction in its simplest form.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "x = 0.2727..., so 100x = 27.2727... [1]",
+      "99x = 27 [1]",
+      "3/11 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "27/99",
+       "right": "3/11",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Let x = 0.2727... Then 100x = 27.2727...\nSubtracting, 99x = 27, so x = 27/99 = 3/11."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write down the value of 25^(1/2).",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Work out 8^(2/3).",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Write 10⁻² as a fraction.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "5 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "25^(1/2)",
+       "right": "5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "4 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "8^(2/3)",
+       "right": "4",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "1/100 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "10^(-2)",
+       "right": "1/100",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 5\n(b) The cube root of 8 is 2, and 2² = 4.\n(c) 1/100"
+  },
+  {
+   "stem": "A circle has the equation x² + y² = 25. O is the origin.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Show that the point P(3, 4) lies on the circle, and write down the radius of the circle.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Find the equation of the tangent to the circle at P.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Find the coordinates of the point where the tangent crosses the x-axis.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "3² + 4² = 9 + 16 = 25 [1]",
+      "Radius = 5 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3^2+4^2",
+       "right": "25",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Gradient of OP = 4/3 [1]",
+      "Gradient of the tangent = −3/4 [1]",
+      "3x + 4y = 25, or y = −(3/4)x + 25/4 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3*3+4*4",
+       "right": "25",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "4/3*(-3/4)",
+       "right": "-1",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Substitutes y = 0 [1]",
+      "(25/3, 0) [1]",
+      "Follow through a linear equation from part (b)."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 3² + 4² = 9 + 16 = 25, so P lies on the circle. The radius is √25 = 5.\n(b) The gradient of OP is 4/3, so the gradient of the tangent is −3/4.\ny − 4 = −(3/4)(x − 3)\n4y − 16 = −3x + 9, so 3x + 4y = 25.\n(c) When y = 0, 3x = 25, so x = 25/3. The point is (25/3, 0)."
+  },
+  {
+   "stem": "In the diagram, A, B and C are points on a circle with centre O. AT is a tangent to the circle. Angle AOB = 140°.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the size of angle ACB.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Find the size of angle BAT. Give a reason for each step.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "70° [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "140/2",
+       "right": "70",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Angle OAB = 20°, because triangle OAB is isosceles [1]",
+      "Angle OAT = 90°, because a tangent meets a radius at a right angle [1]",
+      "70° [1]",
+      "Accept the alternate segment theorem, with the reason, for full marks."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "90-(180-140)/2",
+       "right": "70",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 70°, because the angle at the centre is twice the angle at the circumference.\n(b) OA = OB, so triangle OAB is isosceles and angle OAB = (180° − 140°) ÷ 2 = 20°.\nThe tangent is at right angles to the radius, so angle OAT = 90°.\nAngle BAT = 90° − 20° = 70°",
+   "figures": {
+    "drawings": [
+     {
+      "title": "Circle with centre O",
+      "accurate": false,
+      "points": [
+       {
+        "name": "O",
+        "x": 0,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "A",
+        "x": -2.819,
+        "y": -1.026,
+        "labelled": true
+       },
+       {
+        "name": "B",
+        "x": 2.819,
+        "y": -1.026,
+        "labelled": true
+       },
+       {
+        "name": "C",
+        "x": -0.521,
+        "y": 2.954,
+        "labelled": true
+       },
+       {
+        "name": "T",
+        "x": -1.93,
+        "y": -3.469,
+        "labelled": true
+       }
+      ],
+      "lines": [
+       {
+        "from": "O",
+        "to": "A",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "O",
+        "to": "B",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "A",
+        "to": "B",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "A",
+        "to": "C",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "B",
+        "to": "C",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "A",
+        "to": "T",
+        "label": "",
+        "style": "solid"
+       }
+      ],
+      "circles": [
+       {
+        "centre": "O",
+        "radius": 3
+       }
+      ],
+      "arcs": [],
+      "angles": [
+       {
+        "at": "O",
+        "from": "A",
+        "to": "B",
+        "label": "140°"
+       }
+      ],
+      "shaded": [],
+      "notes": []
+     }
+    ]
+   }
+  },
+  {
+   "stem": "The table shows the lengths of the calls to a helpline in one day.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the frequency density for each class.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Estimate the number of phone calls that lasted longer than 45 minutes.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Divides each frequency by the class width [1]",
+      "0.8, 1.8 and 1 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "8/10",
+       "right": "0.8",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "36/20",
+       "right": "1.8",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "30/30",
+       "right": "1",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "15 minutes of the last class, or 1 × 15 [1]",
+      "15 calls [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "30*15/30",
+       "right": "15",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 8 ÷ 10 = 0.8\n36 ÷ 20 = 1.8\n30 ÷ 30 = 1\n(b) The last class is 30 minutes wide, and 45 minutes is halfway. About half of the 30 calls, which is 15, lasted longer.",
+   "tables": [
+    {
+     "caption": "Lengths of calls",
+     "columns": [
+      "Time, t (minutes)",
+      "Number of calls"
+     ],
+     "rows": [
+      [
+       "0 < t ≤ 10",
+       "8"
+      ],
+      [
+       "10 < t ≤ 30",
+       "36"
+      ],
+      [
+       "30 < t ≤ 60",
+       "30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Solve the simultaneous equations y = x² − 3x + 2 and y = 2x − 4.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "x² − 3x + 2 = 2x − 4 [1]",
+      "x² − 5x + 6 = 0 [1]",
+      "x = 2 or x = 3 [1]",
+      "(2, 0) and (3, 2) [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "x^2-5*x+6",
+       "right": "(x-2)*(x-3)",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "3^2-3*3+2",
+       "right": "2*3-4",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) x² − 3x + 2 = 2x − 4, so x² − 5x + 6 = 0.\n(x − 2)(x − 3) = 0, so x = 2 or x = 3.\nWhen x = 2, y = 0. When x = 3, y = 2."
+  },
+  {
+   "stem": "Two cones are similar. Their heights are in the ratio 2 : 3.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write down the ratio of their surface areas.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "The volume of the smaller cone is 16 cm³. Find the volume of the larger cone.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "4 : 9 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "54 cm³ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "16*27/8",
+       "right": "54",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 4 : 9\n(b) 16 × 27/8 = 54 cm³"
+  },
+  {
+   "stem": "The line L has the equation y = 2x + 5.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the equation of the line that is perpendicular to L and passes through (0, 1).",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Find the coordinates of the point where the two lines meet.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Gradient −1/2 [1]",
+      "y = −(1/2)x + 1 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*(-1/2)",
+       "right": "-1",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "2x + 5 = −(1/2)x + 1 [1]",
+      "(−1.6, 1.8) [1]",
+      "Follow through the equation from part (a)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*(-1.6)+5",
+       "right": "1.8",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "-(-1.6)/2+1",
+       "right": "1.8",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The gradient is −1/2, so the equation is y = −(1/2)x + 1.\n(b) 2x + 5 = −(1/2)x + 1\n2.5x = −4, so x = −1.6 and y = 2 × (−1.6) + 5 = 1.8."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A school has 800 pupils, and 200 of them are in Year 11. A stratified sample of 60 pupils is taken. Work out the number of Year 11 pupils in the sample.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Give one advantage of a stratified sample.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "15 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "200/800*60",
+       "right": "15",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Each group is represented in proportion to its size [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 200/800 × 60 = 15\n(b) Each year group is represented in proportion to its size."
+  },
+  {
+   "stem": "A box contains 6 milk chocolates and 4 dark chocolates. Zara takes two at random and eats them.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the probability that both chocolates are milk chocolates.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Find the probability that Zara takes one of each kind.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "6/10 × 5/9 [1]",
+      "1/3 [1]",
+      "Accept 30/90."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "6/10*5/9",
+       "right": "1/3",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "6/10 × 4/9 [1]",
+      "Adds 4/10 × 6/9, or multiplies by 2 [1]",
+      "8/15 [1]",
+      "Accept 48/90."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "6/10*4/9+4/10*6/9",
+       "right": "8/15",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 6/10 × 5/9 = 30/90 = 1/3\n(b) 6/10 × 4/9 + 4/10 × 6/9 = 24/90 + 24/90 = 48/90 = 8/15"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Solve 6/x − 6/(x + 1) = 1.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Multiplies by x(x + 1) [1]",
+      "6(x + 1) − 6x = x(x + 1) [1]",
+      "x² + x − 6 = 0 [1]",
+      "(x + 3)(x − 2) = 0 [1]",
+      "x = 2 or x = −3 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "6/2-6/3",
+       "right": "1",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "6/(-3)-6/(-2)",
+       "right": "1",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 6(x + 1) − 6x = x(x + 1)\n6 = x² + x, so x² + x − 6 = 0.\n(x + 3)(x − 2) = 0, so x = 2 or x = −3."
+  }
+ ]
+}

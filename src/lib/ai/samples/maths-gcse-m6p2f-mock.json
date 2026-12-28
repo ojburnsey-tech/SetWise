@@ -1,0 +1,1088 @@
+{
+ "subject": "ccea-gcse-mathematics",
+ "unit": "M6 Paper 2 Foundation",
+ "kind": "mock",
+ "marks": 50,
+ "minutes": 60,
+ "plan": {
+  "title": "Mathematics, Unit M6 Paper 2: practice paper",
+  "instructions": [
+   "Answer all sixteen questions.",
+   "You may use a calculator.",
+   "Show your working. Marks may be given for a correct method even if the answer is wrong."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Index form and accuracy",
+      "commandWord": "Calculate",
+      "focus": "Calculator accuracy"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Percentages and finance",
+      "commandWord": "Find",
+      "focus": "Percentage reduction"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Percentages and finance",
+      "commandWord": "Work",
+      "focus": "Simple interest"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Percentages and finance",
+      "commandWord": "Write",
+      "focus": "Total with interest"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Graphs and sequences",
+      "commandWord": "Write",
+      "focus": "Intercept from a graph"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Graphs and sequences",
+      "commandWord": "Find",
+      "focus": "Gradient from a graph"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Graphs and sequences",
+      "commandWord": "Write",
+      "focus": "Reading a graph"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Graphs and sequences",
+      "commandWord": "Does",
+      "focus": "Point on an extended line"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Linear algebra",
+      "commandWord": "Solve",
+      "focus": "Equation with a bracket"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Linear algebra",
+      "commandWord": "Make",
+      "focus": "Changing the subject of a formula"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Compound measures and solids",
+      "commandWord": "Find",
+      "focus": "Volume of a cylinder"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Measures, perimeter, area and volume",
+      "commandWord": "Convert",
+      "focus": "Cubic centimetres to litres"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Compound measures and solids",
+      "commandWord": "Find",
+      "focus": "Average speed"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Compound measures and solids",
+      "commandWord": "Find",
+      "focus": "Time from speed"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Measures, perimeter, area and volume",
+      "commandWord": "Work",
+      "focus": "Distance from a scale"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Pythagoras and polygons",
+      "commandWord": "Find",
+      "focus": "Reverse bearing"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Pythagoras and polygons",
+      "commandWord": "Write",
+      "focus": "Bearing of due south"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Pythagoras and polygons",
+      "commandWord": "Find",
+      "focus": "Angle between two directions"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Percentages and finance",
+      "commandWord": "Work",
+      "focus": "Electricity bill"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Index form and accuracy",
+      "commandWord": "Write",
+      "focus": "Lower and upper bounds"
+     }
+    ]
+   },
+   {
+    "number": 11,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Pythagoras and polygons",
+      "commandWord": "Find",
+      "focus": "Pythagoras' theorem in context"
+     }
+    ]
+   },
+   {
+    "number": 12,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Factors, multiples and powers",
+      "commandWord": "Work",
+      "focus": "Lowest common multiple in context"
+     }
+    ]
+   },
+   {
+    "number": 13,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Linear algebra",
+      "commandWord": "Solve",
+      "focus": "Linear inequality"
+     }
+    ]
+   },
+   {
+    "number": 14,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Venn diagrams and probability",
+      "commandWord": "Find",
+      "focus": "Probabilities that add up to one"
+     }
+    ]
+   },
+   {
+    "number": 15,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Percentages and finance",
+      "commandWord": "Work",
+      "focus": "Cost of credit"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Percentages and finance",
+      "commandWord": "Find",
+      "focus": "One amount as a percentage of another"
+     }
+    ]
+   },
+   {
+    "number": 16,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Averages and spread",
+      "commandWord": "Find",
+      "focus": "Mean from a frequency table"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Averages and spread",
+      "commandWord": "Find",
+      "focus": "Median from a frequency table"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate √(8.1² + 3.4). Give your answer to two decimal places.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "69.01, or 8.307... [1]",
+      "8.31 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "sqrt(8.1^2+3.4)",
+       "right": "8.31",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) √69.01 = 8.307..., which is 8.31 to two decimal places."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The price of a coat falls from £85 to £68. Find the percentage reduction.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "17 ÷ 85 × 100 [1]",
+      "20% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "17/85*100",
+       "right": "20",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) £85 − £68 = £17\n17 ÷ 85 × 100 = 20%"
+  },
+  {
+   "stem": "Hugh saves £640 in an account that pays simple interest at 2.5% a year.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Work out the interest that Hugh receives in 3 years.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Write down the total amount that he has after 3 years.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "640 × 0.025 × 3 [1]",
+      "£48 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "640*0.025*3",
+       "right": "48",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "£688 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "640+48",
+       "right": "688",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) £640 × 0.025 = £16 a year\n3 × £16 = £48\n(b) £640 + £48 = £688"
+  },
+  {
+   "stem": "The graph shows a straight line.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write down the value of y where the line crosses the y-axis.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Find the gradient of the line.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Write down the value of x when y = 7.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "The line is extended. Does it pass through (10, 20)? Explain your answer.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "1 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "2 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(9-1)/4",
+       "right": "2",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "3 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "No, because y is 21 when x is 10 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*10+1",
+       "right": "21",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 1\n(b) 2\n(c) 3\n(d) No. The line is y = 2x + 1, so when x = 10, y = 21.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Straight line",
+      "x": {
+       "label": "x",
+       "min": 0,
+       "max": 5,
+       "step": 1
+      },
+      "y": {
+       "label": "y",
+       "min": 0,
+       "max": 12,
+       "step": 2
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "line",
+        "points": [
+         {
+          "x": 0,
+          "y": 1
+         },
+         {
+          "x": 5,
+          "y": 11
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Solve 5(x + 2) = 3x + 17.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Make x the subject of the formula y = 4x − 3.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "5x + 10 = 3x + 17 [1]",
+      "x = 3.5 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "5*(3.5+2)",
+       "right": "3*3.5+17",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "y + 3 = 4x [1]",
+      "x = (y + 3)/4 [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 5x + 10 = 3x + 17\n2x = 7, so x = 3.5.\n(b) y + 3 = 4x\nx = (y + 3)/4"
+  },
+  {
+   "stem": "A tin is a cylinder with a radius of 3.5 cm and a height of 12 cm.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the volume of the tin.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Convert the volume to litres.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "π × 3.5² × 12 [1]",
+      "462 cm³ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "pi*3.5^2*12",
+       "right": "462",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "0.462 litres [1]",
+      "Follow through the volume from part (a)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "462/1000",
+       "right": "0.462",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) π × 3.5² × 12 = 462 cm³\n(b) 462 ÷ 1,000 = 0.462 litres"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A train travels 42 km in 35 minutes. Find its average speed in km/h.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Find the time that the train takes to travel 108 km at this speed.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "42 ÷ 35 × 60 [1]",
+      "72 km/h [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "42/35*60",
+       "right": "72",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "1.5 hours [1]",
+      "Accept 1 hour 30 minutes."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "108/72",
+       "right": "1.5",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 42 ÷ 35 × 60 = 72 km/h\n(b) 108 ÷ 72 = 1.5 hours"
+  },
+  {
+   "stem": "P and Q are two harbours. On a map, they are 6.4 cm apart. 1 cm on the map represents 5 km. The bearing of Q from P is 070°.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Work out the real distance from P to Q.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Find the bearing of P from Q.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "A ship sails due south from P. Write down its bearing.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Another ship sails due east from P. Find the angle between its path and the line PQ.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "32 km [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "6.4*5",
+       "right": "32",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "250° [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "70+180",
+       "right": "250",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "180° [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "20° [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "90-70",
+       "right": "20",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 6.4 × 5 = 32 km\n(b) 70° + 180° = 250°\n(c) 180°\n(d) 90° − 70° = 20°"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "An electricity company charges 28p for each unit and 55p a day. Work out the bill for 460 units in 30 days.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "460 × 0.28 = 128.80 [1]",
+      "30 × 0.55 = 16.50 [1]",
+      "£145.30 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "460*0.28+30*0.55",
+       "right": "145.3",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 460 × £0.28 = £128.80\n30 × £0.55 = £16.50\nTotal = £145.30"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The length of a pencil is 7.4 cm, to one decimal place. Write down the lower bound and the upper bound of the length.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "7.35 cm [1]",
+      "7.45 cm [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The lower bound is 7.35 cm, and the upper bound is 7.45 cm."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A ladder 4.2 m long leans against a vertical wall. Its foot is 1.1 m from the wall on level ground. Find how far up the wall the ladder reaches.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "4.2² − 1.1² [1]",
+      "16.43 [1]",
+      "4.05 m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "sqrt(4.2^2-1.1^2)",
+       "right": "4.05",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 4.2² − 1.1² = 17.64 − 1.21 = 16.43\n√16.43 = 4.05 m"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Buses to Lisburn leave every 12 minutes, and buses to Bangor leave every 18 minutes. Both leave at 9:00 am. Work out the next time at which both leave together.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Lists multiples of 12 and 18, or uses prime factors [1]",
+      "36 [1]",
+      "9:36 am [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Multiples of 12: 12, 24, 36, ...\nMultiples of 18: 18, 36, ...\nThe lowest common multiple is 36, so both leave together at 9:36 am."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Solve 3x − 4 > 11.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "3x > 15 [1]",
+      "x > 5 [1]",
+      "x = 5 earns one mark at most."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(11+4)/3",
+       "right": "5",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 3x > 15, so x > 5."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The probability that a team wins its next match is 0.35, and the probability that it draws is 0.25. Find the probability that it loses.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "1 − 0.35 − 0.25 [1]",
+      "0.4 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1-0.35-0.25",
+       "right": "0.4",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 1 − 0.35 − 0.25 = 0.4"
+  },
+  {
+   "stem": "The price of a car is £9,400. Bronagh pays a deposit of 15%, and then makes 36 monthly payments of £240.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Work out how much more Bronagh pays than the price of the car.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Find this extra amount as a percentage of the price of the car.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "15% of 9,400 = 1,410 [1]",
+      "36 × 240 = 8,640 [1]",
+      "Total = £10,050 [1]",
+      "£650 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "9400*0.15+36*240-9400",
+       "right": "650",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "650 ÷ 9,400 × 100 [1]",
+      "6.9% [1]",
+      "Follow through the amount from part (a)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "650/9400*100",
+       "right": "6.9",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Deposit: 15% of £9,400 = £1,410\nPayments: 36 × £240 = £8,640\nTotal: £10,050\n£10,050 − £9,400 = £650\n(b) 650 ÷ 9,400 × 100 = 6.9%"
+  },
+  {
+   "stem": "The table shows the number of goals that a team scored in 20 matches.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the mean number of goals.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Find the median number of goals.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "0 × 3 + 1 × 5 + 2 × 8 + 3 × 4 = 33 [1]",
+      "1.65 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(5+16+12)/20",
+       "right": "1.65",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Uses the 10th and 11th values [1]",
+      "2 [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Total goals = 5 + 16 + 12 = 33\n33 ÷ 20 = 1.65\n(b) There are 20 matches, so the median is halfway between the 10th and 11th values. Both are 2, so the median is 2 goals.",
+   "tables": [
+    {
+     "caption": "Goals scored",
+     "columns": [
+      "Goals",
+      "Number of matches"
+     ],
+     "rows": [
+      [
+       "0",
+       "3"
+      ],
+      [
+       "1",
+       "5"
+      ],
+      [
+       "2",
+       "8"
+      ],
+      [
+       "3",
+       "4"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

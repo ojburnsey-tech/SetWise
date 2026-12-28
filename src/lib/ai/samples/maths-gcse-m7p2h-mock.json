@@ -1,0 +1,1153 @@
+{
+ "subject": "ccea-gcse-mathematics",
+ "unit": "M7 Paper 2 Higher",
+ "kind": "mock",
+ "marks": 50,
+ "minutes": 75,
+ "plan": {
+  "title": "Mathematics, Unit M7 Paper 2: practice paper",
+  "instructions": [
+   "Answer all sixteen questions.",
+   "You may use a calculator.",
+   "Show your working. Marks may be given for a correct method even if the answer is wrong."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Percentages, bounds and factors",
+      "commandWord": "Find",
+      "focus": "Reverse percentage"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Percentages and finance",
+      "commandWord": "Find",
+      "focus": "Compound interest"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Percentages, bounds and factors",
+      "commandWord": "Find",
+      "focus": "Upper bound of a perimeter"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Percentages, bounds and factors",
+      "commandWord": "Write",
+      "focus": "Lower bound of a length"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Trigonometry",
+      "commandWord": "Find",
+      "focus": "Side of a right-angled triangle"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Trigonometry",
+      "commandWord": "Write",
+      "focus": "Third angle of a triangle"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Graphs of functions",
+      "commandWord": "Write",
+      "focus": "Intercept of a quadratic graph"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Graphs of functions",
+      "commandWord": "Write",
+      "focus": "Lowest point of a quadratic graph"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Graphs of functions",
+      "commandWord": "Write",
+      "focus": "Line of symmetry"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Graphs of functions",
+      "commandWord": "How",
+      "focus": "Number of solutions from a graph"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Trigonometry",
+      "commandWord": "Find",
+      "focus": "Bearing by trigonometry"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Percentages, bounds and factors",
+      "commandWord": "Find",
+      "focus": "Highest common factor"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Compound measures and solids",
+      "commandWord": "Find",
+      "focus": "Mass of a cylinder from its density"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Algebraic fractions and equations",
+      "commandWord": "Express",
+      "focus": "Adding algebraic fractions"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Formulae, sequences and proportion",
+      "commandWord": "Find",
+      "focus": "nth term of a quadratic sequence"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Formulae, sequences and proportion",
+      "commandWord": "Make",
+      "focus": "Changing the subject of a formula"
+     }
+    ]
+   },
+   {
+    "number": 11,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Statistics from grouped data",
+      "commandWord": "Find",
+      "focus": "Estimated mean from grouped data"
+     }
+    ]
+   },
+   {
+    "number": 12,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Venn diagrams and probability",
+      "commandWord": "Find",
+      "focus": "Three-set Venn problem"
+     }
+    ]
+   },
+   {
+    "number": 13,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Sampling",
+      "commandWord": "Estimate",
+      "focus": "Estimate from a sample"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Sampling",
+      "commandWord": "Write",
+      "focus": "Limits of a sample"
+     }
+    ]
+   },
+   {
+    "number": 14,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Pythagoras and polygons",
+      "commandWord": "Find",
+      "focus": "Number of sides of a regular polygon"
+     }
+    ]
+   },
+   {
+    "number": 15,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Algebraic fractions and equations",
+      "commandWord": "Solve",
+      "focus": "Equation with a fraction"
+     }
+    ]
+   },
+   {
+    "number": 16,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Trigonometry",
+      "commandWord": "Find",
+      "focus": "Distance from an angle of depression"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Trigonometry",
+      "commandWord": "Find",
+      "focus": "Distance moved between two sightings"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A phone bill rises by 8% to £97.20. Find the bill before the rise.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "£3,000 is invested at 4% compound interest a year. Find its value after 3 years.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "97.20 ÷ 1.08 [1]",
+      "£90 [1]",
+      "Taking 8% off £97.20 earns no marks."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "97.2/1.08",
+       "right": "90",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "3,000 × 1.04³ [1]",
+      "£3,374.59 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "3000*1.04^3",
+       "right": "3374.59",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) £97.20 ÷ 1.08 = £90\n(b) £3,000 × 1.04³ = £3,374.59"
+  },
+  {
+   "stem": "A rectangle is 8.4 cm long and 5.3 cm wide. Both measurements are given to one decimal place.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the upper bound of the perimeter.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Write down the lower bound of the length.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "8.45 and 5.35 [1]",
+      "27.6 cm [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*(8.45+5.35)",
+       "right": "27.6",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "8.35 cm [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 2 × (8.45 + 5.35) = 27.6 cm\n(b) 8.35 cm"
+  },
+  {
+   "stem": "The diagram shows a right-angled triangle ABC.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the length of BC.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Write down the size of angle ACB.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "9 sin 34° [1]",
+      "5.03 cm [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "9*sind(34)",
+       "right": "5.03",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "56° [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "90-34",
+       "right": "56",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) BC = 9 × sin 34° = 5.03 cm\n(b) 56°",
+   "figures": {
+    "drawings": [
+     {
+      "title": "Triangle ABC",
+      "accurate": false,
+      "points": [
+       {
+        "name": "A",
+        "x": 0,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "B",
+        "x": 7.461338152995374,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "C",
+        "x": 7.461338152995374,
+        "y": 5.032736131236722,
+        "labelled": true
+       }
+      ],
+      "lines": [
+       {
+        "from": "A",
+        "to": "B",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "B",
+        "to": "C",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "A",
+        "to": "C",
+        "label": "9 cm",
+        "style": "solid"
+       }
+      ],
+      "circles": [],
+      "arcs": [],
+      "angles": [
+       {
+        "at": "A",
+        "from": "B",
+        "to": "C",
+        "label": "34°"
+       },
+       {
+        "at": "B",
+        "from": "C",
+        "to": "A",
+        "label": "90°"
+       }
+      ],
+      "shaded": [],
+      "notes": []
+     }
+    ]
+   }
+  },
+  {
+   "stem": "The graph shows the curve y = x² − 4x + 1.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write down the value of y where the curve crosses the y-axis.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Write down the coordinates of the lowest point.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Write down the equation of the line of symmetry.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "How many solutions does the equation x² − 4x + 1 = −5 have? Use the graph to explain your answer.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "1 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "(2, −3) [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2^2-4*2+1",
+       "right": "-3",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "x = 2 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "None, because the curve does not go below y = −3 [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 1\n(b) (2, −3)\n(c) x = 2\n(d) None. The lowest value of y on the curve is −3, so the curve never meets y = −5.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "y = x² − 4x + 1",
+      "x": {
+       "label": "x",
+       "min": -1,
+       "max": 5,
+       "step": 1
+      },
+      "y": {
+       "label": "y",
+       "min": -4,
+       "max": 6,
+       "step": 1
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "curve",
+        "points": [
+         {
+          "x": -1.0,
+          "y": 6.0
+         },
+         {
+          "x": -0.75,
+          "y": 4.5625
+         },
+         {
+          "x": -0.5,
+          "y": 3.25
+         },
+         {
+          "x": -0.25,
+          "y": 2.0625
+         },
+         {
+          "x": 0.0,
+          "y": 1.0
+         },
+         {
+          "x": 0.25,
+          "y": 0.0625
+         },
+         {
+          "x": 0.5,
+          "y": -0.75
+         },
+         {
+          "x": 0.75,
+          "y": -1.4375
+         },
+         {
+          "x": 1.0,
+          "y": -2.0
+         },
+         {
+          "x": 1.25,
+          "y": -2.4375
+         },
+         {
+          "x": 1.5,
+          "y": -2.75
+         },
+         {
+          "x": 1.75,
+          "y": -2.9375
+         },
+         {
+          "x": 2.0,
+          "y": -3.0
+         },
+         {
+          "x": 2.25,
+          "y": -2.9375
+         },
+         {
+          "x": 2.5,
+          "y": -2.75
+         },
+         {
+          "x": 2.75,
+          "y": -2.4375
+         },
+         {
+          "x": 3.0,
+          "y": -2.0
+         },
+         {
+          "x": 3.25,
+          "y": -1.4375
+         },
+         {
+          "x": 3.5,
+          "y": -0.75
+         },
+         {
+          "x": 3.75,
+          "y": 0.0625
+         },
+         {
+          "x": 4.0,
+          "y": 1.0
+         },
+         {
+          "x": 4.25,
+          "y": 2.0625
+         },
+         {
+          "x": 4.5,
+          "y": 3.25
+         },
+         {
+          "x": 4.75,
+          "y": 4.5625
+         },
+         {
+          "x": 5.0,
+          "y": 6.0
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A boat sails 12 km north and then 7 km east. Find the bearing of its final position from its starting point, to the nearest degree.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "tan x = 7/12 [1]",
+      "x = 30.3° [1]",
+      "030° [1]",
+      "The bearing must have three figures."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "atand(7/12)",
+       "right": "30.3",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) tan x = 7/12, so x = 30.3°.\nThe bearing is 030°."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the highest common factor of 84 and 126.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "84 = 2² × 3 × 7 and 126 = 2 × 3² × 7, or lists factors [1]",
+      "42 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*3*7",
+       "right": "42",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "2*3^2*7",
+       "right": "126",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 84 = 2² × 3 × 7 and 126 = 2 × 3² × 7\nHCF = 2 × 3 × 7 = 42"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A steel rod is a cylinder with a radius of 2 cm and a length of 10 cm. The density of the steel is 7.8 g/cm³. Find the mass of the rod.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "π × 2² × 10 [1]",
+      "125.66 × 7.8 [1]",
+      "980 g [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "pi*4*10*7.8",
+       "right": "980",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Volume = π × 2² × 10 = 125.66 cm³\nMass = 125.66 × 7.8 = 980 g"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Express (x + 1)/2 + (2x − 1)/3 as a single fraction in its simplest form.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Common denominator 6 [1]",
+      "3(x + 1) + 2(2x − 1) [1]",
+      "(7x + 1)/6 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(x+1)/2+(2*x-1)/3",
+       "right": "(7*x+1)/6",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) (3(x + 1) + 2(2x − 1))/6 = (3x + 3 + 4x − 2)/6 = (7x + 1)/6"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Here are the first four terms of a sequence: 5, 8, 13, 20. Find an expression for the nth term.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Compares the terms with 1, 4, 9, 16 [1]",
+      "n² + 4 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "4^2+4",
+       "right": "20",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The terms are each 4 more than the square numbers 1, 4, 9 and 16. The nth term is n² + 4."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Make s the subject of the formula v² = u² + 2as.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "v² − u² = 2as [1]",
+      "s = (v² − u²)/(2a) [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) v² − u² = 2as\ns = (v² − u²)/(2a)"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The table shows the ages of 30 people on a coach. Find an estimate of their mean age.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Midpoints 10, 30, 50 and 70 [1]",
+      "5 × 10 + 12 × 30 + 9 × 50 + 4 × 70 [1]",
+      "1,140 ÷ 30 [1]",
+      "38 years [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(5*10+12*30+9*50+4*70)/30",
+       "right": "38",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 5 × 10 + 12 × 30 + 9 × 50 + 4 × 70 = 1,140\n1,140 ÷ 30 = 38 years",
+   "tables": [
+    {
+     "caption": "Ages of the passengers",
+     "columns": [
+      "Age, a (years)",
+      "Number of people"
+     ],
+     "rows": [
+      [
+       "0 < a ≤ 20",
+       "5"
+      ],
+      [
+       "20 < a ≤ 40",
+       "12"
+      ],
+      [
+       "40 < a ≤ 60",
+       "9"
+      ],
+      [
+       "60 < a ≤ 80",
+       "4"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Of 50 pupils, 28 play football, 22 play hockey and 17 play tennis. 10 play football and hockey, 8 play football and tennis, and 6 play hockey and tennis. 3 of these pupils play all three sports. A pupil is chosen at random from the 50. Find the probability that this pupil plays none of the three.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Only two sports: 7, 5 and 3 [1]",
+      "Only one sport: 13, 9 and 6 [1]",
+      "50 − 46 = 4 play none [1]",
+      "4/50 [1]",
+      "Accept 2/25 or 0.08."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "28+22+17-10-8-6+3",
+       "right": "46",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(50-46)/50",
+       "right": "4/50",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Exactly two sports: football and hockey 7, football and tennis 5, hockey and tennis 3\nOnly football: 28 − 7 − 5 − 3 = 13\nOnly hockey: 22 − 7 − 3 − 3 = 9\nOnly tennis: 17 − 5 − 3 − 3 = 6\n13 + 9 + 6 + 7 + 5 + 3 + 3 = 46, so 4 pupils play none.\nThe probability is 4/50 = 2/25."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "In a random sample of 40 pupils from a school of 600, 14 have a cat. Estimate the number of pupils in the school who have a cat.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Write down one reason why the true number may be different.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "14/40 × 600 [1]",
+      "210 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "14/40*600",
+       "right": "210",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "A different sample would give a different proportion, or the sample is small [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 14/40 × 600 = 210\n(b) Another random sample would probably give a different proportion of pupils with a cat."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Each interior angle of a regular polygon is 162°. Find the number of sides.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "180 − 162 = 18 [1]",
+      "20 sides [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "360/(180-162)",
+       "right": "20",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Each exterior angle is 180° − 162° = 18°.\n360 ÷ 18 = 20 sides"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Solve (3x − 2)/4 = x − 1.5.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "3x − 2 = 4(x − 1.5) [1]",
+      "3x − 2 = 4x − 6 [1]",
+      "x = 4 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(3*4-2)/4",
+       "right": "4-1.5",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 3x − 2 = 4x − 6\nx = 4"
+  },
+  {
+   "stem": "A coastguard stands at the top of a vertical cliff, 45 m above the sea. The angle of depression of a boat is 22°. The coastguard's height can be ignored.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the distance of the boat from the foot of the cliff.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "The boat sails straight towards the cliff until the angle of depression is 35°. Find how far it has moved.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "45 ÷ tan 22° [1]",
+      "111 m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "45/tand(22)",
+       "right": "111",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "45 ÷ tan 35° [1]",
+      "64.3 m [1]",
+      "47.1 m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "45/tand(22)-45/tand(35)",
+       "right": "47.1",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Distance = 45 ÷ tan 22° = 111 m\n(b) New distance = 45 ÷ tan 35° = 64.27 m\n111.38 − 64.27 = 47.1 m"
+  }
+ ]
+}

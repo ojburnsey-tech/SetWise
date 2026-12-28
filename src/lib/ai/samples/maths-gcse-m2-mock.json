@@ -1,0 +1,1743 @@
+{
+ "subject": "ccea-gcse-mathematics",
+ "unit": "M2 Foundation",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 105,
+ "plan": {
+  "title": "Mathematics, Unit M2: practice paper",
+  "instructions": [
+   "Answer all fifteen questions.",
+   "You may use a calculator.",
+   "Show your working. Marks may be given for a correct method even if the answer is wrong."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Whole numbers and decimals",
+      "commandWord": "Put",
+      "focus": "Ordering decimals"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Whole numbers and decimals",
+      "commandWord": "State",
+      "focus": "Place value of a decimal digit"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Whole numbers and decimals",
+      "commandWord": "Round",
+      "focus": "Rounding to the nearest ten"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Whole numbers and decimals",
+      "commandWord": "Round",
+      "focus": "Rounding to one decimal place"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Factors, multiples and powers",
+      "commandWord": "Work",
+      "focus": "Square of a number"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Factors, multiples and powers",
+      "commandWord": "Write",
+      "focus": "Highest common factor"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Fractions, decimals and percentages",
+      "commandWord": "Work",
+      "focus": "Fraction of an amount"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Fractions, decimals and percentages",
+      "commandWord": "Work",
+      "focus": "Percentage of what is left"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Collecting and displaying data",
+      "commandWord": "Which",
+      "focus": "Reading a bar chart"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Collecting and displaying data",
+      "commandWord": "How",
+      "focus": "Difference from a bar chart"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Collecting and displaying data",
+      "commandWord": "How",
+      "focus": "Counting categories above a value"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Averages and spread",
+      "commandWord": "Find",
+      "focus": "Range"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Averages and spread",
+      "commandWord": "Find",
+      "focus": "Median of an even number of values"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Linear algebra",
+      "commandWord": "Simplify",
+      "focus": "Product of a term and a number"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Linear algebra",
+      "commandWord": "Solve",
+      "focus": "Equation with a division"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Graphs and sequences",
+      "commandWord": "Find",
+      "focus": "nth term of a linear sequence"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Angles and shapes",
+      "commandWord": "Find",
+      "focus": "Alternate angles"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Angles and shapes",
+      "commandWord": "Find",
+      "focus": "Angles on a straight line"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Pythagoras and polygons",
+      "commandWord": "Find",
+      "focus": "Interior angle of a regular polygon"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Percentages and finance",
+      "commandWord": "Work",
+      "focus": "Exchange rates"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Percentages and finance",
+      "commandWord": "Work",
+      "focus": "Bill with VAT"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Graphs and sequences",
+      "commandWord": "Complete",
+      "focus": "Table of values for a quadratic"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Graphs and sequences",
+      "commandWord": "Write",
+      "focus": "Smallest value of a quadratic"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Graphs and sequences",
+      "commandWord": "Find",
+      "focus": "Equation of a straight line"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Venn diagrams and probability",
+      "commandWord": "Find",
+      "focus": "Probabilities that add up to one"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Probability",
+      "commandWord": "Work",
+      "focus": "Number from a probability"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Probability",
+      "commandWord": "Find",
+      "focus": "Two events"
+     }
+    ]
+   },
+   {
+    "number": 11,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Compound measures and solids",
+      "commandWord": "Find",
+      "focus": "Volume of a prism"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Compound measures and solids",
+      "commandWord": "Find",
+      "focus": "Mass from density"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Compound measures and solids",
+      "commandWord": "Find",
+      "focus": "Surface area of a prism"
+     }
+    ]
+   },
+   {
+    "number": 12,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Index form and accuracy",
+      "commandWord": "Write",
+      "focus": "Product of prime factors"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Linear algebra",
+      "commandWord": "Solve",
+      "focus": "Equation with the unknown on both sides"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Linear algebra",
+      "commandWord": "Factorise",
+      "focus": "Highest common factor of two terms"
+     }
+    ]
+   },
+   {
+    "number": 13,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Compound measures and solids",
+      "commandWord": "Find",
+      "focus": "Speed from a distance-time graph"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Compound measures and solids",
+      "commandWord": "Find",
+      "focus": "Speed on the return journey"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Compound measures and solids",
+      "commandWord": "Write",
+      "focus": "Length of a stop"
+     }
+    ]
+   },
+   {
+    "number": 14,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Percentages and finance",
+      "commandWord": "Which",
+      "focus": "Comparing the cost of two holidays"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Percentages and finance",
+      "commandWord": "Work",
+      "focus": "Percentage increase"
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Compound measures and solids",
+      "commandWord": "Work",
+      "focus": "Cost of glass for a compound shape"
+     }
+    ]
+   },
+   {
+    "number": 15,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Statistics from grouped data",
+      "commandWord": "Write",
+      "focus": "Modal class and median class"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Statistics from grouped data",
+      "commandWord": "Find",
+      "focus": "Estimated mean from grouped data"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Venn diagrams and probability",
+      "commandWord": "Estimate",
+      "focus": "Expected number from a sample"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Statistics from grouped data",
+      "commandWord": "Explain",
+      "focus": "Why a mean is an estimate"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Statistics from grouped data",
+      "commandWord": "Name",
+      "focus": "Graph for grouped data"
+     },
+     {
+      "label": "(f)",
+      "marks": 4,
+      "topic": "Statistics from grouped data",
+      "commandWord": "Work",
+      "focus": "Combined mean of two groups"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Put these numbers in order, smallest first: 0.5, 0.45, 0.405, 0.54",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "At least three in the correct order [1]",
+      "0.405, 0.45, 0.5, 0.54 [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 0.405, 0.45, 0.5, 0.54"
+  },
+  {
+   "stem": "A machine shows the number 5,806.47.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State the value of the 4 in this number.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Round this number to the nearest 10.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Round this number to one decimal place.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "4 tenths, or 0.4 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "5,810 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "5,806.5 [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 4 tenths\n(b) 5,810\n(c) 5,806.5"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Work out 14².",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Write down the highest common factor of 24 and 36.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "196 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "14^2",
+       "right": "196",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "12 [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 196\n(b) 12"
+  },
+  {
+   "stem": "Nadia has £56. She spends 3/8 of it on a book.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Work out the cost of the book.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Nadia then spends 25% of the rest of her money on lunch. Work out how much money she has left.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "56 ÷ 8 × 3 [1]",
+      "£21 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "56/8*3",
+       "right": "21",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "56 − 21 = 35 [1]",
+      "25% of 35 = 8.75 [1]",
+      "£26.25 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "35*0.75",
+       "right": "26.25",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) £56 ÷ 8 × 3 = £21\n(b) £56 − £21 = £35\n25% of £35 = £8.75\n£35 − £8.75 = £26.25"
+  },
+  {
+   "stem": "The bar chart shows the rainfall at a weather station in six months. The values are 90, 70, 75, 55, 60 and 65 mm.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Which month had the least rain?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "How much more rain fell in March than in May?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "How many months had more than 62 mm of rain?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Find the range of the monthly rainfall.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Find the median monthly rainfall.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "April [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "15 mm [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "75-60",
+       "right": "15",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "4 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "35 mm [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "90-55",
+       "right": "35",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "67.5 mm [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(65+70)/2",
+       "right": "67.5",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) April\n(b) 75 − 60 = 15 mm\n(c) 4\n(d) 90 − 55 = 35 mm\n(e) In order, the values are 55, 60, 65, 70, 75 and 90. The median is halfway between 65 and 70, which is 67.5 mm.",
+   "figures": {
+    "charts": [
+     {
+      "title": "Monthly rainfall",
+      "xLabel": "Month",
+      "y": {
+       "label": "Rainfall (mm)",
+       "min": 0,
+       "max": 100,
+       "step": 10
+      },
+      "groups": [
+       "January",
+       "February",
+       "March",
+       "April",
+       "May",
+       "June"
+      ],
+      "series": [
+       {
+        "name": "",
+        "values": [
+         90,
+         70,
+         75,
+         55,
+         60,
+         65
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Simplify 4m × 3.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Solve x/4 + 3 = 8.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Here are the first three terms of a sequence: 6, 11, 16. Find an expression for the nth term.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "12m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "4*m*3",
+       "right": "12*m",
+       "variable": "m"
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "x/4 = 5 [1]",
+      "x = 20 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "20/4+3",
+       "right": "8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "5n [1]",
+      "+ 1 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "5*3+1",
+       "right": "16",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 12m\n(b) x/4 = 5, so x = 20.\n(c) The terms go up by 5. The nth term is 5n + 1."
+  },
+  {
+   "stem": "In the diagram, AB and CD are parallel.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the value of x. Give a reason for your answer.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Find the value of y. Give a reason for your answer.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Find the size of each interior angle of a regular hexagon.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "63 [1]",
+      "Alternate angles are equal [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "117 [1]",
+      "Angles on a straight line add up to 180° [1]",
+      "Accept: co-interior angles add up to 180°."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "180-63",
+       "right": "117",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "360 ÷ 6 [1]",
+      "60° [1]",
+      "120° [1]",
+      "Accept 4 × 180 ÷ 6 = 120."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "180-360/6",
+       "right": "120",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) x = 63, because alternate angles are equal.\n(b) y = 180 − 63 = 117, because angles on a straight line add up to 180°.\n(c) Each exterior angle is 360° ÷ 6 = 60°.\nEach interior angle is 180° − 60° = 120°.",
+   "figures": {
+    "drawings": [
+     {
+      "title": "Parallel lines",
+      "accurate": false,
+      "points": [
+       {
+        "name": "A",
+        "x": 0,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "B",
+        "x": 8,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "C",
+        "x": 0,
+        "y": 3,
+        "labelled": true
+       },
+       {
+        "name": "D",
+        "x": 8,
+        "y": 3,
+        "labelled": true
+       },
+       {
+        "name": "Q",
+        "x": 3,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "P",
+        "x": 4.529,
+        "y": 3,
+        "labelled": false
+       },
+       {
+        "name": "U",
+        "x": 2.236,
+        "y": -1.5,
+        "labelled": false
+       },
+       {
+        "name": "V",
+        "x": 5.293,
+        "y": 4.5,
+        "labelled": false
+       }
+      ],
+      "lines": [
+       {
+        "from": "A",
+        "to": "B",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "C",
+        "to": "D",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "U",
+        "to": "V",
+        "label": "",
+        "style": "solid"
+       }
+      ],
+      "circles": [],
+      "arcs": [],
+      "angles": [
+       {
+        "at": "Q",
+        "from": "B",
+        "to": "P",
+        "label": "63°"
+       },
+       {
+        "at": "P",
+        "from": "C",
+        "to": "Q",
+        "label": "x°"
+       },
+       {
+        "at": "P",
+        "from": "Q",
+        "to": "D",
+        "label": "y°"
+       }
+      ],
+      "shaded": [],
+      "notes": []
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Ryan changes £350 to euro when the rate is £1 = €1.16. He spends €290 and changes the rest back at the same rate. Work out how many pounds he gets.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "A plumber charges £32 an hour and works for 6.5 hours. The parts cost £85. VAT at 20% is added to the total. Work out the bill.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "350 × 1.16 = 406 [1]",
+      "406 − 290 = 116 [1]",
+      "116 ÷ 1.16 = £100 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(350*1.16-290)/1.16",
+       "right": "100",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "6.5 × 32 [1]",
+      "£208 [1]",
+      "208 + 85 = £293 [1]",
+      "20% of 293 = £58.60, or 293 × 1.2 [1]",
+      "£351.60 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(6.5*32+85)*1.2",
+       "right": "351.6",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) £350 × 1.16 = €406\n€406 − €290 = €116\n€116 ÷ 1.16 = £100\n(b) 6.5 × £32 = £208\n£208 + £85 = £293\n£293 × 1.2 = £351.60"
+  },
+  {
+   "stem": "The table is for y = x² − 3.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Complete the table of values.",
+     "marks": 2,
+     "answerLines": 0
+    },
+    {
+     "label": "(b)",
+     "text": "Write down the smallest value of y.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "A straight line passes through (0, 1) and (4, 9). Find its equation.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "1 [1]",
+      "−2 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(-2)^2-3",
+       "right": "1",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "1^2-3",
+       "right": "-2",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "−3 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Gradient = (9 − 1)/4 [1]",
+      "2 [1]",
+      "y = 2x + 1 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*4+1",
+       "right": "9",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) When x = −2, y = 4 − 3 = 1. When x = 1, y = 1 − 3 = −2.\n(b) −3\n(c) Gradient = (9 − 1)/4 = 2\nThe line crosses the y-axis at 1, so y = 2x + 1.",
+   "tables": [
+    {
+     "caption": "Values for y = x² − 3",
+     "columns": [
+      "x",
+      "−3",
+      "−2",
+      "−1",
+      "0",
+      "1",
+      "2",
+      "3"
+     ],
+     "rows": [
+      [
+       "y",
+       "6",
+       "",
+       "−2",
+       "−3",
+       "",
+       "1",
+       "6"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A bag contains only red, blue and green counters. The probability of taking a red counter is 0.35, and the probability of taking a blue counter is 0.2. Find the probability of taking a green counter.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "There are 40 counters in the bag. Work out the number of red counters.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "A fair coin and a fair dice are thrown. Find the probability of a head and a 6.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "1 − 0.35 − 0.2 [1]",
+      "0.45 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1-0.35-0.2",
+       "right": "0.45",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "0.35 × 40 [1]",
+      "14 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.35*40",
+       "right": "14",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "12 equally likely outcomes, or 1/2 × 1/6 [1]",
+      "1/12 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1/2*1/6",
+       "right": "1/12",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 1 − 0.35 − 0.2 = 0.45\n(b) 0.35 × 40 = 14\n(c) 1/2 × 1/6 = 1/12"
+  },
+  {
+   "stem": "The cross-section of a prism is a right-angled triangle. The two shorter sides of the triangle are 6 cm and 8 cm long. The prism is 15 cm long.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the volume of the prism.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "The prism is made of aluminium, which has a density of 2.7 g/cm³. Find its mass.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Find the total surface area of the prism.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "1/2 × 6 × 8 = 24 [1]",
+      "24 × 15 [1]",
+      "360 cm³ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.5*6*8*15",
+       "right": "360",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "360 × 2.7 [1]",
+      "972 g [1]",
+      "Follow through the volume from part (a)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "360*2.7",
+       "right": "972",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Third side = √(6² + 8²) = 10 cm [1]",
+      "Two triangles: 48 cm² [1]",
+      "Three rectangles: (6 + 8 + 10) × 15 = 360 cm² [1]",
+      "408 cm² [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*24+(6+8+sqrt(36+64))*15",
+       "right": "408",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Area of the triangle = 1/2 × 6 × 8 = 24 cm²\nVolume = 24 × 15 = 360 cm³\n(b) 360 × 2.7 = 972 g\n(c) Third side of the triangle = √(6² + 8²) = 10 cm\nTwo triangles: 2 × 24 = 48 cm²\nRectangles: (6 + 8 + 10) × 15 = 360 cm²\nTotal = 408 cm²"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write 180 as a product of its prime factors, in index form.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Solve 6x − 5 = 2x + 13.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Factorise fully 8x + 12.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "A correct factor tree, or repeated division [1]",
+      "2 × 2 × 3 × 3 × 5 [1]",
+      "2² × 3² × 5 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2^2*3^2*5",
+       "right": "180",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "4x − 5 = 13 [1]",
+      "4x = 18 [1]",
+      "x = 4.5 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "6*4.5-5",
+       "right": "2*4.5+13",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "2(4x + 6), or 4(...) [1]",
+      "4(2x + 3) [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "8*x+12",
+       "right": "4*(2*x+3)",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 180 = 2 × 2 × 3 × 3 × 5 = 2² × 3² × 5\n(b) 4x = 18, so x = 4.5.\n(c) 4(2x + 3)"
+  },
+  {
+   "stem": "The graph shows Isla's bicycle ride to a lake and back home. She left the lake after 60 minutes, and she was home after 108 minutes.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find Isla's average speed on the way to the lake, in km/h.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Find her average speed on the way home, in km/h.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Write down how long she stayed at the lake.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "12 km in 40 minutes [1]",
+      "18 km/h [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "12/40*60",
+       "right": "18",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "12 km in 48 minutes [1]",
+      "15 km/h [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "12/48*60",
+       "right": "15",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "20 minutes [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 12 ÷ 40 × 60 = 18 km/h\n(b) 12 ÷ 48 × 60 = 15 km/h\n(c) 20 minutes",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Isla's ride",
+      "x": {
+       "label": "Time (minutes)",
+       "min": 0,
+       "max": 120,
+       "step": 20
+      },
+      "y": {
+       "label": "Distance from home (km)",
+       "min": 0,
+       "max": 14,
+       "step": 2
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "line",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 40,
+          "y": 12
+         },
+         {
+          "x": 60,
+          "y": 12
+         },
+         {
+          "x": 108,
+          "y": 0
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Two adults and three children want to go on holiday. Sunway charges £410 for an adult and 3/4 of this price for a child, and then takes 10% off the total. Bluesky charges £380 for an adult and £310 for a child, and adds a booking fee of £45. Which company is cheaper, and by how much?",
+     "marks": 6,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "The price of holiday insurance goes up from £84 to £96.60. Work out the percentage increase.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "A window is a rectangle with a semicircle on top. The rectangle is 1.2 m wide and 1.5 m high. Glass costs £64 for each square metre. Work out the cost of the glass for the window.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Sunway child price = £307.50 [1]",
+      "820 + 922.50 = £1,742.50 [1]",
+      "Takes off 10% [1]",
+      "£1,568.25 [1]",
+      "Bluesky: 760 + 930 + 45 = £1,735 [1]",
+      "Sunway is cheaper by £166.75 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(2*410+3*307.5)*0.9",
+       "right": "1568.25",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "2*380+3*310+45",
+       "right": "1735",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "1735-1568.25",
+       "right": "166.75",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "96.60 − 84 = 12.60 [1]",
+      "12.60 ÷ 84 × 100 [1]",
+      "15% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(96.6-84)/84*100",
+       "right": "15",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "1.2 × 1.5 = 1.8 m² [1]",
+      "Radius = 0.6 m [1]",
+      "1/2 × π × 0.6² [1]",
+      "0.565 m² [1]",
+      "2.365 × 64 [1]",
+      "£151.39 [1]",
+      "Accept answers from £151 to £151.40."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(1.8+0.5*pi*0.36)*64",
+       "right": "151.39",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Sunway: a child costs 3/4 of £410 = £307.50.\n2 × £410 + 3 × £307.50 = £1,742.50\n£1,742.50 × 0.9 = £1,568.25\nBluesky: 2 × £380 + 3 × £310 + £45 = £1,735\nSunway is cheaper by £1,735 − £1,568.25 = £166.75.\n(b) £96.60 − £84 = £12.60\n12.60 ÷ 84 × 100 = 15%\n(c) Rectangle: 1.2 × 1.5 = 1.8 m²\nSemicircle: 1/2 × π × 0.6² = 0.5655 m²\nTotal area = 2.3655 m²\n2.3655 × £64 = £151.39"
+  },
+  {
+   "stem": "The table shows the heights, h cm, of 40 students at a college.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write down the modal class, and the class that contains the median.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Find an estimate of the mean height.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "There are 640 students in the college. Estimate the number who are taller than 160 cm.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why your mean in part (b) is only an estimate.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Name one type of graph that could be used to show these data.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "A second group of 25 students has a mean height of 158 cm. Work out an estimate of the mean height of all 65 students.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Modal class: 160 < h ≤ 170 [1]",
+      "Median class: 160 < h ≤ 170 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Midpoints 145, 155, 165 and 175 [1]",
+      "4 × 145 + 11 × 155 + 16 × 165 + 9 × 175 = 6,500 [1]",
+      "162.5 cm [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(4*145+11*155+16*165+9*175)/40",
+       "right": "162.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "16 + 9 = 25 [1]",
+      "25/40 × 640 [1]",
+      "400 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "25/40*640",
+       "right": "400",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "The exact heights are not known, so midpoints were used [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Frequency polygon, or frequency diagram [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 4,
+     "guidance": [
+      "25 × 158 = 3,950 [1]",
+      "6,500 + 3,950 = 10,450 [1]",
+      "10,450 ÷ 65 [1]",
+      "161 cm [1]",
+      "Accept 160.8 cm."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "10450/65",
+       "right": "161",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Both are 160 < h ≤ 170.\n(b) 4 × 145 + 11 × 155 + 16 × 165 + 9 × 175 = 6,500\n6,500 ÷ 40 = 162.5 cm\n(c) 25 of the 40 students are taller than 160 cm.\n25/40 × 640 = 400\n(d) The exact heights are not known. The midpoint of each class was used instead.\n(e) Frequency polygon\n(f) 25 × 158 = 3,950\n6,500 + 3,950 = 10,450\n10,450 ÷ 65 = 161 cm to the nearest centimetre",
+   "tables": [
+    {
+     "caption": "Heights of students",
+     "columns": [
+      "Height, h (cm)",
+      "Number of students"
+     ],
+     "rows": [
+      [
+       "140 < h ≤ 150",
+       "4"
+      ],
+      [
+       "150 < h ≤ 160",
+       "11"
+      ],
+      [
+       "160 < h ≤ 170",
+       "16"
+      ],
+      [
+       "170 < h ≤ 180",
+       "9"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

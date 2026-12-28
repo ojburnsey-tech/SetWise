@@ -1,0 +1,1412 @@
+{
+ "subject": "ccea-gcse-mathematics",
+ "unit": "M3 Higher",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 120,
+ "plan": {
+  "title": "Mathematics, Unit M3: practice paper",
+  "instructions": [
+   "Answer all fifteen questions.",
+   "You may use a calculator.",
+   "Show your working. Marks may be given for a correct method even if the answer is wrong."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Percentages and finance",
+      "commandWord": "Increase",
+      "focus": "Percentage increase"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Percentages, bounds and factors",
+      "commandWord": "Find",
+      "focus": "Highest common factor and lowest common multiple"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Linear algebra",
+      "commandWord": "Solve",
+      "focus": "Equation with a bracket"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Straight line graphs",
+      "commandWord": "Find",
+      "focus": "Gradient from an equation"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Straight line graphs",
+      "commandWord": "Does",
+      "focus": "Test of a point on a line"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Pythagoras and polygons",
+      "commandWord": "Find",
+      "focus": "Pythagoras' theorem in an isosceles triangle"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Trigonometry",
+      "commandWord": "Find",
+      "focus": "Angle in a right-angled triangle"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Compound measures and solids",
+      "commandWord": "Work",
+      "focus": "Cost of a roof"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Quadratic expressions and equations",
+      "commandWord": "Expand",
+      "focus": "Expanding two brackets"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Quadratic expressions and equations",
+      "commandWord": "Solve",
+      "focus": "Quadratic equation by factorising"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Percentages, bounds and factors",
+      "commandWord": "Find",
+      "focus": "VAT in a price"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Percentages and finance",
+      "commandWord": "Find",
+      "focus": "Compound interest"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Quartiles, cumulative frequency and box plots",
+      "commandWord": "Use",
+      "focus": "Median from a cumulative frequency graph"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Quartiles, cumulative frequency and box plots",
+      "commandWord": "Use",
+      "focus": "Lower quartile from a graph"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Quartiles, cumulative frequency and box plots",
+      "commandWord": "Estimate",
+      "focus": "Interquartile range from a graph"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Quartiles, cumulative frequency and box plots",
+      "commandWord": "How",
+      "focus": "Number above a value"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Trigonometry",
+      "commandWord": "Find",
+      "focus": "Height from an angle of elevation"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Circle geometry and mensuration",
+      "commandWord": "Find",
+      "focus": "Perimeter of a sector"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Circle geometry and mensuration",
+      "commandWord": "Find",
+      "focus": "Volume of a sphere"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Algebraic fractions and equations",
+      "commandWord": "Solve",
+      "focus": "Equation with two fractions"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Linear algebra",
+      "commandWord": "Make",
+      "focus": "Changing the subject of a formula"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Algebraic fractions and equations",
+      "commandWord": "Find",
+      "focus": "Forming and solving an equation"
+     }
+    ]
+   },
+   {
+    "number": 11,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Percentages, bounds and factors",
+      "commandWord": "Is",
+      "focus": "Upper bound of a total"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Percentages, bounds and factors",
+      "commandWord": "Find",
+      "focus": "Upper bound of an area"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Circle geometry and mensuration",
+      "commandWord": "Find",
+      "focus": "Density of an alloy"
+     }
+    ]
+   },
+   {
+    "number": 12,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Quartiles, cumulative frequency and box plots",
+      "commandWord": "Find",
+      "focus": "Median and quartiles from a list"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Quartiles, cumulative frequency and box plots",
+      "commandWord": "Compare",
+      "focus": "Comparison of two distributions"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Quartiles, cumulative frequency and box plots",
+      "commandWord": "Write",
+      "focus": "Ends of a box plot"
+     }
+    ]
+   },
+   {
+    "number": 13,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Sampling",
+      "commandWord": "Describe",
+      "focus": "Taking a random sample"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Sampling",
+      "commandWord": "Estimate",
+      "focus": "Estimate from a sample"
+     }
+    ]
+   },
+   {
+    "number": 14,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Straight line graphs",
+      "commandWord": "Find",
+      "focus": "Equation of a line through two points"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Straight line graphs",
+      "commandWord": "Find",
+      "focus": "Triangle formed by a line and the axes"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Straight line graphs",
+      "commandWord": "Find",
+      "focus": "Parallel line and its intercept"
+     }
+    ]
+   },
+   {
+    "number": 15,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Venn diagrams and probability",
+      "commandWord": "Find",
+      "focus": "One region of a three-set Venn diagram"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Venn diagrams and probability",
+      "commandWord": "Find",
+      "focus": "Probability from a three-set Venn diagram"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Venn diagrams and probability",
+      "commandWord": "Work",
+      "focus": "Expected frequency"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Increase £340 by 6.5%.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "340 × 1.065 [1]",
+      "£362.10 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "340*1.065",
+       "right": "362.1",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) £340 × 1.065 = £362.10"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the highest common factor and the lowest common multiple of 60 and 84.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "60 = 2² × 3 × 5 [1]",
+      "84 = 2² × 3 × 7 [1]",
+      "HCF = 12 [1]",
+      "LCM = 420 [1]",
+      "Accept correct answers from lists."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2^2*3*5*7",
+       "right": "420",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 60 = 2² × 3 × 5 and 84 = 2² × 3 × 7\nHCF = 2² × 3 = 12\nLCM = 2² × 3 × 5 × 7 = 420"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Solve 3(2x − 1) = 4x + 8.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "6x − 3 = 4x + 8 [1]",
+      "2x = 11 [1]",
+      "x = 5.5 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3*(2*5.5-1)",
+       "right": "4*5.5+8",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 6x − 3 = 4x + 8\n2x = 11, so x = 5.5."
+  },
+  {
+   "stem": "A line has the equation 2y = 6x − 5.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the gradient of the line.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Does the point (4, 10) lie on the line? Show how you decide.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "y = 3x − 2.5 [1]",
+      "3 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "6 × 4 − 5 = 19 and 2 × 10 = 20 [1]",
+      "No, because the two sides are not equal [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "6*4-5",
+       "right": "19",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) y = 3x − 2.5, so the gradient is 3.\n(b) When x = 4, 6x − 5 = 19. When y = 10, 2y = 20. These are not equal, so the point is not on the line."
+  },
+  {
+   "stem": "The diagram shows the end of the roof of a barn. AC = BC.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the height of the roof, from the middle of AB to C.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Find the size of angle CAB.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "The barn is 25 m long. Slates for the two sloping faces cost £36.50 for each square metre. The builder buys 8% more slates than are needed to cover the area. Work out the cost.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Half of 12 = 6 [1]",
+      "10² − 6² [1]",
+      "8 m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "sqrt(10^2-6^2)",
+       "right": "8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "cos x = 6/10 [2]",
+      "53.1° [1]",
+      "Give one mark for a correct ratio without the right values. Accept sine or tangent with the height from part (a)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "acosd(6/10)",
+       "right": "53.1",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "2 × 10 × 25 = 500 m² [1]",
+      "500 × 1.08 = 540 m² [1]",
+      "540 × 36.50 [1]",
+      "£19,710 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*10*25*1.08*36.5",
+       "right": "19710",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Height = √(10² − 6²) = √64 = 8 m\n(b) cos x = 6/10, so x = 53.1°.\n(c) Area = 2 × 10 × 25 = 500 m²\n500 × 1.08 = 540 m²\n540 × £36.50 = £19,710",
+   "figures": {
+    "drawings": [
+     {
+      "title": "End of the roof",
+      "accurate": false,
+      "points": [
+       {
+        "name": "A",
+        "x": 0,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "B",
+        "x": 12,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "C",
+        "x": 6,
+        "y": 8,
+        "labelled": true
+       }
+      ],
+      "lines": [
+       {
+        "from": "A",
+        "to": "B",
+        "label": "12 m",
+        "style": "solid"
+       },
+       {
+        "from": "B",
+        "to": "C",
+        "label": "10 m",
+        "style": "solid"
+       },
+       {
+        "from": "A",
+        "to": "C",
+        "label": "",
+        "style": "solid"
+       }
+      ],
+      "circles": [],
+      "arcs": [],
+      "angles": [],
+      "shaded": [],
+      "notes": []
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Expand and simplify (x + 5)(x − 3).",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Solve x² − 3x = 28.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "x² + 5x − 3x − 15 [1]",
+      "x² + 2x − 15 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(x+5)*(x-3)",
+       "right": "x^2+2*x-15",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "x² − 3x − 28 = 0 [1]",
+      "(x − 7)(x + 4) = 0 [2]",
+      "x = 7 or x = −4 [1]",
+      "Give one mark for factors with one wrong sign."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "x^2-3*x-28",
+       "right": "(x-7)*(x+4)",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) x² + 5x − 3x − 15 = x² + 2x − 15\n(b) x² − 3x − 28 = 0\n(x − 7)(x + 4) = 0, so x = 7 or x = −4."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The price of a washing machine is £258. This includes VAT at 20%. Find the amount of the VAT.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "£5,000 is invested for 4 years at 3.2% compound interest a year. Find its value after 4 years.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "258 ÷ 1.2 [1]",
+      "£215 [1]",
+      "£43 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "258-258/1.2",
+       "right": "43",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Multiplier 1.032 [1]",
+      "5,000 × 1.032⁴ [1]",
+      "£5,671.38 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "5000*1.032^4",
+       "right": "5671.38",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) £258 ÷ 1.2 = £215\nVAT = £258 − £215 = £43\n(b) £5,000 × 1.032⁴ = £5,671.38"
+  },
+  {
+   "stem": "The graph shows the times that 80 customers waited for a table. 76 customers waited for 50 minutes or less.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Use the graph to estimate the median time.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Use the graph to find the lower quartile.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Estimate the interquartile range.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "How many of the customers waited for more than 50 minutes?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "28 minutes [1]",
+      "Accept answers from 27 to 29."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "20 minutes [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "16 minutes [1]",
+      "Accept answers from 15 to 18."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "36-20",
+       "right": "16",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "4 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "80-76",
+       "right": "4",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 28 minutes, read from a cumulative frequency of 40\n(b) 20 minutes, read from a cumulative frequency of 20\n(c) The upper quartile is about 36 minutes, so the interquartile range is about 36 − 20 = 16 minutes.\n(d) 80 − 76 = 4",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Waiting times",
+      "x": {
+       "label": "Time (minutes)",
+       "min": 0,
+       "max": 60,
+       "step": 10
+      },
+      "y": {
+       "label": "Cumulative frequency",
+       "min": 0,
+       "max": 80,
+       "step": 10
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "plotted line",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 10,
+          "y": 6
+         },
+         {
+          "x": 20,
+          "y": 20
+         },
+         {
+          "x": 30,
+          "y": 46
+         },
+         {
+          "x": 40,
+          "y": 68
+         },
+         {
+          "x": 50,
+          "y": 76
+         },
+         {
+          "x": 60,
+          "y": 80
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Sean stands 25 m from the foot of a tower on level ground. From his eyes, which are 1.6 m above the ground, the angle of elevation of the top is 38°. Find the height of the tower.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "A flower bed is a sector of a circle. Its radius is 15 m and its angle is 72°. Find its perimeter.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "A ball is a sphere with a diameter of 12 cm. Find its volume. The volume of a sphere is 4/3 × π × radius³.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "tan 38° = h/25 [1]",
+      "25 × tan 38° = 19.5 [1]",
+      "Adds 1.6 [1]",
+      "21.1 m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "25*tand(38)+1.6",
+       "right": "21.1",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "72/360 × 2 × π × 15 [1]",
+      "18.8 m [1]",
+      "Adds 2 × 15 [1]",
+      "48.8 m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "72/360*2*pi*15+30",
+       "right": "48.8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Radius = 6 cm [1]",
+      "4/3 × π × 6³ [1]",
+      "905 cm³ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "4/3*pi*6^3",
+       "right": "905",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 25 × tan 38° = 19.53 m\n19.53 + 1.6 = 21.1 m\n(b) Arc = 72/360 × 2 × π × 15 = 18.85 m\nPerimeter = 18.85 + 15 + 15 = 48.8 m\n(c) 4/3 × π × 6³ = 905 cm³"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Solve x/2 + x/5 = 7.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "The volume of a cylinder is V = πr²h. Make r the subject of the formula.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "The sum of three consecutive whole numbers is 87. Form an equation and solve it to find the smallest number.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Multiplies by 10: 5x + 2x = 70 [1]",
+      "7x = 70 [1]",
+      "x = 10 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "10/2+10/5",
+       "right": "7",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "r² = V/(πh) [2]",
+      "r = √(V/(πh)) [1]",
+      "Give one of the two marks for one correct step."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "x + (x + 1) + (x + 2) = 87 [1]",
+      "3x + 3 = 87 [1]",
+      "28 [1]",
+      "An answer with no equation earns one mark."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "28+29+30",
+       "right": "87",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 5x + 2x = 70\n7x = 70, so x = 10.\n(b) r² = V/(πh)\nr = √(V/(πh))\n(c) Let the smallest number be x.\nx + (x + 1) + (x + 2) = 87\n3x + 3 = 87, so x = 28."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Six boxes each have a mass of 12.5 kg, to the nearest 0.5 kg. A trolley can carry 76 kg safely. Is it certain that the trolley can carry all six boxes safely? Show how you decide.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "A rectangle is 7.2 cm long and 4.6 cm wide. Both measurements are to one decimal place. Find the upper bound of its area.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "200 cm³ of aluminium, with a density of 2.7 g/cm³, is melted with 150 cm³ of copper, with a density of 8.9 g/cm³. The total volume does not change. Find the density of the alloy.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Upper bound for a box = 12.75 kg [1]",
+      "6 × 12.75 = 76.5 kg [1]",
+      "No, because the total could be more than 76 kg [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "6*12.75",
+       "right": "76.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "7.25 and 4.65 [1]",
+      "7.25 × 4.65 [1]",
+      "33.7 cm² [1]",
+      "Accept 33.7125 cm²."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "7.25*4.65",
+       "right": "33.7",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "200 × 2.7 = 540 g [1]",
+      "150 × 8.9 = 1,335 g [1]",
+      "1,875 ÷ 350 [1]",
+      "5.36 g/cm³ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(200*2.7+150*8.9)/350",
+       "right": "5.36",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The upper bound for one box is 12.75 kg.\n6 × 12.75 = 76.5 kg\nThis is more than 76 kg, so it is not certain.\n(b) 7.25 × 4.65 = 33.7 cm²\n(c) Aluminium: 200 × 2.7 = 540 g\nCopper: 150 × 8.9 = 1,335 g\nDensity = 1,875 ÷ 350 = 5.36 g/cm³"
+  },
+  {
+   "stem": "The numbers of emails that 15 pupils in class 11A sent in a week are 4, 7, 8, 11, 12, 12, 15, 17, 18, 21, 22, 25, 27, 30 and 38.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the median, the lower quartile and the upper quartile.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "For class 11B, the median is 21 emails and the interquartile range is 9 emails. Compare the numbers of emails for the two classes.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Write down the two values at the ends of a box plot for 11A.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Median 17 [1]",
+      "Lower quartile 11 [1]",
+      "Upper quartile 25 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Interquartile range for 11A = 14 [1]",
+      "11B has the higher median [1]",
+      "Pupils in 11B sent more emails on average [1]",
+      "The interquartile range for 11B is smaller, so its numbers vary less [1]",
+      "Follow through the quartiles from part (a)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "25-11",
+       "right": "14",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "4 and 38 [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) There are 15 values. The 8th is the median, 17. The 4th is the lower quartile, 11, and the 12th is the upper quartile, 25.\n(b) The interquartile range for 11A is 25 − 11 = 14. The median for 11B is higher, 21 compared with 17, so pupils in 11B sent more emails on average. The interquartile range for 11B is smaller, 9 compared with 14, so the numbers of emails in 11B were more alike.\n(c) 4 and 38"
+  },
+  {
+   "stem": "Mia wants to know how the 900 pupils in her school travel.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how Mia could choose a random sample of 50 pupils.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "In Mia's sample, 18 pupils cycle to school. Estimate the number of pupils in the whole school who cycle.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Gives every pupil a number from 1 to 900 [1]",
+      "Uses a random number generator to choose 50 different numbers [1]",
+      "Accept drawing 50 names from a container that holds every name."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "18/50 × 900 [1]",
+      "324 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "18/50*900",
+       "right": "324",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Mia could give every pupil a number from 1 to 900. She could then use a random number generator to choose 50 different numbers.\n(b) 18/50 × 900 = 324"
+  },
+  {
+   "stem": "A is the point (−2, 1), and B is the point (4, 13).",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the equation of AB.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "The line crosses the x-axis at P and the y-axis at Q. O is the origin. Find the area of triangle OPQ.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Another line is parallel to AB and passes through (3, −1). Find the coordinates of the point where it crosses the x-axis.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Gradient = (13 − 1)/(4 − (−2)) = 2 [1]",
+      "1 = 2 × (−2) + c [1]",
+      "y = 2x + 5 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*(-2)+5",
+       "right": "1",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "2*4+5",
+       "right": "13",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Q is (0, 5) [1]",
+      "0 = 2x + 5 [1]",
+      "P is (−2.5, 0) [1]",
+      "6.25 square units [1]",
+      "Follow through the equation from part (a)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.5*2.5*5",
+       "right": "6.25",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Gradient 2 [1]",
+      "−1 = 2 × 3 + c, so c = −7 [1]",
+      "0 = 2x − 7 [1]",
+      "(3.5, 0) [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*3-7",
+       "right": "-1",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "2*3.5-7",
+       "right": "0",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Gradient = (13 − 1)/(4 + 2) = 2\n1 = 2 × (−2) + c, so c = 5.\ny = 2x + 5\n(b) Q is (0, 5). At P, 0 = 2x + 5, so x = −2.5.\nArea = 1/2 × 2.5 × 5 = 6.25 square units\n(c) The gradient is 2. −1 = 2 × 3 + c, so c = −7 and y = 2x − 7.\nWhen y = 0, x = 3.5. The point is (3.5, 0)."
+  },
+  {
+   "stem": "In a survey of 60 people, 34 drink tea, 29 drink coffee and 18 drink juice. 12 drink tea and coffee, 9 drink tea and juice, and 7 drink coffee and juice. 4 of these people drink all three.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the number of people who drink only tea.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "One of the 60 people is chosen at random. Find the probability that this person drinks none of the three.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Work out how many people in a group of 500 you would expect to drink none of the three.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Tea and coffee only: 8 [1]",
+      "Tea and juice only: 5 [1]",
+      "34 − 8 − 5 − 4 = 17 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "34-8-5-4",
+       "right": "17",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Only coffee: 14 [1]",
+      "Only juice: 6 [1]",
+      "60 − 57 = 3 [1]",
+      "3/60 [1]",
+      "Accept 1/20 or 0.05."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "17+14+6+8+5+3+4",
+       "right": "57",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "25 [1]",
+      "Follow through the probability from part (b)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3/60*500",
+       "right": "25",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Tea and coffee but not juice: 12 − 4 = 8\nTea and juice but not coffee: 9 − 4 = 5\nOnly tea: 34 − 8 − 5 − 4 = 17\n(b) Coffee and juice but not tea: 7 − 4 = 3\nOnly coffee: 29 − 8 − 3 − 4 = 14\nOnly juice: 18 − 5 − 3 − 4 = 6\n17 + 14 + 6 + 8 + 5 + 3 + 4 = 57, so 3 people drink none.\nThe probability is 3/60 = 1/20.\n(c) 3/60 × 500 = 25"
+  }
+ ]
+}
