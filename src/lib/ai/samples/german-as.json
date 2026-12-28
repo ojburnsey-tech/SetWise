@@ -1,0 +1,87 @@
+{
+ "subject": "ccea-german",
+ "unit": "AS 3",
+ "kind": "mock",
+ "marks": 75,
+ "minutes": 60,
+ "plan": {
+  "title": "German essay: Lügen und Wahrheit",
+  "instructions": [
+   "Answer the question in the language that you are studying.",
+   "You have one hour. You should write about 300 words.",
+   "Refer closely to the film or text that you have studied."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 75,
+      "topic": "Set film",
+      "commandWord": "Discuss",
+      "focus": "Whether lies can be justified in the work studied"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Discuss this title in an essay in German: „Lügen sind manchmal notwendig.“ Inwiefern trifft diese Aussage auf den Film oder das Werk zu, das Sie studiert haben?",
+     "marks": 75,
+     "answerLines": 60
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 75,
+     "guidance": [
+      "The answer should take a position on the title and not only describe lies in the story.",
+      "Relevant points: who lies and why, whom the lie protects, what it costs, whether the truth would have been worse, and what the director or writer seems to think.",
+      "Evidence should be specific, such as a scene, an image, a line of action or a change in a character.",
+      "Comment on technique, such as voice-over, symbols, music, setting or narrative viewpoint, supports higher levels.",
+      "Range of language: subordinate clauses, the passive, the subjunctive, linking words and vocabulary for giving opinions.",
+      "The model answer discusses \"Good Bye, Lenin!\". Any film or text from the class's course is acceptable.",
+      "An answer that ignores the title cannot go beyond Level 2, however accurate its language is."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "61–75",
+       "descriptor": "A perceptive and sustained argument answers the title directly, with precise evidence from the work and comment on technique. Language is fluent and highly accurate, with a wide range of complex structures."
+      },
+      {
+       "level": "Level 4",
+       "marks": "46–60",
+       "descriptor": "A well organised argument with relevant evidence and some comment on technique. Language is mostly accurate, with varied vocabulary and structures."
+      },
+      {
+       "level": "Level 3",
+       "marks": "31–45",
+       "descriptor": "A relevant response with some argument and evidence, though parts retell the story. Language communicates clearly, with some complex structures and a number of errors."
+      },
+      {
+       "level": "Level 2",
+       "marks": "16–30",
+       "descriptor": "Limited relevance or mostly description of the plot. Language is simple, and errors sometimes hinder communication."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–15",
+       "descriptor": "Very little relevant knowledge or argument. Frequent errors make much of the answer hard to follow."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) In Wolfgang Beckers Film „Good Bye, Lenin!“ beginnt alles mit einer Lüge aus Liebe. Die Mutter des jungen Alex liegt acht Monate lang im Koma und verpasst den Fall der Mauer. Als sie aufwacht, warnt der Arzt, dass jede Aufregung gefährlich sein könnte. Deshalb beschließt Alex, die DDR in ihrem Schlafzimmer weiterleben zu lassen.\nAm Anfang scheint die Lüge wirklich notwendig zu sein. Alex will seine Mutter schützen, und das Publikum lacht mit ihm, wenn er im Müll nach alten Gurkengläsern sucht. Becker zeigt aber bald, dass die Lüge auch Alex selbst hilft. Seine Heimat ist über Nacht verschwunden, und in dem kleinen Zimmer kann er sie noch einmal aufbauen. In den falschen Nachrichtensendungen, die er mit seinem Freund Denis dreht, entsteht sogar eine DDR, die besser ist als die echte. Er sagt selbst, dass es das Land sei, das er sich vielleicht gewünscht habe.\nTrotzdem hat die Lüge ihren Preis. Seine Schwester Ariane ist erschöpft, und seine Freundin Lara findet das Theater falsch, weil die Mutter ein Recht auf die Wahrheit hat. Je länger das Spiel dauert, desto größer wird die Gefahr. Besonders stark ist die Szene, in der die Mutter allein auf die Straße geht und sieht, wie eine Leninstatue an einem Hubschrauber durch die Luft fliegt. In diesem Moment spricht niemand, aber das Bild sagt alles.\nAußerdem erfahren wir, dass auch die Mutter gelogen hat. Der Vater hat die Familie nicht einfach verlassen. Sie hatte Angst, ihm in den Westen zu folgen, und versteckte seine Briefe hinter dem Küchenschrank. Diese Lüge war meiner Meinung nach viel schlimmer, denn sie hat den Kindern ihren Vater genommen.\nAm Ende erklärt Lara der Mutter die Wahrheit, ohne dass Alex es weiß. Die Mutter schaut sich seine letzte Sendung an und lächelt ihren Sohn an. Nun schützt sie ihn. Ich finde diese Umkehrung sehr gelungen.\nZusammenfassend würde ich sagen, dass die Aussage nur zum Teil stimmt. Eine Lüge kann jemandem in einem schwierigen Moment helfen, wenn sie aus Liebe entsteht. Wenn sie aber jahrelang dauert, wird sie zu einer Mauer zwischen Menschen, die sich lieben, und auch diese Mauer muss irgendwann fallen."
+  }
+ ]
+}

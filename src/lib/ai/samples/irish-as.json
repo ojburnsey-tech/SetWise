@@ -1,0 +1,87 @@
+{
+ "subject": "ccea-irish",
+ "unit": "AS 3",
+ "kind": "mock",
+ "marks": 75,
+ "minutes": 60,
+ "plan": {
+  "title": "Irish essay: an teaghlach",
+  "instructions": [
+   "Answer the question in the language that you are studying.",
+   "You have one hour. You should write about 300 words.",
+   "Refer closely to the film or text that you have studied."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 75,
+      "topic": "Set film",
+      "commandWord": "Discuss",
+      "focus": "How family is presented in the work studied"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Discuss this title in an essay in Irish: “Ní leor gaol fola le teaghlach a dhéanamh.” Cad é mar a chuirtear téama an teaghlaigh i láthair sa scannán nó sa téacs a ndearna tú staidéar air?",
+     "marks": 75,
+     "answerLines": 60
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 75,
+     "guidance": [
+      "The answer should respond to the view in the title and not only describe a family.",
+      "Relevant points: how members of the family treat one another, contrasts between homes or generations, secrets and loss, changes during the work, and the message of the director or writer.",
+      "Evidence should be specific, such as a scene, an object, a gesture or a silence.",
+      "Comment on technique, such as framing, light, sound, symbols or structure, supports higher levels.",
+      "Range of language: relative clauses, indirect speech, the conditional, the genitive and linking phrases. Accept Ulster forms.",
+      "The model answer discusses \"An Cailín Ciúin\". Any film or text from the class's course is acceptable.",
+      "An answer that ignores the title cannot go beyond Level 2, however accurate its language is."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "61–75",
+       "descriptor": "A perceptive and sustained argument answers the title directly, with precise evidence from the work and comment on technique. Language is fluent and highly accurate, with a wide range of complex structures."
+      },
+      {
+       "level": "Level 4",
+       "marks": "46–60",
+       "descriptor": "A well organised argument with relevant evidence and some comment on technique. Language is mostly accurate, with varied vocabulary and structures."
+      },
+      {
+       "level": "Level 3",
+       "marks": "31–45",
+       "descriptor": "A relevant response with some argument and evidence, though parts retell the story. Language communicates clearly, with some complex structures and a number of errors."
+      },
+      {
+       "level": "Level 2",
+       "marks": "16–30",
+       "descriptor": "Limited relevance or mostly description of the plot. Language is simple, and errors sometimes hinder communication."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–15",
+       "descriptor": "Very little relevant knowledge or argument. Frequent errors make much of the answer hard to follow."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Rinne mé staidéar ar an scannán “An Cailín Ciúin”, a stiúir Colm Bairéad. Insíonn sé scéal Cháit, cailín naoi mbliana d'aois a chuirtear chuig gaolta dá máthair ar feadh samhraidh. Aontaím leis an ráiteas, mar léiríonn an scannán gurb é an cúram a dhéanann teaghlach.\nAg tús an scannáin feicimid teach atá lán daoine, ach níl mórán grá ann. Ólann an t-athair barraíocht, tá an mháthair tuirseach traochta, agus ní labhraíonn duine ar bith i gceart le Cáit. Téann sí i bhfolach san fhéar fada. Cuireann an stiúrthóir in iúl dúinn go bhfuil sí caillte ina teach féin. Tá an scáileán cúng, agus mothaímid go bhfuil a saol beag agus dorcha.\nTá difear mór idir an teach sin agus teach Eibhlín agus Sheáin. Níl páistí ar bith ann, ach tá solas agus suaimhneas ann. Cíorann Eibhlín gruaig Cháit go cúramach, agus tugann sí chuig an tobar í. Bíonn Seán ciúin ar dtús. Lá amháin, áfach, fágann sé briosca ar an tábla di gan focal a rá. Is gníomh beag é, ach deir sé níos mó ná óráid. Ina dhiaidh sin ritheann Cáit chuig an bhosca poist gach lá, agus bíonn Seán ag tomhas an ama.\nNíl saol foirfe ag an lánúin seo ach oiread. Faigheann Cáit amach go raibh mac acu agus go bhfuair sé bás i dtimpiste. Rinne siad iarracht an brón a cheilt, ach foghlaimíonn siad nach neart é an tost i gcónaí.\nD'fhéadfaí a rá go bhfuil an scannán ródhian ar thuismitheoirí Cháit. Tá siad bocht, agus tá barraíocht oibre ar a máthair. Mar sin féin, ní leithscéal í an bhochtaineacht don easpa cineáltais.\nAg an deireadh ritheann Cáit i ndiaidh an chairr agus beireann sí barróg ar Sheán. Feiceann sí a hathair ag teacht agus deir sí “Daidí”, ach níl muid cinnte cé leis a bhfuil sí ag caint. Sin an fáth a bhfuil an chríoch chomh láidir sin. Fágann an stiúrthóir fúinn féin é a shocrú cé hé a fíorathair. I mo bharúil, tá an freagra soiléir. Tá gaol fola ag Cáit le fear amháin, ach tá grá aici don fhear eile, agus is é an grá sin a rinne teaghlach díobh."
+  }
+ ]
+}

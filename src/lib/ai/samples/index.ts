@@ -67,6 +67,16 @@ import dramaGcseBloodBrothers from "./drama-gcse-blood-brothers.json";
 import scienceSingleAwardGcse from "./science-single-award-gcse.json";
 import childDevelopmentGcse from "./child-development-gcse.json";
 import businessCommunicationSystemsGcse from "./business-communication-systems-gcse.json";
+import frenchAs from "./french-as.json";
+import germanAs from "./german-as.json";
+import germanGcse from "./german-gcse.json";
+import irishAs from "./irish-as.json";
+import irishGcse from "./irish-gcse.json";
+import spanishAs from "./spanish-as.json";
+import digitalTechnologyAs from "./digital-technology-as.json";
+import nutritionFoodScienceAs from "./nutrition-food-science-as.json";
+import sportsScienceAs from "./sports-science-as.json";
+import lifeHealthSciencesAs from "./life-health-sciences-as.json";
 import biologyGcseB from "./version-b/biology-gcse.json";
 import businessA2B from "./version-b/business-a2.json";
 import businessA22B from "./version-b/business-a22.json";
@@ -172,6 +182,16 @@ export const SAMPLES = [
   scienceSingleAwardGcse,
   childDevelopmentGcse,
   businessCommunicationSystemsGcse,
+  frenchAs,
+  germanAs,
+  germanGcse,
+  irishAs,
+  irishGcse,
+  spanishAs,
+  digitalTechnologyAs,
+  nutritionFoodScienceAs,
+  sportsScienceAs,
+  lifeHealthSciencesAs,
 ] as unknown as Sample[];
 
 export function samplesFor(subject: string, unit: string) {

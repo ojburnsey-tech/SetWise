@@ -172,6 +172,7 @@ const opening = (lines: number) => (lines <= 3 ? lines : 2);
 type Ask = PrintPart & { room: AnswerRoom };
 
 const MOST_WORKING = 14;
+const MARK_ROOM = 62;
 const workingLines = (p: Ask) => Math.min(MOST_WORKING, Math.max(1, p.lines)) - (p.room === "working" ? 1 : 0);
 const tailLines = (p: Ask) => (p.room === "lines" ? p.lines - opening(p.lines) : 0);
 
@@ -238,7 +239,12 @@ function QuestionBlock({ q, s, columns, last, subject }: { q: PrintQuestion; s: 
   const held = lead <= PAGE_ROOM;
   return parts.map((p, i) => (
     <Fragment key={p.label}>
-      {i || !led ? <Part p={p} s={s} number={i ? undefined : q.number} /> : joined ? (
+      {i || !led ? (
+        <>
+          <NeedsRoom height={MARK_ROOM * Math.min(s.scale, 1.25)} />
+          <Part p={p} s={s} number={i ? undefined : q.number} />
+        </>
+      ) : joined ? (
         <View wrap={false}>
           <Lead q={q} s={s} columns={columns} />
           <Part p={p} s={s} loose={loose} />
