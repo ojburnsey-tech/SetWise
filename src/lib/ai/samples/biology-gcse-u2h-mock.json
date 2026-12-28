@@ -1,0 +1,1421 @@
+{
+ "subject": "ccea-gcse-biology",
+ "unit": "Unit 2 Higher",
+ "kind": "mock",
+ "marks": 90,
+ "minutes": 90,
+ "plan": {
+  "title": "Body Systems, Genetics, Microorganisms and Health: practice paper, Higher Tier",
+  "instructions": [
+   "Answer all ten questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "The quality of your written communication is assessed in question 8(c)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Osmosis and plant transport",
+      "commandWord": "Explain",
+      "focus": "Concentration of cell sap from a graph"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Osmosis and plant transport",
+      "commandWord": "Explain",
+      "focus": "Plasmolysis"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Osmosis and plant transport",
+      "commandWord": "Why",
+      "focus": "Use of percentage change"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Osmosis and plant transport",
+      "commandWord": "Suggest",
+      "focus": "Improving the potato investigation"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Circulatory system",
+      "commandWord": "Name",
+      "focus": "Vessel to the lungs"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Circulatory system",
+      "commandWord": "What",
+      "focus": "Unusual feature of the pulmonary artery"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Circulatory system",
+      "commandWord": "Explain",
+      "focus": "Structure of arteries and veins"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Circulatory system",
+      "commandWord": "Calculate",
+      "focus": "Cardiac output"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Circulatory system",
+      "commandWord": "Why",
+      "focus": "Thickness of the left ventricle"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Reproduction, fertility and contraception",
+      "commandWord": "Name",
+      "focus": "Hormone that makes an egg mature"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Reproduction, fertility and contraception",
+      "commandWord": "Name",
+      "focus": "Hormone that causes ovulation"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Reproduction, fertility and contraception",
+      "commandWord": "Describe",
+      "focus": "Role of progesterone"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Reproduction, fertility and contraception",
+      "commandWord": "What",
+      "focus": "Role of oestrogen"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Reproduction, fertility and contraception",
+      "commandWord": "State",
+      "focus": "Day of ovulation"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Reproduction, fertility and contraception",
+      "commandWord": "Give",
+      "focus": "A cause of female infertility"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Reproduction, fertility and contraception",
+      "commandWord": "Give",
+      "focus": "A cause of male infertility"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Reproduction, fertility and contraception",
+      "commandWord": "Describe",
+      "focus": "In vitro fertilisation"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Reproduction, fertility and contraception",
+      "commandWord": "Give",
+      "focus": "Disadvantages of IVF"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Genome, DNA and genetics",
+      "commandWord": "What",
+      "focus": "Meaning of a sex-linked condition"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Genome, DNA and genetics",
+      "commandWord": "Explain",
+      "focus": "Why more males have the condition"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Genome, DNA and genetics",
+      "commandWord": "Give",
+      "focus": "Genotypes of the parents"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Genome, DNA and genetics",
+      "commandWord": "What",
+      "focus": "Probability for a son"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Genome, DNA and genetics",
+      "commandWord": "Explain",
+      "focus": "Inheritance from father to son"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Genome, DNA and genetics",
+      "commandWord": "State",
+      "focus": "Bases that code for one amino acid"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Genome, DNA and genetics",
+      "commandWord": "Calculate",
+      "focus": "Number of bases in a gene"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Genome, DNA and genetics",
+      "commandWord": "Explain",
+      "focus": "Effect of a mutation on a protein"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Genome, DNA and genetics",
+      "commandWord": "Calculate",
+      "focus": "Percentage of a base in DNA"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Genome, DNA and genetics",
+      "commandWord": "Describe",
+      "focus": "Structure of a DNA molecule"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Genome, DNA and genetics",
+      "commandWord": "Describe",
+      "focus": "Inserting the insulin gene"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Genome, DNA and genetics",
+      "commandWord": "Describe",
+      "focus": "Producing insulin in a fermenter"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Genome, DNA and genetics",
+      "commandWord": "What",
+      "focus": "Meaning of a plasmid"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Genome, DNA and genetics",
+      "commandWord": "Give",
+      "focus": "A concern about genetic engineering"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Health, disease and defence",
+      "commandWord": "Describe",
+      "focus": "Antibody levels after two infections"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Health, disease and defence",
+      "commandWord": "Explain",
+      "focus": "Role of memory lymphocytes"
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Health, disease and defence",
+      "commandWord": "Describe",
+      "focus": "Testing a new medicine"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Health, disease and defence",
+      "commandWord": "Compare",
+      "focus": "Active and passive immunity"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Genome, DNA and genetics",
+      "commandWord": "State",
+      "focus": "Chromosomes in a human gamete"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Genome, DNA and genetics",
+      "commandWord": "Give",
+      "focus": "Where and why mitosis happens"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Genome, DNA and genetics",
+      "commandWord": "Name",
+      "focus": "Site of meiosis"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Genome, DNA and genetics",
+      "commandWord": "Compare",
+      "focus": "Mitosis and meiosis"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Genome, DNA and genetics",
+      "commandWord": "Explain",
+      "focus": "Meiosis and variation"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Genome, DNA and genetics",
+      "commandWord": "Explain",
+      "focus": "Using a test cross"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Variation and natural selection",
+      "commandWord": "What",
+      "focus": "Change in the percentage of resistant rats"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Variation and natural selection",
+      "commandWord": "Explain",
+      "focus": "Natural selection in rats"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Variation and natural selection",
+      "commandWord": "Suggest",
+      "focus": "Change after the poison is no longer used"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Variation and natural selection",
+      "commandWord": "Compare",
+      "focus": "Natural selection and selective breeding"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "A student leaves potato strips in sugar solutions of different concentrations for one hour. The graph shows the percentage change in mass.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Use the graph to find the concentration at which the mass does not change. Explain what this shows about the potato cells.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Explain what happens to a plant cell that is placed in a very concentrated sugar solution.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Why does the student calculate the percentage change in mass and not just the change?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Suggest two ways to improve the investigation so that the result in part (a) is more accurate.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "0.28 mol per dm³ [1]",
+      "There is no overall movement of water by osmosis [1]",
+      "The solution has the same concentration, or water potential, as the contents of the cells [1]",
+      "Accept 0.27 to 0.29."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Water leaves the cell by osmosis, through the selectively permeable membrane [1]",
+      "The vacuole and cytoplasm shrink [1]",
+      "The membrane pulls away from the cell wall, so the cell is plasmolysed [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "The strips had different masses at the start, so the results can be compared fairly [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: use more concentrations close to 0.28; use several strips in each solution and find a mean; blot the strips dry before each weighing; use a balance that reads to 0.01 g [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The line crosses zero at 0.28 mol per dm³. At this concentration, water enters and leaves the cells at the same rate, so there is no overall osmosis. The concentration inside the potato cells must therefore be the same as that of the solution.\n(b) The solution outside is more concentrated than the cell contents, so water leaves by osmosis through the selectively permeable cell membrane. The cytoplasm and vacuole shrink, and the membrane pulls away from the cell wall. The cell is then plasmolysed.\n(c) The strips did not all have the same mass at the start, and percentages allow a fair comparison.\n(d) Use three strips in each solution and find the mean change. Also use more solutions with concentrations between 0.2 and 0.4 mol per dm³.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Change in mass of potato strips",
+      "x": {
+       "label": "Concentration of sugar solution (mol per dm³)",
+       "min": 0,
+       "max": 0.8,
+       "step": 0.1
+      },
+      "y": {
+       "label": "Change in mass (%)",
+       "min": -20,
+       "max": 15,
+       "step": 5
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "plotted curve",
+        "points": [
+         {
+          "x": 0,
+          "y": 12
+         },
+         {
+          "x": 0.2,
+          "y": 3.6
+         },
+         {
+          "x": 0.4,
+          "y": -4.8
+         },
+         {
+          "x": 0.6,
+          "y": -11.5
+         },
+         {
+          "x": 0.8,
+          "y": -15
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the blood vessel that carries blood from the heart to the lungs.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "What is unusual about the blood in this vessel compared with the blood in other arteries?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how the structures of an artery and of a vein are suited to their functions.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "At rest, a heart beats 72 times each minute and pumps 70 cm³ of blood with each beat. Calculate the volume that it pumps in one minute, in dm³.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Why does the left ventricle have a thicker wall than the right ventricle?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Pulmonary artery [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "It is deoxygenated, or low in oxygen [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Artery: thick wall of muscle and elastic tissue [1]",
+      "to withstand, or keep up, high pressure [1]",
+      "Vein: valves, or a wide lumen [1]",
+      "to stop backflow, or to let blood flow easily, at low pressure [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "72 × 70 = 5,040 cm³ [1]",
+      "5.04 dm³ [1]",
+      "Accept 5.0."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "72*70/1000",
+       "right": "5.04",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "It pumps blood further, round the whole body, so it must produce a higher pressure [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The pulmonary artery\n(b) It contains little oxygen.\n(c) An artery carries blood at high pressure, so it has a thick wall with muscle and elastic tissue, which can withstand the pressure and stretch and recoil with each beat. A vein carries blood at low pressure. It has a wide lumen, so that blood flows easily, and valves that stop it from flowing backwards.\n(d) 72 × 70 = 5,040 cm³ = 5.04 dm³\n(e) It must pump blood round the whole body, but the right ventricle pumps only to the lungs."
+  },
+  {
+   "stem": "Four hormones control the menstrual cycle, which lasts for about 28 days.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the hormone that causes an egg to mature in the ovary.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name the hormone that causes ovulation.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Describe how the level of progesterone changes in the second half of the cycle if the egg is not fertilised, and the effect of this change.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "What effect does oestrogen have on the lining of the uterus?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "State the day on which ovulation usually takes place.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "FSH [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "LH [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "It rises after ovulation and then falls near the end of the cycle [1]",
+      "The lining of the uterus breaks down, so menstruation begins [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "It repairs, or thickens, the lining [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Day 14 [1]",
+      "Accept day 13 or 15."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) FSH\n(b) LH\n(c) After ovulation the level rises, which keeps the lining of the uterus thick. If the egg is not fertilised, the level falls towards day 28. The lining then breaks down and menstruation begins.\n(d) It causes the lining to be repaired and to become thicker.\n(e) About day 14"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Give one cause of infertility in women.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Give one cause of infertility in men.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Describe the main stages in the treatment of infertility by in vitro fertilisation (IVF).",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "Give two disadvantages of this treatment.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: blocked oviducts; eggs are not released; the lining of the uterus does not develop; age [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: low sperm count; sperm that do not swim well; impotence [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Hormones, such as FSH, are given so that several eggs mature [1]",
+      "The eggs are collected from the ovaries [1]",
+      "They are mixed with sperm outside the body, and are fertilised [1]",
+      "One or two embryos are placed in the uterus, where they may implant [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: it is expensive; it often fails; the hormones can have side effects; there is a higher chance of twins; some people object to unused embryos being destroyed; it is stressful [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The oviducts are blocked.\n(b) A low sperm count\n(c) The woman is given hormones so that several eggs mature at the same time. The eggs are collected from her ovaries and mixed with sperm in a dish, where fertilisation takes place. The embryos grow for a few days, and one or two of them are then placed in her uterus.\n(d) The success rate is low, and the treatment is expensive."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Haemophilia is a sex-linked condition. What does this mean, and which chromosome carries the allele?",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why haemophilia is much more common in males than in females.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "A woman who is a carrier has a child with a man who does not have haemophilia. Use H for the normal allele and h for the haemophilia allele. Give the genotypes of the two parents.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "What is the probability that a son of this couple has haemophilia?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Explain why a father with haemophilia cannot pass the allele to his sons.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The gene is on a sex chromosome [1]",
+      "The X chromosome [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "A male has only one X chromosome, so one recessive allele causes the condition [1]",
+      "A female needs two recessive alleles, one on each X chromosome [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Mother: X with H, and X with h [1]",
+      "Father: X with H, and Y [1]",
+      "Accept the usual superscript form."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "0.5, or 50%, or 1 in 2 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "A son receives a Y chromosome from his father [1]",
+      "The allele is carried only on the X chromosome [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The gene for the condition is on a sex chromosome. In haemophilia it is on the X chromosome.\n(b) A male has only one X chromosome, so he has haemophilia if it carries the recessive allele. A female has two X chromosomes. She has the condition only if both of them carry the allele.\n(c) Mother: X(H) X(h)\nFather: X(H) Y\n(d) 1 in 2\n(e) A son always receives the Y chromosome from his father. The allele for haemophilia is on the X chromosome, so it cannot be passed on in this way."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State how many bases code for one amino acid.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "A protein contains 146 amino acids. Calculate the number of bases on one strand of DNA that code for them.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "A mutation changes one base in the gene for an enzyme. Explain how this could stop the enzyme from working.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "In a sample of DNA, 22% of the bases are adenine (A). Calculate the percentage that are guanine (G).",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Describe the structure of a molecule of DNA.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Three, or a triplet [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "438 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "146*3",
+       "right": "438",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "The triplet may code for a different amino acid [1]",
+      "The protein folds into a different shape [1]",
+      "The shape of the active site changes, so the substrate does not fit [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "28% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(100-2*22)/2",
+       "right": "28",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Two strands that are twisted into a double helix [1]",
+      "held together by pairs of bases, A with T and C with G [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Three\n(b) 146 × 3 = 438\n(c) The change in the base changes one triplet, which may now code for a different amino acid. The chain of amino acids then folds differently, so the active site has a different shape. The substrate no longer fits, and the enzyme does not work.\n(d) A = T = 22%, so G + C = 100 − 44 = 56% and G = 28%.\n(e) DNA has two long strands that are twisted into a double helix. The strands are held together by bases that are paired, A with T and C with G."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how the gene for human insulin is put into a bacterial plasmid.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "The plasmid is returned to a bacterium. Describe how large amounts of pure insulin are then produced.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "What is a plasmid?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Give one reason why some people are concerned about genetic engineering.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "A restriction enzyme cuts the gene from human DNA [1]",
+      "The same enzyme cuts open the plasmid, so that both have matching sticky ends [1]",
+      "The gene and the plasmid are joined by an enzyme (ligase) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "The bacteria are grown in a fermenter, where they reproduce quickly [1]",
+      "The conditions are controlled, such as temperature, pH, oxygen or nutrients [1]",
+      "The insulin is separated from the bacteria and purified [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "A small ring of DNA in a bacterium [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: genes could spread to other organisms; long-term effects are not known; it is seen as unnatural [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) A restriction enzyme is used to cut the insulin gene out of human DNA. The same enzyme cuts open a plasmid from a bacterium, so the cut ends match. These sticky ends pair up, and another enzyme joins the gene to the plasmid.\n(b) The bacteria are placed in a fermenter with nutrients and oxygen, at the best temperature and pH. They reproduce quickly, and each one makes insulin. The insulin is then extracted from the mixture and purified.\n(c) A small circle of DNA that is found in bacteria\n(d) The new genes might spread to wild organisms."
+  },
+  {
+   "stem": "The graph shows the level of antibodies in the blood of a person who is infected twice by the same type of microorganism, on day 0 and on day 60.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe two differences between the antibody levels after the first and second infections.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why the person did not become ill after the second infection.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Describe how a new medicine is developed and tested before doctors can use it. Include the purpose of each stage.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(d)",
+     "text": "Compare active and passive immunity. Refer to where the antibodies come from and how long the protection lasts.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The level rises sooner, or faster, after the second infection [1]",
+      "It reaches a much higher level, 90 units compared with 20, or stays high for longer [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Memory lymphocytes stayed in the blood after the first infection [1]",
+      "They recognised the same antigens [1]",
+      "They made many antibodies quickly, so the microorganisms were destroyed before they caused symptoms [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Preclinical trials: the medicine is tested on cells or tissues in a laboratory, and then on animals.",
+      "Purpose: to see whether it works and whether it is toxic.",
+      "Clinical trials: it is first given in very small doses to a few healthy volunteers, to check that it is safe and to look for side effects.",
+      "It is then given to a small number of patients, to see whether it works and to find the best dose.",
+      "Large trials with many patients follow, so that the results are reliable and rare side effects are found.",
+      "Some patients receive a placebo, or the usual treatment, for comparison. In a double blind trial, neither patients nor doctors know who has which.",
+      "The results are checked by other scientists and by a regulator before a licence is given."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes preclinical and clinical trials in the correct order, with the purpose of most stages and the use of a placebo or blind trial. The answer is well organised, with good use of scientific terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes some stages of testing, with the purpose of one or two of them. Some stages are missing or out of order."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two correct points about testing, with little detail."
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Active: the body makes its own antibodies, but passive: antibodies come from another source [1]",
+      "Active immunity lasts much longer than passive immunity [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) After the second infection, the level begins to rise almost at once, and it reaches 90 units. After the first infection there is a delay, and the highest level is only 20 units.\n(b) After the first infection, some lymphocytes stayed in the blood as memory cells. When the same microorganism entered again, these cells recognised its antigens and quickly made a large number of antibodies. The microorganisms were destroyed before there were enough of them to cause illness.\n(c) A new medicine is first tested in preclinical trials. Scientists add it to human cells and tissues in the laboratory, to see whether it has the effect that they want and whether it damages the cells. It is then tested on animals, which shows how it affects a whole body and whether it is toxic.\n\nIf it passes these tests, clinical trials begin. A very small dose is given to a few healthy volunteers, to make sure that it is safe and to look for side effects. Next, a small group of patients with the disease receive it. This shows whether it works and what the best dose is.\n\nFinally, it is tested on a large number of patients. Some of them receive a placebo, which looks the same but contains no medicine, or the best existing treatment. In a double blind trial, neither the doctors nor the patients know who has the real medicine, so the results are not affected by what they expect. A large trial is more reliable and may show rare side effects.\n\nOther scientists check the results. The medicine can be used only when a regulator has given it a licence.\n(d) In active immunity, the body makes its own antibodies and the protection can last for many years. In passive immunity, the antibodies come from outside, such as from an injection, and they last only a short time.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Antibodies in the blood",
+      "x": {
+       "label": "Time (days)",
+       "min": 0,
+       "max": 100,
+       "step": 10
+      },
+      "y": {
+       "label": "Antibody level (units)",
+       "min": 0,
+       "max": 100,
+       "step": 10
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "curve",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 6,
+          "y": 1
+         },
+         {
+          "x": 10,
+          "y": 6
+         },
+         {
+          "x": 15,
+          "y": 15
+         },
+         {
+          "x": 20,
+          "y": 20
+         },
+         {
+          "x": 25,
+          "y": 17
+         },
+         {
+          "x": 30,
+          "y": 12
+         },
+         {
+          "x": 40,
+          "y": 6
+         },
+         {
+          "x": 50,
+          "y": 4
+         },
+         {
+          "x": 60,
+          "y": 3
+         },
+         {
+          "x": 62,
+          "y": 8
+         },
+         {
+          "x": 65,
+          "y": 45
+         },
+         {
+          "x": 68,
+          "y": 78
+         },
+         {
+          "x": 71,
+          "y": 90
+         },
+         {
+          "x": 75,
+          "y": 88
+         },
+         {
+          "x": 80,
+          "y": 82
+         },
+         {
+          "x": 90,
+          "y": 72
+         },
+         {
+          "x": 100,
+          "y": 65
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State the number of chromosomes in a human egg cell.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Give two purposes of mitosis in the human body.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Name one organ in the human body where meiosis takes place.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Compare the cells made by mitosis with those made by meiosis. Refer to the number of cells and the number of chromosomes.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Explain how meiosis leads to variation in offspring.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Black coat (B) is dominant to brown (b) in mice. Explain how a breeder could find out whether a black mouse is BB or Bb.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "23 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: growth; repair of tissues; replacement of worn-out cells [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Testes or ovaries [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Mitosis makes two cells and meiosis makes four [1]",
+      "Cells from mitosis have the full number of chromosomes, and those from meiosis have half [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Chromosomes are shared out at random, or independent assortment takes place [1]",
+      "Each gamete therefore has a different combination of alleles [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "Cross it with a brown mouse, bb [1]",
+      "If any offspring are brown, the black mouse is Bb [1]",
+      "If there are many offspring and all are black, it is almost certainly BB [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 23\n(b) Growth, and the repair of damaged tissues\n(c) The ovaries\n(d) Mitosis makes two cells, each with the full number of chromosomes. Meiosis makes four cells, each with half the number.\n(e) During meiosis, the chromosomes of each pair separate at random. Each gamete therefore receives a different combination of alleles, so the offspring are different from each other.\n(f) The breeder should cross the black mouse with a brown mouse, which must be bb. If any of the offspring are brown, the black mouse must be Bb. If a large number of offspring are all black, the mouse is almost certainly BB."
+  },
+  {
+   "stem": "A poison was used to kill rats on a group of farms. The graph shows the percentage of rats that were resistant to it.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What happened to the percentage of resistant rats between year 0 and year 8?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how natural selection caused this change.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "The poison is no longer used after year 8. Suggest why the percentage of resistant rats then falls.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Compare natural selection with selective breeding.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "It increased, from 2% to 68% [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "A few rats already had an allele for resistance, which came from a mutation [1]",
+      "The poison killed the others, so the resistant rats survived and reproduced [1]",
+      "They passed the allele to their offspring, so it became more common in each generation [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Resistance is no longer an advantage [1]",
+      "The allele has a disadvantage, such as a need for more vitamin K, or slower growth [1]",
+      "Rats without it survive better and leave more offspring [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "In natural selection the environment decides which organisms breed, but in selective breeding humans choose [1]",
+      "Selective breeding is usually faster, or gives features that are useful to humans and not always to the organism [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) It increased from 2% to 68%.\n(b) Some rats already had an allele that made them resistant, because of a mutation. The poison killed most of the other rats. The resistant rats survived, reproduced and passed on the allele. In each generation a larger percentage of the rats had it.\n(c) Without the poison, resistant rats have no advantage. The allele for resistance may have a harmful effect, such as slower growth. Rats without it would then compete better, survive and have more offspring, so the percentage of resistant rats falls.\n(d) In natural selection, the organisms that are best suited to their environment survive and breed. In selective breeding, humans choose which organisms breed, so changes are usually much faster and are useful to people.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Rats that are resistant to a poison",
+      "x": {
+       "label": "Year",
+       "min": 0,
+       "max": 14,
+       "step": 2
+      },
+      "y": {
+       "label": "Resistant rats (%)",
+       "min": 0,
+       "max": 80,
+       "step": 10
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "plotted line",
+        "points": [
+         {
+          "x": 0,
+          "y": 2
+         },
+         {
+          "x": 2,
+          "y": 10
+         },
+         {
+          "x": 4,
+          "y": 32
+         },
+         {
+          "x": 6,
+          "y": 55
+         },
+         {
+          "x": 8,
+          "y": 68
+         },
+         {
+          "x": 10,
+          "y": 52
+         },
+         {
+          "x": 12,
+          "y": 37
+         },
+         {
+          "x": 14,
+          "y": 26
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1382 @@
+{
+ "subject": "ccea-gcse-biology",
+ "unit": "Unit 1 Foundation",
+ "kind": "mock",
+ "marks": 75,
+ "minutes": 75,
+ "plan": {
+  "title": "Cells, Living Processes and Biodiversity: practice paper, Foundation Tier",
+  "instructions": [
+   "Answer all ten questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "The quality of your written communication is assessed in question 7(d)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Cells",
+      "commandWord": "Name",
+      "focus": "Parts of a cell and their functions"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Cells",
+      "commandWord": "Which",
+      "focus": "Structure found in plants only"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Nutrition and food tests",
+      "commandWord": "Which",
+      "focus": "Reagent for protein"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Nutrition and food tests",
+      "commandWord": "Which",
+      "focus": "Food group for energy storage"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Nutrition and food tests",
+      "commandWord": "Describe",
+      "focus": "Carrying out Benedict's test"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Nutrition and food tests",
+      "commandWord": "Which",
+      "focus": "Identifying the food with protein"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Nutrition and food tests",
+      "commandWord": "Give",
+      "focus": "Evidence for starch and sugar"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Nutrition and food tests",
+      "commandWord": "State",
+      "focus": "Uses of protein and carbohydrate in the body"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "Identify",
+      "focus": "Producer, herbivore and predator"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "What",
+      "focus": "Meaning of the arrows"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "Name",
+      "focus": "Decomposers"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "Predict",
+      "focus": "Effect of removing a predator"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Enzymes and digestion",
+      "commandWord": "Describe",
+      "focus": "Effect of temperature on amylase"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Enzymes and digestion",
+      "commandWord": "What",
+      "focus": "Meaning of an enzyme"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Enzymes and digestion",
+      "commandWord": "Explain",
+      "focus": "Adaptations of the small intestine"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Enzymes and digestion",
+      "commandWord": "Name",
+      "focus": "Enzyme that digests fats"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Respiratory system and respiration",
+      "commandWord": "Name",
+      "focus": "Product of aerobic respiration"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Respiratory system and respiration",
+      "commandWord": "Calculate",
+      "focus": "Volume of air breathed in a minute"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Respiratory system and respiration",
+      "commandWord": "Explain",
+      "focus": "Why breathing rate increases"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Respiratory system and respiration",
+      "commandWord": "Name",
+      "focus": "Products of anaerobic respiration in yeast"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Photosynthesis and plants",
+      "commandWord": "Name",
+      "focus": "Gas made in photosynthesis"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Photosynthesis and plants",
+      "commandWord": "Name",
+      "focus": "Substance that absorbs light"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Photosynthesis and plants",
+      "commandWord": "What",
+      "focus": "Role of stomata"
+     },
+     {
+      "label": "(d)",
+      "marks": 6,
+      "topic": "Photosynthesis and plants",
+      "commandWord": "Describe",
+      "focus": "Testing a leaf for starch"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Nervous system and hormones",
+      "commandWord": "What",
+      "focus": "Features of a reflex action"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Nervous system and hormones",
+      "commandWord": "Name",
+      "focus": "Hormone that lowers blood glucose"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Nervous system and hormones",
+      "commandWord": "Name",
+      "focus": "Organ that makes insulin"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Nervous system and hormones",
+      "commandWord": "Give",
+      "focus": "Symptoms of diabetes"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Nervous system and hormones",
+      "commandWord": "Describe",
+      "focus": "Comparing blood glucose after a meal"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Nervous system and hormones",
+      "commandWord": "Explain",
+      "focus": "Benefit of phototropism"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "Describe",
+      "focus": "Placing quadrats at random"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "Calculate",
+      "focus": "Mean number in a quadrat"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "Calculate",
+      "focus": "Estimating a population"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "Name",
+      "focus": "Process that removes carbon dioxide"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "Describe",
+      "focus": "Return of carbon from dead leaves"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "Give",
+      "focus": "Causes of rising carbon dioxide"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "Give",
+      "focus": "Effects of global warming"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "Explain",
+      "focus": "Fertiliser and the death of fish"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "The table gives the functions of five parts of a plant cell.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the part of a cell that carries out each function, 1 to 5.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "Which of the five parts is found in a leaf cell but not in an animal cell or a bacterial cell?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "1: nucleus [1]",
+      "2: cell membrane [1]",
+      "3: cytoplasm [1]",
+      "4: cell wall [1]",
+      "5: chloroplast [1]",
+      "For 5, accept chlorophyll only if chloroplast is also given."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Chloroplast [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 1 is the nucleus, 2 is the cell membrane, 3 is the cytoplasm, 4 is the cell wall and 5 is the chloroplast.\n(b) The chloroplast",
+   "tables": [
+    {
+     "caption": "Functions of cell parts",
+     "columns": [
+      "Number",
+      "Function"
+     ],
+     "rows": [
+      [
+       "1",
+       "Controls the activities of the cell and contains chromosomes"
+      ],
+      [
+       "2",
+       "Controls which substances enter and leave the cell"
+      ],
+      [
+       "3",
+       "The place where most chemical reactions happen"
+      ],
+      [
+       "4",
+       "Is made of cellulose and supports the cell"
+      ],
+      [
+       "5",
+       "Absorbs light for photosynthesis"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Which reagent is used to test a food for protein?\nA Benedict's solution\nB Biuret solution\nC Ethanol\nD Iodine solution",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Which food group is stored under the skin and helps to keep the body warm?\nA Fat\nB Fibre\nC Protein\nD Starch",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "B, Biuret solution [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "A, Fat [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) B. Biuret solution turns purple if protein is present.\n(b) A. A layer of fat under the skin reduces heat loss."
+  },
+  {
+   "stem": "A class tests three foods. The table shows the colour of each mixture at the end of the test.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how to use Benedict's solution to test a food for sugar.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Which food contains protein?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "A student says that food Q contains starch but no sugar. Give the evidence from the table that supports each part of this statement.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "State the main use of protein in the body, and the main use of carbohydrate.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Mix the food with water and add Benedict's solution [1]",
+      "Heat the mixture in a water bath [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "R [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Starch: iodine solution turned blue-black [1]",
+      "No sugar: Benedict's solution stayed blue [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Protein: growth or repair of cells [1]",
+      "Carbohydrate: to supply energy [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Crush the food in water and add some Benedict's solution. Then heat the test tube in a hot water bath for a few minutes. If sugar is present, the blue mixture changes to brick red.\n(b) R\n(c) The iodine solution turned blue-black, which shows starch. Benedict's solution stayed blue, so there is no sugar.\n(d) Protein is used for growth and to repair tissues. Carbohydrate is used to supply energy.",
+   "tables": [
+    {
+     "caption": "Results of the food tests",
+     "columns": [
+      "Food",
+      "Benedict's solution",
+      "Iodine solution",
+      "Biuret solution"
+     ],
+     "rows": [
+      [
+       "P",
+       "Brick red",
+       "Yellow-brown",
+       "Blue"
+      ],
+      [
+       "Q",
+       "Blue",
+       "Blue-black",
+       "Blue"
+      ],
+      [
+       "R",
+       "Blue",
+       "Yellow-brown",
+       "Purple"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The food web shows some of the organisms in a field.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Use the food web to identify the producer, one primary consumer, and the animal that eats only rabbits and voles.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "What do the arrows in the food web show?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Name one type of organism that breaks down dead plants and animals.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "A disease kills most of the foxes. Predict what happens to the number of rabbits at first.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Grass [1]",
+      "Rabbit, vole or grasshopper [1]",
+      "Fox [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "The direction in which energy, or food, passes [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Bacteria or fungi [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "It increases [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The producer is grass. The rabbit is a primary consumer. The fox eats only rabbits and voles.\n(b) They show how energy passes from one organism to the next.\n(c) Bacteria\n(d) The number of rabbits increases.",
+   "figures": {
+    "extras": [
+     {
+      "type": "boxes",
+      "title": "Food web in a field",
+      "boxes": [
+       {
+        "text": "Grass",
+        "shape": "words",
+        "across": 0,
+        "up": 0
+       },
+       {
+        "text": "Rabbit",
+        "shape": "words",
+        "across": -110,
+        "up": 60
+       },
+       {
+        "text": "Vole",
+        "shape": "words",
+        "across": 0,
+        "up": 60
+       },
+       {
+        "text": "Grasshopper",
+        "shape": "words",
+        "across": 110,
+        "up": 60
+       },
+       {
+        "text": "Fox",
+        "shape": "words",
+        "across": -60,
+        "up": 125
+       },
+       {
+        "text": "Owl",
+        "shape": "words",
+        "across": 40,
+        "up": 125
+       },
+       {
+        "text": "Shrew",
+        "shape": "words",
+        "across": 130,
+        "up": 95
+       }
+      ],
+      "arrows": [
+       {
+        "from": 1,
+        "to": 2,
+        "text": "",
+        "style": "arrow"
+       },
+       {
+        "from": 1,
+        "to": 3,
+        "text": "",
+        "style": "arrow"
+       },
+       {
+        "from": 1,
+        "to": 4,
+        "text": "",
+        "style": "arrow"
+       },
+       {
+        "from": 2,
+        "to": 5,
+        "text": "",
+        "style": "arrow"
+       },
+       {
+        "from": 3,
+        "to": 5,
+        "text": "",
+        "style": "arrow"
+       },
+       {
+        "from": 3,
+        "to": 6,
+        "text": "",
+        "style": "arrow"
+       },
+       {
+        "from": 4,
+        "to": 7,
+        "text": "",
+        "style": "arrow"
+       },
+       {
+        "from": 7,
+        "to": 6,
+        "text": "",
+        "style": "arrow"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "Amylase is an enzyme that digests starch. The graph shows how temperature affects the rate of this reaction.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how the rate of the reaction changes between 10 °C and 60 °C. Use figures from the graph.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "What is an enzyme?",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "The inside of the small intestine is covered with villi. Explain how the villi are adapted to absorb digested food quickly.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Name the type of enzyme that digests fats.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "The rate increases at first [1]",
+      "It is greatest at 40 °C, at 20 units [1]",
+      "It then falls, and is zero at 60 °C [1]",
+      "Without figures, award no more than two marks."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "A biological catalyst, or a protein [1]",
+      "that speeds up reactions without being used up [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Large numbers of villi give a large surface area [1]",
+      "The surface is only one cell thick, so the distance for diffusion is short [1]",
+      "They have a good blood supply, which carries the digested food away [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Lipase [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The rate increases from 3 units at 10 °C to a maximum of 20 units at 40 °C. Above 40 °C it falls quickly, and it is zero at 60 °C.\n(b) A protein that speeds up a chemical reaction in living things and is not used up\n(c) There are many villi, so they have a large surface area. Each villus has a wall that is only one cell thick, so digested food has a short distance to pass through. The many capillaries inside carry the food away, and more can then diffuse in.\n(d) Lipase",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Effect of temperature on amylase",
+      "x": {
+       "label": "Temperature (°C)",
+       "min": 0,
+       "max": 70,
+       "step": 10
+      },
+      "y": {
+       "label": "Rate of reaction (units)",
+       "min": 0,
+       "max": 25,
+       "step": 5
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "plotted line",
+        "points": [
+         {
+          "x": 10,
+          "y": 3
+         },
+         {
+          "x": 20,
+          "y": 7
+         },
+         {
+          "x": 30,
+          "y": 14
+         },
+         {
+          "x": 40,
+          "y": 20
+         },
+         {
+          "x": 50,
+          "y": 9
+         },
+         {
+          "x": 60,
+          "y": 0
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "The table shows how the breathing of a student changes with exercise.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Glucose + oxygen → carbon dioxide + ............\nName the missing product in this equation for aerobic respiration.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the volume of air that the student breathes in each minute during exercise.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why the student breathes faster during exercise.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Yeast can respire without oxygen. Name the two products.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Water [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "30 × 1.2 [1]",
+      "36 litres [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "30*1.2",
+       "right": "36",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "The muscles need more energy, so they respire more [1]",
+      "More oxygen must be taken in, or more carbon dioxide must be removed [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Alcohol, or ethanol [1]",
+      "Carbon dioxide [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Water\n(b) 30 × 1.2 = 36 litres\n(c) The muscles are working harder and need more energy, so their cells respire faster. They need more oxygen, so the breathing rate increases to take it in.\n(d) Alcohol and carbon dioxide",
+   "tables": [
+    {
+     "caption": "Breathing at rest and during exercise",
+     "columns": [
+      "",
+      "At rest",
+      "During exercise"
+     ],
+     "rows": [
+      [
+       "Breaths each minute",
+       "15",
+       "30"
+      ],
+      [
+       "Volume of each breath (litres)",
+       "0.5",
+       "1.2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "Plants make their own food by photosynthesis. Some of it is stored in the leaves as starch.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the gas that plants give out when they photosynthesise.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name the green substance in leaves that absorbs light.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What is the name of the small holes in a leaf that let carbon dioxide in?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Describe how to test a green leaf for starch. Include the reason for each step, one safety precaution, and the result if starch is present.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Oxygen [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Chlorophyll [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Stomata [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Put the leaf in boiling water, to kill it and to break down the cell membranes.",
+      "Turn off the Bunsen burner before ethanol is used, because ethanol is flammable. Use a hot water bath.",
+      "Put the leaf in a tube of hot ethanol, to remove the chlorophyll so that a colour change can be seen.",
+      "Dip the leaf in warm water, to soften it, because ethanol makes it brittle.",
+      "Spread the leaf on a white tile and add iodine solution.",
+      "If starch is present, the iodine solution turns from yellow-brown to blue-black."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes the main steps in the correct order, with reasons for most of them, a safety precaution and the correct colour change. The answer is well organised, with good use of scientific terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes some of the steps in a sensible order, with one or two reasons. Some of the answer may be missing, such as the safety precaution. The answer is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two correct steps or the result, with little detail. The answer may be out of order."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Oxygen\n(b) Chlorophyll\n(c) Stomata\n(d) First, put the leaf in a beaker of boiling water for about one minute. This kills the leaf and breaks its cell membranes, so that the iodine solution can get in later.\n\nNext, turn off the Bunsen burner. Put the leaf in a test tube of ethanol and stand the tube in the hot water. Ethanol catches fire easily, so there must be no flame near it. The ethanol removes the green chlorophyll, which would hide the colour change.\n\nThe leaf is now brittle. Dip it in warm water to make it soft again, and spread it on a white tile. Add a few drops of iodine solution. If the leaf contains starch, the colour changes from yellow-brown to blue-black."
+  },
+  {
+   "stem": "The nervous system and hormones control how the body works. The graph shows the blood glucose levels of two people after a meal.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A person touches a hot pan and quickly pulls their hand away. This is a reflex action. What are two features of a reflex action?",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Name the hormone that lowers the blood glucose level.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Name the organ that makes this hormone.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Give two symptoms of diabetes that has not been treated.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Person 1 and Person 2 each eat the same meal at 0 minutes. Describe two differences between their results, and state which person has diabetes.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "A plant shoot bends as it grows, so that it points towards the light. Explain how this helps the plant.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "It is fast [1]",
+      "It is automatic, or happens without thinking [1]",
+      "Accept: it protects the body from harm, for one mark."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Insulin [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Pancreas [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: thirst; passing a lot of urine; glucose in the urine; tiredness; weight loss; blurred vision [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Person 2 has a higher blood glucose level at the start, or at all times [1]",
+      "It rises further, to 14 compared with 7.5, or falls more slowly after the meal [1]",
+      "Person 2 has diabetes [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "The leaves receive more light [1]",
+      "More photosynthesis takes place, so the plant makes more food, or grows better [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) It is very fast, and it happens without thinking.\n(b) Insulin\n(c) The pancreas\n(d) The person is often thirsty, and there is glucose in their urine.\n(e) The blood glucose of Person 2 is higher at the start and reaches 14 mmol per litre, but that of Person 1 reaches only 7.5. After two hours, the level in Person 1 is back to normal, but in Person 2 it is still high. Person 2 has diabetes.\n(f) The leaves receive more light, so they can photosynthesise more and make more food for growth.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Blood glucose after a meal",
+      "x": {
+       "label": "Time after the meal (minutes)",
+       "min": 0,
+       "max": 150,
+       "step": 30
+      },
+      "y": {
+       "label": "Blood glucose (mmol per litre)",
+       "min": 0,
+       "max": 16,
+       "step": 2
+      },
+      "series": [
+       {
+        "name": "Person 1",
+        "join": "plotted line",
+        "points": [
+         {
+          "x": 0,
+          "y": 5
+         },
+         {
+          "x": 30,
+          "y": 7.5
+         },
+         {
+          "x": 60,
+          "y": 6.5
+         },
+         {
+          "x": 90,
+          "y": 5.5
+         },
+         {
+          "x": 120,
+          "y": 5
+         },
+         {
+          "x": 150,
+          "y": 5
+         }
+        ]
+       },
+       {
+        "name": "Person 2",
+        "join": "plotted line",
+        "points": [
+         {
+          "x": 0,
+          "y": 8
+         },
+         {
+          "x": 30,
+          "y": 11
+         },
+         {
+          "x": 60,
+          "y": 14
+         },
+         {
+          "x": 90,
+          "y": 13.5
+         },
+         {
+          "x": 120,
+          "y": 12.5
+         },
+         {
+          "x": 150,
+          "y": 11.5
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "A student uses quadrats to estimate the number of daisies on a school lawn.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how the student could make sure that the quadrats are placed at random.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the mean number of daisies in one quadrat.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "The area of one quadrat is 0.25 m², and the area of the lawn is 200 m². Calculate an estimate of the number of daisies on the lawn. Then suggest one abiotic factor that could affect where the daisies grow.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Divide the lawn into a grid, using tape measures along two sides [1]",
+      "Use random numbers as the coordinates for each quadrat [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "(4 + 7 + 3 + 6 + 5) ÷ 5 = 5 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(4+7+3+6+5)/5",
+       "right": "5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "200 ÷ 0.25 = 800 quadrats would cover the lawn [1]",
+      "800 × 5 [1]",
+      "4,000 [1]",
+      "Light, water, temperature, soil pH or minerals [1]",
+      "Follow through the mean from part (b)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "200/0.25*5",
+       "right": "4000",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Lay two tape measures at right angles along the edges of the lawn. Use a calculator to give pairs of random numbers, and place a quadrat at each pair of coordinates.\n(b) (4 + 7 + 3 + 6 + 5) ÷ 5 = 5\n(c) Number of quadrats that would cover the lawn = 200 ÷ 0.25 = 800\nNumber of daisies = 800 × 5 = 4,000\nThe amount of light could affect where the daisies grow.",
+   "tables": [
+    {
+     "caption": "Daisies in each quadrat",
+     "columns": [
+      "Quadrat",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "rows": [
+      [
+       "Number of daisies",
+       "4",
+       "7",
+       "3",
+       "6",
+       "5"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "Carbon is recycled in nature, but human activities can upset the balance.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the process that removes carbon dioxide from the air.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Dead leaves contain carbon. Describe how this carbon returns to the air.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Give two human activities that increase the amount of carbon dioxide in the air.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Give two effects of global warming.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Fertiliser from a field is washed into a lake. Algae then grow over the surface. Explain how this can cause the fish in the lake to die.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Photosynthesis [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Decomposers, or bacteria and fungi, feed on the leaves [1]",
+      "They respire [1]",
+      "Carbon dioxide is given out [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Burning fossil fuels, or an example such as driving cars [1]",
+      "Cutting down forests [1]",
+      "Accept two different uses of fossil fuels."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: ice melts; sea levels rise; more flooding; more droughts or extreme weather; loss of habitats; some species move or become extinct [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "The algae block the light, so plants under the water die, or the algae themselves die [1]",
+      "Bacteria decompose the dead plants and algae, and use up oxygen in respiration [1]",
+      "There is too little oxygen for the fish [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Photosynthesis\n(b) Bacteria and fungi in the soil break down the dead leaves and use them as food. The bacteria and fungi respire, which releases carbon dioxide into the air.\n(c) Burning fossil fuels in power stations, and cutting down forests\n(d) Polar ice melts and sea levels rise.\n(e) The algae cover the surface and block the light, so the plants below cannot photosynthesise and they die. Bacteria break down the dead plants. They respire and use up the oxygen that is dissolved in the water. The fish do not have enough oxygen, so they die."
+  }
+ ]
+}
