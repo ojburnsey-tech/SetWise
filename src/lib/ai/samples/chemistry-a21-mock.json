@@ -1,0 +1,1832 @@
+{
+ "subject": "ccea-chemistry",
+ "unit": "A2 1",
+ "kind": "mock",
+ "marks": 110,
+ "minutes": 120,
+ "plan": {
+  "title": "Further Physical and Organic Chemistry: practice paper",
+  "instructions": [
+   "Answer all seven questions.",
+   "Question 1 is multiple choice. Choose one answer for each part.",
+   "You may use a calculator. Show your working in calculations.",
+   "The quality of your written communication is assessed in the question worth 6 marks."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Lattice enthalpy",
+      "commandWord": "Which",
+      "focus": "Size of lattice enthalpies"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Enthalpy, entropy and free energy",
+      "commandWord": "Which",
+      "focus": "Changes with an increase in entropy"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Rates of reaction",
+      "commandWord": "What",
+      "focus": "Units of a rate constant"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Equilibrium constants",
+      "commandWord": "Which",
+      "focus": "Changing the value of Kc"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Acid-base equilibria",
+      "commandWord": "What",
+      "focus": "pH of a strong acid"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Optical isomerism",
+      "commandWord": "Which",
+      "focus": "Chiral molecules"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Aldehydes and ketones",
+      "commandWord": "Which",
+      "focus": "Reaction with Tollens' reagent"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Carboxylic acids and derivatives",
+      "commandWord": "What",
+      "focus": "Naming an ester"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Aromatic chemistry",
+      "commandWord": "What",
+      "focus": "Electrophile in nitration"
+     },
+     {
+      "label": "(j)",
+      "marks": 1,
+      "topic": "Carboxylic acids and derivatives",
+      "commandWord": "What",
+      "focus": "Product of making biodiesel"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Lattice enthalpy",
+      "commandWord": "Define",
+      "focus": "Lattice enthalpy"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Lattice enthalpy",
+      "commandWord": "Write",
+      "focus": "Equation for a second ionisation energy"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Lattice enthalpy",
+      "commandWord": "Calculate",
+      "focus": "Born-Haber cycle"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Lattice enthalpy",
+      "commandWord": "Explain",
+      "focus": "Effect of charge on lattice enthalpy"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Lattice enthalpy",
+      "commandWord": "Calculate",
+      "focus": "Enthalpy of solution"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Enthalpy, entropy and free energy",
+      "commandWord": "Calculate",
+      "focus": "Temperature at which a reaction becomes feasible"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Enthalpy, entropy and free energy",
+      "commandWord": "State",
+      "focus": "Feasibility and free energy"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Enthalpy, entropy and free energy",
+      "commandWord": "Explain",
+      "focus": "Feasible reactions that do not take place"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Enthalpy, entropy and free energy",
+      "commandWord": "Explain",
+      "focus": "Entropy of gases"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Rates of reaction",
+      "commandWord": "What",
+      "focus": "Order of reaction"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Rates of reaction",
+      "commandWord": "Deduce",
+      "focus": "Second order from initial rates"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Rates of reaction",
+      "commandWord": "Deduce",
+      "focus": "First order from initial rates"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Rates of reaction",
+      "commandWord": "Calculate",
+      "focus": "Rate equation and rate constant"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Rates of reaction",
+      "commandWord": "State",
+      "focus": "Overall order"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Rates of reaction",
+      "commandWord": "State",
+      "focus": "Effect of temperature on the rate constant"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Rates of reaction",
+      "commandWord": "What",
+      "focus": "Rate-determining step"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Rates of reaction",
+      "commandWord": "Explain",
+      "focus": "Mechanism and rate equation"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Rates of reaction",
+      "commandWord": "What",
+      "focus": "Initial rate"
+     },
+     {
+      "label": "(j)",
+      "marks": 2,
+      "topic": "Rates of reaction",
+      "commandWord": "Calculate",
+      "focus": "Rate at new concentrations"
+     },
+     {
+      "label": "(k)",
+      "marks": 1,
+      "topic": "Rates of reaction",
+      "commandWord": "Suggest",
+      "focus": "Following the progress of a gas reaction"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Equilibrium constants",
+      "commandWord": "Explain",
+      "focus": "Equilibrium constant without units"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Equilibrium constants",
+      "commandWord": "Calculate",
+      "focus": "Value of Kc"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Equilibrium constants",
+      "commandWord": "State",
+      "focus": "Position of equilibrium"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Equilibrium constants",
+      "commandWord": "State",
+      "focus": "Constant value of Kc"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Equilibrium constants",
+      "commandWord": "Deduce",
+      "focus": "Sign of an enthalpy change from Kc"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Aldehydes and ketones",
+      "commandWord": "Describe",
+      "focus": "Distinguishing organic compounds by tests"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Aldehydes and ketones",
+      "commandWord": "Name",
+      "focus": "Product of addition of hydrogen cyanide"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Aldehydes and ketones",
+      "commandWord": "Name",
+      "focus": "Mechanism of cyanide addition"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Optical isomerism",
+      "commandWord": "Explain",
+      "focus": "Formation of a racemic mixture"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Aldehydes and ketones",
+      "commandWord": "Write",
+      "focus": "Reduction of a ketone"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Aldehydes and ketones",
+      "commandWord": "Name",
+      "focus": "Reducing agent"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Aldehydes and ketones",
+      "commandWord": "Explain",
+      "focus": "Solubility of propanone"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Aldehydes and ketones",
+      "commandWord": "What",
+      "focus": "Observation with 2,4-dinitrophenylhydrazine"
+     },
+     {
+      "label": "(i)",
+      "marks": 2,
+      "topic": "Aldehydes and ketones",
+      "commandWord": "Describe",
+      "focus": "Identifying a carbonyl compound from a derivative"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Acid-base equilibria",
+      "commandWord": "Write",
+      "focus": "Ionic product of water"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Acid-base equilibria",
+      "commandWord": "Calculate",
+      "focus": "pH of a strong base"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Acid-base equilibria",
+      "commandWord": "Write",
+      "focus": "Acid dissociation constant"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Acid-base equilibria",
+      "commandWord": "Calculate",
+      "focus": "pKa of a weak acid"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Acid-base equilibria",
+      "commandWord": "Calculate",
+      "focus": "pH of a weak acid"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Acid-base equilibria",
+      "commandWord": "State",
+      "focus": "Assumption for a weak acid"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Acid-base equilibria",
+      "commandWord": "Explain",
+      "focus": "Action of a buffer"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Acid-base equilibria",
+      "commandWord": "Calculate",
+      "focus": "pH of a buffer"
+     },
+     {
+      "label": "(i)",
+      "marks": 3,
+      "topic": "Acid-base equilibria",
+      "commandWord": "Explain",
+      "focus": "Choosing an indicator from a titration curve"
+     },
+     {
+      "label": "(j)",
+      "marks": 2,
+      "topic": "Acid-base equilibria",
+      "commandWord": "Explain",
+      "focus": "Salt hydrolysis"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Aromatic chemistry",
+      "commandWord": "What",
+      "focus": "Empirical formula of benzene"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Aromatic chemistry",
+      "commandWord": "State",
+      "focus": "Bond lengths in benzene"
+     },
+     {
+      "label": "(c)",
+      "marks": 5,
+      "topic": "Aromatic chemistry",
+      "commandWord": "Describe",
+      "focus": "Nitration of benzene"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Aromatic chemistry",
+      "commandWord": "Name",
+      "focus": "Catalyst for bromination"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Aromatic chemistry",
+      "commandWord": "Name",
+      "focus": "Product of acylation"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Aromatic chemistry",
+      "commandWord": "Name",
+      "focus": "Type of reaction of benzene"
+     },
+     {
+      "label": "(g)",
+      "marks": 3,
+      "topic": "Aromatic chemistry",
+      "commandWord": "Explain",
+      "focus": "Stability of benzene from hydrogenation"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Aromatic chemistry",
+      "commandWord": "Explain",
+      "focus": "Benzene and bromine water"
+     },
+     {
+      "label": "(i)",
+      "marks": 2,
+      "topic": "Carboxylic acids and derivatives",
+      "commandWord": "State",
+      "focus": "Alkaline hydrolysis of a fat"
+     },
+     {
+      "label": "(j)",
+      "marks": 5,
+      "topic": "Carboxylic acids and derivatives",
+      "commandWord": "Calculate",
+      "focus": "Mass of biodiesel"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Which compound has the most exothermic lattice enthalpy of formation?\nA MgCl₂\nB MgO\nC NaCl\nD NaF",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Which change has the greatest increase in entropy?\nA H₂O(l) → H₂O(s)\nB NH₃(g) + HCl(g) → NH₄Cl(s)\nC CaCO₃(s) → CaO(s) + CO₂(g)\nD 2H₂(g) + O₂(g) → 2H₂O(l)",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What are the units of k in the equation rate = k[A]²[B]?\nA mol dm⁻³ s⁻¹\nB s⁻¹\nC mol⁻¹ dm³ s⁻¹\nD mol⁻² dm⁶ s⁻¹",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Which change increases the value of Kc for an exothermic reaction?\nA Adding a catalyst\nB Lowering the temperature\nC Raising the pressure\nD Adding more reactant",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "What is the pH of hydrochloric acid of concentration 0.0200 mol dm⁻³?\nA 0.02\nB 1.30\nC 1.70\nD 2.00",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Which one of these alcohols has optical isomers?\nA Butan-1-ol\nB Butan-2-ol\nC Propan-2-ol\nD 2-methylpropan-2-ol",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Which compound forms a silver mirror with Tollens' reagent?\nA Butanal\nB Butanone\nC Butanoic acid\nD Butan-1-ol",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "What is the name of the ester that is formed from ethanoic acid and methanol?\nA Ethyl methanoate\nB Ethyl ethanoate\nC Methyl methanoate\nD Methyl ethanoate",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "What is the electrophile in the nitration of benzene?\nA NO₂⁻\nB NO₃⁻\nC NO₂⁺\nD NO⁺",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(j)",
+     "text": "A vegetable oil reacts with methanol to form biodiesel. What is the other product?\nA Propane-1,2,3-triol\nB Propan-1-ol\nC Water\nD Sodium stearate",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "B, MgO [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "C, CaCO₃(s) → CaO(s) + CO₂(g) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "D, mol⁻² dm⁶ s⁻¹ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "B, Lowering the temperature [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "C, 1.70 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "-log(0.02)",
+       "right": "1.70",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "B, Butan-2-ol [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "A, Butanal [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "D, Methyl ethanoate [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "C, NO₂⁺ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 1,
+     "guidance": [
+      "A, Propane-1,2,3-triol [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) B. Mg²⁺ and O²⁻ are small ions with double charges, so they attract each other most strongly.\n(b) C. It is the only change that produces a gas.\n(c) D. (mol dm⁻³ s⁻¹) ÷ (mol dm⁻³)³ = mol⁻² dm⁶ s⁻¹\n(d) B. Kc changes only with temperature, and a lower temperature favours an exothermic reaction.\n(e) C. −log₁₀(0.0200) = 1.70\n(f) B. The second carbon atom of butan-2-ol is attached to four different groups.\n(g) A. Aldehydes are oxidised by the reagent, but ketones, acids and alcohols are not.\n(h) D. The alcohol gives the first part of the name and the acid gives the second.\n(i) C. The nitronium ion, NO₂⁺, forms when concentrated nitric and sulfuric acids are mixed.\n(j) A. Transesterification of a triglyceride releases propane-1,2,3-triol, or glycerol."
+  },
+  {
+   "stem": "The table gives enthalpy changes that are used in a Born-Haber cycle for calcium chloride, CaCl₂.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define lattice enthalpy of formation.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Write an equation, with state symbols, for the second ionisation energy of calcium. State why it is greater than the first.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Use the table to calculate the lattice enthalpy of formation of calcium chloride.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why the lattice enthalpy of calcium oxide is more exothermic than that of calcium chloride.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "The enthalpy of hydration of Ca²⁺ is −1,577 kJ mol⁻¹ and that of Cl⁻ is −381 kJ mol⁻¹. Calculate the enthalpy of solution of calcium chloride.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "For CaCO₃(s) → CaO(s) + CO₂(g), ΔH = +178 kJ mol⁻¹ and ΔS = +160 J K⁻¹ mol⁻¹. Calculate the lowest temperature at which the reaction is feasible.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "State the condition for ΔG if a reaction is feasible.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Diamond does not change to graphite at room temperature, although ΔG for the change is negative. Explain why.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(i)",
+     "text": "Explain why a gas has a higher entropy than a solid.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The enthalpy change when one mole of an ionic solid is formed [1]",
+      "from its gaseous ions [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Ca⁺(g) → Ca²⁺(g) + e⁻ [1]",
+      "The electron is removed from a positive ion, which attracts it more strongly [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Uses 2 × 122 and 2 × (−349) [1]",
+      "−796 = 178 + 590 + 1,145 + 244 − 698 + lattice enthalpy [1]",
+      "−2,255 kJ mol⁻¹ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "-796-(178+590+1145+2*122-2*349)",
+       "right": "-2255",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "The oxide ion has a 2− charge and the chloride ion has a 1− charge [1]",
+      "The oxide ion is also smaller, so the attraction between the ions is stronger [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "2,255 − 1,577 − 2 × 381 [1]",
+      "−84 kJ mol⁻¹ [1]",
+      "Follow through the value from part (c)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2255-1577-2*381",
+       "right": "-84",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "ΔG = 0, so T = ΔH ÷ ΔS [1]",
+      "Converts to the same units: 178,000 ÷ 160 [1]",
+      "1,113 K [1]",
+      "Accept 1,112.5 K."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "178000/160",
+       "right": "1113",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "ΔG is less than or equal to zero [1]",
+      "Accept: ΔG is negative."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "The activation energy is very high [1]",
+      "The rate is therefore too slow for a change to be seen [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "Its particles are more disordered, or have more ways to be arranged [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) It is the enthalpy change when one mole of an ionic compound is formed from its gaseous ions.\n(b) Ca⁺(g) → Ca²⁺(g) + e⁻\nThe electron is removed from an ion that already has a positive charge, so it is held more strongly.\n(c) −796 = 178 + 590 + 1,145 + (2 × 122) + (2 × −349) + ΔH\nΔH = −796 − 1,459 = −2,255 kJ mol⁻¹\n(d) The oxide ion has a greater charge than the chloride ion and is smaller. It is attracted more strongly to the Ca²⁺ ion, so more energy is released when the lattice forms.\n(e) ΔH = 2,255 − 1,577 − (2 × 381) = −84 kJ mol⁻¹\n(f) ΔG = ΔH − TΔS, and the reaction just becomes feasible when ΔG = 0.\nT = ΔH ÷ ΔS = 178,000 ÷ 160 = 1,113 K\n(g) ΔG must be zero or negative.\n(h) ΔG shows only that the change is possible and does not show how fast it is. Strong covalent bonds must be broken, so the activation energy is very high and the rate is extremely slow.\n(i) The particles in a gas move freely and are much more disordered than those in a solid.",
+   "tables": [
+    {
+     "caption": "Enthalpy changes",
+     "columns": [
+      "Change",
+      "Value (kJ mol⁻¹)"
+     ],
+     "rows": [
+      [
+       "Formation of CaCl₂(s)",
+       "−796"
+      ],
+      [
+       "Atomisation of calcium",
+       "+178"
+      ],
+      [
+       "First ionisation energy of calcium",
+       "+590"
+      ],
+      [
+       "Second ionisation energy of calcium",
+       "+1,145"
+      ],
+      [
+       "Atomisation of chlorine, for each mole of Cl atoms",
+       "+122"
+      ],
+      [
+       "First electron affinity of chlorine",
+       "−349"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "Nitrogen monoxide reacts with hydrogen: 2NO(g) + 2H₂(g) → N₂(g) + 2H₂O(g). The table shows initial rates at a constant temperature.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is meant by the order of a reaction with respect to a reactant?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Deduce the order of reaction with respect to NO. Explain your answer.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Deduce the order of reaction with respect to H₂. Explain your answer.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Write the rate equation. Calculate the value of the rate constant and give its units.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(e)",
+     "text": "State the overall order of the reaction.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "State the effect of a higher temperature on the value of k.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "What is the rate-determining step of a reaction?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "A suggested mechanism begins with 2NO ⇌ N₂O₂, which is fast. The slow step is then N₂O₂ + H₂ → N₂O + H₂O. Explain how this agrees with the rate equation.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(i)",
+     "text": "What is meant by the initial rate of a reaction?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(j)",
+     "text": "Calculate the initial rate when both concentrations are 0.30 mol dm⁻³.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(k)",
+     "text": "Suggest a measurement that could be used to follow this reaction in a sealed container.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The power to which its concentration is raised in the rate equation [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Between experiments 1 and 3, [NO] doubles and [H₂] is constant, and the rate becomes four times as large [1]",
+      "Second order [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Between experiments 1 and 2, [H₂] doubles and [NO] is constant, and the rate doubles [1]",
+      "First order [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "Rate = k[NO]²[H₂] [1]",
+      "0.0012 ÷ (0.10² × 0.10) [1]",
+      "k = 1.2 [1]",
+      "mol⁻² dm⁶ s⁻¹ [1]",
+      "Follow through the orders from parts (b) and (c)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.0012/(0.1^2*0.1)",
+       "right": "1.2",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Third, or 3 [1]",
+      "Follow through the orders from parts (b) and (c)."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "It increases [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "The slowest step in the mechanism [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "The slow step uses one N₂O₂, which is made from two NO molecules, and one H₂ [1]",
+      "The rate therefore depends on [NO]² and [H₂] [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "The rate at the start, when time is zero, or the gradient of the concentration-time graph at t = 0 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 2,
+     "guidance": [
+      "1.2 × 0.30² × 0.30 [1]",
+      "0.0324 mol dm⁻³ s⁻¹ [1]",
+      "Accept 0.032. Follow through the value of k from part (d)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1.2*0.3^2*0.3",
+       "right": "0.0324",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(k)",
+     "marks": 1,
+     "guidance": [
+      "The pressure, as the number of gas molecules falls [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) It is the power to which the concentration of that reactant is raised in the rate equation.\n(b) In experiments 1 and 3, the concentration of H₂ is the same. The concentration of NO doubles and the rate is multiplied by 4, which is 2². The order is 2.\n(c) In experiments 1 and 2, the concentration of NO is the same. The concentration of H₂ doubles and the rate also doubles, so the order is 1.\n(d) Rate = k[NO]²[H₂]\nk = 0.0012 ÷ (0.10² × 0.10) = 1.2 mol⁻² dm⁶ s⁻¹\n(e) 3\n(f) The value of k increases.\n(g) It is the slowest step in the mechanism.\n(h) The slow step involves one molecule of N₂O₂, which was formed from two molecules of NO, and one molecule of H₂. The rate depends on these species, so it is second order for NO and first order for H₂.\n(i) It is the rate at the start of the reaction, which is the gradient of a concentration-time graph at time zero.\n(j) Rate = 1.2 × 0.30² × 0.30 = 0.0324 mol dm⁻³ s⁻¹\n(k) The pressure could be measured, because it falls as four molecules of gas become three.",
+   "tables": [
+    {
+     "caption": "Initial rates",
+     "columns": [
+      "Experiment",
+      "[NO] (mol dm⁻³)",
+      "[H₂] (mol dm⁻³)",
+      "Initial rate (mol dm⁻³ s⁻¹)"
+     ],
+     "rows": [
+      [
+       "1",
+       "0.10",
+       "0.10",
+       "0.0012"
+      ],
+      [
+       "2",
+       "0.10",
+       "0.20",
+       "0.0024"
+      ],
+      [
+       "3",
+       "0.20",
+       "0.10",
+       "0.0048"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "Ethanoic acid reacts with ethanol: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why Kc for this reaction has no units.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "1.00 mol of ethanoic acid is mixed with 1.00 mol of ethanol. At equilibrium, 0.333 mol of the acid remains. Calculate Kc.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "State the effect of adding more water on the position of equilibrium.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "State the effect of adding more water on the value of Kc.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "For H₂(g) + I₂(g) ⇌ 2HI(g), Kc is 54 at 700 K and 46 at 760 K. Deduce the sign of ΔH for the forward reaction. Explain your answer.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "There are equal numbers of moles on each side of the equation, so the units cancel [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "0.667 mol of the ester and 0.667 mol of water have formed, and 0.333 mol of ethanol remains [1]",
+      "0.667² ÷ 0.333² [1]",
+      "4.01 [1]",
+      "Accept 4.0."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "0.667^2/0.333^2",
+       "right": "4.01",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "It moves to the left, so there is less ester [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "No effect [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Negative [1]",
+      "Kc falls as the temperature rises, so the equilibrium moves to the left, which is the endothermic direction [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) There are two concentration terms on the top of the expression and two on the bottom, so the units cancel.\n(b) At equilibrium, there is 0.333 mol each of acid and ethanol, and 1.00 − 0.333 = 0.667 mol each of ester and water.\nKc = 0.667² ÷ 0.333² = 4.01\n(c) The equilibrium moves to the left.\n(d) It has no effect on the value.\n(e) Kc is lower at the higher temperature, so less HI is present and the equilibrium has moved to the left. A rise in temperature favours the endothermic direction, so the forward reaction is exothermic and ΔH is negative."
+  },
+  {
+   "stem": "Propanal, propanone and propanoic acid each contain three carbon atoms.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Three unlabelled bottles contain propanal, propanone and propanoic acid. Describe chemical tests that would show which liquid is in each bottle. Include reagents, conditions, observations and an equation.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Name the organic product that is formed when propanal reacts with hydrogen cyanide.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Name the mechanism of this reaction.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why the product in part (b) does not rotate the plane of plane polarised light.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Write an equation for the reduction of propanone. Use [H] for the reducing agent.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Name a reducing agent that is used for this reaction.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Explain why propanone mixes with water.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "What is seen when propanone is added to a solution of 2,4-dinitrophenylhydrazine?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "Describe how the product in part (h) can be used to identify an unknown carbonyl compound.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Add sodium carbonate, or magnesium, to a sample of each. Only propanoic acid fizzes, and carbon dioxide turns limewater milky.",
+      "2CH₃CH₂COOH + Na₂CO₃ → 2CH₃CH₂COONa + H₂O + CO₂",
+      "Add 2,4-dinitrophenylhydrazine to a sample of each. Propanal and propanone give an orange precipitate, and the acid does not.",
+      "Warm a sample with Fehling's solution in a water bath. Propanal changes the blue solution to a red precipitate, and propanone does not.",
+      "Alternatively, warm with Tollens' reagent. Propanal gives a silver mirror.",
+      "Acidified dichromate turns from orange to green with propanal only.",
+      "CH₃CH₂CHO + [O] → CH₃CH₂COOH"
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes a sequence of tests that identifies all three compounds. Gives correct reagents, conditions and observations for positive and negative results, with a correct equation. The answer is well organised."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes tests that identify at least two of the compounds, with mostly correct reagents and observations. The answer is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one correct test or observation, with little detail. The answer lacks structure."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "2-hydroxybutanenitrile [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Nucleophilic addition [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "The cyanide ion can attack the planar C=O group equally from both sides, so equal amounts of the two optical isomers form [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "CH₃COCH₃ + 2[H] → CH₃CH(OH)CH₃ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Lithium tetrahydridoaluminate(III) [1]",
+      "Accept lithal, LiAlH₄ or sodium tetrahydridoborate(III)."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "It forms hydrogen bonds with water molecules, through the lone pairs on its oxygen atom [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "An orange, or yellow, precipitate [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 2,
+     "guidance": [
+      "Recrystallise the solid and measure its melting point [1]",
+      "Compare it with the melting points in a data book [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) First, put a small sample of each liquid in a test tube and add some sodium carbonate solution. Only the propanoic acid fizzes. The gas is carbon dioxide, which turns limewater milky:\n2CH₃CH₂COOH + Na₂CO₃ → 2CH₃CH₂COONa + H₂O + CO₂\n\nThe other two liquids are propanal and propanone. Both of these would give an orange precipitate with 2,4-dinitrophenylhydrazine, which shows that they contain a carbonyl group, but this does not separate them. Fresh samples should be warmed in a water bath with Fehling's solution. Propanal is an aldehyde, so it is oxidised to propanoic acid, and the blue solution gives a red precipitate of copper(I) oxide:\nCH₃CH₂CHO + [O] → CH₃CH₂COOH\n\nPropanone is a ketone and is not oxidised, so its mixture stays blue. The result can be checked with Tollens' reagent. When it is warmed with propanal, a silver mirror forms on the inside of the tube, but propanone gives no change.\n(b) 2-hydroxybutanenitrile\n(c) Nucleophilic addition\n(d) The carbonyl group is planar, so the cyanide ion attacks from each side equally. Equal amounts of the two optical isomers form, and their effects cancel.\n(e) CH₃COCH₃ + 2[H] → CH₃CH(OH)CH₃\n(f) Lithium tetrahydridoaluminate(III), in dry ether\n(g) The lone pairs on the oxygen atom of propanone form hydrogen bonds with water molecules.\n(h) An orange precipitate forms.\n(i) Filter off the solid and recrystallise it to make it pure. Measure its melting point and compare this with values in a data book."
+  },
+  {
+   "stem": "Propanoic acid is a weak acid. Its Ka is 1.35 × 10⁻⁵ mol dm⁻³. The graph shows how the pH changes when 0.100 mol dm⁻³ sodium hydroxide is added to 25.0 cm³ of 0.100 mol dm⁻³ propanoic acid.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write the expression for Kw.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the pH of a 0.0500 mol dm⁻³ solution of sodium hydroxide. Kw = 1.00 × 10⁻¹⁴ mol² dm⁻⁶.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Write an equation for the dissociation of propanoic acid in water, and the expression for its Ka.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Calculate the pKa of propanoic acid.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Calculate the pH of a 0.100 mol dm⁻³ solution of propanoic acid.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "State one assumption that is made in the calculation in part (e).",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "A buffer contains propanoic acid and sodium propanoate. Explain how it keeps the pH almost constant when a small amount of hydrochloric acid is added.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "Calculate the pH of a buffer in which the concentration of propanoic acid is 0.100 mol dm⁻³ and that of sodium propanoate is 0.200 mol dm⁻³.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(i)",
+     "text": "Methyl orange changes colour between pH 3.1 and 4.4. Phenolphthalein changes between pH 8.3 and 10.0. Use the graph to explain which indicator is suitable for this titration.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(j)",
+     "text": "Explain why a solution of sodium propanoate has a pH greater than 7.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Kw = [H⁺][OH⁻] [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "[OH⁻] = 0.0500 [1]",
+      "[H⁺] = 1.00 × 10⁻¹⁴ ÷ 0.0500 = 2.00 × 10⁻¹³ [1]",
+      "pH = 12.70 [1]",
+      "Accept 12.7."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "-log(10^(-14)/0.05)",
+       "right": "12.70",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "CH₃CH₂COOH ⇌ CH₃CH₂COO⁻ + H⁺ [1]",
+      "Ka = [CH₃CH₂COO⁻][H⁺] ÷ [CH₃CH₂COOH] [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "4.87 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "-log(1.35*10^(-5))",
+       "right": "4.87",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "[H⁺] = √(1.35 × 10⁻⁵ × 0.100) = 1.16 × 10⁻³ [1]",
+      "2.93 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "-log(sqrt(1.35*10^(-5)*0.1))",
+       "right": "2.93",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: the amount of acid that dissociates is very small, so its concentration stays at 0.100; [H⁺] = [CH₃CH₂COO⁻] [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "The added H⁺ ions react with propanoate ions, CH₃CH₂COO⁻ + H⁺ → CH₃CH₂COOH [1]",
+      "There is a large amount of propanoate ions, so [H⁺] hardly changes [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "[H⁺] = 1.35 × 10⁻⁵ × 0.100 ÷ 0.200 = 6.75 × 10⁻⁶ [1]",
+      "5.17 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "-log(1.35*10^(-5)*0.1/0.2)",
+       "right": "5.17",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(i)",
+     "marks": 3,
+     "guidance": [
+      "Phenolphthalein [1]",
+      "Its range lies in the steep part of the curve, from about pH 7 to 11, at 25 cm³ [1]",
+      "Methyl orange would change colour gradually, before the end point [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 2,
+     "guidance": [
+      "Propanoate ions react with water, CH₃CH₂COO⁻ + H₂O ⇌ CH₃CH₂COOH + OH⁻ [1]",
+      "The concentration of OH⁻ ions is then greater than that of H⁺ ions [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Kw = [H⁺][OH⁻]\n(b) [H⁺] = 1.00 × 10⁻¹⁴ ÷ 0.0500 = 2.00 × 10⁻¹³ mol dm⁻³\npH = −log₁₀(2.00 × 10⁻¹³) = 12.70\n(c) CH₃CH₂COOH ⇌ CH₃CH₂COO⁻ + H⁺\nKa = [CH₃CH₂COO⁻][H⁺] ÷ [CH₃CH₂COOH]\n(d) pKa = −log₁₀(1.35 × 10⁻⁵) = 4.87\n(e) [H⁺]² = 1.35 × 10⁻⁵ × 0.100 = 1.35 × 10⁻⁶\n[H⁺] = 1.16 × 10⁻³ mol dm⁻³\npH = 2.93\n(f) So little of the acid dissociates that its concentration at equilibrium is still 0.100 mol dm⁻³.\n(g) The solution contains many propanoate ions from the salt. These combine with the added H⁺ ions to form propanoic acid, so the concentration of H⁺ ions hardly changes.\n(h) [H⁺] = Ka × [acid] ÷ [salt] = 1.35 × 10⁻⁵ × 0.100 ÷ 0.200 = 6.75 × 10⁻⁶ mol dm⁻³\npH = 5.17\n(i) Phenolphthalein is suitable. The pH rises almost vertically from about 7 to 11 when 25 cm³ of alkali has been added, and the whole range of phenolphthalein lies within this section, so one drop causes the colour change. Methyl orange would change slowly at the start of the titration, long before the end point.\n(j) Propanoate ions are the conjugate base of a weak acid, so they remove protons from water: CH₃CH₂COO⁻ + H₂O ⇌ CH₃CH₂COOH + OH⁻. This produces OH⁻ ions, so the solution is alkaline.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Titration of propanoic acid",
+      "x": {
+       "label": "Volume of sodium hydroxide (cm³)",
+       "min": 0,
+       "max": 40,
+       "step": 5
+      },
+      "y": {
+       "label": "pH",
+       "min": 0,
+       "max": 14,
+       "step": 2
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "curve",
+        "points": [
+         {
+          "x": 0,
+          "y": 2.93
+         },
+         {
+          "x": 1,
+          "y": 3.55
+         },
+         {
+          "x": 2.5,
+          "y": 3.93
+         },
+         {
+          "x": 5,
+          "y": 4.27
+         },
+         {
+          "x": 7.5,
+          "y": 4.5
+         },
+         {
+          "x": 10,
+          "y": 4.69
+         },
+         {
+          "x": 12.5,
+          "y": 4.87
+         },
+         {
+          "x": 15,
+          "y": 5.05
+         },
+         {
+          "x": 17.5,
+          "y": 5.24
+         },
+         {
+          "x": 20,
+          "y": 5.47
+         },
+         {
+          "x": 22.5,
+          "y": 5.82
+         },
+         {
+          "x": 24,
+          "y": 6.25
+         },
+         {
+          "x": 24.7,
+          "y": 6.8
+         },
+         {
+          "x": 24.95,
+          "y": 8.0
+         },
+         {
+          "x": 25.05,
+          "y": 9.6
+         },
+         {
+          "x": 25.3,
+          "y": 10.8
+         },
+         {
+          "x": 26,
+          "y": 11.3
+         },
+         {
+          "x": 27.5,
+          "y": 11.68
+         },
+         {
+          "x": 30,
+          "y": 11.96
+         },
+         {
+          "x": 35,
+          "y": 12.22
+         },
+         {
+          "x": 40,
+          "y": 12.36
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "This question is about benzene and esters.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is the empirical formula of benzene?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "State what is observed about the lengths of the carbon-carbon bonds in benzene.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Describe the nitration of benzene. Give the reagents, a temperature, an equation for the formation of the electrophile, and the mechanism in words.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(d)",
+     "text": "Name a catalyst for the reaction of benzene with bromine.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Benzene reacts with ethanoyl chloride, CH₃COCl, and a catalyst of aluminium chloride. Name the organic product.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Name the type of mechanism in parts (c) to (e).",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "The enthalpy change of hydrogenation of cyclohexene is −120 kJ mol⁻¹ and that of benzene is −208 kJ mol⁻¹. Explain what these values show about the structure of benzene.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(h)",
+     "text": "Explain why cyclohexene decolourises bromine water but benzene does not.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(i)",
+     "text": "A fat is heated with sodium hydroxide solution. State the two types of product, and give a use for one of them.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(j)",
+     "text": "A vegetable oil is a triglyceride with a molar mass of 884 g mol⁻¹. One mole forms three moles of a methyl ester with a molar mass of 296 g mol⁻¹. Calculate the mass of ester, in kg, that is made from 50.0 kg of the oil if the yield is 92.0%. Name the type of reaction.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "CH [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "They are all the same, between the length of a single bond and that of a double bond [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 5,
+     "guidance": [
+      "Concentrated nitric and sulfuric acids [1]",
+      "Below about 55 °C, to prevent further nitration [1]",
+      "HNO₃ + 2H₂SO₄ → NO₂⁺ + H₃O⁺ + 2HSO₄⁻ [1]",
+      "A pair of delocalised electrons attacks NO₂⁺ and forms a C–N bond, which breaks the ring of delocalised electrons and leaves a positive charge [1]",
+      "The C–H bond breaks, its electrons restore the ring, and H⁺ is lost [1]",
+      "Accept HNO₃ + H₂SO₄ → NO₂⁺ + HSO₄⁻ + H₂O, and a correct diagram of the mechanism."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Iron(III) bromide [1]",
+      "Accept iron or aluminium bromide."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Phenylethanone [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Electrophilic substitution [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 3,
+     "guidance": [
+      "Three separate double bonds would give 3 × −120 = −360 kJ mol⁻¹ [1]",
+      "The value for benzene is 152 kJ mol⁻¹ less exothermic, so benzene is more stable than expected [1]",
+      "The electrons of the π bonds are delocalised round the ring [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3*120-208",
+       "right": "152",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "The electron density of the C=C bond in cyclohexene is high enough to polarise, or attract, a bromine molecule [1]",
+      "The delocalised electrons in benzene are spread over six carbon atoms, so the electron density is lower, and addition would destroy the stable ring [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 2,
+     "guidance": [
+      "Propane-1,2,3-triol and sodium salts of fatty acids [1]",
+      "The salts are used as soap [1]",
+      "Accept a correct use of propane-1,2,3-triol, such as in cosmetics."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 5,
+     "guidance": [
+      "50,000 ÷ 884 = 56.6 mol of oil [1]",
+      "× 3 = 169.7 mol of ester [1]",
+      "× 296 = 50,200 g, or 50.2 kg [1]",
+      "× 0.920 = 46.2 kg [1]",
+      "Transesterification [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "50000/884",
+       "right": "56.6",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "50000/884*3",
+       "right": "169.7",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "50/884*3*296*0.92",
+       "right": "46.2",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) CH\n(b) All six bonds have the same length, which is between that of C–C and that of C=C.\n(c) Benzene is warmed at 50 °C with a mixture of concentrated nitric acid and concentrated sulfuric acid. The acids react to form the nitronium ion:\nHNO₃ + 2H₂SO₄ → NO₂⁺ + H₃O⁺ + 2HSO₄⁻\nThis ion is the electrophile. Two of the delocalised electrons in the ring form a bond with its nitrogen atom. The ring now has a positive charge, and its electrons are only partly delocalised. The C–H bond on the same carbon atom then breaks. Its electrons return to the ring, and an H⁺ ion is lost, which leaves nitrobenzene.\n(d) Iron(III) bromide\n(e) Phenylethanone\n(f) Electrophilic substitution\n(g) If benzene had three separate double bonds, the value would be 3 × −120 = −360 kJ mol⁻¹. The real value is less exothermic by 152 kJ mol⁻¹, so benzene is more stable than this structure would be. Its six π electrons are delocalised round the whole ring, which lowers its energy.\n(h) The two π electrons in cyclohexene lie between two carbon atoms, so the electron density is high and it polarises a bromine molecule. In benzene, the π electrons are spread over six atoms. The electron density is too low to polarise bromine, and addition would destroy the stable delocalised ring.\n(i) The products are propane-1,2,3-triol and the sodium salts of fatty acids. The salts are used as soap.\n(j) Moles of oil = 50,000 ÷ 884 = 56.6\nMoles of ester = 3 × 56.56 = 169.7\nMass for a yield of 100% = 169.7 × 296 = 50,200 g = 50.2 kg\nMass for a yield of 92.0% = 50.2 × 0.920 = 46.2 kg\nThe reaction is transesterification."
+  }
+ ]
+}

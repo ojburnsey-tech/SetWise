@@ -1,5 +1,6 @@
 import { Fragment } from "react";
-import { Line, Page, Path, Svg, Text, View } from "@react-pdf/renderer";
+import { Line, Page, Path, Svg, View } from "@react-pdf/renderer";
+import { Text } from "@/lib/export/text";
 import { bulk, A4, Crest, EndMark, Flow, Gap, Hold, Listings, Ruled, Tables, face, fit, NeedsRoom, NewPage, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, passages, plainLabel, printQuestion, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
 
 const INK = "#0E1B26";

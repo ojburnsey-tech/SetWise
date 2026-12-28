@@ -1,4 +1,5 @@
-import { Image as PdfImage, Text, View } from "@react-pdf/renderer";
+import { Image as PdfImage, View } from "@react-pdf/renderer";
+import { Text } from "@/lib/export/text";
 import type { Style } from "@react-pdf/stylesheet";
 import { Fragment, type ReactNode } from "react";
 import type { Outline } from "./art";

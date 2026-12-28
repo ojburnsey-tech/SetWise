@@ -1,5 +1,6 @@
 import { Fragment } from "react";
-import { Page, Path, Svg, Text, View } from "@react-pdf/renderer";
+import { Page, Path, Svg, View } from "@react-pdf/renderer";
+import { Text } from "@/lib/export/text";
 import { bulk, A4, Crest, EndMark, Flow, Gap, Hold, Listings, NeedsRoom, QuestionFlow, Ruled, SchemeFlow, Tables, clip, face, fit, markWord, passages, plainLabel, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion, heldLines, leadHeight, openingHeight } from "../kit";
 import { figureArt, figuresOf } from "@/lib/figures";
 import { tablesFor } from "@/lib/papers/types";

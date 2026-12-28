@@ -42,7 +42,10 @@ const OPTION = /^\s*\(?([A-H])[).:]?\s+(\S.*)$/;
 export function splitOptions(text: string) {
   const lines = text.split("\n").map((line) => line.trimEnd()).filter((line) => line.trim());
   let start = lines.length;
-  while (start > 0 && OPTION.test(lines[start - 1])) start--;
+  while (start > 0 && OPTION.test(lines[start - 1])) {
+    start--;
+    if (OPTION.exec(lines[start])![1] === "A") break;
+  }
   const options = lines.slice(start).map((line) => {
     const found = OPTION.exec(line)!;
     return { letter: found[1], text: found[2] };

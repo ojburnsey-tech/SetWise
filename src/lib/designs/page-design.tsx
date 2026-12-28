@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
-import { Page, Text, View } from "@react-pdf/renderer";
+import { Page, View } from "@react-pdf/renderer";
+import { Text } from "@/lib/export/text";
 import type { Style } from "@react-pdf/stylesheet";
 import { Flow, Hold, QuestionFlow, Ruled, face, plainLabel, shortPart, type Design, type DesignContext, type PrintPart, type PrintQuestion, heldLines } from "./kit";
 import { Choices, Extras, PageFoot, SchemeParts, SourceTexts, type PageLook } from "./page-parts";

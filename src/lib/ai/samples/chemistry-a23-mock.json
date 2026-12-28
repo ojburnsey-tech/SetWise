@@ -1,0 +1,1023 @@
+{
+ "subject": "ccea-chemistry",
+ "unit": "A2 3 Booklet B",
+ "kind": "mock",
+ "marks": 60,
+ "minutes": 75,
+ "plan": {
+  "title": "Practical Theory: practice paper",
+  "instructions": [
+   "Answer all four questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Refer to the experiment that is described in each question."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Titration curves, buffers and redox titrations",
+      "commandWord": "Describe",
+      "focus": "Calibrating a pH meter"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Titration curves, buffers and redox titrations",
+      "commandWord": "Explain",
+      "focus": "Stirring during a titration"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Titration curves, buffers and redox titrations",
+      "commandWord": "Determine",
+      "focus": "Volume at equivalence"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Titration curves, buffers and redox titrations",
+      "commandWord": "Determine",
+      "focus": "Ka from the half-equivalence point"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Titration curves, buffers and redox titrations",
+      "commandWord": "Explain",
+      "focus": "Size of additions near the end point"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Titration curves, buffers and redox titrations",
+      "commandWord": "Describe",
+      "focus": "Preparing a buffer"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Titration curves, buffers and redox titrations",
+      "commandWord": "Deduce",
+      "focus": "pH of an equimolar buffer"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Titration curves, buffers and redox titrations",
+      "commandWord": "Explain",
+      "focus": "Conditions for an ethanedioate titration"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Titration curves, buffers and redox titrations",
+      "commandWord": "State",
+      "focus": "End point of a manganate(VII) titration"
+     },
+     {
+      "label": "(j)",
+      "marks": 2,
+      "topic": "Titration curves, buffers and redox titrations",
+      "commandWord": "Calculate",
+      "focus": "Concentration of ethanedioate"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Organic tests and preparations",
+      "commandWord": "What",
+      "focus": "Catalyst in the preparation of aspirin"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Organic tests and preparations",
+      "commandWord": "Give",
+      "focus": "Choice of ethanoic anhydride"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Organic tests and preparations",
+      "commandWord": "Explain",
+      "focus": "Washing crystals"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Organic tests and preparations",
+      "commandWord": "Give",
+      "focus": "Advantages of suction filtration"
+     },
+     {
+      "label": "(e)",
+      "marks": 5,
+      "topic": "Organic tests and preparations",
+      "commandWord": "Describe",
+      "focus": "Recrystallisation"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Organic tests and preparations",
+      "commandWord": "Calculate",
+      "focus": "Percentage yield of aspirin"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Organic tests and preparations",
+      "commandWord": "Deduce",
+      "focus": "Purity from a melting point"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Transition metal reactions",
+      "commandWord": "Write",
+      "focus": "Formula of a hydroxide precipitate"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Transition metal reactions",
+      "commandWord": "Explain",
+      "focus": "Oxidation of iron(II) hydroxide"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Transition metal reactions",
+      "commandWord": "Identify",
+      "focus": "Identifying chromium(III)"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Transition metal reactions",
+      "commandWord": "Write",
+      "focus": "Ionic equation for a precipitation"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Transition metal reactions",
+      "commandWord": "Describe",
+      "focus": "Copper(II) ions and ammonia"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Transition metal reactions",
+      "commandWord": "State",
+      "focus": "Colour of vanadium(V)"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Transition metal reactions",
+      "commandWord": "Describe",
+      "focus": "Colour changes of vanadium"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Transition metal reactions",
+      "commandWord": "Explain",
+      "focus": "Keeping air out of a reduction"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Chromatography and electrode potentials",
+      "commandWord": "Calculate",
+      "focus": "Rf values"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Chromatography and electrode potentials",
+      "commandWord": "Describe",
+      "focus": "Thin-layer chromatography"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Chromatography and electrode potentials",
+      "commandWord": "Deduce",
+      "focus": "Interpreting a TLC plate"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Chromatography and electrode potentials",
+      "commandWord": "Explain",
+      "focus": "Covering a chromatography tank"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Chromatography and electrode potentials",
+      "commandWord": "State",
+      "focus": "Making spots visible"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Chromatography and electrode potentials",
+      "commandWord": "Describe",
+      "focus": "Making a salt bridge"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Chromatography and electrode potentials",
+      "commandWord": "Explain",
+      "focus": "High-resistance voltmeter"
+     },
+     {
+      "label": "(h)",
+      "marks": 3,
+      "topic": "Chromatography and electrode potentials",
+      "commandWord": "Suggest",
+      "focus": "Differences from a standard potential"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "A student adds 0.100 mol dm⁻³ sodium hydroxide from a burette to 25.0 cm³ of 0.100 mol dm⁻³ ethanoic acid. The pH is measured with a pH meter after each addition. The graph shows the results.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how the pH meter should be calibrated before it is used.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why the mixture is stirred after each addition of sodium hydroxide.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Determine the volume of sodium hydroxide at the equivalence point.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Use the graph to determine the pKa of ethanoic acid. Then calculate its Ka.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Explain why much smaller volumes of sodium hydroxide should be added when the total is close to 25 cm³.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Describe how the student could use these two solutions to prepare a buffer in which the concentrations of ethanoic acid and ethanoate ions are equal.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Deduce the pH of the buffer in part (f).",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "In a different experiment, potassium manganate(VII) is titrated against acidified sodium ethanedioate. Explain why the ethanedioate solution is warmed to about 60 °C, and why the reaction becomes faster after the first few drops.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(i)",
+     "text": "State the colour at the end point of this titration.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(j)",
+     "text": "25.0 cm³ of the ethanedioate solution reacts with 20.00 cm³ of 0.0200 mol dm⁻³ manganate(VII). Two moles of MnO₄⁻ react with five moles of C₂O₄²⁻. Calculate the concentration of the ethanedioate ions.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Rinses the probe with deionised water and places it in a buffer of known pH [1]",
+      "Adjusts the reading to this value, and repeats with a second buffer [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "So that the solution is evenly mixed and the reading is correct for the whole solution [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "25.0 cm³ [1]",
+      "Accept 24.8 to 25.2 cm³."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Reads the pH at half the equivalence volume, 12.5 cm³ [1]",
+      "pKa = 4.75 [1]",
+      "Ka = 10⁻⁴·⁷⁵ = 1.78 × 10⁻⁵ mol dm⁻³ [1]",
+      "Accept pKa from 4.6 to 4.9 and a Ka value that follows from it."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "25/2",
+       "right": "12.5",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "10^(-4.75)*10^5",
+       "right": "1.78",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "The pH changes very quickly in this region [1]",
+      "More points are needed to show the shape of the curve and find the equivalence volume accurately [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Mixes the acid with half the volume of sodium hydroxide [1]",
+      "For example, 50.0 cm³ of the acid with 25.0 cm³ of the alkali, measured with pipettes [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "4.75, which is equal to the pKa [1]",
+      "Follow through the pKa from part (d)."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "The reaction is slow at room temperature, because two negative ions must collide [1]",
+      "Mn²⁺ ions that are formed act as a catalyst, which is autocatalysis [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "Pale pink, which is permanent [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 2,
+     "guidance": [
+      "0.0200 × 20.00 ÷ 1,000 × 5/2 = 0.00100 mol [1]",
+      "0.0400 mol dm⁻³ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.02*20/1000*5/2",
+       "right": "0.00100",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "0.001/0.025",
+       "right": "0.0400",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Rinse the probe with deionised water. Place it in a buffer of pH 7.00 and adjust the meter to this value. Rinse the probe and repeat with a second buffer, such as pH 4.00.\n(b) Stirring mixes the alkali evenly, so the meter reads the pH of the whole solution.\n(c) 25.0 cm³\n(d) At half the equivalence volume, 12.5 cm³, half of the acid has been neutralised, so [CH₃COOH] = [CH₃COO⁻] and pH = pKa.\nThe graph gives pKa = 4.75.\nKa = 10⁻⁴·⁷⁵ = 1.78 × 10⁻⁵ mol dm⁻³\n(e) The pH changes very quickly near the equivalence point. If the additions were large, there would be few points on the steep section, and the equivalence volume could not be found accurately.\n(f) Use a pipette to add 25.0 cm³ of the sodium hydroxide to 50.0 cm³ of the ethanoic acid. Half of the acid is changed to sodium ethanoate, so the two concentrations are equal.\n(g) 4.75, because pH = pKa when the concentrations are equal.\n(h) The reaction is between two negative ions, which repel each other, so it is very slow at room temperature. The Mn²⁺ ions that form in the reaction act as a catalyst, so the reaction soon becomes faster.\n(i) The solution turns from colourless to a permanent pale pink.\n(j) Moles of MnO₄⁻ = 0.0200 × 20.00 ÷ 1,000 = 0.000400\nMoles of C₂O₄²⁻ = 0.000400 × 5/2 = 0.00100\nConcentration = 0.00100 ÷ 0.0250 = 0.0400 mol dm⁻³",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Titration of ethanoic acid",
+      "x": {
+       "label": "Volume of sodium hydroxide (cm³)",
+       "min": 0,
+       "max": 40,
+       "step": 5
+      },
+      "y": {
+       "label": "pH",
+       "min": 0,
+       "max": 14,
+       "step": 1
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "curve",
+        "points": [
+         {
+          "x": 0,
+          "y": 2.88
+         },
+         {
+          "x": 1,
+          "y": 3.45
+         },
+         {
+          "x": 2.5,
+          "y": 3.81
+         },
+         {
+          "x": 5,
+          "y": 4.15
+         },
+         {
+          "x": 7.5,
+          "y": 4.38
+         },
+         {
+          "x": 10,
+          "y": 4.57
+         },
+         {
+          "x": 12.5,
+          "y": 4.75
+         },
+         {
+          "x": 15,
+          "y": 4.93
+         },
+         {
+          "x": 17.5,
+          "y": 5.12
+         },
+         {
+          "x": 20,
+          "y": 5.35
+         },
+         {
+          "x": 22.5,
+          "y": 5.7
+         },
+         {
+          "x": 24,
+          "y": 6.13
+         },
+         {
+          "x": 24.7,
+          "y": 6.7
+         },
+         {
+          "x": 24.95,
+          "y": 7.9
+         },
+         {
+          "x": 25.05,
+          "y": 9.5
+         },
+         {
+          "x": 25.3,
+          "y": 10.8
+         },
+         {
+          "x": 26,
+          "y": 11.3
+         },
+         {
+          "x": 27.5,
+          "y": 11.68
+         },
+         {
+          "x": 30,
+          "y": 11.96
+         },
+         {
+          "x": 35,
+          "y": 12.22
+         },
+         {
+          "x": 40,
+          "y": 12.36
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "A student prepares aspirin by warming 2-hydroxybenzoic acid with ethanoic anhydride and a few drops of concentrated phosphoric acid. Water is added and the mixture is cooled in ice. The crystals are filtered under reduced pressure, washed and then recrystallised.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is the role of the concentrated phosphoric acid?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Give two reasons why ethanoic anhydride is used and not ethanoyl chloride.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why the crystals are washed, and why a small amount of ice-cold water is used.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Give two advantages of filtering under reduced pressure.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Describe how the crude aspirin should be purified by recrystallisation.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(f)",
+     "text": "The student uses 2.76 g of 2-hydroxybenzoic acid (138 g mol⁻¹) with an excess of ethanoic anhydride, and obtains 2.52 g of pure aspirin (180 g mol⁻¹). Calculate the percentage yield.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "Pure aspirin melts at 136 °C. The crude solid melts between 126 and 132 °C, and the final product melts between 135 and 136 °C. Deduce what these results show.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Catalyst [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: it is cheaper; it is less corrosive; it reacts less violently with water; it does not form toxic hydrogen chloride [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Washing removes soluble impurities, such as acid, from their surface [1]",
+      "Little aspirin dissolves in a small volume of cold water, so less is lost [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "It is faster [1]",
+      "The solid that is obtained is drier [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 5,
+     "guidance": [
+      "Dissolves the solid in the minimum volume of hot solvent, such as ethanol with water [1]",
+      "Filters the hot solution to remove insoluble impurities [1]",
+      "Leaves the filtrate to cool, so that crystals form [1]",
+      "Filters under reduced pressure, so soluble impurities stay in the solution [1]",
+      "Washes with a little cold solvent and dries the crystals, for example in a desiccator [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "2.76 ÷ 138 = 0.0200 mol [1]",
+      "2.52 ÷ 180 = 0.0140 mol, or a greatest possible mass of 3.60 g [1]",
+      "70.0% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2.76/138",
+       "right": "0.0200",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(2.52/180)/(2.76/138)*100",
+       "right": "70.0",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "The crude solid is impure, because it melts at a lower temperature and over a range [1]",
+      "The final product is almost pure, because its melting point is sharp and close to 136 °C [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) It is a catalyst.\n(b) Ethanoic anhydride is cheaper, and it does not produce toxic fumes of hydrogen chloride.\n(c) Washing removes soluble impurities from the surface of the crystals. Aspirin is less soluble in cold water, so only a little of it is lost.\n(d) It is faster than filtering through a folded paper, and the crystals are drier.\n(e) Dissolve the crude solid in the smallest possible volume of hot solvent. Filter the solution while it is hot, through a warm funnel, to remove insoluble impurities. Leave the filtrate to cool, first to room temperature and then in ice, so that crystals form. Soluble impurities stay in solution. Collect the crystals by filtering under reduced pressure, wash them with a little ice-cold solvent, and dry them in a desiccator.\n(f) Moles of 2-hydroxybenzoic acid = 2.76 ÷ 138 = 0.0200\nMoles of aspirin = 2.52 ÷ 180 = 0.0140\nYield = 0.0140 ÷ 0.0200 × 100 = 70.0%\n(g) The crude solid melts below 136 °C and over a wide range, so it is impure. The final product melts over a very small range that is close to the correct value, so recrystallisation has made it almost pure."
+  },
+  {
+   "stem": "A student adds sodium hydroxide solution to three solutions, P, Q and R. Each one contains a different transition metal ion.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write the formula of the precipitate that forms from solution Q.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why the precipitate from solution Q turns brown on its surface when it is left in air.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Identify the metal ion in solution R.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Write an ionic equation for the formation of the precipitate from solution P, which contains Cu²⁺ ions.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Describe what is seen when aqueous ammonia is added to solution P, first a little and then an excess.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "A yellow solution of ammonium vanadate(V) in acid is shaken with zinc. State the oxidation number of vanadium in the yellow solution.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Describe the sequence of colours that is seen as the zinc reduces the vanadium.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "Explain why the flask is closed with cotton wool during this reaction.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Fe(OH)₂ [1]",
+      "Accept [Fe(OH)₂(H₂O)₄]."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Iron(II) is oxidised to iron(III) by oxygen [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Cr³⁺ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Cu²⁺ + 2OH⁻ → Cu(OH)₂ [1]",
+      "Accept an equation with the hexaaqua ion."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "A blue precipitate [1]",
+      "It dissolves in excess to give a deep blue solution [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "+5 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "Yellow to blue, sometimes through green [1]",
+      "Blue to green, and then to violet [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "It keeps out oxygen, which would oxidise V²⁺, but lets hydrogen escape [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Fe(OH)₂\n(b) Oxygen in the air oxidises iron(II) to iron(III), which forms brown iron(III) hydroxide.\n(c) Cr³⁺\n(d) Cu²⁺(aq) + 2OH⁻(aq) → Cu(OH)₂(s)\n(e) A pale blue precipitate forms at first. In excess ammonia it dissolves, and the solution becomes deep blue.\n(f) +5\n(g) The solution changes from yellow to blue. It then turns green and finally violet.\n(h) It reduces the amount of air that enters, because oxygen would oxidise the V²⁺ ions, but it still allows hydrogen to escape.",
+   "tables": [
+    {
+     "caption": "Observations with sodium hydroxide",
+     "columns": [
+      "Solution",
+      "Colour",
+      "A little sodium hydroxide",
+      "Excess sodium hydroxide"
+     ],
+     "rows": [
+      [
+       "P",
+       "Blue",
+       "Blue precipitate",
+       "No change"
+      ],
+      [
+       "Q",
+       "Pale green",
+       "Green precipitate",
+       "No change"
+      ],
+      [
+       "R",
+       "Green or violet",
+       "Green-grey precipitate",
+       "Dissolves to give a green solution"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "A student checks a sample of aspirin by thin-layer chromatography. The solvent front moves 80 mm.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the Rf values of the two spots from the student's product.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Describe how the student should carry out this thin-layer chromatography.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Deduce what the results show about the student's product.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why the tank is covered with a lid.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "The spots are colourless. State how they can be made visible.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "In another experiment, the student makes a cell from zinc and copper half-cells. Describe how a simple salt bridge is made.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Explain why a voltmeter with a high resistance is used.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "The standard cell potential is 1.10 V, but the student measures 1.04 V. Suggest three reasons for the difference.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "52 ÷ 80 = 0.65 [1]",
+      "36 ÷ 80 = 0.45 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "52/80",
+       "right": "0.65",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "36/80",
+       "right": "0.45",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Draws a pencil line near the bottom of the plate and puts small, concentrated spots of each solution on it with a capillary tube [1]",
+      "Stands the plate in a beaker or tank of solvent, with the solvent below the line [1]",
+      "Covers the tank with a lid and leaves it until the solvent is near the top [1]",
+      "Removes the plate, marks the solvent front at once and lets the plate dry [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "It contains aspirin, because one spot has the same Rf value as pure aspirin [1]",
+      "It also contains 2-hydroxybenzoic acid that has not reacted, so it is not pure [1]",
+      "Follow through the values from part (a)."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "To keep the air in the tank saturated with solvent vapour, so that solvent does not evaporate from the plate [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Shine ultraviolet light on the plate, or use iodine vapour [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Soaks a strip of filter paper [1]",
+      "in saturated potassium nitrate solution, with an end in each solution [1]",
+      "Do not accept a chloride if silver ions are used."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Almost no current flows, so the full potential difference of the cell is measured [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: the concentrations are not 1.0 mol dm⁻³; the temperature is not 298 K; the metals have an oxide layer or were not cleaned; there is some resistance in the salt bridge or connections, with a small current [3]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 52 ÷ 80 = 0.65\n36 ÷ 80 = 0.45\n(b) Draw a pencil line about 1 cm from the bottom of the plate. Dissolve each sample in a little ethanol, and use a capillary tube to put a small spot of each one on the line. Stand the plate in a tank with a shallow layer of solvent, which must be below the line. Put on the lid and wait until the solvent is near the top of the plate. Take out the plate, mark the solvent front in pencil and leave the plate to dry.\n(c) One spot has an Rf value of 0.45, which is the same as that of pure aspirin. The other, at 0.65, matches 2-hydroxybenzoic acid. The product is aspirin that contains some of the starting material.\n(d) The lid keeps the tank full of solvent vapour, so the solvent does not evaporate from the plate.\n(e) Look at the plate under ultraviolet light.\n(f) Soak a strip of filter paper in saturated potassium nitrate solution. Place one end in each of the two solutions.\n(g) Almost no current flows through it, so the greatest potential difference is measured.\n(h) The solutions may not be exactly 1.0 mol dm⁻³, and the room may not be at 298 K. The metal strips may also have a layer of oxide on their surface if they were not cleaned with emery paper.",
+   "tables": [
+    {
+     "caption": "Distances moved by the spots",
+     "columns": [
+      "Sample",
+      "Distances (mm)"
+     ],
+     "rows": [
+      [
+       "Pure aspirin",
+       "36"
+      ],
+      [
+       "2-hydroxybenzoic acid",
+       "52"
+      ],
+      [
+       "Student's product",
+       "36 and 52"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

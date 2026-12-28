@@ -1,0 +1,1608 @@
+{
+ "subject": "ccea-chemistry",
+ "unit": "A2 2",
+ "kind": "mock",
+ "marks": 110,
+ "minutes": 120,
+ "plan": {
+  "title": "Analytical, Transition Metals, Electrochemistry and Organic Nitrogen Chemistry: practice paper",
+  "instructions": [
+   "Answer all six questions.",
+   "Question 1 is multiple choice. Choose one answer for each part.",
+   "You may use a calculator. Show your working in calculations.",
+   "The quality of your written communication is assessed in the question worth 6 marks."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Mass spectrometry",
+      "commandWord": "What",
+      "focus": "Base peak"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "NMR spectroscopy",
+      "commandWord": "What",
+      "focus": "Splitting in a high resolution spectrum"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Transition metals",
+      "commandWord": "Which",
+      "focus": "Unpaired d electrons"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Transition metals",
+      "commandWord": "What",
+      "focus": "Coordination number with a bidentate ligand"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Electrode potentials",
+      "commandWord": "What",
+      "focus": "Cell potential"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Amines and amides",
+      "commandWord": "Which",
+      "focus": "Base strength"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Amino acids and proteins",
+      "commandWord": "Which",
+      "focus": "Amino acid in alkaline solution"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Polymer chemistry",
+      "commandWord": "Which",
+      "focus": "Monomers of a polyester"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Chromatography",
+      "commandWord": "What",
+      "focus": "Retention time"
+     },
+     {
+      "label": "(j)",
+      "marks": 1,
+      "topic": "Chemistry in medicine",
+      "commandWord": "What",
+      "focus": "Shape of cisplatin"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Volumetric analysis",
+      "commandWord": "Write",
+      "focus": "Manganate(VII) with iron(II)"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Volumetric analysis",
+      "commandWord": "Explain",
+      "focus": "Acid and end point in a manganate(VII) titration"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Volumetric analysis",
+      "commandWord": "Calculate",
+      "focus": "Moles of iron(II) in a sample"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Volumetric analysis",
+      "commandWord": "Deduce",
+      "focus": "Moles of iron(II) in the whole solution"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Volumetric analysis",
+      "commandWord": "Calculate",
+      "focus": "Mass of iron in a tablet"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Volumetric analysis",
+      "commandWord": "Describe",
+      "focus": "Starch in an iodine titration"
+     },
+     {
+      "label": "(g)",
+      "marks": 4,
+      "topic": "Volumetric analysis",
+      "commandWord": "Calculate",
+      "focus": "Concentration of chlorate(I) in bleach"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Volumetric analysis",
+      "commandWord": "Explain",
+      "focus": "Timing of the starch"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "NMR spectroscopy",
+      "commandWord": "Deduce",
+      "focus": "Structure of an ester from spectra"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "NMR spectroscopy",
+      "commandWord": "Explain",
+      "focus": "Use of TMS"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "NMR spectroscopy",
+      "commandWord": "Give",
+      "focus": "Properties of TMS"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Mass spectrometry",
+      "commandWord": "Identify",
+      "focus": "Fragment ions"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "NMR spectroscopy",
+      "commandWord": "Describe",
+      "focus": "Predicting an NMR spectrum"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Mass spectrometry",
+      "commandWord": "Explain",
+      "focus": "The M+1 peak"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Mass spectrometry",
+      "commandWord": "Explain",
+      "focus": "High resolution mass spectrometry"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Chromatography",
+      "commandWord": "Explain",
+      "focus": "Separation by gas-liquid chromatography"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "NMR spectroscopy",
+      "commandWord": "What",
+      "focus": "Meaning of integration"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Transition metals",
+      "commandWord": "Give",
+      "focus": "Properties of transition metals"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Transition metals",
+      "commandWord": "Write",
+      "focus": "Configuration of copper(II)"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Transition metals",
+      "commandWord": "What",
+      "focus": "Ligands"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Transition metals",
+      "commandWord": "Write",
+      "focus": "Formula of a hexaaqua ion"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Transition metals",
+      "commandWord": "State",
+      "focus": "Colour of a copper complex"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Transition metals",
+      "commandWord": "Describe",
+      "focus": "Precipitation with aqueous ammonia"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Transition metals",
+      "commandWord": "Describe",
+      "focus": "Ligand replacement with excess ammonia"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Transition metals",
+      "commandWord": "Write",
+      "focus": "Formula of an ammine complex"
+     },
+     {
+      "label": "(i)",
+      "marks": 3,
+      "topic": "Transition metals",
+      "commandWord": "Explain",
+      "focus": "Origin of colour"
+     },
+     {
+      "label": "(j)",
+      "marks": 2,
+      "topic": "Transition metals",
+      "commandWord": "Describe",
+      "focus": "Chloride complex of copper(II)"
+     },
+     {
+      "label": "(k)",
+      "marks": 1,
+      "topic": "Transition metals",
+      "commandWord": "Explain",
+      "focus": "Coordination number and ligand size"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Electrode potentials",
+      "commandWord": "State",
+      "focus": "Standard hydrogen electrode"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Electrode potentials",
+      "commandWord": "What",
+      "focus": "Function of a salt bridge"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Electrode potentials",
+      "commandWord": "Calculate",
+      "focus": "Potential of a cell with vanadium ions"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Transition metals",
+      "commandWord": "State",
+      "focus": "Colour of vanadium(II)"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Transition metals",
+      "commandWord": "State",
+      "focus": "Colour of vanadium(V)"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Transition metals",
+      "commandWord": "State",
+      "focus": "Oxidation number of vanadium"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Electrode potentials",
+      "commandWord": "Explain",
+      "focus": "Limits of a reducing agent"
+     },
+     {
+      "label": "(h)",
+      "marks": 6,
+      "topic": "Electrode potentials",
+      "commandWord": "Discuss",
+      "focus": "Hydrogen fuel cells for transport"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Electrode potentials",
+      "commandWord": "Suggest",
+      "focus": "Effect of concentration on a cell"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Amines and amides",
+      "commandWord": "Which",
+      "focus": "Classifying amines"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Amines and amides",
+      "commandWord": "Give",
+      "focus": "Preparing phenylamine"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Amines and amides",
+      "commandWord": "Describe",
+      "focus": "Diazonium salts and azo dyes"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Amines and amides",
+      "commandWord": "Explain",
+      "focus": "Basic strength of phenylamine"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Amines and amides",
+      "commandWord": "Write",
+      "focus": "Formation of an amide"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Amino acids and proteins",
+      "commandWord": "Name",
+      "focus": "Peptide link"
+     },
+     {
+      "label": "(g)",
+      "marks": 3,
+      "topic": "Amino acids and proteins",
+      "commandWord": "Explain",
+      "focus": "Properties of alanine"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Amino acids and proteins",
+      "commandWord": "What",
+      "focus": "Primary structure"
+     },
+     {
+      "label": "(i)",
+      "marks": 2,
+      "topic": "Amino acids and proteins",
+      "commandWord": "Explain",
+      "focus": "Enzymes and pH"
+     },
+     {
+      "label": "(j)",
+      "marks": 4,
+      "topic": "Polymer chemistry",
+      "commandWord": "Compare",
+      "focus": "Polyesters and polyalkenes"
+     },
+     {
+      "label": "(k)",
+      "marks": 4,
+      "topic": "Chemistry in medicine",
+      "commandWord": "Calculate",
+      "focus": "Yield of aspirin"
+     },
+     {
+      "label": "(l)",
+      "marks": 4,
+      "topic": "Chemistry in medicine",
+      "commandWord": "Explain",
+      "focus": "Cisplatin as an anticancer drug"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is the base peak in a mass spectrum?\nA The peak with the highest m/z value\nB The tallest peak\nC The peak for the molecular ion\nD The peak with the lowest m/z value",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "What is the splitting pattern of the CH₃ protons in the high resolution NMR spectrum of chloroethane, CH₃CH₂Cl?\nA Singlet\nB Doublet\nC Triplet\nD Quartet",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Which ion has the greatest number of unpaired electrons? The atomic numbers are Fe = 26, Ni = 28, Cu = 29 and Zn = 30.\nA Fe³⁺\nB Ni²⁺\nC Cu²⁺\nD Zn²⁺",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "What is the coordination number of cobalt in [Co(H₂NCH₂CH₂NH₂)₃]³⁺?\nA 2\nB 3\nC 4\nD 6",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "What is the standard cell potential for a zinc-copper cell? E° for Zn²⁺/Zn is −0.76 V and E° for Cu²⁺/Cu is +0.34 V.\nA −0.42 V\nB +0.42 V\nC +1.10 V\nD −1.10 V",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Which one of these compounds is the strongest base?\nA Ammonia\nB Ethanamide\nC Ethylamine\nD Phenylamine",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Which formula shows the main form of glycine in a solution of pH 12?\nA H₃N⁺CH₂COO⁻\nB H₂NCH₂COO⁻\nC H₃N⁺CH₂COOH\nD H₂NCH₂COOH",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Which pair of compounds can react to form a polyester?\nA Ethane-1,2-diol and ethane-1,2-diamine\nB Ethene and propene\nC Hexane-1,6-diamine and hexanedioic acid\nD Ethane-1,2-diol and benzene-1,4-dicarboxylic acid",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "What does a retention time measure in gas-liquid chromatography?\nA The time for a component to pass through the column\nB The time for the sample to vaporise\nC The amount of a component in the mixture\nD The boiling point of a component",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(j)",
+     "text": "What is the shape of cisplatin, [Pt(NH₃)₂Cl₂]?\nA Octahedral\nB Square planar\nC Tetrahedral\nD Trigonal planar",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "B, The tallest peak [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "C, Triplet [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "A, Fe³⁺ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "D, 6 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "C, +1.10 V [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.34-(-0.76)",
+       "right": "1.10",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "C, Ethylamine [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "B, H₂NCH₂COO⁻ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "D, Ethane-1,2-diol and benzene-1,4-dicarboxylic acid [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "A, The time for a component to pass through the column [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 1,
+     "guidance": [
+      "B, Square planar [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) B. It is given a relative abundance of 100%.\n(b) C. There are two protons on the next carbon atom, so n + 1 = 3.\n(c) A. Fe³⁺ is 3d⁵, with five unpaired electrons.\n(d) D. Each of the three ligands forms two coordinate bonds.\n(e) C. 0.34 − (−0.76) = 1.10 V\n(f) C. The ethyl group pushes electrons towards the nitrogen atom, so its lone pair accepts a proton more easily.\n(g) B. The carboxyl group has lost a proton, and the amine group is not protonated.\n(h) D. A diol and a dicarboxylic acid form ester links.\n(i) A. It is the time between injection and detection.\n(j) B. The four ligands lie in one plane round the platinum."
+  },
+  {
+   "stem": "Five iron tablets are dissolved in dilute sulfuric acid and the solution is made up to 250 cm³. The iron is present as Fe²⁺ ions. In a titration, 25.0 cm³ of this solution reacts with 21.60 cm³ of 0.00500 mol dm⁻³ potassium manganate(VII).",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write the ionic equation for the reaction of manganate(VII) ions with iron(II) ions in acid.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why sulfuric acid is used and not hydrochloric acid, and why no indicator is needed.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the number of moles of iron(II) ions in 25.0 cm³ of the solution.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Deduce how much iron, in moles, the five tablets contained altogether.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Calculate the mass of iron, in mg, in one tablet. The relative atomic mass of iron is 56.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Bleach contains chlorate(I) ions, ClO⁻, which form iodine from an excess of acidified potassium iodide. Describe how the end point is found when this iodine is titrated with sodium thiosulfate.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "A 10.0 cm³ sample of bleach is diluted to 250 cm³. When 25.0 cm³ of this solution reacts with excess iodide, the iodine needs 16.40 cm³ of 0.100 mol dm⁻³ thiosulfate. Calculate the concentration of ClO⁻ in the bleach. The equations are ClO⁻ + 2I⁻ + 2H⁺ → Cl⁻ + I₂ + H₂O and I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(h)",
+     "text": "Explain why starch is not added at the beginning of the titration in part (f).",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "MnO₄⁻, 8H⁺ and 5Fe²⁺ on the left [1]",
+      "Mn²⁺, 4H₂O and 5Fe³⁺ on the right [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Manganate(VII) ions would oxidise chloride ions to chlorine, so the titre would be too high [1]",
+      "Manganate(VII) is purple and Mn²⁺ is almost colourless [1]",
+      "The first drop in excess gives a permanent pink colour [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "0.00500 × 21.60 ÷ 1,000 = 0.000108 mol of MnO₄⁻ [1]",
+      "× 5 = 0.000540 mol [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.005*21.6/1000*5",
+       "right": "0.000540",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "0.00540 mol [1]",
+      "Follow through the value from part (c)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.00054*10",
+       "right": "0.00540",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "0.00540 × 56 = 0.3024 g in five tablets [1]",
+      "60.5 mg in one tablet [1]",
+      "Follow through the value from part (d)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.0054*56",
+       "right": "0.3024",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "0.0054*56/5*1000",
+       "right": "60.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "Thiosulfate is added until the brown solution turns pale yellow, or straw coloured [1]",
+      "Starch is then added, which gives a blue-black colour [1]",
+      "More thiosulfate is added dropwise until the solution is colourless [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 4,
+     "guidance": [
+      "Moles of S₂O₃²⁻ = 0.00164 [1]",
+      "Moles of I₂ = moles of ClO⁻ = 0.000820 [1]",
+      "Moles of ClO⁻ in 250 cm³ = 0.00820, which came from 10.0 cm³ of bleach [1]",
+      "0.820 mol dm⁻³ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.1*16.4/1000/2*10/0.01",
+       "right": "0.820",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "It would form a complex with the large amount of iodine that does not break down easily, so the end point would be inaccurate [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 4H₂O + 5Fe³⁺\n(b) Manganate(VII) ions would also oxidise the chloride ions in hydrochloric acid, so the titre would be too high. No indicator is needed, because the purple manganate(VII) ions become almost colourless Mn²⁺ ions as they react. When all the iron(II) has been used, one extra drop turns the solution pink.\n(c) Moles of MnO₄⁻ = 0.00500 × 21.60 ÷ 1,000 = 0.000108\nMoles of Fe²⁺ = 5 × 0.000108 = 0.000540\n(d) 0.000540 × 10 = 0.00540 mol\n(e) Mass in five tablets = 0.00540 × 56 = 0.3024 g\nMass in one tablet = 0.3024 ÷ 5 = 0.0605 g = 60.5 mg\n(f) Add the thiosulfate from a burette until the brown colour of the iodine has faded to pale yellow. Then add a few drops of starch solution, which turns blue-black. Continue to add thiosulfate one drop at a time until the solution becomes colourless.\n(g) Moles of S₂O₃²⁻ = 0.100 × 16.40 ÷ 1,000 = 0.00164\nMoles of I₂ = 0.00164 ÷ 2 = 0.000820, and this equals the moles of ClO⁻ in 25.0 cm³.\nMoles of ClO⁻ in 250 cm³ = 0.00820\nConcentration in the bleach = 0.00820 ÷ 0.0100 = 0.820 mol dm⁻³\n(h) Starch binds strongly to iodine when there is a lot of it. Some would not be released, so the end point would not be accurate."
+  },
+  {
+   "stem": "Compound X has the molecular formula C₄H₈O₂. The table shows information from three of its spectra.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Deduce the structure of compound X. Explain how each piece of evidence supports your answer.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why tetramethylsilane (TMS) is added to the sample.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Give two reasons why TMS is suitable for this purpose.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "The mass spectrum of X has large peaks at m/z 43 and m/z 29. Identify the ion that causes each peak.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Methyl propanoate, CH₃CH₂COOCH₃, is an isomer of X. Describe the three peaks in its high resolution NMR spectrum. Give the splitting pattern and the number of protons for each one.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Explain why the mass spectrum of X has a small peak at m/z 89.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Another compound, C₅H₁₂O, also has a molecular ion at m/z 88. Explain how high resolution mass spectrometry can distinguish between it and X.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "Explain why ethyl ethanoate and methyl propanoate have different retention times in gas-liquid chromatography.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(i)",
+     "text": "What does the area under a peak in an NMR spectrum show?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "X is ethyl ethanoate, CH₃COOCH₂CH₃.",
+      "The molecular ion at m/z 88 agrees with C₄H₈O₂ (48 + 8 + 32 = 88).",
+      "The infrared absorption at 1,740 cm⁻¹ shows C=O. No broad O–H absorption means that X is not a carboxylic acid, so it is an ester.",
+      "There are three peaks in the NMR spectrum, so three proton environments, with a ratio of 3 : 3 : 2.",
+      "The singlet at 2.0 ppm (3H) is a CH₃ next to C=O, with no protons on the next carbon.",
+      "The triplet at 1.3 ppm (3H) is a CH₃ next to a CH₂. The quartet at 4.1 ppm (2H) is a CH₂ next to a CH₃.",
+      "The quartet has a high chemical shift, so the CH₂ is attached to oxygen. This rules out methyl propanoate."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Deduces the correct structure and explains most of the evidence, including the splitting and the chemical shifts. The argument is well organised and uses specialist terms correctly."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Deduces that X is an ester and explains several pieces of evidence. The structure may be an isomer or have a small error. The answer is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Interprets one or two pieces of evidence correctly, but does not reach a sensible structure. The answer lacks organisation."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "It is the standard for chemical shifts, with a value of zero [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: it is inert; it gives one strong peak, as its 12 protons are equivalent; its peak is away from most others; it is volatile, so it is easy to remove [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "43: CH₃CO⁺ [1]",
+      "29: CH₃CH₂⁺ [1]",
+      "The positive charges are needed."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "CH₃ of the ethyl group: triplet, 3H [1]",
+      "CH₂: quartet, 2H [1]",
+      "OCH₃: singlet, 3H [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "A small proportion of carbon atoms are carbon-13 [1]",
+      "Molecules that contain one of these atoms have a mass of 89 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "It measures masses to several decimal places [1]",
+      "The exact masses are different, 88.0524 for C₄H₈O₂ and 88.0888 for C₅H₁₂O [1]",
+      "The values themselves are not needed."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "They have different boiling points, or different attractions to the liquid stationary phase [1]",
+      "The one that is more strongly attracted, or less volatile, spends longer in the column [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "The relative number of protons in that environment [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The molecular ion is at m/z 88. This agrees with the formula C₄H₈O₂, because 48 + 8 + 32 = 88. The infrared absorption at 1,740 cm⁻¹ is due to a C=O bond. There is no broad absorption for an O–H bond, so X is not a carboxylic acid. With two oxygen atoms and a C=O group, it is likely to be an ester.\n\nThe NMR spectrum has three peaks, so there are three different proton environments. The integration ratio of 3 : 3 : 2 accounts for all eight hydrogen atoms, as CH₃, CH₃ and CH₂.\n\nThe peak at 2.0 ppm is a singlet, so the carbon next to this CH₃ group has no protons. Its chemical shift agrees with a CH₃ attached to C=O. The triplet at 1.3 ppm shows that the second CH₃ is next to a CH₂ group. The quartet at 4.1 ppm shows that the CH₂ is next to a CH₃ group. X therefore contains CH₃CH₂. The high chemical shift of the CH₂ protons shows that this group is attached to an oxygen atom.\n\nX is ethyl ethanoate, CH₃COOCH₂CH₃. Methyl propanoate has the same formula, but in that compound the singlet would be at about 3.7 ppm, because its isolated CH₃ is attached to oxygen.\n(b) It gives a reference peak at 0 ppm, from which chemical shifts are measured.\n(c) TMS does not react with the sample, and all of its protons are equivalent, so it gives a single strong peak.\n(d) The peak at 43 is due to CH₃CO⁺ and the peak at 29 is due to CH₃CH₂⁺.\n(e) The CH₃ protons of the ethyl group give a triplet, with 3H. The CH₂ protons give a quartet, with 2H. The OCH₃ protons give a singlet, with 3H.\n(f) About 1% of carbon atoms are carbon-13. A few molecules of X contain one carbon-13 atom, so their mass is 1 unit greater.\n(g) High resolution instruments measure m/z to four or more decimal places. The relative masses of isotopes are not exact whole numbers, so the two formulae have slightly different masses, such as 88.0524 and 88.0888.\n(h) The two esters are attracted to the liquid stationary phase to different extents and have different boiling points. The one that is held more strongly moves more slowly, so it has a longer retention time.\n(i) It shows the relative number of protons in that environment.",
+   "tables": [
+    {
+     "caption": "Spectra of compound X",
+     "columns": [
+      "Spectrum",
+      "Information"
+     ],
+     "rows": [
+      [
+       "Mass spectrum",
+       "Molecular ion at m/z 88"
+      ],
+      [
+       "Infrared",
+       "Strong absorption at 1,740 cm⁻¹, and no broad absorption between 2,500 and 3,600 cm⁻¹"
+      ],
+      [
+       "NMR, peak 1",
+       "1.3 ppm, triplet, integration 3"
+      ],
+      [
+       "NMR, peak 2",
+       "2.0 ppm, singlet, integration 3"
+      ],
+      [
+       "NMR, peak 3",
+       "4.1 ppm, quartet, integration 2"
+      ]
+     ]
+    },
+    {
+     "caption": "NMR chemical shifts",
+     "columns": [
+      "Group",
+      "Chemical shift (ppm)"
+     ],
+     "rows": [
+      [
+       "R–CH₃",
+       "0.8 to 1.5"
+      ],
+      [
+       "CH₃–C=O",
+       "2.0 to 2.7"
+      ],
+      [
+       "O–CH",
+       "3.3 to 4.5"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "This question is about copper and its complexes.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Give two chemical properties of transition metals or their compounds that are not usual for metals in Group II.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Write the electron configuration of the Cu²⁺ ion. The atomic number of copper is 29.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What is a ligand? Name the type of bond between a ligand and a metal ion.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Write the formula of the complex ion in copper(II) sulfate solution.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "State the colour of this ion.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Describe what is seen when a few drops of aqueous ammonia are added to the solution.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Describe what is seen when an excess of concentrated aqueous ammonia is then added.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Write the formula of the complex ion that is formed in part (g).",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "Explain why complexes of copper(II) are coloured.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(j)",
+     "text": "Concentrated hydrochloric acid is added to copper(II) sulfate solution. Describe the colour change, and name the shape of the complex ion that forms.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(k)",
+     "text": "Explain why only four chloride ions fit round a copper(II) ion, although it can hold six water molecules.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: variable oxidation states; coloured compounds; act as catalysts; form complexes with many ligands [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁹ [1]",
+      "Accept [Ar] 3d⁹."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "A molecule or ion with a lone pair of electrons that it donates to a metal ion [1]",
+      "Coordinate bond [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "[Cu(H₂O)₆]²⁺ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Blue, or pale blue [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "A blue precipitate [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "The precipitate dissolves to give a deep blue solution [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "[Cu(NH₃)₄(H₂O)₂]²⁺ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 3,
+     "guidance": [
+      "The ligands split the d subshell into two energy levels [1]",
+      "An electron absorbs visible light of a certain frequency and moves to the higher level [1]",
+      "The colour that is seen is made of the light that is not absorbed [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 2,
+     "guidance": [
+      "Blue to yellow, or green [1]",
+      "Tetrahedral [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(k)",
+     "marks": 1,
+     "guidance": [
+      "Chloride ions are larger, and their negative charges repel each other [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Transition metals have more than one oxidation state, and their compounds are often coloured.\n(b) 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁹\n(c) A ligand is a molecule or ion that donates a lone pair of electrons to a metal ion. The bond is a coordinate bond.\n(d) [Cu(H₂O)₆]²⁺\n(e) Blue\n(f) A pale blue precipitate forms.\n(g) The precipitate dissolves and a deep blue solution forms.\n(h) [Cu(NH₃)₄(H₂O)₂]²⁺\n(i) The ligands cause the five d orbitals to split into two groups with different energies. An electron can move from the lower to the higher level when it absorbs light with the right amount of energy, which is in the visible range. The remaining light passes through, and this gives the colour that is seen.\n(j) The solution changes from blue through green to yellow. The ion [CuCl₄]²⁻ is tetrahedral.\n(k) Chloride ions are larger than water molecules and repel each other, so there is room for only four."
+  },
+  {
+   "stem": "The table shows some standard electrode potentials.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State the concentration, temperature and pressure that are used in a standard hydrogen electrode.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "What is the purpose of a salt bridge in a cell?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the standard cell potential for the reaction of zinc with V³⁺ ions, and state whether the reaction is feasible.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "State the colour of a solution of V²⁺ ions.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "State the colour of a solution of VO₂⁺ ions.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "State the oxidation number of vanadium in VO²⁺.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Fe²⁺ ions reduce VO₂⁺ to VO²⁺ but do not reduce VO²⁺ any further. Use the table to explain why.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "Discuss how a hydrogen fuel cell with an acidic electrolyte works, and its advantages and disadvantages as a source of energy for cars.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(i)",
+     "text": "The potential of a real cell changes slowly as it is used. Suggest why.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "1.0 mol dm⁻³ H⁺ ions [1]",
+      "298 K and hydrogen gas at 100 kPa [1]",
+      "Accept 1 atmosphere."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "It completes the circuit by allowing ions to move between the solutions [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "−0.26 − (−0.76) = +0.50 V [1]",
+      "Feasible, because the value is positive [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "-0.26-(-0.76)",
+       "right": "0.50",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Violet, or lavender [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Yellow [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "+4 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "1.00 − 0.77 = +0.23 V, which is positive, so the first reaction is feasible [1]",
+      "0.34 − 0.77 = −0.43 V, which is negative, so the second is not [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1.00-0.77",
+       "right": "0.23",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "0.34-0.77",
+       "right": "-0.43",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(h)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Hydrogen is oxidised at the negative electrode: H₂ → 2H⁺ + 2e⁻.",
+      "Oxygen is reduced at the positive electrode: O₂ + 4H⁺ + 4e⁻ → 2H₂O.",
+      "Overall: 2H₂ + O₂ → 2H₂O. H⁺ ions pass through the electrolyte, and electrons flow through the external circuit.",
+      "Fuel is supplied continuously, so the cell does not run down or need to be recharged.",
+      "Advantages: water is the only product, with no carbon dioxide, carbon monoxide or nitrogen oxides from the car; the cell is more efficient than a petrol engine; refuelling is quick.",
+      "Disadvantages: hydrogen is a flammable gas that is difficult to store; most is made from natural gas, which releases carbon dioxide; platinum catalysts are expensive; there are few filling stations."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Explains how the cell works, with correct equations for both electrodes, and discusses several advantages and disadvantages. The answer is well organised and uses specialist terms correctly."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes how the cell works with some detail, and gives at least one advantage and one disadvantage. There may be an error in an equation. The answer is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives a few correct points about fuel cells, with little detail. The answer lacks structure."
+      }
+     ]
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "The concentrations of the ions change and are no longer 1.0 mol dm⁻³ [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The concentration of H⁺ ions is 1.0 mol dm⁻³. The temperature is 298 K and the pressure of the hydrogen is 100 kPa.\n(b) It allows ions to move between the two solutions, which completes the circuit without mixing them.\n(c) E° = −0.26 − (−0.76) = +0.50 V\nThe value is positive, so the reaction is feasible.\n(d) Violet\n(e) Yellow\n(f) +4\n(g) For VO₂⁺, the cell potential is 1.00 − 0.77 = +0.23 V. This is positive, so the reaction is feasible. For VO²⁺, it is 0.34 − 0.77 = −0.43 V. This is negative, so the reaction is not feasible.\n(h) In a hydrogen fuel cell, hydrogen gas is supplied to the negative electrode, where a platinum catalyst helps it to lose electrons: H₂ → 2H⁺ + 2e⁻. The H⁺ ions pass through the electrolyte, and the electrons flow through the external circuit and drive the motor. At the positive electrode, oxygen from the air gains the electrons: O₂ + 4H⁺ + 4e⁻ → 2H₂O. The overall reaction is 2H₂ + O₂ → 2H₂O. The cell does not run down as a battery does, because the reactants are supplied all the time.\n\nThe main advantage is that water is the only product, so the car releases no carbon dioxide, carbon monoxide or oxides of nitrogen. A fuel cell also changes a greater part of the chemical energy into useful work than a petrol engine does. A tank can be filled in a few minutes, which is much quicker than charging a battery.\n\nThere are also problems. Hydrogen is a gas with a very low density, so it must be stored in strong tanks at high pressure, and it is highly flammable. Most hydrogen is made from natural gas, which releases carbon dioxide, so the car is only as clean as the source of its fuel. Platinum is expensive, and few places sell hydrogen. Fuel cells will be of greatest benefit when hydrogen can be made cheaply by electrolysis with renewable energy.\n(i) The concentrations of the ions change as the reaction takes place, so conditions are no longer standard.",
+   "tables": [
+    {
+     "caption": "Standard electrode potentials",
+     "columns": [
+      "Half-equation",
+      "E° (V)"
+     ],
+     "rows": [
+      [
+       "Zn²⁺ + 2e⁻ ⇌ Zn",
+       "−0.76"
+      ],
+      [
+       "V³⁺ + e⁻ ⇌ V²⁺",
+       "−0.26"
+      ],
+      [
+       "VO²⁺ + 2H⁺ + e⁻ ⇌ V³⁺ + H₂O",
+       "+0.34"
+      ],
+      [
+       "Fe³⁺ + e⁻ ⇌ Fe²⁺",
+       "+0.77"
+      ],
+      [
+       "VO₂⁺ + 2H⁺ + e⁻ ⇌ VO²⁺ + H₂O",
+       "+1.00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "This question is about organic compounds of nitrogen, polymers and medicines.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Which class of amine does diethylamine, (CH₃CH₂)₂NH, belong to?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Give the reagents that are used to prepare phenylamine from nitrobenzene.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Describe how a coloured azo dye is made from phenylamine and phenol.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why phenylamine is a weaker base than ethylamine.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Write an equation for the reaction of ethanoyl chloride with an excess of ammonia.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Name the type of link that joins amino acids in a protein.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Alanine is CH₃CH(NH₂)COOH. Explain why solid alanine has a high melting point, and why alanine from proteins rotates the plane of plane polarised light.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(h)",
+     "text": "What is the primary structure of a protein?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "Explain why an enzyme stops working if the pH changes too much.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(j)",
+     "text": "Compare poly(ethene) with the polyester that is made from ethane-1,2-diol and benzene-1,4-dicarboxylic acid. Refer to how they are formed and to whether they are biodegradable.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(k)",
+     "text": "Aspirin (180 g mol⁻¹) is made from 2-hydroxybenzoic acid (138 g mol⁻¹) and ethanoic anhydride. One mole of the acid gives one mole of aspirin. Write an equation for the reaction, using C₆H₄(OH)COOH for the acid. Then calculate the percentage yield if 5.00 g of the acid gives 4.50 g of aspirin.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(l)",
+     "text": "Explain how cisplatin acts against cancer, why its isomer transplatin does not work in the same way, and why cisplatin has side effects.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Secondary [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Tin and concentrated hydrochloric acid, heated under reflux [1]",
+      "Sodium hydroxide solution, which is added afterwards to release the amine [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Phenylamine reacts with sodium nitrite, or sodium nitrate(III), and hydrochloric acid [1]",
+      "below 10 °C, to form benzenediazonium chloride [1]",
+      "This is added to phenol in cold sodium hydroxide solution, and an orange or yellow solid forms [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "The lone pair on the nitrogen of phenylamine is partly delocalised into the benzene ring [1]",
+      "It is less available to accept a proton [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "CH₃COCl + 2NH₃ → CH₃CONH₂ + NH₄Cl [1]",
+      "Accept CH₃COCl + NH₃ → CH₃CONH₂ + HCl."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Peptide link, or amide link [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 3,
+     "guidance": [
+      "The solid is made of zwitterions, H₃N⁺CH(CH₃)COO⁻ [1]",
+      "There are strong ionic attractions between them [1]",
+      "The central carbon atom is attached to four different groups, and only one optical isomer is present [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "The sequence of amino acids in the chain [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 2,
+     "guidance": [
+      "The charges on the side groups change, so ionic or hydrogen bonds in the tertiary structure are broken [1]",
+      "The active site changes shape, so the substrate no longer fits [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 4,
+     "guidance": [
+      "Poly(ethene) is formed by addition polymerisation, with no other product [1]",
+      "The polyester is formed by condensation polymerisation, with the loss of water [1]",
+      "The polyester has polar ester links that can be hydrolysed, so it can break down slowly [1]",
+      "Poly(ethene) has only strong, non-polar C–C and C–H bonds, so it is not biodegradable [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(k)",
+     "marks": 4,
+     "guidance": [
+      "C₆H₄(OH)COOH + (CH₃CO)₂O → C₆H₄(OCOCH₃)COOH + CH₃COOH [1]",
+      "Moles of acid = 5.00 ÷ 138 = 0.0362 [1]",
+      "Greatest possible mass of aspirin = 6.52 g [1]",
+      "69.0% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "5/138",
+       "right": "0.0362",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "5/138*180",
+       "right": "6.52",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "4.5/(5/138*180)*100",
+       "right": "69.0",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(l)",
+     "marks": 4,
+     "guidance": [
+      "Chloride ligands are replaced, and the platinum bonds to nitrogen atoms in guanine bases in DNA [1]",
+      "This stops DNA from being copied, so the cells cannot divide [1]",
+      "In transplatin, the chloride ligands are on opposite sides, so it cannot bond to neighbouring bases on a strand [1]",
+      "Cisplatin also affects healthy cells that divide quickly, such as those in hair or bone marrow [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Secondary\n(b) Nitrobenzene is heated under reflux with tin and concentrated hydrochloric acid. Sodium hydroxide solution is then added to release the phenylamine from its salt.\n(c) Phenylamine is dissolved in hydrochloric acid and cooled in ice to below 10 °C. A cold solution of sodium nitrite is added, and benzenediazonium chloride forms. This solution is then added to phenol in cold, aqueous sodium hydroxide. The two compounds couple to form an orange dye.\n(d) In phenylamine, the lone pair on the nitrogen atom is partly delocalised into the π electrons of the ring, so it is less available to accept a proton. In ethylamine, the ethyl group pushes electrons towards the nitrogen.\n(e) CH₃COCl + 2NH₃ → CH₃CONH₂ + NH₄Cl\n(f) Peptide link\n(g) Solid alanine exists as zwitterions, H₃N⁺CH(CH₃)COO⁻. The strong attractions between their opposite charges need a lot of energy to overcome, so the melting point is high. The central carbon atom is chiral, because it is attached to four different groups. Proteins contain only one of the two optical isomers, so it rotates the plane of polarised light.\n(h) It is the order in which the amino acids are joined in the chain.\n(i) A change in pH alters the charges on acidic and basic side groups. This breaks ionic and hydrogen bonds in the tertiary structure, so the active site changes shape and no longer fits the substrate.\n(j) Poly(ethene) forms by addition polymerisation. The double bonds of ethene molecules open and join together, and the polymer is the only product. The polyester forms by condensation polymerisation, in which a molecule of water is lost each time an ester link forms. The ester links are polar and can be hydrolysed, so the polyester can be broken down, although slowly. The chain of poly(ethene) contains only non-polar C–C and C–H bonds, which are not attacked by water or by enzymes, so it is not biodegradable.\n(k) C₆H₄(OH)COOH + (CH₃CO)₂O → C₆H₄(OCOCH₃)COOH + CH₃COOH\nMoles of 2-hydroxybenzoic acid = 5.00 ÷ 138 = 0.0362\nGreatest possible mass of aspirin = 5.00 ÷ 138 × 180 = 6.52 g\nYield = 4.50 ÷ 6.52 × 100 = 69.0%\n(l) Inside a cell, the chloride ligands of cisplatin are replaced, and the platinum forms bonds with the nitrogen atoms of two neighbouring guanine bases in DNA. This changes the shape of the DNA so that it cannot be copied, and the cancer cell cannot divide. In transplatin, the two chloride ligands are on opposite sides of the platinum, so the complex cannot bond to two neighbouring bases in this way. Cisplatin also attacks the DNA of healthy cells that divide quickly, such as those in hair follicles and bone marrow. This causes hair loss and lowers the number of blood cells."
+  }
+ ]
+}

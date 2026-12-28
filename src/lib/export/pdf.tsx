@@ -1,7 +1,8 @@
 import "server-only";
 import path from "node:path";
 import { Children, Fragment, cloneElement, isValidElement, type ReactNode } from "react";
-import { Document, Font, Text, renderToBuffer } from "@react-pdf/renderer";
+import { Document, Font, renderToBuffer } from "@react-pdf/renderer";
+import { Text } from "@/lib/export/text";
 import { typesetPaper } from "@/lib/figures/typeset";
 import type { PaperContent } from "@/lib/papers/types";
 import { footLine } from "@/lib/papers/types";

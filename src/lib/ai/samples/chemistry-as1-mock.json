@@ -1,0 +1,1333 @@
+{
+ "subject": "ccea-chemistry",
+ "unit": "AS 1",
+ "kind": "mock",
+ "marks": 90,
+ "minutes": 90,
+ "plan": {
+  "title": "Basic Concepts in Physical and Inorganic Chemistry: practice paper",
+  "instructions": [
+   "Answer all six questions.",
+   "Question 1 is multiple choice. Choose one answer for each part.",
+   "You may use a calculator. Show your working in calculations.",
+   "The quality of your written communication is assessed in the question worth 6 marks."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Formulae, equations and amounts",
+      "commandWord": "What",
+      "focus": "Formula of an ionic compound"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Formulae, equations and amounts",
+      "commandWord": "Which",
+      "focus": "Amount of substance and number of molecules"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Atomic structure",
+      "commandWord": "What",
+      "focus": "Electron configuration of a transition metal ion"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Atomic structure",
+      "commandWord": "Which",
+      "focus": "Equation for the first ionisation energy"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Intermolecular forces",
+      "commandWord": "Which",
+      "focus": "Boiling points of hydrides"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Shapes of molecules",
+      "commandWord": "Which",
+      "focus": "Polar molecules"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Redox",
+      "commandWord": "What",
+      "focus": "Oxidation number of chromium"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Halogens",
+      "commandWord": "Which",
+      "focus": "Trends in Group VII"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Acid-base titrations",
+      "commandWord": "Which",
+      "focus": "Choice of indicator"
+     },
+     {
+      "label": "(j)",
+      "marks": 1,
+      "topic": "Qualitative tests",
+      "commandWord": "Which",
+      "focus": "Flame tests"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Atomic structure",
+      "commandWord": "Define",
+      "focus": "Relative atomic mass"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Atomic structure",
+      "commandWord": "State",
+      "focus": "Particles in an ion"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Atomic structure",
+      "commandWord": "Explain",
+      "focus": "Evidence for subshells"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Atomic structure",
+      "commandWord": "Write",
+      "focus": "Electron configuration of an ion"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Atomic structure",
+      "commandWord": "Explain",
+      "focus": "Emission spectrum of hydrogen"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Halogens",
+      "commandWord": "State",
+      "focus": "Colour of a halogen solution"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Halogens",
+      "commandWord": "Explain",
+      "focus": "Trend in volatility"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Halogens",
+      "commandWord": "Write",
+      "focus": "Ionic equation for a displacement reaction"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Halogens",
+      "commandWord": "What",
+      "focus": "Observation in a displacement reaction"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Halogens",
+      "commandWord": "Explain",
+      "focus": "Oxidising power of iodine"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Redox",
+      "commandWord": "State",
+      "focus": "Oxidation number of chlorine in sodium chlorate(I)"
+     },
+     {
+      "label": "(g)",
+      "marks": 3,
+      "topic": "Redox",
+      "commandWord": "Write",
+      "focus": "Disproportionation of chlorine"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Halogens",
+      "commandWord": "Why",
+      "focus": "Chlorine in water treatment"
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Halogens",
+      "commandWord": "Give",
+      "focus": "Disadvantage of chlorinating water"
+     },
+     {
+      "label": "(j)",
+      "marks": 3,
+      "topic": "Halogens",
+      "commandWord": "Describe",
+      "focus": "Reaction of solid sodium iodide with sulfuric acid"
+     },
+     {
+      "label": "(k)",
+      "marks": 1,
+      "topic": "Redox",
+      "commandWord": "State",
+      "focus": "Iodide ions as a reducing agent"
+     },
+     {
+      "label": "(l)",
+      "marks": 3,
+      "topic": "Halogens",
+      "commandWord": "Explain",
+      "focus": "Use of phosphoric acid to make hydrogen iodide"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Structure",
+      "commandWord": "Which",
+      "focus": "Identifying a giant covalent structure"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Structure",
+      "commandWord": "Which",
+      "focus": "Identifying a metal"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Structure",
+      "commandWord": "Which",
+      "focus": "Identifying a molecular covalent substance"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Structure",
+      "commandWord": "Explain",
+      "focus": "Conductivity of an ionic compound"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Bonding",
+      "commandWord": "Name",
+      "focus": "Coordinate bond"
+     },
+     {
+      "label": "(f)",
+      "marks": 6,
+      "topic": "Structure",
+      "commandWord": "Compare",
+      "focus": "Structure, bonding and properties"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Bonding",
+      "commandWord": "Define",
+      "focus": "Electronegativity"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Shapes of molecules",
+      "commandWord": "Explain",
+      "focus": "Shape of ammonia"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Shapes of molecules",
+      "commandWord": "State",
+      "focus": "Bond angle in boron trifluoride"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Bonding",
+      "commandWord": "Explain",
+      "focus": "Exception to the octet rule"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Bonding",
+      "commandWord": "Name",
+      "focus": "Bond between ammonia and boron trifluoride"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Shapes of molecules",
+      "commandWord": "Explain",
+      "focus": "Change of bond angle"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Shapes of molecules",
+      "commandWord": "Explain",
+      "focus": "Polar bonds and polar molecules"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Intermolecular forces",
+      "commandWord": "Explain",
+      "focus": "Boiling points of water and ammonia"
+     },
+     {
+      "label": "(i)",
+      "marks": 3,
+      "topic": "Intermolecular forces",
+      "commandWord": "Explain",
+      "focus": "Density of ice"
+     },
+     {
+      "label": "(j)",
+      "marks": 1,
+      "topic": "Shapes of molecules",
+      "commandWord": "State",
+      "focus": "Bond angle in water"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Acid-base titrations",
+      "commandWord": "Describe",
+      "focus": "Preparing a standard solution"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Acid-base titrations",
+      "commandWord": "Name",
+      "focus": "Indicator for a strong acid and a weak base"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Acid-base titrations",
+      "commandWord": "Calculate",
+      "focus": "Mean titre and moles of acid"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Acid-base titrations",
+      "commandWord": "Calculate",
+      "focus": "Moles of sodium carbonate"
+     },
+     {
+      "label": "(e)",
+      "marks": 4,
+      "topic": "Formulae, equations and amounts",
+      "commandWord": "Calculate",
+      "focus": "Water of crystallisation"
+     },
+     {
+      "label": "(f)",
+      "marks": 4,
+      "topic": "Qualitative tests",
+      "commandWord": "Describe",
+      "focus": "Tests for sodium and carbonate ions"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is the formula of ammonium sulfate?\nA NH₄SO₄\nB (NH₄)₂SO₄\nC NH₄(SO₄)₂\nD (NH₃)₂SO₄",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Which sample contains the greatest number of molecules?\nA 8.0 g of O₂\nB 14.0 g of N₂\nC 2.0 g of H₂\nD 22.0 g of CO₂",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What is the electron configuration of the Fe²⁺ ion? The atomic number of iron is 26.\nA [Ar] 3d⁴ 4s²\nB [Ar] 3d⁵ 4s¹\nC [Ar] 3d⁵\nD [Ar] 3d⁶",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Which equation represents the first ionisation energy of magnesium?\nA Mg(g) → Mg⁺(g) + e⁻\nB Mg(s) → Mg⁺(g) + e⁻\nC Mg(g) → Mg²⁺(g) + 2e⁻\nD Mg⁺(g) → Mg²⁺(g) + e⁻",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Which one of these compounds has the highest boiling point?\nA CH₄\nB NH₃\nC H₂O\nD HF",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Which one of these molecules is polar?\nA BF₃\nB CO₂\nC CCl₄\nD NF₃",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "What is the oxidation number of chromium in K₂Cr₂O₇?\nA +3\nB +6\nC +7\nD +12",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Which property increases down Group VII from chlorine to iodine?\nA Boiling point\nB Electronegativity\nC Oxidising power\nD Volatility",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "Which indicator is suitable for a titration of ethanoic acid with sodium hydroxide?\nA Methyl orange\nB Phenolphthalein\nC Starch\nD Universal indicator",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(j)",
+     "text": "Which metal ion gives a crimson flame?\nA Ba²⁺\nB Cu²⁺\nC Li⁺\nD Na⁺",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "B, (NH₄)₂SO₄ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "C, 2.0 g of H₂ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "D, [Ar] 3d⁶ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "A, Mg(g) → Mg⁺(g) + e⁻ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "C, H₂O [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "D, NF₃ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "B, +6 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(7*2-2)/2",
+       "right": "6",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "A, Boiling point [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "B, Phenolphthalein [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 1,
+     "guidance": [
+      "C, Li⁺ [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) B. Two NH₄⁺ ions balance the charge on one SO₄²⁻ ion.\n(b) C. 2.0 g of H₂ is 1.0 mol. The others are 0.25, 0.50 and 0.50 mol.\n(c) D. Iron is [Ar] 3d⁶ 4s², and the 4s electrons are lost first.\n(d) A. One mole of electrons is removed from one mole of gaseous atoms.\n(e) C. Each water molecule can form more hydrogen bonds than a molecule of ammonia or hydrogen fluoride.\n(f) D. NF₃ is pyramidal, so its polar bonds do not cancel. The other molecules are symmetrical.\n(g) B. 2(+1) + 2x + 7(−2) = 0, so x = +6.\n(h) A. The number of electrons increases, so the van der Waals' forces are stronger.\n(i) B. The end point of a weak acid with a strong base is above pH 7, where phenolphthalein changes colour.\n(j) C. Barium gives green, copper gives blue-green and sodium gives yellow."
+  },
+  {
+   "stem": "A mass spectrometer is used to measure the abundances of the isotopes in a sample of magnesium.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define relative atomic mass. Then calculate the relative atomic mass of this sample of magnesium to two decimal places.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "State the numbers of protons, neutrons and electrons in a ²⁶Mg²⁺ ion. The atomic number of magnesium is 12.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "The first ionisation energy of aluminium is lower than that of magnesium, although aluminium has more protons. Explain why.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Write the electron configuration of the Mg²⁺ ion in s, p and d notation.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "The emission spectrum of hydrogen is made of separate lines. Explain what this shows about the energy of an electron in an atom.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "The mean mass of an atom of the element [1]",
+      "compared with one twelfth of the mass of an atom of carbon-12 [1]",
+      "(24 × 78.99 + 25 × 10.00 + 26 × 11.01) ÷ 100 [1]",
+      "24.32 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(24*78.99+25*10+26*11.01)/100",
+       "right": "24.32",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "12 protons and 14 neutrons [1]",
+      "10 electrons [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "The outer electron of aluminium is in a 3p subshell, and that of magnesium is in 3s [1]",
+      "The 3p subshell has a higher energy, or is further from the nucleus [1]",
+      "It is also shielded by the 3s electrons, so less energy is needed to remove it [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "1s² 2s² 2p⁶ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "An electron can have only certain energies, or energy levels are fixed (quantised) [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Relative atomic mass is the weighted mean mass of an atom of an element, compared with one twelfth of the mass of an atom of carbon-12.\n(24 × 78.99 + 25 × 10.00 + 26 × 11.01) ÷ 100 = 24.32\n(b) 12 protons, 14 neutrons and 10 electrons\n(c) The electron that is removed from aluminium is in the 3p subshell, but in magnesium it is in 3s. The 3p subshell is at a higher energy and is further from the nucleus. It is also shielded by the 3s electrons. These effects are greater than that of the extra proton, so less energy is needed to remove the electron.\n(d) 1s² 2s² 2p⁶\n(e) The electron can exist only at certain fixed energy levels. Each line is due to an electron falling between two of these levels.",
+   "tables": [
+    {
+     "caption": "Isotopes of magnesium",
+     "columns": [
+      "Isotope",
+      "²⁴Mg",
+      "²⁵Mg",
+      "²⁶Mg"
+     ],
+     "rows": [
+      [
+       "Abundance (%)",
+       "78.99",
+       "10.00",
+       "11.01"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "This question is about chlorine, bromine and iodine and their compounds.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State the colour of a solution of chlorine in water.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why bromine is less volatile than chlorine.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Chlorine solution is added to potassium bromide solution. Write the ionic equation for the reaction, with state symbols.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "What is seen in the reaction in part (c)?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Explain why iodine does not react with potassium bromide solution.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "State the oxidation number of chlorine in NaClO.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Write the equation for the reaction of chlorine with cold, dilute sodium hydroxide solution. Use oxidation numbers to show that this is disproportionation.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(h)",
+     "text": "Why is chlorine added to drinking water?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "Give one disadvantage of adding chlorine to drinking water.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(j)",
+     "text": "Concentrated sulfuric acid is added to solid sodium iodide. Describe three observations that would be made.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(k)",
+     "text": "State the role of the iodide ions when they form iodine in this reaction.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(l)",
+     "text": "Hydrogen iodide can be made from solid sodium iodide and concentrated phosphoric acid, but not from concentrated sulfuric acid. Explain why.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Pale green, or colourless if very dilute [1]",
+      "Accept yellow-green."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Bromine molecules have more electrons [1]",
+      "The van der Waals' forces between the molecules are stronger, so more energy is needed to separate them [1]",
+      "Do not accept stronger covalent bonds."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Correct species and balancing: Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂ [1]",
+      "All state symbols are (aq) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "The solution turns orange, or yellow [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Iodine is a weaker oxidising agent than bromine [1]",
+      "Accept: iodine is less reactive than bromine."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "+1 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 3,
+     "guidance": [
+      "Cl₂ + 2NaOH → NaCl + NaClO + H₂O [1]",
+      "Chlorine is reduced from 0 to −1 in NaCl [1]",
+      "Chlorine is oxidised from 0 to +1 in NaClO, so the same element is both oxidised and reduced [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "To kill bacteria, or microorganisms [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: chlorine is toxic; it can react with organic compounds to form harmful products; it affects the taste [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: steamy fumes; purple vapour; grey-black solid; yellow solid; smell of rotten eggs; the mixture becomes warm or fizzes [3]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(k)",
+     "marks": 1,
+     "guidance": [
+      "Reducing agent [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(l)",
+     "marks": 3,
+     "guidance": [
+      "Both acids give up a proton to iodide ions to form HI [1]",
+      "Sulfuric acid is an oxidising agent, so it oxidises the HI, or iodide ions, to iodine [1]",
+      "Phosphoric acid is not an oxidising agent, so the HI does not react further [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Pale green\n(b) A bromine molecule has more electrons than a chlorine molecule. The van der Waals' forces between bromine molecules are therefore stronger, and more energy is needed to separate them.\n(c) Cl₂(aq) + 2Br⁻(aq) → 2Cl⁻(aq) + Br₂(aq)\n(d) The colourless solution turns orange.\n(e) Iodine is a weaker oxidising agent than bromine, so it cannot oxidise bromide ions.\n(f) +1\n(g) Cl₂ + 2NaOH → NaCl + NaClO + H₂O\nThe oxidation number of chlorine falls from 0 in Cl₂ to −1 in NaCl, which is reduction. It rises from 0 to +1 in NaClO, which is oxidation. The same element is oxidised and reduced, so this is disproportionation.\n(h) It kills harmful bacteria.\n(i) Chlorine can react with organic matter in the water to form compounds that may cause cancer.\n(j) Steamy fumes of hydrogen iodide are given off, a purple vapour is seen, and a grey-black solid forms.\n(k) They act as a reducing agent.\n(l) Both acids donate protons to iodide ions, which forms hydrogen iodide. Concentrated sulfuric acid is also a strong enough oxidising agent to oxidise the hydrogen iodide to iodine, so little of it is obtained. Phosphoric acid does not oxidise it."
+  },
+  {
+   "stem": "The table shows the properties of four substances.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Which substance has a giant covalent structure?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Which substance is a metal?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Which substance is made of small molecules?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why substance Y conducts electricity when it is molten but not when it is solid.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "In an ammonium ion, one of the bonds is formed when nitrogen supplies both electrons. Name this type of bond.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Compare the structure and bonding in magnesium, sodium chloride and iodine. Use your comparison to explain the differences in their melting points and in their conductivity as solids.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Z [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "X [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "W [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "In the solid, the ions are held in fixed positions in the lattice [1]",
+      "In the liquid, the ions are free to move and carry the current [1]",
+      "Do not accept electrons as the charge carriers."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Coordinate bond [1]",
+      "Accept dative covalent."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Magnesium: lattice of positive ions in a sea of delocalised electrons. Metallic bonding is the strong attraction between them.",
+      "Its melting point is high. Delocalised electrons can move through the solid, so it conducts.",
+      "Sodium chloride: giant ionic lattice of Na⁺ and Cl⁻ ions, with strong attractions between ions of opposite charge in all directions.",
+      "Its melting point is high, because much energy is needed to overcome these attractions. The ions cannot move in the solid, so it does not conduct.",
+      "Iodine: molecules of I₂ held together in a molecular lattice.",
+      "The covalent bonds within the molecules are strong, but the van der Waals' forces between molecules are weak, so its melting point is low.",
+      "It has no ions or delocalised electrons, so it does not conduct."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Compares all three substances. Describes the particles and the forces correctly, and explains both melting point and conductivity. The answer is well organised and uses specialist terms correctly."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes the structure and bonding of at least two substances correctly and explains some of their properties. The answer is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives some correct statements about structure or bonding, with little explanation of properties. The answer lacks structure."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Z\n(b) X\n(c) W\n(d) Y is ionic. In the solid, its ions are held in fixed positions in a lattice and cannot move. When it melts, the ions are free to move and can carry charge.\n(e) Coordinate bond\n(f) Magnesium has a metallic structure. Its atoms have lost their outer electrons, so the solid is a lattice of Mg²⁺ ions in a sea of delocalised electrons. The attraction between the ions and the electrons is strong, so the melting point is high. The delocalised electrons can move through the whole structure, and so solid magnesium conducts electricity.\n\nSodium chloride has a giant ionic lattice. Each Na⁺ ion is surrounded by Cl⁻ ions, and each Cl⁻ ion by Na⁺ ions. There are strong electrostatic attractions between ions of opposite charge throughout the lattice. A lot of energy is needed to overcome them, so the melting point is high. The ions are held in fixed positions in the solid, so it does not conduct.\n\nIodine is made of I₂ molecules in a molecular lattice. The atoms in each molecule are joined by a strong covalent bond, but there are only weak van der Waals' forces between molecules. Little energy is needed to separate the molecules, so the melting point is low. Iodine has no ions and no delocalised electrons, so it does not conduct.",
+   "tables": [
+    {
+     "caption": "Properties of four substances",
+     "columns": [
+      "Substance",
+      "Melting point (°C)",
+      "Conducts as a solid",
+      "Conducts as a liquid"
+     ],
+     "rows": [
+      [
+       "W",
+       "−95",
+       "No",
+       "No"
+      ],
+      [
+       "X",
+       "1,085",
+       "Yes",
+       "Yes"
+      ],
+      [
+       "Y",
+       "801",
+       "No",
+       "Yes"
+      ],
+      [
+       "Z",
+       "1,710",
+       "No",
+       "No"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "Ammonia, NH₃, boron trifluoride, BF₃, and water are covalent compounds.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define electronegativity.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name the shape of an ammonia molecule, give its bond angle, and explain why it has this shape.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "State the bond angle in a molecule of BF₃.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why BF₃ is an exception to the octet rule.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Ammonia reacts with boron trifluoride to form H₃NBF₃. Name the type of bond that forms between the nitrogen and boron atoms.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Explain why the F–B–F bond angle is smaller in H₃NBF₃ than in BF₃.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "The bonds in both NH₃ and BF₃ are polar. Explain why NH₃ is a polar molecule but BF₃ is not.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "Explain why the boiling point of water is higher than that of ammonia.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(i)",
+     "text": "Explain why ice floats on water.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(j)",
+     "text": "State the bond angle in a water molecule.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The ability of an atom to attract the electrons in a covalent bond towards itself [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Pyramidal, with a bond angle of 107° [1]",
+      "There are three bonding pairs and one lone pair round the nitrogen, which repel each other as far apart as possible [1]",
+      "A lone pair repels more strongly than a bonding pair, so the angle is less than 109.5° [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "120° [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Boron has only six electrons in its outer shell in BF₃ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Coordinate bond, or dative covalent bond [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "The boron atom now has four bonding pairs instead of three [1]",
+      "The pairs repel to give a tetrahedral arrangement, with an angle of about 109.5° [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "BF₃ is trigonal planar, or symmetrical, so its dipoles cancel [1]",
+      "NH₃ is not symmetrical, so its dipoles do not cancel [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "Oxygen is more electronegative than nitrogen, so the hydrogen bonds in water are stronger [1]",
+      "Each water molecule can form more hydrogen bonds, because it has two lone pairs and two hydrogen atoms [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 3,
+     "guidance": [
+      "In ice, each molecule forms four hydrogen bonds in a regular, open lattice [1]",
+      "The hydrogen bonds hold the molecules further apart than they are in the liquid [1]",
+      "Ice has a lower density than water [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 1,
+     "guidance": [
+      "104.5° [1]",
+      "Accept 104° to 105°."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) It is the ability of an atom to attract the bonding electrons in a covalent bond.\n(b) Ammonia is pyramidal, with a bond angle of 107°. The nitrogen atom has three bonding pairs and one lone pair of electrons, which move as far apart as possible. A lone pair repels more than a bonding pair does, so the bonds are pushed closer together than the tetrahedral angle of 109.5°.\n(c) 120°\n(d) The boron atom has only six electrons in its outer shell.\n(e) Coordinate bond\n(f) In BF₃ there are three bonding pairs round the boron, so the angle is 120°. In H₃NBF₃ there are four bonding pairs. They repel each other equally and form a tetrahedral arrangement, with angles of about 109.5°.\n(g) BF₃ is trigonal planar. Its three dipoles are equal and point in symmetrical directions, so they cancel. NH₃ is pyramidal, so the dipoles do not cancel and the molecule has an overall dipole.\n(h) Oxygen is more electronegative than nitrogen, so each hydrogen bond in water is stronger. Water also has two lone pairs and two hydrogen atoms in each molecule, so it forms more hydrogen bonds than ammonia, which has only one lone pair.\n(i) In ice, each water molecule is held by hydrogen bonds to four others in an open lattice. The molecules are further apart than they are in the liquid, where many of the bonds are broken and the molecules can move closer together. Ice therefore has a lower density than water, and floats.\n(j) 104.5°"
+  },
+  {
+   "stem": "A student makes 250 cm³ of a solution from 3.50 g of hydrated sodium carbonate, Na₂CO₃.xH₂O. Samples of 25.0 cm³ of the solution are titrated with 0.100 mol dm⁻³ hydrochloric acid.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how the student should make exactly 250 cm³ of the solution from the solid.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "Name a suitable indicator for this titration.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the mean titre, and then the number of moles of hydrochloric acid that reacted.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Write the equation for the reaction of sodium carbonate with hydrochloric acid. Calculate the number of moles of sodium carbonate in 250 cm³ of the solution.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Calculate the value of x in Na₂CO₃.xH₂O. The relative atomic masses are H = 1, C = 12, O = 16 and Na = 23.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(f)",
+     "text": "Describe tests, with the results, that would show that the solid contains sodium ions and carbonate ions.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Weighs the solid by difference in a weighing bottle or boat [1]",
+      "Dissolves it in a beaker in less than 250 cm³ of deionised water, with stirring [1]",
+      "Transfers the solution to a 250 cm³ volumetric flask with a funnel, and adds the rinsings from the beaker, funnel and rod [1]",
+      "Adds deionised water until the bottom of the meniscus is on the mark [1]",
+      "Inverts the stoppered flask several times to mix [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Methyl orange [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Leaves out the rough titre [1]",
+      "Mean = 24.50 cm³ [1]",
+      "0.100 × 24.50 ÷ 1,000 = 0.00245 mol [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(24.55+24.45)/2",
+       "right": "24.50",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "0.1*24.5/1000",
+       "right": "0.00245",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂ [1]",
+      "0.00245 ÷ 2 = 0.001225 mol in 25.0 cm³ [1]",
+      "0.01225 mol in 250 cm³ [1]",
+      "Follow through the value from part (c)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.00245/2*10",
+       "right": "0.01225",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 4,
+     "guidance": [
+      "Molar mass = 3.50 ÷ 0.01225 = 285.7 [1]",
+      "Molar mass of Na₂CO₃ = 106 [1]",
+      "Mass of water = 285.7 − 106 = 179.7 [1]",
+      "179.7 ÷ 18 = 9.98, so x = 10 [1]",
+      "x must be a whole number."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "3.50/0.01225",
+       "right": "285.7",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "2*23+12+3*16",
+       "right": "106",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "(285.7-106)/18",
+       "right": "9.98",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 4,
+     "guidance": [
+      "Dips a clean nichrome wire in concentrated hydrochloric acid and then in the solid, and holds it in a blue Bunsen flame [1]",
+      "A yellow or orange flame shows sodium [1]",
+      "Adds dilute acid to the solid, which fizzes [1]",
+      "The gas turns limewater milky, which shows carbonate [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Weigh a weighing bottle with the solid in it, tip the solid into a beaker, and weigh the bottle again. Add about 100 cm³ of deionised water to the beaker and stir until all the solid dissolves. Pour the solution through a funnel into a 250 cm³ volumetric flask. Rinse the beaker, the rod and the funnel with deionised water, and add these rinsings to the flask. Add deionised water until the bottom of the meniscus is on the line, using a dropping pipette near the end. Put in the stopper and invert the flask several times.\n(b) Methyl orange\n(c) Mean titre = (24.55 + 24.45) ÷ 2 = 24.50 cm³\nMoles of HCl = 0.100 × 24.50 ÷ 1,000 = 0.00245 mol\n(d) Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂\nMoles of Na₂CO₃ in 25.0 cm³ = 0.00245 ÷ 2 = 0.001225\nMoles in 250 cm³ = 0.001225 × 10 = 0.01225\n(e) Molar mass of the hydrated salt = 3.50 ÷ 0.01225 = 285.7 g mol⁻¹\nMolar mass of Na₂CO₃ = 2 × 23 + 12 + 3 × 16 = 106 g mol⁻¹\nMass of water in one mole = 285.7 − 106 = 179.7 g\nx = 179.7 ÷ 18 = 9.98, so x = 10\n(f) For sodium, dip a clean nichrome wire in concentrated hydrochloric acid, touch the solid with it, and hold it in a blue Bunsen flame. Sodium ions give a yellow flame. For carbonate, add dilute hydrochloric acid to some of the solid. It fizzes, and the gas given off is carbon dioxide, which turns limewater milky.",
+   "tables": [
+    {
+     "caption": "Titration results",
+     "columns": [
+      "Titration",
+      "Rough",
+      "1",
+      "2"
+     ],
+     "rows": [
+      [
+       "Titre (cm³)",
+       "25.10",
+       "24.55",
+       "24.45"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

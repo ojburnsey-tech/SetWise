@@ -1,5 +1,6 @@
 import { Children, Fragment, cloneElement, isValidElement, type ReactElement, type ReactNode } from "react";
-import { Page, Path, Svg, Text, View } from "@react-pdf/renderer";
+import { Page, Path, Svg, View } from "@react-pdf/renderer";
+import { Text } from "@/lib/export/text";
 import type { Style } from "@react-pdf/stylesheet";
 import { EndMark, Gap, NewPage } from "@/lib/designs/kit";
 import { TABLE_ROW, spaceArt, spaceHeight, takeSpace, type Placed } from "@/lib/papers/space";

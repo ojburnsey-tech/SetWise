@@ -1,4 +1,5 @@
-import { Image as Photo, Path, Svg, Text, View } from "@react-pdf/renderer";
+import { Image as Photo, Path, Svg, View } from "@react-pdf/renderer";
+import { Text } from "@/lib/export/text";
 import type { Style } from "@react-pdf/stylesheet";
 import { figureArt, figureTitle, figuresOf, type HasFigures } from "./index";
 
