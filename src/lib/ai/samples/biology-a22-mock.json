@@ -1,0 +1,1526 @@
+{
+ "subject": "ccea-biology",
+ "unit": "A2 2",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 135,
+ "plan": {
+  "title": "Biochemistry, Genetics and Evolutionary Trends: practice paper",
+  "instructions": [
+   "Answer all nine questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Write in continuous prose where a question asks for an extended answer. The quality of your written communication is assessed in that answer."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Kingdom Plantae",
+      "commandWord": "Explain",
+      "focus": "Mosses and damp habitats"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Kingdom Plantae",
+      "commandWord": "Name",
+      "focus": "Vascular tissue in ferns"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Kingdom Plantae",
+      "commandWord": "Explain",
+      "focus": "Reproduction of flowering plants on land"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Kingdom Animalia",
+      "commandWord": "Name",
+      "focus": "Identifying Annelida"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Kingdom Animalia",
+      "commandWord": "Name",
+      "focus": "Identifying Cnidaria"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Kingdom Animalia",
+      "commandWord": "Name",
+      "focus": "Identifying Arthropoda"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Kingdom Animalia",
+      "commandWord": "Name",
+      "focus": "Identifying Platyhelminthes"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Kingdom Animalia",
+      "commandWord": "What",
+      "focus": "Symmetry of Chordata"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Kingdom Animalia",
+      "commandWord": "Explain",
+      "focus": "Advantage of a through gut"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Kingdom Animalia",
+      "commandWord": "Describe",
+      "focus": "Support in Annelida"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Respiration",
+      "commandWord": "State",
+      "focus": "Site of glycolysis"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Respiration",
+      "commandWord": "Describe",
+      "focus": "Krebs cycle"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Respiration",
+      "commandWord": "Calculate",
+      "focus": "Respiratory quotient from a respirometer"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Respiration",
+      "commandWord": "Deduce",
+      "focus": "Respiratory substrate from an RQ value"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Respiration",
+      "commandWord": "State",
+      "focus": "Role of oxygen in aerobic respiration"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Respiration",
+      "commandWord": "Name",
+      "focus": "Anaerobic respiration in plants"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Photosynthesis",
+      "commandWord": "State",
+      "focus": "Limiting factor at low light"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Photosynthesis",
+      "commandWord": "Explain",
+      "focus": "Effect of carbon dioxide at high light intensity"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Photosynthesis",
+      "commandWord": "Explain",
+      "focus": "Compensation point"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Photosynthesis",
+      "commandWord": "Explain",
+      "focus": "Accessory pigments and the action spectrum"
+     },
+     {
+      "label": "(e)",
+      "marks": 4,
+      "topic": "Photosynthesis",
+      "commandWord": "Describe",
+      "focus": "Light-dependent stage"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "DNA and protein synthesis",
+      "commandWord": "Write",
+      "focus": "Transcription of a DNA sequence"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "DNA and protein synthesis",
+      "commandWord": "Explain",
+      "focus": "Silent mutation and the degenerate code"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "DNA and protein synthesis",
+      "commandWord": "Name",
+      "focus": "Splicing"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "DNA and protein synthesis",
+      "commandWord": "Describe",
+      "focus": "Translation"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "DNA and protein synthesis",
+      "commandWord": "Explain",
+      "focus": "DNA methylation"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "DNA and protein synthesis",
+      "commandWord": "Explain",
+      "focus": "Histone modification"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Gene technology",
+      "commandWord": "Name",
+      "focus": "Enzyme in PCR"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Gene technology",
+      "commandWord": "Explain",
+      "focus": "Thermostable polymerase"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Gene technology",
+      "commandWord": "Explain",
+      "focus": "Temperature changes in PCR"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Gene technology",
+      "commandWord": "Calculate",
+      "focus": "Number of DNA copies"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Gene technology",
+      "commandWord": "What",
+      "focus": "Use of a gene probe"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Gene technology",
+      "commandWord": "Name",
+      "focus": "Cutting DNA"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Gene technology",
+      "commandWord": "Name",
+      "focus": "Joining DNA"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Genes and inheritance",
+      "commandWord": "Give",
+      "focus": "Genotype of a pure-breeding dog"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Genes and inheritance",
+      "commandWord": "Name",
+      "focus": "Epistasis"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Genes and inheritance",
+      "commandWord": "Give",
+      "focus": "Genotypes of yellow dogs"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Genes and inheritance",
+      "commandWord": "State",
+      "focus": "Expected ratio in a dihybrid cross with epistasis"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Genes and inheritance",
+      "commandWord": "Calculate",
+      "focus": "Chi-squared value"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Genes and inheritance",
+      "commandWord": "State",
+      "focus": "Degrees of freedom"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Genes and inheritance",
+      "commandWord": "Deduce",
+      "focus": "Conclusion from a chi-squared test"
+     },
+     {
+      "label": "(h)",
+      "marks": 3,
+      "topic": "Genes and inheritance",
+      "commandWord": "Explain",
+      "focus": "Test cross for a carrier"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Population genetics and evolution",
+      "commandWord": "State",
+      "focus": "Condition for the Hardy-Weinberg principle"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Population genetics and evolution",
+      "commandWord": "Calculate",
+      "focus": "Number of carriers"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Population genetics and evolution",
+      "commandWord": "Name",
+      "focus": "Stabilising selection"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Population genetics and evolution",
+      "commandWord": "What",
+      "focus": "Source of new alleles"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Population genetics and evolution",
+      "commandWord": "Explain",
+      "focus": "Allopatric speciation"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Population genetics and evolution",
+      "commandWord": "Name",
+      "focus": "Behavioural isolation"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 12,
+      "topic": "Gene technology",
+      "commandWord": "Describe",
+      "focus": "Making a human protein in bacteria"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Gene technology",
+      "commandWord": "Evaluate",
+      "focus": "Gene therapy"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why most mosses can live only in damp places.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Name the tissue that allows ferns to grow taller than mosses.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how the reproduction of flowering plants is better suited to dry land than that of ferns.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "They have no waterproof cuticle, or only a thin one, so they lose water easily [1]",
+      "They have no xylem or true roots, so water is not transported to replace this loss [1]",
+      "Their male gametes must swim through a film of water to reach the female gametes [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Xylem, or vascular tissue [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Pollen carries the male gamete to the female part by wind or animals, so no film of water is needed [1]",
+      "The embryo is protected in a seed with a store of food [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Mosses have little or no cuticle, so they dry out easily. They have no true roots and no xylem, so water cannot be carried quickly from the soil to replace what is lost. They also need a film of water for reproduction, because the male gametes swim to the female gametes.\n(b) Xylem\n(c) In flowering plants, the male gamete is carried inside a pollen grain, by wind or by animals. A pollen tube then takes it to the ovule, so no external water is needed. The embryo is also protected inside a seed, which contains a store of food."
+  },
+  {
+   "stem": "The table shows features of four animals that belong to different phyla.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the phylum to which animal A belongs.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name the phylum to which animal B belongs.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Name the phylum to which animal C belongs.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Name the phylum to which animal D belongs.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "What type of body symmetry do chordates have?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Explain the advantage to animals A and C of a gut with two openings.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Describe how the body of animal A is supported.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Annelida [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Cnidaria [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Arthropoda [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Platyhelminthes [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Bilateral [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Food moves in one direction, so parts of the gut can be specialised for different functions [1]",
+      "The animal can feed while earlier food is being digested, and waste does not mix with new food [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "By fluid under pressure in its body cavity, which is a hydrostatic skeleton [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Annelida\n(b) Cnidaria\n(c) Arthropoda\n(d) Platyhelminthes\n(e) Bilateral symmetry\n(f) Food passes along the gut in one direction, so different regions can be specialised for storage, digestion and absorption. The animal can also continue to feed while earlier food is being digested.\n(g) Muscles press on the fluid in its coelom, which acts as a hydrostatic skeleton.",
+   "tables": [
+    {
+     "caption": "Features of four animals",
+     "columns": [
+      "Animal",
+      "Symmetry",
+      "Gut",
+      "Other features"
+     ],
+     "rows": [
+      [
+       "A",
+       "Bilateral",
+       "Two openings",
+       "Body of many similar segments, no jointed limbs"
+      ],
+      [
+       "B",
+       "Radial",
+       "One opening",
+       "Stinging cells on tentacles"
+      ],
+      [
+       "C",
+       "Bilateral",
+       "Two openings",
+       "Hard exoskeleton and jointed limbs"
+      ],
+      [
+       "D",
+       "Bilateral",
+       "One opening",
+       "Flat, solid body with no body cavity"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "A respirometer that contained germinating seeds was used in two ways. With potassium hydroxide, the volume of gas fell by 24 mm³ per minute. Without potassium hydroxide, it fell by 4 mm³ per minute.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State where glycolysis takes place in a cell.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Describe what happens to acetyl coenzyme A in the Krebs cycle.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the respiratory quotient of the seeds. Give your answer to two decimal places.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "The RQ of carbohydrate is 1.0 and that of lipid is 0.7. Deduce what these seeds were respiring. Explain your answer.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "State the role of oxygen in aerobic respiration.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "If the seeds are kept without oxygen, they respire anaerobically. Name the organic product.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Cytoplasm [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "The acetyl group (2C) joins with a 4C compound to form a 6C compound [1]",
+      "The 6C compound is decarboxylated in steps, which releases two molecules of carbon dioxide [1]",
+      "Hydrogen is removed and reduces NAD and FAD [1]",
+      "One ATP is made by substrate-level phosphorylation, and the 4C compound is formed again [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Carbon dioxide produced = 24 − 4 = 20 mm³ per minute [1]",
+      "20 ÷ 24 [1]",
+      "0.83 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "24-4",
+       "right": "20",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "(24-4)/24",
+       "right": "0.83",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "A mixture of carbohydrate and lipid [1]",
+      "The RQ is between 0.7 and 1.0 [1]",
+      "Accept mainly protein, with an RQ of about 0.8 to 0.9. Follow through the value from part (c)."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Final electron acceptor, or hydrogen acceptor, in the electron transport chain [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Ethanol [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) In the cytoplasm\n(b) The acetyl group, which has two carbons, joins with a 4C compound to form a 6C compound, and coenzyme A is released. In a series of steps, two molecules of carbon dioxide are removed and the 4C compound is formed again. Hydrogen atoms are also removed, and these produce three molecules of reduced NAD and one of reduced FAD. One molecule of ATP is made directly in each turn of the cycle.\n(c) With potassium hydroxide, the change is due only to oxygen, so 24 mm³ per minute was taken in.\nWithout it, the change is oxygen taken in − carbon dioxide given out, so carbon dioxide = 24 − 4 = 20 mm³ per minute.\nRQ = 20 ÷ 24 = 0.83\n(d) They were probably respiring a mixture of carbohydrate and lipid, because 0.83 is between 0.7 and 1.0.\n(e) It is the final electron acceptor in the electron transport chain, and forms water.\n(f) Ethanol"
+  },
+  {
+   "stem": "The graph shows how light intensity affects the net uptake of carbon dioxide by a plant at two concentrations of carbon dioxide.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State the factor that limits the rate at a light intensity of 1 unit.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Explain the difference between the two curves at a light intensity of 8 units.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Explain what is happening in the plant where the curves cross the x-axis.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Leaves contain carotenoids as well as chlorophyll. Explain the advantage of this to the plant.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Describe how ATP and reduced NADP are produced in the light-dependent stage.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Light intensity [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Light is not limiting, but carbon dioxide limits the rate on the lower curve [1]",
+      "With more carbon dioxide, more can combine with RuBP [1]",
+      "More GP and triose phosphate are formed, so the rate is higher [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "This is the compensation point [1]",
+      "The rate of photosynthesis is equal to the rate of respiration, so there is no net exchange of gases [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Carotenoids absorb wavelengths that chlorophyll absorbs poorly [1]",
+      "They pass the energy to chlorophyll a in the reaction centre, so more light can be used [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 4,
+     "guidance": [
+      "Light energy excites electrons in chlorophyll, and these leave photosystem II [1]",
+      "The electrons pass along carriers in the thylakoid membrane, and their energy is used to make ATP [1]",
+      "Photolysis of water replaces the electrons and provides hydrogen ions [1]",
+      "Electrons from photosystem I and hydrogen ions reduce NADP [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Light intensity\n(b) At 8 units, both curves are level, so light is no longer the limiting factor. At 0.04% carbon dioxide, the concentration of carbon dioxide limits the rate. At 0.15%, more carbon dioxide combines with RuBP in the stroma, so more GP and triose phosphate are made each second.\n(c) This is the compensation point. The plant takes in carbon dioxide for photosynthesis at the same rate as it produces it in respiration, so there is no net uptake.\n(d) Carotenoids absorb some wavelengths of light that chlorophyll does not absorb well. They pass this energy to chlorophyll a, so the plant can use more of the light that falls on it.\n(e) Light energy is absorbed by chlorophyll in photosystem II and raises electrons to a higher energy level. The electrons leave the chlorophyll and pass along a chain of carriers in the thylakoid membrane. Energy that they release is used to make ATP from ADP and phosphate. Photolysis splits water into electrons, hydrogen ions and oxygen, and these electrons replace those that were lost. The electrons are excited again in photosystem I, and they combine with hydrogen ions and NADP to form reduced NADP.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Light intensity and carbon dioxide uptake",
+      "x": {
+       "label": "Light intensity (arbitrary units)",
+       "min": 0,
+       "max": 10,
+       "step": 1
+      },
+      "y": {
+       "label": "Net CO₂ uptake (arbitrary units)",
+       "min": -4,
+       "max": 20,
+       "step": 4
+      },
+      "series": [
+       {
+        "name": "0.04% carbon dioxide",
+        "join": "curve",
+        "points": [
+         {
+          "x": 0,
+          "y": -2
+         },
+         {
+          "x": 0.5,
+          "y": 0
+         },
+         {
+          "x": 1,
+          "y": 2
+         },
+         {
+          "x": 2,
+          "y": 5.5
+         },
+         {
+          "x": 3,
+          "y": 7.6
+         },
+         {
+          "x": 4,
+          "y": 8.6
+         },
+         {
+          "x": 5,
+          "y": 9
+         },
+         {
+          "x": 6,
+          "y": 9.1
+         },
+         {
+          "x": 8,
+          "y": 9.2
+         },
+         {
+          "x": 10,
+          "y": 9.2
+         }
+        ]
+       },
+       {
+        "name": "0.15% carbon dioxide",
+        "join": "curve",
+        "points": [
+         {
+          "x": 0,
+          "y": -2
+         },
+         {
+          "x": 0.5,
+          "y": 0
+         },
+         {
+          "x": 1,
+          "y": 2.1
+         },
+         {
+          "x": 2,
+          "y": 6.4
+         },
+         {
+          "x": 3,
+          "y": 10.4
+         },
+         {
+          "x": 4,
+          "y": 13.6
+         },
+         {
+          "x": 5,
+          "y": 15.6
+         },
+         {
+          "x": 6,
+          "y": 16.5
+         },
+         {
+          "x": 8,
+          "y": 17
+         },
+         {
+          "x": 10,
+          "y": 17
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "Part of the template strand of a gene has the base sequence TAC GGA CTT ATG. The table shows the amino acids for some codons.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write the sequence of the mRNA that is transcribed from this template strand.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "A mutation changes the triplet GGA to GGG in the template strand. Use the table to explain why the polypeptide does not change.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Name the process that removes introns from the RNA before it leaves the nucleus.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Describe how a polypeptide is made from mRNA at a ribosome.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(e)",
+     "text": "In some cancer cells, a gene that slows cell division is heavily methylated. Explain how this could lead to a tumour.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Explain how the removal of acetyl groups from histones affects the expression of a gene.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "AUG CCU GAA UAC [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "The codon changes from CCU to CCC [1]",
+      "Both codons code for proline, because the code is degenerate [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Splicing [1]",
+      "Accept post-transcriptional modification."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "tRNA molecules carry specific amino acids to the ribosome [1]",
+      "The anticodon of the tRNA pairs with the complementary codon on the mRNA [1]",
+      "A peptide bond forms between neighbouring amino acids, using energy from ATP [1]",
+      "The ribosome moves along one codon at a time until it reaches a stop codon [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Methylation stops transcription, because transcription factors or RNA polymerase cannot bind [1]",
+      "The protein that slows division is not made, so the cells divide without control [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "The DNA is wound more tightly round the histones [1]",
+      "RNA polymerase cannot reach the gene, so it is not transcribed [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) AUG CCU GAA UAC\n(b) The mRNA codon changes from CCU to CCC. Both of these code for proline, because the genetic code is degenerate.\n(c) Splicing\n(d) A ribosome attaches to the mRNA at the start codon. Each tRNA carries a specific amino acid, and its anticodon forms hydrogen bonds with the complementary codon on the mRNA. Two tRNA molecules are held at the ribosome at once, and a peptide bond forms between their amino acids. The first tRNA then leaves, and the ribosome moves along by one codon. This continues until a stop codon is reached, and the polypeptide is released.\n(e) When methyl groups are attached to the DNA of the gene, the enzyme for transcription cannot bind to it. The protein that slows cell division is not made, so the cells divide without control and form a tumour.\n(f) Without acetyl groups, the histones attract the DNA more strongly, so it is wound more tightly. RNA polymerase cannot reach the gene, and so it is switched off.",
+   "tables": [
+    {
+     "caption": "Some codons in mRNA",
+     "columns": [
+      "Codon",
+      "Amino acid"
+     ],
+     "rows": [
+      [
+       "AUG",
+       "Methionine"
+      ],
+      [
+       "CCC",
+       "Proline"
+      ],
+      [
+       "CCU",
+       "Proline"
+      ],
+      [
+       "GAA",
+       "Glutamic acid"
+      ],
+      [
+       "UAC",
+       "Tyrosine"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The polymerase chain reaction (PCR) is used to make many copies of a section of DNA.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the type of enzyme that builds the new strands.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why the enzyme is taken from bacteria that live in hot springs.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why the temperature is changed to 95 °C, then to 55 °C, and then to 72 °C in each cycle.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Calculate the number of copies that are formed from one molecule of DNA after 20 cycles.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "What is a DNA probe?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Name the type of enzyme that cuts DNA at specific base sequences.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Name the enzyme that joins a gene to a cut plasmid.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "DNA polymerase, or Taq polymerase [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "It is not denatured at 95 °C, so it does not have to be replaced in each cycle [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "95 °C breaks the hydrogen bonds, so the two strands separate [1]",
+      "55 °C allows primers to bind to complementary sequences [1]",
+      "72 °C is the optimum for the enzyme, which adds nucleotides to the primers [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "1,048,576 [1]",
+      "Accept 2²⁰ or 1.05 × 10⁶."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2^20",
+       "right": "1048576",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "A short, single strand of DNA with a known sequence and a label [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Restriction endonuclease [1]",
+      "Accept restriction enzyme."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "DNA ligase [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) DNA polymerase\n(b) It is not denatured when the mixture is heated to 95 °C, so it can be used for every cycle.\n(c) At 95 °C, the hydrogen bonds between the bases break and the strands separate. At 55 °C, the primers can bind to the complementary sequences at the ends of the section to be copied. The enzyme works fastest at 72 °C, so nucleotides are added to the primers and new strands are formed.\n(d) 2²⁰ = 1,048,576\n(e) It is a short, single strand of DNA with a known base sequence, which carries a fluorescent or radioactive label.\n(f) Restriction endonuclease\n(g) DNA ligase"
+  },
+  {
+   "stem": "Coat colour in Labrador dogs depends on two genes on different chromosomes. Allele B gives black pigment and b gives brown pigment. A dog needs at least one allele E for this colour to appear in its coat. A dog with the genotype ee is yellow. In many crosses between dogs of genotype BbEe, there were 87 black, 31 brown and 42 yellow pups.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Give the genotype of a brown dog that is homozygous for both genes.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name the interaction in which one gene stops the effect of another gene from being seen.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Give two different genotypes that a yellow dog could have, and state what they have in common.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "State the ratio of black to brown to yellow pups that is expected from these crosses.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "The expected numbers are 90 black, 30 brown and 40 yellow. Calculate the value of chi-squared.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "State the number of degrees of freedom for this test.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "The critical value at p = 0.05 is 5.99. Deduce whether the results fit the expected ratio.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "A breeder wants to know whether a brown dog carries the allele e. Explain how a breeding test could show this.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "bbEE [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Epistasis [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: BBee, Bbee, bbee [1]",
+      "Both are homozygous recessive for the second gene, ee [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "9 : 3 : 4 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "9/90 + 1/30 + 4/40 [1]",
+      "0.233 [1]",
+      "Accept 0.23."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(87-90)^2/90+(31-30)^2/30+(42-40)^2/40",
+       "right": "0.233",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "2 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3-1",
+       "right": "2",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "They fit, because the value is less than 5.99, so the difference is due to chance [1]",
+      "Follow through the value from part (e)."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 3,
+     "guidance": [
+      "Crosses the brown dog with a yellow dog, which is ee [1]",
+      "If any pup is yellow, the brown dog must be Ee [1]",
+      "If there are no yellow pups in a large number, it is probably EE [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) bbEE\n(b) Epistasis\n(c) BBee and bbee. Both dogs have the genotype ee.\n(d) 9 black : 3 brown : 4 yellow\n(e) (87 − 90)²/90 + (31 − 30)²/30 + (42 − 40)²/40 = 0.1 + 0.0333 + 0.1 = 0.233\n(f) 3 − 1 = 2\n(g) The calculated value is less than 5.99, so there is no significant difference. The results fit the expected ratio.\n(h) The breeder should mate the brown dog with a yellow dog, which must have the genotype ee. If the brown dog is Ee, about half of the pups should be yellow, and a single yellow pup proves that it carries e. If many pups are born and none is yellow, the dog is probably EE."
+  },
+  {
+   "stem": "The Hardy-Weinberg equations are p + q = 1 and p² + 2pq + q² = 1.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State one condition that must be met if allele frequencies are to stay the same from one generation to the next.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "A recessive condition affects 1 in every 2,500 people. Calculate the number of carriers in a population of 1,900,000.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Babies of average mass at birth are more likely to survive than those with a very low or a very high mass. Name this type of selection.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "What is the source of new alleles in a population?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "A river changes its course and divides a population of beetles into two. Explain how two species could be formed.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Two species of bird live in the same wood but have different courtship songs. Name this type of isolating mechanism.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: large population; random mating; no mutation; no migration; no selection [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "q² = 1/2,500 = 0.0004 [1]",
+      "q = 0.02 and p = 0.98 [1]",
+      "2pq = 0.0392 [1]",
+      "74,480 carriers [1]",
+      "Accept 74,500."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "sqrt(1/2500)",
+       "right": "0.02",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "2*0.98*0.02",
+       "right": "0.0392",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "0.0392*1900000",
+       "right": "74480",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Stabilising selection [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Mutation [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "The groups are isolated, so there is no gene flow between them [1]",
+      "Each has different mutations and different selection pressures, so allele frequencies change [1]",
+      "In time, they become so different that they cannot interbreed to produce fertile offspring [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Behavioural isolation [1]",
+      "Accept prezygotic isolation."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) There must be no migration into or out of the population.\n(b) q² = 1/2,500 = 0.0004, so q = 0.02\np = 1 − 0.02 = 0.98\n2pq = 2 × 0.98 × 0.02 = 0.0392\n0.0392 × 1,900,000 = 74,480 carriers\n(c) Stabilising selection\n(d) Mutation\n(e) The river is a barrier, so beetles on the two sides cannot breed with each other and there is no gene flow. Different mutations occur in each group, and different conditions select for different alleles. Over many generations, the gene pools become so different that beetles from the two groups could no longer interbreed to produce fertile offspring.\n(f) Behavioural isolation"
+  },
+  {
+   "stem": "Gene technology has many uses in medicine.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Factor VIII and insulin are human proteins that can be made by transgenic cells. Describe how bacteria can be genetically modified and grown to produce large amounts of a human protein, such as insulin.",
+     "marks": 12,
+     "answerLines": 24
+    },
+    {
+     "label": "(b)",
+     "text": "In gene therapy, a working copy of a gene is placed in the cells of a patient who has a genetic disorder. Evaluate the use of gene therapy to treat such disorders.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 12,
+     "guidance": [
+      "Indicative content. Credit points in any order.",
+      "Obtaining the gene:",
+      "mRNA for insulin is taken from cells of the pancreas, and reverse transcriptase makes cDNA. This DNA has no introns, which bacteria cannot remove.",
+      "Alternatively, the gene is made in a machine or cut from DNA with a restriction endonuclease.",
+      "Making recombinant DNA:",
+      "A plasmid is cut with a restriction endonuclease. The same enzyme, or added bases, gives complementary sticky ends.",
+      "DNA ligase joins the gene to the plasmid. A promoter is included so that the gene is transcribed.",
+      "Transformation:",
+      "Plasmids and bacteria are mixed with calcium ions and given a heat shock, or an electric pulse is used.",
+      "Only a few bacteria take up a plasmid, so they must be identified.",
+      "Marker genes, such as those for antibiotic resistance or fluorescence, show which cells contain the plasmid.",
+      "Production:",
+      "The selected bacteria are cloned in a fermenter with controlled temperature, pH, oxygen and nutrients in sterile conditions.",
+      "The protein is extracted and purified."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Describes all the main stages in a logical order, from obtaining the gene to large-scale production, and explains the reasons for several steps. Uses specialist terms accurately throughout."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Describes most stages correctly, but one may be missing or lack detail. The order is mostly clear, and several specialist terms are used correctly."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Describes a few steps with little detail or in an unclear order. Uses few specialist terms."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content.",
+      "In favour: it treats the cause and not only the symptoms; it could reduce the need for lifelong treatment; it can help people who have no other effective treatment.",
+      "Against: it is difficult to place the gene in enough cells; effects may be short-lived, because treated body cells die and are replaced; a virus used as a vector may cause an immune response; the gene may be inserted in the wrong place and lead to cancer; the cost is high.",
+      "Ethical points: changes to germ-line cells would pass to later generations, who cannot give consent; there is a fear that it could be used for features that are not disorders.",
+      "A judgement that is supported by the points above."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Evaluates benefits and problems, including an ethical issue, with clear scientific reasons. Reaches a supported judgement. The answer is well organised."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Explains some benefits and some problems. A judgement may be given, but with limited support. The answer is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points with little explanation. The answer lacks structure."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The first step is to obtain the gene. Cells in the pancreas that secrete insulin contain many copies of its mRNA. This mRNA is extracted, and the enzyme reverse transcriptase is used to make a single strand of complementary DNA from it. DNA polymerase then makes the DNA double-stranded. This method has an advantage. The mRNA has already been spliced, so the cDNA has no introns. Bacteria cannot remove introns, so they could not make the correct protein from the original human gene.\n\nNext, the gene is placed in a vector, which is usually a plasmid. The plasmid is cut open with a restriction endonuclease, which leaves short lengths of unpaired bases called sticky ends. Matching sticky ends are added to the insulin gene. When the plasmids and the genes are mixed, complementary bases pair and DNA ligase forms the bonds that join the sugar-phosphate backbones. The result is recombinant DNA. A promoter must be included next to the gene, or the bacteria will not transcribe it.\n\nThe recombinant plasmids are then mixed with bacteria such as E. coli. Calcium ions and a sudden rise in temperature make the bacterial membranes more permeable, so some cells take up a plasmid. This is called transformation. It is not efficient, and some plasmids also close up again without the gene. Marker genes are used to find the right cells. For example, the plasmid may carry a gene for resistance to an antibiotic. Only bacteria with a plasmid grow on agar that contains the antibiotic. A second marker, such as a gene for fluorescence that is broken when the insulin gene is inserted, shows which of these colonies contain the insulin gene, because they do not glow.\n\nThe selected bacteria are grown in a large fermenter. They divide rapidly by asexual reproduction, and each new cell contains copies of the plasmid. The conditions are controlled to give a high yield. Sterile air provides oxygen, a cooling jacket removes the heat from respiration, and the pH is kept constant. Nutrients, such as glucose and amino acids, are added. The bacteria transcribe and translate the gene, and the insulin is then extracted and purified before it is given to patients.\n(b) Gene therapy has an important advantage over most other treatments, because it deals with the cause of a disorder. A single working gene could allow the patient's own cells to make the missing protein. This may reduce the need for daily medicines and give hope to people who have no other effective treatment.\n\nThere are also serious problems. The gene must reach a large number of cells of the correct type, which is difficult. If the treated cells are not stem cells, they die and are replaced, so the treatment has to be repeated. A virus is often used to carry the gene, and it may cause an immune response. The gene may also be inserted within another gene and cause cancer. Treatments are very expensive, so not every patient will receive them.\n\nTreating body cells affects only the patient, who can agree to the risks. Changing eggs, sperm or embryos would affect later generations, who cannot give consent. On balance, gene therapy of body cells is justified for severe disorders with no good alternative, as long as patients understand the risks. Changes that can be inherited are much harder to justify at present."
+  }
+ ]
+}

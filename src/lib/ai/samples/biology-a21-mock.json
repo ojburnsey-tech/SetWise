@@ -1,0 +1,1466 @@
+{
+ "subject": "ccea-biology",
+ "unit": "A2 1",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 135,
+ "plan": {
+  "title": "Physiology, Co-ordination and Ecosystems: practice paper",
+  "instructions": [
+   "Answer all eight questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Write in continuous prose where a question asks for an extended answer. The quality of your written communication is assessed in that answer."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "The eye and muscle",
+      "commandWord": "Explain",
+      "focus": "Cones, convergence and acuity"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "The eye and muscle",
+      "commandWord": "Explain",
+      "focus": "Rods and sensitivity in dim light"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "The eye and muscle",
+      "commandWord": "Name",
+      "focus": "Pigment in rods"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "The eye and muscle",
+      "commandWord": "Explain",
+      "focus": "The blind spot"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "The eye and muscle",
+      "commandWord": "Describe",
+      "focus": "The pupil reflex"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Homeostasis and the kidney",
+      "commandWord": "Explain",
+      "focus": "Protein and ultrafiltration"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Homeostasis and the kidney",
+      "commandWord": "Explain",
+      "focus": "Reabsorption of glucose"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Homeostasis and the kidney",
+      "commandWord": "Explain",
+      "focus": "Pressure and ultrafiltration"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Homeostasis and the kidney",
+      "commandWord": "Calculate",
+      "focus": "Percentage of filtered urea excreted"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Homeostasis and the kidney",
+      "commandWord": "Explain",
+      "focus": "ADH after drinking water"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Plant co-ordination",
+      "commandWord": "Explain",
+      "focus": "Phytochrome in a short-day plant"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Plant co-ordination",
+      "commandWord": "Explain",
+      "focus": "Red and far-red light"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Plant co-ordination",
+      "commandWord": "Name",
+      "focus": "Site of phytochrome"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Plant co-ordination",
+      "commandWord": "Suggest",
+      "focus": "Commercial use of photoperiodism"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Immunity",
+      "commandWord": "Describe",
+      "focus": "Antibody-mediated response"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Immunity",
+      "commandWord": "Compare",
+      "focus": "Primary and secondary responses"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Immunity",
+      "commandWord": "Explain",
+      "focus": "Vaccination and protection of a population"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Immunity",
+      "commandWord": "Name",
+      "focus": "Passive natural immunity"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Immunity",
+      "commandWord": "Explain",
+      "focus": "ABO blood groups and transfusion"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "The eye and muscle",
+      "commandWord": "Name",
+      "focus": "Protein in thick filaments"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "The eye and muscle",
+      "commandWord": "Determine",
+      "focus": "Band widths in a contracted sarcomere"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "The eye and muscle",
+      "commandWord": "Explain",
+      "focus": "Role of calcium ions"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "The eye and muscle",
+      "commandWord": "Describe",
+      "focus": "Role of ATP in contraction"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "The eye and muscle",
+      "commandWord": "Explain",
+      "focus": "Constant width of the A band"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Neurones and synapses",
+      "commandWord": "State",
+      "focus": "Resting potential from a graph"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Neurones and synapses",
+      "commandWord": "Explain",
+      "focus": "Maintaining the resting potential"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Neurones and synapses",
+      "commandWord": "Explain",
+      "focus": "Depolarisation"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Neurones and synapses",
+      "commandWord": "Determine",
+      "focus": "Size of an action potential"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Neurones and synapses",
+      "commandWord": "Explain",
+      "focus": "Importance of the refractory period"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Neurones and synapses",
+      "commandWord": "Explain",
+      "focus": "Myelination and speed of conduction"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Neurones and synapses",
+      "commandWord": "Explain",
+      "focus": "Inhibitory synapses"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Energy flow and nutrient cycling",
+      "commandWord": "Calculate",
+      "focus": "Transfer efficiency"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Energy flow and nutrient cycling",
+      "commandWord": "What",
+      "focus": "Fate of uneaten plant material"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Energy flow and nutrient cycling",
+      "commandWord": "Explain",
+      "focus": "Loss of energy in a mammal"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Energy flow and nutrient cycling",
+      "commandWord": "Define",
+      "focus": "Net primary productivity"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Populations",
+      "commandWord": "Calculate",
+      "focus": "Capture-recapture estimate"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Energy flow and nutrient cycling",
+      "commandWord": "Describe",
+      "focus": "Recycling of nitrogen from dead rabbits"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Energy flow and nutrient cycling",
+      "commandWord": "Name",
+      "focus": "Denitrification"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Communities and succession",
+      "commandWord": "Name",
+      "focus": "Climax community"
+     },
+     {
+      "label": "(i)",
+      "marks": 3,
+      "topic": "Communities and succession",
+      "commandWord": "Explain",
+      "focus": "Succession when grazing stops"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 18,
+      "topic": "Populations",
+      "commandWord": "Discuss",
+      "focus": "Factors controlling population size"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "The table shows the density of rods and cones in different parts of a human retina.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why the retina gives the sharpest image at the fovea.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "A faint star is easier to see when a person looks slightly to one side of it. Use the table to explain why.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Name the pigment in rods that breaks down when it absorbs light.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why there are no receptors at 15° on the nasal side of the retina.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Describe how the muscles of the iris change the size of the pupil in bright light.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The fovea has many cones that are packed closely together [1]",
+      "Each cone has its own bipolar neurone, so the brain receives separate impulses from points that are close together [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "The light then falls about 20° from the fovea, where there are many rods, but there are none at the fovea [1]",
+      "Several rods share one bipolar neurone, so their effects add together to reach the threshold in dim light [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Rhodopsin [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "The optic nerve leaves the eye there [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Circular muscles contract [1]",
+      "Radial muscles relax, so the pupil becomes smaller [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The fovea contains a very high density of cones. Each one connects to its own bipolar neurone, so light that falls on two neighbouring cones produces separate impulses. The brain can therefore distinguish points that are very close together.\n(b) When a person looks to one side of the star, its light falls away from the fovea on a part of the retina with many rods. Several rods connect to one bipolar neurone. Their small effects add together, which is called summation, so the threshold is reached even in dim light.\n(c) Rhodopsin\n(d) This is the blind spot, where the optic nerve leaves the eye.\n(e) The circular muscles of the iris contract and the radial muscles relax, so the pupil gets smaller.",
+   "tables": [
+    {
+     "caption": "Receptors in the retina",
+     "columns": [
+      "Position",
+      "Rods (thousands per mm²)",
+      "Cones (thousands per mm²)"
+     ],
+     "rows": [
+      [
+       "Fovea",
+       "0",
+       "150"
+      ],
+      [
+       "20° from the fovea",
+       "155",
+       "6"
+      ],
+      [
+       "60° from the fovea",
+       "80",
+       "4"
+      ],
+      [
+       "15° on the nasal side",
+       "0",
+       "0"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The table shows the concentrations of three substances in fluids of a healthy person.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why there is protein in the plasma but none in the filtrate.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why there is glucose in the filtrate but none in the urine.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how the structure of the blood vessels and the membranes in a renal corpuscle allows filtrate to form quickly.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "The kidneys form 125 cm³ of filtrate and 1.0 cm³ of urine each minute. Calculate the percentage of the filtered urea that is excreted.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Explain how the kidneys respond after a person drinks a large volume of water.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Protein molecules are too large [1]",
+      "to pass through the basement membrane, which acts as the filter [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "All of the glucose is reabsorbed in the proximal convoluted tubule [1]",
+      "by active transport or co-transport, through carrier proteins, into the blood [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "The afferent arteriole is wider than the efferent arteriole, which creates a high hydrostatic pressure in the glomerulus [1]",
+      "The capillary endothelium has pores, or fenestrations [1]",
+      "Podocytes have gaps between their foot processes, so there is little resistance to the flow [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Urea filtered = 0.30 × 125 ÷ 1,000 = 0.0375 g per minute [1]",
+      "Urea excreted = 20 × 1.0 ÷ 1,000 = 0.020 g per minute [1]",
+      "53.3% [1]",
+      "Accept 53%."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.30*125/1000",
+       "right": "0.0375",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "20*1/1000/0.0375*100",
+       "right": "53.3",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "The pituitary gland releases less ADH, so the collecting ducts become less permeable to water [1]",
+      "Less water is reabsorbed, so a large volume of dilute urine is produced [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Protein molecules are too large to pass through the basement membrane of the glomerulus, so they stay in the blood.\n(b) Glucose is small enough to be filtered. All of it is then reabsorbed into the blood by active transport in the proximal convoluted tubule.\n(c) The afferent arteriole is wider than the efferent arteriole, so blood enters the glomerulus more easily than it leaves and the hydrostatic pressure is high. This forces fluid out of the blood. The fluid passes through pores in the capillary endothelium, and then through the gaps between the foot processes of the podocytes.\n(d) Urea filtered each minute = 0.30 × 0.125 = 0.0375 g\nUrea excreted each minute = 20 × 0.001 = 0.020 g\n0.020 ÷ 0.0375 × 100 = 53.3%\n(e) The water potential of the blood rises, so the pituitary gland releases less ADH. The walls of the collecting ducts become less permeable to water. Less water is reabsorbed, and a large volume of dilute urine is produced.",
+   "tables": [
+    {
+     "caption": "Concentrations (g dm⁻³)",
+     "columns": [
+      "Substance",
+      "Blood plasma",
+      "Glomerular filtrate",
+      "Urine"
+     ],
+     "rows": [
+      [
+       "Protein",
+       "75",
+       "0",
+       "0"
+      ],
+      [
+       "Glucose",
+       "1.0",
+       "1.0",
+       "0"
+      ],
+      [
+       "Urea",
+       "0.30",
+       "0.30",
+       "20"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The table shows the effect of four light treatments on a short-day plant. In C and D, the flashes of light were given in the middle of the dark period.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why the plants in treatment A flowered but those in treatment B did not.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Explain the results of treatments C and D.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Name the organ of the plant that detects the length of the dark period.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "A grower wants to delay the flowering of these plants in the autumn, when nights are long. Suggest how this could be done with little use of electricity, and explain your answer.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "In the dark, P730 (Pfr) is slowly converted to P660 (Pr) [1]",
+      "P730 inhibits flowering in a short-day plant [1]",
+      "The dark period of 16 hours in A is long enough for the P730 to fall to a low level, but the 8 hours in B is not [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Red light in C converts P660 to P730, which inhibits flowering [1]",
+      "Far-red light in D converts P730 back to P660 [1]",
+      "In D the level of P730 stays low for the rest of the night, so the plants flower [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Leaf [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Turn on lights that contain red light for a short time in the middle of the night [1]",
+      "This raises the level of P730, so flowering is inhibited without lighting the plants all evening [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) During the day, the plants build up P730. In the dark, it changes slowly to P660. P730 inhibits flowering in a short-day plant. In treatment A, 16 hours of darkness was long enough for most of the P730 to disappear, so the plants flowered. In treatment B, 8 hours of darkness was too short.\n(b) In treatment C, the flash of red light quickly converted P660 to P730. This inhibited flowering, as if the long night had been broken into two short nights. In treatment D, the far-red light converted the P730 back to P660 straight away. The level of P730 was low for the rest of the night, so the plants flowered.\n(c) The leaf\n(d) The grower could turn on lamps that give red light for a few minutes in the middle of each night. This would form enough P730 to inhibit flowering, and it uses much less electricity than lighting the glasshouse all evening.",
+   "tables": [
+    {
+     "caption": "Light treatments",
+     "columns": [
+      "Treatment",
+      "Light (hours)",
+      "Dark (hours)",
+      "Flash of light",
+      "Flowers formed"
+     ],
+     "rows": [
+      [
+       "A",
+       "8",
+       "16",
+       "None",
+       "Yes"
+      ],
+      [
+       "B",
+       "16",
+       "8",
+       "None",
+       "No"
+      ],
+      [
+       "C",
+       "8",
+       "16",
+       "Red",
+       "No"
+      ],
+      [
+       "D",
+       "8",
+       "16",
+       "Red, then far-red",
+       "Yes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The graph shows the concentration of one antibody in the blood of a person who is exposed to the same antigen on day 0 and on day 28.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the events that lead to the production of antibodies after the first exposure to the antigen.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "Compare the responses to the first and second exposures, using the graph.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how vaccination protects a person against a disease, and how it can also protect people who have not been vaccinated.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "A baby receives antibodies from its mother in breast milk. Name this type of immunity.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Explain why a person of blood group A must not receive red blood cells of group B.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "A macrophage engulfs the pathogen and presents its antigen on its surface [1]",
+      "Helper T-cells with complementary receptors are activated and release cytokines [1]",
+      "A B-cell with complementary receptors binds to the antigen and is selected [1]",
+      "The B-cell divides by mitosis to form a clone [1]",
+      "The cells become plasma cells, which secrete antibodies, and memory cells [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "The second response is faster, reaching its peak about 7 days after exposure instead of about 14 days [1]",
+      "Its peak is higher, at 90 instead of 20 arbitrary units, and the concentration stays higher for longer [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "The vaccine contains the antigen in a form that does not cause the disease [1]",
+      "Memory cells are formed, and these give a rapid secondary response if the pathogen enters [1]",
+      "The pathogen is destroyed before it causes symptoms [1]",
+      "If most people are immune, the pathogen is less likely to pass to a person who is not, which is herd immunity [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Natural passive immunity [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Red cells of group B carry antigen B on their surface [1]",
+      "The plasma of the person contains anti-B antibodies [1]",
+      "The antibodies bind to the donated cells and cause agglutination, which can block blood vessels [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) A macrophage engulfs the pathogen and presents the antigen on its cell surface membrane. A helper T-cell with a complementary receptor binds to the antigen and releases cytokines. Meanwhile, a B-cell that has receptors with the same specificity binds to the antigen. Cytokines stimulate this B-cell to divide many times by mitosis and form a clone. Most of the clone become plasma cells, which secrete antibodies. Others become memory cells.\n(b) After the first exposure, the concentration reaches a peak of 20 units after about 14 days. After the second exposure, at 28 days, it reaches 90 units in only 7 days, and it then stays higher for longer.\n(c) A vaccine contains dead or weakened pathogens, or their antigens, which do not cause the disease. The body makes a primary response and forms memory cells. If the pathogen itself enters later, these cells quickly produce many antibodies, and the pathogen is destroyed before it causes symptoms. When most people are immune, there are few people who can carry and spread the pathogen. Those who have not been vaccinated are then less likely to meet it.\n(d) Natural passive immunity\n(e) The donated cells have antigen B on their surface membranes. A person of group A has anti-B antibodies in the plasma. These bind to the donated cells and make them clump together, which can block small blood vessels.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Antibody concentration",
+      "x": {
+       "label": "Time (days)",
+       "min": 0,
+       "max": 56,
+       "step": 7
+      },
+      "y": {
+       "label": "Antibody (arbitrary units)",
+       "min": 0,
+       "max": 100,
+       "step": 10
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "curve",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 4,
+          "y": 0.5
+         },
+         {
+          "x": 7,
+          "y": 6
+         },
+         {
+          "x": 10.5,
+          "y": 16
+         },
+         {
+          "x": 14,
+          "y": 20
+         },
+         {
+          "x": 18,
+          "y": 16
+         },
+         {
+          "x": 21,
+          "y": 11
+         },
+         {
+          "x": 24.5,
+          "y": 7
+         },
+         {
+          "x": 28,
+          "y": 5
+         },
+         {
+          "x": 30,
+          "y": 20
+         },
+         {
+          "x": 32,
+          "y": 65
+         },
+         {
+          "x": 35,
+          "y": 90
+         },
+         {
+          "x": 39,
+          "y": 86
+         },
+         {
+          "x": 42,
+          "y": 80
+         },
+         {
+          "x": 49,
+          "y": 70
+         },
+         {
+          "x": 56,
+          "y": 62
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "The table shows measurements of a sarcomere in skeletal muscle when it is relaxed and when it is contracted.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the protein that forms the thick filaments.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Determine the width of the I band and the width of the H zone in the contracted sarcomere.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how calcium ions cause a muscle fibre to contract after an action potential reaches it.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Describe two uses of ATP in a contracting muscle fibre.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Explain why the width of the A band does not change when the sarcomere contracts.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Myosin [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "I band = 2.0 − 1.6 = 0.4 µm [1]",
+      "The sarcomere is 0.4 µm shorter, so the H zone = 0.6 − 0.4 = 0.2 µm [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2.0-1.6",
+       "right": "0.4",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "0.6-(2.4-2.0)",
+       "right": "0.2",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "They are released from the sarcoplasmic reticulum [1]",
+      "They bind to troponin, which moves tropomyosin away from the binding sites on actin [1]",
+      "Myosin heads can then form cross-bridges with actin and pull the thin filaments [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "ATP binds to the myosin head, which detaches it from actin, and its hydrolysis returns the head to its starting position [1]",
+      "It is used to pump calcium ions back into the sarcoplasmic reticulum by active transport [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "The A band is the length of the myosin filaments [1]",
+      "The filaments slide past each other and do not get shorter [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Myosin\n(b) I band = 2.0 − 1.6 = 0.4 µm\nThe thin filaments have moved in by a total of 0.4 µm, so the H zone = 0.6 − 0.4 = 0.2 µm.\n(c) The action potential causes calcium ions to diffuse out of the sarcoplasmic reticulum. The ions bind to troponin, which changes shape and moves tropomyosin away from the binding sites on actin. Myosin heads can now attach to actin and form cross-bridges, and they pull the thin filaments towards the centre of the sarcomere.\n(d) ATP binds to the myosin head and makes it detach from actin. The hydrolysis of ATP then moves the head back, ready to attach again. ATP is also used to pump calcium ions back into the sarcoplasmic reticulum.\n(e) The A band is as wide as the thick filaments are long. The filaments slide past each other when the muscle contracts, but they do not become shorter.",
+   "tables": [
+    {
+     "caption": "Widths in a sarcomere (µm)",
+     "columns": [
+      "State",
+      "Whole sarcomere",
+      "A band",
+      "I band",
+      "H zone"
+     ],
+     "rows": [
+      [
+       "Relaxed",
+       "2.4",
+       "1.6",
+       "0.8",
+       "0.6"
+      ],
+      [
+       "Contracted",
+       "2.0",
+       "1.6",
+       "?",
+       "?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The graph shows how the potential across the membrane of an axon changes during an action potential.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State the resting potential of this axon.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how the resting potential is maintained.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain the change in the potential between 1.0 ms and 1.5 ms.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Determine the total change in the potential from rest to the peak of the action potential.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Explain the importance of the refractory period.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Explain why impulses travel faster in a myelinated axon than in an axon of the same diameter without myelin.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "At some synapses, the neurotransmitter opens chloride ion channels in the postsynaptic membrane. Explain why this makes an action potential less likely.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "−70 mV [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "The sodium-potassium pump uses ATP to move three sodium ions out for every two potassium ions in [1]",
+      "The membrane is more permeable to potassium ions, which diffuse out, so the inside is negative compared with the outside [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "The membrane is depolarised to the threshold, so voltage-gated sodium channels open [1]",
+      "Sodium ions diffuse into the axon and make the inside positive [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "110 mV [1]",
+      "Follow through the value from part (a)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "40-(-70)",
+       "right": "110",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Another action potential cannot start in the same place at once, so impulses stay separate [1]",
+      "It means that impulses travel in one direction only [1]",
+      "Accept: it limits the frequency of impulses."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Myelin is an electrical insulator, so depolarisation happens only at the nodes of Ranvier [1]",
+      "The impulse jumps from node to node, which is saltatory conduction [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "Chloride ions diffuse into the neurone, which makes the inside more negative, or hyperpolarised [1]",
+      "A greater depolarisation is then needed to reach the threshold [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) −70 mV\n(b) A pump in the membrane uses ATP to move three sodium ions out for every two potassium ions that it moves in. The membrane is much more permeable to potassium ions than to sodium ions, so potassium ions diffuse out. The inside is therefore negative compared with the outside.\n(c) When the potential reaches the threshold, voltage-gated sodium channels open. Sodium ions diffuse quickly into the axon, and the inside becomes positive.\n(d) 40 − (−70) = 110 mV\n(e) During the refractory period, a new action potential cannot be produced in that part of the axon. This keeps the impulses separate. It also means that an impulse cannot travel back the way it came.\n(f) Myelin insulates the axon, so ions can cross the membrane only at the nodes of Ranvier. The action potential jumps from one node to the next, so it moves along the axon more quickly.\n(g) Chloride ions diffuse into the postsynaptic neurone and make the inside even more negative. This is an inhibitory postsynaptic potential. More excitatory neurotransmitter is then needed to depolarise the membrane to its threshold.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "An action potential",
+      "x": {
+       "label": "Time (ms)",
+       "min": 0,
+       "max": 5,
+       "step": 0.5
+      },
+      "y": {
+       "label": "Potential (mV)",
+       "min": -100,
+       "max": 60,
+       "step": 20
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "curve",
+        "points": [
+         {
+          "x": 0,
+          "y": -70
+         },
+         {
+          "x": 0.5,
+          "y": -70
+         },
+         {
+          "x": 0.9,
+          "y": -70
+         },
+         {
+          "x": 1.1,
+          "y": -60
+         },
+         {
+          "x": 1.2,
+          "y": -45
+         },
+         {
+          "x": 1.35,
+          "y": 10
+         },
+         {
+          "x": 1.5,
+          "y": 40
+         },
+         {
+          "x": 1.65,
+          "y": 20
+         },
+         {
+          "x": 1.9,
+          "y": -35
+         },
+         {
+          "x": 2.2,
+          "y": -72
+         },
+         {
+          "x": 2.5,
+          "y": -80
+         },
+         {
+          "x": 3,
+          "y": -77
+         },
+         {
+          "x": 3.5,
+          "y": -72
+         },
+         {
+          "x": 4,
+          "y": -70
+         },
+         {
+          "x": 5,
+          "y": -70
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "The table shows the flow of energy through the rabbits that graze an area of grassland.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the percentage of the net primary productivity that becomes new rabbit tissue.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "What happens to most of the energy in the grass that the rabbits do not eat?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why such a small part of the energy that the rabbits eat becomes new tissue.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Define net primary productivity.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "An ecologist catches and marks 48 rabbits and lets them go. A week later, 60 rabbits are caught, and 18 of these are marked. Calculate an estimate of the size of the population.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Describe how nitrogen in the bodies of dead rabbits becomes available to the grass.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(g)",
+     "text": "Name the process that reduces the amount of nitrate in waterlogged soil.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Name the stable community that is formed at the end of a succession.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "A disease kills most of the rabbits. Explain the changes in the plant community over the next fifty years.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "160 ÷ 20,000 [1]",
+      "0.8% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "160/20000*100",
+       "right": "0.8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "It passes to decomposers, or to other herbivores [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Much of the grass, such as cellulose, is not digested and is lost in faeces, or energy is lost in urine [1]",
+      "Rabbits are mammals, so they release a lot of energy as heat from respiration to keep a constant body temperature [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "The energy, or biomass, that plants store in a given area and time after losses in their respiration [1]",
+      "Accept GPP − R."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "48 × 60 ÷ 18 [1]",
+      "160 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "48*60/18",
+       "right": "160",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "Decomposers break down proteins and other nitrogen compounds, which releases ammonium ions [1]",
+      "Nitrifying bacteria oxidise ammonium ions to nitrites and then to nitrates [1]",
+      "Roots of the grass absorb the nitrates [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Denitrification [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "Climax community [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 3,
+     "guidance": [
+      "Seedlings of shrubs and trees are no longer eaten, so they survive [1]",
+      "Taller plants shade the grass and compete with it for light, so many small plants disappear [1]",
+      "Shrubs are followed by trees, and woodland develops as conditions change [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 160 ÷ 20,000 × 100 = 0.8%\n(b) It passes to decomposers when the grass dies.\n(c) More than half of the energy is lost in faeces and urine, because much of the cellulose and lignin in grass is not digested. Rabbits also have a high rate of respiration, because they keep a constant body temperature, and this energy is lost as heat.\n(d) It is the energy that is stored in new plant tissue, per unit area and time, after the plants have used some in respiration.\n(e) 48 × 60 ÷ 18 = 160 rabbits\n(f) Saprobiotic bacteria and fungi break down the proteins and nucleic acids and release ammonium ions. Nitrifying bacteria convert these ions to nitrites and then to nitrates. The grass absorbs nitrates through its roots.\n(g) Denitrification\n(h) Climax community\n(i) The rabbits no longer eat the seedlings of woody plants, so shrubs begin to grow. They shade the grass and other small plants, which cannot compete for light and become fewer. Dead leaves add humus to the soil and make it more suitable for trees. After fifty years, woodland may have replaced most of the grassland.",
+   "tables": [
+    {
+     "caption": "Energy flow (kJ per m² per year)",
+     "columns": [
+      "Item",
+      "Energy"
+     ],
+     "rows": [
+      [
+       "Net primary productivity of the grass",
+       "20,000"
+      ],
+      [
+       "Eaten by rabbits",
+       "4,000"
+      ],
+      [
+       "Lost in faeces and urine",
+       "2,200"
+      ],
+      [
+       "Lost as heat from respiration",
+       "1,640"
+      ],
+      [
+       "New rabbit tissue",
+       "160"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Discuss the factors that determine the size of a population. In your answer, refer to population growth, competition, predation and the use of biological control.",
+     "marks": 18,
+     "answerLines": 54
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 18,
+     "guidance": [
+      "Indicative content. Credit points in any order.",
+      "Growth of a population:",
+      "Size depends on births, deaths, immigration and emigration.",
+      "A new population passes through lag, exponential and stationary phases, and may decline.",
+      "Carrying capacity is the largest population that the environment can support over time.",
+      "r-selected species reproduce quickly and may exceed the carrying capacity. K-selected species have few offspring and stay near it.",
+      "Environmental resistance:",
+      "Abiotic factors, such as temperature, act whatever the density of the population. Biotic factors, such as disease and food supply, have a greater effect at a high density.",
+      "Competition:",
+      "Intraspecific competition increases as density rises and keeps the population near its carrying capacity.",
+      "Interspecific competition reduces both populations, and one species may be excluded if their niches are the same.",
+      "Predation:",
+      "Predator and prey numbers may rise and fall in cycles, with the peak of the predator later and smaller. This is negative feedback.",
+      "In the wild, other factors, such as the prey's own food supply, also affect the cycle.",
+      "Biological control:",
+      "A natural enemy is introduced to keep a pest below the level at which it causes economic damage.",
+      "It should be specific to the pest. The pest is not removed completely, or the predator would die out.",
+      "It avoids pesticide residues and resistance, but it is slower, and an introduced species may itself become a pest."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "13–18",
+       "descriptor": "Discusses all four areas in depth and explains how factors raise, lower or regulate population size. Uses suitable examples. The account is connected, well organised and uses specialist terms accurately throughout."
+      },
+      {
+       "level": "Level 2",
+       "marks": "7–12",
+       "descriptor": "Discusses at least three of the areas with some explanation of how they affect population size. There may be gaps or a lack of examples. The account is mostly clear and uses several specialist terms correctly."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–6",
+       "descriptor": "Gives some correct facts about populations, with little explanation or few links to population size. The account lacks structure and uses few specialist terms."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The size of a population depends on the balance between births and immigration on one side, and deaths and emigration on the other. When a few organisms enter a new habitat, growth is slow at first, because there are few individuals to reproduce and they may need to adjust to the conditions. This is the lag phase. Growth then becomes exponential, as resources are plentiful and births greatly exceed deaths. Later, environmental resistance slows the growth. In the stationary phase, births and deaths are about equal and the population is close to the carrying capacity, which is the largest population that the environment can support over a long period. In a closed culture, such as yeast in a flask, food runs out and waste builds up, so the population then declines.\n\nSpecies differ in their patterns of growth. An r-selected species, such as an aphid, reproduces quickly and has many offspring. Its population can rise rapidly, overshoot the carrying capacity and then crash. A K-selected species, such as an elephant, has few offspring and cares for them. Its population changes slowly and stays close to the carrying capacity.\n\nSome limiting factors act whatever the density of the population. A hard frost may kill the same proportion of insects whether there are many or few. Other factors become more important as density rises. Disease spreads more easily, and there is more intraspecific competition for food, space and mates. Members of the same species need the same resources, so this competition is intense. It lowers the birth rate and raises the death rate, and in this way it holds the population near the carrying capacity. Interspecific competition takes place between species whose niches overlap. Both populations are smaller than they would be alone. If the niches are almost identical, the better competitor may exclude the other completely.\n\nPredation also affects numbers. When prey are plentiful, predators have more food, so more of their young survive and their numbers rise. More prey are then eaten, and the prey population falls. The predators have less food, so their population falls in turn, which allows the prey to recover. This is an example of negative feedback. The peaks in the numbers of predators come after those of the prey and are usually lower, because energy is lost between trophic levels. Laboratory studies show clear cycles, but the position is more complex in the wild. A predator may eat several species, and the numbers of prey may also depend on their own food supply or on disease.\n\nBiological control uses these relationships to manage pests. For example, a small parasitic wasp is released in glasshouses to control whitefly. The wasp lays its eggs in the young whitefly and kills them. The aim is to keep the pest below the level at which it causes economic damage and not to remove it completely, because the wasps would then die out. A good control agent is specific to the pest and can reproduce in the same conditions. This method leaves no chemical residues, and pests are less likely to become resistant than they are to a pesticide. However, it acts slowly, and some damage must be accepted. An introduced predator may also attack other species and become a pest itself, as the cane toad did in Australia, so careful tests are needed first.\n\nIn most habitats, several of these factors act together. The birth rate and the carrying capacity set the limits, but competition, predation and disease determine how close a population comes to them."
+  }
+ ]
+}
