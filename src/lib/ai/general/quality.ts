@@ -117,7 +117,7 @@ export function generalQuestionIssues(req: PaperRequest, plan: Plan, index: numb
   const printed = [g.figures, ...plan.caseStudies.map((c) => c.figures)];
   if ([...asked.matchAll(EVERY_VISUAL)].some((found) => !printsVisual(found[0], printed))) errors.add(kinds.length ? "Do not refer to a visual or recording that is not printed. Supply it in figures, or use words, a table or a listing" : "Do not refer to a visual or recording that is not printed. Use words, a table or a listing");
   for (const issue of figureIssues(g.figures)) errors.add(issue);
-  if (Object.entries(g.figures ?? {}).some(([kind, list]) => list.length && !kinds.includes(kind as Kind))) errors.add("Use only the kinds of figure this subject allows");
+  if (Object.entries(g.figures ?? {}).some(([kind, list]) => list.length && !(kind === "extras" ? kinds.includes("drawings") : kinds.includes(kind as Kind)))) errors.add("Use only the kinds of figure this subject allows");
   if (drawnFigures(g.figures) && !POINTS_OUT.test(asked)) errors.add("Name the printed figure in the stem or a part");
   const unused = unusedLetters(g.figures, asked);
   if (unused.length) errors.add(`Use the letter ${unused[0]} from the diagram in the question, or leave it off the diagram`);

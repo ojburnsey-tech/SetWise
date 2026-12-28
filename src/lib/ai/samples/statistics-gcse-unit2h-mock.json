@@ -1,0 +1,1724 @@
+{
+ "subject": "ccea-gcse-statistics",
+ "unit": "Unit 2 Higher",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 120,
+ "plan": {
+  "title": "Statistics, Unit 2: practice paper",
+  "instructions": [
+   "Answer all eleven questions.",
+   "You may use a calculator.",
+   "Show your working. Write your explanations in the context of each question."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Planning and collecting data",
+      "commandWord": "Write",
+      "focus": "Hypothesis"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Planning and collecting data",
+      "commandWord": "Write",
+      "focus": "Explanatory variable"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Types of data and outliers",
+      "commandWord": "State",
+      "focus": "Type of data"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Planning and collecting data",
+      "commandWord": "What",
+      "focus": "Purpose of a control group"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Planning and collecting data",
+      "commandWord": "Suggest",
+      "focus": "Extraneous variables"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Planning and collecting data",
+      "commandWord": "Explain",
+      "focus": "Random allocation"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Time series and index numbers",
+      "commandWord": "Write",
+      "focus": "Percentage change from an index number"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Time series and index numbers",
+      "commandWord": "Explain",
+      "focus": "Index number below 100"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Time series and index numbers",
+      "commandWord": "Calculate",
+      "focus": "Price and chain base index"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Time series and index numbers",
+      "commandWord": "Which",
+      "focus": "Lowest price from index numbers"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Time series and index numbers",
+      "commandWord": "Calculate",
+      "focus": "Weighted index number"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Tables, charts and diagrams",
+      "commandWord": "Explain",
+      "focus": "Choice of a histogram"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Tables, charts and diagrams",
+      "commandWord": "Calculate",
+      "focus": "Frequency densities"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Averages and spread",
+      "commandWord": "Calculate",
+      "focus": "Estimated mean from unequal classes"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Averages and spread",
+      "commandWord": "Estimate",
+      "focus": "Median by interpolation"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Averages and spread",
+      "commandWord": "Find",
+      "focus": "Mean of a list"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Standard deviation and standardised scores",
+      "commandWord": "Give",
+      "focus": "Advantage of the standard deviation"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Standard deviation and standardised scores",
+      "commandWord": "Calculate",
+      "focus": "Standard deviation"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Standard deviation and standardised scores",
+      "commandWord": "Calculate",
+      "focus": "Standardised score"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Standard deviation and standardised scores",
+      "commandWord": "Compare",
+      "focus": "Comparison of standardised scores"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Correlation coefficients",
+      "commandWord": "Write",
+      "focus": "Ranking data"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Correlation coefficients",
+      "commandWord": "Describe",
+      "focus": "Relationship between two variables"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Correlation coefficients",
+      "commandWord": "Calculate",
+      "focus": "Spearman's rank correlation coefficient"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Correlation coefficients",
+      "commandWord": "Interpret",
+      "focus": "Meaning of a correlation coefficient"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Correlation coefficients",
+      "commandWord": "Explain",
+      "focus": "Comparison of two coefficients"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Quality control and capture-recapture",
+      "commandWord": "Calculate",
+      "focus": "Capture-recapture estimate"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Quality control and capture-recapture",
+      "commandWord": "State",
+      "focus": "Assumptions of capture-recapture"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Quality control and capture-recapture",
+      "commandWord": "Explain",
+      "focus": "Effect of a failed assumption"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Drawing conclusions",
+      "commandWord": "Suggest",
+      "focus": "Improving an estimate"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Quality control and capture-recapture",
+      "commandWord": "Calculate",
+      "focus": "Reversing a capture-recapture estimate"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Normal and binomial models",
+      "commandWord": "Calculate",
+      "focus": "Binomial probabilities"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Normal and binomial models",
+      "commandWord": "Calculate",
+      "focus": "Probability of at least two"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Normal and binomial models",
+      "commandWord": "State",
+      "focus": "Conditions for a binomial model"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Quality control and capture-recapture",
+      "commandWord": "Calculate",
+      "focus": "Warning and action limits"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Quality control and capture-recapture",
+      "commandWord": "Which",
+      "focus": "Sample mean between the limits"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Quality control and capture-recapture",
+      "commandWord": "What",
+      "focus": "Response to a warning"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Quality control and capture-recapture",
+      "commandWord": "What",
+      "focus": "Response to an action limit"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Quality control and capture-recapture",
+      "commandWord": "Explain",
+      "focus": "Use of the range in quality control"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Normal and binomial models",
+      "commandWord": "Estimate",
+      "focus": "Percentages in a normal distribution"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Normal and binomial models",
+      "commandWord": "Explain",
+      "focus": "When a normal model is not suitable"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Time series and index numbers",
+      "commandWord": "Explain",
+      "focus": "Meaning of a seasonal variation"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Time series and index numbers",
+      "commandWord": "Calculate",
+      "focus": "Mean seasonal variation"
+     },
+     {
+      "label": "(c)",
+      "marks": 5,
+      "topic": "Time series and index numbers",
+      "commandWord": "Estimate",
+      "focus": "Prediction from trend and seasonal variation"
+     }
+    ]
+   },
+   {
+    "number": 11,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Probability",
+      "commandWord": "Find",
+      "focus": "Probability from a table"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Probability",
+      "commandWord": "Find",
+      "focus": "Probability of a positive test"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Probability",
+      "commandWord": "Find",
+      "focus": "Conditional probability of a positive test"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Probability",
+      "commandWord": "How",
+      "focus": "False positives"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Probability",
+      "commandWord": "Find",
+      "focus": "Conditional probability with the condition reversed"
+     },
+     {
+      "label": "(f)",
+      "marks": 4,
+      "topic": "Drawing conclusions",
+      "commandWord": "Evaluate",
+      "focus": "Evaluation of a claim about risk"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "A scientist wants to find out if caffeine affects reaction time. 40 people are put into two equal groups. One group has a drink that contains caffeine. The other group has the same drink with no caffeine. Each person's reaction time is then measured.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write a hypothesis that the scientist could test.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Write down the explanatory variable in this experiment.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "State whether reaction time is discrete or continuous.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "What is the purpose of the group whose drink has no caffeine?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Suggest two other variables that the scientist should control.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Explain why the people should be put into the two groups at random.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "People who drink caffeine have shorter reaction times [1]",
+      "Accept any clear statement that can be tested."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Whether the person has caffeine, or the amount of caffeine [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Continuous [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "It is a control group, so that the effect of the caffeine can be measured against it [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: age; time of day; sleep; the size of the drink; caffeine taken before the test; the reaction test that is used [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "It avoids bias in choosing who has the caffeine [1]",
+      "Other differences between people, such as fitness, are likely to be spread evenly between the groups [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) People who drink caffeine react more quickly than people who do not.\n(b) Whether or not the drink contains caffeine\n(c) Continuous\n(d) It is a control group. The scientist compares the other group with it, to see the effect of the caffeine.\n(e) The scientist should give everyone the same amount to drink, and test everyone at the same time of day.\n(f) Random allocation avoids bias. Differences between people, such as natural reaction time, should then be spread evenly between the two groups."
+  },
+  {
+   "stem": "The table shows index numbers for the price of fuel. The base year is 2019.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write down the percentage increase in the price of fuel from 2019 to 2022.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Explain what the index number for 2020 shows.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "A litre of fuel cost £1.28 in 2019. Calculate its price in 2022. Calculate also the index number for 2022 with 2021 as the base year.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "In which of the four years was fuel cheapest?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "In 2022, the index number for car insurance was 110. Fuel has a weight of 3 and insurance has a weight of 2. Calculate the weighted index number for 2022.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "35% [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "The price was 8% lower than in 2019 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "100-92",
+       "right": "8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "1.28 × 1.35 = £1.73 [1]",
+      "135 ÷ 108 × 100 [1]",
+      "125 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "1.28*1.35",
+       "right": "1.73",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "135/108*100",
+       "right": "125",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "2020 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "(3 × 135 + 2 × 110)/5 [1]",
+      "125 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(3*135+2*110)/5",
+       "right": "125",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 35%\n(b) The price of fuel in 2020 was 8% lower than in 2019.\n(c) £1.28 × 1.35 = £1.73\n135 ÷ 108 × 100 = 125\n(d) 2020\n(e) (3 × 135 + 2 × 110) ÷ 5 = 625 ÷ 5 = 125",
+   "tables": [
+    {
+     "caption": "Index numbers for fuel",
+     "columns": [
+      "Year",
+      "2019",
+      "2020",
+      "2021",
+      "2022"
+     ],
+     "rows": [
+      [
+       "Index number",
+       "100",
+       "92",
+       "108",
+       "135"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The table shows the ages of the 120 people at a concert.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why a histogram with frequency density is suitable for these data.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the frequency density for each class.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate an estimate of the mean age.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Estimate the median age by interpolation.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The data are continuous and the classes have different widths [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Divides frequency by class width [1]",
+      "Any two correct [1]",
+      "1.6, 2.6, 3.1 and 0.7 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "16/10",
+       "right": "1.6",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "52/20",
+       "right": "2.6",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "31/10",
+       "right": "3.1",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "21/30",
+       "right": "0.7",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Midpoints 5, 20, 35 and 55 [1]",
+      "80 + 1,040 + 1,085 + 1,155 = 3,360 [1]",
+      "28 years [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(16*5+52*20+31*35+21*55)/120",
+       "right": "28",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "The median is the 60th value, in the class from 10 to 30 [1]",
+      "10 + 44/52 × 20 [1]",
+      "26.9 years [1]",
+      "Accept 27.1 from the position 60.5."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "10+44/52*20",
+       "right": "26.9",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Age is continuous, and the classes have different widths.\n(b) 16 ÷ 10 = 1.6\n52 ÷ 20 = 2.6\n31 ÷ 10 = 3.1\n21 ÷ 30 = 0.7\n(c) 16 × 5 + 52 × 20 + 31 × 35 + 21 × 55 = 3,360\n3,360 ÷ 120 = 28 years\n(d) Half of 120 is 60. There are 16 people in the first class, so the median is 44 people into the next class of 52.\n10 + 44/52 × 20 = 26.9 years",
+   "tables": [
+    {
+     "caption": "Ages at the concert",
+     "columns": [
+      "Age, a (years)",
+      "Frequency"
+     ],
+     "rows": [
+      [
+       "0 ≤ a < 10",
+       "16"
+      ],
+      [
+       "10 ≤ a < 30",
+       "52"
+      ],
+      [
+       "30 ≤ a < 40",
+       "31"
+      ],
+      [
+       "40 ≤ a < 70",
+       "21"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "Five batteries of one brand lasted for 18, 20, 21, 23 and 28 hours. In the formula, x̄ is the mean and n is the number of values.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the mean life of the batteries.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Give one advantage of the standard deviation over the range as a measure of spread.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the standard deviation. The formula is printed above part (a).",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "Calculate the standardised score of the battery that lasted for 28 hours.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "For another brand, the mean life is 25 hours and the standard deviation is 5 hours. One battery of this brand lasted for 31 hours. Compare how well these two batteries performed for their brands.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "22 hours [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(18+20+21+23+28)/5",
+       "right": "22",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "It uses all the values [1]",
+      "Accept: it is affected less by one extreme value."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Differences from the mean: −4, −2, −1, 1 and 6 [1]",
+      "Sum of squares = 58 [1]",
+      "58 ÷ 5 = 11.6 [1]",
+      "3.41 hours [1]",
+      "Accept 3.4 hours."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "sqrt((16+4+1+1+36)/5)",
+       "right": "3.41",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "(28 − 22)/3.41 [1]",
+      "1.76 [1]",
+      "Follow through the standard deviation from part (c)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(28-22)/3.41",
+       "right": "1.76",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "(31 − 25)/5 = 1.2 [1]",
+      "The first battery did better for its brand, because 1.76 > 1.2 [1]",
+      "Follow through the score from part (d)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(31-25)/5",
+       "right": "1.2",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) (18 + 20 + 21 + 23 + 28) ÷ 5 = 22 hours\n(b) The standard deviation uses every value, but the range uses only two.\n(c) The differences from the mean are −4, −2, −1, 1 and 6.\n16 + 4 + 1 + 1 + 36 = 58\n58 ÷ 5 = 11.6\n√11.6 = 3.41 hours\n(d) (28 − 22) ÷ 3.41 = 1.76\n(e) The standardised score for the second battery is (31 − 25) ÷ 5 = 1.2. This is lower than 1.76, so the first battery performed better compared with others of its brand, although it did not last as long.",
+   "figures": {
+    "equations": [
+     "s = √((Σ(x − x̄)²)/n)"
+    ]
+   }
+  },
+  {
+   "stem": "The table shows the distances of six towns from a city, and the mean monthly rent in each town. In the formula, d is the difference between the ranks for a town, and n is the number of towns.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The distances are ranked from 1 (shortest) to 6 (longest). Write down the ranks of the rents, from 1 (lowest) to 6 (highest), for towns A to F in order.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Describe the relationship between distance and rent.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate Spearman's rank correlation coefficient. The formula is printed above part (a).",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Interpret your answer to part (c).",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "The product moment correlation coefficient for these data is −0.89. Explain why it is not as close to −1 as Spearman's coefficient.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "At least four correct [1]",
+      "6, 4, 5, 3, 2, 1 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Rents are lower in towns that are further from the city [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Differences 5, 2, 2, 1, 3, 5, ignoring signs [1]",
+      "Σd² = 68 [1]",
+      "1 − 408/210 = −0.943 [1]",
+      "Follow through the ranks from part (a). Accept −0.94."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "1-6*68/(6*35)",
+       "right": "-0.943",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Strong negative correlation [1]",
+      "The further a town is from the city, the lower its rents tend to be [1]",
+      "Follow through the coefficient from part (c)."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Spearman's coefficient uses only the order of the values [1]",
+      "The product moment coefficient measures how close the points are to a straight line, and rents fall quickly at first and then level off [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 6, 4, 5, 3, 2, 1\n(b) Rents tend to be lower in towns that are further from the city.\n(c) The differences are −5, −2, −2, 1, 3 and 5, so Σd² = 25 + 4 + 4 + 1 + 9 + 25 = 68.\nr = 1 − (6 × 68)/(6 × 35) = 1 − 408/210 = −0.943\n(d) There is strong negative correlation between the ranks. The further a town is from the city, the lower its mean rent tends to be.\n(e) Spearman's coefficient depends only on the order of the values. The product moment coefficient measures how close the points are to a straight line. Here, the rents fall quickly near the city and then level off, so the points follow a curve.",
+   "tables": [
+    {
+     "caption": "Distance and rent",
+     "columns": [
+      "Town",
+      "Distance (km)",
+      "Mean rent (£)"
+     ],
+     "rows": [
+      [
+       "A",
+       "4",
+       "900"
+      ],
+      [
+       "B",
+       "9",
+       "780"
+      ],
+      [
+       "C",
+       "12",
+       "820"
+      ],
+      [
+       "D",
+       "18",
+       "700"
+      ],
+      [
+       "E",
+       "25",
+       "650"
+      ],
+      [
+       "F",
+       "40",
+       "640"
+      ]
+     ]
+    }
+   ],
+   "figures": {
+    "equations": [
+     "r = 1 − (6Σd²)/(n(n² − 1))"
+    ]
+   }
+  },
+  {
+   "stem": "Scientists catch 60 trout in a lake, tag them and put them back. A week later, they catch 80 trout, and 12 of these have tags.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate an estimate of the number of trout in the lake.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "State two assumptions that are made in this method.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Some of the tags fall off before the second sample. Explain how this affects the estimate.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Suggest two ways to make this method more reliable.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "In a later survey, 60 trout are tagged and the second sample is 90. The estimate is 450 trout. Calculate the number of tagged trout in the second sample.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "60/N = 12/80 [1]",
+      "400 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "60*80/12",
+       "right": "400",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: the tagged fish mix fully with the others; no fish enter or leave the lake, are born or die; tags do not fall off; tagged fish are as likely to be caught as others [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Fewer tagged fish are counted in the second sample [1]",
+      "The estimate is too high [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: catch larger samples; repeat the second sample and find a mean; take samples from different parts of the lake; use better tags [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "60/450 = T/90 [1]",
+      "12 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "60*90/450",
+       "right": "12",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 60/N = 12/80\nN = 60 × 80 ÷ 12 = 400\n(b) The tagged trout mix fully with the others before the second sample, and no trout enter or leave the lake.\n(c) Fewer tagged trout are found in the second sample, so the proportion of tagged trout seems smaller than it is. The estimate is too high.\n(d) The scientists could catch larger samples, and repeat the second sample several times to find a mean.\n(e) T = 60 × 90 ÷ 450 = 12"
+  },
+  {
+   "stem": "In a factory, 10% of mugs are faulty. The mugs are packed at random in boxes of 4.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the probability that none of the mugs is faulty, and the probability that exactly one is faulty.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the probability that at least two of the mugs are faulty.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "State three conditions that are needed for a binomial distribution.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "0.9⁴ [1]",
+      "0.6561 [1]",
+      "4 × 0.1 × 0.9³ [1]",
+      "0.2916 [1]",
+      "Accept 0.656 and 0.292."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.9^4",
+       "right": "0.6561",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "4*0.1*0.9^3",
+       "right": "0.2916",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "1 − 0.6561 − 0.2916 [1]",
+      "0.0523 [1]",
+      "Follow through the probabilities from part (a)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1-0.6561-0.2916",
+       "right": "0.0523",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: a fixed number of trials; only two outcomes for each trial; a constant probability; independent trials [3]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) P(none) = 0.9⁴ = 0.6561\nP(exactly one) = 4 × 0.1 × 0.9³ = 0.2916\n(b) 1 − 0.6561 − 0.2916 = 0.0523\n(c) There must be a fixed number of trials, each trial must have only two possible outcomes, and the trials must be independent."
+  },
+  {
+   "stem": "A machine fills bags of rice. The target mean is 500 g. Every hour, the factory finds the mean mass of a sample of bags. When the machine works properly, these sample means have a standard deviation of 2 g.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Warning limits are 2 standard deviations from the target, and action limits are 3 standard deviations from the target. Calculate all four limits.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Which sample has a mean between a warning limit and an action limit?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What should the factory do after the sample in part (b)?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "What should the factory do after sample 8?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "The factory also records the range of each sample. Explain why the mean is not enough.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "500 − 4 = 496 g [1]",
+      "500 + 4 = 504 g [1]",
+      "500 − 6 = 494 g [1]",
+      "500 + 6 = 506 g [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "500-2*2",
+       "right": "496",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "500+2*2",
+       "right": "504",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "500-3*2",
+       "right": "494",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "500+3*2",
+       "right": "506",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Sample 6 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Take another sample straight away [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Stop the machine and reset it [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "A sample can have a mean close to the target although its masses vary a lot [1]",
+      "The range shows whether the masses are consistent [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Warning limits: 500 − 2 × 2 = 496 g and 500 + 2 × 2 = 504 g\nAction limits: 500 − 3 × 2 = 494 g and 500 + 3 × 2 = 506 g\n(b) Sample 6\n(c) Take another sample straight away\n(d) Stop the machine and correct it, because 507 g is outside the action limits.\n(e) A sample could have a mean of 500 g but contain some bags that are far too light and others that are far too heavy. The range shows whether the machine is consistent.",
+   "tables": [
+    {
+     "caption": "Means of eight samples",
+     "columns": [
+      "Sample",
+      "Mean mass (g)"
+     ],
+     "rows": [
+      [
+       "1",
+       "501"
+      ],
+      [
+       "2",
+       "498"
+      ],
+      [
+       "3",
+       "503"
+      ],
+      [
+       "4",
+       "497"
+      ],
+      [
+       "5",
+       "500"
+      ],
+      [
+       "6",
+       "505"
+      ],
+      [
+       "7",
+       "499"
+      ],
+      [
+       "8",
+       "507"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The heights of the adult players at a sports club are normally distributed, with a mean of 170 cm and a standard deviation of 8 cm.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Estimate the percentage of the players who are between 162 cm and 178 cm tall, and the percentage who are taller than 186 cm.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "The club adds the heights of its 200 primary school members to the data. Explain why a normal distribution may no longer be suitable.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "162 and 178 are 1 standard deviation from the mean [1]",
+      "68% [1]",
+      "186 is 2 standard deviations above the mean [1]",
+      "2.5% [1]",
+      "Accept answers that use 68.3% and 95.4%, or tables."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "170+2*8",
+       "right": "186",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(100-95)/2",
+       "right": "2.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "There are now two groups with very different means [1]",
+      "The distribution may have two peaks, or may not be symmetrical [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 162 = 170 − 8 and 178 = 170 + 8, so these are 1 standard deviation from the mean. About 68% of the players are between them.\n186 = 170 + 2 × 8. About 95% are within 2 standard deviations of the mean, so about 5% ÷ 2 = 2.5% are taller than 186 cm.\n(b) The children are much shorter than the adults. The combined data would probably have two peaks, one for each group, so the distribution would not have the single symmetrical peak of a normal distribution."
+  },
+  {
+   "stem": "The table shows the sales of a toy shop in Quarter 4 of three years, and the values of the trend line, in thousands of pounds.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain what the seasonal variation of +18 in the first year means.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the mean seasonal variation for Quarter 4.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Estimate the toy shop's sales in Quarter 4 of the fourth year. Comment on how reliable your estimate is.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Sales in Quarter 4 were £18,000 above the trend [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "95 − 75 = 20 and 99 − 80 = 19 [1]",
+      "(18 + 20 + 19) ÷ 3 [1]",
+      "19, or £19,000 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "95-75",
+       "right": "20",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "99-80",
+       "right": "19",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(18+20+19)/3",
+       "right": "19",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 5,
+     "guidance": [
+      "The trend rises by 5 each year, or by 1.25 each quarter [1]",
+      "Trend value = 85 [1]",
+      "85 + 19 = 104, or £104,000 [1]",
+      "The trend and the seasonal variations have been steady for three years, so the estimate is reasonable [1]",
+      "It is outside the range of the data, and the trend may change [1]",
+      "Follow through the mean from part (b)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "80+5+19",
+       "right": "104",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Sales in Quarter 4 of the first year were £18,000 higher than the trend.\n(b) Second year: 95 − 75 = 20\nThird year: 99 − 80 = 19\n(18 + 20 + 19) ÷ 3 = 19, which is £19,000\n(c) The trend rises by £5,000 each year, so the next value is 80 + 5 = 85.\n85 + 19 = 104, so sales should be about £104,000.\nThe trend and the seasonal variation have both been steady, so the estimate is reasonable. However, it is for a time after the data end. A new competitor or a change in the economy could change the trend.",
+   "tables": [
+    {
+     "caption": "Quarter 4 sales (£000)",
+     "columns": [
+      "Year",
+      "Sales",
+      "Trend value",
+      "Seasonal variation"
+     ],
+     "rows": [
+      [
+       "First",
+       "88",
+       "70",
+       "+18"
+      ],
+      [
+       "Second",
+       "95",
+       "75",
+       ""
+      ],
+      [
+       "Third",
+       "99",
+       "80",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "A new medical test is tried on 1,000 people. The table shows the results. One of these people is chosen at random.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the probability that this person has the condition.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Find the probability that this person has a positive test.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Given that this person has the condition, find the probability that the test is positive.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "How many people had a positive test but did not have the condition?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Given that this person has a positive test, find the probability that the person has the condition. Explain what your answer means.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "A newspaper says, \"The test is 90% accurate, so if your test is positive there is a 90% chance that you have the condition.\" Evaluate this claim.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "0.04 [1]",
+      "Accept 40/1,000 or 4%."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "40/1000",
+       "right": "0.04",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "0.084 [1]",
+      "Accept 84/1,000 or 8.4%."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "84/1000",
+       "right": "0.084",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "0.9 [1]",
+      "Accept 36/40 or 90%."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "36/40",
+       "right": "0.9",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "48 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "36/84 [1]",
+      "0.429 [1]",
+      "Fewer than half of the people with a positive test have the condition [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "36/84",
+       "right": "0.429",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 4,
+     "guidance": [
+      "90% is the probability of a positive test for people who have the condition [1]",
+      "The newspaper has confused this with the probability of the condition given a positive test [1]",
+      "That probability is only 43% [1]",
+      "The condition is rare, so there are more false positives, 48, than true positives, 36 [1]",
+      "Follow through the probability from part (e)."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 40/1,000 = 0.04\n(b) 84/1,000 = 0.084\n(c) 36/40 = 0.9\n(d) 48\n(e) 36/84 = 0.429\nFewer than half of the people who have a positive test actually have the condition.\n(f) The claim is wrong. The 90% is the probability of a positive test for a person who has the condition. The newspaper has confused this with the probability that a person with a positive test has the condition, which is only 43%. The condition is rare, so most people who are tested do not have it. Even a small percentage of false positives gives 48 people, which is more than the 36 who have the condition.",
+   "tables": [
+    {
+     "caption": "Results of the test",
+     "columns": [
+      "",
+      "Positive test",
+      "Negative test",
+      "Total"
+     ],
+     "rows": [
+      [
+       "Has the condition",
+       "36",
+       "4",
+       "40"
+      ],
+      [
+       "Does not have the condition",
+       "48",
+       "912",
+       "960"
+      ],
+      [
+       "Total",
+       "84",
+       "916",
+       "1,000"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

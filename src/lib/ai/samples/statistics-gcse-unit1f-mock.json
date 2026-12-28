@@ -1,0 +1,1610 @@
+{
+ "subject": "ccea-gcse-statistics",
+ "unit": "Unit 1 Foundation",
+ "kind": "mock",
+ "marks": 80,
+ "minutes": 90,
+ "plan": {
+  "title": "Statistics, Unit 1: practice paper",
+  "instructions": [
+   "Answer all ten questions.",
+   "You may use a calculator.",
+   "Show your working. Write your explanations in the context of each question."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Types of data and outliers",
+      "commandWord": "Write",
+      "focus": "Qualitative data"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Types of data and outliers",
+      "commandWord": "Write",
+      "focus": "Discrete data"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Types of data and outliers",
+      "commandWord": "Write",
+      "focus": "Continuous data"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Types of data and outliers",
+      "commandWord": "Write",
+      "focus": "Ordinal data"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Planning and collecting data",
+      "commandWord": "Give",
+      "focus": "Bias in a sample"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Planning and collecting data",
+      "commandWord": "State",
+      "focus": "Population of a survey"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Planning and collecting data",
+      "commandWord": "Describe",
+      "focus": "Simple random sample"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Averages and spread",
+      "commandWord": "Find",
+      "focus": "Median from a stem and leaf diagram"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Averages and spread",
+      "commandWord": "Write",
+      "focus": "Mode from a stem and leaf diagram"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Averages and spread",
+      "commandWord": "Find",
+      "focus": "Range"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Tables, charts and diagrams",
+      "commandWord": "How",
+      "focus": "Reading a stem and leaf diagram"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Tables, charts and diagrams",
+      "commandWord": "Find",
+      "focus": "Percentage from a stem and leaf diagram"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Tables, charts and diagrams",
+      "commandWord": "Calculate",
+      "focus": "Angles of a pie chart"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Tables, charts and diagrams",
+      "commandWord": "What",
+      "focus": "Fraction of a total"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Scatter diagrams and correlation",
+      "commandWord": "Name",
+      "focus": "Type of correlation"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Scatter diagrams and correlation",
+      "commandWord": "Describe",
+      "focus": "Relationship in a scatter diagram"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Scatter diagrams and correlation",
+      "commandWord": "Write",
+      "focus": "Reading a scatter diagram"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Types of data and outliers",
+      "commandWord": "Write",
+      "focus": "Outlier in a scatter diagram"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Scatter diagrams and correlation",
+      "commandWord": "Use",
+      "focus": "Estimate from a line of best fit"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Drawing conclusions",
+      "commandWord": "Suggest",
+      "focus": "Reason for an outlier"
+     },
+     {
+      "label": "(g)",
+      "marks": 3,
+      "topic": "Scatter diagrams and correlation",
+      "commandWord": "Explain",
+      "focus": "Reliability of estimates from a line"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Drawing conclusions",
+      "commandWord": "Suggest",
+      "focus": "Improvement to an enquiry"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Tables, charts and diagrams",
+      "commandWord": "How",
+      "focus": "Reading a two-way table"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Probability",
+      "commandWord": "Find",
+      "focus": "Probability from a two-way table"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Probability",
+      "commandWord": "Find",
+      "focus": "Probability of two conditions"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Probability",
+      "commandWord": "Find",
+      "focus": "Conditional probability from a table"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Drawing conclusions",
+      "commandWord": "Which",
+      "focus": "Comparison of two groups"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Probability",
+      "commandWord": "Work",
+      "focus": "Expected frequency"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Time series and index numbers",
+      "commandWord": "Describe",
+      "focus": "Seasonal pattern"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Time series and index numbers",
+      "commandWord": "Calculate",
+      "focus": "Four-point moving averages"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Time series and index numbers",
+      "commandWord": "Describe",
+      "focus": "Trend from moving averages"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Time series and index numbers",
+      "commandWord": "Explain",
+      "focus": "Choice of a moving average"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Averages and spread",
+      "commandWord": "Calculate",
+      "focus": "Estimated mean from grouped data"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Cumulative frequency and box plots",
+      "commandWord": "Write",
+      "focus": "Cumulative frequencies"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Drawing conclusions",
+      "commandWord": "Compare",
+      "focus": "Comparison of two surgeries"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Cumulative frequency and box plots",
+      "commandWord": "Write",
+      "focus": "Median from a summary table"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Cumulative frequency and box plots",
+      "commandWord": "Find",
+      "focus": "Interquartile ranges"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Cumulative frequency and box plots",
+      "commandWord": "Explain",
+      "focus": "Skew from quartiles"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Drawing conclusions",
+      "commandWord": "Comment",
+      "focus": "Evaluation of a claim"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Time series and index numbers",
+      "commandWord": "Write",
+      "focus": "Index number of a base year"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Time series and index numbers",
+      "commandWord": "Calculate",
+      "focus": "Simple index number"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Time series and index numbers",
+      "commandWord": "Calculate",
+      "focus": "Simple and chain base index numbers"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Time series and index numbers",
+      "commandWord": "Explain",
+      "focus": "Meaning of index numbers"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Time series and index numbers",
+      "commandWord": "Compare",
+      "focus": "Comparison of two index numbers"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "The table shows part of a database of used cars.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write down two qualitative variables in the table.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Write down a variable that is discrete.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Write down a variable that is continuous.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Write down a variable that is ordinal.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: make, colour, condition [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Number of doors [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Mass [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Condition [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Make and colour\n(b) Number of doors\n(c) Mass\n(d) Condition, because poor, fair and good can be put in order.",
+   "tables": [
+    {
+     "caption": "Used cars",
+     "columns": [
+      "Make",
+      "Colour",
+      "Number of doors",
+      "Mass (kg)",
+      "Condition"
+     ],
+     "rows": [
+      [
+       "Ford",
+       "Blue",
+       "5",
+       "1,264",
+       "Good"
+      ],
+      [
+       "Kia",
+       "Red",
+       "3",
+       "985",
+       "Fair"
+      ],
+      [
+       "Skoda",
+       "Grey",
+       "5",
+       "1,310",
+       "Poor"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "A gym has 400 members. The manager wants to know what they think of the opening hours, and asks the first 20 members who arrive on a Monday morning.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Give two reasons why this sample may be biased.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "State the population for this survey.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Describe how the manager could take a simple random sample of 20 members.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "It includes only people who come on a Monday morning [1]",
+      "Members who work or study at that time have little chance of being chosen [1]",
+      "Accept: the first people to arrive may be the keenest members, or the sample is small."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "All 400 members of the gym [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Lists all the members and gives each one a number from 1 to 400 [1]",
+      "Uses a random number generator, or random number tables [1]",
+      "Chooses 20 different numbers and asks those members, ignoring repeats [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Only people who use the gym on a Monday morning can be chosen. Members who are at work or school at that time are left out, and their opinions may be different.\n(b) All 400 members of the gym\n(c) The manager could give each member on the list a number from 1 to 400, and then use a calculator to generate random numbers. The members who match the first 20 different numbers would be asked."
+  },
+  {
+   "stem": "The stem and leaf diagram shows the number of customers in a café on 15 days.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the median number of customers.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Write down the mode.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Find the range.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "How many days had more than 40 customers?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Find the percentage of days with more than 30 customers.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Uses the 8th value [1]",
+      "29 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "23 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "44 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "56-12",
+       "right": "44",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "3 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "7 out of 15 [1]",
+      "46.7% [1]",
+      "Accept 47%."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "7/15*100",
+       "right": "46.7",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) There are 15 values, so the median is the 8th. The median is 29 customers.\n(b) 23\n(c) 56 − 12 = 44\n(d) 3\n(e) There were more than 30 customers on 7 of the 15 days.\n7 ÷ 15 × 100 = 46.7%",
+   "figures": {
+    "extras": [
+     {
+      "type": "stem",
+      "title": "Number of customers",
+      "key": "1 | 2 means 12 customers",
+      "left": "",
+      "right": "",
+      "rows": [
+       {
+        "before": "",
+        "stem": "1",
+        "leaves": "2 5 8"
+       },
+       {
+        "before": "",
+        "stem": "2",
+        "leaves": "0 3 3 7 9"
+       },
+       {
+        "before": "",
+        "stem": "3",
+        "leaves": "1 4 6 8"
+       },
+       {
+        "before": "",
+        "stem": "4",
+        "leaves": "2 5"
+       },
+       {
+        "before": "",
+        "stem": "5",
+        "leaves": "6"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "A delivery company received 72 complaints in a month.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A pie chart is to be drawn. Calculate the angle for each type of complaint.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "What fraction of the complaints were about damaged goods?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "360 ÷ 72 = 5° for each complaint [1]",
+      "Late 150° [1]",
+      "Damaged 90° [1]",
+      "Wrong item 75° and other 45° [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "360/72",
+       "right": "5",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "30*5",
+       "right": "150",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "18*5",
+       "right": "90",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "15*5",
+       "right": "75",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "9*5",
+       "right": "45",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "1/4 [1]",
+      "Accept 18/72."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "18/72",
+       "right": "1/4",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 360° ÷ 72 = 5° for each complaint\nLate: 30 × 5° = 150°\nDamaged: 18 × 5° = 90°\nWrong item: 15 × 5° = 75°\nOther: 9 × 5° = 45°\n(b) 18/72 = 1/4",
+   "tables": [
+    {
+     "caption": "Complaints",
+     "columns": [
+      "Type",
+      "Late",
+      "Damaged",
+      "Wrong item",
+      "Other"
+     ],
+     "rows": [
+      [
+       "Number",
+       "30",
+       "18",
+       "15",
+       "9"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The graph shows the ages and prices of ten used cars of the same model at a garage. A line of best fit has been drawn.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the type of correlation that the graph shows.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Describe the relationship between the age of a car and its price.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Write down the price of the car that is 7 years old.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Write down the age of the car that is an outlier.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Use the line of best fit to estimate the price of a typical car that is 5 years old.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Suggest why the price of the outlier is so low.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Explain whether the line of best fit would give a reliable price for a car that is 5 years old and for a car that is 20 years old.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(h)",
+     "text": "Suggest one way to improve this enquiry.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Negative [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Older cars have lower prices [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "£6,000 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "5 years [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "£9,000 [1]",
+      "Accept answers from £8,500 to £9,500."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "It may be damaged, or have a very high mileage [1]",
+      "Accept any sensible reason."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 3,
+     "guidance": [
+      "5 years is within the range of the data, so the estimate is fairly reliable [1]",
+      "20 years is outside the range of the data [1]",
+      "The pattern may not continue, or the line would give a negative price [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "Collect data for more cars [1]",
+      "Accept: use only one model, or record the mileage as well."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Negative correlation\n(b) As the cars get older, their prices fall.\n(c) £6,000\n(d) 5 years\n(e) £9,000\n(f) The car may have been damaged in an accident.\n(g) An age of 5 years is inside the range of the data and most points are close to the line, so the estimate should be fairly reliable. An age of 20 years is far outside the range. If the line continued, it would give a negative price, so it cannot be used.\n(h) Collect data for many more cars of the same model.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Age and price of used cars",
+      "x": {
+       "label": "Age (years)",
+       "min": 0,
+       "max": 12,
+       "step": 1
+      },
+      "y": {
+       "label": "Price (£000)",
+       "min": 0,
+       "max": 16,
+       "step": 2
+      },
+      "series": [
+       {
+        "name": "Cars",
+        "join": "points",
+        "points": [
+         {
+          "x": 1,
+          "y": 14
+         },
+         {
+          "x": 2,
+          "y": 12.5
+         },
+         {
+          "x": 3,
+          "y": 11
+         },
+         {
+          "x": 4,
+          "y": 10.5
+         },
+         {
+          "x": 5,
+          "y": 3
+         },
+         {
+          "x": 6,
+          "y": 8
+         },
+         {
+          "x": 7,
+          "y": 6
+         },
+         {
+          "x": 8,
+          "y": 5
+         },
+         {
+          "x": 9,
+          "y": 4
+         },
+         {
+          "x": 10,
+          "y": 3
+         }
+        ]
+       },
+       {
+        "name": "Line of best fit",
+        "join": "line",
+        "points": [
+         {
+          "x": 0,
+          "y": 15.2
+         },
+         {
+          "x": 11,
+          "y": 1.45
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "The two-way table shows what 100 customers chose for lunch. One of these customers is chosen at random.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "How many customers chose salad?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Find the probability that this customer chose a hot meal.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Find the probability that this customer is under 30 and chose a sandwich.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "The customer is 30 or over. Find the probability that this customer chose salad.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Which age group was more likely to choose a sandwich? Give a reason.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Work out the number of the next 300 customers that you would expect to choose salad.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "29 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "33/100 [1]",
+      "Accept 0.33 or 33%."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "22/100 [1]",
+      "Accept 11/50, 0.22 or 22%."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "22/100",
+       "right": "11/50",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "19/50 [1]",
+      "Accept 0.38 or 38%."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Under 30, because 22 is more than 16 and the groups are the same size [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "87 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "29/100*300",
+       "right": "87",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 29\n(b) 33/100\n(c) 22/100 = 11/50\n(d) 19/50\n(e) Under 30, because 22 of the 50 chose a sandwich, compared with 16 of the 50 in the other group.\n(f) 29/100 × 300 = 87",
+   "tables": [
+    {
+     "caption": "Lunch choices",
+     "columns": [
+      "Age",
+      "Sandwich",
+      "Salad",
+      "Hot meal",
+      "Total"
+     ],
+     "rows": [
+      [
+       "Under 30",
+       "22",
+       "10",
+       "18",
+       "50"
+      ],
+      [
+       "30 or over",
+       "16",
+       "19",
+       "15",
+       "50"
+      ],
+      [
+       "Total",
+       "38",
+       "29",
+       "33",
+       "100"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The table shows the sales of heating oil, in thousands of litres, for each quarter of two years.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how sales change during each year, and suggest a reason.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "The first 4-point moving average is 40. Calculate the other four.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Describe the trend in the sales of heating oil.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why a 4-point moving average is suitable for these data.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Sales are highest in Quarter 1 and lowest in Quarter 3 [1]",
+      "More heating is needed in winter than in summer [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "41 [1]",
+      "42 [1]",
+      "43 [1]",
+      "44 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(32+20+48+64)/4",
+       "right": "41",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(20+48+64+36)/4",
+       "right": "42",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(48+64+36+24)/4",
+       "right": "43",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(64+36+24+52)/4",
+       "right": "44",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Sales are rising slowly [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "The pattern repeats every four quarters [1]",
+      "Each average includes every season once, so the seasonal changes are smoothed out [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Sales are highest in Quarter 1 and lowest in Quarter 3 of both years. People heat their homes more in winter.\n(b) (32 + 20 + 48 + 64)/4 = 41\n(20 + 48 + 64 + 36)/4 = 42\n(48 + 64 + 36 + 24)/4 = 43\n(64 + 36 + 24 + 52)/4 = 44\n(c) The trend is upwards. The moving average rises by 1,000 litres each time.\n(d) The pattern repeats every four quarters. Each average includes one of every quarter, so the seasonal changes are smoothed out and the trend can be seen.",
+   "tables": [
+    {
+     "caption": "Sales of heating oil (thousands of litres)",
+     "columns": [
+      "",
+      "Quarter 1",
+      "Quarter 2",
+      "Quarter 3",
+      "Quarter 4"
+     ],
+     "rows": [
+      [
+       "First year",
+       "60",
+       "32",
+       "20",
+       "48"
+      ],
+      [
+       "Second year",
+       "64",
+       "36",
+       "24",
+       "52"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The table shows the times that 50 patients waited at Mill Surgery.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate an estimate of the mean waiting time.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "Write down the four cumulative frequencies, and the class that contains the median.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "At Bridge Surgery, the mean waiting time is 26.4 minutes, and 34% of patients wait for more than 30 minutes. Compare the waiting times at the two surgeries, and state which surgery you would recommend.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Midpoints 5, 15, 25 and 35 [1]",
+      "Multiplies each midpoint by its frequency [1]",
+      "30 + 210 + 500 + 350 = 1,090 [1]",
+      "Divides by 50 [1]",
+      "21.8 minutes [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(6*5+14*15+20*25+10*35)/50",
+       "right": "21.8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Adds frequencies from the start [1]",
+      "6, 20, 40, 50 [1]",
+      "20 < t ≤ 30 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Mean at Mill Surgery is lower, 21.8 compared with 26.4 minutes [1]",
+      "10 out of 50 = 20% at Mill Surgery wait for more than 30 minutes [1]",
+      "This is less than 34% [1]",
+      "Recommends Mill Surgery, with a reason from the data [1]",
+      "Follow through the mean from part (a)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "10/50*100",
+       "right": "20",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 6 × 5 + 14 × 15 + 20 × 25 + 10 × 35 = 1,090\n1,090 ÷ 50 = 21.8 minutes\n(b) The cumulative frequencies are 6, 20, 40 and 50. The median is between the 25th and 26th values, so it is in the class 20 < t ≤ 30.\n(c) The mean waiting time at Mill Surgery is 21.8 minutes, which is lower than 26.4 minutes at Bridge Surgery. At Mill Surgery, 10 of the 50 patients, or 20%, waited for more than 30 minutes, compared with 34% at Bridge Surgery. I would recommend Mill Surgery, because patients there wait for less time on average and long waits are less common.",
+   "tables": [
+    {
+     "caption": "Waiting times at Mill Surgery",
+     "columns": [
+      "Time, t (minutes)",
+      "Number of patients"
+     ],
+     "rows": [
+      [
+       "0 < t ≤ 10",
+       "6"
+      ],
+      [
+       "10 < t ≤ 20",
+       "14"
+      ],
+      [
+       "20 < t ≤ 30",
+       "20"
+      ],
+      [
+       "30 < t ≤ 40",
+       "10"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The box plots show the monthly rents, in pounds, of samples of homes in two towns.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write down the median rent in Ardmore.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Find the interquartile range for each town. State what they show about the rents.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Explain how the box plot shows that the rents in Ardmore are positively skewed.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "A newspaper says, \"Homes in Ballyrea always cost more to rent than homes in Ardmore.\" Comment on this claim.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "£620 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Ardmore: £180 [1]",
+      "Ballyrea: £140 [1]",
+      "The middle half of the rents varies less in Ballyrea [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "740-560",
+       "right": "180",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "760-620",
+       "right": "140",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Median − lower quartile = £60 [1]",
+      "Upper quartile − median = £120 [1]",
+      "The median is closer to the lower quartile, so the higher rents are more spread out [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "620-560",
+       "right": "60",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "740-620",
+       "right": "120",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "The median and both quartiles are higher in Ballyrea, which gives some support [1]",
+      "The highest rent is in Ardmore, £980 compared with £900 [1]",
+      "The claim is not correct, because \"always\" is wrong when the rents overlap [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) £620\n(b) Ardmore: 740 − 560 = £180\nBallyrea: 760 − 620 = £140\nThe middle half of the rents varies less in Ballyrea.\n(c) The median is £60 above the lower quartile, but the upper quartile is £120 above the median. The median is closer to the lower quartile and the higher rents are more spread out, so the skew is positive.\n(d) The median rent is higher in Ballyrea, £700 compared with £620, so homes there cost more on average. However, the highest rent, £980, is in Ardmore. The two sets of rents overlap, so the word \"always\" makes the claim wrong.",
+   "figures": {
+    "extras": [
+     {
+      "type": "box",
+      "title": "Monthly rents",
+      "label": "Rent (£)",
+      "min": 400,
+      "max": 1000,
+      "step": 100,
+      "plots": [
+       {
+        "name": "Ardmore",
+        "low": 440,
+        "q1": 560,
+        "median": 620,
+        "q3": 740,
+        "high": 980
+       },
+       {
+        "name": "Ballyrea",
+        "low": 500,
+        "q1": 620,
+        "median": 700,
+        "q3": 760,
+        "high": 900
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "The table shows the mean price of a loaf of bread in three years.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "2020 is the base year. Write down the index number for 2020.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the index number for 2022, with 2020 as the base year.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the index number for 2024 with 2020 as the base year, and with 2022 as the base year.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "Explain what your two answers to part (c) show about the price of bread.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "With 2020 as the base year, the index number for the price of milk in 2024 is 115. Compare the changes in the prices of bread and milk.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "100 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "120 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1.32/1.10*100",
+       "right": "120",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "1.43 ÷ 1.10 × 100 [1]",
+      "130 [1]",
+      "1.43 ÷ 1.32 × 100 [1]",
+      "108.3 [1]",
+      "Accept 108."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1.43/1.10*100",
+       "right": "130",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "1.43/1.32*100",
+       "right": "108.3",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "The price rose by 30% from 2020 to 2024 [1]",
+      "The price rose by about 8% from 2022 to 2024 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "The price of milk rose by 15% [1]",
+      "The price of bread rose by twice this percentage, 30% [1]",
+      "Do not accept a statement that bread costs more than milk."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 100\n(b) 1.32 ÷ 1.10 × 100 = 120\n(c) With 2020 as the base year: 1.43 ÷ 1.10 × 100 = 130\nWith 2022 as the base year: 1.43 ÷ 1.32 × 100 = 108.3\n(d) The price of bread rose by 30% from 2020 to 2024, but by only about 8% from 2022 to 2024.\n(e) From 2020 to 2024, the price of milk rose by 15% and the price of bread rose by 30%. Bread had the greater percentage increase.",
+   "tables": [
+    {
+     "caption": "Mean price of a loaf",
+     "columns": [
+      "Year",
+      "2020",
+      "2022",
+      "2024"
+     ],
+     "rows": [
+      [
+       "Price",
+       "£1.10",
+       "£1.32",
+       "£1.43"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
