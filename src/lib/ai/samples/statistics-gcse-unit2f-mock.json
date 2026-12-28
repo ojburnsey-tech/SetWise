@@ -1,0 +1,1859 @@
+{
+ "subject": "ccea-gcse-statistics",
+ "unit": "Unit 2 Foundation",
+ "kind": "mock",
+ "marks": 80,
+ "minutes": 90,
+ "plan": {
+  "title": "Statistics, Unit 2: practice paper",
+  "instructions": [
+   "Answer all ten questions.",
+   "You may use a calculator.",
+   "Show your working. Write your explanations in the context of each question."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Planning and collecting data",
+      "commandWord": "Write",
+      "focus": "Faults in a survey question"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Planning and collecting data",
+      "commandWord": "Write",
+      "focus": "Better response section"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Planning and collecting data",
+      "commandWord": "What",
+      "focus": "Pilot survey"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Planning and collecting data",
+      "commandWord": "Give",
+      "focus": "Advantage of closed questions"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Planning and collecting data",
+      "commandWord": "State",
+      "focus": "Data needed to test a hypothesis"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Planning and collecting data",
+      "commandWord": "Is",
+      "focus": "Primary and secondary data"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Planning and collecting data",
+      "commandWord": "Calculate",
+      "focus": "Stratified sample"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Tables, charts and diagrams",
+      "commandWord": "Explain",
+      "focus": "Misleading scale"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Tables, charts and diagrams",
+      "commandWord": "Suggest",
+      "focus": "Improving a misleading chart"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Tables, charts and diagrams",
+      "commandWord": "Calculate",
+      "focus": "Percentage increase"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Tables, charts and diagrams",
+      "commandWord": "Name",
+      "focus": "Suitable graph for change over time"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Tables, charts and diagrams",
+      "commandWord": "Write",
+      "focus": "Features of a misleading graph"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Averages and spread",
+      "commandWord": "Calculate",
+      "focus": "Weighted mean"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Averages and spread",
+      "commandWord": "Which",
+      "focus": "Effect of a weight"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Probability",
+      "commandWord": "Find",
+      "focus": "Relative frequency"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Probability",
+      "commandWord": "Write",
+      "focus": "Theoretical probability"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Probability",
+      "commandWord": "Find",
+      "focus": "Expected frequency for a fair spinner"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Probability",
+      "commandWord": "Which",
+      "focus": "Comparison with an expected frequency"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Probability",
+      "commandWord": "Find",
+      "focus": "Relative frequency of an event not happening"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Probability",
+      "commandWord": "Suggest",
+      "focus": "More reliable relative frequency"
+     },
+     {
+      "label": "(g)",
+      "marks": 3,
+      "topic": "Drawing conclusions",
+      "commandWord": "Is",
+      "focus": "Judging whether a spinner is fair"
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Probability",
+      "commandWord": "Work",
+      "focus": "Prediction from an experiment"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Time series and index numbers",
+      "commandWord": "Write",
+      "focus": "Highest point of a time series"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Time series and index numbers",
+      "commandWord": "How",
+      "focus": "Reading a time series graph"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Time series and index numbers",
+      "commandWord": "Find",
+      "focus": "Change between two times"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Time series and index numbers",
+      "commandWord": "Which",
+      "focus": "Greatest fall in a time series"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Time series and index numbers",
+      "commandWord": "Describe",
+      "focus": "Pattern in a time series"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Drawing conclusions",
+      "commandWord": "Suggest",
+      "focus": "Use of a time series"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Cumulative frequency and box plots",
+      "commandWord": "Use",
+      "focus": "Median from a cumulative frequency graph"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Cumulative frequency and box plots",
+      "commandWord": "Estimate",
+      "focus": "Interquartile range from a graph"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Cumulative frequency and box plots",
+      "commandWord": "How",
+      "focus": "Number above a value"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Cumulative frequency and box plots",
+      "commandWord": "Find",
+      "focus": "Percentage below a value"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Averages and spread",
+      "commandWord": "Find",
+      "focus": "Mean and median from a frequency table"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Averages and spread",
+      "commandWord": "Explain",
+      "focus": "Choosing a suitable average"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Drawing conclusions",
+      "commandWord": "Compare",
+      "focus": "Comparison of two surveys"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Scatter diagrams and correlation",
+      "commandWord": "Name",
+      "focus": "Type of correlation"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Scatter diagrams and correlation",
+      "commandWord": "Explain",
+      "focus": "Correlation and causation"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Scatter diagrams and correlation",
+      "commandWord": "Calculate",
+      "focus": "Mean point"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Scatter diagrams and correlation",
+      "commandWord": "Estimate",
+      "focus": "Estimate from a line through the mean point"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Probability",
+      "commandWord": "Write",
+      "focus": "Probability of an event not happening"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Probability",
+      "commandWord": "Find",
+      "focus": "Two independent events"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Probability",
+      "commandWord": "Find",
+      "focus": "Exactly one and at least one event"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Probability",
+      "commandWord": "Work",
+      "focus": "Expected frequency"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Probability",
+      "commandWord": "Compare",
+      "focus": "Comparison of risk"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "A council asks residents, \"How often do you use the sports centre?\" The possible answers are \"sometimes\", \"often\" and \"very often\".",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write down two things that are wrong with the answers.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Write a better set of answers for this question.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What is a pilot survey?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Give one advantage of a closed question.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The words are vague and mean different things to different people [1]",
+      "There is no answer for people who never go [1]",
+      "Accept: no time period is given."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Clear sets of numbers that do not overlap and include 0, with a time period, such as 0, 1 or 2, 3 or 4, 5 or more times a month [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "A small trial of a survey, done before the main one [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "The answers are easy to count or compare [1]",
+      "Accept: it is quick to answer."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The words \"often\" and \"very often\" mean different things to different people. There is also no box for people who never use the centre.\n(b) Each month: 0 times, 1 or 2 times, 3 or 4 times, 5 or more times\n(c) It is a small trial of the survey, which is used to find problems before the main survey.\n(d) The answers are easy to put in a table and compare."
+  },
+  {
+   "stem": "Grace's hypothesis is that older pupils spend more time on homework. The table shows the pupils in three year groups.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State two pieces of data that Grace needs to collect from each pupil.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Grace asks the pupils herself. Is this primary data or secondary data?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Grace takes a sample of 60 pupils, stratified by year group. Calculate the number of pupils that she should choose from each year.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Year group, or age [1]",
+      "Time spent on homework in a given period, such as one week [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Primary [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "60 ÷ 720 = 1/12 [1]",
+      "Any two correct [1]",
+      "25, 20 and 15 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "300*60/720",
+       "right": "25",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "240*60/720",
+       "right": "20",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "180*60/720",
+       "right": "15",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) She needs each pupil's year group, and the number of hours that the pupil spends on homework in a week.\n(b) Primary data\n(c) 60 ÷ 720 = 1/12\nYear 8: 300 ÷ 12 = 25\nYear 10: 240 ÷ 12 = 20\nYear 12: 180 ÷ 12 = 15",
+   "tables": [
+    {
+     "caption": "Pupils in each year",
+     "columns": [
+      "Year",
+      "Year 8",
+      "Year 10",
+      "Year 12",
+      "Total"
+     ],
+     "rows": [
+      [
+       "Number of pupils",
+       "300",
+       "240",
+       "180",
+       "720"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The diagram shows a bar chart of a shop's sales of phones. The shop uses it in an advertisement with the words, \"Our sales have doubled!\"",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why this bar chart is misleading.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Suggest how the bar chart could be improved.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the percentage increase in sales.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Name a type of graph that would show how sales changed over ten years.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Write down two other features that can make a graph misleading.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The vertical scale does not start at 0 [1]",
+      "The second bar looks twice as high, but sales rose by very little [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Start the vertical scale at 0 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "4% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "20/500*100",
+       "right": "4",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Line graph, or time series graph [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: no labels or units; a scale that is not even; bars or pictures of different widths; missing data [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The vertical scale starts at 480 and not at 0. The bar for this year is twice as high as the bar for last year, so sales seem to have doubled, but they rose by only 20.\n(b) Start the vertical scale at 0.\n(c) 20 ÷ 500 × 100 = 4%\n(d) A line graph\n(e) The axes may have no labels, or the scale may go up in uneven steps.",
+   "figures": {
+    "drawings": [
+     {
+      "title": "Our sales have doubled!",
+      "accurate": true,
+      "points": [
+       {
+        "name": "O",
+        "x": 0,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "Y",
+        "x": 0,
+        "y": 5.5,
+        "labelled": false
+       },
+       {
+        "name": "X",
+        "x": 7,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "T1",
+        "x": -0.15,
+        "y": 1,
+        "labelled": false
+       },
+       {
+        "name": "T2",
+        "x": -0.15,
+        "y": 2,
+        "labelled": false
+       },
+       {
+        "name": "T3",
+        "x": -0.15,
+        "y": 3,
+        "labelled": false
+       },
+       {
+        "name": "T4",
+        "x": -0.15,
+        "y": 4,
+        "labelled": false
+       },
+       {
+        "name": "T5",
+        "x": -0.15,
+        "y": 5,
+        "labelled": false
+       },
+       {
+        "name": "U1",
+        "x": 0,
+        "y": 1,
+        "labelled": false
+       },
+       {
+        "name": "U2",
+        "x": 0,
+        "y": 2,
+        "labelled": false
+       },
+       {
+        "name": "U3",
+        "x": 0,
+        "y": 3,
+        "labelled": false
+       },
+       {
+        "name": "U4",
+        "x": 0,
+        "y": 4,
+        "labelled": false
+       },
+       {
+        "name": "U5",
+        "x": 0,
+        "y": 5,
+        "labelled": false
+       },
+       {
+        "name": "A",
+        "x": 1,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "B",
+        "x": 1,
+        "y": 2,
+        "labelled": false
+       },
+       {
+        "name": "C",
+        "x": 2.5,
+        "y": 2,
+        "labelled": false
+       },
+       {
+        "name": "D",
+        "x": 2.5,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "E",
+        "x": 4,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "F",
+        "x": 4,
+        "y": 4,
+        "labelled": false
+       },
+       {
+        "name": "G",
+        "x": 5.5,
+        "y": 4,
+        "labelled": false
+       },
+       {
+        "name": "H",
+        "x": 5.5,
+        "y": 0,
+        "labelled": false
+       }
+      ],
+      "lines": [
+       {
+        "from": "O",
+        "to": "Y",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "O",
+        "to": "X",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "T1",
+        "to": "U1",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "T2",
+        "to": "U2",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "T3",
+        "to": "U3",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "T4",
+        "to": "U4",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "T5",
+        "to": "U5",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "A",
+        "to": "B",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "B",
+        "to": "C",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "C",
+        "to": "D",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "E",
+        "to": "F",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "F",
+        "to": "G",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "G",
+        "to": "H",
+        "label": "",
+        "style": "solid"
+       }
+      ],
+      "circles": [],
+      "arcs": [],
+      "angles": [],
+      "shaded": [
+       [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       [
+        "E",
+        "F",
+        "G",
+        "H"
+       ]
+      ],
+      "notes": [
+       {
+        "x": -0.7,
+        "y": 0,
+        "text": "480"
+       },
+       {
+        "x": -0.7,
+        "y": 1,
+        "text": "490"
+       },
+       {
+        "x": -0.7,
+        "y": 2,
+        "text": "500"
+       },
+       {
+        "x": -0.7,
+        "y": 3,
+        "text": "510"
+       },
+       {
+        "x": -0.7,
+        "y": 4,
+        "text": "520"
+       },
+       {
+        "x": -0.7,
+        "y": 5,
+        "text": "530"
+       },
+       {
+        "x": 1.75,
+        "y": -0.5,
+        "text": "Last year"
+       },
+       {
+        "x": 4.75,
+        "y": -0.5,
+        "text": "This year"
+       },
+       {
+        "x": 0.6,
+        "y": 6,
+        "text": "Phones sold"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "The table shows Ben's marks in the three parts of a course, and the weight of each part.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate Ben's weighted mean mark.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Which part of the course has the greatest effect on the weighted mean?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "62 × 30 + 70 × 30 + 55 × 40 [2]",
+      "6,160 ÷ 100 [1]",
+      "61.6 [1]",
+      "Give one of the first two marks for two correct products. The ordinary mean, 62.3, earns no marks."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(62*30+70*30+55*40)/100",
+       "right": "61.6",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Paper 2, because it has the greatest weight [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 62 × 30 + 70 × 30 + 55 × 40 = 6,160\n6,160 ÷ 100 = 61.6\n(b) Paper 2",
+   "tables": [
+    {
+     "caption": "Marks and weights",
+     "columns": [
+      "Part",
+      "Coursework",
+      "Paper 1",
+      "Paper 2"
+     ],
+     "rows": [
+      [
+       "Mark (%)",
+       "62",
+       "70",
+       "55"
+      ],
+      [
+       "Weight",
+       "30",
+       "30",
+       "40"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "Omar spins a spinner with four equal sections 200 times. The table shows his results.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the relative frequency of red.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Write down the probability of red if the spinner is fair.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Find the number of reds that you would expect in 200 spins of a fair spinner.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Which colour came up exactly as many times as expected for a fair spinner?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Find the relative frequency of a colour that is not red.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Suggest how Omar could get a better estimate of the probability of red.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Is the spinner fair? Use the results to explain your answer.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(h)",
+     "text": "Use Omar's results to work out the number of yellows that you would expect in 500 spins.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "0.32 [1]",
+      "Accept 64/200 or 32%."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "64/200",
+       "right": "0.32",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "1/4 [1]",
+      "Accept 0.25 or 25%."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "50 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "200/4",
+       "right": "50",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Blue [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "0.68 [1]",
+      "Accept 136/200 or 68%."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1-0.32",
+       "right": "0.68",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Spin the spinner more times [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 3,
+     "guidance": [
+      "Red came up 64 times, which is 14 more than expected [1]",
+      "Yellow came up 40 times, which is 10 fewer than expected [1]",
+      "It may be biased towards red, but more spins are needed to be sure [1]",
+      "Accept a conclusion that the differences could be due to chance, if it is supported by the figures."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "64-50",
+       "right": "14",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "50-40",
+       "right": "10",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "100 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "40/200*500",
+       "right": "100",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 64/200 = 0.32\n(b) 1/4\n(c) 1/4 × 200 = 50\n(d) Blue\n(e) 136/200 = 0.68\n(f) He could spin it many more times.\n(g) A fair spinner would give about 50 of each colour. There were 64 reds, which is 14 more than expected, and only 40 yellows. The spinner may be biased towards red, but some difference happens by chance, so Omar needs more spins to be sure.\n(h) 40/200 × 500 = 100",
+   "tables": [
+    {
+     "caption": "Results of 200 spins",
+     "columns": [
+      "Colour",
+      "Red",
+      "Blue",
+      "Green",
+      "Yellow"
+     ],
+     "rows": [
+      [
+       "Frequency",
+       "64",
+       "50",
+       "46",
+       "40"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The graph shows the number of visitors to a public garden in each month of a year. Month 1 is January.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write down the month with the most visitors.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "How many visitors were there in April, which is month 4?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Find the increase in the number of visitors from month 5 to month 7.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Which month had the greatest fall in visitors compared with the month before?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Describe how the number of visitors changes during the year.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Suggest how the manager of the garden could use this graph.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Month 8, or August [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "28,000 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "15,000 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "50000-35000",
+       "right": "15000",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Month 9, or September [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "It rises to a peak in summer and then falls towards winter [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "To plan how many staff are needed in each month [1]",
+      "Accept any sensible use."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) August\n(b) 28,000\n(c) 50,000 − 35,000 = 15,000\n(d) September\n(e) The number rises from January to a peak in August, and then falls until December.\n(f) The manager could employ more staff in July and August, when the garden is busiest.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Visitors to the garden",
+      "x": {
+       "label": "Month",
+       "min": 0,
+       "max": 12,
+       "step": 1
+      },
+      "y": {
+       "label": "Visitors (thousands)",
+       "min": 0,
+       "max": 60,
+       "step": 10
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "plotted line",
+        "points": [
+         {
+          "x": 1,
+          "y": 12
+         },
+         {
+          "x": 2,
+          "y": 14
+         },
+         {
+          "x": 3,
+          "y": 20
+         },
+         {
+          "x": 4,
+          "y": 28
+         },
+         {
+          "x": 5,
+          "y": 35
+         },
+         {
+          "x": 6,
+          "y": 42
+         },
+         {
+          "x": 7,
+          "y": 50
+         },
+         {
+          "x": 8,
+          "y": 52
+         },
+         {
+          "x": 9,
+          "y": 38
+         },
+         {
+          "x": 10,
+          "y": 26
+         },
+         {
+          "x": 11,
+          "y": 16
+         },
+         {
+          "x": 12,
+          "y": 15
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "The graph shows the lives of 60 batteries. The cumulative frequency is 5 at 20 hours and 55 at 50 hours.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Use the graph to estimate the median life of the batteries.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Estimate the interquartile range.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "How many batteries lasted for more than 50 hours?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Find the percentage of the batteries that lasted for 20 hours or less.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Reads across from 30 [1]",
+      "35 hours [1]",
+      "Accept answers from 34 to 36."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Reads across from 15 and from 45 [1]",
+      "Lower quartile 27 hours [1]",
+      "Upper quartile 42 hours [1]",
+      "15 hours [1]",
+      "Accept 26 to 28, 41 to 43, and a correct subtraction."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "42-27",
+       "right": "15",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "5 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "60-55",
+       "right": "5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "5 out of 60 [1]",
+      "8.3% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "5/60*100",
+       "right": "8.3",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Reading across from a cumulative frequency of 30, the median is about 35 hours.\n(b) The lower quartile, at 15, is about 27 hours. The upper quartile, at 45, is about 42 hours.\n42 − 27 = 15 hours\n(c) 60 − 55 = 5\n(d) 5 ÷ 60 × 100 = 8.3%",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Lives of batteries",
+      "x": {
+       "label": "Life (hours)",
+       "min": 0,
+       "max": 60,
+       "step": 10
+      },
+      "y": {
+       "label": "Cumulative frequency",
+       "min": 0,
+       "max": 60,
+       "step": 10
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "plotted line",
+        "points": [
+         {
+          "x": 10,
+          "y": 0
+         },
+         {
+          "x": 20,
+          "y": 5
+         },
+         {
+          "x": 30,
+          "y": 20
+         },
+         {
+          "x": 40,
+          "y": 42
+         },
+         {
+          "x": 50,
+          "y": 55
+         },
+         {
+          "x": 60,
+          "y": 60
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "The table shows the number of children in 30 homes in one area.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the mean and the median number of children.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "There are 900 homes in the area. The council wants to estimate the total number of children. Explain which average it should use, and work out the estimate.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "In a survey of the same area thirty years ago, the mean was 2.4 children and the range was 7. Compare the two surveys.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "0 × 4 + 1 × 9 + 2 × 12 + 3 × 3 + 4 × 2 [1]",
+      "50 ÷ 30 [1]",
+      "Mean = 1.67 [1]",
+      "Uses the 15th and 16th values [1]",
+      "Median = 2 [1]",
+      "Accept 1.7 for the mean."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(9+24+9+8)/30",
+       "right": "1.67",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "The mean, because it uses every value, or gives the total when it is multiplied by the number of homes [1]",
+      "900 × 50/30 [1]",
+      "1,500 [1]",
+      "Accept 1,503 from 1.67."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "900*50/30",
+       "right": "1500",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "The mean is lower now, 1.67 compared with 2.4 [1]",
+      "Homes have fewer children on average now [1]",
+      "The range now is 4, compared with 7 [1]",
+      "The number of children varies less now [1]",
+      "Follow through the mean from part (a)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "4-0",
+       "right": "4",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Total = 9 + 24 + 9 + 8 = 50\nMean = 50 ÷ 30 = 1.67\nThe median is halfway between the 15th and 16th values. Both are 2, so the median is 2.\n(b) The council should use the mean, because the mean multiplied by the number of homes gives an estimate of the total.\n900 × 50/30 = 1,500 children\n(c) The mean has fallen from 2.4 to 1.67, so homes have fewer children on average now. The range now is 4 − 0 = 4, compared with 7 thirty years ago, so the number of children in a home varies less.",
+   "tables": [
+    {
+     "caption": "Children in each home",
+     "columns": [
+      "Number of children",
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "rows": [
+      [
+       "Number of homes",
+       "4",
+       "9",
+       "12",
+       "3",
+       "2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The table shows the temperature and the number of sunburn cases at a clinic on five summer days.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the type of correlation between temperature and the number of sunburn cases.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "A shop finds that ice cream sales also have positive correlation with the number of sunburn cases. Explain why this does not mean that ice cream causes sunburn.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the mean point for the data in the table.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "A line of best fit passes through the mean point and has a gradient of 2.25. Estimate the number of cases when the temperature is 20 °C.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Positive [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Correlation does not show that one thing causes another [1]",
+      "Both depend on a third variable, hot or sunny weather [1]",
+      "On sunny days, people buy more ice cream and also spend more time in the sun [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "90 ÷ 5 = 18 [1]",
+      "150 ÷ 5 = 30 [1]",
+      "(18, 30) [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(10+14+18+22+26)/5",
+       "right": "18",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(12+20+31+38+49)/5",
+       "right": "30",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "20 is 2 more than 18 [1]",
+      "30 + 2 × 2.25 [1]",
+      "34.5, or 35 cases [1]",
+      "Accept 34 cases."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "30+2*2.25",
+       "right": "34.5",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Positive correlation\n(b) Correlation does not prove cause. Both variables depend on the weather. On hot, sunny days, people buy more ice cream and also spend more time outside, so sales and sunburn rise together.\n(c) Mean temperature = (10 + 14 + 18 + 22 + 26) ÷ 5 = 18 °C\nMean number of cases = (12 + 20 + 31 + 38 + 49) ÷ 5 = 30\nThe mean point is (18, 30).\n(d) 30 + 2 × 2.25 = 34.5, so about 35 cases",
+   "tables": [
+    {
+     "caption": "Temperature and sunburn cases",
+     "columns": [
+      "Temperature (°C)",
+      "10",
+      "14",
+      "18",
+      "22",
+      "26"
+     ],
+     "rows": [
+      [
+       "Sunburn cases",
+       "12",
+       "20",
+       "31",
+       "38",
+       "49"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The probability that a flight with an airline is delayed is 0.2. Lucy takes two flights with this airline. The delays are independent.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write down the probability that a flight is not delayed.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Find the probability that both of Lucy's flights are delayed.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Find the probability that exactly one of the flights is delayed, and the probability that at least one is delayed.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "The airline has 450 flights in a month. Work out the number that you would expect to be delayed.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "A second airline had 24 delayed flights out of 160. Compare the risk of a delay with the two airlines.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "0.8 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1-0.2",
+       "right": "0.8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "0.04 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.2*0.2",
+       "right": "0.04",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "0.2 × 0.8 = 0.16 [1]",
+      "2 × 0.16 = 0.32 [1]",
+      "1 − 0.8 × 0.8, or 0.32 + 0.04 [1]",
+      "0.36 [1]",
+      "Award method marks for a correct tree diagram."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*0.2*0.8",
+       "right": "0.32",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "1-0.8^2",
+       "right": "0.36",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "0.2 × 450 [1]",
+      "90 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.2*450",
+       "right": "90",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "24 ÷ 160 = 0.15 [1]",
+      "The risk is lower with the second airline, because 0.15 < 0.2 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "24/160",
+       "right": "0.15",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 1 − 0.2 = 0.8\n(b) 0.2 × 0.2 = 0.04\n(c) Exactly one: 0.2 × 0.8 + 0.8 × 0.2 = 0.32\nAt least one: 0.32 + 0.04 = 0.36\n(d) 0.2 × 450 = 90\n(e) For the second airline, the risk is 24 ÷ 160 = 0.15. This is less than 0.2, so a delay is less likely with the second airline."
+  }
+ ]
+}
