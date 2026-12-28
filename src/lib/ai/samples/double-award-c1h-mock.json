@@ -1,0 +1,941 @@
+{
+ "subject": "ccea-gcse-science-double-award",
+ "unit": "Unit C1 Higher",
+ "kind": "mock",
+ "marks": 70,
+ "minutes": 60,
+ "plan": {
+  "title": "Structures, Trends, Reactions and Analysis: practice paper, Higher Tier",
+  "instructions": [
+   "Answer all seven questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Use these relative atomic masses: H = 1, O = 16, Na = 23, Mg = 24, Cl = 35.5.",
+   "The quality of your written communication is assessed in question 5(a)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Atomic structure",
+      "commandWord": "Name",
+      "focus": "Discovery of the neutron"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Atomic structure",
+      "commandWord": "What",
+      "focus": "Meaning of isotopes"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Atomic structure",
+      "commandWord": "Calculate",
+      "focus": "Relative atomic mass of copper"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Atomic structure",
+      "commandWord": "What",
+      "focus": "Particles in the plum pudding model"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Bonding",
+      "commandWord": "What",
+      "focus": "Meaning of a covalent bond"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Bonding",
+      "commandWord": "Describe",
+      "focus": "Electron pairs in ammonia"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Bonding",
+      "commandWord": "Explain",
+      "focus": "Formation of magnesium oxide"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Bonding",
+      "commandWord": "Describe",
+      "focus": "Metallic bonding and conductivity"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Structures",
+      "commandWord": "Which",
+      "focus": "Identifying a metal from data"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Structures",
+      "commandWord": "Explain",
+      "focus": "Evidence for a giant ionic structure"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Structures",
+      "commandWord": "Identify",
+      "focus": "Evidence for small molecules"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Structures",
+      "commandWord": "Identify",
+      "focus": "Evidence for a giant covalent structure"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Structures",
+      "commandWord": "Explain",
+      "focus": "Conduction in graphite"
+     },
+     {
+      "label": "(f)",
+      "marks": 3,
+      "topic": "Structures",
+      "commandWord": "Explain",
+      "focus": "Hardness of an alloy"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Nanoparticles",
+      "commandWord": "Calculate",
+      "focus": "Surface area to volume of a nanoparticle"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Nanoparticles",
+      "commandWord": "Give",
+      "focus": "Nanoparticles in sun cream"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Nanoparticles",
+      "commandWord": "What",
+      "focus": "Changing the size of a cube"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "The Periodic Table",
+      "commandWord": "Describe",
+      "focus": "Reactions of Group 1 metals with water"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Quantitative chemistry",
+      "commandWord": "Calculate",
+      "focus": "Mass of sodium hydroxide formed"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Quantitative chemistry",
+      "commandWord": "Explain",
+      "focus": "Finding the limiting reactant"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Symbols, formulae and equations",
+      "commandWord": "Write",
+      "focus": "Half equation for a sodium atom"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "The Periodic Table",
+      "commandWord": "Explain",
+      "focus": "Storing sodium under oil"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Acids, bases and salts",
+      "commandWord": "Describe",
+      "focus": "Copper(II) carbonate and acid"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Acids, bases and salts",
+      "commandWord": "Name",
+      "focus": "Salt from copper(II) carbonate"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Symbols, formulae and equations",
+      "commandWord": "Write",
+      "focus": "Equation for a carbonate and an acid"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Symbols, formulae and equations",
+      "commandWord": "Write",
+      "focus": "Ionic equation for neutralisation"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Acids, bases and salts",
+      "commandWord": "What",
+      "focus": "pH of a neutral solution"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Acids, bases and salts",
+      "commandWord": "Explain",
+      "focus": "Strong acids and weak acids"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Acids, bases and salts",
+      "commandWord": "Describe",
+      "focus": "Measuring pH accurately"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Chemical analysis",
+      "commandWord": "Calculate",
+      "focus": "Identifying a dye by its Rf value"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Chemical analysis",
+      "commandWord": "What",
+      "focus": "Stationary phase in paper chromatography"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Chemical analysis",
+      "commandWord": "Describe",
+      "focus": "Pure water by distillation"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the scientist who discovered the neutron.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "What are isotopes?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Copper contains 69% of atoms with mass number 63 and 31% of atoms with mass number 65. Calculate its relative atomic mass to one decimal place.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "In the plum pudding model, what is the atom made of apart from electrons?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Chadwick [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Atoms of the same element with the same number of protons but different numbers of neutrons [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "((69 × 63) + (31 × 65)) ÷ 100 [1]",
+      "63.6 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(69*63+31*65)/100",
+       "right": "63.6",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "A ball, or cloud, of positive charge [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) James Chadwick\n(b) Atoms with the same number of protons but different numbers of neutrons\n(c) ((69 × 63) + (31 × 65)) ÷ 100 = 63.62, which is 63.6 to one decimal place\n(d) A ball of positive charge"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is a covalent bond?",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Describe the arrangement of the outer electrons of the nitrogen atom in a molecule of ammonia, NH₃.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain, in terms of electrons, how magnesium and oxygen atoms form the ions in magnesium oxide.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Describe the bonding in a metal, and explain why metals conduct electricity.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "A shared pair of electrons [1]",
+      "between two atoms [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Three shared, or bonding, pairs [1]",
+      "One lone pair [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Each magnesium atom loses two electrons to form Mg²⁺ [1]",
+      "Each oxygen atom gains two electrons to form O²⁻ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Layers, or a lattice, of positive ions [1]",
+      "attracted to delocalised electrons [1]",
+      "The delocalised electrons can move and carry charge [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) A pair of electrons that is shared between two atoms\n(b) The nitrogen atom has three pairs that are shared with hydrogen atoms, and one lone pair.\n(c) Each magnesium atom loses its two outer electrons and becomes Mg²⁺. Each oxygen atom gains these two electrons and becomes O²⁻.\n(d) A metal is made of layers of positive ions, which are held together by their attraction to a sea of delocalised electrons. These electrons are free to move through the metal and carry charge, so it conducts electricity."
+  },
+  {
+   "stem": "The table gives some properties of four substances.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Which substance is a metal?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how the data show that A has a giant ionic structure.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Identify the substance that has a molecular covalent structure. Give a reason for your answer.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Identify the substance that has a giant covalent structure. Give a reason for your answer.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Graphite also has a giant covalent structure, but it does conduct electricity. Explain why.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Explain why an alloy such as brass is harder than pure copper.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "B [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "It has a high melting point, so there are strong forces between its particles [1]",
+      "It does not conduct as a solid, because the ions cannot move [1]",
+      "It conducts when molten, because the ions are free to move [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "D [1]",
+      "It has a very low melting point, so the forces between its molecules are weak [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "C [1]",
+      "It has a very high melting point but never conducts [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Each carbon atom is bonded to three others [1]",
+      "so one electron from each atom is delocalised [1]",
+      "These electrons can move along the layers and carry charge [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 3,
+     "guidance": [
+      "The atoms in an alloy have different sizes [1]",
+      "so the regular layers are disrupted [1]",
+      "The layers cannot slide over each other as easily [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) B\n(b) A has a high melting point, so strong bonds hold its particles together. It does not conduct when it is solid, because its ions are in fixed positions. It conducts when it is molten, because the ions can then move and carry charge.\n(c) D, because its melting point is very low. The forces between its molecules must be weak.\n(d) C, because it has a very high melting point but does not conduct even when it is molten.\n(e) Each carbon atom in graphite forms covalent bonds with only three other atoms. This leaves one electron from each atom that is not used in bonding. These delocalised electrons can move along the layers and carry charge.\n(f) Brass contains copper and zinc atoms, which have different sizes. This disrupts the regular layers of the metal. The layers cannot slide over each other as easily, so brass is harder.",
+   "tables": [
+    {
+     "caption": "Properties of four substances",
+     "columns": [
+      "Substance",
+      "Melting point (°C)",
+      "Conducts when solid?",
+      "Conducts when molten?"
+     ],
+     "rows": [
+      [
+       "A",
+       "801",
+       "No",
+       "Yes"
+      ],
+      [
+       "B",
+       "1085",
+       "Yes",
+       "Yes"
+      ],
+      [
+       "C",
+       "1710",
+       "No",
+       "No"
+      ],
+      [
+       "D",
+       "−182",
+       "No",
+       "No"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A nanoparticle is a cube with sides of 10 nm. Calculate its surface area, its volume, and the ratio of surface area to volume in the form n : 1.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Give one advantage and one possible risk of using nanoparticles in sun creams.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "What happens to the ratio of surface area to volume if the sides of the cube are doubled to 20 nm?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "6 × 10 × 10 = 600 nm² [1]",
+      "10 × 10 × 10 = 1000 nm³ [1]",
+      "0.6 : 1 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "6*10*10/10^3",
+       "right": "0.6",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Advantage: better protection from ultraviolet light, or the cream is clear on the skin [1]",
+      "Risk: they may pass through the skin and harm cells, or their long-term effects are unknown [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "It is halved [1]",
+      "Accept 0.3 : 1."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Surface area = 6 × 10 × 10 = 600 nm²\nVolume = 10 × 10 × 10 = 1000 nm³\nRatio = 600 ÷ 1000 = 0.6, so it is 0.6 : 1\n(b) The cream does not leave a white layer on the skin. However, the particles might pass through the skin and harm cells.\n(c) It is halved, to 0.3 : 1."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe what is seen when small pieces of lithium, sodium and potassium are added to water. Explain the trend in their reactivity.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "2Na + 2H₂O → 2NaOH + H₂\nCalculate the mass of sodium hydroxide that is formed when 4.6 g of sodium reacts with excess water.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Mg + 2HCl → MgCl₂ + H₂\nA student adds 2.4 g of magnesium to a solution that contains 0.15 mol of hydrochloric acid. Explain, with a calculation, which reactant is used up first.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Write the half equation for the change of a sodium atom to an ion. State the electronic configuration of the ion.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Explain why sodium is stored under oil.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "All three float and move on the surface, give off bubbles of gas and get smaller until they disappear.",
+      "Lithium fizzes steadily and does not melt.",
+      "Sodium fizzes more quickly and melts into a ball.",
+      "Potassium reacts very quickly, melts into a ball, and the gas burns with a lilac flame. There may be a small explosion at the end.",
+      "Reactivity increases down the group.",
+      "Each atom loses its one outer electron when it reacts.",
+      "Going down the group, the outer electron is farther from the nucleus and has more shielding.",
+      "It is less strongly attracted to the nucleus, so it is lost more easily."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes different observations for all three metals and explains the trend by the distance of the outer electron from the nucleus and the ease with which it is lost. The answer is well organised, with good use of scientific terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes observations for at least two metals and states the trend, with some attempt at an explanation. Some detail is missing."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two correct observations or states that potassium is the most reactive, with little detail."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "4.6 ÷ 23 = 0.20 mol of Na [1]",
+      "0.20 mol of NaOH [1]",
+      "Relative formula mass of NaOH = 40 [1]",
+      "0.20 × 40 = 8.0 g [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "4.6/23*(23+16+1)",
+       "right": "8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "2.4 ÷ 24 = 0.10 mol of Mg [1]",
+      "This needs 0.20 mol of HCl [1]",
+      "There is only 0.15 mol, so the acid is used up first [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Na → Na⁺ + e⁻ [1]",
+      "2,8 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Sodium reacts quickly with oxygen or water in the air [1]",
+      "The oil keeps air and water away from it [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) All three metals float on the water, move about and give off bubbles of hydrogen. They become smaller until they disappear. Lithium fizzes steadily and does not melt. Sodium reacts faster. It melts to form a silvery ball and moves quickly over the surface. Potassium reacts the fastest. It also melts into a ball, and the hydrogen burns with a lilac flame. There is often a small explosion at the end.\n\nThe reactivity therefore increases from lithium to potassium. Each atom has one electron in its outer shell and loses it when it reacts. Going down the group, the atoms have more shells, so the outer electron is farther from the nucleus. It is also shielded by more inner shells. The attraction between the nucleus and the outer electron is weaker, so the electron is lost more easily.\n(b) Moles of Na = 4.6 ÷ 23 = 0.20\nThe ratio of Na to NaOH is 1 : 1, so 0.20 mol of NaOH is formed.\nMass = 0.20 × 40 = 8.0 g\n(c) Moles of Mg = 2.4 ÷ 24 = 0.10. This would need 2 × 0.10 = 0.20 mol of HCl. Only 0.15 mol is present, so the acid is used up first and some magnesium is left.\n(d) Na → Na⁺ + e⁻\nThe electronic configuration of the ion is 2,8.\n(e) Sodium reacts quickly with oxygen and with water vapour in the air. The oil forms a barrier that keeps them away from the metal."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe two changes that are seen when dilute sulfuric acid is added to green copper(II) carbonate powder.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Name the salt that is formed in this reaction.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Write the balanced symbol equation for this reaction.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Write the ionic equation for the neutralisation of any acid by any alkali.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "What is the pH of a neutral solution?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Explain the difference between a strong acid and a weak acid. Refer to ions in your answer.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Describe how the pH of a solution can be measured more accurately than with universal indicator paper.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Bubbles, or fizzing [1]",
+      "The green solid disappears, or a blue solution forms [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Copper(II) sulfate [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "CuCO₃ + H₂SO₄ on the left [1]",
+      "CuSO₄ + H₂O + CO₂ on the right [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "H⁺ + OH⁻ → H₂O [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "7 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "A strong acid is completely ionised in water [1]",
+      "A weak acid is only partly ionised [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "Use a pH meter, or probe [1]",
+      "Rinse it with pure water and place it in the solution, then read the value [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The mixture fizzes, and the green powder disappears to leave a blue solution.\n(b) Copper(II) sulfate\n(c) CuCO₃ + H₂SO₄ → CuSO₄ + H₂O + CO₂\n(d) H⁺ + OH⁻ → H₂O\n(e) 7\n(f) In water, all of the molecules of a strong acid ionise to give hydrogen ions. Only a small fraction of the molecules of a weak acid do this.\n(g) Rinse the probe of a pH meter with pure water. Place it in the solution, and read the value from the display."
+  },
+  {
+   "stem": "A student uses chromatography to identify the dyes in a sweet.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "On a chromatogram, the solvent moves 8.0 cm and a yellow spot moves 5.2 cm. Calculate the Rf value of the spot. Use the table to identify the dye.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "What is the stationary phase in paper chromatography?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Describe how pure water can be obtained from a solution of a dye by simple distillation. Name the main pieces of apparatus.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "5.2 ÷ 8.0 [1]",
+      "0.65 [1]",
+      "It is dye K [1]",
+      "Follow through the calculated value."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "5.2/8",
+       "right": "0.65",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "The paper [1]",
+      "Accept water held in the paper."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Heat the solution in a flask [1]",
+      "The water boils and becomes steam, but the dye is left in the flask [1]",
+      "The steam passes into a condenser, where it cools and becomes liquid [1]",
+      "Pure water is collected in a beaker, or a receiver [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Rf = 5.2 ÷ 8.0 = 0.65\nThe spot is dye K.\n(b) The paper\n(c) Put the solution in a flask with a thermometer at the top, and connect it to a condenser. Heat the flask until the water boils at 100 °C. The steam passes into the condenser, which is cooled by cold water, and turns back into a liquid. Pure water drips into a beaker, and the dye is left in the flask.",
+   "tables": [
+    {
+     "caption": "Rf values of four yellow dyes",
+     "columns": [
+      "Dye",
+      "J",
+      "K",
+      "L",
+      "M"
+     ],
+     "rows": [
+      [
+       "Rf value",
+       "0.42",
+       "0.65",
+       "0.73",
+       "0.88"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

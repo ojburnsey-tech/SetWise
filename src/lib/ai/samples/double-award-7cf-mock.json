@@ -1,0 +1,668 @@
+{
+ "subject": "ccea-gcse-science-double-award",
+ "unit": "Unit 7 Chemistry Foundation",
+ "kind": "mock",
+ "marks": 35,
+ "minutes": 30,
+ "plan": {
+  "title": "Practical Skills in Chemistry: practice paper, Foundation Tier",
+  "instructions": [
+   "Answer all four questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "The quality of your written communication is assessed in question 3."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Write",
+      "focus": "Order of reactivity from bubbles"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Chemistry practical work",
+      "commandWord": "Name",
+      "focus": "Gas from a metal and an acid"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Chemistry practical work",
+      "commandWord": "Describe",
+      "focus": "Test for hydrogen"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "What",
+      "focus": "Controlled variable for metals and acid"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "Name",
+      "focus": "Measuring a small volume of acid"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "Give",
+      "focus": "Safety with dilute acid"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Chemistry practical work",
+      "commandWord": "Describe",
+      "focus": "Collecting gas in a syringe"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Chemistry practical work",
+      "commandWord": "Name",
+      "focus": "Gas from marble chips and acid"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Results and calculations",
+      "commandWord": "What",
+      "focus": "Volume of gas at one time"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Results and calculations",
+      "commandWord": "What",
+      "focus": "Time for a reaction to finish"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Results and calculations",
+      "commandWord": "How",
+      "focus": "Fastest part of a reaction"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Results and calculations",
+      "commandWord": "Calculate",
+      "focus": "Mean rate in the first part of a reaction"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Planning investigations",
+      "commandWord": "Give",
+      "focus": "Controlled variables for marble chips"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Describe",
+      "focus": "Graph for warmer acid"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Chemistry practical work",
+      "commandWord": "Describe",
+      "focus": "Mass of water in hydrated crystals"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Chemistry practical work",
+      "commandWord": "Describe",
+      "focus": "Putting a salt in a flame"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Results and calculations",
+      "commandWord": "Which",
+      "focus": "Salt that contains potassium"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Results and calculations",
+      "commandWord": "Name",
+      "focus": "Metal ion with a brick red flame"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Results and calculations",
+      "commandWord": "What",
+      "focus": "Flame colour of copper ions"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "Why",
+      "focus": "Cleaning the wire between tests"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Explain",
+      "focus": "Mixture of two salts"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "A student adds four metals to dilute hydrochloric acid in test tubes, and looks at the bubbles.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write the four metals in order of reactivity, with the most reactive first.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Name the gas in the bubbles.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Describe a test for this gas, and give the result.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "What should be the same about the pieces of metal to make this a fair test?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Name a piece of apparatus that is suitable for measuring 10 cm³ of acid.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Give one safety precaution when using dilute acid.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Magnesium, zinc, iron, copper [2]",
+      "Award one mark if one metal is out of place."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Hydrogen [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Hold a lighted splint at the mouth of the tube [1]",
+      "There is a squeaky pop [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Their size, mass or surface area [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Measuring cylinder [1]",
+      "Accept pipette or syringe."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: wear eye protection; wear gloves; mop up spills at once [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Magnesium, zinc, iron, copper\n(b) Hydrogen\n(c) Hold a lighted splint at the mouth of the test tube. The gas burns with a squeaky pop.\n(d) They should all be the same size.\n(e) A measuring cylinder\n(f) Wear eye protection.",
+   "tables": [
+    {
+     "caption": "Observations with acid",
+     "columns": [
+      "Metal",
+      "Observation"
+     ],
+     "rows": [
+      [
+       "Copper",
+       "No bubbles"
+      ],
+      [
+       "Iron",
+       "A few bubbles"
+      ],
+      [
+       "Magnesium",
+       "Bubbles very quickly"
+      ],
+      [
+       "Zinc",
+       "Bubbles steadily"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "A student adds marble chips to dilute hydrochloric acid and measures the volume of gas that is given off. The graph shows the results.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how the student could obtain these results. Include the apparatus that is needed to measure the gas and the time.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Name the gas that is given off.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What volume of gas has been collected after 40 s?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "At what time does the graph show that the reaction has finished?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "How does the graph show that the reaction is fastest at the start?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Calculate the mean rate of reaction in the first 40 s, in cm³/s.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Give two variables that must be kept the same if the experiment is repeated with warmer acid.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "Describe how the graph would be different if the acid were warmer.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Put the acid and the chips in a conical flask that is connected to a gas syringe [1]",
+      "Start a stopwatch as soon as they are mixed [1]",
+      "Read the volume on the syringe every 20 seconds [1]",
+      "Accept an upturned measuring cylinder full of water in place of the syringe."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Carbon dioxide [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "36 cm³ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "100 s [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "The line is steepest at the start [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "36 ÷ 40 [1]",
+      "0.9 cm³/s [1]",
+      "Follow through the value from part (c)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "36/40",
+       "right": "0.9",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: the mass of the chips; the size of the chips; the volume of the acid; the concentration of the acid [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "It would be steeper at the start [1]",
+      "It would level off at the same volume, or sooner [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Put the acid in a conical flask, add the marble chips, and quickly connect a gas syringe. Start a stopwatch at once. Read the volume of gas on the syringe every 20 seconds.\n(b) Carbon dioxide\n(c) 36 cm³\n(d) 100 s\n(e) It is steepest at the start.\n(f) Mean rate = 36 ÷ 40 = 0.9 cm³/s\n(g) The mass of the marble chips and the concentration of the acid\n(h) The line would be steeper at the start and would level off sooner, at the same volume of gas.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Gas from marble chips and acid",
+      "x": {
+       "label": "Time (s)",
+       "min": 0,
+       "max": 120,
+       "step": 20
+      },
+      "y": {
+       "label": "Volume of gas (cm³)",
+       "min": 0,
+       "max": 60,
+       "step": 10
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "plotted curve",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 20,
+          "y": 22
+         },
+         {
+          "x": 40,
+          "y": 36
+         },
+         {
+          "x": 60,
+          "y": 44
+         },
+         {
+          "x": 80,
+          "y": 48
+         },
+         {
+          "x": 100,
+          "y": 50
+         },
+         {
+          "x": 120,
+          "y": 50
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Hydrated copper(II) sulfate is made of blue crystals that contain water. Describe how to find the mass of water in a sample of the crystals by heating them. Include the apparatus, the measurements and how to be sure that all of the water has gone.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Find the mass of an empty crucible, or evaporating basin, with a balance.",
+      "Add the crystals and find the mass again.",
+      "Put the crucible on a pipe-clay triangle on a tripod, and heat it gently with a Bunsen burner.",
+      "The crystals turn from blue to white.",
+      "Let the crucible cool, and then find the mass of the crucible and its contents.",
+      "Heat it again, let it cool and find the mass again.",
+      "Repeat until the mass does not change. This is heating to constant mass, and it shows that all of the water has gone.",
+      "Mass of water = mass before heating − final mass.",
+      "Safety: eye protection, and tongs to move the hot crucible."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes a complete method with the main apparatus, the masses before and after heating, heating to constant mass, and the calculation of the mass of water. The answer is well organised, with good use of scientific terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes how to heat the crystals and measure the mass before and after, with some apparatus. Some detail, such as heating to constant mass, is missing."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points, such as heating the crystals. The mass of water could not be found from the method as it stands."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Find the mass of an empty crucible with a balance. Put some of the blue crystals in it and find the mass again.\n\nStand the crucible on a pipe-clay triangle on a tripod. Wear eye protection. Heat it gently with a Bunsen burner for a few minutes. Strong heating could make the solid jump out of the crucible. The crystals slowly change from blue to white as the water is driven off.\n\nTurn off the burner and let the crucible cool. Move it to the balance with tongs, and find the mass of the crucible and the solid. Heat it again for two minutes, let it cool, and find the mass again. Repeat this until two masses are the same. This is called heating to constant mass, and it shows that all of the water has gone.\n\nThe mass of water is the mass of the crucible and crystals before heating minus the final mass."
+  },
+  {
+   "stem": "A student carries out flame tests on three salts.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how to use a clean wire to carry out a flame test on a salt.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Which salt in the table contains potassium ions?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Name the metal ion in salt M.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "What flame colour is given by copper(II) ions?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Why must the wire be cleaned between tests?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "A mixture of two salts gives only a yellow flame. Explain why the student cannot be sure that sodium is the only metal ion present.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Dip the wire in the salt, after wetting it with acid [1]",
+      "Hold it in a blue Bunsen flame and look at the colour [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "L [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Calcium [1]",
+      "Accept Ca²⁺."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Blue-green, or green-blue [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "So that one salt does not affect the colour from the next [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "The yellow flame of sodium is very strong [1]",
+      "It can hide the colour of another ion, such as potassium [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Dip the clean wire in concentrated hydrochloric acid and then in the salt. Hold it in a blue Bunsen flame and look at the colour.\n(b) L\n(c) Calcium\n(d) Blue-green\n(e) To make sure that none of the last salt is left on it\n(f) The yellow flame of sodium is very bright, so it can hide a paler colour, such as the lilac of potassium.",
+   "tables": [
+    {
+     "caption": "Results of the flame tests",
+     "columns": [
+      "Salt",
+      "Flame colour"
+     ],
+     "rows": [
+      [
+       "K",
+       "Yellow"
+      ],
+      [
+       "L",
+       "Lilac"
+      ],
+      [
+       "M",
+       "Brick red"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

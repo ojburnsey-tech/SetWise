@@ -1,0 +1,474 @@
+{
+ "subject": "ccea-gcse-science-double-award",
+ "unit": "Unit 7 Biology Higher",
+ "kind": "mock",
+ "marks": 35,
+ "minutes": 30,
+ "plan": {
+  "title": "Practical Skills in Biology: practice paper, Higher Tier",
+  "instructions": [
+   "Answer all four questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "The quality of your written communication is assessed in question 2."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Biology practical work",
+      "commandWord": "Describe",
+      "focus": "Following the digestion of starch"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Describe",
+      "focus": "Pattern in digestion times"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "What",
+      "focus": "Keeping a temperature constant"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Explain",
+      "focus": "Uncertainty in the end point"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Explain",
+      "focus": "Slower digestion at a high temperature"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Biology practical work",
+      "commandWord": "Plan",
+      "focus": "Comparing the energy in two foods"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Results and calculations",
+      "commandWord": "Calculate",
+      "focus": "Means and percentage difference"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Explain",
+      "focus": "Fewer plants in the shade"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Evaluate",
+      "focus": "Reliability of a small sample"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "What",
+      "focus": "What a potometer really measures"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Results and calculations",
+      "commandWord": "Calculate",
+      "focus": "Rate of water uptake from bubble movement"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "Why",
+      "focus": "Sealing joints with petroleum jelly"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Explain",
+      "focus": "Covering a leaf surface"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "A student mixes amylase with starch solution at different temperatures. A sample of the mixture is tested with iodine solution every 30 seconds.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how the student uses iodine solution to find out when all of the starch has been digested.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Describe the effect of temperature on the time that is taken. Use figures from the table.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "What piece of apparatus should be used to keep the mixture at a constant temperature?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "The student tests the mixture every 30 seconds. Explain why this limits the accuracy of the times, and suggest an improvement.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Explain why digestion is slower at 50 °C than at 40 °C.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Add a drop of the mixture to iodine solution on a tile at regular times [1]",
+      "All of the starch has been digested when the iodine solution stays yellow-brown [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "The time decreases from 20 °C to 40 °C [1]",
+      "It then increases from 40 °C to 50 °C [1]",
+      "Correct figures, such as: from 300 s at 20 °C to 90 s at 40 °C [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Water bath [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "The starch could have been fully digested at any time in the last 30 seconds [1]",
+      "Test more often, such as every 10 seconds [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Some of the enzyme molecules are denatured [1]",
+      "Their active sites have changed shape [1]",
+      "so starch no longer fits them, and fewer enzymes are working [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Every 30 seconds, a drop of the mixture is added to a drop of iodine solution on a white tile. When the iodine solution stays yellow-brown and no longer turns blue-black, all of the starch has been digested.\n(b) The time falls from 300 s at 20 °C to 90 s at 40 °C, so digestion becomes faster. It then rises to 240 s at 50 °C, so digestion becomes slower.\n(c) A thermostatically controlled water bath\n(d) The starch may have been used up at any time in the 30 seconds before the last test, so the time could be up to 30 seconds too long. Testing every 10 seconds would give a more accurate time.\n(e) At 50 °C, some of the amylase molecules are denatured. The shape of their active sites has changed, so starch molecules no longer fit into them. Fewer working enzyme molecules are left, so digestion is slower.",
+   "tables": [
+    {
+     "caption": "Time to digest all of the starch",
+     "columns": [
+      "Temperature (°C)",
+      "20",
+      "30",
+      "40",
+      "50"
+     ],
+     "rows": [
+      [
+       "Time (s)",
+       "300",
+       "180",
+       "90",
+       "240"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Plan an experiment to compare the energy that is released by one gram of bread and one gram of pasta when they are burned. Include the measurements, the calculation and how to make the comparison fair and accurate.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Measure the mass of a piece of bread with a balance.",
+      "Measure a fixed volume of water, such as 20 cm³, into a boiling tube that is held in a clamp.",
+      "Record the temperature of the water at the start.",
+      "Set fire to the food in a Bunsen flame, away from the tube, and hold it quickly under the tube on a mounted needle.",
+      "Light it again if it goes out, until it no longer burns.",
+      "Stir the water and record the highest temperature.",
+      "Energy = mass of water × 4.2 × rise in temperature. Divide this by the mass of the food.",
+      "Repeat with pasta. Keep the same volume of water, starting temperature and distance from the tube.",
+      "Repeat each test at least three times, and find the mean.",
+      "Use a shield or insulation to reduce the heat that is lost."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Plans a complete experiment with the main measurements, the calculation of energy per gram, at least two controlled variables, and a way to improve accuracy or reliability. The answer is well organised, with good use of scientific terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Plans an experiment that would mostly work, with some measurements and one controlled variable. The calculation or a way to improve accuracy is incomplete."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points, such as heating water with burning food. The foods could not be compared from the plan as it stands."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Measure the mass of a small piece of dry bread with a balance. Use a measuring cylinder to put 20 cm³ of water in a boiling tube, and hold the tube in a clamp. Record the temperature of the water with a thermometer.\n\nPut the bread on a mounted needle and set fire to it in a Bunsen flame, away from the tube. Quickly hold the burning bread 2 cm below the tube. If it goes out, light it again and carry on until it no longer burns. Stir the water and record the highest temperature. Put a metal shield round the apparatus to reduce the heat that is lost to the air.\n\nCalculate the energy in joules by multiplying the mass of the water, 20 g, by 4.2 and by the rise in temperature. Divide the answer by the mass of the bread to find the energy that is released by each gram.\n\nRepeat the experiment with pasta. To make it fair, use the same volume of water, the same type of tube and the same distance between the food and the tube. Do three tests for each food and compare the mean values."
+  },
+  {
+   "stem": "A student counts clover plants in five quadrats in an open field and in five quadrats in the shade of a tree.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the mean number of clover plants in each area. Then calculate the percentage by which the mean in the shade is lower than the mean in the open.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Explain the difference between the two areas.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "The student concludes that there is less clover under all trees. Evaluate this conclusion, and suggest how the investigation could be improved.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Open: 60 ÷ 5 = 12 [1]",
+      "Shade: 15 ÷ 5 = 3 [1]",
+      "(12 − 3) ÷ 12 × 100 [1]",
+      "75% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(12+9+14+10+15)/5",
+       "right": "12",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(3+5+2+4+1)/5",
+       "right": "3",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(12-3)/12*100",
+       "right": "75",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "There is less light in the shade [1]",
+      "so there is less photosynthesis [1]",
+      "and less glucose for growth and reproduction [1]",
+      "Accept competition with the tree for water or minerals, with an explanation."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "The results support the idea for this tree, because every value in the shade is lower than every value in the open [1]",
+      "Only one tree, or only five quadrats in each area, were used, so the sample is too small [1]",
+      "Use more quadrats, placed at random [1]",
+      "Test under several trees, or measure light, water or pH to find the cause [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Mean in the open = (12 + 9 + 14 + 10 + 15) ÷ 5 = 12\nMean in the shade = (3 + 5 + 2 + 4 + 1) ÷ 5 = 3\nPercentage lower = (12 − 3) ÷ 12 × 100 = 75%\n(b) There is less light under the tree, so the clover plants cannot photosynthesise as quickly. They make less glucose, so they grow and reproduce more slowly.\n(c) The results support the conclusion for this one tree, because even the highest number in the shade is lower than the lowest number in the open. However, only one tree was studied, with five quadrats in each area, so the conclusion cannot be applied to all trees. The student should place more quadrats at random and repeat the investigation under several trees of different types.",
+   "tables": [
+    {
+     "caption": "Number of clover plants in each quadrat",
+     "columns": [
+      "Quadrat",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "rows": [
+      [
+       "Open field",
+       "12",
+       "9",
+       "14",
+       "10",
+       "15"
+      ],
+      [
+       "Shade",
+       "3",
+       "5",
+       "2",
+       "4",
+       "1"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "A student uses a potometer with a leafy shoot. The air bubble moves 60 mm along a tube in 4 minutes. The cross-sectional area of the tube is 0.50 mm².",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What does a potometer measure directly?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the rate of water uptake in mm³ per minute.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Why are the joints of the apparatus covered with petroleum jelly?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "The lower surfaces of the leaves are then covered with petroleum jelly. Explain what happens to the rate of water uptake.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The rate at which water is taken in by the shoot [1]",
+      "Do not accept the rate of transpiration."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "60 ÷ 4 = 15 mm per minute [1]",
+      "15 × 0.50 [1]",
+      "7.5 mm³ per minute [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "60/4*0.5",
+       "right": "7.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "To make them airtight, or to stop leaks [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "It decreases a lot [1]",
+      "because most of the stomata are on the lower surface and are now blocked [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) How quickly the shoot takes in water\n(b) Speed of the bubble = 60 ÷ 4 = 15 mm per minute\nRate = 15 × 0.50 = 7.5 mm³ per minute\n(c) To stop air from getting in and water from leaking out\n(d) The rate falls a lot. Most of the stomata are on the lower surface, and the petroleum jelly blocks them, so little water vapour can leave the leaves."
+  }
+ ]
+}

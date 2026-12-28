@@ -1,0 +1,782 @@
+{
+ "subject": "ccea-gcse-science-double-award",
+ "unit": "Unit P1 Foundation",
+ "kind": "mock",
+ "marks": 60,
+ "minutes": 60,
+ "plan": {
+  "title": "Force and Motion, Energy, Moments and Radioactivity: practice paper, Foundation Tier",
+  "instructions": [
+   "Answer all nine questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Take the weight of 1 kg to be 10 N.",
+   "The quality of your written communication is assessed in question 9(a)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Motion",
+      "commandWord": "Calculate",
+      "focus": "Average speed of a runner"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Motion",
+      "commandWord": "Calculate",
+      "focus": "Acceleration of a runner"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Force",
+      "commandWord": "State",
+      "focus": "Unit of force"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Force",
+      "commandWord": "Calculate",
+      "focus": "Resultant force and acceleration of a car"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Force",
+      "commandWord": "Calculate",
+      "focus": "Moment of a spanner"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Density and kinetic theory",
+      "commandWord": "Calculate",
+      "focus": "Density of a block of wood"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Density and kinetic theory",
+      "commandWord": "Describe",
+      "focus": "Particles in a liquid"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "What",
+      "focus": "Meaning of isotopes"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "What",
+      "focus": "Particles in an atom of lithium"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Energy",
+      "commandWord": "Calculate",
+      "focus": "Work done in lifting a box"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Energy",
+      "commandWord": "Calculate",
+      "focus": "Power when lifting several boxes"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Energy",
+      "commandWord": "Calculate",
+      "focus": "Potential and kinetic energy of a ball"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "What",
+      "focus": "Half-life from a graph"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Atomic and nuclear physics",
+      "commandWord": "Calculate",
+      "focus": "Activity after ten hours"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Energy",
+      "commandWord": "Describe",
+      "focus": "Wind power and coal power"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Energy",
+      "commandWord": "Which",
+      "focus": "Renewable resources in a list"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Energy",
+      "commandWord": "Calculate",
+      "focus": "Efficiency of a wind turbine"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Energy",
+      "commandWord": "Explain",
+      "focus": "Double glazing"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A runner completes a 400 m lap in 80 s. Calculate the average speed of the runner.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "At the end of the race, the runner speeds up from 5 m/s to 8 m/s in 2 s. Calculate the acceleration.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Average speed = distance ÷ time [1]",
+      "400 ÷ 80 [1]",
+      "5 m/s [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "400/80",
+       "right": "5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Acceleration = change in speed ÷ time [1]",
+      "(8 − 5) ÷ 2 [1]",
+      "1.5 m/s² [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(8-5)/2",
+       "right": "1.5",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Average speed = distance ÷ time = 400 ÷ 80 = 5 m/s\n(b) Acceleration = (8 − 5) ÷ 2 = 1.5 m/s²"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State the unit of force.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "A car has a mass of 900 kg. The engine gives a forward force of 2500 N, and the frictional force is 700 N. Calculate the resultant force on the car and its acceleration.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Newton, or N [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "2500 − 700 [1]",
+      "1800 N [1]",
+      "Acceleration = force ÷ mass [1]",
+      "1800 ÷ 900 [1]",
+      "2 m/s² [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2500-700",
+       "right": "1800",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "1800/900",
+       "right": "2",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The newton\n(b) Resultant force = 2500 − 700 = 1800 N\nAcceleration = force ÷ mass = 1800 ÷ 900 = 2 m/s²"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A force of 40 N on a spanner, 0.25 m from the nut, is just enough to turn the nut. Calculate the moment of this force. Then calculate the force that is needed with a longer spanner, 0.40 m from the nut.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "40 × 0.25 [1]",
+      "10 N m [1]",
+      "10 ÷ 0.40 [1]",
+      "25 N [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "40*0.25",
+       "right": "10",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "10/0.4",
+       "right": "25",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Moment = force × distance = 40 × 0.25 = 10 N m\nWith the longer spanner, force = 10 ÷ 0.40 = 25 N"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A block of wood measures 10 cm by 5 cm by 4 cm and has a mass of 120 g. Calculate its density in g/cm³.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Describe the arrangement and the movement of the particles in a liquid.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Volume = 10 × 5 × 4 = 200 cm³ [1]",
+      "120 ÷ 200 [1]",
+      "0.6 g/cm³ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "120/(10*5*4)",
+       "right": "0.6",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "They are close together, or touching [1]",
+      "They have no regular pattern [1]",
+      "They can move past each other, or slide over each other [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Volume = 10 × 5 × 4 = 200 cm³\nDensity = mass ÷ volume = 120 ÷ 200 = 0.6 g/cm³\n(b) The particles are close together but are not in a regular pattern. They can move past each other in any direction."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is the same and what is different about the nuclei of two isotopes of an element?",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "An atom of lithium has atomic number 3 and mass number 7. What are the numbers of protons, neutrons and electrons in the atom?",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "They have the same number of protons [1]",
+      "They have different numbers of neutrons [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "3 protons [1]",
+      "4 neutrons [1]",
+      "3 electrons [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The number of protons is the same, but the number of neutrons is different.\n(b) It has 3 protons, 7 − 3 = 4 neutrons and 3 electrons."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A worker lifts a box of weight 150 N onto a shelf 2 m above the floor. Calculate the work done.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "The worker lifts 20 of these boxes in 2 minutes. Calculate the average power of the worker.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "150 × 2 [1]",
+      "300 J [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "150*2",
+       "right": "300",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Total work = 20 × 300 = 6000 J [1]",
+      "Time = 120 s [1]",
+      "6000 ÷ 120 [1]",
+      "50 W [1]",
+      "Follow through the value from part (a)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "20*300/(2*60)",
+       "right": "50",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Work = force × distance = 150 × 2 = 300 J\n(b) Total work = 20 × 300 = 6000 J\nTime = 2 × 60 = 120 s\nPower = work ÷ time = 6000 ÷ 120 = 50 W"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A ball of mass 0.2 kg is held 5 m above the ground and then dropped. Calculate its gravitational potential energy before it is dropped. Then calculate its kinetic energy when it is moving at 8 m/s.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Potential energy = mass × 10 × height [1]",
+      "0.2 × 10 × 5 [1]",
+      "10 J [1]",
+      "Kinetic energy = ½ × mass × speed² [1]",
+      "½ × 0.2 × 8² [1]",
+      "6.4 J [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.2*10*5",
+       "right": "10",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "0.5*0.2*8^2",
+       "right": "6.4",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Potential energy = 0.2 × 10 × 5 = 10 J\nKinetic energy = ½ × 0.2 × 8² = 6.4 J"
+  },
+  {
+   "stem": "The graph shows how the activity of a radioactive source changes with time.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is meant by half-life? Use the graph to find the half-life of the source.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the activity of the source after 10 hours.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "The time for the activity to fall to half [1]",
+      "A reading from the graph, such as 640 Bq to 320 Bq [1]",
+      "2 hours [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "10 ÷ 2 = 5 half-lives [1]",
+      "Halves the activity again and again, such as 640 → 320 [1]",
+      "to 40 Bq after 4 half-lives [1]",
+      "20 Bq [1]",
+      "Follow through the half-life from part (a)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "640/2^(10/2)",
+       "right": "20",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Half-life is the time that it takes for the activity to fall to half of its value. The activity falls from 640 Bq to 320 Bq in 2 hours, so the half-life is 2 hours.\n(b) Number of half-lives = 10 ÷ 2 = 5\n640 → 320 → 160 → 80 → 40 → 20\nThe activity is 20 Bq.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Activity of a radioactive source",
+      "x": {
+       "label": "Time (hours)",
+       "min": 0,
+       "max": 8,
+       "step": 1
+      },
+      "y": {
+       "label": "Activity (Bq)",
+       "min": 0,
+       "max": 700,
+       "step": 100
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "curve",
+        "points": [
+         {
+          "x": 0.0,
+          "y": 640.0
+         },
+         {
+          "x": 0.5,
+          "y": 538.2
+         },
+         {
+          "x": 1.0,
+          "y": 452.5
+         },
+         {
+          "x": 1.5,
+          "y": 380.5
+         },
+         {
+          "x": 2.0,
+          "y": 320.0
+         },
+         {
+          "x": 2.5,
+          "y": 269.1
+         },
+         {
+          "x": 3.0,
+          "y": 226.3
+         },
+         {
+          "x": 3.5,
+          "y": 190.3
+         },
+         {
+          "x": 4.0,
+          "y": 160.0
+         },
+         {
+          "x": 4.5,
+          "y": 134.5
+         },
+         {
+          "x": 5.0,
+          "y": 113.1
+         },
+         {
+          "x": 5.5,
+          "y": 95.1
+         },
+         {
+          "x": 6.0,
+          "y": 80.0
+         },
+         {
+          "x": 6.5,
+          "y": 67.3
+         },
+         {
+          "x": 7.0,
+          "y": 56.6
+         },
+         {
+          "x": 7.5,
+          "y": 47.6
+         },
+         {
+          "x": 8.0,
+          "y": 40.0
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the advantages and the disadvantages of generating electricity from wind and from coal.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Which two resources in this list are renewable?\ncoal, gas, nuclear fuel, oil, tides, waves",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "The input energy of a wind turbine in one second is 2000 J. It gives 800 J of electrical energy. Calculate its efficiency.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "A double-glazed window has two sheets of glass with a layer of air between them. Explain how this reduces the heat that is lost from a room.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Wind is renewable, so it will not run out.",
+      "There is no fuel cost, and no carbon dioxide or sulfur dioxide is released when the turbines are running.",
+      "The output depends on the wind, so it is not reliable.",
+      "Many turbines are needed. They can be noisy, and some people think that they spoil the view.",
+      "Coal is a fossil fuel, so it is non-renewable and will run out.",
+      "Burning coal releases carbon dioxide, which adds to global warming, and sulfur dioxide, which causes acid rain.",
+      "Coal can be stored and burned at any time, so the supply is reliable.",
+      "One coal-fired power station generates a very large amount of electricity."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes at least one advantage and one disadvantage of both resources, with clear detail such as the gases released or the effect of the weather. The answer is well organised, with good use of scientific terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes some advantages and disadvantages, but covers one resource more fully than the other, or gives little detail."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two correct points, such as that wind is free, with little detail."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Tides [1]",
+      "Waves [1]",
+      "Take off one mark for each extra resource that is given."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Efficiency = useful output energy ÷ total input energy [1]",
+      "800 ÷ 2000 [1]",
+      "0.4, or 40% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "800/2000",
+       "right": "0.4",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Air is a poor conductor [1]",
+      "so less heat passes through the window by conduction [1]",
+      "The layer of air is thin, so there is little convection in it [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Wind is a renewable energy resource, so it will not run out. There is no fuel to buy, and wind turbines do not release carbon dioxide when they are running. However, they generate electricity only when the wind is blowing. Many turbines are needed to replace one power station, and some people think that they are noisy or spoil the view.\n\nCoal is a fossil fuel, so it is non-renewable. When it burns, it releases carbon dioxide, which adds to global warming, and sulfur dioxide, which causes acid rain. Its main advantage is that it is reliable. Coal can be stored and burned at any time, so electricity can be generated whenever it is needed. One power station can also supply a very large number of homes.\n(b) Tides and waves\n(c) Efficiency = 800 ÷ 2000 = 0.4\n(d) The air between the two sheets of glass is a poor conductor, so less heat passes through the window by conduction. The layer of air is thin, so large convection currents cannot form in it."
+  }
+ ]
+}

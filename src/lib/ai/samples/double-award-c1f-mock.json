@@ -1,0 +1,928 @@
+{
+ "subject": "ccea-gcse-science-double-award",
+ "unit": "Unit C1 Foundation",
+ "kind": "mock",
+ "marks": 60,
+ "minutes": 60,
+ "plan": {
+  "title": "Structures, Trends, Reactions and Analysis: practice paper, Foundation Tier",
+  "instructions": [
+   "Answer all eight questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Use these relative atomic masses: C = 12, O = 16, Ca = 40.",
+   "The quality of your written communication is assessed in question 2(b)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Atomic structure",
+      "commandWord": "What",
+      "focus": "Atomic number, mass number and electrons"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Atomic structure",
+      "commandWord": "Explain",
+      "focus": "Identifying isotopes"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Atomic structure",
+      "commandWord": "Which",
+      "focus": "Identifying an ion"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "The Periodic Table",
+      "commandWord": "What",
+      "focus": "Group from electronic configuration"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Atomic structure",
+      "commandWord": "What",
+      "focus": "Relative charge of a neutron"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Atomic structure",
+      "commandWord": "Name",
+      "focus": "Position of protons"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Bonding",
+      "commandWord": "Describe",
+      "focus": "Formation of sodium chloride"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Structures",
+      "commandWord": "Explain",
+      "focus": "Properties of sodium chloride and carbon dioxide"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Nanoparticles",
+      "commandWord": "Give",
+      "focus": "Facts about nanoparticles"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Nanoparticles",
+      "commandWord": "What",
+      "focus": "Surface area of nanoparticles"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Structures",
+      "commandWord": "Name",
+      "focus": "Single layer of carbon atoms"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "The Periodic Table",
+      "commandWord": "What",
+      "focus": "Colour and state of halogens"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "The Periodic Table",
+      "commandWord": "Describe",
+      "focus": "Displacement of bromine"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Symbols, formulae and equations",
+      "commandWord": "Write",
+      "focus": "Word equation for halogen displacement"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "The Periodic Table",
+      "commandWord": "Why",
+      "focus": "Iodine and potassium chloride"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "The Periodic Table",
+      "commandWord": "What",
+      "focus": "Test for chlorine"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Quantitative chemistry",
+      "commandWord": "Calculate",
+      "focus": "Moles of calcium carbonate"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Quantitative chemistry",
+      "commandWord": "What",
+      "focus": "Number of moles of product"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Quantitative chemistry",
+      "commandWord": "Calculate",
+      "focus": "Percentage yield of calcium oxide"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Acids, bases and salts",
+      "commandWord": "Which",
+      "focus": "Strong acid and strong alkali"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Acids, bases and salts",
+      "commandWord": "Describe",
+      "focus": "Magnesium and an acid"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Acids, bases and salts",
+      "commandWord": "Complete",
+      "focus": "Word equation for neutralisation"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Chemical analysis",
+      "commandWord": "Why",
+      "focus": "Pencil line in chromatography"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Chemical analysis",
+      "commandWord": "What",
+      "focus": "Number of dyes in an ink"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Chemical analysis",
+      "commandWord": "What",
+      "focus": "Water level in chromatography"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Chemical analysis",
+      "commandWord": "Calculate",
+      "focus": "Calculating an Rf value"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Chemical analysis",
+      "commandWord": "Describe",
+      "focus": "Separating salt and sand"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Chemical analysis",
+      "commandWord": "What",
+      "focus": "Flame colours of two metal ions"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Chemical analysis",
+      "commandWord": "What",
+      "focus": "Chemical test for water"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Chemical analysis",
+      "commandWord": "What",
+      "focus": "Boiling point of pure water"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Chemical analysis",
+      "commandWord": "Name",
+      "focus": "Obtaining water from a solution"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "The table shows the numbers of protons, neutrons and electrons in four particles.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What are the atomic number, the mass number and the electronic configuration of P?",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Which two of the particles are isotopes of the same element? Explain your answer.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Which particle is an ion? State its charge.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "What group of the Periodic Table is Q in?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "What is the relative charge of a neutron?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Name the part of an atom that contains the protons and the neutrons.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Atomic number: 11 [1]",
+      "Mass number: 23 [1]",
+      "Electronic configuration: 2,8,1 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Q and R [1]",
+      "They have the same number of protons [1]",
+      "They have different numbers of neutrons [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "S [1]",
+      "2+ [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Group 7 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "0 [1]",
+      "Accept none or neutral."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Nucleus [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The atomic number is 11, the mass number is 11 + 12 = 23, and the electronic configuration is 2,8,1.\n(b) Q and R are isotopes. They both have 17 protons, but Q has 18 neutrons and R has 20.\n(c) S is an ion. It has 12 protons and 10 electrons, so its charge is 2+.\n(d) Group 7\n(e) 0\n(f) The nucleus",
+   "tables": [
+    {
+     "caption": "Four particles",
+     "columns": [
+      "Particle",
+      "Protons",
+      "Neutrons",
+      "Electrons"
+     ],
+     "rows": [
+      [
+       "P",
+       "11",
+       "12",
+       "11"
+      ],
+      [
+       "Q",
+       "17",
+       "18",
+       "17"
+      ],
+      [
+       "R",
+       "17",
+       "20",
+       "17"
+      ],
+      [
+       "S",
+       "12",
+       "12",
+       "10"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe, in terms of electrons, what happens when a sodium atom reacts with a chlorine atom.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Sodium chloride has a high melting point and conducts electricity when it is molten. Carbon dioxide is a gas at room temperature and does not conduct. Explain these facts in terms of structure and bonding.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "The sodium atom loses one electron [1]",
+      "The chlorine atom gains it [1]",
+      "The ions Na⁺ and Cl⁻ are formed [1]",
+      "Do not accept sharing of electrons."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Sodium chloride has a giant ionic structure, or lattice.",
+      "There are strong forces of attraction between the oppositely charged ions.",
+      "A lot of energy is needed to break these ionic bonds, so the melting point is high.",
+      "In the solid, the ions cannot move. When it is molten, the ions are free to move and carry charge.",
+      "Carbon dioxide has a molecular covalent structure. It is made of small molecules.",
+      "The covalent bonds inside each molecule are strong, but the forces between the molecules are weak.",
+      "Little energy is needed to separate the molecules, so it is a gas at room temperature.",
+      "It has no ions or free electrons, so it does not conduct."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Explains the melting or boiling point and the conductivity of both substances correctly, with clear links to structure and bonding. The answer is well organised, with good use of scientific terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Explains at least two of the four properties, with some correct reference to structure or bonding. Some detail is missing."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two correct points, such as that sodium chloride contains ions, with little explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The sodium atom gives its outer electron to the chlorine atom. The sodium atom becomes a positive ion, Na⁺, and the chlorine atom becomes a negative ion, Cl⁻.\n(b) Sodium chloride has a giant ionic structure. It is made of millions of positive and negative ions, which are held together by strong forces of attraction called ionic bonds. A lot of energy is needed to break these bonds, so sodium chloride has a high melting point. When it is molten, the ions are free to move and can carry charge, so it conducts electricity.\n\nCarbon dioxide is made of small molecules. The atoms in each molecule are joined by strong covalent bonds, but there are only weak forces between one molecule and the next. Very little energy is needed to overcome these weak forces, so carbon dioxide is a gas at room temperature. The molecules have no charge, and there are no free electrons or ions to move, so carbon dioxide does not conduct."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Give the range of sizes of nanoparticles, one use of nanoparticles, and one reason why some people are worried about them.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "What is special about the ratio of surface area to volume of nanoparticles?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Name the form of carbon that is a single layer of graphite, one atom thick.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "1 nm to 100 nm [1]",
+      "A use, such as: sun cream; coatings that kill bacteria; catalysts [1]",
+      "A concern, such as: they may pass through the skin into the body; their long-term effects are not known [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "It is very large [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Graphene [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Nanoparticles are from 1 nm to 100 nm in size. They are used in sun creams. Some people are worried that they could pass through the skin and harm cells.\n(b) It is very large.\n(c) Graphene"
+  },
+  {
+   "stem": "This question is about the halogens.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What are the colour of chlorine gas and the state of bromine at room temperature?",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Chlorine is bubbled through colourless potassium bromide solution. Describe what is seen, and name the substance that causes this.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Write the word equation for this reaction.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Why does iodine not react with potassium chloride solution?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "What happens to damp universal indicator paper in chlorine gas?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Chlorine: yellow-green [1]",
+      "Bromine: liquid [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "The solution turns orange [1]",
+      "Bromine [1]",
+      "Accept yellow, orange or brown."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "chlorine + potassium bromide [1]",
+      "→ potassium chloride + bromine [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Iodine is less reactive than chlorine [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "It turns red and is then bleached white [1]",
+      "Accept that it is bleached."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Chlorine is yellow-green, and bromine is a liquid.\n(b) The solution turns orange, because bromine is formed.\n(c) chlorine + potassium bromide → potassium chloride + bromine\n(d) Iodine is less reactive than chlorine, so it cannot displace it.\n(e) It is bleached white."
+  },
+  {
+   "stem": "Calcium carbonate breaks down when it is heated strongly.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the relative formula mass of calcium carbonate, CaCO₃. Then calculate the number of moles in 25 g.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "CaCO₃ → CaO + CO₂\nWhat number of moles of calcium oxide, CaO, could be made from the 25 g of calcium carbonate?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "In another experiment, the greatest mass of calcium oxide that could be made is 14.0 g, but only 10.5 g is obtained. Calculate the percentage yield.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "40 + 12 + (3 × 16) = 100 [1]",
+      "25 ÷ 100 [1]",
+      "0.25 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "40+12+3*16",
+       "right": "100",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "25/100",
+       "right": "0.25",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "0.25 [1]",
+      "Follow through the value from part (a)."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Percentage yield = mass obtained ÷ greatest mass × 100 [1]",
+      "10.5 ÷ 14.0 × 100 [1]",
+      "75% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "10.5/14*100",
+       "right": "75",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Relative formula mass = 40 + 12 + (3 × 16) = 100\nMoles = 25 ÷ 100 = 0.25\n(b) 0.25\n(c) Percentage yield = 10.5 ÷ 14.0 × 100 = 75%"
+  },
+  {
+   "stem": "The table shows the pH of four solutions.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Which solution in the table is a strong acid, and which is a strong alkali?",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Describe what is seen when magnesium ribbon is added to dilute hydrochloric acid. Then describe the test for the gas that is given off.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Complete the word equation by naming X and Y.\nhydrochloric acid + sodium hydroxide → X + Y",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Strong acid: C [1]",
+      "Strong alkali: B [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Bubbles form, or the magnesium disappears [1]",
+      "Hold a lighted splint in the gas [1]",
+      "It burns with a squeaky pop [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Sodium chloride [1]",
+      "Water [1]",
+      "Accept in either order."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) C is a strong acid, and B is a strong alkali.\n(b) Bubbles form and the magnesium disappears. If a lighted splint is held in the gas, there is a squeaky pop, which shows that it is hydrogen.\n(c) X is sodium chloride and Y is water.",
+   "tables": [
+    {
+     "caption": "pH of four solutions",
+     "columns": [
+      "Solution",
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "rows": [
+      [
+       "pH",
+       "5",
+       "14",
+       "1",
+       "7"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "A student uses paper chromatography to study the dyes in an ink.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Why is the start line drawn in pencil and not in ink?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "An ink separates into three spots. What does this show?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What must be true about the level of the solvent at the start?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "A spot moves 4.5 cm and the solvent moves 9.0 cm. Calculate the Rf value of the spot.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Pencil does not dissolve in the solvent, but ink does [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "The ink contains three dyes, or is a mixture [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "It must be below the start line, or below the spots [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "4.5 ÷ 9.0 [1]",
+      "0.5 [1]",
+      "Do not award the second mark if a unit is given."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "4.5/9",
+       "right": "0.5",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Pencil does not dissolve, but the dyes in ink would spread up the paper.\n(b) It contains three different dyes.\n(c) It must be below the start line.\n(d) Rf = 4.5 ÷ 9.0 = 0.5"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how to obtain pure, dry salt from a mixture of salt and sand.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "What flame colours are given by sodium ions and by potassium ions?",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "What colour does white anhydrous copper(II) sulfate become when water is added?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "What is the boiling point of pure water?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Name the method that is used to obtain pure water from sea water.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Add water and stir, so that the salt dissolves [1]",
+      "Filter to remove the sand [1]",
+      "Evaporate the water from the solution [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Sodium: yellow, or orange [1]",
+      "Potassium: lilac [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Blue [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "100 °C [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Distillation [1]",
+      "Accept simple distillation."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Add warm water to the mixture and stir until the salt dissolves. Filter it, so that the sand stays in the filter paper. Heat the salt solution in an evaporating basin until the water has evaporated and dry salt is left.\n(b) Sodium gives a yellow flame, and potassium gives a lilac flame.\n(c) Blue\n(d) 100 °C\n(e) Distillation"
+  }
+ ]
+}

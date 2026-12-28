@@ -1,0 +1,493 @@
+{
+ "subject": "ccea-gcse-science-double-award",
+ "unit": "Unit 7 Physics Foundation",
+ "kind": "mock",
+ "marks": 35,
+ "minutes": 30,
+ "plan": {
+  "title": "Practical Skills in Physics: practice paper, Foundation Tier",
+  "instructions": [
+   "Answer all four questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "The quality of your written communication is assessed in question 3(b)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Results and calculations",
+      "commandWord": "Describe",
+      "focus": "Plotting force against extension"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Results and calculations",
+      "commandWord": "Calculate",
+      "focus": "Spring constant from a table"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "What",
+      "focus": "Relationship between force and extension"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Results and calculations",
+      "commandWord": "Calculate",
+      "focus": "Moments on a balanced ruler"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "Why",
+      "focus": "Pivot at the middle of a ruler"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "Give",
+      "focus": "Safety with hanging weights"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Results and calculations",
+      "commandWord": "Calculate",
+      "focus": "Density from mass and volume"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Physics practical work",
+      "commandWord": "Describe",
+      "focus": "Average speed down a ramp"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Planning investigations",
+      "commandWord": "What",
+      "focus": "Independent variable for a wire"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Results and calculations",
+      "commandWord": "Calculate",
+      "focus": "Resistance of a length of wire"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Conclusions and evaluation",
+      "commandWord": "Describe",
+      "focus": "Pattern in resistance and length"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Planning investigations",
+      "commandWord": "Give",
+      "focus": "Fair test with a wire"
+     },
+     {
+      "label": "(e)",
+      "marks": 4,
+      "topic": "Physics practical work",
+      "commandWord": "Describe",
+      "focus": "Measuring the resistance of a wire"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "A student hangs weights on a spring and measures its extension.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe in detail how the student should draw a graph of force against extension.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the spring constant in N/cm. Use the values for a force of 4 N.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "What do the results show about the relationship between force and extension?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Force on the vertical axis and extension on the horizontal axis [1]",
+      "Both axes labelled with units, N and cm [1]",
+      "Even scales that use more than half of the paper [1]",
+      "Points plotted accurately with small crosses [1]",
+      "A straight line of best fit drawn with a ruler [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Spring constant = force ÷ extension [1]",
+      "4 ÷ 8 [1]",
+      "0.5 N/cm [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "4/8",
+       "right": "0.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "They are directly proportional [1]",
+      "Accept that the extension doubles when the force doubles."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Put the force on the vertical axis and the extension on the horizontal axis. Label the axes with the units, N and cm. Choose even scales that use more than half of the paper. Plot each point accurately with a small cross, and use a ruler to draw a straight line of best fit.\n(b) Spring constant = force ÷ extension = 4 ÷ 8 = 0.5 N/cm\n(c) The extension is directly proportional to the force.",
+   "tables": [
+    {
+     "caption": "Extension of the spring",
+     "columns": [
+      "Force (N)",
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "rows": [
+      [
+       "Extension (cm)",
+       "0",
+       "2",
+       "4",
+       "6",
+       "8",
+       "10"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "A student uses a metre ruler, a pivot and some weights to investigate moments.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A weight of 2 N hangs 30 cm to the left of the pivot. A weight of 3 N hangs 20 cm to the right. Calculate the moment of each weight, and say whether the ruler is balanced.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Why is the ruler pivoted at its middle?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Give one safety precaution for this experiment.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "2 × 30 = 60 N cm [1]",
+      "3 × 20 = 60 N cm [1]",
+      "The moments are equal, so it is balanced [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*30",
+       "right": "60",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "3*20",
+       "right": "60",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "So that it balances with no weights on it, or its own weight has no moment [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: keep feet away from the weights; put a soft mat below them; clamp the stand to the bench [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Left: 2 × 30 = 60 N cm\nRight: 3 × 20 = 60 N cm\nThe moments are equal, so the ruler is balanced.\n(b) Its own weight then has no turning effect.\n(c) Put a soft mat below the weights, and keep feet away."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A stone has a mass of 130 g. When it is lowered into a measuring cylinder, the reading rises from 60 cm³ to 110 cm³. Calculate the density of the stone.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Describe how to investigate the effect of the height of a ramp on the average speed of a trolley. Include the apparatus, the measurements, the calculation and how to make it a fair test.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "110 − 60 = 50 cm³ [1]",
+      "130 ÷ 50 [1]",
+      "2.6 g/cm³ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "130/(110-60)",
+       "right": "2.6",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Apparatus: ramp, trolley, blocks or books, metre ruler and stopwatch or light gates.",
+      "Raise one end of the ramp, and measure its height with the ruler.",
+      "Mark a start line and a finish line, and measure the distance between them.",
+      "Release the trolley from the start line without a push.",
+      "Measure the time that it takes to reach the finish line.",
+      "Repeat, and find the mean time.",
+      "Average speed = distance ÷ time.",
+      "Change the height and repeat, for at least five heights.",
+      "Fair test: same trolley, same distance, same surface.",
+      "The average speed should increase as the height increases."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes a complete method with suitable apparatus, a range of heights, the measurement of distance and time, the calculation of average speed, and controlled variables or repeats. The answer is well organised, with good use of scientific terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes a method that would mostly work, with some measurements and apparatus. Some detail, such as the calculation or a controlled variable, is missing."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points, such as timing a trolley. The method would not work as it stands."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Volume = 110 − 60 = 50 cm³\nDensity = mass ÷ volume = 130 ÷ 50 = 2.6 g/cm³\n(b) Use a block to raise one end of a ramp, and measure the height of this end with a metre ruler. Mark a start line and a finish line on the ramp, and measure the distance between them.\n\nHold the trolley at the start line and release it without a push. Start a stopwatch at the same moment, and stop it when the trolley reaches the finish line. Repeat this twice more and find the mean time. Light gates would be more accurate than a stopwatch.\n\nCalculate the average speed by dividing the distance by the mean time.\n\nAdd more blocks to change the height, and repeat the experiment for at least five heights. To make it a fair test, use the same trolley, the same ramp and the same distance each time. Draw a graph of average speed against height. The average speed should increase as the ramp becomes higher."
+  },
+  {
+   "stem": "A student measures the voltage across different lengths of a wire and the current in it.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is the independent variable?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the resistance of 60 cm of the wire.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Describe the relationship between the resistance and the length of the wire.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Give three variables that must be kept the same.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Describe how the student should connect the apparatus and take the readings for one length of wire.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The length of the wire [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "1.8 ÷ 0.30 [1]",
+      "6 Ω [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1.8/0.3",
+       "right": "6",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "The resistance increases as the length increases [1]",
+      "They are directly proportional, or doubling one doubles the other [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Material of the wire [1]",
+      "Thickness, or cross-sectional area, of the wire [1]",
+      "Temperature of the wire [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 4,
+     "guidance": [
+      "Connect a power supply, an ammeter and the wire in series [1]",
+      "Connect a voltmeter in parallel with the wire [1]",
+      "Use a metre ruler to measure the length between the clips [1]",
+      "Switch on, record both readings quickly, and switch off so that the wire does not heat up [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The length of the wire\n(b) Resistance = voltage ÷ current = 1.8 ÷ 0.30 = 6 Ω\n(c) The resistance is directly proportional to the length. For example, 40 cm of wire has twice the resistance of 20 cm.\n(d) The material, the thickness and the temperature of the wire\n(e) Connect the power supply, the ammeter and the wire in series, and connect the voltmeter across the wire. Use crocodile clips and a metre ruler to set the length. Switch on and record the voltage and the current. Switch off straight away, so that the wire does not become hot.",
+   "tables": [
+    {
+     "caption": "Results for the wire",
+     "columns": [
+      "Length (cm)",
+      "Voltage (V)",
+      "Current (A)",
+      "Resistance (Ω)"
+     ],
+     "rows": [
+      [
+       "20",
+       "0.6",
+       "0.30",
+       "2"
+      ],
+      [
+       "40",
+       "1.2",
+       "0.30",
+       "4"
+      ],
+      [
+       "60",
+       "1.8",
+       "0.30",
+       "?"
+      ],
+      [
+       "80",
+       "2.4",
+       "0.30",
+       "8"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

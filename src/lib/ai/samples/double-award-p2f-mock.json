@@ -1,0 +1,794 @@
+{
+ "subject": "ccea-gcse-science-double-award",
+ "unit": "Unit P2 Foundation",
+ "kind": "mock",
+ "marks": 70,
+ "minutes": 75,
+ "plan": {
+  "title": "Waves, Light, Electricity, Magnetism and Space: practice paper, Foundation Tier",
+  "instructions": [
+   "Answer all eight questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "The quality of your written communication is assessed in question 6."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Waves",
+      "commandWord": "Calculate",
+      "focus": "Speed of sound from frequency"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Waves",
+      "commandWord": "Give",
+      "focus": "Examples of two types of wave"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Waves",
+      "commandWord": "What",
+      "focus": "Transfer by waves"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Waves",
+      "commandWord": "Calculate",
+      "focus": "Distance to a wall in a cave"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Waves",
+      "commandWord": "Give",
+      "focus": "Uses of three electromagnetic waves"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Waves",
+      "commandWord": "Describe",
+      "focus": "Protection from ultraviolet"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Light",
+      "commandWord": "Give",
+      "focus": "Properties of an image in a plane mirror"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Light",
+      "commandWord": "Describe",
+      "focus": "Path of light through a glass block"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Light",
+      "commandWord": "Name",
+      "focus": "Lens that brings rays together"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Electricity",
+      "commandWord": "Name",
+      "focus": "Measuring current"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Electricity",
+      "commandWord": "Calculate",
+      "focus": "Current in a series circuit"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Electricity",
+      "commandWord": "Calculate",
+      "focus": "Voltages in a series circuit"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Electricity",
+      "commandWord": "Calculate",
+      "focus": "Charge that flows in two minutes"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Electricity",
+      "commandWord": "Calculate",
+      "focus": "Power from the battery"
+     },
+     {
+      "label": "(f)",
+      "marks": 5,
+      "topic": "Electricity",
+      "commandWord": "Name",
+      "focus": "Wires in a three-pin plug"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Magnetism and electromagnetism",
+      "commandWord": "Describe",
+      "focus": "Turns on an electromagnet"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Magnetism and electromagnetism",
+      "commandWord": "Describe",
+      "focus": "Plotting the field of a bar magnet"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Space physics",
+      "commandWord": "Describe",
+      "focus": "The Big Bang theory and its evidence"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Space physics",
+      "commandWord": "Describe",
+      "focus": "Patterns in data about planets"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Space physics",
+      "commandWord": "Give",
+      "focus": "Natural and artificial satellites"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Space physics",
+      "commandWord": "Explain",
+      "focus": "Sending people to Mars"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Electricity",
+      "commandWord": "Calculate",
+      "focus": "Power and energy of a kettle"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A loudspeaker gives out sound with a frequency of 170 Hz and a wavelength of 2 m. Calculate the speed of the sound.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Give one example of a transverse wave and one example of a longitudinal wave.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "What do all waves transfer from one place to another?",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Speed = frequency × wavelength [1]",
+      "170 × 2 [1]",
+      "340 m/s [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "170*2",
+       "right": "340",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Transverse: light, water waves or any electromagnetic wave [1]",
+      "Longitudinal: sound or ultrasound [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Energy [1]",
+      "Accept information. Do not accept matter."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Speed = frequency × wavelength = 170 × 2 = 340 m/s\n(b) Light is a transverse wave, and sound is a longitudinal wave.\n(c) Energy"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A bat sends out a pulse of ultrasound and hears its echo from the wall of a cave 0.3 s later. The speed of sound is 340 m/s. Calculate the distance from the bat to the wall.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Give one use of each of these electromagnetic waves: radio waves, infrared and gamma rays.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Describe one harmful effect of ultraviolet waves from the Sun, and two ways in which people can protect themselves.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Distance = speed × time [1]",
+      "340 × 0.3 = 102 m [1]",
+      "102 ÷ 2 [1]",
+      "51 m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "340*0.3/2",
+       "right": "51",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Radio waves: broadcasting or communication [1]",
+      "Infrared: cooking, heating, remote controls or thermal cameras [1]",
+      "Gamma rays: treating cancer or sterilising equipment [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Sunburn, skin cancer or damage to the eyes [1]",
+      "Any two from: use sun cream; cover the skin; wear a hat or sunglasses; stay in the shade [2]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Total distance = 340 × 0.3 = 102 m\nThe sound travels to the wall and back, so the distance to the wall = 102 ÷ 2 = 51 m.\n(b) Radio waves are used for broadcasting, infrared is used in remote controls, and gamma rays are used to treat cancer.\n(c) Ultraviolet can cause skin cancer. People can protect themselves with sun cream and by staying in the shade."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Give three properties of the image that is formed by a plane mirror.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "A ray of light enters a rectangular glass block at an angle and leaves on the opposite side. Describe and explain the changes in the direction of the ray.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Name the type of lens that brings parallel rays of light together at a point.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: virtual; upright; same size as the object; same distance behind the mirror as the object is in front; laterally inverted [3]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "It bends towards the normal when it enters the glass [1]",
+      "because it slows down [1]",
+      "It bends away from the normal when it leaves [1]",
+      "because it speeds up [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Converging, or convex [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The image is virtual and upright, and it is the same size as the object.\n(b) The ray bends towards the normal when it enters the glass, because light travels more slowly in glass. When it leaves the glass, it speeds up again and bends away from the normal. It is then parallel to its first direction.\n(c) A converging lens"
+  },
+  {
+   "stem": "The circuit diagram shows two resistors that are connected to a 9 V battery.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the meter that is used to measure the current in this circuit.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the current in the circuit.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the voltage across each resistor.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "Calculate the charge that flows through the circuit in 2 minutes.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Calculate the power that the battery supplies.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Name the three wires in a three-pin plug and give the colour of each. State which wire is connected to the fuse, and which wire protects the user if the metal case becomes live.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Ammeter [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Total resistance = 2 + 4 = 6 Ω [1]",
+      "9 ÷ 6 [1]",
+      "1.5 A [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "9/(2+4)",
+       "right": "1.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "1.5 × 2 [1]",
+      "3 V [1]",
+      "1.5 × 4 [1]",
+      "6 V [1]",
+      "Follow through the current from part (b)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1.5*2",
+       "right": "3",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "1.5*4",
+       "right": "6",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "2 minutes = 120 s [1]",
+      "1.5 × 120 [1]",
+      "180 C [1]",
+      "Follow through the current from part (b)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1.5*2*60",
+       "right": "180",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Power = voltage × current [1]",
+      "9 × 1.5 [1]",
+      "13.5 W [1]",
+      "Follow through the current from part (b)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "9*1.5",
+       "right": "13.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 5,
+     "guidance": [
+      "Live is brown [1]",
+      "Neutral is blue [1]",
+      "Earth is green and yellow [1]",
+      "The live wire is connected to the fuse [1]",
+      "The earth wire protects the user [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) An ammeter\n(b) Total resistance = 2 + 4 = 6 Ω\nCurrent = voltage ÷ resistance = 9 ÷ 6 = 1.5 A\n(c) Across the 2 Ω resistor: 1.5 × 2 = 3 V\nAcross the 4 Ω resistor: 1.5 × 4 = 6 V\n(d) Charge = current × time = 1.5 × 120 = 180 C\n(e) Power = voltage × current = 9 × 1.5 = 13.5 W\n(f) The live wire is brown, the neutral wire is blue, and the earth wire is green and yellow. The live wire is connected to the fuse. The earth wire protects the user if the metal case becomes live.",
+   "figures": {
+    "circuits": [
+     {
+      "title": "Two resistors in series",
+      "supply": "battery",
+      "supplyLabel": "9 V",
+      "components": [
+       {
+        "kind": "resistor",
+        "label": "2 Ω",
+        "branch": 0,
+        "voltmeter": ""
+       },
+       {
+        "kind": "resistor",
+        "label": "4 Ω",
+        "branch": 0,
+        "voltmeter": ""
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how to investigate the effect of the number of turns on the strength of an electromagnet.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Describe how to use a plotting compass to show the shape and direction of the magnetic field round a bar magnet.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Wind a number of turns of insulated wire round an iron nail, and connect it to a power supply [1]",
+      "Count the number of paper clips that it picks up [1]",
+      "Repeat with different numbers of turns [1]",
+      "Keep the current, or the core, the same [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Put the magnet on paper, and place the compass near one pole [1]",
+      "Mark the position of the needle with dots, then move the compass so that its tail is at the last dot [1]",
+      "Join the dots with a line, and add an arrow from north to south [1]",
+      "Accept that the process is repeated from other starting points."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Wind 10 turns of insulated wire round an iron nail and connect the wire to a power supply. Count the paper clips that the nail picks up. Repeat with 20, 30, 40 and 50 turns. Use the same nail, and keep the current the same each time.\n(b) Put the magnet on a sheet of paper and place the compass near its north pole. Mark a dot at each end of the needle. Move the compass so that its tail is at the last dot, and carry on until it reaches the south pole. Join the dots, and draw an arrow on the line from north to south. Repeat from other points near the north pole."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the Big Bang theory of the origin of the universe, and the evidence that supports it.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "The universe began about 14 billion years ago.",
+      "At the start, everything was in a very small, very hot and very dense point.",
+      "It expanded rapidly, and it has been expanding and cooling ever since.",
+      "Stars and galaxies formed later.",
+      "Evidence: light from distant galaxies is red-shifted, or has a longer wavelength.",
+      "This shows that the galaxies are moving away from us.",
+      "The farthest galaxies are moving the fastest, so the universe is expanding.",
+      "Evidence: cosmic microwave background radiation comes from all directions in space.",
+      "It is the radiation that is left over from the Big Bang."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes the theory clearly and explains how both red shift and cosmic background radiation support it. The answer is well organised, with good use of scientific terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes the theory and at least one piece of evidence, with some explanation. Some detail is missing."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two correct points, such as that the universe is expanding, with little detail."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The Big Bang theory says that the universe began about 14 billion years ago. At that time, all of the matter and energy was in a very small, very hot and very dense point. It suddenly expanded, and it has been expanding and cooling ever since. As it cooled, atoms formed, and later stars and galaxies formed too.\n\nOne piece of evidence is red shift. The light from distant galaxies has a longer wavelength than expected, so it is shifted towards the red end of the spectrum. This shows that the galaxies are moving away from us. The farthest galaxies have the largest red shift, so they are moving the fastest. This means that the universe is expanding, so it must have been much smaller in the past.\n\nAnother piece of evidence is cosmic microwave background radiation. It reaches Earth from every direction in space, and scientists believe that it is left over from the Big Bang."
+  },
+  {
+   "stem": "The table gives data about four planets.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Use the table to describe how the time for one orbit and the mean surface temperature change with distance from the Sun. Identify the planet that does not fit the pattern for temperature, and suggest a reason.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Give one example of a natural satellite, and one use of an artificial satellite.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Give three problems that astronauts would face on a journey to Mars, and explain one of them.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "The time for one orbit increases with distance [1]",
+      "The temperature decreases with distance [1]",
+      "Venus does not fit the pattern [1]",
+      "It has a thick atmosphere of carbon dioxide, which traps heat [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Natural: the Moon, or a moon of another planet [1]",
+      "Use, such as: communication; weather forecasting; navigation; study of space [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Any two problems from: the journey takes many months; they need a large supply of food, water and oxygen; harmful radiation; weak muscles and bones because of low gravity; it is hard to return [2]",
+      "A correct explanation of one of these [1]",
+      "Accept a third problem in place of the explanation for this mark."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The farther a planet is from the Sun, the longer it takes to complete one orbit. Planets that are farther away are usually colder. Venus does not fit this pattern. It has a thick atmosphere that traps heat, so it is hotter than Mercury.\n(b) The Moon is a natural satellite. Artificial satellites are used for weather forecasting.\n(c) The journey takes many months. The astronauts would need a large supply of food, water and oxygen, which would make the spacecraft very heavy. They would also be exposed to harmful radiation, because they would be outside the protection of the magnetic field of the Earth.",
+   "tables": [
+    {
+     "caption": "Data for four planets",
+     "columns": [
+      "Planet",
+      "Distance from the Sun (million km)",
+      "Time for one orbit (Earth days)",
+      "Mean surface temperature (°C)"
+     ],
+     "rows": [
+      [
+       "Mercury",
+       "58",
+       "88",
+       "170"
+      ],
+      [
+       "Venus",
+       "108",
+       "225",
+       "465"
+      ],
+      [
+       "Earth",
+       "150",
+       "365",
+       "15"
+      ],
+      [
+       "Mars",
+       "228",
+       "687",
+       "−65"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A kettle is connected to the 230 V mains supply, and the current in it is 10 A. Calculate its power, and the energy that it transfers in 2 minutes.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "230 × 10 [1]",
+      "2300 W [1]",
+      "Time = 120 s [1]",
+      "2300 × 120 [1]",
+      "276 000 J [1]",
+      "Follow through the power."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "230*10",
+       "right": "2300",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "2300*120",
+       "right": "276000",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Power = voltage × current = 230 × 10 = 2300 W\nTime = 2 × 60 = 120 s\nEnergy = power × time = 2300 × 120 = 276 000 J"
+  }
+ ]
+}

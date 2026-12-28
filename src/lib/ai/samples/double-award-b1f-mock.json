@@ -1,0 +1,868 @@
+{
+ "subject": "ccea-gcse-science-double-award",
+ "unit": "Unit B1 Foundation",
+ "kind": "mock",
+ "marks": 60,
+ "minutes": 60,
+ "plan": {
+  "title": "Cells, Living Processes and Biodiversity: practice paper, Foundation Tier",
+  "instructions": [
+   "Answer all eight questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "The quality of your written communication is assessed in question 7(c)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Cells",
+      "commandWord": "Calculate",
+      "focus": "Magnification of a cell drawing"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Cells",
+      "commandWord": "Name",
+      "focus": "Specialised cells and their features"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Photosynthesis and plants",
+      "commandWord": "Why",
+      "focus": "Boiling a leaf"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Photosynthesis and plants",
+      "commandWord": "Why",
+      "focus": "Using ethanol safely"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Photosynthesis and plants",
+      "commandWord": "What",
+      "focus": "Iodine test on two leaves"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Photosynthesis and plants",
+      "commandWord": "Complete",
+      "focus": "Word equation for photosynthesis"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Photosynthesis and plants",
+      "commandWord": "Name",
+      "focus": "Pigment that absorbs light"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Nutrition and food tests",
+      "commandWord": "Name",
+      "focus": "Testing for fat"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Nutrition and food tests",
+      "commandWord": "Describe",
+      "focus": "Testing milk for sugar and protein"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Nutrition and food tests",
+      "commandWord": "Give",
+      "focus": "Uses of fat in the body"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Enzymes and digestion",
+      "commandWord": "What",
+      "focus": "Reading the best pH from a graph"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Enzymes and digestion",
+      "commandWord": "What",
+      "focus": "Meaning of enzyme"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Enzymes and digestion",
+      "commandWord": "Describe",
+      "focus": "Effect of pH on enzyme activity"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Enzymes and digestion",
+      "commandWord": "Suggest",
+      "focus": "Place where an acid enzyme works"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Enzymes and digestion",
+      "commandWord": "Explain",
+      "focus": "Lock and key model"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Respiratory system and respiration",
+      "commandWord": "Explain",
+      "focus": "Breathing changes in exercise"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Respiratory system and respiration",
+      "commandWord": "Write",
+      "focus": "Word equation for aerobic respiration"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Respiratory system and respiration",
+      "commandWord": "Compare",
+      "focus": "Aerobic and anaerobic respiration in muscle"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Nervous system and hormones",
+      "commandWord": "Name",
+      "focus": "Parts of the central nervous system"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Nervous system and hormones",
+      "commandWord": "Name",
+      "focus": "Receptors in the eye"
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Nervous system and hormones",
+      "commandWord": "Describe",
+      "focus": "Reflex action from a hot dish"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "Describe",
+      "focus": "Placing quadrats at random"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "Calculate",
+      "focus": "Estimating a population of daisies"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "Suggest",
+      "focus": "Fewer plants under trees"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "What",
+      "focus": "Role of a producer"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Ecological relationships and energy flow",
+      "commandWord": "Explain",
+      "focus": "Carbon returned to the air"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A cell is 0.1 mm wide. A student draws it 40 mm wide. Calculate the magnification of the drawing.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "40 ÷ 0.1 [1]",
+      "×400 [1]",
+      "Do not award the second mark if a unit is given."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "40/0.1",
+       "right": "400",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Magnification = 40 ÷ 0.1 = ×400"
+  },
+  {
+   "stem": "The table describes four specialised cells.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name each type of specialised cell, 1 to 4.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "1: red blood cell [1]",
+      "2: root hair cell [1]",
+      "3: sperm cell [1]",
+      "4: nerve cell, or neurone [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 1 is a red blood cell, 2 is a root hair cell, 3 is a sperm cell and 4 is a nerve cell.",
+   "tables": [
+    {
+     "caption": "Four specialised cells",
+     "columns": [
+      "Cell",
+      "Description"
+     ],
+     "rows": [
+      [
+       "1",
+       "Has no nucleus and is full of a red substance that carries oxygen"
+      ],
+      [
+       "2",
+       "Has a long, thin part that takes in water from the soil"
+      ],
+      [
+       "3",
+       "Has a tail and swims towards an egg"
+      ],
+      [
+       "4",
+       "Is very long and carries electrical impulses"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "A student tests leaves for starch.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Why is the leaf put into boiling water first?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Why is the leaf heated in ethanol, and why must the Bunsen burner be turned off before this step?",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "What colour does iodine solution give with a leaf that has been in bright light, and with a leaf that has been in the dark for two days?",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Complete the word equation for photosynthesis by naming A and B.\ncarbon dioxide + A → glucose + B",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Name the green substance that absorbs light for photosynthesis.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "To kill it, or to break its cell membranes [1]",
+      "Accept to soften it."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "To remove the chlorophyll, or green colour [1]",
+      "Ethanol is flammable [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Bright light: blue-black [1]",
+      "Dark: yellow-brown, or no change [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "A: water [1]",
+      "B: oxygen [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Chlorophyll [1]",
+      "Do not accept chloroplast."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) To kill the leaf, so that no more reactions take place\n(b) Ethanol removes the green chlorophyll from the leaf. It is flammable, so there must be no flame near it.\n(c) The leaf from the light turns blue-black. The leaf from the dark stays yellow-brown.\n(d) A is water and B is oxygen.\n(e) Chlorophyll"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the liquid that is shaken with a food, before water is added, to test it for fat.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Describe how to test some milk for sugar and for protein. Give the result of each test if the food is present.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Give two uses of fat in the body.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Ethanol [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Sugar: add Benedict's solution and heat in a water bath [1]",
+      "It turns from blue to brick red [1]",
+      "Protein: add Biuret solution [1]",
+      "It turns from blue to purple, or lilac [1]",
+      "Accept green, yellow or orange for a small amount of sugar."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: energy, or a store of energy; insulation, or to keep warm; protection of organs [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Ethanol\n(b) To test for sugar, add Benedict's solution to some milk and heat it in a water bath. It changes from blue to brick red if sugar is present. To test for protein, add Biuret solution to a fresh sample of milk. It changes from blue to purple if protein is present.\n(c) It is a store of energy, and it helps to keep the body warm."
+  },
+  {
+   "stem": "The graph shows how pH affects an enzyme that digests protein.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "At what pH does the enzyme work fastest?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "What is an enzyme?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Describe how the activity changes as the pH goes from 2 to 6.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Suggest the part of the digestive system where this enzyme works.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Explain why this enzyme can break down protein but not starch.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "pH 2 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "A protein that speeds up reactions [1]",
+      "Accept a biological catalyst."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "It decreases [1]",
+      "to zero at pH 6 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Stomach [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "The active site has a particular shape [1]",
+      "Only protein fits it, and starch does not [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) pH 2\n(b) A protein that speeds up a reaction in the body\n(c) The activity falls quickly at first, and reaches zero at pH 6.\n(d) The stomach, because it contains acid\n(e) The active site of the enzyme has a special shape. Protein molecules fit into it, like a key in a lock, but starch molecules have a different shape and do not fit.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Effect of pH on a digestive enzyme",
+      "x": {
+       "label": "pH",
+       "min": 0,
+       "max": 8,
+       "step": 1
+      },
+      "y": {
+       "label": "Activity (units)",
+       "min": 0,
+       "max": 20,
+       "step": 2
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "plotted curve",
+        "points": [
+         {
+          "x": 0.5,
+          "y": 6
+         },
+         {
+          "x": 1,
+          "y": 12
+         },
+         {
+          "x": 1.5,
+          "y": 17
+         },
+         {
+          "x": 2,
+          "y": 18
+         },
+         {
+          "x": 2.5,
+          "y": 16
+         },
+         {
+          "x": 3,
+          "y": 12
+         },
+         {
+          "x": 4,
+          "y": 5
+         },
+         {
+          "x": 5,
+          "y": 1.5
+         },
+         {
+          "x": 6,
+          "y": 0
+         },
+         {
+          "x": 7,
+          "y": 0
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "A student measures their breathing at rest and during exercise.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Use figures from the table to describe how breathing changes during exercise. Explain why these changes are needed.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "Write the word equation for aerobic respiration, starting with glucose. Include energy.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "During a sprint, muscles also use anaerobic respiration. Compare this with aerobic respiration.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "The breathing rate increases from 14 to 28 breaths per minute, or doubles [1]",
+      "The depth increases from 0.5 to 1.5 litres, or is three times greater [1]",
+      "The muscles need more energy, so they respire faster [1]",
+      "More oxygen is needed [1]",
+      "More carbon dioxide must be removed [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "glucose + oxygen [1]",
+      "→ carbon dioxide + water [1]",
+      "+ energy [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Any four from: aerobic uses oxygen but anaerobic does not; aerobic releases more energy; anaerobic makes lactic acid; aerobic makes carbon dioxide and water; both use glucose; both release energy; anaerobic can only last for a short time [4]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The breathing rate doubles, from 14 to 28 breaths per minute. Each breath is also deeper, and the volume goes up from 0.5 litres to 1.5 litres. The muscles are working harder and need more energy, so they respire faster. They need more oxygen for this. They also make more carbon dioxide, which must be removed from the body.\n(b) glucose + oxygen → carbon dioxide + water + energy\n(c) Both use glucose and release energy. Aerobic respiration needs oxygen, but anaerobic respiration does not. Aerobic respiration releases much more energy and makes carbon dioxide and water. Anaerobic respiration in muscle makes lactic acid.",
+   "tables": [
+    {
+     "caption": "Breathing at rest and during exercise",
+     "columns": [
+      "Measurement",
+      "At rest",
+      "During exercise"
+     ],
+     "rows": [
+      [
+       "Breathing rate (breaths per minute)",
+       "14",
+       "28"
+      ],
+      [
+       "Volume of each breath (litres)",
+       "0.5",
+       "1.5"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Name the two parts of the central nervous system.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name the sense organ that contains receptors for light.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "A student touches a hot dish and pulls their hand away at once. Describe what happens in the nervous system, from the moment that the dish is touched, and say why this type of action is useful.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Brain and spinal cord [1]",
+      "Both are needed."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Eye [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Heat, or pain, is the stimulus.",
+      "Receptors in the skin of the hand detect it.",
+      "An electrical impulse passes along a sensory neurone to the spinal cord.",
+      "It crosses a synapse to an association neurone in the spinal cord.",
+      "It crosses another synapse to a motor neurone.",
+      "The motor neurone carries the impulse to a muscle in the arm, which is the effector.",
+      "The muscle contracts and pulls the hand away. This is the response.",
+      "A reflex action is very fast, because the pathway is short and no thinking is needed.",
+      "It is automatic, or involuntary, and it protects the body from harm."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes the full pathway in the right order, from receptor through sensory, association and motor neurones to the effector, and explains why a reflex is useful. The answer is well organised, with good use of scientific terms."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes most of the pathway, with some scientific terms. One or two stages, or the reason why a reflex is useful, may be missing."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Gives one or two relevant points, such as that nerves carry a message to a muscle, with little detail."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The brain and the spinal cord\n(b) The eye\n(c) The heat of the dish is the stimulus. It is detected by receptors in the skin of the hand.\n\nThe receptors send an electrical impulse along a sensory neurone to the spinal cord. There the impulse crosses a small gap, called a synapse, to an association neurone. It crosses another synapse to a motor neurone. The motor neurone carries the impulse to a muscle in the arm. The muscle is the effector. It contracts and pulls the hand away from the dish.\n\nThis is a reflex action. It is automatic, so the student does not have to think about it. The pathway is short, so it is very fast. This is useful because the hand is moved before the skin is badly burned."
+  },
+  {
+   "stem": "A student uses quadrats to estimate the number of daisies in a field.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how the student should decide where to place the quadrats so that the sample is random.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "The student uses ten quadrats, each with an area of 0.25 m², and counts 45 daisies in total. The field has an area of 200 m². Calculate an estimate of the number of daisies in the field.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "The student finds very few daisies under a large tree. Suggest two resources that are in short supply there.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Daisies are producers. What does this mean?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "When daisies die, the carbon in them returns to the air. Explain how this happens.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Set out a grid with two tape measures [1]",
+      "Use random numbers as coordinates [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "45 ÷ 10 = 4.5 per quadrat [1]",
+      "4.5 ÷ 0.25 = 18 per m² [1]",
+      "18 × 200 [1]",
+      "3600 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "45/10/0.25*200",
+       "right": "3600",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: light; water; minerals [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "They make their own food, by photosynthesis [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Bacteria and fungi, or decomposers, break down the dead plants [1]",
+      "They respire [1]",
+      "This releases carbon dioxide into the air [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Lay two tape measures at right angles along the edges of the field. Use random numbers to choose the coordinates for each quadrat.\n(b) Mean number in each quadrat = 45 ÷ 10 = 4.5\nNumber per m² = 4.5 ÷ 0.25 = 18\nNumber in the field = 18 × 200 = 3600\n(c) There is less light under the tree, and the tree also takes water from the soil.\n(d) They make their own food by photosynthesis.\n(e) Decomposers, such as bacteria and fungi, feed on the dead daisies and break them down. They respire, and this releases the carbon into the air as carbon dioxide."
+  }
+ ]
+}

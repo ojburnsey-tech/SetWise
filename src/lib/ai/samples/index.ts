@@ -176,6 +176,24 @@ import physicsGcseU2fMock from "./physics-gcse-u2f-mock.json";
 import physicsGcseU2hMock from "./physics-gcse-u2h-mock.json";
 import physicsGcseU3fMock from "./physics-gcse-u3f-mock.json";
 import physicsGcseU3hMock from "./physics-gcse-u3h-mock.json";
+import doubleAwardB1fMock from "./double-award-b1f-mock.json";
+import doubleAwardB1hMock from "./double-award-b1h-mock.json";
+import doubleAwardC1fMock from "./double-award-c1f-mock.json";
+import doubleAwardC1hMock from "./double-award-c1h-mock.json";
+import doubleAwardP1fMock from "./double-award-p1f-mock.json";
+import doubleAwardP1hMock from "./double-award-p1h-mock.json";
+import doubleAwardB2fMock from "./double-award-b2f-mock.json";
+import doubleAwardB2hMock from "./double-award-b2h-mock.json";
+import doubleAwardC2fMock from "./double-award-c2f-mock.json";
+import doubleAwardC2hMock from "./double-award-c2h-mock.json";
+import doubleAwardP2fMock from "./double-award-p2f-mock.json";
+import doubleAwardP2hMock from "./double-award-p2h-mock.json";
+import doubleAward7bfMock from "./double-award-7bf-mock.json";
+import doubleAward7bhMock from "./double-award-7bh-mock.json";
+import doubleAward7cfMock from "./double-award-7cf-mock.json";
+import doubleAward7chMock from "./double-award-7ch-mock.json";
+import doubleAward7pfMock from "./double-award-7pf-mock.json";
+import doubleAward7phMock from "./double-award-7ph-mock.json";
 import biologyGcseB from "./version-b/biology-gcse.json";
 import businessA2B from "./version-b/business-a2.json";
 import businessA22B from "./version-b/business-a22.json";
@@ -390,6 +408,24 @@ export const SAMPLES = [
   physicsGcseU2hMock,
   physicsGcseU3fMock,
   physicsGcseU3hMock,
+  doubleAwardB1fMock,
+  doubleAwardB1hMock,
+  doubleAwardC1fMock,
+  doubleAwardC1hMock,
+  doubleAwardP1fMock,
+  doubleAwardP1hMock,
+  doubleAwardB2fMock,
+  doubleAwardB2hMock,
+  doubleAwardC2fMock,
+  doubleAwardC2hMock,
+  doubleAwardP2fMock,
+  doubleAwardP2hMock,
+  doubleAward7bfMock,
+  doubleAward7bhMock,
+  doubleAward7cfMock,
+  doubleAward7chMock,
+  doubleAward7pfMock,
+  doubleAward7phMock,
 ] as unknown as Sample[];
 
 export function samplesFor(subject: string, unit: string) {
