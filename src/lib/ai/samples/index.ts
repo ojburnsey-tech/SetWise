@@ -224,6 +224,21 @@ import childDevelopmentU2Mock from "./child-development-u2-mock.json";
 import constructionU2Mock from "./construction-u2-mock.json";
 import hospitalityU2Mock from "./hospitality-u2-mock.json";
 import leisureU2Mock from "./leisure-u2-mock.json";
+import frenchGcseU3fMock from "./french-gcse-u3f-mock.json";
+import frenchGcseU3hMock from "./french-gcse-u3h-mock.json";
+import frenchGcseU4fMock from "./french-gcse-u4f-mock.json";
+import frenchGcseU4hMock from "./french-gcse-u4h-mock.json";
+import gaeilgeGcseP1Mock from "./gaeilge-gcse-p1-mock.json";
+import germanGcseU3fMock from "./german-gcse-u3f-mock.json";
+import germanGcseU3hMock from "./german-gcse-u3h-mock.json";
+import germanGcseU4fMock from "./german-gcse-u4f-mock.json";
+import irishGcseU3fMock from "./irish-gcse-u3f-mock.json";
+import irishGcseU3hMock from "./irish-gcse-u3h-mock.json";
+import irishGcseU4fMock from "./irish-gcse-u4f-mock.json";
+import spanishGcseU3fMock from "./spanish-gcse-u3f-mock.json";
+import spanishGcseU3hMock from "./spanish-gcse-u3h-mock.json";
+import spanishGcseU4fMock from "./spanish-gcse-u4f-mock.json";
+import spanishGcseU4hMock from "./spanish-gcse-u4h-mock.json";
 import biologyGcseB from "./version-b/biology-gcse.json";
 import businessA2B from "./version-b/business-a2.json";
 import businessA22B from "./version-b/business-a22.json";
@@ -486,6 +501,21 @@ export const SAMPLES = [
   constructionU2Mock,
   hospitalityU2Mock,
   leisureU2Mock,
+  frenchGcseU3fMock,
+  frenchGcseU3hMock,
+  frenchGcseU4fMock,
+  frenchGcseU4hMock,
+  gaeilgeGcseP1Mock,
+  germanGcseU3fMock,
+  germanGcseU3hMock,
+  germanGcseU4fMock,
+  irishGcseU3fMock,
+  irishGcseU3hMock,
+  irishGcseU4fMock,
+  spanishGcseU3fMock,
+  spanishGcseU3hMock,
+  spanishGcseU4fMock,
+  spanishGcseU4hMock,
 ] as unknown as Sample[];
 
 export function samplesFor(subject: string, unit: string) {

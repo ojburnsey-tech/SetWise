@@ -1,0 +1,502 @@
+{
+ "subject": "ccea-gcse-french",
+ "unit": "Unit 4 Foundation",
+ "kind": "mock",
+ "marks": 60,
+ "minutes": 60,
+ "plan": {
+  "title": "French Writing, Foundation Tier: practice paper",
+  "instructions": [
+   "Answer all four questions.",
+   "Write all of your answers in French.",
+   "Dictionaries are not allowed."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Write",
+      "focus": "Vocabulary for food"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "School life, studies and work",
+      "commandWord": "Write",
+      "focus": "Vocabulary for school subjects"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Local, national and global areas",
+      "commandWord": "Write",
+      "focus": "Vocabulary for places in a town"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Write",
+      "focus": "Vocabulary for free time"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Write",
+      "focus": "Description of a person in the family"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Local, national and global areas",
+      "commandWord": "Write",
+      "focus": "Description of the weather"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "School life, studies and work",
+      "commandWord": "Write",
+      "focus": "Description of a school building"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Free time with friends"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "School life, studies and work",
+      "commandWord": "Answer",
+      "focus": "Opinion of a subject"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Transport to school"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Daily routine in the morning"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Holiday destination"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Possessive adjectives and verb"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Opinion and article"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Il y a and quantity"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Perfect tense with avoir"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Near future"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 30,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Write",
+      "focus": "Email to a friend about family and free time"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write in French the name of one thing that you eat for breakfast.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Write in French the name of one school subject.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Write in French the name of one place in a town.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Write in French the name of one activity that you do at the weekend.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Write one sentence in French to describe a person in your family.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(f)",
+     "text": "Write one sentence in French about the weather in your area today.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(g)",
+     "text": "Write one sentence in French to describe your school.",
+     "marks": 2,
+     "answerLines": 2
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Any suitable food, such as des céréales, du pain grillé or un œuf [1]",
+      "Accept small errors of spelling if the word is clear."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Any school subject, such as les maths, l'anglais or l'histoire [1]",
+      "Accept small errors of spelling if the word is clear."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Any suitable place, such as la gare, le marché or la bibliothèque [1]",
+      "Accept small errors of spelling if the word is clear."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Any suitable activity, such as la natation, le shopping or faire du vélo [1]",
+      "Accept small errors of spelling if the word is clear."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: one detail about a person [1]",
+      "Correct verb and agreement of the adjective [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: a detail about the weather [1]",
+      "Correct phrase, such as il fait, il pleut or il y a [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: a detail about the school [1]",
+      "Correct verb and agreement of any adjective [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Du pain grillé\n(b) L'histoire\n(c) La bibliothèque\n(d) Faire du vélo\n(e) Mon frère est grand et très drôle.\n(f) Aujourd'hui, il fait froid et il pleut.\n(g) Mon école est moderne, et il y a une grande bibliothèque."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Answer in French: Que fais-tu avec tes amis le samedi ?",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Answer in French: Quelle matière n'aimes-tu pas ? Pourquoi ?",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Answer in French: Comment vas-tu à l'école ?",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(d)",
+     "text": "Answer in French: À quelle heure te lèves-tu pendant la semaine ?",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(e)",
+     "text": "Answer in French: Où voudrais-tu aller en vacances ?",
+     "marks": 2,
+     "answerLines": 2
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: an activity with friends [1]",
+      "Correct present tense [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: a subject and a reason [1]",
+      "Correct negative or a correct phrase with parce que [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: a means of transport [1]",
+      "Correct verb and preposition, such as je vais à pied or en bus [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: a time [1]",
+      "Correct reflexive verb and form of the time [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: a place [1]",
+      "Correct verb and preposition, such as je voudrais aller en Italie [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Le samedi, je vais au cinéma avec mes amis.\n(b) Je n'aime pas la physique parce que c'est difficile.\n(c) Je vais à l'école en bus.\n(d) Je me lève à sept heures et quart.\n(e) Je voudrais aller en Italie avec ma famille."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Translate this sentence into French: My mother works in a hospital.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Translate this sentence into French: I like music, but I prefer sport.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Translate this sentence into French: There are three shops in my village.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(d)",
+     "text": "Translate this sentence into French: Yesterday I watched a film.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(e)",
+     "text": "Translate this sentence into French: I am going to play football on Saturday.",
+     "marks": 2,
+     "answerLines": 2
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Ma mère travaille [1]",
+      "dans un hôpital [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "J'aime la musique [1]",
+      "mais je préfère le sport [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Il y a trois magasins [1]",
+      "dans mon village [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Hier, j'ai regardé [1]",
+      "un film. Accept j'ai vu for the first mark. [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Je vais jouer au football [1]",
+      "samedi [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Ma mère travaille dans un hôpital.\n(b) J'aime la musique, mais je préfère le sport.\n(c) Il y a trois magasins dans mon village.\n(d) Hier, j'ai regardé un film.\n(e) Je vais jouer au football samedi."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write an email in French to your new French friend, Léa. You must include:\n - information about you and your family\n - what you like to do in your free time\n - what you did last weekend\n - your opinion of your school\n - what you are going to do in the summer",
+     "marks": 30,
+     "answerLines": 50
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 30,
+     "guidance": [
+      "Content: all five bullets, with some detail and at least two opinions.",
+      "Time: present tense for the first two bullets and the opinion of school, perfect tense for last weekend, and aller with an infinitive or the future for the summer.",
+      "Range: linking words such as et, mais, parce que and aussi, time phrases, adjectives and different verbs.",
+      "Accuracy: agreement of adjectives, articles, verb endings, and avoir or être in the perfect tense.",
+      "The form of an informal email, with tu, should be used. A change to vous is a minor error.",
+      "An answer that leaves out two or more bullets cannot go above the middle level."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "25–30",
+       "descriptor": "Covers all five bullets in detail, with opinions and reasons. Uses a wide range of vocabulary and structures in past, present and future time, with very few errors."
+      },
+      {
+       "level": "Level 4",
+       "marks": "19–24",
+       "descriptor": "Covers all of the bullets, most of them with detail and opinions. Uses a good range of vocabulary and more than two tenses, and is mostly accurate."
+      },
+      {
+       "level": "Level 3",
+       "marks": "13–18",
+       "descriptor": "Covers most of the bullets with some detail. Uses more than one time frame and some variety of language. Errors rarely prevent understanding."
+      },
+      {
+       "level": "Level 2",
+       "marks": "7–12",
+       "descriptor": "Covers some of the bullets in simple sentences. The range is limited, and errors sometimes make the meaning unclear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–6",
+       "descriptor": "Uses a few relevant words or phrases, with little accurate French."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Salut Léa !\n\nJe m'appelle Ryan et j'ai quinze ans. J'habite à Omagh avec mon père et ma sœur, Kate. Elle a dix-huit ans et elle est très sportive. Nous avons aussi un chat qui s'appelle Biscuit. Il est gros et paresseux !\n\nPendant mon temps libre, j'aime jouer de la guitare. Je joue dans un petit groupe avec mes amis. J'aime aussi les jeux vidéo, mais mon père dit que c'est une perte de temps.\n\nLe week-end dernier, je suis allé à Belfast en bus avec ma sœur. Nous avons mangé une pizza et j'ai acheté un tee-shirt noir. Le soir, nous avons regardé un film. C'était amusant.\n\nMon école est grande et les profs sont assez sympas. Ma matière préférée est la musique parce que le prof est drôle. Par contre, je n'aime pas l'uniforme. Il est moche !\n\nEn juillet, je vais passer deux semaines à Donegal avec ma famille. Nous allons faire du camping près de la plage, et je vais nager tous les jours.\n\nEt toi, qu'est-ce que tu aimes faire ?\n\nÀ bientôt,\nRyan"
+  }
+ ]
+}

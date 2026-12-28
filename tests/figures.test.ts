@@ -92,6 +92,7 @@ group("figures", () => {
 
   it("sets fractions and leaves everything else alone", () => {
     expect(typeset("Find 3/4 of 7/12.")).toBe("Find ¾ of ⁷⁄₁₂.");
+    expect(typeset("« Boucherie » : ouvert ? Oui !")).toBe("«\u00a0Boucherie\u00a0»\u00a0: ouvert\u00a0? Oui\u00a0!");
     for (const text of ["on 24/12/2026", "open 24/7", "m/s", "3/4/25", "2/3 marks", "x/2", "0/5", "a 3/2 valve", "a 5/2 way valve", "in 6/8 time", "The jig is in 6/8, with two beats", "a reel is in 4/4 or 2/2, with repeats"]) expect(typeset(text)).toBe(text);
     expect(typeset("(1/2)(−3/2) and (5/2, 3/4)")).toBe("(½)(−³⁄₂) and (⁵⁄₂, ¾)");
     expect(typeset("8x^(1/2) + 16x^(−1) and e^(2 ln x)")).toBe("8x¹⁄² + 16x⁻¹ and e²\u2009ˡⁿ\u2009ˣ");

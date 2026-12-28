@@ -1,0 +1,459 @@
+{
+ "subject": "ccea-gcse-french",
+ "unit": "Unit 4 Higher",
+ "kind": "mock",
+ "marks": 60,
+ "minutes": 75,
+ "plan": {
+  "title": "French Writing, Higher Tier: practice paper",
+  "instructions": [
+   "Answer all four questions.",
+   "Write all of your answers in French.",
+   "Dictionaries are not allowed."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Write",
+      "focus": "Qualities of a good friend"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Write",
+      "focus": "Past celebration"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Local, national and global areas",
+      "commandWord": "Write",
+      "focus": "Environmental problem"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "School life, studies and work",
+      "commandWord": "Write",
+      "focus": "Rule at school"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "School life, studies and work",
+      "commandWord": "Write",
+      "focus": "Work in the future"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Use of technology"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Identity, lifestyle and culture",
+      "commandWord": "Answer",
+      "focus": "Healthy lifestyle in the past"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Ideas for improving a town"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Local, national and global areas",
+      "commandWord": "Answer",
+      "focus": "Future holiday"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "School life, studies and work",
+      "commandWord": "Answer",
+      "focus": "Opinion of homework"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Present tense with depuis"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Perfect tense with être"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Imperfect tense"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Negative and pronoun"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Grammar and translation",
+      "commandWord": "Translate",
+      "focus": "Si clause with the conditional"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 30,
+      "topic": "Local, national and global areas",
+      "commandWord": "Write",
+      "focus": "Article about a trip and tourism"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write one sentence in French about the qualities of a good friend.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Write one sentence in French about a festival or party that you enjoyed last year.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Write one sentence in French about an environmental problem in your area.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(d)",
+     "text": "Write one sentence in French about something that you are not allowed to do at school.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(e)",
+     "text": "Write one sentence in French about a job that you would like to do.",
+     "marks": 2,
+     "answerLines": 2
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: a quality with a relevant verb [1]",
+      "Correct verb and agreement [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: a celebration in the past [1]",
+      "Correct past tense [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: a problem [1]",
+      "Correct verb and accurate noun phrase [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: a rule [1]",
+      "Correct negative or modal verb with the infinitive [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: a job, with a detail [1]",
+      "Correct conditional or future [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Un bon ami est quelqu'un qui sait garder un secret.\n(b) L'année dernière, nous avons fêté le Nouvel An chez mes cousins.\n(c) Il y a trop de déchets sur la plage près de chez moi.\n(d) On n'a pas le droit d'utiliser son portable en classe.\n(e) Plus tard, je voudrais être vétérinaire parce que j'adore les animaux."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Answer in French: Comment utilises-tu la technologie pour tes études ?",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Answer in French: Qu'est-ce que tu as fait hier pour rester en forme ?",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Answer in French: Que changerais-tu dans ta ville ?",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(d)",
+     "text": "Answer in French: Où iras-tu en vacances l'été prochain, et avec qui ?",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(e)",
+     "text": "Answer in French: Penses-tu que les devoirs sont utiles ? Pourquoi ?",
+     "marks": 2,
+     "answerLines": 2
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: a use of technology for school work [1]",
+      "Correct present tense [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: an action in the past [1]",
+      "Correct perfect tense, with the right auxiliary [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: a change [1]",
+      "Correct conditional, or another suitable structure [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: a place and a companion. Both are needed. [1]",
+      "Correct future tense or near future [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Clear, relevant content: an opinion with a reason [1]",
+      "Correct phrase with parce que, car or another linking word [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) J'utilise mon ordinateur pour faire des recherches et pour écrire mes devoirs.\n(b) Hier, je suis allé à l'école à vélo et j'ai mangé des légumes.\n(c) Je construirais une piste cyclable parce qu'il y a trop de voitures.\n(d) L'été prochain, j'irai en Écosse avec mes deux meilleures amies.\n(e) Oui, je pense qu'ils sont utiles, car ils nous aident à réviser."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Translate this sentence into French: I have been learning French for four years.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Translate this sentence into French: My sister went to the market this morning.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Translate this sentence into French: When I was younger, I was afraid of dogs.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(d)",
+     "text": "Translate this sentence into French: I have a bicycle, but I never use it.",
+     "marks": 2,
+     "answerLines": 2
+    },
+    {
+     "label": "(e)",
+     "text": "Translate this sentence into French: If I had more money, I would travel around the world.",
+     "marks": 2,
+     "answerLines": 2
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "J'apprends le français [1]",
+      "depuis quatre ans [1]",
+      "Do not accept a perfect tense for the first mark."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Ma sœur est allée, with agreement [1]",
+      "au marché ce matin [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Quand j'étais plus jeune [1]",
+      "j'avais peur des chiens [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "J'ai un vélo [1]",
+      "mais je ne l'utilise jamais [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Si j'avais plus d'argent [1]",
+      "je voyagerais autour du monde, or je ferais le tour du monde [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) J'apprends le français depuis quatre ans.\n(b) Ma sœur est allée au marché ce matin.\n(c) Quand j'étais plus jeune, j'avais peur des chiens.\n(d) J'ai un vélo, mais je ne l'utilise jamais.\n(e) Si j'avais plus d'argent, je voyagerais autour du monde."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write an article in French for the website of a school in France about a trip or holiday that you have been on. You must include:\n - where you went and how you travelled\n - something unexpected that happened\n - what you thought of the food or the local customs\n - why travel is important for young people\n - a journey that you would like to make in the future",
+     "marks": 30,
+     "answerLines": 60
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 30,
+     "guidance": [
+      "Content: all five bullets, with detail, opinions and reasons.",
+      "Time: perfect and imperfect tenses for the trip, present tense for general opinions, and the conditional or future for the last bullet.",
+      "Range: linking words, relative clauses, comparisons, negatives other than ne … pas, and phrases such as après avoir or il faut.",
+      "Accuracy: the choice between perfect and imperfect, agreement with être, prepositions with countries and towns, and accents.",
+      "The style should suit an article, with a title and a clear order. The register should be the same throughout.",
+      "An answer that leaves out two or more bullets cannot go above the middle level."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "25–30",
+       "descriptor": "Covers all five bullets in detail, with opinions and reasons. Uses a wide range of vocabulary and structures in past, present and future time, with very few errors."
+      },
+      {
+       "level": "Level 4",
+       "marks": "19–24",
+       "descriptor": "Covers all of the bullets, most of them with detail and opinions. Uses a good range of vocabulary and more than two tenses, and is mostly accurate."
+      },
+      {
+       "level": "Level 3",
+       "marks": "13–18",
+       "descriptor": "Covers most of the bullets with some detail. Uses more than one time frame and some variety of language. Errors rarely prevent understanding."
+      },
+      {
+       "level": "Level 2",
+       "marks": "7–12",
+       "descriptor": "Covers some of the bullets in simple sentences. The range is limited, and errors sometimes make the meaning unclear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–6",
+       "descriptor": "Uses a few relevant words or phrases, with little accurate French."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Une semaine que je n'oublierai jamais\n\nL'année dernière, je suis partie en Bretagne avec ma classe. Nous avons pris le car jusqu'à Dublin, puis un bateau énorme. La traversée a duré toute la nuit, et la mer était très agitée. Je n'ai presque pas dormi !\n\nLe troisième jour, il s'est passé quelque chose d'inattendu. Pendant que nous visitions la vieille ville de Saint-Malo, je me suis arrêtée pour prendre des photos. Quand je me suis retournée, il n'y avait plus personne ! J'étais complètement perdue. Heureusement, une boulangère m'a aidée. Elle a téléphoné à mon professeur et elle m'a donné un gâteau au beurre. Après avoir retrouvé ma classe, j'ai beaucoup ri.\n\nEn ce qui concerne la nourriture, j'ai adoré les galettes, qui sont meilleures que celles de chez nous. Par contre, je n'ai pas aimé les huîtres. Ce qui m'a plu, c'est que les familles prennent le temps de manger ensemble. Chez moi, on dîne souvent devant la télé.\n\nÀ mon avis, les voyages sont essentiels pour les jeunes. On apprend à se débrouiller, on parle une autre langue et on comprend que notre façon de vivre n'est pas la seule. Je sais bien que tout le monde n'a pas les moyens de partir à l'étranger. Cependant, on peut aussi découvrir une région de son propre pays.\n\nSi je pouvais, je traverserais le Canada en train. Je commencerais à Montréal, où je pourrais parler français, et je finirais au bord de l'océan Pacifique. En attendant, je mets de l'argent de côté, et je continue à réviser mes verbes !\n\nAoife, 16 ans"
+  }
+ ]
+}
