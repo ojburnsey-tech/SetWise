@@ -1,0 +1,88 @@
+{
+ "subject": "ccea-german",
+ "unit": "A2 3",
+ "kind": "mock",
+ "marks": 75,
+ "minutes": 60,
+ "plan": {
+  "title": "German literature essay: Schuld und Verantwortung",
+  "instructions": [
+   "Answer the question in German.",
+   "You have one hour. You should write about 400 words.",
+   "Refer closely to the literary text that you have studied."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 75,
+      "topic": "Critical argument",
+      "commandWord": "Discuss",
+      "focus": "Guilt and responsibility in the text studied"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Discuss this title in an essay in German, with reference to the literary text that you have studied: „Am Ende tragen alle Figuren einen Teil der Schuld.“ Inwiefern trifft diese Aussage auf das Werk zu, das Sie gelesen haben?",
+     "marks": 75,
+     "answerLines": 60
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 75,
+     "guidance": [
+      "The answer should weigh the statement in the title, including the word “alle”.",
+      "Relevant points: what each important character does or fails to do, the difference between guilt and responsibility, pressure from a group or from society, whether anyone accepts guilt, and the meaning of the ending.",
+      "Evidence should be specific, such as a scene, a decision, an object or a repeated detail.",
+      "Comment on technique, such as comic effects, symbols, contrast, structure or narrative voice, supports higher levels.",
+      "Context should help the argument and should not become a separate history lesson.",
+      "Range of language: subordinate clauses, the passive, the subjunctive, concession and vocabulary for analysis.",
+      "The model answer discusses \"Der Besuch der alten Dame\" by Friedrich Dürrenmatt. Any literary text from the class's course is acceptable.",
+      "An answer that ignores the title cannot go beyond Level 2, however accurate its language is."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "61–75",
+       "descriptor": "A perceptive and sustained argument answers the title directly, with precise evidence from the text and comment on technique and context. Language is fluent and highly accurate, with a wide range of complex structures."
+      },
+      {
+       "level": "Level 4",
+       "marks": "46–60",
+       "descriptor": "A well organised argument with relevant evidence and some comment on technique or context. Language is mostly accurate, with varied vocabulary and structures."
+      },
+      {
+       "level": "Level 3",
+       "marks": "31–45",
+       "descriptor": "A relevant response with some argument and evidence, though parts retell the story. Language communicates clearly, with some complex structures and a number of errors."
+      },
+      {
+       "level": "Level 2",
+       "marks": "16–30",
+       "descriptor": "Limited relevance or mostly description of the plot. Language is simple, and errors sometimes hinder communication."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–15",
+       "descriptor": "Very little relevant knowledge or argument. Frequent errors make much of the answer hard to follow."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) In Friedrich Dürrenmatts Tragikomödie „Der Besuch der alten Dame“ aus dem Jahr 1956 kehrt die Milliardärin Claire Zachanassian in ihre verarmte Heimatstadt Güllen zurück. Sie bietet den Bürgern eine Milliarde, wenn jemand ihren früheren Geliebten Alfred Ill tötet. Die Frage, wer schuldig ist, zieht sich durch das ganze Stück. Meiner Meinung nach tragen tatsächlich fast alle Figuren Schuld, aber nur eine von ihnen ist bereit, das zuzugeben.\n\nAm Anfang scheint die Sache klar zu sein. Ill hat Claire als junge Frau verlassen, obwohl sie ein Kind von ihm erwartete. Vor Gericht bestach er zwei Zeugen, damit sie logen. Claire musste die Stadt verlassen, ihr Kind starb, und sie wurde Prostituierte. Als sie zurückkommt, spielt Ill den charmanten alten Freund und hat seine Tat längst verdrängt. Er ist also ohne Zweifel schuldig.\n\nAber auch die Stadt ist nicht unschuldig. Schon damals hat das Gericht eine falsche Entscheidung getroffen, und niemand hat der jungen Frau geholfen. Besonders interessant finde ich, wie Dürrenmatt die neue Schuld der Güllener zeigt. Zuerst lehnt der Bürgermeister das Angebot im Namen der Menschlichkeit ab, und alle klatschen. Kurz danach kaufen die Bürger auf Kredit teurere Zigaretten, bessere Schokolade und neue gelbe Schuhe. Die gelben Schuhe sind ein geniales Symbol, denn sie verraten, was niemand laut sagt. Jeder rechnet schon mit Ills Tod. Der Zuschauer lacht zuerst darüber, und dann erschrickt er über sein eigenes Lachen.\n\nSogar die Figuren, die es besser wissen, versagen. Der Pfarrer rät Ill zu fliehen, besitzt aber selbst schon eine neue Glocke. Der Lehrer will den Journalisten die Wahrheit sagen, doch er ist betrunken und gibt schließlich auf. In der Gemeindeversammlung hält er eine Rede über Gerechtigkeit, obwohl er genau weiß, dass es um Geld geht. Für mich ist er vielleicht die traurigste Figur, weil er seine eigene Schwäche versteht.\n\nUnd Claire? Man kann Mitleid mit ihr haben, denn ihr ist großes Unrecht geschehen. Trotzdem verwechselt sie Gerechtigkeit mit Rache. Sie hat die Fabriken der Stadt heimlich gekauft und stillgelegt, um die Menschen arm zu machen. Wer andere so verführt, trägt Verantwortung für das, was sie tun.\n\nDer Einzige, der sich verändert, ist Ill. Zuerst hat er Angst und will fliehen. Später erkennt er seine Schuld an und akzeptiert das Urteil, weigert sich aber, den Bürgern die Tat durch Selbstmord abzunehmen. Dadurch gewinnt er eine gewisse Würde, während die Stadt ihre verliert.\n\nZusammenfassend stimme ich der Aussage zu. Nicht alle sind in gleichem Maße schuldig, aber jeder hat eine Wahl gehabt. Am Schluss feiert Güllen seinen Wohlstand, als ob nichts geschehen wäre. Gerade das macht das Stück so aktuell, denn es fragt den Zuschauer, welchen Preis er selbst hätte."
+  }
+ ]
+}

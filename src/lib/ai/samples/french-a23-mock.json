@@ -1,0 +1,88 @@
+{
+ "subject": "ccea-french",
+ "unit": "A2 3",
+ "kind": "mock",
+ "marks": 75,
+ "minutes": 60,
+ "plan": {
+  "title": "French literature essay: l'individu et la société",
+  "instructions": [
+   "Answer the question in French.",
+   "You have one hour. You should write about 400 words.",
+   "Refer closely to the literary text that you have studied."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 75,
+      "topic": "Critical argument",
+      "commandWord": "Discuss",
+      "focus": "Conflict between the individual and society in the text studied"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Discuss this title in an essay in French, with reference to the literary text that you have studied: « Le personnage principal est surtout victime de la société dans laquelle il vit. » Dans quelle mesure êtes-vous d'accord avec ce jugement ?",
+     "marks": 75,
+     "answerLines": 60
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 75,
+     "guidance": [
+      "The answer should weigh the judgement in the title. It should consider how far the character is a victim and how far he or she is responsible.",
+      "Relevant points: the rules and values of the society, the choices of the character, how others judge him or her, moments of revolt or acceptance, and the meaning of the ending.",
+      "Evidence should be specific, such as a scene, a conversation, an object or a silence.",
+      "Comment on technique, such as narrative voice, structure, symbols, irony or setting, supports higher levels.",
+      "Context should help the argument and should not become a separate history lesson.",
+      "Range of language: concession, the subjunctive, the passive, relative clauses and vocabulary for analysis.",
+      "The model answer discusses \"L'Étranger\" by Albert Camus. Any literary text from the class's course is acceptable.",
+      "An answer that ignores the title cannot go beyond Level 2, however accurate its language is."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "61–75",
+       "descriptor": "A perceptive and sustained argument answers the title directly, with precise evidence from the text and comment on technique and context. Language is fluent and highly accurate, with a wide range of complex structures."
+      },
+      {
+       "level": "Level 4",
+       "marks": "46–60",
+       "descriptor": "A well organised argument with relevant evidence and some comment on technique or context. Language is mostly accurate, with varied vocabulary and structures."
+      },
+      {
+       "level": "Level 3",
+       "marks": "31–45",
+       "descriptor": "A relevant response with some argument and evidence, though parts retell the story. Language communicates clearly, with some complex structures and a number of errors."
+      },
+      {
+       "level": "Level 2",
+       "marks": "16–30",
+       "descriptor": "Limited relevance or mostly description of the plot. Language is simple, and errors sometimes hinder communication."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–15",
+       "descriptor": "Very little relevant knowledge or argument. Frequent errors make much of the answer hard to follow."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Dans « L'Étranger », publié en 1942, Albert Camus raconte l'histoire de Meursault, un employé de bureau d'Alger qui tue un homme sur une plage et qui est condamné à mort. À première vue, il est coupable, et la justice fait son travail. Pourtant, le roman nous pousse à nous demander ce que l'on punit vraiment. Je pense que Meursault est victime de la société pendant son procès, mais qu'il reste responsable de son acte.\n\nLa seconde partie du roman donne largement raison à ce jugement. Au tribunal, on parle moins du meurtre que de l'enterrement de la mère de Meursault. Les témoins rappellent qu'il n'a pas pleuré, qu'il a bu du café au lait et qu'il est allé voir un film comique le lendemain avec Marie. Le procureur transforme ces détails en preuves. Meursault assiste à la scène comme un spectateur, et personne ne lui demande vraiment son avis. Camus se sert ici de l'ironie pour montrer un spectacle où tout est joué d'avance. La société condamne un homme parce qu'il refuse de feindre des sentiments qu'il n'éprouve pas.\n\nIl serait cependant trop simple d'en faire un innocent. C'est bien lui qui retourne vers la source, le revolver dans la poche, et qui tire encore quatre fois sur un corps immobile. Le soleil et la chaleur l'écrasent, et la description est si violente que le lecteur ressent presque le même vertige. Mais une sensation n'est pas une excuse. Avant le meurtre, il avait déjà accepté d'écrire une lettre pour Raymond sans réfléchir au mal qu'elle causerait à une femme. Son indifférence a donc des victimes, elle aussi.\n\nIl y en a une autre que le procès oublie presque entièrement : l'homme qui a été tué. Dans le roman, il n'a même pas de nom. On l'appelle « l'Arabe ». Bien que Camus ne fasse pas de commentaire direct, ce silence en dit long sur l'Algérie coloniale. La vraie victime de cette société n'est peut-être pas celui que le titre nous invite à plaindre.\n\nLe choix du narrateur explique notre hésitation. Meursault parle à la première personne, avec des phrases courtes et sans expliquer ce qu'il ressent. Nous sommes si près de lui que nous oublions parfois de le juger. Dans le dernier chapitre, sa colère contre l'aumônier rompt ce calme. Pour la première fois, il défend sa façon de voir le monde et il se dit prêt à mourir sans mentir. À ce moment-là, il n'est plus une victime passive, puisqu'il choisit de rester fidèle à lui-même.\n\nEn conclusion, la société juge Meursault pour de mauvaises raisons, et en ce sens il est sa victime. Il n'en demeure pas moins l'auteur d'un crime que rien ne justifie. La force du roman vient de cette contradiction, que Camus laisse au lecteur le soin de résoudre."
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "subject": "ccea-spanish",
+ "unit": "A2 3",
+ "kind": "mock",
+ "marks": 75,
+ "minutes": 60,
+ "plan": {
+  "title": "Spanish literature essay: la libertad",
+  "instructions": [
+   "Answer the question in Spanish.",
+   "You have one hour. You should write about 400 words.",
+   "Refer closely to the literary text that you have studied."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 75,
+      "topic": "Critical argument",
+      "commandWord": "Discuss",
+      "focus": "Freedom and those who limit it in the text studied"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Discuss this title in an essay in Spanish, with reference to the literary text that you have studied: «En esta obra, nadie es realmente libre.» ¿Hasta qué punto estás de acuerdo con esta afirmación?",
+     "marks": 75,
+     "answerLines": 60
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 75,
+     "guidance": [
+      "The answer should weigh the statement in the title, including the word “nadie”.",
+      "Relevant points: what limits the freedom of each character, those who have power and those who do not, attempts to escape, how far people limit themselves, and the meaning of the ending.",
+      "Evidence should be specific, such as a scene, an object, a colour or a sound.",
+      "Comment on technique, such as space, symbols, stage directions, structure or narrative voice, supports higher levels.",
+      "Context should help the argument and should not become a separate history lesson.",
+      "Range of language: concession, the subjunctive, the passive with se, relative clauses and vocabulary for analysis.",
+      "The model answer discusses \"La casa de Bernarda Alba\" by Federico García Lorca. Any literary text from the class's course is acceptable.",
+      "An answer that ignores the title cannot go beyond Level 2, however accurate its language is."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "61–75",
+       "descriptor": "A perceptive and sustained argument answers the title directly, with precise evidence from the text and comment on technique and context. Language is fluent and highly accurate, with a wide range of complex structures."
+      },
+      {
+       "level": "Level 4",
+       "marks": "46–60",
+       "descriptor": "A well organised argument with relevant evidence and some comment on technique or context. Language is mostly accurate, with varied vocabulary and structures."
+      },
+      {
+       "level": "Level 3",
+       "marks": "31–45",
+       "descriptor": "A relevant response with some argument and evidence, though parts retell the story. Language communicates clearly, with some complex structures and a number of errors."
+      },
+      {
+       "level": "Level 2",
+       "marks": "16–30",
+       "descriptor": "Limited relevance or mostly description of the plot. Language is simple, and errors sometimes hinder communication."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–15",
+       "descriptor": "Very little relevant knowledge or argument. Frequent errors make much of the answer hard to follow."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Federico García Lorca terminó «La casa de Bernarda Alba» en 1936, pocas semanas antes de su muerte. La obra empieza con un entierro y acaba con otra muerte. Entre las dos, una madre encierra a sus cinco hijas para guardar ocho años de luto. Estoy de acuerdo en que nadie es libre en esta casa, pero creo que no todos los personajes viven esa falta de libertad de la misma manera.\n\nEl propio espacio da la razón al título. Toda la acción ocurre dentro de la casa, con muros gruesos, puertas cerradas y ventanas con rejas. Las paredes son blancas en el primer acto, y su color cambia poco a poco hacia el azul, como si la noche entrara en las habitaciones. Del exterior solo llegan sonidos: las campanas, el canto de los segadores, los golpes del caballo contra el muro. El caballo quiere salir, igual que las hijas. Lorca no necesita explicarlo, porque el público lo oye.\n\nLas hijas están encerradas por su madre, pero también por el dinero y por el hecho de ser mujeres. Angustias, la mayor, puede casarse con Pepe el Romano porque ha heredado de su padre. Su matrimonio parece una salida. En realidad, cambiaría una casa por otra y a una madre por un marido. Martirio, por su parte, está enamorada del mismo hombre y no se atreve a decirlo. Vigila a sus hermanas con la misma crueldad que Bernarda. Es prisionera y guardiana a la vez.\n\nSería fácil pensar que Bernarda es la única persona libre, puesto que da las órdenes y lleva el bastón. A mi juicio, es quizá la más esclava. Vive pendiente de lo que dirán los vecinos. Su primera y su última palabra en escena es una orden de silencio, y al final prefiere proclamar que su hija ha muerto virgen antes que aceptar la verdad. Obedece a una ley que no ha escrito, aunque la aplica con más dureza que nadie.\n\nHay dos personajes que se acercan a la libertad. María Josefa, la abuela, dice lo que las demás callan, pero la tratan como a una loca y la encierran. Adela se pone un vestido verde en plena época de luto, busca a Pepe por la noche y rompe el bastón de su madre. Durante unos minutos, ese gesto destruye el poder de Bernarda. Sin embargo, Adela cree que su amante ha muerto y se quita la vida. Se puede ver en su muerte una última rebelión. Yo la veo más bien como la prueba de que en aquella sociedad una mujer no podía ser libre y seguir viva.\n\nEn conclusión, la afirmación es justa. Nadie es libre en la obra, ni siquiera quien manda. Lo que distingue a Adela es que se atreve a intentarlo, y por eso el público la recuerda a ella y no el silencio que impone su madre."
+  }
+ ]
+}
