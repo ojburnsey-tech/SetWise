@@ -1,0 +1,797 @@
+{
+ "subject": "ccea-gcse-further-mathematics",
+ "unit": "Unit 3",
+ "kind": "mock",
+ "marks": 50,
+ "minutes": 60,
+ "plan": {
+  "title": "Statistics: practice paper",
+  "instructions": [
+   "Answer all seven questions.",
+   "You may use a calculator. Show your working in every question.",
+   "Give answers that are not exact to three significant figures."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Central tendency and dispersion",
+      "commandWord": "Find",
+      "focus": "Mean from a sum"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Central tendency and dispersion",
+      "commandWord": "Find",
+      "focus": "Standard deviation from summary values"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Central tendency and dispersion",
+      "commandWord": "State",
+      "focus": "Effect of adding a constant"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Central tendency and dispersion",
+      "commandWord": "Find",
+      "focus": "Combined mean and standard deviation"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Probability",
+      "commandWord": "Find",
+      "focus": "Two events without replacement"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Probability",
+      "commandWord": "Find",
+      "focus": "Two events of the second colour"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Probability",
+      "commandWord": "Find",
+      "focus": "Different colours in either order"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Probability",
+      "commandWord": "Find",
+      "focus": "Conditional probability"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Binomial distribution",
+      "commandWord": "Write",
+      "focus": "Row of Pascal's triangle"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Binomial distribution",
+      "commandWord": "State",
+      "focus": "Assumption for a binomial model"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Binomial distribution",
+      "commandWord": "Find",
+      "focus": "Exact binomial probability"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Binomial distribution",
+      "commandWord": "Find",
+      "focus": "Probability of at least a number of successes"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Normal distribution",
+      "commandWord": "Find",
+      "focus": "Probability below a value"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Normal distribution",
+      "commandWord": "Find",
+      "focus": "Expected number below a value"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Bivariate analysis",
+      "commandWord": "Find",
+      "focus": "Equation of a line of best fit"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Bivariate analysis",
+      "commandWord": "Use",
+      "focus": "Prediction and its limits"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Bivariate analysis",
+      "commandWord": "Describe",
+      "focus": "Meaning of a perfect negative rank correlation"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Bivariate analysis",
+      "commandWord": "Calculate",
+      "focus": "Spearman's rank correlation coefficient"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Bivariate analysis",
+      "commandWord": "Compare",
+      "focus": "Comparison of two coefficients"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "Ten pupils sat a test. For their marks, Σx = 640 and Σx² = 41,850.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the mean mark.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Find the standard deviation of the marks.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "The teacher adds 5 marks to every score. State the new standard deviation.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "640/10 [1]",
+      "64 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "640/10",
+       "right": "64",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "41,850/10 = 4,185 [1]",
+      "4,185 − 64² [1]",
+      "89 [1]",
+      "9.43 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "sqrt(41850/10-64^2)",
+       "right": "9.43",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "9.43, because the spread does not change [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Mean = 640/10 = 64\n(b) Variance = 41850/10 − 64² = 4185 − 4096 = 89\nStandard deviation = √89 = 9.43\n(c) 9.43. Every mark moves by the same amount, so the spread does not change."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Twelve junior swimmers train for a mean of 15 hours a month, with a standard deviation of 2 hours. Eight senior swimmers train for a mean of 20 hours a month, with a standard deviation of 3 hours. Find the mean and the standard deviation for all 20 swimmers.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Mean = (180 + 160)/20 = 17 hours [1]",
+      "Σx² for juniors = 12 × (2² + 15²) = 2,748 [1]",
+      "Σx² for seniors = 8 × (3² + 20²) = 3,272 [1]",
+      "Variance = 6,020/20 − 17² = 12 [1]",
+      "3.46 hours [1]",
+      "The mean of the two standard deviations earns no method marks."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(12*15+8*20)/20",
+       "right": "17",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "sqrt((12*(4+225)+8*(9+400))/20-289)",
+       "right": "3.46",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Total time = 12 × 15 + 8 × 20 = 340 hours, so the mean is 340/20 = 17 hours.\nFor the juniors, Σx² = 12 × (2² + 15²) = 2748.\nFor the seniors, Σx² = 8 × (3² + 20²) = 3272.\nVariance = 6020/20 − 17² = 301 − 289 = 12\nStandard deviation = √12 = 3.46 hours"
+  },
+  {
+   "stem": "A bag contains 5 red counters and 3 blue counters. Two counters are taken from the bag at random, and the first is not put back.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the probability that both counters are red.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Find the probability that both counters are blue.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Find the probability that the counters are different colours.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "The two counters are the same colour. Find the probability that they are both red.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "5/8 × 4/7 [1]",
+      "5/14 [1]",
+      "Accept 0.357."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "5/8*4/7",
+       "right": "5/14",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "3/8 × 2/7 [1]",
+      "3/28 [1]",
+      "Accept 0.107."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3/8*2/7",
+       "right": "3/28",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "1 − 5/14 − 3/28, or 5/8 × 3/7 + 3/8 × 5/7 [1]",
+      "15/28 [1]",
+      "Accept 0.536."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "5/8*3/7+3/8*5/7",
+       "right": "15/28",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "(10/28) ÷ (13/28) [1]",
+      "10/13 [1]",
+      "Accept 0.769."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(10/28)/(13/28)",
+       "right": "10/13",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 5/8 × 4/7 = 20/56 = 5/14\n(b) 3/8 × 2/7 = 6/56 = 3/28\n(c) The counters are the same colour or different colours, so the probability is 1 − 10/28 − 3/28 = 15/28.\n(d) P(same colour) = 10/28 + 3/28 = 13/28\nP(both red, given the same colour) = (10/28) ÷ (13/28) = 10/13"
+  },
+  {
+   "stem": "The probability that a seed germinates is 0.8. A gardener sows 5 seeds.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write down the row of Pascal's triangle that starts with 1, 5.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "State one assumption that is needed to use the binomial distribution.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Find the probability that exactly 3 of the seeds germinate.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Find the probability that at least 4 of the seeds germinate.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "1, 5, 10, 10, 5, 1 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Each seed germinates independently of the others, or the probability is the same for every seed [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Uses the coefficient 10 [1]",
+      "10 × 0.8³ × 0.2² [1]",
+      "0.205 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "10*0.8^3*0.2^2",
+       "right": "0.205",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "P(4) = 5 × 0.8⁴ × 0.2 = 0.4096 [1]",
+      "P(5) = 0.8⁵ = 0.3277 [1]",
+      "0.737 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "5*0.8^4*0.2+0.8^5",
+       "right": "0.737",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 1, 5, 10, 10, 5, 1\n(b) Each seed germinates independently of the others.\n(c) 10 × 0.8³ × 0.2² = 10 × 0.512 × 0.04 = 0.205\n(d) P(4) = 5 × 0.8⁴ × 0.2 = 0.4096\nP(5) = 0.8⁵ = 0.3277\nP(at least 4) = 0.4096 + 0.3277 = 0.737"
+  },
+  {
+   "stem": "The masses of apples in an orchard are normally distributed, with a mean of 150 g and a standard deviation of 12 g. The table gives some values of the standard normal distribution.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the probability that an apple has a mass of less than 165 g.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Apples with a mass of less than 141 g are used for juice. Find how many apples in a crate of 500 are expected to be used for juice.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "z = (165 − 150)/12 [1]",
+      "z = 1.25 [1]",
+      "0.8944 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(165-150)/12",
+       "right": "1.25",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "z = (141 − 150)/12 = −0.75 [1]",
+      "1 − 0.7734 [1]",
+      "0.2266 [1]",
+      "500 × 0.2266 = 113 apples [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(141-150)/12",
+       "right": "-0.75",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "500*(1-0.7734)",
+       "right": "113",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) z = (165 − 150)/12 = 1.25\nFrom the table, the probability is 0.8944.\n(b) z = (141 − 150)/12 = −0.75\nBy symmetry, P(z < −0.75) = 1 − 0.7734 = 0.2266.\n500 × 0.2266 = 113.3, so about 113 apples.",
+   "tables": [
+    {
+     "caption": "Probability that a standard normal value is less than z",
+     "columns": [
+      "z",
+      "0.25",
+      "0.50",
+      "0.75",
+      "1.00",
+      "1.25",
+      "1.50"
+     ],
+     "rows": [
+      [
+       "Probability",
+       "0.5987",
+       "0.6915",
+       "0.7734",
+       "0.8413",
+       "0.8944",
+       "0.9332"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The table shows the temperature, x °C, and the number of ice creams, y, sold from a van on six days.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A line of best fit passes through the mean point and the point (20, 50). Find the equation of the line.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Use your equation to estimate the number of ice creams sold when the temperature is 16 °C. Explain why the equation may not give a good estimate for 30 °C.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Mean of x = 72/6 = 12 [1]",
+      "Mean of y = 204/6 = 34 [1]",
+      "Gradient = (50 − 34)/(20 − 12) = 2 [1]",
+      "y = 2x + 10 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(6+8+10+13+15+20)/6",
+       "right": "12",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(21+27+31+35+40+50)/6",
+       "right": "34",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "34-2*12",
+       "right": "10",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "2 × 16 + 10 [1]",
+      "42 [1]",
+      "30 °C is outside the range of the data, so the pattern may not continue [1]",
+      "Follow through the equation from part (a)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*16+10",
+       "right": "42",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The mean of x is 72/6 = 12, and the mean of y is 204/6 = 34. The mean point is (12, 34).\nGradient = (50 − 34)/(20 − 12) = 2\n34 = 2 × 12 + c, so c = 10 and the equation is y = 2x + 10.\n(b) 2 × 16 + 10 = 42 ice creams\nThe highest temperature in the table is 20 °C. 30 °C is well outside the range of the data, and the pattern may not continue that far.",
+   "tables": [
+    {
+     "caption": "Temperature and ice creams sold",
+     "columns": [
+      "Temperature, x (°C)",
+      "6",
+      "8",
+      "10",
+      "13",
+      "15",
+      "20"
+     ],
+     "rows": [
+      [
+       "Ice creams sold, y",
+       "21",
+       "27",
+       "31",
+       "35",
+       "40",
+       "50"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "Two judges ranked eight bakers, P to W, in a competition. In the formula, d is the difference between the two ranks for a baker, and n is the number of bakers.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe what a Spearman's rank correlation coefficient of −1 would show about the two judges.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate Spearman's rank correlation coefficient for the two judges. The formula is printed above part (a).",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "A third judge also ranked the bakers. The coefficient for the first and third judges is 0.35. Compare how well the second and third judges agree with the first.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "They put the bakers in exactly opposite orders [1]",
+      "For example, the first for one judge is the last for the other [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Differences 2, 1, 1, 1, 1, 2, 1, 1, ignoring signs [1]",
+      "Σd² = 14 [1]",
+      "1 − 84/504 = 0.833 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "1-6*14/(8*63)",
+       "right": "0.833",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "0.833 shows strong positive correlation, so the second judge largely agrees with the first [1]",
+      "0.35 shows weak positive correlation, so the third judge agrees only a little [1]",
+      "Concludes that the second judge agrees with the first more closely than the third does [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The judges put the bakers in exactly opposite orders. The baker that one judge placed first was placed last by the other, and so on.\n(b) The differences are −2, 1, 1, −1, 1, −2, 1 and 1, so Σd² = 4 + 1 + 1 + 1 + 1 + 4 + 1 + 1 = 14.\nr = 1 − (6 × 14)/(8 × 63) = 1 − 84/504 = 0.833\n(c) The coefficient of 0.833 is strong and positive, so the first two judges put the bakers in similar orders. The coefficient of 0.35 is only weakly positive. The second judge therefore agrees with the first much more closely than the third does.",
+   "tables": [
+    {
+     "caption": "Ranks given by the judges",
+     "columns": [
+      "Baker",
+      "First judge",
+      "Second judge"
+     ],
+     "rows": [
+      [
+       "P",
+       "1",
+       "3"
+      ],
+      [
+       "Q",
+       "2",
+       "1"
+      ],
+      [
+       "R",
+       "3",
+       "2"
+      ],
+      [
+       "S",
+       "4",
+       "5"
+      ],
+      [
+       "T",
+       "5",
+       "4"
+      ],
+      [
+       "U",
+       "6",
+       "8"
+      ],
+      [
+       "V",
+       "7",
+       "6"
+      ],
+      [
+       "W",
+       "8",
+       "7"
+      ]
+     ]
+    }
+   ],
+   "figures": {
+    "equations": [
+     "r = 1 − (6Σd²)/(n(n² − 1))"
+    ]
+   }
+  }
+ ]
+}

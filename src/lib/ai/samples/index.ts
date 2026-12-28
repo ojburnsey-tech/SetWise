@@ -122,6 +122,12 @@ import mathsA22Mock from "./maths-a22-mock.json";
 import furtherMathsAs2Mock from "./further-maths-as2-mock.json";
 import furtherMathsA21Mock from "./further-maths-a21-mock.json";
 import furtherMathsA22Mock from "./further-maths-a22-mock.json";
+import furtherMathsGcseUnit2Mock from "./further-maths-gcse-unit2-mock.json";
+import furtherMathsGcseUnit3Mock from "./further-maths-gcse-unit3-mock.json";
+import furtherMathsGcseUnit4Mock from "./further-maths-gcse-unit4-mock.json";
+import mathsGcseM1Mock from "./maths-gcse-m1-mock.json";
+import mathsGcseM5p1fMock from "./maths-gcse-m5p1f-mock.json";
+import mathsGcseM5p2fMock from "./maths-gcse-m5p2f-mock.json";
 import biologyGcseB from "./version-b/biology-gcse.json";
 import businessA2B from "./version-b/business-a2.json";
 import businessA22B from "./version-b/business-a22.json";
@@ -282,6 +288,12 @@ export const SAMPLES = [
   furtherMathsAs2Mock,
   furtherMathsA21Mock,
   furtherMathsA22Mock,
+  furtherMathsGcseUnit2Mock,
+  furtherMathsGcseUnit3Mock,
+  furtherMathsGcseUnit4Mock,
+  mathsGcseM1Mock,
+  mathsGcseM5p1fMock,
+  mathsGcseM5p2fMock,
 ] as unknown as Sample[];
 
 export function samplesFor(subject: string, unit: string) {
