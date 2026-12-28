@@ -1,0 +1,640 @@
+{
+ "subject": "ccea-technology-and-design",
+ "unit": "A2 1",
+ "kind": "mock",
+ "marks": 80,
+ "minutes": 120,
+ "plan": {
+  "title": "Product design systems: practice paper",
+  "instructions": [
+   "Answer both questions.",
+   "Show your working in calculations.",
+   "The quality of written communication is assessed in questions 1(i), 1(j) and 2(j)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Design for use and manufacture",
+      "commandWord": "What",
+      "focus": "What is meant by anthropometric data?"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Design for use and manufacture",
+      "commandWord": "Explain",
+      "focus": "Explain why the designer uses the 5th percentile, and not the average, for the hand size that must fit round the handle."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Design for use and manufacture",
+      "commandWord": "Describe",
+      "focus": "Describe what is meant by inclusive design."
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Design for use and manufacture",
+      "commandWord": "Suggest",
+      "focus": "Suggest two features that would make the kettle easier to use for a person with poor sight."
+     },
+     {
+      "label": "(e)",
+      "marks": 5,
+      "topic": "Design for use and manufacture",
+      "commandWord": "Explain",
+      "focus": "Explain how the designer could reduce the number of parts in the kettle and how this would help the manufacturer."
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Environmental issues",
+      "commandWord": "Name",
+      "focus": "Name two of the 6Rs, other than recycle."
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Environmental issues",
+      "commandWord": "Outline",
+      "focus": "Outline what is meant by a life-cycle assessment."
+     },
+     {
+      "label": "(h)",
+      "marks": 5,
+      "topic": "Environmental issues",
+      "commandWord": "Analyse",
+      "focus": "Analyse the data in the table about the energy used during the life of the kettle. State what the designer should concentrate on."
+     },
+     {
+      "label": "(i)",
+      "marks": 9,
+      "topic": "Environmental issues",
+      "commandWord": "Discuss",
+      "focus": "Discuss whether the company should offer the kettle with a ten-year guarantee and spare parts, although most kettles are thrown away after about four years."
+     },
+     {
+      "label": "(j)",
+      "marks": 10,
+      "topic": "Design for use and manufacture",
+      "commandWord": "Evaluate",
+      "focus": "Evaluate the view that designing a product for older or disabled people makes it less attractive to everybody else."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Product life cycle and marketing",
+      "commandWord": "Describe",
+      "focus": "Describe the stage of the life cycle that the speaker had reached in years 1, 3 and 5. Use the sales data."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Product life cycle and marketing",
+      "commandWord": "Suggest",
+      "focus": "Suggest two ways in which the company could have extended the life of the speaker in year 4."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Product life cycle and marketing",
+      "commandWord": "Explain",
+      "focus": "Explain the difference between market pull and technology push."
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Product life cycle and marketing",
+      "commandWord": "Explain",
+      "focus": "Explain how decisions about price and place could help the launch of the speaker."
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Technology in design and manufacture",
+      "commandWord": "Describe",
+      "focus": "Describe how a 3D scanner could be used in the design of the speaker's case."
+     },
+     {
+      "label": "(f)",
+      "marks": 4,
+      "topic": "Technology in design and manufacture",
+      "commandWord": "Explain",
+      "focus": "Explain two benefits for the company of using CAD together with CAM."
+     },
+     {
+      "label": "(g)",
+      "marks": 4,
+      "topic": "Technology in design and manufacture",
+      "commandWord": "Describe",
+      "focus": "Describe how a Kanban system controls the supply of loudspeaker cones on the assembly line."
+     },
+     {
+      "label": "(h)",
+      "marks": 3,
+      "topic": "Product life cycle and marketing",
+      "commandWord": "Calculate",
+      "focus": "Calculate the percentage fall in sales from year 4 to year 5."
+     },
+     {
+      "label": "(i)",
+      "marks": 5,
+      "topic": "Design for use and manufacture",
+      "commandWord": "Explain",
+      "focus": "Explain how the packaging of the speaker can protect it, inform customers and still cause little waste."
+     },
+     {
+      "label": "(j)",
+      "marks": 10,
+      "topic": "Technology in design and manufacture",
+      "commandWord": "Evaluate",
+      "focus": "Evaluate whether the company should replace part of its assembly line with robots for the next version of the speaker."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "A small company is designing an electric kettle that can also be used easily by older people.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is meant by anthropometric data?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why the designer uses the 5th percentile, and not the average, for the hand size that must fit round the handle.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Describe what is meant by inclusive design.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Suggest two features that would make the kettle easier to use for a person with poor sight.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Explain how the designer could reduce the number of parts in the kettle and how this would help the manufacturer.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(f)",
+     "text": "Name two of the 6Rs, other than recycle.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Outline what is meant by a life-cycle assessment.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "Analyse the data in the table about the energy used during the life of the kettle. State what the designer should concentrate on.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(i)",
+     "text": "Discuss whether the company should offer the kettle with a ten-year guarantee and spare parts, although most kettles are thrown away after about four years.",
+     "marks": 9,
+     "answerLines": 19
+    },
+    {
+     "label": "(j)",
+     "text": "Evaluate the view that designing a product for older or disabled people makes it less attractive to everybody else.",
+     "marks": 10,
+     "answerLines": 21
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Measurements of the human body (accept of a population) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Only 5% of users have smaller hands, so about 95% can reach round it [1]",
+      "With the average, about half of the users would have hands that are too small [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Products are designed so that as many people as possible can use them, whatever their age or ability [1]",
+      "Without special adaptation, or by involving a wide range of users from the start [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: large level marks in strong contrast; a click or sound when it boils; raised symbol on the switch; bright light; handle and lid in a contrasting colour; wide base that is easy to find [2]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 5,
+     "guidance": [
+      "Combine parts in one moulding, for example handle and body [1]",
+      "Snap fits instead of screws, or same screw everywhere [1]",
+      "Fewer operations, so assembly is faster or can be automated [1]",
+      "Less stock, fewer moulds or suppliers [1]",
+      "Lower cost or fewer faults; or link to a limit, for example complex mould or harder repair [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: reduce; reuse; repair; refuse; rethink [2]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "Study of the environmental effect of a product [1]",
+      "At all stages from raw materials, manufacture and transport to use and disposal [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 5,
+     "guidance": [
+      "Use is by far the largest, 1,000 of 1,150 MJ [1]",
+      "This is about 87% [1]",
+      "Materials and manufacture together are only 130 MJ, transport 20 MJ [1]",
+      "So the designer should reduce energy in use, for example insulation, clear mark for one cup or exact switch-off [1]",
+      "Comment or limit, for example a recycled body saves little energy but still less waste; depends on how often it is used [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "1000/1150*100",
+       "right": "87",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(i)",
+     "marks": 9,
+     "guidance": [
+      "Environment: fewer products, less electronic waste, but energy in use dominates, so old inefficient products are less of a problem with kettles as efficiency hardly changes.",
+      "Business: reputation, higher price, trust, premium market, repair service, right-to-repair laws; fewer repeat sales, cost of parts and guarantee, stock for ten years, design for disassembly.",
+      "Customers: price, limescale, fashion; older users value reliability.",
+      "Social: cost of appliances. Alternatives: return scheme, five years.",
+      "Judgement.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    },
+    {
+     "label": "(j)",
+     "marks": 10,
+     "guidance": [
+      "Against the view: examples such as large-grip kitchen tools, lever taps, dropped kerbs, electric toothbrush, subtitles, voice control; easier for all; larger market, ageing population.",
+      "For: look of medical aids, stigma, bright colours, large buttons, cost, conflicting needs (light versus stable, high contrast).",
+      "Depends on designer: form, materials, testing, marketing.",
+      "Specialist products still needed.",
+      "Kettle example. Judgement.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–10",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Measurements of the human body.\n(b) Only 5% of people have hands that are smaller than the 5th percentile, so about 95% can grip the handle. If the average were used, about half of the users could not reach round it.\n(c) Inclusive design means that a product can be used by as many people as possible, whatever their age or ability, without a special version. Different users are involved from the beginning.\n(d) The water level could be marked with large lines in a strong contrast. The kettle could also make a sound when it has boiled.\n(e) The handle and the body could be moulded in one piece. The base could be held by snap fits and not by six screws. The workers, or a robot, would then have fewer operations to carry out, so each kettle would be finished more quickly. The company would need to order and store fewer parts, and there would be fewer places in which a fault could occur. The designer must be careful, however, since a kettle that cannot be opened cannot be repaired.\n(f) Reduce and repair.\n(g) A life-cycle assessment examines the effect of a product on the environment at every stage, from the raw materials to its disposal.\n(h) Of the 1,150 MJ in total, 1,000 MJ are used when water is boiled. This is about 87%. Materials and manufacture need only 130 MJ, and transport needs 20 MJ. The designer should therefore concentrate on energy in use, for example by marking the level for one cup clearly and by making the kettle switch off as soon as the water boils. Recycled plastic is still worthwhile because it reduces waste, but it hardly changes the total amount of energy. The result also depends on the assumption about how often the kettle is used.\n(i) From the point of view of the environment the idea is clearly attractive. If a kettle lasts for ten years and not for four, fewer kettles have to be made and fewer end up as electronic waste, which contains metals that are hard to recover. With some products a long life can be a disadvantage, because new models use much less energy. This hardly applies to kettles, as almost all of the electricity goes into the water in any case.\n\nFor the company the decision is more difficult. A guarantee of ten years is a strong argument in advertising and shows that the firm believes in its product. Older customers, for whom this kettle is designed, often value reliability more than fashion, and some will pay more for it. New rules on the right to repair may in future demand spare parts for more products, so the company would be prepared.\n\nThere are costs, however. A better heating element and switch are more expensive. Spare parts have to be stored for ten years, and somebody must send them out. The kettle has to be designed so that it can be opened safely, for example with ordinary screws. Above all, a customer who is satisfied for ten years does not buy a new kettle after four. The company would have to earn more from each sale or win new customers.\n\nNot every customer would use the offer. Limescale, a change of kitchen or simply boredom are reasons why people replace kettles that still work. A guarantee does not prevent this.\n\nI think that the company should offer it, but with a clear plan: a slightly higher price, a small number of spare parts that customers can fit themselves, such as the lid, the filter and the switch, and a return scheme for old kettles. A small company cannot compete with cheap kettles on price, so a long life is one of the few ways in which it can be different. If tests showed that the element often fails after six years, a guarantee of five years would be more honest.\n(j) Many people think of grey plastic, giant buttons and hospital rooms when they hear that a product is designed for older or disabled people. Some products have indeed looked like this. The people for whom they were made often did not want them either, because nobody likes to be reminded of a weakness every time he or she makes tea. The view therefore has a basis in experience.\n\nYet the cause was usually bad design and not the aim itself. There are many examples of the opposite. Kitchen tools with thick, soft handles were first developed for a person with arthritis and are now found in the kitchens of young cooks, simply because they are comfortable. Lever taps help someone with weak hands and also someone whose hands are covered in dough. Dropped kerbs were made for wheelchairs and are used by parents with prams and by travellers with suitcases. In all these cases the needs of a few people drew attention to a problem that others had as well but had learned to accept.\n\nThere is also a commercial reason. The population is getting older, and older customers have money to spend. A company that designs only for fit people of thirty excludes a large market.\n\nInclusive design does have limits. Needs can be in conflict. A kettle should be light for a person with weak wrists but stable for someone whose hands shake. Strong contrasts help people with poor sight, while others prefer a plain white kitchen. Additional functions such as a voice cost money. For some severe disabilities a specialised product will always be better than a compromise for everyone.\n\nThe kettle shows how it can work. A wide opening, a handle that fits most hands, a clear water level and a quiet click when it boils are useful to every customer. If they are part of a simple and elegant form, nobody will think of them as an aid. The advertising should speak about comfort and not about age.\n\nI therefore disagree with the view in this general form. Designing for people with difficulties makes a product less attractive only if the designer thinks about their needs and forgets their taste. When both are considered from the beginning, the result is often a better product for everybody.",
+   "tables": [
+    {
+     "caption": "Estimated energy used during the life of the kettle",
+     "columns": [
+      "Stage",
+      "Energy (MJ)"
+     ],
+     "rows": [
+      [
+       "Materials",
+       "90"
+      ],
+      [
+       "Manufacture",
+       "40"
+      ],
+      [
+       "Transport",
+       "20"
+      ],
+      [
+       "Use for four years",
+       "1,000"
+      ],
+      [
+       "Total",
+       "1,150"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "A company launched a portable speaker five years ago and is now planning the next version. The table shows sales of the first version.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the stage of the life cycle that the speaker had reached in years 1, 3 and 5. Use the sales data.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Suggest two ways in which the company could have extended the life of the speaker in year 4.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain the difference between market pull and technology push.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Explain how decisions about price and place could help the launch of the speaker.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(e)",
+     "text": "Describe how a 3D scanner could be used in the design of the speaker's case.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Explain two benefits for the company of using CAD together with CAM.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(g)",
+     "text": "Describe how a Kanban system controls the supply of loudspeaker cones on the assembly line.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(h)",
+     "text": "Calculate the percentage fall in sales from year 4 to year 5.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(i)",
+     "text": "Explain how the packaging of the speaker can protect it, inform customers and still cause little waste.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(j)",
+     "text": "Evaluate whether the company should replace part of its assembly line with robots for the next version of the speaker.",
+     "marks": 10,
+     "answerLines": 21
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Year 1: introduction, low sales [1]",
+      "Year 3: maturity, highest sales, growth has slowed down (accept late growth) [1]",
+      "Year 5: decline, sales down to 18,000 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: new colours; lower price; new function by software update; new advertising; sell in other countries or shops; bundle with another product [2]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Market pull: product is developed because customers want or need it [1]",
+      "Technology push: a new technology exists first, and a use or market is found for it [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "Price: for example low introductory price to win customers quickly, or high price to suggest quality and recover costs [1]",
+      "Effect developed [1]",
+      "Place: for example own website, electrical shops or music shops [1]",
+      "Effect developed, for example customers can hear the sound in a shop [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Hand-made or clay model is scanned [1]",
+      "Points are recorded and turned into a CAD model [1]",
+      "Model can be changed, tested or sent to a 3D printer or CNC machine [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 4,
+     "guidance": [
+      "First benefit, for example design changes go directly to the machine [1]",
+      "Development, for example no new drawings, quicker to market [1]",
+      "Second benefit, for example accuracy and repeatability [1]",
+      "Development, for example every case fits, less waste, can run overnight [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 4,
+     "guidance": [
+      "Cones are kept in a small number of containers, each with a card or signal [1]",
+      "When a container is empty, its card goes back to the previous stage or supplier [1]",
+      "The card is the order for exactly this number of cones [1]",
+      "Nothing is made without a card, so stock stays low [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 3,
+     "guidance": [
+      "36,000 − 18,000 = 18,000 [1]",
+      "18,000 ÷ 36,000 × 100 [1]",
+      "50% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(36000-18000)/36000*100",
+       "right": "50",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(i)",
+     "marks": 5,
+     "guidance": [
+      "Protection, for example moulded pulp holds the speaker away from the walls of the box [1]",
+      "Tested, for example by dropping, or shape stacks well in transport [1]",
+      "Information, for example clear symbols, functions, recycling mark, bar code [1]",
+      "Little waste: one material, recycled card, no plastic film, small size [1]",
+      "Link or compromise, for example too little protection causes damaged speakers and more waste [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(j)",
+     "marks": 10,
+     "guidance": [
+      "For: speed, constant quality, day and night, dangerous or boring tasks, soldering, data for quality control, lower unit cost at high volume.",
+      "Against: high cost, short life cycle of about five years, volume 52,000 at most, reprogramming, maintenance, design must suit robots, loss of flexibility and skills, jobs, morale, reputation.",
+      "Alternatives: collaborative robots, leasing, automate only soldering and testing, subcontract.",
+      "Use of figures: total sales 8 + 34 + 52 + 36 + 18 = 148 thousand.",
+      "Judgement.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–10",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) In year 1 the speaker was in the introduction stage, and sales were low. In year 3 it had reached maturity with the highest sales of 52,000. In year 5 it was in decline, as sales had fallen to 18,000.\n(b) It could have offered new colours, and it could have reduced the price.\n(c) With market pull, customers want something and a product is developed for them. With technology push, a new technology is developed first, and the company then looks for a use for it.\n(d) A low price in the first weeks could persuade many people to try an unknown product, and their reviews would attract others. It has to rise later, however, so that the development costs are covered.\n\nPlace is important because sound cannot be judged from a photograph. If the speaker is on show in music shops, customers can listen to it. Sales through the company's own website bring a higher profit on each speaker.\n(e) The designer shapes the case by hand in foam or clay. The scanner records thousands of points on its surface, and software changes them into a CAD model. The model can then be altered on the screen and sent to a 3D printer.\n(f) A change in the CAD file can be sent straight to the machine. No new drawings have to be made, so an improved version is on the market sooner.\n\nThe machine also cuts every part with the same accuracy. The parts fit together, less material is wasted, and the machine can work through the night.\n(g) The cones stand beside the line in two boxes, and each box has a card. When the first box is empty, its card is sent back to the store or the supplier, while the workers use the second box. The card shows how many cones are needed, and exactly this number is delivered. As nothing is made without a card, there is never too much stock.\n(h) 36,000 − 18,000 = 18,000. 18,000 ÷ 36,000 × 100 = 50%.\n(i) A tray of moulded paper pulp can hold the speaker so that it does not touch the walls of the box. The design should be tested by dropping the box from different heights. The outside gives customers the most important functions in a few words and symbols and carries the bar code and a recycling mark. If the tray and the box are both made of recycled card, customers can put everything in the same bin. A small, square box also saves space in the lorry. The designer should not save too much material, because a damaged speaker causes far more waste than a slightly thicker box.\n(j) Robots have obvious advantages in assembly. They place and solder parts with the same accuracy at three in the morning as at nine, and they do not become tired of a task that lasts four seconds and is repeated all day. Faults become rarer, and cameras can record data about every speaker for quality control. Workers no longer have to breathe in the fumes from soldering.\n\nWhether this pays depends above all on quantity. In five years the company sold 148,000 speakers, and in its best year 52,000. If a line with robots costs several hundred thousand pounds, the cost for each speaker is considerable. The table also shows how quickly sales can change. They rose from 8,000 to 34,000 in one year and later fell by half between year 4 and year 5. A robot has to be paid for in a bad year too, while the hours of workers can be adjusted more easily.\n\nThe short life of electronic products is a further problem. The next version will perhaps have another shape, and then grippers and programs must be changed. If the company uses the same modules in several products, however, the robots can go on being used. The speaker itself would have to be designed for automatic assembly, with parts that can be inserted from above and with snap fits in place of cables that have to be bent by hand.\n\nThe people must not be forgotten. Some jobs would disappear, and experienced workers notice faults that nobody has programmed a camera to see. If the company simply dismisses them, it loses their knowledge and perhaps its good name. Some could be trained to program and maintain the machines.\n\nThere are solutions between the two extremes. Small robots that work beside people can be leased and moved from one task to another. The company could begin with soldering and testing, where accuracy matters most, and leave the final assembly to its staff.\n\nI do not think that a completely automatic line is justified with the present figures, because the volume is too small and too uncertain. A few leased robots for two or three tasks would improve quality without great risk. If the next version sells more than about 100,000 a year, the question should be asked again.",
+   "tables": [
+    {
+     "caption": "Sales of the portable speaker",
+     "columns": [
+      "Year",
+      "Speakers sold"
+     ],
+     "rows": [
+      [
+       "1",
+       "8,000"
+      ],
+      [
+       "2",
+       "34,000"
+      ],
+      [
+       "3",
+       "52,000"
+      ],
+      [
+       "4",
+       "36,000"
+      ],
+      [
+       "5",
+       "18,000"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

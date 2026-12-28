@@ -1,0 +1,522 @@
+{
+ "subject": "ccea-technology-and-design",
+ "unit": "AS 1 Paper 2",
+ "kind": "mock",
+ "marks": 40,
+ "minutes": 60,
+ "plan": {
+  "title": "Mechanical and pneumatic systems: practice paper",
+  "instructions": [
+   "Answer both questions.",
+   "Show your working in calculations and give units.",
+   "The quality of written communication is assessed in question 1(e)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Pneumatic systems",
+      "commandWord": "Explain",
+      "focus": "Explain what the two numbers in the name “3/2 valve” mean."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Pneumatic systems",
+      "commandWord": "Calculate",
+      "focus": "Calculate the area of the piston. Area = π × radius². Give your answer to the nearest mm²."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Pneumatic systems",
+      "commandWord": "Calculate",
+      "focus": "Calculate the force on the outstroke when the air pressure is 0.5 N/mm². Force = pressure × area. Ignore friction and the spring."
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Pneumatic systems",
+      "commandWord": "Explain",
+      "focus": "Explain why the real force on the cardboard is smaller than the value that you have calculated."
+     },
+     {
+      "label": "(e)",
+      "marks": 6,
+      "topic": "Pneumatic systems",
+      "commandWord": "Discuss",
+      "focus": "Discuss whether the company should use pneumatics or an electric motor to drive the stamp."
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Pneumatic systems",
+      "commandWord": "Describe",
+      "focus": "Describe how a unidirectional flow regulator could be used to make the piston move out slowly."
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Pneumatic systems",
+      "commandWord": "Give",
+      "focus": "Give two safety precautions when working with compressed air."
+     },
+     {
+      "label": "(h)",
+      "marks": 1,
+      "topic": "Pneumatic systems",
+      "commandWord": "Name",
+      "focus": "Name the component that stores compressed air and is used with a restrictor to make a time delay."
+     },
+     {
+      "label": "(i)",
+      "marks": 1,
+      "topic": "Pneumatic systems",
+      "commandWord": "Name",
+      "focus": "Name the valve that lets either of two push buttons operate the same cylinder."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Mechanical systems",
+      "commandWord": "State",
+      "focus": "State the formula for the velocity ratio of two gears that mesh."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Mechanical systems",
+      "commandWord": "Calculate",
+      "focus": "Calculate the speed of the drum."
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Mechanical systems",
+      "commandWord": "State",
+      "focus": "State the effect of an idler gear on the direction in which the driven gear turns."
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Mechanical systems",
+      "commandWord": "Calculate",
+      "focus": "The motor does 600 J of work while the winch lifts a 900 N load through 0.5 m. Calculate the efficiency of the winch."
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Mechanical systems",
+      "commandWord": "Compare",
+      "focus": "Compare a toothed belt with a V-belt."
+     },
+     {
+      "label": "(f)",
+      "marks": 4,
+      "topic": "Mechanical systems",
+      "commandWord": "Explain",
+      "focus": "Explain two reasons why a chain and sprockets might be used on the winch and not a flat belt."
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Mechanical systems",
+      "commandWord": "Describe",
+      "focus": "Describe the movement of a follower on a snail cam during one turn."
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Mechanical systems",
+      "commandWord": "Calculate",
+      "focus": "The brake lever has a load of 200 N at 0.3 m from the pivot. Calculate the effort that is needed at 1.2 m from the pivot."
+     },
+     {
+      "label": "(i)",
+      "marks": 2,
+      "topic": "Mechanical systems",
+      "commandWord": "Suggest",
+      "focus": "Suggest two ways of reducing friction in the winch."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "A company prints the date on cardboard boxes with a stamp. The stamp is fixed to the piston rod of a single-acting cylinder, which is controlled by a 3/2 push-button valve. The piston has a diameter of 40 mm.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain what the two numbers in the name “3/2 valve” mean.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the area of the piston. Area = π × radius². Give your answer to the nearest mm².",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the force on the outstroke when the air pressure is 0.5 N/mm². Force = pressure × area. Ignore friction and the spring.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why the real force on the cardboard is smaller than the value that you have calculated.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Discuss whether the company should use pneumatics or an electric motor to drive the stamp.",
+     "marks": 6,
+     "answerLines": 13
+    },
+    {
+     "label": "(f)",
+     "text": "Describe how a unidirectional flow regulator could be used to make the piston move out slowly.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Give two safety precautions when working with compressed air.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "Name the component that stores compressed air and is used with a restrictor to make a time delay.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(i)",
+     "text": "Name the valve that lets either of two push buttons operate the same cylinder.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "3: the valve has three ports [1]",
+      "2: it has two positions or states [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Radius 20 mm, π × 20² [1]",
+      "1257 mm² (accept 1256 if π = 3.14) [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "pi*20^2",
+       "right": "1257",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "0.5 × 1257 [1]",
+      "628.5 N (accept 628 to 629 N) [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.5*1257",
+       "right": "628.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Part of the force is needed to compress the return spring [1]",
+      "Friction between piston seal and cylinder, or leaks and pressure loss in the pipes [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 6,
+     "guidance": [
+      "Pneumatics: fast linear motion directly, simple, adjustable force by pressure, stalls without damage, clean, safe in damp or dusty places; compressor cost, noise, leaks, poor efficiency, hard to stop in mid stroke.",
+      "Motor: efficient, precise, quiet, no compressor; needs crank or screw to convert to linear motion, may overheat if stalled, electrical danger if wet.",
+      "Other machines may already use compressed air. Judgement for stamping.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Restricts the flow of air in one direction, fitted in the pipe to the cylinder [1]",
+      "Air enters slowly on the outstroke but flows back freely on the return stroke [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: wear goggles; turn off the air before changing pipes; check that pipes are pushed in fully; never point air at a person; keep fingers away from pistons; use a guard [2]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 1,
+     "guidance": [
+      "Reservoir [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 1,
+     "guidance": [
+      "Shuttle valve [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The 3 means that the valve has three ports, and the 2 means that it has two positions.\n(b) Radius = 40 ÷ 2 = 20 mm. Area = π × 20² = 1257 mm².\n(c) 0.5 × 1257 = 628.5 N, or about 629 N.\n(d) Part of the force is used to compress the spring that returns the piston. There is also friction between the seal and the wall of the cylinder.\n(e) A pneumatic cylinder is well suited to stamping, because it produces a straight movement directly. It is fast, and the force can be changed simply by adjusting the pressure. If a box is jammed, the piston just stops and is not damaged. The disadvantage is the air supply. A compressor is expensive and noisy, and a lot of energy is lost as heat and through leaks.\n\nAn electric motor uses energy more efficiently and is quieter. But its rotary motion has to be converted by a crank and slider or a screw. This adds parts that wear out, and a motor that is blocked can overheat.\n\nFor a simple, quick movement between two fixed positions, I would choose pneumatics, especially if the factory already has compressed air for other machines. If this were the only pneumatic machine, the cost of a compressor could make the motor the better choice.\n(f) The regulator is fitted in the pipe between the valve and the cylinder. It restricts the air that goes in, so the piston moves out slowly, and lets the air pass freely in the other direction.\n(g) Wear goggles, and turn off the main air supply before you change any pipes.\n(h) Reservoir.\n(i) Shuttle valve."
+  },
+  {
+   "stem": "A boat club uses an electric winch. The motor turns at 1200 rev/min and drives the drum through two pairs of gears. The table gives the number of teeth. The driven gear of the first pair and the driver of the second pair are fixed to the same shaft.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State the formula for the velocity ratio of two gears that mesh.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the speed of the drum.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "State the effect of an idler gear on the direction in which the driven gear turns.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "The motor does 600 J of work while the winch lifts a 900 N load through 0.5 m. Calculate the efficiency of the winch.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Compare a toothed belt with a V-belt.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Explain two reasons why a chain and sprockets might be used on the winch and not a flat belt.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(g)",
+     "text": "Describe the movement of a follower on a snail cam during one turn.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "The brake lever has a load of 200 N at 0.3 m from the pivot. Calculate the effort that is needed at 1.2 m from the pivot.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(i)",
+     "text": "Suggest two ways of reducing friction in the winch.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Number of teeth on the driven gear ÷ number of teeth on the driver gear [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "First pair 60 ÷ 20 = 3 and second pair 75 ÷ 15 = 5 [1]",
+      "Total velocity ratio 3 × 5 = 15 [1]",
+      "1200 ÷ 15 = 80 rev/min [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1200/((60/20)*(75/15))",
+       "right": "80",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Driven gear turns in the same direction as the driver (accept direction is reversed compared with two gears) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Work done on the load = 900 × 0.5 = 450 J [1]",
+      "450 ÷ 600 × 100 [1]",
+      "75% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "900*0.5/600*100",
+       "right": "75",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Toothed belt does not slip, so timing is exact, but V-belt can slip [1]",
+      "V-belt is cheaper or protects the machine when overloaded, but toothed belt needs special pulleys or costs more [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 4,
+     "guidance": [
+      "First reason, for example no slip [1]",
+      "Development, for example a load on a winch must not slide back [1]",
+      "Second reason, for example stronger, transmits larger torque [1]",
+      "Development, for example 900 N load, or works in wet and dirty conditions [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "Rises slowly or gradually [1]",
+      "Then drops suddenly [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "200 × 0.3 = effort × 1.2 [1]",
+      "50 N [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "200*0.3/1.2",
+       "right": "50",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(i)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: oil or grease; ball or roller bearings; accurate alignment of shafts; smoother surfaces; nylon or bronze bushes [2]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Teeth on the driven gear divided by teeth on the driver gear.\n(b) 60 ÷ 20 = 3 and 75 ÷ 15 = 5. The total velocity ratio is 3 × 5 = 15. The speed of the drum is 1200 ÷ 15 = 80 rev/min.\n(c) The driven gear turns in the same direction as the driver.\n(d) Work done on the load = 900 × 0.5 = 450 J. Efficiency = 450 ÷ 600 × 100 = 75%.\n(e) A toothed belt cannot slip, so the pulleys always stay in step, but a V-belt may slip under a heavy load. A V-belt is cheaper, and its slipping can protect the motor if the machine jams.\n(f) A chain cannot slip, because its links fit over the teeth of the sprockets. This is important on a winch, since the load could fall if the drive slipped.\n\nA chain is also stronger and can transmit a large torque. It goes on working when it is wet and oily, whereas a flat belt would lose its grip.\n(g) The follower rises gradually during most of the turn and then drops suddenly.\n(h) 200 × 0.3 = effort × 1.2, so the effort is 60 ÷ 1.2 = 50 N.\n(i) Grease the gears, and fit ball bearings on the shafts.",
+   "tables": [
+    {
+     "caption": "Gears in the winch",
+     "columns": [
+      "Pair",
+      "Teeth on driver",
+      "Teeth on driven gear"
+     ],
+     "rows": [
+      [
+       "First",
+       "20",
+       "60"
+      ],
+      [
+       "Second",
+       "15",
+       "75"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

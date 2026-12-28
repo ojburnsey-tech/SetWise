@@ -1,0 +1,539 @@
+{
+ "subject": "ccea-gcse-business-and-communication-systems",
+ "unit": "Unit 1",
+ "kind": "class-test",
+ "marks": 40,
+ "minutes": 45,
+ "plan": {
+  "title": "Software applications for business: class test",
+  "instructions": [
+   "Answer all five questions.",
+   "Write formulae exactly as you would type them into a spreadsheet, beginning with an equals sign.",
+   "Quality of written communication is assessed in Question 5."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Spreadsheets",
+      "commandWord": "Write",
+      "focus": "Write the formula for cell D2, which works out the wages of Aoife Burns. It must be possible to copy the formula down to D5."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Spreadsheets",
+      "commandWord": "Write",
+      "focus": "Write a formula for cell D6 that uses a function to work out the total wages."
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Spreadsheets",
+      "commandWord": "Write",
+      "focus": "Staff who work more than 30 hours receive a bonus of £25. Write an IF formula for cell E2 that shows 25 or 0."
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Spreadsheets",
+      "commandWord": "Explain",
+      "focus": "The bonus is now typed in cell H1. Explain why the formula in E2 should refer to $H$1 and not to 25 or to H1."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Databases",
+      "commandWord": "Which",
+      "focus": "Which field is the most suitable primary key?"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Databases",
+      "commandWord": "Explain",
+      "focus": "Explain why Surname would not be a suitable primary key."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Databases",
+      "commandWord": "State",
+      "focus": "State the most suitable data type for DateJoined and for Paid."
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Databases",
+      "commandWord": "Write",
+      "focus": "Write the criteria for a query that finds all members from Larne who have not paid. Name each field that you use."
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Databases",
+      "commandWord": "Suggest",
+      "focus": "Suggest a validation check for the field Town and one for the field DateJoined."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Word processing",
+      "commandWord": "Describe",
+      "focus": "Describe the steps for using mail merge to send a letter to all members who have not paid."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Email",
+      "commandWord": "Explain",
+      "focus": "Explain why the gym should use bcc and not cc when it sends one email to all of its members."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "File management and common tasks",
+      "commandWord": "Give",
+      "focus": "Give two reasons for using folders and clear file names on the gym's computer."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Presentation software",
+      "commandWord": "Explain",
+      "focus": "Explain one benefit of using a master slide in a presentation."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Web authoring and browsing",
+      "commandWord": "Describe",
+      "focus": "Describe two ways of making it easy for visitors to find their way around a website."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 8,
+      "topic": "Databases",
+      "commandWord": "Discuss",
+      "focus": "The owner of a small gym keeps the details of 600 members in a spreadsheet. Discuss whether she should use a database instead."
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "Harbour Cafe uses a spreadsheet to work out its weekly wages. Row 1 contains the headings, and the first name is in cell A2.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write the formula for cell D2, which works out the wages of Aoife Burns. It must be possible to copy the formula down to D5.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Write a formula for cell D6 that uses a function to work out the total wages.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Staff who work more than 30 hours receive a bonus of £25. Write an IF formula for cell E2 that shows 25 or 0.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "The bonus is now typed in cell H1. Explain why the formula in E2 should refer to $H$1 and not to 25 or to H1.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Multiplies B2 by C2 [1]",
+      "Begins with an equals sign and uses relative references: =B2*C2 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Uses SUM [1]",
+      "Correct range: =SUM(D2:D5) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "IF with the condition B2>30 [1]",
+      "25 if true [1]",
+      "0 if false, in the correct order with commas and brackets: =IF(B2>30,25,0) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "If the bonus changes, only one cell has to be altered [1]",
+      "H1 is a relative reference and would change to H2, H3 when the formula is copied down [1]",
+      "The dollar signs make it an absolute reference, which always points to the same cell [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) =B2*C2\n(b) =SUM(D2:D5)\n(c) =IF(B2>30,25,0)\n(d) If the bonus changes, the owner only has to type the new amount in H1, and every formula uses it. A reference to H1 without dollar signs would change to H2 and H3 when the formula is copied down, and these cells are empty. The dollar signs make the reference absolute, so it stays the same.",
+   "tables": [
+    {
+     "caption": "Extract from the wages spreadsheet",
+     "columns": [
+      "Row",
+      "A: Name",
+      "B: Hours",
+      "C: Rate (£)",
+      "D: Wages (£)",
+      "E: Bonus (£)"
+     ],
+     "rows": [
+      [
+       "2",
+       "Aoife Burns",
+       "32",
+       "12.50",
+       "–",
+       "–"
+      ],
+      [
+       "3",
+       "Ben Shaw",
+       "18",
+       "12.50",
+       "–",
+       "–"
+      ],
+      [
+       "4",
+       "Carla Diaz",
+       "35",
+       "14.00",
+       "–",
+       "–"
+      ],
+      [
+       "5",
+       "Dan Orr",
+       "12",
+       "11.00",
+       "–",
+       "–"
+      ],
+      [
+       "6",
+       "Total",
+       "–",
+       "–",
+       "–",
+       "–"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "A gym keeps its members in a database. The table shows part of the member data.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Which field is the most suitable primary key?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why Surname would not be a suitable primary key.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "State the most suitable data type for DateJoined and for Paid.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Write the criteria for a query that finds all members from Larne who have not paid. Name each field that you use.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Suggest a validation check for the field Town and one for the field DateJoined.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "MemberID [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "A primary key must be unique for each record [1]",
+      "Two members have the surname Kelly [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "DateJoined: date (accept date/time) [1]",
+      "Paid: Boolean (accept yes/no) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Town: \"Larne\" [1]",
+      "Paid: No (accept False) [1]",
+      "Both criteria in the same row, or joined with AND [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Town: for example presence check, lookup list or length check [1]",
+      "DateJoined: for example range check, not later than today, or format check [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) MemberID.\n(b) A primary key must be different for every record. Two of the members have the surname Kelly, so the surname does not identify one person.\n(c) DateJoined should be a date, and Paid should be Boolean (yes/no).\n(d) Town = \"Larne\" AND Paid = No\n(e) Town could be chosen from a lookup list. For DateJoined a range check could make sure that the date is not later than today.",
+   "tables": [
+    {
+     "caption": "Extract from the member table",
+     "columns": [
+      "MemberID",
+      "Surname",
+      "Town",
+      "DateJoined",
+      "Paid"
+     ],
+     "rows": [
+      [
+       "M001",
+       "Kelly",
+       "Larne",
+       "03/02/2025",
+       "Yes"
+      ],
+      [
+       "M002",
+       "Reid",
+       "Antrim",
+       "17/03/2025",
+       "No"
+      ],
+      [
+       "M003",
+       "Kelly",
+       "Larne",
+       "01/04/2025",
+       "No"
+      ],
+      [
+       "M004",
+       "Osei",
+       "Larne",
+       "22/04/2025",
+       "Yes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the steps for using mail merge to send a letter to all members who have not paid.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why the gym should use bcc and not cc when it sends one email to all of its members.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Give two reasons for using folders and clear file names on the gym's computer.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Write the standard letter in a word processor [1]",
+      "Select the data source, for example the database or a query of unpaid members [1]",
+      "Insert merge fields such as surname and address in the letter [1]",
+      "Preview or check the result, then complete the merge and print or send [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "With cc every member can see all the other addresses [1]",
+      "Bcc hides them, so personal data is protected [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: files are found quickly; versions are not confused; others can understand the system; easier to back up; less risk of deleting the wrong file; access can be set for a folder [2]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) First the standard letter is written in a word processor. Then the query with the unpaid members is chosen as the data source. Merge fields, for example for the surname and the address, are inserted in the letter. Finally the letters are previewed and checked, and the merge is completed so that they can be printed.\n(b) If cc is used, every member can see the email addresses of all the others. With bcc the addresses are hidden, and this protects the members' personal data.\n(c) Staff can find files quickly, and they are less likely to open or delete the wrong version."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain one benefit of using a master slide in a presentation.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Describe two ways of making it easy for visitors to find their way around a website.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Logo, colours or fonts are set once for all slides [1]",
+      "So slides are consistent, or a change is made in one place, which saves time [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: the same menu on every page; clear names for links; search box; link back to the home page; site map; links that change colour [2]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The logo and the fonts are set once on the master slide and then appear on every slide. This saves time, and the presentation looks consistent.\n(b) Every page should have the same menu in the same place. There should also be a link on every page that leads back to the home page."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The owner of a small gym keeps the details of 600 members in a spreadsheet. Discuss whether she should use a database instead.",
+     "marks": 8,
+     "answerLines": 17
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 8,
+     "guidance": [
+      "Database: relationships, no repeated data, validation, queries, reports, forms, several users, access rights, mail merge.",
+      "Costs: software, training, time to design and transfer data, errors in design.",
+      "Spreadsheet: she knows it, quick calculations, charts, sorting and filtering, cheap; risk of duplicates, sorting errors, one user.",
+      "Size 600 members, classes, payments; growth.",
+      "Judgement.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–8",
+       "descriptor": "Accurate and detailed knowledge used to weigh more than one side. Points are fully developed and applied, and a clear judgement is well supported. Specialist terms are correct."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Adequate knowledge. More than one side is considered, but one is thin or the judgement is brief."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "Basic knowledge, mostly one-sided or general, with little or no judgement."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A spreadsheet has some advantages for the owner. She already knows how it works, it costs nothing extra, and she can sort and filter the members and calculate how much money has come in. For a simple list this may be enough.\n\nWith 600 members, however, there will probably be problems. If a member goes to three classes, the name and address may be typed three times, and one of them can easily be wrong. In a database there would be one table for members and another one for classes, linked by the MemberID, so each address is stored only once. Validation rules and forms help the staff to enter data correctly. A saved query can find everyone who has not paid within seconds, and the result can be used for a mail merge or printed as a report. Access rights can also prevent a new member of staff from changing payments.\n\nThe change is not free. Someone has to design the tables, move the data and train the staff. If the design is poor, the database may be less useful than the old spreadsheet.\n\nI think that she should use a database, because the number of members is large and the data is needed for several purposes. She could keep the spreadsheet for calculations such as wages and first test the database with one part of the data."
+  }
+ ]
+}
