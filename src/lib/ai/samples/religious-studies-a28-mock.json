@@ -1,0 +1,374 @@
+{
+ "subject": "ccea-religious-studies",
+ "unit": "A2 8",
+ "kind": "mock",
+ "marks": 150,
+ "minutes": 120,
+ "plan": {
+  "title": "Themes in philosophy of religion: practice paper",
+  "instructions": [
+   "Answer all three questions. Each question is worth 50 marks.",
+   "Question 3 is on the synoptic theme. Draw on different areas of your studies in your answer.",
+   "The quality of your written communication is assessed in every answer."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 20,
+      "topic": "Religious language",
+      "commandWord": "Explain",
+      "focus": "The verification and falsification challenges"
+     },
+     {
+      "label": "(b)",
+      "marks": 30,
+      "topic": "Religious language",
+      "commandWord": "Critically",
+      "focus": "Whether language can describe God"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 20,
+      "topic": "Life after death",
+      "commandWord": "Explain",
+      "focus": "Resurrection, replica theory and reincarnation"
+     },
+     {
+      "label": "(b)",
+      "marks": 30,
+      "topic": "Religion and morality",
+      "commandWord": "Critically",
+      "focus": "Whether morality depends on God"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 20,
+      "topic": "Faith, freedom and atheism",
+      "commandWord": "Explain",
+      "focus": "The challenge of atheism and secular humanism"
+     },
+     {
+      "label": "(b)",
+      "marks": 30,
+      "topic": "Faith, freedom and atheism",
+      "commandWord": "Critically",
+      "focus": "Whether faith and reason conflict"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain how the verification principle and the falsification principle challenge the meaningfulness of religious language.",
+     "marks": 20,
+     "answerLines": 38
+    },
+    {
+     "label": "(b)",
+     "text": "Critically assess the claim that nothing we say about God can be literally true.",
+     "marks": 30,
+     "answerLines": 52
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 20,
+     "guidance": [
+      "Background: cognitive and non-cognitive language; Hume's fork; Vienna Circle.",
+      "Ayer, Language, Truth and Logic 1936: analytic and empirically verifiable statements; strong and weak verification; “God exists” meaningless; also theism, atheism and agnosticism.",
+      "Flew 1950: parable of the gardener from Wisdom; death by a thousand qualifications.",
+      "Responses in outline: Hick's eschatological verification; Hare's bliks; Mitchell's partisan; self-refutation of the principle; Swinburne's toys.",
+      "Significance: moved the debate from truth to meaning.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "17–20",
+       "descriptor": "Comprehensive and accurate knowledge, well chosen for the question, with detailed reference to texts, evidence or scholarship. Clear structure, fluent writing and specialist terms used with confidence."
+      },
+      {
+       "level": "Level 4",
+       "marks": "13–16",
+       "descriptor": "Mostly accurate and relevant knowledge with good detail and references. Writing is clear, and terms are used well."
+      },
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Reasonable knowledge with some relevant detail, though coverage is uneven or partly narrative. Writing is generally clear."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Limited knowledge, mostly general, with little explanation. Some weaknesses in structure and expression."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Very little accurate or relevant knowledge. Expression may be hard to follow."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 30,
+     "guidance": [
+      "For: God's transcendence; via negativa (Pseudo-Dionysius, Maimonides); analogy (Aquinas); Tillich on symbol; danger of anthropomorphism; Wittgenstein's language games.",
+      "Against: need for some literal content, “God exists”; Duns Scotus on univocal terms; Alston; Swinburne; risk of agnosticism; ordinary believers.",
+      "Assess analogy as middle: attribution and proportion; Ramsey's models and qualifiers.",
+      "Myth and Bultmann may be mentioned.",
+      "Judgement: some negative, relational or formal statements literal; most positive statements analogical.",
+      "Accept other relevant points and any conclusion that is supported."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "25–30",
+       "descriptor": "A sustained and balanced critical response that weighs different views, deals with counter-arguments and reaches a well supported conclusion. Fluent and precise writing."
+      },
+      {
+       "level": "Level 4",
+       "marks": "19–24",
+       "descriptor": "A good critical response with more than one view developed and a conclusion supported by reasons. Clear writing."
+      },
+      {
+       "level": "Level 3",
+       "marks": "13–18",
+       "descriptor": "Some critical comment on more than one view, though parts are descriptive or the conclusion is thin. Generally clear writing."
+      },
+      {
+       "level": "Level 2",
+       "marks": "7–12",
+       "descriptor": "A limited response, mostly assertion or one-sided, with little supporting evidence."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–6",
+       "descriptor": "A simple comment with little or no relevance to the claim."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Philosophers have always asked whether statements about God are true. In the twentieth century some of them asked an earlier question, which was whether such statements mean anything at all. The challenge came in two main forms.\n\nThe first was the verification principle. It was developed by a group of philosophers and scientists who met in Vienna in the 1920s and are known as logical positivists. They were impressed by the success of science and believed that philosophy should learn from it. A. J. Ayer made their ideas popular in Britain in Language, Truth and Logic, published in 1936. He held that there are only two kinds of meaningful statement. Analytic statements, such as that a bachelor is an unmarried man, are true by definition. Synthetic statements say something about the world, and they are meaningful only if we know what observations would help to show whether they are true or false. The idea goes back to David Hume, who had recommended that books that contained neither mathematics nor facts of experience should be burned.\n\nAyer did not require complete proof. We cannot observe the past or check every example of a general law, so he was satisfied if experience could make a statement probable. This is known as weak verification. “There are mountains on the far side of the moon” had meaning even before anybody could go there, because it was known in principle how it could be tested.\n\nReligious statements do not pass. “God exists” is not true by definition, and no observation would count for or against it, since God is said to be beyond the world of experience. It is therefore not false but meaningless. Ayer pointed out that this was not atheism. The statement that there is no God is just as meaningless, and so is the agnostic's claim not to know. Statements about ethics and beauty have the same difficulty and only express feelings.\n\nThe second challenge was made by Antony Flew in 1950. He took from the philosopher of science Karl Popper the idea that a scientific theory must rule something out. He used a story that had been told by John Wisdom. Two explorers find a clearing in the jungle with many flowers and many weeds. One believes that a gardener comes to look after it, and the other does not. They watch, but nobody appears. They set up an electric fence and use bloodhounds, without result. The believer says that the gardener is invisible, silent and cannot be touched. The sceptic asks how such a gardener differs from an imaginary gardener or from no gardener at all.\n\nAccording to Flew, religious believers behave in the same way. They say that God loves us as a father loves his children. When a child is dying of cancer and God does nothing, they do not withdraw the statement but say that God's love is mysterious or not like human love. The claim is qualified again and again until nothing is left of it, and it dies, as he puts it, the death of a thousand qualifications. Flew's question to believers is what would have to happen for them to admit that God does not love us or does not exist. If the answer is “nothing”, they have not really said anything.\n\nBoth principles have been criticised. The verification principle itself is neither true by definition nor open to observation, so it seems to fail its own test. John Hick suggested that religious claims could be verified after death, as two travellers will find out at the end of the road whether there is a celestial city. R. M. Hare replied to Flew that religious beliefs are bliks, basic ways of seeing the world which cannot be falsified but which make a great difference to life. Basil Mitchell argued that believers do take evidence against God seriously, but that they trust him as a member of the resistance might trust a stranger who had once made a deep impression on him.\n\nEven though few philosophers accept the principles in their original form today, the challenge remains important. It has forced believers to explain more exactly what kind of statements they are making and what difference it makes whether these are true.\n(b) Believers say that God is a rock, that God is a father and that God is good. Nobody takes the first of these literally, and most people would hesitate about the second. The claim in the question is that the third is in the same position. I shall argue that most of what is said about God is not literal in the ordinary sense, but that religious language would lose its content if none of it were.\n\nThe first argument for the claim is the nature of God. Our words were made to describe things in the world, which are limited, visible and changing. God is believed to be infinite and beyond space and time. If we said that God is good in exactly the way in which a teacher is good, we should be turning him into a larger human being. Writers such as Pseudo-Dionysius and the Jewish philosopher Maimonides therefore preferred the negative way. We can say what God is not, for example that he is not a body and not limited by time, but not what he is. There is deep respect in this, and mystics in several religions have said that silence is the best praise.\n\nThe negative way has a weakness, however. If I tell you that something is not a table, not a tree and not a colour, you will not get much nearer to knowing what it is. A person who only denies things about God is hard to distinguish from someone who denies God altogether. Nobody could pray to a list of negatives.\n\nThomas Aquinas looked for a middle way. Words that we use of God and of creatures are not used in exactly the same sense, and they are not used in completely different senses either. They are used by analogy. Because God is the cause of all goodness in the world, we may call him good, as we may call a climate healthy because it makes people healthy. Goodness also belongs to each thing according to its nature. A dog may be faithful and a wife may be faithful, but in different degrees. God's goodness is the original of which ours is a weak copy. This allows us to say something positive while admitting that we do not fully understand it.\n\nPaul Tillich took a similar path with his theory of symbols. A symbol, such as a flag, takes part in the reality to which it points and opens up levels of that reality which are otherwise closed to us. Almost everything that we say about God is symbolic. Interestingly, Tillich first said that there was one exception. The statement that God is being-itself is not a symbol. He saw that if everything were symbolic, we should not know what the symbols were symbols of.\n\nThis is the main difficulty for the claim. Suppose that “God is good”, “God loves us” and “God exists” are all non-literal. We may ask what the literal truth is that they express. If there is none, the critic will say that we are no longer speaking about anything. The medieval thinker Duns Scotus made this point against analogy. Unless a word has some core of meaning that is the same in both cases, we cannot reason from one to the other. In modern times William Alston and Richard Swinburne have argued in a similar way. When we say that God knows something, we may remove the ideas of a brain and of learning, but to know still means to have the truth, and this can be literally said of God.\n\nFollowers of the later Wittgenstein would object that the discussion begins with a mistake. Words have their meaning in use, within a language game and a form of life. To ask whether “God loves us” is literally true is to treat it like a statement in physics. Its meaning is seen in the way in which believers pray, forgive and face death. There is much truth in this, and it explains why outsiders so often misunderstand religious language. It does not satisfy most believers, though. When they say that God created the world, they do not only mean to describe their own way of life. They think that they are saying something that would be true even if nobody believed it.\n\nIt may help to look at the different things that we say. “The Lord is my shepherd” is a metaphor, and it is a better one than a literal statement could be. “God is good” is analogical. “God is not a physical object” seems to be literally true. So does “God is the one on whom everything depends”, although it tells us about a relationship and not about what God is like in himself. If at least a few statements like these are literal, the others have something to hold on to. The more personal and picturesque language of worship can then grow without losing its connection with truth.\n\nBelievers should also remember the danger on the other side. Those who take every word literally have often made God in their own image, as male, as angry or as a member of their own nation. The insistence that our language falls short protects us from this.\n\nIn conclusion, the claim goes too far. It is right that no positive description of God can be literal in the way in which a description of a chair is, and it is a useful warning against easy talk. If nothing at all were literally true, however, there would be no difference between a careful believer and a polite atheist. The most convincing position is that a small number of statements about God are literal, and that most are analogies or symbols whose truth we understand only in part."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain different understandings of what it might mean for a person to live after death.",
+     "marks": 20,
+     "answerLines": 38
+    },
+    {
+     "label": "(b)",
+     "text": "Critically assess the claim that without God there would be no reason to be moral.",
+     "marks": 30,
+     "answerLines": 52
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 20,
+     "guidance": [
+      "Immortality of the soul: Plato in the Phaedo; Descartes; Aquinas on soul needing the body.",
+      "Resurrection: 1 Corinthians 15; bodily transformation; problems of identity.",
+      "Hick's replica theory: John Smith in London and New York.",
+      "Reincarnation or rebirth: Hindu atman, karma; Buddhist rebirth without a permanent self.",
+      "Evidence: near-death experiences, memories studied by Stevenson, in outline.",
+      "Question of personal identity throughout.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "17–20",
+       "descriptor": "Comprehensive and accurate knowledge, well chosen for the question, with detailed reference to texts, evidence or scholarship. Clear structure, fluent writing and specialist terms used with confidence."
+      },
+      {
+       "level": "Level 4",
+       "marks": "13–16",
+       "descriptor": "Mostly accurate and relevant knowledge with good detail and references. Writing is clear, and terms are used well."
+      },
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Reasonable knowledge with some relevant detail, though coverage is uneven or partly narrative. Writing is generally clear."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Limited knowledge, mostly general, with little explanation. Some weaknesses in structure and expression."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Very little accurate or relevant knowledge. Expression may be hard to follow."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 30,
+     "guidance": [
+      "For: divine command theory; Kant's argument from the highest good; Newman on conscience; Dostoevsky's idea that everything would be permitted; objective values need a foundation; meaning and accountability.",
+      "Against: Euthyphro dilemma; moral atheists; evolution of cooperation; Kant's autonomy; utilitarianism, Aristotle; selfish motive of reward; wrongs done by religion.",
+      "Responses: Adams' modified divine command theory; Aquinas, goodness as God's nature.",
+      "Distinction: reason to be moral, knowledge of morality, foundation of morality.",
+      "Judgement.",
+      "Accept other relevant points and any conclusion that is supported."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "25–30",
+       "descriptor": "A sustained and balanced critical response that weighs different views, deals with counter-arguments and reaches a well supported conclusion. Fluent and precise writing."
+      },
+      {
+       "level": "Level 4",
+       "marks": "19–24",
+       "descriptor": "A good critical response with more than one view developed and a conclusion supported by reasons. Clear writing."
+      },
+      {
+       "level": "Level 3",
+       "marks": "13–18",
+       "descriptor": "Some critical comment on more than one view, though parts are descriptive or the conclusion is thin. Generally clear writing."
+      },
+      {
+       "level": "Level 2",
+       "marks": "7–12",
+       "descriptor": "A limited response, mostly assertion or one-sided, with little supporting evidence."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–6",
+       "descriptor": "A simple comment with little or no relevance to the claim."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Many people hope that death is not the end, but they do not all hope for the same thing. The differences depend largely on what a human person is thought to be.\n\nOne view is that the soul is immortal. In the Phaedo Plato presents Socrates on the day of his execution. He is calm because he believes that death will set his soul free from the prison of the body. The soul is simple and cannot be broken into parts, so it cannot decay. It belongs to the eternal world of the Forms and had knowledge of them before birth. In the seventeenth century Descartes also separated mind and body. He could doubt that he had a body but not that he was thinking, so he concluded that he was essentially a thinking thing. On this view I do not need my body in order to survive. The difficulty is to imagine what such a life would be like without eyes, ears or a voice, and how one soul could be recognised by another.\n\nThe traditional Christian hope is for the resurrection of the body. It is based on the resurrection of Jesus and does not say that we have a part that is naturally immortal. Life after death is a gift of God. In 1 Corinthians 15 Paul compares the present body to a seed. What is sown is perishable and weak, and what is raised is imperishable and glorious. There is continuity between them, but also a great change. Aquinas accepted that the soul survives death but taught that a soul alone is not the whole person. It waits to be united with its body again. The question has often been asked how God can raise a body that has been burned or eaten by fish.\n\nJohn Hick, who did not believe in a separate soul, tried to show that resurrection makes sense. He asks us to imagine that a man called John Smith suddenly disappears in London and that at the same moment a man exactly like him appears in New York. He has the same body, the same memories and the same character. After some surprise, his friends would accept him as John Smith. Now suppose that he dies in London and that an exact replica appears in New York. Finally, suppose that the replica appears in a different world that is inhabited by people who have died. Hick argues that it would be reasonable to say that this is the same person whom God has created again. Critics object that a copy is not the original. If God made two replicas, both could not be John Smith.\n\nHindus commonly believe in reincarnation. The true self, the atman, is eternal and passes from one body to another, as a person changes clothes, according to a comparison in the Bhagavad Gita. The law of karma means that actions in this life influence the next one. The aim is not to be reborn for ever but to be freed from the cycle, which is called moksha. Buddhists speak of rebirth, but they do not believe in a permanent self. What passes from one life to the next is more like a flame that lights another candle. There is a connection between the two but nothing that remains unchanged.\n\nSome people look for evidence. Patients who have been close to death sometimes report that they left their bodies or saw a bright light. Ian Stevenson collected many cases of children who seemed to remember a previous life. Supporters find these reports impressive, while others explain them by the effects of a lack of oxygen on the brain, by suggestion or by chance.\n\nBehind each of these views is the problem of personal identity. If it is really I who will live after death, something must connect me with that future person. For Plato it is the soul, for Hick the pattern of body and memory together with the will of God, and for the Hindu the atman. Those who believe that a person is nothing more than a living body will find it hard to accept any of them.\n(b) A character in one of Dostoevsky's novels suggests that if there is no God and no life after death, everything is permitted. The claim in the question is a version of this. It may mean that nobody would behave well without God, that nobody could know what is right, or that there would be no real right and wrong at all. These are three different things. I shall argue that the first two are clearly false and that the third is a serious question but has not been proved.\n\nThe case for the claim can be made in several ways. For many believers moral duties are the commands of God. A command needs somebody who gives it, and if there is no lawgiver it is hard to see how there can be a law. Cardinal Newman noticed that when we do wrong we feel shame, as if we stood before a person. As no visible person is there, the feeling points to a holy judge. Kant argued that morality demands the highest good, in which virtue and happiness come together. In this world the good often suffer and the wicked prosper. It is therefore reasonable to assume a God who will put this right in another life. Without this hope, it is said, a sacrifice made in secret for a stranger is simply foolish.\n\nThe oldest objection was made by Plato. In the Euthyphro, Socrates asks whether something is holy because the gods love it, or whether they love it because it is holy. If kindness is good only because God commands it, then cruelty would be good if he commanded that. Few people can believe this. If God commands kindness because it is good, then it is good independently of him, and an atheist can see this as well as anybody else. In either case the connection between God and morality seems weaker than the claim suggests.\n\nReligious philosophers have an answer. According to Aquinas, goodness is neither a rule above God nor a decision that he happened to make. It is his own nature. God could not command cruelty for its own sake any more than he could stop being God. Robert Adams has developed a modern form of this, in which what is wrong is what is contrary to the commands of a loving God. This avoids the worst part of the dilemma. A critic may still ask how we know that God is good, unless we already have some idea of goodness that does not come from him.\n\nExperience also speaks against the claim, at least in its simplest form. Countries such as Denmark and Sweden, where few people practise a religion, are not places of lawlessness. Many atheists have risked their lives for others. On the other side, people who believed in God have carried out persecutions and have hidden the abuse of children. It would be wrong to say that believers are worse than others, but it cannot be claimed that they alone have a reason to be good.\n\nWhat reasons can someone have who does not believe? There are several. We feel sympathy with other people's pain, and evolutionary biologists suggest that creatures who cooperate have often survived better than those who do not. Aristotle held that a life of virtue is the most satisfying one for social and rational beings. Utilitarians say that suffering is bad whoever experiences it. Kant himself insisted that a truly moral act is done from duty and not from the hope of a reward, and he did not think that we need God in order to know our duty. We might even say that a person who is kind only because of heaven and hell is not very moral at all.\n\nA defender of the claim can reply that these reasons are not enough. Evolution may explain why I feel sympathy, but it does not tell me that I ought to follow it when it would be to my advantage to do something else. The virtuous life may be satisfying for many, but a clever tyrant may be satisfied too. Friedrich Nietzsche, who was no friend of Christianity, thought that people who gave up God and kept Christian morality had not understood what they had done. It may be that many secular people still live from a moral capital that was built up by religion.\n\nThis is the strongest form of the argument, and it deserves respect. It shows that atheists have to give an account of why moral values are more than feelings or customs. Some have tried, for example by arguing that moral truths are like those of mathematics, which would be true whether or not God existed. Others accept that values are made by human beings and say that they are no less important for that. Neither answer is free from problems. The religious answer is not free from them either, however, and so it cannot be said that belief in God is the only possible foundation.\n\nIt would also be a mistake to think that God adds nothing. For believers, faith gives morality a personal meaning. Doing right is a response to someone who loves them, and they can trust that goodness will not be defeated in the end. This may give strength at times when other reasons fail.\n\nIn conclusion, the claim is false if it means that people who do not believe have no reason to be good. Compassion, reason and the common life of human beings provide such reasons for everybody. It is an open question whether morality has an ultimate foundation without God, and believers and non-believers can discuss it with respect. In the meantime both have good cause to act well and can often do so together."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "With reference to different areas of your studies, explain the main reasons why some people reject belief in God.",
+     "marks": 20,
+     "answerLines": 38
+    },
+    {
+     "label": "(b)",
+     "text": "“Faith is believing something without evidence.” With reference to different areas of your studies, critically assess this view.",
+     "marks": 30,
+     "answerLines": 52
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 20,
+     "guidance": [
+      "Kinds: atheism, agnosticism, secular humanism.",
+      "Reasons: problem of evil; success of science, Darwin; lack of evidence, Russell and Flew; religious language; psychology and sociology, Freud, Feuerbach, Marx, Durkheim; morality without God; harm done by religion; New Atheism, Dawkins; freedom, Sartre; social change and indifference.",
+      "Humanist beliefs: this life, reason, compassion.",
+      "Brief indication that believers have replies.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "17–20",
+       "descriptor": "Comprehensive and accurate knowledge, well chosen for the question, with detailed reference to texts, evidence or scholarship. Clear structure, fluent writing and specialist terms used with confidence."
+      },
+      {
+       "level": "Level 4",
+       "marks": "13–16",
+       "descriptor": "Mostly accurate and relevant knowledge with good detail and references. Writing is clear, and terms are used well."
+      },
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Reasonable knowledge with some relevant detail, though coverage is uneven or partly narrative. Writing is generally clear."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Limited knowledge, mostly general, with little explanation. Some weaknesses in structure and expression."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Very little accurate or relevant knowledge. Expression may be hard to follow."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 30,
+     "guidance": [
+      "For: Dawkins; Clifford's ethics of belief; Hebrews 11:1 as sometimes read; Kierkegaard's leap, Tertullian; falsification.",
+      "Against: Aquinas, faith and reason; natural theology, design, cosmological argument; religious experience; Mitchell's stranger; James's will to believe; Plantinga's properly basic beliefs; faith as trust (belief in and belief that).",
+      "Everyday trust; science also relies on assumptions.",
+      "Limits: evidence ambiguous; danger of blind faith and extremism.",
+      "Judgement.",
+      "Accept other relevant points and any conclusion that is supported."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "25–30",
+       "descriptor": "A sustained and balanced critical response that weighs different views, deals with counter-arguments and reaches a well supported conclusion. Fluent and precise writing."
+      },
+      {
+       "level": "Level 4",
+       "marks": "19–24",
+       "descriptor": "A good critical response with more than one view developed and a conclusion supported by reasons. Clear writing."
+      },
+      {
+       "level": "Level 3",
+       "marks": "13–18",
+       "descriptor": "Some critical comment on more than one view, though parts are descriptive or the conclusion is thin. Generally clear writing."
+      },
+      {
+       "level": "Level 2",
+       "marks": "7–12",
+       "descriptor": "A limited response, mostly assertion or one-sided, with little supporting evidence."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–6",
+       "descriptor": "A simple comment with little or no relevance to the claim."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Atheism means the belief that there is no God, or the absence of belief in one. Agnostics hold that we do not or cannot know. Many people in both groups describe themselves as humanists, which means that they try to live good and happy lives on the basis of reason and compassion and without religion. Their reasons are of several kinds.\n\nFor many the most important is the existence of suffering. If God is loving and all-powerful, it is hard to understand why children die of cancer or why an earthquake kills thousands. Believers have offered explanations, such as free will or the growth of character, but to many people these seem inadequate when they are compared with the amount of pain in the world. For some this has been a personal experience and not only an argument.\n\nA second group of reasons is connected with science. People once explained thunder, disease and the variety of animals by the action of God. Darwin's theory of natural selection, published in 1859, showed how complex living things could develop without a designer, and modern cosmology describes the history of the universe over nearly fourteen billion years. Richard Dawkins argues that God is an unnecessary hypothesis and that to believe without evidence is not a virtue. Bertrand Russell made a similar point with his example of a teapot in orbit round the sun. If someone claims that it exists, it is not the duty of others to prove that it does not.\n\nPhilosophers have also criticised the arguments for God. Hume and Kant found weaknesses in the arguments from design and from the existence of the world. In the twentieth century Ayer and Flew questioned whether statements about God have a clear meaning. If the arguments fail and the language is uncertain, some conclude that there is nothing to believe in.\n\nOthers explain religion as something that human beings have produced. Ludwig Feuerbach taught that God is a projection of the best human qualities. Karl Marx saw religion as the opium of the people, a drug that helps the poor to bear their suffering and stops them from changing its cause. For Sigmund Freud it was an illusion that grows out of the wish for a powerful father. Such theories do not prove that God does not exist, but they suggest that belief can be understood without him.\n\nThere are moral reasons as well. Religion has been used to justify war, slavery, the persecution of minorities and the unequal treatment of women, and the abuse of children by clergy has caused many to leave the churches. Jean-Paul Sartre thought that belief in God took away human freedom. If there is no God, there is no plan that we have to follow, and we must take responsibility for our own lives. Humanists add that people can be good without God and that a life may be all the more precious because it is the only one.\n\nFinally, it should not be forgotten that many people have never made a decision against God. They have grown up in families in which religion was not mentioned, and it seems to have nothing to do with their lives. In a pluralist society in which many beliefs exist side by side, it can also be difficult to accept that one of them should be the truth.\n\nReligious thinkers have replies to all of these points. They say for example that science and faith answer different questions and that the misuse of religion does not show that it is false. The variety of the reasons shows nevertheless that the rejection of God is not a single position. It may be an intellectual conclusion, a protest, a way to freedom or simply a habit.\n(b) Mark Twain is often said to have joked that faith is believing what you know is not true. The view in the question is milder, but it points in the same direction. Reasonable people follow evidence, and religious people do not. I shall argue that this describes some believers but misunderstands what faith is and also what evidence can do.\n\nThose who hold the view can call on important witnesses. Richard Dawkins describes faith as an excuse for avoiding the need to think. In the nineteenth century W. K. Clifford told the story of a shipowner who persuaded himself that his old ship was safe. It sank, and the passengers were drowned. Even if it had arrived, Clifford said, he would have been guilty, because it is always wrong to believe anything upon insufficient evidence. Faith without evidence can be dangerous in religion too. It may lead people to refuse medical treatment, to follow a dishonest leader or even to kill.\n\nSome believers seem to agree. The Danish philosopher Søren Kierkegaard spoke of faith as a passionate commitment in the face of objective uncertainty. If we could prove God, he thought, we should no longer need faith. The letter to the Hebrews calls faith the conviction of things not seen. In John's Gospel, Jesus tells Thomas that those are blessed who have not seen and yet have believed.\n\nMany religious thinkers, however, have rejected the idea that faith has nothing to do with reasons. Aquinas believed that the existence of God could be shown by arguments that begin with the world, and that faith adds truths which reason cannot reach but which do not contradict it. The order of the universe, the fact that anything exists at all, moral experience and the religious experience of millions of people have all been offered as evidence. In 1998 Pope John Paul II compared faith and reason to two wings on which the human spirit rises. One may think that these arguments are weak. That is a different criticism from saying that there are none.\n\nIt is also necessary to ask what is meant by evidence. If it means the kind that can be repeated in a laboratory, then we believe many things without it, for example that Julius Caesar crossed the Rubicon, that torture is wrong or that our friends love us. Science itself depends on assumptions that it cannot prove, such as that nature is regular and that our reason can be trusted. Alvin Plantinga has argued that belief in God may be “properly basic”, like the belief that other people have minds. We hold it because of our experience and not as the conclusion of an argument. His critics reply that by this method one could defend almost any belief, and it is not easy to say where the line should be drawn.\n\nFaith, moreover, is more than accepting that something is true. There is a difference between believing that a bridge is safe and walking across it. To have faith in a person is to trust. Basil Mitchell's story illustrates this. In an occupied country a member of the resistance meets a stranger who claims to be on his side and who makes a deep impression on him. Later the stranger is sometimes seen helping the enemy. The man goes on trusting him, not because he is blind to the evidence but because of what he already knows of him. The trust is reasonable, although it is not certain, and it may be tested to the limit. Many believers would recognise their own situation in the story, above all when they suffer.\n\nWilliam James added that some decisions cannot wait. If a climber can escape from a dangerous place only by jumping, and does not know whether the jump is possible, to wait for proof is also a choice. Belief in God may be of this kind. James did not say that we may believe whatever we like. He was speaking of questions that are important, that cannot be avoided and that the evidence does not settle.\n\nThis does not remove every difficulty. The evidence about God can be read in more than one way, and John Hick spoke of a universe that is religiously ambiguous. Honest believers must admit that there are things that count against their faith, and that the suffering of the innocent is the greatest of them. If they say that nothing whatever could make them change their minds, Flew's question returns, and the description in the view begins to fit them. The same is true, of course, of an atheist who would refuse to consider any evidence for God.\n\nIn conclusion, the view is a fair description of blind faith, and religious people have good reasons to be on their guard against that. It is not a fair description of faith as many of the great religious thinkers have understood it. Faith goes further than the evidence, as trust always does, but it does not have to begin without evidence or continue against it. Whether the evidence is good enough is the real question, and each person has to consider it with an open mind."
+  }
+ ]
+}

@@ -1,0 +1,381 @@
+{
+ "subject": "ccea-religious-studies",
+ "unit": "A2 7",
+ "kind": "mock",
+ "marks": 150,
+ "minutes": 120,
+ "plan": {
+  "title": "Global ethics: practice paper",
+  "instructions": [
+   "Answer all three questions. Each question is worth 50 marks.",
+   "Question 3 is on the synoptic theme. Draw on different areas of your studies in your answer.",
+   "The quality of your written communication is assessed in every answer."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 20,
+      "topic": "Virtue ethics",
+      "commandWord": "Explain",
+      "focus": "Aristotle's virtue ethics and its modern revival"
+     },
+     {
+      "label": "(b)",
+      "marks": 30,
+      "topic": "Free will and determinism",
+      "commandWord": "Critically",
+      "focus": "Whether determinism destroys moral responsibility"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 20,
+      "topic": "War and peace",
+      "commandWord": "Explain",
+      "focus": "The principles of just war"
+     },
+     {
+      "label": "(b)",
+      "marks": 30,
+      "topic": "War and peace",
+      "commandWord": "Critically",
+      "focus": "Whether pacifism is realistic"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 20,
+      "topic": "Conscience, freedom and tolerance",
+      "commandWord": "Explain",
+      "focus": "The authority of conscience"
+     },
+     {
+      "label": "(b)",
+      "marks": 30,
+      "topic": "Conscience, freedom and tolerance",
+      "commandWord": "Critically",
+      "focus": "Limits to tolerance"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain Aristotle's theory of virtue and the reasons for its revival in modern times.",
+     "marks": 20,
+     "answerLines": 38
+    },
+    {
+     "label": "(b)",
+     "text": "Critically assess the claim that if our actions are determined, nobody deserves to be praised or blamed.",
+     "marks": 30,
+     "answerLines": 52
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 20,
+     "guidance": [
+      "Aristotle: telos, eudaimonia; soul and reason; moral and intellectual virtues; habit; doctrine of the mean; phronesis; friendship and community; voluntary action.",
+      "Examples: courage between cowardice and rashness.",
+      "Revival: Anscombe 1958, criticism of duty and consequences; MacIntyre, After Virtue 1981, traditions and practices; Foot and Hursthouse; feminist contribution, Slote or care.",
+      "Reasons: attention to character, motives, relationships; failure of rule-based ethics.",
+      "Aquinas may be mentioned.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "17–20",
+       "descriptor": "Comprehensive and accurate knowledge, well chosen for the question, with detailed reference to texts, evidence or scholarship. Clear structure, fluent writing and specialist terms used with confidence."
+      },
+      {
+       "level": "Level 4",
+       "marks": "13–16",
+       "descriptor": "Mostly accurate and relevant knowledge with good detail and references. Writing is clear, and terms are used well."
+      },
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Reasonable knowledge with some relevant detail, though coverage is uneven or partly narrative. Writing is generally clear."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Limited knowledge, mostly general, with little explanation. Some weaknesses in structure and expression."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Very little accurate or relevant knowledge. Expression may be hard to follow."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 30,
+     "guidance": [
+      "Hard determinism: universal causation; Honderich, Holbach, Darrow's defence of Leopold and Loeb; Skinner; genetics and neuroscience (Libet).",
+      "Libertarianism: Sartre, Kant's “ought implies can”, experience of choice; Campbell; quantum indeterminacy.",
+      "Soft determinism: Hume, Ayer; internal and external causes; Frankfurt.",
+      "Religious views: Calvin's predestination, Aquinas.",
+      "Arguments: consequences for punishment, deterrence, treatment; praise and blame as causes.",
+      "Criticism of compatibilism: James “quagmire of evasion”.",
+      "Judgement.",
+      "Accept other relevant points and any conclusion that is supported."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "25–30",
+       "descriptor": "A sustained and balanced critical response that weighs different views, deals with counter-arguments and reaches a well supported conclusion. Fluent and precise writing."
+      },
+      {
+       "level": "Level 4",
+       "marks": "19–24",
+       "descriptor": "A good critical response with more than one view developed and a conclusion supported by reasons. Clear writing."
+      },
+      {
+       "level": "Level 3",
+       "marks": "13–18",
+       "descriptor": "Some critical comment on more than one view, though parts are descriptive or the conclusion is thin. Generally clear writing."
+      },
+      {
+       "level": "Level 2",
+       "marks": "7–12",
+       "descriptor": "A limited response, mostly assertion or one-sided, with little supporting evidence."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–6",
+       "descriptor": "A simple comment with little or no relevance to the claim."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Most theories of ethics begin with the question of what we ought to do. Virtue ethics begins with the question of what kind of person we ought to be. Its classical form comes from Aristotle, who discussed it in the Nicomachean Ethics in the fourth century BCE, and it has attracted new interest since the middle of the twentieth century.\n\nAristotle believed that everything we do aims at some good. We work to earn money and we earn money to buy things, but there must be something that we want for its own sake. He calls this eudaimonia, which is usually translated as happiness, although flourishing is better. It is not a feeling of pleasure but a whole life that is lived well. To find out what this means for human beings, we have to ask what is special about them. Plants grow, and animals have sensations, but only human beings can reason. The good life is therefore one in which the soul acts according to reason and does so excellently, that is, with virtue.\n\nThere are two kinds of virtue. Intellectual virtues, such as wisdom and understanding, are learned through teaching. Moral virtues, such as courage, generosity and patience, are developed by habit. Nobody is born with them. We become builders by building and just by doing just acts. A person has the virtue only when the right action has become second nature and is done gladly and for its own sake.\n\nTo describe the moral virtues Aristotle uses the doctrine of the mean. Each lies between two vices, one of excess and one of deficiency. Courage is the mean between rashness and cowardice, and generosity the mean between wastefulness and meanness. The mean is not an exact average that is the same for all. It is relative to us and to the situation, as an athlete needs more food than a beginner. Anger may be right, if it is felt towards the right person, at the right time and for the right reason. Some acts, such as murder and adultery, have no mean, because they are always wrong.\n\nTo find the mean we need phronesis, or practical wisdom, the ability to see what is right in particular circumstances. It comes with experience, and we learn it by watching people who have it. Virtue also needs other people. Aristotle says that human beings are by nature social and political, and he gives much attention to friendship.\n\nIn the thirteenth century Aquinas joined this theory to Christian belief and added faith, hope and love. Later philosophers gave more attention to duty, like Kant, or to consequences, like the utilitarians. The revival is often dated to 1958, when Elizabeth Anscombe published an essay called Modern Moral Philosophy. She argued that the idea of a moral law makes little sense without a lawgiver, and that philosophers who no longer believed in God should return to the study of character and human flourishing.\n\nAlasdair MacIntyre took this further in After Virtue, published in 1981. He thought that modern moral arguments never reach an end because they use pieces of traditions that have been forgotten. Virtues can be understood only within communities that share practices and stories. Philippa Foot connected the virtues with what human beings need in order to live well, and Rosalind Hursthouse showed how the theory can guide action by asking what a virtuous person would do.\n\nThere are several reasons for this new interest. Virtue ethics takes account of emotions, motives and relationships, which other theories tend to neglect. If a friend visits us in hospital only from duty or in order to increase the total amount of happiness, we feel that something is missing. It also recognises that moral education is a matter of forming character and not simply of learning rules, and for this reason it has influenced schools and professions such as nursing. Because it does not have to be based on religion, it can appeal to people with very different beliefs.\n(b) In 1924 the American lawyer Clarence Darrow defended two wealthy young men, Leopold and Loeb, who had murdered a boy in order to commit a perfect crime. He did not deny that they had done it. He argued that they had been made what they were by their birth, their upbringing and their reading, and that they should not be hanged for this. The judge sent them to prison instead. The case raises the question of whether anybody is really to blame for anything. I shall argue that determinism would change our idea of responsibility but would not destroy it completely.\n\nHard determinists accept the claim. Every event has a cause, and human actions are events. My decision to tell a lie is caused by my desires and beliefs, these are caused by my genes and my experience, and I chose neither of them. If someone knew all the causes, my action could have been predicted. The feeling of freedom is only ignorance of the causes. The psychologist B. F. Skinner tried to show that behaviour is shaped by rewards and punishments, and experiments by Benjamin Libet in the 1980s seemed to show activity in the brain before people were aware that they had decided to move. If nobody could have acted differently, it is as unreasonable to blame a murderer as it is to blame a storm.\n\nThis is a powerful argument because we already accept part of it. We do not blame a person who hurts someone during an epileptic seizure, and we make allowances for a child who was brought up with violence. The more we learn about causes, the more we excuse. The determinist asks us simply to be consistent.\n\nLibertarians reply that the first premise is wrong. We cannot help experiencing ourselves as free when we have to make a decision, and Jean-Paul Sartre said that people who deny it are trying to escape from responsibility. Kant argued that “ought” implies “can”, so if we have duties we must be free to fulfil them. Others point to modern physics, in which some events at the level of the smallest particles appear to have no determining cause. This last point does not help very much. If my action were the result of a random movement in my brain, I should be no more responsible for it than if it had been determined. Libet's experiments, on the other hand, concerned only small movements of the hand, and their interpretation is disputed. They do not tell us much about the decision to marry or to commit a crime.\n\nBetween the two stands soft determinism, or compatibilism. David Hume and A. J. Ayer held that freedom is not the opposite of cause but of compulsion. If I give money to a thief because he has a gun, I am not free. If I give it to a charity because I am generous, I am free, although my generosity has causes. A person can be praised or blamed for acts that come from his or her own character and wishes. On this view the claim is a misunderstanding. We blame the murderer and not the storm because the murder expresses what the person wanted, and because people, unlike storms, can respond to reasons.\n\nWilliam James called this a “quagmire of evasion”, and the hard determinist will say that it only moves the problem one step back. If my character is not of my own making, why should I be blamed for what comes from it? It is hard to give a complete answer. It may be that nobody deserves blame in the ultimate sense, as if we had created ourselves out of nothing. But we may be asking for something that no being could have, and that we do not need. When we say that a nurse deserves praise, we mean that she acted well, knew what she was doing and was not forced. All of this can be true even if there is a long story about how she became that kind of person.\n\nPraise and blame also have effects. If they are causes themselves, they can change how people behave, and a determinist has every reason to use them. This is not enough as an account of responsibility, since it would allow us to blame an innocent person if the result were useful. It does show, however, that determinism need not lead to the end of moral life.\n\nIt would nevertheless change something. If we believed that a criminal had been formed by circumstances which he did not choose, it would be more difficult to hate him or to want him to suffer. We would think more about protection, treatment and prevention. Many people would regard this as an advantage. The same thought should make us modest about our own successes.\n\nReligious believers have met the problem in their own form. Calvin taught that God had decided from eternity who would be saved, and yet that sinners are guilty because they sin willingly. This is similar to the position of the soft determinist, and it has been criticised for the same reason.\n\nIn conclusion, if determinism is true, nobody deserves praise or blame in the sense that he or she is the first cause of an action, and the claim is right about that. It does not follow that all judgements are meaningless. We can still distinguish between acts that are done from a person's own will and acts that are forced, and we need this distinction in order to live together. Determinism should make us slower to condemn, but it does not make it impossible to say that someone has done wrong."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain the principles of the just war theory and how they have been applied to modern weapons.",
+     "marks": 20,
+     "answerLines": 38
+    },
+    {
+     "label": "(b)",
+     "text": "Critically assess the view that pacifism is a noble ideal but useless in the real world.",
+     "marks": 30,
+     "answerLines": 52
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 20,
+     "guidance": [
+      "Origins: Cicero, Augustine, Aquinas (authority, cause, intention); later Vitoria, Suárez, Grotius.",
+      "Jus ad bellum: just cause, legitimate authority, right intention, last resort, reasonable chance of success, proportionality.",
+      "Jus in bello: discrimination, proportionality of means.",
+      "Jus post bellum: fair peace.",
+      "Modern weapons: nuclear deterrence, chemical weapons conventions, cluster bombs, drones, cyber and autonomous weapons.",
+      "Examples such as Hiroshima, the Gulf War 1991, Iraq 2003.",
+      "Double effect.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "17–20",
+       "descriptor": "Comprehensive and accurate knowledge, well chosen for the question, with detailed reference to texts, evidence or scholarship. Clear structure, fluent writing and specialist terms used with confidence."
+      },
+      {
+       "level": "Level 4",
+       "marks": "13–16",
+       "descriptor": "Mostly accurate and relevant knowledge with good detail and references. Writing is clear, and terms are used well."
+      },
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Reasonable knowledge with some relevant detail, though coverage is uneven or partly narrative. Writing is generally clear."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Limited knowledge, mostly general, with little explanation. Some weaknesses in structure and expression."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Very little accurate or relevant knowledge. Expression may be hard to follow."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 30,
+     "guidance": [
+      "Types: absolute, conditional, nuclear pacifism; active non-violence.",
+      "For the view: Hitler; duty to protect the innocent; Niebuhr's realism; Bonhoeffer's decision; genocide in Rwanda and Srebrenica.",
+      "Against: Gandhi, Martin Luther King, 1989 in eastern Europe, Corrymeela; study by Chenoweth and Stephan on success of civil resistance; costs and failures of war; Jesus' teaching; Quakers.",
+      "Limits: depends on opponent with conscience or media; pacifism not passivity.",
+      "Meaning of “useful”; faithfulness and results (Hauerwas, Yoder).",
+      "Judgement.",
+      "Accept other relevant points and any conclusion that is supported."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "25–30",
+       "descriptor": "A sustained and balanced critical response that weighs different views, deals with counter-arguments and reaches a well supported conclusion. Fluent and precise writing."
+      },
+      {
+       "level": "Level 4",
+       "marks": "19–24",
+       "descriptor": "A good critical response with more than one view developed and a conclusion supported by reasons. Clear writing."
+      },
+      {
+       "level": "Level 3",
+       "marks": "13–18",
+       "descriptor": "Some critical comment on more than one view, though parts are descriptive or the conclusion is thin. Generally clear writing."
+      },
+      {
+       "level": "Level 2",
+       "marks": "7–12",
+       "descriptor": "A limited response, mostly assertion or one-sided, with little supporting evidence."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–6",
+       "descriptor": "A simple comment with little or no relevance to the claim."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The just war theory states the conditions under which it may be right to go to war and the rules by which a war should be fought. It is a middle way between pacifism, which rejects all war, and the belief that in war everything is allowed.\n\nIts roots are in the ancient world, for example in Cicero, but it was developed mainly by Christian thinkers. When the empire became Christian, Augustine had to explain how followers of Jesus could defend it. He taught that war is always a tragedy but that it may be a duty of love to protect one's neighbour. Thomas Aquinas set out three conditions. War must be declared by the proper authority, there must be a just cause, and those who fight must have a right intention, namely to do good and to restore peace. Later writers, among them Francisco de Vitoria and Hugo Grotius, added further conditions, and the theory influenced modern international law.\n\nThe conditions for going to war are known as jus ad bellum. A just cause is normally self-defence or the protection of others from serious attack. Legitimate authority means that private persons or groups cannot declare war, and today many would say that the approval of the United Nations is needed unless a country is defending itself. The intention must not be revenge, land or oil. War must be the last resort, after diplomacy and other means have failed. There should be a reasonable chance of success, because it is wrong to sacrifice lives without hope. Finally, the expected good must be greater than the harm.\n\nThe rules for conduct in war are called jus in bello. The principle of discrimination says that soldiers may be attacked but civilians may not be made a target. The principle of proportionality says that no more force should be used than is necessary. Prisoners and the wounded must be treated humanely, as the Geneva Conventions also demand. Some modern writers add jus post bellum, justice after war, which concerns fair peace terms, trials and rebuilding.\n\nModern weapons have made these principles harder to apply. The bombing of cities in the Second World War killed hundreds of thousands of civilians, and the atomic bombs that were dropped on Hiroshima and Nagasaki in 1945 destroyed whole cities in seconds. A large nuclear weapon cannot distinguish between a barracks and a school, and its radiation harms people for many years. Many supporters of the theory therefore believe that the use of such weapons could never be just. There is less agreement about possessing them as a deterrent. Some say that they have prevented a third world war. Others reply that it is wrong to threaten something that it would be wrong to do. In 2017 Pope Francis condemned the possession of nuclear weapons as well as their use.\n\nBiological and chemical weapons have been banned by international agreements, partly because they cause great suffering and cannot be controlled. Many countries have also agreed to give up landmines and cluster bombs, since these go on killing civilians after the war is over.\n\nDrones raise a different question. They can be more accurate than other weapons, and this seems to agree with the principle of discrimination. Critics say that they make it too easy to go to war, because the side that uses them takes no risk, and that mistakes are often made about who is a fighter. Weapons that choose their own targets by means of artificial intelligence are more troubling still, as it is not clear who would be responsible for an unlawful killing. A cyber attack may hurt nobody directly, but if it switches off the electricity in a hospital, people may die.\n\nThose who defend some of these attacks often use the principle of double effect. The deaths of civilians may be accepted if they are not intended, if they are not the means to the end and if they are not out of proportion. The principle is meant to limit violence, and critics warn that it can become a convenient excuse.\n(b) Pacifism is the belief that war and violence are always, or nearly always, wrong. Few people despise it, but many think that it can be afforded only by those who are protected by someone else's army. I shall argue that absolute pacifism cannot answer every situation, but that non-violence has been far more useful than the view allows.\n\nThe strongest argument for the view is the Second World War. It is difficult to see how prayer or protest would have closed the gas chambers. When a violent aggressor is attacking the innocent, a person who refuses to use force may keep his own hands clean, but others pay the price. The American theologian Reinhold Niebuhr had been a pacifist, but he came to believe that this was a kind of heresy, because it underestimated the power of sin in human societies. Dietrich Bonhoeffer was attracted to the teaching of Gandhi and yet joined a plot to kill Hitler. In 1994 a small United Nations force in Rwanda was not allowed to intervene while hundreds of thousands were murdered, and in Srebrenica a year later about eight thousand men and boys were killed although peacekeepers were present. Many believe that the refusal to use force was the greater wrong in these cases.\n\nPacifists may reply that it is unfair to ask what they would have done in 1939 and not in 1919. If the peace after the First World War had been more just, and if Christians in Germany had resisted Hitler from the beginning, the situation might never have arisen. This is a reasonable point, but politicians cannot choose the year in which they have to act.\n\nThe view, however, is based on a false picture. Pacifism is not the same as doing nothing. Gandhi called his method satyagraha, holding on to truth, and he demanded more courage from his followers than most armies do. They broke unjust laws openly, accepted prison and blows and did not strike back. India became independent in 1947. In the United States the boycotts and marches led by Martin Luther King helped to bring about the Civil Rights Act of 1964. In 1989 huge peaceful demonstrations brought down governments in East Germany and Czechoslovakia that had tanks and secret police. None of this happened in an imaginary world.\n\nResearch supports these examples. Erica Chenoweth and Maria Stephan examined more than three hundred campaigns between 1900 and 2006 and concluded that non-violent movements had succeeded about twice as often as violent ones. One reason is that many more people can take part, including the old and the young, and that soldiers are less willing to shoot at them. There are criticisms of the way in which success was measured, but it can no longer be taken for granted that force is the realistic choice.\n\nIt is also fair to ask how useful war is. The invasion of Iraq in 2003 removed a cruel dictator, but it was followed by years of violence in which well over a hundred thousand civilians died, and by the rise of the so-called Islamic State. The war in Afghanistan lasted for twenty years and ended with the return of the Taliban. Those who say that pacifism has failed do not always apply the same test to armies. In Northern Ireland neither the violence of the paramilitaries nor military force settled the conflict. In the end the parties had to talk, and small groups of peacemakers had been preparing the way for this for a long time.\n\nCritics will say that Gandhi and King succeeded because their opponents were democracies with a free press and could be made to feel ashamed. Against a ruler without a conscience the method may only provide more victims. There is something in this. The students in Tiananmen Square in 1989 were peaceful, and they were crushed. Yet the governments of eastern Europe were not democracies, and in 1943 a protest by German women in the Rosenstrasse in Berlin seems to have helped to save their Jewish husbands. Results cannot be predicted with certainty in either direction.\n\nFor some pacifists the question of usefulness is not the most important one. Quakers and Mennonites refuse to kill because they believe that this is what Jesus taught when he told his followers to love their enemies and to turn the other cheek. The theologian Stanley Hauerwas argues that Christians are called to be faithful, and that the outcome is in God's hands. This is a consistent position, and a society needs people who remind it what killing means. It can guide individuals and communities. It is less certain that a government, which is responsible for the safety of others, could adopt it.\n\nIn conclusion, the view is right that there may be extreme cases, such as genocide, in which only force can protect the innocent, and in these cases absolute pacifism has no satisfactory answer. It is wrong to call pacifism useless. Non-violent action has changed the real world many times, often at a lower cost than war. Even people who are not pacifists should learn from it, and they should have to prove in each case that peaceful means have really been exhausted."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "With reference to different areas of your studies, explain different views about the nature and authority of conscience.",
+     "marks": 20,
+     "answerLines": 38
+    },
+    {
+     "label": "(b)",
+     "text": "“A tolerant society must tolerate even those who are intolerant.” With reference to different areas of your studies, critically assess this view.",
+     "marks": 30,
+     "answerLines": 52
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 20,
+     "guidance": [
+      "Religious: Paul (Romans 2:15); Augustine; Aquinas on synderesis and conscientia, erring conscience; Butler; Newman; Vatican II.",
+      "Secular: Freud's superego; Fromm; Piaget and Kohlberg.",
+      "Authority: must be followed, but formed; possibility of error.",
+      "Applications: conscientious objection in war; medical ethics; whistle-blowing; protest against injustice.",
+      "State's response to conscience.",
+      "Accept other relevant points."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "17–20",
+       "descriptor": "Comprehensive and accurate knowledge, well chosen for the question, with detailed reference to texts, evidence or scholarship. Clear structure, fluent writing and specialist terms used with confidence."
+      },
+      {
+       "level": "Level 4",
+       "marks": "13–16",
+       "descriptor": "Mostly accurate and relevant knowledge with good detail and references. Writing is clear, and terms are used well."
+      },
+      {
+       "level": "Level 3",
+       "marks": "9–12",
+       "descriptor": "Reasonable knowledge with some relevant detail, though coverage is uneven or partly narrative. Writing is generally clear."
+      },
+      {
+       "level": "Level 2",
+       "marks": "5–8",
+       "descriptor": "Limited knowledge, mostly general, with little explanation. Some weaknesses in structure and expression."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–4",
+       "descriptor": "Very little accurate or relevant knowledge. Expression may be hard to follow."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 30,
+     "guidance": [
+      "Meaning of tolerance: accepting what one disapproves of; difference from approval and indifference.",
+      "For: Mill on free expression; Voltaire tradition; danger of state deciding; truth emerges through debate; religious freedom; suppression creates martyrs.",
+      "Against: Popper's paradox of tolerance; protection of minorities; Weimar; hate speech laws; extremism, Prevent and criticism.",
+      "Distinction: belief, speech and action; incitement; Rawls.",
+      "Religious: parable of wheat and weeds; Qur'an 2:256.",
+      "Northern Ireland: parades, flags, hate crime.",
+      "Judgement.",
+      "Accept other relevant points and any conclusion that is supported."
+     ],
+     "levels": [
+      {
+       "level": "Level 5",
+       "marks": "25–30",
+       "descriptor": "A sustained and balanced critical response that weighs different views, deals with counter-arguments and reaches a well supported conclusion. Fluent and precise writing."
+      },
+      {
+       "level": "Level 4",
+       "marks": "19–24",
+       "descriptor": "A good critical response with more than one view developed and a conclusion supported by reasons. Clear writing."
+      },
+      {
+       "level": "Level 3",
+       "marks": "13–18",
+       "descriptor": "Some critical comment on more than one view, though parts are descriptive or the conclusion is thin. Generally clear writing."
+      },
+      {
+       "level": "Level 2",
+       "marks": "7–12",
+       "descriptor": "A limited response, mostly assertion or one-sided, with little supporting evidence."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–6",
+       "descriptor": "A simple comment with little or no relevance to the claim."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Most people have had the experience of feeling guilty about something that nobody else knew. We call this conscience. Religious and secular thinkers have understood it in different ways, and their views about its nature lead to different views about its authority.\n\nIn Christian tradition conscience is closely connected with God. Paul writes in Romans 2 that Gentiles, who do not have the law of Moses, show that its demands are written on their hearts, because their conscience accuses or defends them. Augustine thought of it as the voice of God speaking within. If this is taken literally, conscience must always be right and must always be obeyed. The difficulty is that sincere people hear it say different things.\n\nThomas Aquinas gave a more careful account. He did not think of conscience as a voice but as reason making moral decisions. There is in all people a basic knowledge that good is to be done and evil avoided, which he called synderesis. Conscience in the narrower sense, conscientia, is the act of applying this knowledge to a particular case. Such reasoning can go wrong if a person does not know all the facts or has been badly taught. Even so, one should not act against one's conscience, because this would be to do what one believes to be evil. A person may be blamed, however, for not having taken the trouble to learn.\n\nIn the eighteenth century the Anglican bishop Joseph Butler described conscience as the highest of the principles that guide human nature. It stands above self-love and benevolence and has a natural authority. Cardinal Newman, who had left the Church of England for the Catholic Church because of his own conscience, saw it as pointing beyond itself to a lawgiver. He joked that he would drink to the Pope, but to conscience first. The Second Vatican Council described it as the most secret core of a person, where he or she is alone with God. Catholic teaching adds that conscience has to be formed by scripture and by the guidance of the Church.\n\nPsychologists have offered explanations that do not need God. According to Sigmund Freud, conscience is part of the superego. Children take in the commands of their parents and of society, and later feel guilty when they break them. If this is so, conscience tells us more about our upbringing than about right and wrong, and it may even be harmful. Erich Fromm distinguished between an authoritarian conscience, which is based on fear of those in power, and a humanistic one, which expresses our knowledge of what it means to live well. Jean Piaget and Lawrence Kohlberg studied how moral judgement develops. Young children obey rules in order to avoid punishment, but some adults reach a stage at which they act on principles that they have chosen themselves.\n\nThese views have practical consequences. In wartime those who refuse to fight appeal to conscience, and states have gradually learned to respect this. Doctors and nurses may refuse to take part in abortion. People who report wrongdoing at work often say that they could not have lived with themselves if they had remained silent. Someone who follows Butler or Newman will give great weight to such decisions. Someone who follows Freud may ask where the feeling comes from.\n\nEven those who respect conscience most do not usually believe that it can excuse everything. Terrorists have also said that they were obeying their conscience. For Aquinas the answer lay in reason and education, for the Catholic Church it also lies in authority, and for a secular state it lies in the rights of other people. There is wide agreement that conscience should be respected and that it should also be examined.\n(b) Tolerance means putting up with something that we do not like. If we approve of it, or if we do not care, there is nothing to tolerate. The hardest test comes when other people would take away our freedom if they had the chance. I shall argue that a tolerant society should allow intolerant beliefs and, within limits, their expression, but that it must not tolerate intolerant actions.\n\nThe view has famous supporters. In On Liberty John Stuart Mill argued that if all human beings except one were of the same opinion, they would have no more right to silence that person than he would have to silence them. The unpopular opinion may be true. If it is false, we understand our own reasons better when we have to defend them. This applies to intolerant opinions too. A person who believes that women should not be educated is more likely to change his mind through argument than through punishment.\n\nThere is also the question of who would decide. A government that has the power to ban intolerant groups may use it against critics. Laws against extremism have been used in Russia to forbid the Jehovah's Witnesses, who are pacifists. Religious minorities have good reason to be careful, since every religion makes claims that somebody finds offensive. Catholics and Protestants, Jews and Muslims have all been described at some time as a danger to society. A ban, in addition, may turn a small group into martyrs and drive it underground, where nobody can argue with it.\n\nThe most important objection comes from Karl Popper. In The Open Society and Its Enemies, written during the Second World War, he described what he called the paradox of tolerance. Unlimited tolerance must lead to the disappearance of tolerance. If a society is not prepared to defend itself against the intolerant, they will destroy it. He was thinking of what had happened in Germany. The Nazis used the freedom of the Weimar Republic to win votes, and when they had power they abolished elections. Popper did not say that intolerant ideas should always be suppressed. As long as they can be answered by argument, this would be unwise. The right to suppress them exists when their followers refuse to argue and answer with fists and guns.\n\nThere is a second objection, which starts with the victims. It is easier to be tolerant of racist or homophobic speech if one is not its target. Someone who is shouted at in the street, or who sees threatening slogans painted on the wall opposite the front door, may be afraid to go out. That person's freedom has been reduced. If tolerance protects only those who insult others, it has become unjust. For this reason many countries, including the United Kingdom, have laws against stirring up hatred.\n\nA distinction helps here. Beliefs should be completely free, because nobody can see into another's heart and because a forced belief is worthless. Speech should be free to a very large extent, even when it is unpleasant, but not when it threatens people or calls for violence. Actions that harm others should not be tolerated at all, whatever reason is given. A parent who believes that a daughter should be forced to marry may hold this opinion, but may not carry it out. Mill himself accepted something similar. He said that one could write in a newspaper that corn dealers starve the poor, but not shout it to an angry crowd in front of a corn dealer's house.\n\nThe line is not easy to draw. In Northern Ireland a parade may be a celebration of culture to those who march and an act of intimidation to those who live along the route. The Parades Commission has to weigh freedom of assembly against the rights of residents, and it seldom satisfies both. The government's Prevent programme, which is meant to stop people from being drawn into terrorism, has been criticised by Muslims who feel that their whole community is under suspicion. These examples show that limits need clear laws, independent courts and regular review.\n\nReligious traditions can support tolerance for their own reasons. In the parable of the wheat and the weeds, Jesus tells his followers not to pull out the weeds before the harvest, in case they destroy the wheat as well. The Qur'an says that there is no compulsion in religion. Believers have often forgotten this when they were in power. It is a reminder that tolerance is a virtue that has to be practised by the strong and is not only a right that is claimed by the weak.\n\nIn conclusion, the view is correct to say that a society that silences everyone it regards as intolerant is in danger of becoming intolerant itself. If the word “tolerate” includes allowing violence, threats and the destruction of other people's rights, the view defeats itself, because tolerance would not survive. A tolerant society should answer intolerant ideas with better ones, should protect those who are attacked, and should use the law only when words turn into threats or deeds. It is not a contradiction to defend freedom against those who would abolish it."
+  }
+ ]
+}
