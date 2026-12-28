@@ -93,6 +93,15 @@ import economicsAs1Mock from "./economics-as1-mock.json";
 import economicsAs2Mock from "./economics-as2-mock.json";
 import economicsA21Mock from "./economics-a21-mock.json";
 import economicsA22Mock from "./economics-a22-mock.json";
+import economicsGcsePaper1Mock from "./economics-gcse-paper1-mock.json";
+import geographyGcseUnit1Mock from "./geography-gcse-unit1-mock.json";
+import geographyGcseUnit2Mock from "./geography-gcse-unit2-mock.json";
+import geographyGcseUnit3Mock from "./geography-gcse-unit3-mock.json";
+import politicsAs1Mock from "./politics-as1-mock.json";
+import politicsAs2Mock from "./politics-as2-mock.json";
+import politicsGcseUnit2Mock from "./politics-gcse-unit2-mock.json";
+import politicsA21Mock from "./politics-a21-mock.json";
+import politicsA22Mock from "./politics-a22-mock.json";
 import biologyGcseB from "./version-b/biology-gcse.json";
 import businessA2B from "./version-b/business-a2.json";
 import businessA22B from "./version-b/business-a22.json";
@@ -224,6 +233,15 @@ export const SAMPLES = [
   economicsAs2Mock,
   economicsA21Mock,
   economicsA22Mock,
+  economicsGcsePaper1Mock,
+  geographyGcseUnit1Mock,
+  geographyGcseUnit2Mock,
+  geographyGcseUnit3Mock,
+  politicsAs1Mock,
+  politicsAs2Mock,
+  politicsGcseUnit2Mock,
+  politicsA21Mock,
+  politicsA22Mock,
 ] as unknown as Sample[];
 
 export function samplesFor(subject: string, unit: string) {

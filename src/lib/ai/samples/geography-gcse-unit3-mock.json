@@ -1,0 +1,409 @@
+{
+ "subject": "ccea-gcse-geography",
+ "unit": "Unit 3",
+ "kind": "mock",
+ "marks": 40,
+ "minutes": 60,
+ "plan": {
+  "title": "Fieldwork: practice paper",
+  "instructions": [
+   "Answer all six questions about your own fieldwork.",
+   "You need your table of data and your fieldwork statement.",
+   "You will need a pencil, a ruler and graph paper."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Planning an enquiry",
+      "commandWord": "State",
+      "focus": "Aim or hypothesis of the enquiry"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Planning an enquiry",
+      "commandWord": "Explain",
+      "focus": "Suitability of the fieldwork location"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Planning an enquiry",
+      "commandWord": "Describe",
+      "focus": "One risk and how it was reduced"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Fieldwork techniques",
+      "commandWord": "Explain",
+      "focus": "Method used to collect one set of primary data"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Planning an enquiry",
+      "commandWord": "What",
+      "focus": "Meaning of secondary data"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Planning an enquiry",
+      "commandWord": "Explain",
+      "focus": "Use of one secondary source"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 8,
+      "topic": "Processing and presenting data",
+      "commandWord": "Complete",
+      "focus": "Graph drawn from the fieldwork table"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Processing and presenting data",
+      "commandWord": "Explain",
+      "focus": "Reason for the choice of graph"
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Analysing and concluding",
+      "commandWord": "Analyse",
+      "focus": "Analysis of the graph and link to the hypothesis"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Evaluating fieldwork",
+      "commandWord": "Evaluate",
+      "focus": "Limits of the fieldwork and possible improvements"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State the title of your fieldwork and one hypothesis that you tested.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why the place that you chose was suitable for your fieldwork.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "A clear title that includes the topic and the place [1]",
+      "A hypothesis that can be tested with data [1]",
+      "Example: velocity increases with distance from the source."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Safe: shallow water, away from fast roads, or permission given.",
+      "Easy to reach: near a road or car park, within the time available.",
+      "Suitable for the aim: shows the changes or features to be tested, such as sites along the whole course.",
+      "Data: enough sites, or secondary information to compare.",
+      "Reasons must refer to the place that was used."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4",
+       "descriptor": "Clear and detailed answer that is specific to the fieldwork. Reasons are developed and geographical terms are accurate."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Relevant answer with some detail about the fieldwork, but reasons are not fully developed."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "Basic points that could apply to any fieldwork."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Title: How does the Glendun River change downstream? Hypothesis: the velocity of the river increases as the distance from the source increases.\n(b) The river was suitable because it is short, so we could visit six sites from the source to the mouth in one day. This let us see changes along its whole course, which we needed for our hypothesis. The road follows the valley, so the bus could stop close to each site. The water was below knee height at every site, so it was safe to stand in it and take measurements."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe one risk that you identified before your fieldwork and how you reduced it.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "A specific risk, such as slipping on wet rocks or traffic [1]",
+      "A matching action, such as wearing boots with a good grip, working in groups or wearing bright clothing [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) We could have slipped on wet rocks in the river. We wore boots with a good grip and worked in groups of four, so that nobody was in the water alone."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how you collected one type of primary data, and explain why you used this method.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Equipment is named.",
+      "Steps are in a logical order and could be repeated by another person.",
+      "Sampling: where, how many times and why.",
+      "Accuracy: repeated readings, average, same person or same equipment.",
+      "Reasons for the method, not just a description.",
+      "An answer that only describes cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Clear and detailed answer that is specific to the fieldwork. Reasons are developed and geographical terms are accurate."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Relevant answer with some detail about the fieldwork, but reasons are not fully developed."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic points that could apply to any fieldwork."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) We measured the velocity of the river at six sites. We used a tape measure to mark a distance of 10 m along the bank and put a ranging pole at each end. One person dropped an orange into the water just above the first pole. Another person used a stopwatch to time how long it took to reach the second pole. We did this near the left bank, in the middle and near the right bank, and we repeated each one three times. We then worked out the average time and divided 10 by it to find the velocity in metres per second.\nWe used an orange because it floats low in the water, so the wind does not affect it as much as a light ball. It is easy to see, and it does no harm if it is lost. We took readings in three places because water moves more slowly near the banks, where there is more friction. Repeating the readings made the average more reliable, because one bad result would have less effect."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is meant by secondary data?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how you used one secondary source in your fieldwork.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Data that was collected by somebody else [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "A named source, such as an Ordnance Survey map, a census website or a weather record [1]",
+      "What it was used for [1]",
+      "How this helped the enquiry [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Data that somebody else has collected\n(b) We used an Ordnance Survey map of the area. We measured the distance of each site from the source with a piece of string and the scale. This let us plot velocity against distance and test our hypothesis."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "On graph paper, complete a graph of one set of data from your table. Choose a suitable type.",
+     "marks": 8,
+     "answerLines": 0
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why the graph that you drew was a suitable way to present your data.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Analyse your results. Refer to figures and to your hypothesis.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 8,
+     "guidance": [
+      "Type of graph suits the data: scatter graph for a link between two variables, bar chart for categories, line graph for change over time or distance [1]",
+      "Title that names the variables and the place [1]",
+      "Both axes labelled, with units [1]",
+      "Even scale on both axes that uses at least half of the paper [1]",
+      "Points or bars plotted correctly: 3 marks if all are right, 2 if there is one error, 1 if there are two [3]",
+      "Neat finish, with a key or line of best fit where needed [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Links the type of graph to the type of data [1]",
+      "Explains what the graph makes easy to see, such as a trend or an anomaly [1]",
+      "Refers to the enquiry or compares it with another type of graph [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Describes the overall pattern.",
+      "Uses figures from the data, including highest, lowest or change.",
+      "Identifies an anomaly, or says that there is none.",
+      "Gives geographical reasons for the pattern and the anomaly.",
+      "States whether the hypothesis is accepted, partly accepted or rejected.",
+      "An answer with no figures or no reason cannot go beyond Level 2.",
+      "Check the figures against the table that the pupil has brought."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Clear and detailed answer that is specific to the fieldwork. Reasons are developed and geographical terms are accurate."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Relevant answer with some detail about the fieldwork, but reasons are not fully developed."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic points that could apply to any fieldwork."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A scatter graph with the title \"Velocity and distance from the source on the Glendun River\". The horizontal axis is labelled \"Distance from the source (km)\" and has an even scale that starts at 0. The vertical axis is labelled \"Velocity (m/s)\" and has an even scale from 0 to 1. All six sites are plotted with small crosses. A straight line of best fit is drawn with a ruler, and one site that does not fit is circled and labelled as an anomaly.\n(b) A scatter graph was suitable because I wanted to see whether two sets of numbers were linked. The line of best fit shows the direction of the link. It also made it easy to see the one site that did not fit, which would not stand out in a pie chart.\n(c) My graph shows that velocity increases with distance from the source. The lowest velocity was at Site 1, close to the source, and the highest was at Site 6, near the mouth. The points are close to the line of best fit, so the link is strong.\nVelocity increases because the river becomes wider and deeper as tributaries join it. A smaller share of the water touches the bed and banks, so there is less friction to slow it down. The load is also smaller and smoother near the mouth.\nSite 4 does not fit the pattern, as the river was slower there than at Site 3. We measured it just above a weir, where the water was held back.\nOverall, I accept my hypothesis, because velocity increased at every site except one. I had only six sites, so I would need more data to be certain."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Evaluate how you collected your data and suggest how it could be improved.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Strengths: equipment, repeated readings, sampling.",
+      "Limits: small number of sites, one day only, human error in timing, weather, difficult access.",
+      "Effect of the limits on accuracy or on the conclusion.",
+      "Improvements that match the limits, such as a flow meter, more sites or a visit in another season.",
+      "A judgement about how reliable the results are."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5",
+       "descriptor": "Clear and detailed answer that is specific to the fieldwork. Reasons are developed and geographical terms are accurate."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Relevant answer with some detail about the fieldwork, but reasons are not fully developed."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Basic points that could apply to any fieldwork."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Our method had some strengths. We repeated each reading three times and used the average, which reduced the effect of mistakes. However, it was hard to start the stopwatch at the right moment, and the orange sometimes caught on rocks. Some of our times were therefore too long.\nWe visited only six sites on one dry day in October. The river would have been faster after heavy rain, so our results show only what it was like on that day.\nA flow meter would be more accurate than an orange, because it measures the speed below the surface. We could also visit ten sites, and go back in winter and in summer. I think that our results were reliable enough to show the general pattern, but not to give an exact velocity for each site."
+  }
+ ]
+}

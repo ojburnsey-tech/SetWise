@@ -1,0 +1,1202 @@
+{
+ "subject": "ccea-gcse-geography",
+ "unit": "Unit 2",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 90,
+ "plan": {
+  "title": "Living in our world: practice paper",
+  "instructions": [
+   "Answer all four questions.",
+   "Use the tables where you are told to.",
+   "You may use a calculator.",
+   "Quality of written communication is assessed in the longer parts."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Population growth and structure",
+      "commandWord": "Using",
+      "focus": "Comparison of population structure from data"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Population growth and structure",
+      "commandWord": "Calculate",
+      "focus": "Natural increase from birth and death rates"
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Population growth and structure",
+      "commandWord": "Explain",
+      "focus": "Effects of aged dependency on a country"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Population growth and structure",
+      "commandWord": "Explain",
+      "focus": "Fall in death rate in the demographic transition model"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Migration",
+      "commandWord": "What",
+      "focus": "Meaning of a push factor"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Migration",
+      "commandWord": "Give",
+      "focus": "One pull factor for an economic migrant"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Migration",
+      "commandWord": "State",
+      "focus": "One barrier to migration"
+     },
+     {
+      "label": "(h)",
+      "marks": 3,
+      "topic": "Migration",
+      "commandWord": "Explain",
+      "focus": "Difference between a refugee and an economic migrant"
+     },
+     {
+      "label": "(i)",
+      "marks": 3,
+      "topic": "Migration",
+      "commandWord": "Suggest",
+      "focus": "Challenges faced by people who arrive in a new country"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Changing urban areas",
+      "commandWord": "Describe",
+      "focus": "Features of the central business district"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Changing urban areas",
+      "commandWord": "Explain",
+      "focus": "Causes of traffic congestion in the inner city"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Changing urban areas",
+      "commandWord": "Give",
+      "focus": "Two ways to improve inner city housing"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Urbanisation and planning",
+      "commandWord": "Using",
+      "focus": "Pattern of urban growth in two groups of countries"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Urbanisation and planning",
+      "commandWord": "State",
+      "focus": "Two causes of rapid urban growth"
+     },
+     {
+      "label": "(f)",
+      "marks": 5,
+      "topic": "Urbanisation and planning",
+      "commandWord": "Explain",
+      "focus": "Living conditions in a shanty town"
+     },
+     {
+      "label": "(g)",
+      "marks": 6,
+      "topic": "Urbanisation and planning",
+      "commandWord": "Evaluate",
+      "focus": "Success of an urban planning scheme"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "The development gap",
+      "commandWord": "Define",
+      "focus": "Meaning of the development gap"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "The development gap",
+      "commandWord": "Identify",
+      "focus": "Social and economic indicators in a table"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "The development gap",
+      "commandWord": "Using",
+      "focus": "Which country is least developed from indicators"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "The development gap",
+      "commandWord": "Explain",
+      "focus": "Why income alone may mislead"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "The development gap",
+      "commandWord": "State",
+      "focus": "Two factors that hinder development"
+     },
+     {
+      "label": "(f)",
+      "marks": 6,
+      "topic": "Tackling unequal development",
+      "commandWord": "Explain",
+      "focus": "How fair trade helps farmers and communities"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Tackling unequal development",
+      "commandWord": "What",
+      "focus": "Meaning of appropriate technology"
+     },
+     {
+      "label": "(h)",
+      "marks": 5,
+      "topic": "Tackling unequal development",
+      "commandWord": "Discuss",
+      "focus": "Benefits and problems of globalisation for a poorer country"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Human impact on the environment",
+      "commandWord": "Define",
+      "focus": "Meaning of a carbon footprint"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Human impact on the environment",
+      "commandWord": "Name",
+      "focus": "Two greenhouse gases"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Human impact on the environment",
+      "commandWord": "Give",
+      "focus": "One human activity that adds carbon dioxide"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Managing resources",
+      "commandWord": "Which",
+      "focus": "Top of the waste hierarchy"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Managing resources",
+      "commandWord": "Identify",
+      "focus": "Council with the highest recycling rate"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Managing resources",
+      "commandWord": "Calculate",
+      "focus": "Tonnes of waste sent to landfill"
+     },
+     {
+      "label": "(g)",
+      "marks": 2,
+      "topic": "Managing resources",
+      "commandWord": "Suggest",
+      "focus": "Two ways to increase recycling"
+     },
+     {
+      "label": "(h)",
+      "marks": 2,
+      "topic": "Managing resources",
+      "commandWord": "Explain",
+      "focus": "One disadvantage of wind energy"
+     },
+     {
+      "label": "(i)",
+      "marks": 6,
+      "topic": "Human impact on the environment",
+      "commandWord": "Explain",
+      "focus": "Effects of climate change on people"
+     },
+     {
+      "label": "(j)",
+      "marks": 7,
+      "topic": "Sustainable tourism",
+      "commandWord": "Assess",
+      "focus": "Benefits and problems of ecotourism in a studied place"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "The table gives information about two invented countries.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Using the table, compare the population structure of Karsholm and Ombari, and give one reason for a difference.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the natural increase of Ombari as a percentage.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain the problems that aged dependency may cause for a country such as Karsholm.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why the death rate falls in Stage 2 of the demographic transition model.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "What is meant by a push factor?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Give one pull factor that may attract an economic migrant to a city.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "State one barrier that may stop a person from migrating.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(h)",
+     "text": "Explain the difference between a refugee and an economic migrant.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(i)",
+     "text": "Suggest three challenges that a refugee family may face when it arrives in a new country.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Under 15: 16% in Karsholm and 43% in Ombari.",
+      "Aged 65 and over: 23% in Karsholm and 3% in Ombari.",
+      "Aged 15 to 64: 61% and 54%.",
+      "Reason: high birth rate in Ombari, for example because children work on farms or contraception is limited; or long life expectancy in Karsholm because of health care.",
+      "An answer that does not compare or gives no reason cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5",
+       "descriptor": "Detailed and accurate explanation. Links between causes and effects are clear, geographical terms are used well and any place detail is specific."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Some explanation with geographical terms, but links are not complete or place detail is general."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Simple statements with little explanation and few geographical terms."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "38 − 9 = 29 per 1,000 [1]",
+      "= 2.9% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(38-9)/10",
+       "right": "2.9",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Aged dependency: a high share of people of 65 and over depend on those of working age.",
+      "Health care: more operations, medicine and long stays, so costs rise.",
+      "Pensions: paid for longer, so taxes rise or the retirement age goes up.",
+      "Workforce: shortage of workers and lower tax revenue.",
+      "Families: time spent on care.",
+      "Services: schools close, more care homes are needed.",
+      "Credit a possible benefit, but it is not required."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Detailed and accurate explanation. Links between causes and effects are clear, geographical terms are used well and any place detail is specific."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Some explanation with geographical terms, but links are not complete or place detail is general."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Simple statements with little explanation and few geographical terms."
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Better health care, such as vaccines and hospitals [1]",
+      "Clean water and sewers, so fewer people die from diseases such as cholera [1]",
+      "Better farming and transport, so there is more food and fewer famines [1]",
+      "Accept better hygiene or education."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "A reason that makes people want to leave a place [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "Better paid jobs, or more jobs [1]",
+      "Accept schools or health care."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "Cost, visas, language, family ties, distance or a border [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 3,
+     "guidance": [
+      "A refugee is forced to leave their country [1]",
+      "because of war, persecution or danger [1]",
+      "An economic migrant chooses to move for work or a better standard of living [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: language; finding a home; finding work, or qualifications that are not accepted; discrimination; separation from relatives; trauma; new schools and customs [3]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Ombari has a youthful population, as 43% of its people are under 15, compared with only 16% in Karsholm. Karsholm has an ageing population. There, 23% of people are 65 or over, but in Ombari the figure is only 3%. The share of people aged 15 to 64 is slightly higher in Karsholm, at 61% and not 54%.\nOne reason is the difference in birth rate. In Ombari it is 38 per 1,000. Many families may depend on farming and need children to help with the work, so they have more of them.\n(b) 38 − 9 = 29 per 1,000, which is 2.9%.\n(c) In a country with aged dependency, a large number of older people depend on a smaller number of workers. Older people are more likely to need operations, medicine and long stays in hospital, so the government has to spend more on health care. It also has to pay pensions for longer, because people are living to a greater age.\nThe money comes mainly from the taxes of people who are working. As there are fewer of them, each may have to pay more tax or retire later. Firms may also find it hard to fill jobs, for example in care homes.\nFamilies are affected too. Some people have to give up work to look after their parents, which reduces the workforce even more.\n(d) Health care improves, so vaccines prevent diseases such as measles. Clean water and sewers mean that fewer people die from cholera. Farming also improves, so people have more food and are healthier.\n(e) A reason that makes people want to leave the place where they live\n(f) Better paid jobs\n(g) They may not be able to get a visa.\n(h) A refugee has to leave their country because their life is in danger, for example in a war. An economic migrant chooses to move to find work or to earn more.\n(i) The family may not speak the language. The parents may not be able to use their qualifications to find work. They may also face discrimination from some people.",
+   "tables": [
+    {
+     "caption": "Population of two countries",
+     "columns": [
+      "",
+      "Karsholm",
+      "Ombari"
+     ],
+     "rows": [
+      [
+       "Birth rate (per 1,000)",
+       "10",
+       "38"
+      ],
+      [
+       "Death rate (per 1,000)",
+       "11",
+       "9"
+      ],
+      [
+       "Under 15 (%)",
+       "16",
+       "43"
+      ],
+      [
+       "Aged 15 to 64 (%)",
+       "61",
+       "54"
+      ],
+      [
+       "Aged 65 and over (%)",
+       "23",
+       "3"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The table shows the percentage of people living in towns and cities in two groups of countries. The figures are illustrative.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe three features of the central business district of a city in a more developed country.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why there is often heavy traffic in the inner city.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Give two ways in which housing in an inner city area can be improved.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Using the table, describe how the share of people living in towns and cities changed in the two groups of countries.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(e)",
+     "text": "State two reasons why cities in less developed countries are growing quickly.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Explain why living conditions in a shanty town are often poor.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(g)",
+     "text": "Evaluate the success of an urban planning scheme in a city that you have studied.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: tall buildings; high land values; large shops and offices; few homes; entertainment; good transport links; heavy traffic; pedestrian streets [3]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Many people travel through it to work in the centre at the same time [1]",
+      "Roads are narrow because they were built before cars were common [1]",
+      "Old terraced houses have no garages, so parked cars block the street [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: renovate old houses; insulate or add central heating; replace houses that cannot be repaired; build new apartments on brownfield land; convert old warehouses [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "Both groups increase.",
+      "More developed: from 55% to 79%, a rise of 24 percentage points.",
+      "Less developed: from 18% to 52%, a rise of 34 percentage points, so growth is faster.",
+      "The gap falls from 37 to 27 percentage points.",
+      "Growth in more developed countries slows: only 4 points from 2000 to 2020.",
+      "Top level answers compare the groups and use figures."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4",
+       "descriptor": "Detailed and accurate explanation. Links between causes and effects are clear, geographical terms are used well and any place detail is specific."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Some explanation with geographical terms, but links are not complete or place detail is general."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "Simple statements with little explanation and few geographical terms."
+      }
+     ],
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "55-18",
+       "right": "37",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "79-52",
+       "right": "27",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "People move from the countryside to find work [1]",
+      "Birth rates are high in cities because many migrants are young adults [1]",
+      "Accept drought, war or better services in the city."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 5,
+     "guidance": [
+      "Homes are built by the people who live there from materials such as scrap wood and metal sheets; risk of fire and collapse.",
+      "Land is unsuitable: steep slopes or land that floods; beside railways or rubbish dumps.",
+      "Little clean water or sewerage, so diseases such as cholera spread.",
+      "Overcrowding.",
+      "Low and irregular pay.",
+      "Residents may not own the land, so the government does not provide services and people fear eviction.",
+      "A named example is useful but not required."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5",
+       "descriptor": "Detailed and accurate explanation. Links between causes and effects are clear, geographical terms are used well and any place detail is specific."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Some explanation with geographical terms, but links are not complete or place detail is general."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Simple statements with little explanation and few geographical terms."
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 6,
+     "guidance": [
+      "A named scheme in a more developed city.",
+      "Aims: use of derelict land, jobs, homes, tourism.",
+      "Successes: specific buildings, numbers or uses.",
+      "Problems: price of homes, few benefits to nearby communities, traffic, unfinished sites.",
+      "Judgement about how successful the scheme has been, and for whom.",
+      "An answer that gives only successes or only problems cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "A case study with specific facts about a named place. Both sides are developed and the answer reaches a judgement where one is asked for."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "A place is named with some correct detail. The explanation is limited or one side is weak."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "General points that could apply to any place."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The central business district has tall office buildings and large shops. Land is expensive there, so few people live in it. Bus and train routes meet there.\n(b) People drive through the inner city at the same time to reach work in the centre. The streets are narrow because they were built before most people had cars. Terraced houses have no garages, so cars parked on both sides leave little room.\n(c) Old terraced houses can be renovated and insulated. Empty warehouses can be turned into apartments.\n(d) The share of people living in towns and cities rose in both groups between 1950 and 2020. In the more developed countries, it rose from 55% to 79%, but it grew by only 4 percentage points after 2000. In the less developed countries, it rose faster, from 18% to 52%. The gap between the groups became smaller, falling from 37 to 27 percentage points.\n(e) Many people move from the countryside to look for work. The birth rate in the cities is also high, because many of those who move are young.\n(f) People who arrive in the city often cannot afford rent, so they build homes from scrap wood and metal sheets on land that nobody else wants. This may be a steep slope or land that floods, so homes can be destroyed by heavy rain. The homes are close together and fire spreads quickly.\nThe government may not provide services because the people do not own the land. Without clean water or sewers, diseases such as cholera and typhoid spread easily. Many people work in the informal sector, for example by selling goods in the street. Their pay is low and changes from day to day, so it is hard to save for a better home.\n(g) The Titanic Quarter is a planning scheme in Belfast. It covers about 185 acres of land that was used for shipbuilding. Much of it had become derelict when the shipyard shrank.\nThe scheme has had many successes. Titanic Belfast opened in 2012 and has brought large numbers of tourists to the city. A campus of Belfast Metropolitan College, the Public Record Office, film studios, offices, hotels and apartments have been built. This has created jobs and has improved the environment on brownfield land.\nIt also has weaknesses. Many of the apartments are too expensive for people from nearby parts of east Belfast. There are few local shops, a school was not part of the early development, and some sites have stayed empty for years. Some people in the area feel that the best jobs went to others.\nI think that the scheme has been a success for the economy of the city and for tourism. It has been less successful as a community, because it does not yet meet the needs of families on low incomes.",
+   "tables": [
+    {
+     "caption": "People living in towns and cities (%)",
+     "columns": [
+      "Group",
+      "1950",
+      "2000",
+      "2020"
+     ],
+     "rows": [
+      [
+       "More developed countries",
+       "55",
+       "75",
+       "79"
+      ],
+      [
+       "Less developed countries",
+       "18",
+       "40",
+       "52"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The table gives information about three invented countries.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define the term development gap.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Identify one social indicator and one economic indicator in the table.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Using the table, explain which country is the least developed.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why GNI per person may not give a full picture of the quality of life in a country.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(e)",
+     "text": "State two factors that can make it difficult for a country to develop.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Explain how fair trade can help farmers in less developed countries.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(g)",
+     "text": "What is meant by appropriate technology?",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "Discuss the benefits and problems that globalisation may bring to a less developed country.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The difference in wealth and quality of life between richer and poorer countries [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Social: adult literacy, or people per doctor [1]",
+      "Economic: GNI per person, or people working in farming [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Country R [1]",
+      "It has the lowest GNI per person, at $980 [1]",
+      "It has the lowest literacy, at 47%, or the most people per doctor, at 14,500, or the largest share in farming, at 72% [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "It is an average, so it hides the gap between rich and poor.",
+      "It does not measure health, education, freedom or the environment.",
+      "Work that is not paid, such as growing food for the family, is left out.",
+      "Prices differ between countries.",
+      "Data may be out of date or unreliable.",
+      "Use of Country Q and Country P from the table is good support."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "4",
+       "descriptor": "Detailed and accurate explanation. Links between causes and effects are clear, geographical terms are used well and any place detail is specific."
+      },
+      {
+       "level": "Level 2",
+       "marks": "2–3",
+       "descriptor": "Some explanation with geographical terms, but links are not complete or place detail is general."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1",
+       "descriptor": "Simple statements with little explanation and few geographical terms."
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: debt; natural disasters; war; no coastline; dependence on primary goods; disease; corruption; rapid population growth [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 6,
+     "guidance": [
+      "Farmers receive a guaranteed minimum price, so income does not collapse when the world price falls.",
+      "An extra sum, the premium, is paid to the community for schools, wells or clinics.",
+      "Farmers join together in groups, so they have more power when they sell.",
+      "Better working conditions and no child labour.",
+      "Long-term contracts help farmers to plan.",
+      "Limits: only some farmers belong; costs to join; higher prices for shoppers."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Detailed and accurate explanation. Links between causes and effects are clear, geographical terms are used well and any place detail is specific."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Some explanation with geographical terms, but links are not complete or place detail is general."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Simple statements with little explanation and few geographical terms."
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "Technology that suits the skills, income and needs of local people [1]",
+      "and is cheap to buy and easy to repair with local materials [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 5,
+     "guidance": [
+      "Benefits: jobs in factories; new skills; tax revenue; better roads and ports; access to new products and ideas.",
+      "Problems: low pay and long hours; profits go abroad; pollution; the company may leave; loss of local firms and culture.",
+      "A named country or company is good support.",
+      "An answer on only benefits or only problems cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5",
+       "descriptor": "Detailed and accurate explanation. Links between causes and effects are clear, geographical terms are used well and any place detail is specific."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Some explanation with geographical terms, but links are not complete or place detail is general."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Simple statements with little explanation and few geographical terms."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The difference in wealth and quality of life between richer and poorer countries\n(b) Social: adult literacy. Economic: GNI per person.\n(c) Country R is the least developed. It has the lowest income, at $980 per person, and only 47% of its adults can read and write.\n(d) GNI per person is an average. A few people may be very rich while most are poor, and the figure does not show this. It also says nothing about health or education. In the table, Country Q has a higher income than Country P, but its adult literacy is lower and it has more people for each doctor. Many farmers also grow their own food, and this is not counted because it is not sold.\n(e) Debt and war\n(f) The world price of goods such as coffee and cocoa can go up and down quickly. With fair trade, farmers receive a guaranteed minimum price. If the world price falls, they can still feed their families and pay for school.\nBuyers also pay an extra sum of money called a premium. The farmers decide together how to use it, for example to build a well or a classroom, so the whole village can benefit. As they work in a group, they are stronger when they deal with large companies.\nThere are rules about safety and child labour, so working conditions improve. A longer contract also means that farmers can plan ahead and invest in better trees. However, many farmers are not part of a fair trade scheme, so it cannot solve the problem of poverty alone.\n(g) Technology that suits the needs and skills of local people. It is cheap, and they can repair it themselves.\n(h) When a multinational company opens a factory, it gives people jobs and a regular wage, which may be higher than they could earn from farming. Workers learn new skills. The government may receive more tax and may build better roads and ports for the company, and local people can use them too.\nThere are problems as well. Pay is often low and hours are long. Most of the profit goes back to the company's home country. If wages rise, the company may close the factory and move to a cheaper country, so people can lose their jobs suddenly. Rules about pollution may be weak, which can harm rivers and health. Globalisation can therefore help a country to develop, but the benefits depend on how well the government protects its people.",
+   "tables": [
+    {
+     "caption": "Indicators of development",
+     "columns": [
+      "Indicator",
+      "Country P",
+      "Country Q",
+      "Country R"
+     ],
+     "rows": [
+      [
+       "GNI per person ($)",
+       "4,100",
+       "5,600",
+       "980"
+      ],
+      [
+       "Adult literacy (%)",
+       "94",
+       "71",
+       "47"
+      ],
+      [
+       "People per doctor",
+       "410",
+       "2,300",
+       "14,500"
+      ],
+      [
+       "People working in farming (%)",
+       "24",
+       "31",
+       "72"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The table shows how much household waste was collected and recycled by three invented councils in one year.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define the term carbon footprint.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name two greenhouse gases.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Give one human activity that adds carbon dioxide to the atmosphere.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Which is the best choice in the waste hierarchy: recycle, reduce or reuse?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Identify the council in the table that recycled the highest percentage of its waste.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "Calculate how many tonnes of waste were not recycled by Council Y.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(g)",
+     "text": "Suggest two ways in which a council could persuade people to recycle more.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(h)",
+     "text": "Explain one disadvantage of using wind turbines to generate electricity.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(i)",
+     "text": "Explain how climate change may affect people in different parts of the world.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(j)",
+     "text": "With reference to a place that you have studied, assess how far ecotourism benefits the environment and local people.",
+     "marks": 7,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The amount of greenhouse gases released by the activities of a person, product or country [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: carbon dioxide; methane; nitrous oxide; water vapour [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Burning fossil fuels, or cutting down and burning forests [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Reduce [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "Council X, at 55% [1]",
+      "Working: X = 44 ÷ 80 × 100 = 55%; Y = 48 ÷ 120 × 100 = 40%; Z = 30 ÷ 60 × 100 = 50%"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "44/80*100",
+       "right": "55",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "48/120*100",
+       "right": "40",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "30/60*100",
+       "right": "50",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "120,000 − 48,000 [1]",
+      "= 72,000 tonnes [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "120000-48000",
+       "right": "72000",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(g)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: free bins for different materials; more frequent collection of recycling than of other waste; lessons in schools; clear labels; smaller black bins; rewards or fines [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(h)",
+     "marks": 2,
+     "guidance": [
+      "The wind does not blow all the time [1]",
+      "so other sources or ways of storing power are needed on calm days [1]",
+      "Accept visual impact, noise or cost, with development."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(i)",
+     "marks": 6,
+     "guidance": [
+      "Sea level rises as ice on land melts and water expands: flooding of low coasts, loss of homes, migration.",
+      "Hotter and drier: droughts, crops fail, food shortages.",
+      "More powerful storms: deaths and damage.",
+      "Heatwaves and disease: malaria spreads to new areas.",
+      "Possible benefits: longer growing season in northern countries; new sea routes.",
+      "Poorer countries may suffer more because they cannot afford defences.",
+      "Top level answers refer to more than one place."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Detailed and accurate explanation. Links between causes and effects are clear, geographical terms are used well and any place detail is specific."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Some explanation with geographical terms, but links are not complete or place detail is general."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Simple statements with little explanation and few geographical terms."
+      }
+     ]
+    },
+    {
+     "label": "(j)",
+     "marks": 7,
+     "guidance": [
+      "A named place outside the UK or within it.",
+      "Benefits to the environment: protected land, money for conservation, limits on numbers, education.",
+      "Benefits to people: jobs, guides, local food and crafts, schools or clinics.",
+      "Problems: flights, paths worn away, wildlife disturbed, low-paid or seasonal work, money that goes to outside companies.",
+      "A judgement about how far it benefits both.",
+      "An answer on only benefits or only problems cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "6–7",
+       "descriptor": "A case study with specific facts about a named place. Both sides are developed and the answer reaches a judgement where one is asked for."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–5",
+       "descriptor": "A place is named with some correct detail. The explanation is limited or one side is weak."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "General points that could apply to any place."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The amount of greenhouse gases that a person or country releases through what they do\n(b) Carbon dioxide and methane\n(c) Burning coal to make electricity\n(d) Reduce\n(e) Council X, which recycled 55% of its waste\n(f) 120,000 − 48,000 = 72,000 tonnes\n(g) It could give every home free bins for different materials, and it could collect recycling more often than other waste.\n(h) The wind does not always blow. On calm days, electricity has to come from somewhere else, such as a gas power station.\n(i) As the climate gets warmer, ice on land melts and sea water expands, so the sea level rises. Low countries such as Bangladesh and the Maldives may lose land and homes, and people may have to move. Farmland near the coast can be ruined by salt water.\nIn the Sahel region of Africa, rain may become less reliable. Crops and animals die in a drought, so families go hungry and may move to cities. In hot countries, heatwaves make it dangerous to work outside.\nThe effects are not the same everywhere. In Northern Ireland, heavier winter rain may cause more floods, but a longer growing season could help some farmers. Richer countries can afford flood defences. Poorer ones often cannot, so their people may suffer most, although they have released less carbon dioxide.\n(j) Costa Rica in Central America is well known for ecotourism. About a quarter of its land is protected in national parks and reserves. At Monteverde, visitors pay to walk through the cloud forest with a guide, and the money helps to look after it. This gives people a reason to keep the forest and not to clear it for cattle. The number of visitors on the trails at one time is limited, which reduces the damage.\nLocal people benefit from jobs as guides, cooks and drivers, and small hotels can buy food from nearby farms. Women's groups sell crafts to visitors. Guides often learn English, which helps them to earn more.\nThere are also problems. Most tourists arrive by plane, so they add carbon dioxide to the atmosphere. Popular paths are worn away and some animals are disturbed. Prices of land and food have risen, and some hotels belong to foreign companies, so not all of the money stays in the area.\nOverall, I think that ecotourism has brought more good than harm to Monteverde, because without it more of the forest might have been cut down. It is only sustainable if the number of visitors stays limited and local people own the businesses.",
+   "tables": [
+    {
+     "caption": "Household waste in one year (tonnes)",
+     "columns": [
+      "Council",
+      "Waste collected",
+      "Waste recycled"
+     ],
+     "rows": [
+      [
+       "X",
+       "80,000",
+       "44,000"
+      ],
+      [
+       "Y",
+       "120,000",
+       "48,000"
+      ],
+      [
+       "Z",
+       "60,000",
+       "30,000"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

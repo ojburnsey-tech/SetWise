@@ -1,0 +1,820 @@
+{
+ "subject": "ccea-gcse-economics",
+ "unit": "Paper 1",
+ "kind": "mock",
+ "marks": 90,
+ "minutes": 105,
+ "plan": {
+  "title": "Markets, money and government: practice paper",
+  "instructions": [
+   "Answer all questions.",
+   "Use Source A for question four and Source B for question five.",
+   "Show your working in calculations.",
+   "All data in this paper is illustrative."
+  ],
+  "caseStudies": [
+   {
+    "title": "Source A: Strawberries at the roadside",
+    "body": [
+     "Every June the Quinn family sells strawberries from a wooden stall near Loughgall. This summer had a dry spring and then three weeks of sunshine, and by the first weekend of the season the plants were full of fruit. \"We had twice as many punnets as last year and the same number of cars going past,\" says Niamh Quinn. \"You can't keep a strawberry until September.\"",
+     "Niamh keeps a notebook. It shows how many punnets she could sell in a day at different prices, and how many it was worth her while to pick. Two miles away, another farm has started to let families pick their own fruit, with a play park and an ice cream van."
+    ],
+    "tables": [
+     {
+      "caption": "Niamh Quinn's notebook: punnets per day",
+      "columns": [
+       "Price (£)",
+       "Quantity demanded",
+       "Quantity supplied"
+      ],
+      "rows": [
+       [
+        "2.00",
+        "180",
+        "60"
+       ],
+       [
+        "2.50",
+        "150",
+        "90"
+       ],
+       [
+        "3.00",
+        "120",
+        "120"
+       ],
+       [
+        "3.50",
+        "90",
+        "150"
+       ],
+       [
+        "4.00",
+        "60",
+        "180"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Source B: Ryan's first pay packet",
+    "body": [
+     "Ryan is 18 and has started work as an apprentice in Dungannon. His first monthly pay was £1,150. He has no savings. His mother has asked him for £200 a month towards the house, and he spends £160 on bus fares and lunches.",
+     "He wants a car. The one that he has seen costs £4,800. The garage has offered him a loan of £4,800, to be repaid at £175 a month for three years. His grandfather thinks that he should save instead. \"Put £400 a month into the credit union,\" he says, \"and you'll own it in a year.\" Ryan has also been offered a credit card. A friend of his has one and pays only the minimum each month."
+    ],
+    "tables": [
+     {
+      "caption": "Ways for Ryan to pay",
+      "columns": [
+       "Method",
+       "Annual rate of interest charged",
+       "Limit"
+      ],
+      "rows": [
+       [
+        "Garage loan",
+        "19%",
+        "£4,800"
+       ],
+       [
+        "Credit card",
+        "29%",
+        "£1,000"
+       ],
+       [
+        "Bank overdraft",
+        "39%",
+        "£500"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Basic economic problem",
+      "commandWord": "Define",
+      "focus": "Meaning of opportunity cost"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Basic economic problem",
+      "commandWord": "Identify",
+      "focus": "Factors of production in a bakery"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Basic economic problem",
+      "commandWord": "State",
+      "focus": "Two sectors of the economy with examples"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Specialisation",
+      "commandWord": "Give",
+      "focus": "Two benefits to a firm of division of labour"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Specialisation",
+      "commandWord": "Explain",
+      "focus": "One cost to workers of division of labour"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Productivity and growth of firms",
+      "commandWord": "Calculate",
+      "focus": "Labour productivity before and after a change"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Market failure",
+      "commandWord": "Explain",
+      "focus": "Why street lighting is provided by government"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Market failure",
+      "commandWord": "Explain",
+      "focus": "Two effects of a tax on sugary drinks"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": 0,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Demand and supply",
+      "commandWord": "Using",
+      "focus": "Equilibrium and excess supply from the notebook"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Demand and supply",
+      "commandWord": "Calculate",
+      "focus": "Price elasticity of demand for strawberries"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Demand and supply",
+      "commandWord": "Explain",
+      "focus": "Effect of good weather on the market"
+     },
+     {
+      "label": "(d)",
+      "marks": 8,
+      "topic": "Competition",
+      "commandWord": "Discuss",
+      "focus": "Ways for the Quinns to compete with the other farm"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": 1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Money and personal finance",
+      "commandWord": "Explain",
+      "focus": "Two functions of money"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Money and personal finance",
+      "commandWord": "Calculate",
+      "focus": "Total interest on the garage loan"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Money and personal finance",
+      "commandWord": "Calculate",
+      "focus": "Money left over each month with the loan"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Money and personal finance",
+      "commandWord": "Explain",
+      "focus": "Danger of paying the minimum on a credit card"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Money and personal finance",
+      "commandWord": "Suggest",
+      "focus": "Costs of a car beyond its price"
+     },
+     {
+      "label": "(f)",
+      "marks": 4,
+      "topic": "Money and personal finance",
+      "commandWord": "Compare",
+      "focus": "Saving compared with borrowing for the car"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Government objectives",
+      "commandWord": "Explain",
+      "focus": "Two costs of high unemployment"
+     },
+     {
+      "label": "(b)",
+      "marks": 9,
+      "topic": "Government policy",
+      "commandWord": "Analyse",
+      "focus": "Effect of a rise in interest rates on inflation"
+     },
+     {
+      "label": "(c)",
+      "marks": 15,
+      "topic": "Government policy",
+      "commandWord": "Evaluate",
+      "focus": "Whether to spend on training or cut income tax for growth"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define the term opportunity cost.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "A baker uses flour and an oven. Identify the factor of production that each one represents.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "State the sector of the economy in which a trawler crew works and the sector in which a dentist works.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The next best alternative [1]",
+      "that is given up when a choice is made [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Flour: land, as it comes from a natural resource [1]",
+      "Oven: capital [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Trawler crew: primary [1]",
+      "Dentist: tertiary [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Opportunity cost is the next best alternative that is given up when a choice is made.\n(b) Flour comes from wheat, so it is land. The oven is capital.\n(c) The trawler crew works in the primary sector and the dentist works in the tertiary sector."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Give two benefits to a furniture factory of using division of labour.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain one drawback for the workers of division of labour.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Twelve workers used to make 96 chairs a day. After a change, 10 workers make 100 chairs a day. Calculate the increase in output per worker.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: workers become quicker with practice; less time is lost in changing tools; less training is needed; machines can be used for repeated tasks; average cost falls [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "The work is repetitive [1]",
+      "so workers may become bored and lose motivation, or have few skills to offer another employer [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "96 ÷ 12 = 8 and 100 ÷ 10 = 10 [1]",
+      "Increase of 2 chairs per worker a day, or 25% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "100/10-96/12",
+       "right": "2",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Workers become faster because they repeat one task, and less time is lost in changing from one tool to another.\n(b) Workers repeat the same task all day, so they may become bored and take less care.\n(c) Before: 96 ÷ 12 = 8 chairs. After: 100 ÷ 10 = 10 chairs. Output per worker rose by 2 chairs a day."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why street lighting is normally provided by the government and not by private firms.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Explain two likely effects of a tax on sugary drinks.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Street lighting is a public good [1]",
+      "People who do not pay cannot be stopped from using it [1]",
+      "so many would not pay, which is the free rider problem [1]",
+      "A private firm could not make a profit, so the good would not be provided, and government pays for it through taxation [1]",
+      "Accept: one person's use does not reduce the light for others."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "The price rises [1]",
+      "so people buy fewer sugary drinks or change to other drinks [1]",
+      "Producers have a reason to use less sugar [1]",
+      "because they can then avoid the tax and keep their customers [1]",
+      "Accept: revenue for the government; a larger burden on people with low incomes; lower external costs for the health service."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Street lighting is a public good. A firm that put up a street light could not stop people from using it if they had not paid. Most people would become free riders and wait for somebody else to pay. The firm could not make a profit, so there would be no lights. The government provides them and pays with money from taxes.\n(b) The price of the drinks is likely to rise, so some people will buy water or sugar-free drinks instead. Firms may also change their recipes and use less sugar, because they can then avoid the tax and keep their prices down."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Using the table in Source A, identify the equilibrium price and quantity. Calculate the excess supply when the price is £3.50.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "The price rises from £2.00 to £2.50. Calculate the price elasticity of demand and state what the answer shows.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Explain, using a demand and supply diagram, the effect of the good weather on the market for strawberries.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "Discuss how the Quinn family could compete with the farm that lets people pick their own fruit.",
+     "marks": 8,
+     "answerLines": 16
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Equilibrium price £3.00 [1]",
+      "Equilibrium quantity 120 punnets a day [1]",
+      "150 − 90 [1]",
+      "= 60 punnets [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "150-90",
+       "right": "60",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Change in quantity = −30 ÷ 180 × 100 = −16.7% [1]",
+      "Change in price = 0.50 ÷ 2.00 × 100 = 25% [1]",
+      "−16.7 ÷ 25 = −0.67 [1]",
+      "Demand is price inelastic, because the figure is between 0 and −1 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "-30/180*100",
+       "right": "-16.7",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "0.5/2*100",
+       "right": "25",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "(-30/180)/(0.5/2)",
+       "right": "-0.67",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Diagram with price and quantity on the axes and an original equilibrium [1]",
+      "Supply curve shifts to the right [1]",
+      "because more fruit is ready to pick at every price [1]",
+      "Price falls and the quantity sold rises [1]",
+      "Accept a shift of demand to the right if it is explained by sunny weather, with its effect on price."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 8,
+     "guidance": [
+      "Price: cut the price or offer two punnets for less. Quick, but a cut from £3.00 to £2.50 raises revenue only from £360 to £375 a day and needs 30 more punnets. The other farm may respond.",
+      "Non-price: quality and freshness; tasting; jam and cream; a sign on the road; loyalty card; home delivery; social media.",
+      "Different customers: drivers who want fruit quickly, compared with families who want a day out.",
+      "Cost: a play park needs money and insurance, which a small stall may not recover in a short season.",
+      "Conclusion: reasons for the best method."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "6–8",
+       "descriptor": "Several developed points that use economic terms and the source or examples. Both sides are considered and lead to a supported conclusion."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–5",
+       "descriptor": "Relevant points with some explanation. The answer may be one-sided or its conclusion may not be supported."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two simple points with little economic explanation."
+      }
+     ],
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "150*2.5",
+       "right": "375",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "120*3",
+       "right": "360",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The equilibrium price is £3.00 and the quantity is 120 punnets a day. At £3.50, supply is 150 and demand is 90, so excess supply is 150 − 90 = 60 punnets.\n(b) Quantity demanded changes by −30 ÷ 180 × 100 = −16.7%. Price changes by 0.50 ÷ 2.00 × 100 = 25%. Elasticity is −16.7 ÷ 25 = −0.67. Demand is price inelastic, so the quantity falls by a smaller percentage than the price rises.\n(c) In the diagram, price is on the vertical axis and quantity is on the horizontal axis. The supply curve shifts to the right, from S1 to S2, because the sunshine means that there is more fruit to pick at every price. The equilibrium price falls and the quantity sold rises. Strawberries cannot be stored, so Niamh has to accept a lower price.\n(d) The Quinns could cut the price. This would be quick, and they have plenty of fruit this summer. At £3.00 they sell 120 punnets for £360. At £2.50 they would sell 150 punnets for £375. That is only £15 more, and they would have to pick and pack 30 extra punnets, so profit might fall. The other farm could also cut its price.\nNon-price competition may work better. The other farm sells a day out, but it takes an hour to fill a basket. Many drivers just want good fruit for that evening. A large sign, a chance to taste the fruit and pots of cream beside it would all encourage them to stop. The family could also turn fruit that is not sold into jam, which would extend the season.\nCopying the play park would be a mistake. It would cost a lot, and the season lasts only a few weeks.\nI think that the Quinns should keep the price near £3.00 and compete on speed, freshness and extra products. They would then attract different customers from the other farm and would not have to fight for the same ones."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain two functions of money, using Ryan as an example.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the total interest that Ryan would pay on the garage loan.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate how much Ryan would have left each month if he took the garage loan.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why paying only the minimum each month on a credit card can lead to debt problems.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "Suggest three costs of owning a car that Ryan should add to his budget.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Compare saving with the garage loan as ways for Ryan to pay for the car.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Medium of exchange [1]",
+      "Ryan can use his wages to pay for bus fares and does not have to barter [1]",
+      "Store of value [1]",
+      "he can save money now and buy a car next year [1]",
+      "Accept a measure of value or a standard for deferred payment, with an example."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "3 × 12 = 36 payments [1]",
+      "36 × £175 = £6,300 [1]",
+      "£6,300 − £4,800 = £1,500 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "36*175-4800",
+       "right": "1500",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "£200 + £160 + £175 = £535 [1]",
+      "£1,150 − £535 [1]",
+      "= £615 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1150-200-160-175",
+       "right": "615",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Interest is charged on the amount that is still owed [1]",
+      "The rate is high, at 29% a year [1]",
+      "so the debt falls very slowly, or grows if more is spent [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Any three from: insurance; fuel; road tax; MOT test; servicing and repairs; parking [3]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 4,
+     "guidance": [
+      "Saving earns interest, but the loan costs £1,500 in interest [1]",
+      "£4,800 ÷ £400 = 12 months, so he has to wait for a year [1]",
+      "With the loan he has the car now, which may help him to get to work [1]",
+      "The loan ties him to payments for three years, even if he loses his job, while he can stop saving at any time [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "4800/400",
+       "right": "12",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Money is a medium of exchange. Ryan can swap his work for wages and use them to pay for his bus fare. It is also a store of value, so he can save part of his pay each month and buy a car next year.\n(b) Ryan would make 36 payments of £175, which is £6,300. The interest is £6,300 − £4,800 = £1,500.\n(c) £200 + £160 + £175 = £535. £1,150 − £535 = £615.\n(d) Interest of 29% a year is charged on the amount that has not been repaid. Most of a small payment goes on interest, so the debt hardly falls. If Ryan's friend goes on using the card, the debt will grow.\n(e) Insurance, fuel and repairs\n(f) The loan costs £1,500 in interest, but savings would earn a little. If Ryan saves £400 a month, he will have £4,800 after 12 months, so he has to wait for a year. With the loan he can have the car straight away. However, he would have to pay £175 a month for three years even if he lost his job. He could stop saving for a month if he had an unexpected bill."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain how high unemployment can harm an economy.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Analyse how a rise in interest rates may reduce inflation.",
+     "marks": 9,
+     "answerLines": 18
+    },
+    {
+     "label": "(c)",
+     "text": "Evaluate whether a government that wants faster economic growth should spend more on training or reduce income tax.",
+     "marks": 15,
+     "answerLines": 30
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Lost output: people who could be working are not producing goods and services.",
+      "Government finances: less income tax and VAT, and more spent on benefits, with an opportunity cost.",
+      "Firms: lower spending, so sales fall and more jobs are lost.",
+      "People: lower incomes, loss of skills, poor health, more debt.",
+      "Regions: shops close and young people leave."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Clear, developed explanation that uses economic terms correctly throughout."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Some explanation with correct terms, but points are not fully developed."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "One or two simple points with little explanation."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 9,
+     "guidance": [
+      "Inflation: a general and continuing rise in prices.",
+      "The Bank of England raises its rate, and other lenders usually follow.",
+      "Borrowing is dearer: fewer loans for cars and homes; higher mortgage payments leave less to spend.",
+      "Saving is more attractive.",
+      "Firms invest less.",
+      "Total demand falls, so firms find it harder to raise prices. Demand-pull inflation slows.",
+      "A stronger pound makes imports cheaper.",
+      "Limits: takes time; fixed-rate mortgages; little effect if inflation is caused by dearer oil or food."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "7–9",
+       "descriptor": "Clear, developed explanation that uses economic terms correctly throughout."
+      },
+      {
+       "level": "Level 2",
+       "marks": "4–6",
+       "descriptor": "Some explanation with correct terms, but points are not fully developed."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–3",
+       "descriptor": "One or two simple points with little explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 15,
+     "guidance": [
+      "Training: a supply-side policy; raises skills and productivity; helps the unemployed; attracts firms; raises output without higher prices. Slow; costly; opportunity cost; trained workers may leave; may be the wrong skills.",
+      "Lower income tax: fiscal policy; people keep more of their pay and spend more, so demand rises quickly; may encourage people to work longer. Some is saved or spent on imports; may cause inflation if the economy is near full capacity; less revenue for services; larger gain for high earners.",
+      "Depends on: unemployment and spare capacity; government debt; time period.",
+      "Conclusion: a supported judgement.",
+      "An answer that considers only one policy cannot go beyond Level 2."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "11–15",
+       "descriptor": "Several developed points that use economic terms and the source or examples. Both sides are considered and lead to a supported conclusion."
+      },
+      {
+       "level": "Level 2",
+       "marks": "6–10",
+       "descriptor": "Relevant points with some explanation. The answer may be one-sided or its conclusion may not be supported."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–5",
+       "descriptor": "One or two simple points with little economic explanation."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) When people are out of work, the economy produces less than it could, so there are fewer goods and services for everyone. The government receives less income tax and spends more on benefits. The money that it spends on benefits could have been used for schools or hospitals.\nPeople without jobs have less to spend, so shops and restaurants lose sales. Some of them may have to dismiss staff, which makes unemployment even higher. If people are out of work for a long time, they may lose skills and confidence, and it becomes harder for them to find a job when the economy recovers.\n(b) Inflation is a general rise in prices. It often happens when people want to buy more than the economy can produce. A rise in interest rates tries to reduce this demand.\nWhen the Bank of England raises its rate, other banks usually do the same. Loans become dearer, so fewer people borrow to buy cars or new kitchens. Families with a mortgage may have higher payments each month, which leaves them with less to spend in shops. Saving becomes more attractive because it earns more interest.\nFirms are affected too. A loan for a new machine costs more, so some will delay buying it. Total spending in the economy falls. Shops with fewer customers cannot raise prices easily, and some may cut them, so inflation slows down.\nHigher rates may also attract savings from other countries. This raises the value of the pound and makes imported goods cheaper.\nThe policy does not work at once. Many mortgages have a fixed rate, so families may not notice a change for a year or more. If prices are rising because oil or food from abroad costs more, higher interest rates do not deal with the cause.\n(c) Economic growth means an increase in the amount of goods and services that a country produces. A government can encourage it by increasing demand or by helping the economy to produce more.\nSpending on training is a supply-side policy. If workers learn to use modern machines or to write software, each of them can produce more in an hour. Firms can then make more at a lower cost, so output rises without pushing up prices. Training also helps people who are unemployed to fill jobs where there are shortages, for example in construction. A skilled workforce may attract firms from abroad. The gains can last for many years.\nThere are drawbacks. Training takes a long time, and an apprentice may need three years to qualify. It costs a lot, and the money could have been spent on hospitals. Some people who have been trained will move to another country, and others may learn skills that employers do not want.\nA cut in income tax works much faster. People see more money in their pay straight away and spend some of it, so shops and restaurants need more staff. It may also encourage some people to work more hours, because they keep more of what they earn.\nThe effect may not last, however. Some of the extra income will be saved, and some will be spent on imported goods or foreign holidays, which does not help firms at home. If the economy is already producing as much as it can, extra spending will mainly raise prices. The government also loses revenue, so it may have to borrow more or cut services. High earners may gain more in pounds than people who earn little.\nThe best choice depends on the state of the economy. In a recession, with many people out of work, a tax cut could give a quick boost. When firms are short of skilled workers, more spending in the shops will not help them to produce more.\nOverall, I think that training is the better policy for growth, because it increases what the economy is able to produce. A tax cut mostly changes how much people spend this year. The government should work with employers to make sure that the courses match real jobs. If there were a recession, a small tax cut for people on low incomes could be used as well, because they are likely to spend it."
+  }
+ ]
+}
