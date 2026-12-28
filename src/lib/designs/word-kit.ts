@@ -28,7 +28,7 @@ import { spaceBlocks } from "./word-space";
 import { styledRuns } from "@/lib/papers/wording";
 import { takeSpace, type Placed } from "@/lib/papers/space";
 import { designFontPath } from "./fonts";
-import type { DesignContext, PrintPart } from "./kit";
+import { numberColumns, type DesignContext, type PrintPart } from "./kit";
 
 export type Block = Paragraph | Table;
 export type WordDesign = {
@@ -178,8 +178,6 @@ export function picture(source: string | undefined, size: number) {
   return new ImageRun({ type, data: Buffer.from(found[2], "base64"), transformation: { width: size, height: size } });
 }
 
-const numeric = (value: string) => /^[£€$+\-−(]?\s?\d[\d,.\s]*\s?[%)a-zA-Z°/²³⁻¹Ω]{0,8}$/.test(value.trim()) || !value.trim();
-
 export type WordTable = {
   caption: RunLook;
   head: RunLook;
@@ -197,7 +195,7 @@ export type WordTable = {
 export function dataTables(of: Exhibits, width: number, look: WordTable, large: boolean): Block[] {
   const tables = printTables(of, large ? 4 : 8).flatMap((table) => {
     const each = width / table.columns.length;
-    const right = table.columns.map((_, i) => i > 0 && table.rows.every((r) => numeric(r[i] ?? "")));
+    const right = numberColumns(table);
     const last = table.rows.length - 1;
     const make = (value: string, i: number, run: RunLook, top: IBorderOptions | undefined, bottom: IBorderOptions | undefined, fill?: string) =>
       cell([text(value, run, { align: right[i] ? AlignmentType.RIGHT : AlignmentType.LEFT })], {

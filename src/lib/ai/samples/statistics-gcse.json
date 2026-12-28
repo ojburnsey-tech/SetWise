@@ -1,0 +1,1830 @@
+{
+ "subject": "ccea-gcse-statistics",
+ "unit": "Unit 1 Higher",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 120,
+ "plan": {
+  "title": "Statistics Higher Tier: practice paper",
+  "instructions": [
+   "Answer all questions.",
+   "Show clearly how you work out your answers.",
+   "You may use a calculator."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Planning and collecting data",
+      "commandWord": "Write",
+      "focus": "Hypothesis for an enquiry on sleep and distance"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Types of data and outliers",
+      "commandWord": "State",
+      "focus": "Type of data for distance"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Planning and collecting data",
+      "commandWord": "State",
+      "focus": "Population for the enquiry"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Planning and collecting data",
+      "commandWord": "Give",
+      "focus": "Reason for using a sample"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Planning and collecting data",
+      "commandWord": "Explain",
+      "focus": "Bias in a sample from a breakfast club"
+     },
+     {
+      "label": "(f)",
+      "marks": 2,
+      "topic": "Planning and collecting data",
+      "commandWord": "Describe",
+      "focus": "Method for a simple random sample"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Averages and spread",
+      "commandWord": "Write",
+      "focus": "Mode of the data"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Averages and spread",
+      "commandWord": "Find",
+      "focus": "Median of 15 values"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Averages and spread",
+      "commandWord": "Find",
+      "focus": "Interquartile range"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Averages and spread",
+      "commandWord": "Find",
+      "focus": "Range"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Types of data and outliers",
+      "commandWord": "Show",
+      "focus": "Test for an outlier"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Time series and index numbers",
+      "commandWord": "What",
+      "focus": "Meaning of a base year"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Time series and index numbers",
+      "commandWord": "Calculate",
+      "focus": "Simple price index and its meaning"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Time series and index numbers",
+      "commandWord": "Calculate",
+      "focus": "Weighted index number"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Time series and index numbers",
+      "commandWord": "Work",
+      "focus": "Price from chain base index numbers"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Time series and index numbers",
+      "commandWord": "Explain",
+      "focus": "Choice of a 4-point moving average"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Time series and index numbers",
+      "commandWord": "Calculate",
+      "focus": "First moving average"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Time series and index numbers",
+      "commandWord": "Calculate",
+      "focus": "Remaining moving averages"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Time series and index numbers",
+      "commandWord": "Describe",
+      "focus": "Trend and seasonal pattern"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Time series and index numbers",
+      "commandWord": "Estimate",
+      "focus": "Prediction from a trend value and seasonal effect"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Correlation coefficients",
+      "commandWord": "Complete",
+      "focus": "Squared differences between ranks"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Correlation coefficients",
+      "commandWord": "Write",
+      "focus": "Sum of the squared differences"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Correlation coefficients",
+      "commandWord": "Calculate",
+      "focus": "Spearman's rank correlation coefficient"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Correlation coefficients",
+      "commandWord": "Interpret",
+      "focus": "Meaning of a strong positive rank correlation"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Correlation coefficients",
+      "commandWord": "Compare",
+      "focus": "Agreement between two pairs of judges"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Probability",
+      "commandWord": "Find",
+      "focus": "Probability from a two-way table"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Probability",
+      "commandWord": "Find",
+      "focus": "Conditional probability from a two-way table"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Probability",
+      "commandWord": "Calculate",
+      "focus": "Relative risk of travelling by car"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Probability",
+      "commandWord": "Find",
+      "focus": "Probability of two selections without replacement"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Probability",
+      "commandWord": "Estimate",
+      "focus": "Expected number in a larger group"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Standard deviation and standardised scores",
+      "commandWord": "Calculate",
+      "focus": "Standard deviation of five values"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Standard deviation and standardised scores",
+      "commandWord": "Calculate",
+      "focus": "Standardised score"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Standard deviation and standardised scores",
+      "commandWord": "Compare",
+      "focus": "Comparison of performance in two tests"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Averages and spread",
+      "commandWord": "Calculate",
+      "focus": "Estimated mean of grouped data"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Averages and spread",
+      "commandWord": "Explain",
+      "focus": "Why the mean is an estimate"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Averages and spread",
+      "commandWord": "Which",
+      "focus": "Class that contains the median"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Tables, charts and diagrams",
+      "commandWord": "Which",
+      "focus": "Modal class"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Tables, charts and diagrams",
+      "commandWord": "Calculate",
+      "focus": "Frequency density for a histogram"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Cumulative frequency and box plots",
+      "commandWord": "Compare",
+      "focus": "Comparison of two distributions from summary values"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Cumulative frequency and box plots",
+      "commandWord": "Describe",
+      "focus": "Skew from quartiles"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Normal and binomial models",
+      "commandWord": "State",
+      "focus": "Shape of a normal distribution"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Normal and binomial models",
+      "commandWord": "Find",
+      "focus": "Percentage above two standard deviations"
+     },
+     {
+      "label": "(c)",
+      "marks": 5,
+      "topic": "Normal and binomial models",
+      "commandWord": "Find",
+      "focus": "Binomial probability of at least three successes"
+     }
+    ]
+   },
+   {
+    "number": 11,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Quality control and capture-recapture",
+      "commandWord": "Write",
+      "focus": "Target value from a control chart"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Quality control and capture-recapture",
+      "commandWord": "Which",
+      "focus": "Sample outside the warning limits"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Quality control and capture-recapture",
+      "commandWord": "What",
+      "focus": "Response to a sample beyond an action limit"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Quality control and capture-recapture",
+      "commandWord": "Give",
+      "focus": "Reason for testing only a sample of bolts"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Quality control and capture-recapture",
+      "commandWord": "Estimate",
+      "focus": "Population estimate from capture and recapture"
+     },
+     {
+      "label": "(f)",
+      "marks": 4,
+      "topic": "Quality control and capture-recapture",
+      "commandWord": "Explain",
+      "focus": "Assumptions of the capture and recapture method"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "Kian wants to find out whether the distance that pupils live from school affects how long they sleep. There are 760 pupils in his school.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write down a hypothesis that Kian could test.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "State whether distance from school is discrete or continuous data.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "State the population for this enquiry.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Give one reason why Kian should use a sample and not a census.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "Kian decides to ask the first 40 pupils who arrive at the breakfast club. Explain why this sample may be biased.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(f)",
+     "text": "Describe how Kian could take a simple random sample of 40 pupils.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "A statement that can be tested, such as \"Pupils who live further from school sleep for less time\" [1]",
+      "Do not credit a question."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Continuous [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "All of the pupils in Kian's school [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "Quicker, cheaper or easier to manage [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "Not every pupil has the same chance of being chosen [1]",
+      "Pupils at the breakfast club arrive early, so they may live far away or get up earlier than others [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 2,
+     "guidance": [
+      "Number every pupil from 1 to 760 [1]",
+      "Generate 40 different random numbers and choose the pupils with those numbers [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Pupils who live further from school sleep for less time on school nights.\n(b) Continuous\n(c) All 760 pupils in the school\n(d) It takes less time to ask 40 pupils than 760.\n(e) Pupils who do not go to the breakfast club have no chance of being chosen. Those who do go arrive early, so they may get up earlier and sleep for less time than other pupils.\n(f) Give each pupil a number from 1 to 760. Use a calculator to generate 40 random numbers, ignoring repeats, and ask the pupils with those numbers."
+  },
+  {
+   "stem": "The stem and leaf table shows the time, in minutes, that 15 pupils spent on homework one evening. Key: 1 | 2 means 12 minutes.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write down the mode.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Find the median.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Find the interquartile range.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Find the range.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "A value is an outlier if it is more than 1.5 × interquartile range above the upper quartile. Show that 71 is an outlier.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "23 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "The 8th value is 28 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(15+1)/2",
+       "right": "8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Lower quartile = 4th value = 21 [1]",
+      "Upper quartile = 12th value = 38 [1]",
+      "38 − 21 = 17 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "38-21",
+       "right": "17",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "71 − 12 = 59 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "71-12",
+       "right": "59",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "38 + 1.5 × 17 = 63.5 [1]",
+      "71 is greater than 63.5, so it is an outlier [1]",
+      "Follow through from part (c)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "38+1.5*17",
+       "right": "63.5",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 23 minutes\n(b) There are 15 values, so the median is the 8th value, which is 28 minutes.\n(c) The lower quartile is the 4th value, 21, and the upper quartile is the 12th value, 38. The interquartile range is 38 − 21 = 17 minutes.\n(d) 71 − 12 = 59 minutes\n(e) 38 + 1.5 × 17 = 63.5. As 71 is greater than 63.5, it is an outlier.",
+   "tables": [
+    {
+     "caption": "Time spent on homework",
+     "columns": [
+      "Stem",
+      "Leaves"
+     ],
+     "rows": [
+      [
+       "1",
+       "2, 4, 7"
+      ],
+      [
+       "2",
+       "1, 3, 3, 6, 8"
+      ],
+      [
+       "3",
+       "1, 4, 5, 8"
+      ],
+      [
+       "4",
+       "2, 7"
+      ],
+      [
+       "5",
+       ""
+      ],
+      [
+       "6",
+       ""
+      ],
+      [
+       "7",
+       "1"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What does it mean when 2021 is chosen as the base year?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "A school lunch cost £2.40 in 2021 and £3.00 in 2025. Calculate the price index for 2025 with 2021 as the base year, and state what it tells you.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "The table shows index numbers and weights for three types of spending. Calculate the weighted index number for all three.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "A train ticket cost £50 in 2022. Its chain base index numbers were 104 in 2023, 110 in 2024 and 105 in 2025. Work out the cost of the ticket in 2025.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Prices in other years are compared with the price in 2021, which has an index of 100 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "3.00 ÷ 2.40 × 100 [1]",
+      "= 125 [1]",
+      "The price rose by 25% between 2021 and 2025 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3/2.4*100",
+       "right": "125",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "125 × 5 + 140 × 3 + 105 × 2 [1]",
+      "= 1255 [1]",
+      "1255 ÷ 10 = 125.5 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(125*5+140*3+105*2)/(5+3+2)",
+       "right": "125.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Uses 50 × 1.04 = 52 for 2023 [1]",
+      "52 × 1.10 × 1.05 [1]",
+      "= £60.06 [1]",
+      "Do not credit a method that adds the percentages."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "50*1.04*1.1*1.05",
+       "right": "60.06",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The prices in other years are compared with the 2021 price, which is given the index 100.\n(b) 3.00 ÷ 2.40 × 100 = 125. The price of a school lunch rose by 25% from 2021 to 2025.\n(c) 125 × 5 + 140 × 3 + 105 × 2 = 625 + 420 + 210 = 1255. The weights add to 10, so the weighted index is 1255 ÷ 10 = 125.5.\n(d) Each chain base index compares the price with the year before. 50 × 1.04 × 1.10 × 1.05 = £60.06.",
+   "tables": [
+    {
+     "caption": "Index numbers for 2025 (2021 = 100)",
+     "columns": [
+      "Type of spending",
+      "Index number",
+      "Weight"
+     ],
+     "rows": [
+      [
+       "Food",
+       "125",
+       "5"
+      ],
+      [
+       "Energy",
+       "140",
+       "3"
+      ],
+      [
+       "Clothes",
+       "105",
+       "2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The table shows the number of visitors to a museum in each quarter of two years.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why a 4-point moving average is suitable for this data.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the first 4-point moving average.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the other four moving averages.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "Describe the trend in the number of visitors, and the seasonal pattern.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "The trend line gives a value of 63 thousand for quarter 1 of year 3. The mean seasonal effect for quarter 1 is −13 thousand. Estimate the number of visitors in quarter 1 of year 3.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The pattern repeats every four quarters [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "(40 + 62 + 84 + 34) ÷ 4 = 55 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(40+62+84+34)/4",
+       "right": "55",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "56 [1]",
+      "57 [1]",
+      "59 [1]",
+      "60 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(62+84+34+44)/4",
+       "right": "56",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(84+34+44+66)/4",
+       "right": "57",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(34+44+66+92)/4",
+       "right": "59",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(44+66+92+38)/4",
+       "right": "60",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "The trend is upwards, from 55 to 60 thousand [1]",
+      "Numbers are highest in quarter 3 and lowest in quarter 4 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "63 + (−13) [1]",
+      "= 50 thousand [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "63-13",
+       "right": "50",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) There are four quarters in a year, and the pattern repeats each year.\n(b) (40 + 62 + 84 + 34) ÷ 4 = 55 thousand\n(c) (62 + 84 + 34 + 44) ÷ 4 = 56\n(84 + 34 + 44 + 66) ÷ 4 = 57\n(34 + 44 + 66 + 92) ÷ 4 = 59\n(44 + 66 + 92 + 38) ÷ 4 = 60\n(d) The moving averages rise from 55 to 60 thousand, so the trend is upwards. Each year the number is highest in quarter 3 and lowest in quarter 4.\n(e) 63 − 13 = 50, so about 50 thousand visitors are expected.",
+   "tables": [
+    {
+     "caption": "Visitors (thousands)",
+     "columns": [
+      "",
+      "Quarter 1",
+      "Quarter 2",
+      "Quarter 3",
+      "Quarter 4"
+     ],
+     "rows": [
+      [
+       "Year 1",
+       "40",
+       "62",
+       "84",
+       "34"
+      ],
+      [
+       "Year 2",
+       "44",
+       "66",
+       "92",
+       "38"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "Two judges ranked six cafés, where 1 is the best.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Complete the last column by finding the values of P and Q.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Write down the value of Σd².",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate Spearman's rank correlation coefficient, using r = 1 − 6Σd²/(n(n² − 1)).",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Interpret your answer in this context.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "For another pair of judges the coefficient is −0.2. Compare the agreement of this pair with the agreement of Judges 1 and 2.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "P = (3 − 5)² = 4 [1]",
+      "Q = (4 − 3)² = 1 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(3-5)*(3-5)",
+       "right": "4",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(4-3)*(4-3)",
+       "right": "1",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "1 + 1 + 4 + 1 + 1 + 0 = 8 [1]",
+      "Follow through from part (a)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1+1+4+1+1+0",
+       "right": "8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "n = 6, so n(n² − 1) = 210 [1]",
+      "1 − 48 ÷ 210 [1]",
+      "= 0.771 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "1-6*8/210",
+       "right": "0.771",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Fairly strong positive correlation [1]",
+      "The two judges largely agree about which cafés are best [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "The second pair shows weak negative correlation, or little agreement [1]",
+      "Judges 1 and 2 agree much more closely [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) P = (3 − 5)² = 4 and Q = (4 − 3)² = 1\n(b) 1 + 1 + 4 + 1 + 1 + 0 = 8\n(c) n = 6, so n(n² − 1) = 6 × 35 = 210. r = 1 − 6 × 8 ÷ 210 = 1 − 48 ÷ 210 = 0.771.\n(d) There is fairly strong positive correlation, so the judges broadly agree on the order of the cafés.\n(e) A value of −0.2 shows weak negative correlation, so the second pair hardly agree at all. Judges 1 and 2 agree much more closely.",
+   "tables": [
+    {
+     "caption": "Ranks given by the judges",
+     "columns": [
+      "Café",
+      "Judge 1",
+      "Judge 2",
+      "d²"
+     ],
+     "rows": [
+      [
+       "A",
+       "1",
+       "2",
+       "1"
+      ],
+      [
+       "B",
+       "2",
+       "1",
+       "1"
+      ],
+      [
+       "C",
+       "3",
+       "5",
+       "P"
+      ],
+      [
+       "D",
+       "4",
+       "3",
+       "Q"
+      ],
+      [
+       "E",
+       "5",
+       "4",
+       "1"
+      ],
+      [
+       "F",
+       "6",
+       "6",
+       "0"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The table shows how 200 pupils in two year groups travel to school.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "One of these pupils is chosen at random. Find the probability that the pupil travels by bus.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "A Year 14 pupil is chosen at random. Find the probability that this pupil walks to school.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate how many times as likely a Year 14 pupil is to travel by car as a Year 8 pupil.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Two different Year 8 pupils are chosen at random. Find the probability that they both walk.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "There are 780 pupils in the whole school. Use the table to estimate how many travel by bus, and give one reason why your estimate may not be reliable.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "45 + 52 = 97 [1]",
+      "97/200 or 0.485 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(45+52)/200",
+       "right": "0.485",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Uses 100 as the total [1]",
+      "12/100 or 0.12 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "12/(52+12+36)",
+       "right": "0.12",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "0.36 ÷ 0.25 [1]",
+      "= 1.44 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.36/0.25",
+       "right": "1.44",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "30/100 × 29/99 [1]",
+      "= 0.0879 [1]",
+      "Do not credit 0.3 × 0.3."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "30/100*29/99",
+       "right": "0.0879",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "0.485 × 780 = 378 pupils, to the nearest whole number [1]",
+      "Only two year groups were asked, and other year groups may travel differently [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.485*780",
+       "right": "378.3",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 45 + 52 = 97 pupils travel by bus, so the probability is 97 ÷ 200 = 0.485.\n(b) There are 100 Year 14 pupils and 12 of them walk, so the probability is 0.12.\n(c) The probabilities are 0.36 and 0.25. 0.36 ÷ 0.25 = 1.44, so a Year 14 pupil is 1.44 times as likely to travel by car.\n(d) The first pupil is not replaced, so the probability is 30/100 × 29/99 = 0.0879.\n(e) 0.485 × 780 = 378.3, so about 378 pupils travel by bus. The estimate may be unreliable, because only Year 8 and Year 14 were asked.",
+   "tables": [
+    {
+     "caption": "Travel to school",
+     "columns": [
+      "",
+      "Bus",
+      "Walk",
+      "Car",
+      "Total"
+     ],
+     "rows": [
+      [
+       "Year 8",
+       "45",
+       "30",
+       "25",
+       "100"
+      ],
+      [
+       "Year 14",
+       "52",
+       "12",
+       "36",
+       "100"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Five pupils scored 4, 7, 8, 9 and 12 in a quiz. Calculate the standard deviation of the scores. Use the formula s = √(Σ(x − x̄)²/n), where x̄ is the mean.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the standardised score of the pupil who scored 12.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "The same pupil scored 70 in a test with a mean of 60 and a standard deviation of 8. Compare the pupil's performance in the quiz and in the test.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Mean = 40 ÷ 5 = 8 [1]",
+      "Squared differences 16, 1, 0, 1 and 16 [1]",
+      "34 ÷ 5 = 6.8 [1]",
+      "√6.8 = 2.61 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(4+7+8+9+12)/5",
+       "right": "8",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "sqrt(34/5)",
+       "right": "2.61",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "(12 − 8) ÷ 2.61 [1]",
+      "= 1.53 [1]",
+      "Follow through from part (a)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(12-8)/2.61",
+       "right": "1.53",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "(70 − 60) ÷ 8 [1]",
+      "= 1.25 [1]",
+      "The quiz result was better compared with the rest of the group, because 1.53 is greater than 1.25 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(70-60)/8",
+       "right": "1.25",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The mean is 40 ÷ 5 = 8. The squared differences are 16, 1, 0, 1 and 16, which add to 34. 34 ÷ 5 = 6.8, and √6.8 = 2.61.\n(b) (12 − 8) ÷ 2.61 = 1.53\n(c) The standardised score in the test is (70 − 60) ÷ 8 = 1.25. This is lower than 1.53, so the pupil did better in the quiz, compared with the others who took it."
+  },
+  {
+   "stem": "The table shows how long 60 patients waited at a clinic.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate an estimate of the mean waiting time.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Explain why your answer is only an estimate.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Which class contains the median?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Which class has the greatest frequency density?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "A histogram is drawn for this data. Calculate the frequency density for the class 30 < t ≤ 50.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Mid-points 5, 15, 25 and 40 [1]",
+      "Multiplies each by its frequency: 30, 270, 600 and 480 [1]",
+      "Total 1380 ÷ 60 [1]",
+      "= 23 minutes [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(5*6+15*18+25*24+40*12)/(6+18+24+12)",
+       "right": "23",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "The exact times are not known, so mid-points are used [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "20 < t ≤ 30 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "20 < t ≤ 30 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "12 ÷ 20 [1]",
+      "= 0.6 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "12/20",
+       "right": "0.6",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The mid-points are 5, 15, 25 and 40. 5 × 6 + 15 × 18 + 25 × 24 + 40 × 12 = 1380, and 1380 ÷ 60 = 23 minutes.\n(b) The exact waiting times are not known, so the mid-point of each class was used.\n(c) 20 < t ≤ 30, because the 30th and 31st values lie in this class\n(d) 20 < t ≤ 30\n(e) The class is 20 minutes wide, so the frequency density is 12 ÷ 20 = 0.6.",
+   "tables": [
+    {
+     "caption": "Waiting times",
+     "columns": [
+      "Time, t (minutes)",
+      "Number of patients"
+     ],
+     "rows": [
+      [
+       "0 < t ≤ 10",
+       "6"
+      ],
+      [
+       "10 < t ≤ 20",
+       "18"
+      ],
+      [
+       "20 < t ≤ 30",
+       "24"
+      ],
+      [
+       "30 < t ≤ 50",
+       "12"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The table summarises the delays, in minutes, of buses run by two companies.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Compare the delays of the two companies. Refer to an average and to a measure of spread, and say what each comparison means for passengers.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Describe the skew of Company A's delays, and give a reason for your answer.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Median: Company A 6 minutes, Company B 9 minutes [1]",
+      "so Company A's buses are usually less delayed [1]",
+      "Interquartile range: Company A 14 − 3 = 11, Company B 11 − 7 = 4 [1]",
+      "so Company B's delays are more consistent [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "14-3",
+       "right": "11",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "11-7",
+       "right": "4",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Positive skew [1]",
+      "The median is closer to the lower quartile than to the upper quartile, 3 compared with 8 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "6-3",
+       "right": "3",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "14-6",
+       "right": "8",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The median delay is 6 minutes for Company A and 9 minutes for Company B, so Company A's buses are usually less late. The interquartile range is 11 minutes for Company A and 4 minutes for Company B, so passengers can predict the delay more easily with Company B.\n(b) The delays have positive skew. The median is 3 above the lower quartile but 8 below the upper quartile.",
+   "tables": [
+    {
+     "caption": "Delays (minutes)",
+     "columns": [
+      "",
+      "Lowest",
+      "Lower quartile",
+      "Median",
+      "Upper quartile",
+      "Highest"
+     ],
+     "rows": [
+      [
+       "Company A",
+       "0",
+       "3",
+       "6",
+       "14",
+       "30"
+      ],
+      [
+       "Company B",
+       "4",
+       "7",
+       "9",
+       "11",
+       "15"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State one feature of the shape of a normal distribution.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "The mass of cereal in a box is normally distributed with a mean of 500 g and a standard deviation of 4 g. About 95% of values lie within 2 standard deviations of the mean. Find the percentage of boxes that contain more than 508 g.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "One box in five contains a prize. Ava buys 4 boxes. Find the probability that at least 3 of them contain a prize. You may use (p + q)⁴ = p⁴ + 4p³q + 6p²q² + 4pq³ + q⁴.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Symmetrical about the mean, or bell-shaped [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "508 is 2 standard deviations above the mean [1]",
+      "100% − 95% = 5% lies outside the limits [1]",
+      "5% ÷ 2 = 2.5% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "500+2*4",
+       "right": "508",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(100-95)/2",
+       "right": "2.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 5,
+     "guidance": [
+      "p = 0.2 and q = 0.8 [1]",
+      "Uses p⁴ + 4p³q [1]",
+      "0.2⁴ = 0.0016 [1]",
+      "4 × 0.2³ × 0.8 = 0.0256 [1]",
+      "0.0272 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.2*0.2*0.2*0.2+4*0.2*0.2*0.2*0.8",
+       "right": "0.0272",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) It is symmetrical about the mean.\n(b) 508 = 500 + 2 × 4, so it is 2 standard deviations above the mean. 5% of boxes lie outside the limits, and by symmetry half of these are above 508 g. The answer is 2.5%.\n(c) p = 0.2 and q = 0.8. The probability of 4 prizes is 0.2⁴ = 0.0016, and the probability of exactly 3 is 4 × 0.2³ × 0.8 = 0.0256. The total is 0.0016 + 0.0256 = 0.0272."
+  },
+  {
+   "stem": "A factory makes bolts. The control chart shows the mean length of a sample taken each hour. The warning limits are 49.6 mm and 50.4 mm, and the action limits are 49.4 mm and 50.6 mm.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write down the target length.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Which sample has a mean between a warning limit and an action limit?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What should the factory do about sample 7?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Give one reason why the factory does not measure every bolt.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(e)",
+     "text": "A scientist catches 40 newts in a pond, marks them and releases them. A week later the scientist catches 50 newts, and 8 of them are marked. Estimate the number of newts in the pond.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "Explain two assumptions that the scientist makes. For each one, state how the estimate would be affected if the assumption was wrong.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "50.0 mm [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "Sample 5 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Stop the machine and reset it [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "It would take too long or cost too much [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "40/N = 8/50 [1]",
+      "N = 40 × 50 ÷ 8 [1]",
+      "= 250 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "40*50/8",
+       "right": "250",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 4,
+     "guidance": [
+      "No marks are lost [1]",
+      "If some are lost, fewer marked newts are counted and the estimate is too high [1]",
+      "Marked newts mix fully with the others, or no newts enter, leave, are born or die [1]",
+      "A matching effect, such as an estimate that is too high if marked newts die, or too low if marked newts stay where they were caught [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 50.0 mm\n(b) Sample 5\n(c) Stop the machine and find the fault, because the mean is above the upper action limit.\n(d) It would take too long.\n(e) 40/N = 8/50, so N = 40 × 50 ÷ 8 = 250 newts.\n(f) The scientist assumes that the marks stay on. If some marks wear off, fewer marked newts are found in the second sample and the estimate is too high. The scientist also assumes that the marked newts mix with the rest. If they stay near the place where they were released and the second sample is taken there, too many are caught again and the estimate is too low.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Control chart for the mean length of bolts",
+      "x": {
+       "label": "Sample",
+       "min": 0,
+       "max": 8,
+       "step": 1
+      },
+      "y": {
+       "label": "Mean length (mm)",
+       "min": 49.2,
+       "max": 50.8,
+       "step": 0.2
+      },
+      "series": [
+       {
+        "name": "Sample mean",
+        "join": "plotted line",
+        "points": [
+         {
+          "x": 1,
+          "y": 50.1
+         },
+         {
+          "x": 2,
+          "y": 49.9
+         },
+         {
+          "x": 3,
+          "y": 50.2
+         },
+         {
+          "x": 4,
+          "y": 50.3
+         },
+         {
+          "x": 5,
+          "y": 50.5
+         },
+         {
+          "x": 6,
+          "y": 50.3
+         },
+         {
+          "x": 7,
+          "y": 50.7
+         }
+        ]
+       },
+       {
+        "name": "Target",
+        "join": "line",
+        "points": [
+         {
+          "x": 0,
+          "y": 50
+         },
+         {
+          "x": 8,
+          "y": 50
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

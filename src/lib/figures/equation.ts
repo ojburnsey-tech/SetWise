@@ -8,7 +8,8 @@ type Node =
   | { kind: "over"; top: Node; bottom: Node }
   | { kind: "root"; inside: Node }
   | { kind: "script"; base: Node; up?: Node; down?: Node }
-  | { kind: "group"; inside: Node; open: string; shut: string };
+  | { kind: "group"; inside: Node; open: string; shut: string }
+  | { kind: "matrix"; rows: Node[][] };
 
 const PAIRS: Record<string, string> = { "(": ")", "[": "]" };
 const STACKED = /^[∫Σ∑]$/;
@@ -25,12 +26,22 @@ export function balanced(text: string) {
 const TOKEN = /[\p{L}′″]+|\d[\d.,]*|[²³¹⁰⁴⁵⁶⁷⁸⁹⁺⁻ⁿ⁽⁾₀₁₂₃₄₅₆₇₈₉₊₋]+|\s+|./gu;
 
 export function parse(text: string): Node {
-  const tokens = text.trim().match(TOKEN) ?? [];
+  const tokens: string[] = text.trim().match(TOKEN) ?? [];
   let at = 0;
   const bare = (node: Node): Node => (node.kind === "group" && node.open === "(" ? node.inside : node);
 
+  function matrix(): Node | undefined {
+    const shut = tokens.indexOf("]", at);
+    const inside = tokens.slice(at, shut).join("");
+    if (shut < 0 || !inside.includes(";") || inside.includes("[")) return undefined;
+    at = shut + 1;
+    return { kind: "matrix", rows: inside.split(";").map((cells) => cells.split(",").map(parse)) };
+  }
+
   function atom(): Node {
     const token = tokens[at++] ?? "";
+    const grid = token === "[" ? matrix() : undefined;
+    if (grid) return grid;
     if (PAIRS[token]) {
       const inside = row(PAIRS[token]);
       at++;
@@ -155,6 +166,26 @@ function set(node: Node, size: number): Set {
           down?.draw(s, x + base.width + 0.5, y + drop);
         },
       };
+    }
+    case "matrix": {
+      const cells = node.rows.map((cellsAcross) => cellsAcross.map((cell) => set(cell, size)));
+      const widths = Array.from({ length: Math.max(...cells.map((r) => r.length)) }, (_, i) => Math.max(...cells.map((r) => r[i]?.width ?? 0)));
+      const heights = cells.map((r) => ({ up: Math.max(...r.map((cell) => cell.up)), down: Math.max(...r.map((cell) => cell.down)) }));
+      const [edge, across, between] = [size * 0.55, size * 1.1, size * 0.4];
+      const width = widths.reduce((sum, w) => sum + w, 0) + across * (widths.length - 1) + edge * 2;
+      const tall = heights.reduce((sum, h) => sum + h.up + h.down, 0) + between * (heights.length - 1);
+      const axis = size * 0.28;
+      return { width: width + 2, up: tall / 2 + axis + 2, down: tall / 2 - axis + 2, draw: (s, x, y) => {
+        const [high, low] = [y - axis - tall / 2 - 1.5, y - axis + tall / 2 + 1.5];
+        for (const [side, way] of [[x + 1, 1], [x + 1 + width, -1]]) s.shapes.push({ d: `M${(side + 3.5 * way).toFixed(2)} ${high.toFixed(2)} L${side.toFixed(2)} ${high.toFixed(2)} L${side.toFixed(2)} ${low.toFixed(2)} L${(side + 3.5 * way).toFixed(2)} ${low.toFixed(2)}`, stroke: INK, width: 1 });
+        cells.reduce((top, r, i) => {
+          r.reduce((left, cell, j) => {
+            cell.draw(s, left + (widths[j] - cell.width) / 2, top + heights[i].up);
+            return left + widths[j] + across;
+          }, x + 1 + edge);
+          return top + heights[i].up + heights[i].down + between;
+        }, y - axis - tall / 2);
+      } };
     }
     case "group": {
       const inside = set(node.inside, size);
