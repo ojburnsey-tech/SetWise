@@ -4,7 +4,7 @@ import { strFromU8, unzipSync } from "fflate";
 import { SAMPLES } from "@/lib/ai/samples";
 import { assemble } from "@/lib/ai/assembly";
 import { getSubject } from "@/lib/curriculum";
-import { heldLines } from "@/lib/designs/kit";
+import { heldLines, passages } from "@/lib/designs/kit";
 import { renderDocx } from "@/lib/export/docx";
 import { layOut } from "@/lib/export/pdf";
 import { trimmed } from "@/lib/export/settle";
@@ -113,6 +113,12 @@ describe("the front of the paper", () => {
     expect(isSubheading("Extract 2: What the monitors show, from a report")).toBe(true);
     expect(isSubheading("Resource 4: From the Kilsheean Herald, 14 March")).toBe(true);
     expect(["Extract 2: The price rose in May.", "Extract 2 shows a rise", "The firm sells shirts"].some(isSubheading)).toBe(false);
+  });
+
+  it("keeps the lines of a verse together and splits prose", () => {
+    const long = "A sentence that is long enough to fill more than one printed line of the page.";
+    expect(passages("One line,\nand another.\n\nA new verse\nbegins.")).toEqual(["One line,\nand another.", "A new verse\nbegins."]);
+    expect(passages(`${long}\n${long}`)).toEqual([long, long]);
   });
 
   it("adds commas only to whole large numbers", () => {

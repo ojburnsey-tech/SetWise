@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Page, Text, View } from "@react-pdf/renderer";
-import { bulk, A4, Crest, EndMark, Flow, Gap, Hold, Listings, QuestionFlow, Ruled, SchemeFlow, Tables, clip, face, fit, markWord, paragraphs, plainLabel, printQuestion, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion, heldLines } from "../kit";
+import { bulk, A4, Crest, EndMark, Flow, Gap, Hold, Listings, QuestionFlow, Ruled, SchemeFlow, Tables, clip, face, fit, markWord, passages, plainLabel, printQuestion, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion, heldLines } from "../kit";
 
 const INK = "#121212";
 const LIME = "#CBE600";
@@ -109,7 +109,7 @@ function Sources({ c }: { c: DesignContext }) {
     <Fragment key={i}>
       <View>
         <Text style={{ ...heavy, fontSize: 18 * c.k, lineHeight: 1.15, marginBottom: 6 }} minPresenceAhead={80}>{cs.title}</Text>
-        {cs.body.flatMap(paragraphs).map((p, j) => <Text key={j} style={{ marginBottom: 6 }}>{p}</Text>)}
+        {cs.body.flatMap(passages).map((p, j) => <Text key={j} style={{ marginBottom: 6 }}>{p}</Text>)}
         <Tables of={cs} look={table(c.k)} columns={c.large ? 4 : 6} />
       </View>
       <Gap size={18} />

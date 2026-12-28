@@ -1,6 +1,6 @@
 import { Fragment, type ReactNode } from "react";
 import { Page, Text, View } from "@react-pdf/renderer";
-import { A4, Crest, EndMark, Flow, Hold, Listings, QuestionFlow, Ruled, SchemeFlow, Tables, clip, face, fit, markWord, paragraphs, plainLabel, quoted, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion, heldLines } from "../kit";
+import { A4, Crest, EndMark, Flow, Hold, Listings, QuestionFlow, Ruled, SchemeFlow, Tables, clip, face, fit, markWord, passages, plainLabel, quoted, shortPart, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion, heldLines } from "../kit";
 import { breakLines } from "../measure";
 
 const INK = "#141414";
@@ -133,7 +133,7 @@ function Sources({ c }: { c: DesignContext }) {
     );
     return (
       <Fragment key={i}>
-        <Columns title={title} titleHeight={height} text={cs.body.flatMap(paragraphs)} k={k} large={c.large} room={i ? undefined : roomUnderMasthead(c)} />
+        <Columns title={title} titleHeight={height} text={cs.body.flatMap(passages)} k={k} large={c.large} room={i ? undefined : roomUnderMasthead(c)} />
         <Tables of={cs} look={table(k)} columns={c.large ? 4 : 6} />
       </Fragment>
     );

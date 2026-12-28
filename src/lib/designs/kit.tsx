@@ -339,6 +339,11 @@ export function Listings({ of, title, frame, size, gutter, style }: { of?: Listi
 
 export const paragraphs = (text: string) => text.split(/\n+/).map((line) => line.trim()).filter(Boolean);
 
+export const passages = (text: string) => text.split(/\n\s*\n/).flatMap((block) => {
+  const lines = paragraphs(block);
+  return lines.length > 1 && lines.every((line) => line.length <= 72) ? [lines.join("\n")] : lines;
+});
+
 export function QuestionFlow({ c, lead, part, tail, space, after = 0, room, holds }: {
   c: DesignContext;
   lead: (q: PrintQuestion) => ReactNode;

@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Line, Page, Path, Svg, Text, View } from "@react-pdf/renderer";
-import { bulk, A4, Crest, EndMark, Flow, Gap, Hold, Listings, Ruled, Tables, face, fit, NeedsRoom, NewPage, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, plainLabel, printQuestion, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
+import { bulk, A4, Crest, EndMark, Flow, Gap, Hold, Listings, Ruled, Tables, face, fit, NeedsRoom, NewPage, OpenTogether, schemeEntry, shortPart, markWord, paragraphs, passages, plainLabel, printQuestion, splitCredit, type Design, type DesignContext, type PrintPart } from "../kit";
 
 const INK = "#0E1B26";
 const BLUE = "#14568C";
@@ -237,7 +237,7 @@ function Sources({ c }: { c: DesignContext }) {
           <Text style={{ color: "#FFFFFF", fontWeight: "bold", fontSize: 11 * k, lineHeight: 1.3 }}>{cs.title}</Text>
         </View>
         <View style={{ borderWidth: 1, borderTopWidth: 0, borderColor: INK, padding: 11, paddingBottom: 5 }}>
-          {cs.body.flatMap(paragraphs).map((p, j) => <Text key={j} style={{ marginTop: j ? 7 : 0 }} orphans={2} widows={2}>{p}</Text>)}
+          {cs.body.flatMap(passages).map((p, j) => <Text key={j} style={{ marginTop: j ? 7 : 0 }} orphans={2} widows={2}>{p}</Text>)}
           <Tables of={cs} look={table(k)} columns={c.large ? 4 : 6} />
         </View>
       </View>

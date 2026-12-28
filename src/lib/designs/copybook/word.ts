@@ -1,5 +1,5 @@
 import { AlignmentType } from "docx";
-import { markWord, paragraphs, plainLabel, printQuestion, schemeEntry, splitCredit, type DesignContext } from "../kit";
+import { markWord, paragraphs, passages, plainLabel, printQuestion, schemeEntry, splitCredit, type DesignContext } from "../kit";
 import { breakLines } from "../measure";
 import { BREAK, pagedGrid, cell, dataTables, footer, gap, grid, lines, listings, options, para, picture, row, rule, runs, text, topMargin, type Block, type RunLook, type WordDesign } from "../word-kit";
 
@@ -74,7 +74,7 @@ function flow(c: DesignContext, top = false): Block[] {
     let count = 0;
     return [
       leaf([], [text(cs.title, { ...slab, size: 19 * c.k }, { after: 8, keep: true })], true),
-      ...cs.body.flatMap(paragraphs).flatMap((p) => {
+      ...cs.body.flatMap(passages).flatMap((p) => {
         const broken = breakLines(p, "Literata-Regular", 11 * c.k, w - 12);
         return broken.map((line, i) => {
           count += 1;

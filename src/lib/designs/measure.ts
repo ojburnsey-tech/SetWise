@@ -15,7 +15,8 @@ function font(file: string) {
   return found;
 }
 
-export function breakLines(text: string, file: string, size: number, width: number, indent = 0) {
+export function breakLines(text: string, file: string, size: number, width: number, indent = 0): string[] {
+  if (text.includes("\n")) return text.split("\n").flatMap((line, i) => breakLines(line, file, size, width, i ? 0 : indent));
   const f = font(file);
   const measure = (s: string) => (f.layout(s).advanceWidth / f.unitsPerEm) * size;
   const out: string[] = [];

@@ -1,6 +1,6 @@
 import { AlignmentType, BorderStyle, ImageRun, LineRuleType, PageBorderDisplay, PageBorderOffsetFrom, Paragraph } from "docx";
 import { deflateSync } from "node:zlib";
-import { paragraphs, plainLabel, printQuestion, schemeEntry, splitCredit, type DesignContext } from "../kit";
+import { paragraphs, passages, plainLabel, printQuestion, schemeEntry, splitCredit, type DesignContext } from "../kit";
 import { newPage, cell, dataTables, footer, gap, grid, lines, listings, options, para, picture, row, rule, runs, text, type Block, type RunLook, type WordDesign } from "../word-kit";
 
 const F = "B612";
@@ -84,7 +84,7 @@ function flow(c: DesignContext): Block[] {
   const out: Block[] = [];
   for (const cs of c.content.caseStudies) {
     out.push(text(` ${cs.title}`, { ...bold, size: 11 * c.k, color: "#FFFFFF" }, { shade: INK, after: 6, keep: true }));
-    out.push(...cs.body.flatMap(paragraphs).map((p) => text(p, body, { after: 6, line: 1.25 })), ...dataTables(cs, WIDTH, table, c.large), gap(8));
+    out.push(...cs.body.flatMap(passages).map((p) => text(p, body, { after: 6, line: 1.25 })), ...dataTables(cs, WIDTH, table, c.large), gap(8));
   }
   const tag = 44 * c.k;
   for (const q of c.content.questions.map(printQuestion)) {

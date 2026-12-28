@@ -2,7 +2,7 @@ import { Fragment, type ReactNode } from "react";
 import { Page, StyleSheet, Text, View } from "@react-pdf/renderer";
 import { FRAME, Frame, Heading, RailHeading, RailMark, railWidth, INK, type Type } from "./frame";
 import { FigureViews } from "@/lib/figures/print";
-import { EndMark, Gap, NeedsRoom, NewPage, Ruled, bulk, clip, columnWeights, leadHeight, narrowEnough, numberColumns, openingHeight, paragraphs, printQuestion, schemeEntry, splitCredit, type PrintPart, type PrintQuestion } from "@/lib/designs/kit";
+import { EndMark, Gap, NeedsRoom, NewPage, Ruled, bulk, clip, columnWeights, leadHeight, narrowEnough, numberColumns, openingHeight, paragraphs, passages, printQuestion, schemeEntry, splitCredit, type PrintPart, type PrintQuestion } from "@/lib/designs/kit";
 import { asParagraph, marksBeside, tableShare, withCommas } from "@/lib/papers/unit";
 import { answerRoom, spaceHeight, takeSpace, type AnswerRoom } from "@/lib/papers/space";
 import { footLine, codeLines, listingTitle, partTotal, printTables, type Exhibits, type Listing } from "@/lib/papers/types";
@@ -288,7 +288,7 @@ export function PaperPages({ o, s, apart: wanted }: { o: PdfOptions; s: S; apart
           {running ? <Text>{running}</Text> : <Points of={instructions} s={s} />}
           <Gap size={18 * s.ease} />
           {c.caseStudies.map((cs, i) => {
-            const body = cs.body.flatMap(paragraphs);
+            const body = cs.body.flatMap(passages);
             return (
               <Fragment key={i}>
                 <View wrap={bulk(body[0] ?? "") > 900}>
@@ -366,7 +366,7 @@ export function MarkSchemePages({ o, s }: { o: PdfOptions; s: S }) {
                       {m.guidance.map((line, i) => {
                         const credit = splitCredit(line);
                         return (
-                          <View key={i} style={{ flexDirection: "row", marginBottom: 3 }}>
+                          <View key={i} wrap={bulk(credit.text) > 1000} style={{ flexDirection: "row", marginBottom: 3 }}>
                             <Text style={{ ...s.small, width: 12 * s.scale }}>•</Text>
                             <Text style={{ ...s.small, flex: 1 }}>{credit.text}</Text>
                             <Text style={{ ...s.small, width: s.marks, textAlign: "right" }}>{credit.marks === undefined ? "" : `[${credit.marks}]`}</Text>

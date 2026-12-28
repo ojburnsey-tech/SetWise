@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { Page, Text, View } from "@react-pdf/renderer";
-import { A4, Crest, EndMark, bulk, clip, Flow, Listings, Ruled, Tables, face, fit, holdsLead, leadRoom, NeedsRoom, NewPage, markWord, paragraphs, plainLabel, printQuestion, schemeEntry, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion, leadHeight, openingHeight } from "../kit";
+import { A4, Crest, EndMark, bulk, clip, Flow, Listings, Ruled, Tables, face, fit, holdsLead, leadRoom, NeedsRoom, NewPage, markWord, paragraphs, passages, plainLabel, printQuestion, schemeEntry, splitCredit, type Design, type DesignContext, type PrintPart, type PrintQuestion, leadHeight, openingHeight } from "../kit";
 import { figuresOf } from "@/lib/figures";
 
 const INK = "#171114";
@@ -249,7 +249,7 @@ function sourceSlips(c: DesignContext): Slip[] {
     node: (style) => (
       <View style={{ backgroundColor: BLUSH, borderRadius: 9, paddingHorizontal: 18, paddingTop: 13, paddingBottom: 8, ...style }}>
         <Text style={{ ...bowlby, fontSize: 14 * k, lineHeight: 1.2, color: PINK, marginBottom: 6 }} minPresenceAhead={50}>{cs.title}</Text>
-        {cs.body.flatMap(paragraphs).map((p, j) => <Text key={j} style={{ marginTop: j ? 6 : 0 }}>{p}</Text>)}
+        {cs.body.flatMap(passages).map((p, j) => <Text key={j} style={{ marginTop: j ? 6 : 0 }}>{p}</Text>)}
         <Tables of={cs} look={table(k)} columns={c.large ? 4 : 8} />
       </View>
     ),

@@ -108,6 +108,13 @@ import geographyAs3Mock from "./geography-as3-mock.json";
 import geographyA21Mock from "./geography-a21-mock.json";
 import geographyA22Mock from "./geography-a22-mock.json";
 import geographyA23Mock from "./geography-a23-mock.json";
+import englishLanguageGcseUnit1Mock from "./english-language-gcse-unit1-mock.json";
+import englishLanguageGcseUnit4Mock from "./english-language-gcse-unit4-mock.json";
+import englishLiteratureGcseUnit1Mock from "./english-literature-gcse-unit1-mock.json";
+import englishLiteratureGcseUnit2Mock from "./english-literature-gcse-unit2-mock.json";
+import englishLiteratureAs1Mock from "./english-literature-as1-mock.json";
+import englishLiteratureA21Mock from "./english-literature-a21-mock.json";
+import englishLiteratureA22Mock from "./english-literature-a22-mock.json";
 import biologyGcseB from "./version-b/biology-gcse.json";
 import businessA2B from "./version-b/business-a2.json";
 import businessA22B from "./version-b/business-a22.json";
@@ -254,6 +261,13 @@ export const SAMPLES = [
   geographyA21Mock,
   geographyA22Mock,
   geographyA23Mock,
+  englishLanguageGcseUnit1Mock,
+  englishLanguageGcseUnit4Mock,
+  englishLiteratureGcseUnit1Mock,
+  englishLiteratureGcseUnit2Mock,
+  englishLiteratureAs1Mock,
+  englishLiteratureA21Mock,
+  englishLiteratureA22Mock,
 ] as unknown as Sample[];
 
 export function samplesFor(subject: string, unit: string) {

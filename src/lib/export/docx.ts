@@ -25,7 +25,7 @@ import { drawFigures, figureBlocks } from "@/lib/figures/word";
 import { typesetPaper } from "@/lib/figures/typeset";
 import { cell as slot, grid, newPage, row } from "@/lib/designs/word-kit";
 import { spaceBlocks } from "@/lib/designs/word-space";
-import { clip, columnWeights, leadHeight, narrowEnough, numberColumns, openingHeight, paragraphs, printQuestion, splitCredit, type PrintPart, type PrintQuestion } from "@/lib/designs/kit";
+import { clip, columnWeights, leadHeight, narrowEnough, numberColumns, openingHeight, paragraphs, passages, printQuestion, splitCredit, type PrintPart, type PrintQuestion } from "@/lib/designs/kit";
 import { answerRoom, takeSpace } from "@/lib/papers/space";
 import { plainWords, styledRuns } from "@/lib/papers/wording";
 import type { Exhibits, Listing, PaperContent } from "@/lib/papers/types";
@@ -282,7 +282,7 @@ export async function renderDocx(o: Opts) {
   ];
   for (const cs of c.caseStudies) {
     paperChildren.push(para([new TextRun({ text: cs.title, bold, size: Math.round((house ? 32 : 26) * k), color: accent, font: headFont })], { keepNext: true, spacing: { before: 200, after: 100 } }));
-    for (const p of cs.body.flatMap(paragraphs)) {
+    for (const p of cs.body.flatMap(passages)) {
       const heading = isSubheading(p);
       paperChildren.push(new Paragraph({ widowControl: true, keepNext: heading, spacing: { ...(heading ? { before: Math.round(80 * ease) } : {}), after: Math.round((heading ? 80 : 130) * ease), ...leading }, children: heading ? [new TextRun({ text: p, bold: true })] : lines(p) }));
     }

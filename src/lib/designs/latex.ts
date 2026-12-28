@@ -2,7 +2,7 @@ import { figureArt, figureTitle, figuresOf, type Figure } from "@/lib/figures";
 import { codeLines, listingTitle, printTables, type Exhibits, type DataTable, type Listing, type PaperContent } from "@/lib/papers/types";
 import { command, guide } from "./highlighter/ink";
 import type { DesignId } from "./index";
-import { clip, columnWeights, narrowEnough, numberColumns, paragraphs, plainLabel, printQuestion, quoted, schemeEntry, splitCredit, type PrintPart } from "./kit";
+import { clip, columnWeights, narrowEnough, numberColumns, paragraphs, passages, plainLabel, printQuestion, quoted, schemeEntry, splitCredit, type PrintPart } from "./kit";
 import { isSubheading } from "@/lib/papers/subheading";
 
 const SPECIAL: Record<string, string> = { "\\": "\\textbackslash{}", "{": "\\{", "}": "\\}", $: "\\$", "&": "\\&", "#": "\\#", _: "\\_", "%": "\\%", "^": "\\textasciicircum{}", "~": "\\textasciitilde{}" };
@@ -108,7 +108,7 @@ function paper(o: LatexOptions) {
   const { content, id } = o;
   const sources = content.caseStudies.map((cs) => [
     `\\begin{source}{${flat(cs.title)}}`,
-    ...cs.body.flatMap(paragraphs).map((p) => isSubheading(p) ? `  \\passage{\\textbf{${escapeLatex(p)}}}` : `  \\passage{${escapeLatex(id === "broadsheet" ? quoted(p) : p)}}`),
+    ...cs.body.flatMap(passages).map((p) => isSubheading(p) ? `  \\passage{\\textbf{${escapeLatex(p)}}}` : `  \\passage{${escapeLatex(id === "broadsheet" ? quoted(p) : p).replace(/\n/g, "\\\\\n")}}`),
     ...tables(cs, id).map((t) => indent(t)),
     "\\end{source}",
   ].join("\n"));

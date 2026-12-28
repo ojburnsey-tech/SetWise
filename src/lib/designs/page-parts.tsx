@@ -3,7 +3,7 @@ import { Path, Svg, Text, View } from "@react-pdf/renderer";
 import type { Style } from "@react-pdf/stylesheet";
 import type { Listing } from "@/lib/papers/types";
 import type { Art } from "./art";
-import { bulk, EndMark, Listings, SchemeFlow, Tables, clip, face, markWord, paragraphs, splitCredit, type DesignContext, type PrintPart, type PrintQuestion, type TableLook } from "./kit";
+import { bulk, EndMark, Listings, SchemeFlow, Tables, clip, face, markWord, passages, splitCredit, type DesignContext, type PrintPart, type PrintQuestion, type TableLook } from "./kit";
 import { isSubheading } from "@/lib/papers/subheading";
 
 export type Head = { number: number; topic: string; marks: number };
@@ -58,7 +58,7 @@ export function SourceTexts({ c, look, title, frame }: { c: DesignContext; look:
     <Fragment key={i}>
       <View style={{ marginBottom: 20, ...frame }}>
         <Text style={title} minPresenceAhead={80}>{cs.title}</Text>
-        {cs.body.flatMap(paragraphs).map((p, j) => isSubheading(p) ? <Text key={j} style={{ ...look.strong, marginTop: 3, marginBottom: 4 }} minPresenceAhead={60}>{p}</Text> : <Text key={j} style={{ marginBottom: 6 }}>{p}</Text>)}
+        {cs.body.flatMap(passages).map((p, j) => isSubheading(p) ? <Text key={j} style={{ ...look.strong, marginTop: 3, marginBottom: 4 }} minPresenceAhead={60}>{p}</Text> : <Text key={j} style={{ marginBottom: 6 }}>{p}</Text>)}
         <Tables of={cs} look={look.table} columns={c.large ? 4 : 6} />
       </View>
     </Fragment>

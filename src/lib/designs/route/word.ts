@@ -1,5 +1,5 @@
 import { AlignmentType } from "docx";
-import { markWord, paragraphs, plainLabel, printQuestion, schedule, schemeEntry, splitCredit, type DesignContext } from "../kit";
+import { markWord, paragraphs, passages, plainLabel, printQuestion, schedule, schemeEntry, splitCredit, type DesignContext } from "../kit";
 import { BREAK, pagedGrid, cell, dataTables, fieldRow, footer, gap, grid, lines, listings, options, para, picture, row, rule, runs, text, type Block, type RunLook, type WordDesign } from "../word-kit";
 import { lineColours } from "./pdf";
 
@@ -82,7 +82,7 @@ function flow(c: DesignContext): Block[] {
   const colours = lineColours(stops.map((s) => s.topic));
   const box = rule(2, INK);
   const out: Block[] = c.content.caseStudies.flatMap((cs) => [
-    grid([row([cell([text(cs.title, { ...heavy, size: 16 * c.k }, { after: 6, keep: true }), ...cs.body.flatMap(paragraphs).map((p) => text(p, body, { after: 7 })), ...dataTables(cs, WIDTH - 32, table, c.large)], { width: WIDTH, pad: { left: 16, right: 16, top: 12, bottom: 8 }, borders: { top: box, bottom: box, left: box, right: box } })])], [WIDTH]),
+    grid([row([cell([text(cs.title, { ...heavy, size: 16 * c.k }, { after: 6, keep: true }), ...cs.body.flatMap(passages).map((p) => text(p, body, { after: 7 })), ...dataTables(cs, WIDTH - 32, table, c.large)], { width: WIDTH, pad: { left: 16, right: 16, top: 12, bottom: 8 }, borders: { top: box, bottom: box, left: box, right: box } })])], [WIDTH]),
     gap(14),
   ]);
   const rows = c.content.questions.map(printQuestion).flatMap((q, i) => {
