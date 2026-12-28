@@ -1,0 +1,838 @@
+{
+ "subject": "ccea-gcse-further-mathematics",
+ "unit": "Unit 2",
+ "kind": "mock",
+ "marks": 50,
+ "minutes": 60,
+ "plan": {
+  "title": "Mechanics: practice paper",
+  "instructions": [
+   "Answer all six questions.",
+   "You may use a calculator. Show your working in every question.",
+   "Take g = 10 m s⁻². Give answers that are not exact to three significant figures."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Vectors",
+      "commandWord": "Find",
+      "focus": "Magnitude of a force in component form"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Kinematics",
+      "commandWord": "Find",
+      "focus": "Acceleration and distance from a velocity-time graph"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Kinematics",
+      "commandWord": "Find",
+      "focus": "Final speed with constant acceleration"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Kinematics",
+      "commandWord": "Find",
+      "focus": "Acceleration from speed and time"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Forces",
+      "commandWord": "Find",
+      "focus": "Horizontal component of a force"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Forces",
+      "commandWord": "Find",
+      "focus": "Normal reaction with an inclined rope"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Forces",
+      "commandWord": "State",
+      "focus": "Friction at constant speed"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Forces",
+      "commandWord": "Find",
+      "focus": "Coefficient of friction"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Newton's laws",
+      "commandWord": "State",
+      "focus": "Modelling assumptions about a string"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Newton's laws",
+      "commandWord": "Find",
+      "focus": "Acceleration and tension for connected particles"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Kinematics",
+      "commandWord": "Find",
+      "focus": "Speed after a given time"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Newton's laws",
+      "commandWord": "Find",
+      "focus": "Force on a pulley"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Moments",
+      "commandWord": "Find",
+      "focus": "Second reaction on a plank"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Moments",
+      "commandWord": "Explain",
+      "focus": "Meaning of non-uniform"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Moments",
+      "commandWord": "Find",
+      "focus": "Position of a centre of mass by moments"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Forces",
+      "commandWord": "Find",
+      "focus": "Component of weight down a slope"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Forces",
+      "commandWord": "Find",
+      "focus": "Normal reaction on a slope"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Newton's laws",
+      "commandWord": "Find",
+      "focus": "Acceleration down a rough slope"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Kinematics",
+      "commandWord": "Find",
+      "focus": "Speed after sliding a given distance"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A force F acts on a particle, where F = (5i − 12j) N. Find the magnitude of F.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "√(5² + 12²) [1]",
+      "13 N [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "sqrt(5^2+12^2)",
+       "right": "13",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Magnitude = √(5² + 12²) = √169 = 13 N"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The graph shows the journey of a tram between two stops. Find the acceleration of the tram in the first 8 seconds, and the distance between the stops.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "A maintenance vehicle starts from rest at the first stop and passes the second stop 36 seconds later. Its acceleration is constant. Find its speed as it passes the second stop.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Find the acceleration of the maintenance vehicle.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "Acceleration = 12/8 [1]",
+      "1.5 m s⁻² [1]",
+      "Distance = area under the graph [1]",
+      "(1/2)(34 + 20) × 12, or 48 + 240 + 36 [1]",
+      "324 m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "12/8",
+       "right": "1.5",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "1/2*(34+20)*12",
+       "right": "324",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Uses s = (1/2)(u + v)t [1]",
+      "324 = (1/2)(0 + v) × 36 [1]",
+      "v = 18 m s⁻¹ [1]",
+      "Follow through the distance from part (a)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "324*2/36",
+       "right": "18",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Uses v = u + at, so 18 = 36a [1]",
+      "a = 0.5 m s⁻² [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "18/36",
+       "right": "0.5",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Acceleration = gradient = 12/8 = 1.5 m s⁻²\nDistance = area of the trapezium = (1/2)(34 + 20) × 12 = 324 m\n(b) s = (1/2)(u + v)t\n324 = (1/2)(0 + v) × 36 = 18v\nv = 18 m s⁻¹\n(c) v = u + at, so 18 = 0 + 36a and a = 0.5 m s⁻².",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Journey of a tram",
+      "x": {
+       "label": "Time (s)",
+       "min": 0,
+       "max": 40,
+       "step": 5
+      },
+      "y": {
+       "label": "Velocity (m s⁻¹)",
+       "min": 0,
+       "max": 14,
+       "step": 2
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "line",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 8,
+          "y": 12
+         },
+         {
+          "x": 28,
+          "y": 12
+         },
+         {
+          "x": 34,
+          "y": 0
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "A sledge of weight 40 N is pulled along rough horizontal ground at a constant speed. The rope is at 30° to the horizontal, and the force in the rope is 20 N.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the horizontal component of the force in the rope.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Find the normal reaction between the sledge and the ground.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "State the size of the friction force, and give a reason for your answer.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Find the coefficient of friction between the sledge and the ground.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "20 cos 30° [1]",
+      "17.3 N [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "20*cosd(30)",
+       "right": "17.3",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "R + 20 sin 30° = 40 [1]",
+      "R = 30 N [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "40-20*sind(30)",
+       "right": "30",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "17.3 N [1]",
+      "The speed is constant, so the horizontal forces are balanced [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Uses F = μR [1]",
+      "17.32 = 30μ [1]",
+      "μ = 0.577 [1]",
+      "Follow through values from earlier parts."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "20*cosd(30)/30",
+       "right": "0.577",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Horizontal component = 20 cos 30° = 17.3 N\n(b) Vertically, R + 20 sin 30° = 40, so R = 40 − 10 = 30 N.\n(c) The friction force is 17.3 N. The sledge moves in a straight line at a constant speed, so the resultant horizontal force is zero.\n(d) F = μR, so 17.32 = 30μ and μ = 0.577."
+  },
+  {
+   "stem": "Particle A has mass 5 kg and particle B has mass 3 kg. They are joined by a string that passes over a smooth fixed pulley, and both particles hang freely.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State two assumptions that are made about the string.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "The particles are released from rest. Find their acceleration and the tension in the string.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "Find the speed of A after 1.2 seconds. A does not reach the ground in this time.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Find the force that the string exerts on the pulley.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "It is light [1]",
+      "It does not stretch (inextensible) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Equation of motion for A: 50 − T = 5a [1]",
+      "Equation of motion for B: T − 30 = 3a [1]",
+      "Adds the equations to eliminate T [1]",
+      "20 = 8a, so a = 2.5 m s⁻² [1]",
+      "Substitutes for a in one of the equations [1]",
+      "T = 37.5 N [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(50-30)/(5+3)",
+       "right": "2.5",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "30+3*2.5",
+       "right": "37.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "v = u + at = 0 + 2.5 × 1.2 [1]",
+      "3 m s⁻¹ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2.5*1.2",
+       "right": "3",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "2T, because the string pulls down on both sides [1]",
+      "75 N downwards [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*37.5",
+       "right": "75",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The string is light, and it does not stretch.\n(b) For A, 50 − T = 5a.\nFor B, T − 30 = 3a.\nAdding, 20 = 8a, so a = 2.5 m s⁻².\nT = 30 + 3 × 2.5 = 37.5 N\n(c) v = u + at = 0 + 2.5 × 1.2 = 3 m s⁻¹\n(d) The string pulls down on both sides of the pulley, so the force is 2 × 37.5 = 75 N downwards."
+  },
+  {
+   "stem": "The diagram shows a non-uniform plank AB of mass 20 kg and length 6 m. It rests horizontally on supports at C and D. The reaction at C is 80 N.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the reaction at D.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how the reactions show that the plank is not uniform.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Find the distance of the centre of mass of the plank from A.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Weight = 200 N [1]",
+      "200 − 80 = 120 N [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "20*10-80",
+       "right": "120",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "C and D are the same distance from the middle of the plank, so the reactions of a uniform plank would be equal [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Takes moments about A, or another point [1]",
+      "200x = 80 × 1 + 120 × 5 [2]",
+      "x = 3.4 m [1]",
+      "Give one of the two marks for one correct moment on the right-hand side."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(80*1+120*5)/200",
+       "right": "3.4",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The weight of the plank is 20 × 10 = 200 N. The upward forces balance it, so the reaction at D is 200 − 80 = 120 N.\n(b) C and D are the same distance from the middle of the plank. If the plank were uniform, the two reactions would be equal, but they are 80 N and 120 N.\n(c) Let the centre of mass be x metres from A. Taking moments about A,\n200x = 80 × 1 + 120 × 5 = 680\nx = 3.4 m",
+   "figures": {
+    "drawings": [
+     {
+      "title": "Plank AB",
+      "accurate": false,
+      "points": [
+       {
+        "name": "A",
+        "x": 0,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "B",
+        "x": 6,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "C",
+        "x": 1,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "D",
+        "x": 5,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "E",
+        "x": 0.75,
+        "y": -0.6,
+        "labelled": false
+       },
+       {
+        "name": "F",
+        "x": 1.25,
+        "y": -0.6,
+        "labelled": false
+       },
+       {
+        "name": "G",
+        "x": 4.75,
+        "y": -0.6,
+        "labelled": false
+       },
+       {
+        "name": "H",
+        "x": 5.25,
+        "y": -0.6,
+        "labelled": false
+       }
+      ],
+      "lines": [
+       {
+        "from": "A",
+        "to": "C",
+        "label": "1 m",
+        "style": "solid"
+       },
+       {
+        "from": "C",
+        "to": "D",
+        "label": "4 m",
+        "style": "solid"
+       },
+       {
+        "from": "D",
+        "to": "B",
+        "label": "1 m",
+        "style": "solid"
+       },
+       {
+        "from": "C",
+        "to": "E",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "C",
+        "to": "F",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "E",
+        "to": "F",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "D",
+        "to": "G",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "D",
+        "to": "H",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "G",
+        "to": "H",
+        "label": "",
+        "style": "solid"
+       }
+      ],
+      "circles": [],
+      "arcs": [],
+      "angles": [],
+      "shaded": [],
+      "notes": []
+     }
+    ]
+   }
+  },
+  {
+   "stem": "A box of mass 4 kg is released from rest on a rough slope that is at 30° to the horizontal. The coefficient of friction between the box and the slope is 0.2.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the component of the weight of the box that acts down the slope.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Find the normal reaction between the box and the slope.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Find the acceleration of the box.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "Find the speed of the box when it has moved 3 m down the slope.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "40 sin 30° [1]",
+      "20 N [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "40*sind(30)",
+       "right": "20",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "40 cos 30° [1]",
+      "34.6 N [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "40*cosd(30)",
+       "right": "34.6",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Friction = 0.2 × 34.64 [1]",
+      "6.93 N [1]",
+      "20 − 6.93 = 4a [1]",
+      "a = 3.27 m s⁻² [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(20-0.2*40*cosd(30))/4",
+       "right": "3.27",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "v² = u² + 2as = 2 × 3.268 × 3 [1]",
+      "4.43 m s⁻¹ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "sqrt(2*(20-0.2*40*cosd(30))/4*3)",
+       "right": "4.43",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Component down the slope = 40 sin 30° = 20 N\n(b) R = 40 cos 30° = 34.6 N\n(c) Friction = 0.2 × 34.64 = 6.93 N\nDown the slope, 20 − 6.93 = 4a, so a = 3.27 m s⁻².\n(d) v² = 0 + 2 × 3.268 × 3 = 19.61, so v = 4.43 m s⁻¹."
+  }
+ ]
+}

@@ -1,0 +1,1859 @@
+{
+ "subject": "ccea-gcse-mathematics",
+ "unit": "M1 Foundation",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 105,
+ "plan": {
+  "title": "Mathematics, Unit M1: practice paper",
+  "instructions": [
+   "Answer all fifteen questions.",
+   "You may use a calculator.",
+   "Show your working. Marks may be given for a correct method even if the answer is wrong."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Whole numbers and decimals",
+      "commandWord": "Write",
+      "focus": "Number in words"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Whole numbers and decimals",
+      "commandWord": "State",
+      "focus": "Place value"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Whole numbers and decimals",
+      "commandWord": "Round",
+      "focus": "Rounding to the nearest thousand"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Whole numbers and decimals",
+      "commandWord": "Work",
+      "focus": "Total cost of items"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Whole numbers and decimals",
+      "commandWord": "Work",
+      "focus": "Items bought with the money that is left"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Fractions, decimals and percentages",
+      "commandWord": "Find",
+      "focus": "Fraction of an amount"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Fractions, decimals and percentages",
+      "commandWord": "Write",
+      "focus": "Fraction as a percentage"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Fractions, decimals and percentages",
+      "commandWord": "Put",
+      "focus": "Ordering fractions, decimals and percentages"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Ratio and proportion",
+      "commandWord": "Does",
+      "focus": "Scaling a recipe"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Ratio and proportion",
+      "commandWord": "Write",
+      "focus": "Ratio in its simplest form"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Fractions, decimals and percentages",
+      "commandWord": "What",
+      "focus": "Part of a whole as a fraction"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Factors, multiples and powers",
+      "commandWord": "Write",
+      "focus": "Prime number"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Factors, multiples and powers",
+      "commandWord": "Write",
+      "focus": "Cube number"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Factors, multiples and powers",
+      "commandWord": "Write",
+      "focus": "Multiple of 7"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Factors, multiples and powers",
+      "commandWord": "Write",
+      "focus": "Square number that is a factor"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Expressions and equations",
+      "commandWord": "Solve",
+      "focus": "Two-step linear equation"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Expressions and equations",
+      "commandWord": "Simplify",
+      "focus": "Collecting like terms"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Expressions and equations",
+      "commandWord": "Find",
+      "focus": "Substitution in a formula"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Angles and shapes",
+      "commandWord": "Write",
+      "focus": "Name of a triangle"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Angles and shapes",
+      "commandWord": "Find",
+      "focus": "Base angle of an isosceles triangle"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Angles and shapes",
+      "commandWord": "Find",
+      "focus": "Third angle of a triangle"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Angles and shapes",
+      "commandWord": "Find",
+      "focus": "Angle on a straight line"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Sequences and graphs",
+      "commandWord": "Complete",
+      "focus": "Table of values for a straight line"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Sequences and graphs",
+      "commandWord": "Write",
+      "focus": "Point on the y-axis"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Sequences and graphs",
+      "commandWord": "Does",
+      "focus": "Test of a point on a line"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Sequences and graphs",
+      "commandWord": "Write",
+      "focus": "Term-to-term rule"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Measures, perimeter, area and volume",
+      "commandWord": "Work",
+      "focus": "Distance from a map scale"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Measures, perimeter, area and volume",
+      "commandWord": "Work",
+      "focus": "Arrival time of a journey with a stop"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Measures, perimeter, area and volume",
+      "commandWord": "Work",
+      "focus": "Cost of fuel"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Measures, perimeter, area and volume",
+      "commandWord": "Find",
+      "focus": "Perimeter of a rectangle"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Measures, perimeter, area and volume",
+      "commandWord": "Find",
+      "focus": "Area of a circle"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Measures, perimeter, area and volume",
+      "commandWord": "Work",
+      "focus": "Mass of seed for an area"
+     }
+    ]
+   },
+   {
+    "number": 11,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Collecting and displaying data",
+      "commandWord": "Complete",
+      "focus": "Two-way table"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Collecting and displaying data",
+      "commandWord": "Find",
+      "focus": "Angles of a pie chart"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Collecting and displaying data",
+      "commandWord": "Write",
+      "focus": "Faults in a survey question"
+     }
+    ]
+   },
+   {
+    "number": 12,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Averages and spread",
+      "commandWord": "Find",
+      "focus": "Median and mean"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Averages and spread",
+      "commandWord": "Compare",
+      "focus": "Comparison of two groups"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Averages and spread",
+      "commandWord": "Work",
+      "focus": "Missing value from a changed mean"
+     }
+    ]
+   },
+   {
+    "number": 13,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Probability",
+      "commandWord": "Which",
+      "focus": "Most likely outcome"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Probability",
+      "commandWord": "Write",
+      "focus": "Probability of one outcome"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Probability",
+      "commandWord": "Find",
+      "focus": "Probability that an event does not happen"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Probability",
+      "commandWord": "Write",
+      "focus": "Impossible event"
+     }
+    ]
+   },
+   {
+    "number": 14,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Ratio and proportion",
+      "commandWord": "Which",
+      "focus": "Best buy"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Fractions, decimals and percentages",
+      "commandWord": "Work",
+      "focus": "Comparing a discount with payments"
+     }
+    ]
+   },
+   {
+    "number": 15,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Collecting and displaying data",
+      "commandWord": "Describe",
+      "focus": "Correlation in a scatter graph"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Collecting and displaying data",
+      "commandWord": "Use",
+      "focus": "Estimate from a line of best fit"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Fractions, decimals and percentages",
+      "commandWord": "Work",
+      "focus": "Percentage from a graph"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Probability",
+      "commandWord": "Estimate",
+      "focus": "Expected frequency"
+     },
+     {
+      "label": "(e)",
+      "marks": 2,
+      "topic": "Collecting and displaying data",
+      "commandWord": "Explain",
+      "focus": "Limits of a line of best fit"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "48,372 people went to a festival.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write this number in words.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "State the value of the 8 in this number.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Round this number to the nearest thousand.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Forty-eight thousand, three hundred and seventy-two [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "8,000, or eight thousand [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "48,000 [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Forty-eight thousand, three hundred and seventy-two\n(b) 8,000\n(c) 48,000"
+  },
+  {
+   "stem": "The table shows some prices in a café.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Work out the total cost of 2 coffees and a scone.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Tom has £20. He buys 3 bowls of soup and a tea. Work out the greatest number of scones that he can buy with the rest of his money.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "2 × 2.65 + 2.40 [1]",
+      "£7.70 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*2.65+2.40",
+       "right": "7.70",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "3 × 4.25 + 1.80 = 14.55 [1]",
+      "20 − 14.55 = 5.45 [1]",
+      "2 scones [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "20-3*4.25-1.80",
+       "right": "5.45",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 2 × £2.65 = £5.30\n£5.30 + £2.40 = £7.70\n(b) 3 × £4.25 + £1.80 = £14.55\n£20 − £14.55 = £5.45\nTwo scones cost £4.80 and three cost £7.20, so Tom can buy 2 scones.",
+   "tables": [
+    {
+     "caption": "Café prices",
+     "columns": [
+      "Item",
+      "Price"
+     ],
+     "rows": [
+      [
+       "Tea",
+       "£1.80"
+      ],
+      [
+       "Coffee",
+       "£2.65"
+      ],
+      [
+       "Scone",
+       "£2.40"
+      ],
+      [
+       "Bowl of soup",
+       "£4.25"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find 3/5 of 85.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Write 7/20 as a percentage.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Put these in order, smallest first: 0.4, 3/8, 38%, 0.35",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "85 ÷ 5 × 3 [1]",
+      "51 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "85/5*3",
+       "right": "51",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "35% [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Changes to the same form: 0.4, 0.375, 0.38, 0.35 [1]",
+      "0.35, 3/8, 38%, 0.4 [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 85 ÷ 5 = 17\n17 × 3 = 51\n(b) 7/20 = 35/100 = 35%\n(c) As decimals, they are 0.4, 0.375, 0.38 and 0.35.\nThe order is 0.35, 3/8, 38%, 0.4."
+  },
+  {
+   "stem": "The table shows the ingredients for 12 biscuits.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Amy wants to make 30 biscuits. She has 400 g of flour, 320 g of butter and 160 g of sugar. Does she have enough of each ingredient? Show how you decide.",
+     "marks": 4,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Write the ratio of flour to butter in its simplest form.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "What fraction of the total mass of the ingredients is sugar? Give your answer in its simplest form.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "30 ÷ 12 = 2.5 [1]",
+      "Flour: 450 g [1]",
+      "Butter: 300 g, and sugar: 150 g [1]",
+      "No, she needs 50 g more flour [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "180*30/12",
+       "right": "450",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "120*30/12",
+       "right": "300",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "60*30/12",
+       "right": "150",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "3 : 2 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "1/6 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "60/(180+120+60)",
+       "right": "1/6",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 30 ÷ 12 = 2.5\nFlour: 180 × 2.5 = 450 g\nButter: 120 × 2.5 = 300 g\nSugar: 60 × 2.5 = 150 g\nAmy has enough butter and sugar, but she does not have enough flour. She needs 50 g more.\n(b) 180 : 120 = 3 : 2\n(c) 60/360 = 1/6",
+   "tables": [
+    {
+     "caption": "Ingredients for 12 biscuits",
+     "columns": [
+      "Flour",
+      "Butter",
+      "Sugar"
+     ],
+     "rows": [
+      [
+       "180 g",
+       "120 g",
+       "60 g"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "Here is a list of numbers: 9, 13, 16, 27, 28, 30. Choose from the list to answer each part.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write down the prime number.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Write down the cube number.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Write down the multiple of 7.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Write down the square number that is a factor of 45.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "13 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "27 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "28 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "9 [1]",
+      "Do not accept 16, which is not a factor of 45."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) 13\n(b) 27\n(c) 28\n(d) 9"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Solve 5x − 7 = 18.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Simplify 6a + 5b − 2a + b.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "P = 3m + 2n. Find the value of P when m = 4.5 and n = 7.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Adds 7 to both sides [1]",
+      "5x = 25 [1]",
+      "x = 5 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "5*5-7",
+       "right": "18",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "4a [1]",
+      "+ 6b [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "6*a-2*a",
+       "right": "4*a",
+       "variable": "a"
+      },
+      {
+       "kind": "equal",
+       "left": "5*b+b",
+       "right": "6*b",
+       "variable": "b"
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "3 × 4.5 + 2 × 7 [1]",
+      "27.5 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3*4.5+2*7",
+       "right": "27.5",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 5x = 18 + 7 = 25\nx = 5\n(b) 4a + 6b\n(c) P = 3 × 4.5 + 2 × 7 = 13.5 + 14 = 27.5"
+  },
+  {
+   "stem": "The diagram shows triangle ABC, in which AB = AC. BCD is a straight line.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write down the special name for triangle ABC.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Find the size of angle ACB.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Find the size of angle BAC.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Find the size of angle ACD.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Isosceles [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "68° [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "44° [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "180-68-68",
+       "right": "44",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "112° [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "180-68",
+       "right": "112",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Isosceles\n(b) 68°\n(c) 180° − 68° − 68° = 44°\n(d) 180° − 68° = 112°",
+   "figures": {
+    "drawings": [
+     {
+      "title": "Triangle ABC",
+      "accurate": false,
+      "points": [
+       {
+        "name": "A",
+        "x": 3,
+        "y": 7.425260560248889,
+        "labelled": true
+       },
+       {
+        "name": "B",
+        "x": 0,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "C",
+        "x": 6,
+        "y": 0,
+        "labelled": true
+       },
+       {
+        "name": "D",
+        "x": 10,
+        "y": 0,
+        "labelled": true
+       }
+      ],
+      "lines": [
+       {
+        "from": "A",
+        "to": "B",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "A",
+        "to": "C",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "B",
+        "to": "D",
+        "label": "",
+        "style": "solid"
+       }
+      ],
+      "circles": [],
+      "arcs": [],
+      "angles": [
+       {
+        "at": "B",
+        "from": "C",
+        "to": "A",
+        "label": "68°"
+       }
+      ],
+      "shaded": [],
+      "notes": []
+     }
+    ]
+   }
+  },
+  {
+   "stem": "The table is for part (a).",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Complete the table of values for y = 2x − 1.",
+     "marks": 3,
+     "answerLines": 0
+    },
+    {
+     "label": "(b)",
+     "text": "Write down the coordinates of the point where the line y = 2x − 1 crosses the y-axis.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Does the point (6, 10) lie on the line? Explain your answer.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Here are the first four terms of a sequence: 5, 8, 11, 14. Write down the next two terms, and write down the rule for finding the next term.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "−3 [1]",
+      "1 [1]",
+      "5 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*(-1)-1",
+       "right": "-3",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "2*3-1",
+       "right": "5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "(0, −1) [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "No, because y is 11 when x is 6 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*6-1",
+       "right": "11",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "17 [1]",
+      "20 [1]",
+      "Add 3 [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) When x = −1, y = −3. When x = 1, y = 1. When x = 3, y = 5.\n(b) (0, −1)\n(c) No. When x = 6, y = 2 × 6 − 1 = 11, not 10.\n(d) The next two terms are 17 and 20. The rule is to add 3 to the term before.",
+   "tables": [
+    {
+     "caption": "Values for y = 2x − 1",
+     "columns": [
+      "x",
+      "−1",
+      "0",
+      "1",
+      "2",
+      "3"
+     ],
+     "rows": [
+      [
+       "y",
+       "",
+       "−1",
+       "",
+       "3",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A map has a scale of 1 : 25,000. Two farms are 8 cm apart on the map. Work out the distance between them in kilometres.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Niall leaves home at 9:40 am and drives 75 km at an average speed of 50 km/h. He also stops for 20 minutes. Work out the time at which he arrives.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Niall's car uses 6 litres of petrol for every 100 km. Petrol costs £1.45 a litre. Work out the cost of the petrol for the 75 km journey.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "8 × 25,000 = 200,000 cm [1]",
+      "2 km [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "8*25000/100000",
+       "right": "2",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "75 ÷ 50 = 1.5 [1]",
+      "1 hour 30 minutes [1]",
+      "Total time 1 hour 50 minutes [1]",
+      "11:30 am [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "75/50",
+       "right": "1.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "6 × 0.75 = 4.5 litres [1]",
+      "4.5 × 1.45 [1]",
+      "£6.53 [1]",
+      "Accept £6.52."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "6*75/100*1.45",
+       "right": "6.53",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 8 × 25,000 = 200,000 cm\n200,000 cm = 2,000 m = 2 km\n(b) 75 ÷ 50 = 1.5 hours, which is 1 hour 30 minutes.\nWith the stop, the journey takes 1 hour 50 minutes.\n9:40 am + 1 hour 50 minutes = 11:30 am\n(c) 6 × 75/100 = 4.5 litres\n4.5 × £1.45 = £6.525, or £6.53 to the nearest penny"
+  },
+  {
+   "stem": "A garden is a rectangle, 12 m long and 7 m wide. It has a circular pond with a radius of 1.5 m.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the perimeter of the garden.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Find the area of the pond.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Ruth sows grass seed on the rest of the garden. She uses 35 g for each square metre. Work out the mass of seed that she needs, in kilograms.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "2 × 12 + 2 × 7 [1]",
+      "38 m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*12+2*7",
+       "right": "38",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "π × 1.5² [1]",
+      "7.07 m² [1]",
+      "Accept 7.1 m²."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "pi*1.5^2",
+       "right": "7.07",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "12 × 7 − 7.07 = 76.93 m² [1]",
+      "76.93 × 35 = 2,693 g [1]",
+      "2.69 kg [1]",
+      "Follow through the area from part (b)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "(84-pi*1.5^2)*35/1000",
+       "right": "2.69",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 2 × 12 + 2 × 7 = 38 m\n(b) Area = π × 1.5² = 7.07 m²\n(c) Area of grass = 12 × 7 − 7.07 = 76.93 m²\n76.93 × 35 = 2,693 g = 2.69 kg"
+  },
+  {
+   "stem": "The table shows how 80 pupils travel to school.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Complete the two-way table.",
+     "marks": 3,
+     "answerLines": 0
+    },
+    {
+     "label": "(b)",
+     "text": "A pie chart is to be drawn for all 80 pupils, with a sector for each way of travelling. Find the angle of each sector.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "A pupil writes this survey question: \"How much do you spend on bus fares? £1 to £5, £5 to £10, more than £10.\" Write down two things that are wrong with it.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Year 8 by bus: 19 [1]",
+      "Year 9 on foot: 18 [1]",
+      "Year 9 total: 40 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "40-12-9",
+       "right": "19",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "30-12",
+       "right": "18",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "360 ÷ 80 = 4.5° for each pupil [1]",
+      "On foot: 135° [1]",
+      "Bus: 148.5° [1]",
+      "Car: 76.5° [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "360/80",
+       "right": "4.5",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "30*4.5",
+       "right": "135",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "33*4.5",
+       "right": "148.5",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "17*4.5",
+       "right": "76.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: no time period is given; £5 is in two of the boxes; there is no box for people who spend nothing, or less than £1 [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Year 8 by bus: 40 − 12 − 9 = 19\nYear 9 on foot: 30 − 12 = 18\nYear 9 total: 80 − 40 = 40\n(b) 360° ÷ 80 = 4.5° for each pupil\nOn foot: 30 × 4.5° = 135°\nBus: 33 × 4.5° = 148.5°\nCar: 17 × 4.5° = 76.5°\n(c) It does not say whether the amount is for a day, a week or a month. Also, someone who spends £5 could tick two boxes.",
+   "tables": [
+    {
+     "caption": "Travel to school",
+     "columns": [
+      "",
+      "On foot",
+      "Bus",
+      "Car",
+      "Total"
+     ],
+     "rows": [
+      [
+       "Year 8",
+       "12",
+       "",
+       "9",
+       "40"
+      ],
+      [
+       "Year 9",
+       "",
+       "14",
+       "8",
+       ""
+      ],
+      [
+       "Total",
+       "30",
+       "33",
+       "17",
+       "80"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "Ten runners in a club ran a race. Their times, in minutes, were 23, 25, 25, 27, 28, 30, 31, 32, 33 and 36.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the median and the mean of these times.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "A second club of 10 runners has a mean time of 32 minutes and a range of 6 minutes for the same race. Compare the times of the two clubs.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Another runner joins the first club and runs the race. The mean time of the 11 runners is 30 minutes. Work out the time of this runner.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Median: uses the 5th and 6th values, 28 and 30 [1]",
+      "29 minutes [1]",
+      "Mean: 290 ÷ 10 [1]",
+      "29 minutes [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(28+30)/2",
+       "right": "29",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(23+25+25+27+28+30+31+32+33+36)/10",
+       "right": "29",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Range for the first club = 36 − 23 = 13 minutes [1]",
+      "The first club was faster on average, because its mean is lower [1]",
+      "The second club was more consistent, because its range is smaller [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "36-23",
+       "right": "13",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "11 × 30 = 330 [1]",
+      "330 − 290 [1]",
+      "40 minutes [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "11*30-290",
+       "right": "40",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The times are in order. The 5th and 6th are 28 and 30, so the median is 29 minutes.\nThe sum of the times is 290, so the mean is 290 ÷ 10 = 29 minutes.\n(b) The range for the first club is 36 − 23 = 13 minutes. Its mean of 29 minutes is less than 32 minutes, so the first club was faster on average. The range of the second club is smaller, so its runners' times were more alike.\n(c) Total for 11 runners = 11 × 30 = 330 minutes\n330 − 290 = 40 minutes"
+  },
+  {
+   "stem": "A bag contains 6 red counters, 3 green counters and 1 blue counter. One counter is taken at random.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Which colour is most likely?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Write down the probability that the counter is green.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Find the probability that the counter is not red.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Write down the probability that the counter is yellow.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "Red [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "3/10 [1]",
+      "Accept 0.3 or 30%."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "4/10 [1]",
+      "Accept 2/5, 0.4 or 40%."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1-6/10",
+       "right": "4/10",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "0 [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Red\n(b) 3/10\n(c) 4/10 = 2/5\n(d) 0"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A 1.3 kg box of washing powder costs £4.55. A 2 kg box of the same powder costs £7.20. Which box is better value? Show how you decide.",
+     "marks": 4,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "The price of a laptop is £480. A customer can pay at once and get 15% off, or pay a £50 deposit and 12 monthly payments of £31. Work out the difference between the two costs.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "4.55 ÷ 1.3 [1]",
+      "£3.50 for each kilogram [1]",
+      "7.20 ÷ 2 = £3.60 for each kilogram [1]",
+      "The 1.3 kg box [1]",
+      "Accept a correct comparison of mass for each pound."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "4.55/1.3",
+       "right": "3.5",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "7.20/2",
+       "right": "3.6",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "15% of 480 = 72 [1]",
+      "480 − 72 = £408 [1]",
+      "50 + 12 × 31 = £422 [1]",
+      "£14 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "480*0.85",
+       "right": "408",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "50+12*31",
+       "right": "422",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) £4.55 ÷ 1.3 = £3.50 for each kilogram\n£7.20 ÷ 2 = £3.60 for each kilogram\nThe 1.3 kg box is better value.\n(b) 15% of £480 = £72, so paying at once costs £408.\nPaying monthly costs £50 + 12 × £31 = £422.\nThe difference is £422 − £408 = £14."
+  },
+  {
+   "stem": "The graph shows the temperature and the number of cups of hot chocolate that a kiosk sold on ten winter days. A line of best fit has been drawn.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the relationship that the graph shows. Write down the type of correlation, and the temperature on the day that does not fit the pattern.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Use the line of best fit to estimate the number of cups sold when the temperature is 8 °C.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Work out the percentage of these days on which more than 40 cups were sold.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Estimate the number of days in the next 90 winter days on which more than 40 cups will be sold.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Explain why the line of best fit should not be used for a temperature of 30 °C.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "As the temperature rises, fewer cups are sold [1]",
+      "Negative correlation [1]",
+      "6 °C [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Reads up from 8 °C to the line [1]",
+      "43 cups [1]",
+      "Accept answers from 42 to 45."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "4 out of 10 [1]",
+      "40% [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "4/10*100",
+       "right": "40",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "0.4 × 90 [1]",
+      "36 days [1]",
+      "Follow through the percentage from part (c)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.4*90",
+       "right": "36",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 2,
+     "guidance": [
+      "30 °C is outside the range of the data [1]",
+      "The line would give a negative number of cups, which is impossible [1]",
+      "Accept: the pattern may not continue."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) As the temperature rises, the number of cups that are sold falls. This is negative correlation. The day that does not fit the pattern had a temperature of 6 °C.\n(b) Reading from the line at 8 °C, about 43 cups are sold.\n(c) More than 40 cups were sold on 4 of the 10 days, which is 40%.\n(d) 40% of 90 = 36 days\n(e) 30 °C is well above the temperatures on the graph. If the line continued that far, it would give a negative number of cups, which is not possible.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Hot chocolate sales",
+      "x": {
+       "label": "Temperature (°C)",
+       "min": 0,
+       "max": 20,
+       "step": 2
+      },
+      "y": {
+       "label": "Cups sold",
+       "min": 0,
+       "max": 70,
+       "step": 10
+      },
+      "series": [
+       {
+        "name": "Days",
+        "join": "points",
+        "points": [
+         {
+          "x": 2,
+          "y": 62
+         },
+         {
+          "x": 4,
+          "y": 55
+         },
+         {
+          "x": 5,
+          "y": 52
+         },
+         {
+          "x": 6,
+          "y": 20
+         },
+         {
+          "x": 7,
+          "y": 45
+         },
+         {
+          "x": 9,
+          "y": 38
+         },
+         {
+          "x": 10,
+          "y": 35
+         },
+         {
+          "x": 12,
+          "y": 30
+         },
+         {
+          "x": 14,
+          "y": 22
+         },
+         {
+          "x": 16,
+          "y": 18
+         }
+        ]
+       },
+       {
+        "name": "Line of best fit",
+        "join": "line",
+        "points": [
+         {
+          "x": 0,
+          "y": 68
+         },
+         {
+          "x": 20,
+          "y": 6
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

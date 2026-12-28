@@ -239,22 +239,24 @@ function QuestionBlock({ q, s, columns, last, subject }: { q: PrintQuestion; s: 
   const joined = led && together <= MOST_HELD;
   const loose = joined && working > LOOSE * s.lineHeight && together + working > PAGE_ROOM;
   const held = lead <= PAGE_ROOM;
+  const markRoom = MARK_ROOM * Math.min(s.scale, 1.25);
   return parts.map((p, i) => (
     <Fragment key={p.label}>
       {i || !led ? (
         <>
-          <NeedsRoom height={MARK_ROOM * Math.min(s.scale, 1.25)} />
+          <NeedsRoom height={markRoom} />
           <Part p={p} s={s} number={i ? undefined : q.number} />
         </>
       ) : joined ? (
         <View wrap={false}>
           <Lead q={q} s={s} columns={columns} />
-          <Part p={p} s={s} loose={loose} />
+          <View style={{ minHeight: markRoom }}><Part p={p} s={s} loose={loose} /></View>
         </View>
       ) : (
         <>
           {held ? null : <NeedsRoom height={170} />}
           <View wrap={!held}><Lead q={q} s={s} columns={columns} /></View>
+          <NeedsRoom height={markRoom} />
           <Part p={p} s={s} />
         </>
       )}

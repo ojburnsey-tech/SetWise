@@ -1,0 +1,776 @@
+{
+ "subject": "ccea-gcse-further-mathematics",
+ "unit": "Unit 4",
+ "kind": "mock",
+ "marks": 50,
+ "minutes": 60,
+ "plan": {
+  "title": "Discrete and decision mathematics: practice paper",
+  "instructions": [
+   "Answer all five questions.",
+   "You may use a calculator. Show your working in every question."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Counting",
+      "commandWord": "Find",
+      "focus": "Codes made of letters and digits"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Counting",
+      "commandWord": "Find",
+      "focus": "Arrangements with a restriction"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Counting",
+      "commandWord": "Find",
+      "focus": "Selections for a team"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Logic",
+      "commandWord": "Write",
+      "focus": "Boolean expression from a description"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Logic",
+      "commandWord": "State",
+      "focus": "Value of a Boolean expression"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Logic",
+      "commandWord": "Explain",
+      "focus": "Number of rows in a truth table"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Logic",
+      "commandWord": "Complete",
+      "focus": "Truth table for three variables"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Logic",
+      "commandWord": "Use",
+      "focus": "Equivalence of two expressions"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Time series",
+      "commandWord": "Calculate",
+      "focus": "Four-point moving averages"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Time series",
+      "commandWord": "Describe",
+      "focus": "Trend from moving averages"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Time series",
+      "commandWord": "Find",
+      "focus": "Prediction from a trend and seasonal effect"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 8,
+      "topic": "Linear programming",
+      "commandWord": "Use",
+      "focus": "Constraints and optimum for a linear programme"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Linear programming",
+      "commandWord": "Find",
+      "focus": "Effect of a changed profit"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "topic": "Critical path analysis",
+      "commandWord": "Find",
+      "focus": "Critical path and completion time"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Critical path analysis",
+      "commandWord": "Find",
+      "focus": "Float of an activity"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Critical path analysis",
+      "commandWord": "State",
+      "focus": "Effect of a delay"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A door code has 3 different letters from A, B, C, D and E, followed by 2 digits from 1 to 9. The digits may be the same. Find the number of possible codes.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Five friends sit in a row. Aoife and Ben must sit next to each other. Find the number of possible arrangements. Find also the number of arrangements if Aoife and Ben refuse to sit next to each other.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "A quiz team of 4 is chosen from 5 women and 4 men. Find the number of teams with exactly 2 women, and the number of teams with at least 1 man.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "5 × 4 × 3 [1]",
+      "60 [1]",
+      "9 × 9 = 81 [1]",
+      "4,860 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "5*4*3*9*9",
+       "right": "4860",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Treats Aoife and Ben as one: 4! = 24 [1]",
+      "2 × 24 = 48 [1]",
+      "5! = 120 [1]",
+      "120 − 48 = 72 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*fact(4)",
+       "right": "48",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "fact(5)-48",
+       "right": "72",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "10 × 6 [1]",
+      "60 [1]",
+      "126 − 5 [1]",
+      "121 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "ncr(5,2)*ncr(4,2)",
+       "right": "60",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "ncr(9,4)-ncr(5,4)",
+       "right": "121",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Letters: 5 × 4 × 3 = 60 ways\nDigits: 9 × 9 = 81 ways\nNumber of codes = 60 × 81 = 4,860\n(b) Treat Aoife and Ben as one person. There are 4! = 24 arrangements, and the pair can sit in 2 orders, so there are 2 × 24 = 48.\nWithout any restriction, there are 5! = 120 arrangements. They are apart in 120 − 48 = 72.\n(c) Exactly 2 women: choose 2 of 5 women in 10 ways and 2 of 4 men in 6 ways, which gives 10 × 6 = 60 teams.\nThere are 126 possible teams of 4 from 9 people. In 5 of them, there are no men. So 126 − 5 = 121 teams have at least 1 man."
+  },
+  {
+   "stem": "A house alarm sounds (X = 1) if a door is open (A = 1) while the alarm is switched on (B = 1), or if the panic button is pressed (C = 1). The table is for part (d).",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write a Boolean expression for X in terms of A, B and C.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "State the value of X when A = 1, B = 0 and C = 0.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why a truth table for X needs 8 rows.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Complete the truth table.",
+     "marks": 3,
+     "answerLines": 0
+    },
+    {
+     "label": "(e)",
+     "text": "Use a truth table to show that NOT (A AND B) has the same values as (NOT A) OR (NOT B).",
+     "marks": 3,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "A AND B [1]",
+      "X = (A AND B) OR C [1]",
+      "Accept standard symbols."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "0 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Each of the three variables can be 0 or 1 [1]",
+      "2 × 2 × 2 = 8 combinations [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*2*2",
+       "right": "8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "A AND B column: 0, 0, 0, 0, 0, 0, 1, 1 [1]",
+      "X column: rows 1 to 4 are 0, 1, 0, 1 [1]",
+      "X column: rows 5 to 8 are 0, 1, 1, 1 [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Lists the four rows for A and B: 00, 01, 10 and 11 [1]",
+      "NOT (A AND B) is 1, 1, 1, 0 [1]",
+      "(NOT A) OR (NOT B) is 1, 1, 1, 0, so the expressions are equivalent [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) X = (A AND B) OR C\n(b) X = 0. The door is open, but the alarm is not switched on and the panic button is not pressed.\n(c) There are three variables, and each can be 0 or 1. The number of combinations is 2 × 2 × 2 = 8.\n(d) The A AND B column is 0, 0, 0, 0, 0, 0, 1, 1.\nThe X column is 0, 1, 0, 1, 0, 1, 1, 1.\n(e) For A and B equal to 00, 01, 10 and 11, A AND B is 0, 0, 0, 1, so NOT (A AND B) is 1, 1, 1, 0.\nNOT A is 1, 1, 0, 0 and NOT B is 1, 0, 1, 0, so (NOT A) OR (NOT B) is 1, 1, 1, 0.\nThe two columns are the same in every row, so the expressions are equivalent.",
+   "tables": [
+    {
+     "caption": "Truth table",
+     "columns": [
+      "A",
+      "B",
+      "C",
+      "A AND B",
+      "X"
+     ],
+     "rows": [
+      [
+       "0",
+       "0",
+       "0",
+       "",
+       ""
+      ],
+      [
+       "0",
+       "0",
+       "1",
+       "",
+       ""
+      ],
+      [
+       "0",
+       "1",
+       "0",
+       "",
+       ""
+      ],
+      [
+       "0",
+       "1",
+       "1",
+       "",
+       ""
+      ],
+      [
+       "1",
+       "0",
+       "0",
+       "",
+       ""
+      ],
+      [
+       "1",
+       "0",
+       "1",
+       "",
+       ""
+      ],
+      [
+       "1",
+       "1",
+       "0",
+       "",
+       ""
+      ],
+      [
+       "1",
+       "1",
+       "1",
+       "",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "The table shows the sales of a garden centre, in thousands of pounds, for each quarter of two years.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the first three 4-point moving averages.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "The other two moving averages are 58 and 59. Describe the trend in sales, and explain why 4-point moving averages are suitable for these data.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "The trend line gives a value of 61.5 for Quarter 1 of the third year. In Quarter 1, sales are 11.5 below the trend on average. Find a prediction for sales in this quarter, and give one reason why it may be wrong.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "55 [1]",
+      "56 [1]",
+      "57 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(42+56+70+52)/4",
+       "right": "55",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(56+70+52+46)/4",
+       "right": "56",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "(70+52+46+60)/4",
+       "right": "57",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "The trend is upwards [1]",
+      "It rises by about £1,000 each quarter [1]",
+      "The pattern repeats every four quarters, so each average includes every season once [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "61.5 − 11.5 [1]",
+      "£50,000 [1]",
+      "The trend or the seasonal pattern may change, or only two years of data were used [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "61.5-11.5",
+       "right": "50",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) (42 + 56 + 70 + 52)/4 = 55\n(56 + 70 + 52 + 46)/4 = 56\n(70 + 52 + 46 + 60)/4 = 57\n(b) Sales have an upward trend, and rise by about £1,000 each quarter. The seasonal pattern repeats every four quarters. Each 4-point average includes one of every quarter, so the seasonal changes are smoothed out.\n(c) Prediction = 61.5 − 11.5 = 50, which is £50,000. It may be wrong because it is based on only two years of sales, and the upward trend may not continue.",
+   "tables": [
+    {
+     "caption": "Sales (£000)",
+     "columns": [
+      "",
+      "Quarter 1",
+      "Quarter 2",
+      "Quarter 3",
+      "Quarter 4"
+     ],
+     "rows": [
+      [
+       "First year",
+       "42",
+       "56",
+       "70",
+       "52"
+      ],
+      [
+       "Second year",
+       "46",
+       "60",
+       "74",
+       "56"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "A baker makes x small cakes and y large cakes in a day. A small cake takes 1 hour and uses 3 units of flour. A large cake takes 2 hours and uses 2 units of flour. The baker has 20 hours of help and 36 units of flour. The profit is £5 on a small cake and £8 on a large cake. The graph shows the two boundary lines.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write down two inequalities, other than x ≥ 0 and y ≥ 0, for the baker's time and flour. Use the graph to find how many cakes of each size give the greatest profit in a day, and find this profit.",
+     "marks": 8,
+     "answerLines": 16
+    },
+    {
+     "label": "(b)",
+     "text": "The profit on a small cake rises to £13. The profit on a large cake does not change. Find the number of cakes of each size that now gives the greatest profit.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 8,
+     "guidance": [
+      "Time: x + 2y ≤ 20 [1]",
+      "Flour: 3x + 2y ≤ 36 [1]",
+      "Identifies the feasible region below both lines [1]",
+      "Corner (0, 10) [1]",
+      "Corner (12, 0) [1]",
+      "Corner (8, 6) [1]",
+      "Finds the profit at the corners: £80, £60 and £88 [1]",
+      "8 small cakes and 6 large cakes, with a profit of £88 [1]",
+      "Accept a correct profit line method in place of the corner profits."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "8+2*6",
+       "right": "20",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "3*8+2*6",
+       "right": "36",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "5*8+8*6",
+       "right": "88",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Profit at (8, 6) = £152 [1]",
+      "Profit at (12, 0) = £156 [1]",
+      "12 small cakes and no large cakes [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "13*8+8*6",
+       "right": "152",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "13*12",
+       "right": "156",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Time: x + 2y ≤ 20\nFlour: 3x + 2y ≤ 36\nThe feasible region is below both lines, with corners (0, 0), (0, 10), (8, 6) and (12, 0).\nProfit = 5x + 8y pounds\nAt (0, 10), the profit is £80. At (8, 6), it is 40 + 48 = £88. At (12, 0), it is £60.\nThe baker should make 8 small cakes and 6 large cakes, for a profit of £88.\n(b) Profit = 13x + 8y pounds\nAt (0, 10), the profit is £80. At (8, 6), it is 104 + 48 = £152. At (12, 0), it is 13 × 12 = £156.\nThe baker should make 12 small cakes and no large cakes.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Boundary lines",
+      "x": {
+       "label": "Small cakes, x",
+       "min": 0,
+       "max": 20,
+       "step": 2
+      },
+      "y": {
+       "label": "Large cakes, y",
+       "min": 0,
+       "max": 18,
+       "step": 2
+      },
+      "series": [
+       {
+        "name": "Time",
+        "join": "line",
+        "points": [
+         {
+          "x": 0,
+          "y": 10
+         },
+         {
+          "x": 20,
+          "y": 0
+         }
+        ]
+       },
+       {
+        "name": "Flour",
+        "join": "line",
+        "points": [
+         {
+          "x": 0,
+          "y": 18
+         },
+         {
+          "x": 12,
+          "y": 0
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "The table shows the activities needed to refit a shop.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Find the shortest time in which the whole project can be finished, and write down the critical path.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(b)",
+     "text": "Find the float of activity C.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Activity A takes 2 days longer than planned. State the effect on the finishing time of the project.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 5,
+     "guidance": [
+      "D cannot start until day 4 [1]",
+      "C finishes at day 8 [1]",
+      "D finishes at day 10 [1]",
+      "Shortest time = 13 days [1]",
+      "Critical path B, D, E [1]",
+      "Award the first three marks for a correct activity network with these times."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "4+6+3",
+       "right": "13",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "2 days [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "10-3-5",
+       "right": "2",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "It finishes 1 day later, on day 14 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "5+6+3",
+       "right": "14",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A finishes at day 3 and B at day 4.\nC follows A, so it can finish at day 3 + 5 = 8.\nD follows both A and B, so it starts at day 4 and finishes at day 10.\nE follows both C and D, so it starts at day 10 and finishes at day 13.\nThe shortest time is 13 days, and the critical path is B, D, E.\n(b) C can finish at day 8, but E does not start until day 10. The float is 10 − 8 = 2 days.\n(c) A now finishes at day 5, so D runs from day 5 to day 11 and E finishes at day 14. The project is 1 day late.",
+   "tables": [
+    {
+     "caption": "Activities",
+     "columns": [
+      "Activity",
+      "Time (days)",
+      "Follows"
+     ],
+     "rows": [
+      [
+       "A",
+       "3",
+       "None"
+      ],
+      [
+       "B",
+       "4",
+       "None"
+      ],
+      [
+       "C",
+       "5",
+       "A"
+      ],
+      [
+       "D",
+       "6",
+       "A and B"
+      ],
+      [
+       "E",
+       "3",
+       "C and D"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

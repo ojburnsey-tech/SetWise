@@ -37,7 +37,7 @@ export function Frame({ t, total }: { t: Type; total: boolean }) {
           <View style={{ height: 27 * Math.min(t.scale, 1.25), borderWidth: 1.6, borderColor: INK }} />
         </View>
       ) : null}
-      {total ? <Text fixed style={{ position: "absolute", right: edge, width: rail, bottom: foot + 9 + 27 * Math.min(t.scale, 1.25), textAlign: "center", fontSize: 8 * t.scale }}>This page</Text> : null}
+      {total ? <Text id="total" fixed style={{ position: "absolute", right: edge, width: rail, bottom: foot + 9 + 27 * Math.min(t.scale, 1.25), textAlign: "center", fontSize: 8 * t.scale }}>This page</Text> : null}
     </>
   );
 }
@@ -46,7 +46,7 @@ export function RailMark({ t, marks, given }: { t: Type; marks: number; given?: 
   const rail = railWidth(t.scale);
   const width = 36 * Math.min(t.scale, 1.3);
   return (
-    <View style={{ position: "absolute", top: 0, right: -FRAME.gutter - rail + (rail - width) / 2, width, height: 25 * Math.min(t.scale, 1.3), borderWidth: 0.9, borderColor: INK, justifyContent: given ? "center" : "flex-end", paddingRight: given ? 0 : 5, paddingBottom: given ? 0 : 2 }}>
+    <View id="mark" style={{ position: "absolute", top: 0, right: -FRAME.gutter - rail + (rail - width) / 2, width, height: 25 * Math.min(t.scale, 1.3), borderWidth: 0.9, borderColor: INK, justifyContent: given ? "center" : "flex-end", paddingRight: given ? 0 : 5, paddingBottom: given ? 0 : 2 }}>
       <Text style={{ ...t.strong, fontSize: 10 * t.scale, lineHeight: 1.2, textAlign: given ? "center" : "right" }}>{given ? `${marks}` : `/ ${marks}`}</Text>
     </View>
   );
