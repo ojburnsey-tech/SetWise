@@ -1,0 +1,697 @@
+{
+ "subject": "ccea-physics",
+ "unit": "AS 3B",
+ "kind": "mock",
+ "marks": 50,
+ "minutes": 60,
+ "plan": {
+  "title": "Practical Techniques and Data Analysis: practice paper",
+  "instructions": [
+   "Answer all five questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Give uncertainties to one or two significant figures.",
+   "The quality of your written communication is assessed in question 1."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 8,
+      "topic": "Waves and optics investigations",
+      "commandWord": "Describe",
+      "focus": "Focal length of a converging lens"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Measurement and uncertainty",
+      "commandWord": "Calculate",
+      "focus": "Mean diameter and percentage uncertainty"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Measurement and uncertainty",
+      "commandWord": "Calculate",
+      "focus": "Area and its uncertainty"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Measurement and uncertainty",
+      "commandWord": "Explain",
+      "focus": "Zero error of a micrometer"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Mechanics and materials investigations",
+      "commandWord": "State",
+      "focus": "Quantities for a straight line graph"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Mechanics and materials investigations",
+      "commandWord": "Determine",
+      "focus": "Acceleration of free fall from a gradient"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Mechanics and materials investigations",
+      "commandWord": "Suggest",
+      "focus": "Reason for an intercept"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Measurement and uncertainty",
+      "commandWord": "Calculate",
+      "focus": "Combining percentage uncertainties"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Electrical investigations",
+      "commandWord": "Describe",
+      "focus": "Circuit for a lamp characteristic"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "Electrical investigations",
+      "commandWord": "Calculate",
+      "focus": "Change in resistance of a lamp filament"
+     },
+     {
+      "label": "(c)",
+      "marks": 7,
+      "topic": "Electrical investigations",
+      "commandWord": "Determine",
+      "focus": "Resistivity and its uncertainty"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Waves and optics investigations",
+      "commandWord": "Give",
+      "focus": "Precautions when tracing a ray"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Waves and optics investigations",
+      "commandWord": "Calculate",
+      "focus": "Mean refractive index"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Measurement and uncertainty",
+      "commandWord": "Explain",
+      "focus": "Least reliable reading"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe an experiment to measure the focal length of a converging lens as accurately as possible. Include how a straight line graph is used to find the result.",
+     "marks": 8,
+     "answerLines": 16
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 8,
+     "guidance": [
+      "Indicative content:",
+      "An illuminated object, the lens and a screen are placed in line, at the same height, along a metre rule.",
+      "A rough value of the focal length is first found by focusing a distant object, such as a window, on a screen.",
+      "The object is placed further from the lens than the focal length, and the screen is moved until the image is sharp.",
+      "The object distance u and the image distance v are measured from the centre of the lens.",
+      "This is repeated for at least five values of u over a wide range.",
+      "The position of the sharpest image is found by moving the screen from both directions and taking a mean.",
+      "The room is darkened so that the sharpness of the image is easier to judge.",
+      "A graph of 1/v against 1/u is a straight line with a gradient of −1. Each intercept is 1/f, so f is the reciprocal of the mean intercept.",
+      "Accept a graph of uv against u + v, whose gradient is f."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "7–8",
+       "descriptor": "Describes a complete and workable method, with a range of object distances and at least two ways to improve accuracy. Explains correctly how a straight line graph gives the focal length. The account is clear, logical and uses scientific terms well."
+      },
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes a workable method with repeated readings for different object distances. Gives a suitable graph, and most of the detail about how it is used. The account is mostly clear."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes the arrangement and measures an object distance and an image distance. The graph or the treatment of results is incomplete."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Makes one or two relevant points about the apparatus or the measurements. The account is brief or hard to follow."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) First find a rough value for the focal length by using the lens to form a sharp image of a distant window on a sheet of paper. The distance from the lens to the paper is close to f, and it shows which object distances will give a real image.\n\nSet up a lamp with cross-wires as the object, the lens in a holder and a white screen, all in a straight line beside a metre rule. Their centres should be at the same height. Place the object at about 1.5 times the rough focal length from the lens. Move the screen until the image of the cross-wires is sharp, and measure the object distance u and the image distance v from the centre of the lens.\n\nMove the object further away and repeat, to give at least six values of u spread over a wide range. It is hard to judge exactly where the image is sharpest, and this is the main uncertainty. For each value of u, bring the screen into focus from both directions and take the mean of the two positions. Work in a darkened room so that the image is easier to see.\n\nCalculate 1/u and 1/v for each pair. Since 1/v = 1/f − 1/u, a graph of 1/v against 1/u is a straight line with a gradient of −1. Both intercepts are equal to 1/f. Read each of them from the best straight line, find their mean, and take its reciprocal to give the focal length."
+  },
+  {
+   "stem": "A student measures the diameter of a wire with a micrometer in five places.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the mean diameter of the wire. Then use half the range to find its absolute uncertainty and its percentage uncertainty.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the cross-sectional area of the wire, in mm², and its absolute uncertainty.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "When the jaws of the micrometer are closed, it reads 0.02 mm. Name this type of error. Explain how it affects the area found in part (b) and what the student should do about it.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Mean = 0.37 mm [1]",
+      "Absolute uncertainty = (0.38 − 0.36) ÷ 2 = 0.01 mm [1]",
+      "0.01 ÷ 0.37 = 2.7% [1]",
+      "Accept 3%."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(0.36+0.38+0.37+0.38+0.36)/5",
+       "right": "0.37",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "100*0.01/0.37",
+       "right": "2.7",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Area = π × 0.37² ÷ 4 = 0.108 mm² [1]",
+      "Percentage uncertainty = 2 × 2.7% = 5.4% [1]",
+      "Absolute uncertainty = 0.006 mm² [1]",
+      "Follow through the values from part (a)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "pi*0.37^2/4",
+       "right": "0.108",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "pi*0.37^2/4*2*0.01/0.37",
+       "right": "0.006",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "It is a systematic error, or zero error [1]",
+      "Every diameter is 0.02 mm too large, so the calculated area is too large [1]",
+      "Subtract 0.02 mm from each reading, or from the mean [1]",
+      "Taking more readings does not reduce the error, because it is the same each time [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Mean = (0.36 + 0.38 + 0.37 + 0.38 + 0.36) ÷ 5 = 0.37 mm\nAbsolute uncertainty = (0.38 − 0.36) ÷ 2 = 0.01 mm\nPercentage uncertainty = 0.01 ÷ 0.37 × 100 = 2.7%\n(b) A = πd² ÷ 4 = π × 0.37² ÷ 4 = 0.108 mm²\nThe diameter is squared, so its percentage uncertainty is doubled: 2 × 2.7% = 5.4%\nAbsolute uncertainty = 5.4% of 0.108 = 0.006 mm²\n(c) It is a zero error, which is a type of systematic error. Every reading of the diameter is 0.02 mm too large, so the area is also too large. A mean of more readings would not help, because the error is the same in all of them. The student should subtract 0.02 mm from the mean, which gives a true diameter of 0.35 mm.",
+   "tables": [
+    {
+     "caption": "Diameter of the wire",
+     "columns": [
+      "Reading",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "rows": [
+      [
+       "Diameter (mm)",
+       "0.36",
+       "0.38",
+       "0.37",
+       "0.38",
+       "0.36"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "A steel ball is held by an electromagnet. When it is released, a timer starts, and it stops when the ball hits a trapdoor below. The graph shows the height h that the ball falls through and the square of the time t.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "The ball falls from rest, so h = ½gt². State what the gradient of the graph represents.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Use the graph to determine a value for the acceleration of free fall. Show clearly how you find the gradient.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(c)",
+     "text": "In a second experiment, the straight line does not pass through the origin. Suggest one reason for this.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "The percentage uncertainty in the height is 0.3% and that in the time is 1.5%. Calculate the absolute uncertainty in the value of g.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "½g, or half the acceleration of free fall [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Chooses two points on the line that are far apart, or draws a large triangle [1]",
+      "Reads both points correctly [1]",
+      "Gradient = 4.86 [1]",
+      "Multiplies the gradient by 2 [1]",
+      "g = 9.7 m s⁻² [1]",
+      "Accept a gradient from 4.75 to 4.95, with a consistent value of g."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "1.215/0.25",
+       "right": "4.86",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "2*1.215/0.25",
+       "right": "9.7",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Any one from: the ball is released a short time after the timer starts; the height is measured from the wrong part of the ball; there is a zero error in the height or the time [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "Uncertainty in t² = 2 × 1.5% = 3.0% [1]",
+      "Total = 3.0% + 0.3% = 3.3% [1]",
+      "3.3% of 9.7 = 0.3 m s⁻² [1]",
+      "Follow through the value from part (b)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.3+2*1.5",
+       "right": "3.3",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "0.033*9.7",
+       "right": "0.3",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Half of the acceleration of free fall\n(b) The line passes through (0, 0) and (0.25, 1.215).\nGradient = 1.215 ÷ 0.25 = 4.86 m s⁻²\ng = 2 × gradient = 9.7 m s⁻²\n(c) The electromagnet may take a short time to release the ball after the timer has started.\n(d) g = 2h ÷ t², so the percentage uncertainty in t counts twice.\nTotal = 0.3% + 2 × 1.5% = 3.3%\nAbsolute uncertainty = 0.033 × 9.7 = 0.3 m s⁻²",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Height and time squared for a falling ball",
+      "x": {
+       "label": "t² (s²)",
+       "min": 0,
+       "max": 0.3,
+       "step": 0.05
+      },
+      "y": {
+       "label": "h (m)",
+       "min": 0,
+       "max": 1.4,
+       "step": 0.2
+      },
+      "series": [
+       {
+        "name": "Best line",
+        "join": "line",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 0.28,
+          "y": 1.361
+         }
+        ]
+       },
+       {
+        "name": "Results",
+        "join": "points",
+        "points": [
+         {
+          "x": 0.083,
+          "y": 0.4
+         },
+         {
+          "x": 0.122,
+          "y": 0.6
+         },
+         {
+          "x": 0.166,
+          "y": 0.8
+         },
+         {
+          "x": 0.205,
+          "y": 1.0
+         },
+         {
+          "x": 0.247,
+          "y": 1.2
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "A student measures the current in a filament lamp for a range of potential differences.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe a circuit that could be used to obtain these results, starting from 0 V.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the resistance of the lamp at 1.0 V and at 6.0 V. Explain why the two values are different.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(c)",
+     "text": "In another experiment, a graph of the resistance of a wire against its length has a best line with a gradient of 4.5 Ω m⁻¹. The steepest line that fits the results has a gradient of 4.7 Ω m⁻¹. The diameter of the wire is 0.37 ± 0.01 mm. Determine the resistivity of the metal, with its absolute uncertainty.",
+     "marks": 7,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "A battery, or power supply, is connected to the ends of a variable resistor that is used as a potential divider [1]",
+      "An ammeter is in series with the lamp [1]",
+      "A voltmeter is in parallel with the lamp [1]",
+      "A variable resistor that is only in series with the lamp cannot give 0 V, so it does not earn the first mark."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "Uses R = V ÷ I with values from the table [1]",
+      "6.3 Ω at 1.0 V [1]",
+      "12.5 Ω at 6.0 V [1]",
+      "The filament is hotter at the higher potential difference [1]",
+      "Its ions vibrate more, so electrons collide with them more often and the resistance is greater [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "1/0.16",
+       "right": "6.3",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "6/0.48",
+       "right": "12.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 7,
+     "guidance": [
+      "Area = π × (0.37 × 10⁻³)² ÷ 4 = 1.08 × 10⁻⁷ m² [1]",
+      "Resistivity = gradient × area [1]",
+      "4.8 × 10⁻⁷ Ω m [1]",
+      "Uncertainty in the gradient = 0.2 ÷ 4.5 = 4.4% [1]",
+      "Uncertainty in the area = 2 × 0.01 ÷ 0.37 = 5.4% [1]",
+      "Total = 9.8% [1]",
+      "Absolute uncertainty = 0.5 × 10⁻⁷ Ω m [1]",
+      "Accept a total from 9 to 10%."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "4.5*pi*0.37^2/4*10",
+       "right": "4.8",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "100*0.2/4.5",
+       "right": "4.4",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "200*0.01/0.37",
+       "right": "5.4",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Connect a 6 V battery across the full length of a variable resistor, so that it acts as a potential divider. Connect the lamp, in series with an ammeter, between the sliding contact and one end. Connect a voltmeter in parallel with the lamp. The slider can then change the potential difference from 0 to 6 V.\n(b) At 1.0 V, R = 1.0 ÷ 0.16 = 6.3 Ω. At 6.0 V, R = 6.0 ÷ 0.48 = 12.5 Ω.\nA larger current makes the filament hotter. The metal ions then vibrate with a greater amplitude, so the electrons collide with them more often. This increases the resistance.\n(c) A = πd² ÷ 4 = π × (0.37 × 10⁻³)² ÷ 4 = 1.08 × 10⁻⁷ m²\nR = ρl ÷ A, so the gradient is ρ ÷ A.\nρ = 4.5 × 1.08 × 10⁻⁷ = 4.8 × 10⁻⁷ Ω m\nPercentage uncertainty in the gradient = (4.7 − 4.5) ÷ 4.5 = 4.4%\nPercentage uncertainty in the area = 2 × 0.01 ÷ 0.37 = 5.4%\nTotal = 9.8%, and 9.8% of 4.8 × 10⁻⁷ is 0.5 × 10⁻⁷ Ω m.\nρ = (4.8 ± 0.5) × 10⁻⁷ Ω m",
+   "tables": [
+    {
+     "caption": "Results for the filament lamp",
+     "columns": [
+      "Potential difference (V)",
+      "0",
+      "1.0",
+      "2.0",
+      "3.0",
+      "4.0",
+      "5.0",
+      "6.0"
+     ],
+     "rows": [
+      [
+       "Current (A)",
+       "0",
+       "0.16",
+       "0.25",
+       "0.32",
+       "0.38",
+       "0.43",
+       "0.48"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "stem": "A student shines light into a glass block and measures the angle of incidence i and the angle of refraction r.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Give two precautions that help the student to measure the angles accurately.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the refractive index from each pair of angles, and find the mean value.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Each angle is measured to the nearest degree. Explain which pair of angles gives the least reliable value of the refractive index.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: use a narrow ray; mark the ray with small crosses that are far apart; draw round the block and do not move it; draw the normal at exactly 90° with a set square; use a sharp pencil; use a large protractor [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Uses n = sin i ÷ sin r [1]",
+      "1.52, 1.52 and 1.51 [1]",
+      "Mean = 1.52 [1]",
+      "The refractive index has no unit, so take off a mark if one is given."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "sind(20)/sind(13)",
+       "right": "1.52",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "sind(40)/sind(25)",
+       "right": "1.52",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "sind(60)/sind(35)",
+       "right": "1.51",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "(sind(20)/sind(13)+sind(40)/sind(25)+sind(60)/sind(35))/3",
+       "right": "1.52",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "The first pair, 20° and 13° [1]",
+      "The absolute uncertainty is the same for every angle, so the percentage uncertainty is greatest for the smallest angles [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Use a narrow ray of light, and mark its path with two small crosses that are as far apart as possible.\n(b) sin 20° ÷ sin 13° = 1.52\nsin 40° ÷ sin 25° = 1.52\nsin 60° ÷ sin 35° = 1.51\nMean = 1.52\n(c) The pair 20° and 13° is the least reliable. The absolute uncertainty is the same for every angle, so it is a larger percentage of a small angle than of a large one.",
+   "tables": [
+    {
+     "caption": "Angles for the glass block",
+     "columns": [
+      "Angle of incidence i (°)",
+      "20",
+      "40",
+      "60"
+     ],
+     "rows": [
+      [
+       "Angle of refraction r (°)",
+       "13",
+       "25",
+       "35"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

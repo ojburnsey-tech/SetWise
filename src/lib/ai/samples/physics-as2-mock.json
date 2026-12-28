@@ -1,0 +1,1499 @@
+{
+ "subject": "ccea-physics",
+ "unit": "AS 2",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 105,
+ "plan": {
+  "title": "Waves, Photons and Astronomy: practice paper",
+  "instructions": [
+   "Answer all ten questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Use these values: c = 3.00 × 10⁸ m s⁻¹, h = 6.63 × 10⁻³⁴ J s, e = 1.60 × 10⁻¹⁹ C, mass of an electron = 9.11 × 10⁻³¹ kg.",
+   "The quality of your written communication is assessed in questions 4(a) and 5(b)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Waves",
+      "commandWord": "What",
+      "focus": "Meaning of a longitudinal wave"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Waves",
+      "commandWord": "Calculate",
+      "focus": "Phase difference between two points"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Waves",
+      "commandWord": "Name",
+      "focus": "Region of the electromagnetic spectrum"
+     },
+     {
+      "label": "(d)",
+      "marks": 5,
+      "topic": "Waves",
+      "commandWord": "Describe",
+      "focus": "Demonstrating polarisation"
+     },
+     {
+      "label": "(e)",
+      "marks": 4,
+      "topic": "Waves",
+      "commandWord": "Determine",
+      "focus": "Amplitude, wavelength, frequency and period from a graph"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Refraction",
+      "commandWord": "State",
+      "focus": "Snell's law"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Refraction",
+      "commandWord": "Calculate",
+      "focus": "Critical angle and acceptance angle of a fibre"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Refraction",
+      "commandWord": "Explain",
+      "focus": "Purpose of cladding"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Lenses",
+      "commandWord": "Calculate",
+      "focus": "Image distance and magnification"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Lenses",
+      "commandWord": "Determine",
+      "focus": "Correcting short sight"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Lenses",
+      "commandWord": "Calculate",
+      "focus": "Near point with a corrective lens"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "topic": "Superposition, interference and diffraction",
+      "commandWord": "Describe",
+      "focus": "Young's double slit experiment"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Superposition, interference and diffraction",
+      "commandWord": "Calculate",
+      "focus": "Orders of a diffraction grating"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Superposition, interference and diffraction",
+      "commandWord": "State",
+      "focus": "Standing and progressive waves"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Superposition, interference and diffraction",
+      "commandWord": "Explain",
+      "focus": "Standing waves in a tube and the speed of sound"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Superposition, interference and diffraction",
+      "commandWord": "Calculate",
+      "focus": "Fundamental frequency of a closed tube"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Quantum physics",
+      "commandWord": "Define",
+      "focus": "Work function"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Quantum physics",
+      "commandWord": "Calculate",
+      "focus": "Converting electronvolts to joules"
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "topic": "Quantum physics",
+      "commandWord": "Calculate",
+      "focus": "Photoelectron speed and threshold frequency"
+     },
+     {
+      "label": "(d)",
+      "marks": 1,
+      "topic": "Quantum physics",
+      "commandWord": "State",
+      "focus": "Effect of intensity on photoelectrons"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Quantum physics",
+      "commandWord": "Calculate",
+      "focus": "Wavelength from an energy level transition"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Quantum physics",
+      "commandWord": "Explain",
+      "focus": "Stimulated emission and population inversion"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Quantum physics",
+      "commandWord": "Give",
+      "focus": "Properties of laser light"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Quantum physics",
+      "commandWord": "Compare",
+      "focus": "CT scans and simple X-ray images"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Wave-particle duality",
+      "commandWord": "Write",
+      "focus": "The de Broglie equation"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Wave-particle duality",
+      "commandWord": "Calculate",
+      "focus": "Wavelength of an electron"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Wave-particle duality",
+      "commandWord": "Explain",
+      "focus": "Diffraction of electrons by graphite"
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Wave-particle duality",
+      "commandWord": "Describe",
+      "focus": "Effect of accelerating voltage on the rings"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Astronomy",
+      "commandWord": "Calculate",
+      "focus": "Speed of a galaxy from red shift"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Astronomy",
+      "commandWord": "Calculate",
+      "focus": "Hubble constant and the age of the Universe"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Astronomy",
+      "commandWord": "Explain",
+      "focus": "Cosmological and Doppler red shift"
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Superposition, interference and diffraction",
+      "commandWord": "What",
+      "focus": "Coherent sources"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Superposition, interference and diffraction",
+      "commandWord": "Deduce",
+      "focus": "Interference of sound from two loudspeakers"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "This question is about waves.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is meant by a longitudinal wave?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "A sound wave has a frequency of 850 Hz and a speed of 340 m s⁻¹. Calculate the phase difference, in degrees, between two points that are 0.15 m apart along the wave.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Name the region of the electromagnetic spectrum that includes a wavelength of 100 nm.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Describe how to show that light can be polarised, using a lamp and two polarising filters. Explain what the results show about light waves.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(e)",
+     "text": "The graph shows a wave on a rope at one instant. Its speed is 2.4 m s⁻¹. Determine the amplitude, wavelength, frequency and period of the wave.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The particles vibrate parallel to the direction in which the wave, or energy, travels [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Wavelength = 340 ÷ 850 = 0.40 m [1]",
+      "0.15 ÷ 0.40 × 360° = 135° [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.15/(340/850)*360",
+       "right": "135",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Ultraviolet [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 5,
+     "guidance": [
+      "Place both filters between the lamp and the eye, or a light sensor [1]",
+      "Turn one filter slowly while the other is kept still [1]",
+      "The light changes from brightest to darkest when the filter is turned through 90° [1]",
+      "The first filter lets through vibrations in only one plane, and the second blocks them when it is at right angles [1]",
+      "Only transverse waves can be polarised, so light is a transverse wave [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(e)",
+     "marks": 4,
+     "guidance": [
+      "Amplitude = 3.0 cm [1]",
+      "Wavelength = 0.80 m [1]",
+      "Frequency = 2.4 ÷ 0.80 = 3.0 Hz [1]",
+      "Period = 1 ÷ 3.0 = 0.33 s [1]",
+      "Follow through an incorrect wavelength."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2.4/0.8",
+       "right": "3",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "1/3",
+       "right": "0.33",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A wave in which the particles vibrate parallel to the direction of travel of the wave\n(b) λ = 340 ÷ 850 = 0.40 m\nPhase difference = (0.15 ÷ 0.40) × 360° = 135°\n(c) Ultraviolet\n(d) Look at the lamp through the two filters. Keep the first filter still and turn the second one slowly. The light becomes dimmer, and almost disappears when the filter has been turned through 90° from its brightest position. It is bright again after another 90°.\nThe first filter lets through only the vibrations in one plane, so the light is polarised. When the second filter is at right angles to the first, it blocks these vibrations. Longitudinal waves vibrate along the direction of travel, so they could not be blocked in this way. Light must therefore be a transverse wave.\n(e) The amplitude is 3.0 cm and the wavelength is 0.80 m.\nf = v ÷ λ = 2.4 ÷ 0.80 = 3.0 Hz\nT = 1 ÷ f = 0.33 s",
+   "figures": {
+    "graphs": [
+     {
+      "title": "A wave on a rope at one instant",
+      "x": {
+       "label": "Distance along the rope (m)",
+       "min": 0,
+       "max": 1.6,
+       "step": 0.2
+      },
+      "y": {
+       "label": "Displacement (cm)",
+       "min": -4,
+       "max": 4,
+       "step": 1
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "curve",
+        "points": [
+         {
+          "x": 0.0,
+          "y": 0.0
+         },
+         {
+          "x": 0.05,
+          "y": 1.148
+         },
+         {
+          "x": 0.1,
+          "y": 2.121
+         },
+         {
+          "x": 0.15,
+          "y": 2.772
+         },
+         {
+          "x": 0.2,
+          "y": 3.0
+         },
+         {
+          "x": 0.25,
+          "y": 2.772
+         },
+         {
+          "x": 0.3,
+          "y": 2.121
+         },
+         {
+          "x": 0.35,
+          "y": 1.148
+         },
+         {
+          "x": 0.4,
+          "y": 0.0
+         },
+         {
+          "x": 0.45,
+          "y": -1.148
+         },
+         {
+          "x": 0.5,
+          "y": -2.121
+         },
+         {
+          "x": 0.55,
+          "y": -2.772
+         },
+         {
+          "x": 0.6,
+          "y": -3.0
+         },
+         {
+          "x": 0.65,
+          "y": -2.772
+         },
+         {
+          "x": 0.7,
+          "y": -2.121
+         },
+         {
+          "x": 0.75,
+          "y": -1.148
+         },
+         {
+          "x": 0.8,
+          "y": -0.0
+         },
+         {
+          "x": 0.85,
+          "y": 1.148
+         },
+         {
+          "x": 0.9,
+          "y": 2.121
+         },
+         {
+          "x": 0.95,
+          "y": 2.772
+         },
+         {
+          "x": 1.0,
+          "y": 3.0
+         },
+         {
+          "x": 1.05,
+          "y": 2.772
+         },
+         {
+          "x": 1.1,
+          "y": 2.121
+         },
+         {
+          "x": 1.15,
+          "y": 1.148
+         },
+         {
+          "x": 1.2,
+          "y": 0.0
+         },
+         {
+          "x": 1.25,
+          "y": -1.148
+         },
+         {
+          "x": 1.3,
+          "y": -2.121
+         },
+         {
+          "x": 1.35,
+          "y": -2.772
+         },
+         {
+          "x": 1.4,
+          "y": -3.0
+         },
+         {
+          "x": 1.45,
+          "y": -2.772
+         },
+         {
+          "x": 1.5,
+          "y": -2.121
+         },
+         {
+          "x": 1.55,
+          "y": -1.148
+         },
+         {
+          "x": 1.6,
+          "y": -0.0
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "The core of an optical fibre has a refractive index of 1.50, and that of its cladding is 1.46.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State Snell's law of refraction.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the critical angle at the boundary between the core and the cladding. Then calculate the greatest angle of incidence, at the end of the fibre, for which light from air is guided along it.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why the core of an optical fibre is surrounded by cladding.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The sine of the angle of incidence divided by the sine of the angle of refraction [1]",
+      "is constant for light of one colour that passes between two given materials [1]",
+      "Accept n₁ sin θ₁ = n₂ sin θ₂ with the symbols explained."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "sin C = 1.46 ÷ 1.50 [1]",
+      "C = 76.7° [1]",
+      "Angle of refraction in the core = 90° − 76.7° = 13.3° [1]",
+      "sin i = 1.50 × sin 13.3°, so i = 20.1° [1]",
+      "Accept 20.0° to 20.2°."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "asind(1.46/1.5)",
+       "right": "76.7",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "asind(1.5*sind(90-asind(1.46/1.5)))",
+       "right": "20.1",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Total internal reflection needs a material of lower refractive index outside the core [1]",
+      "The cladding protects the surface of the core from scratches, where light could escape [1]",
+      "It stops light from passing from one fibre into another where they touch [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) For light of one frequency that passes from one given material into another, the ratio of the sine of the angle of incidence to the sine of the angle of refraction is constant.\n(b) sin C = 1.46 ÷ 1.50 = 0.973, so C = 76.7°\nThe greatest angle of refraction in the core is 90° − 76.7° = 13.3°.\nsin i = 1.50 × sin 13.3° = 0.344, so i = 20.1°\n(c) Light is guided along the core by total internal reflection, which happens only if the material outside has a lower refractive index. The cladding provides this along the whole length. It also protects the surface of the core, because light could escape at a scratch, and it stops light from crossing between fibres that touch in a bundle."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "An object is placed 15.0 cm from a converging lens of focal length 10.0 cm. Calculate the image distance and the magnification.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "The furthest distance at which a person can see clearly is 0.80 m. Name this defect and the type of lens that corrects it. Determine the power of the lens.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Without the lens, the near point of the same person is 0.20 m from the eye. Calculate the distance of the nearest object that they can see clearly when they wear it.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "1/v = 1/10.0 − 1/15.0 [1]",
+      "v = 30.0 cm [1]",
+      "Magnification = 30.0 ÷ 15.0 = 2.0 [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1/(1/10-1/15)",
+       "right": "30",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "30/15",
+       "right": "2",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Short sight, or myopia [1]",
+      "Diverging, or concave, lens [1]",
+      "The image of a distant object must be at the far point, so v = −0.80 m [1]",
+      "−1.25 D [1]",
+      "The final mark needs the negative sign."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "-1/0.8",
+       "right": "-1.25",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "1/u = −1.25 + 1/0.20 = 3.75 [1]",
+      "u = 0.27 m [1]",
+      "Follow through the power from part (b)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "1/(-1.25+1/0.2)",
+       "right": "0.27",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) 1/v = 1/f − 1/u = 1/10.0 − 1/15.0 = 1/30.0, so v = 30.0 cm\nm = v ÷ u = 30.0 ÷ 15.0 = 2.0\n(b) The defect is short sight. It is corrected with a diverging lens.\nThe lens must form a virtual image of a very distant object at the far point, so v = −0.80 m.\nP = 1/u + 1/v = 0 − 1/0.80 = −1.25 D\n(c) The image must be virtual and 0.20 m from the eye, so v = −0.20 m.\n1/u = P − 1/v = −1.25 + 5.00 = 3.75\nu = 0.27 m"
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe how the wavelength of light from a laser can be measured with a double slit. Include the measurements, how they are used, and one safety precaution.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(b)",
+     "text": "Light of wavelength 589 nm falls at right angles on a grating with 300 lines per millimetre. Calculate the angle of the second order maximum, the highest order that can be seen, and the total number of maxima.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "A laser shines on a double slit, and fringes are seen on a screen that is about 2 m or more away.",
+      "The distance D from the slits to the screen is measured with a tape measure.",
+      "The slit separation a is measured with a travelling microscope, or is given by the maker.",
+      "The width of several fringes, such as ten, is measured with a rule and divided to give the fringe spacing y.",
+      "The wavelength is found from λ = ay ÷ D.",
+      "The measurement is repeated for several values of D, and a graph of y against D is drawn. Its gradient is λ ÷ a.",
+      "A large D gives wider fringes, so the percentage uncertainty is smaller.",
+      "Safety: never look into the beam, and remove or cover shiny surfaces."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes a workable arrangement with all the measurements that are needed and suitable instruments. Uses them correctly to find the wavelength, and gives a relevant precaution. The account is clear and in a logical order."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes the arrangement and most of the measurements, with a correct equation. Some detail is missing, or the order is not always clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Makes one or two relevant points about the arrangement or the measurements. The account is brief or hard to follow."
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "d = 1 ÷ 300,000 = 3.33 × 10⁻⁶ m [1]",
+      "sin θ = 2 × 589 × 10⁻⁹ ÷ 3.33 × 10⁻⁶ = 0.353 [1]",
+      "θ = 20.7° [1]",
+      "Greatest n = d ÷ λ = 5.66 [1]",
+      "Highest order is 5 [1]",
+      "11 maxima: five on each side and the central one [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "asind(2*589*10^(-9)*300000)",
+       "right": "20.7",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "1/(300000*589*10^(-9))",
+       "right": "5.66",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "2*5+1",
+       "right": "11",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Fix the laser so that its beam passes through the double slit and falls on a white screen about 2 m away in a darkened room. A row of equally spaced bright fringes appears on the screen.\n\nMeasure the distance D from the slits to the screen with a tape measure. Measure the slit separation a with a travelling microscope. Then measure the distance across ten fringe spacings with a rule, and divide by ten to find the fringe spacing y. This gives a smaller percentage uncertainty than measuring one spacing.\n\nThe wavelength is λ = ay ÷ D. To improve the result, move the screen to at least five different distances and find y each time. Plot y against D. The graph is a straight line through the origin with a gradient of λ ÷ a, so the wavelength is the gradient multiplied by a.\n\nA laser beam can damage the retina. No one should look into it, and shiny surfaces near the beam should be covered.\n(b) d = 1 × 10⁻³ ÷ 300 = 3.33 × 10⁻⁶ m\nsin θ = nλ ÷ d = 2 × 589 × 10⁻⁹ ÷ (3.33 × 10⁻⁶) = 0.353, so θ = 20.7°\nsin θ cannot be greater than 1, so n cannot be greater than d ÷ λ = 5.66. The highest order is 5.\nThere are five maxima on each side of the central maximum, so there are 11 in total."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State two differences between a standing wave and a progressive wave.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "A tuning fork is held above a tube whose lower end is in water. Explain how a standing wave forms in the air in the tube, and how this can be used to measure the speed of sound.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "A tube that is closed at one end is 0.25 m long. The speed of sound is 340 m s⁻¹. Calculate the lowest frequency at which the air resonates. Ignore the end correction.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: a standing wave does not transfer energy along it, but a progressive wave does; its amplitude varies with position, but that of a progressive wave is the same at every point; points between two nodes vibrate in phase, but the phase changes along a progressive wave; it has nodes and antinodes [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "Sound waves travel down the tube and are reflected at the water surface.",
+      "The incident and reflected waves have the same frequency and speed, and travel in opposite directions, so they superpose.",
+      "There is a node at the water surface and an antinode close to the open end.",
+      "A loud sound, or resonance, is heard at certain lengths of the air column.",
+      "The tube is raised slowly from its lowest position until the first loud sound, and the length l₁ is measured. It is a quarter of a wavelength, plus a small end correction.",
+      "The tube is raised until the second loud sound, and l₂ is measured. l₂ − l₁ is half a wavelength.",
+      "The speed is v = f × 2(l₂ − l₁), where f is marked on the fork.",
+      "Repeating with several forks, or taking a mean, improves the result."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Explains clearly how reflection and superposition produce a standing wave, with the positions of the node and the antinode. Describes the measurements and shows how they give the speed. The answer is well organised."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Explains part of how the standing wave forms and describes some of the measurements. The link to the speed is not complete."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Makes one or two relevant points about reflection, resonance or measurement, with little explanation."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "340 Hz [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "340/(4*0.25)",
+       "right": "340",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) A standing wave does not transfer energy along its length, but a progressive wave does. The amplitude of a standing wave varies from zero at a node to a maximum at an antinode, but every point on a progressive wave has the same amplitude.\n(b) Sound from the fork travels down the tube and is reflected at the surface of the water. The incident and reflected waves have the same frequency and speed and travel in opposite directions, so they superpose. At certain lengths of the air column they form a standing wave, with a node at the water surface and an antinode near the open end. The air column then resonates, and the sound is much louder.\n\nTo measure the speed of sound, begin with almost no air in the tube and raise it slowly while the fork vibrates above it. At the first loud sound, measure the length l₁ of the air column with a metre rule. Continue to raise the tube until the sound is loud again, and measure this length, l₂. The nodes of a standing wave are half a wavelength apart, so l₂ − l₁ = λ ÷ 2. The subtraction also removes the effect of the antinode being slightly above the open end.\n\nThe frequency f is marked on the fork, so v = fλ = 2f(l₂ − l₁). Each length should be measured several times and a mean found.\n(c) λ = 4 × 0.25 = 1.00 m, so f = 340 ÷ 1.00 = 340 Hz"
+  },
+  {
+   "stem": "The work function of sodium is 2.28 eV.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define the work function of a metal.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the work function of sodium in joules.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Light of wavelength 380 nm falls on the sodium. Calculate the maximum speed of the electrons that are emitted, and the threshold frequency of sodium.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(d)",
+     "text": "State the effect on the maximum speed of the electrons if light of the same wavelength is made twice as bright.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The minimum energy [1]",
+      "that is needed to remove an electron from the surface of the metal [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "3.65 × 10⁻¹⁹ J [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "2.28*1.6",
+       "right": "3.65",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 6,
+     "guidance": [
+      "Photon energy = hc ÷ λ [1]",
+      "= 5.23 × 10⁻¹⁹ J [1]",
+      "Maximum kinetic energy = 5.23 × 10⁻¹⁹ − 3.65 × 10⁻¹⁹ = 1.59 × 10⁻¹⁹ J [1]",
+      "Uses ½mv² [1]",
+      "v = 5.9 × 10⁵ m s⁻¹ [1]",
+      "Threshold frequency = 3.65 × 10⁻¹⁹ ÷ 6.63 × 10⁻³⁴ = 5.50 × 10¹⁴ Hz [1]",
+      "Accept a kinetic energy of 1.58 × 10⁻¹⁹ J from rounded values."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "6.63*3/380*100",
+       "right": "5.23",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "6.63*3/380*100-2.28*1.6",
+       "right": "1.59",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "sqrt(2*(6.63*3/380*100-2.28*1.6)/9.11*10^12)/10^5",
+       "right": "5.9",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "2.28*1.6/6.63*10",
+       "right": "5.50",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 1,
+     "guidance": [
+      "No effect [1]",
+      "Do not accept only: more electrons are emitted."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The minimum energy that is needed to remove an electron from the surface of the metal\n(b) 2.28 × 1.60 × 10⁻¹⁹ = 3.65 × 10⁻¹⁹ J\n(c) E = hc ÷ λ = 6.63 × 10⁻³⁴ × 3.00 × 10⁸ ÷ (380 × 10⁻⁹) = 5.23 × 10⁻¹⁹ J\nMaximum kinetic energy = 5.23 × 10⁻¹⁹ − 3.65 × 10⁻¹⁹ = 1.59 × 10⁻¹⁹ J, with unrounded values\n½mv² = 1.59 × 10⁻¹⁹, so v = √(2 × 1.59 × 10⁻¹⁹ ÷ 9.11 × 10⁻³¹) = 5.9 × 10⁵ m s⁻¹\nThreshold frequency = 3.65 × 10⁻¹⁹ ÷ (6.63 × 10⁻³⁴) = 5.50 × 10¹⁴ Hz\n(d) It does not change."
+  },
+  {
+   "stem": "The diagram shows some of the energy levels of a hydrogen atom.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "An electron in a hydrogen atom falls from the level n = 3 to the level n = 2. Calculate the wavelength of the photon that is emitted.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Explain what is meant by stimulated emission in a laser, and why a population inversion is needed.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "Give two ways in which light from a laser differs from light from a filament lamp.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Compare a CT scan with a simple X-ray image. Give one advantage and one disadvantage of the CT scan.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "Energy = 3.40 − 1.51 = 1.89 eV [1]",
+      "= 1.89 × 1.60 × 10⁻¹⁹ = 3.02 × 10⁻¹⁹ J [1]",
+      "λ = hc ÷ E [1]",
+      "6.58 × 10⁻⁷ m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3.4-1.51",
+       "right": "1.89",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "6.63*3/(1.89*1.6)",
+       "right": "6.58",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "A photon makes an excited electron fall to a lower level, and a second photon is emitted [1]",
+      "The two photons have the same energy, or frequency, and are in phase [1]",
+      "With more electrons in the upper level than in the lower one, emission is more likely than absorption, so the number of photons grows [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: it is monochromatic, or has one wavelength; it is coherent; the beam is narrow, or hardly spreads out; it is more intense [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "In a CT scan, the X-ray tube and detectors move round the patient, but a simple X-ray image is taken from one direction [1]",
+      "Advantage: it gives a three-dimensional image, or shows soft tissue or overlapping organs in more detail [1]",
+      "Disadvantage: the patient receives a larger dose of ionising radiation, or it costs more [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) E = 3.40 − 1.51 = 1.89 eV = 1.89 × 1.60 × 10⁻¹⁹ = 3.02 × 10⁻¹⁹ J\nλ = hc ÷ E = 6.63 × 10⁻³⁴ × 3.00 × 10⁸ ÷ (3.024 × 10⁻¹⁹) = 6.58 × 10⁻⁷ m\n(b) A photon with an energy equal to the gap between two levels passes an excited electron and makes it fall to the lower level. A second photon is emitted, with the same frequency, phase and direction as the first. A photon could be absorbed instead by an electron in the lower level. If there is a population inversion, more electrons are in the upper level, so stimulated emission is more likely than absorption and the light is amplified.\n(c) Laser light has a single wavelength, and it is coherent.\n(d) A simple X-ray image is taken from one direction. In a CT scan, the source and detectors turn round the patient, and a computer combines many images. The scan shows cross-sections, so organs that would overlap on a simple image can be seen separately. However, the patient receives a much larger dose of radiation.",
+   "figures": {
+    "drawings": [
+     {
+      "title": "Energy levels of hydrogen",
+      "accurate": false,
+      "points": [
+       {
+        "name": "a0",
+        "x": 0,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "b0",
+        "x": 8,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "a1",
+        "x": 0,
+        "y": 5.6,
+        "labelled": false
+       },
+       {
+        "name": "b1",
+        "x": 8,
+        "y": 5.6,
+        "labelled": false
+       },
+       {
+        "name": "a2",
+        "x": 0,
+        "y": 7.4,
+        "labelled": false
+       },
+       {
+        "name": "b2",
+        "x": 8,
+        "y": 7.4,
+        "labelled": false
+       }
+      ],
+      "lines": [
+       {
+        "from": "a0",
+        "to": "b0",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "a1",
+        "to": "b1",
+        "label": "",
+        "style": "solid"
+       },
+       {
+        "from": "a2",
+        "to": "b2",
+        "label": "",
+        "style": "solid"
+       }
+      ],
+      "circles": [],
+      "arcs": [],
+      "angles": [],
+      "shaded": [],
+      "notes": [
+       {
+        "x": -1.6,
+        "y": 0,
+        "text": "n = 1"
+       },
+       {
+        "x": -1.6,
+        "y": 5.6,
+        "text": "n = 2"
+       },
+       {
+        "x": -1.6,
+        "y": 7.4,
+        "text": "n = 3"
+       },
+       {
+        "x": 10,
+        "y": 0,
+        "text": "−13.6 eV"
+       },
+       {
+        "x": 10,
+        "y": 5.6,
+        "text": "−3.40 eV"
+       },
+       {
+        "x": 10,
+        "y": 7.4,
+        "text": "−1.51 eV"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Write the de Broglie equation, and state the meaning of each symbol.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the de Broglie wavelength of an electron that moves at 4.0 × 10⁶ m s⁻¹.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why these electrons are diffracted when they pass through a thin layer of graphite.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "The electrons form rings on a screen. Describe and explain what happens to the rings when the accelerating voltage is increased.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "λ = h ÷ p, or λ = h ÷ mv [1]",
+      "λ is the wavelength, h is the Planck constant and p is the momentum of the particle [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "6.63 × 10⁻³⁴ ÷ (9.11 × 10⁻³¹ × 4.0 × 10⁶) [1]",
+      "1.8 × 10⁻¹⁰ m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "6.63/(9.11*4)*10",
+       "right": "1.8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "The spacing between the carbon atoms is similar to the wavelength of the electrons [1]",
+      "The layers of atoms act as a diffraction grating [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "The rings become smaller, or closer together [1]",
+      "The electrons have a greater speed, or momentum [1]",
+      "Their wavelength is shorter, so they are diffracted through smaller angles [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) λ = h ÷ p, where λ is the wavelength of the particle, h is the Planck constant and p is its momentum\n(b) λ = h ÷ mv = 6.63 × 10⁻³⁴ ÷ (9.11 × 10⁻³¹ × 4.0 × 10⁶) = 1.8 × 10⁻¹⁰ m\n(c) The gaps between the carbon atoms are about 10⁻¹⁰ m, which is similar to the wavelength of the electrons. The regular layers of atoms therefore act like a diffraction grating.\n(d) The rings become smaller. At a higher voltage, the electrons have more kinetic energy and a greater momentum. By λ = h ÷ p, their wavelength is then shorter, so they are diffracted through smaller angles."
+  },
+  {
+   "stem": "The graph shows how the speed at which galaxies move away from us depends on their distance.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A line in the hydrogen spectrum has a wavelength of 656.3 nm in the laboratory. In light from a distant galaxy it is 671.0 nm. Calculate the speed of the galaxy.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Use the graph to calculate the Hubble constant in km s⁻¹ Mpc⁻¹. Then calculate the age of the Universe in years. Take 1 Mpc = 3.09 × 10¹⁹ km and 1 year = 3.16 × 10⁷ s.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "Explain the difference between cosmological red shift and red shift that is due to the Doppler effect.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Change in wavelength = 14.7 nm [1]",
+      "z = 14.7 ÷ 656.3 = 0.0224 [1]",
+      "v = zc = 6.72 × 10⁶ m s⁻¹ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "14.7/656.3",
+       "right": "0.0224",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "14.7/656.3*300",
+       "right": "6.72",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Takes values from the line, such as 28,000 km s⁻¹ at 400 Mpc [1]",
+      "H₀ = 70 km s⁻¹ Mpc⁻¹ [1]",
+      "Divides by 3.09 × 10¹⁹ to change the unit to s⁻¹ [1]",
+      "H₀ = 2.27 × 10⁻¹⁸ s⁻¹ [1]",
+      "Age = 1 ÷ H₀ = 4.41 × 10¹⁷ s [1]",
+      "1.40 × 10¹⁰ years [1]",
+      "Accept H₀ from 68 to 72, with a consistent age."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "28000/400",
+       "right": "70",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "70/3.09/10",
+       "right": "2.27",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "3.09/70*100",
+       "right": "4.41",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "3.09/70/3.16*100",
+       "right": "1.40",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Doppler red shift is caused by the motion of the source through space, away from the observer [1]",
+      "Cosmological red shift is caused by the expansion of space itself [1]",
+      "The wavelength is stretched as the light travels from the galaxy to us [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Δλ = 671.0 − 656.3 = 14.7 nm\nz = 14.7 ÷ 656.3 = 0.0224\nv = zc = 0.0224 × 3.00 × 10⁸ = 6.72 × 10⁶ m s⁻¹\n(b) The line passes through (400, 28,000), so H₀ = 28,000 ÷ 400 = 70 km s⁻¹ Mpc⁻¹.\nIn s⁻¹, H₀ = 70 ÷ (3.09 × 10¹⁹) = 2.27 × 10⁻¹⁸ s⁻¹.\nAge = 1 ÷ H₀ = 4.41 × 10¹⁷ s\n4.41 × 10¹⁷ ÷ (3.16 × 10⁷) = 1.40 × 10¹⁰ years\n(c) Doppler red shift is seen when a source moves through space away from an observer, such as one star of a pair that orbit each other. Cosmological red shift is caused by the expansion of space. While light travels from a distant galaxy, the space through which it moves expands, and its wavelength is stretched.",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Speed and distance of galaxies",
+      "x": {
+       "label": "Distance (Mpc)",
+       "min": 0,
+       "max": 500,
+       "step": 100
+      },
+      "y": {
+       "label": "Speed (10³ km s⁻¹)",
+       "min": 0,
+       "max": 35,
+       "step": 5
+      },
+      "series": [
+       {
+        "name": "Best line",
+        "join": "line",
+        "points": [
+         {
+          "x": 0,
+          "y": 0
+         },
+         {
+          "x": 500,
+          "y": 35
+         }
+        ]
+       },
+       {
+        "name": "Galaxies",
+        "join": "points",
+        "points": [
+         {
+          "x": 60,
+          "y": 5.2
+         },
+         {
+          "x": 110,
+          "y": 6.9
+         },
+         {
+          "x": 180,
+          "y": 13.4
+         },
+         {
+          "x": 230,
+          "y": 15.0
+         },
+         {
+          "x": 290,
+          "y": 21.6
+         },
+         {
+          "x": 350,
+          "y": 23.2
+         },
+         {
+          "x": 410,
+          "y": 29.8
+         },
+         {
+          "x": 470,
+          "y": 31.8
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "Two loudspeakers are connected to the same signal generator and vibrate in phase.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is meant by coherent sources of waves?",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "A listener is 3.200 m from one loudspeaker and 3.575 m from the other. The wavelength of the sound is 0.250 m. Deduce whether the sound at this point is loud or quiet.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "They have the same frequency [1]",
+      "and a constant phase difference [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Path difference = 0.375 m [1]",
+      "= 1.5 wavelengths [1]",
+      "The waves arrive in antiphase and interfere destructively, so the sound is quiet [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "(3.575-3.2)/0.25",
+       "right": "1.5",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Sources that have the same frequency and a constant phase difference\n(b) Path difference = 3.575 − 3.200 = 0.375 m\n0.375 ÷ 0.250 = 1.5 wavelengths\nThe waves arrive half a cycle out of step, so they interfere destructively and the sound is quiet."
+  }
+ ]
+}

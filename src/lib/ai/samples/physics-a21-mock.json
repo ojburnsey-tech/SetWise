@@ -1,0 +1,1238 @@
+{
+ "subject": "ccea-physics",
+ "unit": "A2 1",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 120,
+ "plan": {
+  "title": "Materials, Heat, Oscillations and Nuclear Physics: practice paper",
+  "instructions": [
+   "Answer all seven questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Use these values: g = 9.81 m s⁻², R = 8.31 J mol⁻¹ K⁻¹, k = 1.38 × 10⁻²³ J K⁻¹, Avogadro constant = 6.02 × 10²³ mol⁻¹, 1 u = 1.66 × 10⁻²⁷ kg, c = 3.00 × 10⁸ m s⁻¹, e = 1.60 × 10⁻¹⁹ C.",
+   "The quality of your written communication is assessed in question 1(e)."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Deformation of solids",
+      "commandWord": "State",
+      "focus": "Hooke's law"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Deformation of solids",
+      "commandWord": "Calculate",
+      "focus": "Tensile stress"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Deformation of solids",
+      "commandWord": "Calculate",
+      "focus": "Extension from the Young modulus"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Deformation of solids",
+      "commandWord": "Calculate",
+      "focus": "Strain energy"
+     },
+     {
+      "label": "(e)",
+      "marks": 6,
+      "topic": "Deformation of solids",
+      "commandWord": "Describe",
+      "focus": "Measuring the Young modulus"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Thermal physics",
+      "commandWord": "State",
+      "focus": "Boyle's law"
+     },
+     {
+      "label": "(b)",
+      "marks": 8,
+      "topic": "Thermal physics",
+      "commandWord": "Calculate",
+      "focus": "Amount, energy and speed of gas atoms"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Thermal physics",
+      "commandWord": "State",
+      "focus": "Assumptions of the kinetic theory"
+     },
+     {
+      "label": "(d)",
+      "marks": 5,
+      "topic": "Thermal physics",
+      "commandWord": "Calculate",
+      "focus": "Specific heat capacity and heat loss"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Circular motion",
+      "commandWord": "Explain",
+      "focus": "Acceleration at constant speed"
+     },
+     {
+      "label": "(b)",
+      "marks": 7,
+      "topic": "Circular motion",
+      "commandWord": "Calculate",
+      "focus": "Speed and period of a fairground ride"
+     },
+     {
+      "label": "(c)",
+      "marks": 5,
+      "topic": "Circular motion",
+      "commandWord": "Calculate",
+      "focus": "Forces in a vertical circle"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Simple harmonic motion",
+      "commandWord": "Define",
+      "focus": "Simple harmonic motion"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Simple harmonic motion",
+      "commandWord": "Calculate",
+      "focus": "Period of a mass on a spring"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "topic": "Simple harmonic motion",
+      "commandWord": "Calculate",
+      "focus": "Maximum speed"
+     },
+     {
+      "label": "(d)",
+      "marks": 5,
+      "topic": "Simple harmonic motion",
+      "commandWord": "Calculate",
+      "focus": "Displacement and acceleration at a given time"
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "topic": "Simple harmonic motion",
+      "commandWord": "Describe",
+      "focus": "Light and critical damping"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Simple harmonic motion",
+      "commandWord": "What",
+      "focus": "Meaning of resonance"
+     },
+     {
+      "label": "(g)",
+      "marks": 1,
+      "topic": "Simple harmonic motion",
+      "commandWord": "Give",
+      "focus": "An example of resonance"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "The nucleus",
+      "commandWord": "State",
+      "focus": "Results of alpha scattering"
+     },
+     {
+      "label": "(b)",
+      "marks": 5,
+      "topic": "The nucleus",
+      "commandWord": "Calculate",
+      "focus": "Radius and density of a nucleus"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "The nucleus",
+      "commandWord": "Explain",
+      "focus": "Constant density of nuclei"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Nuclear decay",
+      "commandWord": "Compare",
+      "focus": "Alpha and gamma radiation"
+     },
+     {
+      "label": "(b)",
+      "marks": 1,
+      "topic": "Nuclear decay",
+      "commandWord": "Write",
+      "focus": "Equation for beta decay"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Nuclear decay",
+      "commandWord": "Calculate",
+      "focus": "Decay constant from half-life"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Nuclear decay",
+      "commandWord": "Calculate",
+      "focus": "Number of nuclei from activity"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Nuclear decay",
+      "commandWord": "What",
+      "focus": "Meaning of activity"
+     },
+     {
+      "label": "(f)",
+      "marks": 1,
+      "topic": "Nuclear decay",
+      "commandWord": "What",
+      "focus": "Random nature of decay"
+     },
+     {
+      "label": "(g)",
+      "marks": 4,
+      "topic": "Nuclear decay",
+      "commandWord": "Calculate",
+      "focus": "Time for activity to fall"
+     },
+     {
+      "label": "(h)",
+      "marks": 3,
+      "topic": "Nuclear decay",
+      "commandWord": "Describe",
+      "focus": "Measuring a half-life of several minutes"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Nuclear energy",
+      "commandWord": "Define",
+      "focus": "Binding energy"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Nuclear energy",
+      "commandWord": "Calculate",
+      "focus": "Energy released in fusion"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "topic": "Nuclear energy",
+      "commandWord": "Explain",
+      "focus": "High temperature for fusion"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "topic": "Nuclear energy",
+      "commandWord": "State",
+      "focus": "Moderator and control rods"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": "A steel wire is 2.50 m long and has a diameter of 0.80 mm. It hangs from a beam and supports a load of 100 N.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State Hooke's law.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the stress in the wire.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "The Young modulus of steel is 2.0 × 10¹¹ Pa. Calculate the extension of the wire.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Calculate the strain energy that is stored in the wire.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "Describe an experiment to measure the Young modulus of a metal in the form of a long wire. Include how the results are used.",
+     "marks": 6,
+     "answerLines": 12
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The extension is directly proportional to the force that is applied [1]",
+      "up to the limit of proportionality [1]",
+      "Accept: up to the elastic limit."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Area = π × (0.80 × 10⁻³)² ÷ 4 = 5.03 × 10⁻⁷ m² [1]",
+      "Stress = 100 ÷ area [1]",
+      "1.99 × 10⁸ Pa [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "pi*0.8^2/4*10",
+       "right": "5.03",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "100/(pi*0.8^2/4)/100*1",
+       "right": "1.99",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "Strain = stress ÷ Young modulus [1]",
+      "= 9.95 × 10⁻⁴ [1]",
+      "Extension = 9.95 × 10⁻⁴ × 2.50 = 2.5 × 10⁻³ m [1]",
+      "Follow through the stress from part (b)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "100/(pi*0.8^2/4)/200*10",
+       "right": "9.95",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "100/(pi*0.8^2/4)/200*2.5",
+       "right": "2.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "½ × 100 × 2.49 × 10⁻³ [1]",
+      "0.12 J [1]",
+      "Follow through the extension from part (c)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "0.5*100*2.49*10^(-3)",
+       "right": "0.12",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "A long, thin wire is clamped at one end and passes over a pulley to a hanger that holds masses. Accept two vertical wires with a vernier scale.",
+      "The original length is measured from the clamp to a marker on the wire with a metre rule or tape.",
+      "The diameter is measured with a micrometer in several places and directions, and a mean is found.",
+      "Masses are added one at a time, and the extension is read each time from the movement of the marker on a scale.",
+      "Readings are taken again as the masses are removed, to check that the wire has not passed its elastic limit.",
+      "A long, thin wire gives a larger extension, so the percentage uncertainty is smaller.",
+      "A graph of force against extension is drawn. The Young modulus is its gradient × length ÷ area.",
+      "Safety: wear eye protection, and place a soft surface under the masses."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes a workable arrangement with all the measurements and suitable instruments. Shows correctly how the Young modulus is found from the results. The account is clear and in a logical order."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes the arrangement and most of the measurements. The use of the results is partly correct. The account is mostly clear."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Makes one or two relevant points about the arrangement or the measurements, with little detail."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The extension of a material is directly proportional to the applied force, up to the limit of proportionality.\n(b) A = πd² ÷ 4 = π × (0.80 × 10⁻³)² ÷ 4 = 5.03 × 10⁻⁷ m²\nStress = F ÷ A = 100 ÷ (5.03 × 10⁻⁷) = 1.99 × 10⁸ Pa\n(c) Strain = 1.99 × 10⁸ ÷ (2.0 × 10¹¹) = 9.95 × 10⁻⁴\nExtension = strain × length = 9.95 × 10⁻⁴ × 2.50 = 2.5 × 10⁻³ m, or 2.5 mm\n(d) Energy = ½Fx = ½ × 100 × 2.49 × 10⁻³ = 0.12 J\n(e) Clamp one end of a copper wire, about 3 m long, to a bench. Pass the other end over a pulley and attach a mass hanger. A long, thin wire is used because its extension is large enough to measure well. Fix a paper marker to the wire near the pulley, beside a millimetre scale.\n\nMeasure the length l from the clamp to the marker with a tape measure. Measure the diameter with a micrometer in several places and in two directions at right angles, and use the mean to find the area A. Add masses of 100 g one at a time. Each time, record the position of the marker and calculate the extension. Then remove the masses one at a time and read the positions again. If the marker returns to where it began, the elastic limit has not been passed.\n\nPlot the force against the extension. The Young modulus is stress divided by strain, which is Fl ÷ Ax. It is therefore the gradient of the straight line multiplied by l ÷ A.\n\nWear eye protection, because a wire that snaps can whip back."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State Boyle's law.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "A cylinder of volume 0.020 m³ holds helium at a pressure of 1.5 × 10⁷ Pa and a temperature of 17 °C. The molar mass of helium is 4.0 g mol⁻¹. Calculate the mass of the gas, the mean kinetic energy of an atom, and the root mean square speed of the atoms.",
+     "marks": 8,
+     "answerLines": 16
+    },
+    {
+     "label": "(c)",
+     "text": "State two assumptions that are made in the kinetic theory of an ideal gas.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "A heater of power 48 W warms a 1.00 kg block of aluminium for 300 s. The temperature of the block rises by 15.2 °C. Calculate a value for the specific heat capacity of aluminium. Explain why it is greater than the accepted value, and give one improvement to the experiment.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The pressure of a fixed mass of gas at constant temperature is inversely proportional to its volume [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 8,
+     "guidance": [
+      "T = 290 K [1]",
+      "Uses pV = nRT [1]",
+      "n = 124 mol [1]",
+      "Mass = 0.50 kg [1]",
+      "Mean kinetic energy = 3kT ÷ 2 [1]",
+      "6.0 × 10⁻²¹ J [1]",
+      "Mass of an atom = 4.0 × 10⁻³ ÷ 6.02 × 10²³ = 6.64 × 10⁻²⁷ kg, and uses ½mc² [1]",
+      "1.34 × 10³ m s⁻¹ [1]",
+      "Accept n = 125 mol, and any correct route to the speed."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "1.5*10^7*0.02/(8.31*290)*0.004",
+       "right": "0.50",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "1.5*1.38*290/100",
+       "right": "6.0",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "sqrt(3*8.31*290/0.004)/1000",
+       "right": "1.34",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Any two from: the volume of the molecules is negligible compared with that of the gas; there are no forces between molecules except in collisions; collisions are elastic; the time of a collision is negligible compared with the time between collisions; the molecules move randomly [2]",
+      "Give one mark for each."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 5,
+     "guidance": [
+      "Energy = 48 × 300 = 14,400 J [1]",
+      "Divides by 1.00 × 15.2 [1]",
+      "947 J kg⁻¹ K⁻¹ [1]",
+      "Some energy is transferred to the surroundings, so the block receives less than 14,400 J and the temperature rise is too small [1]",
+      "Wrap the block in insulation, or begin below room temperature and end the same amount above it [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "48*300/15.2",
+       "right": "947",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) For a fixed mass of gas at constant temperature, the pressure is inversely proportional to the volume.\n(b) T = 17 + 273 = 290 K\nn = pV ÷ RT = 1.5 × 10⁷ × 0.020 ÷ (8.31 × 290) = 124 mol\nMass = 124.5 × 4.0 = 498 g = 0.50 kg\nMean kinetic energy = 3kT ÷ 2 = 1.5 × 1.38 × 10⁻²³ × 290 = 6.0 × 10⁻²¹ J\nMass of an atom = 4.0 × 10⁻³ ÷ (6.02 × 10²³) = 6.64 × 10⁻²⁷ kg\n½mc² = 6.0 × 10⁻²¹, so the root mean square speed = √(2 × 6.0 × 10⁻²¹ ÷ 6.64 × 10⁻²⁷) = 1.34 × 10³ m s⁻¹\n(c) The collisions are perfectly elastic. The volume of the molecules is negligible compared with the volume of the gas.\n(d) Energy = Pt = 48 × 300 = 14,400 J\nc = 14,400 ÷ (1.00 × 15.2) = 947 J kg⁻¹ K⁻¹\nSome of the energy heats the surroundings. The temperature rise is therefore smaller than it should be, which makes the calculated value too large. The block should be wrapped in insulation."
+  },
+  {
+   "stem": "The diagram shows a chair on a fairground ride. The chair hangs on a light chain of length 5.0 m, which is fixed to the edge of a wheel of radius 3.0 m. When the wheel turns at a constant rate, the chain is at 35° to the vertical.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why an object that moves in a circle at constant speed is accelerating.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the speed of the chair and the time that it takes to complete one turn.",
+     "marks": 7,
+     "answerLines": 14
+    },
+    {
+     "label": "(c)",
+     "text": "A roller coaster car of mass 500 kg moves round a vertical loop of radius 6.0 m. Calculate the lowest speed at the top for which the car stays in contact with the track. Then calculate the force of the track on the car at the bottom, where its speed is 18 m s⁻¹.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The direction of its velocity changes all the time [1]",
+      "Acceleration is the rate of change of velocity, so it accelerates towards the centre [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 7,
+     "guidance": [
+      "Radius of the circle = 3.0 + 5.0 sin 35° = 5.87 m [1]",
+      "Vertical: T cos 35° = mg [1]",
+      "Horizontal: T sin 35° = mv² ÷ r [1]",
+      "Combines them to give tan 35° = v² ÷ rg [1]",
+      "v = 6.35 m s⁻¹ [1]",
+      "Time = 2πr ÷ v [1]",
+      "5.8 s [1]",
+      "A radius of 5.0 sin 35° loses the first mark only."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "3+5*sind(35)",
+       "right": "5.87",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "sqrt((3+5*sind(35))*9.81*tand(35))",
+       "right": "6.35",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "2*pi*(3+5*sind(35))/sqrt((3+5*sind(35))*9.81*tand(35))",
+       "right": "5.8",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 5,
+     "guidance": [
+      "At the lowest speed, the weight provides all the centripetal force: mg = mv² ÷ r [1]",
+      "v = 7.7 m s⁻¹ [1]",
+      "At the bottom, force − mg = mv² ÷ r [1]",
+      "Force = 4,905 + 27,000 [1]",
+      "3.2 × 10⁴ N [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "sqrt(6*9.81)",
+       "right": "7.7",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "(500*9.81+500*18^2/6)/10^4",
+       "right": "3.2",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Velocity is a vector. The direction of motion changes all the time, so the velocity changes even though the speed does not. A changing velocity is an acceleration.\n(b) r = 3.0 + 5.0 sin 35° = 5.87 m\nVertical: T cos 35° = mg\nHorizontal: T sin 35° = mv² ÷ r\nDividing, tan 35° = v² ÷ rg\nv = √(5.87 × 9.81 × tan 35°) = 6.35 m s⁻¹\nTime for one turn = 2π × 5.87 ÷ 6.35 = 5.8 s\n(c) At the top, the track exerts no force at the lowest speed, so mg = mv² ÷ r and v = √(6.0 × 9.81) = 7.7 m s⁻¹.\nAt the bottom, force − mg = mv² ÷ r\nForce = 500 × 9.81 + 500 × 18² ÷ 6.0 = 4,905 + 27,000 = 3.2 × 10⁴ N",
+   "figures": {
+    "drawings": [
+     {
+      "title": "Fairground ride, seen from the side",
+      "accurate": false,
+      "points": [
+       {
+        "name": "C",
+        "x": 0,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "P",
+        "x": 3,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "D",
+        "x": 3,
+        "y": -4.6,
+        "labelled": false
+       },
+       {
+        "name": "S",
+        "x": 5.87,
+        "y": -4.1,
+        "labelled": false
+       },
+       {
+        "name": "B",
+        "x": 0,
+        "y": -6,
+        "labelled": false
+       }
+      ],
+      "lines": [
+       {
+        "from": "C",
+        "to": "P",
+        "label": "3.0 m",
+        "style": "solid"
+       },
+       {
+        "from": "P",
+        "to": "S",
+        "label": "5.0 m",
+        "style": "solid"
+       },
+       {
+        "from": "P",
+        "to": "D",
+        "label": "",
+        "style": "dashed"
+       },
+       {
+        "from": "C",
+        "to": "B",
+        "label": "",
+        "style": "solid"
+       }
+      ],
+      "circles": [],
+      "arcs": [],
+      "angles": [
+       {
+        "at": "P",
+        "from": "D",
+        "to": "S",
+        "label": "35°"
+       }
+      ],
+      "shaded": [],
+      "notes": [
+       {
+        "x": 6.9,
+        "y": -4.1,
+        "text": "Chair"
+       },
+       {
+        "x": -1.3,
+        "y": -5,
+        "text": "Axis"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": "A mass of 0.25 kg hangs from a spring with a spring constant of 40 N m⁻¹. It is pulled down 0.060 m from its equilibrium position and released, so that it moves with simple harmonic motion.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define simple harmonic motion. Include an equation, and state what its symbols mean.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the period of the oscillation.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the greatest speed of the mass.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(d)",
+     "text": "Calculate the displacement and the acceleration of the mass 0.10 s after it is released.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(e)",
+     "text": "Describe the motion of the mass after it is released if it is lightly damped, and if it is critically damped.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(f)",
+     "text": "What is meant by resonance?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "Give one example of a problem that is caused by resonance.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "The acceleration is proportional to the displacement from a fixed point [1]",
+      "and is always directed towards that point [1]",
+      "a = −ω²x, where a is the acceleration, x is the displacement and ω is the angular frequency [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "2π√(0.25 ÷ 40) [1]",
+      "0.50 s [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "2*pi*sqrt(0.25/40)",
+       "right": "0.50",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 3,
+     "guidance": [
+      "ω = √(40 ÷ 0.25) = 12.6 rad s⁻¹ [1]",
+      "Greatest speed = ωA [1]",
+      "0.76 m s⁻¹ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "sqrt(40/0.25)*0.06",
+       "right": "0.76",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 5,
+     "guidance": [
+      "Uses x = A cos ωt [1]",
+      "ωt = 1.265 rad, with the calculator in radians [1]",
+      "x = 0.018 m below the equilibrium position [1]",
+      "Uses a = −ω²x [1]",
+      "2.9 m s⁻², upwards [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "0.06*cos(sqrt(160)*0.1)",
+       "right": "0.018",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "160*0.06*cos(sqrt(160)*0.1)",
+       "right": "2.9",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 3,
+     "guidance": [
+      "Light damping: it oscillates, and its amplitude becomes smaller with time [1]",
+      "The period stays almost constant [1]",
+      "Critical damping: it returns to the equilibrium position in the shortest time without oscillating [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "A large amplitude that occurs when the driving frequency is equal to the natural frequency [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 1,
+     "guidance": [
+      "A suitable example, such as large vibrations of a bridge in the wind or of a building in an earthquake [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) In simple harmonic motion, the acceleration of a body is directly proportional to its displacement from a fixed point and is always directed towards that point.\na = −ω²x, where a is the acceleration, x is the displacement and ω is the angular frequency\n(b) T = 2π√(m ÷ k) = 2π√(0.25 ÷ 40) = 0.50 s\n(c) ω = √(k ÷ m) = √(40 ÷ 0.25) = 12.6 rad s⁻¹\nGreatest speed = ωA = 12.65 × 0.060 = 0.76 m s⁻¹\n(d) The mass is released from its greatest displacement, so x = A cos ωt.\nx = 0.060 × cos(12.65 × 0.10) = 0.018 m, below the equilibrium position\na = ω²x = 160 × 0.0181 = 2.9 m s⁻², directed upwards, towards the equilibrium position\n(e) With light damping, the mass continues to oscillate with almost the same period, but its amplitude becomes smaller with each oscillation. With critical damping, it does not oscillate. It returns to its equilibrium position in the shortest possible time.\n(f) The large increase in amplitude when a system is driven at its natural frequency\n(g) A bridge can vibrate with a large amplitude if the wind drives it at its natural frequency."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State two results of the alpha particle scattering experiment.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "The radius of a nucleus is r = r₀A^(1/3), where r₀ = 1.2 × 10⁻¹⁵ m. Calculate the radius and the density of a nucleus of gold-197.",
+     "marks": 5,
+     "answerLines": 10
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why the density of a nucleus does not depend on its nucleon number.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Most of the alpha particles passed through the gold foil with little or no deflection [1]",
+      "A very small number were deflected through more than 90° [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 5,
+     "guidance": [
+      "r = 1.2 × 10⁻¹⁵ × 197^(1/3) [1]",
+      "7.0 × 10⁻¹⁵ m [1]",
+      "Volume = 4πr³ ÷ 3 = 1.43 × 10⁻⁴² m³ [1]",
+      "Mass = 197 × 1.66 × 10⁻²⁷ = 3.27 × 10⁻²⁵ kg [1]",
+      "Density = 2.3 × 10¹⁷ kg m⁻³ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "1.2*197^(1/3)",
+       "right": "7.0",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "4/3*pi*1.2^3*197/1000",
+       "right": "1.43",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "1.66/(4/3*pi*1.2^3)*10",
+       "right": "2.3",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "The volume is proportional to r³, and so to A [1]",
+      "The mass is also proportional to A, so mass ÷ volume is constant [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) Most alpha particles went almost straight through the foil. A very small number bounced back through angles greater than 90°.\n(b) r = 1.2 × 10⁻¹⁵ × 197^(1/3) = 7.0 × 10⁻¹⁵ m\nVolume = 4πr³ ÷ 3 = 1.43 × 10⁻⁴² m³\nMass = 197 × 1.66 × 10⁻²⁷ = 3.27 × 10⁻²⁵ kg\nDensity = 3.27 × 10⁻²⁵ ÷ (1.43 × 10⁻⁴²) = 2.3 × 10¹⁷ kg m⁻³\n(c) r³ is proportional to A, so the volume of a nucleus is proportional to A. Its mass is also proportional to A. When the mass is divided by the volume, A cancels and the density is constant."
+  },
+  {
+   "stem": "Iodine-131 is used to treat some diseases of the thyroid gland. Its half-life is 8.02 days. A patient is given a dose with an activity of 370 MBq.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Compare alpha and gamma radiation. Refer to what they are, how strongly they ionise, and what is needed to absorb them.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Iodine-131 has proton number 53 and emits a beta particle when it decays to xenon. Write the nuclear equation for this decay.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the decay constant of iodine-131 in s⁻¹.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "Calculate the number of iodine-131 nuclei in the dose when it is given to the patient.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(e)",
+     "text": "What is meant by the activity of a source?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(f)",
+     "text": "What is meant by the statement that radioactive decay is random?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(g)",
+     "text": "The patient can leave hospital when the activity has fallen to 25 MBq. Calculate the time that this takes, in days.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(h)",
+     "text": "Describe how the results from a detector and a timer can be used to find a half-life of a few minutes.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "Alpha is a helium nucleus, and gamma is an electromagnetic wave, or photon [1]",
+      "Alpha ionises strongly, and gamma ionises weakly [1]",
+      "Alpha is absorbed by paper or a few centimetres of air, but gamma needs several centimetres of lead to reduce it greatly [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 1,
+     "guidance": [
+      "¹³¹₅₃I → ¹³¹₅₄Xe + ⁰₋₁e [1]",
+      "Ignore an antineutrino, whether it is included or not."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "0.693 ÷ (8.02 × 24 × 3,600) [1]",
+      "1.00 × 10⁻⁶ s⁻¹ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "ln(2)/(8.02*86400)*10^6",
+       "right": "1.00",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "N = A ÷ λ = 3.70 × 10⁸ ÷ 1.00 × 10⁻⁶ [1]",
+      "3.7 × 10¹⁴ [1]",
+      "Follow through the decay constant from part (c)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "370*8.02*86400/ln(2)/10^8",
+       "right": "3.7",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "The number of nuclei that decay in each second [1]",
+      "Accept: the rate of decay."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(f)",
+     "marks": 1,
+     "guidance": [
+      "It is not possible to predict which nucleus will decay next, or when a given nucleus will decay [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(g)",
+     "marks": 4,
+     "guidance": [
+      "Uses A = A₀ exp(−λt) [1]",
+      "ln(370 ÷ 25) = λt [1]",
+      "t = 2.69 ÷ (0.693 ÷ 8.02) [1]",
+      "31 days [1]",
+      "This ignores iodine that leaves the body in other ways."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "ln(370/25)",
+       "right": "2.69",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "ln(370/25)/ln(2)*8.02",
+       "right": "31",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(h)",
+     "marks": 3,
+     "guidance": [
+      "Measure the background count rate without the source, and subtract it from every reading [1]",
+      "Record the count rate at regular intervals, and plot the corrected rate against time [1]",
+      "Read from the curve the time for the rate to halve, for several starting values, and find the mean [1]",
+      "Accept a graph of ln(count rate) against time, with half-life = 0.693 ÷ size of the gradient."
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) An alpha particle is a helium nucleus, but gamma radiation is a high energy electromagnetic wave. Alpha is strongly ionising and is stopped by a sheet of paper. Gamma is weakly ionising, and even several centimetres of lead only reduce its intensity.\n(b) ¹³¹₅₃I → ¹³¹₅₄Xe + ⁰₋₁e, with an antineutrino\n(c) λ = 0.693 ÷ T½ = 0.693 ÷ (8.02 × 86,400) = 1.00 × 10⁻⁶ s⁻¹\n(d) A = λN, so N = 3.70 × 10⁸ ÷ (1.00 × 10⁻⁶) = 3.7 × 10¹⁴\n(e) The number of nuclei in the source that decay per second\n(f) No one can predict when a particular nucleus will decay.\n(g) 25 = 370 exp(−λt), so λt = ln(370 ÷ 25) = 2.69\nλ = 0.693 ÷ 8.02 = 0.0864 per day\nt = 2.69 ÷ 0.0864 = 31 days\n(h) First measure the background count rate with no source present. Then record the count rate from the source every 30 s for several half-lives. Subtract the background from each reading and plot the corrected rate against time. Use the smooth curve to find how long the rate takes to halve from three different starting values, and find the mean of the three times."
+  },
+  {
+   "stem": "In a fusion reactor, a nucleus of deuterium joins with a nucleus of tritium to form a helium nucleus and a neutron.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define the binding energy of a nucleus.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the energy that is released in one fusion reaction. Give your answer in MeV.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why a very high temperature is needed for fusion.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(d)",
+     "text": "State the purpose of the moderator and of the control rods in a fission reactor.",
+     "marks": 2,
+     "answerLines": 4
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "The energy that is needed [1]",
+      "to separate the nucleus completely into its protons and neutrons [1]",
+      "Accept: the energy released when the nucleus forms from separate nucleons."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "Mass before = 5.03015 u and mass after = 5.01127 u [1]",
+      "Mass defect = 0.01888 u = 3.13 × 10⁻²⁹ kg [1]",
+      "E = mc² = 2.82 × 10⁻¹² J [1]",
+      "17.6 MeV [1]",
+      "Accept the use of 1 u = 931 MeV."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2.0141+3.01605-4.0026-1.00867",
+       "right": "0.01888",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "0.01888*1.66*9/0.1",
+       "right": "2.82",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "0.01888*1.66*9/1.6*100",
+       "right": "17.6",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 2,
+     "guidance": [
+      "Both nuclei are positive, so they repel each other [1]",
+      "At a high temperature, they have enough kinetic energy to get so close that the strong force can join them [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 2,
+     "guidance": [
+      "Moderator: slows the neutrons, so that they are more likely to cause fission [1]",
+      "Control rods: absorb neutrons, to control the rate of the reaction [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The energy that is needed to separate a nucleus completely into its individual protons and neutrons\n(b) Mass defect = (2.01410 + 3.01605) − (4.00260 + 1.00867) = 0.01888 u\n= 0.01888 × 1.66 × 10⁻²⁷ = 3.13 × 10⁻²⁹ kg\nE = mc² = 3.13 × 10⁻²⁹ × (3.00 × 10⁸)² = 2.82 × 10⁻¹² J\n= 2.82 × 10⁻¹² ÷ (1.60 × 10⁻¹³) = 17.6 MeV\n(c) Both nuclei have a positive charge, so they repel. Only at a very high temperature do they have enough kinetic energy to come so close that the strong nuclear force can pull them together.\n(d) The moderator slows down fast neutrons, so that they are more likely to cause fission. The control rods absorb neutrons, and they are moved in or out to control the rate of fission.",
+   "tables": [
+    {
+     "caption": "Masses for the fusion reaction",
+     "columns": [
+      "Particle",
+      "Deuterium",
+      "Tritium",
+      "Helium-4",
+      "Neutron"
+     ],
+     "rows": [
+      [
+       "Mass (u)",
+       "2.01410",
+       "3.01605",
+       "4.00260",
+       "1.00867"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

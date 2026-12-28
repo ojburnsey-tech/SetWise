@@ -1,0 +1,1285 @@
+{
+ "subject": "ccea-physics",
+ "unit": "A2 2",
+ "kind": "mock",
+ "marks": 100,
+ "minutes": 120,
+ "plan": {
+  "title": "Fields, Capacitors and Particle Physics: practice paper",
+  "instructions": [
+   "Answer all nine questions.",
+   "You may use a calculator. Show your working in calculations.",
+   "Use these values: G = 6.67 × 10⁻¹¹ N m² kg⁻², 1/(4πε₀) = 8.99 × 10⁹ N m² C⁻², e = 1.60 × 10⁻¹⁹ C, mass of an electron = 9.11 × 10⁻³¹ kg.",
+   "The quality of your written communication is assessed in questions 4(b) and 7."
+  ],
+  "caseStudies": [],
+  "outline": [
+   {
+    "number": 1,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Gravitational fields",
+      "commandWord": "Define",
+      "focus": "Gravitational field strength"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Gravitational fields",
+      "commandWord": "Calculate",
+      "focus": "Field strength at the surface of Mars"
+     },
+     {
+      "label": "(c)",
+      "marks": 7,
+      "topic": "Gravitational fields",
+      "commandWord": "Calculate",
+      "focus": "Height of a geostationary satellite"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "topic": "Electric fields",
+      "commandWord": "Calculate",
+      "focus": "Resultant field of two point charges"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Electric fields",
+      "commandWord": "Compare",
+      "focus": "Electric and gravitational fields"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Capacitors",
+      "commandWord": "Define",
+      "focus": "Capacitance"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Capacitors",
+      "commandWord": "Calculate",
+      "focus": "Combined capacitance"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Capacitors",
+      "commandWord": "Calculate",
+      "focus": "Total charge stored"
+     },
+     {
+      "label": "(d)",
+      "marks": 4,
+      "topic": "Capacitors",
+      "commandWord": "Calculate",
+      "focus": "Potential differences and stored energy"
+     },
+     {
+      "label": "(e)",
+      "marks": 1,
+      "topic": "Capacitors",
+      "commandWord": "Give",
+      "focus": "Use of a capacitor"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Capacitors",
+      "commandWord": "What",
+      "focus": "Time constant of a discharge"
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "topic": "Capacitors",
+      "commandWord": "Describe",
+      "focus": "Experiment on capacitor discharge"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Capacitors",
+      "commandWord": "Determine",
+      "focus": "Resistance from a discharge curve"
+     },
+     {
+      "label": "(d)",
+      "marks": 5,
+      "topic": "Capacitors",
+      "commandWord": "Calculate",
+      "focus": "Time and current in a discharge"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "topic": "Magnetic fields and induction",
+      "commandWord": "Calculate",
+      "focus": "Force on a conductor at an angle"
+     },
+     {
+      "label": "(b)",
+      "marks": 7,
+      "topic": "Magnetic fields and induction",
+      "commandWord": "Explain",
+      "focus": "Transformers and transmission of electrical energy"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Magnetic fields and induction",
+      "commandWord": "State",
+      "focus": "Lenz's law"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "topic": "Magnetic fields and induction",
+      "commandWord": "Calculate",
+      "focus": "Magnetic flux linkage"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "topic": "Magnetic fields and induction",
+      "commandWord": "State",
+      "focus": "Position of maximum e.m.f."
+     },
+     {
+      "label": "(d)",
+      "marks": 3,
+      "topic": "Magnetic fields and induction",
+      "commandWord": "Calculate",
+      "focus": "Faraday's law"
+     },
+     {
+      "label": "(e)",
+      "marks": 4,
+      "topic": "Magnetic fields and induction",
+      "commandWord": "Calculate",
+      "focus": "Output of a generator"
+     },
+     {
+      "label": "(f)",
+      "marks": 4,
+      "topic": "Magnetic fields and induction",
+      "commandWord": "Explain",
+      "focus": "Magnet falling through a copper tube"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 8,
+      "topic": "Particle accelerators",
+      "commandWord": "Compare",
+      "focus": "Cyclotron and synchrotron"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "topic": "Deflection of charged particles",
+      "commandWord": "Describe",
+      "focus": "Shapes of paths in fields"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "topic": "Deflection of charged particles",
+      "commandWord": "Calculate",
+      "focus": "Acceleration between parallel plates"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "topic": "Deflection of charged particles",
+      "commandWord": "Calculate",
+      "focus": "Deflection by an electric field"
+     },
+     {
+      "label": "(d)",
+      "marks": 5,
+      "topic": "Deflection of charged particles",
+      "commandWord": "Calculate",
+      "focus": "Balanced fields and radius of a path"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "caseStudyIndex": -1,
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 1,
+      "topic": "Fundamental particles",
+      "commandWord": "State",
+      "focus": "Quarks in a neutron"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "topic": "Fundamental particles",
+      "commandWord": "Name",
+      "focus": "Exchange particles"
+     },
+     {
+      "label": "(c)",
+      "marks": 5,
+      "topic": "Fundamental particles",
+      "commandWord": "Explain",
+      "focus": "Conservation laws in beta decay"
+     }
+    ]
+   }
+  ]
+ },
+ "questions": [
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define gravitational field strength at a point.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "The mass of Mars is 6.42 × 10²³ kg and its radius is 3.39 × 10⁶ m. Calculate the gravitational field strength at its surface.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "A satellite is in a geostationary orbit round the Earth. State its period and the position of its orbit. Then calculate its height above the surface. The mass of the Earth is 5.98 × 10²⁴ kg and its radius is 6.37 × 10⁶ m.",
+     "marks": 7,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The gravitational force per unit mass on a mass placed at that point [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "g = GM ÷ r² [1]",
+      "6.67 × 10⁻¹¹ × 6.42 × 10²³ ÷ (3.39 × 10⁶)² [1]",
+      "3.73 N kg⁻¹ [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "6.67*6.42/3.39^2",
+       "right": "3.73",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 7,
+     "guidance": [
+      "Period = 24 hours, or 86,400 s [1]",
+      "It is above the equator and moves from west to east [1]",
+      "GMm ÷ r² = mω²r, or mv² ÷ r [1]",
+      "r³ = GMT² ÷ 4π² [1]",
+      "r³ = 7.54 × 10²² m³ [1]",
+      "r = 4.22 × 10⁷ m [1]",
+      "Height = r − 6.37 × 10⁶ = 3.59 × 10⁷ m [1]",
+      "Accept 4.23 × 10⁷ m for r."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "6.67*5.98*8.64^2/(4*pi^2)/10",
+       "right": "7.54",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "(6.67*5.98*8.64^2/(4*pi^2)*10^21)^(1/3)/10^7-0.637",
+       "right": "3.59",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The force that acts on each kilogram of a mass placed at the point\n(b) g = GM ÷ r² = 6.67 × 10⁻¹¹ × 6.42 × 10²³ ÷ (3.39 × 10⁶)² = 3.73 N kg⁻¹\n(c) Its period is 24 hours, which is 86,400 s. It orbits above the equator, from west to east.\nThe gravitational force is the centripetal force, so GMm ÷ r² = m(2π ÷ T)²r.\nr³ = GMT² ÷ 4π² = 6.67 × 10⁻¹¹ × 5.98 × 10²⁴ × 86,400² ÷ 4π² = 7.54 × 10²² m³\nr = 4.22 × 10⁷ m\nHeight = 4.22 × 10⁷ − 6.37 × 10⁶ = 3.59 × 10⁷ m"
+  },
+  {
+   "stem": "A point charge of +4.0 nC is 0.20 m from a point charge of −6.0 nC.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the electric field strength at the midpoint between the charges, and state its direction.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(b)",
+     "text": "Compare the electric field of a point charge with the gravitational field of a point mass. Give one similarity and two differences.",
+     "marks": 3,
+     "answerLines": 6
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 4,
+     "guidance": [
+      "E = Q ÷ 4πε₀r² with r = 0.10 m [1]",
+      "3.6 × 10³ N C⁻¹ and 5.4 × 10³ N C⁻¹ [1]",
+      "The fields are in the same direction, so they are added [1]",
+      "9.0 × 10³ N C⁻¹, towards the negative charge [1]",
+      "Accept V m⁻¹."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "8.99*4/0.1^2/1000",
+       "right": "3.6",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "8.99*6/0.1^2/1000",
+       "right": "5.4",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "8.99*10/0.1^2/1000",
+       "right": "9.0",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Similarity: both obey an inverse square law, or both have an infinite range [1]",
+      "Difference: an electric force can attract or repel, but gravity only attracts [1]",
+      "Difference: an electric field acts on charge and a gravitational field on mass, or the electric force between two particles such as protons is much stronger [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) E = Q ÷ 4πε₀r²\nFor +4.0 nC, E = 8.99 × 10⁹ × 4.0 × 10⁻⁹ ÷ 0.10² = 3.6 × 10³ N C⁻¹, away from the charge.\nFor −6.0 nC, E = 8.99 × 10⁹ × 6.0 × 10⁻⁹ ÷ 0.10² = 5.4 × 10³ N C⁻¹, towards the charge.\nBoth fields point the same way, so the total is 9.0 × 10³ N C⁻¹ towards the negative charge.\n(b) In both fields, the strength is inversely proportional to the square of the distance. However, a gravitational force always attracts, but an electric force can attract or repel. A gravitational field acts on anything with mass, but an electric field acts only on charges."
+  },
+  {
+   "stem": "A 6.0 μF capacitor and a 3.0 μF capacitor are connected in parallel. A 4.5 μF capacitor is connected in series with this pair, and the combination is connected to a 12 V battery.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Define capacitance.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the total capacitance of the combination.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the charge that flows from the battery.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Calculate the potential difference across the 4.5 μF capacitor and across the parallel pair. Then calculate the energy that is stored in the 4.5 μF capacitor.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(e)",
+     "text": "Give one use of a capacitor that depends on the energy it stores.",
+     "marks": 1,
+     "answerLines": 1
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The charge that is stored per unit potential difference [1]",
+      "Accept C = Q ÷ V only if the symbols are explained."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "In parallel: 6.0 + 3.0 = 9.0 μF [1]",
+      "In series with 4.5 μF: 3.0 μF [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "1/(1/9+1/4.5)",
+       "right": "3",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "36 μC [1]",
+      "Follow through the capacitance from part (b)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "3*12",
+       "right": "36",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 4,
+     "guidance": [
+      "36 ÷ 4.5 = 8.0 V [1]",
+      "12 − 8.0 = 4.0 V across the pair [1]",
+      "Energy = ½CV² [1]",
+      "1.4 × 10⁻⁴ J [1]",
+      "Follow through the charge from part (c)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "36/4.5",
+       "right": "8",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "0.5*4.5*64/100",
+       "right": "1.4",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 1,
+     "guidance": [
+      "A suitable use, such as a camera flash, a defibrillator or a back-up power supply [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The charge stored on a capacitor for each volt of potential difference across it\n(b) Parallel pair = 6.0 + 3.0 = 9.0 μF\n1/C = 1/9.0 + 1/4.5, so C = 3.0 μF\n(c) Q = CV = 3.0 × 12 = 36 μC\n(d) The charge on the 4.5 μF capacitor is 36 μC, so V = 36 ÷ 4.5 = 8.0 V.\nAcross the pair, V = 12 − 8.0 = 4.0 V.\nEnergy = ½CV² = ½ × 4.5 × 10⁻⁶ × 8.0² = 1.4 × 10⁻⁴ J\n(e) A camera flash"
+  },
+  {
+   "stem": "A capacitor is charged to 9.0 V and then discharges through a resistor. The graph shows how the potential difference across it changes.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "What is meant by the time constant of a circuit in which a capacitor discharges?",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Describe an experiment to obtain the results that are shown in the graph, and explain how a straight line graph could be drawn to find the time constant.",
+     "marks": 6,
+     "answerLines": 12
+    },
+    {
+     "label": "(c)",
+     "text": "The capacitance is 470 μF. Use the graph to determine the time constant, and then the resistance of the resistor.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "Calculate the time for the potential difference to fall from 9.0 V to 2.0 V, and the current in the resistor at that moment.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The time for the charge, or potential difference, to fall to 37% (1/e) of its starting value [1]",
+      "Accept: the resistance multiplied by the capacitance."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 6,
+     "guidance": [
+      "Indicative content:",
+      "A circuit has a d.c. supply, a two-way switch, the capacitor, and a large resistor in the discharge path.",
+      "A voltmeter of very high resistance, or a data logger, is connected across the capacitor.",
+      "The capacitor is connected the correct way round and is charged fully to 9.0 V.",
+      "The switch is moved so that the capacitor discharges through the resistor, and a stopwatch is started at the same moment.",
+      "The potential difference is read at regular intervals, such as every 10 s, for at least two time constants.",
+      "The experiment is repeated and mean values are found.",
+      "V = V₀ exp(−t ÷ CR), so ln V = ln V₀ − t ÷ CR.",
+      "A graph of ln V against t is a straight line with a gradient of −1 ÷ CR, so the time constant is −1 ÷ gradient."
+     ],
+     "levels": [
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Describes a workable circuit and a clear method, with readings at suitable intervals. Explains correctly how a logarithmic graph gives the time constant. The account is well organised."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes most of the circuit and the readings. Names a suitable straight line graph, but its use is not fully explained."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Makes one or two relevant points about the circuit or the readings, with little detail."
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "37% of 9.0 V = 3.3 V [1]",
+      "Time constant = 47 s from the graph [1]",
+      "R = time constant ÷ C [1]",
+      "1.0 × 10⁵ Ω [1]",
+      "Accept a time constant from 45 to 49 s, with a consistent resistance. Accept a method that uses the half-life."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "9*exp(-1)",
+       "right": "3.3",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "47/(470*10^(-6))/10^5",
+       "right": "1.0",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 5,
+     "guidance": [
+      "V = V₀ exp(−t ÷ CR) [1]",
+      "t = CR ln(9.0 ÷ 2.0) [1]",
+      "71 s [1]",
+      "I = V ÷ R [1]",
+      "2.0 × 10⁻⁵ A [1]",
+      "Follow through the values from part (c). A time that is read from the graph earns no marks."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "47*ln(4.5)",
+       "right": "71",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) The time for the potential difference to fall to 1/e, or about 37%, of its starting value\n(b) Connect the capacitor through a two-way switch, so that it can be joined either to a 9.0 V supply or to the resistor. Check that its positive terminal is joined to the positive side of the supply. Connect a digital voltmeter across the capacitor. It should have a very high resistance, so that almost no charge flows through it.\n\nMove the switch to charge the capacitor, and wait until the voltmeter reads a steady 9.0 V. Then move the switch so that the capacitor discharges through the resistor, and start a stopwatch at the same moment. Read the potential difference every 10 s for about two minutes. Charge the capacitor again and repeat the experiment twice, and find the mean potential difference at each time.\n\nThe potential difference falls exponentially, so V = V₀ exp(−t ÷ CR). Taking natural logarithms gives ln V = ln V₀ − t ÷ CR. A graph of ln V against t should be a straight line with a gradient of −1 ÷ CR. The time constant CR is therefore −1 divided by the gradient.\n(c) After one time constant, V = 0.37 × 9.0 = 3.3 V. The graph shows this at 47 s.\nR = 47 ÷ (470 × 10⁻⁶) = 1.0 × 10⁵ Ω\n(d) 2.0 = 9.0 exp(−t ÷ 47)\nt = 47 × ln(9.0 ÷ 2.0) = 71 s\nI = V ÷ R = 2.0 ÷ (1.0 × 10⁵) = 2.0 × 10⁻⁵ A",
+   "figures": {
+    "graphs": [
+     {
+      "title": "Discharge of a capacitor",
+      "x": {
+       "label": "Time (s)",
+       "min": 0,
+       "max": 120,
+       "step": 20
+      },
+      "y": {
+       "label": "Potential difference (V)",
+       "min": 0,
+       "max": 10,
+       "step": 2
+      },
+      "series": [
+       {
+        "name": "",
+        "join": "curve",
+        "points": [
+         {
+          "x": 0,
+          "y": 9.0
+         },
+         {
+          "x": 5,
+          "y": 8.092
+         },
+         {
+          "x": 10,
+          "y": 7.275
+         },
+         {
+          "x": 15,
+          "y": 6.541
+         },
+         {
+          "x": 20,
+          "y": 5.881
+         },
+         {
+          "x": 25,
+          "y": 5.287
+         },
+         {
+          "x": 30,
+          "y": 4.754
+         },
+         {
+          "x": 35,
+          "y": 4.274
+         },
+         {
+          "x": 40,
+          "y": 3.843
+         },
+         {
+          "x": 45,
+          "y": 3.455
+         },
+         {
+          "x": 50,
+          "y": 3.106
+         },
+         {
+          "x": 55,
+          "y": 2.793
+         },
+         {
+          "x": 60,
+          "y": 2.511
+         },
+         {
+          "x": 65,
+          "y": 2.257
+         },
+         {
+          "x": 70,
+          "y": 2.03
+         },
+         {
+          "x": 75,
+          "y": 1.825
+         },
+         {
+          "x": 80,
+          "y": 1.641
+         },
+         {
+          "x": 85,
+          "y": 1.475
+         },
+         {
+          "x": 90,
+          "y": 1.326
+         },
+         {
+          "x": 95,
+          "y": 1.192
+         },
+         {
+          "x": 100,
+          "y": 1.072
+         },
+         {
+          "x": 105,
+          "y": 0.964
+         },
+         {
+          "x": 110,
+          "y": 0.867
+         },
+         {
+          "x": 115,
+          "y": 0.779
+         },
+         {
+          "x": 120,
+          "y": 0.7
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "A wire of length 0.080 m carries a current of 4.0 A. It is at an angle of 60° to a uniform magnetic field of flux density 0.15 T. Calculate the force on the wire.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(b)",
+     "text": "Explain how a transformer works, and why electrical energy is transmitted at a very high voltage.",
+     "marks": 7,
+     "answerLines": 14
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 3,
+     "guidance": [
+      "F = BIl sin θ [1]",
+      "0.15 × 4.0 × 0.080 × sin 60° [1]",
+      "0.042 N [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "0.15*4*0.08*sind(60)",
+       "right": "0.042",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(b)",
+     "marks": 7,
+     "guidance": [
+      "An alternating current in the primary coil produces a changing magnetic field [1]",
+      "The iron core links the changing flux with the secondary coil [1]",
+      "The changing flux linkage induces an e.m.f. in the secondary coil [1]",
+      "The ratio of the voltages is equal to the ratio of the numbers of turns [1]",
+      "For a given power, a higher voltage means a smaller current [1]",
+      "The power lost as heat in the cables is I²R, so it is much smaller [1]",
+      "Transformers step the voltage up at the power station, and down again to a safe value for users [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) F = BIl sin θ = 0.15 × 4.0 × 0.080 × sin 60° = 0.042 N\n(b) The primary coil of a transformer carries an alternating current, so it produces a magnetic field that changes all the time. The iron core carries the changing flux through the secondary coil. By Faraday's law, the change in flux linkage induces an e.m.f. in this coil. The ratio of the secondary voltage to the primary voltage is equal to the ratio of the numbers of turns.\nThe power that is transmitted is P = VI, so a high voltage allows the same power to be carried by a small current. The cables have resistance, and the power lost in them is I²R. If the current is 100 times smaller, the loss is 10,000 times smaller. A step-up transformer raises the voltage before transmission, and step-down transformers reduce it to a safer value near homes."
+  },
+  {
+   "stem": "A flat coil of 200 turns has an area of 4.0 × 10⁻³ m². It is placed in a uniform magnetic field of flux density 0.25 T.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State Lenz's law.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the flux linkage when the plane of the coil is at right angles to the field, and when the plane is at 30° to the field.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(c)",
+     "text": "The coil turns at a constant rate. State its position when the induced e.m.f. is greatest.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(d)",
+     "text": "The coil is at right angles to the field. It is pulled out of the field in 0.050 s. Calculate the average e.m.f. that is induced.",
+     "marks": 3,
+     "answerLines": 6
+    },
+    {
+     "label": "(e)",
+     "text": "The coil is now turned at 50 revolutions per second in the field. Calculate the greatest e.m.f. and the root mean square value.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(f)",
+     "text": "A strong magnet falls more slowly through a copper tube than through a plastic tube of the same size. Explain why.",
+     "marks": 4,
+     "answerLines": 8
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "The induced current, or e.m.f., is in a direction that opposes the change that produces it [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 3,
+     "guidance": [
+      "Flux linkage = BAN [1]",
+      "0.20 Wb at right angles to the field [1]",
+      "0.20 × sin 30° = 0.10 Wb [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.25*4*10^(-3)*200",
+       "right": "0.2",
+       "variable": null
+      },
+      {
+       "kind": "equal",
+       "left": "0.2*sind(30)",
+       "right": "0.1",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 1,
+     "guidance": [
+      "Its plane is parallel to the field [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(d)",
+     "marks": 3,
+     "guidance": [
+      "E = change of flux linkage ÷ time [1]",
+      "0.20 ÷ 0.050 [1]",
+      "4.0 V [1]",
+      "Follow through the flux linkage from part (b)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "0.2/0.05",
+       "right": "4",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(e)",
+     "marks": 4,
+     "guidance": [
+      "ω = 2π × 50 = 314 rad s⁻¹ [1]",
+      "Greatest e.m.f. = BANω [1]",
+      "63 V [1]",
+      "Root mean square value = 63 ÷ √2 = 44 V [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "0.2*2*pi*50",
+       "right": "63",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "0.2*2*pi*50/sqrt(2)",
+       "right": "44",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(f)",
+     "marks": 4,
+     "guidance": [
+      "The flux through the copper changes as the magnet falls, so an e.m.f. is induced [1]",
+      "Copper is a conductor, so there are currents in the tube [1]",
+      "The currents produce a magnetic field that opposes the motion, so there is an upward force on the magnet [1]",
+      "An e.m.f. is also induced in plastic, but it is an insulator, so there is no current and no force [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) The direction of an induced e.m.f. is such that it opposes the change that causes it.\n(b) At right angles, flux linkage = BAN = 0.25 × 4.0 × 10⁻³ × 200 = 0.20 Wb.\nWhen the plane is at 30° to the field, the flux linkage is 0.20 × sin 30° = 0.10 Wb.\n(c) The plane of the coil is parallel to the magnetic field.\n(d) The flux linkage falls from 0.20 Wb to zero.\nE = 0.20 ÷ 0.050 = 4.0 V\n(e) ω = 2πf = 314 rad s⁻¹\nGreatest e.m.f. = BANω = 0.20 × 314 = 63 V\nRoot mean square e.m.f. = 62.8 ÷ √2 = 44 V\n(f) As the magnet falls, the magnetic flux through each part of the tube changes, so an e.m.f. is induced. Copper conducts, so currents flow round the tube. By Lenz's law, the magnetic field of these currents opposes the motion of the magnet and exerts an upward force on it. Plastic is an insulator, so there is no current in it and nothing opposes the fall except air resistance."
+  },
+  {
+   "stem": null,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Compare the cyclotron and the synchrotron as ways to accelerate protons. Refer to their structure, how the protons are accelerated and kept on their path, and the limits on their energy.",
+     "marks": 8,
+     "answerLines": 16
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 8,
+     "guidance": [
+      "Indicative content:",
+      "Both use an electric field to increase the energy of the protons, and a magnetic field to bend their path.",
+      "Cyclotron: two hollow D-shaped electrodes in a uniform magnetic field, with an alternating voltage across the gap.",
+      "The protons gain energy each time they cross the gap, and move in a spiral of increasing radius.",
+      "The magnetic field and the frequency are constant, because the time for each half turn does not depend on the speed.",
+      "Limit: at speeds close to that of light, the mass increases, so the protons fall out of step with the voltage.",
+      "Synchrotron: a ring of fixed radius, with accelerating cavities and many separate magnets.",
+      "The magnetic flux density is increased as the momentum increases, to keep the radius constant.",
+      "The frequency is also changed as the protons speed up, which allows for relativistic effects.",
+      "Protons must first be accelerated by another machine, such as a linear accelerator. They travel in bunches.",
+      "It reaches much higher energies. Limits are the size of the ring, the strength of the magnets, and energy lost as radiation."
+     ],
+     "levels": [
+      {
+       "level": "Level 4",
+       "marks": "7–8",
+       "descriptor": "Makes a detailed and accurate comparison of the structure, the electric and magnetic fields and the limits of both machines. Explains the effect of relativistic mass. The answer is clear, logical and uses scientific terms well."
+      },
+      {
+       "level": "Level 3",
+       "marks": "5–6",
+       "descriptor": "Compares both machines in most of these respects, with some explanation of the limits. The answer is mostly clear and accurate."
+      },
+      {
+       "level": "Level 2",
+       "marks": "3–4",
+       "descriptor": "Describes some features of both machines, or one of them in detail. There is little direct comparison."
+      },
+      {
+       "level": "Level 1",
+       "marks": "1–2",
+       "descriptor": "Makes one or two relevant points about either machine. The answer is brief or hard to follow."
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) Both machines increase the energy of protons with an electric field and use a magnetic field, at right angles to the motion, to bend their path. A magnetic force does no work, so it does not change their speed.\n\nA cyclotron has two hollow, D-shaped electrodes in a vacuum, placed between the poles of a large magnet. The magnetic flux density is constant. An alternating voltage across the gap between the electrodes accelerates the protons each time they cross. They then move in a semicircle of larger radius, so their path is a spiral. The time for each semicircle does not depend on the speed, so the voltage can have a constant frequency.\n\nA synchrotron keeps the protons in a ring of fixed radius. They are accelerated by electric fields in cavities at certain points on the ring, and are bent by many separate magnets. The magnetic flux density must increase as the momentum of the protons increases, because the radius has to stay the same. The frequency of the accelerating voltage is changed as well. Protons have to be given a high speed by another accelerator before they enter the ring.\n\nThe energy from a cyclotron is limited by relativity. As the speed approaches that of light, the mass of the protons increases, so they take longer for each semicircle and are no longer in step with the voltage. A synchrotron allows for this, so it can reach far higher energies. Its magnets need to fill only a narrow ring and not the whole area inside it. The energy is limited by the strength of the magnets and the size of the ring. A synchrotron is, however, much larger and more expensive, and it gives protons in bunches."
+  },
+  {
+   "stem": "The diagram shows two parallel plates that are 0.050 m long and 0.020 m apart, with a potential difference of 400 V between them. Electrons enter midway between the plates at 2.5 × 10⁷ m s⁻¹, parallel to the plates.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Describe the path of an electron that enters a uniform electric field at right angles to it, and one that enters a uniform magnetic field at right angles to it.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the acceleration of an electron while it is between the plates.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the deflection of the electron when it reaches the far end of the plates. Hence show that it does not hit a plate.",
+     "marks": 4,
+     "answerLines": 8
+    },
+    {
+     "label": "(d)",
+     "text": "A magnetic field is added so that the electrons are not deflected. Calculate its flux density. The electric field is then switched off. Calculate the radius of the path of the electrons.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 2,
+     "guidance": [
+      "Electric field: a parabola [1]",
+      "Magnetic field: a circle, or an arc of a circle [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 4,
+     "guidance": [
+      "E = V ÷ d = 400 ÷ 0.020 = 2.0 × 10⁴ V m⁻¹ [1]",
+      "F = Ee = 3.2 × 10⁻¹⁵ N [1]",
+      "a = F ÷ m [1]",
+      "3.5 × 10¹⁵ m s⁻² [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "400/0.02",
+       "right": "20000",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "3.2/9.11*10",
+       "right": "3.5",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(c)",
+     "marks": 4,
+     "guidance": [
+      "Time = 0.050 ÷ 2.5 × 10⁷ = 2.0 × 10⁻⁹ s [1]",
+      "Deflection = ½at² [1]",
+      "7.0 × 10⁻³ m [1]",
+      "This is less than 0.010 m, which is the distance from the middle to a plate [1]",
+      "Follow through the acceleration from part (b)."
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "value",
+       "left": "0.5*3.2/9.11*4*10",
+       "right": "7.0",
+       "variable": null
+      }
+     ]
+    },
+    {
+     "label": "(d)",
+     "marks": 5,
+     "guidance": [
+      "Ee = Bev, so B = E ÷ v [1]",
+      "8.0 × 10⁻⁴ T [1]",
+      "Bev = mv² ÷ r [1]",
+      "r = 9.11 × 10⁻³¹ × 2.5 × 10⁷ ÷ (8.0 × 10⁻⁴ × 1.60 × 10⁻¹⁹) [1]",
+      "0.18 m [1]"
+     ],
+     "levels": null,
+     "checks": [
+      {
+       "kind": "equal",
+       "left": "2*10^4/(2.5*10^7)*10^4",
+       "right": "8",
+       "variable": null
+      },
+      {
+       "kind": "value",
+       "left": "9.11*2.5/(8*1.6)/10",
+       "right": "0.18",
+       "variable": null
+      }
+     ]
+    }
+   ],
+   "modelAnswer": "(a) In the electric field its path is a parabola. In the magnetic field it moves along the arc of a circle.\n(b) E = V ÷ d = 400 ÷ 0.020 = 2.0 × 10⁴ V m⁻¹\nF = Ee = 2.0 × 10⁴ × 1.60 × 10⁻¹⁹ = 3.2 × 10⁻¹⁵ N\na = F ÷ m = 3.2 × 10⁻¹⁵ ÷ (9.11 × 10⁻³¹) = 3.5 × 10¹⁵ m s⁻²\n(c) Time between the plates = 0.050 ÷ (2.5 × 10⁷) = 2.0 × 10⁻⁹ s\nDeflection = ½at² = ½ × 3.51 × 10¹⁵ × (2.0 × 10⁻⁹)² = 7.0 × 10⁻³ m\nThe electron enters midway, so each plate is 10 mm from its first path. It is deflected by only 7.0 mm and does not hit a plate.\n(d) The electric and magnetic forces are equal, so Ee = Bev.\nB = E ÷ v = 2.0 × 10⁴ ÷ (2.5 × 10⁷) = 8.0 × 10⁻⁴ T\nWith only the magnetic field, Bev = mv² ÷ r.\nr = mv ÷ Be = 9.11 × 10⁻³¹ × 2.5 × 10⁷ ÷ (8.0 × 10⁻⁴ × 1.60 × 10⁻¹⁹) = 0.18 m",
+   "figures": {
+    "drawings": [
+     {
+      "title": "Electrons between two plates",
+      "accurate": false,
+      "points": [
+       {
+        "name": "a",
+        "x": 0,
+        "y": 1,
+        "labelled": false
+       },
+       {
+        "name": "b",
+        "x": 5,
+        "y": 1,
+        "labelled": false
+       },
+       {
+        "name": "c",
+        "x": 0,
+        "y": -1,
+        "labelled": false
+       },
+       {
+        "name": "d",
+        "x": 5,
+        "y": -1,
+        "labelled": false
+       },
+       {
+        "name": "e",
+        "x": -3,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "f",
+        "x": 0,
+        "y": 0,
+        "labelled": false
+       },
+       {
+        "name": "g",
+        "x": 5,
+        "y": 0,
+        "labelled": false
+       }
+      ],
+      "lines": [
+       {
+        "from": "a",
+        "to": "b",
+        "label": "+400 V",
+        "style": "solid"
+       },
+       {
+        "from": "c",
+        "to": "d",
+        "label": "0 V",
+        "style": "solid"
+       },
+       {
+        "from": "e",
+        "to": "f",
+        "label": "Electrons",
+        "style": "arrow"
+       },
+       {
+        "from": "f",
+        "to": "g",
+        "label": "",
+        "style": "dashed"
+       }
+      ],
+      "circles": [],
+      "arcs": [],
+      "angles": [],
+      "shaded": [],
+      "notes": []
+     }
+    ]
+   }
+  },
+  {
+   "stem": "This question is about fundamental particles.",
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State the quark structure of a neutron.",
+     "marks": 1,
+     "answerLines": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Name an exchange particle for the strong force and one for the weak force.",
+     "marks": 2,
+     "answerLines": 4
+    },
+    {
+     "label": "(c)",
+     "text": "Write an equation for the decay of a free neutron. State the change that takes place in its quarks, and explain how charge, baryon number and lepton number are conserved.",
+     "marks": 5,
+     "answerLines": 10
+    }
+   ],
+   "markScheme": [
+    {
+     "label": "(a)",
+     "marks": 1,
+     "guidance": [
+      "udd, or one up quark and two down quarks [1]"
+     ],
+     "levels": null
+    },
+    {
+     "label": "(b)",
+     "marks": 2,
+     "guidance": [
+      "Strong: gluon [1]",
+      "Weak: W⁺, W⁻ or Z⁰ boson [1]",
+      "Accept a pion for the strong force between nucleons."
+     ],
+     "levels": null
+    },
+    {
+     "label": "(c)",
+     "marks": 5,
+     "guidance": [
+      "n → p + e⁻ + antineutrino [1]",
+      "A down quark changes to an up quark [1]",
+      "Charge: 0 = +1 − 1 + 0 [1]",
+      "Baryon number: 1 = 1 + 0 + 0 [1]",
+      "Lepton number: 0 = 0 + 1 − 1 [1]"
+     ],
+     "levels": null
+    }
+   ],
+   "modelAnswer": "(a) One up quark and two down quarks\n(b) The gluon for the strong force, and the W⁻ boson for the weak force\n(c) n → p + e⁻ + electron antineutrino\nOne down quark in the neutron changes to an up quark, so udd becomes uud.\nCharge: the neutron has none, and +1 − 1 + 0 = 0.\nBaryon number: the neutron and the proton each have 1, and the leptons have 0, so it is 1 before and after.\nLepton number: it is 0 before. The electron has +1 and the antineutrino has −1, so the total after is also 0."
+  }
+ ]
+}
