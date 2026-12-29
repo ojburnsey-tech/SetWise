@@ -2,6 +2,7 @@ import "server-only";
 import { and, eq, gt, inArray, isNotNull, isNull, lt, lte, or } from "drizzle-orm";
 import type Stripe from "stripe";
 import { londonDay, midnight } from "@/lib/credits";
+import { isOwnPlan, OWN_PLANS, PLANS } from "@/lib/credits-plans";
 import { db } from "@/lib/db";
 import { contract, legalNotice, subscription } from "@/lib/db/app-schema";
 import { user } from "@/lib/db/auth-schema";
@@ -11,9 +12,10 @@ import { endedEmail, orderEmail, reminderEmail } from "@/lib/email/templates";
 import { cancellingText } from "@/lib/legal/cancelling";
 import { contactLine, legalIdentity, whoWeAre } from "@/lib/legal/identity";
 import { plainText } from "@/lib/legal/markdown";
-import { COOLING_OFF_DAYS, pounds, PRO_DESCRIPTION, PRO_KEY_INFORMATION, REMINDER_DAYS } from "@/lib/legal/offer";
+import { COOLING_OFF_DAYS, keyInformation, planDescription, pounds, REMINDER_DAYS } from "@/lib/legal/offer";
 import { dataAgreementText, schoolTermsText } from "@/lib/legal/school";
 import { termsText } from "@/lib/legal/terms";
+import { ownPlanFor } from "@/lib/plan-prices";
 import { appUrl } from "@/lib/site";
 import { stripe } from "@/lib/stripe";
 
@@ -35,7 +37,7 @@ export function coolingOffEnds(startedAt: Date) {
 }
 
 export function canWithdraw(row: Pick<Contract, "plan" | "startedAt" | "withdrawnAt">, now = new Date()) {
-  return row.plan === "pro" && !row.withdrawnAt && now < coolingOffEnds(row.startedAt);
+  return isOwnPlan(row.plan) && !row.withdrawnAt && now < coolingOffEnds(row.startedAt);
 }
 
 export function reminderDue(row: Pick<Contract, "startedAt" | "remindedFor" | "pausedUntil">, payment: Date, pausedUntil: Date | null, now = new Date()) {
@@ -82,6 +84,14 @@ export async function deliverPending() {
   return { sent, waiting: rows.length - sent };
 }
 
+function ownPlan(row: Pick<Contract, "plan">) {
+  return isOwnPlan(row.plan) ? row.plan : "pro";
+}
+
+function planName(row: Pick<Contract, "plan">) {
+  return `Setwise ${row.plan === "school" ? "School" : PLANS[ownPlan(row)].label}`;
+}
+
 function confirmation(row: Contract) {
   const base = appUrl();
   const school = row.plan === "school";
@@ -94,12 +104,12 @@ function confirmation(row: Contract) {
         ["How to end it", "A department admin can end it at any time from Plans, under Manage billing"],
         ["Terms agreed", `Version ${row.termsVersion}`],
       ]
-    : [["Started", longDate(row.startedAt)], ["Last day for a full refund", longDate(new Date(coolingOffEnds(row.startedAt).getTime() - 1))], ...PRO_KEY_INFORMATION, ["What you get", PRO_DESCRIPTION], ["Terms agreed", `Version ${row.termsVersion}`]];
+    : [["Started", longDate(row.startedAt)], ["Last day for a full refund", longDate(new Date(coolingOffEnds(row.startedAt).getTime() - 1))], ...keyInformation(ownPlan(row)), ["What you get", planDescription(ownPlan(row))], ["Terms agreed", `Version ${row.termsVersion}`]];
   const documents = school
     ? [["School terms", schoolTermsText()], ["School data agreement", dataAgreementText()], ["Terms of use", termsText()]]
     : [["Cancelling and refunds", cancellingText()], ["Terms of use", termsText()]];
   return orderEmail({
-    plan: school ? "Setwise School" : "Setwise Pro",
+    plan: planName(row),
     rows,
     url: `${base}/plans`,
     terms: documents.map(([title, source]) => `${title.toUpperCase()}\n\n${plainText(source, base)}`).join("\n\n\n"),
@@ -110,7 +120,7 @@ function confirmation(row: Contract) {
 function ending(row: Contract, ends: Date) {
   const ended = ends <= new Date();
   const school = row.plan === "school";
-  const plan = school ? "Setwise School" : "Setwise Pro";
+  const plan = planName(row);
   const rows: [string, string][] = [[ended ? "Ended" : "Ends", longDate(ends)]];
   if (row.withdrawnAt) rows.push(["Your refund", "We're returning everything you paid to the card you used. It will be sent within 14 days of your cancellation, and usually much sooner."]);
   else if (!school && canWithdraw(row)) rows.push(["Want your money back?", `You can still have a full refund if you ask by ${longDate(new Date(coolingOffEnds(row.startedAt).getTime() - 1))}. Go to ${appUrl()}/plans/cancel or reply by email.`]);
@@ -136,7 +146,7 @@ export async function noteContract(sub: Stripe.Subscription) {
       referenceId,
       buyerId: buyer,
       email: person.email,
-      plan: referenceType === "organization" ? "school" : "pro",
+      plan: referenceType === "organization" ? "school" : ownPlanFor(item.price.id) ?? "pro",
       termsVersion: terms,
       agreedAt: new Date(agreedAt),
       startedAt: new Date(sub.created * 1000),
@@ -217,7 +227,7 @@ export async function sendReminders(now = new Date()) {
     .from(contract)
     .innerJoin(subscription, eq(subscription.stripeSubscriptionId, contract.id))
     .where(and(
-      eq(contract.plan, "pro"),
+      inArray(contract.plan, OWN_PLANS),
       eq(subscription.cancelAtPeriodEnd, false),
       inArray(subscription.status, ["active", "trialing", "past_due"]),
       isNotNull(subscription.periodEnd),
@@ -241,7 +251,7 @@ export async function sendReminders(now = new Date()) {
         ["How to cancel", `Go to ${appUrl()}/plans/cancel and confirm before ${longDate(periodEnd)}. You don't need to give notice. You can also contact us using the details below.`],
       ];
       await queue(`reminder:${row.id}:${periodEnd.toISOString().slice(0, 10)}`, row.id, row.email,
-        reminderEmail({ date: longDate(periodEnd), amount: pounds(price), rows: details, url: `${appUrl()}/plans/cancel`, footer: footer() }));
+        reminderEmail({ plan: PLANS[ownPlan(row)].label, date: longDate(periodEnd), amount: pounds(price), rows: details, url: `${appUrl()}/plans/cancel`, footer: footer() }));
       await db.update(contract).set({ remindedFor: periodEnd, pricePence: price }).where(eq(contract.id, row.id));
       sent++;
     } catch {

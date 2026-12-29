@@ -3,10 +3,12 @@ import { PRICE_NOTICE_DAYS, REMINDER_DAYS } from "./offer";
 
 export function cancellingText(id = legalIdentity()) {
   return `
-## Cancel Pro online
+This page covers our plans for one person, Pro and Tutor. Where it says Pro, the same applies to Tutor.
+
+## Cancel Pro or Tutor online
 
 - Sign in and open [Plans](/plans/cancel).
-- Choose Cancel Pro.
+- Choose Cancel Pro or Cancel Tutor.
 - Confirm. You can tell us why you're leaving, but you don't have to.
 
 You can do this at any time. There's no notice period, no fee and no need to contact us. You keep Pro until the end of the month you've paid for, and we don't charge you again. We email you within 24 hours to confirm the date it ends.
@@ -27,7 +29,7 @@ This right applies when you first subscribe, and again each time you start a new
 
 You don't have to use this form. You can copy it into an email if it helps.
 
-To Setwise, ${id.email ?? "[email address]"}, ${id.address ?? "[address]"}. I want to cancel my contract for Setwise Pro. I subscribed on: [date]. My name: [name]. The email address on my account: [email]. Today's date: [date].
+To Setwise, ${id.email ?? "[email address]"}, ${id.address ?? "[address]"}. I want to cancel my contract for Setwise [Pro or Tutor]. I subscribed on: [date]. My name: [name]. The email address on my account: [email]. Today's date: [date].
 
 ## Reminders and price changes
 

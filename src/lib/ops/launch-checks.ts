@@ -4,7 +4,7 @@ type Env = Record<string, string | undefined>;
 
 const PRICED = ["claude-sonnet-5-6", "claude-sonnet-5-5"];
 const LEGAL = ["LEGAL_NAME", "LEGAL_ADDRESS", "LEGAL_PHONE", "LEGAL_ICO_NUMBER", "LEGAL_DATABASE_HOST", "LEGAL_DATABASE_REGION", "NEXT_PUBLIC_SUPPORT_EMAIL"];
-const STRIPE = ["STRIPE_SECRET_KEY", "STRIPE_WEBHOOK_SECRET", "STRIPE_PRICE_PRO", "STRIPE_PRICE_SCHOOL_SEAT"];
+const STRIPE = ["STRIPE_SECRET_KEY", "STRIPE_WEBHOOK_SECRET", "STRIPE_PRICE_PRO", "STRIPE_PRICE_TUTOR", "STRIPE_PRICE_SCHOOL_SEAT"];
 
 function origin(value: string | undefined) {
   try {

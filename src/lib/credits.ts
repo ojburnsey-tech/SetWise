@@ -4,7 +4,7 @@ import { cache } from "react";
 import { member } from "@/lib/db/auth-schema";
 import { db, type DB } from "@/lib/db";
 import { creditEvent, departmentSettings, operation, paper, subscription } from "@/lib/db/app-schema";
-import { DEMO_WEEKLY, PLANS, type PlanName } from "@/lib/credits-plans";
+import { DEMO_WEEKLY, isOwnPlan, PLANS, type PlanName } from "@/lib/credits-plans";
 import { isDemoMode } from "@/lib/ai/demo-mode";
 import { pausedNow } from "@/lib/pause";
 
@@ -88,7 +88,7 @@ export async function getPlan(userId: string, organizationId?: string | null, ex
   }
   const s = rows.find((r) => r.referenceType === "user");
   if (s && ["active", "trialing", "past_due"].includes(s.status) && !pausedNow(s)) {
-    return { plan: "pro", status: s.status, cancelAtPeriodEnd: s.cancelAtPeriodEnd, periodEnd: s.periodEnd, pausedFrom: s.pausedFrom, pausedUntil: s.pausedUntil };
+    return { plan: isOwnPlan(s.plan) ? s.plan : "pro", status: s.status, cancelAtPeriodEnd: s.cancelAtPeriodEnd, periodEnd: s.periodEnd, pausedFrom: s.pausedFrom, pausedUntil: s.pausedUntil };
   }
   return { plan: "free", status: s?.status, cancelAtPeriodEnd: s?.cancelAtPeriodEnd, periodEnd: s?.periodEnd, pausedFrom: s?.pausedFrom, pausedUntil: s?.pausedUntil };
 }
@@ -110,6 +110,7 @@ export async function schoolPool(organizationId: string, exec: Exec = db) {
 export type Usage = {
   plan: PlanName;
   weekly: { used: number; limit: number; resetsAt: Date };
+  monthly?: { used: number; limit: number; resetsAt: Date };
   department?: { used: number; limit: number; mine: number; myLimit: number; resetsAt: Date };
   remaining: number;
   most: number;
@@ -139,8 +140,21 @@ export async function getUsage(userId: string, organizationId?: string | null, e
       most: myLimit,
     };
   }
-  const used = await sumSince(and(eq(creditEvent.userId, userId), isNull(creditEvent.organizationId), gte(creditEvent.createdAt, weekStart(now))), exec);
-  const limit = demoOpen() ? DEMO_WEEKLY : PLANS[plan === "pro" ? "pro" : "free"].weekly;
+  const mine = (since: Date) => sumSince(and(eq(creditEvent.userId, userId), isNull(creditEvent.organizationId), gte(creditEvent.createdAt, since)), exec);
+  const own = PLANS[plan === "school" ? "free" : plan];
+  if (!demoOpen() && own.per === "month") {
+    const month = currentMonth(now);
+    const spent = await mine(month.start);
+    return {
+      plan,
+      weekly: { used: 0, limit: 0, resetsAt },
+      monthly: { used: spent, limit: own.credits, resetsAt: month.end },
+      remaining: Math.max(0, own.credits - spent),
+      most: own.credits,
+    };
+  }
+  const used = await mine(weekStart(now));
+  const limit = demoOpen() ? DEMO_WEEKLY : own.credits;
   return { plan, weekly: { used, limit, resetsAt }, remaining: Math.max(0, limit - used), most: limit };
 }
 
@@ -149,7 +163,7 @@ export const pageUsage = cache((userId: string, organizationId?: string | null) 
 export type Spend = { userId: string; organizationId?: string | null; amount: number; reason: string };
 
 export function nextAllowance(usage: Usage) {
-  return (usage.department ?? usage.weekly).resetsAt;
+  return (usage.department ?? usage.monthly ?? usage.weekly).resetsAt;
 }
 
 export async function spend<T>(

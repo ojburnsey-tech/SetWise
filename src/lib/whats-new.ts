@@ -1,4 +1,6 @@
 export const NEWS = [
+  { date: "2026-12-29", title: "A plan for private tutors", body: "Tutor gives you 60 credits a month to use whenever you need them, with your own name and logo on papers and everything in Pro. Find it in Plans." },
+  { date: "2026-12-29", title: "Pro credits by the month", body: "Pro now gives you 40 credits a month, about 20 class tests, with no weekly limit. It costs £9.99 a month." },
   { date: "2026-12-27", title: "Homework in three steps", body: "After a test, open What did they find hard? and type your class averages. Setwise can now set out homework on the weakest topics, with easier, usual and harder questions, for you to check before it's written." },
   { date: "2026-12-27", title: "Choose the questions yourself", body: "When you create a paper, press I'll choose to set the marks, command word, topic and difficulty of every part, and how many case studies or sources there are. You see the whole outline and what it costs before you spend a credit. New papers also steer clear of questions your recent papers asked, and Preview points out pages that are mostly empty." },
   { date: "2026-12-27", title: "Papers save as you type", body: "There's no save button any more. If the internet drops, your words are kept and saved when it comes back. Undo and redo work with the buttons at the top or the keyboard." },

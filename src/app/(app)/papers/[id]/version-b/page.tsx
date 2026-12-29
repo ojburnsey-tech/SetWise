@@ -32,7 +32,7 @@ export default async function VersionB({ params, searchParams }: { params: Promi
     <Panel as="section" className="flex flex-col gap-5">
       {cost > usage.most ? (
         <Notice tone="warn">
-          This paper needs {countCredits(cost)} and your plan gives {usage.most} at a time, so waiting won&rsquo;t be enough. {usage.plan === "free" ? <Link href="/plans">See what Pro allows</Link> : "Duplicate the paper, take out some questions, then make a Version B of the shorter one."}
+          This paper needs {countCredits(cost)} and your plan gives {usage.most} at a time, so waiting won&rsquo;t be enough. {usage.plan === "free" ? <Link href="/plans">See what the paid plans allow</Link> : "Duplicate the paper, take out some questions, then make a Version B of the shorter one."}
         </Notice>
       ) : cost > usage.remaining && !limit ? (
         <Notice tone="warn">This needs {countCredits(cost)} and you have {usage.remaining} left. More arrive on {nextAllowance(usage).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", timeZone: "Europe/London" })}.</Notice>

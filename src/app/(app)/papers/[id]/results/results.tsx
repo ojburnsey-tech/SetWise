@@ -43,7 +43,7 @@ function FollowUp({ weak, more, classId, subject, unit }: { weak: string[]; more
     { kind: "quiz", title: "Quick quiz", note: "Ten marks on just these topics" },
     { kind: "class-test", title: "Follow-up test", note: "Longer questions, to see if it has sunk in" },
     { kind: "class-test", steps: true, title: "Homework in three steps", note: "Easier, usual and harder questions, so everyone can start somewhere" },
-    { kind: "booklet", title: "Revision booklet", note: "Plenty of practice. Part of Pro and School" },
+    { kind: "booklet", title: "Revision booklet", note: "Plenty of practice. Part of every paid plan" },
   ];
   return (
     <Panel as="section" className="bg-white! p-4 sm:p-6">

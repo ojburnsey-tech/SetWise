@@ -1,21 +1,28 @@
-import { MARKS_PER_CREDIT, PLANS, creditsFor } from "@/lib/credits-plans";
-import { pounds, PRO_PENCE, SEAT_PENCE } from "@/lib/legal/offer";
+import { allowance, creditsFor, MARKS_PER_CREDIT, PLANS, refills } from "@/lib/credits-plans";
+import { pounds, PRO_PENCE, SEAT_PENCE, TUTOR_PENCE } from "@/lib/legal/offer";
 import { SITE, appUrl } from "@/lib/site";
 
 export function GET() {
   const body = `# Pricing: ${SITE.name}
 
-Prices in GBP are the full amount, including any VAT. Paid plans renew monthly until cancelled, and Pro has a full refund within 14 days. Last updated ${SITE.updatedLabel}. Full page: ${appUrl()}/pricing
+Prices in GBP are the full amount, including any VAT. Paid plans renew monthly until cancelled, and Pro and Tutor have a full refund within 14 days. Last updated ${SITE.updatedLabel}. Full page: ${appUrl()}/pricing
 
 ## Free
 - Price: £0
-- Credits: ${PLANS.free.weekly} a week, refreshed every Monday
+- Credits: ${allowance("free")}, refreshed ${refills("free")}
 - Includes: quizzes and class tests, every built-in design, editing, PDF and Word downloads, mark schemes
 
 ## Pro
 - Price: ${pounds(PRO_PENCE)} a month
-- Credits: ${PLANS.pro.weekly} a week, refreshed every Monday
+- Credits: ${allowance("pro")}, refreshed ${refills("pro")}
 - Includes: everything in Free, revision booklets and full mocks, your own templates and school crest, posting to Google Classroom
+- Cancel in two clicks; billing can be paused over the summer holidays
+
+## Tutor
+- For: private tutors teaching CCEA courses
+- Price: ${pounds(TUTOR_PENCE)} a month
+- Credits: ${allowance("tutor")}, refreshed ${refills("tutor")}
+- Includes: everything in Pro, with your own name and logo on papers
 - Cancel in two clicks; billing can be paused over the summer holidays
 
 ## School

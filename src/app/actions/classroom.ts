@@ -32,7 +32,7 @@ export type ClassroomState = { error?: string } & Partial<Sent> | undefined;
 export async function postToClassroom(id: string, _: ClassroomState, form: FormData): Promise<ClassroomState> {
   const { user, dept } = await requireTeacher();
   checkAction([id], form);
-  if (!(await hasPro(user.id, dept?.org.id))) return { error: "Posting to Google Classroom is part of Pro and School. You can still download the paper and add it yourself." };
+  if (!(await hasPro(user.id, dept?.org.id))) return { error: "Posting to Google Classroom is part of every paid plan. You can still download the paper and add it yourself." };
   const row = (await db.select().from(paper).where(and(eq(paper.id, id), eq(paper.userId, user.id), eq(paper.status, "ready"))).limit(1))[0];
   if (!row?.content) return { error: "This paper isn't ready yet." };
   const p = schema.safeParse({

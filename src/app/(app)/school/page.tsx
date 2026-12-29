@@ -14,7 +14,8 @@ import { BrandingForm } from "./form";
 export const metadata: Metadata = { title: "School" };
 
 export default async function School() {
-  const { user, dept } = await requireTeacher();
+  const { user, dept, profile } = await requireTeacher();
+  const tutor = !dept && profile.role === "tutor";
   const admin = dept ? await isDepartmentAdmin(user.id, dept.org.id) : false;
   const current = dept
     ? (await db.select().from(departmentSettings).where(eq(departmentSettings.organizationId, dept.org.id)).limit(1))[0]
@@ -23,7 +24,7 @@ export default async function School() {
   const outside = dept && networkOn() ? !await outsideOff(dept.org.id) : true;
   return (
     <>
-      <PageHead title="School" lede="Your school's name and crest on every paper." />
+      <PageHead title={tutor ? "Your branding" : "School"} lede={tutor ? "Your name or business name, and your logo, on every paper." : "Your school's name and crest on every paper."} />
       <div className="grid items-start gap-6 lg:grid-cols-[1fr_340px]">
         <Panel>
           {dept && !admin ? (
@@ -31,6 +32,7 @@ export default async function School() {
           ) : (
             <BrandingForm
               pro={pro}
+              tutor={tutor}
               scope={dept ? "department" : "personal"}
               initial={{ schoolName: current?.schoolName ?? "", crest: current?.crest ?? null, crestOnPapers: current?.crestOnPapers ?? true, headingColour: current?.headingColour ?? "" }}
             />

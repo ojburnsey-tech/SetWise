@@ -101,8 +101,8 @@ export function CreateForm(p: Props) {
           ) : null}
           {state.limit.plan === "free" ? (
             <Link href="/plans" className="rounded-2xl p-4 text-text no-underline shadow-[inset_0_0_0_1px_rgb(21_23_28/0.12)] hover:bg-ink-soft">
-              <span className="block font-semibold">Move to Pro for more each week</span>
-              <span className="text-sm text-text-2">{pounds(PRO_PENCE)} a month. Cancel in two clicks.</span>
+              <span className="block font-semibold">Move to a paid plan for more</span>
+              <span className="text-sm text-text-2">Pro is {pounds(PRO_PENCE)} a month. Cancel in two clicks.</span>
             </Link>
           ) : null}
         </div>
@@ -174,7 +174,7 @@ export function CreateForm(p: Props) {
               ...(unit?.mock === false ? [] : [{ value: "mock", label: "Full mock" }]),
             ]}
           />
-          {locked ? <ProNote>Revision booklets and full mocks are part of Pro and School. Quizzes and class tests are free.</ProNote> : null}
+          {locked ? <ProNote>Revision booklets and full mocks are part of every paid plan. Quizzes and class tests are free.</ProNote> : null}
           {unit?.mock === false ? (
             <p className="m-0 text-sm text-text-2">There's no full mock here, because this unit is assessed by coursework, practical or performance work, or by a paper that relies on recordings or pictures. Quizzes, class tests and booklets still work.</p>
           ) : null}
@@ -235,7 +235,7 @@ export function CreateForm(p: Props) {
         <div className="sticky bottom-21 z-20 flex flex-col gap-2 rounded-[20px] md:bottom-3 max-lg:bg-white max-lg:p-3 max-lg:shadow-lg">
           {state?.error && <Notice tone="danger">{state.error}</Notice>}
           {size && <Notice>{size}</Notice>}
-          {state?.pro && !locked && <ProNote>Revision booklets and full mocks are part of Pro and School.</ProNote>}
+          {state?.pro && !locked && <ProNote>Revision booklets and full mocks are part of every paid plan.</ProNote>}
           <div className="flex items-center justify-between gap-3 lg:flex-col">
             <span className="min-w-0 text-sm leading-snug text-text-2">
               <strong className="block text-text lg:hidden">{marks || "…"} marks · {minutes || "…"} min</strong>

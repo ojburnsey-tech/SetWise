@@ -18,7 +18,7 @@ export default async function TeacherActivity() {
       ? "Paper and mark scheme files served as PDF or Word. Repeat requests count. Public samples are excluded. A response cannot tell us whether someone opened the file."
       : "The optional daily counter is off. Switch it on to start counting paper and mark scheme downloads."],
     ["Returns", report.returns, "Teachers with a sign-in, session refresh, paper start or edit on a later UTC date than sign-up. Each teacher counts once per column."],
-    ["Upgrades", report.upgrades, "First recorded Pro or School contract with a price, counted once per account or school. Renewals and extra seats do not add upgrades."],
+    ["Upgrades", report.upgrades, "First recorded Pro, Tutor or School contract with a price, counted once per account or school. Renewals and extra seats do not add upgrades."],
   ] as const;
   const day = new Intl.DateTimeFormat("en-GB", { dateStyle: "long", timeZone: "UTC" }).format(now);
   return (

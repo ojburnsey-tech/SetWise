@@ -1,6 +1,7 @@
 import "server-only";
-import { and, between, eq, gt, gte, isNotNull, isNull, min, or, sql, type SQLWrapper } from "drizzle-orm";
+import { and, between, eq, gt, gte, inArray, isNotNull, isNull, min, or, sql, type SQLWrapper } from "drizzle-orm";
 import { unionAll } from "drizzle-orm/pg-core";
+import { OWN_PLANS } from "@/lib/credits-plans";
 import { db } from "@/lib/db";
 import { contract, operation, paper, paperVersion } from "@/lib/db/app-schema";
 import { session, user } from "@/lib/db/auth-schema";
@@ -28,7 +29,7 @@ export async function activitySummary(now = new Date()) {
 
   const firstUpgrade = db.select({ at: min(contract.startedAt).as("first_upgrade") })
     .from(contract).where(and(gt(contract.pricePence, 0), or(
-      and(eq(contract.referenceType, "user"), eq(contract.plan, "pro")),
+      and(eq(contract.referenceType, "user"), inArray(contract.plan, OWN_PLANS)),
       and(eq(contract.referenceType, "organization"), eq(contract.plan, "school")),
     ))).groupBy(contract.referenceType, contract.referenceId).as("upgrade");
 
