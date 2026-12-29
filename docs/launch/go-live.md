@@ -156,7 +156,7 @@ Test with a real school account. Many schools make their IT team approve a new a
 
 Rehearse everything in a Stripe **sandbox** first, before you tell anyone about the site. While sandbox keys are on the live site, anyone can use a test card to get Pro for free.
 
-1. In a sandbox, create two monthly prices in pounds: **Pro** at £7.99 and **School seat** at £5. Copy each **price ID**. It starts with `price_`, not `prod_`.
+1. In a sandbox, create three monthly prices in pounds: **Pro** at £9.99, **Tutor** at £14.99 and **School seat** at £5. Copy each **price ID**. It starts with `price_`, not `prod_`.
 2. Open [Webhooks](https://dashboard.stripe.com/webhooks) and choose **Create new destination**. Pick **Events on your account** and these six events:
    - `checkout.session.completed`
    - `customer.subscription.created`
@@ -165,13 +165,14 @@ Rehearse everything in a Stripe **sandbox** first, before you tell anyone about 
    - `customer.subscription.paused`
    - `customer.subscription.resumed`
 3. Choose **Webhook** and the address `https://your-domain.co.uk/api/stripe/webhook`. Copy the signing secret.
-4. In the [customer portal settings](https://dashboard.stripe.com/settings/billing/portal), let customers cancel **at the end of the billing period**. Leave **Switch plan** and **Pause subscriptions** off, because Setwise has its own pause. Turn **Update quantities** on for the **School seat** product only, so a department can add places. A Pro plan must always have a quantity of 1.
+4. In the [customer portal settings](https://dashboard.stripe.com/settings/billing/portal), let customers cancel **at the end of the billing period**. Leave **Switch plan** and **Pause subscriptions** off, because Setwise has its own pause. Turn **Update quantities** on for the **School seat** product only, so a department can add places. A Pro or Tutor plan must always have a quantity of 1.
 5. In [email settings](https://dashboard.stripe.com/settings/emails), turn on emails for successful payments.
-6. Add `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `STRIPE_PRICE_PRO` and `STRIPE_PRICE_SCHOOL_SEAT` in Vercel and deploy again.
+6. Add `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `STRIPE_PRICE_PRO`, `STRIPE_PRICE_TUTOR` and `STRIPE_PRICE_SCHOOL_SEAT` in Vercel and deploy again.
 7. Make a **spare Setwise account** for the rehearsal, not your own. With Stripe's test card `4242 4242 4242 4242`, buy Pro and check:
    - `/plans` says you're on Pro, and the order email arrives
    - every delivery in Stripe's Webhooks page says **Delivered**
    - **Cancel today and get my money back** refunds the payment in Stripe and sends the email
+   - buying Tutor instead, once Pro has ended, shows Tutor on `/plans`
    - buying again works, and pausing and ordinary cancelling do what they say
 8. While it's on Pro, open **Card and receipts** and check there's no way to change the quantity. If there is, turn **Update quantities** off and change a school's places yourself in Stripe.
 9. Make a second spare account. Set up a department, buy a School plan, add a place with **Manage billing** and then cancel.

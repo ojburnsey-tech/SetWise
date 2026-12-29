@@ -8,8 +8,8 @@ export const SITE = {
   shortDescription:
     "CCEA-style GCSE and A level class tests, revision booklets and mark schemes. New questions, ready to print or post to Classroom.",
   locale: "en_GB",
-  updated: "2026-12-27",
-  updatedLabel: "27 December 2026",
+  updated: "2026-12-29",
+  updatedLabel: "29 December 2026",
   cceaSpecUrl: "https://ccea.org.uk/post-16/gce/subjects/gce-business-studies-2016",
 };
 

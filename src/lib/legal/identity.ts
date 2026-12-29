@@ -1,7 +1,7 @@
 import { supportEmail } from "@/lib/site";
 
-export const LEGAL_VERSION = "2026-12-27";
-export const LEGAL_VERSION_LABEL = "27 December 2026";
+export const LEGAL_VERSION = "2026-12-29";
+export const LEGAL_VERSION_LABEL = "29 December 2026";
 
 const value = (name: string) => process.env[name]?.trim() || null;
 

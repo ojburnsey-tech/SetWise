@@ -13,7 +13,7 @@ export default async function NewTemplate() {
   return (
     <>
       <PageHead back={{ href: "/templates", label: "Templates" }} title="Make your own template" lede="Choose fonts and colours once. Every paper and mark scheme uses them." />
-      {pro ? <TemplateBuilder /> : <ProNote>Making your own template is part of Pro and School. Every built-in design is free.</ProNote>}
+      {pro ? <TemplateBuilder /> : <ProNote>Making your own template is part of every paid plan. Every built-in design is free.</ProNote>}
     </>
   );
 }

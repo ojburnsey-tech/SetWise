@@ -9,7 +9,7 @@ ${whoWeAre(id)} ${contactLine(id)}
 
 These terms are the contract between you and us when you create a Setwise account. In them, "Setwise" means the website and app, "paper" means anything Setwise makes for you, including mark schemes and model answers, and "we" means the business named above.
 
-If you buy Pro, the prices, payment dates and cancellation details you see before you pay are part of this contract too. If a school buys the School plan, the [School terms](/school-terms) and the [school data agreement](/school-data-agreement) apply between us and the school. These terms still apply to each teacher who uses it.
+If you buy Pro or Tutor, the prices, payment dates and cancellation details you see before you pay are part of this contract too. If a school buys the School plan, the [School terms](/school-terms) and the [school data agreement](/school-data-agreement) apply between us and the school. These terms still apply to each teacher who uses it.
 
 ## 2. Who can use Setwise
 
@@ -41,7 +41,7 @@ As between you and us, you own whatever rights exist in the papers Setwise makes
 
 The law on who owns work made by AI is unsettled, and some papers may not be protected by copyright at all. Setwise can also produce similar questions for different teachers. We can't promise that a paper is unique or that nobody else can use something like it.
 
-You can print, copy, change and share your papers for teaching, with your pupils, your colleagues and your school, including through Google Classroom. You can also send copies to teachers at other schools through Setwise, as section 19 explains. You agree not to:
+You can print, copy, change and share your papers for teaching, with your pupils, your colleagues and your school, including in lessons you charge for and through Google Classroom. You can also send copies to teachers at other schools through Setwise, as section 19 explains. You agree not to:
 
 - sell papers, or publish them as a collection or a question bank
 - use papers or Setwise to build or train a competing product or an AI model
@@ -72,7 +72,9 @@ Free accounts cost nothing and need no card. Credits measure how much writing a 
 
 We can change what a free account includes. If a change makes it noticeably worse, we'll email you at least 14 days before.
 
-## 10. Pro: price, payment and renewal
+## 10. Pro and Tutor: price, payment and renewal
+
+Pro and Tutor are our plans for one person paying for themselves. They have different prices and credits. Everything else these terms say about Pro applies to Tutor in the same way.
 
 The price, what Pro includes and the payment dates are shown before you subscribe. Your contract for Pro starts when your payment goes through, and we email you a confirmation with these terms.
 
@@ -82,9 +84,9 @@ From May to August you can pause Pro until 1 September. Pro stays on until the e
 
 We may change the price of Pro if our costs, taxes or the features we offer change. We'll email you at least ${PRICE_NOTICE_DAYS} days before a new price applies. It never affects a month you've already paid for, and you can cancel before it starts.
 
-## 11. Ending Pro and getting your money back
+## 11. Ending Pro or Tutor and getting your money back
 
-**Any time:** open Plans, choose Cancel Pro and confirm. You keep Pro until the end of the month you've paid for, and we don't charge you again.
+**Any time:** open Plans, choose Cancel Pro or Cancel Tutor and confirm. You keep Pro until the end of the month you've paid for, and we don't charge you again.
 
 **In the first 14 days:** you can cancel for any reason and get back everything you've paid, even if you've used Pro. The 14 days start on the day after you subscribe. The cancel page offers this choice, or you can tell us in any other clear way, such as by email. Pro ends straight away. We send the refund to the card you paid with, as soon as we can and within 14 days.
 

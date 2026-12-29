@@ -1,3 +1,6 @@
+import { allowance, PLANS } from "@/lib/credits-plans";
+import { pounds, PRO_PENCE, SEAT_PENCE, TUTOR_PENCE } from "@/lib/legal/offer";
+
 export type FaqGroup = "Signing in" | "Papers" | "Classes and Google Classroom" | "Plans and credits" | "Your data";
 
 export const FAQ_GROUPS: FaqGroup[] = ["Signing in", "Papers", "Classes and Google Classroom", "Plans and credits", "Your data"];
@@ -51,7 +54,7 @@ export const FAQ: { q: string; a: string; group: FaqGroup }[] = [
   {
     group: "Plans and credits",
     q: "How much does it cost?",
-    a: "Setwise costs nothing to start, with 3 credits a week, enough for a class test and a quiz. Pro is £7.99 a month for 15 credits a week, with revision booklets, full mocks, your own templates, your crest and Google Classroom posting. Schools pay £5 per teacher a month, which adds 40 credits a month to a shared department pool, by card or invoice.",
+    a: `Setwise costs nothing to start, with ${allowance("free")}, enough for a class test and a quiz. Pro is ${pounds(PRO_PENCE)} a month for ${allowance("pro")}, with revision booklets, full mocks, your own templates, your crest and Google Classroom posting. Tutor is ${pounds(TUTOR_PENCE)} a month for private tutors, with ${allowance("tutor")} and everything in Pro. Schools pay £${SEAT_PENCE / 100} per teacher a month, which adds ${PLANS.school.monthlyPerSeat} credits a month to a shared department pool, by card or invoice.`,
   },
   {
     group: "Plans and credits",
@@ -60,8 +63,8 @@ export const FAQ: { q: string; a: string; group: FaqGroup }[] = [
   },
   {
     group: "Plans and credits",
-    q: "Can I cancel or pause Pro?",
-    a: "Yes. You can cancel in two clicks and keep Pro until the end of the month you've paid for. From May to August you can also pause Pro until September and pay nothing in between.",
+    q: "Can I cancel or pause my plan?",
+    a: "Yes. You can cancel Pro or Tutor in two clicks and keep it until the end of the month you've paid for. From May to August you can also pause it until September and pay nothing in between.",
   },
   {
     group: "Your data",

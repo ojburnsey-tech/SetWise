@@ -21,7 +21,7 @@ const subjects = z.array(z.string().refine(value => SUBJECT_VALUES.has(value))).
 const onboardSchema = z.object({
   title,
   displayName: z.string().trim().min(1, "Tell us what pupils call you").max(60),
-  role: z.enum(["teacher", "head", "other"]).optional(),
+  role: z.enum(["teacher", "head", "tutor", "other"]).optional(),
   subjects: subjects.refine(values => values.length > 0, "Pick at least one subject and level"),
   emailWhenReady: z.boolean(),
   agree: z.boolean().refine(Boolean, "Tick the box to agree to the terms before you continue"),

@@ -4,7 +4,7 @@ import { Panel } from "@/components/ui/panel";
 import Link from "next/link";
 import { getSubject, unitSlug } from "@/lib/curriculum";
 import { FAQ } from "@/lib/faq";
-import { PRO_PENCE, SEAT_PENCE } from "@/lib/legal/offer";
+import { PRO_PENCE, SEAT_PENCE, TUTOR_PENCE } from "@/lib/legal/offer";
 import { samplesFor } from "@/lib/public-samples";
 import { SAMPLE_PDF } from "@/lib/sample-paper";
 import { liveSubjects } from "@/lib/subject-pages";
@@ -58,6 +58,7 @@ export default function HowItWorks() {
             offers: [
               { "@type": "Offer", name: "Free", price: "0", priceCurrency: "GBP" },
               { "@type": "Offer", name: "Pro", price: (PRO_PENCE / 100).toFixed(2), priceCurrency: "GBP" },
+              { "@type": "Offer", name: "Tutor", price: (TUTOR_PENCE / 100).toFixed(2), priceCurrency: "GBP" },
               { "@type": "Offer", name: "School", price: (SEAT_PENCE / 100).toFixed(2), priceCurrency: "GBP", description: "Per teacher a month" },
             ],
             audience: { "@type": "EducationalAudience", educationalRole: "teacher" },

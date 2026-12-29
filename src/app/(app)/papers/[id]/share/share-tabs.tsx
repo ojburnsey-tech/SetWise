@@ -90,7 +90,7 @@ export function ShareTabs(p: Props) {
         </div>
       ) : tab === "classroom" ? (
         !p.pro ? (
-          <ProNote>Posting to Google Classroom is part of Pro and School. On Free, choose Paper file and add the download to Classroom yourself.</ProNote>
+          <ProNote>Posting to Google Classroom is part of every paid plan. On Free, choose Paper file and add the download to Classroom yourself.</ProNote>
         ) : !p.connected || p.courseError ? (
           <div className="flex flex-col gap-3">
             {p.courseError && <Notice tone="danger">{p.courseError}</Notice>}

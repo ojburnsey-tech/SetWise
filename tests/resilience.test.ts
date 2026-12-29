@@ -97,6 +97,11 @@ function notify() {
   return POST(new Request("https://example.invalid", { method: "POST", headers: { "stripe-signature": "stub" } }));
 }
 
+async function usedNow() {
+  const usage = await getUsage(f.teacher);
+  return (usage.monthly ?? usage.weekly).used;
+}
+
 beforeAll(dbReady, 30000);
 beforeEach(async () => {
   vi.resetAllMocks();
@@ -112,7 +117,7 @@ it("returns the same paper and debit if the browser retries after a lost redirec
   const rows = await papers();
   expect(rows).toHaveLength(1);
   expect(new Set(result)).toEqual(new Set(["/papers/" + rows[0].id]));
-  expect((await getUsage(f.teacher)).weekly.used).toBe(2);
+  expect(await usedNow()).toBe(2);
 });
 
 it("replays a variant once and never remakes twice for the same action", async () => {
@@ -123,7 +128,7 @@ it("replays a variant once and never remakes twice for the same action", async (
   expect(new Set(result).size).toBe(1);
   const key = crypto.randomUUID();
   await Promise.all([1, 2].map(() => remake(p.id, 1, "same", key)));
-  expect((await getUsage(f.teacher)).weekly.used).toBe(5);
+  expect(await usedNow()).toBe(5);
   expect(await db.select().from(paperVersion).where(eq(paperVersion.paperId, p.id))).toHaveLength(2);
 });
 
@@ -142,10 +147,10 @@ it("refuses stale remake and report buttons before spending or replacing an edit
   const before = editorVersion(p);
   const part = p.content!.questions[0].parts[0];
   await editPart(p.id, 1, part.label, "Updated wording", part.text);
-  const used = (await getUsage(f.teacher)).weekly.used;
+  const used = await usedNow();
   await expect(remake(p.id, 1, "same", crypto.randomUUID(), before)).resolves.toMatchObject({ error: expect.stringMatching(/changed/) });
   await expect(report(p.id, 1, ["Wrong fact"], "", true, before)).resolves.toMatchObject({ error: expect.stringMatching(/changed/) });
-  expect((await getUsage(f.teacher)).weekly.used).toBe(used);
+  expect(await usedNow()).toBe(used);
   expect((await papers())[0].content!.questions[0].parts[0].text).toBe("Updated wording");
 });
 
@@ -159,7 +164,7 @@ it("keeps publication and its history after Resend fails", async () => {
   expect(f.email).toHaveBeenCalledOnce();
   expect((await papers()).find(x => x.id === copy.id)?.status).toBe("ready");
   expect(await db.select().from(paperVersion).where(eq(paperVersion.paperId, copy.id))).toHaveLength(1);
-  expect((await getUsage(f.teacher)).weekly.used).toBe(4);
+  expect(await usedNow()).toBe(4);
 });
 
 it("rolls back a database failure between saving a paper and charging it", async () => {
@@ -179,7 +184,7 @@ it("rolls back a failed history write and returns only the remake debit", async 
   try {
     expect(await remake(p.id, 1, "same")).toHaveProperty("error");
     expect((await papers())[0].content).toEqual(p.content);
-    expect((await getUsage(f.teacher)).weekly.used).toBe(2);
+    expect(await usedNow()).toBe(2);
   } finally {
     await db.execute(sql`drop trigger reject_write on paper_version`);
   }
@@ -189,7 +194,7 @@ it("releases a stranded remake and ignores late duplicate failures", async () =>
   const p = await ready();
   const [debit] = await db.insert(creditEvent).values({ userId: f.teacher, amount: 1, reason: "remake", paperId: p.id, pending: true, createdAt: new Date(Date.now() - 420000) }).returning();
   await Promise.all([sweepStalled(), failRemake(debit.id), failRemake(debit.id)]);
-  expect((await getUsage(f.teacher)).weekly.used).toBe(2);
+  expect(await usedNow()).toBe(2);
   expect((await papers())[0].content).toEqual(p.content);
 });
 
@@ -410,7 +415,7 @@ it("does not report an earlier paper as the result of a different request in the
   await expect(createPaper(undefined, choicesA)).resolves.toMatchObject({ error: expect.stringMatching(/new form/) });
   const [row] = await papers();
   expect(row.title).not.toBe("Thursday practice");
-  expect((await getUsage(f.teacher)).weekly.used).toBe(2);
+  expect(await usedNow()).toBe(2);
 });
 
 it("does not reopen the wrong Version B after its choices change", async () => {
@@ -435,7 +440,7 @@ describe("what each plan includes", () => {
     expect(await papers()).toHaveLength(0);
     await personal();
     await expect(createPaper(undefined, big("booklet", "60"))).rejects.toThrow(/^\/papers\//);
-    expect((await getUsage(f.teacher)).weekly).toMatchObject({ used: 3, limit: 15 });
+    expect((await getUsage(f.teacher)).monthly).toMatchObject({ used: 3, limit: 40 });
   });
 
   it("says when a paper is bigger than the whole allowance", async () => {
@@ -448,7 +453,7 @@ describe("what each plan includes", () => {
     const [p] = await papers();
     await runGeneration(p.id);
     await expect(makeVersionB(p.id, form({ requestId: crypto.randomUUID(), newBusiness: "on" }))).rejects.toThrow(/^\/papers\//);
-    expect((await getUsage(f.teacher)).weekly.used).toBe(4);
+    expect(await usedNow()).toBe(4);
   });
 
   it("sizes the School pool by paid places and ignores limits left above it", async () => {
@@ -463,7 +468,7 @@ describe("what each plan includes", () => {
     const { saveTemplate } = await import("@/app/actions/templates");
     const { saveBranding } = await import("@/app/actions/school");
     const { postToClassroom } = await import("@/app/actions/classroom");
-    const locked = { error: expect.stringMatching(/part of Pro and School/) };
+    const locked = { error: expect.stringMatching(/part of every paid plan/) };
     expect(await saveTemplate(undefined, form({ name: "Mine" }))).toMatchObject(locked);
     const crest = form({ scope: "personal", schoolName: "Test" });
     crest.set("crest", new File([new Uint8Array(20)], "crest.png", { type: "image/png" }));

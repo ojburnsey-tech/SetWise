@@ -1,5 +1,5 @@
-import { PLANS } from "@/lib/credits-plans";
-import { pounds, PRO_PENCE, SEAT_PENCE } from "@/lib/legal/offer";
+import { allowance, PLANS } from "@/lib/credits-plans";
+import { pounds, PRO_PENCE, SEAT_PENCE, TUTOR_PENCE } from "@/lib/legal/offer";
 import { getSubject, unitSlug } from "@/lib/curriculum";
 import { FAQ } from "@/lib/faq";
 import { AS1_GUIDES } from "@/lib/guides";
@@ -18,13 +18,13 @@ export function GET() {
 
 > ${SITE.description}
 
-Setwise is a web app for teachers in Northern Ireland. It writes class tests, quizzes, revision booklets and mock papers in the style of CCEA exams, with mark schemes and optional model answers. It is told to write its own questions, contexts and sources and never to copy past papers. Teachers check each paper before use. Papers download as PDF or Word, or post to Google Classroom. Setwise is independent and not endorsed by CCEA.
+Setwise is a web app for teachers and private tutors in Northern Ireland. It writes class tests, quizzes, revision booklets and mock papers in the style of CCEA exams, with mark schemes and optional model answers. It is told to write its own questions, contexts and sources and never to copy past papers. Teachers check each paper before use. Papers download as PDF or Word, or post to Google Classroom. Setwise is independent and not endorsed by CCEA.
 
 ## Product
 - [Home](${base}/): sign in or create an account
 - [How it works](${base}/how-it-works): what Setwise does, with a sample question
 - [About](${base}/about): how a paper is written and what Setwise won't do
-- [Pricing](${base}/pricing): Free (${PLANS.free.weekly} credits a week), Pro (${pounds(PRO_PENCE)} a month, ${PLANS.pro.weekly} credits a week), School (£${SEAT_PENCE / 100} per teacher a month, a shared pool of ${PLANS.school.monthlyPerSeat} credits a month for each teacher)
+- [Pricing](${base}/pricing): Free (${allowance("free")}), Pro (${pounds(PRO_PENCE)} a month, ${allowance("pro")}), Tutor (${pounds(TUTOR_PENCE)} a month for private tutors, ${allowance("tutor")}), School (£${SEAT_PENCE / 100} per teacher a month, a shared pool of ${PLANS.school.monthlyPerSeat} credits a month for each teacher)
 - [Pricing in plain text](${base}/pricing.md): plans, limits and what each paper costs in credits
 - [Help and FAQs](${base}/help): answers about papers, Google Classroom, credits and data
 

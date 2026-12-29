@@ -10,7 +10,7 @@ ${whoWeAre(id)} ${contactLine(id)}
 
 These terms apply when a school, college or other organisation ("the school") buys the School plan. The contract is made up of the order, these School terms, the [school data agreement](/school-data-agreement) and sections 4 to 9, 12, 16 and 19 of the [terms of use](/terms). If they conflict, the data agreement comes first, then these School terms, then the terms of use. The school's own purchase terms don't apply unless we agree to them in writing.
 
-The person who places the order confirms that they have authority to buy for the school. The School plan is for organisations. A teacher who is paying for themselves should choose Pro.
+The person who places the order confirms that they have authority to buy for the school. The School plan is for organisations. A teacher who is paying for themselves should choose Pro, and a private tutor should choose Tutor.
 
 The contract starts when we confirm the payment or, if the school pays by invoice, when we confirm the order in writing.
 

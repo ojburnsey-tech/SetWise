@@ -174,7 +174,7 @@ const LIVE = {
   BETTER_AUTH_URL: "https://setwise.example", NEXT_PUBLIC_APP_URL: "https://setwise.example/", BETTER_AUTH_SECRET: "x".repeat(40), DATABASE_URL: "postgres://x",
   ANTHROPIC_API_KEY: "sk-ant-live", RESEND_API_KEY: "re", EMAIL_FROM: "Setwise <hello@mail.setwise.example>", ADMIN_EMAILS: "a@b.c", CRON_SECRET: "x".repeat(32),
   LEGAL_NAME: "a", LEGAL_ADDRESS: "a", LEGAL_PHONE: "a", LEGAL_ICO_NUMBER: "a", LEGAL_DATABASE_HOST: "a", LEGAL_DATABASE_REGION: "a", NEXT_PUBLIC_SUPPORT_EMAIL: "a@b.c",
-  STRIPE_SECRET_KEY: "sk_live_x", STRIPE_WEBHOOK_SECRET: "w", STRIPE_PRICE_PRO: "p", STRIPE_PRICE_SCHOOL_SEAT: "s",
+  STRIPE_SECRET_KEY: "sk_live_x", STRIPE_WEBHOOK_SECRET: "w", STRIPE_PRICE_PRO: "p", STRIPE_PRICE_TUTOR: "t", STRIPE_PRICE_SCHOOL_SEAT: "s",
 };
 
 it("lists what is left to set up without showing a secret", () => {

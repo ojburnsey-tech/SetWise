@@ -36,6 +36,7 @@ export function OnboardingForm({ defaultName, options }: { defaultName: string; 
         options={[
           { value: "teacher", label: "Teacher" },
           { value: "head", label: "Head of department" },
+          { value: "tutor", label: "Private tutor" },
           { value: "other", label: "Something else" },
         ]}
       />

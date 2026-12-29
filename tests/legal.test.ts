@@ -72,7 +72,7 @@ function remote(over: Record<string, unknown> = {}) {
   return {
     id: "sub_" + f.teacher, status: "active", created: unix(ago(1)), customer: "cus_" + f.teacher, cancel_at_period_end: false, canceled_at: null, ended_at: null, pause_collection: null,
     metadata: { referenceId: f.teacher, referenceType: "user", terms: LEGAL_VERSION, agreedAt: ago(1).toISOString(), buyer: f.teacher },
-    items: { data: [{ price: { id: "price_pro", unit_amount: 799 }, quantity: 1, current_period_end: unix(new Date(Date.now() + 29 * DAY)) }] },
+    items: { data: [{ price: { id: "price_pro", unit_amount: 999 }, quantity: 1, current_period_end: unix(new Date(Date.now() + 29 * DAY)) }] },
     ...over,
   };
 }
@@ -83,8 +83,8 @@ const notices = () => db.select().from(legalNotice).where(eq(legalNotice.contrac
 const stored = async () => (await db.select().from(contract).where(eq(contract.id, "sub_" + f.teacher)))[0];
 
 function paid() {
-  f.invoices.mockResolvedValue({ data: [{ id: "in_1", status: "paid", amount_paid: 799 }] });
-  f.payments.mockResolvedValue({ data: [{ id: "inpay_1", amount_paid: 799, payment: { payment_intent: "pi_1" } }] });
+  f.invoices.mockResolvedValue({ data: [{ id: "in_1", status: "paid", amount_paid: 999 }] });
+  f.payments.mockResolvedValue({ data: [{ id: "inpay_1", amount_paid: 999, payment: { payment_intent: "pi_1" } }] });
   f.cancel.mockResolvedValue(remote({ status: "canceled", canceled_at: unix(new Date()), ended_at: unix(new Date()) }));
   f.refund.mockResolvedValue({ id: "re_1" });
 }
@@ -115,7 +115,7 @@ it("records what was agreed and sends the same order details on a retry", async 
   const [first, second] = f.create.mock.calls;
   expect(second).toEqual(first);
   expect(first[0].subscription_data.metadata).toMatchObject({ terms: LEGAL_VERSION, buyer: f.teacher });
-  expect(first[0].custom_text.submit.message).toMatch(/£7\.99 every month until you cancel.*14 days/);
+  expect(first[0].custom_text.submit.message).toMatch(/£9\.99 every month until you cancel.*14 days/);
   expect(first[0].allow_promotion_codes).toBeUndefined();
   const rows = await db.select().from(agreement).where(eq(agreement.userId, f.teacher));
   expect(rows.map((r) => [r.document, r.version])).toEqual([["terms", LEGAL_VERSION]]);
@@ -164,7 +164,7 @@ it("refunds everything within 14 days and ends Pro", async () => {
   paid();
   await expect(withdrawPro(form({}))).rejects.toThrow("/plans/cancel?done=refund");
   expect(f.refund).toHaveBeenCalledWith({ payment_intent: "pi_1", reason: "requested_by_customer" }, { idempotencyKey: "setwise:refund:inpay_1" });
-  expect(await stored()).toMatchObject({ refund: "paid", refundedPence: 799 });
+  expect(await stored()).toMatchObject({ refund: "paid", refundedPence: 999 });
   const [sub] = await db.select().from(subscription).where(eq(subscription.referenceId, f.teacher));
   expect(sub.status).toBe("canceled");
   expect(f.email.mock.calls.at(-1)![0].text).toContain("returning everything you paid");
@@ -223,7 +223,7 @@ it("sends a due reminder once with the amount and how to cancel", async () => {
   expect(await contracts.sendReminders()).toBe(1);
   expect(await contracts.sendReminders()).toBe(0);
   const { subject, text } = f.email.mock.calls.at(-1)![0];
-  expect(subject).toMatch(/£7\.99/);
+  expect(subject).toMatch(/£9\.99/);
   expect(text).toContain("/plans/cancel");
 });
 
@@ -238,7 +238,7 @@ it("deletes expired records and a department 30 days after its plan ends, and ke
   const [old, recent, renewed] = [await dept(ago(31), "canceled"), await dept(ago(29), "canceled"), await dept(ago(31), "active")];
   await db.insert(session).values([[ago(1), "old"], [new Date(Date.now() + DAY), "live"]].map(([expiresAt, name]) => ({ id: name + f.teacher, token: name + f.teacher, userId: f.teacher, expiresAt: expiresAt as Date, createdAt: ago(2), updatedAt: ago(2) })));
   await db.insert(invitation).values({ id: crypto.randomUUID(), organizationId: recent, email: "x@example.invalid", inviterId: f.teacher, expiresAt: ago(31) });
-  const stale = { referenceType: "user", referenceId: "gone", buyerId: "gone", email: "b@example.invalid", plan: "pro", termsVersion: "x", agreedAt: ago(3000), startedAt: ago(3000), pricePence: 799, endsAt: ago(2300) };
+  const stale = { referenceType: "user", referenceId: "gone", buyerId: "gone", email: "b@example.invalid", plan: "pro", termsVersion: "x", agreedAt: ago(3000), startedAt: ago(3000), pricePence: 999, endsAt: ago(2300) };
   await db.insert(contract).values([{ ...stale, id: "expired" }, { ...stale, id: "owed", refund: "due" }]);
   expect(await removeExpired()).toEqual({ departments: 1 });
   const left = (await db.select({ id: organization.id }).from(organization)).map((o) => o.id);

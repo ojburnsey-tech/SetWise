@@ -12,6 +12,7 @@ import { db } from "@/lib/db";
 import { departmentSettings } from "@/lib/db/app-schema";
 import { invitation, organization, user as userTable } from "@/lib/db/auth-schema";
 import { getPlan } from "@/lib/credits";
+import { isOwnPlan, PLANS } from "@/lib/credits-plans";
 import { seatsFor } from "@/lib/seats";
 import { getDepartment, getSession } from "@/lib/session";
 
@@ -100,7 +101,7 @@ async function Body({ params }: { params: Promise<{ id: string }> }) {
     <>
       {heading}
       {perks}
-      {plan.plan === "pro" ? <Notice tone="info">You're on Pro. Joining keeps your existing papers private from the new team. Check your personal subscription in Plans.</Notice> : null}
+      {isOwnPlan(plan.plan) ? <Notice tone="info">You're on {PLANS[plan.plan].label}. Joining keeps your existing papers private from the new team. Check your personal subscription in Plans.</Notice> : null}
       <SafeForm action={acceptInvite.bind(null, id)}>
         <Button type="submit" size="lg" className="w-full">
           Join {row.org.name}

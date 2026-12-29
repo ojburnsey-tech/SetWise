@@ -6,6 +6,7 @@ import { operation, subscription } from "@/lib/db/app-schema";
 import { noteContract } from "@/lib/contracts";
 import { alertAdmins } from "@/lib/ops/alerts";
 import { pauseOf } from "@/lib/pause";
+import { ownPlanFor, priceFor } from "@/lib/plan-prices";
 import { stripe } from "@/lib/stripe";
 
 async function sync(id: string) {
@@ -25,8 +26,9 @@ async function sync(id: string) {
     if (sub.id !== id || sub.metadata.referenceId !== referenceId || sub.metadata.referenceType !== referenceType) return;
     latest = sub;
     const item = sub.items.data[0];
-    const expected = referenceType === "organization" ? process.env.STRIPE_PRICE_SCHOOL_SEAT : process.env.STRIPE_PRICE_PRO;
-    if (!expected || item?.price.id !== expected || sub.items.data.length !== 1) throw new Error("Unexpected subscription price");
+    const paidFor = item?.price.id;
+    const plan = referenceType === "organization" ? (paidFor && paidFor === priceFor("school") ? "school" : null) : ownPlanFor(paidFor);
+    if (!plan || sub.items.data.length !== 1) throw new Error("Unexpected subscription price");
     const stampKey = "subscription:"+referenceType+":"+referenceId;
     const [stamp] = await tx.select().from(operation).where(eq(operation.key,stampKey));
     if (previous?.stripeSubscriptionId && previous.stripeSubscriptionId !== sub.id) {
@@ -44,7 +46,7 @@ async function sync(id: string) {
     const values = {
       referenceType,
       referenceId,
-      plan: referenceType === "organization" ? "school" : "pro",
+      plan,
       status: sub.status,
       stripeCustomerId: customer,
       stripeSubscriptionId: sub.id,

@@ -1,20 +1,21 @@
 import { JsonLd } from "@/components/json-ld";
 import { ButtonLink } from "@/components/ui/button";
 import { Panel } from "@/components/ui/panel";
-import { creditsFor, MARKS_PER_CREDIT, PLANS } from "@/lib/credits-plans";
-import { pounds, PRO_PENCE, SEAT_PENCE } from "@/lib/legal/offer";
+import { allowance, classTests, creditsFor, MARKS_PER_CREDIT, PLANS, refills } from "@/lib/credits-plans";
+import { pounds, PRO_PENCE, SEAT_PENCE, TUTOR_PENCE } from "@/lib/legal/offer";
 import { BUILT_IN } from "@/lib/templates";
 import { SITE, appUrl, authorLd, breadcrumbLd, ORG_ID, pageMeta } from "@/lib/site";
 
 const PRO = pounds(PRO_PENCE);
+const TUTOR = pounds(TUTOR_PENCE);
 const SEAT = `£${SEAT_PENCE / 100}`;
 const POOL = PLANS.school.monthlyPerSeat;
-const TITLE = `Pricing: Free, Pro at ${PRO} a month, and School plans`;
+const TITLE = `Pricing: Free, Pro at ${PRO} a month, Tutor and School plans`;
 
 export const metadata = pageMeta(
   "/pricing",
   TITLE,
-  `Start with ${PLANS.free.weekly} credits a week at no cost. Pro is ${PRO} a month for ${PLANS.pro.weekly} credits a week. School is ${SEAT} per teacher a month for a shared department pool.`,
+  `Start with ${allowance("free")} at no cost. Pro is ${PRO} a month for ${allowance("pro")}. Tutor is ${TUTOR} a month for ${allowance("tutor")}. School is ${SEAT} per teacher a month for a shared department pool.`,
 );
 
 const plans = [
@@ -23,7 +24,7 @@ const plans = [
     price: "£0",
     amount: "0",
     per: "",
-    summary: `${PLANS.free.weekly} credits a week: a class test and a quiz`,
+    summary: `${allowance("free")}: a class test and a quiz`,
     lines: ["Quizzes and class tests with mark schemes", `All ${BUILT_IN.length} built-in designs`, "Edit anything on the page", "PDF and Word downloads"],
     cta: "Start now",
     href: "/sign-in",
@@ -33,11 +34,21 @@ const plans = [
     price: PRO,
     amount: (PRO_PENCE / 100).toFixed(2),
     per: "a month",
-    summary: `${PLANS.pro.weekly} credits a week, about 7 class tests`,
+    summary: `${allowance("pro")}, about ${classTests("pro")} class tests`,
     lines: ["Revision booklets and full mocks", "Your own templates and school crest", "Post to Google Classroom", "Cancel in two clicks"],
     cta: "Try it, upgrade later",
     href: "/sign-in",
     featured: true,
+  },
+  {
+    name: "Tutor",
+    price: TUTOR,
+    amount: (TUTOR_PENCE / 100).toFixed(2),
+    per: "a month",
+    summary: `${allowance("tutor")}, about ${classTests("tutor")} class tests`,
+    lines: ["For private tutors teaching CCEA", "Everything in Pro", "Your own name and logo on papers", "Cancel in two clicks"],
+    cta: "Try it, upgrade later",
+    href: "/sign-in",
   },
   {
     name: "School",
@@ -63,11 +74,11 @@ const costs = [
 const billing = [
   {
     q: "What happens when I run out of credits?",
-    a: "Free and Pro credits refill every Monday, and a School pool refills on the 1st of each month. You can still open, edit and download everything you've made.",
+    a: `Free credits refill ${refills("free")}. Pro and Tutor credits and School pools refill ${refills("pro")}. You can still open, edit and download everything you've made.`,
   },
   {
     q: "Can I cancel or pause?",
-    a: "Cancel Pro in two clicks and keep it until the end of the month you've paid for. From May to August you can pause Pro until September and pay nothing in between.",
+    a: "Cancel Pro or Tutor in two clicks and keep it until the end of the month you've paid for. From May to August you can pause it until September and pay nothing in between.",
   },
   {
     q: "Do failed papers use credits?",
@@ -120,11 +131,11 @@ export default function Pricing() {
       <header className="mb-8 px-1">
         <h1 className="tracking-display text-[34px] leading-[1.1] font-[680] sm:text-[40px]">Simple pricing</h1>
         <p className="mt-3 max-w-[62ch] text-[17px] text-text-2">
-          Setwise has three plans. Free gives each teacher {PLANS.free.weekly} credits a week, enough for a class test and a quiz. Pro costs {PRO} a month for {PLANS.pro.weekly} credits a week.
+          Setwise has four plans. Free gives everyone {allowance("free")}, enough for a class test and a quiz. Pro costs {PRO} a month for {allowance("pro")}. Tutor is for private tutors and costs {TUTOR} a month for {allowance("tutor")}.
           School costs {SEAT} per teacher a month and adds {POOL} credits a month to a shared department pool for each one.
         </p>
       </header>
-      <div className="grid gap-4 md:grid-cols-3">
+      <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
         {plans.map((p) => (
           <Panel key={p.name} className={`flex flex-col gap-4 ${p.featured ? "ring-2 ring-ink" : ""}`}>
             <h2 className="m-0 text-[20px] font-[680]">{p.name}</h2>
@@ -150,7 +161,7 @@ export default function Pricing() {
           </Panel>
         ))}
       </div>
-      <p className="mt-4 px-1 text-sm text-text-3">Prices are the full amount you pay, including any VAT. Pro and School renew every month until you cancel. Cancel Pro within 14 days for a full refund. Last updated {SITE.updatedLabel}.</p>
+      <p className="mt-4 px-1 text-sm text-text-3">Prices are the full amount you pay, including any VAT. Paid plans renew every month until you cancel. Cancel Pro or Tutor within 14 days for a full refund. Last updated {SITE.updatedLabel}.</p>
 
       <section aria-labelledby="credits" className="mt-14">
         <h2 id="credits" className="tracking-display px-1 text-[28px] font-[680]">

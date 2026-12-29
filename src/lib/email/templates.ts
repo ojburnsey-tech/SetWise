@@ -115,8 +115,8 @@ export function orderEmail(opts: { plan: string; rows: NoticeRows; url: string; 
   return noticeEmail(`Your ${opts.plan} order is confirmed`, "Keep this email. It has the details of your order and the terms that apply.", opts.rows, { href: opts.url, label: "See your plan" }, opts.terms, opts.footer);
 }
 
-export function reminderEmail(opts: { date: string; amount: string; rows: NoticeRows; url: string; footer: string }) {
-  return noticeEmail(`Reminder: your next Setwise Pro payment is ${opts.amount} on ${opts.date}`, `You'll be charged ${opts.amount} on ${opts.date} unless you cancel Pro before then.`, opts.rows, { href: opts.url, label: "Cancel or keep Pro" }, "", opts.footer);
+export function reminderEmail(opts: { plan: string; date: string; amount: string; rows: NoticeRows; url: string; footer: string }) {
+  return noticeEmail(`Reminder: your next Setwise ${opts.plan} payment is ${opts.amount} on ${opts.date}`, `You'll be charged ${opts.amount} on ${opts.date} unless you cancel ${opts.plan} before then.`, opts.rows, { href: opts.url, label: `Cancel or keep ${opts.plan}` }, "", opts.footer);
 }
 
 export function endedEmail(opts: { plan: string; date: string; ended: boolean; rows: NoticeRows; footer: string }) {

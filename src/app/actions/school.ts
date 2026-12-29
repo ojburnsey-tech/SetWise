@@ -32,7 +32,7 @@ export async function saveBranding(_: FormState, form: FormData): Promise<FormSt
   let crest: string | null | undefined = undefined;
   const file = form.get("crest");
   if (file instanceof File && file.size > 0) {
-    if (!(await hasPro(user.id, dept?.org.id))) return { error: "Adding a crest is part of Pro and School. Your school name still prints on every paper." };
+    if (!(await hasPro(user.id, dept?.org.id))) return { error: "Adding a crest or logo is part of every paid plan. Your school or business name still prints on every paper." };
     if (file.size > MAX) return { error: "The crest must be under 300 KB. Try a smaller PNG." };
     if (!["image/png", "image/jpeg"].includes(file.type)) return { error: "Use a PNG or JPEG image for the crest." };
     const bytes = Buffer.from(await file.arrayBuffer());

@@ -12,17 +12,20 @@ import { db, type DB } from "@/lib/db";
 import { invitation, member, user as teacher } from "@/lib/db/auth-schema";
 import { operation, subscription } from "@/lib/db/app-schema";
 import { LEGAL_VERSION } from "@/lib/legal/identity";
-import { pounds, PRICE_NOTICE_DAYS, PRO_PENCE } from "@/lib/legal/offer";
+import { isOwnPlan, type OwnPlan } from "@/lib/credits-plans";
+import { OWN_PENCE, pounds, PRICE_NOTICE_DAYS } from "@/lib/legal/offer";
 import { salesOpen } from "@/lib/ops/sales";
 import { pausedNow, pauseOf, summerPause } from "@/lib/pause";
+import { priceFor } from "@/lib/plan-prices";
 import { appUrl } from "@/lib/site";
 import { stripe, stripeConfigured } from "@/lib/stripe";
 import { isDepartmentAdmin, requireTeacher } from "@/lib/session";
 
-const PAY_MESSAGE = `You pay ${pounds(PRO_PENCE)} today and ${pounds(PRO_PENCE)} every month until you cancel. Cancel online at any time in Plans. Cancel within 14 days for a full refund. We give ${PRICE_NOTICE_DAYS} days' notice of any price rise and send reminders about every six months.`;
+const payMessage = (plan: OwnPlan) => `You pay ${pounds(OWN_PENCE[plan])} today and ${pounds(OWN_PENCE[plan])} every month until you cancel. Cancel online at any time in Plans. Cancel within 14 days for a full refund. We give ${PRICE_NOTICE_DAYS} days' notice of any price rise and send reminders about every six months.`;
 
 type Tx = Parameters<Parameters<DB["transaction"]>[0]>[0];
 type Payer = "user" | "organization";
+const TUTOR_UNITS = 1000;
 const unavailable = "/plans?unavailable=1";
 const existing = "/plans?existing=1";
 const checking = "/plans?checking=1";
@@ -41,19 +44,20 @@ export async function startCheckout(form: FormData) {
   checkAction([], form);
   if (!salesOpen()) redirect("/plans?setup=1");
   const plan = form.get("plan");
-  if (plan !== "pro" && plan !== "school") redirect("/plans");
+  if (!isOwnPlan(plan) && plan !== "school") redirect("/plans");
   const school = plan === "school";
   if (school && (!dept || !await isDepartmentAdmin(user.id, dept.org.id))) redirect("/department");
   const type = school ? "organization" : "user";
   const id = school ? dept!.org.id : user.id;
   const quantity = school ? Number(form.get("seats") ?? 5) : 1;
-  const price = school ? process.env.STRIPE_PRICE_SCHOOL_SEAT : process.env.STRIPE_PRICE_PRO;
+  const price = priceFor(plan);
+  const units = plan === "tutor" ? TUTOR_UNITS : quantity;
   if (!price || !Number.isSafeInteger(quantity) || quantity < 1 || quantity > 200) redirect("/plans?setup=1");
   if (form.get("agree") !== "on") redirect(`/plans/order?plan=${plan}${school ? `&seats=${quantity}` : ""}&agree=1`);
   const key = "checkout:" + type + ":" + id;
   const begin = async (tx: Tx) => {
     const attempt = crypto.randomUUID();
-    const intent = { state: "creating", externalId: attempt, units: quantity, expiresAt: new Date(Date.now() + ATTEMPT_MS) };
+    const intent = { state: "creating", externalId: attempt, units, expiresAt: new Date(Date.now() + ATTEMPT_MS) };
     await tx.insert(operation).values({ key, ...intent }).onConflictDoUpdate({ target: operation.key, set: intent });
     return { attempt };
   };
@@ -76,14 +80,19 @@ export async function startCheckout(form: FormData) {
     if (receipt?.state === "closing" && receipt.expiresAt && receipt.expiresAt > new Date()) return unavailable;
     if (receipt?.state === "creating") {
       if (!receipt.externalId || !receipt.expiresAt) return existing;
-      if (receipt.expiresAt > new Date() && receipt.units === quantity) return { attempt: receipt.externalId };
+      if (receipt.expiresAt > new Date() && receipt.units === units) return { attempt: receipt.externalId };
       if (!settled(receipt)) return checking;
     }
     if (receipt?.externalId) {
       const prior = receipt.state === "creating" ? (await findCheckout(receipt)).session : await stripe().checkout.sessions.retrieve(receipt.externalId);
       if (!prior) return begin(tx);
       if (receipt.state === "creating") await tx.update(operation).set({ state: "checkout", externalId: prior.id, expiresAt: null }).where(eq(operation.key, key));
-      if (prior.status === "open") return prior.url && receipt.units === quantity ? prior.url : existing;
+      if (prior.status === "open") {
+        if (receipt.units === units) return prior.url ?? existing;
+        if (school) return existing;
+        await stripe().checkout.sessions.expire(prior.id);
+        return begin(tx);
+      }
       const linked = subscriptionOf(prior);
       if (prior.status !== "expired" && (!linked || linked !== sub?.stripeSubscriptionId)) return existing;
     }
@@ -104,7 +113,7 @@ export async function startCheckout(form: FormData) {
       customer: sub?.stripeCustomerId ?? undefined,
       customer_email: sub?.stripeCustomerId ? undefined : user.email,
       client_reference_id: type + ":" + id, subscription_data: { metadata: { referenceType: type, referenceId: id, terms: LEGAL_VERSION, agreedAt, buyer: user.id } },
-      ...(school ? {} : { custom_text: { submit: { message: PAY_MESSAGE } } }),
+      ...(plan === "school" ? {} : { custom_text: { submit: { message: payMessage(plan) } } }),
       ...(school ? { allow_promotion_codes: true, billing_address_collection: "required" as const, tax_id_collection: { enabled: true } } : {}),
       success_url: appUrl() + "/plans?done=" + plan, cancel_url: appUrl() + "/plans",
     }, { idempotencyKey: "setwise:" + intent.attempt });

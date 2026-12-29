@@ -13,8 +13,8 @@ Class tests that look like the real exam. Setwise writes original CCEA-style cla
 - **School branding**: name and crest on papers.
 - **Google Classroom**: post a paper as an assignment or material. The mark scheme can be scheduled to appear after the due date.
 - **Departments** (Better Auth organisations): invites, roles, a shared library, a shared credit pool for the term, per-teacher limits and requests for more.
-- **Payments** with Stripe: Free, Pro and School plans. Cancel in two clicks, pause over the summer, and a customer portal for cards and receipts.
-- **Limits**: a 5-hour window and a weekly allowance, or the department's term pool. Credits are refunded automatically if a paper fails.
+- **Payments** with Stripe: Free, Pro, Tutor and School plans. Cancel in two clicks, pause over the summer, and a customer portal for cards and receipts.
+- **Limits**: a weekly allowance on Free, a monthly one on Pro and Tutor, or the department's monthly pool. Credits are refunded automatically if a paper fails.
 - **Account**: settings, download everything (zip of PDFs, Word files and CSVs) and delete your account.
 - **Search** (⌘K), What's new, error pages, an admin dashboard (AI cost per paper and question reports) and phone layouts.
 - **SEO and AI search**: static marketing pages, a sitemap, robots.txt, `llms.txt`, JSON-LD (Organization, SoftwareApplication, FAQPage) and a generated share image.
@@ -72,7 +72,7 @@ Copy `.env.example` to `.env.local` and fill in what you need.
 | `RESEND_API_KEY`, `EMAIL_FROM` | Real emails. The sending domain must be verified in Resend. |
 | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` | Google sign-in and Google Classroom |
 | `MICROSOFT_CLIENT_ID`, `MICROSOFT_CLIENT_SECRET`, `MICROSOFT_TENANT_ID` | Microsoft sign-in (`common` allows any school) |
-| `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `STRIPE_PRICE_PRO`, `STRIPE_PRICE_SCHOOL_SEAT` | Payments. Nobody can buy until the webhook secret is set, because Setwise learns about payments from it |
+| `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `STRIPE_PRICE_PRO`, `STRIPE_PRICE_TUTOR`, `STRIPE_PRICE_SCHOOL_SEAT` | Payments. Nobody can buy until the webhook secret is set, because Setwise learns about payments from it |
 | `ADMIN_EMAILS` | Comma-separated emails that can open `/admin` and get alerts |
 | `NEXT_PUBLIC_SENTRY_DSN` | Error reports to Sentry. Leave blank to turn them off |
 | `NEXT_PUBLIC_PLAUSIBLE_DOMAIN`, `NEXT_PUBLIC_PLAUSIBLE_HOST` | Cookie-free analytics with Plausible, so no cookie banner is needed. The host defaults to `https://plausible.io` |
@@ -92,8 +92,8 @@ Register an app in Microsoft Entra ID. Use a redirect URI of `https://YOUR-SITE/
 
 ### Stripe
 
-1. Create two recurring prices: **Pro** at £7.99 a month, and **School seat** at £5 a month per teacher.
-2. Put their price IDs in `STRIPE_PRICE_PRO` and `STRIPE_PRICE_SCHOOL_SEAT`. A department can't have more teachers, counting pending invites, than the seats it pays for.
+1. Create three recurring prices: **Pro** at £9.99 a month, **Tutor** at £14.99 a month, and **School seat** at £5 a month per teacher.
+2. Put their price IDs in `STRIPE_PRICE_PRO`, `STRIPE_PRICE_TUTOR` and `STRIPE_PRICE_SCHOOL_SEAT`. A department can't have more teachers, counting pending invites, than the seats it pays for.
 3. Add a webhook to `https://YOUR-SITE/api/stripe/webhook` with these events: `checkout.session.completed` and `customer.subscription.created`, `updated`, `deleted`, `paused` and `resumed`.
 4. Turn on the customer portal and Stripe's emailed receipts. Setwise sends its own order confirmations, payment reminders and cancellation emails.
 5. In the portal settings, let customers cancel at the end of the period and don't let them switch plans. Allow quantity changes for the School seat product only.

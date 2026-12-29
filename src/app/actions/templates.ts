@@ -25,7 +25,7 @@ const schema = z.object({
 export async function saveTemplate(_: FormState, form: FormData): Promise<FormState> {
   const { user, dept } = await requireTeacher();
   checkAction([], form);
-  if (!(await hasPro(user.id, dept?.org.id))) return { error: "Your own templates are part of Pro and School. Every built-in design is free." };
+  if (!(await hasPro(user.id, dept?.org.id))) return { error: "Your own templates are part of every paid plan. Every built-in design is free." };
   const p = schema.safeParse(Object.fromEntries(form.entries()));
   if (!p.success) return { error: p.error.issues[0]?.message ?? "Check the form" };
   const [row] = await db.insert(template).values({ ...p.data, userId: user.id }).returning({ id: template.id });

@@ -36,7 +36,7 @@ Average citability score from seo-3 (0 to 100, passage-level):
 **Technical**
 - Home page had no canonical URL; every page lacked `og:url`. Added both through one `pageMeta()` helper.
 - Home meta description was 212 characters; cut to 155. Privacy and terms reused the home description; each now has its own.
-- Weak titles: "Pricing", "Help". Now "Pricing: Free, Pro at £7.99 a month, and School plans" and "Help and FAQs".
+- Weak titles: "Pricing", "Help". Now "Pricing: Free, Pro at £9.99 a month, Tutor and School plans" and "Help and FAQs".
 - `robots.txt` had a `Host:` line with a full URL, which is invalid. Removed.
 - Sitemap had no `lastmod`. Added, along with the new pages.
 - Support and invoice emails were hard-coded as `example.com` on public pages. They now come from `NEXT_PUBLIC_SUPPORT_EMAIL` and `NEXT_PUBLIC_SCHOOLS_EMAIL` and are hidden when unset.

@@ -38,7 +38,7 @@ Hi [Name],
 I'm building Setwise, a tool that writes CCEA-style A-level Business class tests and mark schemes in about two minutes. Before it launches properly, I'm looking for five Business teachers in Northern Ireland to use it with real classes this term.
 
 What you'd get:
-- Free Pro (15 credits a week, about 7 class tests) until the end of the school year. [Adjust the offer if you like.]
+- Free Pro (40 credits a month, about 20 class tests) until the end of the school year. [Adjust the offer if you like.]
 - Papers for AS 1, AS 2, A2 1 and A2 2, with levels-based mark schemes.
 - A say in what gets built next.
 
