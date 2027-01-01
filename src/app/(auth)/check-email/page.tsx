@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { Panel } from "@/components/ui/panel";
+import { CodeForm } from "./code-form";
 import { CheckEmailDetails, DevLink } from "./details";
 
 export const metadata: Metadata = { title: "Check your email", robots: { index: false } };
@@ -14,8 +15,9 @@ export default function CheckEmail() {
       </svg>
       <h1 className="m-0 mt-3 text-[30px] leading-[1.12] font-[680] tracking-[-0.03em]">Check your email</h1>
       <CheckEmailDetails />
+      <CodeForm />
       <ul className="mt-4 mb-0 flex flex-col gap-1.5 pl-5 text-sm text-text-2">
-        <li>The link works once and lasts 15 minutes.</li>
+        <li>The link and the code each work once and last 15 minutes.</li>
         <li>Can't see it? Check junk. School filters sometimes hold new senders for a few minutes.</li>
       </ul>
       <Suspense fallback={null}>

@@ -8,9 +8,10 @@ export type OutgoingEmail = {
   html: string;
   text: string;
   devLink?: string;
+  devCode?: string;
 };
 
-type DevLink = { to: string; devLink: string; expires: number };
+type DevLink = { to: string; devLink: string; devCode?: string; expires: number };
 const g = globalThis as unknown as { __setwiseLinks?: Map<string, DevLink> };
 const cookieName = "setwise-local-link";
 const lifetime = 900;
@@ -34,7 +35,7 @@ export async function sendEmail(email: OutgoingEmail, signIn = false) {
       const links = (g.__setwiseLinks ??= new Map<string, DevLink>());
       for (const [id, value] of links) if (value.expires <= Date.now() || links.size >= 20) links.delete(id);
       const id = crypto.randomUUID();
-      links.set(id, { to: email.to, devLink: email.devLink, expires: Date.now() + lifetime * 1000 });
+      links.set(id, { to: email.to, devLink: email.devLink, devCode: email.devCode, expires: Date.now() + lifetime * 1000 });
       (await cookies()).set(cookieName, id, { maxAge: lifetime, sameSite: "lax", httpOnly: true, path: "/check-email" });
     }
     return;

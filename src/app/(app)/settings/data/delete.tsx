@@ -2,6 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import { clearPhone } from "@/lib/phone/leave";
 import { authClient } from "@/lib/auth-client";
 import { Button } from "@/components/ui/button";
 import { Field, Input, Notice } from "@/components/ui/field";
@@ -31,6 +32,7 @@ export function DeleteAccount({ email }: { email: string }) {
               setErr(error.message ?? "We couldn't delete your account. Sign in again, then try once more.");
               return;
             }
+            await clearPhone();
             router.push("/");
             router.refresh();
           }}

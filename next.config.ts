@@ -12,6 +12,8 @@ const csp = [
   "img-src 'self' data: blob: https://lh3.googleusercontent.com",
   "font-src 'self' data:",
   `connect-src 'self'${analyticsOn ? ` ${analyticsHost}` : ""}${sentryOn ? " https://*.ingest.sentry.io https://*.ingest.de.sentry.io" : ""}${isDev ? " ws:" : ""}`,
+  "worker-src 'self' blob:",
+  "manifest-src 'self'",
   "frame-src blob:",
   "object-src 'none'",
   "base-uri 'self'",
@@ -20,7 +22,10 @@ const csp = [
   ...(isDev ? [] : ["upgrade-insecure-requests"]),
 ].join("; ");
 
+const build = process.env.VERCEL_GIT_COMMIT_SHA?.slice(0, 12) || String(Date.now());
+
 const nextConfig: NextConfig = {
+  env: { NEXT_PUBLIC_BUILD: build },
   cacheComponents: true,
   partialPrefetching: true,
   serverExternalPackages: ["@react-pdf/renderer", "@electric-sql/pglite", "pg", "fontkit"],
@@ -46,6 +51,7 @@ const nextConfig: NextConfig = {
           ...(isDev ? [] : [{ key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains" }]),
         ],
       },
+      { source: "/sw.js", headers: [{ key: "Cache-Control", value: "no-cache" }, { key: "Service-Worker-Allowed", value: "/" }] },
     ];
   },
   turbopack: {

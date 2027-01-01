@@ -33,7 +33,7 @@ export function Toasts() {
 
   const hold = () => window.clearTimeout(timer.current);
   return (
-    <div role="status" aria-live="polite" className="pointer-events-none fixed inset-x-3 bottom-[92px] z-[80] flex justify-center md:bottom-5 print:hidden">
+    <div role="status" aria-live="polite" className="pointer-events-none fixed inset-x-3 bottom-[calc(92px+env(safe-area-inset-bottom))] z-[80] flex justify-center md:bottom-5 print:hidden">
       {shown ? (
         <div key={shown.key} onPointerEnter={hold} onFocus={hold} onPointerLeave={() => leave(3000)} onBlur={() => leave(3000)}
           className={`sw-toast pointer-events-auto flex max-w-[520px] items-center gap-3 rounded-full bg-[#1b1e25] py-2 pr-2 pl-5 text-[15px] text-white shadow-[0_12px_36px_rgb(20_30_60/0.32)] ${shown.leaving ? "sw-toast-out" : ""}`}>

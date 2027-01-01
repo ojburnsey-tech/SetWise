@@ -34,6 +34,7 @@ Setwise is for adults who work in education. **We don't ask for pupils' names or
 | Plan, payment status, customer and payment references, and the order and notice emails we send | To take payment, give refunds and send notices the law requires | Contract with you, and legal obligations under tax and consumer law |
 | Records of past orders, cancellations and notices | To deal with disputes and show that we followed the law | Our legitimate interest in bringing or defending legal claims |
 | IP address, browser type, sign-in times and counts of sign-in attempts | To keep accounts secure and stop abuse | Our legitimate interest in the security of Setwise |
+| If you turn on phone notifications: the address and keys your browser gives us for that phone | To tell you when a paper is ready | Contract with you |
 | Reports about a question, and messages you send us | To fix problems and answer you | Our legitimate interest in improving Setwise and helping you |
 | Google or Microsoft account ID, name, email, profile picture and access tokens, if you use them | To sign you in and, if you ask, post to Google Classroom | Contract with you |
 | If you use teacher connections: your profile, connections, requests, links, blocks and lists | To let you find, connect with and avoid other teachers | Contract with you |
@@ -77,6 +78,8 @@ ${processorTable(id)}
 
 When you use Google or Microsoft features, those companies receive data as independent controllers under their own privacy policies.
 
+If you turn on phone notifications, each one reaches your phone through the company behind your browser: Apple, Google, Mozilla or Microsoft. The title of your paper is encrypted, so only your phone can read it. The company can see that Setwise sent something, and when.
+
 Other people can see some of your information:
 
 - members of your department can see your name, your role and the papers you share
@@ -109,7 +112,8 @@ Some of these companies use data outside the UK, including in the United States.
 | Copies sent to other teachers | 12 months, or until you close your account. A copy that a teacher has saved stays with them |
 | Reports about teachers and shared items | Two years after the decision, or after any appeal ends. This applies even if someone closes their account, because we may need to show how we dealt with it |
 | Sign-in records, with IP address and browser | Until you sign out, or up to 30 days after you last used that sign-in. Expired records are removed daily |
-| Unused sign-in links | They stop working after 15 minutes and are removed daily |
+| Unused sign-in links and codes | They stop working after 15 minutes and are removed daily |
+| Phone notification addresses | Until you turn notifications off, sign out on that phone, remove the app or close your account. If your phone company tells us an address has gone, we delete it |
 | Counts of sign-in attempts | About a day |
 | Department invitations | About 30 days after they expire |
 | Google and Microsoft tokens | Until you disconnect or close your account. They are encrypted |
@@ -122,7 +126,7 @@ When you close your account, we delete it from the live database straight away. 
 
 ## 10. How we protect it
 
-We use encrypted connections, encrypted Google and Microsoft tokens, sign-in links that work once, limits on sign-in attempts and checks on who can open each paper. We don't store passwords. Only people who need access to run Setwise have it. No system is completely secure. If a breach is likely to put you at high risk, we'll tell you without undue delay.
+We use encrypted connections, encrypted Google and Microsoft tokens, sign-in links and codes that work once, limits on sign-in attempts and checks on who can open each paper. We don't store passwords. Only people who need access to run Setwise have it. No system is completely secure. If a breach is likely to put you at high risk, we'll tell you without undue delay.
 
 ## 11. Cookies and similar storage
 
@@ -132,6 +136,8 @@ We use only what Setwise needs to work, so we don't ask for cookie consent.
 | --- | --- | --- |
 | better-auth.session_token | Keeps you signed in | 30 days, renewed while you use Setwise |
 | better-auth.state and similar | Protects sign-in with Google or Microsoft | A few minutes |
+| Your 20 newest papers and mark schemes | Saved on your phone when you open Setwise from the home screen, so you can read them without internet | Until you sign out on that phone or remove the app |
+| The email address you asked to sign in with | Lets you type the code from your email after switching apps | 15 minutes, or until you sign in |
 | Unsaved edits and class averages you type | Kept in your browser tab so a refresh doesn't lose them. Class averages are never sent to us | Until you close the tab |
 
 Browsers may add "__Secure-" to the start of these names. Stripe, Google and Microsoft set their own cookies when you visit their pages. If visit counting is switched on, it uses no cookies and stores nothing on your device.

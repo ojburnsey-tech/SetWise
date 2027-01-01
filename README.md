@@ -73,6 +73,7 @@ Copy `.env.example` to `.env.local` and fill in what you need.
 | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` | Google sign-in and Google Classroom |
 | `MICROSOFT_CLIENT_ID`, `MICROSOFT_CLIENT_SECRET`, `MICROSOFT_TENANT_ID` | Microsoft sign-in (`common` allows any school) |
 | `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `STRIPE_PRICE_PRO`, `STRIPE_PRICE_TUTOR`, `STRIPE_PRICE_SCHOOL_SEAT` | Payments. Nobody can buy until the webhook secret is set, because Setwise learns about payments from it |
+| `PUSH_PUBLIC_KEY`, `PUSH_PRIVATE_KEY` | Phone notifications when a paper is ready. Make a pair with `npx web-push generate-vapid-keys`. Leave both blank to turn them off |
 | `ADMIN_EMAILS` | Comma-separated emails that can open `/admin` and get alerts |
 | `NEXT_PUBLIC_SENTRY_DSN` | Error reports to Sentry. Leave blank to turn them off |
 | `NEXT_PUBLIC_PLAUSIBLE_DOMAIN`, `NEXT_PUBLIC_PLAUSIBLE_HOST` | Cookie-free analytics with Plausible, so no cookie banner is needed. The host defaults to `https://plausible.io` |
@@ -101,7 +102,7 @@ Register an app in Microsoft Entra ID. Use a redirect URI of `https://YOUR-SITE/
 
 ## Deploy
 
-Follow the [go-live guide](docs/launch/go-live.md). It covers every account, setting, check, rollback and restore, click by click. The [support guide](docs/launch/support.md) has replies to the 20 likeliest teacher problems. In short:
+To try Setwise on your own phone for free first, follow [Setwise on your phone](docs/launch/phone-app.md). For the real launch, follow the [go-live guide](docs/launch/go-live.md). It covers every account, setting, check, rollback and restore, click by click. The [support guide](docs/launch/support.md) has replies to the 20 likeliest teacher problems. In short:
 
 1. Create a Postgres database in London (Neon has a free tier) and set `DATABASE_URL`. `vercel.json` runs the app in London (`lhr1`). If your database is somewhere else, change `regions` to match, because every page makes several database trips.
 2. Run the migrations against it: `DATABASE_URL=... npm run db:migrate`.

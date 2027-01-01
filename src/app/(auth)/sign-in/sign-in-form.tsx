@@ -2,7 +2,9 @@
 
 import { useRouter, useSearchParams } from "next/navigation";
 import { useState } from "react";
+import { keepAsked } from "@/lib/phone/asked";
 import { authClient } from "@/lib/auth-client";
+import { HaveCode } from "./have-code";
 import { Button } from "@/components/ui/button";
 import { Input, Notice } from "@/components/ui/field";
 
@@ -73,6 +75,7 @@ export function SignInFields({ google, microsoft, err = null, target = "" }: Pro
       setProblem(error.message ?? "We couldn't send the link. Try again in a minute.");
       return;
     }
+    keepAsked({ email: email.trim(), next });
     router.push("/check-email");
   }
 
@@ -113,6 +116,7 @@ export function SignInFields({ google, microsoft, err = null, target = "" }: Pro
           <span className="h-px flex-1 bg-line" />
         </div>
       ) : null}
+      <HaveCode />
       <form onSubmit={sendLink} className="flex flex-col gap-3" noValidate>
         <label htmlFor="email" className="text-sm font-semibold">
           School email

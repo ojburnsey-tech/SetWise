@@ -65,3 +65,29 @@ jobs:
       - run: NODE_PATH="$RUNNER_TEMP/journey/node_modules" node scripts/demo-journey.mjs
       - run: NODE_PATH="$RUNNER_TEMP/journey/node_modules" node scripts/rough-use.mjs
       - run: NODE_PATH="$RUNNER_TEMP/journey/node_modules" node scripts/teacher-tools.mjs
+  phone:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    env:
+      SETWISE_ALLOW_PGLITE: "1"
+      BETTER_AUTH_SECRET: ci-only-not-a-real-secret-0123456789abcdef
+      BETTER_AUTH_URL: http://localhost:3000
+      NEXT_PUBLIC_APP_URL: http://localhost:3000
+      ANTHROPIC_API_KEY: sk-ant-dummy-replace-me
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm install --prefix "$RUNNER_TEMP/journey" --ignore-scripts --no-audit --no-fund playwright-core@1.63.0
+      - run: npm run build
+      - run: |
+          eval "$(node -e 'const k = require("web-push").generateVAPIDKeys(); console.log(`export PUSH_PUBLIC_KEY=${k.publicKey} PUSH_PRIVATE_KEY=${k.privateKey}`)')"
+          NODE_PATH="$RUNNER_TEMP/journey/node_modules" node scripts/phone-app.mjs

@@ -97,6 +97,7 @@ New accounts can have lower speed limits. If the smoke test shows "The writer is
 | `EMAIL_FROM` | `Setwise <hello@mail.your-domain.co.uk>`, on the domain Resend verified |
 | `ADMIN_EMAILS` | The address you sign in with. It opens the admin pages and gets the alerts. |
 | `NEXT_PUBLIC_SUPPORT_EMAIL` | The inbox from 2.3 |
+| `PUSH_PUBLIC_KEY`, `PUSH_PRIVATE_KEY` | Phone notifications. In the black window from 2.2, type `npx web-push generate-vapid-keys` and copy the two keys. Keep the same pair for good, or every phone has to turn notifications on again. |
 | `LEGAL_NAME`, `LEGAL_ADDRESS`, `LEGAL_PHONE`, `LEGAL_ICO_NUMBER` | Who runs Setwise. These are shown to the public. |
 | `LEGAL_DATABASE_HOST` | `Neon` |
 | `LEGAL_DATABASE_REGION` | `London, United Kingdom` |
@@ -205,7 +206,7 @@ Do this after the first deploy and after any big change. It uses 2 credits and a
 4. Download it as PDF and Word, and open both.
 5. Change the wording of a question, then go back in **Version history**.
 6. Remake one question. The credits should go down by 1.
-7. On a phone, open the paper from **All papers**.
+7. On an iPhone and an Android phone, add Setwise to the home screen and sign in with the code. Open the paper from **All papers**. Turn on airplane mode, open Setwise again and check the paper and its mark scheme still open. If notifications are on, press **Send a test** in **Settings**, **On your phone**.
 8. If they're on: sign in with Google and Microsoft, and post a draft to a test Classroom.
 9. In Settings, open **Download or delete**, download your data, then delete this test account.
 10. As the admin, open `/admin/status`. Press **Pause paper writing** and check that a new paper is refused. Turn it back on.

@@ -9,6 +9,7 @@ import { claim, failPaper, owns, paperCharge } from "@/lib/papers/jobs";
 import { writerUsage } from "./budget";
 import { sendEmail } from "@/lib/email/send";
 import { paperReadyEmail } from "@/lib/email/templates";
+import { notifyPhones } from "@/lib/phone/push";
 import { layoutBrief } from "@/lib/designs/writer";
 import { appUrl } from "@/lib/site";
 import type { PaperContent, AnswerCheck, PaperRequest, ProgressState, Question, StageKey } from "@/lib/papers/types";
@@ -261,6 +262,7 @@ async function maybeEmail(paperId: string) {
   if (!row) return;
   const seen = row.progress?.seenAt ? new Date(row.progress.seenAt).getTime() : 0;
   if (Date.now() - seen < 20_000) return;
+  await notifyPhones(row.userId, { title: "Your paper is ready", body: row.title, url: `/papers/${paperId}` }).catch(() => console.warn("[push] The paper-ready notification failed"));
   const p = (await db.select().from(profile).where(eq(profile.userId, row.userId)).limit(1))[0];
   if (p && !p.emailWhenReady) return;
   const u = (await db.select().from(user).where(eq(user.id, row.userId)).limit(1))[0];

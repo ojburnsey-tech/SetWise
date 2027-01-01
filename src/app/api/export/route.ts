@@ -7,7 +7,7 @@ import { headers } from "next/headers";
 import { auth } from "@/lib/auth";
 import { db } from "@/lib/db";
 import { member, account, session } from "@/lib/db/auth-schema";
-import { paper, profile, schoolClass, template, paperVersion, creditEvent, creditRequest, questionReport, subscription, operation, agreement, contract, legalNotice, classroomPost, printedCopy } from "@/lib/db/app-schema";
+import { paper, profile, schoolClass, template, paperVersion, creditEvent, creditRequest, questionReport, subscription, operation, agreement, contract, legalNotice, classroomPost, printedCopy, phonePush } from "@/lib/db/app-schema";
 import { renderDocx } from "@/lib/export/docx";
 import { renderPdf } from "@/lib/export/pdf";
 import { printTitle } from "@/lib/papers/code";
@@ -35,7 +35,7 @@ export async function GET() {
     db.select().from(template).where(eq(template.userId, uid)),
     db.select().from(profile).where(eq(profile.userId, uid)),
   ]);
-  const [memberships,providers,versions,credits,requests,reports,billing,receipts,signIns,agreements,orders,notices,classroom,printed] = await Promise.all([
+  const [memberships,providers,versions,credits,requests,reports,billing,receipts,signIns,agreements,orders,notices,classroom,printed,phones] = await Promise.all([
     db.select().from(member).where(eq(member.userId,uid)),
     db.select({provider:account.providerId,scope:account.scope,created:account.createdAt}).from(account).where(eq(account.userId,uid)),
     db.select().from(paperVersion).where(inArray(paperVersion.paperId,papers.map(p=>p.id))),
@@ -50,6 +50,7 @@ export async function GET() {
     db.select({ subject: legalNotice.subject, text: legalNotice.text, sent: legalNotice.sentAt }).from(legalNotice).innerJoin(contract, eq(legalNotice.contractId, contract.id)).where(eq(contract.buyerId, uid)),
     db.select().from(classroomPost).where(eq(classroomPost.userId, uid)),
     db.select().from(printedCopy).where(inArray(printedCopy.paperId, papers.map((p) => p.id))),
+    db.select({ address: phonePush.endpoint, added: phonePush.createdAt }).from(phonePush).where(eq(phonePush.userId, uid)),
   ]);
   const files: Record<string, Uint8Array> = {};
   files["teacher-tools.json"] = strToU8(JSON.stringify(await studioArchive(uid), null, 2));
@@ -75,7 +76,7 @@ export async function GET() {
   if (later.length) files["papers/Read me.txt"] = strToU8(`You have a lot of papers, so this download has PDF and Word files for your newest ${used.size}. Everything in the other ${later.length} is in account.json, and you can download each of them from All papers:\n\n${later.join("\n")}\n`);
   files["classes.csv"] = strToU8(csv([["Name", "Board", "Level", "Year group", "Pupils", "Topics covered", "Archived"], ...classes.map((c) => [c.name, c.board, c.level, c.yearGroup, c.pupils, c.topicsCovered.join("; "), c.archivedAt ? "yes" : ""])]));
   files["templates.csv"] = strToU8(csv([["Name", "Heading font", "Text font", "Accent"], ...templates.map((t) => [t.name, t.headingFont, t.bodyFont, t.accent])]));
-  files["account.json"] = strToU8(JSON.stringify({ memberships,providers,versions,credits,requests,reports,billing,receipts,signIns,agreements,orders,notices,classroom,printed,branding,classes,templates,email: s.user.email, name: s.user.name, profile: prof[0] ?? null, papers: papers.map((p) => ({ id: p.id, title: p.title, createdAt: p.createdAt, deletedAt: p.deletedAt, request: p.request, content: p.content })) }, null, 2));
+  files["account.json"] = strToU8(JSON.stringify({ memberships,providers,versions,credits,requests,reports,billing,receipts,signIns,agreements,orders,notices,classroom,printed,phones,branding,classes,templates,email: s.user.email, name: s.user.name, profile: prof[0] ?? null, papers: papers.map((p) => ({ id: p.id, title: p.title, createdAt: p.createdAt, deletedAt: p.deletedAt, request: p.request, content: p.content })) }, null, 2));
   const zip = zipSync(files, { level: 6 });
   return new Response(new Uint8Array(zip), {
     headers: { "content-type": "application/zip", "content-disposition": `attachment; filename="Setwise data ${new Date().toISOString().slice(0, 10)}.zip"`, "cache-control": "private, no-store" },

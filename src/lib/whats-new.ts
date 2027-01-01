@@ -1,4 +1,5 @@
 export const NEWS = [
+  { date: "2027-01-01", title: "Setwise on your phone", body: "Add Setwise to your home screen and it opens full screen like any other app. Your 20 newest papers and mark schemes are saved on the phone, so they open in a classroom with no signal. Sign in by typing the code from your email. Start in Settings, under On your phone." },
   { date: "2026-12-29", title: "A plan for private tutors", body: "Tutor gives you 60 credits a month to use whenever you need them, with your own name and logo on papers and everything in Pro. Find it in Plans." },
   { date: "2026-12-29", title: "Pro credits by the month", body: "Pro now gives you 40 credits a month, about 20 class tests, with no weekly limit. It costs £9.99 a month." },
   { date: "2026-12-27", title: "Homework in three steps", body: "After a test, open What did they find hard? and type your class averages. Setwise can now set out homework on the weakest topics, with easier, usual and harder questions, for you to check before it's written." },

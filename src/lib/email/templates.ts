@@ -21,15 +21,16 @@ function esc(s: string) {
   return s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
 }
 
-export function signInEmail(url: string, to: string) {
+export function signInEmail(url: string, to: string, code: string) {
+  const spaced = `${code.slice(0, 3)} ${code.slice(3)}`;
   return {
     subject: "Your Setwise sign-in link",
     html: shell(
       "Sign in to Setwise",
-      `<p style="margin:0">Tap the button on this device. It works once and stops working in 15 minutes.</p>${button(url, "Sign in")}<p style="margin:0;font-size:14px;color:#3D4452">Didn't ask to sign in? You can ignore this email. Nobody can get in without the link.</p>`,
+      `<p style="margin:0">Tap the button on this device. It works once and stops working in 15 minutes.</p>${button(url, "Sign in")}<p style="margin:0">Using Setwise from your home screen? Type this code there instead:</p><p style="margin:8px 0 22px;font-size:30px;font-weight:700;letter-spacing:3px">${spaced}</p><p style="margin:0;font-size:14px;color:#3D4452">Didn't ask to sign in? You can ignore this email. Nobody can get in without it, so don't share the code. We'll never ask you for it.</p>`,
       `Sent to ${esc(to)} because someone asked to sign in.`,
     ),
-    text: `Sign in to Setwise: ${url}\n\nThe link works once and stops working in 15 minutes. If you didn't ask for it, ignore this email.`,
+    text: `Sign in to Setwise: ${url}\n\nOr type this code in the app: ${spaced}\n\nEach works once and stops working in 15 minutes. Don't share the code. If you didn't ask for it, ignore this email.`,
   };
 }
 

@@ -2,7 +2,7 @@ import "server-only";
 import { APIError, betterAuth } from "better-auth";
 import { drizzleAdapter } from "better-auth/adapters/drizzle";
 import { nextCookies } from "better-auth/next-js";
-import { magicLink, organization } from "better-auth/plugins";
+import { emailOTP, magicLink, organization } from "better-auth/plugins";
 import { and, eq, inArray, sql } from "drizzle-orm";
 import { db, schema } from "@/lib/db";
 import { operation, subscription, departmentSettings } from "@/lib/db/app-schema";
@@ -61,8 +61,19 @@ export const auth = betterAuth({
     customRules: {
       "/sign-in/magic-link": { window: 60, max: 20 },
       "/magic-link/verify": { window: 60, max: 30 },
+      "/sign-in/email-otp": { window: 60, max: 30 },
     },
   },
+  disabledPaths: [
+    "/email-otp/send-verification-otp",
+    "/email-otp/check-verification-otp",
+    "/email-otp/verify-email",
+    "/email-otp/request-password-reset",
+    "/email-otp/reset-password",
+    "/forget-password/email-otp",
+    "/email-otp/request-email-change",
+    "/email-otp/change-email",
+  ],
   user: {
     deleteUser: {
       enabled:true,
@@ -108,8 +119,18 @@ export const auth = betterAuth({
         if (!(await allowLinkTo(email))) {
           throw new APIError("TOO_MANY_REQUESTS", { message: "You've asked for a lot of sign-in links. Wait an hour, or use the newest link in your inbox." });
         }
-        const m = signInEmail(url, email);
-        await sendEmail({ to: email, ...m, devLink: url }, true);
+        const code = await auth.api.createVerificationOTP({ body: { email, type: "sign-in" } });
+        const m = signInEmail(url, email, code);
+        await sendEmail({ to: email, ...m, devLink: url, devCode: code }, true);
+      },
+    }),
+    emailOTP({
+      otpLength: 6,
+      expiresIn: 15 * 60,
+      allowedAttempts: 3,
+      storeOTP: "hashed",
+      sendVerificationOTP: async () => {
+        throw new APIError("NOT_FOUND");
       },
     }),
     organization({

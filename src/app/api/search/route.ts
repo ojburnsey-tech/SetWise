@@ -64,6 +64,7 @@ export async function GET(req: Request) {
     ["Credit history", "Where your credits went", "/plans/credits"],
     ["Recently deleted", "Papers you can still get back", "/library/deleted"],
     ["Your data", "Download or delete your account", "/settings/data"],
+    ["On your phone", "Home screen app and notifications", "/phone"],
     ["Plans and credits", "Upgrade, cancel or see your allowance", "/plans"],
     ["Department", "Colleagues, invites and credits", "/department"],
     ...(networkOn() ? [["Teachers", "People you share with at other schools", "/teachers"] as [string, string, string]] : []),

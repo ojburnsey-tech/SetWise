@@ -33,7 +33,7 @@ function Answer({ point }: { point: MarkPoint }) {
   );
 }
 
-export function Board({ back, content, held }: { back: string; content: PaperContent; held: boolean }) {
+export function Board({ back, content, held, onClose }: { back: string; content: PaperContent; held: boolean; onClose?: () => void }) {
   const [at, setAt] = useState(0);
   const [size, setSize] = useState(2);
   const [shown, setShown] = useState<Record<number, number>>({});
@@ -79,11 +79,12 @@ export function Board({ back, content, held }: { back: string; content: PaperCon
     return () => { document.documentElement.style.overflow = overflow; };
   }, []);
 
+  const close = "sw-press inline-flex h-11 items-center rounded-full bg-[rgb(21_23_28/0.06)] px-4 text-sm font-semibold text-text no-underline";
   const round = "sw-press grid h-11 min-w-11 place-items-center rounded-full bg-[rgb(21_23_28/0.06)] px-3 font-semibold hover:bg-[rgb(21_23_28/0.1)] disabled:opacity-35";
   return (
-    <section aria-label="Paper on the board" className="fixed inset-0 z-[60] flex flex-col bg-white text-text">
-      <header className="flex shrink-0 items-center gap-2 border-b border-line px-3 py-2.5 sm:px-6">
-        <Link href={back} className="sw-press inline-flex h-11 items-center rounded-full bg-[rgb(21_23_28/0.06)] px-4 text-sm font-semibold text-text no-underline">Close</Link>
+    <section aria-label="Paper on the board" className="fixed inset-0 z-[60] flex flex-col bg-white pr-[env(safe-area-inset-right)] pl-[env(safe-area-inset-left)] text-text">
+      <header className="flex shrink-0 items-center gap-2 border-b border-line px-3 pt-[max(0.625rem,env(safe-area-inset-top))] pb-2.5 sm:px-6">
+        {onClose ? <button type="button" onClick={onClose} className={close}>Close</button> : <Link href={back} className={close}>Close</Link>}
         <h1 className="m-0 min-w-0 flex-1 truncate text-center text-[15px] font-semibold">{content.title}</h1>
         <button type="button" aria-label="Smaller text" disabled={size === 0} onClick={() => setSize(size - 1)} className={round}><span className="text-sm">A−</span></button>
         <button type="button" aria-label="Bigger text" disabled={size === SIZES.length - 1} onClick={() => setSize(size + 1)} className={round}><span className="text-lg">A+</span></button>
