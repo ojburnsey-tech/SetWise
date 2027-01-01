@@ -203,6 +203,7 @@ export function HomeStage({ sections, start, credits, newYear, firstRun }: { sec
                   <Link href="/library/starter" className={chip}>10-minute quiz</Link>
                   {s.classId ? <Link href={`/classes/${s.classId}`} className={chip}>Class details</Link> : null}
                   <Link href="/plans" className={`${chip} md:hidden`}>{credits} credits left</Link>
+                  <Link href="/phone" className={`${chip} browser-only md:hidden`}>Add to home screen</Link>
                 </div>
               </div>
               <PaperRail

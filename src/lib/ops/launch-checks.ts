@@ -50,6 +50,7 @@ export function launchChecks(env: Env): LaunchCheck[] {
       : check("Payments", stripeGaps.length ? `Add ${stripeGaps.join(" and ")}.` : env.STRIPE_SECRET_KEY!.includes("_test_") && "Stripe is in test mode, so no real payment will be taken.", "Live."),
     pair("Google sign-in and Classroom", ["GOOGLE_CLIENT_ID", "GOOGLE_CLIENT_SECRET"], "Off. The Google button is hidden.", "On. Classroom also needs Google's approval."),
     pair("Microsoft sign-in", ["MICROSOFT_CLIENT_ID", "MICROSOFT_CLIENT_SECRET"], "Off. The Microsoft button is hidden.", "On. The secret expires, so note the date."),
+    pair("Phone notifications", ["PUSH_PUBLIC_KEY", "PUSH_PRIVATE_KEY"], "Off. Teachers still get the paper-ready email.", "On."),
     has("NEXT_PUBLIC_SENTRY_DSN") ? check("Error reports", null, "On.") : { label: "Error reports", state: "optional", note: "Off. Add NEXT_PUBLIC_SENTRY_DSN to turn them on." },
     ...(env.TEACHER_NETWORK === "on" ? [{ label: "Sharing between schools", state: "todo" as const, note: "This is on. Leave it off until the steps in docs/legal/safety.md are finished." }] : []),
   ];

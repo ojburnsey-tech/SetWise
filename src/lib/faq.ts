@@ -74,7 +74,12 @@ export const FAQ: { q: string; a: string; group: FaqGroup }[] = [
   {
     group: "Signing in",
     q: "My sign-in email hasn't arrived. What should I do?",
-    a: "Check your junk or spam folder first. School email systems, including C2k, sometimes hold mail from new senders for a few minutes or quarantine it. Each link lasts 15 minutes and works once, so if it has expired, ask for a new one. If emails keep going missing, ask your IT team to allow mail from Setwise, or sign in with Google or Microsoft instead.",
+    a: "Check your junk or spam folder first. School email systems, including C2k, sometimes hold mail from new senders for a few minutes or quarantine it. Each link lasts 15 minutes and works once, so if it has expired, ask for a new one. The same email has a six-digit code you can type instead. If emails keep going missing, ask your IT team to allow mail from Setwise, or sign in with Google or Microsoft instead.",
+  },
+  {
+    group: "Signing in",
+    q: "How do I put Setwise on my phone?",
+    a: "On an iPhone, open Setwise in Safari, press Share, then Add to Home Screen. On Android, open it in Chrome, press the three dots, then Add to home screen or Install app. Open Setwise from its new icon and sign in with the six-digit code in your email, because the link in that email opens your browser instead. Your 20 newest papers are then saved on the phone for when there's no internet.",
   },
   {
     group: "Signing in",

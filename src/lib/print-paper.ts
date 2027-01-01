@@ -1,3 +1,5 @@
+import { saveFile } from "@/components/ui/download-link";
+import { savesByShare } from "./phone/hand-over";
 import { readTrouble, tellTrouble } from "./trouble";
 import { showToast } from "./toast";
 
@@ -16,6 +18,12 @@ async function pagesOf(url: string) {
 export async function printPaper(id: string, what: "paper" | "markscheme" = "paper") {
   if (busy) return;
   busy = true;
+  if (savesByShare()) {
+    showToast({ text: "Getting the pages ready. Choose Print on the next screen." });
+    await saveFile(`/api/papers/${id}/file?format=pdf&what=${what}`);
+    busy = false;
+    return;
+  }
   const inPage = printsInPage();
   const tab = inPage ? null : window.open("", "_blank");
   if (tab) tab.document.write("<title>Getting your pages ready</title><p style=\"font: 17px system-ui; padding: 24px\">Getting your pages ready…</p>");

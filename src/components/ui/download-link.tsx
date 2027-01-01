@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState, type ComponentProps } from "react";
+import { handOver, savesByShare } from "@/lib/phone/hand-over";
 import { readTrouble, tellTrouble } from "@/lib/trouble";
 
 function nameFrom(header: string | null) {
@@ -14,10 +15,13 @@ export async function saveFile(href: string) {
     if (response.status === 401) return tellTrouble(readTrouble({ digest: "SIGNED_OUT" }));
     if (response.status === 409) return tellTrouble({ text: await response.text(), signedOut: false });
     if (!response.ok) return tellTrouble({ text: "We couldn't make that file. Try again in a moment.", signedOut: false });
-    const address = URL.createObjectURL(await response.blob());
+    const blob = await response.blob();
+    const name = nameFrom(response.headers.get("content-disposition"));
+    if (savesByShare() && await handOver(blob, name)) return tellTrouble(null);
+    const address = URL.createObjectURL(blob);
     const link = document.createElement("a");
     link.href = address;
-    link.download = nameFrom(response.headers.get("content-disposition"));
+    link.download = name;
     link.click();
     tellTrouble(null);
     setTimeout(() => URL.revokeObjectURL(address), 60000);

@@ -27,7 +27,7 @@ export function processors(id: LegalIdentity): Processor[] {
     },
     {
       name: "Resend",
-      purpose: "Sends sign-in links, invitations, paper-ready emails and notices about your plan",
+      purpose: "Sends sign-in links and codes, invitations, paper-ready emails and notices about your plan",
       data: "Email address and what the email says",
       location: "United States",
       safeguard: "UK Extension to the Data Privacy Framework, and standard contract clauses with the UK Addendum",

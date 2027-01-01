@@ -480,3 +480,18 @@ export const networkReport = pgTable("network_report", {
   appealDecidedAt: timestamp("appeal_decided_at"),
   createdAt: created(),
 }, t => [index("network_report_state").on(t.state, t.createdAt), index("network_report_subject").on(t.subjectId, t.createdAt)]);
+
+export const phonePush = pgTable(
+  "phone_push",
+  {
+    id: id(),
+    userId: text("user_id")
+      .notNull()
+      .references(() => user.id, { onDelete: "cascade" }),
+    endpoint: text("endpoint").notNull(),
+    p256dh: text("p256dh").notNull(),
+    auth: text("auth").notNull(),
+    createdAt: created(),
+  },
+  (t) => [uniqueIndex("phone_push_endpoint").on(t.endpoint), index("phone_push_user_idx").on(t.userId)],
+);

@@ -25,6 +25,11 @@ export default async function Settings() {
           <SettingsForm options={subjectLevelOptions()} initial={{ title: profile.title ?? "none", displayName: profile.displayName ?? "", emailWhenReady: profile.emailWhenReady, subjects: profile.subjects }} />
         </Panel>
         <Panel className="flex flex-col gap-2">
+          <h2 className="m-0 text-[19px] font-[650]">On your phone</h2>
+          <p className="m-0 text-text-2">Add Setwise to your home screen, get told when a paper is ready, and read your papers without internet.</p>
+          <div><Link href="/phone" className="font-semibold">Set up your phone</Link></div>
+        </Panel>
+        <Panel className="flex flex-col gap-2">
           <h2 className="m-0 text-[19px] font-[650]">Connections</h2>
           <p className="m-0 text-text-2">Google Classroom: {classroom.connected ? "connected" : "not connected"}. Connect it from any paper&apos;s Share page.</p>
           {classroom.connected ? (

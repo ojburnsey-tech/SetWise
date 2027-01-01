@@ -14,6 +14,7 @@
     "db:migrate": "drizzle-kit migrate",
     "db:drill": "tsx --require ./scripts/allow-server-only.ts scripts/restore-drill.ts",
     "sample:pdf": "tsx --require ./scripts/allow-server-only.ts scripts/render-sample.ts",
+    "app:icons": "node scripts/app-icons.mjs",
     "templates:previews": "tsx --require ./scripts/allow-server-only.ts scripts/templates.ts previews",
     "templates:pack": "tsx --require ./scripts/allow-server-only.ts scripts/templates.ts pack",
     "templates:lua": "npx -y -p typescript-to-lua@1.37.6 -p typescript@6.0.2 tstl -p scripts/latex-art.json && node scripts/latex-art-tidy.mjs"
@@ -37,6 +38,7 @@
     "server-only": "^0.0.1",
     "sharp": "0.35.6",
     "stripe": "^23.4.0",
+    "web-push": "^4.0.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {

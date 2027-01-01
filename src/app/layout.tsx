@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import { GlassRoot } from "@/components/glass/glass-root";
+import { LAUNCH_SCREENS } from "@/lib/phone/launch-screens";
 import { SITE, appUrl } from "@/lib/site";
 import "./globals.css";
 
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
   applicationName: SITE.name,
   openGraph: { type: "website", siteName: SITE.name, locale: SITE.locale },
   twitter: { card: "summary_large_image" },
+  appleWebApp: { capable: true, title: SITE.name, statusBarStyle: "default", startupImage: LAUNCH_SCREENS },
   formatDetection: { telephone: false },
   verification: {
     ...(googleVerification ? { google: googleVerification } : {}),
@@ -27,6 +29,7 @@ export const viewport: Viewport = {
   themeColor: "#F7F7F8",
   width: "device-width",
   initialScale: 1,
+  viewportFit: "cover",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

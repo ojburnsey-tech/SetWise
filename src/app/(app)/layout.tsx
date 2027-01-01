@@ -1,6 +1,7 @@
 import { Suspense } from "react";
 import { AppStage } from "@/components/app/app-stage";
 import { TopBar } from "@/components/app/top-bar";
+import { PhoneApp } from "@/components/phone/phone-app";
 import { TabBar } from "@/components/app/nav-links";
 import { CommandPalette } from "@/components/app/command-palette";
 import { Toasts } from "@/components/app/toasts";
@@ -17,7 +18,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
       <Suspense fallback={<div className="app-bar h-16" />}>
         <TopBar />
       </Suspense>
-      <main id="main" tabIndex={-1} className="mx-auto max-w-[1200px] px-3 pt-8 pb-28 outline-none sm:px-6 md:pb-16">
+      <main id="main" tabIndex={-1} className="mx-auto max-w-[1200px] px-3 pt-8 pb-[calc(7rem+env(safe-area-inset-bottom))] outline-none sm:px-6 md:pb-16">
         {children}
       </main>
       <Suspense fallback={null}>
@@ -25,6 +26,9 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
       </Suspense>
       <CommandPalette />
     </div>
+    <Suspense fallback={null}>
+      <PhoneApp />
+    </Suspense>
     <TroubleNotice />
     <Toasts />
     </>

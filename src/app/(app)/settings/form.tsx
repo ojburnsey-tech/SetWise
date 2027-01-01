@@ -3,6 +3,7 @@
 import { ActionForm, useSafeAction } from "@/components/ui/action-form";
 import { useRouter } from "next/navigation";
 import { saveSettings } from "@/app/actions/profile";
+import { clearPhone } from "@/lib/phone/leave";
 import { authClient } from "@/lib/auth-client";
 import { SubjectPicker } from "@/components/app/subject-picker";
 import { Button } from "@/components/ui/button";
@@ -45,6 +46,7 @@ export function SignOutButton() {
       <Button
         variant="ghost"
         onClick={async () => {
+          await clearPhone();
           await authClient.signOut();
           router.push("/");
           router.refresh();

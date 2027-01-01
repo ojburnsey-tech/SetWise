@@ -21,7 +21,7 @@ export function TopicsDrawer({ colour, units, taught, onToggle, onLift }: Props)
   const travel = useCallback(() => {
     const el = box.current;
     if (!el) return 1;
-    return Math.max(1, el.offsetHeight - parseFloat(getComputedStyle(el).getPropertyValue("--peek")));
+    return Math.max(1, el.offsetHeight - (parseFloat(getComputedStyle(el).getPropertyValue("--peek")) || 84));
   }, []);
 
   const place = useCallback((lift: number) => {

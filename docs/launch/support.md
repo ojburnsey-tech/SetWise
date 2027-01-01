@@ -5,7 +5,7 @@ The 20 problems teachers are most likely to write in about. Each has a reply you
 **Before you reply**
 
 - Aim to answer within two working days, which is what the help page says.
-- Never ask for a password, a sign-in link or pupils' details. If someone sends pupil details, delete the message and ask them to send it again without them.
+- Never ask for a password, a sign-in link, a sign-in code or pupils' details. If someone sends pupil details, delete the message and ask them to send it again without them.
 - Look at `/admin/status` first. If several people report the same thing, it's probably Setwise.
 - Reply to the address on the account. Don't discuss an account with anyone else, including a colleague or head.
 
@@ -21,9 +21,9 @@ Leave out the Google and Microsoft sentence if those buttons aren't on.
 
 ### 2. "The link says it has expired or was already used"
 
-**Check:** did they use an older email, or wait more than 15 minutes? If it happens on the first click every time, their school's email scanner may be opening the link before they do. Tell whoever looks after the code, because that needs a change to Setwise.
+**Check:** did they use an older email, or wait more than 15 minutes? If it happens on the first click every time, their school's email scanner may be opening the link before they do. Tell whoever looks after the code, because that needs a change to Setwise. The six-digit code in the same email isn't used up by a scanner, so it usually gets them in straight away.
 
-> Each link works once and lasts 15 minutes, and only the newest one is worth trying. Please ask for a new one and open it straight away. If it happens again, tell me and I'll look into it. You can also sign in with Google or Microsoft instead.
+> Each link works once and lasts 15 minutes, and only the newest one is worth trying. Please ask for a new one, then type the six-digit code from that email instead of pressing the link. If it happens again, tell me and I'll look into it. You can also sign in with Google or Microsoft instead.
 
 ### 3. "It says my school hasn't allowed Setwise"
 
