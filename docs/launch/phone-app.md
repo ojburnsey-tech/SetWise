@@ -73,4 +73,4 @@ The name comes from `SITE.name` in `src/lib/site.ts`. The icon is `src/app/icon.
 - The 20 newest finished papers, up to 12 MB, are saved each time the app opens with internet. Signing out removes them.
 - Without internet you can read papers, mark schemes and the board view. Making and editing papers needs internet.
 - Updates arrive by themselves. There's nothing to reinstall.
-- `scripts/phone-app.mjs` walks through all of this in Chrome on every pull request.
+- `scripts/phone-app.mjs` walks through all of this in Chrome, with a stalled server too, on every pull request.

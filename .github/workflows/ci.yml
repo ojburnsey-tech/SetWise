@@ -86,7 +86,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: npm install --prefix "$RUNNER_TEMP/journey" --ignore-scripts --no-audit --no-fund playwright-core@1.56.1
+      - run: npm install --prefix "$RUNNER_TEMP/journey" --ignore-scripts --no-audit --no-fund playwright-core@1.63.0
       - run: npm run build
       - run: |
           eval "$(node -e 'const k = require("web-push").generateVAPIDKeys(); console.log(`export PUSH_PUBLIC_KEY=${k.publicKey} PUSH_PRIVATE_KEY=${k.privateKey}`)')"

@@ -26,11 +26,11 @@ const post = createServer((request, response) => {
 await new Promise((ready) => post.listen(3999, ready));
 
 let server;
-async function startServer(memory = true) {
+async function startServer() {
   server = spawn(process.execPath, ["node_modules/next/dist/bin/next", "start"], {
     env: { ...process.env, DATABASE_URL: "", STRIPE_SECRET_KEY: "", GOOGLE_CLIENT_ID: "", MICROSOFT_CLIENT_ID: "", SETWISE_ALLOW_PGLITE: "1", PGLITE_DIR: "memory://",
       RESEND_API_KEY: "local", RESEND_BASE_URL: "http://localhost:3999" },
-    stdio: ["ignore", "ignore", memory ? "pipe" : "ignore"],
+    stdio: "ignore",
   });
   for (let i = 0; i < 60; i++) {
     if (await fetch(url + "/sign-in").then((r) => r.ok).catch(() => false)) return;
@@ -245,6 +245,14 @@ try {
   const version = (await pocket()).version;
   assert.equal((await page.request.get(`${url}/api/phone/papers?have=${version}`)).status(), 204);
 
+  step("the server stops answering");
+  server.kill("SIGSTOP");
+  await page.goto(url + paper + "/board", { timeout: 30000 });
+  await page.getByText("Question 1 of").waitFor();
+  server.kill("SIGCONT");
+  await page.goto(url + paper);
+  assert.equal(new URL(page.url()).pathname, paper);
+
   step("install it for real, then notifications");
   android = await chromium.launchPersistentContext(await mkdtemp(join(tmpdir(), "phone-")), {
     ...(executablePath ? { executablePath } : { channel: "chrome" }), ...devices["Pixel 7"], permissions: ["notifications"], args: ["--enable-devtools-pwa-handler"],
@@ -284,6 +292,7 @@ try {
   await droid.waitForLoadState("networkidle");
   await fits("phone page on Android", droid);
   await capture("android-phone-page", droid);
+  await android.close();
 
   step("sign out empties the phone");
   await page.goto(url + "/settings");
@@ -297,11 +306,6 @@ try {
   await capture("offline-empty");
   await iphone.setOffline(false);
 
-  step("the server is down");
-  server.kill("SIGTERM");
-  await new Promise((done) => server.once("exit", done));
-  await droid.goto(url + paper + "/board");
-  await droid.getByText("Question 1 of").waitFor();
   assert.deepEqual(problems, []);
   step("complete");
 } catch (error) {
@@ -312,6 +316,7 @@ try {
 } finally {
   await android?.close();
   await browser?.close();
+  server?.kill("SIGCONT");
   server?.kill("SIGTERM");
   post.close();
 }
